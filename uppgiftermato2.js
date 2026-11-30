@@ -102611,7 +102611,8 @@ window.BANKMATO2 = [
     "poang": "0/1/0",
     "familj": "Bestämda integraler med trigonometriska funktioner",
     "formaga": [
-      "problemlösning"
+      "procedur",
+      "resonemang"
     ],
     "traningsniva": 4,
     "arbetsinsats": 4,
@@ -102619,9 +102620,9 @@ window.BANKMATO2 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Beräkna \\(\\displaystyle\\int_0^{\\pi/2}(x\\cos x+\\sin x)\\,dx\\) exakt.</p>",
-    "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Känn igen derivatan av en produkt.</strong></p><div class=\"facit-matte\">\\[\\frac{d}{dx}(x\\sin x)=\\sin x+x\\cos x\\]</div><div class=\"facit-matte\">\\[\\int_0^{\\pi/2}(x\\cos x+\\sin x)\\,dx\\]</div><div class=\"facit-matte\">\\[=[x\\sin x]_0^{\\pi/2}=\\frac\\pi2\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\pi/2\\).</p></div>",
-    "ledtrad": "<p>Vilken produkt får två termer när den deriveras?</p>",
+    "t": "<p>Visa att \\(F(x)=x\\sin x\\) är en primitiv funktion till \\(f(x)=x\\cos x+\\sin x\\). Beräkna sedan \\(\\displaystyle\\int_0^{\\pi/2}(x\\cos x+\\sin x)\\,dx\\) exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[F'(x)=1\\cdot\\sin x+x\\cos x=x\\cos x+\\sin x=f(x)\\]</div><p>Alltså är F en primitiv funktion till f.</p></li><li><p class=\"facit-rubrik\">Integralen med primitiv funktion: \\(\\int_a^b f(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/2}(x\\cos x+\\sin x)\\,dx=\\Big[x\\sin x\\Big]_0^{\\pi/2}=\\frac\\pi2\\cdot\\sin\\frac\\pi2-0=\\frac\\pi2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\pi/2\\).</p></div>",
+    "ledtrad": "<p>Derivera \\(x\\sin x\\) med produktregeln och jämför med integranden.</p>",
     "rättSvar": "pi/2",
     "svarFormat": "uttryck",
     "svarstyp": "uttryck",
@@ -106112,7 +106113,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": [
-      "uttryck",
+      null,
       "numeriskt"
     ],
     "ledtrad": "<p>Skissa eller studera grafen först. Beräkna därefter integralvärdet digitalt.</p>",
@@ -106144,8 +106145,8 @@ window.BANKMATO2 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Bestäm</p><p>\\[\\int_0^4 \\frac{\\sin x}{1+x^2}\\,dx\\]</p><p>med tre decimaler. Avgör också om integralvärdet är positivt eller negativt innan du räknar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Grafiskt kan man först bedöma att de positiva bidragen dominerar.</p></li><li><p>Numeriskt fås</p><p>\\[\\int_0^4\\frac{\\sin x}{1+x^2}\\,dx\\approx\\boxed{0{,}692}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: tecken: positiv, integralvärde: \\(0{,}692\\)</strong></p></div>",
+    "t": "<p>Avgör först, utan att räkna, om integralen</p><p>\\[\\int_0^4 \\frac{\\sin x}{1+x^2}\\,dx\\]</p><p>är positiv eller negativ. Bestäm sedan integralens värde.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Grafen ligger ovanför x-axeln mellan 0 och π och under den mellan π och 4. Nämnaren \\(1+x^2\\) är mycket större när x &gt; π, så den negativa delen är liten och integralen är positiv.</p></li><li><p>Med räknare eller GeoGebra fås</p><p>\\[\\int_0^4\\frac{\\sin x}{1+x^2}\\,dx\\approx\\boxed{0{,}692}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: tecken: positiv, integralvärde: \\(0{,}692\\)</strong></p></div>",
     "familj": "Beräkna bestämda integraler",
     "geogebra": true,
     "miniräknare": true,
@@ -106164,10 +106165,10 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": [
-      "uttryck",
+      null,
       "numeriskt"
     ],
-    "ledtrad": "<p>Bedöm först grafens positiva och negativa delar. Använd sedan ett digitalt verktyg för värdet.</p>",
+    "ledtrad": "<p>Skissa grafen till \\(\\sin x/(1+x^2)\\) mellan 0 och 4. Är ytan ovanför eller under x-axeln störst? Använd sedan räknare eller GeoGebra för värdet.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -106185,7 +106186,8 @@ window.BANKMATO2 = [
       "Integraler med digitalt verktyg"
     ],
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
-    "idTidigare": "mato1 3.534"
+    "idTidigare": "mato1 3.534",
+    "kgInstruktion": "Ange integralens värde med tre decimaler."
   },
   {
     "id": "4.625",
@@ -106252,7 +106254,7 @@ window.BANKMATO2 = [
       "procedur"
     ],
     "svarFormat": [
-      "uttryck",
+      null,
       "numeriskt"
     ],
     "ledtrad": "<p>Studera först var \\(\\cos(x^2)\\) ligger över respektive under x-axeln. Beräkna därefter integralen numeriskt.</p>",

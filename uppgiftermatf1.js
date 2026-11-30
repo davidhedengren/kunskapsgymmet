@@ -21021,7 +21021,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "svarFormat": "uttryck",
+    "svarFormat": null,
     "ledtrad": "<p>Ersätt den problematiska gränsen med en parameter. Integralen konvergerar bara om det beräknade gränsvärdet blir ändligt.</p>",
     "traningsniva": 2
   },
@@ -21143,11 +21143,20 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "svarFormat": "uttryck",
+    "svarFormat": null,
     "ledtrad": "<p>Ersätt den problematiska gränsen med en parameter. Integralen konvergerar bara om det beräknade gränsvärdet blir ändligt.</p>",
-    "traningsniva": 1
-  ,
-  "alternativ": [{"txt": "Konvergerar", "ratt": false, "kommentar": "eˣ växer utan gräns, så arean blir oändligt stor."}, {"txt": "Divergerar", "ratt": true}]
+    "traningsniva": 1,
+    "alternativ": [
+      {
+        "txt": "Konvergerar",
+        "ratt": false,
+        "kommentar": "eˣ växer utan gräns, så arean blir oändligt stor."
+      },
+      {
+        "txt": "Divergerar",
+        "ratt": true
+      }
+    ]
 },
   {
     "kap": 3,
@@ -21170,7 +21179,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "svarFormat": "uttryck",
+    "svarFormat": null,
     "ledtrad": "<p>Integranden är inte definierad vid \\(x=0\\), som ligger inne i intervallet. Dela integralen där och undersök varje del.</p>",
     "traningsniva": 4
   },
@@ -21221,7 +21230,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "svarFormat": "uttryck",
+    "svarFormat": null,
     "ledtrad": "<p>Ersätt den problematiska gränsen med en parameter. Integralen konvergerar bara om det beräknade gränsvärdet blir ändligt.</p>",
     "traningsniva": 2
   },

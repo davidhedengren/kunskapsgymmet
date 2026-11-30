@@ -35422,7 +35422,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "typ": "mellan vilka heltal en logaritm ligger",
-    "t": "<p>Mellan vilka två på varandra följande heltal ligger \\(\\lg4500\\)? Lös uppgiften utan miniräknare.</p>",
+    "t": "<p>Mellan vilka två heltal som följer på varandra ligger \\(\\lg 4500\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ringa in 4500 mellan två tiopotenser</p><div class=\"facit-matte\">\\[10^3=1000\\lt 4500\\lt 10\\,000=10^4\\]</div></li><li><p class=\"facit-rubrik\">lg av tiopotenserna är 3 och 4, och lg växer med talet</p><div class=\"facit-matte\">\\[3\\lt \\lg4500\\lt 4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mellan 3 och 4.</p></div>",
     "familj": "Bestämma logaritmvärden",
     "formaga": [
@@ -35453,9 +35453,10 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "större än",
-      "mindre än"
-    ]
+      "mindre heltal",
+      "större heltal"
+    ],
+    "kgInstruktion": "Skriv det mindre heltalet först."
   },
   {
     "id": "2.1099",

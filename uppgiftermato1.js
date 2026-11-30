@@ -49581,8 +49581,8 @@ window.BANKMATO1 = [
       "b"
     ],
     "svarFormat": [
-      "uttryck",
-      "uttryck"
+      null,
+      null
     ],
     "ledtrad": "<p>Multiplicera y-axelns enhet med x-axelns enhet och tolka vilken fysisk storhet det ger.</p>",
     "traningsniva": 2,

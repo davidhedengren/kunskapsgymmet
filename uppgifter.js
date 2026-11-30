@@ -1782,7 +1782,7 @@ window.BANK = [
     "niva": "E",
     "typ": "omvandla mellan celsius och kelvin, ur text, sökt temperatur",
     "poang": "(6/0/0)",
-    "t": "<p>Omvandla mellan celsius och kelvin. Ange två decimaler.</p><ol type=\"a\"><li><p>25 °C till K</p></li><li><p>-40 °C till K</p></li><li><p>350 K till °C</p></li><li><p>0 K till °C</p></li><li><p>100 °C till K</p></li><li><p>77 K till °C</p></li></ol>",
+    "t": "<p>Omvandla mellan celsius och kelvin.</p><ol type=\"a\"><li><p>25 °C till K</p></li><li><p>-40 °C till K</p></li><li><p>350 K till °C</p></li><li><p>0 K till °C</p></li><li><p>100 °C till K</p></li><li><p>77 K till °C</p></li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Temperaturen i kelvin fås genom att lägga till 273,15.</p>\\[25+273{,}15=298{,}15\\,\\mathrm K.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(298{,}15\\,\\mathrm K\\).</p><p><strong>b)</strong></p><p>Temperaturen i kelvin fås genom att lägga till 273,15.</p>\\[-40+273{,}15=233{,}15\\,\\mathrm K.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(233{,}15\\,\\mathrm K\\).</p><p><strong>c)</strong></p><p>Temperaturen i Celsius fås genom att dra bort 273,15.</p>\\[350-273{,}15=76{,}85\\,{}^\\circ\\mathrm C.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(76{,}85\\,{}^\\circ\\mathrm C\\).</p><p><strong>d)</strong></p><p>Temperaturen i Celsius fås genom att dra bort 273,15.</p>\\[0-273{,}15=-273{,}15\\,{}^\\circ\\mathrm C.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(-273{,}15\\,{}^\\circ\\mathrm C\\).</p><p><strong>e)</strong></p><p>Temperaturen i kelvin fås genom att lägga till 273,15.</p>\\[100+273{,}15=373{,}15\\,\\mathrm K.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(373{,}15\\,\\mathrm K\\).</p><p><strong>f)</strong></p><p>Temperaturen i Celsius fås genom att dra bort 273,15.</p>\\[77-273{,}15=-196{,}15\\,{}^\\circ\\mathrm C.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(-196{,}15\\,{}^\\circ\\mathrm C\\).</p></div>",
     "familj": "Kelvin, tryck- och volymenheter",
     "formaga": [
@@ -1832,63 +1832,69 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Omvandla mellan celsius och kelvin. Ange två decimaler.</p><p>25 °C till K</p>",
+        "t": "<p>Omvandla mellan celsius och kelvin.</p><p>25 °C till K</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Temperaturen i kelvin fås genom att lägga till 273,15.</p>\\[25+273{,}15=298{,}15\\,\\mathrm K.\\]<p><strong>Svar:</strong> \\(298{,}15\\,\\mathrm K\\).</p></div>",
         "ledtrad": "<p>Vilken av skalorna visar det större siffervärdet vid samma temperatur?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "kgInstruktion": "Svara med två decimaler."
       },
       {
         "etikett": "b",
-        "t": "<p>Omvandla mellan celsius och kelvin. Ange två decimaler.</p><p>-40 °C till K</p>",
+        "t": "<p>Omvandla mellan celsius och kelvin.</p><p>-40 °C till K</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Temperaturen i kelvin fås genom att lägga till 273,15.</p>\\[-40+273{,}15=233{,}15\\,\\mathrm K.\\]<p><strong>Svar:</strong> \\(233{,}15\\,\\mathrm K\\).</p></div>",
         "ledtrad": "<p>Vilken av skalorna visar det större siffervärdet vid samma temperatur?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "kgInstruktion": "Svara med två decimaler."
       },
       {
         "etikett": "c",
-        "t": "<p>Omvandla mellan celsius och kelvin. Ange två decimaler.</p><p>350 K till °C</p>",
+        "t": "<p>Omvandla mellan celsius och kelvin.</p><p>350 K till °C</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Temperaturen i Celsius fås genom att dra bort 273,15.</p>\\[350-273{,}15=76{,}85\\,{}^\\circ\\mathrm C.\\]<p><strong>Svar:</strong> \\(76{,}85\\,{}^\\circ\\mathrm C\\).</p></div>",
         "ledtrad": "<p>Vilken av skalorna visar det större siffervärdet vid samma temperatur?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "kgInstruktion": "Svara med två decimaler."
       },
       {
         "etikett": "d",
-        "t": "<p>Omvandla mellan celsius och kelvin. Ange två decimaler.</p><p>0 K till °C</p>",
+        "t": "<p>Omvandla mellan celsius och kelvin.</p><p>0 K till °C</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Temperaturen i Celsius fås genom att dra bort 273,15.</p>\\[0-273{,}15=-273{,}15\\,{}^\\circ\\mathrm C.\\]<p><strong>Svar:</strong> \\(-273{,}15\\,{}^\\circ\\mathrm C\\).</p></div>",
         "ledtrad": "<p>Vilken av skalorna visar det större siffervärdet vid samma temperatur?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "kgInstruktion": "Svara med två decimaler."
       },
       {
         "etikett": "e",
-        "t": "<p>Omvandla mellan celsius och kelvin. Ange två decimaler.</p><p>100 °C till K</p>",
+        "t": "<p>Omvandla mellan celsius och kelvin.</p><p>100 °C till K</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Temperaturen i kelvin fås genom att lägga till 273,15.</p>\\[100+273{,}15=373{,}15\\,\\mathrm K.\\]<p><strong>Svar:</strong> \\(373{,}15\\,\\mathrm K\\).</p></div>",
         "ledtrad": "<p>Vilken av skalorna visar det större siffervärdet vid samma temperatur?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "kgInstruktion": "Svara med två decimaler."
       },
       {
         "etikett": "f",
-        "t": "<p>Omvandla mellan celsius och kelvin. Ange två decimaler.</p><p>77 K till °C</p>",
+        "t": "<p>Omvandla mellan celsius och kelvin.</p><p>77 K till °C</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Temperaturen i Celsius fås genom att dra bort 273,15.</p>\\[77-273{,}15=-196{,}15\\,{}^\\circ\\mathrm C.\\]<p><strong>Svar:</strong> \\(-196{,}15\\,{}^\\circ\\mathrm C\\).</p></div>",
         "ledtrad": "<p>Vilken av skalorna visar det större siffervärdet vid samma temperatur?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "kgInstruktion": "Svara med två decimaler."
       }
     ],
     "miniräknare": true,
@@ -1906,7 +1912,8 @@ window.BANK = [
       -273.0,
       373.0,
       -196.0
-    ]
+    ],
+    "kgInstruktion": "Svara med två decimaler."
   },
   {
     "id": "2.21",
@@ -64590,7 +64597,7 @@ window.BANK = [
     "niva": "E",
     "typ": "vätsketryck från djup",
     "poang": "(1/0/0)",
-    "t": "<p>I en stillastående vattenbassäng är densiteten 1000 kg/m³.</p><p>Bestäm tryckökningen från ytan till 1,5 m djup.</p>",
+    "t": "<p>Vattnet i en bassäng står stilla.</p><p>Bestäm tryckökningen från ytan till 1,5 m djup.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Tryckökningen från ytan beror på vätskans densitet och djupet.</p>\\[\\Delta p=\\rho gh=1000\\cdot9{,}82\\cdot1{,}5=14730\\,\\mathrm{Pa}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(14730\\,\\mathrm{Pa}\\).</p></div>",
     "familj": "Vätsketryck p = ρgh",
     "formaga": [
@@ -64612,7 +64619,8 @@ window.BANK = [
     "familjTidigare": [
       "Vätsketryck från djup"
     ],
-    "svarVardesiffror": 4
+    "svarVardesiffror": 4,
+    "kgInstruktion": "Vattnets densitet är 1000 kg/m³."
   },
   {
     "id": "6.4",
@@ -65239,7 +65247,7 @@ window.BANK = [
     "omr": "vatsketryck",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>Ett öppet U-rör har vatten i botten och en 10,0 cm hög oljepelare på ena sidan. Densiteterna är 1000 kg/m³ för vatten och 800 kg/m³ för olja. Vätskorna blandas inte.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"249\" viewBox=\"0 0 490 290\" style=\"display:block;width:420px;max-width:100%;height:auto;max-height:249px;margin:12px auto\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"U-rör med nivåer och givna mått\"><title>U-rör med nivåer och givna mått</title><path d=\"M111 160 V235 Q111 263 142 263 H300 Q329 263 329 235 V84 H291 V225 H149 V160 Z\" fill=\"#e2eef5\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 40 V235 Q110 264 142 264 H300 Q330 264 330 235 V40 M150 40 V224 H290 V40\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"160\" x2=\"150\" y2=\"160\" stroke=\"#42789c\" stroke-width=\"1.7\"/><line x1=\"290\" y1=\"84\" x2=\"330\" y2=\"84\" stroke=\"#42789c\" stroke-width=\"1.7\"/><path d=\"M111 65 H149 V160 H111 Z\" fill=\"#ece2be\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"65\" x2=\"150\" y2=\"65\" stroke=\"#a58e56\" stroke-width=\"1.7\"/><line x1=\"106\" y1=\"65\" x2=\"75\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"106\" y1=\"160\" x2=\"75\" y2=\"160\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"65\" x2=\"80\" y2=\"160\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"65\" x2=\"76\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"160\" x2=\"76\" y2=\"160\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><text x=\"72\" y=\"117.5\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"end\" fill=\"#293747\">10,0 cm</text><line x1=\"150\" y1=\"160\" x2=\"365\" y2=\"160\" stroke=\"#8494a0\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"129\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">olja</text><text x=\"311\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">vatten</text></svg></span><p>Bestäm vattenytans höjd på andra sidan över gränsytans nivå.</p>",
+    "t": "<p>Ett öppet U-rör har vatten i botten och en 10,0 cm hög oljepelare på ena sidan. Oljans densitet är 800 kg/m³. Vätskorna blandas inte.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"249\" viewBox=\"0 0 490 290\" style=\"display:block;width:420px;max-width:100%;height:auto;max-height:249px;margin:12px auto\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"U-rör med nivåer och givna mått\"><title>U-rör med nivåer och givna mått</title><path d=\"M111 160 V235 Q111 263 142 263 H300 Q329 263 329 235 V84 H291 V225 H149 V160 Z\" fill=\"#e2eef5\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 40 V235 Q110 264 142 264 H300 Q330 264 330 235 V40 M150 40 V224 H290 V40\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"160\" x2=\"150\" y2=\"160\" stroke=\"#42789c\" stroke-width=\"1.7\"/><line x1=\"290\" y1=\"84\" x2=\"330\" y2=\"84\" stroke=\"#42789c\" stroke-width=\"1.7\"/><path d=\"M111 65 H149 V160 H111 Z\" fill=\"#ece2be\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"65\" x2=\"150\" y2=\"65\" stroke=\"#a58e56\" stroke-width=\"1.7\"/><line x1=\"106\" y1=\"65\" x2=\"75\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"106\" y1=\"160\" x2=\"75\" y2=\"160\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"65\" x2=\"80\" y2=\"160\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"65\" x2=\"76\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"160\" x2=\"76\" y2=\"160\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><text x=\"72\" y=\"117.5\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"end\" fill=\"#293747\">10,0 cm</text><line x1=\"150\" y1=\"160\" x2=\"365\" y2=\"160\" stroke=\"#8494a0\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"129\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">olja</text><text x=\"311\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">vatten</text></svg></span><p>Bestäm vattenytans höjd på andra sidan över gränsytans nivå.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>I stillastående vätska är trycket lika stort på samma höjd. Lufttrycket är lika på båda sidor av röret och tar därför ut sig när vi jämför trycken.</p><p>Jämför trycken på höjden där oljan möter vattnet. Oljans tryckökning ska vara lika stor som vattenpelarens.</p>\\[800\\,g\\cdot10=1000gh.\\]<p>Höjderna kan här räknas i cm, eftersom samma enhet används på båda sidor. Förkorta bort g.</p>\\[h=\\frac{800\\cdot10}{1000}=8\\,\\mathrm{cm}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}0\\,\\mathrm{cm}\\).</p></div>",
     "familj": "U-rör och manometrar",
     "familjNyckel": "vatsketryck__pelarhojd_i_u_ror",
@@ -65271,7 +65279,7 @@ window.BANK = [
     "omr": "tryck",
     "niva": "C",
     "poang": "(1/2/0)",
-    "t": "<p>En hydraulisk press har en liten kolv med radien 1,5 cm och en stor kolv med radien 5,0 cm. Du trycker den lilla kolven nedåt med 100 N. Vätskan kan inte pressas ihop. Bortse från friktion, läckage och kolvarnas massa. Tryckökningen är densamma under båda kolvarna.</p><svg width=\"620\" height=\"330\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 330\" role=\"img\" aria-label=\"Hydrauliskt system med en liten pumpkolv och en större lyftkolv\"><defs><marker id=\"hyd-arrow-10\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"context-stroke\"/></marker></defs><rect width=\"620\" height=\"330\" rx=\"18\" fill=\"#F7F9FC\"/><g font-family=\"Arial, sans-serif\" font-size=\"20.34\" fill=\"#25313C\" stroke-linejoin=\"round\"><path d=\"M92 170h80v82h202v-82h164v126H92z\" fill=\"#CBE7F5\"/><path d=\"M92 161v135h446V161M172 161v91h202v-91\" fill=\"none\" stroke=\"#354552\" stroke-width=\"3\"/><rect x=\"87\" y=\"151\" width=\"90\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><rect x=\"369\" y=\"151\" width=\"174\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><text x=\"132\" y=\"320\" text-anchor=\"middle\">pumpkolv: r = 1,5 cm</text><text x=\"456\" y=\"320\" text-anchor=\"middle\">lyftkolv: r = 5,0 cm</text><text x=\"307\" y=\"278\" text-anchor=\"middle\" fill=\"#256A8A\">olja</text><g aria-label=\"arbetsstycke i press\"><rect x=\"415\" y=\"97\" width=\"82\" height=\"42\" rx=\"4\" fill=\"#D8A35D\" stroke=\"#6B4C2D\" stroke-width=\"2\"/><rect x=\"385\" y=\"77\" width=\"142\" height=\"10\" rx=\"3\" fill=\"#56616D\"/></g><line x1=\"132\" y1=\"58\" x2=\"132\" y2=\"128\" stroke=\"#C65D36\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-10)\"/><text x=\"132\" y=\"43\" text-anchor=\"middle\">100 N</text><line x1=\"456\" y1=\"145\" x2=\"456\" y2=\"68\" stroke=\"#2E7D5B\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-10)\"/><text x=\"456\" y=\"48\" text-anchor=\"middle\">F = ?</text></g></svg><ol type=\"a\"><li>Bestäm tryckökningen i oljan.</li><li>Bestäm kraften uppåt från den stora kolven.</li><li>Förklara varför den stora kolven ger större kraft även om tryckökningen är lika stor under båda kolvarna.</li></ol>",
+    "t": "<p>En hydraulisk press har en liten kolv med radien 1,5 cm och en stor kolv med radien 5,0 cm. Du trycker den lilla kolven nedåt med 100 N. Bortse från friktion och läckage.</p><svg width=\"620\" height=\"330\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 330\" role=\"img\" aria-label=\"Hydrauliskt system med en liten pumpkolv och en större lyftkolv\"><defs><marker id=\"hyd-arrow-10\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"context-stroke\"/></marker></defs><rect width=\"620\" height=\"330\" rx=\"18\" fill=\"#F7F9FC\"/><g font-family=\"Arial, sans-serif\" font-size=\"20.34\" fill=\"#25313C\" stroke-linejoin=\"round\"><path d=\"M92 170h80v82h202v-82h164v126H92z\" fill=\"#CBE7F5\"/><path d=\"M92 161v135h446V161M172 161v91h202v-91\" fill=\"none\" stroke=\"#354552\" stroke-width=\"3\"/><rect x=\"87\" y=\"151\" width=\"90\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><rect x=\"369\" y=\"151\" width=\"174\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><text x=\"132\" y=\"320\" text-anchor=\"middle\">pumpkolv: r = 1,5 cm</text><text x=\"456\" y=\"320\" text-anchor=\"middle\">lyftkolv: r = 5,0 cm</text><text x=\"307\" y=\"278\" text-anchor=\"middle\" fill=\"#256A8A\">olja</text><g aria-label=\"arbetsstycke i press\"><rect x=\"415\" y=\"97\" width=\"82\" height=\"42\" rx=\"4\" fill=\"#D8A35D\" stroke=\"#6B4C2D\" stroke-width=\"2\"/><rect x=\"385\" y=\"77\" width=\"142\" height=\"10\" rx=\"3\" fill=\"#56616D\"/></g><line x1=\"132\" y1=\"58\" x2=\"132\" y2=\"128\" stroke=\"#C65D36\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-10)\"/><text x=\"132\" y=\"43\" text-anchor=\"middle\">100 N</text><line x1=\"456\" y1=\"145\" x2=\"456\" y2=\"68\" stroke=\"#2E7D5B\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-10)\"/><text x=\"456\" y=\"48\" text-anchor=\"middle\">F = ?</text></g></svg><ol type=\"a\"><li>Bestäm tryckökningen i oljan.</li><li>Bestäm kraften uppåt från den stora kolven.</li><li>Förklara varför den stora kolven ger större kraft även om tryckökningen är lika stor under båda kolvarna.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Räkna om den lilla radien till meter och beräkna arean.\\[A_1=\\pi\\cdot0{,}015^2\\approx0{,}000706858\\,\\mathrm{m^2}\\]\\[\\Delta p=\\frac{F_1}{A_1}=\\frac{100}{\\pi\\cdot0{,}015^2}\\approx141471\\,\\mathrm{Pa}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> cirka 141 kPa.</p><p><strong>b)</strong></p><p>Den stora kolvens radie är 0,050 m. Använd samma tryckökning och behåll oavrundade värden.\\[A_2=\\pi\\cdot0{,}050^2\\approx0{,}00785398\\,\\mathrm{m^2}\\]\\[F_2=\\Delta p A_2=100\\left(\\frac{0{,}050}{0{,}015}\\right)^2\\approx1111{,}11\\,\\mathrm N\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> cirka 1110 N.</p><p><strong>c)</strong></p><p>Kraften är tryckökningen gånger kolvens area: F = ΔpA. Den stora kolven har större area. Samma tryckökning ger därför större kraft.</p></div>",
     "familj": "Hydraulik",
     "formaga": [
@@ -65686,12 +65694,12 @@ window.BANK = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Ett slutet järnföremål har massan 2,0 kg och ett tomt hålrum. Det håller sig stilla helt under vatten utan stöd. Antag att luften i hålrummet har försumbar massa.</p>",
+    "spelIntro": "<p>Ett slutet järnföremål har massan 2,0 kg och ett tomt hålrum. Det håller sig stilla helt under vatten utan stöd. Anta att luften i hålrummet har försumbar massa.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur stor är föremålets hela volym, inklusive hålrummet?",
-        "t": "<p>Ett slutet järnföremål har massan 2,0 kg och ett tomt hålrum. Det håller sig stilla helt under vatten utan stöd. Antag att luften i hålrummet har försumbar massa.</p><p>Hur stor är föremålets hela volym, inklusive hålrummet?</p>",
+        "t": "<p>Ett slutet järnföremål har massan 2,0 kg och ett tomt hålrum. Det håller sig stilla helt under vatten utan stöd. Anta att luften i hålrummet har försumbar massa.</p><p>Hur stor är föremålets hela volym, inklusive hålrummet?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>När föremålet flyter stilla är lyftkraften lika stor som tyngdkraften. Föremålet väger därför lika mycket som det vatten det tränger undan.</p>\\[V_{\\mathrm{hela}}=\\frac{2{,}0}{998}\\approx0{,}002004008\\,\\mathrm{m^3}.\\]<p>Omvandla m³ till liter genom att multiplicera med 1000.</p><p><strong>Svar:</strong> \\(2{,}004\\,\\mathrm{liter}\\).</p></div>",
         "ledtrad": "<p>Hur stor vattenvolym måste undanträngas för jämvikt?</p>",
         "niva": "C",
@@ -65707,7 +65715,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Hur stor volym har järnet?",
-        "t": "<p>Ett slutet järnföremål har massan 2,0 kg och ett tomt hålrum. Det håller sig stilla helt under vatten utan stöd. Antag att luften i hålrummet har försumbar massa.</p><p>Hur stor volym har järnet?</p>",
+        "t": "<p>Ett slutet järnföremål har massan 2,0 kg och ett tomt hålrum. Det håller sig stilla helt under vatten utan stöd. Anta att luften i hålrummet har försumbar massa.</p><p>Hur stor volym har järnet?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Järnets volym är massan delad med järnets densitet.</p>\\[V_{\\mathrm{järn}}=\\frac{2{,}0}{7870}\\approx0{,}000254130\\,\\mathrm{m^3}.\\]<p>Det motsvarar cirka 0,254130 liter.</p><p><strong>Svar:</strong> \\(0{,}254\\,\\mathrm{liter}\\).</p></div>",
         "ledtrad": "<p>Järnets massa och densitet är kända.</p>",
         "niva": "E",
@@ -65722,7 +65730,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Hur stor är hålrummets volym?",
-        "t": "<p>Ett slutet järnföremål har massan 2,0 kg och ett tomt hålrum. Det håller sig stilla helt under vatten utan stöd. Antag att luften i hålrummet har försumbar massa.</p><p>Hur stor är hålrummets volym?</p>",
+        "t": "<p>Ett slutet järnföremål har massan 2,0 kg och ett tomt hålrum. Det håller sig stilla helt under vatten utan stöd. Anta att luften i hålrummet har försumbar massa.</p><p>Hur stor är hålrummets volym?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>När föremålet flyter stilla är lyftkraften lika stor som tyngdkraften. Föremålet väger därför lika mycket som det vatten det tränger undan.</p><p>Detta ger hela föremålets volym. Beräkna även järnets volym och ta skillnaden.</p>\\[V_{\\mathrm{hela}}=\\frac{2{,}0}{998}\\approx0{,}002004008\\,\\mathrm{m^3}.\\]\\[V_{\\mathrm{järn}}=\\frac{2{,}0}{7870}\\approx0{,}000254130\\,\\mathrm{m^3}.\\]\\[V_{\\mathrm{hål}}=V_{\\mathrm{hela}}-V_{\\mathrm{järn}}\\approx0{,}001749878\\,\\mathrm{m^3}.\\]<p>Det motsvarar cirka 1,749878 liter.</p><p><strong>Svar:</strong> \\(1{,}750\\,\\mathrm{liter}\\).</p></div>",
         "ledtrad": "<p>Skilj mellan yttre volym och materialvolym.</p>",
         "niva": "C",
@@ -65795,12 +65803,12 @@ window.BANK = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En ballong innehåller 3,0 m³ varm luft med densiteten 1,00 kg/m³. Omgivande luft har densiteten 1,29 kg/m³. Antag att höljet och upphängningen har försumbar massa.</p><div class=\"fig smal\"><svg width=\"360\" height=\"320\" viewBox=\"0 0 360 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ballong som bär en last\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><ellipse cx=\"180\" cy=\"110\" rx=\"90\" ry=\"95\" fill=\"#fde3c4\" stroke=\"#24262b\" stroke-width=\"2\"/><text x=\"180\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\">varm luft</text><text x=\"180\" y=\"130\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\">V = 3,0 m³</text><line x1=\"140\" y1=\"190\" x2=\"165\" y2=\"250\" stroke=\"#24262b\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"190\" x2=\"195\" y2=\"250\" stroke=\"#24262b\" stroke-width=\"1.5\"/><rect x=\"155\" y=\"250\" width=\"50\" height=\"34\" rx=\"4\" fill=\"#d6b07a\" stroke=\"#24262b\" stroke-width=\"2\"/><text x=\"262\" y=\"274\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">last</text></svg></div>",
+    "spelIntro": "<p>En ballong innehåller 3,0 m³ varm luft med densiteten 1,00 kg/m³. Omgivande luft har densiteten 1,29 kg/m³. Anta att höljet och upphängningen har försumbar massa.</p><div class=\"fig smal\"><svg width=\"360\" height=\"320\" viewBox=\"0 0 360 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ballong som bär en last\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><ellipse cx=\"180\" cy=\"110\" rx=\"90\" ry=\"95\" fill=\"#fde3c4\" stroke=\"#24262b\" stroke-width=\"2\"/><text x=\"180\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\">varm luft</text><text x=\"180\" y=\"130\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\">V = 3,0 m³</text><line x1=\"140\" y1=\"190\" x2=\"165\" y2=\"250\" stroke=\"#24262b\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"190\" x2=\"195\" y2=\"250\" stroke=\"#24262b\" stroke-width=\"1.5\"/><rect x=\"155\" y=\"250\" width=\"50\" height=\"34\" rx=\"4\" fill=\"#d6b07a\" stroke=\"#24262b\" stroke-width=\"2\"/><text x=\"262\" y=\"274\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">last</text></svg></div>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur stor massa har den undanträngda luften?",
-        "t": "<p>En ballong innehåller 3,0 m³ varm luft med densiteten 1,00 kg/m³. Omgivande luft har densiteten 1,29 kg/m³. Antag att höljet och upphängningen har försumbar massa.</p><div class=\"fig smal\"><svg width=\"360\" height=\"320\" viewBox=\"0 0 360 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ballong som bär en last\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><ellipse cx=\"180\" cy=\"110\" rx=\"90\" ry=\"95\" fill=\"#fde3c4\" stroke=\"#24262b\" stroke-width=\"2\"/><text x=\"180\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\">varm luft</text><text x=\"180\" y=\"130\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\">V = 3,0 m³</text><line x1=\"140\" y1=\"190\" x2=\"165\" y2=\"250\" stroke=\"#24262b\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"190\" x2=\"195\" y2=\"250\" stroke=\"#24262b\" stroke-width=\"1.5\"/><rect x=\"155\" y=\"250\" width=\"50\" height=\"34\" rx=\"4\" fill=\"#d6b07a\" stroke=\"#24262b\" stroke-width=\"2\"/><text x=\"262\" y=\"274\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">last</text></svg></div><p>Hur stor massa har den undanträngda luften?</p>",
+        "t": "<p>En ballong innehåller 3,0 m³ varm luft med densiteten 1,00 kg/m³. Omgivande luft har densiteten 1,29 kg/m³. Anta att höljet och upphängningen har försumbar massa.</p><div class=\"fig smal\"><svg width=\"360\" height=\"320\" viewBox=\"0 0 360 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ballong som bär en last\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><ellipse cx=\"180\" cy=\"110\" rx=\"90\" ry=\"95\" fill=\"#fde3c4\" stroke=\"#24262b\" stroke-width=\"2\"/><text x=\"180\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\">varm luft</text><text x=\"180\" y=\"130\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\">V = 3,0 m³</text><line x1=\"140\" y1=\"190\" x2=\"165\" y2=\"250\" stroke=\"#24262b\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"190\" x2=\"195\" y2=\"250\" stroke=\"#24262b\" stroke-width=\"1.5\"/><rect x=\"155\" y=\"250\" width=\"50\" height=\"34\" rx=\"4\" fill=\"#d6b07a\" stroke=\"#24262b\" stroke-width=\"2\"/><text x=\"262\" y=\"274\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">last</text></svg></div><p>Hur stor massa har den undanträngda luften?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[m_{\\mathrm{ut}}=1{,}29\\cdot 3{,}0=3{,}87\\, \\mathrm{kg}\\]</div></div></div></div><p class=\"facit-svar\">Svar: 3,87 kg.</p></div>",
         "ledtrad": "<p>Använd omgivningens densitet.</p>",
         "niva": "E",
@@ -65814,7 +65822,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Hur stor massa har luften i ballongen?",
-        "t": "<p>En ballong innehåller 3,0 m³ varm luft med densiteten 1,00 kg/m³. Omgivande luft har densiteten 1,29 kg/m³. Antag att höljet och upphängningen har försumbar massa.</p><div class=\"fig smal\"><svg width=\"360\" height=\"320\" viewBox=\"0 0 360 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ballong som bär en last\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><ellipse cx=\"180\" cy=\"110\" rx=\"90\" ry=\"95\" fill=\"#fde3c4\" stroke=\"#24262b\" stroke-width=\"2\"/><text x=\"180\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\">varm luft</text><text x=\"180\" y=\"130\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\">V = 3,0 m³</text><line x1=\"140\" y1=\"190\" x2=\"165\" y2=\"250\" stroke=\"#24262b\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"190\" x2=\"195\" y2=\"250\" stroke=\"#24262b\" stroke-width=\"1.5\"/><rect x=\"155\" y=\"250\" width=\"50\" height=\"34\" rx=\"4\" fill=\"#d6b07a\" stroke=\"#24262b\" stroke-width=\"2\"/><text x=\"262\" y=\"274\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">last</text></svg></div><p>Hur stor massa har luften i ballongen?</p>",
+        "t": "<p>En ballong innehåller 3,0 m³ varm luft med densiteten 1,00 kg/m³. Omgivande luft har densiteten 1,29 kg/m³. Anta att höljet och upphängningen har försumbar massa.</p><div class=\"fig smal\"><svg width=\"360\" height=\"320\" viewBox=\"0 0 360 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ballong som bär en last\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><ellipse cx=\"180\" cy=\"110\" rx=\"90\" ry=\"95\" fill=\"#fde3c4\" stroke=\"#24262b\" stroke-width=\"2\"/><text x=\"180\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\">varm luft</text><text x=\"180\" y=\"130\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\">V = 3,0 m³</text><line x1=\"140\" y1=\"190\" x2=\"165\" y2=\"250\" stroke=\"#24262b\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"190\" x2=\"195\" y2=\"250\" stroke=\"#24262b\" stroke-width=\"1.5\"/><rect x=\"155\" y=\"250\" width=\"50\" height=\"34\" rx=\"4\" fill=\"#d6b07a\" stroke=\"#24262b\" stroke-width=\"2\"/><text x=\"262\" y=\"274\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">last</text></svg></div><p>Hur stor massa har luften i ballongen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[m_{\\mathrm{in}}=1{,}00\\cdot 3{,}0=3{,}00\\, \\mathrm{kg}\\]</div></div></div></div><p class=\"facit-svar\">Svar: 3 kg.</p></div>",
         "ledtrad": "<p>Vilken densitet gäller inne i ballongen?</p>",
         "niva": "E",
@@ -65828,7 +65836,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Bestäm den extra lastmassa som ger jämvikt.",
-        "t": "<p>En ballong innehåller 3,0 m³ varm luft med densiteten 1,00 kg/m³. Omgivande luft har densiteten 1,29 kg/m³. Antag att höljet och upphängningen har försumbar massa.</p><div class=\"fig smal\"><svg width=\"360\" height=\"320\" viewBox=\"0 0 360 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ballong som bär en last\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><ellipse cx=\"180\" cy=\"110\" rx=\"90\" ry=\"95\" fill=\"#fde3c4\" stroke=\"#24262b\" stroke-width=\"2\"/><text x=\"180\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\">varm luft</text><text x=\"180\" y=\"130\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\">V = 3,0 m³</text><line x1=\"140\" y1=\"190\" x2=\"165\" y2=\"250\" stroke=\"#24262b\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"190\" x2=\"195\" y2=\"250\" stroke=\"#24262b\" stroke-width=\"1.5\"/><rect x=\"155\" y=\"250\" width=\"50\" height=\"34\" rx=\"4\" fill=\"#d6b07a\" stroke=\"#24262b\" stroke-width=\"2\"/><text x=\"262\" y=\"274\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">last</text></svg></div><p>Bestäm den extra lastmassa som ger jämvikt.</p>",
+        "t": "<p>En ballong innehåller 3,0 m³ varm luft med densiteten 1,00 kg/m³. Omgivande luft har densiteten 1,29 kg/m³. Anta att höljet och upphängningen har försumbar massa.</p><div class=\"fig smal\"><svg width=\"360\" height=\"320\" viewBox=\"0 0 360 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ballong som bär en last\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><ellipse cx=\"180\" cy=\"110\" rx=\"90\" ry=\"95\" fill=\"#fde3c4\" stroke=\"#24262b\" stroke-width=\"2\"/><text x=\"180\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\">varm luft</text><text x=\"180\" y=\"130\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\">V = 3,0 m³</text><line x1=\"140\" y1=\"190\" x2=\"165\" y2=\"250\" stroke=\"#24262b\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"190\" x2=\"195\" y2=\"250\" stroke=\"#24262b\" stroke-width=\"1.5\"/><rect x=\"155\" y=\"250\" width=\"50\" height=\"34\" rx=\"4\" fill=\"#d6b07a\" stroke=\"#24262b\" stroke-width=\"2\"/><text x=\"262\" y=\"274\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">last</text></svg></div><p>Bestäm den extra lastmassa som ger jämvikt.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><div class=\"facit-berakning\"><p class=\"facit-metod\">Lyftkraften ska balansera varm luft och last:</p><div class=\"facit-matte\">\\[\\begin{aligned}m_{\\mathrm{last}}&=1{,}29\\cdot 3{,}0-1{,}00\\cdot 3{,}0\\\\ &=0{,}87\\, \\mathrm{kg}\\end{aligned}\\]</div></div></div></div><p class=\"facit-svar\">Svar: 0,87 kg.</p></div>",
         "ledtrad": "<p>Den varma luften har också tyngd.</p>",
         "niva": "C",
@@ -66487,7 +66495,7 @@ window.BANK = [
     "niva": "C",
     "typ": "kontakttryck och lyftkraft",
     "poang": "(0/3/0)",
-    "t": "<p>En fiskare med utrustning har massan 92 kg och står stilla på en mjuk botten i grunt vatten. Stövlarnas totala kontaktyta är 0,064 m². Med vadarplattor blir den 0,20 m². Bottnen klarar ett kontakttryck på högst 10 kPa från fiskaren, utöver vattnets tryck. Bortse från plattornas massa.</p><svg width=\"560\" height=\"340\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 340\" role=\"img\" aria-label=\"Fiskare står i grunt vatten med huvudet och överkroppen ovanför ytan\"><rect width=\"560\" height=\"340\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"18.38\" stroke-linejoin=\"round\"><path d=\"M30 246L50 241L70 246L90 241L110 246L130 241L150 246L170 241L190 246L210 241L230 246L250 241L270 246L290 241L310 246L330 241L350 246L370 241L390 246L410 241L430 246L450 241L470 246L490 241L510 246V295H30Z\" fill=\"#dcebf6\" stroke=\"#437bad\"/><path d=\"M30 295H510V315H30Z\" fill=\"#d0bda0\"/><path d=\"M30 295H510\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"133\" r=\"17\" fill=\"white\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M270 150V219L250 292M270 219L291 292M270 167L300 187L324 162M270 172L245 191 M244 295H260M286 295H302\" stroke=\"#333\" stroke-width=\"4\" fill=\"none\"/><path d=\"M321 163L370 80L432 264\" stroke=\"#666\" stroke-width=\"2\" fill=\"none\"/><text x=\"365\" y=\"230\">vattenyta</text><text x=\"47\" y=\"333\">mjuk botten</text></g></svg><ol type=\"a\"><li>Bortse först från vattnets lyftkraft. Beräkna kontakttrycket med stövlar och med plattor. Jämför med gränsen 10 kPa.</li><li>Antag nu att vattnets lyftkraft är 320 N. Beräkna kontakttrycket med stövlar.</li><li>Kan du utan att känna till lyftkraften säkert säga att bottnen ger vika med stövlar? Motivera.</li></ol>",
+    "t": "<p>En fiskare med utrustning har massan 92 kg och står stilla på en mjuk botten i grunt vatten. Stövlarnas totala kontaktyta är 0,064 m². Med vadarplattor blir den 0,20 m². Bottnen klarar ett kontakttryck på högst 10 kPa från fiskaren, utöver vattnets tryck. Bortse från plattornas massa.</p><svg width=\"560\" height=\"340\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 340\" role=\"img\" aria-label=\"Fiskare står i grunt vatten med huvudet och överkroppen ovanför ytan\"><rect width=\"560\" height=\"340\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"18.38\" stroke-linejoin=\"round\"><path d=\"M30 246L50 241L70 246L90 241L110 246L130 241L150 246L170 241L190 246L210 241L230 246L250 241L270 246L290 241L310 246L330 241L350 246L370 241L390 246L410 241L430 246L450 241L470 246L490 241L510 246V295H30Z\" fill=\"#dcebf6\" stroke=\"#437bad\"/><path d=\"M30 295H510V315H30Z\" fill=\"#d0bda0\"/><path d=\"M30 295H510\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"133\" r=\"17\" fill=\"white\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M270 150V219L250 292M270 219L291 292M270 167L300 187L324 162M270 172L245 191 M244 295H260M286 295H302\" stroke=\"#333\" stroke-width=\"4\" fill=\"none\"/><path d=\"M321 163L370 80L432 264\" stroke=\"#666\" stroke-width=\"2\" fill=\"none\"/><text x=\"365\" y=\"230\">vattenyta</text><text x=\"47\" y=\"333\">mjuk botten</text></g></svg><ol type=\"a\"><li>Bortse först från vattnets lyftkraft. Beräkna kontakttrycket med stövlar och med plattor. Jämför med gränsen 10 kPa.</li><li>Anta nu att vattnets lyftkraft är 320 N. Beräkna kontakttrycket med stövlar.</li><li>Kan du utan att känna till lyftkraften säkert säga att bottnen ger vika med stövlar? Motivera.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Utan lyftkraft bär bottnen hela tyngdkraften.\\[F=92\\cdot9{,}82=903{,}44\\,\\mathrm N\\]\\[p_\\mathrm{stövlar}=\\frac{903{,}44}{0{,}064}=14116{,}25\\,\\mathrm{Pa}\\]\\[p_\\mathrm{plattor}=\\frac{903{,}44}{0{,}20}=4517{,}2\\,\\mathrm{Pa}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> cirka 14,1 kPa med stövlar och 4,52 kPa med plattor. Bara stövlarna överskrider gränsen i denna modell.</p><p><strong>b)</strong></p><p>Vattnet bär en del av tyngden. Bottnens kontaktkraft blir därför mindre.\\[F_\\mathrm{kontakt}=903{,}44-320=583{,}44\\,\\mathrm N\\]\\[p=\\frac{583{,}44}{0{,}064}=9116{,}25\\,\\mathrm{Pa}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> cirka 9,12 kPa, under gränsen.</p><p><strong>c)</strong></p><p>Nej. Trycket utan lyftkraft är det högsta möjliga värdet i modellen. För att trycket med stövlar ska bli högst 10 000 Pa får kontaktkraften vara högst 10 000 · 0,064 = 640 N. Vattnet behöver alltså bära minst 903,44 − 640 = 263,44 N. Utan lyftkraftens storlek går det inte att avgöra om gränsen överskrids.</p></div>",
     "familj": "Tryck i vardag och teknik",
     "formaga": [
@@ -66687,7 +66695,7 @@ window.BANK = [
     "niva": "C",
     "typ": "sugkopp på vägg och i tak",
     "poang": "(0/3/0)",
-    "t": "<p>En sugkopp har kontaktytan 40 cm² och sluter tätt mot en vertikal vägg. Trycket är 101 kPa utanför och 21 kPa inuti. Friktionskraften mellan sugkoppen och väggen kan vara högst 0,60 gånger kraften som pressar koppen mot väggen. Bortse från sugkoppens massa och anta att dess form inte ändras.</p><svg height=\"453\" width=\"401.266\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"180.016 17.763 199.155 225\"><rect x=\"330\" y=\"30\" width=\"40\" height=\"200\" fill=\"#E8DCC6\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"330\" y1=\"30\" x2=\"338\" y2=\"38\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"40\" x2=\"338\" y2=\"48\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"50\" x2=\"338\" y2=\"58\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"60\" x2=\"338\" y2=\"68\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"70\" x2=\"338\" y2=\"78\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"80\" x2=\"338\" y2=\"88\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"90\" x2=\"338\" y2=\"98\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"100\" x2=\"338\" y2=\"108\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"110\" x2=\"338\" y2=\"118\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"120\" x2=\"338\" y2=\"128\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"130\" x2=\"338\" y2=\"138\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"140\" x2=\"338\" y2=\"148\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"150\" x2=\"338\" y2=\"158\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"160\" x2=\"338\" y2=\"168\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"170\" x2=\"338\" y2=\"178\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"180\" x2=\"338\" y2=\"188\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"190\" x2=\"338\" y2=\"198\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"200\" x2=\"338\" y2=\"208\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"210\" x2=\"338\" y2=\"218\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"220\" x2=\"338\" y2=\"228\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><rect x=\"292\" y=\"100\" width=\"38\" height=\"60\" rx=\"3\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"300\" y=\"92\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"10.5\" font-weight=\"600\" fill=\"#2B2527\">sugkopp</text><line x1=\"311\" y1=\"160\" x2=\"311\" y2=\"196\" stroke=\"#2B2527\" stroke-width=\"1.8\" stroke-linecap=\"square\"/><rect x=\"283\" y=\"196\" width=\"56\" height=\"34\" rx=\"3\" fill=\"#E8DCC6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"311\" y=\"217\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"600\" fill=\"#2B2527\">last</text><line x1=\"240\" y1=\"130\" x2=\"276\" y2=\"130\" stroke=\"#9A959C\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"286.00,130.00 276.00,134.60 276.00,125.40\" fill=\"#9A959C\"/><text x=\"238\" y=\"118\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"400\" fill=\"#5C575E\">lufttryck</text></svg><ol type=\"a\"><li>Bestäm kraften från tryckskillnaden som pressar koppen mot väggen.</li><li>Vilken lastmassa kan friktionen som mest hålla kvar på väggen?</li><li>Vilken lastmassa kan samma sugkopp som mest bära i ett horisontellt tak? Antag samma tätning och kontaktyta. Jämför med väggen.</li></ol>",
+    "t": "<p>En sugkopp har kontaktytan 40 cm² och sluter tätt mot en vertikal vägg. Trycket är 101 kPa utanför och 21 kPa inuti. Friktionskraften mellan sugkoppen och väggen kan vara högst 0,60 gånger kraften som pressar koppen mot väggen. Bortse från sugkoppens massa och anta att dess form inte ändras.</p><svg height=\"453\" width=\"401.266\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"180.016 17.763 199.155 225\"><rect x=\"330\" y=\"30\" width=\"40\" height=\"200\" fill=\"#E8DCC6\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"330\" y1=\"30\" x2=\"338\" y2=\"38\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"40\" x2=\"338\" y2=\"48\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"50\" x2=\"338\" y2=\"58\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"60\" x2=\"338\" y2=\"68\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"70\" x2=\"338\" y2=\"78\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"80\" x2=\"338\" y2=\"88\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"90\" x2=\"338\" y2=\"98\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"100\" x2=\"338\" y2=\"108\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"110\" x2=\"338\" y2=\"118\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"120\" x2=\"338\" y2=\"128\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"130\" x2=\"338\" y2=\"138\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"140\" x2=\"338\" y2=\"148\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"150\" x2=\"338\" y2=\"158\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"160\" x2=\"338\" y2=\"168\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"170\" x2=\"338\" y2=\"178\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"180\" x2=\"338\" y2=\"188\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"190\" x2=\"338\" y2=\"198\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"200\" x2=\"338\" y2=\"208\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"210\" x2=\"338\" y2=\"218\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"220\" x2=\"338\" y2=\"228\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><rect x=\"292\" y=\"100\" width=\"38\" height=\"60\" rx=\"3\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"300\" y=\"92\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"10.5\" font-weight=\"600\" fill=\"#2B2527\">sugkopp</text><line x1=\"311\" y1=\"160\" x2=\"311\" y2=\"196\" stroke=\"#2B2527\" stroke-width=\"1.8\" stroke-linecap=\"square\"/><rect x=\"283\" y=\"196\" width=\"56\" height=\"34\" rx=\"3\" fill=\"#E8DCC6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"311\" y=\"217\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"600\" fill=\"#2B2527\">last</text><line x1=\"240\" y1=\"130\" x2=\"276\" y2=\"130\" stroke=\"#9A959C\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"286.00,130.00 276.00,134.60 276.00,125.40\" fill=\"#9A959C\"/><text x=\"238\" y=\"118\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"400\" fill=\"#5C575E\">lufttryck</text></svg><ol type=\"a\"><li>Bestäm kraften från tryckskillnaden som pressar koppen mot väggen.</li><li>Vilken lastmassa kan friktionen som mest hålla kvar på väggen?</li><li>Vilken lastmassa kan samma sugkopp som mest bära i ett horisontellt tak? Anta samma tätning och kontaktyta. Jämför med väggen.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Omvandla arean: 40 cm² = 0,0040 m². Tryckskillnaden är 101 − 21 = 80 kPa = 80 000 Pa.\\[N=\\Delta p A=80000\\cdot0{,}0040=320\\,\\mathrm N\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 320 N.</p><p><strong>b)</strong></p><p>Friktionen bär lastens tyngd. Den största friktionskraften är 0,60 · 320 = 192 N.\\[m_\\mathrm{max}=\\frac{192}{9{,}82}\\approx19{,}5519\\,\\mathrm{kg}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> cirka 19,6 kg.</p><p><strong>c)</strong></p><p>I taket håller tryckskillnadens kraft direkt emot lastens tyngd.\\[m_\\mathrm{max}=\\frac{320}{9{,}82}\\approx32{,}5866\\,\\mathrm{kg}\\]Kvoten mellan takets och väggens gränsmassa är 320/192 = 1/0,60 ≈ 1,67.</p><p class=\"facit-svar\"><strong>Svar:</strong> cirka 32,6 kg i taket, alltså 1,67 gånger så stor lastmassa.</p></div>",
     "familj": "Övertryck och sugkoppar",
     "formaga": [
@@ -66747,7 +66755,7 @@ window.BANK = [
     "omr": "tryck",
     "niva": "C",
     "poang": "(0/2/0)",
-    "t": "<p>Två runda vakuumsugar med diametern 12 cm vardera sitter ovanpå en horisontell glasskiva. Lufttrycket är 101 kPa. Antag trycket 0 Pa under sugarna. Bortse från sugarnas massa.</p><ol type=\"a\"><li>Bestäm den största totala lyftkraften från tryckskillnaden. Vilken lastmassa motsvarar den när lasten är stilla?</li><li>Ge två exempel på sådant som kan göra den verkliga gränsmassan lägre än.</li></ol>",
+    "t": "<p>Två runda vakuumsugar med diametern 12 cm vardera sitter ovanpå en horisontell glasskiva. Lufttrycket är 101 kPa. Anta trycket 0 Pa under sugarna. Bortse från sugarnas massa.</p><ol type=\"a\"><li>Bestäm den största totala lyftkraften från tryckskillnaden. Vilken lastmassa motsvarar den när lasten är stilla?</li><li>Ge två exempel på sådant som kan göra den verkliga gränsmassan lägre än den beräknade.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Varje radie är 12/2 = 6,0 cm = 0,060 m. Lägg ihop de två cirkelareorna.\\[A=2\\pi\\cdot0{,}060^2\\approx0{,}0226195\\,\\mathrm{m^2}\\]\\[F=101000A\\approx2284{,}56618\\,\\mathrm N\\]\\[m=\\frac{F}{g}\\approx\\frac{2284{,}56618}{9{,}82}\\approx232{,}6442\\,\\mathrm{kg}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> cirka 2280 N och 233 kg.</p><p><strong>b)</strong></p><p>Exempel: Om luft läcker in blir tryckskillnaden mindre. Om sugarna inte sluter tätt över hela cirkelarean blir den verksamma arean mindre. Båda gör lyftkraften lägre. Ojämn belastning eller acceleration uppåt kan också sänka den lastmassa som kan lyftas.</p></div>",
     "familj": "Övertryck och sugkoppar",
     "formaga": [
@@ -66932,7 +66940,7 @@ window.BANK = [
     "omr": "vatsketryck",
     "niva": "C",
     "poang": "(1/2/0)",
-    "t": "<p>En pump står ovanför en öppen vattenbehållare. Den sänker trycket i ett vertikalt rör så att vatten pressas upp. Lufttrycket är 101325 Pa. Antag att pumpen kan sänka trycket ovanför vattnet till noll och att vattnet står stilla.</p><p><strong>a)</strong> Hur högt över behållarens vattenyta kan vattenpelaren vara?</p><p><strong>b)</strong> Varför kan en starkare pump inte höja denna gräns?</p>",
+    "t": "<p>En pump står ovanför en öppen vattenbehållare. Den sänker trycket i ett vertikalt rör så att vatten pressas upp. Lufttrycket är 101325 Pa. Anta att pumpen kan sänka trycket ovanför vattnet till noll och att vattnet står stilla.</p><p><strong>a)</strong> Hur högt över behållarens vattenyta kan vattenpelaren vara?</p><p><strong>b)</strong> Varför kan en starkare pump inte höja denna gräns?</p>",
     "kgInstruktion": "Vattnets densitet är 998 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Lufttrycket på behållarens vattenyta pressar upp vattnet. Vid gränsen är trycket längst upp i röret noll. Hela lufttrycket balanseras då av vattenpelarens tryckökning.</p>\\[998\\cdot9{,}82h=101325.\\]\\[h=\\frac{101325}{998\\cdot9{,}82}\\approx10{,}3389\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> Cirka 10,3 m.</p><p><strong>b)</strong></p><p>Pumpen kan som mest ta bort allt tryck ovanför vattnet. Trycket kan inte bli lägre än noll i modellen. Tryckskillnaden som lyfter vattnet kan därför inte bli större än lufttrycket. I verkligheten kan vattnet börja koka när trycket sänks, och det finns motstånd i röret.</p></div>",
     "familj": "Absoluttryck, övertryck och lufttryck",
@@ -67176,7 +67184,7 @@ window.BANK = [
     "niva": "C",
     "typ": "flöte och sänkets lyftkraft",
     "poang": "(0/1/0)",
-    "t": "<p>Ett stelt metflöte har volymen 9,0 cm³ och massan 1,8 g. Exakt 20 % av volymen ska vara ovanför ytan. Blysänken med densiteten 11 340 kg/m³ hänger helt nedsänkta under flötet. Bortse från linans massa och volym.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"360\" viewBox=\"0 0 500 360\" role=\"img\" aria-label=\"Flöte med nedsänkt sänke och angiven volymandel\"><title>Flöte med nedsänkt sänke och angiven volymandel</title><g font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.41\" fill=\"#293747\"><path d=\"M20 120 H480 V340 H20Z\" fill=\"#e2eef5\"/><line x1=\"20\" y1=\"120\" x2=\"480\" y2=\"120\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><rect x=\"225\" y=\"100\" width=\"40\" height=\"100\" rx=\"0\" fill=\"#fff\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"245\" y1=\"78\" x2=\"245\" y2=\"100\" stroke=\"#b6372c\" stroke-width=\"1.5\"/><line x1=\"245\" y1=\"200\" x2=\"245\" y2=\"265\" stroke=\"#293747\" stroke-width=\"1.5\"/><ellipse cx=\"245\" cy=\"270\" rx=\"8\" ry=\"12\" fill=\"#a4a1a7\" stroke=\"#293747\"/><text x=\"335\" y=\"275\" text-anchor=\"middle\">blysänken</text><text x=\"115\" y=\"80\" text-anchor=\"middle\">20 % ovanför ytan</text><line x1=\"180\" y1=\"85\" x2=\"225\" y2=\"105\" stroke=\"#788a99\" stroke-width=\"1.5\"/></g></svg></span><p>Bestäm sänkenas totala massa.</p>",
+    "t": "<p>Ett stelt metflöte har volymen 9,0 cm³ och massan 1,8 g. Exakt 20 % av volymen ska vara ovanför ytan. Blysänken hänger helt nedsänkta under flötet. Bortse från linans massa och volym.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"360\" viewBox=\"0 0 500 360\" role=\"img\" aria-label=\"Flöte med nedsänkt sänke och angiven volymandel\"><title>Flöte med nedsänkt sänke och angiven volymandel</title><g font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.41\" fill=\"#293747\"><path d=\"M20 120 H480 V340 H20Z\" fill=\"#e2eef5\"/><line x1=\"20\" y1=\"120\" x2=\"480\" y2=\"120\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><rect x=\"225\" y=\"100\" width=\"40\" height=\"100\" rx=\"0\" fill=\"#fff\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"245\" y1=\"78\" x2=\"245\" y2=\"100\" stroke=\"#b6372c\" stroke-width=\"1.5\"/><line x1=\"245\" y1=\"200\" x2=\"245\" y2=\"265\" stroke=\"#293747\" stroke-width=\"1.5\"/><ellipse cx=\"245\" cy=\"270\" rx=\"8\" ry=\"12\" fill=\"#a4a1a7\" stroke=\"#293747\"/><text x=\"335\" y=\"275\" text-anchor=\"middle\">blysänken</text><text x=\"115\" y=\"80\" text-anchor=\"middle\">20 % ovanför ytan</text><line x1=\"180\" y1=\"85\" x2=\"225\" y2=\"105\" stroke=\"#788a99\" stroke-width=\"1.5\"/></g></svg></span><p>Bestäm sänkenas totala massa.</p>",
     "kgInstruktion": "Blyets densitet är 11 340 kg/m³. Vattnets densitet är 998 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><div class=\"facit-berakning\"><p class=\"facit-metod\">Flötets nedsänkta volym är</p><div class=\"facit-matte\">\\[0{,}80\\cdot 9{,}0=7{,}2\\, \\mathrm{cm^3}\\]</div></div></div><div class=\"facit-stycke\"><div class=\"facit-berakning\"><p class=\"facit-metod\">Låt m vara sänkenas sammanlagda massa i kg. De har volymen m/11340 m³. Vattnets lyftkraft på flötet och sänkena tillsammans ska balansera deras sammanlagda tyngdkraft:</p><div class=\"facit-matte\">\\[\\begin{gathered}998g\\left(7{,}2\\cdot10^{-6}+\\frac{m}{11340}\\right)\\\\ =\\left(0{,}0018+m\\right)g\\end{gathered}\\]</div></div></div><div class=\"facit-stycke\"><div class=\"facit-berakning\"><p class=\"facit-metod\">Därför</p><div class=\"facit-matte\">\\[\\begin{aligned}m&=\\frac{\\left(998\\cdot 7{,}2\\cdot 10^{-6}-0{,}0018\\right)}{1-\\frac{998}{11\\,340}}\\\\ &\\approx 0{,}00590531 \\,\\mathrm{kg}\\\\ &=5{,}90531\\, \\mathrm{g}\\end{aligned}\\]</div></div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 5,91 g.</p></div>",
     "familj": "Flytande kroppar",
@@ -67272,7 +67280,7 @@ window.BANK = [
     "niva": "A",
     "typ": "flöte och modellens förenklingar",
     "poang": "(0/2/3)",
-    "t": "<p>Ett metflöte med volymen 15 cm³ och massan 3,0 g ska ha exakt en tredjedel av sin volym ovanför vattenytan. Betet har massan 1,2 g och densiteten 1050 kg/m³. Blysänkets densitet är 11 340 kg/m³ och vattnets 998 kg/m³. Sänke och bete är helt nedsänkta. Bortse från linans och krokens massa och volym.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"360\" viewBox=\"0 0 500 360\" role=\"img\" aria-label=\"Flöte med nedsänkt sänke och angiven volymandel\"><title>Flöte med nedsänkt sänke och angiven volymandel</title><g font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.41\" fill=\"#293747\"><path d=\"M20 120 H480 V340 H20Z\" fill=\"#e2eef5\"/><line x1=\"20\" y1=\"120\" x2=\"480\" y2=\"120\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><rect x=\"225\" y=\"90\" width=\"40\" height=\"90\" rx=\"0\" fill=\"#fff\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"245\" y1=\"68\" x2=\"245\" y2=\"90\" stroke=\"#b6372c\" stroke-width=\"1.5\"/><line x1=\"245\" y1=\"180\" x2=\"245\" y2=\"265\" stroke=\"#293747\" stroke-width=\"1.5\"/><ellipse cx=\"245\" cy=\"270\" rx=\"8\" ry=\"12\" fill=\"#a4a1a7\" stroke=\"#293747\"/><text x=\"335\" y=\"275\" text-anchor=\"middle\">blysänke</text><path d=\"M245 282 V309 Q245 327 233 324 Q225 321 230 311 L234 316\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><ellipse cx=\"226\" cy=\"322\" rx=\"8\" ry=\"5\" fill=\"#c98970\" stroke=\"#293747\"/><text x=\"327\" y=\"325\" text-anchor=\"middle\">bete</text><text x=\"115\" y=\"80\" text-anchor=\"middle\">1/3 ovanför ytan</text><line x1=\"180\" y1=\"85\" x2=\"225\" y2=\"95\" stroke=\"#788a99\" stroke-width=\"1.5\"/></g></svg></span><p><strong>a)</strong> Bestäm sänkets massa för den önskade flytnivån.</p><p><strong>b)</strong> Bestäm hur mycket sänkets beräknade massa ändras om man bortser från betet. Är förenklingen rimlig om högst 1 % relativt fel accepteras?</p><p><strong>c)</strong> Ta fram ett uttryck för sänkets massa med flötets nedsänkta volym \\(V_f\\), flötets massa \\(m_f\\), betets massa \\(m_b\\) och densitet \\(\\rho_b\\) samt sänkets densitet \\(\\rho_s\\). Vilket villkor krävs för en positiv sänkesmassa när \\(\\rho_s\\) är större än vattnets densitet \\(\\rho_v\\)?</p>",
+    "t": "<p>Ett metflöte med volymen 15 cm³ och massan 3,0 g ska ha exakt en tredjedel av sin volym ovanför vattenytan. Betet har massan 1,2 g och densiteten 1050 kg/m³. Sänke och bete är helt nedsänkta. Bortse från linans och krokens massa och volym.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"360\" viewBox=\"0 0 500 360\" role=\"img\" aria-label=\"Flöte med nedsänkt sänke och angiven volymandel\"><title>Flöte med nedsänkt sänke och angiven volymandel</title><g font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.41\" fill=\"#293747\"><path d=\"M20 120 H480 V340 H20Z\" fill=\"#e2eef5\"/><line x1=\"20\" y1=\"120\" x2=\"480\" y2=\"120\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><rect x=\"225\" y=\"90\" width=\"40\" height=\"90\" rx=\"0\" fill=\"#fff\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"245\" y1=\"68\" x2=\"245\" y2=\"90\" stroke=\"#b6372c\" stroke-width=\"1.5\"/><line x1=\"245\" y1=\"180\" x2=\"245\" y2=\"265\" stroke=\"#293747\" stroke-width=\"1.5\"/><ellipse cx=\"245\" cy=\"270\" rx=\"8\" ry=\"12\" fill=\"#a4a1a7\" stroke=\"#293747\"/><text x=\"335\" y=\"275\" text-anchor=\"middle\">blysänke</text><path d=\"M245 282 V309 Q245 327 233 324 Q225 321 230 311 L234 316\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><ellipse cx=\"226\" cy=\"322\" rx=\"8\" ry=\"5\" fill=\"#c98970\" stroke=\"#293747\"/><text x=\"327\" y=\"325\" text-anchor=\"middle\">bete</text><text x=\"115\" y=\"80\" text-anchor=\"middle\">1/3 ovanför ytan</text><line x1=\"180\" y1=\"85\" x2=\"225\" y2=\"95\" stroke=\"#788a99\" stroke-width=\"1.5\"/></g></svg></span><p><strong>a)</strong> Bestäm sänkets massa för den önskade flytnivån.</p><p><strong>b)</strong> Bestäm hur mycket sänkets beräknade massa ändras om man bortser från betet. Är förenklingen rimlig om högst 1 % relativt fel accepteras?</p><p><strong>c)</strong> Ta fram ett uttryck för sänkets massa med flötets nedsänkta volym \\(V_f\\), flötets massa \\(m_f\\), betets massa \\(m_b\\) och densitet \\(\\rho_b\\) samt sänkets densitet \\(\\rho_s\\). Vilket villkor krävs för en positiv sänkesmassa när \\(\\rho_s\\) är större än vattnets densitet \\(\\rho_v\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> En tredjedel av flötet ligger över ytan, så två tredjedelar ligger under.</p>\\[V_f=\\frac23\\cdot15=10\\,\\mathrm{cm^3}=10^{-5}\\,\\mathrm{m^3}.\\]<p>Flötet, sänket och betet får varsin lyftkraft. Tillsammans är dessa krafter lika stora som deras sammanlagda tyngdkraft. Sänkets och betets volymer är deras massor delade med respektive densitet. Dela kraftbalansen med g:</p>\\[\\rho_v V_f+\\rho_v\\frac{m_s}{\\rho_s}+\\rho_v\\frac{m_b}{\\rho_b}=m_f+m_s+m_b.\\]<p>Samla termerna med sänkets massa på vänster sida:</p>\\[m_s\\left(1-\\frac{\\rho_v}{\\rho_s}\\right)=\\rho_vV_f-m_f-m_b\\left(1-\\frac{\\rho_v}{\\rho_b}\\right).\\]<p>Betets massa minus den undanträngda vattenmassan är:</p>\\[\\begin{aligned}b&=0{,}0012(1-998/1050)\\\\ &\\approx0{,}0000594286\\,\\mathrm{kg}.\\end{aligned}\\]<p>Samla de kända värdena i täljaren:</p>\\[\\begin{aligned}L&=998\\cdot10^{-5}-0{,}0030-b\\\\ &\\approx0{,}006920571\\,\\mathrm{kg}.\\end{aligned}\\]\\[m_s=\\frac{L}{1-998/11340}\\approx0{,}00758840\\,\\mathrm{kg}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> Sänket ska ha massan cirka 7,59 g.</p><p><strong>b)</strong> Utan betet tas termen med betets massa bort:</p>\\[\\begin{aligned}m_{s,\\mathrm{utan}}&=\\frac{998\\cdot10^{-5}-0{,}0030}{1-998/11340}\\\\ &\\approx0{,}00765357\\,\\mathrm{kg}.\\end{aligned}\\]<p>Utan betet blir massan cirka 7,65357 g, jämfört med 7,58840 g när betet räknas med.</p>\\[\\Delta m=7{,}65357-7{,}58840\\approx0{,}0652\\,\\mathrm g.\\]\\[\\frac{\\Delta m}{7{,}58840}\\cdot100\\approx0{,}859\\,\\%.\\]<p class=\"facit-svar\"><strong>Svar:</strong> Förenklingen ger ett cirka 0,0652 g för tungt sänke. Felet är mindre än 1 %, så förenklingen uppfyller kravet.</p><p><strong>c)</strong> Lös den allmänna kraftbalansen ovan med avseende på sänkets massa:</p>\\[m_s=\\frac{\\rho_vV_f-m_f-m_b(1-\\rho_v/\\rho_b)}{1-\\rho_v/\\rho_s}.\\]<p>När \\(\\rho_s\\gt\\rho_v\\) är nämnaren positiv. För att sänkets massa ska vara positiv måste också täljaren vara positiv:</p>\\[\\rho_vV_f\\gt m_f+m_b(1-\\rho_v/\\rho_b).\\]<p>Flötets lyftkraft måste alltså räcka till både flötets egen tyngd och den del av betets tyngd som vattnet inte bär.</p></div>",
     "familj": "Flytande kroppar",
     "formaga": [
@@ -67370,7 +67378,7 @@ window.BANK = [
     "typ": "förändrad lyftkraft",
     "poang": "(1/0/0)",
     "t": "<p>Ett helt nedsänkt föremål med volymen 2,5 liter flyttas från vatten till saltvatten.</p><p>Hur mycket ökar lyftkraften?</p>",
-    "kgInstruktion": "Vattnets densitet är 1000 kg/m³. Vattnets densitet är 1040 kg/m³.",
+    "kgInstruktion": "Vattnets densitet är 1000 kg/m³. Saltvattnets densitet är 1040 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Sökt: ökningen av lyftkraften.</p><div class=\"facit-matte\">\\[V=2{,}5\\ \\text{liter}=0{,}0025\\ \\mathrm{m^3},\\quad\\Delta\\rho=1\\,040-1\\,000=40\\ \\mathrm{kg/m^3}\\]</div></li><li><p class=\"facit-rubrik\">Arkimedes princip: \\(F_L=\\rho_{\\text{vätska}}\\cdot V\\cdot g\\)</p><div class=\"facit-matte\">\\[\\Delta F_L=\\Delta\\rho\\cdot V\\cdot g=40\\cdot0{,}0025\\cdot9{,}82\\approx0{,}982\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,982 N</p></div>",
     "familj": "Lyftkraft och undanträngd volym",
     "formaga": [
@@ -67545,7 +67553,7 @@ window.BANK = [
     "omr": "gaslagen",
     "niva": "C",
     "poang": "(0/3/0)",
-    "t": "<p>En fridykare har 6,0 liter luft i lungorna vid ytan och dyker till 20 m djup. Lufttrycket vid ytan är 101,3 kPa och temperaturen antas konstant. Antag att luften i lungorna har samma tryck som vattnet runt dykaren.</p><p><strong>a)</strong> Bestäm det absoluta trycket på 20 m djup.</p><p><strong>b)</strong> Bestäm luftvolymen på djupet enligt Boyles lag.</p><p><strong>c)</strong> Förklara varför en dykare med luftflaska som har andats in luft på djupet inte får hålla andan under uppstigning.</p>",
+    "t": "<p>En fridykare har 6,0 liter luft i lungorna vid ytan och dyker till 20 m djup. Lufttrycket vid ytan är 101,3 kPa och temperaturen antas konstant. Anta att luften i lungorna har samma tryck som vattnet runt dykaren.</p><p><strong>a)</strong> Bestäm det absoluta trycket på 20 m djup.</p><p><strong>b)</strong> Bestäm luftvolymen på djupet enligt Boyles lag.</p><p><strong>c)</strong> Förklara varför en dykare med luftflaska som har andats in luft på djupet inte får hålla andan under uppstigning.</p>",
     "kgInstruktion": "Vattnets densitet är 998 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> Trycket är lufttrycket vid ytan plus trycket från vattnet ovanför dykaren.</p>\\[\\begin{gathered}p_2=101300+998\\cdot9{,}82\\cdot20\\\\=297307{,}2\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Det är cirka 297 kPa.</p><p><strong>b)</strong> Luften stannar i lungorna och temperaturen är konstant. Boyles lag ger</p>\\[V_2=6{,}0\\cdot\\frac{101300}{297307{,}2}\\approx2{,}04\\,\\mathrm{liter}.\\]<p><strong>c)</strong> En dykare med luftflaska andas in luft vid det högre trycket på djupet. Under uppstigningen minskar trycket och luften utvidgas. Om dykaren håller andan kan luften inte lämna lungorna och skada dem.</p></div>",
     "familj": "Boyles lag",
@@ -67818,7 +67826,7 @@ window.BANK = [
     "niva": "E",
     "typ": "tryckskillnad mellan två djup",
     "poang": "(2/0/0)",
-    "t": "<p>Två punkter i stillastående vatten ligger på djupen 1,0 m och 4,0 m. Densiteten är 1000 kg/m³.</p><p>Hur mycket högre är trycket i den djupare punkten?</p>",
+    "t": "<p>Två punkter i stillastående vatten ligger på djupen 1,0 m och 4,0 m.</p><p>Hur mycket högre är trycket i den djupare punkten?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den djupare punkten har högre tryck. Använd skillnaden mellan djupen.</p>\\[\\Delta h=4-1=3\\,\\mathrm m.\\]<p>Tryckskillnaden fås med höjdskillnaden i stället för hela djupet.</p>\\[\\Delta p=\\rho gh=1000\\cdot9{,}82\\cdot3=29460\\,\\mathrm{Pa}.\\]<p>Dela med 1000 för att få kPa.</p>\\[\\Delta p=29{,}46\\,\\mathrm{kPa}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(29{,}46\\,\\mathrm{kPa}\\).</p></div>",
     "familj": "Vätsketryck p = ρgh",
     "formaga": [
@@ -68280,7 +68288,7 @@ window.BANK = [
     "omr": "tryck",
     "niva": "C",
     "poang": "(0/3/0)",
-    "t": "<p>En bil med massan 1400 kg står stilla på fyra däck som bär lika mycket av tyngden. Övertrycket i däcken är 2,2 bar. Lufttrycket utanför är 101 kPa. Antag att tryckskillnaden ensam bär bilen; bortse från däckens styvhet. </p><ol type=\"a\"><li>Bestäm kontaktytan mot marken för varje däck.</li><li>Theo använder trycket inuti däcket, 321 kPa, i stället för övertrycket. Varför blir det fel? Hur påverkas svaret på arean?</li><li>Bestäm kontaktytan per däck när övertrycket ökar till 2,5 bar. Hur många procent mindre blir arean?</li></ol>",
+    "t": "<p>En bil med massan 1400 kg står stilla på fyra däck som bär lika mycket av tyngden. Övertrycket i däcken är 2,2 bar. Lufttrycket utanför är 101 kPa. Anta att tryckskillnaden ensam bär bilen; bortse från däckens styvhet. </p><ol type=\"a\"><li>Bestäm kontaktytan mot marken för varje däck.</li><li>Theo använder trycket inuti däcket, 321 kPa, i stället för övertrycket. Varför blir det fel? Hur påverkas svaret på arean?</li><li>Bestäm kontaktytan per däck när övertrycket ökar till 2,5 bar. Hur många procent mindre blir arean?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Varje däck bär en fjärdedel av tyngden. Övertrycket är 220 000 Pa.\\[F_\\mathrm{däck}=\\frac{1400\\cdot9{,}82}{4}=3437\\,\\mathrm N\\]\\[A=\\frac{3437}{220000}\\approx0{,}0156227\\,\\mathrm{m^2}\\]Multiplicera med 10 000 för att få cm².</p><p class=\"facit-svar\"><strong>Svar:</strong> cirka 156 cm² per däck.</p><p><strong>b)</strong></p><p>Lufttrycket verkar även utanför däcket. Modellen använder därför tryckskillnaden, 220 kPa. Med 321 kPa får eleven 3437/321 000 · 10 000 ≈ 107 cm². Ett för stort tryck i nämnaren ger en för liten area.</p><p><strong>c)</strong></p><p>Kraften per däck är fortfarande 3437 N. Det nya övertrycket är 250 000 Pa.\\[\\begin{gathered}A_\\mathrm{ny}=\\frac{3437}{250000}=0{,}013748\\,\\mathrm{m^2}\\\\A_\\mathrm{ny}=137{,}48\\,\\mathrm{cm^2}\\end{gathered}\\]\\[\\frac{A_\\mathrm{ny}}{A_\\mathrm{gammal}}=\\frac{220000}{250000}=0{,}88\\]Den nya arean är 88 % av den gamla, alltså 12 % mindre.</p><p class=\"facit-svar\"><strong>Svar:</strong> cirka 137 cm² per däck, en minskning med 12 %.</p></div>",
     "familj": "Tryck i vardag och teknik",
     "formaga": [
@@ -68373,7 +68381,7 @@ window.BANK = [
     "omr": "gaslagen",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>En mjuk och lufttät ballong har volymen 3,00 dm³ vid 12,0 °C. Den värms till 30,0 °C medan omgivningens absoluta tryck är oförändrat. Antag att gastrycket hela tiden är lika med omgivningens.</p><p>Bestäm ballongens nya volym.</p>",
+    "t": "<p>En mjuk och lufttät ballong har volymen 3,00 dm³ vid 12,0 °C. Den värms till 30,0 °C medan omgivningens absoluta tryck är oförändrat. Anta att gastrycket hela tiden är lika med omgivningens.</p><p>Bestäm ballongens nya volym.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Temperaturerna i kelvin är \\(12+273{,}15=285{,}15\\,\\mathrm K\\) och \\(30+273{,}15=303{,}15\\,\\mathrm K\\).</p><p>Gasmängden och trycket är konstanta. Volymen ändras då i samma förhållande som temperaturen i kelvin.</p>\\[V_2=3{,}00\\cdot\\frac{303{,}15}{285{,}15}\\approx3{,}18937\\,\\mathrm{dm^3}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}19\\,\\mathrm{dm^3}\\).</p></div>",
     "familj": "Tryck, volym och temperatur",
     "formaga": [
@@ -69112,7 +69120,7 @@ window.BANK = [
     "omr": "tryck",
     "niva": "C",
     "poang": "(1/2/0)",
-    "t": "<p>En låda med massan 25 kg står stilla på ett horisontellt golv. Normalkraft är golvets kraft uppåt.</p><svg height=\"225\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0.000 56.571 400.000 145.143\"><rect x=\"15\" y=\"140\" width=\"370\" height=\"9\" fill=\"#E8DCC6\"/><line x1=\"15\" y1=\"140\" x2=\"385\" y2=\"140\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><rect x=\"157\" y=\"92\" width=\"76\" height=\"48\" rx=\"3\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"220.84\" y1=\"140\" x2=\"220.84\" y2=\"98\" stroke=\"#B43123\" stroke-width=\"2.3\"/><polygon points=\"220.84,88 225.44,98 216.24,98\" fill=\"#B43123\"/><text x=\"220.84\" y=\"72\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13.13\" font-weight=\"600\" fill=\"#B43123\">N</text><line x1=\"195\" y1=\"116\" x2=\"195\" y2=\"158\" stroke=\"#B43123\" stroke-width=\"2.3\"/><polygon points=\"195,168 190.4,158 199.6,158\" fill=\"#B43123\"/><text x=\"188.1\" y=\"192\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"13.13\" font-weight=\"600\" fill=\"#B43123\">F<tspan baseline-shift=\"sub\" font-size=\"10.27\">g</tspan></text><circle cx=\"195\" cy=\"116\" r=\"3\" fill=\"#2B2527\"/></svg><ol type=\"a\"><li>Hur stor är normalkraften?</li><li>Lådans kontaktyta mot golvet är 0,25 m². Bestäm trycket mot golvet i Pa.</li><li>Lådan ställs på en annan sida med hälften så stor kontaktyta. Bestäm det nya trycket och förklara förändringen.</li></ol>",
+    "t": "<p>En låda med massan 25 kg står stilla på ett horisontellt golv. Normalkraft är golvets kraft uppåt.</p><svg height=\"225\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0.000 56.571 400.000 145.143\"><rect x=\"15\" y=\"140\" width=\"370\" height=\"9\" fill=\"#E8DCC6\"/><line x1=\"15\" y1=\"140\" x2=\"385\" y2=\"140\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><rect x=\"157\" y=\"92\" width=\"76\" height=\"48\" rx=\"3\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"220.84\" y1=\"140\" x2=\"220.84\" y2=\"98\" stroke=\"#B43123\" stroke-width=\"2.3\"/><polygon points=\"220.84,88 225.44,98 216.24,98\" fill=\"#B43123\"/><text x=\"220.84\" y=\"72\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13.13\" font-weight=\"600\" fill=\"#B43123\">N</text><line x1=\"195\" y1=\"116\" x2=\"195\" y2=\"158\" stroke=\"#B43123\" stroke-width=\"2.3\"/><polygon points=\"195,168 190.4,158 199.6,158\" fill=\"#B43123\"/><text x=\"188.1\" y=\"192\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"13.13\" font-weight=\"600\" fill=\"#B43123\">F<tspan baseline-shift=\"sub\" font-size=\"10.27\">g</tspan></text><circle cx=\"195\" cy=\"116\" r=\"3\" fill=\"#2B2527\"/></svg><ol type=\"a\"><li>Hur stor är normalkraften?</li><li>Lådans kontaktyta mot golvet är 0,25 m². Bestäm trycket mot golvet.</li><li>Lådan ställs på en annan sida med hälften så stor kontaktyta. Bestäm det nya trycket och förklara förändringen.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Lådan är stilla, så golvets kraft uppåt är lika stor som tyngdkraften nedåt.\\[N=mg=25\\cdot9{,}82=245{,}5\\,\\mathrm N\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 245,5 N.</p><p><strong>b)</strong></p><p>Använd normalkraften och kontaktytan.\\[p=\\frac{N}{A}=\\frac{245{,}5}{0{,}25}=982\\,\\mathrm{Pa}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 982 Pa.</p><p><strong>c)</strong></p><p>Den nya kontaktytan är 0,25/2 = 0,125 m². Kraften är oförändrad.\\[p_\\mathrm{ny}=\\frac{245{,}5}{0{,}125}=1964\\,\\mathrm{Pa}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 1964 Pa, dubbelt så stort tryck.</p></div>",
     "familj": "Tryck p = F/A",
     "formaga": [
@@ -69174,7 +69182,7 @@ window.BANK = [
     "niva": "C",
     "typ": "hydraulisk billyft",
     "poang": "(0/1/0)",
-    "t": "<p>En hydraulisk billyft har en liten kolv med diametern 25 mm och en stor kolv med diametern 200 mm. Du trycker den lilla kolven med 300 N. Vätskan kan inte pressas ihop. Bortse från friktion, läckage och kolvarnas massa. Tryckökningen är densamma under båda kolvarna. Vilken bilmassa kan kraften från den stora kolven som mest balansera?</p><svg width=\"620\" height=\"330\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 330\" role=\"img\" aria-label=\"Hydrauliskt system med en liten pumpkolv och en större lyftkolv\"><defs><marker id=\"hyd-arrow-5\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"context-stroke\"/></marker></defs><rect width=\"620\" height=\"330\" rx=\"18\" fill=\"#F7F9FC\"/><g font-family=\"Arial, sans-serif\" font-size=\"20.34\" fill=\"#25313C\" stroke-linejoin=\"round\"><path d=\"M92 170h80v82h202v-82h164v126H92z\" fill=\"#CBE7F5\"/><path d=\"M92 161v135h446V161M172 161v91h202v-91\" fill=\"none\" stroke=\"#354552\" stroke-width=\"3\"/><rect x=\"87\" y=\"151\" width=\"90\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><rect x=\"369\" y=\"151\" width=\"174\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><text x=\"132\" y=\"320\" text-anchor=\"middle\">pumpkolv: d = 25 mm</text><text x=\"456\" y=\"320\" text-anchor=\"middle\">lyftkolv: d = 200 mm</text><text x=\"307\" y=\"278\" text-anchor=\"middle\" fill=\"#256A8A\">olja</text><g aria-label=\"bil\"><path d=\"M382 105h35l16-20h57l23 20h18v33H382z\" fill=\"#4F79A8\" stroke=\"#28435E\" stroke-width=\"2\"/><circle cx=\"414\" cy=\"139\" r=\"10\" fill=\"#29333D\"/><circle cx=\"499\" cy=\"139\" r=\"10\" fill=\"#29333D\"/><path d=\"M431 88h51l17 17h-82z\" fill=\"#DCEBF6\" stroke=\"#28435E\" stroke-width=\"2\"/></g><line x1=\"132\" y1=\"58\" x2=\"132\" y2=\"128\" stroke=\"#C65D36\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-5)\"/><text x=\"132\" y=\"43\" text-anchor=\"middle\">300 N</text></g></svg>",
+    "t": "<p>En hydraulisk billyft har en liten kolv med diametern 25 mm och en stor kolv med diametern 200 mm. Du trycker den lilla kolven med 300 N. Bortse från friktion och läckage. Vilken bilmassa kan kraften från den stora kolven som mest balansera?</p><svg width=\"620\" height=\"330\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 330\" role=\"img\" aria-label=\"Hydrauliskt system med en liten pumpkolv och en större lyftkolv\"><defs><marker id=\"hyd-arrow-5\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"context-stroke\"/></marker></defs><rect width=\"620\" height=\"330\" rx=\"18\" fill=\"#F7F9FC\"/><g font-family=\"Arial, sans-serif\" font-size=\"20.34\" fill=\"#25313C\" stroke-linejoin=\"round\"><path d=\"M92 170h80v82h202v-82h164v126H92z\" fill=\"#CBE7F5\"/><path d=\"M92 161v135h446V161M172 161v91h202v-91\" fill=\"none\" stroke=\"#354552\" stroke-width=\"3\"/><rect x=\"87\" y=\"151\" width=\"90\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><rect x=\"369\" y=\"151\" width=\"174\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><text x=\"132\" y=\"320\" text-anchor=\"middle\">pumpkolv: d = 25 mm</text><text x=\"456\" y=\"320\" text-anchor=\"middle\">lyftkolv: d = 200 mm</text><text x=\"307\" y=\"278\" text-anchor=\"middle\" fill=\"#256A8A\">olja</text><g aria-label=\"bil\"><path d=\"M382 105h35l16-20h57l23 20h18v33H382z\" fill=\"#4F79A8\" stroke=\"#28435E\" stroke-width=\"2\"/><circle cx=\"414\" cy=\"139\" r=\"10\" fill=\"#29333D\"/><circle cx=\"499\" cy=\"139\" r=\"10\" fill=\"#29333D\"/><path d=\"M431 88h51l17 17h-82z\" fill=\"#DCEBF6\" stroke=\"#28435E\" stroke-width=\"2\"/></g><line x1=\"132\" y1=\"58\" x2=\"132\" y2=\"128\" stroke=\"#C65D36\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-5)\"/><text x=\"132\" y=\"43\" text-anchor=\"middle\">300 N</text></g></svg>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Vid samma tryckökning följer krafterna areornas förhållande. Cirkelarean beror på diametern i kvadrat.\\[\\frac{A_\\mathrm{stor}}{A_\\mathrm{liten}}=\\left(\\frac{200}{25}\\right)^2=64\\]\\[F_\\mathrm{stor}=300\\cdot64=19200\\,\\mathrm N\\]\\[m_\\mathrm{max}=\\frac{19200}{9{,}82}\\approx1955{,}19348\\,\\mathrm{kg}\\]Dela massan i kg med 1000: cirka 1,95519 ton.</p><p class=\"facit-svar\"><strong>Svar:</strong> 1,96 ton.</p></div>",
     "familj": "Hydraulik",
     "formaga": [
@@ -69237,7 +69245,7 @@ window.BANK = [
     "niva": "C",
     "typ": "hydraulik och energibalans",
     "poang": "(0/4/0)",
-    "t": "<p>En hydraulisk domkraft har en liten kolv med diametern 20 mm och en stor kolv med diametern 90 mm. Den lilla kolven trycks ned 25 mm med 250 N. Vätskan kan inte pressas ihop. Bortse från friktion, läckage och kolvarnas massa. Tryckökningen är densamma under båda kolvarna.</p><svg width=\"620\" height=\"330\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 330\" role=\"img\" aria-label=\"Hydrauliskt system med en liten pumpkolv och en större lyftkolv\"><defs><marker id=\"hyd-arrow-11\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"context-stroke\"/></marker></defs><rect width=\"620\" height=\"330\" rx=\"18\" fill=\"#F7F9FC\"/><g font-family=\"Arial, sans-serif\" font-size=\"20.34\" fill=\"#25313C\" stroke-linejoin=\"round\"><path d=\"M92 170h80v82h202v-82h164v126H92z\" fill=\"#CBE7F5\"/><path d=\"M92 161v135h446V161M172 161v91h202v-91\" fill=\"none\" stroke=\"#354552\" stroke-width=\"3\"/><rect x=\"87\" y=\"151\" width=\"90\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><rect x=\"369\" y=\"151\" width=\"174\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><text x=\"132\" y=\"320\" text-anchor=\"middle\">pumpkolv: d = 20 mm</text><text x=\"456\" y=\"320\" text-anchor=\"middle\">lyftkolv: d = 90 mm</text><text x=\"307\" y=\"278\" text-anchor=\"middle\" fill=\"#256A8A\">olja</text><g aria-label=\"bil\"><path d=\"M382 105h35l16-20h57l23 20h18v33H382z\" fill=\"#4F79A8\" stroke=\"#28435E\" stroke-width=\"2\"/><circle cx=\"414\" cy=\"139\" r=\"10\" fill=\"#29333D\"/><circle cx=\"499\" cy=\"139\" r=\"10\" fill=\"#29333D\"/><path d=\"M431 88h51l17 17h-82z\" fill=\"#DCEBF6\" stroke=\"#28435E\" stroke-width=\"2\"/></g><line x1=\"132\" y1=\"58\" x2=\"132\" y2=\"128\" stroke=\"#C65D36\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-11)\"/><text x=\"132\" y=\"43\" text-anchor=\"middle\">250 N</text><line x1=\"456\" y1=\"145\" x2=\"456\" y2=\"68\" stroke=\"#2E7D5B\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-11)\"/><text x=\"456\" y=\"48\" text-anchor=\"middle\">F = ?</text><line x1=\"76\" y1=\"112\" x2=\"76\" y2=\"180\" stroke=\"#6D5BA7\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-11)\"/><text x=\"66\" y=\"100\" text-anchor=\"middle\">25 mm</text><line x1=\"555\" y1=\"180\" x2=\"555\" y2=\"112\" stroke=\"#6D5BA7\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-11)\"/><text x=\"566\" y=\"152\" text-anchor=\"start\">s = ?</text></g></svg><ol type=\"a\"><li>Bestäm tryckökningen i oljan i kPa.</li><li>Bestäm kraften uppåt från den stora kolven i N.</li><li>Hur långt rör sig den stora kolven uppåt?</li><li>Beräkna arbetet vid båda kolvarna och jämför.</li></ol>",
+    "t": "<p>En hydraulisk domkraft har en liten kolv med diametern 20 mm och en stor kolv med diametern 90 mm. Den lilla kolven trycks ned 25 mm med 250 N. Vätskan kan inte pressas ihop. Bortse från friktion och läckage.</p><svg width=\"620\" height=\"330\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 330\" role=\"img\" aria-label=\"Hydrauliskt system med en liten pumpkolv och en större lyftkolv\"><defs><marker id=\"hyd-arrow-11\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"context-stroke\"/></marker></defs><rect width=\"620\" height=\"330\" rx=\"18\" fill=\"#F7F9FC\"/><g font-family=\"Arial, sans-serif\" font-size=\"20.34\" fill=\"#25313C\" stroke-linejoin=\"round\"><path d=\"M92 170h80v82h202v-82h164v126H92z\" fill=\"#CBE7F5\"/><path d=\"M92 161v135h446V161M172 161v91h202v-91\" fill=\"none\" stroke=\"#354552\" stroke-width=\"3\"/><rect x=\"87\" y=\"151\" width=\"90\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><rect x=\"369\" y=\"151\" width=\"174\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><text x=\"132\" y=\"320\" text-anchor=\"middle\">pumpkolv: d = 20 mm</text><text x=\"456\" y=\"320\" text-anchor=\"middle\">lyftkolv: d = 90 mm</text><text x=\"307\" y=\"278\" text-anchor=\"middle\" fill=\"#256A8A\">olja</text><g aria-label=\"bil\"><path d=\"M382 105h35l16-20h57l23 20h18v33H382z\" fill=\"#4F79A8\" stroke=\"#28435E\" stroke-width=\"2\"/><circle cx=\"414\" cy=\"139\" r=\"10\" fill=\"#29333D\"/><circle cx=\"499\" cy=\"139\" r=\"10\" fill=\"#29333D\"/><path d=\"M431 88h51l17 17h-82z\" fill=\"#DCEBF6\" stroke=\"#28435E\" stroke-width=\"2\"/></g><line x1=\"132\" y1=\"58\" x2=\"132\" y2=\"128\" stroke=\"#C65D36\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-11)\"/><text x=\"132\" y=\"43\" text-anchor=\"middle\">250 N</text><line x1=\"456\" y1=\"145\" x2=\"456\" y2=\"68\" stroke=\"#2E7D5B\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-11)\"/><text x=\"456\" y=\"48\" text-anchor=\"middle\">F = ?</text><line x1=\"76\" y1=\"112\" x2=\"76\" y2=\"180\" stroke=\"#6D5BA7\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-11)\"/><text x=\"66\" y=\"100\" text-anchor=\"middle\">25 mm</text><line x1=\"555\" y1=\"180\" x2=\"555\" y2=\"112\" stroke=\"#6D5BA7\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-11)\"/><text x=\"566\" y=\"152\" text-anchor=\"start\">s = ?</text></g></svg><ol type=\"a\"><li>Bestäm tryckökningen i oljan i kPa.</li><li>Bestäm kraften uppåt från den stora kolven.</li><li>Hur långt rör sig den stora kolven uppåt?</li><li>Beräkna arbetet vid båda kolvarna och jämför.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Den lilla radien är 20/2 = 10 mm = 0,010 m.\\[A_1=\\pi\\cdot0{,}010^2\\approx0{,}000314159\\,\\mathrm{m^2}\\]\\[\\Delta p=\\frac{250}{\\pi\\cdot0{,}010^2}\\approx795774{,}715\\,\\mathrm{Pa}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> cirka 796 kPa.</p><p><strong>b)</strong></p><p>Areorna förhåller sig som diametrarna i kvadrat.\\[\\frac{A_2}{A_1}=\\left(\\frac{90}{20}\\right)^2=20{,}25\\]\\[F_2=250\\cdot20{,}25=5062{,}5\\,\\mathrm N\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 5062,5 N.</p><p><strong>c)</strong></p><p>Den lilla kolven för över lika mycket vätska som ryms i den stora kolvens nya volym.\\[A_1s_1=A_2s_2\\]\\[s_2=25\\left(\\frac{20}{90}\\right)^2\\approx1{,}2345679\\,\\mathrm{mm}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> cirka 1,23 mm.</p><p><strong>d)</strong></p><p>Använd W = Fs och sträckor i meter. Behåll oavrundad sträcka från volymberäkningen.\\[W_1=250\\cdot0{,}025=6{,}25\\,\\mathrm J\\]\\[W_2=5062{,}5\\cdot0{,}025\\left(\\frac{20}{90}\\right)^2=6{,}25\\,\\mathrm J\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 6,25 J vid båda kolvarna. Större kraft motsvaras av kortare sträcka.</p></div>",
     "familj": "Hydraulik",
     "formaga": [
@@ -69478,7 +69486,7 @@ window.BANK = [
     "niva": "C",
     "typ": "ideal sughöjd",
     "poang": "(0/2/0)",
-    "t": "<p>Antag att en pump kan sänka trycket ovanför en vätskepelare till noll. Lufttrycket på vätskans öppna yta är 101,3 kPa. Densiteterna är 789 kg/m³ för etanol och 998 kg/m³ för vatten.</p><p><strong>a)</strong> Hur högt över etanolens öppna yta kan pumpen hålla etanol?</p><p><strong>b)</strong> Hur mycket högre kan pumpen hålla etanolen än vattnet?</p>",
+    "t": "<p>Anta att en pump kan sänka trycket ovanför en vätskepelare till noll. Lufttrycket på vätskans öppna yta är 101,3 kPa.</p><p><strong>a)</strong> Hur högt över etanolens öppna yta kan pumpen hålla etanol?</p><p><strong>b)</strong> Hur mycket högre kan pumpen hålla etanolen än vattnet?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Lufttrycket vid den öppna ytan pressar upp vätskan. I modellens gränsfall balanserar tryckökningen från pelaren hela lufttrycket.</p>\\[789\\cdot9{,}82h=101300.\\]\\[h_{\\mathrm e}=\\frac{101300}{789\\cdot9{,}82}\\approx13{,}0744\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(13{,}07\\,\\mathrm{m}\\).</p><p><strong>b)</strong></p><p>Beräkna modellens största höjd för vardera vätskan med samma lufttryck.</p>\\[h_{\\mathrm e}=\\frac{101300}{789\\cdot9{,}82}\\approx13{,}0744\\,\\mathrm m.\\]\\[h_{\\mathrm v}=\\frac{101300}{998\\cdot9{,}82}\\approx10{,}3364\\,\\mathrm m.\\]\\[h_{\\mathrm e}-h_{\\mathrm v}\\approx2{,}73802\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}74\\,\\mathrm{m}\\).</p></div>",
     "familj": "Absoluttryck, övertryck och lufttryck",
     "formaga": [
@@ -69515,12 +69523,12 @@ window.BANK = [
       "b"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Antag att en pump kan sänka trycket ovanför en vätskepelare till noll. Lufttrycket på vätskans öppna yta är 101,3 kPa.</p>",
+    "spelIntro": "<p>Anta att en pump kan sänka trycket ovanför en vätskepelare till noll. Lufttrycket på vätskans öppna yta är 101,3 kPa.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur högt över etanolens öppna yta kan pumpen hålla etanol?",
-        "t": "<p>Antag att en pump kan sänka trycket ovanför en vätskepelare till noll. Lufttrycket på vätskans öppna yta är 101,3 kPa.</p><p>Hur högt över etanolens öppna yta kan pumpen hålla etanol?</p>",
+        "t": "<p>Anta att en pump kan sänka trycket ovanför en vätskepelare till noll. Lufttrycket på vätskans öppna yta är 101,3 kPa.</p><p>Hur högt över etanolens öppna yta kan pumpen hålla etanol?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Lufttrycket vid den öppna ytan pressar upp vätskan. I modellens gränsfall balanserar tryckökningen från pelaren hela lufttrycket.</p>\\[789\\cdot9{,}82h=101300.\\]\\[h_{\\mathrm e}=\\frac{101300}{789\\cdot9{,}82}\\approx13{,}0744\\,\\mathrm m.\\]<p><strong>Svar:</strong> \\(13{,}07\\,\\mathrm{m}\\).</p></div>",
         "ledtrad": "<p>Vilken tryckskillnad finns tillgänglig vid gränsen?</p>",
         "niva": "C",
@@ -69535,7 +69543,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Hur mycket högre kan pumpen hålla etanolen än vattnet?",
-        "t": "<p>Antag att en pump kan sänka trycket ovanför en vätskepelare till noll. Lufttrycket på vätskans öppna yta är 101,3 kPa.</p><p>Hur mycket högre kan pumpen hålla etanolen än vattnet?</p>",
+        "t": "<p>Anta att en pump kan sänka trycket ovanför en vätskepelare till noll. Lufttrycket på vätskans öppna yta är 101,3 kPa.</p><p>Hur mycket högre kan pumpen hålla etanolen än vattnet?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Beräkna modellens största höjd för vardera vätskan med samma lufttryck.</p>\\[h_{\\mathrm e}=\\frac{101300}{789\\cdot9{,}82}\\approx13{,}0744\\,\\mathrm m.\\]\\[h_{\\mathrm v}=\\frac{101300}{998\\cdot9{,}82}\\approx10{,}3364\\,\\mathrm m.\\]\\[h_{\\mathrm e}-h_{\\mathrm v}\\approx2{,}73802\\,\\mathrm m.\\]<p><strong>Svar:</strong> \\(2{,}74\\,\\mathrm{m}\\).</p></div>",
         "ledtrad": "<p>Beräkna gränshöjden för vardera vätskan med samma modell.</p>",
         "niva": "C",
@@ -69626,7 +69634,7 @@ window.BANK = [
     "omr": "vatsketryck",
     "niva": "C",
     "poang": "(2/2/0)",
-    "t": "<p>En giraffs huvud ligger 2,5 m över hjärtat. Räkna blodet som en stillastående vätska med densiteten 1060 kg/m³.  Alla blodtryck anges som skillnad från samma lufttryck.</p><p><strong>a)</strong> Vilken tryckskillnad motsvarar höjdskillnaden?</p><p><strong>b)</strong> Modellen kräver ett övertryck på 90 mmHg vid huvudets nivå. Vilket övertryck behövs vid hjärtats nivå?</p><p><strong>c)</strong> Antag att huvudet i stället ligger 0,50 m under hjärtat medan hjärttrycket är oförändrat. Beräkna trycket vid huvudet och förklara varför modellen ensam inte beskriver ett verkligt cirkulationssystem.</p>",
+    "t": "<p>En giraffs huvud ligger 2,5 m över hjärtat. Räkna blodet som en stillastående vätska med densiteten 1060 kg/m³.  Alla blodtryck anges som skillnad från samma lufttryck.</p><p><strong>a)</strong> Vilken tryckskillnad motsvarar höjdskillnaden?</p><p><strong>b)</strong> Modellen kräver ett övertryck på 90 mmHg vid huvudets nivå. Vilket övertryck behövs vid hjärtats nivå?</p><p><strong>c)</strong> Anta att huvudet i stället ligger 0,50 m under hjärtat medan hjärttrycket är oförändrat. Beräkna trycket vid huvudet och förklara varför modellen ensam inte beskriver ett verkligt cirkulationssystem.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Trycket minskar uppåt i stillastående blod. Höjdskillnaden ger följande tryckskillnad.</p>\\[\\begin{aligned}\\Delta p&=1060\\cdot9{,}82\\cdot2{,}5\\\\ &=26023\\,\\mathrm{Pa}.\\end{aligned}\\]\\[\\Delta p=26{,}023\\,\\mathrm{kPa}.\\]<p>Använd 1 mmHg = 133,3 Pa för den andra enheten.</p>\\[\\begin{aligned}\\Delta p&=\\frac{26023}{133{,}3}\\,\\mathrm{mmHg}\\\\ &\\approx195{,}22\\,\\mathrm{mmHg}.\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> Cirka 26,0 kPa eller 195 mmHg.</p><p><strong>b)</strong></p><p>Trycket vid hjärtat behöver vara högre än vid huvudet med tryckskillnaden från a). Omvandla först huvudets övertryck till Pa.</p>\\[\\begin{aligned}p_{\\mathrm{huvud}}&=90\\cdot133{,}3\\\\ &=11997\\,\\mathrm{Pa}.\\end{aligned}\\]\\[\\begin{aligned}p_{\\mathrm{hjärta}}&=11997+26023\\\\ &=38020\\,\\mathrm{Pa}.\\end{aligned}\\]\\[\\begin{aligned}p_{\\mathrm{hjärta}}&=\\frac{38020}{133{,}3}\\,\\mathrm{mmHg}\\\\ &\\approx285{,}22\\,\\mathrm{mmHg}.\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> Cirka 285 mmHg.</p><p><strong>c)</strong></p><p>Huvudet ligger nu under hjärtat. Lägg därför till tryckökningen från en blodpelare med höjden 0,50 m.</p>\\[\\begin{aligned}\\Delta p&=1060\\cdot9{,}82\\cdot0{,}50\\\\ &=5204{,}6\\,\\mathrm{Pa}.\\end{aligned}\\]\\[\\begin{aligned}p_{\\mathrm{huvud}}&=38020+5204{,}6\\\\ &=43224{,}6\\,\\mathrm{Pa}.\\end{aligned}\\]\\[\\begin{aligned}p_{\\mathrm{huvud}}&=\\frac{43224{,}6}{133{,}3}\\,\\mathrm{mmHg}\\\\ &\\approx324{,}27\\,\\mathrm{mmHg}.\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> Modellen ger cirka 324 mmHg. Den beskriver bara hur höjden påverkar trycket. Den tar inte med hjärtats pumpning, motståndet när blodet strömmar eller kroppens reglering av blodtrycket.</p></div>",
     "familj": "Vätsketryck p = ρgh",
     "formaga": [
@@ -69900,7 +69908,7 @@ window.BANK = [
     "omr": "vatsketryck",
     "niva": "E",
     "poang": "(2/0/0)",
-    "t": "<p>Vattnets densitet i en sjö är 998 kg/m³.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"270\" viewBox=\"0 0 520 270\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Vattenyta och angivet djup\"><title>Vattenyta och angivet djup</title><rect x=\"60\" y=\"70\" width=\"300\" height=\"165\" rx=\"0\" fill=\"#e7f1f8\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"60\" y1=\"70\" x2=\"360\" y2=\"70\" stroke=\"#467ba3\" stroke-width=\"1.8\"/><text x=\"80\" y=\"53\" text-anchor=\"start\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15.93\" fill=\"#293747\">vattenyta</text><circle cx=\"205\" cy=\"205\" r=\"4\" fill=\"#293747\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"210\" y1=\"205\" x2=\"390\" y2=\"205\" stroke=\"#788a99\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\"/><line x1=\"390\" y1=\"70\" x2=\"390\" y2=\"205\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"385\" y1=\"70\" x2=\"395\" y2=\"70\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"385\" y1=\"205\" x2=\"395\" y2=\"205\" stroke=\"#788a99\" stroke-width=\"1.8\"/><text x=\"439\" y=\"142\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17.06\" fill=\"#293747\">6,5 m</text></svg></span><p>Bestäm tryckökningen från ytan på djupet 6,5 m.</p>",
+    "t": "<p>Figuren visar en punkt i en sjö.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"270\" viewBox=\"0 0 520 270\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Vattenyta och angivet djup\"><title>Vattenyta och angivet djup</title><rect x=\"60\" y=\"70\" width=\"300\" height=\"165\" rx=\"0\" fill=\"#e7f1f8\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"60\" y1=\"70\" x2=\"360\" y2=\"70\" stroke=\"#467ba3\" stroke-width=\"1.8\"/><text x=\"80\" y=\"53\" text-anchor=\"start\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"15.93\" fill=\"#293747\">vattenyta</text><circle cx=\"205\" cy=\"205\" r=\"4\" fill=\"#293747\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"210\" y1=\"205\" x2=\"390\" y2=\"205\" stroke=\"#788a99\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\"/><line x1=\"390\" y1=\"70\" x2=\"390\" y2=\"205\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"385\" y1=\"70\" x2=\"395\" y2=\"70\" stroke=\"#788a99\" stroke-width=\"1.8\"/><line x1=\"385\" y1=\"205\" x2=\"395\" y2=\"205\" stroke=\"#788a99\" stroke-width=\"1.8\"/><text x=\"439\" y=\"142\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"17.06\" fill=\"#293747\">6,5 m</text></svg></span><p>Bestäm tryckökningen från ytan på djupet 6,5 m.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Tryckökningen från ytan beror på vätskans densitet och djupet.</p>\\[\\begin{aligned}\\Delta p&=\\rho gh\\\\ &=998\\cdot9{,}82\\cdot6{,}5\\\\ &=63702{,}34\\,\\mathrm{Pa}.\\end{aligned}\\]<p>Dela med 1000 för att få kPa.</p>\\[\\Delta p=63{,}70234\\,\\mathrm{kPa}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(63{,}70\\,\\mathrm{kPa}\\).</p></div>",
     "familj": "Vätsketryck p = ρgh",
     "formaga": [
@@ -70061,7 +70069,7 @@ window.BANK = [
     "niva": "C",
     "typ": "tryckbalans mellan vätskepelare",
     "poang": "(0/1/0)",
-    "t": "<p>Ett öppet U-rör har vatten i botten och en 14 cm hög oljepelare på vänster sida. Densiteterna är 850 kg/m³ för olja och 1000 kg/m³ för vatten.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"340\" viewBox=\"0 0 520 340\" role=\"img\" aria-label=\"U-rör med en 14 cm hög oljepelare på vänster sida och vatten i röret\"><rect x=\"1\" y=\"1\" width=\"518\" height=\"338\" rx=\"12\" fill=\"#fff\" stroke=\"#d4d8df\"/><path d=\"M100 214 L100 282 C100 326 420 326 420 282 L420 102 L332 102 L332 282 C332 292 188 292 188 282 L188 214 Z\" fill=\"#b9dcf3\"/><path d=\"M100 82 L188 82 L188 214 L100 214 Z\" fill=\"#f2cf72\"/><path d=\"M100 42 V282 C100 326 420 326 420 282 V42\" fill=\"none\" stroke=\"#2b2d31\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M188 42 V282 C188 292 332 292 332 282 V42\" fill=\"none\" stroke=\"#2b2d31\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"101.5\" y1=\"82\" x2=\"186.5\" y2=\"82\" stroke=\"#9d7a20\" stroke-width=\"2.5\"/><line x1=\"333.5\" y1=\"102\" x2=\"418.5\" y2=\"102\" stroke=\"#4b8db8\" stroke-width=\"2.5\"/><line x1=\"101.5\" y1=\"214\" x2=\"186.5\" y2=\"214\" stroke=\"#4f5963\" stroke-width=\"2\" stroke-dasharray=\"7 6\"/><line x1=\"80\" y1=\"82\" x2=\"80\" y2=\"214\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"73\" y1=\"82\" x2=\"87\" y2=\"82\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"73\" y1=\"214\" x2=\"87\" y2=\"214\" stroke=\"#555\" stroke-width=\"1.8\"/><text x=\"66\" y=\"153\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17.06\" fill=\"#333\">14 cm</text><line x1=\"440\" y1=\"102\" x2=\"440\" y2=\"214\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"433\" y1=\"102\" x2=\"447\" y2=\"102\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"433\" y1=\"214\" x2=\"447\" y2=\"214\" stroke=\"#555\" stroke-width=\"1.8\"/><text x=\"454\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"18.2\" font-style=\"italic\" fill=\"#333\">h</text><text x=\"144\" y=\"148\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"15.93\" fill=\"#5c4a13\">olja</text><text x=\"376\" y=\"188\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"15.93\" fill=\"#245f86\">vatten</text></svg></span><p>Hur högt står vattenytan på höger sida över gränsytans nivå?</p>",
+    "t": "<p>Ett öppet U-rör har vatten i botten och en 14 cm hög oljepelare på vänster sida. Oljans densitet är 850 kg/m³.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"340\" viewBox=\"0 0 520 340\" role=\"img\" aria-label=\"U-rör med en 14 cm hög oljepelare på vänster sida och vatten i röret\"><rect x=\"1\" y=\"1\" width=\"518\" height=\"338\" rx=\"12\" fill=\"#fff\" stroke=\"#d4d8df\"/><path d=\"M100 214 L100 282 C100 326 420 326 420 282 L420 102 L332 102 L332 282 C332 292 188 292 188 282 L188 214 Z\" fill=\"#b9dcf3\"/><path d=\"M100 82 L188 82 L188 214 L100 214 Z\" fill=\"#f2cf72\"/><path d=\"M100 42 V282 C100 326 420 326 420 282 V42\" fill=\"none\" stroke=\"#2b2d31\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M188 42 V282 C188 292 332 292 332 282 V42\" fill=\"none\" stroke=\"#2b2d31\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"101.5\" y1=\"82\" x2=\"186.5\" y2=\"82\" stroke=\"#9d7a20\" stroke-width=\"2.5\"/><line x1=\"333.5\" y1=\"102\" x2=\"418.5\" y2=\"102\" stroke=\"#4b8db8\" stroke-width=\"2.5\"/><line x1=\"101.5\" y1=\"214\" x2=\"186.5\" y2=\"214\" stroke=\"#4f5963\" stroke-width=\"2\" stroke-dasharray=\"7 6\"/><line x1=\"80\" y1=\"82\" x2=\"80\" y2=\"214\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"73\" y1=\"82\" x2=\"87\" y2=\"82\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"73\" y1=\"214\" x2=\"87\" y2=\"214\" stroke=\"#555\" stroke-width=\"1.8\"/><text x=\"66\" y=\"153\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17.06\" fill=\"#333\">14 cm</text><line x1=\"440\" y1=\"102\" x2=\"440\" y2=\"214\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"433\" y1=\"102\" x2=\"447\" y2=\"102\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"433\" y1=\"214\" x2=\"447\" y2=\"214\" stroke=\"#555\" stroke-width=\"1.8\"/><text x=\"454\" y=\"163\" font-family=\"Arial,sans-serif\" font-size=\"18.2\" font-style=\"italic\" fill=\"#333\">h</text><text x=\"144\" y=\"148\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"15.93\" fill=\"#5c4a13\">olja</text><text x=\"376\" y=\"188\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"15.93\" fill=\"#245f86\">vatten</text></svg></span><p>Hur högt står vattenytan på höger sida över gränsytans nivå?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>I stillastående vätska är trycket lika stort på samma höjd. Lufttrycket är lika på båda sidor av röret och tar därför ut sig när vi jämför trycken.</p><p>Jämför trycken på höjden där oljan möter vattnet. Oljans tryckökning ska vara lika stor som vattenpelarens.</p>\\[850\\,g\\cdot14=1000gh.\\]<p>Höjderna kan här räknas i cm, eftersom samma enhet används på båda sidor. Förkorta bort g.</p>\\[h=\\frac{850\\cdot14}{1000}=11{,}9\\,\\mathrm{cm}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(11{,}9\\,\\mathrm{cm}\\).</p></div>",
     "familj": "U-rör och manometrar",
     "formaga": [
@@ -70178,7 +70186,7 @@ window.BANK = [
     "omr": "vatsketryck",
     "niva": "C",
     "poang": "(0/2/0)",
-    "t": "<p>Ett U-rör med vatten, ρ = 1000 kg/m³, har lika tvärsnittsarea i båda sidorna. Ytorna står först lika högt. Gas ansluts till vänster sida; dess vattenyta sjunker 2,5 cm. Höger sida är öppen mot oförändrat lufttryck och ingen vätska lämnar röret. Bortse från gasens tyngd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"249\" viewBox=\"0 0 490 290\" style=\"display:block;width:420px;max-width:100%;height:auto;max-height:249px;margin:12px auto\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"U-rör med nivåer och givna mått\"><title>U-rör med nivåer och givna mått</title><path d=\"M111 150 V235 Q111 263 142 263 H300 Q329 263 329 235 V95 H291 V225 H149 V150 Z\" fill=\"#e2eef5\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 40 V235 Q110 264 142 264 H300 Q330 264 330 235 V40 M150 40 V224 H290 V40\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"150\" x2=\"150\" y2=\"150\" stroke=\"#42789c\" stroke-width=\"1.7\"/><line x1=\"290\" y1=\"95\" x2=\"330\" y2=\"95\" stroke=\"#42789c\" stroke-width=\"1.7\"/><text x=\"310\" y=\"25\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">luft</text><text x=\"60\" y=\"127\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">gas</text><line x1=\"150\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#8494a0\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"330\" y1=\"95\" x2=\"395\" y2=\"95\" stroke=\"#8494a0\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"394\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"394\" y1=\"95\" x2=\"395\" y2=\"95\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"390\" y1=\"150\" x2=\"390\" y2=\"95\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"386\" y1=\"150\" x2=\"394\" y2=\"150\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"386\" y1=\"95\" x2=\"394\" y2=\"95\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><text x=\"408\" y=\"127.5\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">Δh</text><path d=\"M110 40 H150 M130 40 V20 H72 V70\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M52 70 H92 V105 H52 Z\" fill=\"#f2f5f7\" stroke=\"#293747\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><p>Bestäm gasens övertryck.</p>",
+    "t": "<p>Ett U-rör med vatten har lika tvärsnittsarea i båda sidorna. Ytorna står först lika högt. Gas ansluts till vänster sida; dess vattenyta sjunker 2,5 cm. Höger sida är öppen mot oförändrat lufttryck och ingen vätska lämnar röret. Bortse från gasens tyngd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"249\" viewBox=\"0 0 490 290\" style=\"display:block;width:420px;max-width:100%;height:auto;max-height:249px;margin:12px auto\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"U-rör med nivåer och givna mått\"><title>U-rör med nivåer och givna mått</title><path d=\"M111 150 V235 Q111 263 142 263 H300 Q329 263 329 235 V95 H291 V225 H149 V150 Z\" fill=\"#e2eef5\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 40 V235 Q110 264 142 264 H300 Q330 264 330 235 V40 M150 40 V224 H290 V40\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"150\" x2=\"150\" y2=\"150\" stroke=\"#42789c\" stroke-width=\"1.7\"/><line x1=\"290\" y1=\"95\" x2=\"330\" y2=\"95\" stroke=\"#42789c\" stroke-width=\"1.7\"/><text x=\"310\" y=\"25\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">luft</text><text x=\"60\" y=\"127\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">gas</text><line x1=\"150\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#8494a0\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"330\" y1=\"95\" x2=\"395\" y2=\"95\" stroke=\"#8494a0\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"394\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"394\" y1=\"95\" x2=\"395\" y2=\"95\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"390\" y1=\"150\" x2=\"390\" y2=\"95\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"386\" y1=\"150\" x2=\"394\" y2=\"150\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"386\" y1=\"95\" x2=\"394\" y2=\"95\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><text x=\"408\" y=\"127.5\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">Δh</text><path d=\"M110 40 H150 M130 40 V20 H72 V70\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M52 70 H92 V105 H52 Z\" fill=\"#f2f5f7\" stroke=\"#293747\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><p>Bestäm gasens övertryck.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>När vänster yta sjunker 2,5 cm flyttas vatten till höger sida. De två rördelarna har samma area, så höger yta stiger lika mycket.</p>\\[\\Delta h=2{,}5+2{,}5=5{,}0\\,\\mathrm{cm}=0{,}050\\,\\mathrm m.\\]<p>Denna totala nivåskillnad balanserar gasens övertryck.</p>\\[\\Delta p=1000\\cdot9{,}82\\cdot0{,}050=491\\,\\mathrm{Pa}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(491\\,\\mathrm{Pa}\\).</p></div>",
     "familj": "U-rör och manometrar",
     "familjNyckel": "vatsketryck__manometer_och_volymbevarande",
@@ -71382,7 +71390,7 @@ window.BANK = [
     "niva": "C",
     "typ": "gaser under vatten",
     "poang": "(0/1/0)",
-    "t": "<p>En fisk har 6,00 cm³ gas i sin simblåsa på 12,0 m djup. Fisken förs till ytan. Lufttrycket vid ytan är 101 kPa. Antag konstant temperatur, oförändrad gasmängd och samma tryck i simblåsan som i vattnet.</p><svg height=\"328\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0 0 520 275\"><rect x=\"15\" y=\"40\" width=\"490\" height=\"220\" fill=\"#DCE6F2\"/><polyline points=\"15,36 37,44 59,36 81,44 103,36 125,44 147,36 169,44 191,36 213,44 235,36 257,44 279,36 301,44 323,36 345,44 367,36 389,44 411,36 433,44 455,36 477,44 499,36\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.8\"/><ellipse cx=\"140\" cy=\"190\" rx=\"45\" ry=\"25\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\"/><polygon points=\"95,190 62.6,164.8 62.6,215.2\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"131,165 154.4,165 141.8,148.8\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linejoin=\"round\"/><ellipse cx=\"144.5\" cy=\"184.6\" rx=\"11\" ry=\"6.05\" fill=\"#F4E9CE\" stroke=\"#8a6d3b\" stroke-width=\"1.6\"/><circle cx=\"167.9\" cy=\"182\" r=\"3\" fill=\"#2B2527\"/><text x=\"140\" y=\"240\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13.13\" font-weight=\"600\" fill=\"#2B2527\">på 12 m djup</text><text x=\"140\" y=\"136\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"12.5\" font-weight=\"600\" fill=\"#8a6d3b\">simblåsa 6,0 cm³</text><ellipse cx=\"380\" cy=\"96\" rx=\"45\" ry=\"25\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\"/><polygon points=\"335,96 302.6,70.8 302.6,121.2\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"371,71 394.4,71 381.8,54.8\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linejoin=\"round\"/><ellipse cx=\"384.5\" cy=\"90.6\" rx=\"15\" ry=\"8.25\" fill=\"#F4E9CE\" stroke=\"#8a6d3b\" stroke-width=\"1.6\"/><circle cx=\"407.9\" cy=\"88\" r=\"3\" fill=\"#2B2527\"/><text x=\"380\" y=\"146\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13.13\" font-weight=\"600\" fill=\"#2B2527\">vid ytan</text><text x=\"438\" y=\"100\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"12.5\" font-weight=\"600\" fill=\"#8a6d3b\">simblåsa ?</text><line x1=\"212\" y1=\"176\" x2=\"291.738\" y2=\"121.633\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"300.00,116.00 294.33,125.43 289.15,117.83\" fill=\"#2A5D9E\"/><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"190\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"55\" y1=\"40\" x2=\"65\" y2=\"40\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"55\" y1=\"190\" x2=\"65\" y2=\"190\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"68\" y=\"119\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"12.5\" font-weight=\"400\" fill=\"#5C575E\">h = 12 m</text></svg><p>Vilken volym får gasen i simblåsan vid ytan?</p>",
+    "t": "<p>En fisk har 6,00 cm³ gas i sin simblåsa på 12,0 m djup. Fisken förs till ytan. Lufttrycket vid ytan är 101 kPa. Anta konstant temperatur, oförändrad gasmängd och samma tryck i simblåsan som i vattnet.</p><svg height=\"328\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0 0 520 275\"><rect x=\"15\" y=\"40\" width=\"490\" height=\"220\" fill=\"#DCE6F2\"/><polyline points=\"15,36 37,44 59,36 81,44 103,36 125,44 147,36 169,44 191,36 213,44 235,36 257,44 279,36 301,44 323,36 345,44 367,36 389,44 411,36 433,44 455,36 477,44 499,36\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"1.8\"/><ellipse cx=\"140\" cy=\"190\" rx=\"45\" ry=\"25\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\"/><polygon points=\"95,190 62.6,164.8 62.6,215.2\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"131,165 154.4,165 141.8,148.8\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linejoin=\"round\"/><ellipse cx=\"144.5\" cy=\"184.6\" rx=\"11\" ry=\"6.05\" fill=\"#F4E9CE\" stroke=\"#8a6d3b\" stroke-width=\"1.6\"/><circle cx=\"167.9\" cy=\"182\" r=\"3\" fill=\"#2B2527\"/><text x=\"140\" y=\"240\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13.13\" font-weight=\"600\" fill=\"#2B2527\">på 12 m djup</text><text x=\"140\" y=\"136\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"12.5\" font-weight=\"600\" fill=\"#8a6d3b\">simblåsa 6,0 cm³</text><ellipse cx=\"380\" cy=\"96\" rx=\"45\" ry=\"25\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\"/><polygon points=\"335,96 302.6,70.8 302.6,121.2\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"371,71 394.4,71 381.8,54.8\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linejoin=\"round\"/><ellipse cx=\"384.5\" cy=\"90.6\" rx=\"15\" ry=\"8.25\" fill=\"#F4E9CE\" stroke=\"#8a6d3b\" stroke-width=\"1.6\"/><circle cx=\"407.9\" cy=\"88\" r=\"3\" fill=\"#2B2527\"/><text x=\"380\" y=\"146\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13.13\" font-weight=\"600\" fill=\"#2B2527\">vid ytan</text><text x=\"438\" y=\"100\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"12.5\" font-weight=\"600\" fill=\"#8a6d3b\">simblåsa ?</text><line x1=\"212\" y1=\"176\" x2=\"291.738\" y2=\"121.633\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"300.00,116.00 294.33,125.43 289.15,117.83\" fill=\"#2A5D9E\"/><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"190\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"55\" y1=\"40\" x2=\"65\" y2=\"40\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"55\" y1=\"190\" x2=\"65\" y2=\"190\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"68\" y=\"119\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"12.5\" font-weight=\"400\" fill=\"#5C575E\">h = 12 m</text></svg><p>Vilken volym får gasen i simblåsan vid ytan?</p>",
     "kgInstruktion": "Vattnets densitet är 998 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Trycket på djupet är</p>\\[\\begin{gathered}p_1=101000+998\\cdot9{,}82\\cdot12{,}0\\\\=218607{,}52\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Temperaturen och gasmängden är oförändrade. Då gäller \\(p_1V_1=p_2V_2\\).</p>\\[V_2=V_1\\frac{p_1}{p_2}=6{,}00\\cdot\\frac{218607{,}52}{101000}\\,\\mathrm{cm^3}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(13{,}0\\,\\mathrm{cm^3}\\).</p></div>",
     "familj": "Boyles lag",
@@ -71446,7 +71454,7 @@ window.BANK = [
     "niva": "C",
     "typ": "gasförbrukning vid dykning",
     "poang": "(2/2/0)",
-    "t": "<p>En dykflaska rymmer 12,0 liter och har starttrycket 200 bar absolut. Dykaren är på ett djup där det absoluta trycket är 2,90 bar. Används flaskan tills dess tryck har sjunkit till 2,90 bar. Dykaren använder 20,0 liter luft per minut, mätt vid trycket på djupet. Temperaturen är konstant. Vid ytan är trycket 1,00 bar.</p><ol type=\"a\"><li>Vilken volym skulle all luft i flaskan ha vid 1,00 bar och samma temperatur?</li><li>Hur stor luftvolym vid 1,00 bar kan lämna flaskan innan trycket sjunkit till 2,90 bar?</li><li>Hur många liter luft per minut vid 1,00 bar motsvarar dykarens förbrukning på djupet?</li><li>Hur länge räcker luften?</li></ol>",
+    "t": "<p>En dykflaska rymmer 12,0 liter och har starttrycket 200 bar absolut. Dykaren är på ett djup där det absoluta trycket är 2,90 bar. Flaskan används tills dess tryck har sjunkit till 2,90 bar. Dykaren använder 20,0 liter luft per minut, mätt vid trycket på djupet. Temperaturen är konstant. Vid ytan är trycket 1,00 bar.</p><ol type=\"a\"><li>Vilken volym skulle all luft i flaskan ha vid 1,00 bar och samma temperatur?</li><li>Hur stor luftvolym vid 1,00 bar kan lämna flaskan innan trycket sjunkit till 2,90 bar?</li><li>Hur många liter luft per minut vid 1,00 bar motsvarar dykarens förbrukning på djupet?</li><li>Hur länge räcker luften?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Vid samma temperatur ger \\(p_1V_1=p_2V_2\\) den motsvarande volymen.</p>\\[V_2=\\frac{200\\cdot12{,}0}{1{,}00}=2400\\,\\mathrm{liter}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(2400\\,\\mathrm{liter}\\).</p><p><strong>b)</strong></p><p>Den ursprungliga gasmängden motsvarar \\(200\\cdot12{,}0/1{,}00=2400\\) liter vid 1,00 bar. Vid sluttrycket motsvarar gasen i flaskan \\(2{,}90\\cdot12{,}0/1{,}00=34{,}8\\) liter vid 1,00 bar.</p>\\[V_{\\mathrm{användbar}}=2400-34{,}8=2365{,}2\\,\\mathrm{liter}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(2365\\,\\mathrm{liter}\\).</p><p><strong>c)</strong></p><p>Varje liter vid 2,90 bar motsvarar 2,90 liter vid 1,00 bar och samma temperatur.</p>\\[q=20{,}0\\cdot\\frac{2{,}90}{1{,}00}=58{,}0\\,\\mathrm{liter/min}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(58\\,\\mathrm{liter/min}\\).</p><p><strong>d)</strong></p><p>Den gas som kan lämna flaskan motsvarar volymen</p>\\[V=(200-2{,}90)\\cdot12{,}0=2365{,}2\\,\\mathrm{liter}\\]<p>vid 1,00 bar. Förbrukningen räknad vid samma tryck är \\(q=20{,}0\\cdot2{,}90=58{,}0\\,\\mathrm{liter/min}\\).</p>\\[t=\\frac Vq=\\frac{2365{,}2}{58{,}0}\\approx40{,}7793\\,\\mathrm{min}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(40{,}8\\,\\mathrm{min}\\).</p></div>",
     "familj": "Boyles lag",
     "formaga": [
@@ -71495,12 +71503,12 @@ window.BANK = [
       "d"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En dykflaska rymmer 12,0 liter och har starttrycket 200 bar absolut. Dykaren är på ett djup där det absoluta trycket är 2,90 bar. Används flaskan tills dess tryck har sjunkit till 2,90 bar. Dykaren använder 20,0 liter luft per minut, mätt vid trycket på djupet. Temperaturen är konstant. Vid ytan är trycket 1,00 bar.</p>",
+    "spelIntro": "<p>En dykflaska rymmer 12,0 liter och har starttrycket 200 bar absolut. Dykaren är på ett djup där det absoluta trycket är 2,90 bar. Flaskan används tills dess tryck har sjunkit till 2,90 bar. Dykaren använder 20,0 liter luft per minut, mätt vid trycket på djupet. Temperaturen är konstant. Vid ytan är trycket 1,00 bar.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Vilken volym skulle all luft i flaskan ha vid 1,00 bar och samma temperatur?",
-        "t": "<p>En dykflaska rymmer 12,0 liter och har starttrycket 200 bar absolut. Dykaren är på ett djup där det absoluta trycket är 2,90 bar. Används flaskan tills dess tryck har sjunkit till 2,90 bar. Dykaren använder 20,0 liter luft per minut, mätt vid trycket på djupet. Temperaturen är konstant. Vid ytan är trycket 1,00 bar.</p><p>Vilken volym skulle all luft i flaskan ha vid 1,00 bar och samma temperatur?</p>",
+        "t": "<p>En dykflaska rymmer 12,0 liter och har starttrycket 200 bar absolut. Dykaren är på ett djup där det absoluta trycket är 2,90 bar. Flaskan används tills dess tryck har sjunkit till 2,90 bar. Dykaren använder 20,0 liter luft per minut, mätt vid trycket på djupet. Temperaturen är konstant. Vid ytan är trycket 1,00 bar.</p><p>Vilken volym skulle all luft i flaskan ha vid 1,00 bar och samma temperatur?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Vid samma temperatur ger \\(p_1V_1=p_2V_2\\) den motsvarande volymen.</p>\\[V_2=\\frac{200\\cdot12{,}0}{1{,}00}=2400\\,\\mathrm{liter}.\\]<p><strong>Svar:</strong> \\(2400\\,\\mathrm{liter}\\).</p></div>",
         "ledtrad": "<p>Använd samma gasmängd och temperatur. Produkten tryck gånger volym är då oförändrad.</p>",
         "niva": "E",
@@ -71518,7 +71526,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Hur stor luftvolym vid 1,00 bar kan lämna flaskan innan trycket sjunkit till 2,90 bar?",
-        "t": "<p>En dykflaska rymmer 12,0 liter och har starttrycket 200 bar absolut. Dykaren är på ett djup där det absoluta trycket är 2,90 bar. Används flaskan tills dess tryck har sjunkit till 2,90 bar. Dykaren använder 20,0 liter luft per minut, mätt vid trycket på djupet. Temperaturen är konstant. Vid ytan är trycket 1,00 bar.</p><p>Hur stor luftvolym vid 1,00 bar kan lämna flaskan innan trycket sjunkit till 2,90 bar?</p>",
+        "t": "<p>En dykflaska rymmer 12,0 liter och har starttrycket 200 bar absolut. Dykaren är på ett djup där det absoluta trycket är 2,90 bar. Flaskan används tills dess tryck har sjunkit till 2,90 bar. Dykaren använder 20,0 liter luft per minut, mätt vid trycket på djupet. Temperaturen är konstant. Vid ytan är trycket 1,00 bar.</p><p>Hur stor luftvolym vid 1,00 bar kan lämna flaskan innan trycket sjunkit till 2,90 bar?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den ursprungliga gasmängden motsvarar \\(200\\cdot12{,}0/1{,}00=2400\\) liter vid 1,00 bar. Vid sluttrycket motsvarar gasen i flaskan \\(2{,}90\\cdot12{,}0/1{,}00=34{,}8\\) liter vid 1,00 bar.</p>\\[V_{\\mathrm{användbar}}=2400-34{,}8=2365{,}2\\,\\mathrm{liter}.\\]<p><strong>Svar:</strong> \\(2365\\,\\mathrm{liter}\\).</p></div>",
         "ledtrad": "<p>Beräkna både startmängden och mängden som blir kvar, räknade vid 1,00 bar.</p>",
         "niva": "C",
@@ -71536,7 +71544,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Hur många liter luft per minut vid 1,00 bar motsvarar dykarens förbrukning på djupet?",
-        "t": "<p>En dykflaska rymmer 12,0 liter och har starttrycket 200 bar absolut. Dykaren är på ett djup där det absoluta trycket är 2,90 bar. Används flaskan tills dess tryck har sjunkit till 2,90 bar. Dykaren använder 20,0 liter luft per minut, mätt vid trycket på djupet. Temperaturen är konstant. Vid ytan är trycket 1,00 bar.</p><p>Hur många liter luft per minut vid 1,00 bar motsvarar dykarens förbrukning på djupet?</p>",
+        "t": "<p>En dykflaska rymmer 12,0 liter och har starttrycket 200 bar absolut. Dykaren är på ett djup där det absoluta trycket är 2,90 bar. Flaskan används tills dess tryck har sjunkit till 2,90 bar. Dykaren använder 20,0 liter luft per minut, mätt vid trycket på djupet. Temperaturen är konstant. Vid ytan är trycket 1,00 bar.</p><p>Hur många liter luft per minut vid 1,00 bar motsvarar dykarens förbrukning på djupet?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Varje liter vid 2,90 bar motsvarar 2,90 liter vid 1,00 bar och samma temperatur.</p>\\[q=20{,}0\\cdot\\frac{2{,}90}{1{,}00}=58{,}0\\,\\mathrm{liter/min}.\\]<p><strong>Svar:</strong> \\(58\\,\\mathrm{liter/min}\\).</p></div>",
         "ledtrad": "<p>Omvandla flödet från 2,90 bar till 1,00 bar med tryckkvoten.</p>",
         "niva": "E",
@@ -71554,7 +71562,7 @@ window.BANK = [
       {
         "etikett": "d",
         "fraga": "Hur länge räcker luften?",
-        "t": "<p>En dykflaska rymmer 12,0 liter och har starttrycket 200 bar absolut. Dykaren är på ett djup där det absoluta trycket är 2,90 bar. Används flaskan tills dess tryck har sjunkit till 2,90 bar. Dykaren använder 20,0 liter luft per minut, mätt vid trycket på djupet. Temperaturen är konstant. Vid ytan är trycket 1,00 bar.</p><p>Hur länge räcker luften?</p>",
+        "t": "<p>En dykflaska rymmer 12,0 liter och har starttrycket 200 bar absolut. Dykaren är på ett djup där det absoluta trycket är 2,90 bar. Flaskan används tills dess tryck har sjunkit till 2,90 bar. Dykaren använder 20,0 liter luft per minut, mätt vid trycket på djupet. Temperaturen är konstant. Vid ytan är trycket 1,00 bar.</p><p>Hur länge räcker luften?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den gas som kan lämna flaskan motsvarar volymen</p>\\[V=(200-2{,}90)\\cdot12{,}0=2365{,}2\\,\\mathrm{liter}\\]<p>vid 1,00 bar. Förbrukningen räknad vid samma tryck är \\(q=20{,}0\\cdot2{,}90=58{,}0\\,\\mathrm{liter/min}\\).</p>\\[t=\\frac Vq=\\frac{2365{,}2}{58{,}0}\\approx40{,}7793\\,\\mathrm{min}.\\]<p><strong>Svar:</strong> \\(40{,}8\\,\\mathrm{min}\\).</p></div>",
         "ledtrad": "<p>Räkna användbar luftvolym och förbrukning vid samma tryck innan du dividerar.</p>",
         "niva": "C",
@@ -71587,7 +71595,7 @@ window.BANK = [
     "niva": "C",
     "typ": "fylla i tillståndstabell",
     "poang": "(2/1/0)",
-    "t": "<p>En instängd gas förändras. Alla tryck är absoluta.</p><ol type=\"a\"><li>En instängd gas har volymen 2,00 liter vid trycket 100 kPa. Trycket ökar till 200 kPa utan att temperaturen ändras. Vilken blir gasens volym?</li><li>En lufttät behållare har konstant volym. Gasen har trycket 200 kPa vid 250 K. Den värms till 500 K. Trycken är absoluta. Vilket blir gasens tryck?</li><li>En instängd gas har volymen 4,00 liter, trycket 150 kPa och temperaturen 300 K. Senare är volymen 9,00 liter och trycket 100 kPa. Trycken är absoluta. Vilken blir gasens temperatur?</li></ol>",
+    "t": "<p>En instängd gas förändras. Alla tryck är absoluta.</p><ol type=\"a\"><li>En instängd gas har volymen 2,00 liter vid trycket 100 kPa. Trycket ökar till 200 kPa utan att temperaturen ändras. Vilken blir gasens volym?</li><li>En lufttät behållare har konstant volym. Gasen har trycket 200 kPa vid 250 K. Den värms till 500 K. Vilket blir gasens tryck?</li><li>En instängd gas har volymen 4,00 liter, trycket 150 kPa och temperaturen 300 K. Senare är volymen 9,00 liter och trycket 100 kPa. Vilken blir gasens temperatur?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Temperaturen och gasmängden är konstanta. Boyles lag ger</p>\\[V_2=2{,}00\\cdot\\frac{100}{200}=1{,}00\\,\\mathrm{liter}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}00\\,\\mathrm{liter}\\).</p><p><strong>b)</strong></p><p>Gasmängden och volymen är konstanta. Temperaturen i kelvin fördubblas, så trycket fördubblas också.</p>\\[p_2=200\\cdot\\frac{500}{250}=400\\,\\mathrm{kPa}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(400\\,\\mathrm{kPa}\\).</p><p><strong>c)</strong></p><p>Gasmängden är densamma. Då gäller \\(p_1V_1/T_1=p_2V_2/T_2\\).</p>\\[T_2=T_1\\frac{p_2V_2}{p_1V_1}.\\]\\[T_2=300\\cdot\\frac{100\\cdot9{,}00}{150\\cdot4{,}00}=450\\,\\mathrm K.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(450\\,\\mathrm{K}\\).</p></div>",
     "familj": "Allmänna gaslagen",
     "formaga": [
@@ -71896,7 +71904,7 @@ window.BANK = [
     "omr": "tryck",
     "niva": "C",
     "poang": "(0/3/0)",
-    "t": "<p>Två sugkoppar med diametern 10 cm vardera ska bära en horisontell glasskiva med massan 40 kg. Lufttrycket är 101 kPa och trycket under varje sugkopp är 40 kPa. Antag tät kontakt över hela cirkelarean och vertikal belastning. Bortse från sugkopparnas massa.</p><ol type=\"a\"><li>Beräkna den största totala kraft som tryckskillnaden kan ge. Jämför med glasskivans tyngdkraft.</li><li>Vilket är det största trycket under sugkopparna som ändå ger tillräcklig kraft för att bära skivans tyngd?</li><li>Vad händer med den möjliga lyftkraften om luft läcker in under sugkopparna?</li></ol>",
+    "t": "<p>Två sugkoppar med diametern 10 cm vardera ska bära en horisontell glasskiva med massan 40 kg. Lufttrycket är 101 kPa och trycket under varje sugkopp är 40 kPa. Anta tät kontakt över hela cirkelarean och vertikal belastning. Bortse från sugkopparnas massa.</p><ol type=\"a\"><li>Beräkna den största totala kraft som tryckskillnaden kan ge. Jämför med glasskivans tyngdkraft.</li><li>Vilket är det största trycket under sugkopparna som ändå ger tillräcklig kraft för att bära skivans tyngd?</li><li>Vad händer med den möjliga lyftkraften om luft läcker in under sugkopparna?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Varje radie är 0,050 m. Tryckskillnaden är 61 kPa = 61 000 Pa.\\[A=2\\pi\\cdot0{,}050^2\\approx0{,}0157080\\,\\mathrm{m^2}\\]\\[F_\\mathrm{max}=61000A\\approx958{,}186\\,\\mathrm N\\]\\[F_\\mathrm{g}=40\\cdot9{,}82=392{,}8\\,\\mathrm N\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> cirka 958 N tillgänglig kraft, vilket är större än skivans tyngdkraft 392,8 N.</p><p><strong>b)</strong></p><p>Precis vid gränsen motsvarar tryckskillnadens kraft skivans tyngd.\\[(101000-p_\\mathrm{in})A=392{,}8\\]\\[\\begin{gathered}p_\\mathrm{in}=101000-\\frac{392{,}8}{2\\pi\\cdot0{,}050^2}\\\\p_\\mathrm{in}\\approx75993{,}575\\,\\mathrm{Pa}\\end{gathered}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> högst cirka 76,0 kPa.</p><p><strong>c)</strong></p><p>Trycket under sugkopparna ökar mot lufttrycket utanför. Tryckskillnaden blir mindre och därmed minskar den största möjliga lyftkraften.</p></div>",
     "familj": "Övertryck och sugkoppar",
     "formaga": [
@@ -72049,7 +72057,7 @@ window.BANK = [
     "niva": "C",
     "typ": "sugkoppens idealiska last",
     "poang": "(0/1/0)",
-    "t": "<p>En sugkopp sitter i ett horisontellt tak. Diametern är 6,0 cm och lufttrycket utanför är 101 kPa. Antag trycket 0 Pa inuti, tät kontakt över hela cirkelarean och att sugkoppen saknar massa. Vilken lastmassa kan tryckskillnaden som mest bära?</p>",
+    "t": "<p>En sugkopp sitter i ett horisontellt tak. Diametern är 6,0 cm och lufttrycket utanför är 101 kPa. Anta trycket 0 Pa inuti, tät kontakt över hela cirkelarean och att sugkoppen saknar massa. Vilken lastmassa kan tryckskillnaden som mest bära?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Radien är 6,0/2 = 3,0 cm = 0,030 m. Tryckskillnaden är 101 000 Pa.\\[A=\\pi\\cdot0{,}030^2\\approx0{,}00282743339\\,\\mathrm{m^2}\\]\\[F=101000A\\approx285{,}570772\\,\\mathrm N\\]Vid gränsen är kraften lika stor som lastens tyngdkraft. Behåll oavrundad area.\\[m=\\frac{101000\\pi\\cdot0{,}030^2}{9{,}82}\\approx29{,}080527\\,\\mathrm{kg}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 29,08 kg.</p></div>",
     "familj": "Övertryck och sugkoppar",
     "formaga": [
@@ -72430,7 +72438,7 @@ window.BANK = [
     "omr": "tryck",
     "niva": "E",
     "poang": "(2/0/0)",
-    "t": "<p>En kubisk låda står stilla på ett horisontellt bord med en hel sida mot bordet. Sidlängden är 10 cm och trycket mot bordet är 2,4 kPa.</p><ol type=\"a\"><li>Bestäm kraften från lådan på bordet.</li><li>Lådan trycker med 24 N mot bordet. Bestäm lådans massa med m = F/g.</li></ol>",
+    "t": "<p>En kubisk låda står stilla på ett horisontellt bord med en hel sida mot bordet. Sidlängden är 10 cm och trycket mot bordet är 2,4 kPa.</p><ol type=\"a\"><li>Bestäm kraften från lådan på bordet.</li><li>Lådan trycker med 24 N mot bordet. Bestäm lådans massa.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Omvandla sidlängden till 0,10 m och trycket till 2400 Pa.\\[A=0{,}10^2=0{,}010\\,\\mathrm{m^2}\\]\\[F=pA=2400\\cdot0{,}010=24\\,\\mathrm N\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 24 N.</p><p><strong>b)</strong></p><p>När lådan är stilla motsvarar kraften på bordet lådans tyngdkraft. Använd det givna värdet 24 N.\\[m=\\frac{F}{g}=\\frac{24}{9{,}82}\\approx2{,}44399185\\,\\mathrm{kg}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 2,44 kg.</p></div>",
     "familj": "Tryck p = F/A",
     "formaga": [
@@ -72486,8 +72494,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Lådan trycker med 24 N mot bordet. Bestäm lådans massa med m = F/g.",
-        "t": "<p>En låda står stilla på ett horisontellt bord.</p><p>Lådan trycker med 24 N mot bordet. Bestäm lådans massa med m = F/g.</p>",
+        "fraga": "Lådan trycker med 24 N mot bordet. Bestäm lådans massa.",
+        "t": "<p>En låda står stilla på ett horisontellt bord.</p><p>Lådan trycker med 24 N mot bordet. Bestäm lådans massa.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>När lådan är stilla motsvarar kraften på bordet lådans tyngdkraft. Använd det givna värdet 24 N.\\[m=\\frac{F}{g}=\\frac{24}{9{,}82}\\approx2{,}44399185\\,\\mathrm{kg}\\]</p><p><strong>Svar:</strong> 2,44 kg.</p></div>",
         "ledtrad": "<p>Använd den givna kraften 24 N och sambandet m = F/g.</p>",
         "niva": "E",
@@ -72545,7 +72553,7 @@ window.BANK = [
     "niva": "C",
     "typ": "kontaktarea och tryck",
     "poang": "(1/2/0)",
-    "t": "<p>En tegelsten med massan 3,2 kg har måtten 6,0 cm × 12 cm × 25 cm. Den ligger stilla på golvet med hela bottenytan mot golvet. Figuren visar tre lägen och mått i cm.</p><svg height=\"173\" width=\"660\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0.000 51.250 560.000 146.543\"><rect x=\"15\" y=\"170\" width=\"530\" height=\"8\" fill=\"#E8DCC6\"/><line x1=\"15\" y1=\"170\" x2=\"545\" y2=\"170\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><rect x=\"50\" y=\"130\" width=\"100\" height=\"40\" rx=\"3\" fill=\"#E8DCC6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text font-size=\"18.38\" x=\"100\" y=\"156\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"600\" fill=\"#2B2527\">12 × 25</text><text x=\"100\" y=\"190\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2B2527\">A</text><rect x=\"230\" y=\"110\" width=\"100\" height=\"60\" rx=\"3\" fill=\"#E8DCC6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text font-size=\"18.38\" x=\"280\" y=\"146\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"600\" fill=\"#2B2527\">6,0 × 25</text><text x=\"280\" y=\"190\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2B2527\">B</text><rect x=\"420\" y=\"60\" width=\"60\" height=\"110\" rx=\"3\" fill=\"#E8DCC6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text font-size=\"18.38\" x=\"450\" y=\"120\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"600\" fill=\"#2B2527\">6,0 × 12</text><text x=\"450\" y=\"190\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2B2527\">C</text></svg><ol type=\"a\"><li>Bestäm tegelstenens tyngdkraft i N.</li><li>Beräkna kontaktytan i läge A, B och C.</li><li>Beräkna trycket mot golvet i läge A, B och C.</li></ol>",
+    "t": "<p>En tegelsten med massan 3,2 kg har måtten 6,0 cm × 12 cm × 25 cm. Den ligger stilla på golvet med hela bottenytan mot golvet. Figuren visar tre lägen och mått i cm.</p><svg height=\"173\" width=\"660\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0.000 51.250 560.000 146.543\"><rect x=\"15\" y=\"170\" width=\"530\" height=\"8\" fill=\"#E8DCC6\"/><line x1=\"15\" y1=\"170\" x2=\"545\" y2=\"170\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><rect x=\"50\" y=\"130\" width=\"100\" height=\"40\" rx=\"3\" fill=\"#E8DCC6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text font-size=\"18.38\" x=\"100\" y=\"156\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"600\" fill=\"#2B2527\">12 × 25</text><text x=\"100\" y=\"190\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2B2527\">A</text><rect x=\"230\" y=\"110\" width=\"100\" height=\"60\" rx=\"3\" fill=\"#E8DCC6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text font-size=\"18.38\" x=\"280\" y=\"146\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"600\" fill=\"#2B2527\">6,0 × 25</text><text x=\"280\" y=\"190\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2B2527\">B</text><rect x=\"420\" y=\"60\" width=\"60\" height=\"110\" rx=\"3\" fill=\"#E8DCC6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text font-size=\"18.38\" x=\"450\" y=\"120\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"600\" fill=\"#2B2527\">6,0 × 12</text><text x=\"450\" y=\"190\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2B2527\">C</text></svg><ol type=\"a\"><li>Bestäm tegelstenens tyngdkraft.</li><li>Beräkna kontaktytan i läge A, B och C.</li><li>Beräkna trycket mot golvet i läge A, B och C.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>\\[F=mg=3{,}2\\cdot9{,}82=31{,}424\\,\\mathrm N\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> cirka 31,4 N.</p><p><strong>b)</strong></p><p>Omvandla längderna till meter före areaberäkningen.\\[A_A=0{,}12\\cdot0{,}25=0{,}030\\,\\mathrm{m^2}\\]\\[A_B=0{,}060\\cdot0{,}25=0{,}015\\,\\mathrm{m^2}\\]\\[A_C=0{,}060\\cdot0{,}12=0{,}0072\\,\\mathrm{m^2}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 0,030 m², 0,015 m² och 0,0072 m².</p><p><strong>c)</strong></p><p>Samma tyngdkraft delas med respektive kontaktyta. Använd det oavrundade värdet 31,424 N.\\[p_A=\\frac{31{,}424}{0{,}030}\\approx1047{,}4667\\,\\mathrm{Pa}\\]\\[p_B=\\frac{31{,}424}{0{,}015}\\approx2094{,}9333\\,\\mathrm{Pa}\\]\\[p_C=\\frac{31{,}424}{0{,}0072}\\approx4364{,}4444\\,\\mathrm{Pa}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> cirka 1,05 kPa i A, 2,09 kPa i B och 4,36 kPa i C.</p></div>",
     "familj": "Tryck p = F/A",
     "formaga": [
@@ -72605,7 +72613,7 @@ window.BANK = [
     "omr": "tryck",
     "niva": "C",
     "poang": "(1/3/0)",
-    "t": "<p>Föraren trycker på bromspedalen med 200 N. Pedalen fyrdubblar kraften på huvudkolven. Huvudkolvens area är 2,0 cm² och en bromskolvs area är 12 cm². Bortse först från förluster i systemet.</p><svg width=\"660\" height=\"300\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 300\" role=\"img\" aria-label=\"Förenklad hydraulisk broms med pedal, huvudkolv och bromskolv\"><defs><marker id=\"brake-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"context-stroke\"/></marker></defs><rect width=\"660\" height=\"300\" rx=\"18\" fill=\"#F7F9FC\"/><g font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#25313C\" stroke-linejoin=\"round\"><line x1=\"82\" y1=\"54\" x2=\"126\" y2=\"171\" stroke=\"#56616D\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"113\" cy=\"137\" r=\"7\" fill=\"#25313C\"/><line x1=\"44\" y1=\"74\" x2=\"73\" y2=\"115\" stroke=\"#C65D36\" stroke-width=\"4\" marker-end=\"url(#brake-arrow)\"/><text x=\"38\" y=\"56\">200 N</text><text x=\"37\" y=\"210\">pedal</text><text x=\"77\" y=\"230\">kraft × 4</text><rect x=\"145\" y=\"118\" width=\"115\" height=\"56\" rx=\"8\" fill=\"#E7EBEF\" stroke=\"#354552\" stroke-width=\"3\"/><rect x=\"151\" y=\"124\" width=\"24\" height=\"44\" fill=\"#B7C0C8\" stroke=\"#354552\" stroke-width=\"2\"/><rect x=\"175\" y=\"124\" width=\"78\" height=\"44\" fill=\"#CBE7F5\"/><line x1=\"126\" y1=\"171\" x2=\"151\" y2=\"151\" stroke=\"#56616D\" stroke-width=\"5\"/><text x=\"203\" y=\"102\" text-anchor=\"middle\">huvudkolv 2,0 cm²</text><path d=\"M253 146H430\" stroke=\"#2878A8\" stroke-width=\"18\" fill=\"none\"/><rect x=\"430\" y=\"104\" width=\"126\" height=\"84\" rx=\"10\" fill=\"#E7EBEF\" stroke=\"#354552\" stroke-width=\"3\"/><rect x=\"438\" y=\"112\" width=\"78\" height=\"68\" fill=\"#CBE7F5\"/><rect x=\"516\" y=\"112\" width=\"31\" height=\"68\" fill=\"#B7C0C8\" stroke=\"#354552\" stroke-width=\"2\"/><line x1=\"548\" y1=\"146\" x2=\"607\" y2=\"146\" stroke=\"#2E7D5B\" stroke-width=\"4\" marker-end=\"url(#brake-arrow)\"/><text x=\"493\" y=\"88\" text-anchor=\"middle\">bromskolv 12 cm²</text><text x=\"590\" y=\"129\" text-anchor=\"middle\">F?</text><circle cx=\"591\" cy=\"146\" r=\"42\" fill=\"none\" stroke=\"#56616D\" stroke-width=\"8\"/><text x=\"330\" y=\"210\" text-anchor=\"middle\" fill=\"#256A8A\">bromsvätska</text></g></svg><ol type=\"a\"><li>Bestäm kraften på huvudkolven i N.</li><li>Bestäm tryckökningen i bromsvätskan i MPa.</li><li>Bestäm kraften från en bromskolv i N.</li><li>Varför kan luft i bromssystemet göra att pedalen måste tryckas längre för samma bromsverkan?</li></ol>",
+    "t": "<p>Föraren trycker på bromspedalen med 200 N. Pedalen fyrdubblar kraften på huvudkolven. Huvudkolvens area är 2,0 cm² och en bromskolvs area är 12 cm². Bortse först från förluster i systemet.</p><svg width=\"660\" height=\"300\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 300\" role=\"img\" aria-label=\"Förenklad hydraulisk broms med pedal, huvudkolv och bromskolv\"><defs><marker id=\"brake-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"context-stroke\"/></marker></defs><rect width=\"660\" height=\"300\" rx=\"18\" fill=\"#F7F9FC\"/><g font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#25313C\" stroke-linejoin=\"round\"><line x1=\"82\" y1=\"54\" x2=\"126\" y2=\"171\" stroke=\"#56616D\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"113\" cy=\"137\" r=\"7\" fill=\"#25313C\"/><line x1=\"44\" y1=\"74\" x2=\"73\" y2=\"115\" stroke=\"#C65D36\" stroke-width=\"4\" marker-end=\"url(#brake-arrow)\"/><text x=\"38\" y=\"56\">200 N</text><text x=\"37\" y=\"210\">pedal</text><text x=\"77\" y=\"230\">kraft × 4</text><rect x=\"145\" y=\"118\" width=\"115\" height=\"56\" rx=\"8\" fill=\"#E7EBEF\" stroke=\"#354552\" stroke-width=\"3\"/><rect x=\"151\" y=\"124\" width=\"24\" height=\"44\" fill=\"#B7C0C8\" stroke=\"#354552\" stroke-width=\"2\"/><rect x=\"175\" y=\"124\" width=\"78\" height=\"44\" fill=\"#CBE7F5\"/><line x1=\"126\" y1=\"171\" x2=\"151\" y2=\"151\" stroke=\"#56616D\" stroke-width=\"5\"/><text x=\"203\" y=\"102\" text-anchor=\"middle\">huvudkolv 2,0 cm²</text><path d=\"M253 146H430\" stroke=\"#2878A8\" stroke-width=\"18\" fill=\"none\"/><rect x=\"430\" y=\"104\" width=\"126\" height=\"84\" rx=\"10\" fill=\"#E7EBEF\" stroke=\"#354552\" stroke-width=\"3\"/><rect x=\"438\" y=\"112\" width=\"78\" height=\"68\" fill=\"#CBE7F5\"/><rect x=\"516\" y=\"112\" width=\"31\" height=\"68\" fill=\"#B7C0C8\" stroke=\"#354552\" stroke-width=\"2\"/><line x1=\"548\" y1=\"146\" x2=\"607\" y2=\"146\" stroke=\"#2E7D5B\" stroke-width=\"4\" marker-end=\"url(#brake-arrow)\"/><text x=\"493\" y=\"88\" text-anchor=\"middle\">bromskolv 12 cm²</text><text x=\"590\" y=\"129\" text-anchor=\"middle\">F?</text><circle cx=\"591\" cy=\"146\" r=\"42\" fill=\"none\" stroke=\"#56616D\" stroke-width=\"8\"/><text x=\"330\" y=\"210\" text-anchor=\"middle\" fill=\"#256A8A\">bromsvätska</text></g></svg><ol type=\"a\"><li>Bestäm kraften på huvudkolven.</li><li>Bestäm tryckökningen i bromsvätskan i MPa.</li><li>Bestäm kraften från en bromskolv.</li><li>Varför kan luft i bromssystemet göra att pedalen måste tryckas längre för samma bromsverkan?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Kraften på huvudkolven är fyra gånger kraften på pedalen.\\[F_\\mathrm{huvud}=4\\cdot200=800\\,\\mathrm N\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 800 N.</p><p><strong>b)</strong></p><p>Omvandla huvudkolvens area: 2,0 cm² = 0,00020 m².\\[\\Delta p=\\frac{800}{0{,}00020}=4000000\\,\\mathrm{Pa}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 4,0 MPa.</p><p><strong>c)</strong></p><p>Tryckökningen är lika stor vid bromskolven. Dess area är 12 cm² = 0,0012 m².\\[\\begin{gathered}F_\\mathrm{broms}=\\Delta p A=4000000\\cdot0{,}0012\\\\F_\\mathrm{broms}=4800\\,\\mathrm N\\end{gathered}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 4800 N.</p><p><strong>d)</strong></p><p>Bromsvätskan kan nästan inte pressas ihop, men en luftbubbla kan göra det. En del av huvudkolvens rörelse går då åt till att trycka ihop luften. Pedalen behöver därför tryckas längre innan bromskolven har rört sig lika långt.</p></div>",
     "familj": "Hydraulik",
     "formaga": [
@@ -72786,7 +72794,7 @@ window.BANK = [
     "omr": "tryck",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>En hydraulisk lyft ska balansera en bil med massan 900 kg. Den lilla kolvens radie är 1,0 cm och du trycker den med 687 N. Vätskan kan inte pressas ihop. Bortse från friktion, läckage och kolvarnas massa. Tryckökningen är densamma under båda kolvarna. Hur stor radie behöver den stora kolven ha?</p><svg width=\"620\" height=\"330\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 330\" role=\"img\" aria-label=\"Hydrauliskt system med en liten pumpkolv och en större lyftkolv\"><defs><marker id=\"hyd-arrow-6\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"context-stroke\"/></marker></defs><rect width=\"620\" height=\"330\" rx=\"18\" fill=\"#F7F9FC\"/><g font-family=\"Arial, sans-serif\" font-size=\"20.34\" fill=\"#25313C\" stroke-linejoin=\"round\"><path d=\"M92 170h80v82h202v-82h164v126H92z\" fill=\"#CBE7F5\"/><path d=\"M92 161v135h446V161M172 161v91h202v-91\" fill=\"none\" stroke=\"#354552\" stroke-width=\"3\"/><rect x=\"87\" y=\"151\" width=\"90\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><rect x=\"369\" y=\"151\" width=\"174\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><text x=\"132\" y=\"320\" text-anchor=\"middle\">pumpkolv: r = 1,0 cm</text><text x=\"456\" y=\"320\" text-anchor=\"middle\">lyftkolv: r = ?</text><text x=\"307\" y=\"278\" text-anchor=\"middle\" fill=\"#256A8A\">olja</text><g aria-label=\"bil\"><path d=\"M382 105h35l16-20h57l23 20h18v33H382z\" fill=\"#4F79A8\" stroke=\"#28435E\" stroke-width=\"2\"/><circle cx=\"414\" cy=\"139\" r=\"10\" fill=\"#29333D\"/><circle cx=\"499\" cy=\"139\" r=\"10\" fill=\"#29333D\"/><path d=\"M431 88h51l17 17h-82z\" fill=\"#DCEBF6\" stroke=\"#28435E\" stroke-width=\"2\"/></g><line x1=\"132\" y1=\"58\" x2=\"132\" y2=\"128\" stroke=\"#C65D36\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-6)\"/><text x=\"132\" y=\"43\" text-anchor=\"middle\">687 N</text></g></svg>",
+    "t": "<p>En hydraulisk lyft ska balansera en bil med massan 900 kg. Den lilla kolvens radie är 1,0 cm och du trycker den med 687 N. Bortse från friktion och läckage. Hur stor radie behöver den stora kolven ha?</p><svg width=\"620\" height=\"330\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 330\" role=\"img\" aria-label=\"Hydrauliskt system med en liten pumpkolv och en större lyftkolv\"><defs><marker id=\"hyd-arrow-6\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"context-stroke\"/></marker></defs><rect width=\"620\" height=\"330\" rx=\"18\" fill=\"#F7F9FC\"/><g font-family=\"Arial, sans-serif\" font-size=\"20.34\" fill=\"#25313C\" stroke-linejoin=\"round\"><path d=\"M92 170h80v82h202v-82h164v126H92z\" fill=\"#CBE7F5\"/><path d=\"M92 161v135h446V161M172 161v91h202v-91\" fill=\"none\" stroke=\"#354552\" stroke-width=\"3\"/><rect x=\"87\" y=\"151\" width=\"90\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><rect x=\"369\" y=\"151\" width=\"174\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><text x=\"132\" y=\"320\" text-anchor=\"middle\">pumpkolv: r = 1,0 cm</text><text x=\"456\" y=\"320\" text-anchor=\"middle\">lyftkolv: r = ?</text><text x=\"307\" y=\"278\" text-anchor=\"middle\" fill=\"#256A8A\">olja</text><g aria-label=\"bil\"><path d=\"M382 105h35l16-20h57l23 20h18v33H382z\" fill=\"#4F79A8\" stroke=\"#28435E\" stroke-width=\"2\"/><circle cx=\"414\" cy=\"139\" r=\"10\" fill=\"#29333D\"/><circle cx=\"499\" cy=\"139\" r=\"10\" fill=\"#29333D\"/><path d=\"M431 88h51l17 17h-82z\" fill=\"#DCEBF6\" stroke=\"#28435E\" stroke-width=\"2\"/></g><line x1=\"132\" y1=\"58\" x2=\"132\" y2=\"128\" stroke=\"#C65D36\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-6)\"/><text x=\"132\" y=\"43\" text-anchor=\"middle\">687 N</text></g></svg>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den stora kolven ska ge kraften 900 · 9,82 = 8838 N. Samma tryckökning ger kraftförhållandet lika med areaförhållandet.\\[\\frac{8838}{687}=\\frac{\\pi R^2}{\\pi r^2}=\\left(\\frac Rr\\right)^2\\]\\[R=r\\sqrt{\\frac{8838}{687}}=1{,}0\\sqrt{\\frac{8838}{687}}\\approx3{,}58673\\,\\mathrm{cm}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 3,59 cm.</p></div>",
     "familj": "Hydraulik",
     "formaga": [
@@ -73082,7 +73090,7 @@ window.BANK = [
     "omr": "vatsketryck",
     "niva": "C",
     "poang": "(0/2/0)",
-    "t": "<p>Ett U-rör med vatten, ρ = 1000 kg/m³, har vänster tvärsnittsarea 2,0 cm² och höger 5,0 cm². Ytorna står först lika högt. Gas på vänster sida sänker vattenytan där 3,0 cm. Höger sida är öppen mot oförändrat lufttryck. Ingen vätska lämnar röret. Bortse från gasens tyngd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"315\" viewBox=\"0 0 500 315\" role=\"img\" aria-label=\"Manometer med olika areor och markerad startnivå\"><title>Manometer med olika areor och markerad startnivå</title><g font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.41\" fill=\"#293747\"><path d=\"M115 175 V265 H338 V112 H275 V230 H155 V175Z\" fill=\"#e2eef5\"/><path d=\"M115 55 V265 H338 V55 M155 55 V230 H275 V55\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"115\" y1=\"175\" x2=\"155\" y2=\"175\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><line x1=\"275\" y1=\"112\" x2=\"338\" y2=\"112\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><line x1=\"95\" y1=\"130\" x2=\"360\" y2=\"130\" stroke=\"#788a99\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><text x=\"415\" y=\"134\" text-anchor=\"middle\">startnivå</text><line x1=\"115\" y1=\"55\" x2=\"155\" y2=\"55\" stroke=\"#293747\" stroke-width=\"1.5\"/><path d=\"M135 55 V25 H65 V70\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><rect x=\"45\" y=\"70\" width=\"40\" height=\"30\" fill=\"#f2f5f7\" stroke=\"#293747\"/><text x=\"65\" y=\"119\" text-anchor=\"middle\">gas</text><text x=\"307\" y=\"40\" text-anchor=\"middle\">luft</text><line x1=\"185\" y1=\"130\" x2=\"185\" y2=\"175\" stroke=\"#788a99\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"130\" x2=\"190\" y2=\"130\" stroke=\"#788a99\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"175\" x2=\"190\" y2=\"175\" stroke=\"#788a99\" stroke-width=\"1.5\"/><text x=\"220\" y=\"157.5\" text-anchor=\"middle\">3,0 cm</text><text x=\"135\" y=\"290\" text-anchor=\"middle\">A₁ = 2,0 cm²</text><text x=\"307\" y=\"290\" text-anchor=\"middle\">A₂ = 5,0 cm²</text></g></svg></span><p><strong>a)</strong> Hur mycket stiger höger vattenyta?</p><p><strong>b)</strong> Bestäm gasens övertryck.</p>",
+    "t": "<p>Ett U-rör med vatten har vänster tvärsnittsarea 2,0 cm² och höger 5,0 cm². Ytorna står först lika högt. Gas på vänster sida sänker vattenytan där 3,0 cm. Höger sida är öppen mot oförändrat lufttryck. Ingen vätska lämnar röret. Bortse från gasens tyngd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"315\" viewBox=\"0 0 500 315\" role=\"img\" aria-label=\"Manometer med olika areor och markerad startnivå\"><title>Manometer med olika areor och markerad startnivå</title><g font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.41\" fill=\"#293747\"><path d=\"M115 175 V265 H338 V112 H275 V230 H155 V175Z\" fill=\"#e2eef5\"/><path d=\"M115 55 V265 H338 V55 M155 55 V230 H275 V55\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"115\" y1=\"175\" x2=\"155\" y2=\"175\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><line x1=\"275\" y1=\"112\" x2=\"338\" y2=\"112\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><line x1=\"95\" y1=\"130\" x2=\"360\" y2=\"130\" stroke=\"#788a99\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><text x=\"415\" y=\"134\" text-anchor=\"middle\">startnivå</text><line x1=\"115\" y1=\"55\" x2=\"155\" y2=\"55\" stroke=\"#293747\" stroke-width=\"1.5\"/><path d=\"M135 55 V25 H65 V70\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><rect x=\"45\" y=\"70\" width=\"40\" height=\"30\" fill=\"#f2f5f7\" stroke=\"#293747\"/><text x=\"65\" y=\"119\" text-anchor=\"middle\">gas</text><text x=\"307\" y=\"40\" text-anchor=\"middle\">luft</text><line x1=\"185\" y1=\"130\" x2=\"185\" y2=\"175\" stroke=\"#788a99\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"130\" x2=\"190\" y2=\"130\" stroke=\"#788a99\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"175\" x2=\"190\" y2=\"175\" stroke=\"#788a99\" stroke-width=\"1.5\"/><text x=\"220\" y=\"157.5\" text-anchor=\"middle\">3,0 cm</text><text x=\"135\" y=\"290\" text-anchor=\"middle\">A₁ = 2,0 cm²</text><text x=\"307\" y=\"290\" text-anchor=\"middle\">A₂ = 5,0 cm²</text></g></svg></span><p><strong>a)</strong> Hur mycket stiger höger vattenyta?</p><p><strong>b)</strong> Bestäm gasens övertryck.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Vattenvolymen som lämnar vänster sida kommer till höger sida. Volym är area gånger höjd. Låt y vara höjningen till höger i cm.</p>\\[2{,}0\\cdot3{,}0=5{,}0y.\\]\\[y=\\frac{2{,}0\\cdot3{,}0}{5{,}0}=1{,}2\\,\\mathrm{cm}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}2\\,\\mathrm{cm}\\).</p><p><strong>b)</strong></p><p>Räkna först ut hur mycket höger yta stiger. Samma vattenvolym flyttas mellan sidorna.</p>\\[y=\\frac{2{,}0\\cdot3{,}0}{5{,}0}=1{,}2\\,\\mathrm{cm}.\\]<p>Nivåskillnaden är vänster sänkning plus höger höjning.</p>\\[\\Delta h=3{,}0+1{,}2=4{,}2\\,\\mathrm{cm}=0{,}042\\,\\mathrm m.\\]\\[\\Delta p=1000\\cdot9{,}82\\cdot0{,}042=412{,}44\\,\\mathrm{Pa}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(412{,}44\\,\\mathrm{Pa}\\).</p></div>",
     "familj": "U-rör och manometrar",
     "familjNyckel": "vatsketryck__manometer_och_volymbevarande",
@@ -73121,12 +73129,12 @@ window.BANK = [
       "b"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Ett U-rör med vatten, ρ = 1000 kg/m³, har vänster tvärsnittsarea 2,0 cm² och höger 5,0 cm². Ytorna står först lika högt. Gas på vänster sida sänker vattenytan där 3,0 cm. Höger sida är öppen mot oförändrat lufttryck. Ingen vätska lämnar röret. Bortse från gasens tyngd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"315\" viewBox=\"0 0 500 315\" role=\"img\" aria-label=\"Manometer med olika areor och markerad startnivå\"><title>Manometer med olika areor och markerad startnivå</title><g font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.41\" fill=\"#293747\"><path d=\"M115 175 V265 H338 V112 H275 V230 H155 V175Z\" fill=\"#e2eef5\"/><path d=\"M115 55 V265 H338 V55 M155 55 V230 H275 V55\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"115\" y1=\"175\" x2=\"155\" y2=\"175\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><line x1=\"275\" y1=\"112\" x2=\"338\" y2=\"112\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><line x1=\"95\" y1=\"130\" x2=\"360\" y2=\"130\" stroke=\"#788a99\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><text x=\"415\" y=\"134\" text-anchor=\"middle\">startnivå</text><line x1=\"115\" y1=\"55\" x2=\"155\" y2=\"55\" stroke=\"#293747\" stroke-width=\"1.5\"/><path d=\"M135 55 V25 H65 V70\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><rect x=\"45\" y=\"70\" width=\"40\" height=\"30\" fill=\"#f2f5f7\" stroke=\"#293747\"/><text x=\"65\" y=\"119\" text-anchor=\"middle\">gas</text><text x=\"307\" y=\"40\" text-anchor=\"middle\">luft</text><line x1=\"185\" y1=\"130\" x2=\"185\" y2=\"175\" stroke=\"#788a99\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"130\" x2=\"190\" y2=\"130\" stroke=\"#788a99\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"175\" x2=\"190\" y2=\"175\" stroke=\"#788a99\" stroke-width=\"1.5\"/><text x=\"220\" y=\"157.5\" text-anchor=\"middle\">3,0 cm</text><text x=\"135\" y=\"290\" text-anchor=\"middle\">A₁ = 2,0 cm²</text><text x=\"307\" y=\"290\" text-anchor=\"middle\">A₂ = 5,0 cm²</text></g></svg></span>",
+    "spelIntro": "<p>Ett U-rör med vatten har vänster tvärsnittsarea 2,0 cm² och höger 5,0 cm². Ytorna står först lika högt. Gas på vänster sida sänker vattenytan där 3,0 cm. Höger sida är öppen mot oförändrat lufttryck. Ingen vätska lämnar röret. Bortse från gasens tyngd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"315\" viewBox=\"0 0 500 315\" role=\"img\" aria-label=\"Manometer med olika areor och markerad startnivå\"><title>Manometer med olika areor och markerad startnivå</title><g font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.41\" fill=\"#293747\"><path d=\"M115 175 V265 H338 V112 H275 V230 H155 V175Z\" fill=\"#e2eef5\"/><path d=\"M115 55 V265 H338 V55 M155 55 V230 H275 V55\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"115\" y1=\"175\" x2=\"155\" y2=\"175\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><line x1=\"275\" y1=\"112\" x2=\"338\" y2=\"112\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><line x1=\"95\" y1=\"130\" x2=\"360\" y2=\"130\" stroke=\"#788a99\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><text x=\"415\" y=\"134\" text-anchor=\"middle\">startnivå</text><line x1=\"115\" y1=\"55\" x2=\"155\" y2=\"55\" stroke=\"#293747\" stroke-width=\"1.5\"/><path d=\"M135 55 V25 H65 V70\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><rect x=\"45\" y=\"70\" width=\"40\" height=\"30\" fill=\"#f2f5f7\" stroke=\"#293747\"/><text x=\"65\" y=\"119\" text-anchor=\"middle\">gas</text><text x=\"307\" y=\"40\" text-anchor=\"middle\">luft</text><line x1=\"185\" y1=\"130\" x2=\"185\" y2=\"175\" stroke=\"#788a99\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"130\" x2=\"190\" y2=\"130\" stroke=\"#788a99\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"175\" x2=\"190\" y2=\"175\" stroke=\"#788a99\" stroke-width=\"1.5\"/><text x=\"220\" y=\"157.5\" text-anchor=\"middle\">3,0 cm</text><text x=\"135\" y=\"290\" text-anchor=\"middle\">A₁ = 2,0 cm²</text><text x=\"307\" y=\"290\" text-anchor=\"middle\">A₂ = 5,0 cm²</text></g></svg></span>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur mycket stiger höger vattenyta?",
-        "t": "<p>Ett U-rör med vatten, ρ = 1000 kg/m³, har vänster tvärsnittsarea 2,0 cm² och höger 5,0 cm². Ytorna står först lika högt. Gas på vänster sida sänker vattenytan där 3,0 cm. Höger sida är öppen mot oförändrat lufttryck. Ingen vätska lämnar röret. Bortse från gasens tyngd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"315\" viewBox=\"0 0 500 315\" role=\"img\" aria-label=\"Manometer med olika areor och markerad startnivå\"><title>Manometer med olika areor och markerad startnivå</title><g font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.41\" fill=\"#293747\"><path d=\"M115 175 V265 H338 V112 H275 V230 H155 V175Z\" fill=\"#e2eef5\"/><path d=\"M115 55 V265 H338 V55 M155 55 V230 H275 V55\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"115\" y1=\"175\" x2=\"155\" y2=\"175\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><line x1=\"275\" y1=\"112\" x2=\"338\" y2=\"112\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><line x1=\"95\" y1=\"130\" x2=\"360\" y2=\"130\" stroke=\"#788a99\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><text x=\"415\" y=\"134\" text-anchor=\"middle\">startnivå</text><line x1=\"115\" y1=\"55\" x2=\"155\" y2=\"55\" stroke=\"#293747\" stroke-width=\"1.5\"/><path d=\"M135 55 V25 H65 V70\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><rect x=\"45\" y=\"70\" width=\"40\" height=\"30\" fill=\"#f2f5f7\" stroke=\"#293747\"/><text x=\"65\" y=\"119\" text-anchor=\"middle\">gas</text><text x=\"307\" y=\"40\" text-anchor=\"middle\">luft</text><line x1=\"185\" y1=\"130\" x2=\"185\" y2=\"175\" stroke=\"#788a99\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"130\" x2=\"190\" y2=\"130\" stroke=\"#788a99\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"175\" x2=\"190\" y2=\"175\" stroke=\"#788a99\" stroke-width=\"1.5\"/><text x=\"220\" y=\"157.5\" text-anchor=\"middle\">3,0 cm</text><text x=\"135\" y=\"290\" text-anchor=\"middle\">A₁ = 2,0 cm²</text><text x=\"307\" y=\"290\" text-anchor=\"middle\">A₂ = 5,0 cm²</text></g></svg></span><p>Hur mycket stiger höger vattenyta?</p>",
+        "t": "<p>Ett U-rör med vatten har vänster tvärsnittsarea 2,0 cm² och höger 5,0 cm². Ytorna står först lika högt. Gas på vänster sida sänker vattenytan där 3,0 cm. Höger sida är öppen mot oförändrat lufttryck. Ingen vätska lämnar röret. Bortse från gasens tyngd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"315\" viewBox=\"0 0 500 315\" role=\"img\" aria-label=\"Manometer med olika areor och markerad startnivå\"><title>Manometer med olika areor och markerad startnivå</title><g font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.41\" fill=\"#293747\"><path d=\"M115 175 V265 H338 V112 H275 V230 H155 V175Z\" fill=\"#e2eef5\"/><path d=\"M115 55 V265 H338 V55 M155 55 V230 H275 V55\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"115\" y1=\"175\" x2=\"155\" y2=\"175\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><line x1=\"275\" y1=\"112\" x2=\"338\" y2=\"112\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><line x1=\"95\" y1=\"130\" x2=\"360\" y2=\"130\" stroke=\"#788a99\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><text x=\"415\" y=\"134\" text-anchor=\"middle\">startnivå</text><line x1=\"115\" y1=\"55\" x2=\"155\" y2=\"55\" stroke=\"#293747\" stroke-width=\"1.5\"/><path d=\"M135 55 V25 H65 V70\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><rect x=\"45\" y=\"70\" width=\"40\" height=\"30\" fill=\"#f2f5f7\" stroke=\"#293747\"/><text x=\"65\" y=\"119\" text-anchor=\"middle\">gas</text><text x=\"307\" y=\"40\" text-anchor=\"middle\">luft</text><line x1=\"185\" y1=\"130\" x2=\"185\" y2=\"175\" stroke=\"#788a99\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"130\" x2=\"190\" y2=\"130\" stroke=\"#788a99\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"175\" x2=\"190\" y2=\"175\" stroke=\"#788a99\" stroke-width=\"1.5\"/><text x=\"220\" y=\"157.5\" text-anchor=\"middle\">3,0 cm</text><text x=\"135\" y=\"290\" text-anchor=\"middle\">A₁ = 2,0 cm²</text><text x=\"307\" y=\"290\" text-anchor=\"middle\">A₂ = 5,0 cm²</text></g></svg></span><p>Hur mycket stiger höger vattenyta?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Vattenvolymen som lämnar vänster sida kommer till höger sida. Volym är area gånger höjd. Låt y vara höjningen till höger i cm.</p>\\[2{,}0\\cdot3{,}0=5{,}0y.\\]\\[y=\\frac{2{,}0\\cdot3{,}0}{5{,}0}=1{,}2\\,\\mathrm{cm}.\\]<p><strong>Svar:</strong> \\(1{,}2\\,\\mathrm{cm}\\).</p></div>",
         "ledtrad": "<p>Samma undanträngda volym hamnar i den andra sidan.</p>",
         "niva": "C",
@@ -73136,12 +73144,13 @@ window.BANK = [
         "formaga": [
           "problemlösning",
           "procedur"
-        ]
+        ],
+        "kgInstruktion": "Vattnets densitet är 1000 kg/m³."
       },
       {
         "etikett": "b",
         "fraga": "Bestäm gasens övertryck.",
-        "t": "<p>Ett U-rör med vatten, ρ = 1000 kg/m³, har vänster tvärsnittsarea 2,0 cm² och höger 5,0 cm². Ytorna står först lika högt. Gas på vänster sida sänker vattenytan där 3,0 cm. Höger sida är öppen mot oförändrat lufttryck. Ingen vätska lämnar röret. Bortse från gasens tyngd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"315\" viewBox=\"0 0 500 315\" role=\"img\" aria-label=\"Manometer med olika areor och markerad startnivå\"><title>Manometer med olika areor och markerad startnivå</title><g font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.41\" fill=\"#293747\"><path d=\"M115 175 V265 H338 V112 H275 V230 H155 V175Z\" fill=\"#e2eef5\"/><path d=\"M115 55 V265 H338 V55 M155 55 V230 H275 V55\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"115\" y1=\"175\" x2=\"155\" y2=\"175\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><line x1=\"275\" y1=\"112\" x2=\"338\" y2=\"112\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><line x1=\"95\" y1=\"130\" x2=\"360\" y2=\"130\" stroke=\"#788a99\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><text x=\"415\" y=\"134\" text-anchor=\"middle\">startnivå</text><line x1=\"115\" y1=\"55\" x2=\"155\" y2=\"55\" stroke=\"#293747\" stroke-width=\"1.5\"/><path d=\"M135 55 V25 H65 V70\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><rect x=\"45\" y=\"70\" width=\"40\" height=\"30\" fill=\"#f2f5f7\" stroke=\"#293747\"/><text x=\"65\" y=\"119\" text-anchor=\"middle\">gas</text><text x=\"307\" y=\"40\" text-anchor=\"middle\">luft</text><line x1=\"185\" y1=\"130\" x2=\"185\" y2=\"175\" stroke=\"#788a99\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"130\" x2=\"190\" y2=\"130\" stroke=\"#788a99\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"175\" x2=\"190\" y2=\"175\" stroke=\"#788a99\" stroke-width=\"1.5\"/><text x=\"220\" y=\"157.5\" text-anchor=\"middle\">3,0 cm</text><text x=\"135\" y=\"290\" text-anchor=\"middle\">A₁ = 2,0 cm²</text><text x=\"307\" y=\"290\" text-anchor=\"middle\">A₂ = 5,0 cm²</text></g></svg></span><p>Bestäm gasens övertryck.</p>",
+        "t": "<p>Ett U-rör med vatten har vänster tvärsnittsarea 2,0 cm² och höger 5,0 cm². Ytorna står först lika högt. Gas på vänster sida sänker vattenytan där 3,0 cm. Höger sida är öppen mot oförändrat lufttryck. Ingen vätska lämnar röret. Bortse från gasens tyngd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"315\" viewBox=\"0 0 500 315\" role=\"img\" aria-label=\"Manometer med olika areor och markerad startnivå\"><title>Manometer med olika areor och markerad startnivå</title><g font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.41\" fill=\"#293747\"><path d=\"M115 175 V265 H338 V112 H275 V230 H155 V175Z\" fill=\"#e2eef5\"/><path d=\"M115 55 V265 H338 V55 M155 55 V230 H275 V55\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"115\" y1=\"175\" x2=\"155\" y2=\"175\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><line x1=\"275\" y1=\"112\" x2=\"338\" y2=\"112\" stroke=\"#467ba3\" stroke-width=\"1.5\"/><line x1=\"95\" y1=\"130\" x2=\"360\" y2=\"130\" stroke=\"#788a99\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><text x=\"415\" y=\"134\" text-anchor=\"middle\">startnivå</text><line x1=\"115\" y1=\"55\" x2=\"155\" y2=\"55\" stroke=\"#293747\" stroke-width=\"1.5\"/><path d=\"M135 55 V25 H65 V70\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><rect x=\"45\" y=\"70\" width=\"40\" height=\"30\" fill=\"#f2f5f7\" stroke=\"#293747\"/><text x=\"65\" y=\"119\" text-anchor=\"middle\">gas</text><text x=\"307\" y=\"40\" text-anchor=\"middle\">luft</text><line x1=\"185\" y1=\"130\" x2=\"185\" y2=\"175\" stroke=\"#788a99\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"130\" x2=\"190\" y2=\"130\" stroke=\"#788a99\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"175\" x2=\"190\" y2=\"175\" stroke=\"#788a99\" stroke-width=\"1.5\"/><text x=\"220\" y=\"157.5\" text-anchor=\"middle\">3,0 cm</text><text x=\"135\" y=\"290\" text-anchor=\"middle\">A₁ = 2,0 cm²</text><text x=\"307\" y=\"290\" text-anchor=\"middle\">A₂ = 5,0 cm²</text></g></svg></span><p>Bestäm gasens övertryck.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna först ut hur mycket höger yta stiger. Samma vattenvolym flyttas mellan sidorna.</p>\\[y=\\frac{2{,}0\\cdot3{,}0}{5{,}0}=1{,}2\\,\\mathrm{cm}.\\]<p>Nivåskillnaden är vänster sänkning plus höger höjning.</p>\\[\\Delta h=3{,}0+1{,}2=4{,}2\\,\\mathrm{cm}=0{,}042\\,\\mathrm m.\\]\\[\\Delta p=1000\\cdot9{,}82\\cdot0{,}042=412{,}44\\,\\mathrm{Pa}.\\]<p><strong>Svar:</strong> \\(412{,}44\\,\\mathrm{Pa}\\).</p></div>",
         "ledtrad": "<p>Nivåskillnaden påverkas av båda ytornas förflyttningar.</p>",
         "niva": "C",
@@ -73151,7 +73160,8 @@ window.BANK = [
         "formaga": [
           "problemlösning",
           "procedur"
-        ]
+        ],
+        "kgInstruktion": "Vattnets densitet är 1000 kg/m³."
       }
     ],
     "familjTidigare": [
@@ -73160,7 +73170,8 @@ window.BANK = [
     "svarVardesiffror": [
       2,
       2
-    ]
+    ],
+    "kgInstruktion": "Vattnets densitet är 1000 kg/m³."
   },
   {
     "id": "6.107",
@@ -73421,7 +73432,7 @@ window.BANK = [
     "niva": "C",
     "typ": "okänt vätskeskikt",
     "poang": "(0/2/0)",
-    "t": "<p>En öppen tank innehåller ett 1,0 m tjockt oljelager ovanpå vatten. Oljans densitet är 800 kg/m³ och vattnets 1000 kg/m³. Övertrycket vid botten är 27,496 kPa.</p><p>Bestäm vattenlagrets tjocklek.</p>",
+    "t": "<p>En öppen tank innehåller ett 1,0 m tjockt oljelager ovanpå vatten. Oljans densitet är 800 kg/m³. Övertrycket vid botten är 27,496 kPa.</p><p>Bestäm vattenlagrets tjocklek.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Oljan och vattnet bidrar tillsammans till tryckökningen 27,496 kPa = 27496 Pa.</p>\\[27496=(800\\cdot1{,}0+1000h)\\cdot9{,}82.\\]<p>Dividera först med g. Dra bort oljans bidrag och dividera sedan med vattnets densitet.</p>\\[h=\\frac{27496/9{,}82-800}{1000}=2{,}0\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}0\\,\\mathrm{m}\\).</p></div>",
     "familj": "Vätsketryck p = ρgh",
     "formaga": [
@@ -74171,7 +74182,7 @@ window.BANK = [
     "niva": "C",
     "typ": "densitet och skenbar tyngd",
     "poang": "(2/2/0)",
-    "t": "<p>Två fiskevikter av bly och volfram har massan 8,0 g vardera. Blyets densitet är 11340 kg/m³, volframets 19300 kg/m³ och vattnets 1000 kg/m³. Varje vikt hänger stilla i en kraftmätare när den sänks helt under vatten.</p><p><strong>a)</strong> Hur stor volym har blyvikten?</p><p><strong>b)</strong> Hur stor volym har volframvikten?</p><p><strong>c)</strong> Vad visar kraftmätaren för blyvikten under vatten?</p><p><strong>d)</strong> Vad visar kraftmätaren för volframvikten under vatten?</p>",
+    "t": "<p>Två fiskevikter av bly och volfram har massan 8,0 g vardera. Varje vikt hänger stilla i en kraftmätare när den sänks helt under vatten.</p><p><strong>a)</strong> Hur stor volym har blyvikten?</p><p><strong>b)</strong> Hur stor volym har volframvikten?</p><p><strong>c)</strong> Vad visar kraftmätaren för blyvikten under vatten?</p><p><strong>d)</strong> Vad visar kraftmätaren för volframvikten under vatten?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Massan är \\(8{,}0\\,\\mathrm g=0{,}0080\\,\\mathrm{kg}\\).</p>\\[V=\\frac{0{,}0080}{11340}\\approx7{,}054674\\cdot10^{-7}\\,\\mathrm{m^3}.\\]<p>Omvandla till cm³: \\(1\\,\\mathrm{m^3}=10^6\\,\\mathrm{cm^3}\\).</p>\\[V=0{,}7054674\\,\\mathrm{cm^3}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}705\\,\\mathrm{cm^3}\\).</p><p><strong>b)</strong></p><p>Massan är \\(8{,}0\\,\\mathrm g=0{,}0080\\,\\mathrm{kg}\\).</p>\\[V=\\frac{0{,}0080}{19300}\\approx4{,}145078\\cdot10^{-7}\\,\\mathrm{m^3}.\\]<p>Omvandla till cm³: \\(1\\,\\mathrm{m^3}=10^6\\,\\mathrm{cm^3}\\).</p>\\[V=0{,}4145078\\,\\mathrm{cm^3}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}415\\,\\mathrm{cm^3}\\).</p><p><strong>c)</strong></p><p>Föremålet hålls stilla. Kraften från tråden och vattnets lyftkraft balanserar tillsammans tyngdkraften.</p>\\[V=\\frac{0{,}0080}{11340}\\approx7{,}054674\\cdot10^{-7}\\,\\mathrm{m^3}.\\]\\[F_L=1000\\cdot9{,}82\\cdot V\\approx0{,}00692769\\,\\mathrm N.\\]\\[F_g=0{,}0080\\cdot9{,}82=0{,}07856\\,\\mathrm N.\\]\\[F_{\\mathrm{mätare}}=F_g-F_L\\approx0{,}07163231\\,\\mathrm N.\\]<p>Omvandla till mN: \\(1\\,\\mathrm N=1000\\,\\mathrm{mN}\\).</p>\\[F_{\\mathrm{mätare}}\\approx71{,}63231\\,\\mathrm{mN}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(71{,}63\\,\\mathrm{mN}\\).</p><p><strong>d)</strong></p><p>Föremålet hålls stilla. Kraften från tråden och vattnets lyftkraft balanserar tillsammans tyngdkraften.</p>\\[V=\\frac{0{,}0080}{19300}\\approx4{,}145078\\cdot10^{-7}\\,\\mathrm{m^3}.\\]\\[F_L=1000\\cdot9{,}82\\cdot V\\approx0{,}004070466\\,\\mathrm N.\\]\\[F_g=0{,}0080\\cdot9{,}82=0{,}07856\\,\\mathrm N.\\]\\[F_{\\mathrm{mätare}}=F_g-F_L\\approx0{,}07448953\\,\\mathrm N.\\]<p>Omvandla till mN: \\(1\\,\\mathrm N=1000\\,\\mathrm{mN}\\).</p>\\[F_{\\mathrm{mätare}}\\approx74{,}48953\\,\\mathrm{mN}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(74{,}49\\,\\mathrm{mN}\\).</p></div>",
     "familj": "Vägning i vätska",
     "formaga": [
@@ -74306,7 +74317,7 @@ window.BANK = [
     "omr": "arkimedes",
     "niva": "A",
     "poang": "(0/2/3)",
-    "t": "<p>En isbit flyter i ett glas med sötvatten. Vattenytan står precis vid glasets kant. Antag samma densitet för smältvattnet och vattnet i glaset.</p><p><strong>a)</strong> Rinner vattnet över när en ren isbit smälter? Motivera med Arkimedes princip.</p><p><strong>b)</strong> Isbiten innehåller en instängd luftbubbla. Bortse från luftens massa. Spelar bubblans volym någon roll för slutsatsen?</p><p><strong>c)</strong> Isbiten innehåller i stället en liten sten med högre densitet än vatten. Stenen sjunker efter att isen smält. Hur förändras vattennivån? Motivera.</p>",
+    "t": "<p>En isbit flyter i ett glas med sötvatten. Vattenytan står precis vid glasets kant. Anta samma densitet för smältvattnet och vattnet i glaset.</p><p><strong>a)</strong> Rinner vattnet över när en ren isbit smälter? Motivera med Arkimedes princip.</p><p><strong>b)</strong> Isbiten innehåller en instängd luftbubbla. Bortse från luftens massa. Spelar bubblans volym någon roll för slutsatsen?</p><p><strong>c)</strong> Isbiten innehåller i stället en liten sten med högre densitet än vatten. Stenen sjunker efter att isen smält. Hur förändras vattennivån? Motivera.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p>Nej.</p></div><div class=\"facit-stycke\"><p>Den flytande isen undantränger en vattenmassa som är lika stor som isens massa.</p></div><div class=\"facit-stycke\"><p>Efter smältningen blir isen samma massa vatten och upptar därför exakt den tidigare undanträngda volymen i modellen.</p></div></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p>Nej, inte när luftens massa försummas.</p></div><div class=\"facit-stycke\"><p>Hålrummets volym påverkar isbitens form och medeldensitet men den flytande kroppens undanträngning bestäms av dess tyngd.</p></div><div class=\"facit-stycke\"><p></p></div></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p>Nivån sjunker.</p></div><div class=\"facit-stycke\"><p>När stenen sitter i den flytande isen kräver dess massa undanträngningen m<sub>s</sub>/ρ<sub>v</sub>.</p></div><div class=\"facit-stycke\"><p>Efter smältningen tränger den sjunkna stenen bara undan sin egen volym m<sub>s</sub>/ρ<sub>s</sub>.</p></div><div class=\"facit-stycke\"><p>Eftersom ρ<sub>s</sub>&gt;ρ<sub>v</sub> är den senare volymen mindre.</p></div></div></div></div></div>",
     "familj": "Flytande kroppar",
     "formaga": [
@@ -74805,7 +74816,7 @@ window.BANK = [
     "omr": "vatsketryck",
     "niva": "C",
     "poang": "(0/3/0)",
-    "t": "<p>Ett öppet U-rör innehåller vatten och en okänd vätska som ligger ovanpå vattnet på ena sidan. Vätskorna blandas inte. Båda höjderna mäts från gränsytans nivå: okänd vätska 15,0 ± 0,2 cm, vatten 12,0 ± 0,2 cm. Båda ytorna har samma lufttryck. Antag att varje värde kan ligga var som helst i sitt intervall, oberoende av de andra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"249\" viewBox=\"0 0 490 290\" style=\"display:block;width:420px;max-width:100%;height:auto;max-height:249px;margin:12px auto\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"U-rör med nivåer och givna mått\"><title>U-rör med nivåer och givna mått</title><path d=\"M111 185 V235 Q111 263 142 263 H300 Q329 263 329 235 V89 H291 V225 H149 V185 Z\" fill=\"#e2eef5\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 40 V235 Q110 264 142 264 H300 Q330 264 330 235 V40 M150 40 V224 H290 V40\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"185\" x2=\"150\" y2=\"185\" stroke=\"#42789c\" stroke-width=\"1.7\"/><line x1=\"290\" y1=\"89\" x2=\"330\" y2=\"89\" stroke=\"#42789c\" stroke-width=\"1.7\"/><path d=\"M111 65 H149 V185 H111 Z\" fill=\"#ece2be\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"65\" x2=\"150\" y2=\"65\" stroke=\"#a58e56\" stroke-width=\"1.7\"/><line x1=\"106\" y1=\"65\" x2=\"75\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"106\" y1=\"185\" x2=\"75\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"65\" x2=\"80\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"65\" x2=\"76\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"185\" x2=\"76\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><text x=\"62\" y=\"130\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">hₓ</text><line x1=\"150\" y1=\"185\" x2=\"365\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"129\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">okänd vätska</text><text x=\"311\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">vatten</text></svg></span><p><strong>a)</strong> Bestäm den okända densiteten med mittvärdena.</p><p><strong>b)</strong> Bestäm den lägsta möjliga densiteten inom mätintervallen.</p><p><strong>c)</strong> Bestäm den högsta möjliga densiteten inom mätintervallen.</p>",
+    "t": "<p>Ett öppet U-rör innehåller vatten och en okänd vätska som ligger ovanpå vattnet på ena sidan. Vätskorna blandas inte. Båda höjderna mäts från gränsytans nivå: okänd vätska 15,0 ± 0,2 cm, vatten 12,0 ± 0,2 cm. Båda ytorna har samma lufttryck. Anta att varje värde kan ligga var som helst i sitt intervall, oberoende av de andra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"249\" viewBox=\"0 0 490 290\" style=\"display:block;width:420px;max-width:100%;height:auto;max-height:249px;margin:12px auto\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"U-rör med nivåer och givna mått\"><title>U-rör med nivåer och givna mått</title><path d=\"M111 185 V235 Q111 263 142 263 H300 Q329 263 329 235 V89 H291 V225 H149 V185 Z\" fill=\"#e2eef5\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 40 V235 Q110 264 142 264 H300 Q330 264 330 235 V40 M150 40 V224 H290 V40\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"185\" x2=\"150\" y2=\"185\" stroke=\"#42789c\" stroke-width=\"1.7\"/><line x1=\"290\" y1=\"89\" x2=\"330\" y2=\"89\" stroke=\"#42789c\" stroke-width=\"1.7\"/><path d=\"M111 65 H149 V185 H111 Z\" fill=\"#ece2be\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"65\" x2=\"150\" y2=\"65\" stroke=\"#a58e56\" stroke-width=\"1.7\"/><line x1=\"106\" y1=\"65\" x2=\"75\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"106\" y1=\"185\" x2=\"75\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"65\" x2=\"80\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"65\" x2=\"76\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"185\" x2=\"76\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><text x=\"62\" y=\"130\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">hₓ</text><line x1=\"150\" y1=\"185\" x2=\"365\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"129\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">okänd vätska</text><text x=\"311\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">vatten</text></svg></span><p><strong>a)</strong> Bestäm den okända densiteten med mittvärdena.</p><p><strong>b)</strong> Bestäm den lägsta möjliga densiteten inom mätintervallen.</p><p><strong>c)</strong> Bestäm den högsta möjliga densiteten inom mätintervallen.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>På höjden där vätskorna möts är trycket lika från båda sidor. Densitet gånger pelarhöjd blir därför lika.</p>\\[\\rho_{\\mathrm x}\\cdot15{,}0=1000\\cdot12{,}0.\\]\\[\\rho_{\\mathrm x}=\\frac{1000\\cdot12{,}0}{15{,}0}=800\\,\\mathrm{kg/m^3}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(800\\,\\mathrm{kg/m^3}\\).</p><p><strong>b)</strong></p><p>Densiteten är \\(1000h_{\\mathrm{vatten}}/h_{\\mathrm x}\\). För minsta värdet väljer vi minsta vattenhöjden och största höjden på den okända vätskan.</p>\\[h_{\\mathrm{vatten}}=12{,}0-0{,}2=11{,}8\\,\\mathrm{cm}.\\]\\[h_{\\mathrm x}=15{,}0+0{,}2=15{,}2\\,\\mathrm{cm}.\\]\\[\\rho_{\\mathrm{min}}=\\frac{1000\\cdot11{,}8}{15{,}2}\\approx776{,}316\\,\\mathrm{kg/m^3}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(776\\,\\mathrm{kg/m^3}\\).</p><p><strong>c)</strong></p><p>Densiteten är \\(1000h_{\\mathrm{vatten}}/h_{\\mathrm x}\\). För största värdet väljer vi största vattenhöjden och minsta höjden på den okända vätskan.</p>\\[h_{\\mathrm{vatten}}=12{,}0+0{,}2=12{,}2\\,\\mathrm{cm}.\\]\\[h_{\\mathrm x}=15{,}0-0{,}2=14{,}8\\,\\mathrm{cm}.\\]\\[\\rho_{\\mathrm{max}}=\\frac{1000\\cdot12{,}2}{14{,}8}\\approx824{,}324\\,\\mathrm{kg/m^3}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(824\\,\\mathrm{kg/m^3}\\).</p></div>",
     "familj": "U-rör och manometrar",
     "familjNyckel": "vatsketryck__matintervall_och_densitet",
@@ -74849,7 +74860,7 @@ window.BANK = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Ett öppet U-rör innehåller vatten och en okänd vätska som ligger ovanpå vattnet på ena sidan. Vätskorna blandas inte. Båda höjderna mäts från gränsytans nivå: okänd vätska 15,0 ± 0,2 cm, vatten 12,0 ± 0,2 cm. Båda ytorna har samma lufttryck. Antag att varje värde kan ligga var som helst i sitt intervall, oberoende av de andra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"249\" viewBox=\"0 0 490 290\" style=\"display:block;width:420px;max-width:100%;height:auto;max-height:249px;margin:12px auto\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"U-rör med nivåer och givna mått\"><title>U-rör med nivåer och givna mått</title><path d=\"M111 185 V235 Q111 263 142 263 H300 Q329 263 329 235 V89 H291 V225 H149 V185 Z\" fill=\"#e2eef5\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 40 V235 Q110 264 142 264 H300 Q330 264 330 235 V40 M150 40 V224 H290 V40\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"185\" x2=\"150\" y2=\"185\" stroke=\"#42789c\" stroke-width=\"1.7\"/><line x1=\"290\" y1=\"89\" x2=\"330\" y2=\"89\" stroke=\"#42789c\" stroke-width=\"1.7\"/><path d=\"M111 65 H149 V185 H111 Z\" fill=\"#ece2be\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"65\" x2=\"150\" y2=\"65\" stroke=\"#a58e56\" stroke-width=\"1.7\"/><line x1=\"106\" y1=\"65\" x2=\"75\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"106\" y1=\"185\" x2=\"75\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"65\" x2=\"80\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"65\" x2=\"76\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"185\" x2=\"76\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><text x=\"62\" y=\"130\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">hₓ</text><line x1=\"150\" y1=\"185\" x2=\"365\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"129\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">okänd vätska</text><text x=\"311\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">vatten</text></svg></span>",
+    "spelIntro": "<p>Ett öppet U-rör innehåller vatten och en okänd vätska som ligger ovanpå vattnet på ena sidan. Vätskorna blandas inte. Båda höjderna mäts från gränsytans nivå: okänd vätska 15,0 ± 0,2 cm, vatten 12,0 ± 0,2 cm. Båda ytorna har samma lufttryck. Anta att varje värde kan ligga var som helst i sitt intervall, oberoende av de andra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"249\" viewBox=\"0 0 490 290\" style=\"display:block;width:420px;max-width:100%;height:auto;max-height:249px;margin:12px auto\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"U-rör med nivåer och givna mått\"><title>U-rör med nivåer och givna mått</title><path d=\"M111 185 V235 Q111 263 142 263 H300 Q329 263 329 235 V89 H291 V225 H149 V185 Z\" fill=\"#e2eef5\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 40 V235 Q110 264 142 264 H300 Q330 264 330 235 V40 M150 40 V224 H290 V40\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"185\" x2=\"150\" y2=\"185\" stroke=\"#42789c\" stroke-width=\"1.7\"/><line x1=\"290\" y1=\"89\" x2=\"330\" y2=\"89\" stroke=\"#42789c\" stroke-width=\"1.7\"/><path d=\"M111 65 H149 V185 H111 Z\" fill=\"#ece2be\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"65\" x2=\"150\" y2=\"65\" stroke=\"#a58e56\" stroke-width=\"1.7\"/><line x1=\"106\" y1=\"65\" x2=\"75\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"106\" y1=\"185\" x2=\"75\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"65\" x2=\"80\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"65\" x2=\"76\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"185\" x2=\"76\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><text x=\"62\" y=\"130\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">hₓ</text><line x1=\"150\" y1=\"185\" x2=\"365\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"129\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">okänd vätska</text><text x=\"311\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">vatten</text></svg></span>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -74870,7 +74881,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Bestäm den lägsta möjliga densiteten inom mätintervallen.",
-        "t": "<p>Ett öppet U-rör innehåller vatten och en okänd vätska som ligger ovanpå vattnet på ena sidan. Vätskorna blandas inte. Båda höjderna mäts från gränsytans nivå: okänd vätska 15,0 ± 0,2 cm, vatten 12,0 ± 0,2 cm. Båda ytorna har samma lufttryck. Antag att varje värde kan ligga var som helst i sitt intervall, oberoende av de andra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"249\" viewBox=\"0 0 490 290\" style=\"display:block;width:420px;max-width:100%;height:auto;max-height:249px;margin:12px auto\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"U-rör med nivåer och givna mått\"><title>U-rör med nivåer och givna mått</title><path d=\"M111 185 V235 Q111 263 142 263 H300 Q329 263 329 235 V89 H291 V225 H149 V185 Z\" fill=\"#e2eef5\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 40 V235 Q110 264 142 264 H300 Q330 264 330 235 V40 M150 40 V224 H290 V40\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"185\" x2=\"150\" y2=\"185\" stroke=\"#42789c\" stroke-width=\"1.7\"/><line x1=\"290\" y1=\"89\" x2=\"330\" y2=\"89\" stroke=\"#42789c\" stroke-width=\"1.7\"/><path d=\"M111 65 H149 V185 H111 Z\" fill=\"#ece2be\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"65\" x2=\"150\" y2=\"65\" stroke=\"#a58e56\" stroke-width=\"1.7\"/><line x1=\"106\" y1=\"65\" x2=\"75\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"106\" y1=\"185\" x2=\"75\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"65\" x2=\"80\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"65\" x2=\"76\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"185\" x2=\"76\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><text x=\"62\" y=\"130\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">hₓ</text><line x1=\"150\" y1=\"185\" x2=\"365\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"129\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">okänd vätska</text><text x=\"311\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">vatten</text></svg></span><p>Bestäm den lägsta möjliga densiteten inom mätintervallen.</p>",
+        "t": "<p>Ett öppet U-rör innehåller vatten och en okänd vätska som ligger ovanpå vattnet på ena sidan. Vätskorna blandas inte. Båda höjderna mäts från gränsytans nivå: okänd vätska 15,0 ± 0,2 cm, vatten 12,0 ± 0,2 cm. Båda ytorna har samma lufttryck. Anta att varje värde kan ligga var som helst i sitt intervall, oberoende av de andra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"249\" viewBox=\"0 0 490 290\" style=\"display:block;width:420px;max-width:100%;height:auto;max-height:249px;margin:12px auto\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"U-rör med nivåer och givna mått\"><title>U-rör med nivåer och givna mått</title><path d=\"M111 185 V235 Q111 263 142 263 H300 Q329 263 329 235 V89 H291 V225 H149 V185 Z\" fill=\"#e2eef5\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 40 V235 Q110 264 142 264 H300 Q330 264 330 235 V40 M150 40 V224 H290 V40\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"185\" x2=\"150\" y2=\"185\" stroke=\"#42789c\" stroke-width=\"1.7\"/><line x1=\"290\" y1=\"89\" x2=\"330\" y2=\"89\" stroke=\"#42789c\" stroke-width=\"1.7\"/><path d=\"M111 65 H149 V185 H111 Z\" fill=\"#ece2be\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"65\" x2=\"150\" y2=\"65\" stroke=\"#a58e56\" stroke-width=\"1.7\"/><line x1=\"106\" y1=\"65\" x2=\"75\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"106\" y1=\"185\" x2=\"75\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"65\" x2=\"80\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"65\" x2=\"76\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"185\" x2=\"76\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><text x=\"62\" y=\"130\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">hₓ</text><line x1=\"150\" y1=\"185\" x2=\"365\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"129\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">okänd vätska</text><text x=\"311\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">vatten</text></svg></span><p>Bestäm den lägsta möjliga densiteten inom mätintervallen.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Densiteten är \\(1000h_{\\mathrm{vatten}}/h_{\\mathrm x}\\). För minsta värdet väljer vi minsta vattenhöjden och största höjden på den okända vätskan.</p>\\[h_{\\mathrm{vatten}}=12{,}0-0{,}2=11{,}8\\,\\mathrm{cm}.\\]\\[h_{\\mathrm x}=15{,}0+0{,}2=15{,}2\\,\\mathrm{cm}.\\]\\[\\rho_{\\mathrm{min}}=\\frac{1000\\cdot11{,}8}{15{,}2}\\approx776{,}316\\,\\mathrm{kg/m^3}.\\]<p><strong>Svar:</strong> \\(776\\,\\mathrm{kg/m^3}\\).</p></div>",
         "ledtrad": "<p>Hur gör du en positiv kvot så liten som möjligt?</p>",
         "niva": "C",
@@ -74886,7 +74897,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Bestäm den högsta möjliga densiteten inom mätintervallen.",
-        "t": "<p>Ett öppet U-rör innehåller vatten och en okänd vätska som ligger ovanpå vattnet på ena sidan. Vätskorna blandas inte. Båda höjderna mäts från gränsytans nivå: okänd vätska 15,0 ± 0,2 cm, vatten 12,0 ± 0,2 cm. Båda ytorna har samma lufttryck. Antag att varje värde kan ligga var som helst i sitt intervall, oberoende av de andra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"249\" viewBox=\"0 0 490 290\" style=\"display:block;width:420px;max-width:100%;height:auto;max-height:249px;margin:12px auto\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"U-rör med nivåer och givna mått\"><title>U-rör med nivåer och givna mått</title><path d=\"M111 185 V235 Q111 263 142 263 H300 Q329 263 329 235 V89 H291 V225 H149 V185 Z\" fill=\"#e2eef5\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 40 V235 Q110 264 142 264 H300 Q330 264 330 235 V40 M150 40 V224 H290 V40\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"185\" x2=\"150\" y2=\"185\" stroke=\"#42789c\" stroke-width=\"1.7\"/><line x1=\"290\" y1=\"89\" x2=\"330\" y2=\"89\" stroke=\"#42789c\" stroke-width=\"1.7\"/><path d=\"M111 65 H149 V185 H111 Z\" fill=\"#ece2be\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"65\" x2=\"150\" y2=\"65\" stroke=\"#a58e56\" stroke-width=\"1.7\"/><line x1=\"106\" y1=\"65\" x2=\"75\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"106\" y1=\"185\" x2=\"75\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"65\" x2=\"80\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"65\" x2=\"76\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"185\" x2=\"76\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><text x=\"62\" y=\"130\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">hₓ</text><line x1=\"150\" y1=\"185\" x2=\"365\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"129\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">okänd vätska</text><text x=\"311\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">vatten</text></svg></span><p>Bestäm den högsta möjliga densiteten inom mätintervallen.</p>",
+        "t": "<p>Ett öppet U-rör innehåller vatten och en okänd vätska som ligger ovanpå vattnet på ena sidan. Vätskorna blandas inte. Båda höjderna mäts från gränsytans nivå: okänd vätska 15,0 ± 0,2 cm, vatten 12,0 ± 0,2 cm. Båda ytorna har samma lufttryck. Anta att varje värde kan ligga var som helst i sitt intervall, oberoende av de andra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"249\" viewBox=\"0 0 490 290\" style=\"display:block;width:420px;max-width:100%;height:auto;max-height:249px;margin:12px auto\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"U-rör med nivåer och givna mått\"><title>U-rör med nivåer och givna mått</title><path d=\"M111 185 V235 Q111 263 142 263 H300 Q329 263 329 235 V89 H291 V225 H149 V185 Z\" fill=\"#e2eef5\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 40 V235 Q110 264 142 264 H300 Q330 264 330 235 V40 M150 40 V224 H290 V40\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"185\" x2=\"150\" y2=\"185\" stroke=\"#42789c\" stroke-width=\"1.7\"/><line x1=\"290\" y1=\"89\" x2=\"330\" y2=\"89\" stroke=\"#42789c\" stroke-width=\"1.7\"/><path d=\"M111 65 H149 V185 H111 Z\" fill=\"#ece2be\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"65\" x2=\"150\" y2=\"65\" stroke=\"#a58e56\" stroke-width=\"1.7\"/><line x1=\"106\" y1=\"65\" x2=\"75\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"106\" y1=\"185\" x2=\"75\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"65\" x2=\"80\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"65\" x2=\"76\" y2=\"65\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><line x1=\"84\" y1=\"185\" x2=\"76\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1.3\"/><text x=\"62\" y=\"130\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">hₓ</text><line x1=\"150\" y1=\"185\" x2=\"365\" y2=\"185\" stroke=\"#8494a0\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"129\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">okänd vätska</text><text x=\"311\" y=\"24\" font-family=\"DejaVu Sans,sans-serif\" font-size=\"16.08\" text-anchor=\"middle\" fill=\"#293747\">vatten</text></svg></span><p>Bestäm den högsta möjliga densiteten inom mätintervallen.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Densiteten är \\(1000h_{\\mathrm{vatten}}/h_{\\mathrm x}\\). För största värdet väljer vi största vattenhöjden och minsta höjden på den okända vätskan.</p>\\[h_{\\mathrm{vatten}}=12{,}0+0{,}2=12{,}2\\,\\mathrm{cm}.\\]\\[h_{\\mathrm x}=15{,}0-0{,}2=14{,}8\\,\\mathrm{cm}.\\]\\[\\rho_{\\mathrm{max}}=\\frac{1000\\cdot12{,}2}{14{,}8}\\approx824{,}324\\,\\mathrm{kg/m^3}.\\]<p><strong>Svar:</strong> \\(824\\,\\mathrm{kg/m^3}\\).</p></div>",
         "ledtrad": "<p>Vilka intervallgränser ger störst kvot?</p>",
         "niva": "C",
@@ -75354,7 +75365,7 @@ window.BANK = [
     "omr": "tryck",
     "niva": "C",
     "poang": "(0/2/0)",
-    "t": "<p>En sugkopp med diametern 8,0 cm sitter på en slät vägg. Lufttrycket utanför är 101 kPa och trycket inuti är 0 Pa. Antag tät kontakt över hela cirkelarean.</p><ol type=\"a\"><li>Beräkna kraften från tryckskillnaden som pressar koppen mot väggen.</li><li>Vad händer med denna kraft om luft läcker in och trycket inuti stiger? Förklara.</li></ol>",
+    "t": "<p>En sugkopp med diametern 8,0 cm sitter på en slät vägg. Lufttrycket utanför är 101 kPa och trycket inuti är 0 Pa. Anta tät kontakt över hela cirkelarean.</p><ol type=\"a\"><li>Beräkna kraften från tryckskillnaden som pressar koppen mot väggen.</li><li>Vad händer med denna kraft om luft läcker in och trycket inuti stiger? Förklara.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Radien är 8,0/2 = 4,0 cm = 0,040 m. Tryckskillnaden är 101 000 Pa.\\[A=\\pi\\cdot0{,}040^2\\approx0{,}00502654825\\,\\mathrm{m^2}\\]\\[F=101000\\pi\\cdot0{,}040^2\\approx507{,}681373\\,\\mathrm N\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> cirka 508 N.</p><p><strong>b)</strong></p><p>Tryckskillnaden minskar när trycket inuti stiger. Därmed minskar kraften F = ΔpA. Vid samma tryck på båda sidor är kraften från tryckskillnaden noll.</p></div>",
     "familj": "Övertryck och sugkoppar",
     "formaga": [
@@ -75478,7 +75489,7 @@ window.BANK = [
     "omr": "gaslagen",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>En mjuk, lufttät och klotformad ballong har radien 12,0 cm vid 20,0 °C. Den värms till 35,0 °C medan trycket är konstant. Antag att ballongen behåller sin klotform.</p><p>Bestäm ballongens nya radie.</p>",
+    "t": "<p>En mjuk, lufttät och klotformad ballong har radien 12,0 cm vid 20,0 °C. Den värms till 35,0 °C medan trycket är konstant. Anta att ballongen behåller sin klotform.</p><p>Bestäm ballongens nya radie.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Temperaturerna i kelvin är \\(20+273{,}15=293{,}15\\,\\mathrm K\\) och \\(35+273{,}15=308{,}15\\,\\mathrm K\\).</p><p>Vid samma tryck och gasmängd ändras volymen med temperaturen i kelvin. Klotets volym är \\(V=4\\pi r^3/3\\). Därför gäller</p>\\[\\left(\\frac{r_2}{r_1}\\right)^3=\\frac{V_2}{V_1}=\\frac{T_2}{T_1}.\\]<p>Ta kubikroten för att få radien.</p>\\[r_2=12{,}0\\cdot\\sqrt[3]{\\frac{308{,}15}{293{,}15}}\\approx12{,}2013\\,\\mathrm{cm}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(12{,}20\\,\\mathrm{cm}\\).</p></div>",
     "familj": "Allmänna gaslagen",
     "formaga": [
@@ -75745,7 +75756,7 @@ window.BANK = [
     "omr": "arkimedes",
     "niva": "A",
     "poang": "(1/2/3)",
-    "t": "<p>Ett isberg flyter i havsvatten. Antag att smältvattnet har samma densitet som havsvattnet. Vattnets temperatur ändras inte.</p><p><strong>a)</strong> Bestäm hur stor andel av ett flytande isberg som ligger under vattenytan.</p><p><strong>b)</strong> Förklara varför det flytande isberget inte höjer havsnivån när det smälter.</p><p><strong>c)</strong> Förklara varför smältande inlandsis på land däremot höjer havsnivån.</p><p><strong>d)</strong> Vilket antagande gör att slutsatsen i b inte ska tolkas som en exakt beskrivning av verkliga hav?</p>",
+    "t": "<p>Ett isberg flyter i havsvatten. Anta att smältvattnet har samma densitet som havsvattnet. Vattnets temperatur ändras inte.</p><p><strong>a)</strong> Bestäm hur stor andel av ett flytande isberg som ligger under vattenytan.</p><p><strong>b)</strong> Förklara varför det flytande isberget inte höjer havsnivån när det smälter.</p><p><strong>c)</strong> Förklara varför smältande inlandsis på land däremot höjer havsnivån.</p><p><strong>d)</strong> Vilket antagande gör att slutsatsen i b inte ska tolkas som en exakt beskrivning av verkliga hav?</p>",
     "kgInstruktion": "Isens densitet är 917 kg/m³ och havsvattnets är 1025 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p>Flytjämvikt ger ρ<sub>hav</sub>V<sub>under</sub>=ρ<sub>is</sub>V.</p></div><div class=\"facit-stycke\"><p>Andelen blir V<sub>under</sub>/V=917/1025≈0,8946, alltså cirka 89,5 %.</p></div></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p>Före smältningen tränger isen undan en havsvattenmassa lika stor som isens massa.</p></div><div class=\"facit-stycke\"><p>Efter smältningen tillförs samma massa vatten.</p></div><div class=\"facit-stycke\"><p>Med modellens antagande om samma densitet upptar massan samma volym som isen tidigare trängde undan, så nivån ändras inte.</p></div></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p>Landisen tränger inte undan havsvatten innan den smälter.</p></div><div class=\"facit-stycke\"><p>Smältvattnet tillför därför ny massa och volym till havet.</p></div></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p>Modellen bortser bland annat från att smält sötvatten ändrar salthalt och densitet och från temperaturberoende volymförändringar.</p></div><div class=\"facit-stycke\"><p>I verkligheten är smältvattnet mindre tätt än havsvattnet. Samma massa smältvatten tar då större plats än det undanträngda havsvattnet. Flytande is kan därför ge en liten nivåökning i saltvatten.</p></div></div></div></div></div>",
     "familj": "Flytande kroppar",
@@ -137444,7 +137455,7 @@ window.BANK = [
     "niva": "C",
     "typ": "tryck och absolut temperatur",
     "poang": "(0/1/0)",
-    "t": "<p>En styv, lufttät gasbehållare innehåller gas vid det absoluta trycket 6,40 MPa och temperaturen 20,0 °C. Vid en brand värms gasen till 250 °C. Antag att behållaren inte ändrar volym.</p><p>Bestäm det nya absoluta trycket.</p>",
+    "t": "<p>En styv, lufttät gasbehållare innehåller gas vid det absoluta trycket 6,40 MPa och temperaturen 20,0 °C. Vid en brand värms gasen till 250 °C. Anta att behållaren inte ändrar volym.</p><p>Bestäm det nya absoluta trycket.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Temperaturerna i kelvin är \\(20+273{,}15=293{,}15\\,\\mathrm K\\) och \\(250+273{,}15=523{,}15\\,\\mathrm K\\).</p><p>Gasmängden och volymen är konstanta. Då ändras trycket i samma förhållande som temperaturen i kelvin.</p>\\[p_2=6{,}40\\cdot\\frac{523{,}15}{293{,}15}\\approx11{,}4213\\,\\mathrm{MPa}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(11{,}4\\,\\mathrm{MPa}\\).</p></div>",
     "familj": "Tryck, volym och temperatur",
     "formaga": [
@@ -138241,7 +138252,7 @@ window.BANK = [
     "niva": "C",
     "typ": "väderballong och modellbegränsning",
     "poang": "(0/2/0)",
-    "t": "<p>En väderballong har volymen 5,00 m³ vid marken, där trycket är 100 kPa och temperaturen 27,0 °C. På 40 km höjd är lufttrycket 0,330 kPa och temperaturen −13,0 °C. Antag först att ballongen är mjuk, sluten och följer den kombinerade gaslagen.</p><p><strong>a)</strong> Bestäm den volym som modellen ger på 40 km höjd.</p><p><strong>b)</strong> Bedöm om resultatet är rimligt för en verklig ballong och ange minst en begränsning.</p>",
+    "t": "<p>En väderballong har volymen 5,00 m³ vid marken, där trycket är 100 kPa och temperaturen 27,0 °C. På 40 km höjd är lufttrycket 0,330 kPa och temperaturen −13,0 °C. Anta först att ballongen är mjuk, sluten och följer den kombinerade gaslagen.</p><p><strong>a)</strong> Bestäm den volym som modellen ger på 40 km höjd.</p><p><strong>b)</strong> Bedöm om resultatet är rimligt för en verklig ballong och ange minst en begränsning.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Temperaturerna i kelvin är \\(27+273{,}15=300{,}15\\,\\mathrm K\\) och \\(-13+273{,}15=260{,}15\\,\\mathrm K\\).</p><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[\\begin{gathered}V_{2}=5{,}00\\cdot \\left(\\frac{100}{0{,}330}\\right)\\cdot \\left(\\frac{260{,}15}{300{,}15}\\right)\\\\\\approx 1313\\, \\mathrm{m^3}\\end{gathered}\\]</div></div></div></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p>Volymen blir över 260 gånger startvolymen.</p></div><div class=\"facit-stycke\"><p>En verklig ballong har begränsad höljesstorlek och hållfasthet och skulle normalt spricka eller börja läcka långt innan den volymen nås.</p></div><div class=\"facit-stycke\"><p>Det inre trycket kan dessutom avvika något från omgivningstrycket på grund av höljets spänning.</p></div></div></div></div></div>",
     "familj": "Allmänna gaslagen",
     "formaga": [
@@ -138368,7 +138379,7 @@ window.BANK = [
     "niva": "C",
     "typ": "gasflaska och användbar gasmängd",
     "poang": "(1/1/0)",
-    "t": "<p>En syrgastub har volymen 17,0 liter och innehåller gas vid det absoluta trycket 15,0 MPa. Temperaturen antas konstant. Patienten använder 8,0 liter per minut räknat vid 101,3 kPa. Kan tuben användas tills trycket har sjunkit till 101,3 kPa.</p><ol type=\"a\"><li>Bestäm tubens totala gasmängd uttryckt som motsvarande volym vid 101,3 kPa.</li><li>Bestäm användningstiden.</li></ol>",
+    "t": "<p>En syrgastub har volymen 17,0 liter och innehåller gas vid det absoluta trycket 15,0 MPa. Temperaturen antas konstant. Patienten använder 8,0 liter per minut räknat vid 101,3 kPa. Tuben kan användas tills trycket har sjunkit till 101,3 kPa.</p><ol type=\"a\"><li>Bestäm tubens totala gasmängd uttryckt som motsvarande volym vid 101,3 kPa.</li><li>Bestäm användningstiden.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>V<sub>101,3 kPa</sub> = 15,0·10⁶·0,0170/(101,3·10³) ≈ 2,517 m³.</p><p class=\"facit-svar\"><strong>Svar:</strong> 2,52 m³.</p><p><strong>b)</strong></p><p>Vid konstant temperatur motsvarar hela gasmängden följande volym vid 101,3 kPa:</p>\\[V_{\\mathrm{hela}}=\\frac{15000000\\cdot17{,}0}{101300}\\approx2517{,}28\\,\\mathrm{liter}.\\]<p>Vid sluttrycket finns 17,0 liter kvar i flaskan. Den användbara volymen är därför hela volymen minus 17,0 liter.</p>\\[V_{\\mathrm{användbar}}=V_{\\mathrm{hela}}-17{,}0\\approx2500{,}28\\,\\mathrm{liter}.\\]<p>Patienten använder 8,0 liter per minut. En timme är 60 minuter.</p>\\[t=\\frac{V_{\\mathrm{användbar}}}{8{,}0\\cdot60}\\approx5{,}20891\\,\\mathrm h.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}21\\,\\mathrm{h}\\).</p></div>",
     "familj": "Ideala gaslagen och gasmängd",
     "formaga": [
@@ -138407,12 +138418,12 @@ window.BANK = [
       "b"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En syrgastub har volymen 17,0 liter och innehåller gas vid det absoluta trycket 15,0 MPa. Temperaturen antas konstant. Patienten använder 8,0 liter per minut räknat vid 101,3 kPa. Kan tuben användas tills trycket har sjunkit till 101,3 kPa.</p>",
+    "spelIntro": "<p>En syrgastub har volymen 17,0 liter och innehåller gas vid det absoluta trycket 15,0 MPa. Temperaturen antas konstant. Patienten använder 8,0 liter per minut räknat vid 101,3 kPa. Tuben kan användas tills trycket har sjunkit till 101,3 kPa.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm tubens totala gasmängd uttryckt som motsvarande volym vid 101,3 kPa.",
-        "t": "<p>En syrgastub har volymen 17,0 liter och innehåller gas vid det absoluta trycket 15,0 MPa. Temperaturen antas konstant. Patienten använder 8,0 liter per minut räknat vid 101,3 kPa. Kan tuben användas tills trycket har sjunkit till 101,3 kPa.</p><p>Bestäm tubens totala gasmängd uttryckt som motsvarande volym vid 101,3 kPa.</p>",
+        "t": "<p>En syrgastub har volymen 17,0 liter och innehåller gas vid det absoluta trycket 15,0 MPa. Temperaturen antas konstant. Patienten använder 8,0 liter per minut räknat vid 101,3 kPa. Tuben kan användas tills trycket har sjunkit till 101,3 kPa.</p><p>Bestäm tubens totala gasmängd uttryckt som motsvarande volym vid 101,3 kPa.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p>V<sub>101,3 kPa</sub> = 15,0·10⁶·0,0170/(101,3·10³) ≈ 2,517 m³.</p></div></div><p class=\"facit-svar\">Svar: 2,52 m³.</p></div>",
         "ledtrad": "<p>Vid konstant temperatur är tryck gånger volym oförändrat.</p>",
         "niva": "E",
@@ -138428,7 +138439,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Bestäm användningstiden.",
-        "t": "<p>En syrgastub har volymen 17,0 liter och innehåller gas vid det absoluta trycket 15,0 MPa. Temperaturen antas konstant. Patienten använder 8,0 liter per minut räknat vid 101,3 kPa. Kan tuben användas tills trycket har sjunkit till 101,3 kPa.</p><p>Bestäm användningstiden.</p>",
+        "t": "<p>En syrgastub har volymen 17,0 liter och innehåller gas vid det absoluta trycket 15,0 MPa. Temperaturen antas konstant. Patienten använder 8,0 liter per minut räknat vid 101,3 kPa. Tuben kan användas tills trycket har sjunkit till 101,3 kPa.</p><p>Bestäm användningstiden.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Vid konstant temperatur motsvarar hela gasmängden följande volym vid 101,3 kPa:</p>\\[V_{\\mathrm{hela}}=\\frac{15000000\\cdot17{,}0}{101300}\\approx2517{,}28\\,\\mathrm{liter}.\\]<p>Vid sluttrycket finns 17,0 liter kvar i flaskan. Den användbara volymen är därför hela volymen minus 17,0 liter.</p>\\[V_{\\mathrm{användbar}}=V_{\\mathrm{hela}}-17{,}0\\approx2500{,}28\\,\\mathrm{liter}.\\]<p>Patienten använder 8,0 liter per minut. En timme är 60 minuter.</p>\\[t=\\frac{V_{\\mathrm{användbar}}}{8{,}0\\cdot60}\\approx5{,}20891\\,\\mathrm h.\\]<p><strong>Svar:</strong> \\(5{,}21\\,\\mathrm{h}\\).</p></div>",
         "ledtrad": "<p>Räkna ut hela volymen vid 101,3 kPa och dra bort 17,0 liter innan tiden beräknas.</p>",
         "niva": "C",
@@ -138458,7 +138469,7 @@ window.BANK = [
     "niva": "C",
     "typ": "dykning och boyles lag",
     "poang": "(0/1/0)",
-    "t": "<p>En dykare stiger från 5,00 m djup till ytan utan att andas ut. Lufttrycket vid ytan är 101 kPa. Antag att temperaturen är konstant, att gasmängden inte ändras och att lungluftens tryck är lika med vattnets tryck.</p><p>Hur många procent ökar lungluftens volym?</p>",
+    "t": "<p>En dykare stiger från 5,00 m djup till ytan utan att andas ut. Lufttrycket vid ytan är 101 kPa. Anta att temperaturen är konstant, att gasmängden inte ändras och att lungluftens tryck är lika med vattnets tryck.</p><p>Hur många procent ökar lungluftens volym?</p>",
     "kgInstruktion": "Vattnets densitet är 1030 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Trycket på djupet är</p>\\[\\begin{gathered}p_1=101000+1030\\cdot9{,}82\\cdot5{,}00\\\\=151573\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Temperaturen och gasmängden är oförändrade. Då gäller \\(p_1V_1=p_2V_2\\).</p>\\[\\frac{V_2}{V_1}=\\frac{151573}{101000}.\\]<p>Dra bort 1 från volymkvoten och multiplicera med 100 för ökningen i procent.</p>\\[\\left(\\frac{151573}{101000}-1\\right)\\cdot100\\approx50{,}0723\\,\\%.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(50{,}1\\,\\%\\).</p></div>",
     "familj": "Boyles lag",
@@ -138491,7 +138502,7 @@ window.BANK = [
     "niva": "C",
     "typ": "dykdjup och användningstid",
     "poang": "(0/2/0)",
-    "t": "<p>En dykflaska rymmer 10,0 liter och har starttrycket 100 bar absolut. Dykaren använder 0,500 liter luft per sekund, mätt vid trycket på det aktuella djupet. Temperaturen är konstant. Används flaskan tills dess tryck är lika med vattnets tryck. Lufttrycket vid ytan är 101,3 kPa.</p><ol type=\"a\"><li>Hur länge räcker luften på 2,0 m djup?</li><li>Hur länge räcker luften på 20 m djup?</li></ol>",
+    "t": "<p>En dykflaska rymmer 10,0 liter och har starttrycket 100 bar absolut. Dykaren använder 0,500 liter luft per sekund, mätt vid trycket på det aktuella djupet. Temperaturen är konstant. Flaskan används tills dess tryck är lika med vattnets tryck. Lufttrycket vid ytan är 101,3 kPa.</p><ol type=\"a\"><li>Hur länge räcker luften på 2,0 m djup?</li><li>Hur länge räcker luften på 20 m djup?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Omvandla starttrycket: \\(100\\,\\mathrm{bar}=10000000\\,\\mathrm{Pa}\\). Trycket på djupet är</p>\\[\\begin{gathered}p=101300+1000\\cdot9{,}82\\cdot2\\\\=120940\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Vid konstant temperatur motsvarar den gas som kan lämna flaskan volymen</p>\\[V=\\left(\\frac{10000000}{120940}-1\\right)\\cdot10{,}0\\,\\mathrm{liter}.\\]<p>Subtraktionen tar bort gasen som blir kvar vid sluttrycket. För tiden i minuter dividerar vi med förbrukningen per sekund och med 60.</p>\\[t=\\frac V{0{,}500\\cdot60}\\,\\mathrm{min}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(27{,}2\\,\\mathrm{min}\\).</p><p><strong>b)</strong></p><p>Omvandla starttrycket: \\(100\\,\\mathrm{bar}=10000000\\,\\mathrm{Pa}\\). Trycket på djupet är</p>\\[\\begin{gathered}p=101300+1000\\cdot9{,}82\\cdot20\\\\=297700\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Vid konstant temperatur motsvarar den gas som kan lämna flaskan volymen</p>\\[V=\\left(\\frac{10000000}{297700}-1\\right)\\cdot10{,}0\\,\\mathrm{liter}.\\]<p>Subtraktionen tar bort gasen som blir kvar vid sluttrycket. För tiden i minuter dividerar vi med förbrukningen per sekund och med 60.</p>\\[t=\\frac V{0{,}500\\cdot60}\\,\\mathrm{min}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(10{,}9\\,\\mathrm{min}\\).</p></div>",
     "familj": "Boyles lag",
     "formaga": [
@@ -138530,12 +138541,12 @@ window.BANK = [
       "b"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En dykflaska rymmer 10,0 liter och har starttrycket 100 bar absolut. Dykaren använder 0,500 liter luft per sekund, mätt vid trycket på det aktuella djupet. Temperaturen är konstant. Används flaskan tills dess tryck är lika med vattnets tryck. Lufttrycket vid ytan är 101,3 kPa.</p>",
+    "spelIntro": "<p>En dykflaska rymmer 10,0 liter och har starttrycket 100 bar absolut. Dykaren använder 0,500 liter luft per sekund, mätt vid trycket på det aktuella djupet. Temperaturen är konstant. Flaskan används tills dess tryck är lika med vattnets tryck. Lufttrycket vid ytan är 101,3 kPa.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur länge räcker luften på 2,0 m djup?",
-        "t": "<p>En dykflaska rymmer 10,0 liter och har starttrycket 100 bar absolut. Dykaren använder 0,500 liter luft per sekund, mätt vid trycket på det aktuella djupet. Temperaturen är konstant. Används flaskan tills dess tryck är lika med vattnets tryck. Lufttrycket vid ytan är 101,3 kPa.</p><p>Hur länge räcker luften på 2,0 m djup?</p>",
+        "t": "<p>En dykflaska rymmer 10,0 liter och har starttrycket 100 bar absolut. Dykaren använder 0,500 liter luft per sekund, mätt vid trycket på det aktuella djupet. Temperaturen är konstant. Flaskan används tills dess tryck är lika med vattnets tryck. Lufttrycket vid ytan är 101,3 kPa.</p><p>Hur länge räcker luften på 2,0 m djup?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Omvandla starttrycket: \\(100\\,\\mathrm{bar}=10000000\\,\\mathrm{Pa}\\). Trycket på djupet är</p>\\[\\begin{gathered}p=101300+1000\\cdot9{,}82\\cdot2\\\\=120940\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Vid konstant temperatur motsvarar den gas som kan lämna flaskan volymen</p>\\[V=\\left(\\frac{10000000}{120940}-1\\right)\\cdot10{,}0\\,\\mathrm{liter}.\\]<p>Subtraktionen tar bort gasen som blir kvar vid sluttrycket. För tiden i minuter dividerar vi med förbrukningen per sekund och med 60.</p>\\[t=\\frac V{0{,}500\\cdot60}\\,\\mathrm{min}.\\]<p><strong>Svar:</strong> \\(27{,}2\\,\\mathrm{min}\\).</p></div>",
         "ledtrad": "<p>Räkna om den användbara gasmängden till liter vid trycket på 2,0 m djup.</p>",
         "niva": "C",
@@ -138553,7 +138564,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Hur länge räcker luften på 20 m djup?",
-        "t": "<p>En dykflaska rymmer 10,0 liter och har starttrycket 100 bar absolut. Dykaren använder 0,500 liter luft per sekund, mätt vid trycket på det aktuella djupet. Temperaturen är konstant. Används flaskan tills dess tryck är lika med vattnets tryck. Lufttrycket vid ytan är 101,3 kPa.</p><p>Hur länge räcker luften på 20 m djup?</p>",
+        "t": "<p>En dykflaska rymmer 10,0 liter och har starttrycket 100 bar absolut. Dykaren använder 0,500 liter luft per sekund, mätt vid trycket på det aktuella djupet. Temperaturen är konstant. Flaskan används tills dess tryck är lika med vattnets tryck. Lufttrycket vid ytan är 101,3 kPa.</p><p>Hur länge räcker luften på 20 m djup?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Omvandla starttrycket: \\(100\\,\\mathrm{bar}=10000000\\,\\mathrm{Pa}\\). Trycket på djupet är</p>\\[\\begin{gathered}p=101300+1000\\cdot9{,}82\\cdot20\\\\=297700\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Vid konstant temperatur motsvarar den gas som kan lämna flaskan volymen</p>\\[V=\\left(\\frac{10000000}{297700}-1\\right)\\cdot10{,}0\\,\\mathrm{liter}.\\]<p>Subtraktionen tar bort gasen som blir kvar vid sluttrycket. För tiden i minuter dividerar vi med förbrukningen per sekund och med 60.</p>\\[t=\\frac V{0{,}500\\cdot60}\\,\\mathrm{min}.\\]<p><strong>Svar:</strong> \\(10{,}9\\,\\mathrm{min}\\).</p></div>",
         "ledtrad": "<p>På större djup är omgivningstrycket högre, så varje andetag motsvarar en större gasmängd.</p>",
         "niva": "C",
@@ -138843,7 +138854,7 @@ window.BANK = [
     "niva": "C",
     "typ": "gasbubbla och boyles lag",
     "poang": "(0/1/0)",
-    "t": "<p>En gasbubbla stiger från 4,50 m djup till ytan i en sjö. Temperaturen är konstant. Lufttrycket vid ytan är 100 kPa. Antag att ingen gas lämnar bubblan och att trycket i bubblan är lika med vattnets tryck.</p><p>Hur många procent ökar bubblans volym?</p>",
+    "t": "<p>En gasbubbla stiger från 4,50 m djup till ytan i en sjö. Temperaturen är konstant. Lufttrycket vid ytan är 100 kPa. Anta att ingen gas lämnar bubblan och att trycket i bubblan är lika med vattnets tryck.</p><p>Hur många procent ökar bubblans volym?</p>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Trycket på djupet är lufttrycket plus vattnets tryck.</p>\\[\\begin{gathered}p_1=100000+1000\\cdot9{,}82\\cdot4{,}50\\\\=144190\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Temperaturen och gasmängden är oförändrade. Då gäller \\(p_1V_1=p_2V_2\\).</p>\\[\\frac{V_2}{V_1}=\\frac{p_1}{p_2}=\\frac{144190}{100000}=1{,}4419.\\]<p>Volymen blir 1,4419 gånger startvolymen. Ökningen är därför</p>\\[(1{,}4419-1)\\cdot100=44{,}19\\,\\%.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(44{,}2\\,\\%\\).</p></div>",
     "familj": "Boyles lag",
@@ -138875,7 +138886,7 @@ window.BANK = [
     "niva": "C",
     "typ": "gasbubbla med temperaturändring",
     "poang": "(0/1/0)",
-    "t": "<p>En gasbubbla har volymen 1,00 cm³ på 20,0 m djup, där temperaturen är 10,0 °C. Vid ytan är temperaturen 25,0 °C och lufttrycket 101,3 kPa. Antag att ingen gas lämnar bubblan och att trycket i bubblan är lika med vattnets tryck.</p><p>Vilken volym har bubblan vid ytan?</p>",
+    "t": "<p>En gasbubbla har volymen 1,00 cm³ på 20,0 m djup, där temperaturen är 10,0 °C. Vid ytan är temperaturen 25,0 °C och lufttrycket 101,3 kPa. Anta att ingen gas lämnar bubblan och att trycket i bubblan är lika med vattnets tryck.</p><p>Vilken volym har bubblan vid ytan?</p>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Trycket på djupet är</p>\\[\\begin{gathered}p_1=101300+1000\\cdot9{,}82\\cdot20{,}0\\\\=297700\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Temperaturerna är \\(10{,}0+273{,}15=283{,}15\\,\\mathrm K\\) och \\(25{,}0+273{,}15=298{,}15\\,\\mathrm K\\). För samma gasmängd gäller \\(p_1V_1/T_1=p_2V_2/T_2\\).</p>\\[V_2=V_1\\frac{p_1}{p_2}\\frac{T_2}{T_1}\\]\\[V_2=1{,}00\\cdot\\frac{297700}{101300}\\cdot\\frac{298{,}15}{283{,}15}\\,\\mathrm{cm^3}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}09\\,\\mathrm{cm^3}\\).</p></div>",
     "familj": "Allmänna gaslagen",
@@ -138908,7 +138919,7 @@ window.BANK = [
     "niva": "C",
     "typ": "gasbubbla och sfärisk geometri",
     "poang": "(0/1/0)",
-    "t": "<p>En klotformad gasbubbla har diametern 1,00 mm på 80,0 m djup, där temperaturen är 4,0 °C. Vid ytan är temperaturen 18,0 °C och lufttrycket 101,3 kPa. Bubblan behåller sin klotform. Antag att ingen gas lämnar bubblan och att trycket i bubblan är lika med vattnets tryck.</p><svg width=\"620\" height=\"330\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 330\" role=\"img\" aria-label=\"Gasbubbla eller luftvolym på djup och vid vattenytan\"><rect width=\"620\" height=\"330\" rx=\"18\" fill=\"#F7F9FC\"/><g font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#25313C\" stroke-linejoin=\"round\"><rect x=\"70\" y=\"62\" width=\"480\" height=\"225\" fill=\"#CBE7F5\"/><line x1=\"70\" y1=\"62\" x2=\"550\" y2=\"62\" stroke=\"#2878A8\" stroke-width=\"4\"/><text font-size=\"23.25\" x=\"82\" y=\"49\" fill=\"#256A8A\">vattenyta</text><circle cx=\"415\" cy=\"102\" r=\"28\" fill=\"#EEF8FC\" stroke=\"#2878A8\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"244\" r=\"15\" fill=\"#EEF8FC\" stroke=\"#2878A8\" stroke-width=\"3\"/><text font-size=\"17.14\" x=\"415\" y=\"108\" text-anchor=\"middle\">d = ?</text><text font-size=\"20.34\" x=\"222\" y=\"249\" text-anchor=\"start\">1,00 mm</text><line x1=\"135\" y1=\"62\" x2=\"135\" y2=\"244\" stroke=\"#6D5BA7\" stroke-width=\"3\"/><line x1=\"126\" y1=\"62\" x2=\"144\" y2=\"62\" stroke=\"#6D5BA7\" stroke-width=\"3\"/><line x1=\"126\" y1=\"244\" x2=\"144\" y2=\"244\" stroke=\"#6D5BA7\" stroke-width=\"3\"/><text font-size=\"17.14\" x=\"122\" y=\"159\" text-anchor=\"end\">80,0 m</text></g></svg><p>Vilken diameter har bubblan vid ytan?</p>",
+    "t": "<p>En klotformad gasbubbla har diametern 1,00 mm på 80,0 m djup, där temperaturen är 4,0 °C. Vid ytan är temperaturen 18,0 °C och lufttrycket 101,3 kPa. Bubblan behåller sin klotform. Anta att ingen gas lämnar bubblan och att trycket i bubblan är lika med vattnets tryck.</p><svg width=\"620\" height=\"330\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 330\" role=\"img\" aria-label=\"Gasbubbla eller luftvolym på djup och vid vattenytan\"><rect width=\"620\" height=\"330\" rx=\"18\" fill=\"#F7F9FC\"/><g font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#25313C\" stroke-linejoin=\"round\"><rect x=\"70\" y=\"62\" width=\"480\" height=\"225\" fill=\"#CBE7F5\"/><line x1=\"70\" y1=\"62\" x2=\"550\" y2=\"62\" stroke=\"#2878A8\" stroke-width=\"4\"/><text font-size=\"23.25\" x=\"82\" y=\"49\" fill=\"#256A8A\">vattenyta</text><circle cx=\"415\" cy=\"102\" r=\"28\" fill=\"#EEF8FC\" stroke=\"#2878A8\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"244\" r=\"15\" fill=\"#EEF8FC\" stroke=\"#2878A8\" stroke-width=\"3\"/><text font-size=\"17.14\" x=\"415\" y=\"108\" text-anchor=\"middle\">d = ?</text><text font-size=\"20.34\" x=\"222\" y=\"249\" text-anchor=\"start\">1,00 mm</text><line x1=\"135\" y1=\"62\" x2=\"135\" y2=\"244\" stroke=\"#6D5BA7\" stroke-width=\"3\"/><line x1=\"126\" y1=\"62\" x2=\"144\" y2=\"62\" stroke=\"#6D5BA7\" stroke-width=\"3\"/><line x1=\"126\" y1=\"244\" x2=\"144\" y2=\"244\" stroke=\"#6D5BA7\" stroke-width=\"3\"/><text font-size=\"17.14\" x=\"122\" y=\"159\" text-anchor=\"end\">80,0 m</text></g></svg><p>Vilken diameter har bubblan vid ytan?</p>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Trycket på djupet är</p>\\[\\begin{gathered}p_1=101300+1000\\cdot9{,}82\\cdot80{,}0\\\\=886900\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Temperaturerna är \\(4{,}0+273{,}15=277{,}15\\,\\mathrm K\\) och \\(18{,}0+273{,}15=291{,}15\\,\\mathrm K\\). Gaslagen ger volymkvoten.</p>\\[\\frac{V_2}{V_1}=\\frac{p_1}{p_2}\\frac{T_2}{T_1}\\]\\[\\frac{V_2}{V_1}=\\frac{886900}{101300}\\cdot\\frac{291{,}15}{277{,}15}.\\]<p>För ett klot är volymen proportionell mot diametern i kubik. Diameterkvoten är därför volymkvotens kubikrot.</p>\\[d_2=d_1\\sqrt[3]{\\frac{V_2}{V_1}}\\approx2{,}09519\\,\\mathrm{mm}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}10\\,\\mathrm{mm}\\).</p></div>",
     "familj": "Allmänna gaslagen",
@@ -138943,7 +138954,7 @@ window.BANK = [
     "niva": "C",
     "typ": "bestämma djup med gaslagen",
     "poang": "(0/1/0)",
-    "t": "<p>En gasbubbla har volymen 1,00 cm³ och temperaturen 5,50 °C på botten av en sjö. Vid ytan är volymen 5,00 cm³, temperaturen 18,5 °C och lufttrycket 101 kPa. Antag att ingen gas lämnar bubblan och att trycket i bubblan är lika med vattnets tryck.</p><svg width=\"620\" height=\"330\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 330\" role=\"img\" aria-label=\"Gasbubbla eller luftvolym på djup och vid vattenytan\"><rect width=\"620\" height=\"330\" rx=\"18\" fill=\"#F7F9FC\"/><g font-family=\"Arial, sans-serif\" font-size=\"20.34\" fill=\"#25313C\" stroke-linejoin=\"round\"><rect x=\"70\" y=\"62\" width=\"480\" height=\"225\" fill=\"#CBE7F5\"/><line x1=\"70\" y1=\"62\" x2=\"550\" y2=\"62\" stroke=\"#2878A8\" stroke-width=\"4\"/><text x=\"82\" y=\"49\" fill=\"#256A8A\">vattenyta</text><circle cx=\"415\" cy=\"102\" r=\"28\" fill=\"#EEF8FC\" stroke=\"#2878A8\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"244\" r=\"15\" fill=\"#EEF8FC\" stroke=\"#2878A8\" stroke-width=\"3\"/><text x=\"451\" y=\"108\" text-anchor=\"start\">5,00 cm³</text><text x=\"222\" y=\"249\" text-anchor=\"start\" font-size=\"17.8\">1,00 cm³</text><line x1=\"135\" y1=\"62\" x2=\"135\" y2=\"244\" stroke=\"#6D5BA7\" stroke-width=\"3\"/><line x1=\"126\" y1=\"62\" x2=\"144\" y2=\"62\" stroke=\"#6D5BA7\" stroke-width=\"3\"/><line x1=\"126\" y1=\"244\" x2=\"144\" y2=\"244\" stroke=\"#6D5BA7\" stroke-width=\"3\"/><text x=\"122\" y=\"159\" text-anchor=\"end\">h = ?</text></g></svg><p>Hur djup är sjön?</p>",
+    "t": "<p>En gasbubbla har volymen 1,00 cm³ och temperaturen 5,50 °C på botten av en sjö. Vid ytan är volymen 5,00 cm³, temperaturen 18,5 °C och lufttrycket 101 kPa. Anta att ingen gas lämnar bubblan och att trycket i bubblan är lika med vattnets tryck.</p><svg width=\"620\" height=\"330\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 330\" role=\"img\" aria-label=\"Gasbubbla eller luftvolym på djup och vid vattenytan\"><rect width=\"620\" height=\"330\" rx=\"18\" fill=\"#F7F9FC\"/><g font-family=\"Arial, sans-serif\" font-size=\"20.34\" fill=\"#25313C\" stroke-linejoin=\"round\"><rect x=\"70\" y=\"62\" width=\"480\" height=\"225\" fill=\"#CBE7F5\"/><line x1=\"70\" y1=\"62\" x2=\"550\" y2=\"62\" stroke=\"#2878A8\" stroke-width=\"4\"/><text x=\"82\" y=\"49\" fill=\"#256A8A\">vattenyta</text><circle cx=\"415\" cy=\"102\" r=\"28\" fill=\"#EEF8FC\" stroke=\"#2878A8\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"244\" r=\"15\" fill=\"#EEF8FC\" stroke=\"#2878A8\" stroke-width=\"3\"/><text x=\"451\" y=\"108\" text-anchor=\"start\">5,00 cm³</text><text x=\"222\" y=\"249\" text-anchor=\"start\" font-size=\"17.8\">1,00 cm³</text><line x1=\"135\" y1=\"62\" x2=\"135\" y2=\"244\" stroke=\"#6D5BA7\" stroke-width=\"3\"/><line x1=\"126\" y1=\"62\" x2=\"144\" y2=\"62\" stroke=\"#6D5BA7\" stroke-width=\"3\"/><line x1=\"126\" y1=\"244\" x2=\"144\" y2=\"244\" stroke=\"#6D5BA7\" stroke-width=\"3\"/><text x=\"122\" y=\"159\" text-anchor=\"end\">h = ?</text></g></svg><p>Hur djup är sjön?</p>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Temperaturerna är \\(5{,}50+273{,}15=278{,}65\\,\\mathrm K\\) och \\(18{,}5+273{,}15=291{,}65\\,\\mathrm K\\). Gaslagen ger trycket på botten.</p>\\[p_1=p_2\\frac{V_2}{V_1}\\frac{T_1}{T_2}\\]\\[p_1=101000\\cdot5{,}00\\cdot\\frac{278{,}65}{291{,}65}\\,\\mathrm{Pa}.\\]<p>Vattnets tryck är bottentrycket minus lufttrycket. Använd \\(p_1-p_0=\\rho gh\\) och lös ut djupet.</p>\\[h=\\frac{p_1-101000}{1000\\cdot9{,}82}\\approx38{,}8483\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(38{,}8\\,\\mathrm{m}\\).</p></div>",
     "familj": "Allmänna gaslagen",
@@ -139001,7 +139012,13 @@ window.BANK = [
       "Ideala gaslagen och gasmassa"
     ],
     "rättSvar273": 3.20662387107108,
-    "svarVardesiffror": 4
+    "svarVardesiffror": 4,
+    "svarTabell": {
+      "0": [
+        3.206616898587875,
+        3.2066172965250046
+      ]
+    }
   },
   {
     "id": "6.173",
@@ -140404,7 +140421,13 @@ window.BANK = [
       4,
       4,
       4
-    ]
+    ],
+    "svarTabell": {
+      "1": [
+        22.81857966083768,
+        22.81995195934988
+      ]
+    }
   },
   {
     "id": "6.203",
@@ -140436,7 +140459,13 @@ window.BANK = [
       "Ideala gaslagen"
     ],
     "rättSvar273": -167.10348977136,
-    "svarVardesiffror": 4
+    "svarVardesiffror": 4,
+    "svarTabell": {
+      "0": [
+        -167.31080341571953,
+        -167.30443829684867
+      ]
+    }
   },
   {
     "id": "6.204",
@@ -140468,7 +140497,13 @@ window.BANK = [
       "Ideala gaslagen"
     ],
     "rättSvar273": 1.907145,
-    "svarVardesiffror": 3
+    "svarVardesiffror": 3,
+    "svarTabell": {
+      "0": [
+        1.9099336500000001,
+        1.9100485125
+      ]
+    }
   },
   {
     "id": "6.205",
@@ -140500,7 +140535,13 @@ window.BANK = [
       "Ideala gasens densitet"
     ],
     "rättSvar273": 1.3441590826939,
-    "svarVardesiffror": 3
+    "svarVardesiffror": 3,
+    "svarTabell": {
+      "0": [
+        1.3426658136805867,
+        1.3427465609631029
+      ]
+    }
   },
   {
     "id": "6.206",
@@ -140564,7 +140605,13 @@ window.BANK = [
       "Ideala gaslagen och molmassa"
     ],
     "rättSvar273": 0.3771597375,
-    "svarVardesiffror": 3
+    "svarVardesiffror": 3,
+    "svarTabell": {
+      "0": [
+        0.37754861287499997,
+        0.37757131846875
+      ]
+    }
   },
   {
     "id": "6.208",
@@ -140596,7 +140643,15 @@ window.BANK = [
       "Antal gasmolekyler"
     ],
     "rättSvar273": 1.11942605396806,
-    "svarVardesiffror": 3
+    "svarVardesiffror": 3,
+    "svarTabell": {
+      "0": [
+        1.1183699595303902,
+        1.118690377769938,
+        1.1186939838559098,
+        1.1191803725445426
+      ]
+    }
   },
   {
     "id": "6.209",
@@ -140628,7 +140683,15 @@ window.BANK = [
     "familjTidigare": [
       "Partikeltäthet och gastryck"
     ],
-    "svarVardesiffror": 3
+    "svarVardesiffror": 3,
+    "svarTabell": {
+      "0": [
+        4.140000000000001,
+        4.141799999999999,
+        4.141813351046164,
+        4.143
+      ]
+    }
   },
   {
     "id": "6.210",
@@ -140659,7 +140722,19 @@ window.BANK = [
     "familjTidigare": [
       "Utsläppt gasmängd"
     ],
-    "svarVardesiffror": 3
+    "svarVardesiffror": 3,
+    "svarTabell": {
+      "0": [
+        1.3434550002254562,
+        1.3437865537793126,
+        1.343839906385011,
+        1.3438442382379803,
+        1.3441715549305158,
+        1.3441758878525505,
+        1.3444285183415619,
+        1.3447603121516165
+      ]
+    }
   },
   {
     "id": "9.117",
@@ -140753,7 +140828,13 @@ window.BANK = [
       "Luftmassa i en byggnad"
     ],
     "rättSvar273": 1472.97432811873,
-    "svarVardesiffror": 4
+    "svarVardesiffror": 4,
+    "svarTabell": {
+      "0": [
+        1471.410760520755,
+        1471.4992504630525
+      ]
+    }
   },
   {
     "id": "6.213",
@@ -166576,7 +166657,13 @@ window.BANK = [
     "familjTidigare": [
       "Ideala gaslagen"
     ],
-    "svarVardesiffror": 3
+    "svarVardesiffror": 3,
+    "svarTabell": {
+      "0": [
+        0.400906047667729,
+        0.4009301579664823
+      ]
+    }
   },
   {
     "id": "6.330",
@@ -166824,7 +166911,13 @@ window.BANK = [
     "familjTidigare": [
       "Ideala gasens densitet"
     ],
-    "svarVardesiffror": 4
+    "svarVardesiffror": 4,
+    "svarTabell": {
+      "0": [
+        1.1225369334696411,
+        1.1226044423061503
+      ]
+    }
   },
   {
     "id": "6.350",
@@ -166973,7 +167066,7 @@ window.BANK = [
     "omr": "tryck",
     "niva": "C",
     "poang": "(0/2/0)",
-    "t": "<p>En hydraulisk domkraft har en liten kolv med diametern 2,0 cm och en stor kolv med diametern 12 cm. Vätskan kan inte pressas ihop. Bortse från friktion, läckage och kolvarnas massa. Tryckökningen är densamma under båda kolvarna.</p><ol type=\"a\"><li>Den stora kolven ska bära en bil med massan 1200 kg utan acceleration. Hur stor kraft behövs på den lilla kolven?</li><li>Den stora kolven ska höjas 15 cm. Hur stor måste den lilla kolvens totala rörelse nedåt vara, räknat över alla pumpslag?</li></ol>",
+    "t": "<p>En hydraulisk domkraft har en liten kolv med diametern 2,0 cm och en stor kolv med diametern 12 cm. Vätskan kan inte pressas ihop. Bortse från friktion och läckage.</p><ol type=\"a\"><li>Den stora kolven ska bära en bil med massan 1200 kg utan acceleration. Hur stor kraft behövs på den lilla kolven?</li><li>Den stora kolven ska höjas 15 cm. Hur stor måste den lilla kolvens totala rörelse nedåt vara, räknat över alla pumpslag?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Vid samma tryckökning följer krafterna kolvarnas areor. Areaförhållandet är diametrarnas förhållande i kvadrat.\\[\\frac{A_\\mathrm{stor}}{A_\\mathrm{liten}}=\\left(\\frac{12}{2{,}0}\\right)^2=36\\]\\[F_\\mathrm{stor}=1200\\cdot9{,}82=11784\\,\\mathrm N\\]\\[F_\\mathrm{liten}=\\frac{11784}{36}=327{,}333\\ldots\\,\\mathrm N\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 327 N.</p><p><strong>b)</strong></p><p>Areaförhållandet är (12/2,0)² = 36. Lika mycket vätska flyttas vid båda kolvarna. Den lilla behöver därför röra sig 36 gånger längre totalt.\\[A_\\mathrm{liten}s_\\mathrm{liten}=A_\\mathrm{stor}s_\\mathrm{stor}\\]\\[s_\\mathrm{liten}=36\\cdot0{,}15=5{,}40\\,\\mathrm m\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 5,40 m sammanlagt nedåt.</p></div>",
     "familj": "Hydraulik",
     "formaga": [
@@ -167010,7 +167103,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Den stora kolven ska bära en bil med massan 1200 kg utan acceleration. Hur stor kraft behövs på den lilla kolven?",
-        "t": "<p>En hydraulisk domkraft har en liten kolv med diametern 2,0 cm och en stor kolv med diametern 12 cm. Vätskan kan inte pressas ihop. Bortse från friktion, läckage och kolvarnas massa. Tryckökningen är densamma under båda kolvarna.</p><p>Den stora kolven ska bära en bil med massan 1200 kg utan acceleration. Hur stor kraft behövs på den lilla kolven?</p>",
+        "t": "<p>En hydraulisk domkraft har en liten kolv med diametern 2,0 cm och en stor kolv med diametern 12 cm. Vätskan kan inte pressas ihop. Bortse från friktion och läckage.</p><p>Den stora kolven ska bära en bil med massan 1200 kg utan acceleration. Hur stor kraft behövs på den lilla kolven?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Vid samma tryckökning följer krafterna kolvarnas areor. Areaförhållandet är diametrarnas förhållande i kvadrat.\\[\\frac{A_\\mathrm{stor}}{A_\\mathrm{liten}}=\\left(\\frac{12}{2{,}0}\\right)^2=36\\]\\[F_\\mathrm{stor}=1200\\cdot9{,}82=11784\\,\\mathrm N\\]\\[F_\\mathrm{liten}=\\frac{11784}{36}=327{,}333\\ldots\\,\\mathrm N\\]</p><p><strong>Svar:</strong> 327 N.</p></div>",
         "ledtrad": "<p>Beräkna bilens tyngdkraft och jämför kolvarnas cirkelareor.</p>",
         "traningsniva": 3,
@@ -167021,7 +167114,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Den stora kolven ska höjas 15 cm. Hur stor måste den lilla kolvens totala rörelse nedåt vara, räknat över alla pumpslag?",
-        "t": "<p>En hydraulisk domkraft har en liten kolv med diametern 2,0 cm och en stor kolv med diametern 12 cm. Vätskan kan inte pressas ihop. Bortse från friktion, läckage och kolvarnas massa. Tryckökningen är densamma under båda kolvarna.</p><p>Den stora kolven ska höjas 15 cm. Hur stor måste den lilla kolvens totala rörelse nedåt vara, räknat över alla pumpslag?</p>",
+        "t": "<p>En hydraulisk domkraft har en liten kolv med diametern 2,0 cm och en stor kolv med diametern 12 cm. Vätskan kan inte pressas ihop. Bortse från friktion och läckage.</p><p>Den stora kolven ska höjas 15 cm. Hur stor måste den lilla kolvens totala rörelse nedåt vara, räknat över alla pumpslag?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Areaförhållandet är (12/2,0)² = 36. Lika mycket vätska flyttas vid båda kolvarna. Den lilla behöver därför röra sig 36 gånger längre totalt.\\[A_\\mathrm{liten}s_\\mathrm{liten}=A_\\mathrm{stor}s_\\mathrm{stor}\\]\\[s_\\mathrm{liten}=36\\cdot0{,}15=5{,}40\\,\\mathrm m\\]</p><p><strong>Svar:</strong> 5,40 m sammanlagt nedåt.</p></div>",
         "ledtrad": "<p>Lika mycket vätska flyttas vid båda kolvarna: A_liten · s_liten = A_stor · s_stor.</p>",
         "traningsniva": 3,
@@ -167030,7 +167123,7 @@ window.BANK = [
         "poang": "(0/1/0)"
       }
     ],
-    "spelIntro": "<p>En hydraulisk domkraft har en liten kolv med diametern 2,0 cm och en stor kolv med diametern 12 cm. Vätskan kan inte pressas ihop. Bortse från friktion, läckage och kolvarnas massa. Tryckökningen är densamma under båda kolvarna.</p>",
+    "spelIntro": "<p>En hydraulisk domkraft har en liten kolv med diametern 2,0 cm och en stor kolv med diametern 12 cm. Vätskan kan inte pressas ihop. Bortse från friktion och läckage.</p>",
     "spelDelning": "deluppgifter",
     "svarVardesiffror": [
       3,
@@ -167043,7 +167136,7 @@ window.BANK = [
     "omr": "tryck",
     "niva": "C",
     "poang": "(0/2/0)",
-    "t": "<p>En sugkopp med diametern 6,0 cm sitter i ett horisontellt tak. Lufttrycket utanför är 101,3 kPa. Antag tät kontakt över hela cirkelarean och bortse från sugkoppens massa.</p><ol type=\"a\"><li>Trycket inuti sugkoppen är 0 Pa. Vilken lastmassa kan tryckskillnaden som mest bära?</li><li>Trycket inuti sugkoppen är i stället 30,0 kPa. Vilken lastmassa kan tryckskillnaden som mest bära?</li></ol>",
+    "t": "<p>En sugkopp med diametern 6,0 cm sitter i ett horisontellt tak. Lufttrycket utanför är 101,3 kPa. Anta tät kontakt över hela cirkelarean och bortse från sugkoppens massa.</p><ol type=\"a\"><li>Trycket inuti sugkoppen är 0 Pa. Vilken lastmassa kan tryckskillnaden som mest bära?</li><li>Trycket inuti sugkoppen är i stället 30,0 kPa. Vilken lastmassa kan tryckskillnaden som mest bära?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Tryckskillnaden är 101 300 Pa. Radien är 0,030 m.\\[A=\\pi\\cdot0{,}030^2\\approx0{,}00282743339\\,\\mathrm{m^2}\\]\\[\\begin{gathered}F=\\Delta p A=101300\\pi\\cdot0{,}030^2\\\\F\\approx286{,}419002\\,\\mathrm N\\end{gathered}\\]Vid gränsen motsvarar kraften lastens tyngd. Behåll oavrundade värden.\\[m_\\mathrm{max}=\\frac{F}{9{,}82}\\approx29{,}166905\\,\\mathrm{kg}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(29{,}2\\,\\mathrm{kg}\\).</p><p><strong>b)</strong></p><p>Tryckskillnaden är 101,3 − 30,0 = 71,3 kPa = 71 300 Pa. Radien är 0,030 m.\\[A=\\pi\\cdot0{,}030^2\\approx0{,}00282743339\\,\\mathrm{m^2}\\]\\[\\begin{gathered}F=\\Delta p A=71300\\pi\\cdot0{,}030^2\\\\F\\approx201{,}596001\\,\\mathrm N\\end{gathered}\\]Vid gränsen motsvarar kraften lastens tyngd. Behåll oavrundade värden.\\[m_\\mathrm{max}=\\frac{F}{9{,}82}\\approx20{,}529124\\,\\mathrm{kg}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(20{,}5\\,\\mathrm{kg}\\).</p></div>",
     "familj": "Övertryck och sugkoppar",
     "formaga": [
@@ -167080,7 +167173,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Trycket inuti sugkoppen är 0 Pa. Vilken lastmassa kan tryckskillnaden som mest bära?",
-        "t": "<p>En sugkopp med diametern 6,0 cm sitter i ett horisontellt tak. Lufttrycket utanför är 101,3 kPa. Antag tät kontakt över hela cirkelarean och bortse från sugkoppens massa.</p><p>Trycket inuti sugkoppen är 0 Pa. Vilken lastmassa kan tryckskillnaden som mest bära?</p>",
+        "t": "<p>En sugkopp med diametern 6,0 cm sitter i ett horisontellt tak. Lufttrycket utanför är 101,3 kPa. Anta tät kontakt över hela cirkelarean och bortse från sugkoppens massa.</p><p>Trycket inuti sugkoppen är 0 Pa. Vilken lastmassa kan tryckskillnaden som mest bära?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Tryckskillnaden är 101 300 Pa. Radien är 0,030 m.\\[A=\\pi\\cdot0{,}030^2\\approx0{,}00282743339\\,\\mathrm{m^2}\\]\\[\\begin{gathered}F=\\Delta p A=101300\\pi\\cdot0{,}030^2\\\\F\\approx286{,}419002\\,\\mathrm N\\end{gathered}\\]Vid gränsen motsvarar kraften lastens tyngd. Behåll oavrundade värden.\\[m_\\mathrm{max}=\\frac{F}{9{,}82}\\approx29{,}166905\\,\\mathrm{kg}\\]</p><p><strong>Svar:</strong> \\(29{,}2\\,\\mathrm{kg}\\).</p></div>",
         "ledtrad": "<p>Tryckskillnaden gånger cirkelarean ger kraften som ska balansera lastens tyngd.</p>",
         "traningsniva": 3,
@@ -167091,7 +167184,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Trycket inuti sugkoppen är i stället 30,0 kPa. Vilken lastmassa kan tryckskillnaden som mest bära?",
-        "t": "<p>En sugkopp med diametern 6,0 cm sitter i ett horisontellt tak. Lufttrycket utanför är 101,3 kPa. Antag tät kontakt över hela cirkelarean och bortse från sugkoppens massa.</p><p>Trycket inuti sugkoppen är i stället 30,0 kPa. Vilken lastmassa kan tryckskillnaden som mest bära?</p>",
+        "t": "<p>En sugkopp med diametern 6,0 cm sitter i ett horisontellt tak. Lufttrycket utanför är 101,3 kPa. Anta tät kontakt över hela cirkelarean och bortse från sugkoppens massa.</p><p>Trycket inuti sugkoppen är i stället 30,0 kPa. Vilken lastmassa kan tryckskillnaden som mest bära?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Tryckskillnaden är 101,3 − 30,0 = 71,3 kPa = 71 300 Pa. Radien är 0,030 m.\\[A=\\pi\\cdot0{,}030^2\\approx0{,}00282743339\\,\\mathrm{m^2}\\]\\[\\begin{gathered}F=\\Delta p A=71300\\pi\\cdot0{,}030^2\\\\F\\approx201{,}596001\\,\\mathrm N\\end{gathered}\\]Vid gränsen motsvarar kraften lastens tyngd. Behåll oavrundade värden.\\[m_\\mathrm{max}=\\frac{F}{9{,}82}\\approx20{,}529124\\,\\mathrm{kg}\\]</p><p><strong>Svar:</strong> \\(20{,}5\\,\\mathrm{kg}\\).</p></div>",
         "ledtrad": "<p>Ta först skillnaden mellan trycket utanför och inuti.</p>",
         "traningsniva": 3,
@@ -167100,7 +167193,7 @@ window.BANK = [
         "poang": "(0/1/0)"
       }
     ],
-    "spelIntro": "<p>En sugkopp med diametern 6,0 cm sitter i ett horisontellt tak. Lufttrycket utanför är 101,3 kPa. Antag tät kontakt över hela cirkelarean och bortse från sugkoppens massa.</p>",
+    "spelIntro": "<p>En sugkopp med diametern 6,0 cm sitter i ett horisontellt tak. Lufttrycket utanför är 101,3 kPa. Anta tät kontakt över hela cirkelarean och bortse från sugkoppens massa.</p>",
     "spelDelning": "deluppgifter",
     "svarVardesiffror": [
       3,
@@ -167289,7 +167382,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Den platta delens kontaktyta har radien 4,0 mm. Bestäm trycket mot fingret.",
-        "t": "<p>Du trycker ett häftstift med 20 N. Antag att kontaktytan som frågan gäller är en cirkel. Bortse från häftstiftets massa.</p><p>Den platta delens kontaktyta har radien 4,0 mm. Bestäm trycket mot fingret.</p>",
+        "t": "<p>Du trycker ett häftstift med 20 N. Anta att kontaktytan som frågan gäller är en cirkel. Bortse från häftstiftets massa.</p><p>Den platta delens kontaktyta har radien 4,0 mm. Bestäm trycket mot fingret.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Kraften är 20 N. Räkna om kontaktytans radie till meter.\\[r=0{,}004\\,\\mathrm m\\]\\[A=\\pi r^2\\approx0{,}000050265482\\,\\mathrm{m^2}\\]\\[p=\\frac{20}{\\pi r^2}\\approx397887{,}35773\\,\\mathrm{Pa}\\]</p><p><strong>Svar:</strong> \\(3{,}98\\cdot10^{5}\\,\\mathrm{Pa}\\).</p></div>",
         "ledtrad": "<p>\\(p=\\dfrac{F}{A}\\).</p>",
         "niva": "E",
@@ -167300,7 +167393,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Spetsens kontaktyta har radien 0,30 mm. Bestäm trycket som spetsen ger.",
-        "t": "<p>Du trycker ett häftstift med 20 N. Antag att kontaktytan som frågan gäller är en cirkel. Bortse från häftstiftets massa.</p><p>Spetsens kontaktyta har radien 0,30 mm. Bestäm trycket som spetsen ger.</p>",
+        "t": "<p>Du trycker ett häftstift med 20 N. Anta att kontaktytan som frågan gäller är en cirkel. Bortse från häftstiftets massa.</p><p>Spetsens kontaktyta har radien 0,30 mm. Bestäm trycket som spetsen ger.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Kraften är 20 N. Räkna om kontaktytans radie till meter.\\[r=0{,}0003\\,\\mathrm m\\]\\[A=\\pi r^2\\approx0{,}000000282743\\,\\mathrm{m^2}\\]\\[p=\\frac{20}{\\pi r^2}\\approx70735530{,}263065\\,\\mathrm{Pa}\\]</p><p><strong>Svar:</strong> \\(7{,}07\\cdot10^{7}\\,\\mathrm{Pa}\\).</p></div>",
         "ledtrad": "<p>\\(p=\\dfrac{F}{A}\\).</p>",
         "niva": "E",
@@ -167400,7 +167493,7 @@ window.BANK = [
     "niva": "C",
     "typ": "däcktryck",
     "poang": "(1/1/0)",
-    "t": "<ol type=\"a\"><li>Övertrycket i ett bildäck är 200 kPa. En spik tätar ett hål med tvärsnittsarean 2,0 mm². Antag att tryckskillnaden verkar över hela denna area. Hur stor kraft utåt ger tryckskillnaden på spiken?</li><li>En bil står stilla på fyra däck. Övertrycket är 200 kPa i varje däck och varje däcks kontaktyta mot marken är 140 cm². Antag att tryckskillnaden ensam bär bilens tyngd. Bestäm bilens massa.</li></ol>",
+    "t": "<ol type=\"a\"><li>Övertrycket i ett bildäck är 200 kPa. En spik tätar ett hål med tvärsnittsarean 2,0 mm². Anta att tryckskillnaden verkar över hela denna area. Hur stor kraft utåt ger tryckskillnaden på spiken?</li><li>En bil står stilla på fyra däck. Övertrycket är 200 kPa i varje däck och varje däcks kontaktyta mot marken är 140 cm². Anta att tryckskillnaden ensam bär bilens tyngd. Bestäm bilens massa.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Övertrycket är tryckskillnaden: 200 000 Pa. Arean är 2,0 mm² = 0,0000020 m².\\[\\begin{gathered}F=\\Delta p A=200000\\cdot0{,}0000020\\\\F=0{,}400\\,\\mathrm N\\end{gathered}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 0,400 N utåt.</p><p><strong>b)</strong></p><p>Lägg ihop de fyra kontaktytorna. Varje area är 140/10 000 = 0,0140 m².\\[A=4\\cdot0{,}0140=0{,}0560\\,\\mathrm{m^2}\\]\\[F=200000\\cdot0{,}0560=11200\\,\\mathrm N\\]\\[m=\\frac{11200}{9{,}82}\\approx1140{,}529532\\,\\mathrm{kg}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}14\\cdot10^{3}\\,\\mathrm{kg}\\).</p></div>",
     "id": "6.423",
     "miniräknare": true,
@@ -167438,8 +167531,8 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Övertrycket i ett bildäck är 200 kPa. En spik tätar ett hål med tvärsnittsarean 2,0 mm². Antag att tryckskillnaden verkar över hela denna area. Hur stor kraft utåt ger tryckskillnaden på spiken?",
-        "t": "<p>Övertrycket i ett bildäck är 200 kPa. En spik tätar ett hål med tvärsnittsarean 2,0 mm². Antag att tryckskillnaden verkar över hela denna area. Hur stor kraft utåt ger tryckskillnaden på spiken?</p>",
+        "fraga": "Övertrycket i ett bildäck är 200 kPa. En spik tätar ett hål med tvärsnittsarean 2,0 mm². Anta att tryckskillnaden verkar över hela denna area. Hur stor kraft utåt ger tryckskillnaden på spiken?",
+        "t": "<p>Övertrycket i ett bildäck är 200 kPa. En spik tätar ett hål med tvärsnittsarean 2,0 mm². Anta att tryckskillnaden verkar över hela denna area. Hur stor kraft utåt ger tryckskillnaden på spiken?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Övertrycket är tryckskillnaden: 200 000 Pa. Arean är 2,0 mm² = 0,0000020 m².\\[\\begin{gathered}F=\\Delta p A=200000\\cdot0{,}0000020\\\\F=0{,}400\\,\\mathrm N\\end{gathered}\\]</p><p><strong>Svar:</strong> 0,400 N utåt.</p></div>",
         "ledtrad": "<p>1 mm² = \\(10^{-6}\\) m².</p>",
         "niva": "E",
@@ -167449,8 +167542,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En bil står stilla på fyra däck. Övertrycket är 200 kPa i varje däck och varje däcks kontaktyta mot marken är 140 cm². Antag att tryckskillnaden ensam bär bilens tyngd. Bestäm bilens massa.",
-        "t": "<p>En bil står stilla på fyra däck. Övertrycket är 200 kPa i varje däck och varje däcks kontaktyta mot marken är 140 cm². Antag att tryckskillnaden ensam bär bilens tyngd. Bestäm bilens massa.</p>",
+        "fraga": "En bil står stilla på fyra däck. Övertrycket är 200 kPa i varje däck och varje däcks kontaktyta mot marken är 140 cm². Anta att tryckskillnaden ensam bär bilens tyngd. Bestäm bilens massa.",
+        "t": "<p>En bil står stilla på fyra däck. Övertrycket är 200 kPa i varje däck och varje däcks kontaktyta mot marken är 140 cm². Anta att tryckskillnaden ensam bär bilens tyngd. Bestäm bilens massa.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Lägg ihop de fyra kontaktytorna. Varje area är 140/10 000 = 0,0140 m².\\[A=4\\cdot0{,}0140=0{,}0560\\,\\mathrm{m^2}\\]\\[F=200000\\cdot0{,}0560=11200\\,\\mathrm N\\]\\[m=\\frac{11200}{9{,}82}\\approx1140{,}529532\\,\\mathrm{kg}\\]</p><p><strong>Svar:</strong> \\(1{,}14\\cdot10^{3}\\,\\mathrm{kg}\\).</p></div>",
         "ledtrad": "<p>Däcktrycket bär bilen.</p>",
         "niva": "C",
@@ -167578,7 +167671,7 @@ window.BANK = [
     "niva": "C",
     "typ": "minsta tryck från rätblock",
     "poang": "(0/1/0)",
-    "t": "<p>Ett block av järn har rektangulära sidor med måtten 3,0 cm × 4,0 cm × 5,0 cm. Densiteten är 7870 kg/m³. Blocket står stilla med en hel sida mot golvet. Vilket är det minsta tryck det kan ge mot golvet?</p>",
+    "t": "<p>Ett block av järn har rektangulära sidor med måtten 3,0 cm × 4,0 cm × 5,0 cm. Blocket står stilla med en hel sida mot golvet. Vilket är det minsta tryck det kan ge mot golvet?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Samma tyngdkraft ger minst tryck på den största kontaktytan, 4,0 cm × 5,0 cm.\\[A=0{,}040\\cdot0{,}050=0{,}0020\\,\\mathrm{m^2}\\]\\[V=0{,}030\\cdot0{,}040\\cdot0{,}050=0{,}000060\\,\\mathrm{m^3}\\]\\[m=\\rho V=7870\\cdot0{,}000060=0{,}4722\\,\\mathrm{kg}\\]\\[F=mg=0{,}4722\\cdot9{,}82=4{,}637004\\,\\mathrm N\\]\\[p_\\mathrm{min}=\\frac{4{,}637004}{0{,}0020}=2318{,}502\\,\\mathrm{Pa}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 2320 Pa.</p></div>",
     "id": "6.426",
     "miniräknare": true,
@@ -167608,7 +167701,7 @@ window.BANK = [
     "niva": "E",
     "typ": "fonografens nål",
     "poang": "(1/0/0)",
-    "t": "<p>En nål i en skivspelare trycker med 20 mN mot skivan. Antag att kontaktytan är en cirkel med radien 0,10 mm. Bestäm trycket mot skivan.</p>",
+    "t": "<p>En nål i en skivspelare trycker med 20 mN mot skivan. Anta att kontaktytan är en cirkel med radien 0,10 mm. Bestäm trycket mot skivan.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Omvandla kraften och radien: 20 mN = 0,020 N och 0,10 mm = 0,00010 m.\\[A=\\pi\\cdot0{,}00010^2\\approx3{,}14159265\\cdot10^{-8}\\,\\mathrm{m^2}\\]\\[p=\\frac{0{,}020}{\\pi\\cdot0{,}00010^2}\\approx636619{,}772368\\,\\mathrm{Pa}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 637 000 Pa.</p></div>",
     "id": "6.427",
     "miniräknare": true,
@@ -168002,7 +168095,7 @@ window.BANK = [
     "niva": "C",
     "typ": "hydraulisk bil-lift",
     "poang": "(2/2/0)",
-    "t": "<p>En hydraulisk lyft har en liten kolv och en stor kolv. Vätskan kan inte pressas ihop. Bortse från friktion, läckage och kolvarnas massa. Tryckökningen är densamma under båda kolvarna.</p><ol type=\"a\"><li>Den lilla arean är 0,250 dm² och den stora 1,00 m². Vilken kraft på den lilla kolven balanserar tyngden av en bil med massan 1200 kg?</li><li>Den lilla arean är 0,250 dm² och den stora 1,00 m². Den stora kolven ska höjas 10 mm. Hur stor måste den lilla kolvens totala rörelse nedåt vara över alla pumpslag?</li><li>I en annan lyft är den lilla radien 7,70 mm och den stora 0,125 m. Vilken kraft på den lilla kolven balanserar tyngden av en bil med massan 1200 kg?</li><li>Vilket areaförhållande, stor area delad med liten area, behövs för att kraften 125 N på den lilla kolven ska balansera en bil med massan 1520 kg?</li></ol>",
+    "t": "<p>En hydraulisk lyft har en liten kolv och en stor kolv. Vätskan kan inte pressas ihop. Bortse från friktion och läckage.</p><ol type=\"a\"><li>Den lilla arean är 0,250 dm² och den stora 1,00 m². Vilken kraft på den lilla kolven balanserar tyngden av en bil med massan 1200 kg?</li><li>Den lilla arean är 0,250 dm² och den stora 1,00 m². Den stora kolven ska höjas 10 mm. Hur stor måste den lilla kolvens totala rörelse nedåt vara över alla pumpslag?</li><li>I en annan lyft är den lilla radien 7,70 mm och den stora 0,125 m. Vilken kraft på den lilla kolven balanserar tyngden av en bil med massan 1200 kg?</li><li>Vilket areaförhållande, stor area delad med liten area, behövs för att kraften 125 N på den lilla kolven ska balansera en bil med massan 1520 kg?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>1 dm² = 0,01 m², så den lilla arean är 0,250 · 0,01 = 0,00250 m². Bilens tyngdkraft är 1200 · 9,82 = 11 784 N. Samma tryckökning ger kraftförhållandet lika med areaförhållandet.\\[F_\\mathrm{liten}=11784\\frac{0{,}00250}{1{,}00}=29{,}46\\,\\mathrm N\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 29,5 N.</p><p><strong>b)</strong></p><p>Omvandla den lilla arean till 0,00250 m² och höjningen till 0,010 m. Lika mycket vätska flyttas vid båda kolvarna.\\[A_\\mathrm{liten}s_\\mathrm{liten}=A_\\mathrm{stor}s_\\mathrm{stor}\\]\\[s_\\mathrm{liten}=\\frac{1{,}00\\cdot0{,}010}{0{,}00250}=4{,}00\\,\\mathrm m\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 4,00 m sammanlagt nedåt.</p><p><strong>c)</strong></p><p>Räkna båda radierna i mm: 0,125 m = 125 mm. Bilens tyngdkraft är 11 784 N. Cirkelarean beror på radien i kvadrat.\\[F_\\mathrm{liten}=11784\\left(\\frac{7{,}70}{125}\\right)^2=44{,}71509504\\,\\mathrm N\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 44,7 N.</p><p><strong>d)</strong></p><p>Den stora kolven ska ge kraften 1520 · 9,82 = 14 926,4 N. Vid samma tryckökning är areaförhållandet lika med kraftförhållandet.\\[\\frac{A_\\mathrm{stor}}{A_\\mathrm{liten}}=\\frac{14926{,}4}{125}=119{,}4112\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 119.</p></div>",
     "id": "6.448",
     "miniräknare": true,
@@ -168046,12 +168139,12 @@ window.BANK = [
       null
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En hydraulisk lyft har en liten kolv och en stor kolv. Vätskan kan inte pressas ihop. Bortse från friktion, läckage och kolvarnas massa. Tryckökningen är densamma under båda kolvarna.</p>",
+    "spelIntro": "<p>En hydraulisk lyft har en liten kolv och en stor kolv. Vätskan kan inte pressas ihop. Bortse från friktion och läckage.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Den lilla arean är 0,250 dm² och den stora 1,00 m². Vilken kraft på den lilla kolven balanserar tyngden av en bil med massan 1200 kg?",
-        "t": "<p>En hydraulisk lyft har en liten kolv och en stor kolv. Vätskan kan inte pressas ihop. Bortse från friktion, läckage och kolvarnas massa. Tryckökningen är densamma under båda kolvarna.</p><p>Den lilla arean är 0,250 dm² och den stora 1,00 m². Vilken kraft på den lilla kolven balanserar tyngden av en bil med massan 1200 kg?</p>",
+        "t": "<p>En hydraulisk lyft har en liten kolv och en stor kolv. Vätskan kan inte pressas ihop. Bortse från friktion och läckage.</p><p>Den lilla arean är 0,250 dm² och den stora 1,00 m². Vilken kraft på den lilla kolven balanserar tyngden av en bil med massan 1200 kg?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>1 dm² = 0,01 m², så den lilla arean är 0,250 · 0,01 = 0,00250 m². Bilens tyngdkraft är 1200 · 9,82 = 11 784 N. Samma tryckökning ger kraftförhållandet lika med areaförhållandet.\\[F_\\mathrm{liten}=11784\\frac{0{,}00250}{1{,}00}=29{,}46\\,\\mathrm N\\]</p><p><strong>Svar:</strong> 29,5 N.</p></div>",
         "ledtrad": "<p>Samma tryck i hela vätskan.</p>",
         "niva": "C",
@@ -168062,7 +168155,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Den lilla arean är 0,250 dm² och den stora 1,00 m². Den stora kolven ska höjas 10 mm. Hur stor måste den lilla kolvens totala rörelse nedåt vara över alla pumpslag?",
-        "t": "<p>En hydraulisk lyft har en liten kolv och en stor kolv. Vätskan kan inte pressas ihop. Bortse från friktion, läckage och kolvarnas massa. Tryckökningen är densamma under båda kolvarna.</p><p>Den lilla arean är 0,250 dm² och den stora 1,00 m². Den stora kolven ska höjas 10 mm. Hur stor måste den lilla kolvens totala rörelse nedåt vara över alla pumpslag?</p>",
+        "t": "<p>En hydraulisk lyft har en liten kolv och en stor kolv. Vätskan kan inte pressas ihop. Bortse från friktion och läckage.</p><p>Den lilla arean är 0,250 dm² och den stora 1,00 m². Den stora kolven ska höjas 10 mm. Hur stor måste den lilla kolvens totala rörelse nedåt vara över alla pumpslag?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Omvandla den lilla arean till 0,00250 m² och höjningen till 0,010 m. Lika mycket vätska flyttas vid båda kolvarna.\\[A_\\mathrm{liten}s_\\mathrm{liten}=A_\\mathrm{stor}s_\\mathrm{stor}\\]\\[s_\\mathrm{liten}=\\frac{1{,}00\\cdot0{,}010}{0{,}00250}=4{,}00\\,\\mathrm m\\]</p><p><strong>Svar:</strong> 4,00 m sammanlagt nedåt.</p></div>",
         "ledtrad": "<p>Samma volym vätska flyttas.</p>",
         "niva": "E",
@@ -168073,7 +168166,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Den lilla radien 7,70 mm och den stora 0,125 m. Vilken kraft på den lilla kolven balanserar tyngden av en bil med massan 1200 kg?",
-        "t": "<p>En hydraulisk lyft har en liten kolv och en stor kolv. Vätskan kan inte pressas ihop. Bortse från friktion, läckage och kolvarnas massa. Tryckökningen är densamma under båda kolvarna.</p><p>Den lilla radien 7,70 mm och den stora 0,125 m. Vilken kraft på den lilla kolven balanserar tyngden av en bil med massan 1200 kg?</p>",
+        "t": "<p>En hydraulisk lyft har en liten kolv och en stor kolv. Vätskan kan inte pressas ihop. Bortse från friktion och läckage.</p><p>Den lilla radien 7,70 mm och den stora 0,125 m. Vilken kraft på den lilla kolven balanserar tyngden av en bil med massan 1200 kg?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna båda radierna i mm: 0,125 m = 125 mm. Bilens tyngdkraft är 11 784 N. Cirkelarean beror på radien i kvadrat.\\[F_\\mathrm{liten}=11784\\left(\\frac{7{,}70}{125}\\right)^2=44{,}71509504\\,\\mathrm N\\]</p><p><strong>Svar:</strong> 44,7 N.</p></div>",
         "ledtrad": "<p>Areorna förhåller sig som radierna i kvadrat.</p>",
         "niva": "C",
@@ -168084,7 +168177,7 @@ window.BANK = [
       {
         "etikett": "d",
         "fraga": "Vilket areaförhållande, stor area delad med liten area, behövs för att kraften 125 N på den lilla kolven ska balansera en bil med massan 1520 kg?",
-        "t": "<p>En hydraulisk lyft har en liten kolv och en stor kolv. Vätskan kan inte pressas ihop. Bortse från friktion, läckage och kolvarnas massa. Tryckökningen är densamma under båda kolvarna.</p><p>Vilket areaförhållande, stor area delad med liten area, behövs för att kraften 125 N på den lilla kolven ska balansera en bil med massan 1520 kg?</p>",
+        "t": "<p>En hydraulisk lyft har en liten kolv och en stor kolv. Vätskan kan inte pressas ihop. Bortse från friktion och läckage.</p><p>Vilket areaförhållande, stor area delad med liten area, behövs för att kraften 125 N på den lilla kolven ska balansera en bil med massan 1520 kg?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den stora kolven ska ge kraften 1520 · 9,82 = 14 926,4 N. Vid samma tryckökning är areaförhållandet lika med kraftförhållandet.\\[\\frac{A_\\mathrm{stor}}{A_\\mathrm{liten}}=\\frac{14926{,}4}{125}=119{,}4112\\]</p><p><strong>Svar:</strong> 119.</p></div>",
         "ledtrad": "<p>\\(\\dfrac{F_2}{F_1}=\\dfrac{A_2}{A_1}\\).</p>",
         "niva": "E",
@@ -168111,7 +168204,7 @@ window.BANK = [
     "niva": "C",
     "typ": "kolvradie ur kraftförhållande",
     "poang": "(0/1/0)",
-    "t": "<p>En hydraulisk press har en liten kolv med radien r cm och en stor kolv med radien (r + 2) cm. Du trycker den lilla kolven med 100 N. Den stora kolven balanserar ett paket med massan 120 kg. Vätskan kan inte pressas ihop. Bortse från friktion, läckage och kolvarnas massa. Tryckökningen är densamma under båda kolvarna. Bestäm r i cm.</p>",
+    "t": "<p>En hydraulisk press har en liten kolv med radien r cm och en stor kolv med radien (r + 2) cm. Du trycker den lilla kolven med 100 N. Den stora kolven balanserar ett paket med massan 120 kg. Bortse från friktion och läckage. Bestäm r i cm.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Paketets tyngdkraft är 120 · 9,82 = 1178,4 N. Kraftförhållandet är lika med cirkelareornas förhållande.\\[\\left(\\frac{r+2}{r}\\right)^2=\\frac{1178{,}4}{100}=11{,}784\\]Radierna är positiva. Ta därför den positiva kvadratroten och lös ut r.\\[\\frac{r+2}{r}=\\sqrt{11{,}784}\\]\\[r+2=r\\sqrt{11{,}784}\\]\\[r=\\frac{2}{\\sqrt{11{,}784}-1}\\approx0{,}822103696\\,\\mathrm{cm}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 0,822 cm.</p></div>",
     "id": "6.449",
     "miniräknare": true,
@@ -168275,7 +168368,7 @@ window.BANK = [
     "niva": "E",
     "typ": "djup från tryckökning",
     "poang": "(1/0/0)",
-    "t": "<p>I vatten är tryckökningen 19,64 kPa på ett visst djup.</p><p>Bestäm djupet i meter.<br></p>",
+    "t": "<p>I vatten är tryckökningen 19,64 kPa på ett visst djup.</p><p>Bestäm djupet.<br></p>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Använd tryckskillnaden från ytan och lös ut djupet ur \\(\\Delta p=\\rho gh\\).</p>\\[\\Delta p=19640\\,\\mathrm{Pa}.\\]\\[h=\\frac{\\Delta p}{\\rho g}=\\frac{19640}{1000\\cdot9{,}82}\\approx2\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}00\\,\\mathrm{m}\\).</p></div>",
     "familj": "Vätsketryck p = ρgh",
@@ -168338,7 +168431,7 @@ window.BANK = [
     "niva": "C",
     "typ": "tryck i en insjö",
     "poang": "(2/1/0)",
-    "t": "<p>Vattnet i en insjö har densiteten 998 kg/m³ och lufttrycket är 101,3 kPa.</p><p><strong>a)</strong> Bestäm tryckökningen från ytan på 10,0 m djup.</p><p><strong>b)</strong> Bestäm det totala trycket på 20,0 m djup.</p><p><strong>c)</strong> På vilket djup är det totala trycket 350 kPa?</p>",
+    "t": "<p>Lufttrycket vid en insjö är 101,3 kPa.</p><p><strong>a)</strong> Bestäm tryckökningen från ytan på 10,0 m djup.</p><p><strong>b)</strong> Bestäm det totala trycket på 20,0 m djup.</p><p><strong>c)</strong> På vilket djup är det totala trycket 350 kPa?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Vätskans tryckökning från ytan fås med densitet, g och djup.</p>\\[\\Delta p=998\\cdot9{,}82\\cdot10{,}0=98003{,}6\\,\\mathrm{Pa}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}80\\cdot10^{4}\\,\\mathrm{Pa}\\).</p><p><strong>b)</strong></p><p>Räkna först ut vattnets bidrag. Lägg till lufttrycket 101,3 kPa = 101300 Pa.</p>\\[\\Delta p=998\\cdot9{,}82\\cdot20{,}0=196007{,}2\\,\\mathrm{Pa}.\\]\\[\\begin{aligned}p&=101300+196007{,}2\\\\ &=297307{,}2\\,\\mathrm{Pa}.\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}97\\cdot10^{5}\\,\\mathrm{Pa}\\).</p><p><strong>c)</strong></p><p>Dra bort lufttrycket från totaltrycket. Skillnaden är vattnets tryckökning.</p>\\[\\Delta p=350000-101300=248700\\,\\mathrm{Pa}.\\]\\[h=\\frac{248700}{998\\cdot9{,}82}\\approx25{,}3766\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(25{,}4\\,\\mathrm{m}\\).</p></div>",
     "id": "6.436",
     "miniräknare": true,
@@ -168376,7 +168469,7 @@ window.BANK = [
       "m"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Vattnet i en insjö har densiteten 998 kg/m³ och lufttrycket är 101,3 kPa.</p>",
+    "spelIntro": "<p>Lufttrycket vid en insjö är 101,3 kPa.</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -168393,24 +168486,26 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Bestäm det totala trycket på 20,0 m djup.",
-        "t": "<p>Vattnet i en insjö har densiteten 998 kg/m³ och lufttrycket är 101,3 kPa.</p><p>Bestäm det totala trycket på 20,0 m djup.</p>",
+        "t": "<p>Lufttrycket vid en insjö är 101,3 kPa.</p><p>Bestäm det totala trycket på 20,0 m djup.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna först ut vattnets bidrag. Lägg till lufttrycket 101,3 kPa = 101300 Pa.</p>\\[\\Delta p=998\\cdot9{,}82\\cdot20{,}0=196007{,}2\\,\\mathrm{Pa}.\\]\\[\\begin{aligned}p&=101300+196007{,}2\\\\ &=297307{,}2\\,\\mathrm{Pa}.\\end{aligned}\\]<p><strong>Svar:</strong> \\(2{,}97\\cdot10^{5}\\,\\mathrm{Pa}\\).</p></div>",
         "ledtrad": "<p>Lägg till lufttrycket.</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "Vattnets densitet är 998 kg/m³."
       },
       {
         "etikett": "c",
         "fraga": "På vilket djup är det totala trycket 350 kPa?",
-        "t": "<p>Vattnet i en insjö har densiteten 998 kg/m³ och lufttrycket är 101,3 kPa.</p><p>På vilket djup är det totala trycket 350 kPa?</p>",
+        "t": "<p>Lufttrycket vid en insjö är 101,3 kPa.</p><p>På vilket djup är det totala trycket 350 kPa?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Dra bort lufttrycket från totaltrycket. Skillnaden är vattnets tryckökning.</p>\\[\\Delta p=350000-101300=248700\\,\\mathrm{Pa}.\\]\\[h=\\frac{248700}{998\\cdot9{,}82}\\approx25{,}3766\\,\\mathrm m.\\]<p><strong>Svar:</strong> \\(25{,}4\\,\\mathrm{m}\\).</p></div>",
         "ledtrad": "<p>Dra bort lufttrycket först.</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "Vattnets densitet är 998 kg/m³."
       }
     ],
     "ledtrad": "<p>\\(p=\\rho gh\\).</p>",
@@ -168422,7 +168517,8 @@ window.BANK = [
       3,
       3,
       3
-    ]
+    ],
+    "kgInstruktion": "Vattnets densitet är 998 kg/m³."
   },
   {
     "kap": 6,
@@ -168555,7 +168651,7 @@ window.BANK = [
     "niva": "C",
     "typ": "hav på Mars",
     "poang": "(1/1/0)",
-    "t": "<p>Ett hav på Mars kan ha varit 0,50 km djupt. Vattnets densitet var 998 kg/m³. På Mars är tyngdkraften per kilogram 3,71 N/kg.</p><p><strong>a)</strong> Hur mycket större var trycket vid botten än vid ytan?</p><p><strong>b)</strong> På vilket djup på jorden ger vatten med samma densitet lika stor tryckökning?</p>",
+    "t": "<p>Ett hav på Mars kan ha varit 0,50 km djupt.</p><p><strong>a)</strong> Hur mycket större var trycket vid botten än vid ytan?</p><p><strong>b)</strong> På vilket djup på jorden ger vatten med samma densitet lika stor tryckökning?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Djupet är 0,50 km = 500 m. Använd Mars tyngdkraft per kilogram i stället för jordens g.</p>\\[\\Delta p=998\\cdot3{,}71\\cdot500=1851290\\,\\mathrm{Pa}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}9\\cdot10^{6}\\,\\mathrm{Pa}\\).</p><p><strong>b)</strong></p><p>På Mars är tryckökningen \\(\\rho\\cdot3{,}71\\cdot500\\). På jorden är den \\(\\rho\\cdot9{,}82h\\).</p>\\[\\rho\\cdot9{,}82h=\\rho\\cdot3{,}71\\cdot500.\\]<p>Densiteten är lika och förkortas bort.</p>\\[h=\\frac{3{,}71\\cdot500}{9{,}82}\\approx188{,}900\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(189\\,\\mathrm{m}\\).</p></div>",
     "id": "6.439",
     "miniräknare": true,
@@ -168588,29 +168684,31 @@ window.BANK = [
       "m"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Ett hav på Mars kan ha varit 0,50 km djupt. Vattnets densitet var 998 kg/m³. På Mars är tyngdkraften per kilogram 3,71 N/kg.</p>",
+    "spelIntro": "<p>Ett hav på Mars kan ha varit 0,50 km djupt.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur mycket större var trycket vid botten än vid ytan?",
-        "t": "<p>Ett hav på Mars kan ha varit 0,50 km djupt. Vattnets densitet var 998 kg/m³. På Mars är tyngdkraften per kilogram 3,71 N/kg.</p><p>Hur mycket större var trycket vid botten än vid ytan?</p>",
+        "t": "<p>Ett hav på Mars kan ha varit 0,50 km djupt.</p><p>Hur mycket större var trycket vid botten än vid ytan?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Djupet är 0,50 km = 500 m. Använd Mars tyngdkraft per kilogram i stället för jordens g.</p>\\[\\Delta p=998\\cdot3{,}71\\cdot500=1851290\\,\\mathrm{Pa}.\\]<p><strong>Svar:</strong> \\(1{,}9\\cdot10^{6}\\,\\mathrm{Pa}\\).</p></div>",
         "ledtrad": "<p>\\(p=\\rho gh\\).</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "Vattnets densitet är 998 kg/m³. Tyngdaccelerationen är 3,71 m/s² på Mars."
       },
       {
         "etikett": "b",
         "fraga": "På vilket djup på jorden ger vatten med samma densitet lika stor tryckökning?",
-        "t": "<p>Ett hav på Mars kan ha varit 0,50 km djupt. Vattnets densitet var 998 kg/m³. På Mars är tyngdkraften per kilogram 3,71 N/kg.</p><p>På vilket djup på jorden ger vatten med samma densitet lika stor tryckökning?</p>",
+        "t": "<p>Ett hav på Mars kan ha varit 0,50 km djupt.</p><p>På vilket djup på jorden ger vatten med samma densitet lika stor tryckökning?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>På Mars är tryckökningen \\(\\rho\\cdot3{,}71\\cdot500\\). På jorden är den \\(\\rho\\cdot9{,}82h\\).</p>\\[\\rho\\cdot9{,}82h=\\rho\\cdot3{,}71\\cdot500.\\]<p>Densiteten är lika och förkortas bort.</p>\\[h=\\frac{3{,}71\\cdot500}{9{,}82}\\approx188{,}900\\,\\mathrm m.\\]<p><strong>Svar:</strong> \\(189\\,\\mathrm{m}\\).</p></div>",
         "ledtrad": "<p>Densiteten är densamma. Jämför de olika värdena på tyngdkraften per kilogram.</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "Vattnets densitet är 998 kg/m³. Tyngdaccelerationen är 3,71 m/s² på Mars."
       }
     ],
     "ledtrad": "<p>\\(p=\\rho gh\\).</p>",
@@ -168621,7 +168719,8 @@ window.BANK = [
     "svarVardesiffror": [
       2,
       3
-    ]
+    ],
+    "kgInstruktion": "Vattnets densitet är 998 kg/m³. Tyngdaccelerationen är 3,71 m/s² på Mars."
   },
   {
     "kap": 6,
@@ -168629,7 +168728,7 @@ window.BANK = [
     "niva": "C",
     "typ": "djup för givet totaltryck",
     "poang": "(0/2/0)",
-    "t": "<p><strong>a)</strong> Lufttrycket är 1,0 atm (101,3 kPa). Hur djupt ska man dyka i en sjö (1 000 kg/m³) för att det totala trycket ska bli 5,0 atm?</p><p><strong>b)</strong> Lufttrycket på Venus är 9,0 miljoner Pa. På jorden är lufttrycket vid havsytan 101,3 kPa. På vilket djup i havet är det totala trycket lika stort som lufttrycket på Venus?</p>",
+    "t": "<p><strong>a)</strong> Lufttrycket är 1,0 atm (101,3 kPa). Hur djupt ska man dyka i en sjö för att det totala trycket ska bli 5,0 atm?</p><p><strong>b)</strong> Lufttrycket på Venus är 9,0 miljoner Pa. På jorden är lufttrycket vid havsytan 101,3 kPa. På vilket djup i havet är det totala trycket lika stort som lufttrycket på Venus?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Det totala trycket ska vara 5,0 gånger trycket vid ytan. Vattnet ska därför ge en ökning på 4,0 gånger lufttrycket.</p>\\[\\Delta p=(5{,}0-1{,}0)\\cdot101300=405200\\,\\mathrm{Pa}.\\]\\[h=\\frac{405200}{1000\\cdot9{,}82}\\approx41{,}2627\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(41{,}3\\,\\mathrm{m}\\).</p><p><strong>b)</strong></p><p>Dra bort lufttrycket på jorden från det önskade totala trycket. Resten ska komma från vattnet.</p>\\[\\Delta p=9000000-101300=8898700\\,\\mathrm{Pa}.\\]\\[h=\\frac{8898700}{1025\\cdot9{,}82}\\approx884{,}079\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(884\\,\\mathrm{m}\\).</p></div>",
     "id": "6.440",
     "miniräknare": true,
@@ -168666,14 +168765,15 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Lufttrycket är 1,0 atm (101,3 kPa). Hur djupt ska man dyka i en sjö (1 000 kg/m³) för att det totala trycket ska bli 5,0 atm?",
-        "t": "<p>Lufttrycket är 1,0 atm (101,3 kPa). Hur djupt ska man dyka i en sjö (1 000 kg/m³) för att det totala trycket ska bli 5,0 atm?</p>",
+        "fraga": "Lufttrycket är 1,0 atm (101,3 kPa). Hur djupt ska man dyka i en sjö för att det totala trycket ska bli 5,0 atm?",
+        "t": "<p>Lufttrycket är 1,0 atm (101,3 kPa). Hur djupt ska man dyka i en sjö för att det totala trycket ska bli 5,0 atm?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Det totala trycket ska vara 5,0 gånger trycket vid ytan. Vattnet ska därför ge en ökning på 4,0 gånger lufttrycket.</p>\\[\\Delta p=(5{,}0-1{,}0)\\cdot101300=405200\\,\\mathrm{Pa}.\\]\\[h=\\frac{405200}{1000\\cdot9{,}82}\\approx41{,}2627\\,\\mathrm m.\\]<p><strong>Svar:</strong> \\(41{,}3\\,\\mathrm{m}\\).</p></div>",
         "ledtrad": "<p>Vätsketrycket ska vara 4,0 atm.</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "Vattnets densitet är 1000 kg/m³."
       },
       {
         "etikett": "b",
@@ -168697,7 +168797,7 @@ window.BANK = [
       3,
       3
     ],
-    "kgInstruktion": "Havsvattnets densitet är 1025 kg/m³."
+    "kgInstruktion": "Havsvattnets densitet är 1025 kg/m³. Vattnets densitet är 1000 kg/m³."
   },
   {
     "kap": 6,
@@ -169168,7 +169268,7 @@ window.BANK = [
     "niva": "C",
     "typ": "snorkling",
     "poang": "(1/1/0)",
-    "t": "<p>En person andas luft från havsytan genom ett rör. Lufttrycket är 101,3 kPa. Antag att skillnaden mellan vattnets tryck vid bröstkorgen och luftens tryck i röret får vara högst en tjugondel av lufttrycket.</p><p><strong>a)</strong> Bröstkorgen ligger 40 cm under havsytan. Hur stor är tryckskillnaden?</p><p><strong>b)</strong> Hur djupt får bröstkorgen vara under havsytan?</p>",
+    "t": "<p>En person andas luft från havsytan genom ett rör. Lufttrycket är 101,3 kPa. Anta att skillnaden mellan vattnets tryck vid bröstkorgen och luftens tryck i röret får vara högst en tjugondel av lufttrycket.</p><p><strong>a)</strong> Bröstkorgen ligger 40 cm under havsytan. Hur stor är tryckskillnaden?</p><p><strong>b)</strong> Hur djupt får bröstkorgen vara under havsytan?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Luften i röret har samma tryck som luften vid ytan. Tryckskillnaden ges därför av vattnets tryckökning. Djupet är 40 cm = 0,40 m.</p>\\[\\Delta p=1025\\cdot9{,}82\\cdot0{,}40=4026{,}2\\,\\mathrm{Pa}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}03\\cdot10^{3}\\,\\mathrm{Pa}\\).</p><p><strong>b)</strong></p><p>Beräkna modellens största tillåtna tryckskillnad.</p>\\[\\Delta p_{\\mathrm{max}}=\\frac{101300}{20}=5065\\,\\mathrm{Pa}.\\]<p>Lös ut djupet som ger denna tryckskillnad.</p>\\[h=\\frac{5065}{1025\\cdot9{,}82}\\approx0{,}503204\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}503\\,\\mathrm{m}\\).</p></div>",
     "id": "6.454",
     "miniräknare": true,
@@ -169202,7 +169302,7 @@ window.BANK = [
       "m"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En person andas luft från havsytan genom ett rör. Lufttrycket är 101,3 kPa. Antag att skillnaden mellan vattnets tryck vid bröstkorgen och luftens tryck i röret får vara högst en tjugondel av lufttrycket.</p>",
+    "spelIntro": "<p>En person andas luft från havsytan genom ett rör. Lufttrycket är 101,3 kPa. Anta att skillnaden mellan vattnets tryck vid bröstkorgen och luftens tryck i röret får vara högst en tjugondel av lufttrycket.</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -169219,7 +169319,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Hur djupt får bröstkorgen vara under havsytan?",
-        "t": "<p>En person andas luft från havsytan genom ett rör. Lufttrycket är 101,3 kPa. Antag att skillnaden mellan vattnets tryck vid bröstkorgen och luftens tryck i röret får vara högst en tjugondel av lufttrycket.</p><p>Hur djupt får bröstkorgen vara under havsytan?</p>",
+        "t": "<p>En person andas luft från havsytan genom ett rör. Lufttrycket är 101,3 kPa. Anta att skillnaden mellan vattnets tryck vid bröstkorgen och luftens tryck i röret får vara högst en tjugondel av lufttrycket.</p><p>Hur djupt får bröstkorgen vara under havsytan?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Beräkna modellens största tillåtna tryckskillnad.</p>\\[\\Delta p_{\\mathrm{max}}=\\frac{101300}{20}=5065\\,\\mathrm{Pa}.\\]<p>Lös ut djupet som ger denna tryckskillnad.</p>\\[h=\\frac{5065}{1025\\cdot9{,}82}\\approx0{,}503204\\,\\mathrm m.\\]<p><strong>Svar:</strong> \\(0{,}503\\,\\mathrm{m}\\).</p></div>",
         "ledtrad": "<p>\\(p=\\rho gh\\).</p>",
         "niva": "C",
@@ -169246,7 +169346,7 @@ window.BANK = [
     "niva": "C",
     "typ": "trumhinnan",
     "poang": "(1/1/0)",
-    "t": "<p><strong>a)</strong> En trumhinna har diametern 8,2 mm. Kraften på den får vara högst 1,5 N. Trycket innanför trumhinnan hålls lika med lufttrycket vid havsytan. På vilket djup blir kraften 1,5 N?</p><p><strong>b)</strong> Luftens tryck minskar med 28 kPa när man går uppåt. Antag att luftens densitet är 0,80 kg/m³ överallt. Vilken höjdskillnad motsvarar tryckminskningen?</p>",
+    "t": "<p><strong>a)</strong> En trumhinna har diametern 8,2 mm. Kraften på den får vara högst 1,5 N. Trycket innanför trumhinnan hålls lika med lufttrycket vid havsytan. På vilket djup blir kraften 1,5 N?</p><p><strong>b)</strong> Luftens tryck minskar med 28 kPa när man går uppåt. Anta att luftens densitet är 0,80 kg/m³ överallt. Vilken höjdskillnad motsvarar tryckminskningen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Radien är hälften av diametern: 4,1 mm = 0,0041 m. Tryckskillnaden ska ge kraften 1,5 N på denna area.</p>\\[A=\\pi\\cdot0{,}0041^2\\approx0{,}0000528102\\,\\mathrm{m^2}.\\]\\[\\Delta p=\\frac{1{,}5}{A}\\approx28403{,}6\\,\\mathrm{Pa}.\\]<p>Tryckskillnaden är vattnets tryckökning från ytan. Lös ut djupet.</p>\\[h=\\frac{\\Delta p}{1030\\cdot9{,}82}\\approx2{,}80818\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}81\\,\\mathrm{m}\\).</p><p><strong>b)</strong></p><p>Tryckminskningen är 28 kPa = 28000 Pa. Med konstant luftdensitet fås höjden från samma trycksamband som för vätskor.</p>\\[h=\\frac{28000}{0{,}80\\cdot9{,}82}\\approx3564{,}15\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}56\\cdot10^{3}\\,\\mathrm{m}\\).</p></div>",
     "id": "6.455",
     "miniräknare": true,
@@ -169297,7 +169397,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Vilken höjdskillnad motsvarar tryckminskningen?",
-        "t": "<p>Luftens tryck minskar med 28 kPa när man går uppåt. Antag att luftens densitet är 0,80 kg/m³ överallt.</p><p>Vilken höjdskillnad motsvarar tryckminskningen?</p>",
+        "t": "<p>Luftens tryck minskar med 28 kPa när man går uppåt. Anta att luftens densitet är 0,80 kg/m³ överallt.</p><p>Vilken höjdskillnad motsvarar tryckminskningen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Tryckminskningen är 28 kPa = 28000 Pa. Med konstant luftdensitet fås höjden från samma trycksamband som för vätskor.</p>\\[h=\\frac{28000}{0{,}80\\cdot9{,}82}\\approx3564{,}15\\,\\mathrm m.\\]<p><strong>Svar:</strong> \\(3{,}56\\cdot10^{3}\\,\\mathrm{m}\\).</p></div>",
         "ledtrad": "<p>Samma tryckskillnad.</p>",
         "niva": "E",
@@ -169324,7 +169424,7 @@ window.BANK = [
     "typ": "finger i dammen",
     "poang": "(0/1/0)",
     "t": "<p>En behållare med saltvatten har en rund öppning i väggen. Den stängs med en propp. Öppningen har diametern 1,0 cm och ligger 3,0 m under vattenytan. Lufttrycket på proppens utsida är lika stort som lufttrycket ovanför vattnet.</p><p>Hur stor kraft ger tryckskillnaden på proppen?</p>",
-    "kgInstruktion": "Vattnets densitet är 1030 kg/m³.",
+    "kgInstruktion": "Saltvattnets densitet är 1030 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Lufttrycket tar ut sig. Vattnets tryckökning ger tryckskillnaden på proppen.</p>\\[\\Delta p=1030\\cdot9{,}82\\cdot3{,}0=30343{,}8\\,\\mathrm{Pa}.\\]<p>Radien är 0,50 cm = 0,0050 m.</p>\\[A=\\pi\\cdot0{,}0050^2\\approx0{,}0000785398\\,\\mathrm{m^2}.\\]\\[F=\\Delta pA\\approx2{,}38320\\,\\mathrm N.\\]<p>Kraften verkar ut från behållaren.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}38\\,\\mathrm{N}\\).</p></div>",
     "id": "6.456",
     "miniräknare": true,
@@ -169448,7 +169548,7 @@ window.BANK = [
     "niva": "C",
     "typ": "skiktade vätskor",
     "poang": "(1/2/0)",
-    "t": "<p>Densitet: vatten 1 000 kg/m³.</p><p><strong>a)</strong> En tunna innehåller 42,0 cm vatten och ovanpå det 18,0 cm olja. Densiteten är 1000 kg/m³ för vatten och 850 kg/m³ för olja. Hur stort är övertrycket vid botten, alltså trycket utöver lufttrycket?</p><p><strong>b)</strong> Ett mätglas innehåller 4,0 cm vatten och ovanpå det 7,0 cm matolja. Densiteten är 1000 kg/m³ för vatten och 910 kg/m³ för matolja. Hur stort är övertrycket vid botten, alltså trycket utöver lufttrycket?</p><p><strong>c)</strong> En behållare med vertikala väggar innehåller vätska som ger övertrycket 1,02 kPa vid botten. Sirap med densiteten 1300 kg/m³ hälls i och lägger sig under vätskan. Ingen vätska rinner över. Hur tjockt behöver sirapslagret vara för att övertrycket vid botten ska fördubblas?</p>",
+    "t": "<p><strong>a)</strong> En tunna innehåller 42,0 cm vatten och ovanpå det 18,0 cm olja. Oljans densitet är 850 kg/m³. Hur stort är övertrycket vid botten, alltså trycket utöver lufttrycket?</p><p><strong>b)</strong> Ett mätglas innehåller 4,0 cm vatten och ovanpå det 7,0 cm matolja. Matoljans densitet är 910 kg/m³. Hur stort är övertrycket vid botten, alltså trycket utöver lufttrycket?</p><p><strong>c)</strong> En behållare med vertikala väggar innehåller vätska som ger övertrycket 1,02 kPa vid botten. Sirap med densiteten 1300 kg/m³ hälls i och lägger sig under vätskan. Ingen vätska rinner över. Hur tjockt behöver sirapslagret vara för att övertrycket vid botten ska fördubblas?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Varje lager ger en tryckökning. Höjderna är 0,420 m och 0,180 m.</p>\\[\\Delta p_{\\mathrm v}=1000\\cdot9{,}82\\cdot0{,}420=4124{,}4\\,\\mathrm{Pa}.\\]\\[\\Delta p_{\\mathrm o}=850\\cdot9{,}82\\cdot0{,}180=1502{,}46\\,\\mathrm{Pa}.\\]\\[\\Delta p=4124{,}4+1502{,}46=5626{,}86\\,\\mathrm{Pa}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}63\\cdot10^{3}\\,\\mathrm{Pa}\\).</p><p><strong>b)</strong></p><p>Lägg ihop tryckökningarna från vatten och olja. Höjderna är 0,040 m och 0,070 m.</p>\\[\\Delta p_{\\mathrm v}=1000\\cdot9{,}82\\cdot0{,}040=392{,}8\\,\\mathrm{Pa}.\\]\\[\\Delta p_{\\mathrm o}=910\\cdot9{,}82\\cdot0{,}070=625{,}534\\,\\mathrm{Pa}.\\]\\[\\Delta p=392{,}8+625{,}534=1018{,}334\\,\\mathrm{Pa}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}02\\cdot10^{3}\\,\\mathrm{Pa}\\).</p><p><strong>c)</strong></p><p>Vätskan som redan finns i behållaren behåller sin tjocklek. Den ger därför samma tryckökning som förut. Sirapen ska lägga till ytterligare 1,02 kPa = 1020 Pa så att tryckökningen fördubblas.</p>\\[1300\\cdot9{,}82h=1020.\\]\\[h=\\frac{1020}{1300\\cdot9{,}82}\\approx0{,}0798997\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0799\\,\\mathrm{m}\\).</p></div>",
     "id": "6.458",
     "miniräknare": true,
@@ -169535,7 +169635,7 @@ window.BANK = [
       3,
       3
     ],
-    "kgInstruktion": "Vattnets densitet är 1 000 kg/m³. Vattnets densitet är 1000 kg/m³."
+    "kgInstruktion": "Vattnets densitet är 1000 kg/m³."
   },
   {
     "kap": 6,
@@ -169602,7 +169702,7 @@ window.BANK = [
     "niva": "C",
     "typ": "atmosfärens höjd med konstant densitet",
     "poang": "(0/1/0)",
-    "t": "<p>Antag att luften överallt har densiteten 0,645 kg/m³. Trycket är 101,3 kPa vid havsytan och noll vid atmosfärens översta gräns.</p><p>Hur hög är atmosfären?</p>",
+    "t": "<p>Anta att luften överallt har densiteten 0,645 kg/m³. Trycket är 101,3 kPa vid havsytan och noll vid atmosfärens översta gräns.</p><p>Hur hög är atmosfären?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Tryckskillnaden från den översta gränsen till havsytan är 101,3 kPa = 101300 Pa. Luftens densitet är konstant i denna modell.</p>\\[101300=0{,}645\\cdot9{,}82h.\\]\\[h=\\frac{101300}{0{,}645\\cdot9{,}82}\\approx15993{,}3\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}60\\cdot10^{4}\\,\\mathrm{m}\\).</p></div>",
     "id": "6.461",
     "miniräknare": true,
@@ -170068,8 +170168,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En isbit (10 cm × 5,0 cm × 2,0 cm) flyter. Bestäm lyftkraften.",
-        "t": "<p>En isbit med måtten 10 cm × 5,0 cm × 2,0 cm flyter stilla i vatten.</p><p>En isbit (10 cm × 5,0 cm × 2,0 cm) flyter. Bestäm lyftkraften.</p>",
+        "fraga": "Bestäm lyftkraften.",
+        "t": "<p>En isbit med måtten 10 cm × 5,0 cm × 2,0 cm flyter stilla i vatten.</p><p>Bestäm lyftkraften.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>När föremålet flyter stilla är lyftkraften lika stor som tyngdkraften. Föremålet väger därför lika mycket som det vatten det tränger undan.</p><p>Isbitens mått i meter är \\(0{,}10\\), \\(0{,}050\\) och \\(0{,}020\\).</p>\\[V=0{,}10\\cdot0{,}050\\cdot0{,}020=0{,}000100\\,\\mathrm{m^3}.\\]\\[m=917\\cdot V=0{,}0917\\,\\mathrm{kg}.\\]\\[F_L=mg=0{,}0917\\cdot9{,}82=0{,}900494\\,\\mathrm N.\\]<p><strong>Svar:</strong> \\(0{,}900\\,\\mathrm{N}\\).</p></div>",
         "ledtrad": "<p>Ett flytande föremål har lyftkraft lika med tyngden.</p>",
         "niva": "E",
@@ -170298,7 +170398,7 @@ window.BANK = [
     "niva": "C",
     "typ": "bärgning med kran",
     "poang": "(2/1/0)",
-    "t": "<p>Ett stålblock och en staty lyfts med konstant fart. Bortse från vattenmotståndet.</p><p><strong>a)</strong> Stålblocket har massan 18 ton och densiteten 7850 kg/m³. Det är helt under vatten. Hur stor är kraften från vajern?</p><p><strong>b)</strong> Statyn har massan 70 kg och volymen 30 liter. Den är helt under vatten. Hur stor är kraften från vajern?</p><p><strong>c)</strong> Statyn med massan 70 kg är nu ovanför vattenytan. Hur stor är kraften från vajern?</p>",
+    "t": "<p>Ett stålblock och en staty lyfts med konstant fart. Bortse från vattenmotståndet.</p><p><strong>a)</strong> Stålblocket har massan 18 ton. Det är helt under vatten. Hur stor är kraften från vajern?</p><p><strong>b)</strong> Statyn har massan 70 kg och volymen 30 liter. Den är helt under vatten. Hur stor är kraften från vajern?</p><p><strong>c)</strong> Statyn med massan 70 kg är nu ovanför vattenytan. Hur stor är kraften från vajern?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Föremålet hålls stilla. Kraften från tråden och vattnets lyftkraft balanserar tillsammans tyngdkraften.</p><p>Massan är \\(18\\,\\mathrm{ton}=18000\\,\\mathrm{kg}\\). Volymen fås från stålets densitet.</p>\\[V=\\frac{18000}{7850}\\approx2{,}29299\\,\\mathrm{m^3}.\\]\\[F_g=18000\\cdot9{,}82=176760\\,\\mathrm N.\\]\\[F_L=1000V\\cdot9{,}82\\approx22517{,}2\\,\\mathrm N.\\]\\[F_{\\mathrm{vajer}}=F_g-F_L\\approx154243\\,\\mathrm N.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}5\\cdot10^{5}\\,\\mathrm{N}\\).</p><p><strong>b)</strong></p><p>Vid konstant fart är den sammanlagda kraften noll. Vattnets lyftkraft och vajerns kraft balanserar tyngdkraften. Volymen är 30 liter = 0,030 m³.</p>\\[F_g=70\\cdot9{,}82=687{,}4\\,\\mathrm N.\\]\\[F_L=1000\\cdot0{,}030\\cdot9{,}82=294{,}6\\,\\mathrm N.\\]\\[F_{\\mathrm{vajer}}=687{,}4-294{,}6=392{,}8\\,\\mathrm N.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}9\\cdot10^{2}\\,\\mathrm{N}\\).</p><p><strong>c)</strong></p><p>Ovanför vattenytan balanserar vajerns kraft statyns tyngdkraft.</p>\\[F_{\\mathrm{vajer}}=mg=70\\cdot9{,}82=687{,}4\\,\\mathrm N.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}9\\cdot10^{2}\\,\\mathrm{N}\\).</p></div>",
     "id": "6.470",
     "miniräknare": true,
@@ -170453,7 +170553,7 @@ window.BANK = [
     "niva": "C",
     "typ": "aluminium i olja",
     "poang": "(0/1/0)",
-    "t": "<p>En aluminiumkloss är 2,0 cm lång, 3,0 cm bred och 5,0 cm hög. Den hänger stilla i en kraftmätare, helt under olja. Aluminiumets densitet är 2700 kg/m³ och oljans är 850 kg/m³.</p><p>Vad visar kraftmätaren?</p>",
+    "t": "<p>En aluminiumkloss är 2,0 cm lång, 3,0 cm bred och 5,0 cm hög. Den hänger stilla i en kraftmätare, helt under olja. Oljans densitet är 850 kg/m³.</p><p>Vad visar kraftmätaren?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Klossens volym är</p>\\[V=2{,}0\\cdot3{,}0\\cdot5{,}0=30\\,\\mathrm{cm^3}.\\]\\[V=30\\cdot10^{-6}\\,\\mathrm{m^3}.\\]<p>Föremålet hålls stilla. Kraften från tråden och oljans lyftkraft balanserar tillsammans tyngdkraften.</p>\\[\\begin{aligned}F_g&=2700\\cdot30\\cdot10^{-6}\\cdot9{,}82\\\\ &=0{,}79542\\,\\mathrm N.\\end{aligned}\\]\\[\\begin{aligned}F_L&=850\\cdot30\\cdot10^{-6}\\cdot9{,}82\\\\ &=0{,}25041\\,\\mathrm N.\\end{aligned}\\]\\[\\begin{aligned}F_{\\mathrm{mätare}}&=0{,}79542-0{,}25041\\\\ &=0{,}54501\\,\\mathrm N.\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}545\\,\\mathrm{N}\\).</p></div>",
     "id": "6.473",
     "miniräknare": true,
@@ -170561,7 +170661,7 @@ window.BANK = [
     "niva": "C",
     "typ": "bensinfat som flyter",
     "poang": "(0/1/0)",
-    "t": "<p>Ett slutet fat rymmer 210 liter och är fyllt med bensin med densiteten 750 kg/m³. Det ligger i vatten. Antag att väggarna är tunna, så att fatets yttre volym också är 210 liter.</p><p>Hur stor massa kan det tomma fatet högst ha för att det fyllda fatet ska kunna flyta?</p>",
+    "t": "<p>Ett slutet fat rymmer 210 liter och är fyllt med bensin med densiteten 750 kg/m³. Det ligger i vatten. Anta att väggarna är tunna, så att fatets yttre volym också är 210 liter.</p><p>Hur stor massa kan det tomma fatet högst ha för att det fyllda fatet ska kunna flyta?</p>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>När föremålet flyter stilla är lyftkraften lika stor som tyngdkraften. Föremålet väger därför lika mycket som det vatten det tränger undan.</p><p>Vid gränsen tränger hela fatet undan vatten. Volymen är 0,210 m³.</p>\\[m_{\\mathrm{vatten}}=1000\\cdot0{,}210=210\\,\\mathrm{kg}.\\]\\[m_{\\mathrm{bensin}}=750\\cdot0{,}210=157{,}5\\,\\mathrm{kg}.\\]\\[m_{\\mathrm{fat}}=210-157{,}5=52{,}5\\,\\mathrm{kg}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(52{,}5\\,\\mathrm{kg}\\).</p></div>",
     "id": "6.475",
@@ -170759,7 +170859,7 @@ window.BANK = [
     "typ": "flytdjup",
     "poang": "(0/4/0)",
     "t": "<p>Fyra föremål flyter stilla i vatten.</p><p><strong>a)</strong> En träkub (sida 10,0 cm, densitet 700 kg/m³) flyter i sötvatten. Hur mycket av kubens höjd ligger under ytan?</p><p><strong>b)</strong> Samma träkub flyter i saltvatten. Hur mycket av höjden ligger under ytan?</p><p><strong>c)</strong> En båt med raka, vertikala sidor har arean 20 m × 10 m vid vattenytan. Den lastas med 300 ton kol. Hur mycket längre ned sjunker båten?</p><p><strong>d)</strong> En cylinderformad kloss (höjd 6,0 cm) står vertikalt och flyter med 4,0 cm under ytan. Vilken densitet har klossen?</p>",
-    "kgInstruktion": "Vattnets densitet är 1000 kg/m³. Vattnets densitet är 1030 kg/m³.",
+    "kgInstruktion": "Vattnets densitet är 1000 kg/m³. Saltvattnets densitet är 1030 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>När föremålet flyter stilla är lyftkraften lika stor som tyngdkraften. Föremålet väger därför lika mycket som det vatten det tränger undan.</p><p>Volymandelen under ytan är densitetsförhållandet 700/1000. Kuben har raka, lodräta sidor, så samma andel av höjden ligger under ytan.</p>\\[h=\\frac{700}{1000}\\cdot0{,}100=0{,}0700\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0700\\,\\mathrm{m}\\).</p><p><strong>b)</strong></p><p>När föremålet flyter stilla är lyftkraften lika stor som tyngdkraften. Föremålet väger därför lika mycket som det vatten det tränger undan.</p><p>Volymandelen under ytan är densitetsförhållandet 700/1030. Samma andel av kubens höjd ligger under ytan.</p>\\[h=\\frac{700}{1030}\\cdot0{,}100\\approx0{,}0679612\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0680\\,\\mathrm{m}\\).</p><p><strong>c)</strong></p><p>När föremålet flyter stilla är lyftkraften lika stor som tyngdkraften. Föremålet väger därför lika mycket som det vatten det tränger undan.</p><p>Lasten är 300000 kg. Båten måste tränga undan lika mycket extra vattenmassa.</p>\\[\\Delta V=\\frac{300000}{1000}=300\\,\\mathrm{m^3}.\\]\\[A=20\\cdot10=200\\,\\mathrm{m^2}.\\]\\[\\Delta h=\\frac{\\Delta V}{A}=\\frac{300}{200}=1{,}50\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}50\\,\\mathrm{m}\\).</p><p><strong>d)</strong></p><p>När föremålet flyter stilla är lyftkraften lika stor som tyngdkraften. Föremålet väger därför lika mycket som det vatten det tränger undan.</p><p>Andelen av klossens volym under ytan är samma som höjdandelen \\(4{,}0/6{,}0\\). Klossens densitet är samma andel av vattnets densitet.</p>\\[\\rho=1000\\frac{4{,}0}{6{,}0}\\approx666{,}667\\,\\mathrm{kg/m^3}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(667\\,\\mathrm{kg/m^3}\\).</p></div>",
     "id": "6.480",
     "miniräknare": true,
@@ -170827,7 +170927,7 @@ window.BANK = [
         "poang": "(0/1/0)",
         "traningsniva": 3,
         "arbetsinsats": 2,
-        "kgInstruktion": "Vattnets densitet är 1030 kg/m³."
+        "kgInstruktion": "Saltvattnets densitet är 1030 kg/m³."
       },
       {
         "etikett": "c",
@@ -170902,7 +171002,7 @@ window.BANK = [
     "niva": "C",
     "typ": "andel under ytan",
     "poang": "(2/1/0)",
-    "t": "<p>Tre föremål flyter stilla i olika vätskor.</p><p><strong>a)</strong> Ett isberg (917 kg/m³) flyter i havsvatten. Hur många procent av volymen ligger under ytan?</p><p><strong>b)</strong> En järnbit (7870 kg/m³) flyter i kvicksilver. Hur många procent av volymen ligger ovanför ytan?</p><p><strong>c)</strong> Ett föremål flyter med 14 % av volymen under vattenytan (vattnets densitet är 1000 kg/m³). Det flyttas till etanol. Hur många procent ligger då under ytan?</p>",
+    "t": "<p>Tre föremål flyter stilla i olika vätskor.</p><p><strong>a)</strong> Ett isberg flyter i havsvatten. Hur många procent av volymen ligger under ytan?</p><p><strong>b)</strong> En järnbit flyter i kvicksilver. Hur många procent av volymen ligger ovanför ytan?</p><p><strong>c)</strong> Ett föremål flyter med 14 % av volymen under vattenytan. Det flyttas till etanol. Hur många procent ligger då under ytan?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>När föremålet flyter stilla är lyftkraften lika stor som tyngdkraften. Föremålet väger därför lika mycket som det vatten det tränger undan.</p>\\[\\frac{V_{\\mathrm{under}}}{V}=\\frac{917}{1025}\\approx0{,}894634.\\]<p>Multiplicera med 100 för att få procent.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(89{,}5\\,\\%\\).</p><p><strong>b)</strong></p><p>När föremålet flyter stilla är lyftkraften lika stor som tyngdkraften. Föremålet väger därför lika mycket som det kvicksilver det tränger undan.</p><p>Densitetsförhållandet anger andelen under ytan. Dra den från 1 för att få andelen ovanför.</p>\\[\\left(1-\\frac{7870}{13600}\\right)\\cdot100\\approx42{,}1324\\,\\%.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(42{,}1\\,\\%\\).</p><p><strong>c)</strong></p><p>När föremålet flyter stilla är lyftkraften lika stor som tyngdkraften. Föremålet väger därför lika mycket som det vatten det tränger undan.</p><p>Läget i vatten ger föremålets densitet.</p>\\[\\rho=0{,}14\\cdot1000=140\\,\\mathrm{kg/m^3}.\\]<p>I etanol är andelen under ytan 140/790.</p>\\[\\frac{140}{790}\\cdot100\\approx17{,}7215\\,\\%.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(17{,}7\\,\\%\\).</p></div>",
     "id": "6.482",
     "miniräknare": true,
@@ -171048,7 +171148,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Hur stor är vattnets lyftkraft på isbiten?",
-        "t": "<p>En isbit med massan 0,90 kg hålls helt under vattenytan. Vattnets är 1000 kg/m³.</p><p>Hur stor är vattnets lyftkraft på isbiten?</p>",
+        "t": "<p>En isbit med massan 0,90 kg hålls helt under vattenytan.</p><p>Hur stor är vattnets lyftkraft på isbiten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Lyftkraften är lika stor som tyngdkraften på det undanträngda vattnet.</p>\\[V=\\frac{0{,}90}{917}\\approx0{,}000981461\\,\\mathrm{m^3}.\\]\\[F_L=1000\\cdot V\\cdot9{,}82\\approx9{,}63795\\,\\mathrm N.\\]<p><strong>Svar:</strong> \\(9{,}64\\,\\mathrm{N}\\).</p></div>",
         "ledtrad": "<p>Hela isbiten är under ytan. Lyftkraften beräknas från den undanträngda vattenvolymen.</p>",
         "niva": "E",
@@ -171850,7 +171950,7 @@ window.BANK = [
     "niva": "C",
     "typ": "boll som skjuts upp ur vattnet",
     "poang": "(0/1/0)",
-    "t": "<p>En ihålig boll (1,0 kg, ytterradie 0,10 m) släpps med mittpunkten 2,0 m under vattenytan. Hur högt över ytan kommer bollens mittpunkt? Antag att lyftkraften är konstant tills mittpunkten når ytan. Därefter verkar bara tyngdkraften. Bortse från motstånd.<br></p>",
+    "t": "<p>En ihålig boll (1,0 kg, ytterradie 0,10 m) släpps med mittpunkten 2,0 m under vattenytan. Hur högt över ytan kommer bollens mittpunkt? Anta att lyftkraften är konstant tills mittpunkten når ytan. Därefter verkar bara tyngdkraften. Bortse från motstånd.<br></p>",
     "kgInstruktion": "Densitet: vatten 1 000 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Beräkna lyftkraften på bollens hela volym. Under vattnet är den sammanlagda kraften uppåt lyftkraften minus tyngdkraften.</p>\\[V=\\frac43\\pi\\cdot0{,}10^3\\approx0{,}00418879\\,\\mathrm{m^3}.\\]\\[F_L=1000Vg\\approx41{,}1339\\,\\mathrm N.\\]\\[F_g=1{,}0g=9{,}82\\,\\mathrm N.\\]\\[a=\\frac{F_L-F_g}{1{,}0}\\approx31{,}3139\\,\\mathrm{m/s^2}.\\]<p>Bollen accelererar uppåt under 2,0 m. Därefter omvandlas rörelseenergin till lägesenergi.</p>\\[v^2=2a\\cdot2{,}0.\\]\\[\\begin{aligned}h&=\\frac{v^2}{2g}=\\frac{2a\\cdot2{,}0}{2g}\\\\ &\\approx6{,}37758\\,\\mathrm m.\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}38\\,\\mathrm{m}\\).</p></div>",
     "id": "6.502",
@@ -172016,7 +172116,7 @@ window.BANK = [
     "niva": "C",
     "typ": "ballongvolym för last",
     "poang": "(0/4/0)",
-    "t": "<p>Antag att ballongerna är klotformade.</p><p><strong>a)</strong> Vilken volym behövs för att en heliumballong precis ska kunna bära 180 kg last och ett hölje med massan 10 kg?</p><p><strong>b)</strong> Bestäm volymen för en vätgasballong med samma last och hölje.</p><p><strong>c)</strong> En heliumballong har radien 7,15 m. Hölje och nät väger tillsammans 930 kg. Hur stor last kan den bära?</p><p><strong>d)</strong> En heliumballong ska precis kunna bära 7,70 ton last. Hölje, korg och nät väger tillsammans 196 kg. Vilken radie behövs?</p>",
+    "t": "<p>Anta att ballongerna är klotformade.</p><p><strong>a)</strong> Vilken volym behövs för att en heliumballong precis ska kunna bära 180 kg last och ett hölje med massan 10 kg?</p><p><strong>b)</strong> Bestäm volymen för en vätgasballong med samma last och hölje.</p><p><strong>c)</strong> En heliumballong har radien 7,15 m. Hölje och nät väger tillsammans 930 kg. Hur stor last kan den bära?</p><p><strong>d)</strong> En heliumballong ska precis kunna bära 7,70 ton last. Hölje, korg och nät väger tillsammans 196 kg. Vilken radie behövs?</p>",
     "kgInstruktion": "Densiteter: luft 1,29 kg/m³, helium 0,179 kg/m³ och vätgas 0,090 kg/m³.",
     "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p>Ballongen måste bära både lasten och höljet. Gasens egen massa minskar lyftförmågan.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[(\\rho_\\text{luft}-\\rho_\\text{gas})V=180+10=190\\,\\mathrm{kg}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[V=\\frac{190}{1{,}29-0{,}179}\\,\\mathrm{m^3}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> cirka 171 m³.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p>Ballongen måste bära både lasten och höljet. Gasens egen massa minskar lyftförmågan.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[(\\rho_\\text{luft}-\\rho_\\text{gas})V=180+10=190\\,\\mathrm{kg}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[V=\\frac{190}{1{,}29-0{,}090}\\,\\mathrm{m^3}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> cirka 158 m³.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p>Beräkna först den klotformade ballongens volym.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}=\\frac{4\\pi\\cdot7{,}15^3}{3}\\approx1531\\,\\mathrm{m^3}\\]</div></div><div class=\"facit-stycke\"><p>Skillnaden mellan undanträngd luftmassa och heliummassa ger bärförmågan. Dra sedan bort höljet och nätet.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{aligned}m_\\text{last}&=(1{,}29-0{,}179)\\frac{4\\pi\\cdot7{,}15^3}{3}-930\\\\ &\\approx771\\,\\mathrm{kg}\\end{aligned}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> cirka 771 kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p>Last och ballongens utrustning väger tillsammans</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[m=7700+196=7896\\,\\mathrm{kg}\\]</div></div><div class=\"facit-stycke\"><p>En kubikmeter helium ger en bärförmåga på 1,29 − 0,179 = 1,111 kg.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[V=\\frac{7896}{1{,}111}\\approx7107\\,\\mathrm{m^3}\\]</div></div><div class=\"facit-stycke\"><p>En klotformad ballong har \\(V=4\\pi r^3/3\\). Lös ut radien:</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[r=\\sqrt[3]{\\frac{3V}{4\\pi}}\\approx11{,}9\\,\\mathrm m\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> cirka 11,9 m.</p></div></div></div>",
     "id": "6.506",
@@ -172061,12 +172161,12 @@ window.BANK = [
       "m"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Antag att ballongerna är klotformade.</p>",
+    "spelIntro": "<p>Anta att ballongerna är klotformade.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "En heliumballong ska precis kunna bära 180 kg last och ett hölje med massan 10 kg. Vilken volym behövs?",
-        "t": "<p>Antag att ballongerna är klotformade.</p><p>En heliumballong ska precis kunna bära 180 kg last och ett hölje med massan 10 kg. Vilken volym behövs?</p>",
+        "t": "<p>Anta att ballongerna är klotformade.</p><p>En heliumballong ska precis kunna bära 180 kg last och ett hölje med massan 10 kg. Vilken volym behövs?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p>Ballongen måste bära både lasten och höljet. Gasens egen massa minskar lyftförmågan.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[(\\rho_\\text{luft}-\\rho_\\text{gas})V=180+10=190\\,\\mathrm{kg}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[V=\\frac{190}{1{,}29-0{,}179}\\,\\mathrm{m^3}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> cirka 171 m³.</p></div>",
         "ledtrad": "<p>Skillnaden mellan luftens och gasens densitet avgör hur mycket varje kubikmeter kan bära.</p>",
         "niva": "C",
@@ -172078,7 +172178,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "En vätgasballong ska precis kunna bära 180 kg last och ett hölje med massan 10 kg. Vilken volym behövs?",
-        "t": "<p>Antag att ballongerna är klotformade.</p><p>En vätgasballong ska precis kunna bära 180 kg last och ett hölje med massan 10 kg. Vilken volym behövs?</p>",
+        "t": "<p>Anta att ballongerna är klotformade.</p><p>En vätgasballong ska precis kunna bära 180 kg last och ett hölje med massan 10 kg. Vilken volym behövs?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p>Ballongen måste bära både lasten och höljet. Gasens egen massa minskar lyftförmågan.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[(\\rho_\\text{luft}-\\rho_\\text{gas})V=180+10=190\\,\\mathrm{kg}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[V=\\frac{190}{1{,}29-0{,}090}\\,\\mathrm{m^3}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> cirka 158 m³.</p></div>",
         "ledtrad": "<p>Skillnaden mellan luftens och gasens densitet avgör hur mycket varje kubikmeter kan bära.</p>",
         "niva": "C",
@@ -172090,7 +172190,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "En klotformad heliumballong har radien 7,15 m. Hölje och nät väger tillsammans 930 kg. Hur stor last kan den bära?",
-        "t": "<p>Antag att ballongerna är klotformade.</p><p>En klotformad heliumballong har radien 7,15 m. Hölje och nät väger tillsammans 930 kg. Hur stor last kan den bära?</p>",
+        "t": "<p>Anta att ballongerna är klotformade.</p><p>En klotformad heliumballong har radien 7,15 m. Hölje och nät väger tillsammans 930 kg. Hur stor last kan den bära?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p>Beräkna först den klotformade ballongens volym.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}=\\frac{4\\pi\\cdot7{,}15^3}{3}\\approx1531\\,\\mathrm{m^3}\\]</div></div><div class=\"facit-stycke\"><p>Skillnaden mellan undanträngd luftmassa och heliummassa ger bärförmågan. Dra sedan bort höljet och nätet.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{aligned}m_\\text{last}&=(1{,}29-0{,}179)\\frac{4\\pi\\cdot7{,}15^3}{3}-930\\\\ &\\approx771\\,\\mathrm{kg}\\end{aligned}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> cirka 771 kg.</p></div>",
         "ledtrad": "<p>Skillnaden mellan luftens och gasens densitet avgör hur mycket varje kubikmeter kan bära.</p>",
         "niva": "C",
@@ -172102,7 +172202,7 @@ window.BANK = [
       {
         "etikett": "d",
         "fraga": "En klotformad heliumballong ska precis kunna bära 7,70 ton last. Hölje, korg och nät väger tillsammans 196 kg. Vilken radie behövs?",
-        "t": "<p>Antag att ballongerna är klotformade.</p><p>En klotformad heliumballong ska precis kunna bära 7,70 ton last. Hölje, korg och nät väger tillsammans 196 kg. Vilken radie behövs?</p>",
+        "t": "<p>Anta att ballongerna är klotformade.</p><p>En klotformad heliumballong ska precis kunna bära 7,70 ton last. Hölje, korg och nät väger tillsammans 196 kg. Vilken radie behövs?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p>Last och ballongens utrustning väger tillsammans</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[m=7700+196=7896\\,\\mathrm{kg}\\]</div></div><div class=\"facit-stycke\"><p>En kubikmeter helium ger en bärförmåga på 1,29 − 0,179 = 1,111 kg.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[V=\\frac{7896}{1{,}111}\\approx7107\\,\\mathrm{m^3}\\]</div></div><div class=\"facit-stycke\"><p>En klotformad ballong har \\(V=4\\pi r^3/3\\). Lös ut radien:</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[r=\\sqrt[3]{\\frac{3V}{4\\pi}}\\approx11{,}9\\,\\mathrm m\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> cirka 11,9 m.</p></div>",
         "ledtrad": "<p>Bestäm volymen som kan bära lasten och utrustningen. Vilket samband kopplar ihop ett klots volym och radie?</p>",
         "niva": "C",
@@ -172131,7 +172231,7 @@ window.BANK = [
     "typ": "ballongers acceleration",
     "poang": "(0/3/0)",
     "t": "<p>Bortse från luftmotståndet.</p><p><strong>a)</strong> En heliumballong (0,12 m³) har totalmassan 0,12 kg. Bestäm accelerationen när den släpps.</p><p><strong>b)</strong> Varmluft (0,93 kg/m³) omges av kall luft. Bestäm accelerationen om bara varmluftens massa räknas.</p><p><strong>c)</strong> En liten kula (radie 0,500 mm) i vatten accelererar uppåt med 0,225 m/s². Bestäm kulans massa.</p>",
-    "kgInstruktion": "Densitet: luft 1,29 kg/m³. Luftens densitet är 1,29 kg/m³. Vattnets densitet är 1 000 kg/m³.",
+    "kgInstruktion": "Luftens densitet är 1,29 kg/m³. Vattnets densitet är 1 000 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Ballongens totalmassa är given, inklusive gasen. Lyftkraften verkar uppåt och tyngdkraften nedåt.</p>\\[F_L=1{,}29\\cdot0{,}12\\cdot9{,}82=1{,}520184\\,\\mathrm N.\\]\\[F_g=0{,}12\\cdot9{,}82=1{,}1784\\,\\mathrm N.\\]\\[a=\\frac{1{,}520184-1{,}1784}{0{,}12}=2{,}8478\\,\\mathrm{m/s^2}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}85\\,\\mathrm{m/s^2}\\).</p><p><strong>b)</strong></p><p>Låt varmluftens volym vara \\(V\\). Massan är \\(0{,}93V\\). Lyftkraften bestäms av den kalla luftens densitet.</p>\\[F_L=1{,}29Vg,\\qquad F_g=0{,}93Vg.\\]<p>Dividera skillnaden mellan krafterna med varmluftens massa.</p>\\[\\begin{aligned}a&=\\frac{(1{,}29-0{,}93)Vg}{0{,}93V}\\\\ &=\\frac{0{,}36\\cdot9{,}82}{0{,}93}\\\\ &\\approx3{,}80129\\,\\mathrm{m/s^2}.\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}80\\,\\mathrm{m/s^2}\\).</p><p><strong>c)</strong></p><p>Radien är \\(0{,}500\\,\\mathrm{mm}=0{,}000500\\,\\mathrm m\\). Beräkna först kulans volym och lyftkraft.</p>\\[\\begin{aligned}V&=\\frac43\\pi\\cdot0{,}000500^3\\\\ &\\approx5{,}23599\\cdot10^{-10}\\,\\mathrm{m^3}.\\end{aligned}\\]\\[F_L=1000V\\cdot9{,}82\\approx5{,}14174\\cdot10^{-6}\\,\\mathrm N.\\]<p>Newtons andra lag ger \\(F_L-mg=ma\\). Lös ut massan:</p>\\[\\begin{aligned}m&=\\frac{F_L}{g+a}\\\\ &=\\frac{F_L}{9{,}82+0{,}225}\\\\ &\\approx5{,}11871\\cdot10^{-7}\\,\\mathrm{kg}.\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}12\\cdot10^{-7}\\,\\mathrm{kg}\\).</p></div>",
     "id": "6.507",
     "miniräknare": true,
@@ -172182,7 +172282,7 @@ window.BANK = [
         "poang": "(0/1/0)",
         "traningsniva": 3,
         "arbetsinsats": 2,
-        "kgInstruktion": "Densitet: luft 1,29 kg/m³."
+        "kgInstruktion": "Luftens densitet är 1,29 kg/m³."
       },
       {
         "etikett": "b",
@@ -172194,7 +172294,7 @@ window.BANK = [
         "poang": "(0/1/0)",
         "traningsniva": 3,
         "arbetsinsats": 2,
-        "kgInstruktion": "Densitet: luft 1,29 kg/m³. Luftens densitet är 1,29 kg/m³."
+        "kgInstruktion": "Luftens densitet är 1,29 kg/m³."
       },
       {
         "etikett": "c",
@@ -172381,7 +172481,7 @@ window.BANK = [
     "niva": "C",
     "typ": "helium- och vätgasballong",
     "poang": "(0/1/0)",
-    "t": "<p>Två ballonger har volymen 35 liter vardera. Varje hölje har massan 3,0 g. Den ena ballongen fylls med helium och den andra med vätgas och släpps samtidigt från stillastående på samma höjd. Hur stor är skillnaden i deras höjd efter 1,0 s? Bortse från luftmotståndet.</p> Svara i m.",
+    "t": "<p>Två ballonger har volymen 35 liter vardera. Varje hölje har massan 3,0 g. Den ena ballongen fylls med helium och den andra med vätgas och släpps samtidigt från stillastående på samma höjd. Hur stor är skillnaden i deras höjd efter 1,0 s? Bortse från luftmotståndet.</p>",
     "kgInstruktion": "Densitet: luft 1,29 kg/m³, helium 0,179 kg/m³, vätgas 0,090 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Gasens massa måste räknas med. Båda ballongernas volym är \\(35\\,\\mathrm{liter}=0{,}035\\,\\mathrm{m^3}\\).</p>\\[F_L=1{,}29\\cdot0{,}035\\cdot9{,}82=0{,}443373\\,\\mathrm N.\\]\\[\\begin{aligned}m_{\\mathrm{He}}&=0{,}0030+0{,}179\\cdot0{,}035\\\\ &=0{,}009265\\,\\mathrm{kg}.\\end{aligned}\\]\\[\\begin{aligned}m_{\\mathrm{H}}&=0{,}0030+0{,}090\\cdot0{,}035\\\\ &=0{,}006150\\,\\mathrm{kg}.\\end{aligned}\\]<p>För varje ballong är \\(a=F_L/m-g\\). Den lättare vätgasballongen får större acceleration.</p>\\[a_{\\mathrm{He}}\\approx38{,}0346\\,\\mathrm{m/s^2}.\\]\\[a_{\\mathrm H}\\approx62{,}2732\\,\\mathrm{m/s^2}.\\]<p>Båda börjar från vila, så \\(s=at^2/2\\). Höjdskillnaden blir:</p>\\[\\Delta h=\\frac{(a_{\\mathrm H}-a_{\\mathrm{He}})\\cdot1{,}0^2}{2}\\approx12{,}1193\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(12{,}1\\,\\mathrm{m}\\).</p></div>",
     "id": "6.511",
@@ -172490,7 +172590,7 @@ window.BANK = [
     "niva": "E",
     "typ": "celsius till kelvin",
     "poang": "(1/0/0)",
-    "t": "<p>En gas har temperaturen 27 °C.</p><p>Bestäm temperaturen.</p>",
+    "t": "<p>En gas har temperaturen 27 °C.</p><p>Bestäm temperaturen i kelvin.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Kelvintemperaturen fås genom att addera 273,15.</p>\\[T=27+273{,}15=300{,}15\\ \\mathrm K\\].<p class=\"facit-svar\"><strong>Svar:</strong> 300,15 K.</p><p>Det exakta sambandet är \\(T=t+273{,}15\\).</p><p>Du kan också använda approximationen \\(T\\approx t+273\\) i den här uppgiften.</p><p>Små skillnader i det avrundade svaret kan då uppstå.</p></div>",
     "familj": "Kelvin, tryck- och volymenheter",
     "formaga": [
@@ -173324,7 +173424,7 @@ window.BANK = [
     "niva": "C",
     "typ": "syltburk med undertryck",
     "poang": "(0/1/0)",
-    "t": "<p>En lufttät syltburk kyls utan att luftens volym ändras. Luften under locket på en syltburk hade 101,3 kPa vid 85 °C. Vid öppningen är temperaturen 22 °C och lufttrycket 101,3 kPa. Hur stor uppåtriktad kraft behövs för att övervinna tryckskillnaden på locket (diameter 8,0 cm)?<br></p>",
+    "t": "<p>En lufttät syltburk kyls utan att luftens volym ändras. Luften under locket hade 101,3 kPa vid 85 °C. Vid öppningen är temperaturen 22 °C och lufttrycket 101,3 kPa. Hur stor uppåtriktad kraft behövs för att övervinna tryckskillnaden på locket (diameter 8,0 cm)?<br></p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Temperaturerna i kelvin är \\(T_1=85+273{,}15=358{,}15\\,\\mathrm K\\), \\(T_2=22+273{,}15=295{,}15\\,\\mathrm K\\).</p><p>Gasmängden och volymen är oförändrade. Då är trycket proportionellt mot temperaturen i kelvin: \\(p_2=p_1T_2/T_1\\).</p>\\[p_{\\mathrm{in}}=101300\\cdot\\frac{295{,}15}{358{,}15}\\,\\mathrm{Pa}\\]<p>Lockets radie är 0,040 m. Tryckskillnaden håller locket nedåt.</p>\\[F=(101300-p_{\\mathrm{in}})\\pi\\cdot0{,}040^2\\,\\mathrm N\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(89{,}6\\,\\mathrm{N}\\).</p></div>",
     "id": "6.528",
     "miniräknare": true,
@@ -173662,7 +173762,7 @@ window.BANK = [
     "niva": "C",
     "typ": "syrgastub på sjukhus",
     "poang": "(1/1/0)",
-    "t": "<p>En syrgasflaska rymmer 10,0 liter. Gasens absoluta tryck är 20,0 MPa. Patienten använder 6,0 liter syrgas per minut, mätt vid 101,3 kPa. Temperaturen är konstant. Kan flaskan användas tills trycket har sjunkit till 101,3 kPa.</p><ol type=\"a\"><li>Vilken volym skulle all gas i flaskan ha vid 101,3 kPa och samma temperatur?</li><li>Hur länge räcker syrgasen?</li></ol>",
+    "t": "<p>En syrgasflaska rymmer 10,0 liter. Gasens absoluta tryck är 20,0 MPa. Patienten använder 6,0 liter syrgas per minut, mätt vid 101,3 kPa. Temperaturen är konstant. Flaskan kan användas tills trycket har sjunkit till 101,3 kPa.</p><ol type=\"a\"><li>Vilken volym skulle all gas i flaskan ha vid 101,3 kPa och samma temperatur?</li><li>Hur länge räcker syrgasen?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Omvandla 20,0 MPa till 20000000 Pa och 10,0 liter till 0,0100 m³. Vid konstant temperatur gäller \\(p_1V_1=p_2V_2\\).</p>\\[V_2=\\frac{20000000\\cdot0{,}0100}{101300}\\approx1{,}97433\\,\\mathrm{m^3}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}97\\,\\mathrm{m^3}\\).</p><p><strong>b)</strong></p><p>Beräkna först hur stor volym hela gasmängden motsvarar vid 101,3 kPa.</p>\\[V_{\\mathrm{hela}}=\\frac{20000000\\cdot10{,}0}{101300}\\approx1974{,}33\\,\\mathrm{liter}.\\]<p>När flasktrycket är 101,3 kPa finns fortfarande 10,0 liter gas kvar i flaskan. Den gasen kan inte pressas ut av tryckskillnaden.</p>\\[V_{\\mathrm{användbar}}=V_{\\mathrm{hela}}-10{,}0\\approx1964{,}33\\,\\mathrm{liter}.\\]<p>En timme är 60 minuter. Tiden blir</p>\\[t=\\frac{V_{\\mathrm{användbar}}}{6{,}0\\cdot60}\\approx5{,}45648\\,\\mathrm h.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}46\\,\\mathrm{h}\\).</p></div>",
     "id": "6.535",
     "miniräknare": true,
@@ -173696,7 +173796,7 @@ window.BANK = [
       "h"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En syrgasflaska rymmer 10,0 liter. Gasens absoluta tryck är 20,0 MPa. Patienten använder 6,0 liter syrgas per minut, mätt vid 101,3 kPa. Temperaturen är konstant. Kan flaskan användas tills trycket har sjunkit till 101,3 kPa.</p>",
+    "spelIntro": "<p>En syrgasflaska rymmer 10,0 liter. Gasens absoluta tryck är 20,0 MPa. Patienten använder 6,0 liter syrgas per minut, mätt vid 101,3 kPa. Temperaturen är konstant. Flaskan kan användas tills trycket har sjunkit till 101,3 kPa.</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -173712,7 +173812,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Hur länge räcker syrgasen?",
-        "t": "<p>En syrgasflaska rymmer 10,0 liter. Gasens absoluta tryck är 20,0 MPa. Patienten använder 6,0 liter syrgas per minut, mätt vid 101,3 kPa. Temperaturen är konstant. Kan flaskan användas tills trycket har sjunkit till 101,3 kPa.</p><p>Hur länge räcker syrgasen?</p>",
+        "t": "<p>En syrgasflaska rymmer 10,0 liter. Gasens absoluta tryck är 20,0 MPa. Patienten använder 6,0 liter syrgas per minut, mätt vid 101,3 kPa. Temperaturen är konstant. Flaskan kan användas tills trycket har sjunkit till 101,3 kPa.</p><p>Hur länge räcker syrgasen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Beräkna först hur stor volym hela gasmängden motsvarar vid 101,3 kPa.</p>\\[V_{\\mathrm{hela}}=\\frac{20000000\\cdot10{,}0}{101300}\\approx1974{,}33\\,\\mathrm{liter}.\\]<p>När flasktrycket är 101,3 kPa finns fortfarande 10,0 liter gas kvar i flaskan. Den gasen kan inte pressas ut av tryckskillnaden.</p>\\[V_{\\mathrm{användbar}}=V_{\\mathrm{hela}}-10{,}0\\approx1964{,}33\\,\\mathrm{liter}.\\]<p>En timme är 60 minuter. Tiden blir</p>\\[t=\\frac{V_{\\mathrm{användbar}}}{6{,}0\\cdot60}\\approx5{,}45648\\,\\mathrm h.\\]<p><strong>Svar:</strong> \\(5{,}46\\,\\mathrm{h}\\).</p></div>",
         "ledtrad": "<p>Dra bort gasen som blir kvar i flaskan vid sluttrycket. Dividera sedan den användbara volymen med förbrukningen.</p>",
         "niva": "C",
@@ -173737,7 +173837,7 @@ window.BANK = [
     "niva": "C",
     "typ": "dykare som inte andas ut",
     "poang": "(0/1/0)",
-    "t": "<p>En dykare stiger från 7,50 m djup till ytan utan att andas ut. Lufttrycket vid ytan är 101 kPa. Antag att temperaturen är konstant, att gasmängden inte ändras och att lungluftens tryck är lika med vattnets tryck.</p><p>Hur många procent ökar lungluftens volym?</p>",
+    "t": "<p>En dykare stiger från 7,50 m djup till ytan utan att andas ut. Lufttrycket vid ytan är 101 kPa. Anta att temperaturen är konstant, att gasmängden inte ändras och att lungluftens tryck är lika med vattnets tryck.</p><p>Hur många procent ökar lungluftens volym?</p>",
     "kgInstruktion": "Vattnets densitet är 1030 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Trycket på djupet är</p>\\[\\begin{gathered}p_1=101000+1030\\cdot9{,}82\\cdot7{,}50\\\\=176859{,}5\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Temperaturen och gasmängden är oförändrade. Då gäller \\(p_1V_1=p_2V_2\\).</p>\\[\\frac{V_2}{V_1}=\\frac{176859{,}5}{101000}.\\]<p>Ökningen i procent räknas relativt startvolymen.</p>\\[\\left(\\frac{176859{,}5}{101000}-1\\right)\\cdot100\\approx75{,}1084\\,\\%.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(75{,}1\\,\\%\\).</p></div>",
     "id": "6.536",
@@ -173767,7 +173867,7 @@ window.BANK = [
     "niva": "C",
     "typ": "dykflaskans räckvidd",
     "poang": "(0/2/0)",
-    "t": "<p>En dykflaska rymmer 10,0 liter och har starttrycket 10,0 MPa absolut. Dykaren använder 0,500 liter luft per sekund, mätt vid trycket på det aktuella djupet. Temperaturen är konstant. Kan flaskan användas tills trycket i flaskan är lika med vattnets tryck. Lufttrycket vid ytan är 101,3 kPa.</p><ol type=\"a\"><li>Hur länge räcker luften på 2,0 m djup?</li><li>Hur länge räcker luften på 20 m djup?</li></ol>",
+    "t": "<p>En dykflaska rymmer 10,0 liter och har starttrycket 10,0 MPa absolut. Dykaren använder 0,500 liter luft per sekund, mätt vid trycket på det aktuella djupet. Temperaturen är konstant. Flaskan kan användas tills trycket i flaskan är lika med vattnets tryck. Lufttrycket vid ytan är 101,3 kPa.</p><ol type=\"a\"><li>Hur länge räcker luften på 2,0 m djup?</li><li>Hur länge räcker luften på 20 m djup?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Räkna först ut det absoluta trycket på djupet.</p>\\[\\begin{gathered}p=101300+1000\\cdot9{,}82\\cdot2\\\\=120940\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Vid konstant temperatur motsvarar den gas som kan lämna flaskan volymen</p>\\[V=\\left(\\frac{10000000}{120940}-1\\right)\\cdot10{,}0\\,\\mathrm{liter}.\\]<p>Minustecknet tar bort de 10,0 liter som blir kvar vid sluttrycket. Dividera med 0,500 liter per sekund och därefter med 60 för tiden i minuter.</p>\\[t=\\frac V{0{,}500\\cdot60}\\,\\mathrm{min}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(27{,}2\\,\\mathrm{min}\\).</p><p><strong>b)</strong></p><p>Räkna först ut det absoluta trycket på djupet.</p>\\[\\begin{gathered}p=101300+1000\\cdot9{,}82\\cdot20\\\\=297700\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Vid konstant temperatur motsvarar den gas som kan lämna flaskan volymen</p>\\[V=\\left(\\frac{10000000}{297700}-1\\right)\\cdot10{,}0\\,\\mathrm{liter}.\\]<p>Minustecknet tar bort de 10,0 liter som blir kvar vid sluttrycket. Dividera med 0,500 liter per sekund och därefter med 60 för tiden i minuter.</p>\\[t=\\frac V{0{,}500\\cdot60}\\,\\mathrm{min}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(10{,}9\\,\\mathrm{min}\\).</p></div>",
     "id": "6.537",
     "miniräknare": true,
@@ -173801,12 +173901,12 @@ window.BANK = [
       "min"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En dykflaska rymmer 10,0 liter och har starttrycket 10,0 MPa absolut. Dykaren använder 0,500 liter luft per sekund, mätt vid trycket på det aktuella djupet. Temperaturen är konstant. Kan flaskan användas tills trycket i flaskan är lika med vattnets tryck. Lufttrycket vid ytan är 101,3 kPa.</p>",
+    "spelIntro": "<p>En dykflaska rymmer 10,0 liter och har starttrycket 10,0 MPa absolut. Dykaren använder 0,500 liter luft per sekund, mätt vid trycket på det aktuella djupet. Temperaturen är konstant. Flaskan kan användas tills trycket i flaskan är lika med vattnets tryck. Lufttrycket vid ytan är 101,3 kPa.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur länge räcker luften på 2,0 m djup?",
-        "t": "<p>En dykflaska rymmer 10,0 liter och har starttrycket 10,0 MPa absolut. Dykaren använder 0,500 liter luft per sekund, mätt vid trycket på det aktuella djupet. Temperaturen är konstant. Kan flaskan användas tills trycket i flaskan är lika med vattnets tryck. Lufttrycket vid ytan är 101,3 kPa.</p><p>Hur länge räcker luften på 2,0 m djup?</p>",
+        "t": "<p>En dykflaska rymmer 10,0 liter och har starttrycket 10,0 MPa absolut. Dykaren använder 0,500 liter luft per sekund, mätt vid trycket på det aktuella djupet. Temperaturen är konstant. Flaskan kan användas tills trycket i flaskan är lika med vattnets tryck. Lufttrycket vid ytan är 101,3 kPa.</p><p>Hur länge räcker luften på 2,0 m djup?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna först ut det absoluta trycket på djupet.</p>\\[\\begin{gathered}p=101300+1000\\cdot9{,}82\\cdot2\\\\=120940\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Vid konstant temperatur motsvarar den gas som kan lämna flaskan volymen</p>\\[V=\\left(\\frac{10000000}{120940}-1\\right)\\cdot10{,}0\\,\\mathrm{liter}.\\]<p>Minustecknet tar bort de 10,0 liter som blir kvar vid sluttrycket. Dividera med 0,500 liter per sekund och därefter med 60 för tiden i minuter.</p>\\[t=\\frac V{0{,}500\\cdot60}\\,\\mathrm{min}.\\]<p><strong>Svar:</strong> \\(27{,}2\\,\\mathrm{min}\\).</p></div>",
         "ledtrad": "<p>Beräkna trycket på 2,0 m djup. Räkna sedan bort gasen som blir kvar vid samma tryck.</p>",
         "niva": "C",
@@ -173818,7 +173918,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Hur länge räcker luften på 20 m djup?",
-        "t": "<p>En dykflaska rymmer 10,0 liter och har starttrycket 10,0 MPa absolut. Dykaren använder 0,500 liter luft per sekund, mätt vid trycket på det aktuella djupet. Temperaturen är konstant. Kan flaskan användas tills trycket i flaskan är lika med vattnets tryck. Lufttrycket vid ytan är 101,3 kPa.</p><p>Hur länge räcker luften på 20 m djup?</p>",
+        "t": "<p>En dykflaska rymmer 10,0 liter och har starttrycket 10,0 MPa absolut. Dykaren använder 0,500 liter luft per sekund, mätt vid trycket på det aktuella djupet. Temperaturen är konstant. Flaskan kan användas tills trycket i flaskan är lika med vattnets tryck. Lufttrycket vid ytan är 101,3 kPa.</p><p>Hur länge räcker luften på 20 m djup?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna först ut det absoluta trycket på djupet.</p>\\[\\begin{gathered}p=101300+1000\\cdot9{,}82\\cdot20\\\\=297700\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Vid konstant temperatur motsvarar den gas som kan lämna flaskan volymen</p>\\[V=\\left(\\frac{10000000}{297700}-1\\right)\\cdot10{,}0\\,\\mathrm{liter}.\\]<p>Minustecknet tar bort de 10,0 liter som blir kvar vid sluttrycket. Dividera med 0,500 liter per sekund och därefter med 60 för tiden i minuter.</p>\\[t=\\frac V{0{,}500\\cdot60}\\,\\mathrm{min}.\\]<p><strong>Svar:</strong> \\(10{,}9\\,\\mathrm{min}\\).</p></div>",
         "ledtrad": "<p>Beräkna trycket på 20 m djup. Räkna sedan bort gasen som blir kvar vid samma tryck.</p>",
         "niva": "C",
@@ -173845,7 +173945,7 @@ window.BANK = [
     "niva": "C",
     "typ": "luftbubblor och lungor vid uppstigning",
     "poang": "(0/3/0)",
-    "t": "<p>Temperaturen och gasmängden är konstanta. Gasens tryck är lika med vattnets tryck.</p><ol type=\"a\"><li>En dykare har 5,5 liter lungluft på 9,0 m djup. Lufttrycket vid ytan är 101,3 kPa. Vilken volym skulle luften ha vid ytan enligt gaslagen?</li><li>En gasbubbla stiger från 4,5 m djup till ytan. Lufttrycket vid ytan är 100 kPa. Hur många procent ökar volymen?</li><li>En klotformad boll med radien 0,12 m förs från ytan till 15 m djup. Lufttrycket vid ytan är 101 kPa. Antag att bollen kan pressas ihop fritt. Vilken volym får den enligt gaslagen?</li></ol>",
+    "t": "<p>Temperaturen och gasmängden är konstanta. Gasens tryck är lika med vattnets tryck.</p><ol type=\"a\"><li>En dykare har 5,5 liter lungluft på 9,0 m djup. Lufttrycket vid ytan är 101,3 kPa. Vilken volym skulle luften ha vid ytan enligt gaslagen?</li><li>En gasbubbla stiger från 4,5 m djup till ytan. Lufttrycket vid ytan är 100 kPa. Hur många procent ökar volymen?</li><li>En klotformad boll med radien 0,12 m förs från ytan till 15 m djup. Lufttrycket vid ytan är 101 kPa. Anta att bollen kan pressas ihop fritt. Vilken volym får den enligt gaslagen?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Trycket på djupet är</p>\\[\\begin{gathered}p_1=101300+1000\\cdot9{,}82\\cdot9{,}0\\\\=189680\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Temperaturen och gasmängden är oförändrade. Då gäller \\(p_1V_1=p_2V_2\\).</p>\\[V_2=5{,}5\\cdot\\frac{189680}{101300}\\,\\mathrm{liter}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(10{,}3\\,\\mathrm{l}\\).</p><p><strong>b)</strong></p><p>Trycket på djupet är</p>\\[\\begin{gathered}p_1=100000+1000\\cdot9{,}82\\cdot4{,}5\\\\=144190\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Temperaturen och gasmängden är oförändrade. Då gäller \\(p_1V_1=p_2V_2\\).</p>\\[\\frac{V_2}{V_1}=\\frac{144190}{100000}=1{,}4419.\\]\\[\\mathrm{ökning}=(1{,}4419-1)\\cdot100=44{,}19\\,\\%.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(44{,}2\\,\\%\\).</p><p><strong>c)</strong></p><p>Volymen vid ytan räknas med klotets radie.</p>\\[V_1=\\frac{4\\pi r^3}{3}=\\frac{4\\pi\\cdot0{,}12^3}{3}\\,\\mathrm{m^3}.\\]<p>En m³ är 1000 liter. Trycket på djupet är</p>\\[\\begin{gathered}p_2=101000+1000\\cdot9{,}82\\cdot15\\\\=248300\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Temperaturen och gasmängden är oförändrade. Då gäller \\(p_1V_1=p_2V_2\\).</p>\\[V_2=V_1\\cdot1000\\cdot\\frac{101000}{248300}\\,\\mathrm{liter}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}94\\,\\mathrm{l}\\).</p></div>",
     "id": "6.538",
     "miniräknare": true,
@@ -173909,8 +174009,8 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En klotformad boll med radien 0,12 m förs från ytan till 15 m djup. Lufttrycket vid ytan är 101 kPa. Antag att bollen kan pressas ihop fritt. Vilken volym får den enligt gaslagen?",
-        "t": "<p>Temperaturen och gasmängden är konstanta. Gasens tryck är lika med vattnets tryck.</p><p>En klotformad boll med radien 0,12 m förs från ytan till 15 m djup. Lufttrycket vid ytan är 101 kPa. Antag att bollen kan pressas ihop fritt. Vilken volym får den enligt gaslagen?</p>",
+        "fraga": "En klotformad boll med radien 0,12 m förs från ytan till 15 m djup. Lufttrycket vid ytan är 101 kPa. Anta att bollen kan pressas ihop fritt. Vilken volym får den enligt gaslagen?",
+        "t": "<p>Temperaturen och gasmängden är konstanta. Gasens tryck är lika med vattnets tryck.</p><p>En klotformad boll med radien 0,12 m förs från ytan till 15 m djup. Lufttrycket vid ytan är 101 kPa. Anta att bollen kan pressas ihop fritt. Vilken volym får den enligt gaslagen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Volymen vid ytan räknas med klotets radie.</p>\\[V_1=\\frac{4\\pi r^3}{3}=\\frac{4\\pi\\cdot0{,}12^3}{3}\\,\\mathrm{m^3}.\\]<p>En m³ är 1000 liter. Trycket på djupet är</p>\\[\\begin{gathered}p_2=101000+1000\\cdot9{,}82\\cdot15\\\\=248300\\,\\mathrm{Pa}.\\end{gathered}\\]<p>Temperaturen och gasmängden är oförändrade. Då gäller \\(p_1V_1=p_2V_2\\).</p>\\[V_2=V_1\\cdot1000\\cdot\\frac{101000}{248300}\\,\\mathrm{liter}.\\]<p><strong>Svar:</strong> \\(2{,}94\\,\\mathrm{l}\\).</p></div>",
         "ledtrad": "<p>Beräkna bollens volym vid ytan och trycket på djupet.</p>",
         "niva": "C",
@@ -174055,7 +174155,13 @@ window.BANK = [
     "arbetsinsats": 3,
     "spel": true,
     "rättSvar273": 2.81002325394916,
-    "svarVardesiffror": 3
+    "svarVardesiffror": 3,
+    "svarTabell": {
+      "0": [
+        2.810017433778267,
+        2.8100228583813958
+      ]
+    }
   },
   {
     "kap": 6,
@@ -174190,7 +174296,13 @@ window.BANK = [
     "svarVardesiffror": [
       3,
       3
-    ]
+    ],
+    "svarTabell": {
+      "0": [
+        0.7183579499999999,
+        0.7187469525
+      ]
+    }
   },
   {
     "kap": 6,
@@ -174286,7 +174398,13 @@ window.BANK = [
       3,
       3,
       3
-    ]
+    ],
+    "svarTabell": {
+      "1": [
+        19.90954590325765,
+        19.92032724580454
+      ]
+    }
   },
   {
     "kap": 6,
@@ -174382,7 +174500,21 @@ window.BANK = [
       3,
       3,
       3
-    ]
+    ],
+    "svarTabell": {
+      "0": [
+        -181.74342113175777,
+        -181.69392298435616
+      ],
+      "1": [
+        1909014.75,
+        1910048.5125
+      ],
+      "2": [
+        0.27768708984374996,
+        0.2778374619140625
+      ]
+    }
   },
   {
     "kap": 6,
@@ -174479,7 +174611,21 @@ window.BANK = [
       3,
       3,
       3
-    ]
+    ],
+    "svarTabell": {
+      "0": [
+        1.368671349486912,
+        1.3694125072573924
+      ],
+      "1": [
+        1.1655039052285876,
+        1.1661350445274479
+      ],
+      "2": [
+        1144.9987495362236,
+        1145.6187849601602
+      ]
+    }
   },
   {
     "kap": 6,
@@ -174575,7 +174721,28 @@ window.BANK = [
       3,
       3,
       3
-    ]
+    ],
+    "svarTabell": {
+      "0": [
+        1.1186903777699379e+27,
+        1.1186939838559097e+27,
+        1.1191803725445426e+27
+      ],
+      "1": [
+        4.1400000000000005e-17,
+        4.1417999999999993e-17,
+        4.141813351046164e-17
+      ],
+      "2": [
+        1.3437865537793126e+26,
+        1.3438399063850111e+26,
+        1.3438442382379803e+26,
+        1.3441715549305158e+26,
+        1.3441758878525505e+26,
+        1.3444285183415619e+26,
+        1.3447603121516165e+26
+      ]
+    }
   },
   {
     "kap": 6,

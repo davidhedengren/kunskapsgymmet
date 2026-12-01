@@ -1,26 +1,21 @@
 window.KAPNAMNAI = {
-  "1": "Oinformerad sökning",
-  "2": "Informerad sökning",
-  "3": "Spelträd och beskärning",
-  "4": "Maskininlärning"
+  "2": "Agenter, miljöer och sökalgoritmer",
+  "3": "Maskininlärning"
 };
 window.OMRAI = {
-  "1": {
+  "2": {
+    "agenter_miljoer": "Agenter och miljöer",
     "ko_stack": "Köer och stackar",
     "bfs": "Bredden först (BFS)",
-    "dfs": "Djupet först (DFS)"
-  },
-  "2": {
+    "dfs": "Djupet först (DFS)",
     "prioritetsko": "Prioritetsköer",
     "astar_varden": "Heuristik och f-värden",
     "astar_sokning": "Girig bäst först och A*",
-    "viktade_vagar": "Viktade vägar"
-  },
-  "3": {
+    "viktade_vagar": "Viktade vägar",
     "minimax": "Minimax",
     "alfa_beta": "Alfa–beta-beskärning"
   },
-  "4": {
+  "3": {
     "ml_grunder": "Grunder i maskininlärning",
     "klassmatris": "Klassificeringsmatris och utvärdering",
     "regression": "Linjär regression och gradientnedstigning",

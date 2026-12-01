@@ -1,7 +1,5428 @@
 window.BANKAI = [
   {
+    "id": "0.01",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "2/0/0",
+    "familj": "Algoritmer och agenter",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "En ändlig följd av entydiga steg som löser ett problem",
+      "Börja vid 1. Lägg till 1 tills talet är 10. Skriv talet varje gång."
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "t": "<p>a) Vad är en algoritm?</p><p>b) Vilken beskrivning är en algoritm?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionen</p><p>En algoritm är en ändlig följd av entydiga steg som löser ett problem eller ger ett resultat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En ändlig följd av entydiga steg som löser ett problem.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Entydiga steg som tar slut</p><p>Beskrivningen säger exakt vad som ska göras och när det är klart.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Börja vid 1. Lägg till 1 tills talet är 10. Skriv talet varje gång.</p></div></div></div></div>",
+    "ledtrad": "<p>En algoritm är en exakt beskrivning som går att följa steg för steg och som tar slut.</p>",
+    "spelIntro": "",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vad är en algoritm?</p>",
+        "ledtrad": "<p>Tänk på ett recept eller en instruktion som alltid kan följas på samma sätt.</p>",
+        "alternativ": [
+          {
+            "txt": "En ändlig följd av entydiga steg som löser ett problem",
+            "ratt": true,
+            "kommentar": "En algoritm är en exakt beskrivning steg för steg, och den tar slut."
+          },
+          {
+            "txt": "Ett datorprogram skrivet i Python",
+            "ratt": false,
+            "kommentar": "Ett program kan innehålla en algoritm, men algoritmen kan också skrivas på papper eller i ett annat språk."
+          },
+          {
+            "txt": "En dator som kan lära sig själv",
+            "ratt": false,
+            "kommentar": "Det beskriver maskininlärning, inte vad en algoritm är."
+          },
+          {
+            "txt": "En gissning som oftast blir rätt",
+            "ratt": false,
+            "kommentar": "En algoritm följer bestämda steg. Den gissar inte."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "En ändlig följd av entydiga steg som löser ett problem",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionen</p><p>En algoritm är en ändlig följd av entydiga steg som löser ett problem eller ger ett resultat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En ändlig följd av entydiga steg som löser ett problem.</p><ul><li><strong>En ändlig följd av entydiga steg som löser ett problem:</strong> En algoritm är en exakt beskrivning steg för steg, och den tar slut.</li><li><strong>Ett datorprogram skrivet i Python:</strong> Ett program kan innehålla en algoritm, men algoritmen kan också skrivas på papper eller i ett annat språk.</li><li><strong>En dator som kan lära sig själv:</strong> Det beskriver maskininlärning, inte vad en algoritm är.</li><li><strong>En gissning som oftast blir rätt:</strong> En algoritm följer bestämda steg. Den gissar inte.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Vilken beskrivning är en algoritm?</p>",
+        "ledtrad": "<p>Kan två personer följa beskrivningen och göra exakt samma sak?</p>",
+        "alternativ": [
+          {
+            "txt": "Börja vid 1. Lägg till 1 tills talet är 10. Skriv talet varje gång.",
+            "ratt": true,
+            "kommentar": "Varje steg är tydligt, och beskrivningen tar slut när talet är 10."
+          },
+          {
+            "txt": "Hitta ett bra sätt att räkna till 10.",
+            "ratt": false,
+            "kommentar": "Det säger inte hur man ska göra, steg för steg."
+          },
+          {
+            "txt": "Räkna till 10 på det sätt du tycker är roligast.",
+            "ratt": false,
+            "kommentar": "Stegen är inte bestämda, så olika personer gör olika saker."
+          },
+          {
+            "txt": "Försök att räkna så långt som möjligt.",
+            "ratt": false,
+            "kommentar": "Det finns inget slut och inga bestämda steg."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Börja vid 1. Lägg till 1 tills talet är 10. Skriv talet varje gång.",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Entydiga steg som tar slut</p><p>Beskrivningen säger exakt vad som ska göras och när det är klart.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Börja vid 1. Lägg till 1 tills talet är 10. Skriv talet varje gång.</p><ul><li><strong>Börja vid 1. Lägg till 1 tills talet är 10. Skriv talet varje gång:</strong> Varje steg är tydligt, och beskrivningen tar slut när talet är 10.</li><li><strong>Hitta ett bra sätt att räkna till 10:</strong> Det säger inte hur man ska göra, steg för steg.</li><li><strong>Räkna till 10 på det sätt du tycker är roligast:</strong> Stegen är inte bestämda, så olika personer gör olika saker.</li><li><strong>Försök att räkna så långt som möjligt:</strong> Det finns inget slut och inga bestämda steg.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "0.02",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Algoritmer och agenter",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Ja, det är en algoritm",
+      "Nej, stegen är inte entydiga",
+      "Nej, den tar aldrig slut"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>a) ”Koka upp vatten. Lägg i pastan. Koka i 10 minuter. Häll av vattnet.” Är det en algoritm? Motivera.</p><p>b) ”Laga något gott till middag.” Är det en algoritm? Motivera.</p><p>c) ”Skriv talet 1. Lägg till 1 och skriv det nya talet. Gör om från andra steget.” Är det en algoritm? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Stegen är tydliga och kommer i en bestämd ordning, och efter sista steget är pastan klar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, det är en algoritm.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Beskrivningen säger inte vad som ska göras. Två personer skulle laga helt olika saker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, stegen är inte entydiga.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Varje steg är tydligt, men det finns inget villkor för att sluta. Beskrivningen tar aldrig slut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, den tar aldrig slut.</p></div></div></div></div>",
+    "ledtrad": "<p>Kontrollera två saker: är varje steg exakt, och tar beskrivningen slut?</p>",
+    "spelIntro": "",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>”Koka upp vatten. Lägg i pastan. Koka i 10 minuter. Häll av vattnet.” Är det en algoritm?</p>",
+        "ledtrad": "<p>En algoritm har entydiga steg och tar slut.</p>",
+        "alternativ": [
+          {
+            "txt": "Ja, det är en algoritm",
+            "ratt": true,
+            "kommentar": "Stegen är tydliga och kommer i en bestämd ordning, och efter sista steget är pastan klar."
+          },
+          {
+            "txt": "Nej, stegen är inte entydiga",
+            "ratt": false,
+            "kommentar": "Olika personer skulle göra olika saker, eftersom stegen inte är exakta."
+          },
+          {
+            "txt": "Nej, den tar aldrig slut",
+            "ratt": false,
+            "kommentar": "Beskrivningen fortsätter för alltid och ger aldrig något färdigt resultat."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Ja, det är en algoritm",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Stegen är tydliga och kommer i en bestämd ordning, och efter sista steget är pastan klar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, det är en algoritm.</p><ul><li><strong>Ja, det är en algoritm:</strong> Stegen är tydliga och kommer i en bestämd ordning, och efter sista steget är pastan klar.</li><li><strong>Nej, stegen är inte entydiga:</strong> Olika personer skulle göra olika saker, eftersom stegen inte är exakta.</li><li><strong>Nej, den tar aldrig slut:</strong> Beskrivningen fortsätter för alltid och ger aldrig något färdigt resultat.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>”Laga något gott till middag.” Är det en algoritm?</p>",
+        "ledtrad": "<p>En algoritm har entydiga steg och tar slut.</p>",
+        "alternativ": [
+          {
+            "txt": "Ja, det är en algoritm",
+            "ratt": false,
+            "kommentar": "Varje steg är tydligt, och beskrivningen tar slut."
+          },
+          {
+            "txt": "Nej, stegen är inte entydiga",
+            "ratt": true,
+            "kommentar": "Beskrivningen säger inte vad som ska göras. Två personer skulle laga helt olika saker."
+          },
+          {
+            "txt": "Nej, den tar aldrig slut",
+            "ratt": false,
+            "kommentar": "Beskrivningen fortsätter för alltid och ger aldrig något färdigt resultat."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Nej, stegen är inte entydiga",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Beskrivningen säger inte vad som ska göras. Två personer skulle laga helt olika saker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, stegen är inte entydiga.</p><ul><li><strong>Ja, det är en algoritm:</strong> Varje steg är tydligt, och beskrivningen tar slut.</li><li><strong>Nej, stegen är inte entydiga:</strong> Beskrivningen säger inte vad som ska göras. Två personer skulle laga helt olika saker.</li><li><strong>Nej, den tar aldrig slut:</strong> Beskrivningen fortsätter för alltid och ger aldrig något färdigt resultat.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>”Skriv talet 1. Lägg till 1 och skriv det nya talet. Gör om från andra steget.” Är det en algoritm?</p>",
+        "ledtrad": "<p>En algoritm har entydiga steg och tar slut.</p>",
+        "alternativ": [
+          {
+            "txt": "Ja, det är en algoritm",
+            "ratt": false,
+            "kommentar": "Varje steg är tydligt, och beskrivningen tar slut."
+          },
+          {
+            "txt": "Nej, stegen är inte entydiga",
+            "ratt": false,
+            "kommentar": "Olika personer skulle göra olika saker, eftersom stegen inte är exakta."
+          },
+          {
+            "txt": "Nej, den tar aldrig slut",
+            "ratt": true,
+            "kommentar": "Varje steg är tydligt, men det finns inget villkor för att sluta. Beskrivningen tar aldrig slut."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Nej, den tar aldrig slut",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Varje steg är tydligt, men det finns inget villkor för att sluta. Beskrivningen tar aldrig slut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, den tar aldrig slut.</p><ul><li><strong>Ja, det är en algoritm:</strong> Varje steg är tydligt, och beskrivningen tar slut.</li><li><strong>Nej, stegen är inte entydiga:</strong> Olika personer skulle göra olika saker, eftersom stegen inte är exakta.</li><li><strong>Nej, den tar aldrig slut:</strong> Varje steg är tydligt, men det finns inget villkor för att sluta. Beskrivningen tar aldrig slut.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.03",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Algoritmer och agenter",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Ja, det är en algoritm",
+      "Nej, stegen är inte entydiga",
+      "Nej, den tar aldrig slut"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>En elev skriver instruktioner till en robot som ska sortera böcker i en hylla.</p><p>a) ”Ta den första boken. Jämför titeln med nästa bok och byt plats om den kommer senare i alfabetet. Gör samma sak med nästa par. Börja om tills inga byten behövs.” Är det en algoritm? Motivera.</p><p>b) ”Ställ böckerna så att det ser snyggt ut.” Är det en algoritm? Motivera.</p><p>c) ”Flytta den första boken sist. Gör om.” Är det en algoritm? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Varje steg är exakt, och sorteringen slutar när en hel genomgång inte behöver några byten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, det är en algoritm.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>”Snyggt” är inte exakt. Roboten kan inte avgöra vad den ska göra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, stegen är inte entydiga.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Det finns inget villkor för att sluta, så roboten flyttar böcker för alltid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, den tar aldrig slut.</p></div></div></div></div>",
+    "ledtrad": "<p>Kan roboten följa instruktionen utan att gissa, och vet den när den är klar?</p>",
+    "spelIntro": "<p>En elev skriver instruktioner till en robot som ska sortera böcker i en hylla.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>”Ta den första boken. Jämför titeln med nästa bok och byt plats om den kommer senare i alfabetet. Gör samma sak med nästa par. Börja om tills inga byten behövs.” Är det en algoritm?</p>",
+        "ledtrad": "<p>En algoritm har entydiga steg och tar slut.</p>",
+        "alternativ": [
+          {
+            "txt": "Ja, det är en algoritm",
+            "ratt": true,
+            "kommentar": "Varje steg är exakt, och sorteringen slutar när en hel genomgång inte behöver några byten."
+          },
+          {
+            "txt": "Nej, stegen är inte entydiga",
+            "ratt": false,
+            "kommentar": "Olika personer skulle göra olika saker, eftersom stegen inte är exakta."
+          },
+          {
+            "txt": "Nej, den tar aldrig slut",
+            "ratt": false,
+            "kommentar": "Beskrivningen fortsätter för alltid och ger aldrig något färdigt resultat."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Ja, det är en algoritm",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Varje steg är exakt, och sorteringen slutar när en hel genomgång inte behöver några byten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, det är en algoritm.</p><ul><li><strong>Ja, det är en algoritm:</strong> Varje steg är exakt, och sorteringen slutar när en hel genomgång inte behöver några byten.</li><li><strong>Nej, stegen är inte entydiga:</strong> Olika personer skulle göra olika saker, eftersom stegen inte är exakta.</li><li><strong>Nej, den tar aldrig slut:</strong> Beskrivningen fortsätter för alltid och ger aldrig något färdigt resultat.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>”Ställ böckerna så att det ser snyggt ut.” Är det en algoritm?</p>",
+        "ledtrad": "<p>En algoritm har entydiga steg och tar slut.</p>",
+        "alternativ": [
+          {
+            "txt": "Ja, det är en algoritm",
+            "ratt": false,
+            "kommentar": "Varje steg är tydligt, och beskrivningen tar slut."
+          },
+          {
+            "txt": "Nej, stegen är inte entydiga",
+            "ratt": true,
+            "kommentar": "”Snyggt” är inte exakt. Roboten kan inte avgöra vad den ska göra."
+          },
+          {
+            "txt": "Nej, den tar aldrig slut",
+            "ratt": false,
+            "kommentar": "Beskrivningen fortsätter för alltid och ger aldrig något färdigt resultat."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Nej, stegen är inte entydiga",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>”Snyggt” är inte exakt. Roboten kan inte avgöra vad den ska göra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, stegen är inte entydiga.</p><ul><li><strong>Ja, det är en algoritm:</strong> Varje steg är tydligt, och beskrivningen tar slut.</li><li><strong>Nej, stegen är inte entydiga:</strong> ”Snyggt” är inte exakt. Roboten kan inte avgöra vad den ska göra.</li><li><strong>Nej, den tar aldrig slut:</strong> Beskrivningen fortsätter för alltid och ger aldrig något färdigt resultat.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>”Flytta den första boken sist. Gör om.” Är det en algoritm?</p>",
+        "ledtrad": "<p>En algoritm har entydiga steg och tar slut.</p>",
+        "alternativ": [
+          {
+            "txt": "Ja, det är en algoritm",
+            "ratt": false,
+            "kommentar": "Varje steg är tydligt, och beskrivningen tar slut."
+          },
+          {
+            "txt": "Nej, stegen är inte entydiga",
+            "ratt": false,
+            "kommentar": "Olika personer skulle göra olika saker, eftersom stegen inte är exakta."
+          },
+          {
+            "txt": "Nej, den tar aldrig slut",
+            "ratt": true,
+            "kommentar": "Det finns inget villkor för att sluta, så roboten flyttar böcker för alltid."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Nej, den tar aldrig slut",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Det finns inget villkor för att sluta, så roboten flyttar böcker för alltid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, den tar aldrig slut.</p><ul><li><strong>Ja, det är en algoritm:</strong> Varje steg är tydligt, och beskrivningen tar slut.</li><li><strong>Nej, stegen är inte entydiga:</strong> Olika personer skulle göra olika saker, eftersom stegen inte är exakta.</li><li><strong>Nej, den tar aldrig slut:</strong> Det finns inget villkor för att sluta, så roboten flyttar böcker för alltid.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.04",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Algoritmer och agenter",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      [
+        "Instruktionen för att ställa upp och räkna ut en multiplikation",
+        "BFS, som söker en väg i en labyrint",
+        "Ett recept med mått, ordning och tider"
+      ]
+    ],
+    "tolerans": [
+      null
+    ],
+    "t": "<p>Vilka av följande är algoritmer: uppställd multiplikation, BFS i en labyrint, ett recept med mått och tider, en önskan om att få bra betyg?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakta steg som tar slut</p><p>Multiplikationen, BFS och receptet har tydliga steg och ett slut. Önskan saknar steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ”Instruktionen för att ställa upp och räkna ut en multiplikation” och ”BFS, som söker en väg i en labyrint” och ”Ett recept med mått, ordning och tider”.</p></div></div></div></div>",
+    "ledtrad": "<p>En algoritm har exakta steg och tar slut.</p>",
+    "spelIntro": "",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilka av följande är algoritmer? Välj alla som stämmer.</p>",
+        "ledtrad": "<p>Leta efter tydliga steg och ett slut.</p>",
+        "alternativ": [
+          {
+            "txt": "Instruktionen för att ställa upp och räkna ut en multiplikation",
+            "ratt": true,
+            "kommentar": "Den har exakta steg och tar slut när produkten är uträknad."
+          },
+          {
+            "txt": "BFS, som söker en väg i en labyrint",
+            "ratt": true,
+            "kommentar": "BFS följer bestämda steg och stannar när målet hittas eller alla rutor är undersökta."
+          },
+          {
+            "txt": "Ett recept med mått, ordning och tider",
+            "ratt": true,
+            "kommentar": "Ett recept med exakta steg är en algoritm för att laga en maträtt."
+          },
+          {
+            "txt": "En önskan om att få bra betyg",
+            "ratt": false,
+            "kommentar": "En önskan säger inget om vad som ska göras steg för steg."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": [
+          "Instruktionen för att ställa upp och räkna ut en multiplikation",
+          "BFS, som söker en väg i en labyrint",
+          "Ett recept med mått, ordning och tider"
+        ],
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakta steg som tar slut</p><p>Multiplikationen, BFS och receptet har tydliga steg och ett slut. Önskan saknar steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ”Instruktionen för att ställa upp och räkna ut en multiplikation” och ”BFS, som söker en väg i en labyrint” och ”Ett recept med mått, ordning och tider”.</p><ul><li><strong>Instruktionen för att ställa upp och räkna ut en multiplikation:</strong> Den har exakta steg och tar slut när produkten är uträknad.</li><li><strong>BFS, som söker en väg i en labyrint:</strong> BFS följer bestämda steg och stannar när målet hittas eller alla rutor är undersökta.</li><li><strong>Ett recept med mått, ordning och tider:</strong> Ett recept med exakta steg är en algoritm för att laga en maträtt.</li><li><strong>En önskan om att få bra betyg:</strong> En önskan säger inget om vad som ska göras steg för steg.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null
+    ],
+    "svarEnhet": [
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a"
+    ],
+    "visaSomDelkort": true
+  },
+  {
+    "id": "0.05",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "2/0/0",
+    "familj": "Algoritmer och agenter",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Labyrinten, startrutan och målrutan",
+      "En väg från start till mål"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "t": "<p>BFS söker en väg i en labyrint från en startruta till en målruta.</p><p>a) Vad är indata till BFS?</p><p>b) Vad är utdata från BFS?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Indata</p><p>Indata är det algoritmen får när den startar: labyrinten, start och mål.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Labyrinten, startrutan och målrutan.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utdata</p><p>Utdata är resultatet: en väg från start till mål, om det finns någon.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En väg från start till mål.</p></div></div></div></div>",
+    "ledtrad": "<p>Indata är det algoritmen får, utdata är det den ger tillbaka.</p>",
+    "spelIntro": "<p>BFS söker en väg i en labyrint från en startruta till en målruta.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vad är indata till BFS?</p>",
+        "ledtrad": "<p>Vad måste BFS veta innan sökningen kan börja?</p>",
+        "alternativ": [
+          {
+            "txt": "Labyrinten, startrutan och målrutan",
+            "ratt": true,
+            "kommentar": "Det är det som BFS behöver veta innan sökningen börjar."
+          },
+          {
+            "txt": "Vägen till målet",
+            "ratt": false,
+            "kommentar": "Vägen är det BFS räknar fram, alltså utdata."
+          },
+          {
+            "txt": "Antalet steg på vägen",
+            "ratt": false,
+            "kommentar": "Antalet steg får man fram efter sökningen."
+          },
+          {
+            "txt": "Datorn som programmet körs på",
+            "ratt": false,
+            "kommentar": "Datorn utför algoritmen men är inte indata."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Labyrinten, startrutan och målrutan",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Indata</p><p>Indata är det algoritmen får när den startar: labyrinten, start och mål.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Labyrinten, startrutan och målrutan.</p><ul><li><strong>Labyrinten, startrutan och målrutan:</strong> Det är det som BFS behöver veta innan sökningen börjar.</li><li><strong>Vägen till målet:</strong> Vägen är det BFS räknar fram, alltså utdata.</li><li><strong>Antalet steg på vägen:</strong> Antalet steg får man fram efter sökningen.</li><li><strong>Datorn som programmet körs på:</strong> Datorn utför algoritmen men är inte indata.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Vad är utdata från BFS?</p>",
+        "ledtrad": "<p>Vad får man tillbaka när sökningen är klar?</p>",
+        "alternativ": [
+          {
+            "txt": "En väg från start till mål",
+            "ratt": true,
+            "kommentar": "Det är resultatet som BFS ger tillbaka."
+          },
+          {
+            "txt": "Labyrinten",
+            "ratt": false,
+            "kommentar": "Labyrinten är indata. BFS ändrar den inte."
+          },
+          {
+            "txt": "Kön",
+            "ratt": false,
+            "kommentar": "Kön är ett hjälpmedel under sökningen, inte resultatet."
+          },
+          {
+            "txt": "Grannordningen",
+            "ratt": false,
+            "kommentar": "Grannordningen bestäms innan sökningen och är inte resultatet."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "En väg från start till mål",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utdata</p><p>Utdata är resultatet: en väg från start till mål, om det finns någon.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En väg från start till mål.</p><ul><li><strong>En väg från start till mål:</strong> Det är resultatet som BFS ger tillbaka.</li><li><strong>Labyrinten:</strong> Labyrinten är indata. BFS ändrar den inte.</li><li><strong>Kön:</strong> Kön är ett hjälpmedel under sökningen, inte resultatet.</li><li><strong>Grannordningen:</strong> Grannordningen bestäms innan sökningen och är inte resultatet.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "0.06",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "C",
+    "poang": "1/1/0",
+    "familj": "Algoritmer och agenter",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Algoritmen är metoden steg för steg, och programmet är metoden skriven i ett programspråk",
+      "Ja, stegen kan följas för hand"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "t": "<p>Samma sökalgoritm kan skrivas som ett program i Python och som ett program i JavaScript.</p><p>a) Vad skiljer en algoritm från ett program? Motivera med exemplet.</p><p>b) Kan man följa en algoritm utan dator? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Metod och genomförande</p><p>Algoritmen beskriver vad som ska göras. Programmet skriver samma steg i ett visst språk så att en dator kan köra dem.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Algoritmen är metoden steg för steg, och programmet är metoden skriven i ett programspråk.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Algoritmer på papper</p><p>En algoritm är en beskrivning av steg. Den går att följa med penna och papper, även om det tar längre tid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, stegen kan följas för hand.</p></div></div></div></div>",
+    "ledtrad": "<p>Skilj på idén (algoritmen) och dess genomförande (programmet).</p>",
+    "spelIntro": "<p>Samma sökalgoritm kan skrivas som ett program i Python och som ett program i JavaScript.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vad skiljer en algoritm från ett program?</p>",
+        "ledtrad": "<p>Kan samma recept skrivas på svenska och på engelska?</p>",
+        "alternativ": [
+          {
+            "txt": "Algoritmen är metoden steg för steg, och programmet är metoden skriven i ett programspråk",
+            "ratt": true,
+            "kommentar": "Därför kan samma algoritm finnas i många olika program."
+          },
+          {
+            "txt": "Ett program löser alltid problemet snabbare än algoritmen",
+            "ratt": false,
+            "kommentar": "Programmet utför algoritmens steg. Det är inte en snabbare metod."
+          },
+          {
+            "txt": "En algoritm kan bara köras på en dator",
+            "ratt": false,
+            "kommentar": "En algoritm kan följas för hand, till exempel på papper."
+          },
+          {
+            "txt": "Det finns ingen skillnad",
+            "ratt": false,
+            "kommentar": "Algoritmen är idén, programmet är en version av den i ett visst språk."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Algoritmen är metoden steg för steg, och programmet är metoden skriven i ett programspråk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Metod och genomförande</p><p>Algoritmen beskriver vad som ska göras. Programmet skriver samma steg i ett visst språk så att en dator kan köra dem.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Algoritmen är metoden steg för steg, och programmet är metoden skriven i ett programspråk.</p><ul><li><strong>Algoritmen är metoden steg för steg, och programmet är metoden skriven i ett programspråk:</strong> Därför kan samma algoritm finnas i många olika program.</li><li><strong>Ett program löser alltid problemet snabbare än algoritmen:</strong> Programmet utför algoritmens steg. Det är inte en snabbare metod.</li><li><strong>En algoritm kan bara köras på en dator:</strong> En algoritm kan följas för hand, till exempel på papper.</li><li><strong>Det finns ingen skillnad:</strong> Algoritmen är idén, programmet är en version av den i ett visst språk.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Kan man följa en algoritm utan dator?</p>",
+        "ledtrad": "<p>Har du själv följt en algoritm utan dator?</p>",
+        "alternativ": [
+          {
+            "txt": "Ja, stegen kan följas för hand",
+            "ratt": true,
+            "kommentar": "Du kan till exempel spåra BFS på papper."
+          },
+          {
+            "txt": "Nej, en algoritm måste köras på en dator",
+            "ratt": false,
+            "kommentar": "Algoritmer fanns långt före datorerna, till exempel för division."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Ja, stegen kan följas för hand",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Algoritmer på papper</p><p>En algoritm är en beskrivning av steg. Den går att följa med penna och papper, även om det tar längre tid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, stegen kan följas för hand.</p><ul><li><strong>Ja, stegen kan följas för hand:</strong> Du kan till exempel spåra BFS på papper.</li><li><strong>Nej, en algoritm måste köras på en dator:</strong> Algoritmer fanns långt före datorerna, till exempel för division.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "0.07",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "2/0/0",
+    "familj": "Algoritmer och agenter",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Något som uppfattar sin miljö med sensorer och påverkar den med aktuatorer",
+      "En robotdammsugare"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "t": "<p>a) Vad är en agent inom AI?</p><p>b) Vilket av följande är en agent?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionen</p><p>En agent är något som uppfattar sin miljö med sensorer och påverkar den med aktuatorer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Något som uppfattar sin miljö med sensorer och påverkar den med aktuatorer.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uppfatta och handla</p><p>Robotdammsugaren har sensorer (stötsensorer, kamera) och aktuatorer (hjul, borstar).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En robotdammsugare.</p></div></div></div></div>",
+    "ledtrad": "<p>En agent uppfattar sin miljö och handlar i den.</p>",
+    "spelIntro": "",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vad är en agent inom AI?</p>",
+        "ledtrad": "<p>Vad gör en robotdammsugare: tar den in information, och påverkar den omgivningen?</p>",
+        "alternativ": [
+          {
+            "txt": "Något som uppfattar sin miljö med sensorer och påverkar den med aktuatorer",
+            "ratt": true,
+            "kommentar": "En agent tar in information och gör något som ändrar miljön."
+          },
+          {
+            "txt": "En person som programmerar AI",
+            "ratt": false,
+            "kommentar": "Det är en utvecklare, inte en agent."
+          },
+          {
+            "txt": "En databas med information",
+            "ratt": false,
+            "kommentar": "En databas uppfattar ingenting och handlar inte."
+          },
+          {
+            "txt": "Ett program som bara visar text",
+            "ratt": false,
+            "kommentar": "En agent måste ta in information om miljön och välja handlingar."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Något som uppfattar sin miljö med sensorer och påverkar den med aktuatorer",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionen</p><p>En agent är något som uppfattar sin miljö med sensorer och påverkar den med aktuatorer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Något som uppfattar sin miljö med sensorer och påverkar den med aktuatorer.</p><ul><li><strong>Något som uppfattar sin miljö med sensorer och påverkar den med aktuatorer:</strong> En agent tar in information och gör något som ändrar miljön.</li><li><strong>En person som programmerar AI:</strong> Det är en utvecklare, inte en agent.</li><li><strong>En databas med information:</strong> En databas uppfattar ingenting och handlar inte.</li><li><strong>Ett program som bara visar text:</strong> En agent måste ta in information om miljön och välja handlingar.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Vilket av följande är en agent?</p>",
+        "ledtrad": "<p>Leta efter något som både uppfattar och handlar.</p>",
+        "alternativ": [
+          {
+            "txt": "En robotdammsugare",
+            "ratt": true,
+            "kommentar": "Den känner av hinder och smuts och kör och suger upp."
+          },
+          {
+            "txt": "En sten",
+            "ratt": false,
+            "kommentar": "En sten uppfattar ingenting och väljer inga handlingar."
+          },
+          {
+            "txt": "En papperskarta",
+            "ratt": false,
+            "kommentar": "En karta innehåller information men handlar inte."
+          },
+          {
+            "txt": "En tavla på en vägg",
+            "ratt": false,
+            "kommentar": "En tavla uppfattar inte sin miljö och påverkar den inte."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "En robotdammsugare",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uppfatta och handla</p><p>Robotdammsugaren har sensorer (stötsensorer, kamera) och aktuatorer (hjul, borstar).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En robotdammsugare.</p><ul><li><strong>En robotdammsugare:</strong> Den känner av hinder och smuts och kör och suger upp.</li><li><strong>En sten:</strong> En sten uppfattar ingenting och väljer inga handlingar.</li><li><strong>En papperskarta:</strong> En karta innehåller information men handlar inte.</li><li><strong>En tavla på en vägg:</strong> En tavla uppfattar inte sin miljö och påverkar den inte.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "0.08",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "2/0/0",
+    "familj": "Algoritmer och agenter",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Stötsensorn i fronten",
+      "Hjulens motorer"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "t": "<p>En robotdammsugare städar en lägenhet.</p><p>a) Vilket av följande är en sensor?</p><p>b) Vilket av följande är en aktuator?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sensor</p><p>En sensor tar in information om miljön.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stötsensorn i fronten.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aktuator</p><p>En aktuator är det agenten använder för att påverka miljön.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hjulens motorer.</p></div></div></div></div>",
+    "ledtrad": "<p>Sensorer tar in information om miljön, och aktuatorer påverkar den.</p>",
+    "spelIntro": "<p>En robotdammsugare städar en lägenhet.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilket av följande är en sensor?</p>",
+        "ledtrad": "<p>Vad tar in information?</p>",
+        "alternativ": [
+          {
+            "txt": "Stötsensorn i fronten",
+            "ratt": true,
+            "kommentar": "Den känner av när roboten kör in i något."
+          },
+          {
+            "txt": "Hjulens motorer",
+            "ratt": false,
+            "kommentar": "Motorerna får roboten att röra sig. De är aktuatorer."
+          },
+          {
+            "txt": "Borstarna",
+            "ratt": false,
+            "kommentar": "Borstarna påverkar golvet. De är aktuatorer."
+          },
+          {
+            "txt": "Laddstationen",
+            "ratt": false,
+            "kommentar": "Laddstationen är en del av miljön."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Stötsensorn i fronten",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sensor</p><p>En sensor tar in information om miljön.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stötsensorn i fronten.</p><ul><li><strong>Stötsensorn i fronten:</strong> Den känner av när roboten kör in i något.</li><li><strong>Hjulens motorer:</strong> Motorerna får roboten att röra sig. De är aktuatorer.</li><li><strong>Borstarna:</strong> Borstarna påverkar golvet. De är aktuatorer.</li><li><strong>Laddstationen:</strong> Laddstationen är en del av miljön.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Vilket av följande är en aktuator?</p>",
+        "ledtrad": "<p>Vad gör något i miljön?</p>",
+        "alternativ": [
+          {
+            "txt": "Hjulens motorer",
+            "ratt": true,
+            "kommentar": "De gör att roboten kan flytta sig."
+          },
+          {
+            "txt": "Kameran",
+            "ratt": false,
+            "kommentar": "Kameran tar in information. Den är en sensor."
+          },
+          {
+            "txt": "Stötsensorn",
+            "ratt": false,
+            "kommentar": "Den känner av hinder. Den är en sensor."
+          },
+          {
+            "txt": "Smutsen på golvet",
+            "ratt": false,
+            "kommentar": "Smutsen är en del av miljön."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Hjulens motorer",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aktuator</p><p>En aktuator är det agenten använder för att påverka miljön.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hjulens motorer.</p><ul><li><strong>Hjulens motorer:</strong> De gör att roboten kan flytta sig.</li><li><strong>Kameran:</strong> Kameran tar in information. Den är en sensor.</li><li><strong>Stötsensorn:</strong> Den känner av hinder. Den är en sensor.</li><li><strong>Smutsen på golvet:</strong> Smutsen är en del av miljön.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "0.09",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "4/0/0",
+    "familj": "Algoritmer och agenter",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Sensor",
+      "Aktuator",
+      "Sensor",
+      "Aktuator"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "t": "<p>a) Mikrofonen i en röstassistent. Är det en sensor eller en aktuator?</p><p>b) Högtalaren i en röstassistent. Är det en sensor eller en aktuator?</p><p>c) Termometern i en smart termostat. Är det en sensor eller en aktuator?</p><p>d) Gripklon på en lagerrobot. Är det en sensor eller en aktuator?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sensor</p><p>Mikrofonen tar in ljud från rummet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sensor.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aktuator</p><p>Högtalaren påverkar omgivningen genom att spela upp ljud.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Aktuator.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sensor</p><p>Termometern mäter temperaturen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sensor.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aktuator</p><p>Gripklon lyfter och flyttar varor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Aktuator.</p></div></div></div></div>",
+    "ledtrad": "<p>En sensor tar in information, en aktuator gör något.</p>",
+    "spelIntro": "",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Mikrofonen i en röstassistent. Är det en sensor eller en aktuator?</p>",
+        "ledtrad": "<p>Tar delen in information, eller gör den något i miljön?</p>",
+        "alternativ": [
+          {
+            "txt": "Sensor",
+            "ratt": true,
+            "kommentar": "Mikrofonen tar in ljud från rummet."
+          },
+          {
+            "txt": "Aktuator",
+            "ratt": false,
+            "kommentar": "En aktuator påverkar miljön. Mikrofonen tar in ljud från rummet."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Sensor",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sensor</p><p>Mikrofonen tar in ljud från rummet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sensor.</p><ul><li><strong>Sensor:</strong> Mikrofonen tar in ljud från rummet.</li><li><strong>Aktuator:</strong> En aktuator påverkar miljön. Mikrofonen tar in ljud från rummet.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Högtalaren i en röstassistent. Är det en sensor eller en aktuator?</p>",
+        "ledtrad": "<p>Tar delen in information, eller gör den något i miljön?</p>",
+        "alternativ": [
+          {
+            "txt": "Sensor",
+            "ratt": false,
+            "kommentar": "En sensor tar in information. Högtalaren påverkar omgivningen genom att spela upp ljud."
+          },
+          {
+            "txt": "Aktuator",
+            "ratt": true,
+            "kommentar": "Högtalaren påverkar omgivningen genom att spela upp ljud."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Aktuator",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aktuator</p><p>Högtalaren påverkar omgivningen genom att spela upp ljud.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Aktuator.</p><ul><li><strong>Sensor:</strong> En sensor tar in information. Högtalaren påverkar omgivningen genom att spela upp ljud.</li><li><strong>Aktuator:</strong> Högtalaren påverkar omgivningen genom att spela upp ljud.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Termometern i en smart termostat. Är det en sensor eller en aktuator?</p>",
+        "ledtrad": "<p>Tar delen in information, eller gör den något i miljön?</p>",
+        "alternativ": [
+          {
+            "txt": "Sensor",
+            "ratt": true,
+            "kommentar": "Termometern mäter temperaturen."
+          },
+          {
+            "txt": "Aktuator",
+            "ratt": false,
+            "kommentar": "En aktuator påverkar miljön. Termometern mäter temperaturen."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Sensor",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sensor</p><p>Termometern mäter temperaturen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sensor.</p><ul><li><strong>Sensor:</strong> Termometern mäter temperaturen.</li><li><strong>Aktuator:</strong> En aktuator påverkar miljön. Termometern mäter temperaturen.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Gripklon på en lagerrobot. Är det en sensor eller en aktuator?</p>",
+        "ledtrad": "<p>Tar delen in information, eller gör den något i miljön?</p>",
+        "alternativ": [
+          {
+            "txt": "Sensor",
+            "ratt": false,
+            "kommentar": "En sensor tar in information. Gripklon lyfter och flyttar varor."
+          },
+          {
+            "txt": "Aktuator",
+            "ratt": true,
+            "kommentar": "Gripklon lyfter och flyttar varor."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Aktuator",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "d",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aktuator</p><p>Gripklon lyfter och flyttar varor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Aktuator.</p><ul><li><strong>Sensor:</strong> En sensor tar in information. Gripklon lyfter och flyttar varor.</li><li><strong>Aktuator:</strong> Gripklon lyfter och flyttar varor.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "0.10",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "C",
+    "poang": "0/2/0",
+    "familj": "Algoritmer och agenter",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Den väljer den handling som väntas ge bäst resultat utifrån det den har uppfattat",
+      "Ja, om den gör det bästa den kan utifrån det den har uppfattat"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "t": "<p>a) Vad gör en rationell agent?</p><p>b) En robotdammsugare missar smuts under en soffa som den inte kan se. Kan den ändå vara rationell? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rationell agent</p><p>En rationell agent väljer den handling som väntas ge bäst resultat, utifrån det den har uppfattat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den väljer den handling som väntas ge bäst resultat utifrån det den har uppfattat.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rationell men inte allvetande</p><p>Smutsen syns inte för roboten. Om den gör det bästa den kan med det den vet är den ändå rationell.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, om den gör det bästa den kan utifrån det den har uppfattat.</p></div></div></div></div>",
+    "ledtrad": "<p>Rationell betyder att agenten gör det bästa den kan med det den vet.</p>",
+    "spelIntro": "",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vad gör en rationell agent?</p>",
+        "ledtrad": "<p>Kan agenten göra bättre än det bästa den vet?</p>",
+        "alternativ": [
+          {
+            "txt": "Den väljer den handling som väntas ge bäst resultat utifrån det den har uppfattat",
+            "ratt": true,
+            "kommentar": "Rationell betyder att agenten gör det bästa den kan med den information den har."
+          },
+          {
+            "txt": "Den vet alltid allt om sin miljö",
+            "ratt": false,
+            "kommentar": "Ingen agent vet allt. Rationalitet kräver inte det."
+          },
+          {
+            "txt": "Den gör alltid samma sak",
+            "ratt": false,
+            "kommentar": "En rationell agent anpassar sina val efter det den uppfattar."
+          },
+          {
+            "txt": "Den väljer slumpmässigt för att vara rättvis",
+            "ratt": false,
+            "kommentar": "Slumpmässiga val är sällan de som ger bäst resultat."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Den väljer den handling som väntas ge bäst resultat utifrån det den har uppfattat",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rationell agent</p><p>En rationell agent väljer den handling som väntas ge bäst resultat, utifrån det den har uppfattat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den väljer den handling som väntas ge bäst resultat utifrån det den har uppfattat.</p><ul><li><strong>Den väljer den handling som väntas ge bäst resultat utifrån det den har uppfattat:</strong> Rationell betyder att agenten gör det bästa den kan med den information den har.</li><li><strong>Den vet alltid allt om sin miljö:</strong> Ingen agent vet allt. Rationalitet kräver inte det.</li><li><strong>Den gör alltid samma sak:</strong> En rationell agent anpassar sina val efter det den uppfattar.</li><li><strong>Den väljer slumpmässigt för att vara rättvis:</strong> Slumpmässiga val är sällan de som ger bäst resultat.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>En robotdammsugare missar smuts under en soffa som den inte kan se. Kan den ändå vara rationell?</p>",
+        "ledtrad": "<p>Måste en rationell agent veta allt?</p>",
+        "alternativ": [
+          {
+            "txt": "Ja, om den gör det bästa den kan utifrån det den har uppfattat",
+            "ratt": true,
+            "kommentar": "Rationell är inte samma sak som allvetande."
+          },
+          {
+            "txt": "Nej, en rationell agent missar aldrig något",
+            "ratt": false,
+            "kommentar": "En rationell agent kan missa sådant den inte kan uppfatta."
+          },
+          {
+            "txt": "Nej, agenter kan aldrig vara rationella",
+            "ratt": false,
+            "kommentar": "Många enkla agenter är rationella i sina miljöer."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Ja, om den gör det bästa den kan utifrån det den har uppfattat",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rationell men inte allvetande</p><p>Smutsen syns inte för roboten. Om den gör det bästa den kan med det den vet är den ändå rationell.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, om den gör det bästa den kan utifrån det den har uppfattat.</p><ul><li><strong>Ja, om den gör det bästa den kan utifrån det den har uppfattat:</strong> Rationell är inte samma sak som allvetande.</li><li><strong>Nej, en rationell agent missar aldrig något:</strong> En rationell agent kan missa sådant den inte kan uppfatta.</li><li><strong>Nej, agenter kan aldrig vara rationella:</strong> Många enkla agenter är rationella i sina miljöer.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "0.11",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Fullt observerbar",
+      "Deterministisk",
+      "Statisk"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>Ett program löser sudoku. Det ser hela rutnätet och skriver in en siffra i taget.</p><p>a) Är miljön fullt eller delvis observerbar? Motivera.</p><p>b) Är miljön deterministisk eller stokastisk? Motivera.</p><p>c) Är miljön statisk eller dynamisk? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>Hela rutnätet syns, så inget som påverkar nästa siffra är dolt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fullt observerbar.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäms nästa läge helt av handlingen?</p><p>Siffran hamnar där programmet skriver den. Inget slumpmässigt händer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deterministisk.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Står miljön still medan agenten tänker?</p><p>Rutnätet ändras inte medan programmet tänker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Statisk.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad egenskapen betyder och jämför med situationen.</p>",
+    "spelIntro": "<p>Ett program löser sudoku. Det ser hela rutnätet och skriver in en siffra i taget.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
+        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "alternativ": [
+          {
+            "txt": "Fullt observerbar",
+            "ratt": true,
+            "kommentar": "Hela rutnätet syns, så inget som påverkar nästa siffra är dolt."
+          },
+          {
+            "txt": "Delvis observerbar",
+            "ratt": false,
+            "kommentar": "Delvis observerbar betyder att något som behövs för beslutet är dolt eller osäkert för agenten. Hela rutnätet syns, så inget som påverkar nästa siffra är dolt."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Fullt observerbar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>Hela rutnätet syns, så inget som påverkar nästa siffra är dolt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fullt observerbar.</p><ul><li><strong>Fullt observerbar:</strong> Hela rutnätet syns, så inget som påverkar nästa siffra är dolt.</li><li><strong>Delvis observerbar:</strong> Delvis observerbar betyder att något som behövs för beslutet är dolt eller osäkert för agenten. Hela rutnätet syns, så inget som påverkar nästa siffra är dolt.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön deterministisk eller stokastisk?</p>",
+        "ledtrad": "<p>Ger samma handling i samma läge alltid samma resultat?</p>",
+        "alternativ": [
+          {
+            "txt": "Deterministisk",
+            "ratt": true,
+            "kommentar": "Siffran hamnar där programmet skriver den. Inget slumpmässigt händer."
+          },
+          {
+            "txt": "Stokastisk",
+            "ratt": false,
+            "kommentar": "Stokastisk betyder att slump eller oförutsägbara händelser påverkar vad som händer härnäst. Siffran hamnar där programmet skriver den. Inget slumpmässigt händer."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Deterministisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäms nästa läge helt av handlingen?</p><p>Siffran hamnar där programmet skriver den. Inget slumpmässigt händer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deterministisk.</p><ul><li><strong>Deterministisk:</strong> Siffran hamnar där programmet skriver den. Inget slumpmässigt händer.</li><li><strong>Stokastisk:</strong> Stokastisk betyder att slump eller oförutsägbara händelser påverkar vad som händer härnäst. Siffran hamnar där programmet skriver den. Inget slumpmässigt händer.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön statisk eller dynamisk?</p>",
+        "ledtrad": "<p>Kan miljön ändras medan agenten tänker?</p>",
+        "alternativ": [
+          {
+            "txt": "Statisk",
+            "ratt": true,
+            "kommentar": "Rutnätet ändras inte medan programmet tänker."
+          },
+          {
+            "txt": "Dynamisk",
+            "ratt": false,
+            "kommentar": "Dynamisk betyder att miljön kan ändras medan agenten tänker. Rutnätet ändras inte medan programmet tänker."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Statisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Står miljön still medan agenten tänker?</p><p>Rutnätet ändras inte medan programmet tänker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Statisk.</p><ul><li><strong>Statisk:</strong> Rutnätet ändras inte medan programmet tänker.</li><li><strong>Dynamisk:</strong> Dynamisk betyder att miljön kan ändras medan agenten tänker. Rutnätet ändras inte medan programmet tänker.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.12",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Stokastisk",
+      "Dynamisk",
+      "Kontinuerlig"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>En självkörande bil kör genom en stad i rusningstrafik.</p><p>a) Är miljön deterministisk eller stokastisk? Motivera.</p><p>b) Är miljön statisk eller dynamisk? Motivera.</p><p>c) Är miljön diskret eller kontinuerlig? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäms nästa läge helt av handlingen?</p><p>En cyklist eller fotgängare kan göra något oväntat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stokastisk.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Står miljön still medan agenten tänker?</p><p>Trafiken rör sig medan bilen räknar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dynamisk.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Begränsat antal lägen eller steglösa värden?</p><p>Fart, läge och rattvinkel kan anta alla värden inom ett intervall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kontinuerlig.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad egenskapen betyder och jämför med situationen.</p>",
+    "spelIntro": "<p>En självkörande bil kör genom en stad i rusningstrafik.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Är miljön deterministisk eller stokastisk?</p>",
+        "ledtrad": "<p>Ger samma handling i samma läge alltid samma resultat?</p>",
+        "alternativ": [
+          {
+            "txt": "Deterministisk",
+            "ratt": false,
+            "kommentar": "Deterministisk betyder att nästa läge bestäms helt av nuvarande läge och agentens handling. En cyklist eller fotgängare kan göra något oväntat."
+          },
+          {
+            "txt": "Stokastisk",
+            "ratt": true,
+            "kommentar": "En cyklist eller fotgängare kan göra något oväntat."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Stokastisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäms nästa läge helt av handlingen?</p><p>En cyklist eller fotgängare kan göra något oväntat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stokastisk.</p><ul><li><strong>Deterministisk:</strong> Deterministisk betyder att nästa läge bestäms helt av nuvarande läge och agentens handling. En cyklist eller fotgängare kan göra något oväntat.</li><li><strong>Stokastisk:</strong> En cyklist eller fotgängare kan göra något oväntat.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön statisk eller dynamisk?</p>",
+        "ledtrad": "<p>Kan miljön ändras medan agenten tänker?</p>",
+        "alternativ": [
+          {
+            "txt": "Statisk",
+            "ratt": false,
+            "kommentar": "Statisk betyder att miljön står still medan agenten tänker. Trafiken rör sig medan bilen räknar."
+          },
+          {
+            "txt": "Dynamisk",
+            "ratt": true,
+            "kommentar": "Trafiken rör sig medan bilen räknar."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Dynamisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Står miljön still medan agenten tänker?</p><p>Trafiken rör sig medan bilen räknar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dynamisk.</p><ul><li><strong>Statisk:</strong> Statisk betyder att miljön står still medan agenten tänker. Trafiken rör sig medan bilen räknar.</li><li><strong>Dynamisk:</strong> Trafiken rör sig medan bilen räknar.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön diskret eller kontinuerlig?</p>",
+        "ledtrad": "<p>Finns det ett begränsat antal lägen och handlingar, eller kan värdena ändras steglöst?</p>",
+        "alternativ": [
+          {
+            "txt": "Diskret",
+            "ratt": false,
+            "kommentar": "Diskret betyder att det finns ett begränsat antal tydligt åtskilda lägen och handlingar. Fart, läge och rattvinkel kan anta alla värden inom ett intervall."
+          },
+          {
+            "txt": "Kontinuerlig",
+            "ratt": true,
+            "kommentar": "Fart, läge och rattvinkel kan anta alla värden inom ett intervall."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Kontinuerlig",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Begränsat antal lägen eller steglösa värden?</p><p>Fart, läge och rattvinkel kan anta alla värden inom ett intervall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kontinuerlig.</p><ul><li><strong>Diskret:</strong> Diskret betyder att det finns ett begränsat antal tydligt åtskilda lägen och handlingar. Fart, läge och rattvinkel kan anta alla värden inom ett intervall.</li><li><strong>Kontinuerlig:</strong> Fart, läge och rattvinkel kan anta alla värden inom ett intervall.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.13",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Episodisk",
+      "Fullt observerbar",
+      "En agent"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>En kamera vid ett löpande band avgör om varje kaka är hel eller trasig. Trasiga kakor blåses bort.</p><p>a) Är miljön episodisk eller sekventiell? Motivera.</p><p>b) Är miljön fullt eller delvis observerbar? Motivera.</p><p>c) Finns det en agent eller flera agenter i miljön? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påverkar beslutet senare beslut?</p><p>Varje kaka bedöms för sig. Beslutet om en kaka påverkar inte nästa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Episodisk.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>Kameran ser hela kakan, och det är allt som behövs för beslutet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fullt observerbar.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väljer någon annan också handlingar?</p><p>Bara kamerasystemet fattar beslut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En agent.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad egenskapen betyder och jämför med situationen.</p>",
+    "spelIntro": "<p>En kamera vid ett löpande band avgör om varje kaka är hel eller trasig. Trasiga kakor blåses bort.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Är miljön episodisk eller sekventiell?</p>",
+        "ledtrad": "<p>Påverkar ett beslut nu de beslut som kommer senare?</p>",
+        "alternativ": [
+          {
+            "txt": "Episodisk",
+            "ratt": true,
+            "kommentar": "Varje kaka bedöms för sig. Beslutet om en kaka påverkar inte nästa."
+          },
+          {
+            "txt": "Sekventiell",
+            "ratt": false,
+            "kommentar": "Sekventiell betyder att ett beslut nu påverkar vilka lägen och beslut som kommer senare. Varje kaka bedöms för sig. Beslutet om en kaka påverkar inte nästa."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Episodisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påverkar beslutet senare beslut?</p><p>Varje kaka bedöms för sig. Beslutet om en kaka påverkar inte nästa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Episodisk.</p><ul><li><strong>Episodisk:</strong> Varje kaka bedöms för sig. Beslutet om en kaka påverkar inte nästa.</li><li><strong>Sekventiell:</strong> Sekventiell betyder att ett beslut nu påverkar vilka lägen och beslut som kommer senare. Varje kaka bedöms för sig. Beslutet om en kaka påverkar inte nästa.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
+        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "alternativ": [
+          {
+            "txt": "Fullt observerbar",
+            "ratt": true,
+            "kommentar": "Kameran ser hela kakan, och det är allt som behövs för beslutet."
+          },
+          {
+            "txt": "Delvis observerbar",
+            "ratt": false,
+            "kommentar": "Delvis observerbar betyder att något som behövs för beslutet är dolt eller osäkert för agenten. Kameran ser hela kakan, och det är allt som behövs för beslutet."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Fullt observerbar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>Kameran ser hela kakan, och det är allt som behövs för beslutet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fullt observerbar.</p><ul><li><strong>Fullt observerbar:</strong> Kameran ser hela kakan, och det är allt som behövs för beslutet.</li><li><strong>Delvis observerbar:</strong> Delvis observerbar betyder att något som behövs för beslutet är dolt eller osäkert för agenten. Kameran ser hela kakan, och det är allt som behövs för beslutet.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Finns det en agent eller flera agenter i miljön?</p>",
+        "ledtrad": "<p>Finns det andra som väljer egna handlingar för att nå sina mål?</p>",
+        "alternativ": [
+          {
+            "txt": "En agent",
+            "ratt": true,
+            "kommentar": "Bara kamerasystemet fattar beslut."
+          },
+          {
+            "txt": "Flera agenter",
+            "ratt": false,
+            "kommentar": "Flera agenter betyder att flera aktörer väljer egna handlingar och påverkar varandra. Bara kamerasystemet fattar beslut."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "En agent",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väljer någon annan också handlingar?</p><p>Bara kamerasystemet fattar beslut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En agent.</p><ul><li><strong>En agent:</strong> Bara kamerasystemet fattar beslut.</li><li><strong>Flera agenter:</strong> Flera agenter betyder att flera aktörer väljer egna handlingar och påverkar varandra. Bara kamerasystemet fattar beslut.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.14",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Delvis observerbar",
+      "Stokastisk",
+      "Flera agenter"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>En pokerbot spelar Texas hold’em mot fem människor på nätet.</p><p>a) Är miljön fullt eller delvis observerbar? Motivera.</p><p>b) Är miljön deterministisk eller stokastisk? Motivera.</p><p>c) Finns det en agent eller flera agenter i miljön? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>Motståndarnas kort är dolda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Delvis observerbar.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäms nästa läge helt av handlingen?</p><p>Korten blandas, så nästa kort på bordet är slumpmässigt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stokastisk.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väljer någon annan också handlingar?</p><p>Fem andra spelare väljer egna drag för att vinna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flera agenter.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad egenskapen betyder och jämför med situationen.</p>",
+    "spelIntro": "<p>En pokerbot spelar Texas hold’em mot fem människor på nätet.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
+        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "alternativ": [
+          {
+            "txt": "Fullt observerbar",
+            "ratt": false,
+            "kommentar": "Fullt observerbar betyder att agenten kan uppfatta allt som behövs för att välja handling. Motståndarnas kort är dolda."
+          },
+          {
+            "txt": "Delvis observerbar",
+            "ratt": true,
+            "kommentar": "Motståndarnas kort är dolda."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Delvis observerbar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>Motståndarnas kort är dolda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Delvis observerbar.</p><ul><li><strong>Fullt observerbar:</strong> Fullt observerbar betyder att agenten kan uppfatta allt som behövs för att välja handling. Motståndarnas kort är dolda.</li><li><strong>Delvis observerbar:</strong> Motståndarnas kort är dolda.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön deterministisk eller stokastisk?</p>",
+        "ledtrad": "<p>Ger samma handling i samma läge alltid samma resultat?</p>",
+        "alternativ": [
+          {
+            "txt": "Deterministisk",
+            "ratt": false,
+            "kommentar": "Deterministisk betyder att nästa läge bestäms helt av nuvarande läge och agentens handling. Korten blandas, så nästa kort på bordet är slumpmässigt."
+          },
+          {
+            "txt": "Stokastisk",
+            "ratt": true,
+            "kommentar": "Korten blandas, så nästa kort på bordet är slumpmässigt."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Stokastisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäms nästa läge helt av handlingen?</p><p>Korten blandas, så nästa kort på bordet är slumpmässigt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stokastisk.</p><ul><li><strong>Deterministisk:</strong> Deterministisk betyder att nästa läge bestäms helt av nuvarande läge och agentens handling. Korten blandas, så nästa kort på bordet är slumpmässigt.</li><li><strong>Stokastisk:</strong> Korten blandas, så nästa kort på bordet är slumpmässigt.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Finns det en agent eller flera agenter i miljön?</p>",
+        "ledtrad": "<p>Finns det andra som väljer egna handlingar för att nå sina mål?</p>",
+        "alternativ": [
+          {
+            "txt": "En agent",
+            "ratt": false,
+            "kommentar": "En agent betyder att bara en aktör väljer handlingar i miljön. Fem andra spelare väljer egna drag för att vinna."
+          },
+          {
+            "txt": "Flera agenter",
+            "ratt": true,
+            "kommentar": "Fem andra spelare väljer egna drag för att vinna."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Flera agenter",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väljer någon annan också handlingar?</p><p>Fem andra spelare väljer egna drag för att vinna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flera agenter.</p><ul><li><strong>En agent:</strong> En agent betyder att bara en aktör väljer handlingar i miljön. Fem andra spelare väljer egna drag för att vinna.</li><li><strong>Flera agenter:</strong> Fem andra spelare väljer egna drag för att vinna.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.15",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Delvis observerbar",
+      "Dynamisk",
+      "Kontinuerlig"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>En robotdammsugare städar en lägenhet där en katt och två barn bor.</p><p>a) Är miljön fullt eller delvis observerbar? Motivera.</p><p>b) Är miljön statisk eller dynamisk? Motivera.</p><p>c) Är miljön diskret eller kontinuerlig? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>Roboten ser bara det som finns nära den och vet inte var det är smutsigt i andra rum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Delvis observerbar.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Står miljön still medan agenten tänker?</p><p>Katten och barnen rör sig medan roboten planerar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dynamisk.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Begränsat antal lägen eller steglösa värden?</p><p>Robotens läge och riktning kan ändras steglöst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kontinuerlig.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad egenskapen betyder och jämför med situationen.</p>",
+    "spelIntro": "<p>En robotdammsugare städar en lägenhet där en katt och två barn bor.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
+        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "alternativ": [
+          {
+            "txt": "Fullt observerbar",
+            "ratt": false,
+            "kommentar": "Fullt observerbar betyder att agenten kan uppfatta allt som behövs för att välja handling. Roboten ser bara det som finns nära den och vet inte var det är smutsigt i andra rum."
+          },
+          {
+            "txt": "Delvis observerbar",
+            "ratt": true,
+            "kommentar": "Roboten ser bara det som finns nära den och vet inte var det är smutsigt i andra rum."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Delvis observerbar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>Roboten ser bara det som finns nära den och vet inte var det är smutsigt i andra rum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Delvis observerbar.</p><ul><li><strong>Fullt observerbar:</strong> Fullt observerbar betyder att agenten kan uppfatta allt som behövs för att välja handling. Roboten ser bara det som finns nära den och vet inte var det är smutsigt i andra rum.</li><li><strong>Delvis observerbar:</strong> Roboten ser bara det som finns nära den och vet inte var det är smutsigt i andra rum.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön statisk eller dynamisk?</p>",
+        "ledtrad": "<p>Kan miljön ändras medan agenten tänker?</p>",
+        "alternativ": [
+          {
+            "txt": "Statisk",
+            "ratt": false,
+            "kommentar": "Statisk betyder att miljön står still medan agenten tänker. Katten och barnen rör sig medan roboten planerar."
+          },
+          {
+            "txt": "Dynamisk",
+            "ratt": true,
+            "kommentar": "Katten och barnen rör sig medan roboten planerar."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Dynamisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Står miljön still medan agenten tänker?</p><p>Katten och barnen rör sig medan roboten planerar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dynamisk.</p><ul><li><strong>Statisk:</strong> Statisk betyder att miljön står still medan agenten tänker. Katten och barnen rör sig medan roboten planerar.</li><li><strong>Dynamisk:</strong> Katten och barnen rör sig medan roboten planerar.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön diskret eller kontinuerlig?</p>",
+        "ledtrad": "<p>Finns det ett begränsat antal lägen och handlingar, eller kan värdena ändras steglöst?</p>",
+        "alternativ": [
+          {
+            "txt": "Diskret",
+            "ratt": false,
+            "kommentar": "Diskret betyder att det finns ett begränsat antal tydligt åtskilda lägen och handlingar. Robotens läge och riktning kan ändras steglöst."
+          },
+          {
+            "txt": "Kontinuerlig",
+            "ratt": true,
+            "kommentar": "Robotens läge och riktning kan ändras steglöst."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Kontinuerlig",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Begränsat antal lägen eller steglösa värden?</p><p>Robotens läge och riktning kan ändras steglöst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kontinuerlig.</p><ul><li><strong>Diskret:</strong> Diskret betyder att det finns ett begränsat antal tydligt åtskilda lägen och handlingar. Robotens läge och riktning kan ändras steglöst.</li><li><strong>Kontinuerlig:</strong> Robotens läge och riktning kan ändras steglöst.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.16",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Sekventiell",
+      "Deterministisk",
+      "Diskret"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>Ett program löser ett korsord. Det ser alla rutor och ledtrådar och fyller i ett ord i taget.</p><p>a) Är miljön episodisk eller sekventiell? Motivera.</p><p>b) Är miljön deterministisk eller stokastisk? Motivera.</p><p>c) Är miljön diskret eller kontinuerlig? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påverkar beslutet senare beslut?</p><p>Ett ord som skrivs in ger bokstäver till de ord som korsar det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekventiell.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäms nästa läge helt av handlingen?</p><p>Ordet hamnar där programmet skriver det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deterministisk.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Begränsat antal lägen eller steglösa värden?</p><p>Det finns ett begränsat antal rutor och bokstäver.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Diskret.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad egenskapen betyder och jämför med situationen.</p>",
+    "spelIntro": "<p>Ett program löser ett korsord. Det ser alla rutor och ledtrådar och fyller i ett ord i taget.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Är miljön episodisk eller sekventiell?</p>",
+        "ledtrad": "<p>Påverkar ett beslut nu de beslut som kommer senare?</p>",
+        "alternativ": [
+          {
+            "txt": "Episodisk",
+            "ratt": false,
+            "kommentar": "Episodisk betyder att varje beslut står för sig och påverkar inte senare beslut. Ett ord som skrivs in ger bokstäver till de ord som korsar det."
+          },
+          {
+            "txt": "Sekventiell",
+            "ratt": true,
+            "kommentar": "Ett ord som skrivs in ger bokstäver till de ord som korsar det."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Sekventiell",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påverkar beslutet senare beslut?</p><p>Ett ord som skrivs in ger bokstäver till de ord som korsar det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekventiell.</p><ul><li><strong>Episodisk:</strong> Episodisk betyder att varje beslut står för sig och påverkar inte senare beslut. Ett ord som skrivs in ger bokstäver till de ord som korsar det.</li><li><strong>Sekventiell:</strong> Ett ord som skrivs in ger bokstäver till de ord som korsar det.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön deterministisk eller stokastisk?</p>",
+        "ledtrad": "<p>Ger samma handling i samma läge alltid samma resultat?</p>",
+        "alternativ": [
+          {
+            "txt": "Deterministisk",
+            "ratt": true,
+            "kommentar": "Ordet hamnar där programmet skriver det."
+          },
+          {
+            "txt": "Stokastisk",
+            "ratt": false,
+            "kommentar": "Stokastisk betyder att slump eller oförutsägbara händelser påverkar vad som händer härnäst. Ordet hamnar där programmet skriver det."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Deterministisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäms nästa läge helt av handlingen?</p><p>Ordet hamnar där programmet skriver det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deterministisk.</p><ul><li><strong>Deterministisk:</strong> Ordet hamnar där programmet skriver det.</li><li><strong>Stokastisk:</strong> Stokastisk betyder att slump eller oförutsägbara händelser påverkar vad som händer härnäst. Ordet hamnar där programmet skriver det.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön diskret eller kontinuerlig?</p>",
+        "ledtrad": "<p>Finns det ett begränsat antal lägen och handlingar, eller kan värdena ändras steglöst?</p>",
+        "alternativ": [
+          {
+            "txt": "Diskret",
+            "ratt": true,
+            "kommentar": "Det finns ett begränsat antal rutor och bokstäver."
+          },
+          {
+            "txt": "Kontinuerlig",
+            "ratt": false,
+            "kommentar": "Kontinuerlig betyder att värden som läge, fart eller tid kan ändras steglöst. Det finns ett begränsat antal rutor och bokstäver."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Diskret",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Begränsat antal lägen eller steglösa värden?</p><p>Det finns ett begränsat antal rutor och bokstäver.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Diskret.</p><ul><li><strong>Diskret:</strong> Det finns ett begränsat antal rutor och bokstäver.</li><li><strong>Kontinuerlig:</strong> Kontinuerlig betyder att värden som läge, fart eller tid kan ändras steglöst. Det finns ett begränsat antal rutor och bokstäver.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.17",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Fullt observerbar",
+      "Stokastisk",
+      "Dynamisk"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>Ett program spelar Tetris. Nästa bit väljs slumpmässigt, och bitarna faller medan programmet bestämmer sig.</p><p>a) Är miljön fullt eller delvis observerbar? Motivera.</p><p>b) Är miljön deterministisk eller stokastisk? Motivera.</p><p>c) Är miljön statisk eller dynamisk? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>Hela spelplanen och biten som faller syns.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fullt observerbar.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäms nästa läge helt av handlingen?</p><p>Nästa bit är slumpmässig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stokastisk.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Står miljön still medan agenten tänker?</p><p>Biten faller medan programmet tänker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dynamisk.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad egenskapen betyder och jämför med situationen.</p>",
+    "spelIntro": "<p>Ett program spelar Tetris. Nästa bit väljs slumpmässigt, och bitarna faller medan programmet bestämmer sig.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
+        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "alternativ": [
+          {
+            "txt": "Fullt observerbar",
+            "ratt": true,
+            "kommentar": "Hela spelplanen och biten som faller syns."
+          },
+          {
+            "txt": "Delvis observerbar",
+            "ratt": false,
+            "kommentar": "Delvis observerbar betyder att något som behövs för beslutet är dolt eller osäkert för agenten. Hela spelplanen och biten som faller syns."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Fullt observerbar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>Hela spelplanen och biten som faller syns.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fullt observerbar.</p><ul><li><strong>Fullt observerbar:</strong> Hela spelplanen och biten som faller syns.</li><li><strong>Delvis observerbar:</strong> Delvis observerbar betyder att något som behövs för beslutet är dolt eller osäkert för agenten. Hela spelplanen och biten som faller syns.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön deterministisk eller stokastisk?</p>",
+        "ledtrad": "<p>Ger samma handling i samma läge alltid samma resultat?</p>",
+        "alternativ": [
+          {
+            "txt": "Deterministisk",
+            "ratt": false,
+            "kommentar": "Deterministisk betyder att nästa läge bestäms helt av nuvarande läge och agentens handling. Nästa bit är slumpmässig."
+          },
+          {
+            "txt": "Stokastisk",
+            "ratt": true,
+            "kommentar": "Nästa bit är slumpmässig."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Stokastisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäms nästa läge helt av handlingen?</p><p>Nästa bit är slumpmässig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stokastisk.</p><ul><li><strong>Deterministisk:</strong> Deterministisk betyder att nästa läge bestäms helt av nuvarande läge och agentens handling. Nästa bit är slumpmässig.</li><li><strong>Stokastisk:</strong> Nästa bit är slumpmässig.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön statisk eller dynamisk?</p>",
+        "ledtrad": "<p>Kan miljön ändras medan agenten tänker?</p>",
+        "alternativ": [
+          {
+            "txt": "Statisk",
+            "ratt": false,
+            "kommentar": "Statisk betyder att miljön står still medan agenten tänker. Biten faller medan programmet tänker."
+          },
+          {
+            "txt": "Dynamisk",
+            "ratt": true,
+            "kommentar": "Biten faller medan programmet tänker."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Dynamisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Står miljön still medan agenten tänker?</p><p>Biten faller medan programmet tänker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dynamisk.</p><ul><li><strong>Statisk:</strong> Statisk betyder att miljön står still medan agenten tänker. Biten faller medan programmet tänker.</li><li><strong>Dynamisk:</strong> Biten faller medan programmet tänker.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.18",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Delvis observerbar",
+      "Deterministisk",
+      "Sekventiell"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>Ett program spelar memory ensamt. Korten ligger med baksidan upp, och det vänder två kort i taget.</p><p>a) Är miljön fullt eller delvis observerbar? Motivera.</p><p>b) Är miljön deterministisk eller stokastisk? Motivera.</p><p>c) Är miljön episodisk eller sekventiell? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>Korten som ligger med baksidan upp är dolda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Delvis observerbar.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäms nästa läge helt av handlingen?</p><p>Korten ligger kvar på sina platser, och ett vänt kort visar alltid samma bild.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deterministisk.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påverkar beslutet senare beslut?</p><p>Det programmet ser nu hjälper det att hitta par senare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekventiell.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad egenskapen betyder och jämför med situationen.</p>",
+    "spelIntro": "<p>Ett program spelar memory ensamt. Korten ligger med baksidan upp, och det vänder två kort i taget.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
+        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "alternativ": [
+          {
+            "txt": "Fullt observerbar",
+            "ratt": false,
+            "kommentar": "Fullt observerbar betyder att agenten kan uppfatta allt som behövs för att välja handling. Korten som ligger med baksidan upp är dolda."
+          },
+          {
+            "txt": "Delvis observerbar",
+            "ratt": true,
+            "kommentar": "Korten som ligger med baksidan upp är dolda."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Delvis observerbar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>Korten som ligger med baksidan upp är dolda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Delvis observerbar.</p><ul><li><strong>Fullt observerbar:</strong> Fullt observerbar betyder att agenten kan uppfatta allt som behövs för att välja handling. Korten som ligger med baksidan upp är dolda.</li><li><strong>Delvis observerbar:</strong> Korten som ligger med baksidan upp är dolda.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön deterministisk eller stokastisk?</p>",
+        "ledtrad": "<p>Ger samma handling i samma läge alltid samma resultat?</p>",
+        "alternativ": [
+          {
+            "txt": "Deterministisk",
+            "ratt": true,
+            "kommentar": "Korten ligger kvar på sina platser, och ett vänt kort visar alltid samma bild."
+          },
+          {
+            "txt": "Stokastisk",
+            "ratt": false,
+            "kommentar": "Stokastisk betyder att slump eller oförutsägbara händelser påverkar vad som händer härnäst. Korten ligger kvar på sina platser, och ett vänt kort visar alltid samma bild."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Deterministisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäms nästa läge helt av handlingen?</p><p>Korten ligger kvar på sina platser, och ett vänt kort visar alltid samma bild.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deterministisk.</p><ul><li><strong>Deterministisk:</strong> Korten ligger kvar på sina platser, och ett vänt kort visar alltid samma bild.</li><li><strong>Stokastisk:</strong> Stokastisk betyder att slump eller oförutsägbara händelser påverkar vad som händer härnäst. Korten ligger kvar på sina platser, och ett vänt kort visar alltid samma bild.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön episodisk eller sekventiell?</p>",
+        "ledtrad": "<p>Påverkar ett beslut nu de beslut som kommer senare?</p>",
+        "alternativ": [
+          {
+            "txt": "Episodisk",
+            "ratt": false,
+            "kommentar": "Episodisk betyder att varje beslut står för sig och påverkar inte senare beslut. Det programmet ser nu hjälper det att hitta par senare."
+          },
+          {
+            "txt": "Sekventiell",
+            "ratt": true,
+            "kommentar": "Det programmet ser nu hjälper det att hitta par senare."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Sekventiell",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påverkar beslutet senare beslut?</p><p>Det programmet ser nu hjälper det att hitta par senare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekventiell.</p><ul><li><strong>Episodisk:</strong> Episodisk betyder att varje beslut står för sig och påverkar inte senare beslut. Det programmet ser nu hjälper det att hitta par senare.</li><li><strong>Sekventiell:</strong> Det programmet ser nu hjälper det att hitta par senare.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.19",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Fullt observerbar",
+      "Stokastisk",
+      "Flera agenter"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>En dator spelar Fia med knuff mot tre personer. Den slår en tärning före varje drag.</p><p>a) Är miljön fullt eller delvis observerbar? Motivera.</p><p>b) Är miljön deterministisk eller stokastisk? Motivera.</p><p>c) Finns det en agent eller flera agenter i miljön? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>Alla pjäser syns på brädet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fullt observerbar.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäms nästa läge helt av handlingen?</p><p>Tärningen avgör hur långt en pjäs får gå.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stokastisk.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väljer någon annan också handlingar?</p><p>Tre personer gör också drag och kan knuffa ut datorns pjäser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flera agenter.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad egenskapen betyder och jämför med situationen.</p>",
+    "spelIntro": "<p>En dator spelar Fia med knuff mot tre personer. Den slår en tärning före varje drag.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
+        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "alternativ": [
+          {
+            "txt": "Fullt observerbar",
+            "ratt": true,
+            "kommentar": "Alla pjäser syns på brädet."
+          },
+          {
+            "txt": "Delvis observerbar",
+            "ratt": false,
+            "kommentar": "Delvis observerbar betyder att något som behövs för beslutet är dolt eller osäkert för agenten. Alla pjäser syns på brädet."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Fullt observerbar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>Alla pjäser syns på brädet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fullt observerbar.</p><ul><li><strong>Fullt observerbar:</strong> Alla pjäser syns på brädet.</li><li><strong>Delvis observerbar:</strong> Delvis observerbar betyder att något som behövs för beslutet är dolt eller osäkert för agenten. Alla pjäser syns på brädet.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön deterministisk eller stokastisk?</p>",
+        "ledtrad": "<p>Ger samma handling i samma läge alltid samma resultat?</p>",
+        "alternativ": [
+          {
+            "txt": "Deterministisk",
+            "ratt": false,
+            "kommentar": "Deterministisk betyder att nästa läge bestäms helt av nuvarande läge och agentens handling. Tärningen avgör hur långt en pjäs får gå."
+          },
+          {
+            "txt": "Stokastisk",
+            "ratt": true,
+            "kommentar": "Tärningen avgör hur långt en pjäs får gå."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Stokastisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäms nästa läge helt av handlingen?</p><p>Tärningen avgör hur långt en pjäs får gå.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stokastisk.</p><ul><li><strong>Deterministisk:</strong> Deterministisk betyder att nästa läge bestäms helt av nuvarande läge och agentens handling. Tärningen avgör hur långt en pjäs får gå.</li><li><strong>Stokastisk:</strong> Tärningen avgör hur långt en pjäs får gå.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Finns det en agent eller flera agenter i miljön?</p>",
+        "ledtrad": "<p>Finns det andra som väljer egna handlingar för att nå sina mål?</p>",
+        "alternativ": [
+          {
+            "txt": "En agent",
+            "ratt": false,
+            "kommentar": "En agent betyder att bara en aktör väljer handlingar i miljön. Tre personer gör också drag och kan knuffa ut datorns pjäser."
+          },
+          {
+            "txt": "Flera agenter",
+            "ratt": true,
+            "kommentar": "Tre personer gör också drag och kan knuffa ut datorns pjäser."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Flera agenter",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väljer någon annan också handlingar?</p><p>Tre personer gör också drag och kan knuffa ut datorns pjäser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flera agenter.</p><ul><li><strong>En agent:</strong> En agent betyder att bara en aktör väljer handlingar i miljön. Tre personer gör också drag och kan knuffa ut datorns pjäser.</li><li><strong>Flera agenter:</strong> Tre personer gör också drag och kan knuffa ut datorns pjäser.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.20",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Episodisk",
+      "Statisk",
+      "En agent"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>Ett program går igenom röntgenbilder en i taget och avgör om bilden visar ett benbrott.</p><p>a) Är miljön episodisk eller sekventiell? Motivera.</p><p>b) Är miljön statisk eller dynamisk? Motivera.</p><p>c) Finns det en agent eller flera agenter i miljön? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påverkar beslutet senare beslut?</p><p>Varje bild bedöms för sig. Beslutet om en bild påverkar inte nästa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Episodisk.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Står miljön still medan agenten tänker?</p><p>Bilden ändras inte medan programmet arbetar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Statisk.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väljer någon annan också handlingar?</p><p>Bara programmet fattar beslut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En agent.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad egenskapen betyder och jämför med situationen.</p>",
+    "spelIntro": "<p>Ett program går igenom röntgenbilder en i taget och avgör om bilden visar ett benbrott.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Är miljön episodisk eller sekventiell?</p>",
+        "ledtrad": "<p>Påverkar ett beslut nu de beslut som kommer senare?</p>",
+        "alternativ": [
+          {
+            "txt": "Episodisk",
+            "ratt": true,
+            "kommentar": "Varje bild bedöms för sig. Beslutet om en bild påverkar inte nästa."
+          },
+          {
+            "txt": "Sekventiell",
+            "ratt": false,
+            "kommentar": "Sekventiell betyder att ett beslut nu påverkar vilka lägen och beslut som kommer senare. Varje bild bedöms för sig. Beslutet om en bild påverkar inte nästa."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Episodisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påverkar beslutet senare beslut?</p><p>Varje bild bedöms för sig. Beslutet om en bild påverkar inte nästa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Episodisk.</p><ul><li><strong>Episodisk:</strong> Varje bild bedöms för sig. Beslutet om en bild påverkar inte nästa.</li><li><strong>Sekventiell:</strong> Sekventiell betyder att ett beslut nu påverkar vilka lägen och beslut som kommer senare. Varje bild bedöms för sig. Beslutet om en bild påverkar inte nästa.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön statisk eller dynamisk?</p>",
+        "ledtrad": "<p>Kan miljön ändras medan agenten tänker?</p>",
+        "alternativ": [
+          {
+            "txt": "Statisk",
+            "ratt": true,
+            "kommentar": "Bilden ändras inte medan programmet arbetar."
+          },
+          {
+            "txt": "Dynamisk",
+            "ratt": false,
+            "kommentar": "Dynamisk betyder att miljön kan ändras medan agenten tänker. Bilden ändras inte medan programmet arbetar."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Statisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Står miljön still medan agenten tänker?</p><p>Bilden ändras inte medan programmet arbetar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Statisk.</p><ul><li><strong>Statisk:</strong> Bilden ändras inte medan programmet arbetar.</li><li><strong>Dynamisk:</strong> Dynamisk betyder att miljön kan ändras medan agenten tänker. Bilden ändras inte medan programmet arbetar.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Finns det en agent eller flera agenter i miljön?</p>",
+        "ledtrad": "<p>Finns det andra som väljer egna handlingar för att nå sina mål?</p>",
+        "alternativ": [
+          {
+            "txt": "En agent",
+            "ratt": true,
+            "kommentar": "Bara programmet fattar beslut."
+          },
+          {
+            "txt": "Flera agenter",
+            "ratt": false,
+            "kommentar": "Flera agenter betyder att flera aktörer väljer egna handlingar och påverkar varandra. Bara programmet fattar beslut."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "En agent",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väljer någon annan också handlingar?</p><p>Bara programmet fattar beslut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En agent.</p><ul><li><strong>En agent:</strong> Bara programmet fattar beslut.</li><li><strong>Flera agenter:</strong> Flera agenter betyder att flera aktörer väljer egna handlingar och påverkar varandra. Bara programmet fattar beslut.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.21",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Stokastisk",
+      "Dynamisk",
+      "Kontinuerlig"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>En drönare levererar ett paket fem kilometer bort en blåsig dag.</p><p>a) Är miljön deterministisk eller stokastisk? Motivera.</p><p>b) Är miljön statisk eller dynamisk? Motivera.</p><p>c) Är miljön diskret eller kontinuerlig? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäms nästa läge helt av handlingen?</p><p>Vindbyar kan föra drönaren ur kurs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stokastisk.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Står miljön still medan agenten tänker?</p><p>Vinden ändras medan drönaren räknar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dynamisk.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Begränsat antal lägen eller steglösa värden?</p><p>Höjd, fart och läge kan anta alla värden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kontinuerlig.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad egenskapen betyder och jämför med situationen.</p>",
+    "spelIntro": "<p>En drönare levererar ett paket fem kilometer bort en blåsig dag.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Är miljön deterministisk eller stokastisk?</p>",
+        "ledtrad": "<p>Ger samma handling i samma läge alltid samma resultat?</p>",
+        "alternativ": [
+          {
+            "txt": "Deterministisk",
+            "ratt": false,
+            "kommentar": "Deterministisk betyder att nästa läge bestäms helt av nuvarande läge och agentens handling. Vindbyar kan föra drönaren ur kurs."
+          },
+          {
+            "txt": "Stokastisk",
+            "ratt": true,
+            "kommentar": "Vindbyar kan föra drönaren ur kurs."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Stokastisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäms nästa läge helt av handlingen?</p><p>Vindbyar kan föra drönaren ur kurs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stokastisk.</p><ul><li><strong>Deterministisk:</strong> Deterministisk betyder att nästa läge bestäms helt av nuvarande läge och agentens handling. Vindbyar kan föra drönaren ur kurs.</li><li><strong>Stokastisk:</strong> Vindbyar kan föra drönaren ur kurs.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön statisk eller dynamisk?</p>",
+        "ledtrad": "<p>Kan miljön ändras medan agenten tänker?</p>",
+        "alternativ": [
+          {
+            "txt": "Statisk",
+            "ratt": false,
+            "kommentar": "Statisk betyder att miljön står still medan agenten tänker. Vinden ändras medan drönaren räknar."
+          },
+          {
+            "txt": "Dynamisk",
+            "ratt": true,
+            "kommentar": "Vinden ändras medan drönaren räknar."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Dynamisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Står miljön still medan agenten tänker?</p><p>Vinden ändras medan drönaren räknar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dynamisk.</p><ul><li><strong>Statisk:</strong> Statisk betyder att miljön står still medan agenten tänker. Vinden ändras medan drönaren räknar.</li><li><strong>Dynamisk:</strong> Vinden ändras medan drönaren räknar.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön diskret eller kontinuerlig?</p>",
+        "ledtrad": "<p>Finns det ett begränsat antal lägen och handlingar, eller kan värdena ändras steglöst?</p>",
+        "alternativ": [
+          {
+            "txt": "Diskret",
+            "ratt": false,
+            "kommentar": "Diskret betyder att det finns ett begränsat antal tydligt åtskilda lägen och handlingar. Höjd, fart och läge kan anta alla värden."
+          },
+          {
+            "txt": "Kontinuerlig",
+            "ratt": true,
+            "kommentar": "Höjd, fart och läge kan anta alla värden."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Kontinuerlig",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Begränsat antal lägen eller steglösa värden?</p><p>Höjd, fart och läge kan anta alla värden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kontinuerlig.</p><ul><li><strong>Diskret:</strong> Diskret betyder att det finns ett begränsat antal tydligt åtskilda lägen och handlingar. Höjd, fart och läge kan anta alla värden.</li><li><strong>Kontinuerlig:</strong> Höjd, fart och läge kan anta alla värden.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.22",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Delvis observerbar",
+      "Sekventiell",
+      "Flera agenter"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>I ett lager hämtar tjugo robotar varor från hyllor och kör dem till en packstation. Varje robot har en kamera.</p><p>a) Är miljön fullt eller delvis observerbar? Motivera.</p><p>b) Är miljön episodisk eller sekventiell? Motivera.</p><p>c) Finns det en agent eller flera agenter i miljön? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>En robot ser bara det som är framför kameran, inte hela lagret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Delvis observerbar.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påverkar beslutet senare beslut?</p><p>Vilken vara roboten hämtar nu påverkar vart den ska köra sedan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekventiell.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väljer någon annan också handlingar?</p><p>Tjugo robotar väljer var sina handlingar och samarbetar om packningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flera agenter.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad egenskapen betyder och jämför med situationen.</p>",
+    "spelIntro": "<p>I ett lager hämtar tjugo robotar varor från hyllor och kör dem till en packstation. Varje robot har en kamera.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
+        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "alternativ": [
+          {
+            "txt": "Fullt observerbar",
+            "ratt": false,
+            "kommentar": "Fullt observerbar betyder att agenten kan uppfatta allt som behövs för att välja handling. En robot ser bara det som är framför kameran, inte hela lagret."
+          },
+          {
+            "txt": "Delvis observerbar",
+            "ratt": true,
+            "kommentar": "En robot ser bara det som är framför kameran, inte hela lagret."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Delvis observerbar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>En robot ser bara det som är framför kameran, inte hela lagret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Delvis observerbar.</p><ul><li><strong>Fullt observerbar:</strong> Fullt observerbar betyder att agenten kan uppfatta allt som behövs för att välja handling. En robot ser bara det som är framför kameran, inte hela lagret.</li><li><strong>Delvis observerbar:</strong> En robot ser bara det som är framför kameran, inte hela lagret.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön episodisk eller sekventiell?</p>",
+        "ledtrad": "<p>Påverkar ett beslut nu de beslut som kommer senare?</p>",
+        "alternativ": [
+          {
+            "txt": "Episodisk",
+            "ratt": false,
+            "kommentar": "Episodisk betyder att varje beslut står för sig och påverkar inte senare beslut. Vilken vara roboten hämtar nu påverkar vart den ska köra sedan."
+          },
+          {
+            "txt": "Sekventiell",
+            "ratt": true,
+            "kommentar": "Vilken vara roboten hämtar nu påverkar vart den ska köra sedan."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Sekventiell",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påverkar beslutet senare beslut?</p><p>Vilken vara roboten hämtar nu påverkar vart den ska köra sedan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekventiell.</p><ul><li><strong>Episodisk:</strong> Episodisk betyder att varje beslut står för sig och påverkar inte senare beslut. Vilken vara roboten hämtar nu påverkar vart den ska köra sedan.</li><li><strong>Sekventiell:</strong> Vilken vara roboten hämtar nu påverkar vart den ska köra sedan.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Finns det en agent eller flera agenter i miljön?</p>",
+        "ledtrad": "<p>Finns det andra som väljer egna handlingar för att nå sina mål?</p>",
+        "alternativ": [
+          {
+            "txt": "En agent",
+            "ratt": false,
+            "kommentar": "En agent betyder att bara en aktör väljer handlingar i miljön. Tjugo robotar väljer var sina handlingar och samarbetar om packningen."
+          },
+          {
+            "txt": "Flera agenter",
+            "ratt": true,
+            "kommentar": "Tjugo robotar väljer var sina handlingar och samarbetar om packningen."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Flera agenter",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väljer någon annan också handlingar?</p><p>Tjugo robotar väljer var sina handlingar och samarbetar om packningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flera agenter.</p><ul><li><strong>En agent:</strong> En agent betyder att bara en aktör väljer handlingar i miljön. Tjugo robotar väljer var sina handlingar och samarbetar om packningen.</li><li><strong>Flera agenter:</strong> Tjugo robotar väljer var sina handlingar och samarbetar om packningen.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.23",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Fullt observerbar",
+      "Sekventiell",
+      "Diskret"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>Ett program lägger ett schema för en skola. Alla lärare, klasser, salar och önskemål är kända från början.</p><p>a) Är miljön fullt eller delvis observerbar? Motivera.</p><p>b) Är miljön episodisk eller sekventiell? Motivera.</p><p>c) Är miljön diskret eller kontinuerlig? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>All information finns från början.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fullt observerbar.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påverkar beslutet senare beslut?</p><p>Varje lektion som placeras begränsar var de andra kan ligga.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekventiell.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Begränsat antal lägen eller steglösa värden?</p><p>Det finns ett begränsat antal salar och lektionstider.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Diskret.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad egenskapen betyder och jämför med situationen.</p>",
+    "spelIntro": "<p>Ett program lägger ett schema för en skola. Alla lärare, klasser, salar och önskemål är kända från början.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
+        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "alternativ": [
+          {
+            "txt": "Fullt observerbar",
+            "ratt": true,
+            "kommentar": "All information finns från början."
+          },
+          {
+            "txt": "Delvis observerbar",
+            "ratt": false,
+            "kommentar": "Delvis observerbar betyder att något som behövs för beslutet är dolt eller osäkert för agenten. All information finns från början."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Fullt observerbar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>All information finns från början.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fullt observerbar.</p><ul><li><strong>Fullt observerbar:</strong> All information finns från början.</li><li><strong>Delvis observerbar:</strong> Delvis observerbar betyder att något som behövs för beslutet är dolt eller osäkert för agenten. All information finns från början.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön episodisk eller sekventiell?</p>",
+        "ledtrad": "<p>Påverkar ett beslut nu de beslut som kommer senare?</p>",
+        "alternativ": [
+          {
+            "txt": "Episodisk",
+            "ratt": false,
+            "kommentar": "Episodisk betyder att varje beslut står för sig och påverkar inte senare beslut. Varje lektion som placeras begränsar var de andra kan ligga."
+          },
+          {
+            "txt": "Sekventiell",
+            "ratt": true,
+            "kommentar": "Varje lektion som placeras begränsar var de andra kan ligga."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Sekventiell",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påverkar beslutet senare beslut?</p><p>Varje lektion som placeras begränsar var de andra kan ligga.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekventiell.</p><ul><li><strong>Episodisk:</strong> Episodisk betyder att varje beslut står för sig och påverkar inte senare beslut. Varje lektion som placeras begränsar var de andra kan ligga.</li><li><strong>Sekventiell:</strong> Varje lektion som placeras begränsar var de andra kan ligga.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön diskret eller kontinuerlig?</p>",
+        "ledtrad": "<p>Finns det ett begränsat antal lägen och handlingar, eller kan värdena ändras steglöst?</p>",
+        "alternativ": [
+          {
+            "txt": "Diskret",
+            "ratt": true,
+            "kommentar": "Det finns ett begränsat antal salar och lektionstider."
+          },
+          {
+            "txt": "Kontinuerlig",
+            "ratt": false,
+            "kommentar": "Kontinuerlig betyder att värden som läge, fart eller tid kan ändras steglöst. Det finns ett begränsat antal salar och lektionstider."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Diskret",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Begränsat antal lägen eller steglösa värden?</p><p>Det finns ett begränsat antal salar och lektionstider.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Diskret.</p><ul><li><strong>Diskret:</strong> Det finns ett begränsat antal salar och lektionstider.</li><li><strong>Kontinuerlig:</strong> Kontinuerlig betyder att värden som läge, fart eller tid kan ändras steglöst. Det finns ett begränsat antal salar och lektionstider.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.24",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Delvis observerbar",
+      "Dynamisk",
+      "Kontinuerlig"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>En AI styr värmen i ett hus. Den mäter temperaturen inne och ute och kan höja eller sänka elementen steglöst.</p><p>a) Är miljön fullt eller delvis observerbar? Motivera.</p><p>b) Är miljön statisk eller dynamisk? Motivera.</p><p>c) Är miljön diskret eller kontinuerlig? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>AI:n vet inte när någon öppnar ett fönster eller hur vädret blir.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Delvis observerbar.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Står miljön still medan agenten tänker?</p><p>Temperaturen ändras medan AI:n tänker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dynamisk.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Begränsat antal lägen eller steglösa värden?</p><p>Temperaturen och elementens effekt kan ha alla värden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kontinuerlig.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad egenskapen betyder och jämför med situationen.</p>",
+    "spelIntro": "<p>En AI styr värmen i ett hus. Den mäter temperaturen inne och ute och kan höja eller sänka elementen steglöst.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
+        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "alternativ": [
+          {
+            "txt": "Fullt observerbar",
+            "ratt": false,
+            "kommentar": "Fullt observerbar betyder att agenten kan uppfatta allt som behövs för att välja handling. AI:n vet inte när någon öppnar ett fönster eller hur vädret blir."
+          },
+          {
+            "txt": "Delvis observerbar",
+            "ratt": true,
+            "kommentar": "AI:n vet inte när någon öppnar ett fönster eller hur vädret blir."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Delvis observerbar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>AI:n vet inte när någon öppnar ett fönster eller hur vädret blir.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Delvis observerbar.</p><ul><li><strong>Fullt observerbar:</strong> Fullt observerbar betyder att agenten kan uppfatta allt som behövs för att välja handling. AI:n vet inte när någon öppnar ett fönster eller hur vädret blir.</li><li><strong>Delvis observerbar:</strong> AI:n vet inte när någon öppnar ett fönster eller hur vädret blir.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön statisk eller dynamisk?</p>",
+        "ledtrad": "<p>Kan miljön ändras medan agenten tänker?</p>",
+        "alternativ": [
+          {
+            "txt": "Statisk",
+            "ratt": false,
+            "kommentar": "Statisk betyder att miljön står still medan agenten tänker. Temperaturen ändras medan AI:n tänker."
+          },
+          {
+            "txt": "Dynamisk",
+            "ratt": true,
+            "kommentar": "Temperaturen ändras medan AI:n tänker."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Dynamisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Står miljön still medan agenten tänker?</p><p>Temperaturen ändras medan AI:n tänker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dynamisk.</p><ul><li><strong>Statisk:</strong> Statisk betyder att miljön står still medan agenten tänker. Temperaturen ändras medan AI:n tänker.</li><li><strong>Dynamisk:</strong> Temperaturen ändras medan AI:n tänker.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön diskret eller kontinuerlig?</p>",
+        "ledtrad": "<p>Finns det ett begränsat antal lägen och handlingar, eller kan värdena ändras steglöst?</p>",
+        "alternativ": [
+          {
+            "txt": "Diskret",
+            "ratt": false,
+            "kommentar": "Diskret betyder att det finns ett begränsat antal tydligt åtskilda lägen och handlingar. Temperaturen och elementens effekt kan ha alla värden."
+          },
+          {
+            "txt": "Kontinuerlig",
+            "ratt": true,
+            "kommentar": "Temperaturen och elementens effekt kan ha alla värden."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Kontinuerlig",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Begränsat antal lägen eller steglösa värden?</p><p>Temperaturen och elementens effekt kan ha alla värden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kontinuerlig.</p><ul><li><strong>Diskret:</strong> Diskret betyder att det finns ett begränsat antal tydligt åtskilda lägen och handlingar. Temperaturen och elementens effekt kan ha alla värden.</li><li><strong>Kontinuerlig:</strong> Temperaturen och elementens effekt kan ha alla värden.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.25",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Delvis observerbar",
+      "Kontinuerlig",
+      "Flera agenter"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>Två lag med fem robotar var spelar fotboll mot varandra.</p><p>a) Är miljön fullt eller delvis observerbar? Motivera.</p><p>b) Är miljön diskret eller kontinuerlig? Motivera.</p><p>c) Finns det en agent eller flera agenter i miljön? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>En robots kamera ser bara en del av planen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Delvis observerbar.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Begränsat antal lägen eller steglösa värden?</p><p>Läge, fart och riktning kan ändras steglöst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kontinuerlig.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väljer någon annan också handlingar?</p><p>Lagkamraterna samarbetar och motståndarna försöker vinna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flera agenter.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad egenskapen betyder och jämför med situationen.</p>",
+    "spelIntro": "<p>Två lag med fem robotar var spelar fotboll mot varandra.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
+        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "alternativ": [
+          {
+            "txt": "Fullt observerbar",
+            "ratt": false,
+            "kommentar": "Fullt observerbar betyder att agenten kan uppfatta allt som behövs för att välja handling. En robots kamera ser bara en del av planen."
+          },
+          {
+            "txt": "Delvis observerbar",
+            "ratt": true,
+            "kommentar": "En robots kamera ser bara en del av planen."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Delvis observerbar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>En robots kamera ser bara en del av planen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Delvis observerbar.</p><ul><li><strong>Fullt observerbar:</strong> Fullt observerbar betyder att agenten kan uppfatta allt som behövs för att välja handling. En robots kamera ser bara en del av planen.</li><li><strong>Delvis observerbar:</strong> En robots kamera ser bara en del av planen.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön diskret eller kontinuerlig?</p>",
+        "ledtrad": "<p>Finns det ett begränsat antal lägen och handlingar, eller kan värdena ändras steglöst?</p>",
+        "alternativ": [
+          {
+            "txt": "Diskret",
+            "ratt": false,
+            "kommentar": "Diskret betyder att det finns ett begränsat antal tydligt åtskilda lägen och handlingar. Läge, fart och riktning kan ändras steglöst."
+          },
+          {
+            "txt": "Kontinuerlig",
+            "ratt": true,
+            "kommentar": "Läge, fart och riktning kan ändras steglöst."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Kontinuerlig",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Begränsat antal lägen eller steglösa värden?</p><p>Läge, fart och riktning kan ändras steglöst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kontinuerlig.</p><ul><li><strong>Diskret:</strong> Diskret betyder att det finns ett begränsat antal tydligt åtskilda lägen och handlingar. Läge, fart och riktning kan ändras steglöst.</li><li><strong>Kontinuerlig:</strong> Läge, fart och riktning kan ändras steglöst.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Finns det en agent eller flera agenter i miljön?</p>",
+        "ledtrad": "<p>Finns det andra som väljer egna handlingar för att nå sina mål?</p>",
+        "alternativ": [
+          {
+            "txt": "En agent",
+            "ratt": false,
+            "kommentar": "En agent betyder att bara en aktör väljer handlingar i miljön. Lagkamraterna samarbetar och motståndarna försöker vinna."
+          },
+          {
+            "txt": "Flera agenter",
+            "ratt": true,
+            "kommentar": "Lagkamraterna samarbetar och motståndarna försöker vinna."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Flera agenter",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väljer någon annan också handlingar?</p><p>Lagkamraterna samarbetar och motståndarna försöker vinna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flera agenter.</p><ul><li><strong>En agent:</strong> En agent betyder att bara en aktör väljer handlingar i miljön. Lagkamraterna samarbetar och motståndarna försöker vinna.</li><li><strong>Flera agenter:</strong> Lagkamraterna samarbetar och motståndarna försöker vinna.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.26",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Fullt observerbar",
+      "Deterministisk",
+      "Sekventiell"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>En robot löser en Rubiks kub. Kameror ser alla sex sidor.</p><p>a) Är miljön fullt eller delvis observerbar? Motivera.</p><p>b) Är miljön deterministisk eller stokastisk? Motivera.</p><p>c) Är miljön episodisk eller sekventiell? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>Kamerorna ser alla sidor av kuben.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fullt observerbar.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäms nästa läge helt av handlingen?</p><p>En vridning ger alltid samma resultat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deterministisk.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påverkar beslutet senare beslut?</p><p>Varje vridning påverkar hur kuben ser ut och vad som behövs sedan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekventiell.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad egenskapen betyder och jämför med situationen.</p>",
+    "spelIntro": "<p>En robot löser en Rubiks kub. Kameror ser alla sex sidor.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Är miljön fullt eller delvis observerbar?</p>",
+        "ledtrad": "<p>Kan agenten uppfatta allt som behövs för att välja nästa handling?</p>",
+        "alternativ": [
+          {
+            "txt": "Fullt observerbar",
+            "ratt": true,
+            "kommentar": "Kamerorna ser alla sidor av kuben."
+          },
+          {
+            "txt": "Delvis observerbar",
+            "ratt": false,
+            "kommentar": "Delvis observerbar betyder att något som behövs för beslutet är dolt eller osäkert för agenten. Kamerorna ser alla sidor av kuben."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Fullt observerbar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Syns allt som behövs för beslutet?</p><p>Kamerorna ser alla sidor av kuben.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fullt observerbar.</p><ul><li><strong>Fullt observerbar:</strong> Kamerorna ser alla sidor av kuben.</li><li><strong>Delvis observerbar:</strong> Delvis observerbar betyder att något som behövs för beslutet är dolt eller osäkert för agenten. Kamerorna ser alla sidor av kuben.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön deterministisk eller stokastisk?</p>",
+        "ledtrad": "<p>Ger samma handling i samma läge alltid samma resultat?</p>",
+        "alternativ": [
+          {
+            "txt": "Deterministisk",
+            "ratt": true,
+            "kommentar": "En vridning ger alltid samma resultat."
+          },
+          {
+            "txt": "Stokastisk",
+            "ratt": false,
+            "kommentar": "Stokastisk betyder att slump eller oförutsägbara händelser påverkar vad som händer härnäst. En vridning ger alltid samma resultat."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Deterministisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäms nästa läge helt av handlingen?</p><p>En vridning ger alltid samma resultat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deterministisk.</p><ul><li><strong>Deterministisk:</strong> En vridning ger alltid samma resultat.</li><li><strong>Stokastisk:</strong> Stokastisk betyder att slump eller oförutsägbara händelser påverkar vad som händer härnäst. En vridning ger alltid samma resultat.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Är miljön episodisk eller sekventiell?</p>",
+        "ledtrad": "<p>Påverkar ett beslut nu de beslut som kommer senare?</p>",
+        "alternativ": [
+          {
+            "txt": "Episodisk",
+            "ratt": false,
+            "kommentar": "Episodisk betyder att varje beslut står för sig och påverkar inte senare beslut. Varje vridning påverkar hur kuben ser ut och vad som behövs sedan."
+          },
+          {
+            "txt": "Sekventiell",
+            "ratt": true,
+            "kommentar": "Varje vridning påverkar hur kuben ser ut och vad som behövs sedan."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Sekventiell",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påverkar beslutet senare beslut?</p><p>Varje vridning påverkar hur kuben ser ut och vad som behövs sedan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekventiell.</p><ul><li><strong>Episodisk:</strong> Episodisk betyder att varje beslut står för sig och påverkar inte senare beslut. Varje vridning påverkar hur kuben ser ut och vad som behövs sedan.</li><li><strong>Sekventiell:</strong> Varje vridning påverkar hur kuben ser ut och vad som behövs sedan.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.27",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "2/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "B, C, E",
+      "C, E"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "t": "<p>Här beskrivs sex miljöer.</p><p><strong>A.</strong> Ett program löser sudoku. Det ser hela rutnätet och skriver in en siffra i taget.</p><p><strong>B.</strong> En dator spelar Fia med knuff mot tre personer. Den slår en tärning före varje drag.</p><p><strong>C.</strong> En drönare levererar ett paket fem kilometer bort en blåsig dag.</p><p><strong>D.</strong> Ett program spelar memory ensamt. Korten ligger med baksidan upp, och det vänder två kort i taget.</p><p><strong>E.</strong> Ett program spelar Tetris. Nästa bit väljs slumpmässigt, och bitarna faller medan programmet bestämmer sig.</p><p><strong>F.</strong> Ett program lägger ett schema för en skola. Alla lärare, klasser, salar och önskemål är kända från början.</p><p>a) Vilka av miljöerna är stokastiska?</p><p>b) Vilka av miljöerna är dynamiska?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: deterministisk</p><p>Siffran hamnar där programmet skriver den. Inget slumpmässigt händer.</p></li><li><p class=\"facit-rubrik\">B: stokastisk</p><p>Tärningen avgör hur långt en pjäs får gå.</p></li><li><p class=\"facit-rubrik\">C: stokastisk</p><p>Vindbyar kan föra drönaren ur kurs.</p></li><li><p class=\"facit-rubrik\">D: deterministisk</p><p>Korten ligger kvar på sina platser, och ett vänt kort visar alltid samma bild.</p></li><li><p class=\"facit-rubrik\">E: stokastisk</p><p>Nästa bit är slumpmässig.</p></li><li><p class=\"facit-rubrik\">F: deterministisk</p><p>En lektion hamnar där programmet lägger den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B, C och E.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: statisk</p><p>Rutnätet ändras inte medan programmet tänker.</p></li><li><p class=\"facit-rubrik\">B: statisk</p><p>Brädet ändras inte medan datorn funderar på sitt drag.</p></li><li><p class=\"facit-rubrik\">C: dynamisk</p><p>Vinden ändras medan drönaren räknar.</p></li><li><p class=\"facit-rubrik\">D: statisk</p><p>Korten ligger still medan programmet tänker.</p></li><li><p class=\"facit-rubrik\">E: dynamisk</p><p>Biten faller medan programmet tänker.</p></li><li><p class=\"facit-rubrik\">F: statisk</p><p>Ingenting ändras medan programmet arbetar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C och E.</p></div></div></div></div>",
+    "ledtrad": "<p>Gå igenom miljöerna en i taget och fråga dig vad egenskapen betyder.</p>",
+    "spelIntro": "<p>Här beskrivs sex miljöer.</p><p><strong>A.</strong> Ett program löser sudoku. Det ser hela rutnätet och skriver in en siffra i taget.</p><p><strong>B.</strong> En dator spelar Fia med knuff mot tre personer. Den slår en tärning före varje drag.</p><p><strong>C.</strong> En drönare levererar ett paket fem kilometer bort en blåsig dag.</p><p><strong>D.</strong> Ett program spelar memory ensamt. Korten ligger med baksidan upp, och det vänder två kort i taget.</p><p><strong>E.</strong> Ett program spelar Tetris. Nästa bit väljs slumpmässigt, och bitarna faller medan programmet bestämmer sig.</p><p><strong>F.</strong> Ett program lägger ett schema för en skola. Alla lärare, klasser, salar och önskemål är kända från början.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilka av miljöerna är stokastiska?</p>",
+        "ledtrad": "<p>Stokastisk betyder att slump eller oförutsägbara händelser påverkar vad som händer härnäst.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "B, C, E",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: deterministisk</p><p>Siffran hamnar där programmet skriver den. Inget slumpmässigt händer.</p></li><li><p class=\"facit-rubrik\">B: stokastisk</p><p>Tärningen avgör hur långt en pjäs får gå.</p></li><li><p class=\"facit-rubrik\">C: stokastisk</p><p>Vindbyar kan föra drönaren ur kurs.</p></li><li><p class=\"facit-rubrik\">D: deterministisk</p><p>Korten ligger kvar på sina platser, och ett vänt kort visar alltid samma bild.</p></li><li><p class=\"facit-rubrik\">E: stokastisk</p><p>Nästa bit är slumpmässig.</p></li><li><p class=\"facit-rubrik\">F: deterministisk</p><p>En lektion hamnar där programmet lägger den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B, C och E.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilka av miljöerna är dynamiska?</p>",
+        "ledtrad": "<p>Dynamisk betyder att miljön kan ändras medan agenten tänker.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "C, E",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: statisk</p><p>Rutnätet ändras inte medan programmet tänker.</p></li><li><p class=\"facit-rubrik\">B: statisk</p><p>Brädet ändras inte medan datorn funderar på sitt drag.</p></li><li><p class=\"facit-rubrik\">C: dynamisk</p><p>Vinden ändras medan drönaren räknar.</p></li><li><p class=\"facit-rubrik\">D: statisk</p><p>Korten ligger still medan programmet tänker.</p></li><li><p class=\"facit-rubrik\">E: dynamisk</p><p>Biten faller medan programmet tänker.</p></li><li><p class=\"facit-rubrik\">F: statisk</p><p>Ingenting ändras medan programmet arbetar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C och E.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnmangd",
+      "namnmangd"
+    ],
+    "svarEnhet": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "0.28",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "2/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "A, D, E",
+      "A, C, E"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "t": "<p>Här beskrivs sex miljöer.</p><p><strong>A.</strong> En pokerbot spelar Texas hold’em mot fem människor på nätet.</p><p><strong>B.</strong> Ett program löser ett korsord. Det ser alla rutor och ledtrådar och fyller i ett ord i taget.</p><p><strong>C.</strong> Ett program spelar luffarschack (tre i rad) mot en människa.</p><p><strong>D.</strong> Ett program spelar memory ensamt. Korten ligger med baksidan upp, och det vänder två kort i taget.</p><p><strong>E.</strong> En börsrobot köper och säljer aktier under en handelsdag.</p><p><strong>F.</strong> Ett program spelar Tetris. Nästa bit väljs slumpmässigt, och bitarna faller medan programmet bestämmer sig.</p><p>a) Vilka av miljöerna är delvis observerbara?</p><p>b) Vilka av miljöerna har flera agenter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: delvis observerbar</p><p>Motståndarnas kort är dolda.</p></li><li><p class=\"facit-rubrik\">B: fullt observerbar</p><p>Alla rutor och ledtrådar syns.</p></li><li><p class=\"facit-rubrik\">C: fullt observerbar</p><p>Hela spelplanen syns.</p></li><li><p class=\"facit-rubrik\">D: delvis observerbar</p><p>Korten som ligger med baksidan upp är dolda.</p></li><li><p class=\"facit-rubrik\">E: delvis observerbar</p><p>Roboten vet inte vad andra handlare tänker göra.</p></li><li><p class=\"facit-rubrik\">F: fullt observerbar</p><p>Hela spelplanen och biten som faller syns.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, D och E.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: flera agenter</p><p>Fem andra spelare väljer egna drag för att vinna.</p></li><li><p class=\"facit-rubrik\">B: en agent</p><p>Bara programmet fyller i ord.</p></li><li><p class=\"facit-rubrik\">C: flera agenter</p><p>Människan gör också drag och försöker vinna.</p></li><li><p class=\"facit-rubrik\">D: en agent</p><p>Programmet spelar ensamt.</p></li><li><p class=\"facit-rubrik\">E: flera agenter</p><p>Tusentals andra handlare köper och säljer.</p></li><li><p class=\"facit-rubrik\">F: en agent</p><p>Bara programmet styr bitarna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, C och E.</p></div></div></div></div>",
+    "ledtrad": "<p>Gå igenom miljöerna en i taget och fråga dig vad egenskapen betyder.</p>",
+    "spelIntro": "<p>Här beskrivs sex miljöer.</p><p><strong>A.</strong> En pokerbot spelar Texas hold’em mot fem människor på nätet.</p><p><strong>B.</strong> Ett program löser ett korsord. Det ser alla rutor och ledtrådar och fyller i ett ord i taget.</p><p><strong>C.</strong> Ett program spelar luffarschack (tre i rad) mot en människa.</p><p><strong>D.</strong> Ett program spelar memory ensamt. Korten ligger med baksidan upp, och det vänder två kort i taget.</p><p><strong>E.</strong> En börsrobot köper och säljer aktier under en handelsdag.</p><p><strong>F.</strong> Ett program spelar Tetris. Nästa bit väljs slumpmässigt, och bitarna faller medan programmet bestämmer sig.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilka av miljöerna är delvis observerbara?</p>",
+        "ledtrad": "<p>Delvis observerbar betyder att något som behövs för beslutet är dolt eller osäkert för agenten.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "A, D, E",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: delvis observerbar</p><p>Motståndarnas kort är dolda.</p></li><li><p class=\"facit-rubrik\">B: fullt observerbar</p><p>Alla rutor och ledtrådar syns.</p></li><li><p class=\"facit-rubrik\">C: fullt observerbar</p><p>Hela spelplanen syns.</p></li><li><p class=\"facit-rubrik\">D: delvis observerbar</p><p>Korten som ligger med baksidan upp är dolda.</p></li><li><p class=\"facit-rubrik\">E: delvis observerbar</p><p>Roboten vet inte vad andra handlare tänker göra.</p></li><li><p class=\"facit-rubrik\">F: fullt observerbar</p><p>Hela spelplanen och biten som faller syns.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, D och E.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilka av miljöerna har flera agenter?</p>",
+        "ledtrad": "<p>Flera agenter betyder att flera aktörer väljer egna handlingar och påverkar varandra.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "A, C, E",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: flera agenter</p><p>Fem andra spelare väljer egna drag för att vinna.</p></li><li><p class=\"facit-rubrik\">B: en agent</p><p>Bara programmet fyller i ord.</p></li><li><p class=\"facit-rubrik\">C: flera agenter</p><p>Människan gör också drag och försöker vinna.</p></li><li><p class=\"facit-rubrik\">D: en agent</p><p>Programmet spelar ensamt.</p></li><li><p class=\"facit-rubrik\">E: flera agenter</p><p>Tusentals andra handlare köper och säljer.</p></li><li><p class=\"facit-rubrik\">F: en agent</p><p>Bara programmet styr bitarna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, C och E.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnmangd",
+      "namnmangd"
+    ],
+    "svarEnhet": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "0.29",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "2/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "A, C, F",
+      "B, D"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "t": "<p>Här beskrivs sex miljöer.</p><p><strong>A.</strong> En pantmaskin känner igen varje burk eller flaska som stoppas in och avgör om den ska ge pant.</p><p><strong>B.</strong> Ett schackprogram spelar mot en människa utan schackklocka.</p><p><strong>C.</strong> Ett program går igenom röntgenbilder en i taget och avgör om bilden visar ett benbrott.</p><p><strong>D.</strong> I ett lager hämtar tjugo robotar varor från hyllor och kör dem till en packstation. Varje robot har en kamera.</p><p><strong>E.</strong> Ett program löser sudoku. Det ser hela rutnätet och skriver in en siffra i taget.</p><p><strong>F.</strong> En kamera vid ett löpande band avgör om varje kaka är hel eller trasig. Trasiga kakor blåses bort.</p><p>a) Vilka av miljöerna är episodiska?</p><p>b) Vilka av miljöerna har flera agenter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: episodisk</p><p>Varje burk bedöms för sig.</p></li><li><p class=\"facit-rubrik\">B: sekventiell</p><p>Varje drag påverkar hur partiet kan fortsätta.</p></li><li><p class=\"facit-rubrik\">C: episodisk</p><p>Varje bild bedöms för sig. Beslutet om en bild påverkar inte nästa.</p></li><li><p class=\"facit-rubrik\">D: sekventiell</p><p>Vilken vara roboten hämtar nu påverkar vart den ska köra sedan.</p></li><li><p class=\"facit-rubrik\">E: sekventiell</p><p>Varje siffra begränsar vilka siffror som går att skriva senare.</p></li><li><p class=\"facit-rubrik\">F: episodisk</p><p>Varje kaka bedöms för sig. Beslutet om en kaka påverkar inte nästa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, C och F.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: en agent</p><p>Bara maskinen fattar beslut.</p></li><li><p class=\"facit-rubrik\">B: flera agenter</p><p>Människan väljer också drag och försöker vinna.</p></li><li><p class=\"facit-rubrik\">C: en agent</p><p>Bara programmet fattar beslut.</p></li><li><p class=\"facit-rubrik\">D: flera agenter</p><p>Tjugo robotar väljer var sina handlingar och samarbetar om packningen.</p></li><li><p class=\"facit-rubrik\">E: en agent</p><p>Bara programmet skriver siffror.</p></li><li><p class=\"facit-rubrik\">F: en agent</p><p>Bara kamerasystemet fattar beslut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B och D.</p></div></div></div></div>",
+    "ledtrad": "<p>Gå igenom miljöerna en i taget och fråga dig vad egenskapen betyder.</p>",
+    "spelIntro": "<p>Här beskrivs sex miljöer.</p><p><strong>A.</strong> En pantmaskin känner igen varje burk eller flaska som stoppas in och avgör om den ska ge pant.</p><p><strong>B.</strong> Ett schackprogram spelar mot en människa utan schackklocka.</p><p><strong>C.</strong> Ett program går igenom röntgenbilder en i taget och avgör om bilden visar ett benbrott.</p><p><strong>D.</strong> I ett lager hämtar tjugo robotar varor från hyllor och kör dem till en packstation. Varje robot har en kamera.</p><p><strong>E.</strong> Ett program löser sudoku. Det ser hela rutnätet och skriver in en siffra i taget.</p><p><strong>F.</strong> En kamera vid ett löpande band avgör om varje kaka är hel eller trasig. Trasiga kakor blåses bort.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilka av miljöerna är episodiska?</p>",
+        "ledtrad": "<p>Episodisk betyder att varje beslut står för sig och påverkar inte senare beslut.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "A, C, F",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: episodisk</p><p>Varje burk bedöms för sig.</p></li><li><p class=\"facit-rubrik\">B: sekventiell</p><p>Varje drag påverkar hur partiet kan fortsätta.</p></li><li><p class=\"facit-rubrik\">C: episodisk</p><p>Varje bild bedöms för sig. Beslutet om en bild påverkar inte nästa.</p></li><li><p class=\"facit-rubrik\">D: sekventiell</p><p>Vilken vara roboten hämtar nu påverkar vart den ska köra sedan.</p></li><li><p class=\"facit-rubrik\">E: sekventiell</p><p>Varje siffra begränsar vilka siffror som går att skriva senare.</p></li><li><p class=\"facit-rubrik\">F: episodisk</p><p>Varje kaka bedöms för sig. Beslutet om en kaka påverkar inte nästa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, C och F.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilka av miljöerna har flera agenter?</p>",
+        "ledtrad": "<p>Flera agenter betyder att flera aktörer väljer egna handlingar och påverkar varandra.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "B, D",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: en agent</p><p>Bara maskinen fattar beslut.</p></li><li><p class=\"facit-rubrik\">B: flera agenter</p><p>Människan väljer också drag och försöker vinna.</p></li><li><p class=\"facit-rubrik\">C: en agent</p><p>Bara programmet fattar beslut.</p></li><li><p class=\"facit-rubrik\">D: flera agenter</p><p>Tjugo robotar väljer var sina handlingar och samarbetar om packningen.</p></li><li><p class=\"facit-rubrik\">E: en agent</p><p>Bara programmet skriver siffror.</p></li><li><p class=\"facit-rubrik\">F: en agent</p><p>Bara kamerasystemet fattar beslut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B och D.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnmangd",
+      "namnmangd"
+    ],
+    "svarEnhet": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "0.30",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "2/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "A, C, E",
+      "B, D"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "t": "<p>Här beskrivs sex miljöer.</p><p><strong>A.</strong> En självkörande bil kör genom en stad i rusningstrafik.</p><p><strong>B.</strong> En robot löser en Rubiks kub. Kameror ser alla sex sidor.</p><p><strong>C.</strong> En AI styr värmen i ett hus. Den mäter temperaturen inne och ute och kan höja eller sänka elementen steglöst.</p><p><strong>D.</strong> Ett program spelar luffarschack (tre i rad) mot en människa.</p><p><strong>E.</strong> Två lag med fem robotar var spelar fotboll mot varandra.</p><p><strong>F.</strong> Ett program spelar memory ensamt. Korten ligger med baksidan upp, och det vänder två kort i taget.</p><p>a) Vilka av miljöerna är kontinuerliga?</p><p>b) Vilka av miljöerna är fullt observerbara?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: kontinuerlig</p><p>Fart, läge och rattvinkel kan anta alla värden inom ett intervall.</p></li><li><p class=\"facit-rubrik\">B: diskret</p><p>Det finns ett begränsat antal vridningar och lägen.</p></li><li><p class=\"facit-rubrik\">C: kontinuerlig</p><p>Temperaturen och elementens effekt kan ha alla värden.</p></li><li><p class=\"facit-rubrik\">D: diskret</p><p>Det finns nio rutor.</p></li><li><p class=\"facit-rubrik\">E: kontinuerlig</p><p>Läge, fart och riktning kan ändras steglöst.</p></li><li><p class=\"facit-rubrik\">F: diskret</p><p>Det finns ett begränsat antal kort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, C och E.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: delvis observerbar</p><p>Bilen ser inte runt hörn och vet inte vad andra förare tänker göra.</p></li><li><p class=\"facit-rubrik\">B: fullt observerbar</p><p>Kamerorna ser alla sidor av kuben.</p></li><li><p class=\"facit-rubrik\">C: delvis observerbar</p><p>AI:n vet inte när någon öppnar ett fönster eller hur vädret blir.</p></li><li><p class=\"facit-rubrik\">D: fullt observerbar</p><p>Hela spelplanen syns.</p></li><li><p class=\"facit-rubrik\">E: delvis observerbar</p><p>En robots kamera ser bara en del av planen.</p></li><li><p class=\"facit-rubrik\">F: delvis observerbar</p><p>Korten som ligger med baksidan upp är dolda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B och D.</p></div></div></div></div>",
+    "ledtrad": "<p>Gå igenom miljöerna en i taget och fråga dig vad egenskapen betyder.</p>",
+    "spelIntro": "<p>Här beskrivs sex miljöer.</p><p><strong>A.</strong> En självkörande bil kör genom en stad i rusningstrafik.</p><p><strong>B.</strong> En robot löser en Rubiks kub. Kameror ser alla sex sidor.</p><p><strong>C.</strong> En AI styr värmen i ett hus. Den mäter temperaturen inne och ute och kan höja eller sänka elementen steglöst.</p><p><strong>D.</strong> Ett program spelar luffarschack (tre i rad) mot en människa.</p><p><strong>E.</strong> Två lag med fem robotar var spelar fotboll mot varandra.</p><p><strong>F.</strong> Ett program spelar memory ensamt. Korten ligger med baksidan upp, och det vänder två kort i taget.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilka av miljöerna är kontinuerliga?</p>",
+        "ledtrad": "<p>Kontinuerlig betyder att värden som läge, fart eller tid kan ändras steglöst.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "A, C, E",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: kontinuerlig</p><p>Fart, läge och rattvinkel kan anta alla värden inom ett intervall.</p></li><li><p class=\"facit-rubrik\">B: diskret</p><p>Det finns ett begränsat antal vridningar och lägen.</p></li><li><p class=\"facit-rubrik\">C: kontinuerlig</p><p>Temperaturen och elementens effekt kan ha alla värden.</p></li><li><p class=\"facit-rubrik\">D: diskret</p><p>Det finns nio rutor.</p></li><li><p class=\"facit-rubrik\">E: kontinuerlig</p><p>Läge, fart och riktning kan ändras steglöst.</p></li><li><p class=\"facit-rubrik\">F: diskret</p><p>Det finns ett begränsat antal kort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, C och E.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilka av miljöerna är fullt observerbara?</p>",
+        "ledtrad": "<p>Fullt observerbar betyder att agenten kan uppfatta allt som behövs för att välja handling.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "B, D",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: delvis observerbar</p><p>Bilen ser inte runt hörn och vet inte vad andra förare tänker göra.</p></li><li><p class=\"facit-rubrik\">B: fullt observerbar</p><p>Kamerorna ser alla sidor av kuben.</p></li><li><p class=\"facit-rubrik\">C: delvis observerbar</p><p>AI:n vet inte när någon öppnar ett fönster eller hur vädret blir.</p></li><li><p class=\"facit-rubrik\">D: fullt observerbar</p><p>Hela spelplanen syns.</p></li><li><p class=\"facit-rubrik\">E: delvis observerbar</p><p>En robots kamera ser bara en del av planen.</p></li><li><p class=\"facit-rubrik\">F: delvis observerbar</p><p>Korten som ligger med baksidan upp är dolda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B och D.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnmangd",
+      "namnmangd"
+    ],
+    "svarEnhet": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "0.31",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "2/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "A, C, E, F",
+      "A, C, F"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "t": "<p>Här beskrivs sex miljöer.</p><p><strong>A.</strong> Ett schackprogram spelar mot en människa utan schackklocka.</p><p><strong>B.</strong> En börsrobot köper och säljer aktier under en handelsdag.</p><p><strong>C.</strong> Ett program löser ett korsord. Det ser alla rutor och ledtrådar och fyller i ett ord i taget.</p><p><strong>D.</strong> En gräsklipparrobot klipper en trädgård där en hund ibland springer omkring.</p><p><strong>E.</strong> En dator spelar Fia med knuff mot tre personer. Den slår en tärning före varje drag.</p><p><strong>F.</strong> En robot löser en Rubiks kub. Kameror ser alla sex sidor.</p><p>a) Vilka av miljöerna är statiska?</p><p>b) Vilka av miljöerna är deterministiska?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: statisk</p><p>Utan klocka står ställningen still medan programmet tänker.</p></li><li><p class=\"facit-rubrik\">B: dynamisk</p><p>Kurserna ändras medan roboten räknar.</p></li><li><p class=\"facit-rubrik\">C: statisk</p><p>Korsordet ändras inte medan programmet tänker.</p></li><li><p class=\"facit-rubrik\">D: dynamisk</p><p>Hunden rör sig medan roboten planerar.</p></li><li><p class=\"facit-rubrik\">E: statisk</p><p>Brädet ändras inte medan datorn funderar på sitt drag.</p></li><li><p class=\"facit-rubrik\">F: statisk</p><p>Kuben ändras bara när roboten vrider den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, C, E och F.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: deterministisk</p><p>Ett drag ger alltid samma nya ställning. Motståndarens drag är svåra att förutse, men det beror på att det finns flera agenter, inte på slump.</p></li><li><p class=\"facit-rubrik\">B: stokastisk</p><p>Kurserna påverkas av nyheter och andra handlare.</p></li><li><p class=\"facit-rubrik\">C: deterministisk</p><p>Ordet hamnar där programmet skriver det.</p></li><li><p class=\"facit-rubrik\">D: stokastisk</p><p>Hjulen kan slira i blött gräs, och hunden kan springa i vägen.</p></li><li><p class=\"facit-rubrik\">E: stokastisk</p><p>Tärningen avgör hur långt en pjäs får gå.</p></li><li><p class=\"facit-rubrik\">F: deterministisk</p><p>En vridning ger alltid samma resultat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, C och F.</p></div></div></div></div>",
+    "ledtrad": "<p>Gå igenom miljöerna en i taget och fråga dig vad egenskapen betyder.</p>",
+    "spelIntro": "<p>Här beskrivs sex miljöer.</p><p><strong>A.</strong> Ett schackprogram spelar mot en människa utan schackklocka.</p><p><strong>B.</strong> En börsrobot köper och säljer aktier under en handelsdag.</p><p><strong>C.</strong> Ett program löser ett korsord. Det ser alla rutor och ledtrådar och fyller i ett ord i taget.</p><p><strong>D.</strong> En gräsklipparrobot klipper en trädgård där en hund ibland springer omkring.</p><p><strong>E.</strong> En dator spelar Fia med knuff mot tre personer. Den slår en tärning före varje drag.</p><p><strong>F.</strong> En robot löser en Rubiks kub. Kameror ser alla sex sidor.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilka av miljöerna är statiska?</p>",
+        "ledtrad": "<p>Statisk betyder att miljön står still medan agenten tänker.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "A, C, E, F",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: statisk</p><p>Utan klocka står ställningen still medan programmet tänker.</p></li><li><p class=\"facit-rubrik\">B: dynamisk</p><p>Kurserna ändras medan roboten räknar.</p></li><li><p class=\"facit-rubrik\">C: statisk</p><p>Korsordet ändras inte medan programmet tänker.</p></li><li><p class=\"facit-rubrik\">D: dynamisk</p><p>Hunden rör sig medan roboten planerar.</p></li><li><p class=\"facit-rubrik\">E: statisk</p><p>Brädet ändras inte medan datorn funderar på sitt drag.</p></li><li><p class=\"facit-rubrik\">F: statisk</p><p>Kuben ändras bara när roboten vrider den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, C, E och F.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilka av miljöerna är deterministiska?</p>",
+        "ledtrad": "<p>Deterministisk betyder att nästa läge bestäms helt av nuvarande läge och agentens handling.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "A, C, F",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: deterministisk</p><p>Ett drag ger alltid samma nya ställning. Motståndarens drag är svåra att förutse, men det beror på att det finns flera agenter, inte på slump.</p></li><li><p class=\"facit-rubrik\">B: stokastisk</p><p>Kurserna påverkas av nyheter och andra handlare.</p></li><li><p class=\"facit-rubrik\">C: deterministisk</p><p>Ordet hamnar där programmet skriver det.</p></li><li><p class=\"facit-rubrik\">D: stokastisk</p><p>Hjulen kan slira i blött gräs, och hunden kan springa i vägen.</p></li><li><p class=\"facit-rubrik\">E: stokastisk</p><p>Tärningen avgör hur långt en pjäs får gå.</p></li><li><p class=\"facit-rubrik\">F: deterministisk</p><p>En vridning ger alltid samma resultat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, C och F.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnmangd",
+      "namnmangd"
+    ],
+    "svarEnhet": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "0.32",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "2/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "A, C, E, F",
+      "B, C, D, E, F"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "t": "<p>Här beskrivs sex miljöer.</p><p><strong>A.</strong> En kamera vid ett löpande band avgör om varje kaka är hel eller trasig. Trasiga kakor blåses bort.</p><p><strong>B.</strong> En robotdammsugare städar en lägenhet där en katt och två barn bor.</p><p><strong>C.</strong> Ett program löser sudoku. Det ser hela rutnätet och skriver in en siffra i taget.</p><p><strong>D.</strong> En pokerbot spelar Texas hold’em mot fem människor på nätet.</p><p><strong>E.</strong> Ett program lägger ett schema för en skola. Alla lärare, klasser, salar och önskemål är kända från början.</p><p><strong>F.</strong> Ett program spelar Tetris. Nästa bit väljs slumpmässigt, och bitarna faller medan programmet bestämmer sig.</p><p>a) Vilka av miljöerna är fullt observerbara?</p><p>b) Vilka av miljöerna är sekventiella?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: fullt observerbar</p><p>Kameran ser hela kakan, och det är allt som behövs för beslutet.</p></li><li><p class=\"facit-rubrik\">B: delvis observerbar</p><p>Roboten ser bara det som finns nära den och vet inte var det är smutsigt i andra rum.</p></li><li><p class=\"facit-rubrik\">C: fullt observerbar</p><p>Hela rutnätet syns, så inget som påverkar nästa siffra är dolt.</p></li><li><p class=\"facit-rubrik\">D: delvis observerbar</p><p>Motståndarnas kort är dolda.</p></li><li><p class=\"facit-rubrik\">E: fullt observerbar</p><p>All information finns från början.</p></li><li><p class=\"facit-rubrik\">F: fullt observerbar</p><p>Hela spelplanen och biten som faller syns.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, C, E och F.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: episodisk</p><p>Varje kaka bedöms för sig. Beslutet om en kaka påverkar inte nästa.</p></li><li><p class=\"facit-rubrik\">B: sekventiell</p><p>Var roboten redan har städat avgör vart den behöver åka sedan.</p></li><li><p class=\"facit-rubrik\">C: sekventiell</p><p>Varje siffra begränsar vilka siffror som går att skriva senare.</p></li><li><p class=\"facit-rubrik\">D: sekventiell</p><p>Hur boten satsar nu påverkar potten och motståndarnas senare val.</p></li><li><p class=\"facit-rubrik\">E: sekventiell</p><p>Varje lektion som placeras begränsar var de andra kan ligga.</p></li><li><p class=\"facit-rubrik\">F: sekventiell</p><p>Var en bit läggs påverkar var nästa bitar får plats.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B, C, D, E och F.</p></div></div></div></div>",
+    "ledtrad": "<p>Gå igenom miljöerna en i taget och fråga dig vad egenskapen betyder.</p>",
+    "spelIntro": "<p>Här beskrivs sex miljöer.</p><p><strong>A.</strong> En kamera vid ett löpande band avgör om varje kaka är hel eller trasig. Trasiga kakor blåses bort.</p><p><strong>B.</strong> En robotdammsugare städar en lägenhet där en katt och två barn bor.</p><p><strong>C.</strong> Ett program löser sudoku. Det ser hela rutnätet och skriver in en siffra i taget.</p><p><strong>D.</strong> En pokerbot spelar Texas hold’em mot fem människor på nätet.</p><p><strong>E.</strong> Ett program lägger ett schema för en skola. Alla lärare, klasser, salar och önskemål är kända från början.</p><p><strong>F.</strong> Ett program spelar Tetris. Nästa bit väljs slumpmässigt, och bitarna faller medan programmet bestämmer sig.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilka av miljöerna är fullt observerbara?</p>",
+        "ledtrad": "<p>Fullt observerbar betyder att agenten kan uppfatta allt som behövs för att välja handling.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "A, C, E, F",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: fullt observerbar</p><p>Kameran ser hela kakan, och det är allt som behövs för beslutet.</p></li><li><p class=\"facit-rubrik\">B: delvis observerbar</p><p>Roboten ser bara det som finns nära den och vet inte var det är smutsigt i andra rum.</p></li><li><p class=\"facit-rubrik\">C: fullt observerbar</p><p>Hela rutnätet syns, så inget som påverkar nästa siffra är dolt.</p></li><li><p class=\"facit-rubrik\">D: delvis observerbar</p><p>Motståndarnas kort är dolda.</p></li><li><p class=\"facit-rubrik\">E: fullt observerbar</p><p>All information finns från början.</p></li><li><p class=\"facit-rubrik\">F: fullt observerbar</p><p>Hela spelplanen och biten som faller syns.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, C, E och F.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilka av miljöerna är sekventiella?</p>",
+        "ledtrad": "<p>Sekventiell betyder att ett beslut nu påverkar vilka lägen och beslut som kommer senare.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "B, C, D, E, F",
+        "tolerans": null,
+        "svarFormat": "namnmangd",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna, åtskilda med kommatecken.",
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A: episodisk</p><p>Varje kaka bedöms för sig. Beslutet om en kaka påverkar inte nästa.</p></li><li><p class=\"facit-rubrik\">B: sekventiell</p><p>Var roboten redan har städat avgör vart den behöver åka sedan.</p></li><li><p class=\"facit-rubrik\">C: sekventiell</p><p>Varje siffra begränsar vilka siffror som går att skriva senare.</p></li><li><p class=\"facit-rubrik\">D: sekventiell</p><p>Hur boten satsar nu påverkar potten och motståndarnas senare val.</p></li><li><p class=\"facit-rubrik\">E: sekventiell</p><p>Varje lektion som placeras begränsar var de andra kan ligga.</p></li><li><p class=\"facit-rubrik\">F: sekventiell</p><p>Var en bit läggs påverkar var nästa bitar får plats.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B, C, D, E och F.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnmangd",
+      "namnmangd"
+    ],
+    "svarEnhet": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "0.33",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      [
+        "C",
+        "D",
+        "A",
+        "B"
+      ]
+    ],
+    "tolerans": [
+      [
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "t": "<p>Begrepp:</p><p><strong>1.</strong> Stokastisk</p><p><strong>2.</strong> Episodisk</p><p><strong>3.</strong> Dynamisk</p><p><strong>4.</strong> Delvis observerbar</p><p>Förklaringar:</p><p><strong>A.</strong> Miljön kan ändras medan agenten tänker.</p><p><strong>B.</strong> Något som behövs för beslutet är dolt eller osäkert för agenten.</p><p><strong>C.</strong> Slump eller oförutsägbara händelser påverkar vad som händer härnäst.</p><p><strong>D.</strong> Varje beslut står för sig och påverkar inte senare beslut.</p><p>Para ihop begreppen 1–4 med förklaringarna A–D.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1. Stokastisk</p><p>Stokastisk betyder att slump eller oförutsägbara händelser påverkar vad som händer härnäst.</p></li><li><p class=\"facit-rubrik\">2. Episodisk</p><p>Episodisk betyder att varje beslut står för sig och påverkar inte senare beslut.</p></li><li><p class=\"facit-rubrik\">3. Dynamisk</p><p>Dynamisk betyder att miljön kan ändras medan agenten tänker.</p></li><li><p class=\"facit-rubrik\">4. Delvis observerbar</p><p>Delvis observerbar betyder att något som behövs för beslutet är dolt eller osäkert för agenten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 – C, 2 – D, 3 – A, 4 – B.</p></div></div></div></div>",
+    "ledtrad": "<p>Varje förklaring passar till exakt ett begrepp.</p>",
+    "spelIntro": "<p>Begrepp:</p><p><strong>1.</strong> Stokastisk</p><p><strong>2.</strong> Episodisk</p><p><strong>3.</strong> Dynamisk</p><p><strong>4.</strong> Delvis observerbar</p><p>Förklaringar:</p><p><strong>A.</strong> Miljön kan ändras medan agenten tänker.</p><p><strong>B.</strong> Något som behövs för beslutet är dolt eller osäkert för agenten.</p><p><strong>C.</strong> Slump eller oförutsägbara händelser påverkar vad som händer härnäst.</p><p><strong>D.</strong> Varje beslut står för sig och påverkar inte senare beslut.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken förklaring, A–D, hör till varje begrepp 1–4?</p>",
+        "ledtrad": "<p>Börja med det begrepp du är säkrast på.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "C",
+          "D",
+          "A",
+          "B"
+        ],
+        "tolerans": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "svarFormat": [
+          "namnordning",
+          "namnordning",
+          "namnordning",
+          "namnordning"
+        ],
+        "svarEnhet": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "svarEtiketter": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv en bokstav i varje ruta.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1. Stokastisk</p><p>Stokastisk betyder att slump eller oförutsägbara händelser påverkar vad som händer härnäst.</p></li><li><p class=\"facit-rubrik\">2. Episodisk</p><p>Episodisk betyder att varje beslut står för sig och påverkar inte senare beslut.</p></li><li><p class=\"facit-rubrik\">3. Dynamisk</p><p>Dynamisk betyder att miljön kan ändras medan agenten tänker.</p></li><li><p class=\"facit-rubrik\">4. Delvis observerbar</p><p>Delvis observerbar betyder att något som behövs för beslutet är dolt eller osäkert för agenten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 – C, 2 – D, 3 – A, 4 – B.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      [
+        "namnordning",
+        "namnordning",
+        "namnordning",
+        "namnordning"
+      ]
+    ],
+    "svarEnhet": [
+      [
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a"
+    ],
+    "visaSomDelkort": true
+  },
+  {
+    "id": "0.34",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      [
+        "B",
+        "D",
+        "C",
+        "A"
+      ]
+    ],
+    "tolerans": [
+      [
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "t": "<p>Begrepp:</p><p><strong>1.</strong> Deterministisk</p><p><strong>2.</strong> Sekventiell</p><p><strong>3.</strong> Kontinuerlig</p><p><strong>4.</strong> Flera agenter</p><p>Förklaringar:</p><p><strong>A.</strong> Flera aktörer väljer egna handlingar och påverkar varandra.</p><p><strong>B.</strong> Nästa läge bestäms helt av nuvarande läge och agentens handling.</p><p><strong>C.</strong> Värden som läge, fart eller tid kan ändras steglöst.</p><p><strong>D.</strong> Ett beslut nu påverkar vilka lägen och beslut som kommer senare.</p><p>Para ihop begreppen 1–4 med förklaringarna A–D.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1. Deterministisk</p><p>Deterministisk betyder att nästa läge bestäms helt av nuvarande läge och agentens handling.</p></li><li><p class=\"facit-rubrik\">2. Sekventiell</p><p>Sekventiell betyder att ett beslut nu påverkar vilka lägen och beslut som kommer senare.</p></li><li><p class=\"facit-rubrik\">3. Kontinuerlig</p><p>Kontinuerlig betyder att värden som läge, fart eller tid kan ändras steglöst.</p></li><li><p class=\"facit-rubrik\">4. Flera agenter</p><p>Flera agenter betyder att flera aktörer väljer egna handlingar och påverkar varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 – B, 2 – D, 3 – C, 4 – A.</p></div></div></div></div>",
+    "ledtrad": "<p>Varje förklaring passar till exakt ett begrepp.</p>",
+    "spelIntro": "<p>Begrepp:</p><p><strong>1.</strong> Deterministisk</p><p><strong>2.</strong> Sekventiell</p><p><strong>3.</strong> Kontinuerlig</p><p><strong>4.</strong> Flera agenter</p><p>Förklaringar:</p><p><strong>A.</strong> Flera aktörer väljer egna handlingar och påverkar varandra.</p><p><strong>B.</strong> Nästa läge bestäms helt av nuvarande läge och agentens handling.</p><p><strong>C.</strong> Värden som läge, fart eller tid kan ändras steglöst.</p><p><strong>D.</strong> Ett beslut nu påverkar vilka lägen och beslut som kommer senare.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken förklaring, A–D, hör till varje begrepp 1–4?</p>",
+        "ledtrad": "<p>Börja med det begrepp du är säkrast på.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "B",
+          "D",
+          "C",
+          "A"
+        ],
+        "tolerans": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "svarFormat": [
+          "namnordning",
+          "namnordning",
+          "namnordning",
+          "namnordning"
+        ],
+        "svarEnhet": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "svarEtiketter": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv en bokstav i varje ruta.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1. Deterministisk</p><p>Deterministisk betyder att nästa läge bestäms helt av nuvarande läge och agentens handling.</p></li><li><p class=\"facit-rubrik\">2. Sekventiell</p><p>Sekventiell betyder att ett beslut nu påverkar vilka lägen och beslut som kommer senare.</p></li><li><p class=\"facit-rubrik\">3. Kontinuerlig</p><p>Kontinuerlig betyder att värden som läge, fart eller tid kan ändras steglöst.</p></li><li><p class=\"facit-rubrik\">4. Flera agenter</p><p>Flera agenter betyder att flera aktörer väljer egna handlingar och påverkar varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 – B, 2 – D, 3 – C, 4 – A.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      [
+        "namnordning",
+        "namnordning",
+        "namnordning",
+        "namnordning"
+      ]
+    ],
+    "svarEnhet": [
+      [
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a"
+    ],
+    "visaSomDelkort": true
+  },
+  {
+    "id": "0.35",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      [
+        "C",
+        "D",
+        "A",
+        "B"
+      ]
+    ],
+    "tolerans": [
+      [
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "t": "<p>Situationer:</p><p><strong>1.</strong> En pantmaskin känner igen varje burk eller flaska som stoppas in och avgör om den ska ge pant.</p><p><strong>2.</strong> En dator spelar Fia med knuff mot tre personer. Den slår en tärning före varje drag.</p><p><strong>3.</strong> Ett program spelar memory ensamt. Korten ligger med baksidan upp, och det vänder två kort i taget.</p><p><strong>4.</strong> En drönare levererar ett paket fem kilometer bort en blåsig dag.</p><p>Beskrivningar av miljön:</p><p><strong>A.</strong> Delvis observerbar men deterministisk</p><p><strong>B.</strong> Kontinuerlig och dynamisk</p><p><strong>C.</strong> Episodisk</p><p><strong>D.</strong> Fullt observerbar men stokastisk</p><p>Para ihop situationerna 1–4 med den beskrivning A–D som passar bäst.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Situation 1: C</p><p>Varje burk bedöms för sig, så miljön är episodisk.</p></li><li><p class=\"facit-rubrik\">Situation 2: D</p><p>Alla pjäser syns, men tärningen gör spelet slumpmässigt.</p></li><li><p class=\"facit-rubrik\">Situation 3: A</p><p>Korten är dolda, men de ligger kvar och visar alltid samma bild.</p></li><li><p class=\"facit-rubrik\">Situation 4: B</p><p>Vinden ändras hela tiden, och läge och höjd kan ändras steglöst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 – C, 2 – D, 3 – A, 4 – B.</p></div></div></div></div>",
+    "ledtrad": "<p>Varje beskrivning passar till exakt en situation.</p>",
+    "spelIntro": "<p>Situationer:</p><p><strong>1.</strong> En pantmaskin känner igen varje burk eller flaska som stoppas in och avgör om den ska ge pant.</p><p><strong>2.</strong> En dator spelar Fia med knuff mot tre personer. Den slår en tärning före varje drag.</p><p><strong>3.</strong> Ett program spelar memory ensamt. Korten ligger med baksidan upp, och det vänder två kort i taget.</p><p><strong>4.</strong> En drönare levererar ett paket fem kilometer bort en blåsig dag.</p><p>Beskrivningar av miljön:</p><p><strong>A.</strong> Delvis observerbar men deterministisk</p><p><strong>B.</strong> Kontinuerlig och dynamisk</p><p><strong>C.</strong> Episodisk</p><p><strong>D.</strong> Fullt observerbar men stokastisk</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken beskrivning, A–D, passar bäst till varje situation 1–4?</p>",
+        "ledtrad": "<p>Leta först efter den egenskap som gör en situation speciell.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "C",
+          "D",
+          "A",
+          "B"
+        ],
+        "tolerans": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "svarFormat": [
+          "namnordning",
+          "namnordning",
+          "namnordning",
+          "namnordning"
+        ],
+        "svarEnhet": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "svarEtiketter": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv en bokstav i varje ruta.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Situation 1: C</p><p>Varje burk bedöms för sig, så miljön är episodisk.</p></li><li><p class=\"facit-rubrik\">Situation 2: D</p><p>Alla pjäser syns, men tärningen gör spelet slumpmässigt.</p></li><li><p class=\"facit-rubrik\">Situation 3: A</p><p>Korten är dolda, men de ligger kvar och visar alltid samma bild.</p></li><li><p class=\"facit-rubrik\">Situation 4: B</p><p>Vinden ändras hela tiden, och läge och höjd kan ändras steglöst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 – C, 2 – D, 3 – A, 4 – B.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      [
+        "namnordning",
+        "namnordning",
+        "namnordning",
+        "namnordning"
+      ]
+    ],
+    "svarEnhet": [
+      [
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a"
+    ],
+    "visaSomDelkort": true
+  },
+  {
+    "id": "0.36",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      [
+        "C",
+        "D",
+        "A",
+        "B"
+      ]
+    ],
+    "tolerans": [
+      [
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "t": "<p>Situationer:</p><p><strong>1.</strong> Ett program löser sudoku. Det ser hela rutnätet och skriver in en siffra i taget.</p><p><strong>2.</strong> En pokerbot spelar Texas hold’em mot fem människor på nätet.</p><p><strong>3.</strong> Ett program spelar Tetris. Nästa bit väljs slumpmässigt, och bitarna faller medan programmet bestämmer sig.</p><p><strong>4.</strong> Ett program går igenom röntgenbilder en i taget och avgör om bilden visar ett benbrott.</p><p>Beskrivningar av miljön:</p><p><strong>A.</strong> Fullt observerbar, stokastisk och dynamisk</p><p><strong>B.</strong> Episodisk och statisk med en agent</p><p><strong>C.</strong> Fullt observerbar, deterministisk och statisk</p><p><strong>D.</strong> Delvis observerbar och stokastisk med flera agenter</p><p>Para ihop situationerna 1–4 med den beskrivning A–D som passar bäst.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Situation 1: C</p><p>Allt syns, inget är slumpmässigt och rutnätet står still.</p></li><li><p class=\"facit-rubrik\">Situation 2: D</p><p>Korten är dolda och blandas, och fem andra spelare deltar.</p></li><li><p class=\"facit-rubrik\">Situation 3: A</p><p>Allt syns, men nästa bit är slumpmässig och biten faller medan programmet tänker.</p></li><li><p class=\"facit-rubrik\">Situation 4: B</p><p>Varje bild bedöms för sig, bilden står still och bara programmet fattar beslut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 – C, 2 – D, 3 – A, 4 – B.</p></div></div></div></div>",
+    "ledtrad": "<p>Varje beskrivning passar till exakt en situation.</p>",
+    "spelIntro": "<p>Situationer:</p><p><strong>1.</strong> Ett program löser sudoku. Det ser hela rutnätet och skriver in en siffra i taget.</p><p><strong>2.</strong> En pokerbot spelar Texas hold’em mot fem människor på nätet.</p><p><strong>3.</strong> Ett program spelar Tetris. Nästa bit väljs slumpmässigt, och bitarna faller medan programmet bestämmer sig.</p><p><strong>4.</strong> Ett program går igenom röntgenbilder en i taget och avgör om bilden visar ett benbrott.</p><p>Beskrivningar av miljön:</p><p><strong>A.</strong> Fullt observerbar, stokastisk och dynamisk</p><p><strong>B.</strong> Episodisk och statisk med en agent</p><p><strong>C.</strong> Fullt observerbar, deterministisk och statisk</p><p><strong>D.</strong> Delvis observerbar och stokastisk med flera agenter</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken beskrivning, A–D, passar bäst till varje situation 1–4?</p>",
+        "ledtrad": "<p>Leta först efter den egenskap som gör en situation speciell.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "C",
+          "D",
+          "A",
+          "B"
+        ],
+        "tolerans": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "svarFormat": [
+          "namnordning",
+          "namnordning",
+          "namnordning",
+          "namnordning"
+        ],
+        "svarEnhet": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "svarEtiketter": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv en bokstav i varje ruta.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Situation 1: C</p><p>Allt syns, inget är slumpmässigt och rutnätet står still.</p></li><li><p class=\"facit-rubrik\">Situation 2: D</p><p>Korten är dolda och blandas, och fem andra spelare deltar.</p></li><li><p class=\"facit-rubrik\">Situation 3: A</p><p>Allt syns, men nästa bit är slumpmässig och biten faller medan programmet tänker.</p></li><li><p class=\"facit-rubrik\">Situation 4: B</p><p>Varje bild bedöms för sig, bilden står still och bara programmet fattar beslut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 – C, 2 – D, 3 – A, 4 – B.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      [
+        "namnordning",
+        "namnordning",
+        "namnordning",
+        "namnordning"
+      ]
+    ],
+    "svarEnhet": [
+      [
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a"
+    ],
+    "visaSomDelkort": true
+  },
+  {
+    "id": "0.37",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      [
+        "C",
+        "A",
+        "D",
+        "B"
+      ]
+    ],
+    "tolerans": [
+      [
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "t": "<p>Situationer:</p><p><strong>1.</strong> Två lag med fem robotar var spelar fotboll mot varandra.</p><p><strong>2.</strong> En robot löser en Rubiks kub. Kameror ser alla sex sidor.</p><p><strong>3.</strong> En AI styr värmen i ett hus. Den mäter temperaturen inne och ute och kan höja eller sänka elementen steglöst.</p><p><strong>4.</strong> Ett program spelar luffarschack (tre i rad) mot en människa.</p><p>Beskrivningar av miljön:</p><p><strong>A.</strong> En agent, fullt observerbar och diskret</p><p><strong>B.</strong> Två agenter som tävlar, fullt observerbar och diskret</p><p><strong>C.</strong> Flera agenter som både samarbetar och tävlar</p><p><strong>D.</strong> En agent, kontinuerlig och dynamisk</p><p>Para ihop situationerna 1–4 med den beskrivning A–D som passar bäst.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Situation 1: C</p><p>Lagkamraterna samarbetar och motståndarna tävlar.</p></li><li><p class=\"facit-rubrik\">Situation 2: A</p><p>Roboten är ensam, ser hela kuben och har ett begränsat antal vridningar.</p></li><li><p class=\"facit-rubrik\">Situation 3: D</p><p>AI:n är ensam, och temperaturen ändras steglöst och hela tiden.</p></li><li><p class=\"facit-rubrik\">Situation 4: B</p><p>Programmet och människan tävlar på nio rutor som båda ser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 – C, 2 – A, 3 – D, 4 – B.</p></div></div></div></div>",
+    "ledtrad": "<p>Varje beskrivning passar till exakt en situation.</p>",
+    "spelIntro": "<p>Situationer:</p><p><strong>1.</strong> Två lag med fem robotar var spelar fotboll mot varandra.</p><p><strong>2.</strong> En robot löser en Rubiks kub. Kameror ser alla sex sidor.</p><p><strong>3.</strong> En AI styr värmen i ett hus. Den mäter temperaturen inne och ute och kan höja eller sänka elementen steglöst.</p><p><strong>4.</strong> Ett program spelar luffarschack (tre i rad) mot en människa.</p><p>Beskrivningar av miljön:</p><p><strong>A.</strong> En agent, fullt observerbar och diskret</p><p><strong>B.</strong> Två agenter som tävlar, fullt observerbar och diskret</p><p><strong>C.</strong> Flera agenter som både samarbetar och tävlar</p><p><strong>D.</strong> En agent, kontinuerlig och dynamisk</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken beskrivning, A–D, passar bäst till varje situation 1–4?</p>",
+        "ledtrad": "<p>Leta först efter den egenskap som gör en situation speciell.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "C",
+          "A",
+          "D",
+          "B"
+        ],
+        "tolerans": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "svarFormat": [
+          "namnordning",
+          "namnordning",
+          "namnordning",
+          "namnordning"
+        ],
+        "svarEnhet": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "svarEtiketter": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv en bokstav i varje ruta.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Situation 1: C</p><p>Lagkamraterna samarbetar och motståndarna tävlar.</p></li><li><p class=\"facit-rubrik\">Situation 2: A</p><p>Roboten är ensam, ser hela kuben och har ett begränsat antal vridningar.</p></li><li><p class=\"facit-rubrik\">Situation 3: D</p><p>AI:n är ensam, och temperaturen ändras steglöst och hela tiden.</p></li><li><p class=\"facit-rubrik\">Situation 4: B</p><p>Programmet och människan tävlar på nio rutor som båda ser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 – C, 2 – A, 3 – D, 4 – B.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      [
+        "namnordning",
+        "namnordning",
+        "namnordning",
+        "namnordning"
+      ]
+    ],
+    "svarEnhet": [
+      [
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a"
+    ],
+    "visaSomDelkort": true
+  },
+  {
+    "id": "0.38",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "C",
+    "poang": "0/1/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Statisk eller dynamisk"
+    ],
+    "tolerans": [
+      null
+    ],
+    "t": "<p>Miljö 1: Ett schackprogram spelar mot en människa utan klocka.</p><p>Miljö 2: Ett schackprogram spelar blixtschack. Klockan går medan programmet tänker, och den som får slut på tid förlorar.</p><p>Vilken egenskap skiljer miljöerna åt? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Statisk eller dynamisk</p><p>Med klockan händer något medan programmet tänker: tiden går. Brädet står still, men tiden påverkar resultatet, så miljön är inte längre helt statisk.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Statisk eller dynamisk.</p></div></div></div></div>",
+    "ledtrad": "<p>Två miljöer kan vara lika i allt utom en egenskap.</p>",
+    "spelIntro": "<p>Miljö 1: Ett schackprogram spelar mot en människa utan klocka.</p><p>Miljö 2: Ett schackprogram spelar blixtschack. Klockan går medan programmet tänker, och den som får slut på tid förlorar.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken egenskap skiljer miljöerna åt?</p>",
+        "ledtrad": "<p>Leta efter den enda skillnaden mellan miljöerna och fråga dig vilket egenskapspar den hör till.</p>",
+        "alternativ": [
+          {
+            "txt": "Statisk eller dynamisk",
+            "ratt": true,
+            "kommentar": "Med klockan händer något medan programmet tänker: tiden går. Brädet står still, men tiden påverkar resultatet, så miljön är inte längre helt statisk."
+          },
+          {
+            "txt": "Deterministisk eller stokastisk",
+            "ratt": false,
+            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+          },
+          {
+            "txt": "Fullt eller delvis observerbar",
+            "ratt": false,
+            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+          },
+          {
+            "txt": "En eller flera agenter",
+            "ratt": false,
+            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Statisk eller dynamisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Statisk eller dynamisk</p><p>Med klockan händer något medan programmet tänker: tiden går. Brädet står still, men tiden påverkar resultatet, så miljön är inte längre helt statisk.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Statisk eller dynamisk.</p><ul><li><strong>Statisk eller dynamisk:</strong> Med klockan händer något medan programmet tänker: tiden går. Brädet står still, men tiden påverkar resultatet, så miljön är inte längre helt statisk.</li><li><strong>Deterministisk eller stokastisk:</strong> Den egenskapen är densamma i båda miljöerna.</li><li><strong>Fullt eller delvis observerbar:</strong> Den egenskapen är densamma i båda miljöerna.</li><li><strong>En eller flera agenter:</strong> Den egenskapen är densamma i båda miljöerna.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null
+    ],
+    "svarEnhet": [
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a"
+    ],
+    "visaSomDelkort": true
+  },
+  {
+    "id": "0.39",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "C",
+    "poang": "0/1/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Fullt eller delvis observerbar"
+    ],
+    "tolerans": [
+      null
+    ],
+    "t": "<p>Miljö 1: Ett program spelar memory med alla kort uppvända.</p><p>Miljö 2: Ett program spelar memory med korten med baksidan upp.</p><p>Vilken egenskap skiljer miljöerna åt? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fullt eller delvis observerbar</p><p>I den andra miljön är korten dolda, så programmet ser inte allt som behövs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fullt eller delvis observerbar.</p></div></div></div></div>",
+    "ledtrad": "<p>Två miljöer kan vara lika i allt utom en egenskap.</p>",
+    "spelIntro": "<p>Miljö 1: Ett program spelar memory med alla kort uppvända.</p><p>Miljö 2: Ett program spelar memory med korten med baksidan upp.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken egenskap skiljer miljöerna åt?</p>",
+        "ledtrad": "<p>Leta efter den enda skillnaden mellan miljöerna och fråga dig vilket egenskapspar den hör till.</p>",
+        "alternativ": [
+          {
+            "txt": "Fullt eller delvis observerbar",
+            "ratt": true,
+            "kommentar": "I den andra miljön är korten dolda, så programmet ser inte allt som behövs."
+          },
+          {
+            "txt": "Deterministisk eller stokastisk",
+            "ratt": false,
+            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+          },
+          {
+            "txt": "Statisk eller dynamisk",
+            "ratt": false,
+            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+          },
+          {
+            "txt": "Diskret eller kontinuerlig",
+            "ratt": false,
+            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Fullt eller delvis observerbar",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fullt eller delvis observerbar</p><p>I den andra miljön är korten dolda, så programmet ser inte allt som behövs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fullt eller delvis observerbar.</p><ul><li><strong>Fullt eller delvis observerbar:</strong> I den andra miljön är korten dolda, så programmet ser inte allt som behövs.</li><li><strong>Deterministisk eller stokastisk:</strong> Den egenskapen är densamma i båda miljöerna.</li><li><strong>Statisk eller dynamisk:</strong> Den egenskapen är densamma i båda miljöerna.</li><li><strong>Diskret eller kontinuerlig:</strong> Den egenskapen är densamma i båda miljöerna.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null
+    ],
+    "svarEnhet": [
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a"
+    ],
+    "visaSomDelkort": true
+  },
+  {
+    "id": "0.40",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "C",
+    "poang": "0/1/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Deterministisk eller stokastisk"
+    ],
+    "tolerans": [
+      null
+    ],
+    "t": "<p>Miljö 1: En dator spelar Fia och slår en tärning före varje drag.</p><p>Miljö 2: En dator spelar en variant av Fia där varje spelare själv väljer hur många steg, 1–6, pjäsen ska gå.</p><p>Vilken egenskap skiljer miljöerna åt? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deterministisk eller stokastisk</p><p>Utan tärning finns ingen slump. Nästa läge bestäms helt av det drag som väljs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deterministisk eller stokastisk.</p></div></div></div></div>",
+    "ledtrad": "<p>Två miljöer kan vara lika i allt utom en egenskap.</p>",
+    "spelIntro": "<p>Miljö 1: En dator spelar Fia och slår en tärning före varje drag.</p><p>Miljö 2: En dator spelar en variant av Fia där varje spelare själv väljer hur många steg, 1–6, pjäsen ska gå.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken egenskap skiljer miljöerna åt?</p>",
+        "ledtrad": "<p>Leta efter den enda skillnaden mellan miljöerna och fråga dig vilket egenskapspar den hör till.</p>",
+        "alternativ": [
+          {
+            "txt": "Deterministisk eller stokastisk",
+            "ratt": true,
+            "kommentar": "Utan tärning finns ingen slump. Nästa läge bestäms helt av det drag som väljs."
+          },
+          {
+            "txt": "Fullt eller delvis observerbar",
+            "ratt": false,
+            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+          },
+          {
+            "txt": "En eller flera agenter",
+            "ratt": false,
+            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+          },
+          {
+            "txt": "Diskret eller kontinuerlig",
+            "ratt": false,
+            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Deterministisk eller stokastisk",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deterministisk eller stokastisk</p><p>Utan tärning finns ingen slump. Nästa läge bestäms helt av det drag som väljs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deterministisk eller stokastisk.</p><ul><li><strong>Deterministisk eller stokastisk:</strong> Utan tärning finns ingen slump. Nästa läge bestäms helt av det drag som väljs.</li><li><strong>Fullt eller delvis observerbar:</strong> Den egenskapen är densamma i båda miljöerna.</li><li><strong>En eller flera agenter:</strong> Den egenskapen är densamma i båda miljöerna.</li><li><strong>Diskret eller kontinuerlig:</strong> Den egenskapen är densamma i båda miljöerna.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null
+    ],
+    "svarEnhet": [
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a"
+    ],
+    "visaSomDelkort": true
+  },
+  {
+    "id": "0.41",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "C",
+    "poang": "0/1/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Episodisk eller sekventiell"
+    ],
+    "tolerans": [
+      null
+    ],
+    "t": "<p>Miljö 1: Ett program rättar ett prov fråga för fråga.</p><p>Miljö 2: Ett program väljer nästa fråga i ett prov utifrån hur eleven svarade på de tidigare frågorna.</p><p>Vilken egenskap skiljer miljöerna åt? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Episodisk eller sekventiell</p><p>I den andra miljön påverkar varje svar vilka frågor som kommer sedan, så besluten hänger ihop.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Episodisk eller sekventiell.</p></div></div></div></div>",
+    "ledtrad": "<p>Två miljöer kan vara lika i allt utom en egenskap.</p>",
+    "spelIntro": "<p>Miljö 1: Ett program rättar ett prov fråga för fråga.</p><p>Miljö 2: Ett program väljer nästa fråga i ett prov utifrån hur eleven svarade på de tidigare frågorna.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilken egenskap skiljer miljöerna åt?</p>",
+        "ledtrad": "<p>Leta efter den enda skillnaden mellan miljöerna och fråga dig vilket egenskapspar den hör till.</p>",
+        "alternativ": [
+          {
+            "txt": "Episodisk eller sekventiell",
+            "ratt": true,
+            "kommentar": "I den andra miljön påverkar varje svar vilka frågor som kommer sedan, så besluten hänger ihop."
+          },
+          {
+            "txt": "Statisk eller dynamisk",
+            "ratt": false,
+            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+          },
+          {
+            "txt": "En eller flera agenter",
+            "ratt": false,
+            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+          },
+          {
+            "txt": "Fullt eller delvis observerbar",
+            "ratt": false,
+            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Episodisk eller sekventiell",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Episodisk eller sekventiell</p><p>I den andra miljön påverkar varje svar vilka frågor som kommer sedan, så besluten hänger ihop.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Episodisk eller sekventiell.</p><ul><li><strong>Episodisk eller sekventiell:</strong> I den andra miljön påverkar varje svar vilka frågor som kommer sedan, så besluten hänger ihop.</li><li><strong>Statisk eller dynamisk:</strong> Den egenskapen är densamma i båda miljöerna.</li><li><strong>En eller flera agenter:</strong> Den egenskapen är densamma i båda miljöerna.</li><li><strong>Fullt eller delvis observerbar:</strong> Den egenskapen är densamma i båda miljöerna.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null
+    ],
+    "svarEnhet": [
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a"
+    ],
+    "visaSomDelkort": true
+  },
+  {
+    "id": "0.42",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "A",
+    "poang": "0/0/1",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      [
+        "Fullt observerbar",
+        "Deterministisk",
+        "Statisk"
+      ]
+    ],
+    "tolerans": [
+      null
+    ],
+    "t": "<p>En agent vill räkna ut hela sin plan i förväg och sedan följa den utan att titta på miljön igen.</p><p>Vilka egenskaper behöver miljön ha för att det ska fungera? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inga överraskningar</p><p>Agenten måste känna hela läget från början (fullt observerbar), varje handling måste ge ett känt resultat (deterministisk), och miljön får inte ändras under tiden (statisk).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fullt observerbar, deterministisk och statisk.</p></div></div></div></div>",
+    "ledtrad": "<p>Tänk på allt som kan överraska agenten.</p>",
+    "spelIntro": "<p>En agent vill räkna ut hela sin plan i förväg och sedan följa den utan att titta på miljön igen.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilka egenskaper behöver miljön ha för att det ska fungera? Välj alla som stämmer.</p>",
+        "ledtrad": "<p>Vad kan få planen att gå fel om agenten inte tittar igen?</p>",
+        "alternativ": [
+          {
+            "txt": "Fullt observerbar",
+            "ratt": true,
+            "kommentar": "Agenten måste veta exakt var den startar."
+          },
+          {
+            "txt": "Deterministisk",
+            "ratt": true,
+            "kommentar": "Varje handling måste ge det resultat som planen räknar med."
+          },
+          {
+            "txt": "Statisk",
+            "ratt": true,
+            "kommentar": "Miljön får inte ändras medan agenten planerar."
+          },
+          {
+            "txt": "Kontinuerlig",
+            "ratt": false,
+            "kommentar": "Steglösa värden gör planeringen svårare, men det är inte det som avgör."
+          },
+          {
+            "txt": "Flera agenter",
+            "ratt": false,
+            "kommentar": "Andra agenter gör det svårare att förutse vad som händer."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 1,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": [
+          "Fullt observerbar",
+          "Deterministisk",
+          "Statisk"
+        ],
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inga överraskningar</p><p>Agenten måste känna hela läget från början (fullt observerbar), varje handling måste ge ett känt resultat (deterministisk), och miljön får inte ändras under tiden (statisk).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fullt observerbar, deterministisk och statisk.</p><ul><li><strong>Fullt observerbar:</strong> Agenten måste veta exakt var den startar.</li><li><strong>Deterministisk:</strong> Varje handling måste ge det resultat som planen räknar med.</li><li><strong>Statisk:</strong> Miljön får inte ändras medan agenten planerar.</li><li><strong>Kontinuerlig:</strong> Steglösa värden gör planeringen svårare, men det är inte det som avgör.</li><li><strong>Flera agenter:</strong> Andra agenter gör det svårare att förutse vad som händer.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null
+    ],
+    "svarEnhet": [
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a"
+    ],
+    "visaSomDelkort": true
+  },
+  {
+    "id": "0.43",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "C",
+    "poang": "0/1/0",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Ett drag ger alltid samma nya ställning, och osäkerheten kommer från en annan agent, inte från slump"
+    ],
+    "tolerans": [
+      null
+    ],
+    "t": "<p>Ingen kan veta vilket drag en motståndare i schack kommer att göra. Ändå räknas schack som en deterministisk miljö.</p><p>Varför räknas schack ändå som deterministiskt? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Regler utan slump</p><p>När ett drag görs blir den nya ställningen alltid densamma. Det som är svårt att förutse är motståndarens val, och det hanteras som en miljö med flera agenter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett drag ger alltid samma nya ställning, och osäkerheten kommer från en annan agent, inte från slump.</p></div></div></div></div>",
+    "ledtrad": "<p>Skilj på slump i reglerna och osäkerhet om vad andra agenter väljer.</p>",
+    "spelIntro": "<p>Ingen kan veta vilket drag en motståndare i schack kommer att göra. Ändå räknas schack som en deterministisk miljö.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Varför?</p>",
+        "ledtrad": "<p>Finns det något slumpmässigt i schackets regler?</p>",
+        "alternativ": [
+          {
+            "txt": "Ett drag ger alltid samma nya ställning, och osäkerheten kommer från en annan agent, inte från slump",
+            "ratt": true,
+            "kommentar": "Spelreglerna innehåller ingen slump. Motståndaren är en agent som väljer drag."
+          },
+          {
+            "txt": "Motståndaren gör alltid samma drag",
+            "ratt": false,
+            "kommentar": "Det gör den inte. Därför är schack svårt."
+          },
+          {
+            "txt": "Schackprogram vet alltid vilket drag motståndaren gör",
+            "ratt": false,
+            "kommentar": "Programmet kan bara gissa och räkna."
+          },
+          {
+            "txt": "Alla brädspel är deterministiska",
+            "ratt": false,
+            "kommentar": "Fia och Monopol har tärningar och är stokastiska."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Ett drag ger alltid samma nya ställning, och osäkerheten kommer från en annan agent, inte från slump",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Regler utan slump</p><p>När ett drag görs blir den nya ställningen alltid densamma. Det som är svårt att förutse är motståndarens val, och det hanteras som en miljö med flera agenter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett drag ger alltid samma nya ställning, och osäkerheten kommer från en annan agent, inte från slump.</p><ul><li><strong>Ett drag ger alltid samma nya ställning, och osäkerheten kommer från en annan agent, inte från slump:</strong> Spelreglerna innehåller ingen slump. Motståndaren är en agent som väljer drag.</li><li><strong>Motståndaren gör alltid samma drag:</strong> Det gör den inte. Därför är schack svårt.</li><li><strong>Schackprogram vet alltid vilket drag motståndaren gör:</strong> Programmet kan bara gissa och räkna.</li><li><strong>Alla brädspel är deterministiska:</strong> Fia och Monopol har tärningar och är stokastiska.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null
+    ],
+    "svarEnhet": [
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a"
+    ],
+    "visaSomDelkort": true
+  },
+  {
+    "id": "0.44",
+    "kap": 2,
+    "omr": "agenter_miljoer",
+    "niva": "A",
+    "poang": "0/0/1",
+    "familj": "Miljöns egenskaper",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Spelets regler bestämmer allt som kan hända, men i världen finns sådant som sensorerna inte når, slump, tid som går och steglösa värden"
+    ],
+    "tolerans": [
+      null
+    ],
+    "t": "<p>Många spel är fullt observerbara, deterministiska, statiska och diskreta. Den verkliga världen, till exempel trafiken, är det sällan.</p><p>Varför är verkliga miljöer svårare för en agent än spel? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Regler mot verklighet</p><p>I ett spel är allt som kan hända bestämt av reglerna. I verkligheten finns dolda saker, oväntade händelser, tid som går och mätvärden som kan vara vad som helst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spelets regler bestämmer allt som kan hända, men i världen finns sådant som sensorerna inte når, slump, tid som går och steglösa värden.</p></div></div></div></div>",
+    "ledtrad": "<p>Jämför vad reglerna i ett spel bestämmer med vad som kan hända i verkligheten.</p>",
+    "spelIntro": "<p>Många spel är fullt observerbara, deterministiska, statiska och diskreta. Den verkliga världen, till exempel trafiken, är det sällan.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vad är den viktigaste förklaringen?</p>",
+        "ledtrad": "<p>Vad är det som reglerna i ett spel tar bort?</p>",
+        "alternativ": [
+          {
+            "txt": "Spelets regler bestämmer allt som kan hända, men i världen finns sådant som sensorerna inte når, slump, tid som går och steglösa värden",
+            "ratt": true,
+            "kommentar": "Det är därför verkliga agenter som självkörande bilar är så mycket svårare att bygga."
+          },
+          {
+            "txt": "Datorer är bättre på spel än på trafik",
+            "ratt": false,
+            "kommentar": "Det är en följd av skillnaden, inte förklaringen."
+          },
+          {
+            "txt": "Spel har färre regler än trafiken",
+            "ratt": false,
+            "kommentar": "Antalet regler är inte det som gör skillnaden."
+          },
+          {
+            "txt": "I spel finns bara en agent",
+            "ratt": false,
+            "kommentar": "Schack och poker har flera agenter men är ändå spel."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 1,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Spelets regler bestämmer allt som kan hända, men i världen finns sådant som sensorerna inte når, slump, tid som går och steglösa värden",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Regler mot verklighet</p><p>I ett spel är allt som kan hända bestämt av reglerna. I verkligheten finns dolda saker, oväntade händelser, tid som går och mätvärden som kan vara vad som helst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spelets regler bestämmer allt som kan hända, men i världen finns sådant som sensorerna inte når, slump, tid som går och steglösa värden.</p><ul><li><strong>Spelets regler bestämmer allt som kan hända, men i världen finns sådant som sensorerna inte når, slump, tid som går och steglösa värden:</strong> Det är därför verkliga agenter som självkörande bilar är så mycket svårare att bygga.</li><li><strong>Datorer är bättre på spel än på trafik:</strong> Det är en följd av skillnaden, inte förklaringen.</li><li><strong>Spel har färre regler än trafiken:</strong> Antalet regler är inte det som gör skillnaden.</li><li><strong>I spel finns bara en agent:</strong> Schack och poker har flera agenter men är ändå spel.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null
+    ],
+    "svarEnhet": [
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a"
+    ],
+    "visaSomDelkort": true
+  },
+  {
     "id": "1.01",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "C",
     "poang": "3/2/0",
@@ -189,7 +5610,7 @@ window.BANKAI = [
   },
   {
     "id": "1.02",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "C",
     "poang": "2/3/0",
@@ -361,7 +5782,7 @@ window.BANKAI = [
   },
   {
     "id": "1.03",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "2/0/0",
@@ -448,7 +5869,7 @@ window.BANKAI = [
   },
   {
     "id": "1.04",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "2/0/0",
@@ -536,7 +5957,7 @@ window.BANKAI = [
   },
   {
     "id": "1.05",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "2/0/0",
@@ -624,7 +6045,7 @@ window.BANKAI = [
   },
   {
     "id": "1.06",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -759,7 +6180,7 @@ window.BANKAI = [
   },
   {
     "id": "1.07",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "C",
     "poang": "2/3/0",
@@ -985,7 +6406,7 @@ window.BANKAI = [
   },
   {
     "id": "1.08",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "C",
     "poang": "1/1/0",
@@ -1104,7 +6525,7 @@ window.BANKAI = [
   },
   {
     "id": "1.09",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "C",
     "poang": "1/1/0",
@@ -1243,7 +6664,7 @@ window.BANKAI = [
   },
   {
     "id": "1.10",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "2/0/0",
@@ -1348,7 +6769,7 @@ window.BANKAI = [
   },
   {
     "id": "1.11",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "3/0/0",
@@ -1493,7 +6914,7 @@ window.BANKAI = [
   },
   {
     "id": "1.12",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "2/0/0",
@@ -1600,7 +7021,7 @@ window.BANKAI = [
   },
   {
     "id": "1.13",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "C",
     "poang": "2/1/0",
@@ -1741,7 +7162,7 @@ window.BANKAI = [
   },
   {
     "id": "1.14",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -1879,7 +7300,7 @@ window.BANKAI = [
   },
   {
     "id": "1.15",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "C",
     "poang": "2/1/0",
@@ -2019,7 +7440,7 @@ window.BANKAI = [
   },
   {
     "id": "1.16",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "C",
     "poang": "2/1/0",
@@ -2157,7 +7578,7 @@ window.BANKAI = [
   },
   {
     "id": "1.17",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -2275,7 +7696,7 @@ window.BANKAI = [
   },
   {
     "id": "1.18",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "C",
     "poang": "2/1/0",
@@ -2472,7 +7893,7 @@ window.BANKAI = [
   },
   {
     "id": "1.19",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -2612,7 +8033,7 @@ window.BANKAI = [
   },
   {
     "id": "1.20",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "4/0/0",
@@ -2797,7 +8218,7 @@ window.BANKAI = [
   },
   {
     "id": "1.21",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "2/0/0",
@@ -2940,7 +8361,7 @@ window.BANKAI = [
   },
   {
     "id": "1.22",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "C",
     "poang": "2/1/0",
@@ -3079,7 +8500,7 @@ window.BANKAI = [
   },
   {
     "id": "1.23",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "C",
     "poang": "2/1/0",
@@ -3234,7 +8655,7 @@ window.BANKAI = [
   },
   {
     "id": "1.24",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -3352,7 +8773,7 @@ window.BANKAI = [
   },
   {
     "id": "1.25",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -3491,7 +8912,7 @@ window.BANKAI = [
   },
   {
     "id": "1.26",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -3625,7 +9046,7 @@ window.BANKAI = [
   },
   {
     "id": "1.27",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "2/0/0",
@@ -3737,7 +9158,7 @@ window.BANKAI = [
   },
   {
     "id": "1.28",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "2/0/0",
@@ -3828,7 +9249,7 @@ window.BANKAI = [
   },
   {
     "id": "1.29",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "2/0/0",
@@ -3919,7 +9340,7 @@ window.BANKAI = [
   },
   {
     "id": "1.30",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "C",
     "poang": "1/2/0",
@@ -4084,7 +9505,7 @@ window.BANKAI = [
   },
   {
     "id": "1.31",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "C",
     "poang": "1/3/0",
@@ -4288,7 +9709,7 @@ window.BANKAI = [
   },
   {
     "id": "1.32",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "2/0/0",
@@ -4398,7 +9819,7 @@ window.BANKAI = [
   },
   {
     "id": "1.33",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "2/0/0",
@@ -4509,7 +9930,7 @@ window.BANKAI = [
   },
   {
     "id": "1.34",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "2/0/0",
@@ -4640,7 +10061,7 @@ window.BANKAI = [
   },
   {
     "id": "1.35",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "2/0/0",
@@ -4751,7 +10172,7 @@ window.BANKAI = [
   },
   {
     "id": "1.36",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "2/0/0",
@@ -4862,7 +10283,7 @@ window.BANKAI = [
   },
   {
     "id": "1.37",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -5023,7 +10444,7 @@ window.BANKAI = [
   },
   {
     "id": "1.38",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -5162,7 +10583,7 @@ window.BANKAI = [
   },
   {
     "id": "1.39",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -5301,7 +10722,7 @@ window.BANKAI = [
   },
   {
     "id": "1.40",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -5440,7 +10861,7 @@ window.BANKAI = [
   },
   {
     "id": "1.41",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "C",
     "poang": "3/1/0",
@@ -5618,7 +11039,7 @@ window.BANKAI = [
   },
   {
     "id": "1.42",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "2/0/0",
@@ -5728,7 +11149,7 @@ window.BANKAI = [
   },
   {
     "id": "1.43",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "C",
     "poang": "3/2/0",
@@ -5949,7 +11370,7 @@ window.BANKAI = [
   },
   {
     "id": "1.44",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "2/0/0",
@@ -6059,7 +11480,7 @@ window.BANKAI = [
   },
   {
     "id": "1.45",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "2/0/0",
@@ -6169,7 +11590,7 @@ window.BANKAI = [
   },
   {
     "id": "1.46",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "2/0/0",
@@ -6280,7 +11701,7 @@ window.BANKAI = [
   },
   {
     "id": "1.47",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "2/0/0",
@@ -6391,7 +11812,7 @@ window.BANKAI = [
   },
   {
     "id": "1.48",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "2/0/0",
@@ -6504,7 +11925,7 @@ window.BANKAI = [
   },
   {
     "id": "1.49",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -6643,7 +12064,7 @@ window.BANKAI = [
   },
   {
     "id": "1.50",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -6782,7 +12203,7 @@ window.BANKAI = [
   },
   {
     "id": "1.51",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "2/0/0",
@@ -6894,7 +12315,7 @@ window.BANKAI = [
   },
   {
     "id": "1.52",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "C",
     "poang": "3/1/0",
@@ -7072,7 +12493,7 @@ window.BANKAI = [
   },
   {
     "id": "1.53",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "C",
     "poang": "3/2/0",
@@ -7293,7 +12714,7 @@ window.BANKAI = [
   },
   {
     "id": "1.54",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "2/0/0",
@@ -7403,7 +12824,7 @@ window.BANKAI = [
   },
   {
     "id": "1.55",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "3/0/0",
@@ -7582,7 +13003,7 @@ window.BANKAI = [
   },
   {
     "id": "1.56",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "3/0/0",
@@ -7761,7 +13182,7 @@ window.BANKAI = [
   },
   {
     "id": "1.57",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "C",
     "poang": "1/1/0",
@@ -7894,7 +13315,7 @@ window.BANKAI = [
   },
   {
     "id": "1.58",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "2/0/0",
@@ -8026,7 +13447,7 @@ window.BANKAI = [
   },
   {
     "id": "1.59",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "2/0/0",
@@ -8157,7 +13578,7 @@ window.BANKAI = [
   },
   {
     "id": "1.60",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "C",
     "poang": "1/1/0",
@@ -8290,7 +13711,7 @@ window.BANKAI = [
   },
   {
     "id": "1.61",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -8429,7 +13850,7 @@ window.BANKAI = [
   },
   {
     "id": "1.62",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "C",
     "poang": "3/2/0",
@@ -8650,7 +14071,7 @@ window.BANKAI = [
   },
   {
     "id": "1.63",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "C",
     "poang": "3/2/0",
@@ -8871,7 +14292,7 @@ window.BANKAI = [
   },
   {
     "id": "1.64",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "2/0/0",
@@ -8982,7 +14403,7 @@ window.BANKAI = [
   },
   {
     "id": "1.65",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "C",
     "poang": "2/1/0",
@@ -9098,7 +14519,7 @@ window.BANKAI = [
   },
   {
     "id": "1.66",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "2/0/0",
@@ -9187,7 +14608,7 @@ window.BANKAI = [
   },
   {
     "id": "1.67",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -9324,7 +14745,7 @@ window.BANKAI = [
   },
   {
     "id": "1.68",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "C",
     "poang": "2/1/0",
@@ -9461,7 +14882,7 @@ window.BANKAI = [
   },
   {
     "id": "1.69",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -9618,7 +15039,7 @@ window.BANKAI = [
   },
   {
     "id": "1.70",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "2/0/0",
@@ -9727,7 +15148,7 @@ window.BANKAI = [
   },
   {
     "id": "1.71",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -9843,7 +15264,7 @@ window.BANKAI = [
   },
   {
     "id": "1.72",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "2/0/0",
@@ -9953,7 +15374,7 @@ window.BANKAI = [
   },
   {
     "id": "1.73",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "C",
     "poang": "2/1/0",
@@ -10090,7 +15511,7 @@ window.BANKAI = [
   },
   {
     "id": "1.74",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -10225,7 +15646,7 @@ window.BANKAI = [
   },
   {
     "id": "1.75",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "C",
     "poang": "1/2/0",
@@ -10361,7 +15782,7 @@ window.BANKAI = [
   },
   {
     "id": "1.76",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "C",
     "poang": "2/1/0",
@@ -10497,7 +15918,7 @@ window.BANKAI = [
   },
   {
     "id": "1.77",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "2/0/0",
@@ -10607,7 +16028,7 @@ window.BANKAI = [
   },
   {
     "id": "1.78",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "2/0/0",
@@ -10717,7 +16138,7 @@ window.BANKAI = [
   },
   {
     "id": "1.79",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "2/0/0",
@@ -10827,7 +16248,7 @@ window.BANKAI = [
   },
   {
     "id": "1.80",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "2/0/0",
@@ -10937,7 +16358,7 @@ window.BANKAI = [
   },
   {
     "id": "1.81",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "2/0/0",
@@ -11047,7 +16468,7 @@ window.BANKAI = [
   },
   {
     "id": "1.82",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "E",
     "poang": "2/0/0",
@@ -11157,7 +16578,7 @@ window.BANKAI = [
   },
   {
     "id": "1.83",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "C",
     "poang": "3/1/0",
@@ -11322,7 +16743,7 @@ window.BANKAI = [
   },
   {
     "id": "1.84",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "C",
     "poang": "3/1/0",
@@ -11487,7 +16908,7 @@ window.BANKAI = [
   },
   {
     "id": "1.85",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "C",
     "poang": "3/2/0",
@@ -11695,7 +17116,7 @@ window.BANKAI = [
   },
   {
     "id": "1.86",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "C",
     "poang": "3/2/0",
@@ -11903,7 +17324,7 @@ window.BANKAI = [
   },
   {
     "id": "1.87",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "C",
     "poang": "3/2/0",
@@ -12107,7 +17528,7 @@ window.BANKAI = [
   },
   {
     "id": "1.88",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "C",
     "poang": "3/2/0",
@@ -12311,7 +17732,7 @@ window.BANKAI = [
   },
   {
     "id": "1.89",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "C",
     "poang": "3/2/0",
@@ -12515,7 +17936,7 @@ window.BANKAI = [
   },
   {
     "id": "1.90",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "C",
     "poang": "3/2/0",
@@ -12719,7 +18140,7 @@ window.BANKAI = [
   },
   {
     "id": "1.91",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -12835,7 +18256,7 @@ window.BANKAI = [
   },
   {
     "id": "1.92",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -12951,7 +18372,7 @@ window.BANKAI = [
   },
   {
     "id": "1.93",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -13067,7 +18488,7 @@ window.BANKAI = [
   },
   {
     "id": "1.94",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -13183,7 +18604,7 @@ window.BANKAI = [
   },
   {
     "id": "1.95",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -13299,7 +18720,7 @@ window.BANKAI = [
   },
   {
     "id": "1.96",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -13415,7 +18836,7 @@ window.BANKAI = [
   },
   {
     "id": "1.97",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "C",
     "poang": "0/3/0",
@@ -13583,7 +19004,7 @@ window.BANKAI = [
   },
   {
     "id": "1.98",
-    "kap": 1,
+    "kap": 2,
     "omr": "ko_stack",
     "niva": "C",
     "poang": "0/3/0",
@@ -13761,7 +19182,7 @@ window.BANKAI = [
   },
   {
     "id": "1.99",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "A",
     "poang": "0/2/1",
@@ -13897,7 +19318,7 @@ window.BANKAI = [
   },
   {
     "id": "1.100",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -14041,7 +19462,7 @@ window.BANKAI = [
   },
   {
     "id": "1.101",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -14185,7 +19606,7 @@ window.BANKAI = [
   },
   {
     "id": "1.102",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -14329,7 +19750,7 @@ window.BANKAI = [
   },
   {
     "id": "1.103",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "E",
     "poang": "3/0/0",
@@ -14478,7 +19899,7 @@ window.BANKAI = [
   },
   {
     "id": "1.104",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "A",
     "poang": "0/2/1",
@@ -14617,7 +20038,7 @@ window.BANKAI = [
   },
   {
     "id": "1.105",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "A",
     "poang": "0/2/1",
@@ -14753,7 +20174,7 @@ window.BANKAI = [
   },
   {
     "id": "1.106",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "A",
     "poang": "0/2/1",
@@ -14889,7 +20310,7 @@ window.BANKAI = [
   },
   {
     "id": "1.107",
-    "kap": 1,
+    "kap": 2,
     "omr": "bfs",
     "niva": "C",
     "poang": "2/2/0",
@@ -15053,7 +20474,7 @@ window.BANKAI = [
   },
   {
     "id": "1.108",
-    "kap": 1,
+    "kap": 2,
     "omr": "dfs",
     "niva": "C",
     "poang": "3/1/0",
@@ -40105,7 +45526,7 @@ window.BANKAI = [
   },
   {
     "id": "3.01",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -40250,7 +45671,7 @@ window.BANKAI = [
   },
   {
     "id": "3.02",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -40419,7 +45840,7 @@ window.BANKAI = [
   },
   {
     "id": "3.03",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "1/0/3",
@@ -40555,7 +45976,7 @@ window.BANKAI = [
   },
   {
     "id": "3.04",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "1/0/2",
@@ -40707,7 +46128,7 @@ window.BANKAI = [
   },
   {
     "id": "3.05",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/1/2",
@@ -40907,7 +46328,7 @@ window.BANKAI = [
   },
   {
     "id": "3.06",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -41045,7 +46466,7 @@ window.BANKAI = [
   },
   {
     "id": "3.07",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "A",
     "poang": "2/0/1",
@@ -41183,7 +46604,7 @@ window.BANKAI = [
   },
   {
     "id": "3.08",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -41383,7 +46804,7 @@ window.BANKAI = [
   },
   {
     "id": "3.09",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "1/0/2",
@@ -41521,7 +46942,7 @@ window.BANKAI = [
   },
   {
     "id": "3.10",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/3",
@@ -41659,7 +47080,7 @@ window.BANKAI = [
   },
   {
     "id": "3.11",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -41819,7 +47240,7 @@ window.BANKAI = [
   },
   {
     "id": "3.12",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "C",
     "poang": "2/1/0",
@@ -41984,7 +47405,7 @@ window.BANKAI = [
   },
   {
     "id": "3.13",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "1/0/2",
@@ -42101,7 +47522,7 @@ window.BANKAI = [
   },
   {
     "id": "3.14",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/2",
@@ -42218,7 +47639,7 @@ window.BANKAI = [
   },
   {
     "id": "3.15",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "1/0/2",
@@ -42336,7 +47757,7 @@ window.BANKAI = [
   },
   {
     "id": "3.16",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "1/0/2",
@@ -42453,7 +47874,7 @@ window.BANKAI = [
   },
   {
     "id": "3.17",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "1/0/2",
@@ -42570,7 +47991,7 @@ window.BANKAI = [
   },
   {
     "id": "3.18",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "2/0/1",
@@ -42687,7 +48108,7 @@ window.BANKAI = [
   },
   {
     "id": "3.19",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "1/0/2",
@@ -42805,7 +48226,7 @@ window.BANKAI = [
   },
   {
     "id": "3.20",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "1/0/2",
@@ -42922,7 +48343,7 @@ window.BANKAI = [
   },
   {
     "id": "3.21",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "1/0/2",
@@ -43060,7 +48481,7 @@ window.BANKAI = [
   },
   {
     "id": "3.22",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "1/0/2",
@@ -43203,7 +48624,7 @@ window.BANKAI = [
   },
   {
     "id": "3.23",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/1/2",
@@ -43347,7 +48768,7 @@ window.BANKAI = [
   },
   {
     "id": "3.24",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/1/2",
@@ -43523,7 +48944,7 @@ window.BANKAI = [
   },
   {
     "id": "3.25",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/1/2",
@@ -43640,7 +49061,7 @@ window.BANKAI = [
   },
   {
     "id": "3.26",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/2/1",
@@ -43757,7 +49178,7 @@ window.BANKAI = [
   },
   {
     "id": "3.27",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "2/0/0",
@@ -43908,7 +49329,7 @@ window.BANKAI = [
   },
   {
     "id": "3.28",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -44093,7 +49514,7 @@ window.BANKAI = [
   },
   {
     "id": "3.29",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -44328,7 +49749,7 @@ window.BANKAI = [
   },
   {
     "id": "3.30",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -44505,7 +49926,7 @@ window.BANKAI = [
   },
   {
     "id": "3.31",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -44637,7 +50058,7 @@ window.BANKAI = [
   },
   {
     "id": "3.32",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -44764,7 +50185,7 @@ window.BANKAI = [
   },
   {
     "id": "3.33",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -44891,7 +50312,7 @@ window.BANKAI = [
   },
   {
     "id": "3.34",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "1/0/2",
@@ -45028,7 +50449,7 @@ window.BANKAI = [
   },
   {
     "id": "3.35",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "1/0/2",
@@ -45144,7 +50565,7 @@ window.BANKAI = [
   },
   {
     "id": "3.36",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "1/0/2",
@@ -45276,7 +50697,7 @@ window.BANKAI = [
   },
   {
     "id": "3.37",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -45408,7 +50829,7 @@ window.BANKAI = [
   },
   {
     "id": "3.38",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -45535,7 +50956,7 @@ window.BANKAI = [
   },
   {
     "id": "3.39",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "2/0/0",
@@ -45646,7 +51067,7 @@ window.BANKAI = [
   },
   {
     "id": "3.40",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "1/0/2",
@@ -45762,7 +51183,7 @@ window.BANKAI = [
   },
   {
     "id": "3.41",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "1/0/2",
@@ -45899,7 +51320,7 @@ window.BANKAI = [
   },
   {
     "id": "3.42",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/1/2",
@@ -46015,7 +51436,7 @@ window.BANKAI = [
   },
   {
     "id": "3.43",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -46194,7 +51615,7 @@ window.BANKAI = [
   },
   {
     "id": "3.44",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -46373,7 +51794,7 @@ window.BANKAI = [
   },
   {
     "id": "3.45",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "C",
     "poang": "1/1/0",
@@ -46506,7 +51927,7 @@ window.BANKAI = [
   },
   {
     "id": "3.46",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "C",
     "poang": "1/1/0",
@@ -46618,7 +52039,7 @@ window.BANKAI = [
   },
   {
     "id": "3.47",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -46750,7 +52171,7 @@ window.BANKAI = [
   },
   {
     "id": "3.48",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -46877,7 +52298,7 @@ window.BANKAI = [
   },
   {
     "id": "3.49",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "2/0/0",
@@ -46988,7 +52409,7 @@ window.BANKAI = [
   },
   {
     "id": "3.50",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "C",
     "poang": "2/1/0",
@@ -47126,7 +52547,7 @@ window.BANKAI = [
   },
   {
     "id": "3.51",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -47263,7 +52684,7 @@ window.BANKAI = [
   },
   {
     "id": "3.52",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -47395,7 +52816,7 @@ window.BANKAI = [
   },
   {
     "id": "3.53",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -47528,7 +52949,7 @@ window.BANKAI = [
   },
   {
     "id": "3.54",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "C",
     "poang": "1/1/0",
@@ -47640,7 +53061,7 @@ window.BANKAI = [
   },
   {
     "id": "3.55",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -47756,7 +53177,7 @@ window.BANKAI = [
   },
   {
     "id": "3.56",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "E",
     "poang": "2/0/0",
@@ -47887,7 +53308,7 @@ window.BANKAI = [
   },
   {
     "id": "3.57",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "1/2/0",
@@ -48045,7 +53466,7 @@ window.BANKAI = [
   },
   {
     "id": "3.58",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "1/2/0",
@@ -48182,7 +53603,7 @@ window.BANKAI = [
   },
   {
     "id": "3.59",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "1/1/0",
@@ -48292,7 +53713,7 @@ window.BANKAI = [
   },
   {
     "id": "3.60",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/3/0",
@@ -48429,7 +53850,7 @@ window.BANKAI = [
   },
   {
     "id": "3.61",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "1/1/0",
@@ -48518,7 +53939,7 @@ window.BANKAI = [
   },
   {
     "id": "3.62",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -48649,7 +54070,7 @@ window.BANKAI = [
   },
   {
     "id": "3.63",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -48775,7 +54196,7 @@ window.BANKAI = [
   },
   {
     "id": "3.64",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -48901,7 +54322,7 @@ window.BANKAI = [
   },
   {
     "id": "3.65",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "3/0/0",
@@ -49027,7 +54448,7 @@ window.BANKAI = [
   },
   {
     "id": "3.66",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "2/1/0",
@@ -49153,7 +54574,7 @@ window.BANKAI = [
   },
   {
     "id": "3.67",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "2/1/0",
@@ -49279,7 +54700,7 @@ window.BANKAI = [
   },
   {
     "id": "3.68",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "2/1/0",
@@ -49405,7 +54826,7 @@ window.BANKAI = [
   },
   {
     "id": "3.69",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "2/1/0",
@@ -49531,7 +54952,7 @@ window.BANKAI = [
   },
   {
     "id": "3.70",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "E",
     "poang": "3/0/0",
@@ -49667,7 +55088,7 @@ window.BANKAI = [
   },
   {
     "id": "3.71",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "E",
     "poang": "3/0/0",
@@ -49803,7 +55224,7 @@ window.BANKAI = [
   },
   {
     "id": "3.72",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "E",
     "poang": "3/0/0",
@@ -49939,7 +55360,7 @@ window.BANKAI = [
   },
   {
     "id": "3.73",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "2/2/0",
@@ -50102,7 +55523,7 @@ window.BANKAI = [
   },
   {
     "id": "3.74",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "2/2/0",
@@ -50265,7 +55686,7 @@ window.BANKAI = [
   },
   {
     "id": "3.75",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "2/2/0",
@@ -50428,7 +55849,7 @@ window.BANKAI = [
   },
   {
     "id": "3.76",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/3/0",
@@ -50542,7 +55963,7 @@ window.BANKAI = [
   },
   {
     "id": "3.77",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/3/0",
@@ -50656,7 +56077,7 @@ window.BANKAI = [
   },
   {
     "id": "3.78",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/3/0",
@@ -50792,7 +56213,7 @@ window.BANKAI = [
   },
   {
     "id": "3.79",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "2/0/0",
@@ -50897,7 +56318,7 @@ window.BANKAI = [
   },
   {
     "id": "3.80",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/3/2",
@@ -51106,7 +56527,7 @@ window.BANKAI = [
   },
   {
     "id": "3.81",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -51169,7 +56590,7 @@ window.BANKAI = [
   },
   {
     "id": "3.82",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -51232,7 +56653,7 @@ window.BANKAI = [
   },
   {
     "id": "3.83",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -51295,7 +56716,7 @@ window.BANKAI = [
   },
   {
     "id": "3.84",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -51358,7 +56779,7 @@ window.BANKAI = [
   },
   {
     "id": "3.85",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -51421,7 +56842,7 @@ window.BANKAI = [
   },
   {
     "id": "3.86",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -51484,7 +56905,7 @@ window.BANKAI = [
   },
   {
     "id": "3.87",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -51547,7 +56968,7 @@ window.BANKAI = [
   },
   {
     "id": "3.88",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -51610,7 +57031,7 @@ window.BANKAI = [
   },
   {
     "id": "3.89",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -51673,7 +57094,7 @@ window.BANKAI = [
   },
   {
     "id": "3.90",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -51736,7 +57157,7 @@ window.BANKAI = [
   },
   {
     "id": "3.91",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -51799,7 +57220,7 @@ window.BANKAI = [
   },
   {
     "id": "3.92",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -51862,7 +57283,7 @@ window.BANKAI = [
   },
   {
     "id": "3.93",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -51925,7 +57346,7 @@ window.BANKAI = [
   },
   {
     "id": "3.94",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -51988,7 +57409,7 @@ window.BANKAI = [
   },
   {
     "id": "3.95",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -52051,7 +57472,7 @@ window.BANKAI = [
   },
   {
     "id": "3.96",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -52114,7 +57535,7 @@ window.BANKAI = [
   },
   {
     "id": "3.97",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -52177,7 +57598,7 @@ window.BANKAI = [
   },
   {
     "id": "3.98",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -52240,7 +57661,7 @@ window.BANKAI = [
   },
   {
     "id": "3.99",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -52303,7 +57724,7 @@ window.BANKAI = [
   },
   {
     "id": "3.100",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -52366,7 +57787,7 @@ window.BANKAI = [
   },
   {
     "id": "3.101",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -52429,7 +57850,7 @@ window.BANKAI = [
   },
   {
     "id": "3.102",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -52492,7 +57913,7 @@ window.BANKAI = [
   },
   {
     "id": "3.103",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -52555,7 +57976,7 @@ window.BANKAI = [
   },
   {
     "id": "3.104",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -52618,7 +58039,7 @@ window.BANKAI = [
   },
   {
     "id": "3.105",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -52681,7 +58102,7 @@ window.BANKAI = [
   },
   {
     "id": "3.106",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -52744,7 +58165,7 @@ window.BANKAI = [
   },
   {
     "id": "3.107",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -52807,7 +58228,7 @@ window.BANKAI = [
   },
   {
     "id": "3.108",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -52870,7 +58291,7 @@ window.BANKAI = [
   },
   {
     "id": "3.109",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -52933,7 +58354,7 @@ window.BANKAI = [
   },
   {
     "id": "3.110",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -52996,7 +58417,7 @@ window.BANKAI = [
   },
   {
     "id": "3.111",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -53059,7 +58480,7 @@ window.BANKAI = [
   },
   {
     "id": "3.112",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -53122,7 +58543,7 @@ window.BANKAI = [
   },
   {
     "id": "3.113",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -53185,7 +58606,7 @@ window.BANKAI = [
   },
   {
     "id": "3.114",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -53248,7 +58669,7 @@ window.BANKAI = [
   },
   {
     "id": "3.115",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -53311,7 +58732,7 @@ window.BANKAI = [
   },
   {
     "id": "3.116",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -53374,7 +58795,7 @@ window.BANKAI = [
   },
   {
     "id": "3.117",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -53437,7 +58858,7 @@ window.BANKAI = [
   },
   {
     "id": "3.118",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -53500,7 +58921,7 @@ window.BANKAI = [
   },
   {
     "id": "3.119",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -53563,7 +58984,7 @@ window.BANKAI = [
   },
   {
     "id": "3.120",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -53626,7 +59047,7 @@ window.BANKAI = [
   },
   {
     "id": "3.121",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -53689,7 +59110,7 @@ window.BANKAI = [
   },
   {
     "id": "3.122",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -53752,7 +59173,7 @@ window.BANKAI = [
   },
   {
     "id": "3.123",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -53815,7 +59236,7 @@ window.BANKAI = [
   },
   {
     "id": "3.124",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -53878,7 +59299,7 @@ window.BANKAI = [
   },
   {
     "id": "3.125",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -53941,7 +59362,7 @@ window.BANKAI = [
   },
   {
     "id": "3.126",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -54004,7 +59425,7 @@ window.BANKAI = [
   },
   {
     "id": "3.127",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -54067,7 +59488,7 @@ window.BANKAI = [
   },
   {
     "id": "3.128",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -54130,7 +59551,7 @@ window.BANKAI = [
   },
   {
     "id": "3.129",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -54193,7 +59614,7 @@ window.BANKAI = [
   },
   {
     "id": "3.130",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -54256,7 +59677,7 @@ window.BANKAI = [
   },
   {
     "id": "3.131",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -54319,7 +59740,7 @@ window.BANKAI = [
   },
   {
     "id": "3.132",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -54382,7 +59803,7 @@ window.BANKAI = [
   },
   {
     "id": "3.133",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -54445,7 +59866,7 @@ window.BANKAI = [
   },
   {
     "id": "3.134",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -54508,7 +59929,7 @@ window.BANKAI = [
   },
   {
     "id": "3.135",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -54571,7 +59992,7 @@ window.BANKAI = [
   },
   {
     "id": "3.136",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -54634,7 +60055,7 @@ window.BANKAI = [
   },
   {
     "id": "3.137",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -54697,7 +60118,7 @@ window.BANKAI = [
   },
   {
     "id": "3.138",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -54760,7 +60181,7 @@ window.BANKAI = [
   },
   {
     "id": "3.139",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -54823,7 +60244,7 @@ window.BANKAI = [
   },
   {
     "id": "3.140",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -54886,7 +60307,7 @@ window.BANKAI = [
   },
   {
     "id": "3.141",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -54950,7 +60371,7 @@ window.BANKAI = [
   },
   {
     "id": "3.142",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -55014,7 +60435,7 @@ window.BANKAI = [
   },
   {
     "id": "3.143",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -55078,7 +60499,7 @@ window.BANKAI = [
   },
   {
     "id": "3.144",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -55142,7 +60563,7 @@ window.BANKAI = [
   },
   {
     "id": "3.145",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -55206,7 +60627,7 @@ window.BANKAI = [
   },
   {
     "id": "3.146",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -55270,7 +60691,7 @@ window.BANKAI = [
   },
   {
     "id": "3.147",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -55334,7 +60755,7 @@ window.BANKAI = [
   },
   {
     "id": "3.148",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -55398,7 +60819,7 @@ window.BANKAI = [
   },
   {
     "id": "3.149",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -55462,7 +60883,7 @@ window.BANKAI = [
   },
   {
     "id": "3.150",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -55526,7 +60947,7 @@ window.BANKAI = [
   },
   {
     "id": "3.151",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -55590,7 +61011,7 @@ window.BANKAI = [
   },
   {
     "id": "3.152",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -55654,7 +61075,7 @@ window.BANKAI = [
   },
   {
     "id": "3.153",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -55718,7 +61139,7 @@ window.BANKAI = [
   },
   {
     "id": "3.154",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -55782,7 +61203,7 @@ window.BANKAI = [
   },
   {
     "id": "3.155",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -55846,7 +61267,7 @@ window.BANKAI = [
   },
   {
     "id": "3.156",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -55910,7 +61331,7 @@ window.BANKAI = [
   },
   {
     "id": "3.157",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -55974,7 +61395,7 @@ window.BANKAI = [
   },
   {
     "id": "3.158",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -56038,7 +61459,7 @@ window.BANKAI = [
   },
   {
     "id": "3.159",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -56102,7 +61523,7 @@ window.BANKAI = [
   },
   {
     "id": "3.160",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -56166,7 +61587,7 @@ window.BANKAI = [
   },
   {
     "id": "3.161",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -56230,7 +61651,7 @@ window.BANKAI = [
   },
   {
     "id": "3.162",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -56294,7 +61715,7 @@ window.BANKAI = [
   },
   {
     "id": "3.163",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -56358,7 +61779,7 @@ window.BANKAI = [
   },
   {
     "id": "3.164",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -56422,7 +61843,7 @@ window.BANKAI = [
   },
   {
     "id": "3.165",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -56486,7 +61907,7 @@ window.BANKAI = [
   },
   {
     "id": "3.166",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -56550,7 +61971,7 @@ window.BANKAI = [
   },
   {
     "id": "3.167",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -56614,7 +62035,7 @@ window.BANKAI = [
   },
   {
     "id": "3.168",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -56678,7 +62099,7 @@ window.BANKAI = [
   },
   {
     "id": "3.169",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -56742,7 +62163,7 @@ window.BANKAI = [
   },
   {
     "id": "3.170",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -56806,7 +62227,7 @@ window.BANKAI = [
   },
   {
     "id": "3.171",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -56870,7 +62291,7 @@ window.BANKAI = [
   },
   {
     "id": "3.172",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -56934,7 +62355,7 @@ window.BANKAI = [
   },
   {
     "id": "3.173",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -56998,7 +62419,7 @@ window.BANKAI = [
   },
   {
     "id": "3.174",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -57062,7 +62483,7 @@ window.BANKAI = [
   },
   {
     "id": "3.175",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -57126,7 +62547,7 @@ window.BANKAI = [
   },
   {
     "id": "3.176",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -57190,7 +62611,7 @@ window.BANKAI = [
   },
   {
     "id": "3.177",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -57254,7 +62675,7 @@ window.BANKAI = [
   },
   {
     "id": "3.178",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -57318,7 +62739,7 @@ window.BANKAI = [
   },
   {
     "id": "3.179",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -57382,7 +62803,7 @@ window.BANKAI = [
   },
   {
     "id": "3.180",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -57446,7 +62867,7 @@ window.BANKAI = [
   },
   {
     "id": "3.181",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -57510,7 +62931,7 @@ window.BANKAI = [
   },
   {
     "id": "3.182",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -57574,7 +62995,7 @@ window.BANKAI = [
   },
   {
     "id": "3.183",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -57638,7 +63059,7 @@ window.BANKAI = [
   },
   {
     "id": "3.184",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -57702,7 +63123,7 @@ window.BANKAI = [
   },
   {
     "id": "3.185",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -57766,7 +63187,7 @@ window.BANKAI = [
   },
   {
     "id": "3.186",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -57830,7 +63251,7 @@ window.BANKAI = [
   },
   {
     "id": "3.187",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -57894,7 +63315,7 @@ window.BANKAI = [
   },
   {
     "id": "3.188",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -57958,7 +63379,7 @@ window.BANKAI = [
   },
   {
     "id": "3.189",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -58022,7 +63443,7 @@ window.BANKAI = [
   },
   {
     "id": "3.190",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -58086,7 +63507,7 @@ window.BANKAI = [
   },
   {
     "id": "3.191",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -58179,7 +63600,7 @@ window.BANKAI = [
   },
   {
     "id": "3.192",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -58272,7 +63693,7 @@ window.BANKAI = [
   },
   {
     "id": "3.193",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -58365,7 +63786,7 @@ window.BANKAI = [
   },
   {
     "id": "3.194",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -58458,7 +63879,7 @@ window.BANKAI = [
   },
   {
     "id": "3.195",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -58551,7 +63972,7 @@ window.BANKAI = [
   },
   {
     "id": "3.196",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -58644,7 +64065,7 @@ window.BANKAI = [
   },
   {
     "id": "3.197",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -58737,7 +64158,7 @@ window.BANKAI = [
   },
   {
     "id": "3.198",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -58830,7 +64251,7 @@ window.BANKAI = [
   },
   {
     "id": "3.199",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -58923,7 +64344,7 @@ window.BANKAI = [
   },
   {
     "id": "3.200",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -59016,7 +64437,7 @@ window.BANKAI = [
   },
   {
     "id": "3.201",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -59109,7 +64530,7 @@ window.BANKAI = [
   },
   {
     "id": "3.202",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -59202,7 +64623,7 @@ window.BANKAI = [
   },
   {
     "id": "3.203",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -59295,7 +64716,7 @@ window.BANKAI = [
   },
   {
     "id": "3.204",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -59388,7 +64809,7 @@ window.BANKAI = [
   },
   {
     "id": "3.205",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -59481,7 +64902,7 @@ window.BANKAI = [
   },
   {
     "id": "3.206",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -59574,7 +64995,7 @@ window.BANKAI = [
   },
   {
     "id": "3.207",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -59667,7 +65088,7 @@ window.BANKAI = [
   },
   {
     "id": "3.208",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -59760,7 +65181,7 @@ window.BANKAI = [
   },
   {
     "id": "3.209",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -59853,7 +65274,7 @@ window.BANKAI = [
   },
   {
     "id": "3.210",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -59946,7 +65367,7 @@ window.BANKAI = [
   },
   {
     "id": "3.211",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -60039,7 +65460,7 @@ window.BANKAI = [
   },
   {
     "id": "3.212",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -60132,7 +65553,7 @@ window.BANKAI = [
   },
   {
     "id": "3.213",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -60225,7 +65646,7 @@ window.BANKAI = [
   },
   {
     "id": "3.214",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -60318,7 +65739,7 @@ window.BANKAI = [
   },
   {
     "id": "3.215",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -60411,7 +65832,7 @@ window.BANKAI = [
   },
   {
     "id": "3.216",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -60474,7 +65895,7 @@ window.BANKAI = [
   },
   {
     "id": "3.217",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -60537,7 +65958,7 @@ window.BANKAI = [
   },
   {
     "id": "3.218",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -60600,7 +66021,7 @@ window.BANKAI = [
   },
   {
     "id": "3.219",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -60663,7 +66084,7 @@ window.BANKAI = [
   },
   {
     "id": "3.220",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -60726,7 +66147,7 @@ window.BANKAI = [
   },
   {
     "id": "3.221",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -60789,7 +66210,7 @@ window.BANKAI = [
   },
   {
     "id": "3.222",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -60852,7 +66273,7 @@ window.BANKAI = [
   },
   {
     "id": "3.223",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -60915,7 +66336,7 @@ window.BANKAI = [
   },
   {
     "id": "3.224",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -60978,7 +66399,7 @@ window.BANKAI = [
   },
   {
     "id": "3.225",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -61041,7 +66462,7 @@ window.BANKAI = [
   },
   {
     "id": "3.226",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -61104,7 +66525,7 @@ window.BANKAI = [
   },
   {
     "id": "3.227",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -61167,7 +66588,7 @@ window.BANKAI = [
   },
   {
     "id": "3.228",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -61230,7 +66651,7 @@ window.BANKAI = [
   },
   {
     "id": "3.229",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -61293,7 +66714,7 @@ window.BANKAI = [
   },
   {
     "id": "3.230",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -61356,7 +66777,7 @@ window.BANKAI = [
   },
   {
     "id": "3.231",
-    "kap": 3,
+    "kap": 2,
     "omr": "minimax",
     "niva": "E",
     "poang": "1/0/0",
@@ -61419,7 +66840,7 @@ window.BANKAI = [
   },
   {
     "id": "3.232",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -61483,7 +66904,7 @@ window.BANKAI = [
   },
   {
     "id": "3.233",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -61547,7 +66968,7 @@ window.BANKAI = [
   },
   {
     "id": "3.234",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -61611,7 +67032,7 @@ window.BANKAI = [
   },
   {
     "id": "3.235",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -61675,7 +67096,7 @@ window.BANKAI = [
   },
   {
     "id": "3.236",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -61739,7 +67160,7 @@ window.BANKAI = [
   },
   {
     "id": "3.237",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -61803,7 +67224,7 @@ window.BANKAI = [
   },
   {
     "id": "3.238",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -61867,7 +67288,7 @@ window.BANKAI = [
   },
   {
     "id": "3.239",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "C",
     "poang": "0/1/0",
@@ -61931,7 +67352,7 @@ window.BANKAI = [
   },
   {
     "id": "3.240",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -61995,7 +67416,7 @@ window.BANKAI = [
   },
   {
     "id": "3.241",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -62059,7 +67480,7 @@ window.BANKAI = [
   },
   {
     "id": "3.242",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -62123,7 +67544,7 @@ window.BANKAI = [
   },
   {
     "id": "3.243",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -62187,7 +67608,7 @@ window.BANKAI = [
   },
   {
     "id": "3.244",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -62251,7 +67672,7 @@ window.BANKAI = [
   },
   {
     "id": "3.245",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -62315,7 +67736,7 @@ window.BANKAI = [
   },
   {
     "id": "3.246",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -62379,7 +67800,7 @@ window.BANKAI = [
   },
   {
     "id": "3.247",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -62443,7 +67864,7 @@ window.BANKAI = [
   },
   {
     "id": "3.248",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -62536,7 +67957,7 @@ window.BANKAI = [
   },
   {
     "id": "3.249",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -62629,7 +68050,7 @@ window.BANKAI = [
   },
   {
     "id": "3.250",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -62722,7 +68143,7 @@ window.BANKAI = [
   },
   {
     "id": "3.251",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -62815,7 +68236,7 @@ window.BANKAI = [
   },
   {
     "id": "3.252",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -62908,7 +68329,7 @@ window.BANKAI = [
   },
   {
     "id": "3.253",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -63001,7 +68422,7 @@ window.BANKAI = [
   },
   {
     "id": "3.254",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -63094,7 +68515,7 @@ window.BANKAI = [
   },
   {
     "id": "3.255",
-    "kap": 3,
+    "kap": 2,
     "omr": "alfa_beta",
     "niva": "A",
     "poang": "0/0/1",
@@ -63187,7 +68608,7 @@ window.BANKAI = [
   },
   {
     "id": "4.01",
-    "kap": 4,
+    "kap": 3,
     "omr": "ml_grunder",
     "niva": "E",
     "poang": "3/0/0",
@@ -63364,7 +68785,7 @@ window.BANKAI = [
   },
   {
     "id": "4.02",
-    "kap": 4,
+    "kap": 3,
     "omr": "ml_grunder",
     "niva": "E",
     "poang": "3/0/0",
@@ -63541,7 +68962,7 @@ window.BANKAI = [
   },
   {
     "id": "4.03",
-    "kap": 4,
+    "kap": 3,
     "omr": "ml_grunder",
     "niva": "E",
     "poang": "3/0/0",
@@ -63718,7 +69139,7 @@ window.BANKAI = [
   },
   {
     "id": "4.04",
-    "kap": 4,
+    "kap": 3,
     "omr": "ml_grunder",
     "niva": "E",
     "poang": "3/0/0",
@@ -63895,7 +69316,7 @@ window.BANKAI = [
   },
   {
     "id": "4.05",
-    "kap": 4,
+    "kap": 3,
     "omr": "ml_grunder",
     "niva": "E",
     "poang": "3/0/0",
@@ -64072,7 +69493,7 @@ window.BANKAI = [
   },
   {
     "id": "4.06",
-    "kap": 4,
+    "kap": 3,
     "omr": "ml_grunder",
     "niva": "C",
     "poang": "2/1/0",
@@ -64249,7 +69670,7 @@ window.BANKAI = [
   },
   {
     "id": "4.07",
-    "kap": 4,
+    "kap": 3,
     "omr": "ml_grunder",
     "niva": "C",
     "poang": "2/1/0",
@@ -64426,7 +69847,7 @@ window.BANKAI = [
   },
   {
     "id": "4.08",
-    "kap": 4,
+    "kap": 3,
     "omr": "ml_grunder",
     "niva": "E",
     "poang": "3/0/0",
@@ -64603,7 +70024,7 @@ window.BANKAI = [
   },
   {
     "id": "4.09",
-    "kap": 4,
+    "kap": 3,
     "omr": "ml_grunder",
     "niva": "C",
     "poang": "2/1/0",
@@ -64739,7 +70160,7 @@ window.BANKAI = [
   },
   {
     "id": "4.10",
-    "kap": 4,
+    "kap": 3,
     "omr": "ml_grunder",
     "niva": "C",
     "poang": "2/1/0",
@@ -64917,7 +70338,7 @@ window.BANKAI = [
   },
   {
     "id": "4.11",
-    "kap": 4,
+    "kap": 3,
     "omr": "ml_grunder",
     "niva": "C",
     "poang": "2/1/0",
@@ -65053,7 +70474,7 @@ window.BANKAI = [
   },
   {
     "id": "4.12",
-    "kap": 4,
+    "kap": 3,
     "omr": "ml_grunder",
     "niva": "C",
     "poang": "2/1/0",
@@ -65189,7 +70610,7 @@ window.BANKAI = [
   },
   {
     "id": "4.13",
-    "kap": 4,
+    "kap": 3,
     "omr": "ml_grunder",
     "niva": "C",
     "poang": "2/1/0",
@@ -65347,7 +70768,7 @@ window.BANKAI = [
   },
   {
     "id": "4.14",
-    "kap": 4,
+    "kap": 3,
     "omr": "ml_grunder",
     "niva": "E",
     "poang": "3/0/0",
@@ -65504,7 +70925,7 @@ window.BANKAI = [
   },
   {
     "id": "4.15",
-    "kap": 4,
+    "kap": 3,
     "omr": "ml_grunder",
     "niva": "C",
     "poang": "2/1/0",
@@ -65640,7 +71061,7 @@ window.BANKAI = [
   },
   {
     "id": "4.16",
-    "kap": 4,
+    "kap": 3,
     "omr": "ml_grunder",
     "niva": "C",
     "poang": "2/1/0",
@@ -65817,7 +71238,7 @@ window.BANKAI = [
   },
   {
     "id": "4.20",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "E",
     "poang": "4/0/0",
@@ -65961,7 +71382,7 @@ window.BANKAI = [
   },
   {
     "id": "4.21",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "C",
     "poang": "4/1/0",
@@ -66152,7 +71573,7 @@ window.BANKAI = [
   },
   {
     "id": "4.22",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "E",
     "poang": "4/0/0",
@@ -66296,7 +71717,7 @@ window.BANKAI = [
   },
   {
     "id": "4.23",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "C",
     "poang": "3/1/0",
@@ -66461,7 +71882,7 @@ window.BANKAI = [
   },
   {
     "id": "4.24",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "C",
     "poang": "3/1/0",
@@ -66625,7 +72046,7 @@ window.BANKAI = [
   },
   {
     "id": "4.25",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "E",
     "poang": "4/0/0",
@@ -66769,7 +72190,7 @@ window.BANKAI = [
   },
   {
     "id": "4.26",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "E",
     "poang": "4/0/0",
@@ -66913,7 +72334,7 @@ window.BANKAI = [
   },
   {
     "id": "4.27",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "C",
     "poang": "3/1/0",
@@ -67077,7 +72498,7 @@ window.BANKAI = [
   },
   {
     "id": "4.28",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "E",
     "poang": "5/0/0",
@@ -67268,7 +72689,7 @@ window.BANKAI = [
   },
   {
     "id": "4.29",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "E",
     "poang": "4/0/0",
@@ -67433,7 +72854,7 @@ window.BANKAI = [
   },
   {
     "id": "4.30",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "C",
     "poang": "2/1/0",
@@ -67611,7 +73032,7 @@ window.BANKAI = [
   },
   {
     "id": "4.31",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "C",
     "poang": "2/1/0",
@@ -67748,7 +73169,7 @@ window.BANKAI = [
   },
   {
     "id": "4.32",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "C",
     "poang": "2/1/0",
@@ -67886,7 +73307,7 @@ window.BANKAI = [
   },
   {
     "id": "4.33",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "A",
     "poang": "1/1/1",
@@ -68064,7 +73485,7 @@ window.BANKAI = [
   },
   {
     "id": "4.34",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "E",
     "poang": "3/0/0",
@@ -68222,7 +73643,7 @@ window.BANKAI = [
   },
   {
     "id": "4.35",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "C",
     "poang": "2/1/0",
@@ -68399,7 +73820,7 @@ window.BANKAI = [
   },
   {
     "id": "4.36",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "C",
     "poang": "1/2/0",
@@ -68514,7 +73935,7 @@ window.BANKAI = [
   },
   {
     "id": "4.37",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "C",
     "poang": "3/1/0",
@@ -68677,7 +74098,7 @@ window.BANKAI = [
   },
   {
     "id": "4.38",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "C",
     "poang": "3/1/0",
@@ -68842,7 +74263,7 @@ window.BANKAI = [
   },
   {
     "id": "4.39",
-    "kap": 4,
+    "kap": 3,
     "omr": "klassmatris",
     "niva": "C",
     "poang": "2/1/0",
@@ -68980,7 +74401,7 @@ window.BANKAI = [
   },
   {
     "id": "4.40",
-    "kap": 4,
+    "kap": 3,
     "omr": "regression",
     "niva": "C",
     "poang": "2/1/0",
@@ -69095,7 +74516,7 @@ window.BANKAI = [
   },
   {
     "id": "4.41",
-    "kap": 4,
+    "kap": 3,
     "omr": "regression",
     "niva": "C",
     "poang": "2/1/0",
@@ -69252,7 +74673,7 @@ window.BANKAI = [
   },
   {
     "id": "4.42",
-    "kap": 4,
+    "kap": 3,
     "omr": "regression",
     "niva": "E",
     "poang": "3/0/0",
@@ -69388,7 +74809,7 @@ window.BANKAI = [
   },
   {
     "id": "4.43",
-    "kap": 4,
+    "kap": 3,
     "omr": "regression",
     "niva": "C",
     "poang": "3/1/0",
@@ -69571,7 +74992,7 @@ window.BANKAI = [
   },
   {
     "id": "4.44",
-    "kap": 4,
+    "kap": 3,
     "omr": "regression",
     "niva": "C",
     "poang": "3/1/0",
@@ -69734,7 +75155,7 @@ window.BANKAI = [
   },
   {
     "id": "4.45",
-    "kap": 4,
+    "kap": 3,
     "omr": "regression",
     "niva": "E",
     "poang": "3/0/0",
@@ -69871,7 +75292,7 @@ window.BANKAI = [
   },
   {
     "id": "4.46",
-    "kap": 4,
+    "kap": 3,
     "omr": "regression",
     "niva": "C",
     "poang": "2/1/0",
@@ -70007,7 +75428,7 @@ window.BANKAI = [
   },
   {
     "id": "4.47",
-    "kap": 4,
+    "kap": 3,
     "omr": "regression",
     "niva": "C",
     "poang": "2/1/0",
@@ -70185,7 +75606,7 @@ window.BANKAI = [
   },
   {
     "id": "4.48",
-    "kap": 4,
+    "kap": 3,
     "omr": "regression",
     "niva": "C",
     "poang": "1/2/0",
@@ -70343,7 +75764,7 @@ window.BANKAI = [
   },
   {
     "id": "4.49",
-    "kap": 4,
+    "kap": 3,
     "omr": "regression",
     "niva": "C",
     "poang": "2/1/0",
@@ -70480,7 +75901,7 @@ window.BANKAI = [
   },
   {
     "id": "4.50",
-    "kap": 4,
+    "kap": 3,
     "omr": "regression",
     "niva": "E",
     "poang": "3/0/0",
@@ -70615,7 +76036,7 @@ window.BANKAI = [
   },
   {
     "id": "4.51",
-    "kap": 4,
+    "kap": 3,
     "omr": "regression",
     "niva": "C",
     "poang": "1/1/0",
@@ -70725,7 +76146,7 @@ window.BANKAI = [
   },
   {
     "id": "4.52",
-    "kap": 4,
+    "kap": 3,
     "omr": "regression",
     "niva": "E",
     "poang": "3/0/0",
@@ -70903,7 +76324,7 @@ window.BANKAI = [
   },
   {
     "id": "4.53",
-    "kap": 4,
+    "kap": 3,
     "omr": "regression",
     "niva": "C",
     "poang": "2/1/0",
@@ -71061,7 +76482,7 @@ window.BANKAI = [
   },
   {
     "id": "4.54",
-    "kap": 4,
+    "kap": 3,
     "omr": "regression",
     "niva": "E",
     "poang": "4/0/0",
@@ -71201,7 +76622,7 @@ window.BANKAI = [
   },
   {
     "id": "4.55",
-    "kap": 4,
+    "kap": 3,
     "omr": "regression",
     "niva": "E",
     "poang": "3/0/0",
@@ -71359,7 +76780,7 @@ window.BANKAI = [
   },
   {
     "id": "4.60",
-    "kap": 4,
+    "kap": 3,
     "omr": "knn_kmeans",
     "niva": "E",
     "poang": "3/0/0",
@@ -71495,7 +76916,7 @@ window.BANKAI = [
   },
   {
     "id": "4.61",
-    "kap": 4,
+    "kap": 3,
     "omr": "knn_kmeans",
     "niva": "C",
     "poang": "2/1/0",
@@ -71651,7 +77072,7 @@ window.BANKAI = [
   },
   {
     "id": "4.62",
-    "kap": 4,
+    "kap": 3,
     "omr": "knn_kmeans",
     "niva": "C",
     "poang": "2/1/0",
@@ -71829,7 +77250,7 @@ window.BANKAI = [
   },
   {
     "id": "4.63",
-    "kap": 4,
+    "kap": 3,
     "omr": "knn_kmeans",
     "niva": "C",
     "poang": "2/1/0",
@@ -71985,7 +77406,7 @@ window.BANKAI = [
   },
   {
     "id": "4.64",
-    "kap": 4,
+    "kap": 3,
     "omr": "knn_kmeans",
     "niva": "C",
     "poang": "2/1/0",
@@ -72143,7 +77564,7 @@ window.BANKAI = [
   },
   {
     "id": "4.65",
-    "kap": 4,
+    "kap": 3,
     "omr": "knn_kmeans",
     "niva": "E",
     "poang": "4/0/0",
@@ -72305,7 +77726,7 @@ window.BANKAI = [
   },
   {
     "id": "4.66",
-    "kap": 4,
+    "kap": 3,
     "omr": "knn_kmeans",
     "niva": "E",
     "poang": "3/0/0",
@@ -72441,7 +77862,7 @@ window.BANKAI = [
   },
   {
     "id": "4.67",
-    "kap": 4,
+    "kap": 3,
     "omr": "knn_kmeans",
     "niva": "C",
     "poang": "2/2/0",
@@ -72624,7 +78045,7 @@ window.BANKAI = [
   },
   {
     "id": "4.68",
-    "kap": 4,
+    "kap": 3,
     "omr": "knn_kmeans",
     "niva": "E",
     "poang": "3/0/0",
@@ -72787,7 +78208,7 @@ window.BANKAI = [
   },
   {
     "id": "4.69",
-    "kap": 4,
+    "kap": 3,
     "omr": "knn_kmeans",
     "niva": "C",
     "poang": "2/1/0",
@@ -72923,7 +78344,7 @@ window.BANKAI = [
   },
   {
     "id": "4.70",
-    "kap": 4,
+    "kap": 3,
     "omr": "knn_kmeans",
     "niva": "E",
     "poang": "3/0/0",
@@ -73090,7 +78511,7 @@ window.BANKAI = [
   },
   {
     "id": "4.71",
-    "kap": 4,
+    "kap": 3,
     "omr": "knn_kmeans",
     "niva": "C",
     "poang": "2/1/0",
@@ -73227,7 +78648,7 @@ window.BANKAI = [
   },
   {
     "id": "4.72",
-    "kap": 4,
+    "kap": 3,
     "omr": "knn_kmeans",
     "niva": "C",
     "poang": "2/2/0",
@@ -73389,7 +78810,7 @@ window.BANKAI = [
   },
   {
     "id": "4.73",
-    "kap": 4,
+    "kap": 3,
     "omr": "knn_kmeans",
     "niva": "C",
     "poang": "2/1/0",
@@ -73566,7 +78987,7 @@ window.BANKAI = [
   },
   {
     "id": "4.74",
-    "kap": 4,
+    "kap": 3,
     "omr": "knn_kmeans",
     "niva": "E",
     "poang": "3/0/0",
@@ -73706,7 +79127,7 @@ window.BANKAI = [
   },
   {
     "id": "4.75",
-    "kap": 4,
+    "kap": 3,
     "omr": "knn_kmeans",
     "niva": "E",
     "poang": "3/0/0",
@@ -73841,7 +79262,7 @@ window.BANKAI = [
   },
   {
     "id": "4.80",
-    "kap": 4,
+    "kap": 3,
     "omr": "neurala",
     "niva": "E",
     "poang": "3/0/0",
@@ -73977,7 +79398,7 @@ window.BANKAI = [
   },
   {
     "id": "4.81",
-    "kap": 4,
+    "kap": 3,
     "omr": "neurala",
     "niva": "E",
     "poang": "3/0/0",
@@ -74091,7 +79512,7 @@ window.BANKAI = [
   },
   {
     "id": "4.82",
-    "kap": 4,
+    "kap": 3,
     "omr": "neurala",
     "niva": "E",
     "poang": "3/0/0",
@@ -74227,7 +79648,7 @@ window.BANKAI = [
   },
   {
     "id": "4.83",
-    "kap": 4,
+    "kap": 3,
     "omr": "neurala",
     "niva": "E",
     "poang": "3/0/0",
@@ -74363,7 +79784,7 @@ window.BANKAI = [
   },
   {
     "id": "4.84",
-    "kap": 4,
+    "kap": 3,
     "omr": "neurala",
     "niva": "C",
     "poang": "2/1/0",
@@ -74477,7 +79898,7 @@ window.BANKAI = [
   },
   {
     "id": "4.85",
-    "kap": 4,
+    "kap": 3,
     "omr": "neurala",
     "niva": "E",
     "poang": "3/0/0",
@@ -74613,7 +80034,7 @@ window.BANKAI = [
   },
   {
     "id": "4.86",
-    "kap": 4,
+    "kap": 3,
     "omr": "neurala",
     "niva": "C",
     "poang": "2/1/0",
@@ -74727,7 +80148,7 @@ window.BANKAI = [
   },
   {
     "id": "4.87",
-    "kap": 4,
+    "kap": 3,
     "omr": "neurala",
     "niva": "E",
     "poang": "3/0/0",
@@ -74863,7 +80284,7 @@ window.BANKAI = [
   },
   {
     "id": "4.88",
-    "kap": 4,
+    "kap": 3,
     "omr": "neurala",
     "niva": "E",
     "poang": "4/0/0",
@@ -75025,7 +80446,7 @@ window.BANKAI = [
   },
   {
     "id": "4.89",
-    "kap": 4,
+    "kap": 3,
     "omr": "neurala",
     "niva": "E",
     "poang": "4/0/0",
@@ -75188,7 +80609,7 @@ window.BANKAI = [
   },
   {
     "id": "4.90",
-    "kap": 4,
+    "kap": 3,
     "omr": "neurala",
     "niva": "C",
     "poang": "3/1/0",
@@ -75349,7 +80770,7 @@ window.BANKAI = [
   },
   {
     "id": "4.91",
-    "kap": 4,
+    "kap": 3,
     "omr": "neurala",
     "niva": "C",
     "poang": "2/1/0",
@@ -75485,7 +80906,7 @@ window.BANKAI = [
   },
   {
     "id": "4.92",
-    "kap": 4,
+    "kap": 3,
     "omr": "neurala",
     "niva": "E",
     "poang": "3/0/0",
@@ -75599,7 +81020,7 @@ window.BANKAI = [
   },
   {
     "id": "4.93",
-    "kap": 4,
+    "kap": 3,
     "omr": "neurala",
     "niva": "C",
     "poang": "3/1/0",
@@ -75761,7 +81182,7 @@ window.BANKAI = [
   },
   {
     "id": "4.94",
-    "kap": 4,
+    "kap": 3,
     "omr": "neurala",
     "niva": "C",
     "poang": "2/1/0",
@@ -75918,7 +81339,7 @@ window.BANKAI = [
   },
   {
     "id": "4.95",
-    "kap": 4,
+    "kap": 3,
     "omr": "neurala",
     "niva": "E",
     "poang": "3/0/0",

@@ -41219,7 +41219,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": true,
     "t": "<p>En plattform \\(P\\) ligger 4 km rakt ut från kustpunkten \\(A\\). En station \\(B\\) ligger 10 km längs kusten från \\(A\\).</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"470\" height=\"270\" viewBox=\"0 0 470 270\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\">\n<rect x=\"1\" y=\"1\" width=\"468\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n\n<line x1=\"65\" y1=\"210\" x2=\"410\" y2=\"210\" stroke=\"#2B2527\" stroke-width=\"4\"/>\n<text font-size=\"15.42\" x=\"390\" y=\"231\" font-family=\"sans-serif\" fill=\"#5C575E\">kust</text>\n<circle cx=\"95\" cy=\"75\" r=\"7\" fill=\"#B43123\"/>\n<text font-size=\"15.42\" x=\"108\" y=\"72\" font-family=\"sans-serif\" fill=\"#B43123\">plattform P</text>\n<circle cx=\"95\" cy=\"210\" r=\"5\" fill=\"#2B2527\"/><text font-size=\"14.57\" x=\"84\" y=\"229\" font-family=\"sans-serif\" fill=\"#2B2527\">A</text>\n<circle cx=\"365\" cy=\"210\" r=\"5\" fill=\"#2B2527\"/><text font-size=\"14.57\" x=\"361\" y=\"229\" font-family=\"sans-serif\" fill=\"#2B2527\">B</text>\n<circle cx=\"150\" cy=\"210\" r=\"5\" fill=\"#268FA3\"/><text font-size=\"14.57\" x=\"145\" y=\"229\" font-family=\"sans-serif\" fill=\"#268FA3\">L</text>\n<line x1=\"95\" y1=\"75\" x2=\"150\" y2=\"210\" stroke=\"#268FA3\" stroke-width=\"2.5\"/>\n<line x1=\"150\" y1=\"210\" x2=\"365\" y2=\"210\" stroke=\"#B43123\" stroke-width=\"5\"/>\n<line x1=\"95\" y1=\"75\" x2=\"95\" y2=\"210\" stroke=\"#7B858A\" stroke-dasharray=\"5 4\"/>\n<text font-size=\"15.42\" x=\"105\" y=\"145\" font-family=\"sans-serif\" stroke=\"#fff\" stroke-width=\"3.6\" stroke-linejoin=\"round\" fill=\"#fff\">4 km</text><text font-size=\"15.42\" x=\"105\" y=\"145\" font-family=\"sans-serif\" fill=\"#5C575E\">4 km</text>\n<text font-size=\"15.42\" x=\"230\" y=\"202\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">AB = 10 km</text>\n<text font-size=\"14.57\" x=\"123\" y=\"198\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#268FA3\">x</text>\n\n</svg></span><p>En ledning ska dras från \\(P\\) till en punkt \\(L\\) på kusten och sedan vidare längs kusten till \\(B\\). Undervattensledningen kostar tre gånger så mycket per kilometer som ledningen på land.</p><p>Hur långt från \\(A\\) ska \\(L\\) ligga för att totalkostnaden ska bli så liten som möjligt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(x=AL\\), där \\(0\\le x\\le10\\).</p></li><li><p>Då är undervattenssträckan</p></li><li><p>\\[PL=\\sqrt{x^2+4^2}=\\sqrt{x^2+16}\\]</p></li><li><p>och landsträckan är \\(10-x\\).</p></li><li><p>Om landkostnaden per km sätts till 1 kostnadsenhet blir totalkostnaden</p></li><li><p>\\[K(x)=3\\sqrt{x^2+16}+10-x.\\]</p></li><li><p>Derivera:</p></li><li><p>\\[K'(x)=\\frac{3x}{\\sqrt{x^2+16}}-1.\\]</p></li><li><p>Sätt derivatan till 0:</p></li><li><p>\\[\\frac{3x}{\\sqrt{x^2+16}}=1.\\]</p></li><li><p>Kvadrering ger</p></li><li><p>\\[9x^2=x^2+16\\Rightarrow8x^2=16\\Rightarrow x=\\sqrt2.\\]</p></li><li><p>Endast den positiva lösningen passar.</p></li><li><p>Derivatan går från negativ till positiv, så detta ger minimum.</p></li></ol><p class=\"facit-svar\"><strong>Ledningen ska gå i land cirka \\(\\boxed{1{,}41\\text{ km}}\\) från \\(A\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(x=AL\\), där \\(0\\le x\\le10\\).</p></li><li><p>Då är undervattenssträckan</p></li><li><p>\\[PL=\\sqrt{x^2+4^2}=\\sqrt{x^2+16}\\]</p></li><li><p>och landsträckan är \\(10-x\\).</p></li><li><p>Om landkostnaden per km sätts till 1 kostnadsenhet blir totalkostnaden</p></li><li><p>\\[K(x)=3\\sqrt{x^2+16}+10-x.\\]</p></li><li><p>Derivera:</p></li><li><p>\\[K'(x)=\\frac{3x}{\\sqrt{x^2+16}}-1.\\]</p></li><li><p>Sätt derivatan till 0:</p></li><li><p>\\[\\frac{3x}{\\sqrt{x^2+16}}=1.\\]</p></li><li><p>Kvadrering ger</p></li><li><p>\\[9x^2=x^2+16\\Rightarrow8x^2=16\\Rightarrow x=\\sqrt2.\\]</p></li><li><p>Endast den positiva lösningen passar.</p></li><li><p>Derivatan går från negativ till positiv, så detta ger minimum.</p></li></ol><p class=\"facit-svar\"><strong>Ledningen ska gå i land cirka \\(\\boxed{\\sqrt2\\approx1{,}41\\text{ km}}\\) från \\(A\\).</strong></p></div></div>",
     "familj": "Tillämpad optimering med derivata",
     "formaga": [
       "procedur",
@@ -41227,7 +41227,7 @@ window.BANKMATO2 = [
       "resonemang"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 1.41,
+    "rättSvar": 1.4142135623730951,
     "tolerans": null,
     "självrättning": true,
     "svarFormat": "numeriskt",
@@ -43224,25 +43224,47 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": true,
     "t": "<p>En rektangulär reklamskylt ska ha arean 12 m². Materialet till över- och underkanten kostar dubbelt så mycket per meter som materialet till sidokanterna.</p><p>Bestäm skyltens mått så att kostnaden för kanten blir så liten som möjligt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt bredden vara \\(x\\) och höjden \\(y\\).</p></li><li><p>Areavillkoret ger \\(xy=12\\), alltså \\(y=12/x\\).</p></li><li><p>Om normal kostnad per meter sätts till 1 kostar över- och underkant tillsammans \\(4x\\), medan sidokanterna kostar \\(2y\\).</p></li><li><p>Kostnadsfunktionen blir</p></li><li><p>\\[K(x)=4x+\\frac{24}{x}.\\]</p></li><li><p>\\[K'(x)=4-\\frac{24}{x^2}.\\]</p></li><li><p>\\(K'=0\\) ger \\(x^2=6\\), alltså \\(x=\\sqrt6\\) m.</p></li><li><p>Då \\(y=12/\\sqrt6=2\\sqrt6\\) m.</p></li><li><p>Eftersom \\(K(x)=48/x^3&gt;0\\) fås ett minimum.</p></li><li><p>Måtten är <strong>\\(\\sqrt6\\text{ m}\\times2\\sqrt6\\text{ m}\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt bredden vara \\(x\\) m. Arean 12 m² ger höjden</p><div class=\"facit-matte\">\\[y=\\frac{12}{x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt priset för sidokant till 1 per meter. Över- och underkant kostar 2 per meter</p><div class=\"facit-matte\">\\[K(x)=2\\cdot 2x+1\\cdot 2\\cdot\\frac{12}{x}=4x+\\frac{24}{x}\\]</div></li><li><p class=\"facit-rubrik\">Derivera och sätt \\(K'(x)=0\\)</p><div class=\"facit-matte\">\\[K'(x)=4-\\frac{24}{x^2}=0\\ \\Rightarrow\\ x^2=6\\ \\Rightarrow\\ x=\\sqrt6\\]</div></li><li><p class=\"facit-rubrik\">Andraderivatan är positiv, så det är ett minimum</p><div class=\"facit-matte\">\\[K''(x)=\\frac{48}{x^3}>0\\ \\text{ för }x>0\\]</div></li><li><p class=\"facit-rubrik\">Höjden</p><div class=\"facit-matte\">\\[y=\\frac{12}{\\sqrt6}=2\\sqrt6\\approx4{,}90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bredden \\(\\sqrt6\\approx2{,}45\\) m och höjden \\(2\\sqrt6\\approx4{,}90\\) m.</p></div>",
     "familj": "Geometrisk optimering med derivata",
     "formaga": [
       "procedur",
       "resonemang",
       "problemlösning"
     ],
-    "svarstyp": "uttryck",
-    "rättSvar": "sqrt(6)*2*sqrt(6)",
-    "tolerans": null,
-    "självrättning": true,
-    "svarFormat": "uttryck",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2.449489742783178,
+      4.898979485566356
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
     "familjNyckel": "derivata_problemlosning__geometrisk_optimering_med_derivata",
-    "ledtrad": "<p>Låt bredden vara x och höjden \\(12/x\\). Kostnaden är \\(2\\cdot2x+2\\cdot\\frac{12}{x}\\) gånger priset per meter. Minimera.</p>",
+    "ledtrad": "<p>Låt bredden vara \\(x\\) och använd arean för att skriva höjden med \\(x\\). Tänk på att över- och underkanten kostar dubbelt så mycket per meter.</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "omrTidigare": [
       "tillampningar_derivata"
-    ]
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "Bredd (m)",
+      "Höjd (m)"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
+    ],
+    "kgInstruktion": "Bredden är över- och underkantens längd. Ange bredden och höjden i varsitt fält."
   },
   {
     "id": "2.248",

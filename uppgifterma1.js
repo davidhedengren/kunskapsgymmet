@@ -87545,8 +87545,8 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>I en rätvinklig triangel gäller \\(\\tan v=\\frac5{12}\\).</p><p>Visa att hypotenusan kan vara 13.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Välj kateterna 5 och 12.</p></li><li><div class=\"facit-berakning\"><p>Då blir hypotenusan</p><div class=\"facit-matte\">\\[\\sqrt{5^2+12^2}=\\sqrt{169}=13\\].</div></div></li></ol></div>",
+        "t": "<p>I en rätvinklig triangel gäller \\(\\tan v=\\frac5{12}\\).</p><p>Den kortaste kateten är 5. Hur lång är hypotenusan?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens är motstående katet genom närliggande katet: \\(\\tan v=\\frac{5}{12}\\)</p><p>Den kortaste kateten är 5, så den andra kateten är 12.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[c=\\sqrt{5^2+12^2}=\\sqrt{169}=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Förhållandet 5:12 anger formen men inte storleken. Börja med triangeln vars kateter är 5 och 12.</p>",

@@ -87509,9 +87509,9 @@ window.BANKMA1 = [
       "1c"
     ],
     "niva": "C",
-    "poang": "0/2/0",
-    "t": "<p>I en rätvinklig triangel gäller \\(\\tan v=\\frac5{12}\\).</p><p>a) Visa att hypotenusan kan vara 13.<br>b) Kan hypotenusan ha andra längder med samma \\(v\\)? Förklara.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Välj kateterna 5 och 12.</p></li><li><div class=\"facit-berakning\"><p>Då blir hypotenusan</p><div class=\"facit-matte\">\\[\\sqrt{5^2+12^2}=\\sqrt{169}=13\\].</div></div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Ja.</strong> Förhållandet \\(5:12\\) bestämmer vinkeln men inte triangelns storlek.</p></li><li><p>Alla likformiga trianglar med kateter \\(5k\\) och \\(12k\\),</p></li><li><p>\\(k&gt;0\\), har samma vinkel och hypotenusan \\(13k\\).</p></li></ol></div></div></div>",
+    "poang": "1/1/0",
+    "t": "<p>I en rätvinklig triangel gäller \\(\\tan v=\\frac5{12}\\).</p><p>a) Kateten intill vinkeln \\(v\\) är 12 cm. Hur lång är hypotenusan?<br>b) En annan rätvinklig triangel har samma vinkel \\(v\\). Kan dess hypotenusa ha en annan längd? Förklara.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den motstående kateten är \\(12\\cdot\\tan v=12\\cdot\\frac{5}{12}=5\\) cm.</p></li><li><div class=\"facit-berakning\"><p>Då blir hypotenusan</p><div class=\"facit-matte\">\\[\\sqrt{5^2+12^2}=\\sqrt{169}=13\\ \\text{cm}\\].</div></div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Ja.</strong> Förhållandet \\(5:12\\) bestämmer vinkeln men inte triangelns storlek.</p></li><li><p>Alla likformiga trianglar med kateter \\(5k\\) och \\(12k\\),</p></li><li><p>\\(k&gt;0\\), har samma vinkel och hypotenusan \\(13k\\).</p></li></ol></div></div></div>",
     "familj": "Exakta trigonometriska värden och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -87532,34 +87532,34 @@ window.BANKMA1 = [
       "procedur",
       "resonemang"
     ],
-    "ledtrad": "<p>Förhållandet 5:12 anger formen men inte storleken. Börja med triangeln vars kateter är 5 och 12.</p>",
+    "ledtrad": "<p>Använd tangens för att bestämma den andra kateten. Hur hänger de tre sidornas längder ihop?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "a) möjlig hypotenusa",
+      "a) hypotenusa",
       "b) förklaring"
     ],
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>I en rätvinklig triangel gäller \\(\\tan v=\\frac5{12}\\).</p><p>Visa att hypotenusan kan vara 13.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Välj kateterna 5 och 12.</p></li><li><div class=\"facit-berakning\"><p>Då blir hypotenusan</p><div class=\"facit-matte\">\\[\\sqrt{5^2+12^2}=\\sqrt{169}=13\\].</div></div></li></ol></div>",
-        "niva": "C",
-        "poang": "0/1/0",
-        "ledtrad": "<p>Förhållandet 5:12 anger formen men inte storleken. Börja med triangeln vars kateter är 5 och 12.</p>",
-        "traningsniva": 4,
-        "arbetsinsats": 2
+        "t": "<p>I en rätvinklig triangel gäller \\(\\tan v=\\frac5{12}\\).</p><p>Kateten intill vinkeln \\(v\\) är 12 cm. Hur lång är hypotenusan?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den motstående kateten är \\(12\\cdot\\tan v=12\\cdot\\frac{5}{12}=5\\) cm.</p></li><li><div class=\"facit-berakning\"><p>Då blir hypotenusan</p><div class=\"facit-matte\">\\[\\sqrt{5^2+12^2}=\\sqrt{169}=13\\ \\text{cm}\\].</div></div></li></ol></div>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "ledtrad": "<p>Använd tangens för att bestämma den andra kateten. Hur hänger de tre sidornas längder ihop?</p>",
+        "traningsniva": 2,
+        "arbetsinsats": 1
       },
       {
         "etikett": "b",
-        "t": "<p>I en rätvinklig triangel gäller \\(\\tan v=\\frac5{12}\\).</p><p>Kan hypotenusan ha andra längder med samma \\(v\\)? Förklara.</p>",
+        "t": "<p>I en rätvinklig triangel gäller \\(\\tan v=\\frac5{12}\\).</p><p>En annan rätvinklig triangel har samma vinkel \\(v\\). Kan dess hypotenusa vara längre än 13 cm? Förklara.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Ja.</strong> Förhållandet \\(5:12\\) bestämmer vinkeln men inte triangelns storlek.</p></li><li><p>Alla likformiga trianglar med kateter \\(5k\\) och \\(12k\\),</p></li><li><p>\\(k&gt;0\\), har samma vinkel och hypotenusan \\(13k\\).</p></li></ol></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Förhållandet 5:12 anger formen men inte storleken. Börja med triangeln vars kateter är 5 och 12.</p>",
+        "ledtrad": "Tänk på vad som händer med vinklarna när alla sidor i en triangel fördubblas.",
         "traningsniva": 4,
         "arbetsinsats": 2,
         "miniräknare": false
@@ -87567,6 +87567,10 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Beräkna med sinus, cosinus och tangens"
+    ],
+    "svarEnhet": [
+      "cm",
+      null
     ]
   },
   {

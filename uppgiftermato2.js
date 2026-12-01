@@ -41227,8 +41227,8 @@ window.BANKMATO2 = [
       "resonemang"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 1.41,
-    "tolerans": null,
+    "rättSvar": 1.4142135623730951,
+    "tolerans": 1e-09,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "familjNyckel": "derivata_problemlosning__tillampad_optimering_med_derivata",
@@ -41237,7 +41237,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 3,
     "omrTidigare": [
       "tillampningar_derivata"
-    ]
+    ],
+    "svarEnhet": "km"
   },
   {
     "id": "2.455",
@@ -43223,26 +43224,44 @@ window.BANKMATO2 = [
     "poang": "0/1/3",
     "miniräknare": true,
     "geogebra": true,
-    "t": "<p>En rektangulär reklamskylt ska ha arean 12 m². Materialet till över- och underkanten kostar dubbelt så mycket per meter som materialet till sidokanterna.</p><p>Bestäm skyltens mått så att kostnaden för kanten blir så liten som möjligt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt bredden vara \\(x\\) och höjden \\(y\\).</p></li><li><p>Areavillkoret ger \\(xy=12\\), alltså \\(y=12/x\\).</p></li><li><p>Om normal kostnad per meter sätts till 1 kostar över- och underkant tillsammans \\(4x\\), medan sidokanterna kostar \\(2y\\).</p></li><li><p>Kostnadsfunktionen blir</p></li><li><p>\\[K(x)=4x+\\frac{24}{x}.\\]</p></li><li><p>\\[K'(x)=4-\\frac{24}{x^2}.\\]</p></li><li><p>\\(K'=0\\) ger \\(x^2=6\\), alltså \\(x=\\sqrt6\\) m.</p></li><li><p>Då \\(y=12/\\sqrt6=2\\sqrt6\\) m.</p></li><li><p>Eftersom \\(K(x)=48/x^3&gt;0\\) fås ett minimum.</p></li><li><p>Måtten är <strong>\\(\\sqrt6\\text{ m}\\times2\\sqrt6\\text{ m}\\)</strong>.</p></li></ol></div>",
+    "t": "<p>En rektangulär reklamskylt ska ha arean 12 m². Materialet till över- och underkanten kostar dubbelt så mycket per meter som materialet till sidokanterna.</p><p>Bestäm skyltens bredd och höjd så att kostnaden för kanten blir så liten som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt bredden vara \\(x\\) och höjden \\(y\\).</p></li><li><p>Areavillkoret ger \\(xy=12\\), alltså \\(y=12/x\\).</p></li><li><p>Om normal kostnad per meter sätts till 1 kostar över- och underkant tillsammans \\(4x\\), medan sidokanterna kostar \\(2y\\).</p></li><li><p>Kostnadsfunktionen blir</p></li><li><p>\\[K(x)=4x+\\frac{24}{x}.\\]</p></li><li><p>\\[K'(x)=4-\\frac{24}{x^2}.\\]</p></li><li><p>\\(K'=0\\) ger \\(x^2=6\\), alltså \\(x=\\sqrt6\\) m.</p></li><li><p>Då \\(y=12/\\sqrt6=2\\sqrt6\\) m.</p></li><li><p>Eftersom \\(K''(x)=48/x^3&gt;0\\) fås ett minimum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bredden är \\(\\sqrt{6}\\) m och höjden är \\(2\\sqrt{6}\\) m, ungefär 2,45 m respektive 4,90 m.</p></div>",
     "familj": "Geometrisk optimering med derivata",
     "formaga": [
       "procedur",
       "resonemang",
       "problemlösning"
     ],
-    "svarstyp": "uttryck",
-    "rättSvar": "sqrt(6)*2*sqrt(6)",
-    "tolerans": null,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2.449489742783178,
+      4.898979485566356
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
-    "svarFormat": "uttryck",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
     "familjNyckel": "derivata_problemlosning__geometrisk_optimering_med_derivata",
     "ledtrad": "<p>Låt bredden vara x och höjden \\(12/x\\). Kostnaden är \\(2\\cdot2x+2\\cdot\\frac{12}{x}\\) gånger priset per meter. Minimera.</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "omrTidigare": [
       "tillampningar_derivata"
-    ]
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
+    ],
+    "svarEtiketter": [
+      "Bredd",
+      "Höjd"
+    ],
+    "svarsstruktur": "ordnad"
   },
   {
     "id": "2.248",

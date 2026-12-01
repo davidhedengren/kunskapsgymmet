@@ -14128,14 +14128,14 @@ window.BANK2 = [
     "typ": "bestämma ström ur kraftjämvikt mellan magnetisk kraft och tyngdkraft, ur figur, sökt ström",
     "poang": "(1/2/0)",
     "t": "<p>En horisontell kopparstav med längden 0,25 m och massan 18 g ligger i ett homogent magnetfält på 0,60 T. Magnetfältet och staven är vinkelräta mot varandra.</p><p>Hur stor ström måste gå genom staven för att den magnetiska kraften precis ska balansera tyngdkraften?</p><span class=\"fig smal\"><svg viewBox=\"12.100 15.203 217.800 144.385\" width=\"380\" height=\"252\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Kopparstav som balanseras av den magnetiska kraften.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Kopparstav som balanseras av den magnetiska kraften.</title><g transform=\"translate(-39,-25)\"><path d=\"M 62.1 48.1 L 68.9 54.9 M 62.1 54.9 L 68.9 48.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 62.1 75.1 L 68.9 81.9 M 62.1 81.9 L 68.9 75.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 62.1 102.1 L 68.9 108.9 M 62.1 108.9 L 68.9 102.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 62.1 129.1 L 68.9 135.9 M 62.1 135.9 L 68.9 129.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 89.1 48.1 L 95.9 54.9 M 89.1 54.9 L 95.9 48.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 89.1 75.1 L 95.9 81.9 M 89.1 81.9 L 95.9 75.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 89.1 102.1 L 95.9 108.9 M 89.1 108.9 L 95.9 102.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 89.1 129.1 L 95.9 135.9 M 89.1 135.9 L 95.9 129.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 116.1 48.1 L 122.9 54.9 M 116.1 54.9 L 122.9 48.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 116.1 75.1 L 122.9 81.9 M 116.1 81.9 L 122.9 75.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 116.1 102.1 L 122.9 108.9 M 116.1 108.9 L 122.9 102.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 116.1 129.1 L 122.9 135.9 M 116.1 135.9 L 122.9 129.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 143.1 48.1 L 149.9 54.9 M 143.1 54.9 L 149.9 48.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 143.1 75.1 L 149.9 81.9 M 143.1 81.9 L 149.9 75.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 143.1 102.1 L 149.9 108.9 M 143.1 108.9 L 149.9 102.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 143.1 129.1 L 149.9 135.9 M 143.1 135.9 L 149.9 129.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 170.1 48.1 L 176.9 54.9 M 170.1 54.9 L 176.9 48.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 170.1 75.1 L 176.9 81.9 M 170.1 81.9 L 176.9 75.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 170.1 102.1 L 176.9 108.9 M 170.1 108.9 L 176.9 102.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 170.1 129.1 L 176.9 135.9 M 170.1 135.9 L 176.9 129.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 197.1 48.1 L 203.9 54.9 M 197.1 54.9 L 203.9 48.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 197.1 75.1 L 203.9 81.9 M 197.1 81.9 L 203.9 75.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 197.1 102.1 L 203.9 108.9 M 197.1 108.9 L 203.9 102.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 197.1 129.1 L 203.9 135.9 M 197.1 135.9 L 203.9 129.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 224.1 48.1 L 230.9 54.9 M 224.1 54.9 L 230.9 48.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 224.1 75.1 L 230.9 81.9 M 224.1 81.9 L 230.9 75.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 224.1 102.1 L 230.9 108.9 M 224.1 108.9 L 230.9 102.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 224.1 129.1 L 230.9 135.9 M 224.1 135.9 L 230.9 129.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 251.1 48.1 L 257.9 54.9 M 251.1 54.9 L 257.9 48.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 251.1 75.1 L 257.9 81.9 M 251.1 81.9 L 257.9 75.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 251.1 102.1 L 257.9 108.9 M 251.1 108.9 L 257.9 102.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M 251.1 129.1 L 257.9 135.9 M 251.1 135.9 L 257.9 129.1\" stroke=\"#2A5D9E\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"62\" y1=\"98\" x2=\"258\" y2=\"98\" stroke=\"#2B2527\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"98\" x2=\"107.9\" y2=\"98\" stroke=\"#B43123\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"118,98 108.5,102.4 108.5,93.6\" fill=\"#B43123\"/><text x=\"96\" y=\"86\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"11\" font-weight=\"700\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">I</text><line x1=\"200\" y1=\"98\" x2=\"200\" y2=\"62.1\" stroke=\"#B43123\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"200,52 204.4,61.5 195.6,61.5\" fill=\"#B43123\"/><text x=\"209\" y=\"70\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"11\" font-weight=\"700\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">F</text><line x1=\"200\" y1=\"98\" x2=\"200\" y2=\"133.9\" stroke=\"#B43123\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"200,144 195.6,134.5 204.4,134.5\" fill=\"#B43123\"/><text x=\"210\" y=\"130\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10.5\" font-weight=\"700\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">mg</text><line x1=\"62\" y1=\"164\" x2=\"258\" y2=\"164\" stroke=\"#9A959C\" stroke-width=\"1.2\"/><line x1=\"62\" y1=\"159\" x2=\"62\" y2=\"169\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"258\" y1=\"159\" x2=\"258\" y2=\"169\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"160\" y=\"178\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"10.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">l</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">För att staven precis ska sväva måste den magnetiska kraften uppåt vara lika stor som tyngdkraften nedåt.</p></li><li><div class=\"facit-matte\">\\[BIl=mg\\Rightarrow I=\\frac{mg}{Bl}\\]\\[I=\\frac{0{,}018\\cdot9{,}82}{0{,}60\\cdot0{,}25}=1{,}18\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen måste vara cirka \\(1{,}2\\ \\mathrm A\\), med riktning vald så att högerhandsregeln ger en kraft uppåt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">För att staven precis ska sväva måste den magnetiska kraften uppåt vara lika stor som tyngdkraften nedåt.</p></li><li><div class=\"facit-matte\">\\[BIl=mg\\Rightarrow I=\\frac{mg}{Bl}\\]\\[I=\\frac{0{,}018\\cdot9{,}82}{0{,}60\\cdot0{,}25}\\approx1{,}18\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen måste vara cirka \\(1{,}2\\ \\mathrm A\\), med riktning vald så att högerhandsregeln ger en kraft uppåt.</p></div>",
     "familj": "Kraft på en strömförande ledare",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "magnetism__magnetfalt_och_magnetisk_kraft",
     "svarstyp": "numeriskt",
-    "rättSvar": 1.2,
+    "rättSvar": 1.1784000000000001,
     "tolerans": 0.018,
     "självrättning": true,
     "svarFormat": "numeriskt",
@@ -14143,7 +14143,16 @@ window.BANK2 = [
     "familjTidigare": [
       "Magnetfält och magnetisk kraft"
     ],
-    "ledtrad": "<p>För att staven precis ska sväva måste den magnetiska kraften uppåt vara lika stor som tyngdkraften nedåt.</p>"
+    "ledtrad": "<p>För att staven precis ska sväva måste den magnetiska kraften uppåt vara lika stor som tyngdkraften nedåt.</p>",
+    "svarVardesiffror": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "svarTabell": {
+      "0": [
+        1.1772,
+        1.1760000000000002
+      ]
+    }
   },
   {
     "id": "3.9",
@@ -34404,7 +34413,7 @@ window.BANK2 = [
     "typ": "proton i cirkelbana",
     "poang": "(3/0/0)",
     "t": "<p>En proton rör sig vinkelrätt mot ett magnetfält med flödestätheten 0,30 T i en cirkelbana med radien 5,5 cm.</p><ol type=\"a\"><li>Vilken fart har protonen?</li><li>Hur stor rörelseenergi har protonen?</li><li>Ange rörelseenergin i MeV.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{qBr}{m}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}6\\cdot10^{6}\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_k=\\dfrac{mv^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}1\\cdot10^{-15}\\) J</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(1\\ \\text{eV}=1{,}602\\cdot10^{-19}\\) J.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}013\\) MeV</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{qBr}{m}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}6\\cdot10^{6}\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Protonens rörelseenergi</p><div class=\"facit-matte\">\\[E_k=\\frac{mv^2}{2}\\]\\[E_k=\\frac{1{,}673\\cdot10^{-27}\\cdot(1{,}6\\cdot10^6)^2}{2}\\approx2{,}14\\cdot10^{-15}\\ \\mathrm{J}\\]</div><p>Med den oavrundade farten från banradien blir energin i stället ungefär \\(2{,}09\\cdot10^{-15}\\) J. Båda beräkningarna ger samma svar med två värdesiffror.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}1\\cdot10^{-15}\\) J</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(1\\ \\text{eV}=1{,}602\\cdot10^{-19}\\) J.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}013\\) MeV</p></li></ol></div>",
     "id": "3.321",
     "miniräknare": true,
     "geogebra": false,
@@ -34458,8 +34467,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur stor rörelseenergi har protonen?",
         "t": "<p>En proton rör sig vinkelrätt mot ett magnetfält med flödestätheten 0,30 T i en cirkelbana med radien 5,5 cm.</p><p>Protonens fart är \\(1{,}6\\cdot10^6\\) m/s.</p><p>Hur stor rörelseenergi har protonen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_k=\\dfrac{mv^2}{2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}1\\cdot10^{-15}\\) J</p></div>",
-        "ledtrad": "<p>Använd farten från banradien.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Protonens rörelseenergi</p><div class=\"facit-matte\">\\[E_k=\\frac{mv^2}{2}\\]\\[E_k=\\frac{1{,}673\\cdot10^{-27}\\cdot(1{,}6\\cdot10^6)^2}{2}\\approx2{,}14\\cdot10^{-15}\\ \\mathrm{J}\\]</div><p>Med den oavrundade farten från banradien blir energin i stället ungefär \\(2{,}09\\cdot10^{-15}\\) J. Båda beräkningarna ger samma svar med två värdesiffror.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}1\\cdot10^{-15}\\) J</p></div>",
+        "ledtrad": "<p>Använd protonens massa och fart i \\(E_k=mv^2/2\\).</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -34477,7 +34486,22 @@ window.BANK2 = [
     ],
     "ledtrad": "<p>\\(qvB=\\dfrac{mv^2}{r}\\).</p>",
     "traningsniva": 2,
-    "familjNyckel": "laddade_partiklar__magnetisk_kraft_och_banradie"
+    "familjNyckel": "laddade_partiklar__magnetisk_kraft_och_banradie",
+    "svarVardesiffror": [
+      2,
+      2,
+      2
+    ],
+    "svarTabell": {
+      "1": [
+        2.1414400000000003e-15
+      ],
+      "2": [
+        0.013108614232209737,
+        0.013367290886392012,
+        0.013358302122347067
+      ]
+    }
   },
   {
     "kap": 3,

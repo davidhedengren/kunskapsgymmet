@@ -76255,7 +76255,7 @@ window.BANK = [
     "omr": "varme",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>I en bastu är både luften och en hink med vatten \\(90\\,{}^\\circ\\mathrm C\\). Jämför \\(1{,}0\\) liter luft med \\(1{,}0\\) liter vatten när båda kyls \\(70\\ \\mathrm K\\). Materialdata: \\(\\rho_{\\mathrm{luft}}=1{,}0\\ \\mathrm{kg/m^3}\\), \\(c_{\\mathrm{luft}}=1005\\ \\mathrm{J/(kg\\,K)}\\) och \\(c_{\\mathrm{vatten}}=4180\\ \\mathrm{J/(kg\\,K)}\\).</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"620\" height=\"270\" viewBox=\"0 0 620 270\" role=\"img\" aria-label=\"En liter luft och en liter vatten\"><rect width=\"620\" height=\"270\" rx=\"18\" fill=\"#f5f7fa\"/><rect x=\"100\" y=\"55\" width=\"150\" height=\"150\" rx=\"8\" fill=\"#eef4f7\" stroke=\"#344454\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"100\" r=\"4\" fill=\"#7b9daf\"/><circle cx=\"205\" cy=\"145\" r=\"4\" fill=\"#7b9daf\"/><circle cx=\"165\" cy=\"170\" r=\"4\" fill=\"#7b9daf\"/><rect x=\"370\" y=\"55\" width=\"150\" height=\"150\" rx=\"8\" fill=\"#bfe2f2\" stroke=\"#344454\" stroke-width=\"3\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"19\" fill=\"#344454\">1,0 L luft</text><text x=\"445\" y=\"35\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"19\" fill=\"#344454\">1,0 L vatten</text><text x=\"175\" y=\"235\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18\" fill=\"#a1492d\">90 °C</text><text x=\"445\" y=\"235\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18\" fill=\"#a1492d\">90 °C</text></svg></span><p><strong>a)</strong> Bestäm hur mycket energi en liter luft respektive en liter vatten avger.</p><p><strong>b)</strong> Förklara varför det går att vistas i den heta luften men varför vattnet skulle ge svåra brännskador.</p>",
+    "t": "<p>I en bastu är både luften och en hink med vatten \\(90\\,{}^\\circ\\mathrm C\\). Jämför \\(1{,}0\\) liter luft med \\(1{,}0\\) liter vatten när båda kyls \\(70\\ \\mathrm K\\). Den heta luften har densiteten \\(1{,}0\\ \\mathrm{kg/m^3}\\) och den specifika värmekapaciteten \\(1005\\ \\mathrm{J/(kg\\,K)}\\).</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"620\" height=\"270\" viewBox=\"0 0 620 270\" role=\"img\" aria-label=\"En liter luft och en liter vatten\"><rect width=\"620\" height=\"270\" rx=\"18\" fill=\"#f5f7fa\"/><rect x=\"100\" y=\"55\" width=\"150\" height=\"150\" rx=\"8\" fill=\"#eef4f7\" stroke=\"#344454\" stroke-width=\"3\"/><circle cx=\"145\" cy=\"100\" r=\"4\" fill=\"#7b9daf\"/><circle cx=\"205\" cy=\"145\" r=\"4\" fill=\"#7b9daf\"/><circle cx=\"165\" cy=\"170\" r=\"4\" fill=\"#7b9daf\"/><rect x=\"370\" y=\"55\" width=\"150\" height=\"150\" rx=\"8\" fill=\"#bfe2f2\" stroke=\"#344454\" stroke-width=\"3\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"19\" fill=\"#344454\">1,0 L luft</text><text x=\"445\" y=\"35\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"19\" fill=\"#344454\">1,0 L vatten</text><text x=\"175\" y=\"235\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18\" fill=\"#a1492d\">90 °C</text><text x=\"445\" y=\"235\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18\" fill=\"#a1492d\">90 °C</text></svg></span><p><strong>a)</strong> Bestäm hur mycket energi en liter luft respektive en liter vatten avger.</p><p><strong>b)</strong> Förklara varför det går att vistas i den heta luften men varför vattnet skulle ge svåra brännskador.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> En liter luft är 0,001 m³ och har massan 1,0 · 0,001 = 0,001 kg. En liter vatten har massan 1,0 kg.</p>\\[Q_{\\mathrm{luft}}=0{,}001\\cdot1005\\cdot70=70{,}35\\,\\mathrm J\\]\\[Q_{\\mathrm{vatten}}=1{,}0\\cdot4180\\cdot70=292600\\,\\mathrm J\\]<p class=\"facit-svar\"><strong>Svar:</strong> Cirka 70 J från luften och 293 kJ från vattnet.</p><p><strong>b)</strong> Vattnet kan avge över 4000 gånger mer energi per liter. Det överför också värme till huden snabbare än luften. Därför ger vatten vid 90 °C svåra brännskador, medan man kan vistas en kortare tid i torr bastuluft vid denna temperatur.</p></div>",
     "familj": "Värmeledning och strålning",
     "familjNyckel": "varme__varmeledning_och_temperaturkansla",
@@ -76277,7 +76277,8 @@ window.BANK = [
     "familjTidigare": [
       "Värmeledning och temperaturkänsla"
     ],
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "kgInstruktion": "Vattnets specifika värmekapacitet är 4180 J/(kg·K)."
   },
   {
     "id": "7.66",
@@ -76344,7 +76345,7 @@ window.BANK = [
     "omr": "varme",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>Vatten har \\(c=4180\\ \\mathrm{J/(kg\\,K)}\\) och densiteten \\(1000\\ \\mathrm{kg/m^3}\\). Luft har \\(c=1005\\ \\mathrm{J/(kg\\,K)}\\) och densiteten \\(1{,}29\\ \\mathrm{kg/m^3}\\).</p><p><strong>a)</strong> En luftpelare har basytan 1,0 m². Bestäm hur hög den måste vara för att ha samma värmekapacitet som 1,0 m³ vatten.</p><p><strong>b)</strong> Använd resultatet för att förklara varför kustklimat ofta har mindre temperaturvariationer än inlandsklimat.</p><p><strong>c)</strong> Diskutera två skäl till att jämförelsen inte ensam räcker som fullständig klimatmodell.</p>",
+    "t": "<p>Luft har \\(c=1005\\ \\mathrm{J/(kg\\,K)}\\) och densiteten \\(1{,}29\\ \\mathrm{kg/m^3}\\).</p><p><strong>a)</strong> En luftpelare har basytan 1,0 m². Bestäm hur hög den måste vara för att ha samma värmekapacitet som 1,0 m³ vatten.</p><p><strong>b)</strong> Använd resultatet för att förklara varför kustklimat ofta har mindre temperaturvariationer än inlandsklimat.</p><p><strong>c)</strong> Diskutera två skäl till att jämförelsen inte ensam räcker som fullständig klimatmodell.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> Vattnets massa är 1000 · 1,0 = 1000 kg. Dess värmekapacitet är</p>\\[\\begin{aligned}&C_{\\mathrm{vatten}}=mc\\\\ &=1000\\cdot4180=4180000\\,\\mathrm{J/K}\\end{aligned}\\]<p>En luftpelare med basytan 1,0 m² och höjden h har volymen 1,0h m³ och massan 1,29h kg. Sätt värmekapaciteterna lika.</p>\\[1{,}29h\\cdot1005=4180000\\]\\[h=\\frac{4180000}{1{,}29\\cdot1005}\\approx3224\\,\\mathrm m\\]<p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,22 km.</p><p><strong>b)</strong> En stor vattenmängd kan ta upp eller avge mycket energi utan att temperaturen ändras så mycket. Havet värms långsamt under sommaren och svalnar långsamt under vintern. Detta minskar temperaturvariationerna nära kusten.</p><p><strong>c)</strong> Två exempel: vindar och havsströmmar transporterar energi mellan platser; avdunstning tar upp energi och kondensation avger energi. Jämförelsen tar inte hänsyn till dessa processer.</p></div>",
     "familj": "Specifik värmekapacitet",
     "familjNyckel": "varme__temperatur_och_termisk_energi",
@@ -76366,7 +76367,8 @@ window.BANK = [
     "familjTidigare": [
       "Temperatur och termisk energi"
     ],
-    "arbetsinsats": 3
+    "arbetsinsats": 3,
+    "kgInstruktion": "Vattnets specifika värmekapacitet är 4180 J/(kg·K). Vattnets densitet är 1000 kg/m³."
   },
   {
     "id": "7.67",
@@ -76511,7 +76513,7 @@ window.BANK = [
     "omr": "varme",
     "niva": "E",
     "poang": "(3/0/0)",
-    "t": "<p>En dusch ger 12 liter vatten per minut och pågår i 8 minuter. Vattnet värms från 10 °C till 40 °C. Elpriset är 2,50 kr/kWh. Antag att all elenergi värmer vattnet.</p><p><strong>a)</strong> Hur mycket energi tar vattnet upp?</p><p><strong>b)</strong> Vad kostar elen till duschen?</p><p><strong>c)</strong> Duschtiden minskas från 8 till 5 minuter varje dag. Hur mycket sparas på 365 dagar?</p>",
+    "t": "<p>En dusch ger 12 liter vatten per minut och pågår i 8 minuter. Vattnet värms från 10 °C till 40 °C. Elpriset är 2,50 kr/kWh. Anta att all elenergi värmer vattnet.</p><p><strong>a)</strong> Hur mycket energi tar vattnet upp?</p><p><strong>b)</strong> Vad kostar elen till duschen?</p><p><strong>c)</strong> Duschtiden minskas från 8 till 5 minuter varje dag. Hur mycket sparas på 365 dagar?</p>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4180 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> </p><p>Vattenmassan är 12 · 8 = 96 kg.</p><p>Temperaturökningen är 30 K.</p>\\[Q=96\\cdot4180\\cdot30=12038400\\,\\mathrm J\\]<p>1 kWh = 3 600 000 J.</p>\\[Q=\\frac{12038400}{3600000}=3{,}344\\,\\mathrm{kWh}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}34\\,\\mathrm{kWh}\\).</p><p><strong>b)</strong> </p>\\[\\text{kostnad}=3{,}344\\cdot2{,}50=8{,}36\\,\\mathrm{kr}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}36\\,\\mathrm{kr}\\).</p><p><strong>c)</strong> </p><p>Tre minuter sparas per dag. Det motsvarar 12 · 3 = 36 kg vatten.</p>\\[Q_{\\mathrm{spar}}=36\\cdot4180\\cdot30=4514400\\,\\mathrm J\\]\\[\\begin{aligned}&Q_{\\mathrm{spar}}\\\\ &=4514400/3600000=1{,}254\\,\\mathrm{kWh}\\end{aligned}\\]\\[\\begin{aligned}&\\text{besparing}\\\\ &=1{,}254\\cdot2{,}50\\cdot365\\\\ &=1144{,}275\\,\\mathrm{kr}\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(1144\\,\\mathrm{kr}\\).</p></div>",
     "familj": "Specifik värmekapacitet",
@@ -76555,7 +76557,7 @@ window.BANK = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En dusch ger 12 liter vatten per minut och pågår i 8 minuter. Vattnet värms från 10 °C till 40 °C. Elpriset är 2,50 kr/kWh. Antag att all elenergi värmer vattnet.</p>",
+    "spelIntro": "<p>En dusch ger 12 liter vatten per minut och pågår i 8 minuter. Vattnet värms från 10 °C till 40 °C. Elpriset är 2,50 kr/kWh. Anta att all elenergi värmer vattnet.</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -77120,7 +77122,7 @@ window.BANK = [
     "omr": "varme",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>Du har 200 g kaffe vid 90 °C och 30 g mjölk vid 5 °C. Båda behandlas som vatten. Rummet håller 20 °C. Mjölken hålls vid 5 °C tills den hälls i. Antag att värmeförlusten per sekund är proportionell mot dryckens temperaturskillnad mot rummet, med samma proportionalitetskonstant före och efter blandningen. Räkna inte med koppen eller avdunstning.</p><p><strong>a)</strong> Vilken temperatur får drycken direkt efter blandningen? Ingen energi går till omgivningen under själva blandningen.</p><p><strong>b)</strong> Blir drycken varmast efter tio minuter om mjölken hälls i direkt eller precis före serveringen? Förklara.</p><p><strong>c)</strong> Nämn ett antagande som kan vara osäkert i praktiken.</p>",
+    "t": "<p>Du har 200 g kaffe vid 90 °C och 30 g mjölk vid 5 °C. Båda behandlas som vatten. Rummet håller 20 °C. Mjölken hålls vid 5 °C tills den hälls i. Anta att värmeförlusten per sekund är proportionell mot dryckens temperaturskillnad mot rummet, med samma proportionalitetskonstant före och efter blandningen. Räkna inte med koppen eller avdunstning.</p><p><strong>a)</strong> Vilken temperatur får drycken direkt efter blandningen? Ingen energi går till omgivningen under själva blandningen.</p><p><strong>b)</strong> Blir drycken varmast efter tio minuter om mjölken hälls i direkt eller precis före serveringen? Förklara.</p><p><strong>c)</strong> Nämn ett antagande som kan vara osäkert i praktiken.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> </p><p>Kaffe och mjölk har samma specifika värmekapacitet. Den förkortas bort ur energibalansen.</p>\\[200(90-T)=30(T-5)\\]\\[230T=18150\\]\\[T=18150/230\\approx78{,}9\\,{}^\\circ\\mathrm C\\]<p><strong>b)</strong> </p><p>Häll i mjölken direkt. Då blir drycken svalare under väntetiden och temperaturskillnaden mot rummet blir mindre. Enligt modellen lämnar mindre energi drycken per sekund. Med mjölken i koppen finns också mer vätska som delar på värmeförlusten, så temperaturen minskar långsammare.</p><p><strong>c)</strong> </p><p>Exempelvis kan avdunstning bidra till avkylningen, koppen kan ta upp värme och värmeöverföringen kan ändras när mängden vätska ökar. Resultatet gäller den angivna modellen.</p></div>",
     "familj": "Värmebalans och termisk jämvikt",
     "familjNyckel": "varme__avsvalning_och_termisk_jamvikt",
@@ -77177,7 +77179,7 @@ window.BANK = [
     "omr": "varme",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>En blandning innehåller 0,25 liter metanol och 0,75 liter vatten. Metanolens densitet är 0,79 kg/liter och dess specifika värmekapacitet 2,53 kJ/(kg·K). Vattnets värden är 1,0 kg/liter och 4,18 kJ/(kg·K).</p><p>Bestäm blandningens specifika värmekapacitet.</p>",
+    "t": "<p>En blandning innehåller 0,25 liter metanol och 0,75 liter vatten. Metanolens densitet är 0,79 kg/liter och dess specifika värmekapacitet 2,53 kJ/(kg·K).</p><p>Bestäm blandningens specifika värmekapacitet.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Massorna är 0,25 · 0,79 = 0,1975 kg metanol och 0,75 kg vatten. För att värma hela blandningen 1 K krävs summan av ämnenas energier.</p>\\[\\begin{aligned}&Q_{1\\,\\mathrm K}\\\\ &=0{,}1975\\cdot2530+0{,}75\\cdot4180\\\\ &=3634{,}675\\,\\mathrm J\\end{aligned}\\]<p>Dela med blandningens massa, 0,9475 kg.</p>\\[c=\\frac{3634{,}675}{0{,}9475}\\approx3836{,}07\\,\\mathrm{J/(kg\\cdot K)}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(3836\\,\\mathrm{J/(kg\\cdot K)}\\).</p></div>",
     "familj": "Specifik värmekapacitet",
     "familjNyckel": "varme__specifik_varmekapacitet",
@@ -77199,7 +77201,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "svarEnhet": "J/(kg·K)",
     "arbetsinsats": 2,
-    "kgInstruktion": "Vattnets densitet är 1,0 kg/liter."
+    "kgInstruktion": "Vattnets densitet är 1,0 kg/liter. Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K)."
   },
   {
     "id": "7.71",
@@ -78024,7 +78026,7 @@ window.BANK = [
     "omr": "fasandring",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>I ett välisolerat kärl finns \\(1{,}0\\ \\mathrm{kg}\\) vatten vid \\(25\\,{}^\\circ\\mathrm C\\). Man lägger i \\(0{,}40\\ \\mathrm{kg}\\) is vid \\(-8{,}0\\,{}^\\circ\\mathrm C\\). Materialdata: \\(c_{is}=2{,}10\\ \\mathrm{kJ/(kg\\,K)}\\), \\(c_v=4{,}18\\ \\mathrm{kJ/(kg\\,K)}\\) och \\(L_f=334\\ \\mathrm{kJ/kg}\\). Bortse från eventuella värmeförluster till omgivningen.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"260\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"Varmt vatten och kall is i ett isolerat kärl\"><rect width=\"640\" height=\"260\" rx=\"18\" fill=\"#f5f7fa\"/><path d=\"M225 45 L245 220 H435 L455 45\" fill=\"#edf1f4\" stroke=\"#344454\" stroke-width=\"4\"/><path d=\"M242 130 L252 210 H428 L438 130 Z\" fill=\"#bfe2f2\"/><rect x=\"292\" y=\"111\" width=\"46\" height=\"40\" rx=\"6\" fill=\"#dff3fb\" stroke=\"#39708c\" stroke-width=\"2\"/><rect x=\"355\" y=\"96\" width=\"54\" height=\"46\" rx=\"6\" fill=\"#dff3fb\" stroke=\"#39708c\" stroke-width=\"2\"/><text x=\"100\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"22.17\" fill=\"#2b6f92\">0,40 kg is</text><text x=\"100\" y=\"116\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"21\" fill=\"#2b6f92\">−8 °C</text><text x=\"535\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"22.17\" fill=\"#a1492d\">1,0 kg vatten</text><text x=\"535\" y=\"116\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"21\" fill=\"#a1492d\">25 °C</text><text x=\"340\" y=\"245\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"19.83\" fill=\"#344454\">välisolerat kärl</text></svg></span><p><strong>a)</strong> Bestäm energin som krävs för att värma isen till 0 °C.</p><p><strong>b)</strong> Avgör om all is kan smälta.</p><p><strong>c)</strong> Bestäm sluttemperaturen och mängden is som finns kvar.</p>",
+    "t": "<p>I ett välisolerat kärl finns \\(1{,}0\\ \\mathrm{kg}\\) vatten vid \\(25\\,{}^\\circ\\mathrm C\\). Man lägger i \\(0{,}40\\ \\mathrm{kg}\\) is vid \\(-8{,}0\\,{}^\\circ\\mathrm C\\). Bortse från eventuella värmeförluster till omgivningen.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"260\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"Varmt vatten och kall is i ett isolerat kärl\"><rect width=\"640\" height=\"260\" rx=\"18\" fill=\"#f5f7fa\"/><path d=\"M225 45 L245 220 H435 L455 45\" fill=\"#edf1f4\" stroke=\"#344454\" stroke-width=\"4\"/><path d=\"M242 130 L252 210 H428 L438 130 Z\" fill=\"#bfe2f2\"/><rect x=\"292\" y=\"111\" width=\"46\" height=\"40\" rx=\"6\" fill=\"#dff3fb\" stroke=\"#39708c\" stroke-width=\"2\"/><rect x=\"355\" y=\"96\" width=\"54\" height=\"46\" rx=\"6\" fill=\"#dff3fb\" stroke=\"#39708c\" stroke-width=\"2\"/><text x=\"100\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"22.17\" fill=\"#2b6f92\">0,40 kg is</text><text x=\"100\" y=\"116\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"21\" fill=\"#2b6f92\">−8 °C</text><text x=\"535\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"22.17\" fill=\"#a1492d\">1,0 kg vatten</text><text x=\"535\" y=\"116\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"21\" fill=\"#a1492d\">25 °C</text><text x=\"340\" y=\"245\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"19.83\" fill=\"#344454\">välisolerat kärl</text></svg></span><p><strong>a)</strong> Bestäm energin som krävs för att värma isen till 0 °C.</p><p><strong>b)</strong> Avgör om all is kan smälta.</p><p><strong>c)</strong> Bestäm sluttemperaturen och mängden is som finns kvar.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> Isen värms 8 K till 0 °C:</p>\\[\\begin{aligned}&Q_{\\rm värm}=0{,}4\\cdot2{,}1\\cdot8\\\\ &=6{,}72\\,\\mathrm{kJ}\\end{aligned}\\]<p><strong>b)</strong> Vattnet kan avge följande energi innan det svalnat till 0 °C:</p>\\[\\begin{aligned}&Q_{\\rm vatten}=1\\cdot4{,}18\\cdot25\\\\ &=104{,}5\\,\\mathrm{kJ}\\end{aligned}\\]<p>För att värma och smälta all is behövs 6,72 + 0,40 · 334 = 140,32 kJ. Det är mer än vattnets 104,5 kJ, så all is smälter inte.</p><p><strong>c)</strong> Energin som är kvar efter uppvärmningen smälter en del av isen:</p>\\[\\begin{aligned}&Q_{\\rm smält}=104{,}5-6{,}72\\\\ &=97{,}78\\,\\mathrm{kJ}\\end{aligned}\\]\\[\\begin{aligned}&m_{\\rm smält}=\\frac{97{,}78}{334}\\\\ &\\approx0{,}293\\,\\mathrm{kg}\\end{aligned}\\]\\[\\begin{aligned}&m_{\\rm kvar}=0{,}4-\\frac{97{,}78}{334}\\\\ &\\approx0{,}107\\,\\mathrm{kg}\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen blir 0 °C och cirka 0,107 kg is finns kvar.</p></div>",
     "familj": "Energikedjor och värmebalans med fasövergång",
     "familjNyckel": "fasandring__varmebalans_med_is",
@@ -78046,7 +78048,8 @@ window.BANK = [
     "familjTidigare": [
       "Värmebalans med is"
     ],
-    "arbetsinsats": 3
+    "arbetsinsats": 3,
+    "kgInstruktion": "Isens specifika värmekapacitet är 2,10 kJ/(kg·K). Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Isens smältvärme är 334 kJ/kg."
   },
   {
     "id": "7.103",
@@ -78312,7 +78315,7 @@ window.BANK = [
     "omr": "fasandring",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>Fruktodlare kan spruta vatten på blommande träd inför en frostnatt. Antag att \\(1{,}0\\ \\mathrm{kg}\\) vatten fryser på ett träd och att omgivningen samtidigt för bort energi med den konstanta effekten \\(40\\ \\mathrm W\\). Materialdata: \\(L_f=334\\ \\mathrm{kJ/kg}\\).</p><p><strong>a)</strong> Bestäm energin som avges när vattnet fryser.</p><p><strong>b)</strong> Bestäm hur länge denna energi motsvarar en bortförd effekt på 40 W.</p><p><strong>c)</strong> Förklara varför frysningen kan skydda knopparna och ange en begränsning.</p>",
+    "t": "<p>Fruktodlare kan spruta vatten på blommande träd inför en frostnatt. Anta att \\(1{,}0\\ \\mathrm{kg}\\) vatten fryser på ett träd och att omgivningen samtidigt för bort energi med den konstanta effekten \\(40\\ \\mathrm W\\).</p><p><strong>a)</strong> Bestäm energin som avges när vattnet fryser.</p><p><strong>b)</strong> Bestäm hur länge denna energi motsvarar en bortförd effekt på 40 W.</p><p><strong>c)</strong> Förklara varför frysningen kan skydda knopparna och ange en begränsning.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> Vattnet avger energi när det fryser:</p>\\[\\begin{aligned}&Q=mL_f=1\\cdot334\\\\ &=334\\,\\mathrm{kJ}\\end{aligned}\\]<p><strong>b)</strong> 334 kJ = 334 000 J. Tiden blir:</p>\\[\\begin{aligned}&t=\\frac{Q}{P}=\\frac{334000}{40}\\\\ &=8350\\,\\mathrm{s}\\end{aligned}\\]<p>8350 s / 3600 ≈ 2,32 h.</p><p><strong>c)</strong> När vatten fryser avges energi. Det kan hålla knopparna nära 0 °C medan frysningen pågår. När vattnet har frusit färdigt upphör detta skydd. Vind, avdunstning och ändrad utetemperatur kan också påverka hur snabbt knopparna kyls.</p></div>",
     "familj": "Fasövergångar och värmekurvor",
     "familjNyckel": "fasandring__fasovergangar_i_natur_och_teknik",
@@ -78334,7 +78337,8 @@ window.BANK = [
     "familjTidigare": [
       "Fasövergångar i natur och teknik"
     ],
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "kgInstruktion": "Isens smältvärme är 334 kJ/kg."
   },
   {
     "id": "7.105",
@@ -78568,7 +78572,7 @@ window.BANK = [
     "omr": "varme",
     "niva": "E",
     "poang": "(3/0/0)",
-    "t": "<p>En bastu rymmer 12 m³ luft. Luften värms 60 K. Luftens specifika värmekapacitet är 1005 J/(kg·K). Antag att effekten 6,0 kW bara värmer luften och att ingen luft byts ut.</p><p><strong>a)</strong> Hur stor massa har luften?</p><p><strong>b)</strong> Hur mycket energi tar luften upp?</p><p><strong>c)</strong> Hur lång tid tar uppvärmningen?</p>",
+    "t": "<p>En bastu rymmer 12 m³ luft. Luften värms 60 K. Luftens specifika värmekapacitet är 1005 J/(kg·K). Anta att effekten 6,0 kW bara värmer luften och att ingen luft byts ut.</p><p><strong>a)</strong> Hur stor massa har luften?</p><p><strong>b)</strong> Hur mycket energi tar luften upp?</p><p><strong>c)</strong> Hur lång tid tar uppvärmningen?</p>",
     "kgInstruktion": "Luftens densitet är 1,2 kg/m³.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> </p>\\[m=\\rho V=1{,}2\\cdot12=14{,}4\\,\\mathrm{kg}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(14{,}4\\,\\mathrm{kg}\\).</p><p><strong>b)</strong> </p>\\[\\begin{aligned}&Q=mc\\Delta T\\\\ &=14{,}4\\cdot1005\\cdot60=868320\\,\\mathrm J\\end{aligned}\\]<p>Dela med 1000 för att få kJ.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(868{,}3\\,\\mathrm{kJ}\\).</p><p><strong>c)</strong> </p><p>6,0 kW = 6000 W.</p>\\[t=\\frac{Q}{P}=\\frac{868320}{6000}=144{,}72\\,\\mathrm s\\]<p>Dela antalet sekunder med 60 för att få minuter.</p>\\[t=144{,}72/60=2{,}412\\,\\mathrm{min}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}41\\,\\mathrm{min}\\).</p></div>",
     "familj": "Effekt och verkningsgrad vid uppvärmning",
@@ -78612,7 +78616,7 @@ window.BANK = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En bastu rymmer 12 m³ luft. Luften värms 60 K. Luftens specifika värmekapacitet är 1005 J/(kg·K). Antag att effekten 6,0 kW bara värmer luften och att ingen luft byts ut.</p>",
+    "spelIntro": "<p>En bastu rymmer 12 m³ luft. Luften värms 60 K. Luftens specifika värmekapacitet är 1005 J/(kg·K). Anta att effekten 6,0 kW bara värmer luften och att ingen luft byts ut.</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -78795,7 +78799,7 @@ window.BANK = [
     "omr": "varme",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>En termos innehåller 0,50 kg kaffe som svalnar från 85 °C till 62 °C. Antag att kaffets specifika värmekapacitet är 4180 J/(kg·K).</p><p><strong>a)</strong> Hur mycket energi avger kaffet?</p><p><strong>b)</strong> Vart tar energin vägen, och hur hjälper termosen till att hålla kaffet varmt?</p>",
+    "t": "<p>En termos innehåller 0,50 kg kaffe som svalnar från 85 °C till 62 °C. Anta att kaffets specifika värmekapacitet är 4180 J/(kg·K).</p><p><strong>a)</strong> Hur mycket energi avger kaffet?</p><p><strong>b)</strong> Vart tar energin vägen, och hur hjälper termosen till att hålla kaffet varmt?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> </p><p>Temperaturen minskar med 85 − 62 = 23 K.</p>\\[\\begin{aligned}&Q=mc\\Delta T\\\\ &=0{,}50\\cdot4180\\cdot23=48070\\,\\mathrm J\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> Cirka 48,1 kJ.</p><p><strong>b)</strong> </p><p>Energin överförs till termosens delar och vidare till omgivningen. En termos bromsar värmeöverföringen genom isolerade väggar, reflekterande ytor och ett tätt lock. Därmed minskas värmeledning, strålning och överföring med strömmande luft och ånga.</p></div>",
     "familj": "Värmebalans och termisk jämvikt",
     "familjNyckel": "varme__avsvalning_och_termisk_jamvikt",
@@ -78857,7 +78861,7 @@ window.BANK = [
     "omr": "varme",
     "niva": "C",
     "poang": "(1/2/1)",
-    "t": "<p>En metallcylinder med massan \\(250\\ \\mathrm g\\) värms till \\(100\\,{}^\\circ\\mathrm C\\) och läggs snabbt i \\(400\\ \\mathrm g\\) vatten vid \\(18{,}0\\,{}^\\circ\\mathrm C\\). Sluttemperaturen blir \\(22{,}5\\,{}^\\circ\\mathrm C\\). Vattnets specifika värmekapacitet är \\(4180\\ \\mathrm{J/(kg\\,K)}\\). Räkna i a)–c) med att ingen energi går till kärlet eller omgivningen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"290\" viewBox=\"0 0 520 290\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Metall och vatten före blandningen\"><title>Metall och vatten före blandningen</title><path d=\"M295 85 V227 H445 V85\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><rect x=\"297\" y=\"147\" width=\"146\" height=\"78\" rx=\"0\" fill=\"#e7f1f8\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"297\" y1=\"147\" x2=\"443\" y2=\"147\" stroke=\"#467ba3\" stroke-width=\"1.8\"/><rect x=\"83\" y=\"105\" width=\"72\" height=\"75\" rx=\"0\" fill=\"#cbdde9\" stroke=\"#293747\" stroke-width=\"2\"/><text x=\"119\" y=\"76\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" fill=\"#293747\">100 °C</text><text x=\"119\" y=\"212\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" fill=\"#293747\">250 g</text><text x=\"370\" y=\"117\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" fill=\"#293747\">18,0 °C</text><text x=\"370\" y=\"265\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" fill=\"#293747\">400 g vatten</text><text x=\"119\" y=\"242\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" fill=\"#293747\">metall</text></svg></span><table class=\"data\"><tr><th>Metall</th><th>c i J/(kg·K)</th></tr><tr><td>aluminium</td><td>900</td></tr><tr><td>järn</td><td>460</td></tr><tr><td>koppar</td><td>385</td></tr><tr><td>silver</td><td>235</td></tr><tr><td>bly</td><td>128</td></tr></table><p><strong>a)</strong> Bestäm den energi som vattnet tar upp.</p><p><strong>b)</strong> Bestäm metallens specifika värmekapacitet.</p><p><strong>c)</strong> Använd tabellen för att identifiera metallen.</p><p><strong>d)</strong> Kärlet tar i verkligheten upp en del energi. Avgör om det beräknade värdet på metallens specifika värmekapacitet då blir för högt eller för lågt.</p>",
+    "t": "<p>En metallcylinder med massan \\(250\\ \\mathrm g\\) värms till \\(100\\,{}^\\circ\\mathrm C\\) och läggs snabbt i \\(400\\ \\mathrm g\\) vatten vid \\(18{,}0\\,{}^\\circ\\mathrm C\\). Sluttemperaturen blir \\(22{,}5\\,{}^\\circ\\mathrm C\\). Räkna i a)–c) med att ingen energi går till kärlet eller omgivningen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"290\" viewBox=\"0 0 520 290\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Metall och vatten före blandningen\"><title>Metall och vatten före blandningen</title><path d=\"M295 85 V227 H445 V85\" fill=\"none\" stroke=\"#293747\" stroke-width=\"2\"/><rect x=\"297\" y=\"147\" width=\"146\" height=\"78\" rx=\"0\" fill=\"#e7f1f8\" stroke=\"#293747\" stroke-width=\"2\"/><line x1=\"297\" y1=\"147\" x2=\"443\" y2=\"147\" stroke=\"#467ba3\" stroke-width=\"1.8\"/><rect x=\"83\" y=\"105\" width=\"72\" height=\"75\" rx=\"0\" fill=\"#cbdde9\" stroke=\"#293747\" stroke-width=\"2\"/><text x=\"119\" y=\"76\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" fill=\"#293747\">100 °C</text><text x=\"119\" y=\"212\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" fill=\"#293747\">250 g</text><text x=\"370\" y=\"117\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" fill=\"#293747\">18,0 °C</text><text x=\"370\" y=\"265\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"16\" fill=\"#293747\">400 g vatten</text><text x=\"119\" y=\"242\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"14\" fill=\"#293747\">metall</text></svg></span><table class=\"data\"><tr><th>Metall</th><th>c i J/(kg·K)</th></tr><tr><td>aluminium</td><td>900</td></tr><tr><td>järn</td><td>460</td></tr><tr><td>koppar</td><td>385</td></tr><tr><td>silver</td><td>235</td></tr><tr><td>bly</td><td>128</td></tr></table><p><strong>a)</strong> Bestäm den energi som vattnet tar upp.</p><p><strong>b)</strong> Bestäm metallens specifika värmekapacitet.</p><p><strong>c)</strong> Använd tabellen för att identifiera metallen.</p><p><strong>d)</strong> Kärlet tar i verkligheten upp en del energi. Avgör om det beräknade värdet på metallens specifika värmekapacitet då blir för högt eller för lågt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> Vattenmassan är 0,400 kg och temperaturökningen 22,5 − 18,0 = 4,5 K.</p>\\[Q_{\\mathrm{vatten}}=0{,}400\\cdot4180\\cdot4{,}5=7524\\,\\mathrm J\\]<p class=\"facit-svar\"><strong>Svar:</strong> 7,52 kJ.</p><p><strong>b)</strong> Metallmassan är 0,250 kg. Metallen svalnar 100 − 22,5 = 77,5 K och avger samma energi som vattnet tar upp.</p>\\[\\begin{aligned}&c=\\frac{Q}{m\\Delta T}\\\\ &=\\frac{7524}{0{,}250\\cdot77{,}5}\\approx388\\,\\mathrm{J/(kg\\cdot K)}\\end{aligned}\\]<p><strong>c)</strong> 388 ligger närmast koppars 385 J/(kg·K). Metallen är troligen koppar.</p><p><strong>d)</strong> Värdet blir för lågt. Om kärlet också värms måste metallen ha avgett mer energi än bara 7524 J. Beräkningen använder då för liten energi i täljaren och ger för litet c.</p></div>",
     "familj": "Värmebalans och termisk jämvikt",
     "familjNyckel": "varme__varmebalans_mellan_olika_material",
@@ -78878,7 +78882,8 @@ window.BANK = [
     "självrättning": false,
     "familjTidigare": [
       "Värmebalans mellan olika material"
-    ]
+    ],
+    "kgInstruktion": "Vattnets specifika värmekapacitet är 4180 J/(kg·K)."
   },
   {
     "id": "7.40",
@@ -79178,7 +79183,13 @@ window.BANK = [
     "svarVardesiffror": [
       1,
       3
-    ]
+    ],
+    "svarTabell": {
+      "1": [
+        85.21916411824668,
+        85.3061224489796
+      ]
+    }
   },
   {
     "id": "7.43",
@@ -79575,7 +79586,7 @@ window.BANK = [
     "omr": "fasandring",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>Ett värmelager jämför två material. \\(1{,}0\\ \\mathrm{kg}\\) av ett salt tar upp \\(200\\ \\mathrm{kJ}\\) när det smälter vid \\(32\\,{}^\\circ\\mathrm C\\). Som jämförelse värms \\(1{,}0\\ \\mathrm{kg}\\) vatten \\(20\\ \\mathrm K\\). Materialdata: \\(c_{vatten}=4{,}18\\ \\mathrm{kJ/(kg\\,K)}\\).</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"620\" height=\"250\" viewBox=\"0 0 620 250\" role=\"img\" aria-label=\"Jämförelse mellan salt som smälter och vatten som värms\"><rect width=\"620\" height=\"250\" rx=\"18\" fill=\"#f5f7fa\"/><rect x=\"75\" y=\"70\" width=\"180\" height=\"115\" rx=\"12\" fill=\"#e9dfc9\" stroke=\"#344454\" stroke-width=\"3\"/><rect x=\"365\" y=\"70\" width=\"180\" height=\"115\" rx=\"12\" fill=\"#bfe2f2\" stroke=\"#344454\" stroke-width=\"3\"/><text x=\"165\" y=\"108\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"22.6\" fill=\"#344454\">1,0 kg salt</text><text x=\"165\" y=\"138\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"20.34\" fill=\"#a1492d\">smälter vid 32 °C</text><text x=\"165\" y=\"164\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"19.21\" fill=\"#344454\">200 kJ tas upp</text><text x=\"455\" y=\"108\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"22.6\" fill=\"#344454\">1,0 kg vatten</text><text x=\"455\" y=\"138\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"20.34\" fill=\"#2b6f92\">värms 20 °C</text><text x=\"455\" y=\"164\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"19.21\" fill=\"#344454\">c = 4,18 kJ/(kg K)</text></svg></span><p><strong>a)</strong> Bestäm energin som vattnet lagrar.</p><p><strong>b)</strong> Jämför de två energimängderna.</p><p><strong>c)</strong> Förklara en fördel och en begränsning med saltet som värmelager.</p>",
+    "t": "<p>Ett värmelager jämför två material. \\(1{,}0\\ \\mathrm{kg}\\) av ett salt tar upp \\(200\\ \\mathrm{kJ}\\) när det smälter vid \\(32\\,{}^\\circ\\mathrm C\\). Som jämförelse värms \\(1{,}0\\ \\mathrm{kg}\\) vatten \\(20\\ \\mathrm K\\).</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"620\" height=\"250\" viewBox=\"0 0 620 250\" role=\"img\" aria-label=\"Jämförelse mellan salt som smälter och vatten som värms\"><rect width=\"620\" height=\"250\" rx=\"18\" fill=\"#f5f7fa\"/><rect x=\"75\" y=\"70\" width=\"180\" height=\"115\" rx=\"12\" fill=\"#e9dfc9\" stroke=\"#344454\" stroke-width=\"3\"/><rect x=\"365\" y=\"70\" width=\"180\" height=\"115\" rx=\"12\" fill=\"#bfe2f2\" stroke=\"#344454\" stroke-width=\"3\"/><text x=\"165\" y=\"108\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"22.6\" fill=\"#344454\">1,0 kg salt</text><text x=\"165\" y=\"138\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"20.34\" fill=\"#a1492d\">smälter vid 32 °C</text><text x=\"165\" y=\"164\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"19.21\" fill=\"#344454\">200 kJ tas upp</text><text x=\"455\" y=\"108\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"22.6\" fill=\"#344454\">1,0 kg vatten</text><text x=\"455\" y=\"138\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"20.34\" fill=\"#2b6f92\">värms 20 °C</text><text x=\"455\" y=\"164\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"19.21\" fill=\"#344454\">c = 4,18 kJ/(kg K)</text></svg></span><p><strong>a)</strong> Bestäm energin som vattnet lagrar.</p><p><strong>b)</strong> Jämför de två energimängderna.</p><p><strong>c)</strong> Förklara en fördel och en begränsning med saltet som värmelager.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> Vattnets energi blir:</p>\\[\\begin{aligned}&Q=mc\\Delta T=1\\cdot4{,}18\\cdot20\\\\ &=83{,}6\\,\\mathrm{kJ}\\end{aligned}\\]<p><strong>b)</strong> Jämför saltets 200 kJ med vattnets 83,6 kJ:</p>\\[\\begin{aligned}&\\frac{Q_{\\rm salt}}{Q_{\\rm vatten}}=\\frac{200}{83{,}6}\\\\ &\\approx2{,}39\\end{aligned}\\]<p>Saltet tar alltså upp cirka 2,39 gånger så mycket energi i de två processer som jämförs.</p><p><strong>c)</strong> Saltet kan ta upp och avge mycket energi nära 32 °C. För att använda smältenergin behöver det växla mellan fast och flytande form. Om temperaturen inte når smältpunkten kan denna energi inte utnyttjas.</p></div>",
     "familj": "Fasövergångar och värmekurvor",
     "familjNyckel": "fasandring__fasovergangar_i_natur_och_teknik",
@@ -79597,7 +79608,8 @@ window.BANK = [
     "familjTidigare": [
       "Fasövergångar i natur och teknik"
     ],
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "kgInstruktion": "Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K)."
   },
   {
     "id": "7.109",
@@ -79888,7 +79900,7 @@ window.BANK = [
     "omr": "fasandring",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>Ett kylskåp ska omvandla \\(1{,}5\\ \\mathrm{kg}\\) vatten vid \\(20\\,{}^\\circ\\mathrm C\\) till is vid \\(-18\\,{}^\\circ\\mathrm C\\). Kylskåpet flyttar bort värme från vattnet och isen med den genomsnittliga effekten \\(90\\ \\mathrm W\\). Materialdata: \\(c_v=4{,}18\\ \\mathrm{kJ/(kg\\,K)}\\), \\(L_f=334\\ \\mathrm{kJ/kg}\\) och \\(c_{is}=2{,}10\\ \\mathrm{kJ/(kg\\,K)}\\).</p><p><strong>a)</strong> Bestäm den totala energi som måste transporteras bort.</p><p><strong>b)</strong> Bestäm tiden.</p><p><strong>c)</strong> Förklara när temperaturen är konstant och varför verklig infrysningstid kan avvika.</p>",
+    "t": "<p>Ett kylskåp ska omvandla \\(1{,}5\\ \\mathrm{kg}\\) vatten vid \\(20\\,{}^\\circ\\mathrm C\\) till is vid \\(-18\\,{}^\\circ\\mathrm C\\). Kylskåpet flyttar bort värme från vattnet och isen med den genomsnittliga effekten \\(90\\ \\mathrm W\\).</p><p><strong>a)</strong> Bestäm den totala energi som måste transporteras bort.</p><p><strong>b)</strong> Bestäm tiden.</p><p><strong>c)</strong> Förklara när temperaturen är konstant och varför verklig infrysningstid kan avvika.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> Vattnet svalnar till 0 °C, fryser och isen svalnar till −18 °C:</p>\\[\\begin{aligned}&Q_{\\rm vatten}=1{,}5\\cdot4{,}18\\cdot20\\\\ &=125{,}4\\,\\mathrm{kJ}\\end{aligned}\\]\\[\\begin{aligned}&Q_{\\rm frys}=1{,}5\\cdot334\\\\ &=501\\,\\mathrm{kJ}\\end{aligned}\\]\\[\\begin{aligned}&Q_{\\rm is}=1{,}5\\cdot2{,}1\\cdot18\\\\ &=56{,}7\\,\\mathrm{kJ}\\end{aligned}\\]\\[\\begin{aligned}&Q_{\\rm tot}=125{,}4+501+56{,}7\\\\ &=683{,}1\\,\\mathrm{kJ}\\end{aligned}\\]<p><strong>b)</strong> 683,1 kJ = 683 100 J.</p>\\[\\begin{aligned}&t=\\frac{Q}{P}=\\frac{683100}{90}\\\\ &=7590\\,\\mathrm{s}\\end{aligned}\\]<p>7590 s / 3600 ≈ 2,11 h.</p><p><strong>c)</strong> Temperaturen är ungefär 0 °C medan vattnet fryser. Energi förs bort även om temperaturen står stilla. Tiden förutsätter att 90 W hela tiden förs bort från vattnet och isen. Kärlet, luften och en varierande effekt kan påverka tiden.</p></div>",
     "familj": "Fasövergångar och värmekurvor",
     "familjNyckel": "fasandring__fasovergangar_i_natur_och_teknik",
@@ -79910,7 +79922,8 @@ window.BANK = [
     "familjTidigare": [
       "Fasövergångar i natur och teknik"
     ],
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "kgInstruktion": "Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Isens smältvärme är 334 kJ/kg. Isens specifika värmekapacitet är 2,10 kJ/(kg·K)."
   },
   {
     "id": "7.113",
@@ -80225,7 +80238,7 @@ window.BANK = [
     "omr": "fasandring",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>Jämför två olyckor: \\(0{,}100\\ \\mathrm{kg}\\) kokande vatten respektive \\(0{,}100\\ \\mathrm{kg}\\) vattenånga vid \\(100\\,{}^\\circ\\mathrm C\\) hamnar på hud och når \\(37\\,{}^\\circ\\mathrm C\\). Antag att all avgiven energi går till huden. Materialdata: \\(c=4{,}18\\ \\mathrm{kJ/(kg\\,K)}\\) och \\(L_v=2260\\ \\mathrm{kJ/kg}\\).</p><p><strong>a)</strong> Bestäm energin som det kokande vattnet avger.</p><p><strong>b)</strong> Bestäm energin som ångan avger när den kondenserar och det bildade vattnet kyls.</p><p><strong>c)</strong> Förklara varför ånga kan ge svårare brännskador och kommentera modellens begränsning.</p>",
+    "t": "<p>Jämför två olyckor: \\(0{,}100\\ \\mathrm{kg}\\) kokande vatten respektive \\(0{,}100\\ \\mathrm{kg}\\) vattenånga vid \\(100\\,{}^\\circ\\mathrm C\\) hamnar på hud och når \\(37\\,{}^\\circ\\mathrm C\\). Anta att all avgiven energi går till huden.</p><p><strong>a)</strong> Bestäm energin som det kokande vattnet avger.</p><p><strong>b)</strong> Bestäm energin som ångan avger när den kondenserar och det bildade vattnet kyls.</p><p><strong>c)</strong> Förklara varför ånga kan ge svårare brännskador och kommentera modellens begränsning.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> 0,100 kg vatten vid 100 °C avger energi när det svalnar till 37 °C:</p>\\[\\begin{aligned}&Q_{\\rm vatten}=0{,}1\\cdot4{,}18\\cdot(100-37)\\\\ &=26{,}334\\,\\mathrm{kJ}\\end{aligned}\\]<p><strong>b)</strong> Ångan avger dessutom energi när den blir vatten:</p>\\[\\begin{aligned}&Q_{\\rm kond}=0{,}1\\cdot2260\\\\ &=226\\,\\mathrm{kJ}\\end{aligned}\\]\\[\\begin{aligned}&Q_{\\rm ånga\\ totalt}=226+26{,}334\\\\ &=252{,}334\\,\\mathrm{kJ}\\end{aligned}\\]<p><strong>c)</strong> Jämför de två energimängderna:</p>\\[\\begin{aligned}&\\frac{Q_{\\rm ånga}}{Q_{\\rm vatten}}=\\frac{252{,}334}{26{,}334}\\\\ &\\approx9{,}58\\end{aligned}\\]<p>Samma massa ånga avger alltså cirka 9,58 gånger så mycket energi. Därför kan ånga ge en allvarligare brännskada än vatten vid samma temperatur. Här jämförs bara energin, inte hur snabbt huden tar upp den.</p></div>",
     "familj": "Latent värme",
     "familjNyckel": "fasandring__kondensation_och_energioverforing",
@@ -80247,7 +80260,8 @@ window.BANK = [
     "familjTidigare": [
       "Kondensation och energiöverföring"
     ],
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "kgInstruktion": "Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Vattnets ångbildningsvärme är 2260 kJ/kg."
   },
   {
     "id": "7.118",
@@ -80255,7 +80269,7 @@ window.BANK = [
     "omr": "fasandring",
     "niva": "A",
     "poang": "(0/0/1)",
-    "t": "<p>Ett välisolerat kärl innehåller \\(0{,}500\\ \\mathrm{kg}\\) vatten vid \\(30\\,{}^\\circ\\mathrm C\\). En okänd mängd is vid −10 °C läggs i. Materialdata: \\(c_{is}=2{,}10\\ \\mathrm{kJ/(kg\\,K)}\\), \\(c_v=4{,}18\\ \\mathrm{kJ/(kg\\,K)}\\) och \\(L_f=334\\ \\mathrm{kJ/kg}\\). Bortse från eventuella värmeförluster till omgivningen.</p><p><strong>a)</strong> Ta fram ett uttryck för den största ismassa som precis kan värmas till 0 °C och smälta helt.</p><p><strong>b)</strong> Beräkna denna massa.</p><p><strong>c)</strong> Beskriv vad som kan hända om mer is läggs i. Ta även med fallet med mycket stora mängder is.</p><p><strong>d)</strong> Förklara hur gränsmassan förändras om vattnets starttemperatur ökar.</p>",
+    "t": "<p>Ett välisolerat kärl innehåller \\(0{,}500\\ \\mathrm{kg}\\) vatten vid \\(30\\,{}^\\circ\\mathrm C\\). En okänd mängd is vid −10 °C läggs i. Bortse från eventuella värmeförluster till omgivningen.</p><p><strong>a)</strong> Ta fram ett uttryck för den största ismassa som precis kan värmas till 0 °C och smälta helt.</p><p><strong>b)</strong> Beräkna denna massa.</p><p><strong>c)</strong> Beskriv vad som kan hända om mer is läggs i. Ta även med fallet med mycket stora mängder is.</p><p><strong>d)</strong> Förklara hur gränsmassan förändras om vattnets starttemperatur ökar.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> För största möjliga ismassa svalnar vattnet till 0 °C. Isen värms till 0 °C och smälter precis helt. Låt mᵥ och mᵢ vara vattnets och isens massor, cᵥ och cᵢ deras specifika värmekapaciteter samt Tᵥ och Tᵢ deras starttemperaturer i °C. Sätt energierna lika:</p>\\[m_vc_vT_v=m_i(c_i|T_i|+L_f)\\]<p>Lös ut isens massa:</p>\\[m_{i,\\max}=\\frac{m_vc_vT_v}{c_i|T_i|+L_f}\\]<p><strong>b)</strong> Sätt in de givna värdena:</p>\\[\\begin{aligned}&m_{i,\\max}=\\frac{0{,}5\\cdot4{,}18\\cdot30}{2{,}1\\cdot10+334}\\\\ &\\approx0{,}177\\,\\mathrm{kg}\\end{aligned}\\]<p><strong>c)</strong> Om lite mer is läggs i finns is kvar vid 0 °C. Vid större mängder kan även en del av vattnet frysa, eftersom energi behövs för att värma den kalla isen. Vid mycket stora ismängder fryser allt vatten och sluttemperaturen kan bli lägre än 0 °C. Det är alltså inte alltid en blandning av is och vatten vid 0 °C.</p><p>Gränsen för att allt vatten fryser vid 0 °C fås av vattnets energi från avsvalning och frysning:</p>\\[\\begin{aligned}&Q_{\\rm vatten}=0{,}5\\cdot(4{,}18\\cdot30+334)\\\\ &=229{,}7\\,\\mathrm{kJ}\\end{aligned}\\]\\[\\begin{aligned}&m_{\\rm is,gräns}=\\frac{229{,}7}{2{,}1\\cdot10}\\\\ &\\approx10{,}94\\,\\mathrm{kg}\\end{aligned}\\]<p>Med mer än cirka 10,94 kg is blir allt is med en temperatur under 0 °C.</p><p><strong>d)</strong> I uttrycket i a) står vattnets starttemperatur i täljaren. Om den fördubblas, fördubblas också den största ismassa som kan smälta helt.</p></div>",
     "familj": "Energikedjor och värmebalans med fasövergång",
     "familjNyckel": "fasandring__varmebalans_med_is",
@@ -80277,7 +80291,8 @@ window.BANK = [
     "familjTidigare": [
       "Värmebalans med is"
     ],
-    "arbetsinsats": 3
+    "arbetsinsats": 3,
+    "kgInstruktion": "Isens specifika värmekapacitet är 2,10 kJ/(kg·K). Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Isens smältvärme är 334 kJ/kg."
   },
   {
     "id": "7.54",
@@ -125778,7 +125793,7 @@ window.BANK = [
     "omr": "varme",
     "niva": "A",
     "poang": "(0/2/2)",
-    "t": "<p>Tilde undersöker en elektrisk värmare. \\(2{,}00\\ \\mathrm{kg}\\) vatten värms med en värmare märkt \\(2000\\ \\mathrm W\\). Vattnets specifika värmekapacitet är \\(4180\\ \\mathrm{J/(kg\\,K)}\\). Rummet håller 20 °C. Värmarens effekt är 2000 W. Temperaturen mäts under försöket.</p><table class=\"data\"><tr><th>Tid (s)</th><th>Temperatur (°C)</th></tr><tr><td>0</td><td>20</td></tr><tr><td>60</td><td>33</td></tr><tr><td>120</td><td>45</td></tr><tr><td>180</td><td>56</td></tr></table><p><strong>a)</strong> Bestäm den genomsnittliga verkningsgraden under de första 180 sekunderna.</p><p><strong>b)</strong> Temperaturen ökar 13 °C, 12 °C och 11 °C under de tre enminutsintervallen. Förklara varför ökningen kan minska trots konstant eleffekt.</p><p><strong>c)</strong> Bedöm om en enda konstant verkningsgrad beskriver hela försöket väl.</p><p><strong>d)</strong> Föreslå en ytterligare mätning som skulle göra det lättare att skilja värmarens egna förluster från värmeöverföringen från vattnet till omgivningen.</p>",
+    "t": "<p>Tilde undersöker en elektrisk värmare. \\(2{,}00\\ \\mathrm{kg}\\) vatten värms med en värmare märkt \\(2000\\ \\mathrm W\\). Rummet håller 20 °C. Temperaturen mäts under försöket.</p><table class=\"data\"><tr><th>Tid (s)</th><th>Temperatur (°C)</th></tr><tr><td>0</td><td>20</td></tr><tr><td>60</td><td>33</td></tr><tr><td>120</td><td>45</td></tr><tr><td>180</td><td>56</td></tr></table><p><strong>a)</strong> Bestäm den genomsnittliga verkningsgraden under de första 180 sekunderna.</p><p><strong>b)</strong> Temperaturen ökar 13 °C, 12 °C och 11 °C under de tre enminutsintervallen. Förklara varför ökningen kan minska trots konstant eleffekt.</p><p><strong>c)</strong> Bedöm om en enda konstant verkningsgrad beskriver hela försöket väl.</p><p><strong>d)</strong> Föreslå en ytterligare mätning som skulle göra det lättare att skilja värmarens egna förluster från värmeöverföringen från vattnet till omgivningen.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> Temperaturökningen är 56 − 20 = 36 K.</p>\\[Q_{\\mathrm{vatten}}=2{,}00\\cdot4180\\cdot36=300960\\,\\mathrm J\\]\\[E_{\\mathrm{el}}=Pt=2000\\cdot180=360000\\,\\mathrm J\\]\\[\\eta=\\frac{300960}{360000}\\cdot100=83{,}6\\,\\%\\]<p>Detta är en uppskattning utifrån värmarens märkning.</p><p><strong>b)</strong> När vattnet blir varmare ökar temperaturskillnaden mot rummet. Då kan mer värme gå till omgivningen, så mindre av eleffekten ökar vattnets temperatur.</p><p><strong>c)</strong> Medelvärdet beskriver hela periodens energiutbyte, men temperaturökningarna 13, 12 och 11 K tyder på att andelen som värmer vattnet minskar. För varje minut blir den uppskattade verkningsgraden 90,6 %, 83,6 % respektive 76,6 %. Mätosäkerhet måste också vägas in; värdena bevisar inte ensamma exakt hur förlusterna ändras.</p><p><strong>d)</strong> Stäng av värmaren och mät hur snabbt vattnet svalnar vid olika temperaturer. Då kan värmeförlusten till rummet uppskattas. Mät också den verkliga eleffekten och kärlets värmekapacitet för att kunna skilja förlusterna åt.</p></div>",
     "familj": "Effekt och verkningsgrad vid uppvärmning",
     "familjNyckel": "varme__verkningsgrad_vid_uppvarmning",
@@ -125799,7 +125814,8 @@ window.BANK = [
     "självrättning": false,
     "familjTidigare": [
       "Verkningsgrad vid uppvärmning"
-    ]
+    ],
+    "kgInstruktion": "Vattnets specifika värmekapacitet är 4180 J/(kg·K)."
   },
   {
     "id": "7.84",
@@ -126676,7 +126692,7 @@ window.BANK = [
     "niva": "C",
     "typ": "vattenfall värmer vattnet",
     "poang": "(0/1/0)",
-    "t": "<p>Vatten faller 95 m. Antag att all förlorad lägesenergi värmer vattnet.</p><p>Hur mycket ökar vattnets temperatur?</p>",
+    "t": "<p>Vatten faller 95 m. Anta att all förlorad lägesenergi värmer vattnet.</p><p>Hur mycket ökar vattnets temperatur?</p>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4180 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Förlorad lägesenergi mgh blir värmeenergi mcΔT. Massan är densamma och tar ut sig.</p>\\[mgh=mc\\Delta T\\]\\[\\Delta T=\\frac{gh}{c}=\\frac{9{,}82\\cdot95}{4180}\\approx0{,}2232\\,\\mathrm K\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}22\\,\\mathrm{K}\\).</p></div>",
     "id": "7.146",
@@ -126697,7 +126713,13 @@ window.BANK = [
     "familjNyckel": "varme__specifik_varmekapacitet",
     "arbetsinsats": 2,
     "spel": true,
-    "svarVardesiffror": 2
+    "svarVardesiffror": 2,
+    "svarTabell": {
+      "0": [
+        0.22272727272727275,
+        0.22295454545454546
+      ]
+    }
   },
   {
     "kap": 7,
@@ -126705,7 +126727,7 @@ window.BANK = [
     "niva": "C",
     "typ": "kol för att koka vatten",
     "poang": "(0/1/0)",
-    "t": "<p>En järnkastrull har massan 0,350 kg och innehåller 6,5 kg vatten. Båda ska värmas från 8 °C till 100 °C. Kol avger 30 MJ per kg när det brinner. Antag att all energi från kolet värmer kastrullen och vattnet.</p><p>Hur stor massa kol behövs?</p>",
+    "t": "<p>En järnkastrull har massan 0,350 kg och innehåller 6,5 kg vatten. Båda ska värmas från 8 °C till 100 °C. Kol avger 30 MJ per kg när det brinner. Anta att all energi från kolet värmer kastrullen och vattnet.</p><p>Hur stor massa kol behövs?</p>",
     "kgInstruktion": "Specifik värmekapacitet: järn 450 och vatten 4180 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Båda värms 92 K. Beräkna energin för kastrullen och vattnet var för sig.</p>\\[Q_{\\mathrm{jarn}}=0{,}350\\cdot450\\cdot92=14490\\,\\mathrm J\\]\\[Q_{\\mathrm{vatten}}=6{,}5\\cdot4180\\cdot92=2499640\\,\\mathrm J\\]<p>Totalt behövs 2 514 130 J. Ett kg kol avger 30 000 000 J.</p>\\[m=\\frac{2514130}{30000000}\\approx0{,}0838\\,\\mathrm{kg}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}084\\,\\mathrm{kg}\\).</p></div>",
     "id": "7.147",
@@ -126938,7 +126960,13 @@ window.BANK = [
     "familjNyckel": "varme__specifik_varmekapacitet",
     "arbetsinsats": 2,
     "spel": true,
-    "svarVardesiffror": 2
+    "svarVardesiffror": 2,
+    "svarTabell": {
+      "0": [
+        0.055363636363636365,
+        0.055420129870129876
+      ]
+    }
   },
   {
     "kap": 7,
@@ -126946,7 +126974,7 @@ window.BANK = [
     "niva": "E",
     "typ": "kostnad för en dusch",
     "poang": "(1/0/0)",
-    "t": "<p>En dusch ger 12 liter vatten per minut i 8 minuter. Vattnet värms från 10 °C till 40 °C. Elpriset är 0,86 kr/kWh. Antag att all elenergi värmer vattnet.</p><p>Vad kostar elen för duschen?</p>",
+    "t": "<p>En dusch ger 12 liter vatten per minut i 8 minuter. Vattnet värms från 10 °C till 40 °C. Elpriset är 0,86 kr/kWh. Anta att all elenergi värmer vattnet.</p><p>Vad kostar elen för duschen?</p>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4180 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Massan är 12 · 8 = 96 kg och temperaturökningen 30 K.</p>\\[Q=96\\cdot4180\\cdot30=12038400\\,\\mathrm J\\]\\[E=12038400/3600000=3{,}344\\,\\mathrm{kWh}\\]\\[\\text{kostnad}=3{,}344\\cdot0{,}86=2{,}87584\\,\\mathrm{kr}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}88\\,\\mathrm{kr}\\).</p></div>",
     "id": "7.152",
@@ -126976,7 +127004,7 @@ window.BANK = [
     "niva": "C",
     "typ": "rymdkapsel bromsas i atmosfären",
     "poang": "(0/1/0)",
-    "t": "<p>En rymdkapsel bromsas från 400 m/s till 50 m/s. Kapselns specifika värmekapacitet är 400 J/(kg·K). Antag att all förlorad rörelseenergi värmer kapseln.</p><p>Hur mycket ökar kapselns temperatur?</p>",
+    "t": "<p>En rymdkapsel bromsas från 400 m/s till 50 m/s. Kapselns specifika värmekapacitet är 400 J/(kg·K). Anta att all förlorad rörelseenergi värmer kapseln.</p><p>Hur mycket ökar kapselns temperatur?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Sätt minskningen i rörelseenergi lika med värmeenergin. Massan m är samma i båda uttrycken och tar ut sig.</p>\\[\\frac{m(v_1^2-v_2^2)}{2}=mc\\Delta T\\]\\[\\begin{aligned}&\\Delta T\\\\ &=\\frac{v_1^2-v_2^2}{2c}\\\\ &=\\frac{400^2-50^2}{2\\cdot400}=196{,}875\\,\\mathrm K\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(197\\,\\mathrm{K}\\).</p></div>",
     "id": "7.153",
     "miniräknare": true,
@@ -127034,7 +127062,7 @@ window.BANK = [
     "niva": "C",
     "typ": "värmespiral i aluminiumkärl",
     "poang": "(0/1/0)",
-    "t": "<p>En värmare överför effekten 4,5 W till ett aluminiumkärl med massorna 52 g och 20 g vatten i 15 minuter. Kärlet och vattnet har hela tiden samma temperatur.</p><p>Hur mycket ökar temperaturen?</p>",
+    "t": "<p>En värmare överför effekten 4,5 W till ett aluminiumkärl med massan 52 g och till 20 g vatten i kärlet. Värmaren är på i 15 minuter. Kärlet och vattnet har hela tiden samma temperatur.</p><p>Hur mycket ökar temperaturen?</p>",
     "kgInstruktion": "Specifik värmekapacitet: aluminium 900 och vatten 4180 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Massorna är 0,052 kg och 0,020 kg. Tiden är 900 s.</p>\\[Q=Pt=4{,}5\\cdot900=4050\\,\\mathrm J\\]<p>Kärlet och vattnet värms tillsammans. Energin för en grads ökning är summan av deras värmekapaciteter.</p>\\[\\begin{aligned}&C\\\\ &=0{,}052\\cdot900+0{,}020\\cdot4180\\\\ &=130{,}4\\,\\mathrm{J/K}\\end{aligned}\\]\\[\\Delta T=4050/130{,}4\\approx31{,}058\\,\\mathrm K\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(31{,}1\\,\\mathrm{K}\\).</p></div>",
     "id": "7.155",
@@ -127231,7 +127259,7 @@ window.BANK = [
     "niva": "E",
     "typ": "verkningsgrad vid uppvärmning",
     "poang": "(2/0/0)",
-    "t": "<p>Beräkna tiden och verkningsgraden i följande fall.</p><p><strong>a)</strong> 0,250 kg soppa ska värmas från 15 °C till 75 °C. Antag att soppans specifika värmekapacitet är 4180 J/(kg·K). Spisplattan har eleffekten 375 W och 80 % går till soppan. Hur lång tid tar uppvärmningen?</p><p><strong>b)</strong> En mikrovågsugn har eleffekten 800 W och värmer 0,240 kg vatten från 12 °C till 85 °C på 1 minut och 52 sekunder. Vattnets specifika värmekapacitet är 4180 J/(kg·K). Hur många procent av elenergin går till vattnet?</p>",
+    "t": "<p>Beräkna tiden och verkningsgraden i följande fall.</p><p><strong>a)</strong> 0,250 kg soppa ska värmas från 15 °C till 75 °C. Anta att soppans specifika värmekapacitet är 4180 J/(kg·K). Spisplattan har eleffekten 375 W och 80 % går till soppan. Hur lång tid tar uppvärmningen?</p><p><strong>b)</strong> En mikrovågsugn har eleffekten 800 W och värmer 0,240 kg vatten från 12 °C till 85 °C på 1 minut och 52 sekunder. Vattnets specifika värmekapacitet är 4180 J/(kg·K). Hur många procent av elenergin går till vattnet?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> </p><p>Temperaturökningen är 60 K.</p>\\[Q=0{,}250\\cdot4180\\cdot60=62700\\,\\mathrm J\\]\\[P_{\\mathrm{soppa}}=0{,}80\\cdot375=300\\,\\mathrm W\\]\\[t=Q/P_{\\mathrm{soppa}}=62700/300=209\\,\\mathrm s\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(209\\,\\mathrm{s}\\).</p><p><strong>b)</strong> </p><p>Tiden är 60 + 52 = 112 s och temperaturökningen 73 K.</p>\\[\\begin{aligned}&Q_{\\mathrm{vatten}}\\\\ &=0{,}240\\cdot4180\\cdot73=73233{,}6\\,\\mathrm J\\end{aligned}\\]\\[E_{\\mathrm{el}}=Pt=800\\cdot112=89600\\,\\mathrm J\\]\\[\\eta=\\frac{73233{,}6}{89600}\\cdot100\\approx81{,}734\\,\\%\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(81{,}7\\,\\%\\).</p></div>",
     "id": "7.160",
     "miniräknare": true,
@@ -127270,7 +127298,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Hur lång tid tar uppvärmningen?",
-        "t": "<p>0,250 kg soppa ska värmas från 15 °C till 75 °C. Antag att soppans specifika värmekapacitet är 4180 J/(kg·K). Spisplattan har eleffekten 375 W och 80 % går till soppan.</p><p>Hur lång tid tar uppvärmningen?</p>",
+        "t": "<p>0,250 kg soppa ska värmas från 15 °C till 75 °C. Anta att soppans specifika värmekapacitet är 4180 J/(kg·K). Spisplattan har eleffekten 375 W och 80 % går till soppan.</p><p>Hur lång tid tar uppvärmningen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Temperaturökningen är 60 K.</p>\\[Q=0{,}250\\cdot4180\\cdot60=62700\\,\\mathrm J\\]\\[P_{\\mathrm{soppa}}=0{,}80\\cdot375=300\\,\\mathrm W\\]\\[t=Q/P_{\\mathrm{soppa}}=62700/300=209\\,\\mathrm s\\]<p><strong>Svar:</strong> \\(209\\,\\mathrm{s}\\).</p></div>",
         "ledtrad": "<p>Effekt är energi per tid: \\(P=E/t\\). Räkna först energin som vattnet tar upp.</p>",
         "niva": "E",
@@ -127307,7 +127335,7 @@ window.BANK = [
     "niva": "C",
     "typ": "vattenkokare med kokare och vatten",
     "poang": "(0/1/0)",
-    "t": "<p>En vattenkokare av 0,280 kg aluminium innehåller 0,750 kg vatten. Båda har temperaturen 11 °C och ska värmas till 100 °C. Antag att effekten 750 W bara värmer vattenkokaren och vattnet.</p><p>Hur lång tid tar uppvärmningen?</p>",
+    "t": "<p>En vattenkokare av 0,280 kg aluminium innehåller 0,750 kg vatten. Båda har temperaturen 11 °C och ska värmas till 100 °C. Anta att effekten 750 W bara värmer vattenkokaren och vattnet.</p><p>Hur lång tid tar uppvärmningen?</p>",
     "kgInstruktion": "Specifik värmekapacitet: aluminium 900 och vatten 4180 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Temperaturökningen är 89 K.</p>\\[Q_{\\mathrm{Al}}=0{,}280\\cdot900\\cdot89=22428\\,\\mathrm J\\]\\[Q_{\\mathrm{vatten}}=0{,}750\\cdot4180\\cdot89=279015\\,\\mathrm J\\]\\[t=\\frac{22428+279015}{750}=401{,}924\\,\\mathrm s\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(402\\,\\mathrm{s}\\).</p></div>",
     "id": "7.161",
@@ -127358,7 +127386,13 @@ window.BANK = [
     "familjNyckel": "varme__specifik_varmekapacitet",
     "arbetsinsats": 2,
     "spel": true,
-    "svarVardesiffror": 2
+    "svarVardesiffror": 2,
+    "svarTabell": {
+      "0": [
+        2.6950000000000007,
+        2.69775
+      ]
+    }
   },
   {
     "kap": 7,
@@ -127366,7 +127400,7 @@ window.BANK = [
     "niva": "C",
     "typ": "solpanel värmer vatten",
     "poang": "(0/1/0)",
-    "t": "<p>En solfångare har arean 6,00 m². Solljuset ger 550 W per m² och 75 % av effekten värmer 1000 kg vatten från 20 °C till 60 °C. Antag att solljuset är konstant under uppvärmningen.</p><p>Hur lång tid tar uppvärmningen?</p>",
+    "t": "<p>En solfångare har arean 6,00 m². Solljuset ger 550 W per m² och 75 % av effekten värmer 1000 kg vatten från 20 °C till 60 °C. Anta att solljuset är konstant under uppvärmningen.</p><p>Hur lång tid tar uppvärmningen?</p>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4180 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\">\\[P_{\\mathrm{vatten}}=0{,}75\\cdot550\\cdot6{,}00=2475\\,\\mathrm W\\]<p>Temperaturökningen är 40 K.</p>\\[Q=1000\\cdot4180\\cdot40=167200000\\,\\mathrm J\\]\\[t=\\frac{Q}{P}=\\frac{167200000}{2475}\\approx67555{,}56\\,\\mathrm s\\]<p>Dela med 3600 för att få timmar.</p>\\[\\begin{aligned}&t\\\\ &=167200000/(2475\\cdot3600)\\\\ &\\approx18{,}765\\,\\mathrm h\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(18{,}8\\,\\mathrm{h}\\).</p></div>",
     "id": "7.163",
@@ -127396,7 +127430,7 @@ window.BANK = [
     "niva": "C",
     "typ": "squashboll värms",
     "poang": "(0/1/0)",
-    "t": "<p>En squashboll träffar en vägg med farten 22 m/s och studsar tillbaka med farten 18 m/s. Bollens specifika värmekapacitet är 1200 J/(kg·K). Antag att all förlorad rörelseenergi värmer bollen.</p><p>Hur mycket ökar bollens temperatur?</p>",
+    "t": "<p>En squashboll träffar en vägg med farten 22 m/s och studsar tillbaka med farten 18 m/s. Bollens specifika värmekapacitet är 1200 J/(kg·K). Anta att all förlorad rörelseenergi värmer bollen.</p><p>Hur mycket ökar bollens temperatur?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Rörelseenergin beror på farten, inte riktningen. Sätt förlorad rörelseenergi lika med värmeenergi. Massan tar ut sig.</p>\\[\\frac{m(22^2-18^2)}2=mc\\Delta T\\]\\[\\Delta T=\\frac{22^2-18^2}{2\\cdot1200}\\approx0{,}0667\\,\\mathrm K\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}067\\,\\mathrm{K}\\).</p></div>",
     "id": "7.164",
     "miniräknare": true,
@@ -128120,7 +128154,7 @@ window.BANK = [
     "niva": "C",
     "typ": "järn i två bad",
     "poang": "(0/1/0)",
-    "t": "<p>0,300 kg järn vid 100 °C läggs i 0,500 kg vatten vid 30 °C. När de fått samma temperatur flyttas järnet till 0,200 kg etanol vid 30 °C. Antag att bara ämnena överför energi till varandra, även under flytten.</p><p>Vilken blir etanolens sluttemperatur?</p>",
+    "t": "<p>0,300 kg järn vid 100 °C läggs i 0,500 kg vatten vid 30 °C. När de fått samma temperatur flyttas järnet till 0,200 kg etanol vid 30 °C. Anta att bara ämnena överför energi till varandra, även under flytten.</p><p>Vilken blir etanolens sluttemperatur?</p>",
     "kgInstruktion": "Specifik värmekapacitet: järn 450, vatten 4180 och etanol 2400 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Först avger järnet energi till vattnet. Låt deras gemensamma temperatur vara T₁.</p>\\[\\begin{aligned}&0{,}300\\cdot450(100-T_1)\\\\ &=0{,}500\\cdot4180(T_1-30)\\end{aligned}\\]\\[2225T_1=76200\\]\\[T_1=76200/2225\\approx34{,}247\\,{}^\\circ\\mathrm C\\]<p>I det andra badet är järnets starttemperatur T₁. Låt sluttemperaturen vara T₂.</p>\\[\\begin{aligned}&0{,}300\\cdot450(T_1-T_2)\\\\ &=0{,}200\\cdot2400(T_2-30)\\end{aligned}\\]\\[615T_2=135T_1+14400\\]<p>Använd det oavrundade värdet på T₁.</p>\\[\\begin{aligned}&T_2\\\\ &=\\frac{135(76200/2225)+14400}{615}\\\\ &\\approx30{,}932\\,{}^\\circ\\mathrm C\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(30{,}9\\,{}^\\circ\\mathrm C\\).</p></div>",
     "id": "7.181",
@@ -128208,7 +128242,7 @@ window.BANK = [
     "niva": "C",
     "typ": "mjölk i kaffe",
     "poang": "(0/1/0)",
-    "t": "<p>0,025 kg mjölk vid 10 °C hälls i 0,150 kg kaffe vid 70 °C. Mjölkens specifika värmekapacitet är 3800 J/(kg·K). Antag att kaffets specifika värmekapacitet är 4180 J/(kg·K).</p><p>Vilken sluttemperatur får ämnena? Bortse från eventuella värmeförluster till omgivningen.</p>",
+    "t": "<p>0,025 kg mjölk vid 10 °C hälls i 0,150 kg kaffe vid 70 °C. Mjölkens specifika värmekapacitet är 3800 J/(kg·K). Anta att kaffets specifika värmekapacitet är 4180 J/(kg·K).</p><p>Vilken sluttemperatur får ämnena? Bortse från eventuella värmeförluster till omgivningen.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Låt sluttemperaturen vara T. Mjölken har massan 0,025 kg, kaffet har massan 0,15 kg.</p><p>Energin som de varmare ämnena avger tas upp av de kallare. Använd Q = mcΔT på båda sidor:</p>\\[\\begin{aligned}&0{,}15\\cdot4180(70-T)\\\\ &=0{,}025\\cdot3800(T-10)\\end{aligned}\\]<p>Multiplicera in och samla termerna med T:</p>\\[722T=44840\\]\\[T=\\frac{44840}{722}\\approx62{,}105\\,{}^\\circ\\mathrm C\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(62{,}1\\,{}^\\circ\\mathrm C\\).</p></div>",
     "id": "7.184",
     "miniräknare": true,
@@ -128917,7 +128951,7 @@ window.BANK = [
     "niva": "E",
     "typ": "smälta silver och guld",
     "poang": "(2/0/0)",
-    "t": "<p>Metall vid 15 °C tillförs 100 kJ och smälter helt. Silver smälter vid 962 °C och har specifika värmekapaciteten 0,235 kJ/(kg·K) och smältvärmet 105 kJ/kg. Guld smälter vid 1064 °C och har motsvarande värden 0,13 kJ/(kg·K) och 64 kJ/kg.</p><p><strong>a)</strong> Hur mycket silver kan smältas?</p><p><strong>b)</strong> Hur mycket guld kan smältas?</p>",
+    "t": "<p>Energin 100 kJ tillförs en metall som har temperaturen 15 °C. Metallen värms till sin smältpunkt och smälter helt.</p><p><strong>a)</strong> Hur mycket silver kan smältas?</p><p><strong>b)</strong> Hur mycket guld kan smältas?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>Silvret värms 962 − 15 = 947 K. Energibehovet per kilogram är:</p>\\[\\begin{aligned}&\\frac{Q}{m}=0{,}235\\cdot947+105\\\\ &=327{,}545\\,\\mathrm{kJ/kg}\\end{aligned}\\]\\[\\begin{aligned}&m=\\frac{100}{327{,}545}\\\\ &\\approx0{,}305\\,\\mathrm{kg}\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}305\\,\\mathrm{kg}\\).</p><p><strong>b)</strong></p><p>Guldet värms 1064 − 15 = 1049 K. Energibehovet per kilogram är:</p>\\[\\begin{aligned}&\\frac{Q}{m}=0{,}13\\cdot1049+64\\\\ &=200{,}37\\,\\mathrm{kJ/kg}\\end{aligned}\\]\\[\\begin{aligned}&m=\\frac{100}{200{,}37}\\\\ &\\approx0{,}499\\,\\mathrm{kg}\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}499\\,\\mathrm{kg}\\).</p></div>",
     "id": "7.194",
     "miniräknare": true,
@@ -128951,29 +128985,31 @@ window.BANK = [
       "kg"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Metall vid 15 °C tillförs 100 kJ och smälter helt. Silver smälter vid 962 °C och har specifika värmekapaciteten 0,235 kJ/(kg·K) och smältvärmet 105 kJ/kg. Guld smälter vid 1064 °C och har motsvarande värden 0,13 kJ/(kg·K) och 64 kJ/kg.</p>",
+    "spelIntro": "<p>Energin 100 kJ tillförs en metall som har temperaturen 15 °C. Metallen värms till sin smältpunkt och smälter helt.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur mycket silver kan smältas?",
-        "t": "<p>Metall vid 15 °C tillförs 100 kJ och smälter helt. Silver smälter vid 962 °C och har specifika värmekapaciteten 0,235 kJ/(kg·K) och smältvärmet 105 kJ/kg. Guld smälter vid 1064 °C och har motsvarande värden 0,13 kJ/(kg·K) och 64 kJ/kg.</p><p>Hur mycket silver kan smältas?</p>",
+        "t": "<p>Energin 100 kJ tillförs en metall som har temperaturen 15 °C. Metallen värms till sin smältpunkt och smälter helt.</p><p>Hur mycket silver kan smältas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Silvret värms 962 − 15 = 947 K. Energibehovet per kilogram är:</p>\\[\\begin{aligned}&\\frac{Q}{m}=0{,}235\\cdot947+105\\\\ &=327{,}545\\,\\mathrm{kJ/kg}\\end{aligned}\\]\\[\\begin{aligned}&m=\\frac{100}{327{,}545}\\\\ &\\approx0{,}305\\,\\mathrm{kg}\\end{aligned}\\]<p><strong>Svar:</strong> \\(0{,}305\\,\\mathrm{kg}\\).</p></div>",
         "ledtrad": "<p>Beräkna energin som behövs för att värma och smälta ett kilogram silver.</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "Silver smälter vid 962 °C och har den specifika värmekapaciteten 0,235 kJ/(kg·K) och smältvärmet 105 kJ/kg."
       },
       {
         "etikett": "b",
         "fraga": "Hur mycket guld kan smältas?",
-        "t": "<p>Metall vid 15 °C tillförs 100 kJ och smälter helt. Silver smälter vid 962 °C och har specifika värmekapaciteten 0,235 kJ/(kg·K) och smältvärmet 105 kJ/kg. Guld smälter vid 1064 °C och har motsvarande värden 0,13 kJ/(kg·K) och 64 kJ/kg.</p><p>Hur mycket guld kan smältas?</p>",
+        "t": "<p>Energin 100 kJ tillförs en metall som har temperaturen 15 °C. Metallen värms till sin smältpunkt och smälter helt.</p><p>Hur mycket guld kan smältas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Guldet värms 1064 − 15 = 1049 K. Energibehovet per kilogram är:</p>\\[\\begin{aligned}&\\frac{Q}{m}=0{,}13\\cdot1049+64\\\\ &=200{,}37\\,\\mathrm{kJ/kg}\\end{aligned}\\]\\[\\begin{aligned}&m=\\frac{100}{200{,}37}\\\\ &\\approx0{,}499\\,\\mathrm{kg}\\end{aligned}\\]<p><strong>Svar:</strong> \\(0{,}499\\,\\mathrm{kg}\\).</p></div>",
         "ledtrad": "<p>Beräkna energin som behövs för att värma och smälta ett kilogram guld.</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "Guld smälter vid 1064 °C och har den specifika värmekapaciteten 0,13 kJ/(kg·K) och smältvärmet 64 kJ/kg."
       }
     ],
     "ledtrad": "<p>Uppvärmning plus smältning.</p>",
@@ -128984,7 +129020,8 @@ window.BANK = [
     "svarVardesiffror": [
       3,
       3
-    ]
+    ],
+    "kgInstruktion": "Silver smälter vid 962 °C och har den specifika värmekapaciteten 0,235 kJ/(kg·K) och smältvärmet 105 kJ/kg. Guld smälter vid 1064 °C och har den specifika värmekapaciteten 0,13 kJ/(kg·K) och smältvärmet 64 kJ/kg."
   },
   {
     "kap": 7,
@@ -129022,7 +129059,7 @@ window.BANK = [
     "niva": "C",
     "typ": "järnmeteorit smälter",
     "poang": "(0/1/0)",
-    "t": "<p>En järnmeteorit vid −105 °C bromsas och smälter helt. Antag att all dess rörelseenergi värmer och smälter järnet. Järnets specifika värmekapacitet är 0,45 kJ/(kg·K), smältpunkten 1538 °C och smältvärmet 276 kJ/kg.</p><p>Vilken fart behöver meteoriten minst ha från början?</p>",
+    "t": "<p>En järnmeteorit vid −105 °C bromsas och smälter helt. Anta att all dess rörelseenergi värmer och smälter järnet.</p><p>Vilken fart behöver meteoriten minst ha från början?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Temperaturökningen är 1538 − (−105) = 1643 K. För varje kilogram behövs:</p>\\[\\begin{aligned}&\\frac{Q}{m}=450\\cdot1643+276000\\\\ &=1015350\\,\\mathrm{J/kg}\\end{aligned}\\]<p>Sätt rörelseenergin mv²/2 lika med energibehovet. Massan förkortas bort, så v²/2 = 1 015 350 J/kg.</p>\\[\\begin{aligned}&v=\\sqrt{2\\cdot1015350}\\\\ &\\approx1425\\,\\mathrm{m/s}\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(1425\\,\\mathrm{m/s}\\).</p></div>",
     "id": "7.196",
     "miniräknare": true,
@@ -129043,7 +129080,8 @@ window.BANK = [
     "familjNyckel": "fasandring__energikedjor_och_varmebalans_med_fasovergang",
     "arbetsinsats": 3,
     "spel": true,
-    "svarVardesiffror": 4
+    "svarVardesiffror": 4,
+    "kgInstruktion": "Järnets specifika värmekapacitet är 0,45 kJ/(kg·K), smältpunkten 1538 °C och smältvärmet 276 kJ/kg."
   },
   {
     "kap": 7,
@@ -129353,7 +129391,7 @@ window.BANK = [
     "niva": "E",
     "typ": "is kyler feberpatient",
     "poang": "(1/0/0)",
-    "t": "<p>En person som väger 60 kg kyls från 40 °C till 39 °C med is vid 0 °C. Antag att all energi som kroppen avger smälter is. Kroppens specifika värmekapacitet är 3,5 kJ/(kg·K).</p><p>Hur mycket is smälter?</p>",
+    "t": "<p>En person som väger 60 kg kyls från 40 °C till 39 °C med is vid 0 °C. Anta att all energi som kroppen avger smälter is. Kroppens specifika värmekapacitet är 3,5 kJ/(kg·K).</p><p>Hur mycket is smälter?</p>",
     "kgInstruktion": "Isens smältvärme är 334 kJ/kg.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Temperaturen sänks 1 K. Kroppen avger:</p>\\[\\begin{aligned}&Q=mc\\Delta T=60\\cdot3{,}5\\cdot1\\\\ &=210\\,\\mathrm{kJ}\\end{aligned}\\]\\[\\begin{aligned}&m_{\\rm is}=\\frac{Q}{L_f}=\\frac{210}{334}\\\\ &\\approx0{,}629\\,\\mathrm{kg}\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}629\\,\\mathrm{kg}\\).</p></div>",
     "id": "7.204",
@@ -129412,7 +129450,7 @@ window.BANK = [
     "niva": "C",
     "typ": "smält blykula",
     "poang": "(0/1/0)",
-    "t": "<p>En blykula vid 20 °C träffar en dörrkarm och smälter helt. All rörelseenergi går till att värma och smälta kulan. Blyets specifika värmekapacitet är 0,13 kJ/(kg·K), smältpunkten 327 °C och smältvärmet 23 kJ/kg.</p><p>Vilken fart hade kulan minst?</p>",
+    "t": "<p>En blykula vid 20 °C träffar en dörrkarm och smälter helt. All rörelseenergi går till att värma och smälta kulan.</p><p>Vilken fart hade kulan minst?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p>Kulan värms 327 − 20 = 307 K. Energin per kilogram är:</p>\\[\\begin{aligned}&\\frac{Q}{m}=130\\cdot307+23000\\\\ &=62910\\,\\mathrm{J/kg}\\end{aligned}\\]<p>Rörelseenergin är mv²/2. Massan förkortas bort, så v²/2 = 62 910 J/kg.</p>\\[\\begin{aligned}&v=\\sqrt{2\\cdot62910}\\\\ &\\approx355\\,\\mathrm{m/s}\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(355\\,\\mathrm{m/s}\\).</p></div>",
     "id": "7.206",
     "miniräknare": true,
@@ -129433,7 +129471,8 @@ window.BANK = [
     "familjNyckel": "fasandring__energikedjor_och_varmebalans_med_fasovergang",
     "arbetsinsats": 3,
     "spel": true,
-    "svarVardesiffror": 3
+    "svarVardesiffror": 3,
+    "kgInstruktion": "Blyets specifika värmekapacitet är 0,13 kJ/(kg·K), smältpunkten 327 °C och smältvärmet 23 kJ/kg."
   },
   {
     "kap": 7,
@@ -129462,7 +129501,13 @@ window.BANK = [
     "familjNyckel": "fasandring__energikedjor_och_varmebalans_med_fasovergang",
     "arbetsinsats": 2,
     "spel": true,
-    "svarVardesiffror": 3
+    "svarVardesiffror": 3,
+    "svarTabell": {
+      "0": [
+        34046.890927624874,
+        34081.63265306122
+      ]
+    }
   },
   {
     "kap": 7,
@@ -129718,7 +129763,13 @@ window.BANK = [
     "familjNyckel": "fasandring__energikedjor_och_varmebalans_med_fasovergang",
     "arbetsinsats": 2,
     "spel": true,
-    "svarVardesiffror": 3
+    "svarVardesiffror": 3,
+    "svarTabell": {
+      "0": [
+        0.0007261976047904192,
+        0.0007269386227544911
+      ]
+    }
   },
   {
     "kap": 7,
@@ -129807,7 +129858,13 @@ window.BANK = [
     "familjNyckel": "fasandring__energikedjor_och_varmebalans_med_fasovergang",
     "arbetsinsats": 2,
     "spel": true,
-    "svarVardesiffror": 3
+    "svarVardesiffror": 3,
+    "svarTabell": {
+      "0": [
+        3.520958083832335e-07,
+        3.524550898203593e-07
+      ]
+    }
   },
   {
     "kap": 7,
@@ -225465,7 +225522,7 @@ window.BANK = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Tre isbitar med massan 18 g vardera tas ur en frys där temperaturen är −18 °C. De läggs i ett glas med 0,33 kg läsk som har temperaturen 22 °C. Antag att läsken har samma värmeegenskaper som vatten, och bortse från värmeutbytet med glaset och omgivningen.</p><ol type=\"a\"><li>Hur mycket energi krävs för att värma de tre isbitarna till 0 °C och smälta dem?</li><li>Vilken temperatur får drycken när all is har smält och temperaturen har jämnats ut?</li><li>Hur många isbitar behövs minst för att drycken ska kylas ända ned till 0 °C?</li></ol>",
+    "t": "<p>Tre isbitar med massan 18 g vardera tas ur en frys där temperaturen är −18 °C. De läggs i ett glas med 0,33 kg läsk som har temperaturen 22 °C. Anta att läsken har samma värmeegenskaper som vatten, och bortse från värmeutbytet med glaset och omgivningen.</p><ol type=\"a\"><li>Hur mycket energi krävs för att värma de tre isbitarna till 0 °C och smälta dem?</li><li>Vilken temperatur får drycken när all is har smält och temperaturen har jämnats ut?</li><li>Hur många isbitar behövs minst för att drycken ska kylas ända ned till 0 °C?</li></ol>",
     "kgInstruktion": "Isens specifika värmekapacitet är 2,10 kJ/(kg·K), vattnets är 4,18 kJ/(kg·K) och isens smältvärme är 334 kJ/kg.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&m_{\\text{is}}=3\\cdot0{,}018=0{,}054\\ \\mathrm{kg}\\\\&m_{\\text{dryck}}=0{,}33\\ \\mathrm{kg}\\\\&c_{\\text{is}}=2{,}10\\ \\mathrm{kJ/(kg\\cdot K)}\\\\&c_{\\text{vatten}}=4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}\\\\&l_s=334\\ \\mathrm{kJ/kg}\\end{aligned}\\]</div><p>Sökt: energin som krävs för att värma och smälta isen.</p></li><li><p class=\"facit-rubrik\">Uppvärmning av isen till 0 °C: \\(Q=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[Q_1=2{,}10\\cdot0{,}054\\cdot18\\approx2{,}04\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning av isen: \\(Q=l_sm\\)</p><div class=\"facit-matte\">\\[Q_2=334\\cdot0{,}054\\approx18{,}04\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Sammanlagd energi</p><div class=\"facit-matte\">\\[Q_1+Q_2=2{,}04+18{,}04\\approx20{,}08\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20,1 kJ.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&m_{\\text{is}}=3\\cdot0{,}018=0{,}054\\ \\mathrm{kg}\\\\&m_{\\text{dryck}}=0{,}33\\ \\mathrm{kg}\\\\&c_{\\text{is}}=2{,}10\\ \\mathrm{kJ/(kg\\cdot K)}\\\\&c_{\\text{vatten}}=4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}\\\\&l_s=334\\ \\mathrm{kJ/kg}\\end{aligned}\\]</div><p>Sökt: dryckens sluttemperatur.</p></li><li><p class=\"facit-rubrik\">Uppvärmning av isen till 0 °C: \\(Q=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[Q_1=2{,}10\\cdot0{,}054\\cdot18\\approx2{,}04\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning av isen: \\(Q=l_sm\\)</p><div class=\"facit-matte\">\\[Q_2=334\\cdot0{,}054\\approx18{,}04\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Sammanlagd energi</p><div class=\"facit-matte\">\\[Q_1+Q_2=2{,}04+18{,}04\\approx20{,}08\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Energi som drycken kan avge ned till 0 °C: \\(Q=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[Q=4{,}18\\cdot0{,}33\\cdot22\\approx30{,}35\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smälter all is?</p><p>Ja. Drycken kan avge 30,35 kJ, vilket är mer än de 20,08 kJ som isen behöver.</p></li><li><p class=\"facit-rubrik\">Värmebalans: avgiven energi = upptagen energi</p><p>Drycken svalnar från 22 °C till sluttemperaturen \\(T\\). Isen värms och smälter, och smältvattnet värms sedan från 0 °C till samma temperatur.</p><div class=\"facit-matte\">\\[\\begin{aligned}&4{,}18\\cdot0{,}33\\cdot(22-T)\\\\&=20{,}08+4{,}18\\cdot0{,}054\\cdot T\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(T\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&30{,}35-1{,}379T=20{,}08+0{,}226T\\\\&10{,}27=1{,}605T\\\\&T\\approx6{,}4\\ ^\\circ\\mathrm C\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,4 °C.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&m=0{,}018\\ \\mathrm{kg\\ per\\ isbit}\\\\&m_{\\text{dryck}}=0{,}33\\ \\mathrm{kg}\\\\&c_{\\text{is}}=2{,}10\\ \\mathrm{kJ/(kg\\cdot K)}\\\\&c_{\\text{vatten}}=4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}\\\\&l_s=334\\ \\mathrm{kJ/kg}\\end{aligned}\\]</div><p>Sökt: det minsta antalet isbitar som kyler drycken till 0 °C.</p></li><li><p class=\"facit-rubrik\">Energi som drycken kan avge ned till 0 °C: \\(Q=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[Q=4{,}18\\cdot0{,}33\\cdot22\\approx30{,}35\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Energi som en isbit kan ta upp: \\(Q=cm\\Delta T+l_sm\\)</p><p>Isbiten värms först till 0 °C och smälter sedan.</p><div class=\"facit-matte\">\\[\\begin{aligned}&Q=2{,}10\\cdot0{,}018\\cdot18+334\\cdot0{,}018\\\\&Q\\approx6{,}69\\ \\mathrm{kJ}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Antal isbitar</p><div class=\"facit-matte\">\\[\\frac{30{,}35}{6{,}69}\\approx4{,}53\\]</div><p>Fyra isbitar tar bara upp 26,8 kJ och räcker inte. Med fem isbitar når drycken 0 °C, och en del av isen blir kvar osmält.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 172\" width=\"500\" height=\"172\" role=\"img\" aria-label=\"Stapeldiagram. Drycken avger 30,3 kJ när den kyls till 0 °C. Fyra isbitar kan ta upp 26,8 kJ, vilket är för lite. Fem isbitar kan ta upp 33,5 kJ, vilket räcker.\" style=\"max-width:100%;height:auto\"><title>Stapeldiagram. Drycken avger 30,3 kJ när den kyls till 0 °C. Fyra isbitar kan ta upp 26,8 kJ, vilket är för lite. Fem isbitar kan ta upp 33,5 kJ, vilket räcker.</title><rect width=\"500\" height=\"172\" fill=\"#fff\"/><text x=\"142.0\" y=\"45.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" text-anchor=\"end\">drycken avger</text><rect x=\"150.0\" y=\"26.0\" width=\"261.0\" height=\"28.0\" rx=\"2\" fill=\"#b25c17\" stroke=\"#b25c17\" stroke-width=\"0\"/><text x=\"160.0\" y=\"45.0\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" text-anchor=\"start\" font-weight=\"bold\">30,3 kJ</text><text x=\"142.0\" y=\"89.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" text-anchor=\"end\">4 isbitar tar upp</text><rect x=\"150.0\" y=\"70.0\" width=\"230.2\" height=\"28.0\" rx=\"2\" fill=\"#0b6fa4\" stroke=\"#0b6fa4\" stroke-width=\"0\"/><text x=\"160.0\" y=\"89.0\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" text-anchor=\"start\" font-weight=\"bold\">26,8 kJ</text><text x=\"142.0\" y=\"133.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" text-anchor=\"end\">5 isbitar tar upp</text><rect x=\"150.0\" y=\"114.0\" width=\"287.8\" height=\"28.0\" rx=\"2\" fill=\"#0b6fa4\" stroke=\"#0b6fa4\" stroke-width=\"0\"/><text x=\"160.0\" y=\"133.0\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" text-anchor=\"start\" font-weight=\"bold\">33,5 kJ</text><line x1=\"411.0\" y1=\"14.0\" x2=\"411.0\" y2=\"162.0\" stroke=\"#b25c17\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"14.0\" x2=\"150.0\" y2=\"162.0\" stroke=\"#203746\" stroke-width=\"1.6\"/></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 isbitar.</p></div></div></div></div>",
     "ledtrad": "<p>Isen tar upp energi i två steg: först värms den till 0 °C, sedan smälter den.</p>",
@@ -225502,12 +225559,12 @@ window.BANK = [
       null
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Tre isbitar med massan 18 g vardera tas ur en frys där temperaturen är −18 °C. De läggs i ett glas med 0,33 kg läsk som har temperaturen 22 °C. Antag att läsken har samma värmeegenskaper som vatten, och bortse från värmeutbytet med glaset och omgivningen.</p>",
+    "spelIntro": "<p>Tre isbitar med massan 18 g vardera tas ur en frys där temperaturen är −18 °C. De läggs i ett glas med 0,33 kg läsk som har temperaturen 22 °C. Anta att läsken har samma värmeegenskaper som vatten, och bortse från värmeutbytet med glaset och omgivningen.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur mycket energi krävs för att värma de tre isbitarna till 0 °C och smälta dem?",
-        "t": "<p>Tre isbitar med massan 18 g vardera tas ur en frys där temperaturen är −18 °C. De läggs i ett glas med 0,33 kg läsk som har temperaturen 22 °C. Antag att läsken har samma värmeegenskaper som vatten, och bortse från värmeutbytet med glaset och omgivningen.</p><p>Hur mycket energi krävs för att värma de tre isbitarna till 0 °C och smälta dem?</p>",
+        "t": "<p>Tre isbitar med massan 18 g vardera tas ur en frys där temperaturen är −18 °C. De läggs i ett glas med 0,33 kg läsk som har temperaturen 22 °C. Anta att läsken har samma värmeegenskaper som vatten, och bortse från värmeutbytet med glaset och omgivningen.</p><p>Hur mycket energi krävs för att värma de tre isbitarna till 0 °C och smälta dem?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&m_{\\text{is}}=3\\cdot0{,}018=0{,}054\\ \\mathrm{kg}\\\\&m_{\\text{dryck}}=0{,}33\\ \\mathrm{kg}\\\\&c_{\\text{is}}=2{,}10\\ \\mathrm{kJ/(kg\\cdot K)}\\\\&c_{\\text{vatten}}=4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}\\\\&l_s=334\\ \\mathrm{kJ/kg}\\end{aligned}\\]</div><p>Sökt: energin som krävs för att värma och smälta isen.</p></li><li><p class=\"facit-rubrik\">Uppvärmning av isen till 0 °C: \\(Q=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[Q_1=2{,}10\\cdot0{,}054\\cdot18\\approx2{,}04\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning av isen: \\(Q=l_sm\\)</p><div class=\"facit-matte\">\\[Q_2=334\\cdot0{,}054\\approx18{,}04\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Sammanlagd energi</p><div class=\"facit-matte\">\\[Q_1+Q_2=2{,}04+18{,}04\\approx20{,}08\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20,1 kJ.</p></div>",
         "ledtrad": "<p>Isen måste först värmas till 0 °C innan den kan smälta. Räkna de två stegen var för sig.</p>",
         "niva": "C",
@@ -225519,7 +225576,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Vilken temperatur får drycken när all is har smält och temperaturen har jämnats ut?",
-        "t": "<p>Tre isbitar med massan 18 g vardera tas ur en frys där temperaturen är −18 °C. De läggs i ett glas med 0,33 kg läsk som har temperaturen 22 °C. Antag att läsken har samma värmeegenskaper som vatten, och bortse från värmeutbytet med glaset och omgivningen.</p><p>Vilken temperatur får drycken när all is har smält och temperaturen har jämnats ut?</p>",
+        "t": "<p>Tre isbitar med massan 18 g vardera tas ur en frys där temperaturen är −18 °C. De läggs i ett glas med 0,33 kg läsk som har temperaturen 22 °C. Anta att läsken har samma värmeegenskaper som vatten, och bortse från värmeutbytet med glaset och omgivningen.</p><p>Vilken temperatur får drycken när all is har smält och temperaturen har jämnats ut?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&m_{\\text{is}}=3\\cdot0{,}018=0{,}054\\ \\mathrm{kg}\\\\&m_{\\text{dryck}}=0{,}33\\ \\mathrm{kg}\\\\&c_{\\text{is}}=2{,}10\\ \\mathrm{kJ/(kg\\cdot K)}\\\\&c_{\\text{vatten}}=4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}\\\\&l_s=334\\ \\mathrm{kJ/kg}\\end{aligned}\\]</div><p>Sökt: dryckens sluttemperatur.</p></li><li><p class=\"facit-rubrik\">Uppvärmning av isen till 0 °C: \\(Q=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[Q_1=2{,}10\\cdot0{,}054\\cdot18\\approx2{,}04\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning av isen: \\(Q=l_sm\\)</p><div class=\"facit-matte\">\\[Q_2=334\\cdot0{,}054\\approx18{,}04\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Sammanlagd energi</p><div class=\"facit-matte\">\\[Q_1+Q_2=2{,}04+18{,}04\\approx20{,}08\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Energi som drycken kan avge ned till 0 °C: \\(Q=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[Q=4{,}18\\cdot0{,}33\\cdot22\\approx30{,}35\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smälter all is?</p><p>Ja. Drycken kan avge 30,35 kJ, vilket är mer än de 20,08 kJ som isen behöver.</p></li><li><p class=\"facit-rubrik\">Värmebalans: avgiven energi = upptagen energi</p><p>Drycken svalnar från 22 °C till sluttemperaturen \\(T\\). Isen värms och smälter, och smältvattnet värms sedan från 0 °C till samma temperatur.</p><div class=\"facit-matte\">\\[\\begin{aligned}&4{,}18\\cdot0{,}33\\cdot(22-T)\\\\&=20{,}08+4{,}18\\cdot0{,}054\\cdot T\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(T\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&30{,}35-1{,}379T=20{,}08+0{,}226T\\\\&10{,}27=1{,}605T\\\\&T\\approx6{,}4\\ ^\\circ\\mathrm C\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,4 °C.</p></div>",
         "ledtrad": "<p>Smältvattnet från isen är 0 °C och måste också värmas upp till sluttemperaturen.</p>",
         "niva": "C",
@@ -225531,7 +225588,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Hur många isbitar behövs minst för att drycken ska kylas ända ned till 0 °C?",
-        "t": "<p>Tre isbitar med massan 18 g vardera tas ur en frys där temperaturen är −18 °C. De läggs i ett glas med 0,33 kg läsk som har temperaturen 22 °C. Antag att läsken har samma värmeegenskaper som vatten, och bortse från värmeutbytet med glaset och omgivningen.</p><p>Hur många isbitar behövs minst för att drycken ska kylas ända ned till 0 °C?</p>",
+        "t": "<p>Tre isbitar med massan 18 g vardera tas ur en frys där temperaturen är −18 °C. De läggs i ett glas med 0,33 kg läsk som har temperaturen 22 °C. Anta att läsken har samma värmeegenskaper som vatten, och bortse från värmeutbytet med glaset och omgivningen.</p><p>Hur många isbitar behövs minst för att drycken ska kylas ända ned till 0 °C?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&m=0{,}018\\ \\mathrm{kg\\ per\\ isbit}\\\\&m_{\\text{dryck}}=0{,}33\\ \\mathrm{kg}\\\\&c_{\\text{is}}=2{,}10\\ \\mathrm{kJ/(kg\\cdot K)}\\\\&c_{\\text{vatten}}=4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}\\\\&l_s=334\\ \\mathrm{kJ/kg}\\end{aligned}\\]</div><p>Sökt: det minsta antalet isbitar som kyler drycken till 0 °C.</p></li><li><p class=\"facit-rubrik\">Energi som drycken kan avge ned till 0 °C: \\(Q=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[Q=4{,}18\\cdot0{,}33\\cdot22\\approx30{,}35\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Energi som en isbit kan ta upp: \\(Q=cm\\Delta T+l_sm\\)</p><p>Isbiten värms först till 0 °C och smälter sedan.</p><div class=\"facit-matte\">\\[\\begin{aligned}&Q=2{,}10\\cdot0{,}018\\cdot18+334\\cdot0{,}018\\\\&Q\\approx6{,}69\\ \\mathrm{kJ}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Antal isbitar</p><div class=\"facit-matte\">\\[\\frac{30{,}35}{6{,}69}\\approx4{,}53\\]</div><p>Fyra isbitar tar bara upp 26,8 kJ och räcker inte. Med fem isbitar når drycken 0 °C, och en del av isen blir kvar osmält.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 172\" width=\"500\" height=\"172\" role=\"img\" aria-label=\"Stapeldiagram. Drycken avger 30,3 kJ när den kyls till 0 °C. Fyra isbitar kan ta upp 26,8 kJ, vilket är för lite. Fem isbitar kan ta upp 33,5 kJ, vilket räcker.\" style=\"max-width:100%;height:auto\"><title>Stapeldiagram. Drycken avger 30,3 kJ när den kyls till 0 °C. Fyra isbitar kan ta upp 26,8 kJ, vilket är för lite. Fem isbitar kan ta upp 33,5 kJ, vilket räcker.</title><rect width=\"500\" height=\"172\" fill=\"#fff\"/><text x=\"142.0\" y=\"45.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" text-anchor=\"end\">drycken avger</text><rect x=\"150.0\" y=\"26.0\" width=\"261.0\" height=\"28.0\" rx=\"2\" fill=\"#b25c17\" stroke=\"#b25c17\" stroke-width=\"0\"/><text x=\"160.0\" y=\"45.0\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" text-anchor=\"start\" font-weight=\"bold\">30,3 kJ</text><text x=\"142.0\" y=\"89.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" text-anchor=\"end\">4 isbitar tar upp</text><rect x=\"150.0\" y=\"70.0\" width=\"230.2\" height=\"28.0\" rx=\"2\" fill=\"#0b6fa4\" stroke=\"#0b6fa4\" stroke-width=\"0\"/><text x=\"160.0\" y=\"89.0\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" text-anchor=\"start\" font-weight=\"bold\">26,8 kJ</text><text x=\"142.0\" y=\"133.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" text-anchor=\"end\">5 isbitar tar upp</text><rect x=\"150.0\" y=\"114.0\" width=\"287.8\" height=\"28.0\" rx=\"2\" fill=\"#0b6fa4\" stroke=\"#0b6fa4\" stroke-width=\"0\"/><text x=\"160.0\" y=\"133.0\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" text-anchor=\"start\" font-weight=\"bold\">33,5 kJ</text><line x1=\"411.0\" y1=\"14.0\" x2=\"411.0\" y2=\"162.0\" stroke=\"#b25c17\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"14.0\" x2=\"150.0\" y2=\"162.0\" stroke=\"#203746\" stroke-width=\"1.6\"/></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 isbitar.</p></div>",
         "ledtrad": "<p>Hur mycket energi måste drycken avge för att nå 0 °C, och hur mycket kan en isbit ta upp?</p>",
         "niva": "A",

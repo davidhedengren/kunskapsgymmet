@@ -183604,5 +183604,8556 @@ window.BANKMA1 = [
     "ledtrad": "<p>Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1
+  },
+  {
+    "id": "1.1705",
+    "kap": 1,
+    "omr": "algebraiska_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm värdet av \\(5x+4\\) om \\(x=3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med 3 i \\(5x+4\\)</p><div class=\"facit-matte\">\\[5\\cdot 3+4\\]</div></li><li><p class=\"facit-rubrik\">\\(5\\cdot 3=15\\), sedan plus 4</p><div class=\"facit-matte\">\\[15+4=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(19\\)</p></div>",
+    "familj": "Värdet av ett uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 19,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Byt ut \\(x\\) mot 3. Kom ihåg att \\(5x\\) betyder 5 gånger \\(x\\).</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Förenkla och tolka uttryck",
+      "uppgift": 1
+    }
+  },
+  {
+    "id": "1.1706",
+    "kap": 1,
+    "omr": "algebraiska_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm värdet av \\(120-2x\\) om \\(x=-10\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-10\\) med en parentes runt det negativa talet</p><div class=\"facit-matte\">\\[120-2\\cdot(-10)\\]</div></li><li><p class=\"facit-rubrik\">Minus gånger minus blir plus: \\(-2\\cdot(-10)=20\\)</p><div class=\"facit-matte\">\\[120+20=140\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(140\\)</p></div>",
+    "familj": "Värdet av ett uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 140,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Skriv \\(-10\\) inom parentes när du sätter in det. Vad blir \\(-2\\) gånger \\(-10\\)?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Förenkla och tolka uttryck",
+      "uppgift": 2
+    }
+  },
+  {
+    "id": "1.1707",
+    "kap": 1,
+    "omr": "algebraiska_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm värdet av \\(30-4x\\) om \\(x=-2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-2\\) i \\(30-4x\\)</p><div class=\"facit-matte\">\\[30-4\\cdot(-2)\\]</div></li><li><p class=\"facit-rubrik\">\\(-4\\cdot(-2)=8\\), så minus fyra gånger minus två blir plus åtta</p><div class=\"facit-matte\">\\[30+8=38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(38\\)</p></div>",
+    "familj": "Värdet av ett uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 38,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut \\(4x\\) när \\(x=-2\\) och tänk på tecknet framför termen.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Förenkla och tolka uttryck",
+      "uppgift": 3
+    }
+  },
+  {
+    "id": "1.1708",
+    "kap": 1,
+    "omr": "algebraiska_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm ett uttryck för \\(a-6\\) om \\(a=b+2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(a\\) med \\(b+2\\) och sätt en parentes runt</p><div class=\"facit-matte\">\\[a-6=(b+2)-6\\]</div></li><li><p class=\"facit-rubrik\">Ta bort parentesen och räkna ihop talen: \\(2-6=-4\\)</p><div class=\"facit-matte\">\\[b+2-6=b-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b-4\\)</p></div>",
+    "familj": "Teckna och tolka uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "b-4",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Byt ut \\(a\\) mot det som \\(a\\) är lika med.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Förenkla och tolka uttryck",
+      "uppgift": 4
+    }
+  },
+  {
+    "id": "1.1709",
+    "kap": 1,
+    "omr": "algebraiska_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Variabeln \\(x\\) står för ett tal. Skriv ett uttryck för ett annat tal som är 7 mer än hälften av talet \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hälften av talet \\(x\\) skrivs \\(\\frac{x}{2}\\)</p><p>Hälften får man genom att dela med 2.</p></li><li><p class=\"facit-rubrik\">7 mer än hälften: lägg till 7</p><div class=\"facit-matte\">\\[\\frac{x}{2}+7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{x}{2}+7\\) (eller \\(0{,}5x+7\\))</p></div>",
+    "familj": "Teckna och tolka uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "begrepp"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "x/2+7",
+    "tolerans": null,
+    "spel": true,
+    "ledtrad": "<p>Skriv först hälften av \\(x\\). Vad gör du sedan för att få ett tal som är 7 större?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Förenkla och tolka uttryck",
+      "uppgift": 5
+    }
+  },
+  {
+    "id": "1.1710",
+    "kap": 1,
+    "omr": "algebraiska_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>\\(a=6\\) och \\(b=2\\). Bestäm värdet av \\(3a-b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=6\\) och \\(b=2\\)</p><div class=\"facit-matte\">\\[3\\cdot 6-2\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationen först: \\(3\\cdot 6=18\\)</p><div class=\"facit-matte\">\\[18-2=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16\\)</p></div>",
+    "familj": "Värdet av ett uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 16,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>\\(3a\\) betyder 3 gånger \\(a\\).</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Förenkla och tolka uttryck",
+      "uppgift": 6
+    }
+  },
+  {
+    "id": "1.1711",
+    "kap": 1,
+    "omr": "algebraiska_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Du vet att \\(x+y=12\\). Vad är då \\(x+y+5\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttrycket innehåller summan \\(x+y\\)</p><p>Du behöver inte veta \\(x\\) och \\(y\\) var för sig, bara deras summa.</p></li><li><p class=\"facit-rubrik\">Byt ut \\(x+y\\) mot 12</p><div class=\"facit-matte\">\\[x+y+5=12+5=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17\\)</p></div>",
+    "familj": "Värdet av ett uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "begrepp"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 17,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Vilken del av uttrycket vet du redan värdet av?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Förenkla och tolka uttryck",
+      "uppgift": 7
+    }
+  },
+  {
+    "id": "1.1712",
+    "kap": 1,
+    "omr": "forenkla_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Skriv summan av 4 och \\(3n+2\\) i så enkel form som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan betyder att du adderar</p><div class=\"facit-matte\">\\[4+(3n+2)\\]</div></li><li><p class=\"facit-rubrik\">Plustecken framför parentesen: ta bort den och lägg ihop talen \\(4+2\\)</p><div class=\"facit-matte\">\\[4+3n+2=3n+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3n+6\\)</p></div>",
+    "familj": "Förenkla uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "3n+6",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Skriv summan med en parentes runt \\(3n+2\\). Vilka termer kan läggas ihop?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Förenkla och tolka uttryck",
+      "uppgift": 8
+    }
+  },
+  {
+    "id": "1.1713",
+    "kap": 1,
+    "omr": "algebraiska_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett rör \\(AC\\) är 12 m långt. Punkten \\(B\\) ligger på röret så att sträckan \\(BC\\) är \\(x\\) m. Skriv ett uttryck för sträckan \\(AB\\):s längd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 124\" role=\"img\" aria-label=\"Ett rör AC som är 12 meter långt. Punkten B ligger på röret och sträckan BC är x meter.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"122\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><defs><marker id=\"pil\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#172b3a\"/></marker></defs><rect x=\"30\" y=\"42\" width=\"300\" height=\"16\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"250\" y1=\"36\" x2=\"250\" y2=\"64\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"30\" y=\"32\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">A</text><text x=\"250\" y=\"30\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">B</text><text x=\"330\" y=\"32\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">C</text><line x1=\"250\" y1=\"80\" x2=\"330\" y2=\"80\" stroke=\"#172b3a\" stroke-width=\"1.3\" marker-start=\"url(#pil)\" marker-end=\"url(#pil)\"/><line x1=\"250\" y1=\"74\" x2=\"250\" y2=\"86\" stroke=\"#172b3a\" stroke-width=\"1.3\"/><line x1=\"330\" y1=\"74\" x2=\"330\" y2=\"86\" stroke=\"#172b3a\" stroke-width=\"1.3\"/><text x=\"290.0\" y=\"74\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\" font-style=\"italic\">x</text><line x1=\"30\" y1=\"108\" x2=\"330\" y2=\"108\" stroke=\"#172b3a\" stroke-width=\"1.3\" marker-start=\"url(#pil)\" marker-end=\"url(#pil)\"/><line x1=\"30\" y1=\"102\" x2=\"30\" y2=\"114\" stroke=\"#172b3a\" stroke-width=\"1.3\"/><line x1=\"330\" y1=\"102\" x2=\"330\" y2=\"114\" stroke=\"#172b3a\" stroke-width=\"1.3\"/><text x=\"180.0\" y=\"102\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">12 m</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela röret består av delarna \\(AB\\) och \\(BC\\)</p><div class=\"facit-matte\">\\[AB+BC=AC\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(BC=x\\) från hela längden 12 m</p><div class=\"facit-matte\">\\[AB=12-x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((12-x)\\) m</p></div>",
+    "familj": "Teckna och tolka uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "12-x",
+    "tolerans": 1e-09,
+    "svarEnhet": "m",
+    "spel": true,
+    "ledtrad": "<p>Hela röret är 12 m. Hur mycket är kvar om du tar bort biten som är \\(x\\) m?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Förenkla och tolka uttryck",
+      "uppgift": 9
+    }
+  },
+  {
+    "id": "1.1714",
+    "kap": 1,
+    "omr": "forenkla_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett rektangulärt ventilationsgaller har sidorna \\(a\\) cm och \\((a+5)\\) cm enligt figuren. Skriv ett uttryck för gallrets omkrets.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 150\" role=\"img\" aria-label=\"Ett rektangulärt ventilationsgaller med sidorna a centimeter och a plus 5 centimeter.\" style=\"width:100%;max-width:340px\"><rect x=\"1\" y=\"1\" width=\"338\" height=\"148\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"80\" y=\"22\" width=\"180\" height=\"90\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"96\" y1=\"38\" x2=\"244\" y2=\"38\" stroke=\"#9fb6cc\" stroke-width=\"1.2\"/><line x1=\"96\" y1=\"52\" x2=\"244\" y2=\"52\" stroke=\"#9fb6cc\" stroke-width=\"1.2\"/><line x1=\"96\" y1=\"66\" x2=\"244\" y2=\"66\" stroke=\"#9fb6cc\" stroke-width=\"1.2\"/><line x1=\"96\" y1=\"80\" x2=\"244\" y2=\"80\" stroke=\"#9fb6cc\" stroke-width=\"1.2\"/><line x1=\"96\" y1=\"94\" x2=\"244\" y2=\"94\" stroke=\"#9fb6cc\" stroke-width=\"1.2\"/><text x=\"278\" y=\"72\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"start\" font-style=\"italic\">a</text><text x=\"170\" y=\"136\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\"><tspan font-style=\"italic\">a</tspan> + 5</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen är summan av alla fyra sidor</p><div class=\"facit-matte\">\\[a+(a+5)+a+(a+5)\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop \\(a\\)-termerna och talen för sig: \\(a+a+a+a=4a\\) och \\(5+5=10\\)</p><div class=\"facit-matte\">\\[4a+10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4a+10)\\) cm</p></div>",
+    "familj": "Uttryck i resonemang och problem",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "4a+10",
+    "tolerans": 1e-09,
+    "svarEnhet": "cm",
+    "spel": true,
+    "ledtrad": "<p>En rektangel har två sidor av varje längd. Hur många sidor ska läggas ihop?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Förenkla och tolka uttryck",
+      "uppgift": 10
+    }
+  },
+  {
+    "id": "1.1715",
+    "kap": 1,
+    "omr": "forenkla_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett rörsystem byggs av tre raka rör. Det första är \\(x\\) m långt, det andra \\((2x+1)\\) m och det tredje \\((x-3)\\) m. Skriv ett uttryck för den totala längden i så enkel form som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala längden är summan av de tre rören</p><div class=\"facit-matte\">\\[x+(2x+1)+(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(x\\)-termerna \\(x+2x+x=4x\\) och talen \\(1-3=-2\\)</p><div class=\"facit-matte\">\\[4x-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4x-2)\\) m</p></div>",
+    "familj": "Uttryck i resonemang och problem",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "4x-2",
+    "tolerans": 1e-09,
+    "svarEnhet": "m",
+    "spel": true,
+    "ledtrad": "<p>Addera de tre längderna. Lägg sedan ihop \\(x\\)-termerna för sig och talen för sig.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Förenkla och tolka uttryck",
+      "uppgift": 11
+    }
+  },
+  {
+    "id": "1.1716",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I en lokal behövs ett luftflöde på \\(0{,}35\\cdot A\\) liter per sekund, där \\(A\\) är lokalens golvyta i m². Bestäm luftflödet för en lokal med golvytan \\(A=40\\) m².</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(A=40\\) i \\(0{,}35\\cdot A\\)</p><div class=\"facit-matte\">\\[0{,}35\\cdot 40\\]</div></li><li><p class=\"facit-rubrik\">Räkna \\(0{,}35\\cdot 4=1{,}4\\) och multiplicera med 10</p><div class=\"facit-matte\">\\[0{,}35\\cdot 40=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 liter per sekund</p></div>",
+    "familj": "Beräkningar med formler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 14,
+    "tolerans": 1e-09,
+    "svarEnhet": "l/s",
+    "spel": true,
+    "ledtrad": "<p>Byt ut \\(A\\) mot 40. Hur kan du räkna \\(0{,}35\\cdot 40\\) i huvudet?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Förenkla och tolka uttryck",
+      "uppgift": 12
+    }
+  },
+  {
+    "id": "1.1717",
+    "kap": 1,
+    "omr": "forenkla_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilka <em>tre</em> av följande uttryck kan förenklas till \\(t\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\frac{t^2}{t^2}\\): täljare och nämnare är lika</p><div class=\"facit-matte\">\\[\\frac{t^2}{t^2}=1\\]</div></li><li><p class=\"facit-rubrik\">\\(\\frac{t+t}{2}\\): lägg ihop täljaren och dela med 2</p><div class=\"facit-matte\">\\[\\frac{t+t}{2}=\\frac{2t}{2}=t\\]</div></li><li><p class=\"facit-rubrik\">\\(4t-3t\\): dra bort tre \\(t\\) från fyra \\(t\\)</p><div class=\"facit-matte\">\\[4t-3t=t\\]</div></li><li><p class=\"facit-rubrik\">\\(t^2-t\\): \\(t^2\\) och \\(t\\) är olika sorters termer</p><p>Uttrycket kan inte förenklas.</p></li><li><p class=\"facit-rubrik\">\\(\\frac{t}{3}+\\frac{2t}{3}\\): samma nämnare, addera täljarna</p><div class=\"facit-matte\">\\[\\frac{t}{3}+\\frac{2t}{3}=\\frac{3t}{3}=t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{t+t}{2}\\), \\(4t-3t\\) och \\(\\frac{t}{3}+\\frac{2t}{3}\\)</p></div>",
+    "familj": "Förenkla uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "begrepp"
+    ],
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(\\frac{t^2}{t^2}\\)",
+        "ratt": false,
+        "kommentar": "Täljare och nämnare är lika, så kvoten är 1, inte \\(t\\)."
+      },
+      {
+        "txt": "\\(\\frac{t+t}{2}\\)",
+        "ratt": true,
+        "kommentar": "\\(t+t=2t\\) och \\(\\frac{2t}{2}=t\\)."
+      },
+      {
+        "txt": "\\(4t-3t\\)",
+        "ratt": true,
+        "kommentar": "Fyra \\(t\\) minus tre \\(t\\) är ett \\(t\\)."
+      },
+      {
+        "txt": "\\(t^2-t\\)",
+        "ratt": false,
+        "kommentar": "\\(t^2\\) och \\(t\\) är olika sorters termer och kan inte slås ihop."
+      },
+      {
+        "txt": "\\(\\frac{t}{3}+\\frac{2t}{3}\\)",
+        "ratt": true,
+        "kommentar": "Samma nämnare: \\(\\frac{t+2t}{3}=\\frac{3t}{3}=t\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "spel": true,
+    "ledtrad": "<p>Förenkla varje uttryck för sig. Vilka blir exakt \\(t\\)?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Förenkla och tolka uttryck",
+      "uppgift": 13
+    }
+  },
+  {
+    "id": "1.1718",
+    "kap": 1,
+    "omr": "forenkla_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "6/0/0",
+    "t": "<p>Förenkla uttrycken så långt det går.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(25x+4x\\)</div><div>b) \\(25x+3y+4+6x\\)</div><div>c) \\(10x+3x^2+5x^2\\)</div><div>d) \\(6\\cdot x\\cdot x\\)</div><div>e) \\(2\\cdot a\\cdot b+5\\cdot a+3\\cdot a\\cdot b\\)</div><div>f) \\(-3x-4+7x-2-5x+9\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda är \\(x\\)-termer: addera \\(25+4\\)</p><div class=\"facit-matte\">\\[25x+4x=29x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(29x\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ \\(x\\)-termerna bredvid varandra</p><div class=\"facit-matte\">\\[25x+6x+3y+4\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop \\(25x+6x=31x\\); \\(3y\\) och 4 är andra sorters termer</p><div class=\"facit-matte\">\\[31x+3y+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(31x+3y+4\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(3x^2\\) och \\(5x^2\\) är samma sorts term, \\(10x\\) är en annan</p><div class=\"facit-matte\">\\[10x+(3x^2+5x^2)\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(x^2\\)-termerna: \\(3x^2+5x^2=8x^2\\)</p><div class=\"facit-matte\">\\[8x^2+10x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x^2+10x\\)</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\cdot x\\) skrivs \\(x^2\\)</p><div class=\"facit-matte\">\\[6\\cdot x\\cdot x=6x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x^2\\)</p></div><p><strong>e)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv utan gångertecken</p><div class=\"facit-matte\">\\[2ab+5a+3ab\\]</div></li><li><p class=\"facit-rubrik\">\\(2ab\\) och \\(3ab\\) är samma sorts term, \\(5a\\) är en annan</p><div class=\"facit-matte\">\\[2ab+3ab+5a=5ab+5a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5ab+5a\\)</p></div><p><strong>f)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla \\(x\\)-termerna med sina tecken</p><div class=\"facit-matte\">\\[-3x+7x-5x=-x\\]</div></li><li><p class=\"facit-rubrik\">Samla talen med sina tecken</p><div class=\"facit-matte\">\\[-4-2+9=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop resultaten</p><div class=\"facit-matte\">\\[-x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x+3\\)</p></div></div>",
+    "familj": "Förenkla uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "29x",
+      "31x+3y+4",
+      "8x^2+10x",
+      "6x^2",
+      "5ab+5a",
+      "-x+3"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09,
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "förenklat_polynom",
+      "förenklat_polynom",
+      "förenklat_polynom",
+      "förenklat_polynom",
+      "förenklat_polynom",
+      "förenklat_polynom"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Förenkla uttrycken så långt det går.</p><p>\\(25x+4x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda är \\(x\\)-termer: addera \\(25+4\\)</p><div class=\"facit-matte\">\\[25x+4x=29x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(29x\\)</p></div>",
+        "ledtrad": "<p>Hur många \\(x\\) blir det sammanlagt?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Förenkla uttrycken så långt det går.</p><p>\\(25x+3y+4+6x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ \\(x\\)-termerna bredvid varandra</p><div class=\"facit-matte\">\\[25x+6x+3y+4\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop \\(25x+6x=31x\\); \\(3y\\) och 4 är andra sorters termer</p><div class=\"facit-matte\">\\[31x+3y+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(31x+3y+4\\)</p></div>",
+        "ledtrad": "<p>Vilka två termer är av samma sort?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1
+      },
+      {
+        "etikett": "c",
+        "t": "<p>Förenkla uttrycken så långt det går.</p><p>\\(10x+3x^2+5x^2\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(3x^2\\) och \\(5x^2\\) är samma sorts term, \\(10x\\) är en annan</p><div class=\"facit-matte\">\\[10x+(3x^2+5x^2)\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(x^2\\)-termerna: \\(3x^2+5x^2=8x^2\\)</p><div class=\"facit-matte\">\\[8x^2+10x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x^2+10x\\)</p></div>",
+        "ledtrad": "<p>\\(x^2\\) och \\(x\\) är olika sorters termer.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "d",
+        "t": "<p>Förenkla uttrycken så långt det går.</p><p>\\(6\\cdot x\\cdot x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\cdot x\\) skrivs \\(x^2\\)</p><div class=\"facit-matte\">\\[6\\cdot x\\cdot x=6x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x^2\\)</p></div>",
+        "ledtrad": "<p>Hur skriver man \\(x\\) gånger \\(x\\) kortare?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "e",
+        "t": "<p>Förenkla uttrycken så långt det går.</p><p>\\(2\\cdot a\\cdot b+5\\cdot a+3\\cdot a\\cdot b\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv utan gångertecken</p><div class=\"facit-matte\">\\[2ab+5a+3ab\\]</div></li><li><p class=\"facit-rubrik\">\\(2ab\\) och \\(3ab\\) är samma sorts term, \\(5a\\) är en annan</p><div class=\"facit-matte\">\\[2ab+3ab+5a=5ab+5a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5ab+5a\\)</p></div>",
+        "ledtrad": "<p>Vilka termer innehåller både \\(a\\) och \\(b\\)?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "f",
+        "t": "<p>Förenkla uttrycken så långt det går.</p><p>\\(-3x-4+7x-2-5x+9\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla \\(x\\)-termerna med sina tecken</p><div class=\"facit-matte\">\\[-3x+7x-5x=-x\\]</div></li><li><p class=\"facit-rubrik\">Samla talen med sina tecken</p><div class=\"facit-matte\">\\[-4-2+9=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop resultaten</p><div class=\"facit-matte\">\\[-x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x+3\\)</p></div>",
+        "ledtrad": "<p>Tecknet framför en term hör till termen. Börja med \\(x\\)-termerna.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Lägg bara ihop termer av samma sort: \\(x\\)-termer för sig, \\(x^2\\)-termer för sig och tal för sig.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Förenkla och tolka uttryck",
+      "uppgift": 14
+    }
+  },
+  {
+    "id": "1.1719",
+    "kap": 1,
+    "omr": "forenkla_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "3/0/0",
+    "t": "<p>Ett VVS-företag tar ut följande vid ett servicebesök:</p><p><strong>400 kr</strong> i utryckningsavgift per besök<br><strong>600 kr</strong> per arbetad timme</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Skriv ett uttryck för kostnaden i kronor för ett besök som tar \\(t\\) timmar.</div><div>b) Visa att ett besök på 4 timmar kostar 2 800 kr.</div><div>c) Elin och Karim har båda haft VVS-företaget hemma i totalt 5 timmar under en månad, men deras fakturor var olika stora. Förklara varför.</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetet kostar 600 kr per timme, alltså \\(600t\\) kr för \\(t\\) timmar</p><div class=\"facit-matte\">\\[600\\cdot t=600t\\]</div></li><li><p class=\"facit-rubrik\">Lägg till utryckningsavgiften 400 kr</p><div class=\"facit-matte\">\\[400+600t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(400+600t\\) (kr)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=4\\) i \\(400+600t\\)</p><div class=\"facit-matte\">\\[400+600\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">\\(600\\cdot 4=2400\\), lägg till 400</p><div class=\"facit-matte\">\\[400+2400=2800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 800 kr</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetstiden kostar lika mycket för båda</p><div class=\"facit-matte\">\\[5\\cdot 600=3000\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Utryckningsavgiften 400 kr betalas en gång per besök</p><p>Ett besök på 5 timmar kostar \\(400+3000=3400\\) kr. Två besök på sammanlagt 5 timmar kostar \\(2\\cdot 400+3000=3800\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den som haft fler besök har betalat utryckningsavgiften fler gånger.</p></div></div>",
+    "familj": "Uttryck i resonemang och problem",
+    "geogebra": false,
+    "miniräknare": true,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "modellering",
+      "resonemang"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "600t+400",
+      2800,
+      "Den ena har haft fler besök och har därför betalat utryckningsavgiften fler gånger."
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      null
+    ],
+    "svarFormat": [
+      "förenklat_polynom",
+      "numeriskt",
+      null
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Ett VVS-företag tar ut följande vid ett servicebesök:</p><p><strong>400 kr</strong> i utryckningsavgift per besök<br><strong>600 kr</strong> per arbetad timme</p><p>Skriv ett uttryck för kostnaden i kronor för ett besök som tar \\(t\\) timmar.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetet kostar 600 kr per timme, alltså \\(600t\\) kr för \\(t\\) timmar</p><div class=\"facit-matte\">\\[600\\cdot t=600t\\]</div></li><li><p class=\"facit-rubrik\">Lägg till utryckningsavgiften 400 kr</p><div class=\"facit-matte\">\\[400+600t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(400+600t\\) (kr)</p></div>",
+        "ledtrad": "<p>Vad kostar \\(t\\) timmars arbete? Vad tillkommer för varje besök?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "svarEnhet": "kr"
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Ett VVS-företag tar ut följande vid ett servicebesök:</p><p><strong>400 kr</strong> i utryckningsavgift per besök<br><strong>600 kr</strong> per arbetad timme</p><p>Vad kostar ett besök som tar 4 timmar?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=4\\) i \\(400+600t\\)</p><div class=\"facit-matte\">\\[400+600\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">\\(600\\cdot 4=2400\\), lägg till 400</p><div class=\"facit-matte\">\\[400+2400=2800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 800 kr</p></div>",
+        "ledtrad": "<p>Sätt in \\(t=4\\) i uttrycket från a).</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "svarEnhet": "kr"
+      },
+      {
+        "etikett": "c",
+        "t": "<p>Ett VVS-företag tar ut följande vid ett servicebesök:</p><p><strong>400 kr</strong> i utryckningsavgift per besök<br><strong>600 kr</strong> per arbetad timme</p><p>Elin och Karim har båda haft VVS-företaget hemma i totalt 5 timmar under en månad, men deras fakturor var olika stora. Vilken förklaring stämmer?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetstiden kostar lika mycket för båda</p><div class=\"facit-matte\">\\[5\\cdot 600=3000\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Utryckningsavgiften 400 kr betalas en gång per besök</p><p>Ett besök på 5 timmar kostar \\(400+3000=3400\\) kr. Två besök på sammanlagt 5 timmar kostar \\(2\\cdot 400+3000=3800\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den som haft fler besök har betalat utryckningsavgiften fler gånger.</p></div>",
+        "ledtrad": "<p>Vilken del av kostnaden beror inte på antalet timmar?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "svarstyp": "alternativ",
+        "rättSvar": "Den ena har haft fler besök och har därför betalat utryckningsavgiften fler gånger.",
+        "alternativ": [
+          {
+            "txt": "Den ena har haft fler besök och har därför betalat utryckningsavgiften fler gånger.",
+            "ratt": true,
+            "kommentar": "Utryckningsavgiften betalas för varje besök, oavsett hur länge besöket varar."
+          },
+          {
+            "txt": "De har olika timpris.",
+            "ratt": false,
+            "kommentar": "Timpriset är 600 kr för alla kunder."
+          },
+          {
+            "txt": "Den som hade de längsta besöken betalar mer per timme.",
+            "ratt": false,
+            "kommentar": "Båda har 5 timmars arbete, och varje timme kostar 600 kr."
+          },
+          {
+            "txt": "Fakturan beror bara på antalet arbetade timmar.",
+            "ratt": false,
+            "kommentar": "Då skulle fakturorna vara lika stora. Det är utryckningsavgiften som skiljer."
+          }
+        ]
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Utryckningsavgiften betalas en gång per besök. Timkostnaden beror på hur länge besöket varar.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Förenkla och tolka uttryck",
+      "uppgift": 15
+    }
+  },
+  {
+    "id": "1.1720",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(4x=9\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) är multiplicerat med 4, så dela båda leden med 4</p><div class=\"facit-matte\">\\[\\frac{4x}{4}=\\frac{9}{4}\\]</div></li><li><p class=\"facit-rubrik\">Bråket går inte att förkorta</p><div class=\"facit-matte\">\\[x=\\frac{9}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\frac{9}{4}\\) \\((=2{,}25)\\)</p></div>",
+    "familj": "Lösa enkla ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.25,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Vilket räknesätt tar bort fyran framför \\(x\\)?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kgInstruktion": "Svara exakt.",
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 1
+    }
+  },
+  {
+    "id": "1.1721",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(7x+53=60\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 53 från båda leden</p><div class=\"facit-matte\">\\[7x=60-53=7\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 7</p><div class=\"facit-matte\">\\[x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\)</p></div>",
+    "familj": "Lösa enkla ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Ta först bort talet 53 som läggs till \\(7x\\).</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 2
+    }
+  },
+  {
+    "id": "1.1722",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket tal ska stå i rutan för att likheten ska gälla?</p><p>\\(55-18=\\square-13\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut vänster led</p><div class=\"facit-matte\">\\[55-18=37\\]</div></li><li><p class=\"facit-rubrik\">Rutan minus 13 ska bli 37, så rutan är 13 mer än 37</p><div class=\"facit-matte\">\\[\\square=37+13=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(50\\)</p></div>",
+    "familj": "Förstå ekvationer och lösningar",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 50,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Räkna först ut vänster led. Vilket tal minus 13 ger samma resultat?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 3
+    }
+  },
+  {
+    "id": "1.1723",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(40-6\\cdot x=16\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">40 minus \\(6x\\) ska bli 16, alltså är \\(6x\\) skillnaden mellan 40 och 16</p><div class=\"facit-matte\">\\[6x=40-16=24\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 6</p><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+    "familj": "Lösa enkla ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Hur mycket ska dras bort från 40 för att det ska bli 16? Det är lika med \\(6x\\).</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 4
+    }
+  },
+  {
+    "id": "1.1724",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket tal ska stå i rutan för att likheten ska gälla?</p><p>\\(5{,}12+\\square+3{,}38=11{,}70\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop de kända talen \\(5{,}12+3{,}38\\)</p><div class=\"facit-matte\">\\[5{,}12+3{,}38=8{,}50\\]</div></li><li><p class=\"facit-rubrik\">Rutan är det som fattas från \\(8{,}50\\) upp till \\(11{,}70\\)</p><div class=\"facit-matte\">\\[\\square=11{,}70-8{,}50=3{,}20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}20\\)</p></div>",
+    "familj": "Förstå ekvationer och lösningar",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3.2,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Räkna ihop talen du känner till. Hur mycket fattas sedan upp till högerledet?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 5
+    }
+  },
+  {
+    "id": "1.1725",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(5x+14=4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 14 från båda leden</p><div class=\"facit-matte\">\\[5x=4-14=-10\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 5</p><div class=\"facit-matte\">\\[x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div>",
+    "familj": "Lösa enkla ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": -2,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Ta bort 14 från båda leden. Svaret får gärna vara negativt.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 6
+    }
+  },
+  {
+    "id": "1.1726",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket tal ska stå i rutan för att likheten ska gälla?</p><p>\\(0{,}25+\\square+0{,}36=4{,}00\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop de kända talen \\(0{,}25+0{,}36\\)</p><div class=\"facit-matte\">\\[0{,}25+0{,}36=0{,}61\\]</div></li><li><p class=\"facit-rubrik\">Rutan är det som fattas från \\(0{,}61\\) upp till \\(4{,}00\\)</p><div class=\"facit-matte\">\\[\\square=4{,}00-0{,}61=3{,}39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}39\\)</p></div>",
+    "familj": "Förstå ekvationer och lösningar",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3.39,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Räkna ihop talen du känner till. Hur mycket fattas sedan upp till högerledet?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 7
+    }
+  },
+  {
+    "id": "1.1727",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationerna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(6-x=9\\)</div><div>b) \\(4-3x=7\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 6 från båda leden</p><div class=\"facit-matte\">\\[-x=9-6=3\\]</div></li><li><p class=\"facit-rubrik\">\\(-x=3\\) betyder att \\(x\\) är det motsatta talet</p><div class=\"facit-matte\">\\[x=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 4 från båda leden</p><div class=\"facit-matte\">\\[-3x=7-4=3\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med \\(-3\\)</p><div class=\"facit-matte\">\\[x=\\frac{3}{-3}=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\)</p></div></div>",
+    "familj": "Lösa enkla ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      -3,
+      -1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Lös ekvationerna.</p><p>\\(6-x=9\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 6 från båda leden</p><div class=\"facit-matte\">\\[-x=9-6=3\\]</div></li><li><p class=\"facit-rubrik\">\\(-x=3\\) betyder att \\(x\\) är det motsatta talet</p><div class=\"facit-matte\">\\[x=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\)</p></div>",
+        "ledtrad": "<p>Ta bort 6 från båda leden. Vad är \\(x\\) om \\(-x=3\\)?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Lös ekvationerna.</p><p>\\(4-3x=7\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 4 från båda leden</p><div class=\"facit-matte\">\\[-3x=7-4=3\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med \\(-3\\)</p><div class=\"facit-matte\">\\[x=\\frac{3}{-3}=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\)</p></div>",
+        "ledtrad": "<p>Ta bort 4 från båda leden och dela sedan med talet framför \\(x\\), med tecken.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Se till att \\(x\\)-termen blir ensam och kom ihåg tecknet framför den.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 8
+    }
+  },
+  {
+    "id": "1.1728",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Skriv ett tal i rutan så att likheten stämmer.</p><p>\\(3{,}495-\\square=3{,}375\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rutan är skillnaden mellan de två talen</p><div class=\"facit-matte\">\\[\\square=3{,}495-3{,}375\\]</div></li><li><p class=\"facit-rubrik\">Bara hundradelarna skiljer: 9 hundradelar mot 7 hundradelar ger 0,12</p><div class=\"facit-matte\">\\[\\square=0{,}120=0{,}12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}12\\)</p></div>",
+    "familj": "Förstå ekvationer och lösningar",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.12,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Vad ska dras bort från 3,495 för att det ska bli 3,375? Jämför siffra för siffra.</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 9
+    }
+  },
+  {
+    "id": "1.1729",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(18{,}4=3x-5{,}6\\). Redovisa din lösning.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 5,6 till båda leden</p><div class=\"facit-matte\">\\[18{,}4+5{,}6=3x\\]</div><div class=\"facit-matte\">\\[24=3x\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 3</p><div class=\"facit-matte\">\\[x=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
+    "familj": "Lösa enkla ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 8,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Vilket tal dras bort från \\(3x\\)? Lägg till det i båda leden.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 10
+    }
+  },
+  {
+    "id": "1.1730",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket tal ska stå i rutan för att likheten ska stämma?</p><p>\\(12\\cdot 0{,}5=\\dfrac{30}{\\square}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut vänster led</p><div class=\"facit-matte\">\\[12\\cdot 0{,}5=6\\]</div></li><li><p class=\"facit-rubrik\">30 delat med rutan ska bli 6</p><div class=\"facit-matte\">\\[\\frac{30}{\\square}=6\\ \\Rightarrow\\ \\square=\\frac{30}{6}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\)</p></div>",
+    "familj": "Förstå ekvationer och lösningar",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut vänster led. Vilket tal ska 30 delas med för att det ska bli lika mycket?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 11
+    }
+  },
+  {
+    "id": "1.1731",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket eller vilka påståenden är korrekta om \\(x+y=14\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(y=14-x\\): subtrahera \\(x\\) från båda leden</p><div class=\"facit-matte\">\\[x+y=14\\ \\Rightarrow\\ y=14-x\\]</div><p>Påståendet stämmer.</p></li><li><p class=\"facit-rubrik\">Pröva med ett exempel för de två andra påståendena</p><p>\\(x=10\\) och \\(y=4\\) ger också summan 14. Då är \\(x\\) och \\(y\\) inte lika, och \\(x\\) är inte mindre än \\(y\\). Båda påståendena är alltså fel.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(y=4\\)</p><div class=\"facit-matte\">\\[x=14-4=10\\]</div><p>Påståendet stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=14-x\\) och ”Om \\(y=4\\) så är \\(x=10\\)”</p></div>",
+    "familj": "Förstå ekvationer och lösningar",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=14-x\\)",
+        "ratt": true,
+        "kommentar": "Subtrahera \\(x\\) från båda leden i \\(x+y=14\\)."
+      },
+      {
+        "txt": "\\(x\\) och \\(y\\) är alltid lika",
+        "ratt": false,
+        "kommentar": "Nej, till exempel är \\(10+4=14\\)."
+      },
+      {
+        "txt": "\\(x\\) är alltid mindre än \\(y\\)",
+        "ratt": false,
+        "kommentar": "Nej, i exemplet \\(x=10\\), \\(y=4\\) är \\(x\\) större."
+      },
+      {
+        "txt": "Om \\(y=4\\) så är \\(x=10\\)",
+        "ratt": true,
+        "kommentar": "\\(x=14-4=10\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "spel": true,
+    "ledtrad": "<p>Pröva påståendena med några talpar som har summan 14.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 12
+    }
+  },
+  {
+    "id": "1.1732",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(94=8x+90\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 90 från båda leden</p><div class=\"facit-matte\">\\[4=8x\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 8</p><div class=\"facit-matte\">\\[x=\\frac{4}{8}=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}5\\)</p></div>",
+    "familj": "Lösa enkla ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.5,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Ta bort 90 från båda leden. Svaret behöver inte vara ett heltal.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 13
+    }
+  },
+  {
+    "id": "1.1733",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket tal ska stå i rutan för att likheten ska gälla?</p><p>\\(7{,}06+\\square+4{,}44=14{,}80\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop de kända talen \\(7{,}06+4{,}44\\)</p><div class=\"facit-matte\">\\[7{,}06+4{,}44=11{,}50\\]</div></li><li><p class=\"facit-rubrik\">Rutan är det som fattas från \\(11{,}50\\) upp till \\(14{,}80\\)</p><div class=\"facit-matte\">\\[\\square=14{,}80-11{,}50=3{,}30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}30\\)</p></div>",
+    "familj": "Förstå ekvationer och lösningar",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3.3,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Räkna ihop talen du känner till. Hur mycket fattas sedan upp till högerledet?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 14
+    }
+  },
+  {
+    "id": "1.1734",
+    "kap": 1,
+    "omr": "ekv_flera_variabeltermer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationerna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(2+x=8-x\\)</div><div>b) \\(2x+9=5x-3\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera \\(x\\) till båda leden</p><div class=\"facit-matte\">\\[2+2x=8\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 2</p><div class=\"facit-matte\">\\[2x=6\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(2x\\) från båda leden</p><div class=\"facit-matte\">\\[9=3x-3\\]</div></li><li><p class=\"facit-rubrik\">Addera 3</p><div class=\"facit-matte\">\\[12=3x\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div></div>",
+    "familj": "Variabeltermer i båda leden",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      3,
+      4
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Lös ekvationerna.</p><p>\\(2+x=8-x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera \\(x\\) till båda leden</p><div class=\"facit-matte\">\\[2+2x=8\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 2</p><div class=\"facit-matte\">\\[2x=6\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+        "ledtrad": "<p>Lägg till \\(x\\) i båda leden så att \\(x\\) bara finns till vänster.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Lös ekvationerna.</p><p>\\(2x+9=5x-3\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(2x\\) från båda leden</p><div class=\"facit-matte\">\\[9=3x-3\\]</div></li><li><p class=\"facit-rubrik\">Addera 3</p><div class=\"facit-matte\">\\[12=3x\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+        "ledtrad": "<p>Ta bort \\(2x\\) från båda leden, så att \\(x\\)-termen hamnar där den är positiv.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Samla \\(x\\)-termerna i det ena ledet och talen i det andra.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 15
+    }
+  },
+  {
+    "id": "1.1735",
+    "kap": 1,
+    "omr": "ekv_flera_variabeltermer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(9x+4=13-3x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera \\(3x\\) till båda leden</p><div class=\"facit-matte\">\\[12x+4=13\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 4</p><div class=\"facit-matte\">\\[12x=9\\]</div></li><li><p class=\"facit-rubrik\">Dela med 12 och förkorta</p><div class=\"facit-matte\">\\[x=\\frac{9}{12}=\\frac{3}{4}=0{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\frac{3}{4}=0{,}75\\)</p></div>",
+    "familj": "Variabeltermer i båda leden",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.75,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Samla \\(x\\)-termerna i vänster led genom att lägga till \\(3x\\).</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 16
+    }
+  },
+  {
+    "id": "1.1736",
+    "kap": 1,
+    "omr": "ekv_flera_variabeltermer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(6x-7=2x+9\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(2x\\) från båda leden</p><div class=\"facit-matte\">\\[4x-7=9\\]</div></li><li><p class=\"facit-rubrik\">Addera 7</p><div class=\"facit-matte\">\\[4x=16\\]</div></li><li><p class=\"facit-rubrik\">Dela med 4</p><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+    "familj": "Variabeltermer i båda leden",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Flytta \\(x\\)-termerna till vänster genom att dra bort \\(2x\\).</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 17
+    }
+  },
+  {
+    "id": "1.1737",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket tal ska stå i rutan för att likheten ska gälla?</p><p>\\(6{,}40+\\square+2{,}75=13{,}00\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop de kända talen \\(6{,}40+2{,}75\\)</p><div class=\"facit-matte\">\\[6{,}40+2{,}75=9{,}15\\]</div></li><li><p class=\"facit-rubrik\">Rutan är det som fattas från \\(9{,}15\\) upp till \\(13{,}00\\)</p><div class=\"facit-matte\">\\[\\square=13{,}00-9{,}15=3{,}85\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}85\\)</p></div>",
+    "familj": "Förstå ekvationer och lösningar",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3.85,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Räkna ihop talen du känner till. Hur mycket fattas sedan upp till högerledet?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 18
+    }
+  },
+  {
+    "id": "1.1738",
+    "kap": 1,
+    "omr": "ekv_flera_variabeltermer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(20-4x=2x+2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera \\(4x\\) till båda leden</p><div class=\"facit-matte\">\\[20=6x+2\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 2</p><div class=\"facit-matte\">\\[18=6x\\]</div></li><li><p class=\"facit-rubrik\">Dela med 6</p><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "familj": "Variabeltermer i båda leden",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Lägg till \\(4x\\) i båda leden, så att alla \\(x\\) hamnar till höger.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 19
+    }
+  },
+  {
+    "id": "1.1739",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(0{,}5x+3=8\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 3 från båda leden</p><div class=\"facit-matte\">\\[0{,}5x=5\\]</div></li><li><p class=\"facit-rubrik\">\\(0{,}5x\\) är hälften av \\(x\\), så dubbla båda leden</p><div class=\"facit-matte\">\\[x=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\)</p></div>",
+    "familj": "Lösa enkla ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 10,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Ta bort 3 först. Om hälften av \\(x\\) är 5, vad är då \\(x\\)?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa ekvationer",
+      "uppgift": 20
+    }
+  },
+  {
+    "id": "1.1740",
+    "kap": 1,
+    "omr": "forenkla_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla uttrycket \\(x+5+3(2x+1)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 i parentesen: \\(3\\cdot 2x\\) och \\(3\\cdot 1\\)</p><div class=\"facit-matte\">\\[x+5+6x+3\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(x\\)-termerna \\(x+6x\\) och talen \\(5+3\\)</p><div class=\"facit-matte\">\\[7x+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7x+8\\)</p></div>",
+    "familj": "Uttryck med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "7x+8",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera in trean i parentesen först. Lägg sedan ihop termer av samma sort.</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Uttryck med parenteser",
+      "uppgift": 1
+    }
+  },
+  {
+    "id": "1.1741",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla uttrycket \\(5x^2+2x(x+3)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(2x\\): \\(2x\\cdot x=2x^2\\) och \\(2x\\cdot 3=6x\\)</p><div class=\"facit-matte\">\\[5x^2+2x^2+6x\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop \\(x^2\\)-termerna \\(5x^2+2x^2\\)</p><div class=\"facit-matte\">\\[7x^2+6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7x^2+6x\\)</p></div>",
+    "familj": "Multiplicera in i en parentes",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "7x^2+6x",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>\\(x\\cdot x=x^2\\). Vilka termer är sedan av samma sort?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Uttryck med parenteser",
+      "uppgift": 2
+    }
+  },
+  {
+    "id": "1.1742",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla uttrycket \\(3x(x+4)-x\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(3x\\): \\(3x\\cdot x=3x^2\\) och \\(3x\\cdot 4=12x\\)</p><div class=\"facit-matte\">\\[3x^2+12x-x\\]</div></li><li><p class=\"facit-rubrik\">\\(12x-x=11x\\)</p><div class=\"facit-matte\">\\[3x^2+11x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x^2+11x\\)</p></div>",
+    "familj": "Multiplicera in i en parentes",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "3x^2+11x",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera \\(3x\\) med båda termerna i parentesen. Glöm inte \\(-x\\) på slutet.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Uttryck med parenteser",
+      "uppgift": 3
+    }
+  },
+  {
+    "id": "1.1743",
+    "kap": 1,
+    "omr": "forenkla_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "4/0/0",
+    "t": "<p>Förenkla uttrycken.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(7+(3x-2)\\)</div><div>b) \\(7-(3x-2+y)\\)</div><div>c) \\(7-2(3x+5)\\)</div><div>d) \\(7-3xy^2(x^2-2y)\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Plustecken framför parentesen: tecknen inuti ändras inte</p><div class=\"facit-matte\">\\[7+3x-2\\]</div></li><li><p class=\"facit-rubrik\">\\(7-2=5\\)</p><div class=\"facit-matte\">\\[3x+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x+5\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecken framför parentesen: varje term inuti byter tecken</p><div class=\"facit-matte\">\\[7-3x+2-y\\]</div></li><li><p class=\"facit-rubrik\">\\(7+2=9\\)</p><div class=\"facit-matte\">\\[9-3x-y\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9-3x-y\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(-2\\): \\(-2\\cdot 3x=-6x\\) och \\(-2\\cdot 5=-10\\)</p><div class=\"facit-matte\">\\[7-6x-10\\]</div></li><li><p class=\"facit-rubrik\">\\(7-10=-3\\)</p><div class=\"facit-matte\">\\[-6x-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6x-3\\)</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(-3xy^2\\) med \\(x^2\\)</p><div class=\"facit-matte\">\\[-3xy^2\\cdot x^2=-3x^3y^2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera \\(-3xy^2\\) med \\(-2y\\): minus gånger minus blir plus</p><div class=\"facit-matte\">\\[-3xy^2\\cdot(-2y)=6xy^3\\]</div></li><li><p class=\"facit-rubrik\">Skriv ihop med 7</p><div class=\"facit-matte\">\\[7-3x^3y^2+6xy^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7-3x^3y^2+6xy^3\\)</p></div></div>",
+    "familj": "Uttryck med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "3x+5",
+      "9-3x-y",
+      "-6x-3",
+      "7-3x^3y^2+6xy^3"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "förenklat_polynom",
+      "förenklat_polynom",
+      "förenklat_polynom",
+      "förenklat_polynom"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Förenkla uttrycken.</p><p>\\(7+(3x-2)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Plustecken framför parentesen: tecknen inuti ändras inte</p><div class=\"facit-matte\">\\[7+3x-2\\]</div></li><li><p class=\"facit-rubrik\">\\(7-2=5\\)</p><div class=\"facit-matte\">\\[3x+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x+5\\)</p></div>",
+        "ledtrad": "<p>Vad händer med tecknen inuti när det står plus framför?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Förenkla uttrycken.</p><p>\\(7-(3x-2+y)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecken framför parentesen: varje term inuti byter tecken</p><div class=\"facit-matte\">\\[7-3x+2-y\\]</div></li><li><p class=\"facit-rubrik\">\\(7+2=9\\)</p><div class=\"facit-matte\">\\[9-3x-y\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9-3x-y\\)</p></div>",
+        "ledtrad": "<p>Alla tre termerna \\(3x\\), \\(-2\\) och \\(y\\) byter tecken.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "c",
+        "t": "<p>Förenkla uttrycken.</p><p>\\(7-2(3x+5)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(-2\\): \\(-2\\cdot 3x=-6x\\) och \\(-2\\cdot 5=-10\\)</p><div class=\"facit-matte\">\\[7-6x-10\\]</div></li><li><p class=\"facit-rubrik\">\\(7-10=-3\\)</p><div class=\"facit-matte\">\\[-6x-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6x-3\\)</p></div>",
+        "ledtrad": "<p>Multiplicera in \\(-2\\), alltså talet med minustecknet framför.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "d",
+        "t": "<p>Förenkla uttrycken.</p><p>\\(7-3xy^2(x^2-2y)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(-3xy^2\\) med \\(x^2\\)</p><div class=\"facit-matte\">\\[-3xy^2\\cdot x^2=-3x^3y^2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera \\(-3xy^2\\) med \\(-2y\\): minus gånger minus blir plus</p><div class=\"facit-matte\">\\[-3xy^2\\cdot(-2y)=6xy^3\\]</div></li><li><p class=\"facit-rubrik\">Skriv ihop med 7</p><div class=\"facit-matte\">\\[7-3x^3y^2+6xy^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7-3x^3y^2+6xy^3\\)</p></div>",
+        "ledtrad": "<p>Multiplicera \\(-3xy^2\\) med varje term. Räkna ihop exponenterna för \\(x\\) för sig och för \\(y\\) för sig.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Titta på tecknet framför parentesen. Ett minustecken byter tecken på varje term inuti.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Uttryck med parenteser",
+      "uppgift": 4
+    }
+  },
+  {
+    "id": "1.1744",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla uttrycket \\(6x^2-4x(x+3)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(-4x\\); minustecknet följer med till båda termerna</p><div class=\"facit-matte\">\\[6x^2-4x^2-12x\\]</div></li><li><p class=\"facit-rubrik\">\\(6x^2-4x^2=2x^2\\)</p><div class=\"facit-matte\">\\[2x^2-12x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2-12x\\)</p></div>",
+    "familj": "Multiplicera in i en parentes",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "2x^2-12x",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera in \\(-4x\\) i parentesen. Båda nya termerna blir negativa.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Uttryck med parenteser",
+      "uppgift": 5
+    }
+  },
+  {
+    "id": "1.1745",
+    "kap": 1,
+    "omr": "forenkla_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla uttrycket \\(4(x+2)-3(x-5)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 4 och \\(-3\\); \\(-3\\cdot(-5)=+15\\)</p><div class=\"facit-matte\">\\[4x+8-3x+15\\]</div></li><li><p class=\"facit-rubrik\">Samla: \\(4x-3x=x\\) och \\(8+15=23\\)</p><div class=\"facit-matte\">\\[x+23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+23\\)</p></div>",
+    "familj": "Uttryck med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "x+23",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera in \\(-3\\) i den andra parentesen. Vad blir \\(-3\\cdot(-5)\\)?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Uttryck med parenteser",
+      "uppgift": 6
+    }
+  },
+  {
+    "id": "1.1746",
+    "kap": 1,
+    "omr": "forenkla_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla uttrycket \\(2(3x-1)-(x-4)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och ta bort minusparentesen, där tecknen byts</p><div class=\"facit-matte\">\\[6x-2-x+4\\]</div></li><li><p class=\"facit-rubrik\">Samla: \\(6x-x=5x\\) och \\(-2+4=2\\)</p><div class=\"facit-matte\">\\[5x+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x+2\\)</p></div>",
+    "familj": "Uttryck med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "5x+2",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Minustecknet framför den andra parentesen byter tecken på både \\(x\\) och \\(-4\\).</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Uttryck med parenteser",
+      "uppgift": 7
+    }
+  },
+  {
+    "id": "1.1747",
+    "kap": 1,
+    "omr": "forenkla_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett rör är \\(x\\) meter långt. Ett annat rör är 2 meter längre. Skriv ett uttryck för hur långa 3 rör av den första sorten och 2 rör av den andra sorten är tillsammans, och förenkla uttrycket.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det andra röret är \\((x+2)\\) m. Tre rör av första sorten och två av andra sorten</p><div class=\"facit-matte\">\\[3x+2(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 2 och lägg ihop \\(3x+2x\\)</p><div class=\"facit-matte\">\\[3x+2x+4=5x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5x+4)\\) m</p></div>",
+    "familj": "Uttryck i resonemang och problem",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "5x+4",
+    "tolerans": 1e-09,
+    "svarEnhet": "m",
+    "spel": true,
+    "ledtrad": "<p>Hur långt är det andra röret, uttryckt med \\(x\\)? Ta tre av det första och två av det andra.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Uttryck med parenteser",
+      "uppgift": 8
+    }
+  },
+  {
+    "id": "1.1748",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla uttrycket \\(x(x+2)-x(x-3)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(x\\) och \\(-x\\); \\(-x\\cdot(-3)=+3x\\)</p><div class=\"facit-matte\">\\[x^2+2x-x^2+3x\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\) och \\(-x^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[2x+3x=5x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x\\)</p></div>",
+    "familj": "Multiplicera in i en parentes",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "5x",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera in \\(-x\\) i den andra parentesen. Vilka termer tar ut varandra?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Uttryck med parenteser",
+      "uppgift": 9
+    }
+  },
+  {
+    "id": "1.1749",
+    "kap": 1,
+    "omr": "forenkla_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En rektangulär plåt är \\(x\\) cm bred och \\((x+7)\\) cm lång. Skriv ett uttryck för plåtens omkrets och förenkla det.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen består av två bredder och två längder</p><div class=\"facit-matte\">\\[2x+2(x+7)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 2 och samla \\(2x+2x\\)</p><div class=\"facit-matte\">\\[2x+2x+14=4x+14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4x+14)\\) cm</p></div>",
+    "familj": "Uttryck i resonemang och problem",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "4x+14",
+    "tolerans": 1e-09,
+    "svarEnhet": "cm",
+    "spel": true,
+    "ledtrad": "<p>En rektangel har två lika långa bredder och två lika långa längder.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Uttryck med parenteser",
+      "uppgift": 10
+    }
+  },
+  {
+    "id": "1.1750",
+    "kap": 1,
+    "omr": "forenkla_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla uttrycket \\(5x-2(x-4)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(-2\\): \\(-2\\cdot x=-2x\\) och \\(-2\\cdot(-4)=+8\\)</p><div class=\"facit-matte\">\\[5x-2x+8\\]</div></li><li><p class=\"facit-rubrik\">\\(5x-2x=3x\\)</p><div class=\"facit-matte\">\\[3x+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x+8\\)</p></div>",
+    "familj": "Uttryck med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "3x+8",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera in \\(-2\\). Vad blir \\(-2\\) gånger \\(-4\\)?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Uttryck med parenteser",
+      "uppgift": 11
+    }
+  },
+  {
+    "id": "1.1751",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla uttrycket \\(3(x^2+2x)-2x(x+1)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och \\(-2x\\)</p><div class=\"facit-matte\">\\[3x^2+6x-2x^2-2x\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(3x^2-2x^2=x^2\\) och \\(6x-2x=4x\\)</p><div class=\"facit-matte\">\\[x^2+4x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+4x\\)</p></div>",
+    "familj": "Multiplicera in i en parentes",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "x^2+4x",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera in båda parenteserna. \\(-2x\\) multipliceras med både \\(x\\) och 1.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Uttryck med parenteser",
+      "uppgift": 12
+    }
+  },
+  {
+    "id": "1.1752",
+    "kap": 1,
+    "omr": "ekv_parenteser",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(3(2x-8)=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3: \\(3\\cdot 2x=6x\\) och \\(3\\cdot(-8)=-24\\)</p><div class=\"facit-matte\">\\[6x-24=0\\]</div></li><li><p class=\"facit-rubrik\">Addera 24 till båda leden</p><div class=\"facit-matte\">\\[6x=24\\]</div></li><li><p class=\"facit-rubrik\">Dela med 6</p><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+    "familj": "Ekvationer med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera in trean, eller tänk: vad måste parentesen vara för att produkten ska bli 0?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med parenteser",
+      "uppgift": 1
+    }
+  },
+  {
+    "id": "1.1753",
+    "kap": 1,
+    "omr": "ekv_parenteser",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(4(x+1)=60\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 4, så försvinner fyran framför parentesen</p><div class=\"facit-matte\">\\[x+1=15\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 1</p><div class=\"facit-matte\">\\[x=14\\]</div></li><li><p class=\"facit-rubrik\">Alternativ: multiplicera in 4 först</p><div class=\"facit-matte\">\\[4x+4=60\\ \\Rightarrow\\ 4x=56\\ \\Rightarrow\\ x=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=14\\)</p></div>",
+    "familj": "Ekvationer med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 14,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Du kan dela båda leden med 4 direkt, eller multiplicera in fyran först.</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med parenteser",
+      "uppgift": 2
+    }
+  },
+  {
+    "id": "1.1754",
+    "kap": 1,
+    "omr": "ekv_parenteser",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(5(x-3)=40\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 5</p><div class=\"facit-matte\">\\[x-3=8\\]</div></li><li><p class=\"facit-rubrik\">Addera 3</p><div class=\"facit-matte\">\\[x=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=11\\)</p></div>",
+    "familj": "Ekvationer med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 11,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Vad blir kvar om du delar båda leden med 5?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med parenteser",
+      "uppgift": 3
+    }
+  },
+  {
+    "id": "1.1755",
+    "kap": 1,
+    "omr": "ekv_parenteser",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(6(x-4)=54\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 6</p><div class=\"facit-matte\">\\[x-4=9\\]</div></li><li><p class=\"facit-rubrik\">Addera 4</p><div class=\"facit-matte\">\\[x=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=13\\)</p></div>",
+    "familj": "Ekvationer med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 13,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>54 är delbart med 6. Vad blir parentesen \\((x-4)\\) lika med?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med parenteser",
+      "uppgift": 4
+    }
+  },
+  {
+    "id": "1.1756",
+    "kap": 1,
+    "omr": "ekv_parenteser",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Utgå från uttrycket \\(3(x+2)-2(2x-3)\\).</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Beräkna uttryckets värde om \\(x=2\\).</div><div>b) Bestäm \\(x\\) så att uttryckets värde blir 15. Redovisa din lösning.</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i båda parenteserna</p><div class=\"facit-matte\">\\[3(2+2)-2(2\\cdot 2-3)\\]</div></li><li><p class=\"facit-rubrik\">Räkna parenteserna först</p><div class=\"facit-matte\">\\[3\\cdot 4-2\\cdot 1=12-2=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla uttrycket: multiplicera in 3 och \\(-2\\); \\(-2\\cdot(-3)=+6\\)</p><div class=\"facit-matte\">\\[3x+6-4x+6=-x+12\\]</div></li><li><p class=\"facit-rubrik\">Sätt uttrycket lika med 15</p><div class=\"facit-matte\">\\[-x+12=15\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 12; \\(-x=3\\) ger \\(x=-3\\)</p><div class=\"facit-matte\">\\[-x=3\\]</div><div class=\"facit-matte\">\\[x=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\)</p></div></div>",
+    "familj": "Minustecken framför parentes",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      10,
+      -3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Utgå från uttrycket \\(3(x+2)-2(2x-3)\\).</p><p>Beräkna uttryckets värde om \\(x=2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i båda parenteserna</p><div class=\"facit-matte\">\\[3(2+2)-2(2\\cdot 2-3)\\]</div></li><li><p class=\"facit-rubrik\">Räkna parenteserna först</p><div class=\"facit-matte\">\\[3\\cdot 4-2\\cdot 1=12-2=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\)</p></div>",
+        "ledtrad": "<p>Byt ut varje \\(x\\) mot 2 och räkna parenteserna först.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Utgå från uttrycket \\(3(x+2)-2(2x-3)\\).</p><p>Bestäm \\(x\\) så att uttryckets värde blir 15. Redovisa din lösning.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla uttrycket: multiplicera in 3 och \\(-2\\); \\(-2\\cdot(-3)=+6\\)</p><div class=\"facit-matte\">\\[3x+6-4x+6=-x+12\\]</div></li><li><p class=\"facit-rubrik\">Sätt uttrycket lika med 15</p><div class=\"facit-matte\">\\[-x+12=15\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 12; \\(-x=3\\) ger \\(x=-3\\)</p><div class=\"facit-matte\">\\[-x=3\\]</div><div class=\"facit-matte\">\\[x=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\)</p></div>",
+        "ledtrad": "<p>Förenkla uttrycket och sätt det lika med 15. Vad blir \\(-2\\cdot(-3)\\)?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Förenkla uttrycket först. Tänk på att \\(-2\\) ska multipliceras med båda termerna i den andra parentesen.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med parenteser",
+      "uppgift": 5
+    }
+  },
+  {
+    "id": "1.1757",
+    "kap": 1,
+    "omr": "ekv_parenteser",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(2(x+5)=x+14\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2</p><div class=\"facit-matte\">\\[2x+10=x+14\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(x\\) och 10 från båda leden</p><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+    "familj": "Ekvationer med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera in tvåan. Samla sedan \\(x\\)-termerna i vänster led.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med parenteser",
+      "uppgift": 6
+    }
+  },
+  {
+    "id": "1.1758",
+    "kap": 1,
+    "omr": "ekv_parenteser",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(3(x-2)=2(x+1)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in i båda leden</p><div class=\"facit-matte\">\\[3x-6=2x+2\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(2x\\) och addera 6</p><div class=\"facit-matte\">\\[x=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
+    "familj": "Ekvationer med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 8,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera in både trean och tvåan innan du flyttar termer.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med parenteser",
+      "uppgift": 7
+    }
+  },
+  {
+    "id": "1.1759",
+    "kap": 1,
+    "omr": "ekv_parenteser",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En rektangulär plåt är \\(x\\) cm bred och \\((x+12)\\) cm lång. Omkretsen är 96 cm. Ställ upp en ekvation med parentes och bestäm plåtens mått.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 170\" role=\"img\" aria-label=\"En rektangulär plåt med bredden x centimeter och längden x plus 12 centimeter.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"168\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"70\" y=\"24\" width=\"220\" height=\"100\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"300\" y=\"79\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"start\"><tspan font-style=\"italic\">x</tspan></text><text x=\"180\" y=\"150\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\"><tspan font-style=\"italic\">x</tspan> + 12</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen är två gånger summan av bredden och längden</p><div class=\"facit-matte\">\\[2(x+x+12)=96\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[2x+12=48\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 12 och dela med 2</p><div class=\"facit-matte\">\\[2x=36\\]</div><div class=\"facit-matte\">\\[x=18\\]</div></li><li><p class=\"facit-rubrik\">Längden är \\(x+12\\)</p><div class=\"facit-matte\">\\[18+12=30\\]</div><p>Kontroll: \\(2\\cdot(18+30)=96\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bredden är 18 cm och längden 30 cm.</p></div>",
+    "familj": "Ställa upp ekvationer med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      18,
+      30
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "Bredd (cm)",
+      "Längd (cm)"
+    ],
+    "spel": true,
+    "ledtrad": "<p>Omkretsen är bredd + längd + bredd + längd. Skriv det som 2 gånger en parentes.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med parenteser",
+      "uppgift": 8
+    }
+  },
+  {
+    "id": "1.1760",
+    "kap": 1,
+    "omr": "ekv_parenteser",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(5(2x-1)-3(x+4)=11\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 5 och \\(-3\\)</p><div class=\"facit-matte\">\\[10x-5-3x-12=11\\]</div></li><li><p class=\"facit-rubrik\">Samla: \\(10x-3x=7x\\) och \\(-5-12=-17\\)</p><div class=\"facit-matte\">\\[7x-17=11\\]</div></li><li><p class=\"facit-rubrik\">Addera 17 och dela med 7</p><div class=\"facit-matte\">\\[7x=28\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+    "familj": "Minustecken framför parentes",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera in \\(-3\\) i den andra parentesen. Både \\(x\\) och 4 får minustecken.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med parenteser",
+      "uppgift": 9
+    }
+  },
+  {
+    "id": "1.1761",
+    "kap": 1,
+    "omr": "ekv_parenteser",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(7(x-2)=5(x+4)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in i båda leden</p><div class=\"facit-matte\">\\[7x-14=5x+20\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(5x\\) och addera 14</p><div class=\"facit-matte\">\\[2x=34\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[x=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=17\\)</p></div>",
+    "familj": "Ekvationer med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 17,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera in sjuan och femman. Samla sedan \\(x\\)-termerna i vänster led.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med parenteser",
+      "uppgift": 10
+    }
+  },
+  {
+    "id": "1.1762",
+    "kap": 1,
+    "omr": "ekv_parenteser",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(2(x+3)+4=20\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2</p><div class=\"facit-matte\">\\[2x+6+4=20\\]</div></li><li><p class=\"facit-rubrik\">\\(6+4=10\\); subtrahera 10</p><div class=\"facit-matte\">\\[2x=10\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+    "familj": "Ekvationer med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera in tvåan och räkna ihop talen i vänster led.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med parenteser",
+      "uppgift": 11
+    }
+  },
+  {
+    "id": "1.1763",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen.</p><p>\\[\\frac{x}{5}+2=6\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 2 från båda leden</p><div class=\"facit-matte\">\\[\\frac{x}{5}=4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med 5</p><div class=\"facit-matte\">\\[x=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=20\\)</p></div>",
+    "familj": "Ekvationer med nämnare",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Ta bort 2 först. Om en femtedel av \\(x\\) är 4, hur stort är då \\(x\\)?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med bråk",
+      "uppgift": 1
+    }
+  },
+  {
+    "id": "1.1764",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationerna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(\\dfrac{x}{3}+4=\\dfrac{2x}{3}\\)</div><div>b) \\(-3x=-4x+2\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(\\frac{x}{3}\\) från båda leden</p><div class=\"facit-matte\">\\[4=\\frac{2x}{3}-\\frac{x}{3}\\]</div></li><li><p class=\"facit-rubrik\">Samma nämnare: \\(\\frac{2x}{3}-\\frac{x}{3}=\\frac{x}{3}\\)</p><div class=\"facit-matte\">\\[4=\\frac{x}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med 3</p><div class=\"facit-matte\">\\[x=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=12\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera \\(4x\\) till båda leden</p><div class=\"facit-matte\">\\[-3x+4x=2\\]</div><div class=\"facit-matte\">\\[x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div></div>",
+    "familj": "Ekvationer med nämnare",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      12,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Lös ekvationerna.</p><p>\\(\\dfrac{x}{3}+4=\\dfrac{2x}{3}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(\\frac{x}{3}\\) från båda leden</p><div class=\"facit-matte\">\\[4=\\frac{2x}{3}-\\frac{x}{3}\\]</div></li><li><p class=\"facit-rubrik\">Samma nämnare: \\(\\frac{2x}{3}-\\frac{x}{3}=\\frac{x}{3}\\)</p><div class=\"facit-matte\">\\[4=\\frac{x}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med 3</p><div class=\"facit-matte\">\\[x=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=12\\)</p></div>",
+        "ledtrad": "<p>Dra bort \\(\\frac{x}{3}\\) från båda leden. Hur mycket är \\(\\frac{2x}{3}-\\frac{x}{3}\\)?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Lös ekvationerna.</p><p>\\(-3x=-4x+2\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera \\(4x\\) till båda leden</p><div class=\"facit-matte\">\\[-3x+4x=2\\]</div><div class=\"facit-matte\">\\[x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
+        "ledtrad": "<p>Lägg till \\(4x\\) i båda leden så att \\(x\\)-termen bara finns till vänster.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Samla \\(x\\)-termerna i det ena ledet. Bråk med samma nämnare dras ifrån varandra i täljaren.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med bråk",
+      "uppgift": 2
+    }
+  },
+  {
+    "id": "1.1765",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Måns har fått ekvationen \\(\\dfrac{18}{x}=6\\) av sin lärare. Han tittar några sekunder på den och säger: ”Svaret är 3, det ser man ju.”</p><p>Läraren ber nu Måns att visa steg för steg med balansmetoden hur man räknar fram lösningen. Hur ska han göra då?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) står i nämnaren och kan därför inte vara 0</p><p>Då går det att multiplicera båda leden med \\(x\\).</p></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{18}{x}\\cdot x=6\\cdot x\\]</div><div class=\"facit-matte\">\\[18=6x\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 6</p><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera i den ursprungliga ekvationen</p><div class=\"facit-matte\">\\[\\frac{18}{3}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Multiplicera båda leden med \\(x\\) och dela sedan med 6. Då blir \\(x=3\\).</p></div>",
+    "familj": "Ekvationer med nämnare",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Hur får man bort \\(x\\) ur nämnaren? Gör samma sak med båda leden.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kgInstruktion": "Lös ekvationen med balansmetoden och skriv värdet på \\(x\\).",
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med bråk",
+      "uppgift": 3
+    }
+  },
+  {
+    "id": "1.1766",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen.</p><p>\\[\\frac{2x}{5}=8\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med 5</p><div class=\"facit-matte\">\\[2x=40\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[x=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=20\\)</p></div>",
+    "familj": "Ekvationer med nämnare",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera först bort nämnaren 5.</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med bråk",
+      "uppgift": 4
+    }
+  },
+  {
+    "id": "1.1767",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen.</p><p>\\[\\frac{x+3}{2}=7\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med 2; hela täljaren \\(x+3\\) blir kvar</p><div class=\"facit-matte\">\\[x+3=14\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 3</p><div class=\"facit-matte\">\\[x=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=11\\)</p></div>",
+    "familj": "Ekvationer med nämnare",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 11,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera båda leden med 2. Kom ihåg att hela \\(x+3\\) står i täljaren.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med bråk",
+      "uppgift": 5
+    }
+  },
+  {
+    "id": "1.1768",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen.</p><p>\\[3-\\frac{x}{2}=1\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 3 från båda leden</p><div class=\"facit-matte\">\\[-\\frac{x}{2}=-2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(-2\\)</p><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+    "familj": "Ekvationer med nämnare",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Ta bort 3 från båda leden. Tänk på minustecknet framför \\(\\frac{x}{2}\\).</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med bråk",
+      "uppgift": 6
+    }
+  },
+  {
+    "id": "1.1769",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En fjärdedel av ett rörs längd plus 15 cm är 40 cm. Låt \\(x\\) vara rörets längd i cm. Ställ upp en ekvation och lös den.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En fjärdedel av längden \\(x\\) plus 15 cm är 40 cm</p><div class=\"facit-matte\">\\[\\frac{x}{4}+15=40\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 15 från båda leden</p><div class=\"facit-matte\">\\[\\frac{x}{4}=25\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med 4</p><div class=\"facit-matte\">\\[x=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Röret är 100 cm långt.</p></div>",
+    "familj": "Ställa upp och lösa ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 100,
+    "tolerans": 1e-09,
+    "svarEnhet": "cm",
+    "spel": true,
+    "ledtrad": "<p>Hur skriver man en fjärdedel av \\(x\\)? Lägg sedan till 15.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med bråk",
+      "uppgift": 7
+    }
+  },
+  {
+    "id": "1.1770",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En tank fylls med vatten. På förmiddagen fylls hälften av tanken och på eftermiddagen en fjärdedel. Tillsammans är det 60 liter. Hur stor är tanken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt tanken rymma \\(x\\) liter. Hälften plus en fjärdedel är 60 liter</p><div class=\"facit-matte\">\\[\\frac{x}{2}+\\frac{x}{4}=60\\]</div></li><li><p class=\"facit-rubrik\">Skriv med gemensam nämnare 4: \\(\\frac{x}{2}=\\frac{2x}{4}\\)</p><div class=\"facit-matte\">\\[\\frac{2x}{4}+\\frac{x}{4}=\\frac{3x}{4}=60\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 4 och dela med 3</p><div class=\"facit-matte\">\\[3x=240\\]</div><div class=\"facit-matte\">\\[x=80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tanken rymmer 80 liter.</p></div>",
+    "familj": "Ställa upp och lösa ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 80,
+    "tolerans": 1e-09,
+    "svarEnhet": "liter",
+    "spel": true,
+    "ledtrad": "<p>Låt tankens volym vara \\(x\\) liter. Hur stor del av tanken har fyllts sammanlagt?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med bråk",
+      "uppgift": 8
+    }
+  },
+  {
+    "id": "1.1771",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen.</p><p>\\[\\frac{3x}{4}-2=7\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 2 till båda leden</p><div class=\"facit-matte\">\\[\\frac{3x}{4}=9\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 4</p><div class=\"facit-matte\">\\[3x=36\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[x=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=12\\)</p></div>",
+    "familj": "Ekvationer med nämnare",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Lägg till 2 först. Multiplicera sedan bort nämnaren 4.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med bråk",
+      "uppgift": 9
+    }
+  },
+  {
+    "id": "1.1772",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen.</p><p>\\[\\frac{x}{2}=\\frac{x}{3}+1\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(\\frac{x}{3}\\) från båda leden</p><div class=\"facit-matte\">\\[\\frac{x}{2}-\\frac{x}{3}=1\\]</div></li><li><p class=\"facit-rubrik\">Gemensam nämnare 6</p><div class=\"facit-matte\">\\[\\frac{3x}{6}-\\frac{2x}{6}=\\frac{x}{6}=1\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med 6</p><div class=\"facit-matte\">\\[x=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\)</p></div>",
+    "familj": "Ekvationer med nämnare",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 6,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Samla \\(x\\)-termerna i vänster led. Vilken gemensam nämnare har 2 och 3?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Ekvationer med bråk",
+      "uppgift": 10
+    }
+  },
+  {
+    "id": "1.1773",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett rör på 260 cm sågas i tre bitar. Den andra biten är tre gånger så lång som den första. Den tredje biten är 20 cm kortare än den andra. Hur långa är bitarna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt den första biten vara \\(x\\) cm. Då är den andra \\(3x\\) och den tredje \\(3x-20\\)</p><div class=\"facit-matte\">\\[x+3x+(3x-20)=260\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna: \\(x+3x+3x=7x\\)</p><div class=\"facit-matte\">\\[7x-20=260\\]</div></li><li><p class=\"facit-rubrik\">Addera 20 och dela med 7</p><div class=\"facit-matte\">\\[7x=280\\]</div><div class=\"facit-matte\">\\[x=40\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut de andra bitarna</p><div class=\"facit-matte\">\\[3\\cdot 40=120\\qquad 120-20=100\\]</div><p>Kontroll: \\(40+120+100=260\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 cm, 120 cm och 100 cm</p></div>",
+    "familj": "Ställa upp och lösa ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      40,
+      120,
+      100
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "Första biten (cm)",
+      "Andra biten (cm)",
+      "Tredje biten (cm)"
+    ],
+    "spel": true,
+    "ledtrad": "<p>Låt den första biten vara \\(x\\) cm och uttryck de andra bitarna med \\(x\\).</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa problem med ekvationer",
+      "uppgift": 1
+    }
+  },
+  {
+    "id": "1.1774",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ali har arbetat som VVS-montör i några år. Bea har arbetat 4 år längre än Ali och Calle dubbelt så länge som Ali. Lärlingen Dan har 2 års erfarenhet. Tillsammans har de fyra tre gånger så mycket erfarenhet som Bea. Hur många år har var och en arbetat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt Ali ha arbetat \\(x\\) år. Då har Bea \\(x+4\\), Calle \\(2x\\) och Dan 2 år</p><div class=\"facit-matte\">\\[x+(x+4)+2x+2=3(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Förenkla båda leden</p><div class=\"facit-matte\">\\[4x+6=3x+12\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(3x\\) och 6</p><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut de andras erfarenhet</p><div class=\"facit-matte\">\\[\\text{Bea: }6+4=10\\qquad\\text{Calle: }2\\cdot 6=12\\]</div><p>Kontroll: \\(6+10+12+2=30=3\\cdot 10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ali 6 år, Bea 10 år, Calle 12 år och Dan 2 år.</p></div>",
+    "familj": "Problemlösning i flera steg",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      6,
+      10,
+      12,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "Ali (år)",
+      "Bea (år)",
+      "Calle (år)",
+      "Dan (år)"
+    ],
+    "spel": true,
+    "ledtrad": "<p>Låt Alis erfarenhet vara \\(x\\) år och skriv de andras med \\(x\\). Vad ska summan vara lika med?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa problem med ekvationer",
+      "uppgift": 2
+    }
+  },
+  {
+    "id": "1.1775",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "3/0/0",
+    "t": "<p>Verktygshyra AB hyr ut maskiner till hantverkare:</p><p><strong>Verktygshyra AB</strong><br>80 kr i månadsavgift<br>45 kr i avgift per uthyrning<br>12 kr per timme</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Sara hyrde maskiner 6 gånger en månad, totalt 38 timmar. Hennes räkning var 806 kr. Visa att beloppet är riktigt.</div><div>b) Omar hyrde maskiner 5 gånger och fick en räkning på 641 kr. Hur många timmar hyrde han totalt?</div><div>c) En annan månad hyrde både Sara och Omar maskiner i 30 timmar, men deras räkningar var olika stora. Förklara varför.</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Månadsavgift + 6 uthyrningsavgifter + 38 timmar</p><div class=\"facit-matte\">\\[80+6\\cdot 45+38\\cdot 12\\]</div></li><li><p class=\"facit-rubrik\">\\(6\\cdot 45=270\\) och \\(38\\cdot 12=456\\)</p><div class=\"facit-matte\">\\[80+270+456=806\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Räkningen blir 806 kr, så beloppet är riktigt.</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt Omar ha hyrt \\(x\\) timmar</p><div class=\"facit-matte\">\\[80+5\\cdot 45+12x=641\\]</div></li><li><p class=\"facit-rubrik\">\\(80+225=305\\); subtrahera 305</p><div class=\"facit-matte\">\\[12x=336\\]</div></li><li><p class=\"facit-rubrik\">Dela med 12</p><div class=\"facit-matte\">\\[x=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 timmar</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Månadsavgift och timkostnad är lika för båda</p><div class=\"facit-matte\">\\[80+30\\cdot 12=440\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Avgiften 45 kr betalas en gång per uthyrning</p><p>Den som hyrt fler gånger har betalat uthyrningsavgiften fler gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De hyrde olika många gånger.</p></div></div>",
+    "familj": "Problemlösning i flera steg",
+    "geogebra": false,
+    "miniräknare": true,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "modellering",
+      "resonemang"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      806,
+      28,
+      "De hyrde olika många gånger, och avgiften 45 kr betalas för varje uthyrning."
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      null
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      null
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Verktygshyra AB hyr ut maskiner till hantverkare:</p><p><strong>Verktygshyra AB</strong><br>80 kr i månadsavgift<br>45 kr i avgift per uthyrning<br>12 kr per timme</p><p>Sara hyrde maskiner 6 gånger en månad, totalt 38 timmar. Hur stor blev hennes räkning?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Månadsavgift + 6 uthyrningsavgifter + 38 timmar</p><div class=\"facit-matte\">\\[80+6\\cdot 45+38\\cdot 12\\]</div></li><li><p class=\"facit-rubrik\">\\(6\\cdot 45=270\\) och \\(38\\cdot 12=456\\)</p><div class=\"facit-matte\">\\[80+270+456=806\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Räkningen blir 806 kr, så beloppet är riktigt.</p></div>",
+        "ledtrad": "<p>Räkna ut de tre delarna av kostnaden var för sig och lägg ihop dem.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "svarEnhet": "kr"
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Verktygshyra AB hyr ut maskiner till hantverkare:</p><p><strong>Verktygshyra AB</strong><br>80 kr i månadsavgift<br>45 kr i avgift per uthyrning<br>12 kr per timme</p><p>Omar hyrde maskiner 5 gånger och fick en räkning på 641 kr. Hur många timmar hyrde han totalt?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt Omar ha hyrt \\(x\\) timmar</p><div class=\"facit-matte\">\\[80+5\\cdot 45+12x=641\\]</div></li><li><p class=\"facit-rubrik\">\\(80+225=305\\); subtrahera 305</p><div class=\"facit-matte\">\\[12x=336\\]</div></li><li><p class=\"facit-rubrik\">Dela med 12</p><div class=\"facit-matte\">\\[x=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 timmar</p></div>",
+        "ledtrad": "<p>Dra först bort de avgifter som inte beror på antalet timmar.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "c",
+        "t": "<p>Verktygshyra AB hyr ut maskiner till hantverkare:</p><p><strong>Verktygshyra AB</strong><br>80 kr i månadsavgift<br>45 kr i avgift per uthyrning<br>12 kr per timme</p><p>En annan månad hyrde både Sara och Omar maskiner i 30 timmar, men deras räkningar var olika stora. Vilken förklaring stämmer?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Månadsavgift och timkostnad är lika för båda</p><div class=\"facit-matte\">\\[80+30\\cdot 12=440\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Avgiften 45 kr betalas en gång per uthyrning</p><p>Den som hyrt fler gånger har betalat uthyrningsavgiften fler gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De hyrde olika många gånger.</p></div>",
+        "ledtrad": "<p>Vilken avgift beror på antalet gånger man hyr?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "svarstyp": "alternativ",
+        "rättSvar": "De hyrde olika många gånger, och avgiften 45 kr betalas för varje uthyrning.",
+        "alternativ": [
+          {
+            "txt": "De hyrde olika många gånger, och avgiften 45 kr betalas för varje uthyrning.",
+            "ratt": true,
+            "kommentar": "Månadsavgiften och timkostnaden är lika för båda, så det är antalet uthyrningar som skiljer."
+          },
+          {
+            "txt": "De har olika timpris.",
+            "ratt": false,
+            "kommentar": "Timpriset är 12 kr för alla."
+          },
+          {
+            "txt": "Månadsavgiften är olika för olika kunder.",
+            "ratt": false,
+            "kommentar": "Månadsavgiften är 80 kr för alla."
+          },
+          {
+            "txt": "Den som hyrde längst tid betalar mest.",
+            "ratt": false,
+            "kommentar": "Båda hyrde maskiner i 30 timmar."
+          }
+        ]
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Månadsavgiften betalas en gång per månad, uthyrningsavgiften en gång per uthyrning och timpriset för varje timme.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa problem med ekvationer",
+      "uppgift": 3
+    }
+  },
+  {
+    "id": "1.1776",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar en plåtdetalj till en ventilationskanal. Måtten är i cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 165\" role=\"img\" aria-label=\"En plåtdetalj formad som ett parallelltrapets. Överkanten är 4 cm, den sneda sidan 10 cm, den lodräta sidan x cm och underkanten 2x cm.\" style=\"width:100%;max-width:330px\"><rect x=\"1\" y=\"1\" width=\"328\" height=\"163\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40,130 220,130 220,40 160,40\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M210,130 L210,120 L220,120\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><path d=\"M210,40 L210,50 L220,50\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"190\" y=\"32\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">4</text><text x=\"230\" y=\"90\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"start\" font-style=\"italic\">x</text><text x=\"130\" y=\"152\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">2<tspan font-style=\"italic\">x</tspan></text><text x=\"86\" y=\"81\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"end\">10</text><text x=\"300\" y=\"30\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">(cm)</text></svg></span><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Ange ett uttryck för omkretsen i enklast möjliga form.</div><div>b) Hur lång är den <em>längsta</em> sidan om omkretsen är 32 cm?</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop de fyra sidorna</p><div class=\"facit-matte\">\\[4+10+x+2x\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(x\\)-termerna \\(x+2x=3x\\) och talen \\(4+10=14\\)</p><div class=\"facit-matte\">\\[3x+14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3x+14)\\) cm</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt omkretsen lika med 32</p><div class=\"facit-matte\">\\[3x+14=32\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 14 och dela med 3</p><div class=\"facit-matte\">\\[3x=18\\]</div><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Sidorna är 4, 10, \\(x=6\\) och \\(2x=12\\) cm</p><p>Den längsta sidan är underkanten, \\(2x=12\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 cm</p></div></div>",
+    "familj": "Problemlösning i flera steg",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "3x+14",
+      12
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "förenklat_polynom",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Figuren visar en plåtdetalj till en ventilationskanal. Måtten är i cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 165\" role=\"img\" aria-label=\"En plåtdetalj formad som ett parallelltrapets. Överkanten är 4 cm, den sneda sidan 10 cm, den lodräta sidan x cm och underkanten 2x cm.\" style=\"width:100%;max-width:330px\"><rect x=\"1\" y=\"1\" width=\"328\" height=\"163\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40,130 220,130 220,40 160,40\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M210,130 L210,120 L220,120\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><path d=\"M210,40 L210,50 L220,50\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"190\" y=\"32\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">4</text><text x=\"230\" y=\"90\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"start\" font-style=\"italic\">x</text><text x=\"130\" y=\"152\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">2<tspan font-style=\"italic\">x</tspan></text><text x=\"86\" y=\"81\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"end\">10</text><text x=\"300\" y=\"30\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">(cm)</text></svg></span><p>Ange ett uttryck för omkretsen i enklast möjliga form.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop de fyra sidorna</p><div class=\"facit-matte\">\\[4+10+x+2x\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(x\\)-termerna \\(x+2x=3x\\) och talen \\(4+10=14\\)</p><div class=\"facit-matte\">\\[3x+14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3x+14)\\) cm</p></div>",
+        "ledtrad": "<p>Addera alla fyra sidor och lägg ihop \\(x\\)-termerna.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "svarEnhet": "cm"
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Figuren visar en plåtdetalj till en ventilationskanal. Måtten är i cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 165\" role=\"img\" aria-label=\"En plåtdetalj formad som ett parallelltrapets. Överkanten är 4 cm, den sneda sidan 10 cm, den lodräta sidan x cm och underkanten 2x cm.\" style=\"width:100%;max-width:330px\"><rect x=\"1\" y=\"1\" width=\"328\" height=\"163\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40,130 220,130 220,40 160,40\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M210,130 L210,120 L220,120\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><path d=\"M210,40 L210,50 L220,50\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"190\" y=\"32\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">4</text><text x=\"230\" y=\"90\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"start\" font-style=\"italic\">x</text><text x=\"130\" y=\"152\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">2<tspan font-style=\"italic\">x</tspan></text><text x=\"86\" y=\"81\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"end\">10</text><text x=\"300\" y=\"30\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">(cm)</text></svg></span><p>Hur lång är den <em>längsta</em> sidan om omkretsen är 32 cm?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt omkretsen lika med 32</p><div class=\"facit-matte\">\\[3x+14=32\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 14 och dela med 3</p><div class=\"facit-matte\">\\[3x=18\\]</div><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Sidorna är 4, 10, \\(x=6\\) och \\(2x=12\\) cm</p><p>Den längsta sidan är underkanten, \\(2x=12\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 cm</p></div>",
+        "ledtrad": "<p>Lös ut \\(x\\) ur ekvationen omkrets = 32. Räkna sedan ut alla sidor och jämför.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "svarEnhet": "cm"
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Omkretsen är summan av alla fyra sidor.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa problem med ekvationer",
+      "uppgift": 4
+    }
+  },
+  {
+    "id": "1.1777",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "3/0/0",
+    "t": "<p>Ett elavtal har följande prislista:</p><p>Fast avgift: 55 kr/månad<br>Dagtid 07.00–19.00: 1,20 kr/kWh<br>Nattetid: 0,60 kr/kWh</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Anna gör beräkningen \\(55+200\\cdot 1{,}20+150\\cdot 0{,}60=385\\). Beskriv med vardagligt språk vad hon beräknar.</div><div>b) Lös ekvationen \\(55+x\\cdot 1{,}20=295\\).</div><div>c) Vilken fråga vill Anna besvara genom att lösa ekvationen i b)?</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka varje del av beräkningen</p><p>55 kr är den fasta avgiften, \\(200\\cdot 1{,}20\\) är 200 kWh på dagtid och \\(150\\cdot 0{,}60\\) är 150 kWh på natten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hon räknar ut vad elen kostar en månad då hon använder 200 kWh på dagtid och 150 kWh på natten. Det blir 385 kr.</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera den fasta avgiften 55</p><div class=\"facit-matte\">\\[1{,}20x=240\\]</div></li><li><p class=\"facit-rubrik\">Dela med 1,20</p><div class=\"facit-matte\">\\[x=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=200\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka ekvationen</p><p>\\(x\\) är antalet kWh på dagtid, eftersom \\(x\\) multipliceras med dagpriset. 295 kr är hela räkningen med den fasta avgiften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hur många kWh kan hon använda på dagtid om elräkningen med den fasta avgiften får bli 295 kr?</p></div></div>",
+    "familj": "Problemlösning i flera steg",
+    "geogebra": false,
+    "miniräknare": true,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "modellering",
+      "resonemang"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "Månadens kostnad när hon använder 200 kWh på dagtid och 150 kWh på natten, med den fasta avgiften.",
+      200,
+      "Hur många kWh hon kan använda på dagtid om räkningen med den fasta avgiften får bli 295 kr."
+    ],
+    "tolerans": [
+      null,
+      1e-09,
+      null
+    ],
+    "svarFormat": [
+      null,
+      "numeriskt",
+      null
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Ett elavtal har följande prislista:</p><p>Fast avgift: 55 kr/månad<br>Dagtid 07.00–19.00: 1,20 kr/kWh<br>Nattetid: 0,60 kr/kWh</p><p>Anna gör beräkningen \\(55+200\\cdot 1{,}20+150\\cdot 0{,}60=385\\). Vad beräknar hon?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka varje del av beräkningen</p><p>55 kr är den fasta avgiften, \\(200\\cdot 1{,}20\\) är 200 kWh på dagtid och \\(150\\cdot 0{,}60\\) är 150 kWh på natten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hon räknar ut vad elen kostar en månad då hon använder 200 kWh på dagtid och 150 kWh på natten. Det blir 385 kr.</p></div>",
+        "ledtrad": "<p>Vad betyder talen 55, 1,20 och 0,60 i prislistan?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "svarstyp": "alternativ",
+        "rättSvar": "Månadens kostnad när hon använder 200 kWh på dagtid och 150 kWh på natten, med den fasta avgiften.",
+        "alternativ": [
+          {
+            "txt": "Månadens kostnad när hon använder 200 kWh på dagtid och 150 kWh på natten, med den fasta avgiften.",
+            "ratt": true,
+            "kommentar": "1,20 kr/kWh är dagpriset och 0,60 kr/kWh nattpriset, och 55 kr är den fasta avgiften."
+          },
+          {
+            "txt": "Kostnaden för 350 kWh på dagtid.",
+            "ratt": false,
+            "kommentar": "150 kWh multipliceras med nattpriset 0,60 kr."
+          },
+          {
+            "txt": "Hur många kWh hon använder under en månad.",
+            "ratt": false,
+            "kommentar": "Svaret 385 är i kronor, inte i kWh."
+          },
+          {
+            "txt": "Kostnaden för 200 kWh på natten och 150 kWh på dagen.",
+            "ratt": false,
+            "kommentar": "1,20 kr/kWh är dagpriset, och det multipliceras med 200."
+          }
+        ]
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Ett elavtal har följande prislista:</p><p>Fast avgift: 55 kr/månad<br>Dagtid 07.00–19.00: 1,20 kr/kWh<br>Nattetid: 0,60 kr/kWh</p><p>Lös ekvationen \\(55+x\\cdot 1{,}20=295\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera den fasta avgiften 55</p><div class=\"facit-matte\">\\[1{,}20x=240\\]</div></li><li><p class=\"facit-rubrik\">Dela med 1,20</p><div class=\"facit-matte\">\\[x=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=200\\)</p></div>",
+        "ledtrad": "<p>Ta bort 55 från båda leden först.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1
+      },
+      {
+        "etikett": "c",
+        "t": "<p>Ett elavtal har följande prislista:</p><p>Fast avgift: 55 kr/månad<br>Dagtid 07.00–19.00: 1,20 kr/kWh<br>Nattetid: 0,60 kr/kWh</p><p>Anna löser ekvationen \\(55+x\\cdot 1{,}20=295\\). Vilken fråga vill hon besvara?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka ekvationen</p><p>\\(x\\) är antalet kWh på dagtid, eftersom \\(x\\) multipliceras med dagpriset. 295 kr är hela räkningen med den fasta avgiften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hur många kWh kan hon använda på dagtid om elräkningen med den fasta avgiften får bli 295 kr?</p></div>",
+        "ledtrad": "<p>Vad står \\(x\\) för, när det multipliceras med 1,20?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "svarstyp": "alternativ",
+        "rättSvar": "Hur många kWh hon kan använda på dagtid om räkningen med den fasta avgiften får bli 295 kr.",
+        "alternativ": [
+          {
+            "txt": "Hur många kWh hon kan använda på dagtid om räkningen med den fasta avgiften får bli 295 kr.",
+            "ratt": true,
+            "kommentar": "\\(x\\) multipliceras med dagpriset 1,20 kr, och 295 kr är hela räkningen."
+          },
+          {
+            "txt": "Hur mycket 295 kWh kostar på dagtid.",
+            "ratt": false,
+            "kommentar": "295 är kronor. Det är \\(x\\) som är antalet kWh."
+          },
+          {
+            "txt": "Hur mycket elen kostar per kWh.",
+            "ratt": false,
+            "kommentar": "Priset 1,20 kr/kWh är redan känt."
+          },
+          {
+            "txt": "Hur många kWh hon använder på natten.",
+            "ratt": false,
+            "kommentar": "I ekvationen används dagpriset 1,20 kr/kWh."
+          }
+        ]
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Den fasta avgiften betalas en gång. Varje kWh kostar 1,20 kr på dagen och 0,60 kr på natten.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa problem med ekvationer",
+      "uppgift": 5
+    }
+  },
+  {
+    "id": "1.1778",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Rörläggarna Anna och Bo har olika priser. Anna tar 400 kr i startavgift och 350 kr per timme. Bo tar 450 kr per timme och ingen startavgift. Efter hur många timmars arbete kostar de lika mycket?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter \\(t\\) timmar kostar Anna \\(400+350t\\) kr och Bo \\(450t\\) kr</p><div class=\"facit-matte\">\\[400+350t=450t\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(350t\\)</p><div class=\"facit-matte\">\\[400=100t\\]</div></li><li><p class=\"facit-rubrik\">Dela med 100</p><div class=\"facit-matte\">\\[t=4\\]</div><p>Kontroll: båda kostar 1 800 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 4 timmar</p></div>",
+    "familj": "Jämföra kostnader med ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarEnhet": "timmar",
+    "spel": true,
+    "ledtrad": "<p>Skriv ett uttryck för vad var och en kostar efter \\(t\\) timmar och sätt dem lika.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa problem med ekvationer",
+      "uppgift": 6
+    }
+  },
+  {
+    "id": "1.1779",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En tank innehåller 80 liter vatten och fylls på med 12 liter per minut. Efter hur många minuter innehåller tanken 320 liter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter \\(t\\) minuter finns \\(80+12t\\) liter i tanken</p><div class=\"facit-matte\">\\[80+12t=320\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 80</p><div class=\"facit-matte\">\\[12t=240\\]</div></li><li><p class=\"facit-rubrik\">Dela med 12</p><div class=\"facit-matte\">\\[t=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 20 minuter</p></div>",
+    "familj": "Ställa upp och lösa ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 1e-09,
+    "svarEnhet": "min",
+    "spel": true,
+    "ledtrad": "<p>Hur mycket vatten finns i tanken efter \\(t\\) minuter?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa problem med ekvationer",
+      "uppgift": 7
+    }
+  },
+  {
+    "id": "1.1780",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Tvärsnittet av en ventilationskanal är rektangulärt med omkretsen 120 cm. Längden är 20 cm mer än bredden. Hur stora är sidorna?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 170\" role=\"img\" aria-label=\"Rektangulärt tvärsnitt av en ventilationskanal med bredden x och längden x plus 20.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"168\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"70\" y=\"24\" width=\"220\" height=\"100\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"300\" y=\"79\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"start\"><tspan font-style=\"italic\">x</tspan></text><text x=\"180\" y=\"150\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\"><tspan font-style=\"italic\">x</tspan> + 20</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt bredden vara \\(x\\) cm. Då är längden \\(x+20\\) cm</p><div class=\"facit-matte\">\\[2(x+x+20)=120\\]</div></li><li><p class=\"facit-rubrik\">Förenkla och lös</p><div class=\"facit-matte\">\\[4x+40=120\\]</div><div class=\"facit-matte\">\\[4x=80\\]</div><div class=\"facit-matte\">\\[x=20\\]</div></li><li><p class=\"facit-rubrik\">Längden</p><div class=\"facit-matte\">\\[20+20=40\\]</div><p>Kontroll: \\(2\\cdot(20+40)=120\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bredden är 20 cm och längden 40 cm.</p></div>",
+    "familj": "Ställa upp och lösa ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      20,
+      40
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "Bredd (cm)",
+      "Längd (cm)"
+    ],
+    "spel": true,
+    "ledtrad": "<p>Låt bredden vara \\(x\\) cm. Omkretsen är två bredder och två längder.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa problem med ekvationer",
+      "uppgift": 8
+    }
+  },
+  {
+    "id": "1.1781",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Två pumpar fyller en tank som rymmer 200 liter. Pump A ger 8 liter per minut och pump B ger 12 liter per minut. Hur lång tid tar det att fylla tanken när båda går samtidigt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På \\(t\\) minuter ger pumparna tillsammans \\(8t+12t\\) liter</p><div class=\"facit-matte\">\\[8t+12t=200\\]</div></li><li><p class=\"facit-rubrik\">\\(8t+12t=20t\\)</p><div class=\"facit-matte\">\\[20t=200\\]</div></li><li><p class=\"facit-rubrik\">Dela med 20</p><div class=\"facit-matte\">\\[t=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 minuter</p></div>",
+    "familj": "Ställa upp och lösa ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 10,
+    "tolerans": 1e-09,
+    "svarEnhet": "min",
+    "spel": true,
+    "ledtrad": "<p>Hur många liter ger de två pumparna tillsammans varje minut?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa problem med ekvationer",
+      "uppgift": 9
+    }
+  },
+  {
+    "id": "1.1782",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett företag byter radiatorer. Materialet kostar 1 000 kr per radiator och arbetet 600 kr per timme. Räkningen för 3 radiatorer blev 4 800 kr. Hur många timmar arbetade de?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Material för 3 radiatorer plus \\(t\\) timmars arbete</p><div class=\"facit-matte\">\\[3\\cdot 1000+600t=4800\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 3 000</p><div class=\"facit-matte\">\\[600t=1800\\]</div></li><li><p class=\"facit-rubrik\">Dela med 600</p><div class=\"facit-matte\">\\[t=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 timmar</p></div>",
+    "familj": "Ställa upp och lösa ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarEnhet": "timmar",
+    "spel": true,
+    "ledtrad": "<p>Hur mycket av räkningen är material? Resten är arbete.</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa problem med ekvationer",
+      "uppgift": 10
+    }
+  },
+  {
+    "id": "1.1783",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En triangulär plåt har tre vinklar: A, B och C. Vinkel B är dubbelt så stor som vinkel A. Vinkel C är 20° större än vinkel A. Hur stora är vinklarna?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 200\" role=\"img\" aria-label=\"En triangulär plåt med hörnen A, B och C.\" style=\"width:100%;max-width:260px\"><rect x=\"1\" y=\"1\" width=\"258\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40,170 220,170 196.8,38.4\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"28\" y=\"184\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">A</text><text x=\"232\" y=\"184\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">B</text><text x=\"196.8\" y=\"28.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">C</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt vinkel A vara \\(x\\). Vinkelsumman i en triangel är 180°</p><div class=\"facit-matte\">\\[x+2x+(x+20)=180\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna och lös</p><div class=\"facit-matte\">\\[4x+20=180\\]</div><div class=\"facit-matte\">\\[4x=160\\]</div><div class=\"facit-matte\">\\[x=40\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut B och C</p><div class=\"facit-matte\">\\[B=2\\cdot 40=80\\qquad C=40+20=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A = 40°, B = 80° och C = 60°</p></div>",
+    "familj": "Ställa upp och lösa ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      40,
+      80,
+      60
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "Vinkel A (°)",
+      "Vinkel B (°)",
+      "Vinkel C (°)"
+    ],
+    "spel": true,
+    "ledtrad": "<p>Vinkelsumman i en triangel är 180°. Låt vinkel A vara \\(x\\).</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa problem med ekvationer",
+      "uppgift": 11
+    }
+  },
+  {
+    "id": "1.1784",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett VVS-företag erbjuder två serviceavtal. Avtal A kostar 300 kr per månad och 80 kr per besök. Avtal B kostar 150 kr per månad och 130 kr per besök. Vid hur många besök per månad kostar avtalen lika mycket?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid \\(x\\) besök kostar avtal A \\(300+80x\\) kr och avtal B \\(150+130x\\) kr</p><div class=\"facit-matte\">\\[300+80x=150+130x\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(80x\\) och 150</p><div class=\"facit-matte\">\\[150=50x\\]</div></li><li><p class=\"facit-rubrik\">Dela med 50</p><div class=\"facit-matte\">\\[x=3\\]</div><p>Kontroll: båda kostar 540 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 besök</p></div>",
+    "familj": "Jämföra kostnader med ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarEnhet": "besök",
+    "spel": true,
+    "ledtrad": "<p>Skriv kostnaden för varje avtal vid \\(x\\) besök och sätt uttrycken lika.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Lösa problem med ekvationer",
+      "uppgift": 12
+    }
+  },
+  {
+    "id": "1.1785",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Utveckla följande uttryck.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\((2x+3)(x+7)\\)</div><div>b) \\((x-5)^2\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((2x+3)\\) med varje term i \\((x+7)\\)</p><div class=\"facit-matte\">\\[2x\\cdot x+2x\\cdot 7+3\\cdot x+3\\cdot 7\\]</div><div class=\"facit-matte\">\\[=2x^2+14x+3x+21\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(x\\)-termerna: \\(14x+3x=17x\\)</p><div class=\"facit-matte\">\\[2x^2+17x+21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2+17x+21\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\) med \\(a=x\\) och \\(b=5\\)</p><div class=\"facit-matte\">\\[(x-5)^2=x^2-2\\cdot x\\cdot 5+5^2\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut produkten och kvadraten</p><div class=\"facit-matte\">\\[x^2-10x+25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-10x+25\\)</p></div></div>",
+    "familj": "Multiplicera två parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "2x^2+17x+21",
+      "x^2-10x+25"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "förenklat_polynom",
+      "förenklat_polynom"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Utveckla följande uttryck.</p><p>\\((2x+3)(x+7)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((2x+3)\\) med varje term i \\((x+7)\\)</p><div class=\"facit-matte\">\\[2x\\cdot x+2x\\cdot 7+3\\cdot x+3\\cdot 7\\]</div><div class=\"facit-matte\">\\[=2x^2+14x+3x+21\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(x\\)-termerna: \\(14x+3x=17x\\)</p><div class=\"facit-matte\">\\[2x^2+17x+21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2+17x+21\\)</p></div>",
+        "ledtrad": "<p>Det blir fyra produkter: \\(2x\\cdot x\\), \\(2x\\cdot 7\\), \\(3\\cdot x\\) och \\(3\\cdot 7\\).</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Utveckla följande uttryck.</p><p>\\((x-5)^2\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\) med \\(a=x\\) och \\(b=5\\)</p><div class=\"facit-matte\">\\[(x-5)^2=x^2-2\\cdot x\\cdot 5+5^2\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut produkten och kvadraten</p><div class=\"facit-matte\">\\[x^2-10x+25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-10x+25\\)</p></div>",
+        "ledtrad": "<p>\\((x-5)^2=(x-5)(x-5)\\). Glöm inte dubbla produkten \\(-10x\\).</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Varje term i den första parentesen ska multipliceras med varje term i den andra.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 1
+    }
+  },
+  {
+    "id": "1.1786",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket av nedanstående uttryck är lika med \\((x+4)(x+4)\\)? <em>Endast svar fordras.</em></p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((x+4)\\) med varje term i \\((x+4)\\)</p><div class=\"facit-matte\">\\[x\\cdot x+4x+4x+16\\]</div></li><li><p class=\"facit-rubrik\">\\(4x+4x=8x\\)</p><div class=\"facit-matte\">\\[x^2+8x+16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+8x+16\\)</p></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "begrepp"
+    ],
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(x^2+8x+16\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(x^2-8x+16\\)",
+        "ratt": false,
+        "kommentar": "Båda parenteserna innehåller \\(+4\\), så mittentermen blir \\(+8x\\)."
+      },
+      {
+        "txt": "\\(x^2+8x+16\\)",
+        "ratt": true,
+        "kommentar": "\\(x\\cdot x+4x+4x+16=x^2+8x+16\\)."
+      },
+      {
+        "txt": "\\(x^2-16\\)",
+        "ratt": false,
+        "kommentar": "Det är konjugatregeln, som gäller för \\((x+4)(x-4)\\)."
+      },
+      {
+        "txt": "\\(x^2+16\\)",
+        "ratt": false,
+        "kommentar": "Mittentermen \\(4x+4x=8x\\) saknas."
+      },
+      {
+        "txt": "\\(x^2-4x\\)",
+        "ratt": false,
+        "kommentar": "Konstanten \\(4\\cdot 4=16\\) saknas och mittentermen är fel."
+      },
+      {
+        "txt": "\\(x^2+4x\\)",
+        "ratt": false,
+        "kommentar": "Bara en av produkterna \\(4x\\) och konstanten 16 saknas."
+      }
+    ],
+    "visaAlternativ": true,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera ut. Hur många \\(x\\)-termer får du?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 2
+    }
+  },
+  {
+    "id": "1.1787",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla \\((x+6)(x-6)+36\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\) med \\(a=x\\) och \\(b=6\\)</p><div class=\"facit-matte\">\\[(x+6)(x-6)=x^2-36\\]</div></li><li><p class=\"facit-rubrik\">\\(-36+36=0\\)</p><div class=\"facit-matte\">\\[x^2-36+36=x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2\\)</p></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "x^2",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Använd konjugatregeln på produkten och addera sedan 36.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 3
+    }
+  },
+  {
+    "id": "1.1788",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(16+(x+4)(x-4)\\)</div><div>b) \\(3(2+x)-x(3+2x)\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[(x+4)(x-4)=x^2-16\\]</div></li><li><p class=\"facit-rubrik\">\\(16-16=0\\)</p><div class=\"facit-matte\">\\[16+x^2-16=x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och \\(-x\\)</p><div class=\"facit-matte\">\\[6+3x-3x-2x^2\\]</div></li><li><p class=\"facit-rubrik\">\\(3x\\) och \\(-3x\\) tar ut varandra</p><div class=\"facit-matte\">\\[6-2x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-2x^2\\)</p></div></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "x^2",
+      "6-2x^2"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "förenklat_polynom",
+      "förenklat_polynom"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><p>\\(16+(x+4)(x-4)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[(x+4)(x-4)=x^2-16\\]</div></li><li><p class=\"facit-rubrik\">\\(16-16=0\\)</p><div class=\"facit-matte\">\\[16+x^2-16=x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2\\)</p></div>",
+        "ledtrad": "<p>Använd konjugatregeln på produkten.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><p>\\(3(2+x)-x(3+2x)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och \\(-x\\)</p><div class=\"facit-matte\">\\[6+3x-3x-2x^2\\]</div></li><li><p class=\"facit-rubrik\">\\(3x\\) och \\(-3x\\) tar ut varandra</p><div class=\"facit-matte\">\\[6-2x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6-2x^2\\)</p></div>",
+        "ledtrad": "<p>Multiplicera in \\(-x\\) i den andra parentesen. Vilka termer tar ut varandra?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Multiplicera ut parenteserna först. Var noga med minustecken framför en parentes eller term.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 4
+    }
+  },
+  {
+    "id": "1.1789",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Utveckla \\((3x-2)(x+5)\\) och förenkla uttrycket så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((3x-2)\\) med varje term i \\((x+5)\\)</p><div class=\"facit-matte\">\\[3x\\cdot x+3x\\cdot 5-2\\cdot x-2\\cdot 5\\]</div><div class=\"facit-matte\">\\[=3x^2+15x-2x-10\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(x\\)-termerna: \\(15x-2x=13x\\)</p><div class=\"facit-matte\">\\[3x^2+13x-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x^2+13x-10\\)</p></div>",
+    "familj": "Multiplicera två parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "3x^2+13x-10",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Fyra produkter. Tänk på att \\(-2\\) är negativ när du multiplicerar.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 5
+    }
+  },
+  {
+    "id": "1.1790",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\((x-2)(x+2)+7\\)</div><div>b) \\(x(x+5)-3(2+4x)\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[(x-2)(x+2)=x^2-4\\]</div></li><li><p class=\"facit-rubrik\">\\(-4+7=3\\)</p><div class=\"facit-matte\">\\[x^2-4+7=x^2+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+3\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(x\\) och \\(-3\\)</p><div class=\"facit-matte\">\\[x^2+5x-6-12x\\]</div></li><li><p class=\"facit-rubrik\">\\(5x-12x=-7x\\)</p><div class=\"facit-matte\">\\[x^2-7x-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-7x-6\\)</p></div></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "x^2+3",
+      "x^2-7x-6"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "förenklat_polynom",
+      "förenklat_polynom"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><p>\\((x-2)(x+2)+7\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[(x-2)(x+2)=x^2-4\\]</div></li><li><p class=\"facit-rubrik\">\\(-4+7=3\\)</p><div class=\"facit-matte\">\\[x^2-4+7=x^2+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+3\\)</p></div>",
+        "ledtrad": "<p>Produkten är en konjugatprodukt.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><p>\\(x(x+5)-3(2+4x)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(x\\) och \\(-3\\)</p><div class=\"facit-matte\">\\[x^2+5x-6-12x\\]</div></li><li><p class=\"facit-rubrik\">\\(5x-12x=-7x\\)</p><div class=\"facit-matte\">\\[x^2-7x-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-7x-6\\)</p></div>",
+        "ledtrad": "<p>Multiplicera in \\(-3\\) i båda termerna 2 och \\(4x\\).</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Multiplicera ut parenteserna och samla sedan termer av samma sort.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 6
+    }
+  },
+  {
+    "id": "1.1791",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla så långt som möjligt.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\((4x-1)(x+3)-11x\\)</div><div>b) \\((x+2)^2-2(2+x)\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((4x-1)\\) med varje term i \\((x+3)\\)</p><div class=\"facit-matte\">\\[4x^2+12x-x-3-11x\\]</div></li><li><p class=\"facit-rubrik\">\\(12x-x-11x=0\\)</p><div class=\"facit-matte\">\\[4x^2-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x^2-3\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=x\\) och \\(b=2\\)</p><div class=\"facit-matte\">\\[(x+2)^2=x^2+4x+4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-2\\) och samla</p><div class=\"facit-matte\">\\[x^2+4x+4-4-2x=x^2+2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+2x\\)</p></div></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "4x^2-3",
+      "x^2+2x"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "förenklat_polynom",
+      "förenklat_polynom"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Förenkla så långt som möjligt.</p><p>\\((4x-1)(x+3)-11x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((4x-1)\\) med varje term i \\((x+3)\\)</p><div class=\"facit-matte\">\\[4x^2+12x-x-3-11x\\]</div></li><li><p class=\"facit-rubrik\">\\(12x-x-11x=0\\)</p><div class=\"facit-matte\">\\[4x^2-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x^2-3\\)</p></div>",
+        "ledtrad": "<p>Efter utvecklingen: vad blir \\(12x-x-11x\\)?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Förenkla så långt som möjligt.</p><p>\\((x+2)^2-2(2+x)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=x\\) och \\(b=2\\)</p><div class=\"facit-matte\">\\[(x+2)^2=x^2+4x+4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-2\\) och samla</p><div class=\"facit-matte\">\\[x^2+4x+4-4-2x=x^2+2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+2x\\)</p></div>",
+        "ledtrad": "<p>Använd kvadreringsregeln och multiplicera sedan in \\(-2\\).</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Multiplicera ut först och samla sedan ihop termerna.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 7
+    }
+  },
+  {
+    "id": "1.1792",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p><em>Endast svar fordras.</em></p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Utveckla \\((x+5)^2\\).</div><div>b) Förenkla \\(x^2+16-3(x+2)\\) så långt som möjligt.</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=x\\) och \\(b=5\\)</p><div class=\"facit-matte\">\\[x^2+2\\cdot x\\cdot 5+5^2=x^2+10x+25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+10x+25\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(-3\\)</p><div class=\"facit-matte\">\\[x^2+16-3x-6\\]</div></li><li><p class=\"facit-rubrik\">\\(16-6=10\\)</p><div class=\"facit-matte\">\\[x^2-3x+10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-3x+10\\)</p></div></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "x^2+10x+25",
+      "x^2-3x+10"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "förenklat_polynom",
+      "förenklat_polynom"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p><em>Endast svar fordras.</em></p><p>Utveckla \\((x+5)^2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=x\\) och \\(b=5\\)</p><div class=\"facit-matte\">\\[x^2+2\\cdot x\\cdot 5+5^2=x^2+10x+25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+10x+25\\)</p></div>",
+        "ledtrad": "<p>Mittentermen är dubbla produkten \\(2\\cdot x\\cdot 5\\).</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1
+      },
+      {
+        "etikett": "b",
+        "t": "<p><em>Endast svar fordras.</em></p><p>Förenkla \\(x^2+16-3(x+2)\\) så långt som möjligt.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(-3\\)</p><div class=\"facit-matte\">\\[x^2+16-3x-6\\]</div></li><li><p class=\"facit-rubrik\">\\(16-6=10\\)</p><div class=\"facit-matte\">\\[x^2-3x+10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-3x+10\\)</p></div>",
+        "ledtrad": "<p>Multiplicera in \\(-3\\) i parentesen.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Kvadreringsregeln ger tre termer. I b) multiplicerar du in \\(-3\\).</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 8
+    }
+  },
+  {
+    "id": "1.1793",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Utveckla och förenkla uttrycket \\((3x-xy)(3x-y)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((3x-xy)\\) med varje term i \\((3x-y)\\)</p><div class=\"facit-matte\">\\[3x\\cdot 3x+3x\\cdot(-y)\\]</div><div class=\"facit-matte\">\\[-xy\\cdot 3x-xy\\cdot(-y)\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut varje produkt; minus gånger minus ger plus</p><div class=\"facit-matte\">\\[9x^2-3xy-3x^2y+xy^2\\]</div></li><li><p class=\"facit-rubrik\">Inga termer är av samma sort</p><div class=\"facit-matte\">\\[9x^2-3xy-3x^2y+xy^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9x^2-3xy-3x^2y+xy^2\\)</p></div>",
+    "familj": "Multiplicera två parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "9x^2-3xy-3x^2y+xy^2",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Fyra produkter. \\(-xy\\cdot(-y)=xy^2\\). Kontrollera om några termer har exakt samma variabler och exponenter.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 9
+    }
+  },
+  {
+    "id": "1.1794",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla så långt som möjligt.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\((x+3)(x-3)+3(x+5)\\)</div><div>b) \\((2a)^2-2a^2\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[(x+3)(x-3)=x^2-9\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 3 och samla</p><div class=\"facit-matte\">\\[x^2-9+3x+15=x^2+3x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+3x+6\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((2a)^2=2a\\cdot 2a=4a^2\\)</p><div class=\"facit-matte\">\\[4a^2-2a^2\\]</div></li><li><p class=\"facit-rubrik\">\\(4a^2-2a^2=2a^2\\)</p><div class=\"facit-matte\">\\[2a^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2a^2\\)</p></div></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "x^2+3x+6",
+      "2a^2"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "förenklat_polynom",
+      "förenklat_polynom"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Förenkla så långt som möjligt.</p><p>\\((x+3)(x-3)+3(x+5)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[(x+3)(x-3)=x^2-9\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 3 och samla</p><div class=\"facit-matte\">\\[x^2-9+3x+15=x^2+3x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+3x+6\\)</p></div>",
+        "ledtrad": "<p>Använd konjugatregeln på den första produkten.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Förenkla så långt som möjligt.</p><p>\\((2a)^2-2a^2\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((2a)^2=2a\\cdot 2a=4a^2\\)</p><div class=\"facit-matte\">\\[4a^2-2a^2\\]</div></li><li><p class=\"facit-rubrik\">\\(4a^2-2a^2=2a^2\\)</p><div class=\"facit-matte\">\\[2a^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2a^2\\)</p></div>",
+        "ledtrad": "<p>Både 2 och \\(a\\) ska kvadreras.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>\\((2a)^2\\) betyder \\(2a\\cdot 2a\\).</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 10
+    }
+  },
+  {
+    "id": "1.1795",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\((x+3)^2-6x\\)</div><div>b) \\(x(x+4)-3(2+5x)\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=x\\) och \\(b=3\\)</p><div class=\"facit-matte\">\\[x^2+6x+9-6x\\]</div></li><li><p class=\"facit-rubrik\">\\(6x-6x=0\\)</p><div class=\"facit-matte\">\\[x^2+9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+9\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(x\\) och \\(-3\\)</p><div class=\"facit-matte\">\\[x^2+4x-6-15x\\]</div></li><li><p class=\"facit-rubrik\">\\(4x-15x=-11x\\)</p><div class=\"facit-matte\">\\[x^2-11x-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-11x-6\\)</p></div></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "x^2+9",
+      "x^2-11x-6"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "förenklat_polynom",
+      "förenklat_polynom"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><p>\\((x+3)^2-6x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=x\\) och \\(b=3\\)</p><div class=\"facit-matte\">\\[x^2+6x+9-6x\\]</div></li><li><p class=\"facit-rubrik\">\\(6x-6x=0\\)</p><div class=\"facit-matte\">\\[x^2+9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+9\\)</p></div>",
+        "ledtrad": "<p>Kvadreringsregeln ger en \\(x\\)-term. Vad händer med den?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><p>\\(x(x+4)-3(2+5x)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(x\\) och \\(-3\\)</p><div class=\"facit-matte\">\\[x^2+4x-6-15x\\]</div></li><li><p class=\"facit-rubrik\">\\(4x-15x=-11x\\)</p><div class=\"facit-matte\">\\[x^2-11x-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-11x-6\\)</p></div>",
+        "ledtrad": "<p>Multiplicera in \\(-3\\) i båda termerna.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Utveckla parenteserna först och samla sedan ihop termerna.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 11
+    }
+  },
+  {
+    "id": "1.1796",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\((x-3)^2-9\\)</div><div>b) \\(x(3x+2)-2(4+x)\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\) med \\(a=x\\) och \\(b=3\\)</p><div class=\"facit-matte\">\\[x^2-6x+9-9\\]</div></li><li><p class=\"facit-rubrik\">\\(9-9=0\\)</p><div class=\"facit-matte\">\\[x^2-6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-6x\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(x\\) och \\(-2\\)</p><div class=\"facit-matte\">\\[3x^2+2x-8-2x\\]</div></li><li><p class=\"facit-rubrik\">\\(2x-2x=0\\)</p><div class=\"facit-matte\">\\[3x^2-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x^2-8\\)</p></div></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "x^2-6x",
+      "3x^2-8"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "förenklat_polynom",
+      "förenklat_polynom"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><p>\\((x-3)^2-9\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\) med \\(a=x\\) och \\(b=3\\)</p><div class=\"facit-matte\">\\[x^2-6x+9-9\\]</div></li><li><p class=\"facit-rubrik\">\\(9-9=0\\)</p><div class=\"facit-matte\">\\[x^2-6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-6x\\)</p></div>",
+        "ledtrad": "<p>Använd kvadreringsregeln och subtrahera sedan 9.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><p>\\(x(3x+2)-2(4+x)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(x\\) och \\(-2\\)</p><div class=\"facit-matte\">\\[3x^2+2x-8-2x\\]</div></li><li><p class=\"facit-rubrik\">\\(2x-2x=0\\)</p><div class=\"facit-matte\">\\[3x^2-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x^2-8\\)</p></div>",
+        "ledtrad": "<p>Multiplicera in \\(-2\\) i den andra parentesen.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Utveckla parenteserna först och samla sedan ihop termerna.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 12
+    }
+  },
+  {
+    "id": "1.1797",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla \\((3x-1)(x-2)-(5-x)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((3x-1)\\) med varje term i \\((x-2)\\)</p><div class=\"facit-matte\">\\[3x^2-6x-x+2\\]</div></li><li><p class=\"facit-rubrik\">Minustecken framför \\((5-x)\\): båda termerna byter tecken</p><div class=\"facit-matte\">\\[3x^2-6x-x+2-5+x\\]</div></li><li><p class=\"facit-rubrik\">Samla: \\(-6x-x+x=-6x\\) och \\(2-5=-3\\)</p><div class=\"facit-matte\">\\[3x^2-6x-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x^2-6x-3\\)</p></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "3x^2-6x-3",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Utveckla produkten. Minustecknet framför \\((5-x)\\) byter tecken på både 5 och \\(-x\\).</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 13
+    }
+  },
+  {
+    "id": "1.1798",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(2a\\cdot 2a+2a+2a\\)</div><div>b) \\((x+3)(x-3)+2(x^2-5)\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(2a\\cdot 2a=4a^2\\)</p><div class=\"facit-matte\">\\[4a^2+2a+2a\\]</div></li><li><p class=\"facit-rubrik\">\\(2a+2a=4a\\)</p><div class=\"facit-matte\">\\[4a^2+4a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4a^2+4a\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[(x+3)(x-3)=x^2-9\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 2 och samla</p><div class=\"facit-matte\">\\[x^2-9+2x^2-10=3x^2-19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x^2-19\\)</p></div></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "4a^2+4a",
+      "3x^2-19"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "förenklat_polynom",
+      "förenklat_polynom"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><p>\\(2a\\cdot 2a+2a+2a\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(2a\\cdot 2a=4a^2\\)</p><div class=\"facit-matte\">\\[4a^2+2a+2a\\]</div></li><li><p class=\"facit-rubrik\">\\(2a+2a=4a\\)</p><div class=\"facit-matte\">\\[4a^2+4a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4a^2+4a\\)</p></div>",
+        "ledtrad": "<p>Multiplikationen först: vad blir \\(2a\\cdot 2a\\)?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><p>\\((x+3)(x-3)+2(x^2-5)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[(x+3)(x-3)=x^2-9\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 2 och samla</p><div class=\"facit-matte\">\\[x^2-9+2x^2-10=3x^2-19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x^2-19\\)</p></div>",
+        "ledtrad": "<p>Konjugatregeln på produkten, och multiplicera in 2.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Multiplicera först, addera sedan. Samla termer av samma sort.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 14
+    }
+  },
+  {
+    "id": "1.1799",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket av nedanstående uttryck är lika med \\((x-3)(x+3)\\)? <em>Endast svar fordras.</em></p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\) med \\(a=x\\) och \\(b=3\\)</p><div class=\"facit-matte\">\\[(x-3)(x+3)=x^2-3^2=x^2-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-9\\)</p></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "begrepp"
+    ],
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(x^2-9\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(x^2-6x+9\\)",
+        "ratt": false,
+        "kommentar": "Det är \\((x-3)^2\\). Här har parenteserna olika tecken."
+      },
+      {
+        "txt": "\\(x^2+6x+9\\)",
+        "ratt": false,
+        "kommentar": "Det är \\((x+3)^2\\)."
+      },
+      {
+        "txt": "\\(x^2+9\\)",
+        "ratt": false,
+        "kommentar": "\\((-3)\\cdot 3=-9\\), inte \\(+9\\)."
+      },
+      {
+        "txt": "\\(x^2-9\\)",
+        "ratt": true,
+        "kommentar": "Konjugatregeln: \\(x^2-3^2=x^2-9\\)."
+      },
+      {
+        "txt": "\\(x^2+3x\\)",
+        "ratt": false,
+        "kommentar": "\\(3x\\) och \\(-3x\\) tar ut varandra, och konstanten \\(-9\\) saknas."
+      },
+      {
+        "txt": "\\(x^2-3x\\)",
+        "ratt": false,
+        "kommentar": "\\(x\\)-termerna tar ut varandra, och konstanten \\(-9\\) saknas."
+      }
+    ],
+    "visaAlternativ": true,
+    "spel": true,
+    "ledtrad": "<p>Parenteserna har samma termer men olika tecken. Vilken regel passar?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 15
+    }
+  },
+  {
+    "id": "1.1800",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Tvärsnittet av en ventilationskanal är rektangulärt med sidorna \\((x+2)\\) cm och \\((x+4)\\) cm. Skriv ett uttryck för arean och förenkla det så långt som möjligt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 170\" role=\"img\" aria-label=\"Rektangulärt tvärsnitt av en ventilationskanal med sidorna x plus 2 och x plus 4 centimeter.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"168\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"70\" y=\"24\" width=\"220\" height=\"100\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"300\" y=\"79\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"start\"><tspan font-style=\"italic\">x</tspan> + 2</text><text x=\"180\" y=\"150\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\"><tspan font-style=\"italic\">x</tspan> + 4</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean är längd gånger bredd</p><div class=\"facit-matte\">\\[(x+2)(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((x+2)\\) med varje term i \\((x+4)\\)</p><div class=\"facit-matte\">\\[x^2+4x+2x+8\\]</div></li><li><p class=\"facit-rubrik\">\\(4x+2x=6x\\)</p><div class=\"facit-matte\">\\[x^2+6x+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x^2+6x+8)\\) cm²</p></div>",
+    "familj": "Multiplicera två parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "x^2+6x+8",
+    "tolerans": 1e-09,
+    "svarEnhet": "cm²",
+    "spel": true,
+    "ledtrad": "<p>Rektangelns area är sida gånger sida. Multiplicera ut parenteserna.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 16
+    }
+  },
+  {
+    "id": "1.1801",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla \\((x+4)^2-2(5+x)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=x\\) och \\(b=4\\)</p><div class=\"facit-matte\">\\[(x+4)^2=x^2+8x+16\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-2\\)</p><div class=\"facit-matte\">\\[x^2+8x+16-10-2x\\]</div></li><li><p class=\"facit-rubrik\">Samla: \\(8x-2x=6x\\) och \\(16-10=6\\)</p><div class=\"facit-matte\">\\[x^2+6x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+6x+6\\)</p></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "x^2+6x+6",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Kvadreringsregeln på \\((x+4)^2\\), sedan \\(-2\\) gånger båda termerna i den andra parentesen.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 17
+    }
+  },
+  {
+    "id": "1.1802",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla uttrycket \\((x-1)^2+(2-x)(x-3)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\) med \\(a=x\\) och \\(b=1\\)</p><div class=\"facit-matte\">\\[(x-1)^2=x^2-2x+1\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((2-x)\\) med varje term i \\((x-3)\\)</p><div class=\"facit-matte\">\\[(2-x)(x-3)=2x-6-x^2+3x\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop; \\(x^2\\) och \\(-x^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[x^2-2x+1+2x-6-x^2+3x\\]</div><div class=\"facit-matte\">\\[=3x-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x-5\\)</p></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "3x-5",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Utveckla båda delarna var för sig. Var noga med tecknet på \\(-x\\cdot x\\).</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 18
+    }
+  },
+  {
+    "id": "1.1803",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla \\((2x+1)^2+3(x-1)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=2x\\) och \\(b=1\\)</p><div class=\"facit-matte\">\\[(2x+1)^2=4x^2+4x+1\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 3 och samla</p><div class=\"facit-matte\">\\[4x^2+4x+1+3x-3=4x^2+7x-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x^2+7x-2\\)</p></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "4x^2+7x-2",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>\\((2x)^2=4x^2\\) och dubbla produkten är \\(2\\cdot 2x\\cdot 1\\).</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 19
+    }
+  },
+  {
+    "id": "1.1804",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla \\((x-5)^2-(x-5)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\) med \\(a=x\\) och \\(b=5\\)</p><div class=\"facit-matte\">\\[(x-5)^2=x^2-10x+25\\]</div></li><li><p class=\"facit-rubrik\">Minustecken framför \\((x-5)\\): båda termerna byter tecken</p><div class=\"facit-matte\">\\[x^2-10x+25-x+5\\]</div></li><li><p class=\"facit-rubrik\">Samla: \\(-10x-x=-11x\\) och \\(25+5=30\\)</p><div class=\"facit-matte\">\\[x^2-11x+30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-11x+30\\)</p></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "x^2-11x+30",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Använd kvadreringsregeln. Minustecknet framför \\((x-5)\\) gör \\(-5\\) till \\(+5\\).</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Multiplikation av flera parenteser",
+      "uppgift": 20
+    }
+  },
+  {
+    "id": "1.1805",
+    "kap": 1,
+    "omr": "faktorisering",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Faktorisera uttrycket \\(2x+6\\) genom att bryta ut en faktor.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Både \\(2x\\) och 6 är delbara med 2</p><div class=\"facit-matte\">\\[2x=2\\cdot x\\qquad 6=2\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 2</p><div class=\"facit-matte\">\\[2x+6=2(x+3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(x+3)\\)</p></div>",
+    "familj": "Bryt ut största gemensamma faktor",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "största_faktor",
+    "rättSvar": "2(x+3)",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Vilket tal går att dela både 2 och 6 med?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Faktorisering",
+      "uppgift": 1
+    }
+  },
+  {
+    "id": "1.1806",
+    "kap": 1,
+    "omr": "faktorisering",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Faktorisera \\(10y+y^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda termerna innehåller \\(y\\)</p><div class=\"facit-matte\">\\[10y=y\\cdot 10\\qquad y^2=y\\cdot y\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(y\\)</p><div class=\"facit-matte\">\\[10y+y^2=y(10+y)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(10+y)\\)</p></div>",
+    "familj": "Faktorisera uttryck med potenser och flera variabler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "största_faktor",
+    "rättSvar": "y(y+10)",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Vilken bokstav finns i båda termerna?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Faktorisering",
+      "uppgift": 2
+    }
+  },
+  {
+    "id": "1.1807",
+    "kap": 1,
+    "omr": "faktorisering",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Faktorisera \\(3a^2-a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(3a^2=3a\\cdot a\\) och \\(a=1\\cdot a\\)</p><p>Faktorn \\(a\\) finns i båda termerna.</p></li><li><p class=\"facit-rubrik\">Bryt ut \\(a\\); kvar blir \\(3a\\) och \\(1\\)</p><div class=\"facit-matte\">\\[3a^2-a=a(3a-1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a(3a-1)\\)</p></div>",
+    "familj": "Faktorisera uttryck med potenser och flera variabler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "största_faktor",
+    "rättSvar": "a(3a-1)",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Vad blir kvar av termen \\(a\\) när du bryter ut \\(a\\)?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Faktorisering",
+      "uppgift": 3
+    }
+  },
+  {
+    "id": "1.1808",
+    "kap": 1,
+    "omr": "faktorisering",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(6x+9\\)</div><div>b) \\(12a-8\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktor till 6 och 9 är 3</p><div class=\"facit-matte\">\\[6x=3\\cdot 2x\\qquad 9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 3</p><div class=\"facit-matte\">\\[6x+9=3(2x+3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(2x+3)\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktor till 12 och 8 är 4</p><div class=\"facit-matte\">\\[12a=4\\cdot 3a\\qquad 8=4\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 4</p><div class=\"facit-matte\">\\[12a-8=4(3a-2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4(3a-2)\\)</p></div></div>",
+    "familj": "Bryt ut största gemensamma faktor",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "3(2x+3)",
+      "4(3a-2)"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "största_faktor",
+      "största_faktor"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Bryt ut största möjliga faktor.</p><p>\\(6x+9\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktor till 6 och 9 är 3</p><div class=\"facit-matte\">\\[6x=3\\cdot 2x\\qquad 9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 3</p><div class=\"facit-matte\">\\[6x+9=3(2x+3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(2x+3)\\)</p></div>",
+        "ledtrad": "<p>Vilket är det största tal som delar både 6 och 9?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Bryt ut största möjliga faktor.</p><p>\\(12a-8\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktor till 12 och 8 är 4</p><div class=\"facit-matte\">\\[12a=4\\cdot 3a\\qquad 8=4\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 4</p><div class=\"facit-matte\">\\[12a-8=4(3a-2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4(3a-2)\\)</p></div>",
+        "ledtrad": "<p>Både 2 och 4 delar 12 och 8. Vilken är störst?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Leta efter det största tal som delar båda koefficienterna.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Faktorisering",
+      "uppgift": 4
+    }
+  },
+  {
+    "id": "1.1809",
+    "kap": 1,
+    "omr": "faktorisering",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "3/0/0",
+    "t": "<p>Vilket uttryck ska stå i rutan?</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(6x+12=6(\\square)\\)</div><div>b) \\(5a+\\square=5(a+4)\\)</div><div>c) \\(9x^2-3x=3x(\\square)\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje term med 6</p><div class=\"facit-matte\">\\[6x:6=x\\qquad 12:6=2\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera in 6</p><div class=\"facit-matte\">\\[6(x+2)=6x+12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 5 i högerledet</p><div class=\"facit-matte\">\\[5(a+4)=5a+20\\]</div></li><li><p class=\"facit-rubrik\">Jämför med vänsterledet</p><p>Rutan ska vara 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje term med \\(3x\\)</p><div class=\"facit-matte\">\\[9x^2:3x=3x\\qquad 3x:3x=1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera in \\(3x\\)</p><div class=\"facit-matte\">\\[3x(3x-1)=9x^2-3x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x-1\\)</p></div></div>",
+    "familj": "Faktorisering i resonemang och problem",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "x+2",
+      20,
+      "3x-1"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "förenklat_polynom",
+      "numeriskt",
+      "förenklat_polynom"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Vilket uttryck ska stå i rutan?</p><p>\\(6x+12=6(\\square)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje term med 6</p><div class=\"facit-matte\">\\[6x:6=x\\qquad 12:6=2\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera in 6</p><div class=\"facit-matte\">\\[6(x+2)=6x+12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\)</p></div>",
+        "ledtrad": "<p>Vad ska 6 multipliceras med för att bli \\(6x\\) och 12?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Vilket uttryck ska stå i rutan?</p><p>\\(5a+\\square=5(a+4)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 5 i högerledet</p><div class=\"facit-matte\">\\[5(a+4)=5a+20\\]</div></li><li><p class=\"facit-rubrik\">Jämför med vänsterledet</p><p>Rutan ska vara 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20\\)</p></div>",
+        "ledtrad": "<p>Vad blir \\(5\\cdot 4\\)?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1
+      },
+      {
+        "etikett": "c",
+        "t": "<p>Vilket uttryck ska stå i rutan?</p><p>\\(9x^2-3x=3x(\\square)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje term med \\(3x\\)</p><div class=\"facit-matte\">\\[9x^2:3x=3x\\qquad 3x:3x=1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera in \\(3x\\)</p><div class=\"facit-matte\">\\[3x(3x-1)=9x^2-3x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x-1\\)</p></div>",
+        "ledtrad": "<p>Vad ska \\(3x\\) multipliceras med för att bli \\(9x^2\\)? Och för att bli \\(3x\\)?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Multiplicera ut högerledet i tanken och jämför med vänsterledet.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Faktorisering",
+      "uppgift": 5
+    }
+  },
+  {
+    "id": "1.1810",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla genom att bryta ut i täljaren och förkorta.</p><p>\\[\\frac{15a+3}{3}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 3 i täljaren</p><div class=\"facit-matte\">\\[\\frac{15a+3}{3}=\\frac{3(5a+1)}{3}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 3</p><div class=\"facit-matte\">\\[5a+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5a+1\\)</p></div>",
+    "familj": "Bråk i uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "5a+1",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Vilken faktor finns i både \\(15a\\) och 3? Den går att förkorta bort.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Faktorisering",
+      "uppgift": 6
+    }
+  },
+  {
+    "id": "1.1811",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla uttrycket.</p><p>\\[\\frac{10a-20}{5}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 5 i täljaren</p><div class=\"facit-matte\">\\[\\frac{10a-20}{5}=\\frac{5(2a-4)}{5}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 5</p><div class=\"facit-matte\">\\[2a-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2a-4\\)</p></div>",
+    "familj": "Bråk i uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "2a-4",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Både \\(10a\\) och 20 är delbara med 5.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Faktorisering",
+      "uppgift": 7
+    }
+  },
+  {
+    "id": "1.1812",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla uttrycken.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(\\dfrac{8x+4}{4}\\)</div><div>b) \\(\\dfrac{6y-9}{3}\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 4 i täljaren</p><div class=\"facit-matte\">\\[\\frac{4(2x+1)}{4}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 4</p><div class=\"facit-matte\">\\[2x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x+1\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 3 i täljaren</p><div class=\"facit-matte\">\\[\\frac{3(2y-3)}{3}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 3</p><div class=\"facit-matte\">\\[2y-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2y-3\\)</p></div></div>",
+    "familj": "Bråk i uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "2x+1",
+      "2y-3"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "förenklat_polynom",
+      "förenklat_polynom"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Förenkla uttrycken.</p><p>\\(\\dfrac{8x+4}{4}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 4 i täljaren</p><div class=\"facit-matte\">\\[\\frac{4(2x+1)}{4}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 4</p><div class=\"facit-matte\">\\[2x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x+1\\)</p></div>",
+        "ledtrad": "<p>Båda termerna i täljaren är delbara med 4.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Förenkla uttrycken.</p><p>\\(\\dfrac{6y-9}{3}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 3 i täljaren</p><div class=\"facit-matte\">\\[\\frac{3(2y-3)}{3}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 3</p><div class=\"facit-matte\">\\[2y-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2y-3\\)</p></div>",
+        "ledtrad": "<p>Båda termerna i täljaren är delbara med 3.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Bryt ut nämnaren ur täljaren och förkorta.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Faktorisering",
+      "uppgift": 8
+    }
+  },
+  {
+    "id": "1.1813",
+    "kap": 1,
+    "omr": "faktorisering",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Faktorisera \\(3x^2y-9xy\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensamma faktorer: talet 3, ett \\(x\\) och ett \\(y\\)</p><div class=\"facit-matte\">\\[3x^2y=3xy\\cdot x\\qquad 9xy=3xy\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(3xy\\)</p><div class=\"facit-matte\">\\[3x^2y-9xy=3xy(x-3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3xy(x-3)\\)</p></div>",
+    "familj": "Faktorisera uttryck med potenser och flera variabler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "största_faktor",
+    "rättSvar": "3xy(x-3)",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Leta efter det största tal och de variabler som finns i båda termerna.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Faktorisering",
+      "uppgift": 9
+    }
+  },
+  {
+    "id": "1.1814",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Nämnaren innehåller \\(x\\). Förenkla.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(\\dfrac{3x+6x^2}{3x}\\)</div><div>b) \\(\\dfrac{4x^2+8x}{2x}\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(3x\\) i täljaren</p><div class=\"facit-matte\">\\[\\frac{3x(1+2x)}{3x}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(3x\\) (\\(x\\neq 0\\))</p><div class=\"facit-matte\">\\[1+2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+2x\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(2x\\) i täljaren</p><div class=\"facit-matte\">\\[\\frac{2x(2x+4)}{2x}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(2x\\) (\\(x\\neq 0\\))</p><div class=\"facit-matte\">\\[2x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x+4\\)</p></div></div>",
+    "familj": "Bråk i uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "1+2x",
+      "2x+4"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "förenklat_polynom",
+      "förenklat_polynom"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Nämnaren innehåller \\(x\\). Förenkla.</p><p>\\(\\dfrac{3x+6x^2}{3x}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(3x\\) i täljaren</p><div class=\"facit-matte\">\\[\\frac{3x(1+2x)}{3x}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(3x\\) (\\(x\\neq 0\\))</p><div class=\"facit-matte\">\\[1+2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+2x\\)</p></div>",
+        "ledtrad": "<p>Vad blir kvar av \\(3x\\) om du bryter ut \\(3x\\)?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Nämnaren innehåller \\(x\\). Förenkla.</p><p>\\(\\dfrac{4x^2+8x}{2x}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(2x\\) i täljaren</p><div class=\"facit-matte\">\\[\\frac{2x(2x+4)}{2x}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(2x\\) (\\(x\\neq 0\\))</p><div class=\"facit-matte\">\\[2x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x+4\\)</p></div>",
+        "ledtrad": "<p>Vad ska \\(2x\\) multipliceras med för att bli \\(4x^2\\) respektive \\(8x\\)?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Bryt ut nämnaren ur täljaren och förkorta. \\(x\\) kan inte vara 0.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Faktorisering",
+      "uppgift": 10
+    }
+  },
+  {
+    "id": "1.1815",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Fyll i rutan så att likheten stämmer.</p><p>\\[\\frac{5x+\\square}{5}=x+3\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren ska vara 5 gånger högerledet</p><div class=\"facit-matte\">\\[5(x+3)=5x+15\\]</div></li><li><p class=\"facit-rubrik\">Jämför med täljaren</p><p>Rutan ska vara 15.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\)</p></div>",
+    "familj": "Bråk i uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 15,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera båda leden med 5. Vad blir \\(5(x+3)\\)?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Faktorisering",
+      "uppgift": 11
+    }
+  },
+  {
+    "id": "1.1816",
+    "kap": 1,
+    "omr": "faktorisering",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Arean av en rektangulär ventilationsplåt är \\((6x+18)\\) cm² och bredden är 6 cm. Faktorisera arean och ange plåtens längd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 170\" role=\"img\" aria-label=\"En rektangulär ventilationsplåt med bredden 6 cm. Längden är okänd.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"168\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"70\" y=\"24\" width=\"220\" height=\"100\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"300\" y=\"79\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"start\">6 cm</text><text x=\"180\" y=\"150\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">längd ?</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Area = längd · bredd. Bryt ut bredden 6 ur arean</p><div class=\"facit-matte\">\\[6x+18=6(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Det som står kvar i parentesen är längden</p><p>Längden är \\((x+3)\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x+3)\\) cm</p></div>",
+    "familj": "Faktorisering i resonemang och problem",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "x+3",
+    "tolerans": 1e-09,
+    "svarEnhet": "cm",
+    "spel": true,
+    "ledtrad": "<p>Arean är längd gånger bredd. Bryt ut 6 ur uttrycket för arean.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Faktorisering",
+      "uppgift": 12
+    }
+  },
+  {
+    "id": "1.1817",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Temperaturen i ett avstängt vattenrör sjunker enligt formeln \\(T=60-\\dfrac{t}{4}\\), där \\(T\\) är temperaturen i °C och \\(t\\) är antalet minuter efter avstängning. Vilken temperatur har vattnet efter 40 minuter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=40\\) i formeln</p><div class=\"facit-matte\">\\[T=60-\\frac{40}{4}\\]</div></li><li><p class=\"facit-rubrik\">Divisionen först</p><div class=\"facit-matte\">\\[T=60-10=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 °C</p></div>",
+    "familj": "Beräkningar med formler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 50,
+    "tolerans": 1e-09,
+    "svarEnhet": "°C",
+    "spel": true,
+    "ledtrad": "<p>Byt ut \\(t\\) mot 40. Räkna divisionen före subtraktionen.</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Formler",
+      "uppgift": 1
+    }
+  },
+  {
+    "id": "1.1818",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Det rinner 12 liter vatten genom en ledning på 10 sekunder. Beräkna flödet i liter per minut.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En minut är 60 s, alltså 6 gånger så lång tid som 10 s</p><div class=\"facit-matte\">\\[60:10=6\\]</div></li><li><p class=\"facit-rubrik\">På 6 gånger så lång tid rinner 6 gånger så mycket vatten</p><div class=\"facit-matte\">\\[6\\cdot 12=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 liter per minut</p></div>",
+    "familj": "Beräkningar med formler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 72,
+    "tolerans": 1e-09,
+    "svarEnhet": "l/min",
+    "spel": true,
+    "ledtrad": "<p>Hur många gånger 10 sekunder ryms i en minut?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Formler",
+      "uppgift": 2
+    }
+  },
+  {
+    "id": "1.1819",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En pump flyttar 45 liter på 30 sekunder. Beräkna flödet i liter per minut.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En minut är dubbelt så lång tid som 30 s</p><div class=\"facit-matte\">\\[60:30=2\\]</div></li><li><p class=\"facit-rubrik\">Dubbelt så lång tid ger dubbelt så mycket vatten</p><div class=\"facit-matte\">\\[2\\cdot 45=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 liter per minut</p></div>",
+    "familj": "Beräkningar med formler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 90,
+    "tolerans": 1e-09,
+    "svarEnhet": "l/min",
+    "spel": true,
+    "ledtrad": "<p>Hur många gånger längre än 30 sekunder är en minut?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Formler",
+      "uppgift": 3
+    }
+  },
+  {
+    "id": "1.1820",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En cistern rymmer 600 liter och fylls med flödet 40 liter per minut. Hur många minuter tar det att fylla den?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid = volym / flöde</p><div class=\"facit-matte\">\\[\\text{tid}=\\frac{600}{40}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 10</p><div class=\"facit-matte\">\\[\\frac{60}{4}=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 minuter</p></div>",
+    "familj": "Beräkningar med formler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 15,
+    "tolerans": 1e-09,
+    "svarEnhet": "min",
+    "spel": true,
+    "ledtrad": "<p>Hur många gånger ryms 40 liter i 600 liter?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Formler",
+      "uppgift": 4
+    }
+  },
+  {
+    "id": "1.1821",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ut \\(x\\) ur formeln \\(y=5x-4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 4 till båda leden</p><div class=\"facit-matte\">\\[y+4=5x\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 5</p><div class=\"facit-matte\">\\[x=\\frac{y+4}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\dfrac{y+4}{5}\\)</p></div>",
+    "familj": "Lösa ut ur formler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "(y+4)/5",
+    "tolerans": null,
+    "spel": true,
+    "ledtrad": "<p>Gör som när du löser en ekvation: ta först bort \\(-4\\), sedan femman.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Formler",
+      "uppgift": 5
+    }
+  },
+  {
+    "id": "1.1822",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ut \\(y\\) ur formeln \\(3y+6x-12=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt \\(3y\\) stå kvar: subtrahera \\(6x\\) och addera 12</p><div class=\"facit-matte\">\\[3y=-6x+12\\]</div></li><li><p class=\"facit-rubrik\">Dela varje term med 3</p><div class=\"facit-matte\">\\[y=-2x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2x+4\\)</p></div>",
+    "familj": "Lösa ut ur formler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "-2x+4",
+    "tolerans": null,
+    "spel": true,
+    "ledtrad": "<p>Flytta allt utom \\(3y\\) till högerledet. Dela sedan med 3.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Formler",
+      "uppgift": 6
+    }
+  },
+  {
+    "id": "1.1823",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Trycket i en vattenledning kan approximeras med formeln \\(p=10h\\), där \\(p\\) är trycket i kPa och \\(h\\) är vattenpelarens höjd i meter.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Vilket tryck ger en vattenpelare på 25 m?</div><div>b) Hur hög är vattenpelaren om trycket är 180 kPa?</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(h=25\\)</p><div class=\"facit-matte\">\\[p=10\\cdot 25=250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 250 kPa</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(p=180\\)</p><div class=\"facit-matte\">\\[180=10h\\]</div></li><li><p class=\"facit-rubrik\">Dela med 10</p><div class=\"facit-matte\">\\[h=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 m</p></div></div>",
+    "familj": "Beräkningar med formler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      250,
+      18
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Trycket i en vattenledning kan approximeras med formeln \\(p=10h\\), där \\(p\\) är trycket i kPa och \\(h\\) är vattenpelarens höjd i meter.</p><p>Vilket tryck ger en vattenpelare på 25 m?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(h=25\\)</p><div class=\"facit-matte\">\\[p=10\\cdot 25=250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 250 kPa</p></div>",
+        "ledtrad": "<p>Byt ut \\(h\\) mot 25.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "svarEnhet": "kPa"
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Trycket i en vattenledning kan approximeras med formeln \\(p=10h\\), där \\(p\\) är trycket i kPa och \\(h\\) är vattenpelarens höjd i meter.</p><p>Hur hög är vattenpelaren om trycket är 180 kPa?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(p=180\\)</p><div class=\"facit-matte\">\\[180=10h\\]</div></li><li><p class=\"facit-rubrik\">Dela med 10</p><div class=\"facit-matte\">\\[h=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 m</p></div>",
+        "ledtrad": "<p>Sätt \\(p=180\\) och lös ekvationen.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "svarEnhet": "m"
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Sätt in det kända värdet i \\(p=10h\\). Lös ut den okända storheten om det behövs.</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Formler",
+      "uppgift": 7
+    }
+  },
+  {
+    "id": "1.1824",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Utetemperaturen sjunker med höjden enligt formeln \\(T=15-\\dfrac{h}{150}\\), där \\(T\\) är temperaturen i °C och \\(h\\) är höjden över havet i meter.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Vilken temperatur är det på 600 m höjd?</div><div>b) På vilken höjd är temperaturen 0 °C?</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(h=600\\)</p><div class=\"facit-matte\">\\[T=15-\\frac{600}{150}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\frac{600}{150}=4\\)</p><div class=\"facit-matte\">\\[T=15-4=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 °C</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(T=0\\)</p><div class=\"facit-matte\">\\[0=15-\\frac{h}{150}\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(\\frac{h}{150}\\) till båda leden</p><div class=\"facit-matte\">\\[\\frac{h}{150}=15\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 150</p><div class=\"facit-matte\">\\[h=2250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 250 m</p></div></div>",
+    "familj": "Beräkningar med formler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      11,
+      2250
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Utetemperaturen sjunker med höjden enligt formeln \\(T=15-\\dfrac{h}{150}\\), där \\(T\\) är temperaturen i °C och \\(h\\) är höjden över havet i meter.</p><p>Vilken temperatur är det på 600 m höjd?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(h=600\\)</p><div class=\"facit-matte\">\\[T=15-\\frac{600}{150}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\frac{600}{150}=4\\)</p><div class=\"facit-matte\">\\[T=15-4=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 °C</p></div>",
+        "ledtrad": "<p>Byt ut \\(h\\) mot 600. Hur många gånger ryms 150 i 600?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "svarEnhet": "°C"
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Utetemperaturen sjunker med höjden enligt formeln \\(T=15-\\dfrac{h}{150}\\), där \\(T\\) är temperaturen i °C och \\(h\\) är höjden över havet i meter.</p><p>På vilken höjd är temperaturen 0 °C?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(T=0\\)</p><div class=\"facit-matte\">\\[0=15-\\frac{h}{150}\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(\\frac{h}{150}\\) till båda leden</p><div class=\"facit-matte\">\\[\\frac{h}{150}=15\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 150</p><div class=\"facit-matte\">\\[h=2250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 250 m</p></div>",
+        "ledtrad": "<p>Sätt \\(T=0\\) och lös ut \\(h\\).</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "svarEnhet": "m"
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Sätt in det kända värdet i formeln. I b) är \\(T=0\\).</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Formler",
+      "uppgift": 8
+    }
+  },
+  {
+    "id": "1.1825",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Det ventilationsflöde \\(q\\) (liter per sekund) som krävs i ett klassrum beräknas med \\(q=7n+0{,}35A\\), där \\(n\\) är antal personer och \\(A\\) är golvytan i m².</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Beräkna \\(q\\) för 24 personer i ett klassrum på 60 m².</div><div>b) Kraven skärps till 10 liter per person. Hur ska formeln se ut?</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=24\\) och \\(A=60\\)</p><div class=\"facit-matte\">\\[q=7\\cdot 24+0{,}35\\cdot 60\\]</div></li><li><p class=\"facit-rubrik\">\\(7\\cdot 24=168\\) och \\(0{,}35\\cdot 60=21\\)</p><div class=\"facit-matte\">\\[q=168+21=189\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 189 liter per sekund</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje person ska nu ge 10 liter per sekund i stället för 7</p><div class=\"facit-matte\">\\[q=10n+0{,}35A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q=10n+0{,}35A\\)</p></div></div>",
+    "familj": "Skriva och tolka formler",
+    "geogebra": false,
+    "miniräknare": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      189,
+      "q=10n+0.35A"
+    ],
+    "tolerans": [
+      1e-09,
+      null
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "uttryck"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Det ventilationsflöde \\(q\\) (liter per sekund) som krävs i ett klassrum beräknas med \\(q=7n+0{,}35A\\), där \\(n\\) är antal personer och \\(A\\) är golvytan i m².</p><p>Beräkna \\(q\\) för 24 personer i ett klassrum på 60 m².</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=24\\) och \\(A=60\\)</p><div class=\"facit-matte\">\\[q=7\\cdot 24+0{,}35\\cdot 60\\]</div></li><li><p class=\"facit-rubrik\">\\(7\\cdot 24=168\\) och \\(0{,}35\\cdot 60=21\\)</p><div class=\"facit-matte\">\\[q=168+21=189\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 189 liter per sekund</p></div>",
+        "ledtrad": "<p>Byt ut \\(n\\) mot 24 och \\(A\\) mot 60.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "svarEnhet": "l/s"
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Det ventilationsflöde \\(q\\) (liter per sekund) som krävs i ett klassrum beräknas med \\(q=7n+0{,}35A\\), där \\(n\\) är antal personer och \\(A\\) är golvytan i m².</p><p>Kraven skärps till 10 liter per person. Hur ska formeln se ut?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje person ska nu ge 10 liter per sekund i stället för 7</p><div class=\"facit-matte\">\\[q=10n+0{,}35A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q=10n+0{,}35A\\)</p></div>",
+        "ledtrad": "<p>Vilket tal i formeln anger flödet per person?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Talet 7 i formeln är antal liter per sekund för varje person.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Formler",
+      "uppgift": 9
+    }
+  },
+  {
+    "id": "1.1826",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ut \\(n\\) ur formeln \\(q=7n+21\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 21 från båda leden</p><div class=\"facit-matte\">\\[q-21=7n\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 7</p><div class=\"facit-matte\">\\[n=\\frac{q-21}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=\\dfrac{q-21}{7}\\)</p></div>",
+    "familj": "Lösa ut ur formler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "(q-21)/7",
+    "tolerans": null,
+    "spel": true,
+    "ledtrad": "<p>Ta först bort 21, sedan sjuan framför \\(n\\).</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Formler",
+      "uppgift": 10
+    }
+  },
+  {
+    "id": "1.1827",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En servicetekniker kör 24 km till ett jobb med medelfarten 48 km/h och 24 km hem med medelfarten 32 km/h.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Hur lång tid tar hela resan?</div><div>b) Vilken medelfart har han på hela resan?</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid = sträcka / fart, för varje del av resan</p><div class=\"facit-matte\">\\[\\text{dit: }\\frac{24}{48}=0{,}5\\text{ h}\\qquad\\text{hem: }\\frac{24}{32}=0{,}75\\text{ h}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop tiderna</p><div class=\"facit-matte\">\\[0{,}5+0{,}75=1{,}25\\text{ h}\\]</div><p>1,25 h är 1 h 15 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,25 h, alltså 1 h 15 min</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelfart = hela sträckan / hela tiden</p><div class=\"facit-matte\">\\[\\frac{48}{1{,}25}=38{,}4\\]</div></li><li><p class=\"facit-rubrik\">Jämför med medelvärdet av farterna</p><p>Det är inte \\(\\frac{48+32}{2}=40\\) km/h, eftersom han kör längre tid med den lägre farten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38,4 km/h</p></div></div>",
+    "familj": "Beräkningar med formler",
+    "geogebra": false,
+    "miniräknare": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      1.25,
+      38.4
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>En servicetekniker kör 24 km till ett jobb med medelfarten 48 km/h och 24 km hem med medelfarten 32 km/h.</p><p>Hur lång tid tar hela resan?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid = sträcka / fart, för varje del av resan</p><div class=\"facit-matte\">\\[\\text{dit: }\\frac{24}{48}=0{,}5\\text{ h}\\qquad\\text{hem: }\\frac{24}{32}=0{,}75\\text{ h}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop tiderna</p><div class=\"facit-matte\">\\[0{,}5+0{,}75=1{,}25\\text{ h}\\]</div><p>1,25 h är 1 h 15 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,25 h, alltså 1 h 15 min</p></div>",
+        "ledtrad": "<p>Räkna ut tiden dit och tiden hem för sig.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "svarEnhet": "h"
+      },
+      {
+        "etikett": "b",
+        "t": "<p>En servicetekniker kör 24 km till ett jobb med medelfarten 48 km/h och 24 km hem med medelfarten 32 km/h.</p><p>Vilken medelfart har han på hela resan?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelfart = hela sträckan / hela tiden</p><div class=\"facit-matte\">\\[\\frac{48}{1{,}25}=38{,}4\\]</div></li><li><p class=\"facit-rubrik\">Jämför med medelvärdet av farterna</p><p>Det är inte \\(\\frac{48+32}{2}=40\\) km/h, eftersom han kör längre tid med den lägre farten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38,4 km/h</p></div>",
+        "ledtrad": "<p>Hela sträckan är 48 km. Dela med hela tiden från a).</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "svarEnhet": "km/h"
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Tid = sträcka / fart. Medelfarten är hela sträckan delat med hela tiden.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Formler",
+      "uppgift": 11
+    }
+  },
+  {
+    "id": "1.1828",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Elkostnaden \\(K\\) (kr) för en värmepump under en månad ges av \\(K=1{,}5E+49\\), där \\(E\\) är förbrukningen i kWh.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Beräkna kostnaden vid 300 kWh.</div><div>b) Hur många kWh har förbrukats om kostnaden är 700 kr?</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(E=300\\)</p><div class=\"facit-matte\">\\[K=1{,}5\\cdot 300+49\\]</div></li><li><p class=\"facit-rubrik\">\\(1{,}5\\cdot 300=450\\)</p><div class=\"facit-matte\">\\[K=450+49=499\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 499 kr</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(K=700\\)</p><div class=\"facit-matte\">\\[700=1{,}5E+49\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 49</p><div class=\"facit-matte\">\\[651=1{,}5E\\]</div></li><li><p class=\"facit-rubrik\">Dela med 1,5</p><div class=\"facit-matte\">\\[E=434\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 434 kWh</p></div></div>",
+    "familj": "Beräkningar med formler",
+    "geogebra": false,
+    "miniräknare": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      499,
+      434
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Elkostnaden \\(K\\) (kr) för en värmepump under en månad ges av \\(K=1{,}5E+49\\), där \\(E\\) är förbrukningen i kWh.</p><p>Beräkna kostnaden vid 300 kWh.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(E=300\\)</p><div class=\"facit-matte\">\\[K=1{,}5\\cdot 300+49\\]</div></li><li><p class=\"facit-rubrik\">\\(1{,}5\\cdot 300=450\\)</p><div class=\"facit-matte\">\\[K=450+49=499\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 499 kr</p></div>",
+        "ledtrad": "<p>Byt ut \\(E\\) mot 300.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "svarEnhet": "kr"
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Elkostnaden \\(K\\) (kr) för en värmepump under en månad ges av \\(K=1{,}5E+49\\), där \\(E\\) är förbrukningen i kWh.</p><p>Hur många kWh har förbrukats om kostnaden är 700 kr?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(K=700\\)</p><div class=\"facit-matte\">\\[700=1{,}5E+49\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 49</p><div class=\"facit-matte\">\\[651=1{,}5E\\]</div></li><li><p class=\"facit-rubrik\">Dela med 1,5</p><div class=\"facit-matte\">\\[E=434\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 434 kWh</p></div>",
+        "ledtrad": "<p>Sätt \\(K=700\\) och lös ut \\(E\\).</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "svarEnhet": "kWh"
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Sätt in det kända värdet i formeln. I b) är \\(K=700\\) och \\(E\\) okänt.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Formler",
+      "uppgift": 12
+    }
+  },
+  {
+    "id": "1.1829",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "3/0/0",
+    "t": "<p>Ett VVS-företag tar 500 kr i startavgift och 700 kr per arbetstimme.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Skriv en formel för kostnaden \\(K\\) kr vid \\(t\\) timmars arbete.</div><div>b) Beräkna kostnaden för 3,5 timmar.</div><div>c) Hur många timmar har arbetats om fakturan är 4 700 kr?</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(t\\) timmar kostar \\(700t\\) kr. Lägg till startavgiften</p><div class=\"facit-matte\">\\[K=500+700t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(K=500+700t\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=3{,}5\\)</p><div class=\"facit-matte\">\\[K=500+700\\cdot 3{,}5\\]</div></li><li><p class=\"facit-rubrik\">\\(700\\cdot 3{,}5=2450\\)</p><div class=\"facit-matte\">\\[K=500+2450=2950\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 950 kr</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(K=4700\\)</p><div class=\"facit-matte\">\\[4700=500+700t\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 500</p><div class=\"facit-matte\">\\[4200=700t\\]</div></li><li><p class=\"facit-rubrik\">Dela med 700</p><div class=\"facit-matte\">\\[t=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 timmar</p></div></div>",
+    "familj": "Skriva och tolka formler",
+    "geogebra": false,
+    "miniräknare": true,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "K=500+700t",
+      2950,
+      6
+    ],
+    "tolerans": [
+      null,
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "uttryck",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Ett VVS-företag tar 500 kr i startavgift och 700 kr per arbetstimme.</p><p>Skriv en formel för kostnaden \\(K\\) kr vid \\(t\\) timmars arbete.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(t\\) timmar kostar \\(700t\\) kr. Lägg till startavgiften</p><div class=\"facit-matte\">\\[K=500+700t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(K=500+700t\\)</p></div>",
+        "ledtrad": "<p>Vad kostar \\(t\\) timmar? Vad tillkommer alltid?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Ett VVS-företag tar 500 kr i startavgift och 700 kr per arbetstimme.</p><p>Beräkna kostnaden för 3,5 timmar.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=3{,}5\\)</p><div class=\"facit-matte\">\\[K=500+700\\cdot 3{,}5\\]</div></li><li><p class=\"facit-rubrik\">\\(700\\cdot 3{,}5=2450\\)</p><div class=\"facit-matte\">\\[K=500+2450=2950\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 950 kr</p></div>",
+        "ledtrad": "<p>Byt ut \\(t\\) mot 3,5.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "svarEnhet": "kr"
+      },
+      {
+        "etikett": "c",
+        "t": "<p>Ett VVS-företag tar 500 kr i startavgift och 700 kr per arbetstimme.</p><p>Hur många timmar har arbetats om fakturan är 4 700 kr?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(K=4700\\)</p><div class=\"facit-matte\">\\[4700=500+700t\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 500</p><div class=\"facit-matte\">\\[4200=700t\\]</div></li><li><p class=\"facit-rubrik\">Dela med 700</p><div class=\"facit-matte\">\\[t=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 timmar</p></div>",
+        "ledtrad": "<p>Sätt \\(K=4700\\) och lös ut \\(t\\).</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "svarEnhet": "timmar"
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Startavgiften betalas en gång. Timkostnaden multipliceras med antalet timmar.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Formler",
+      "uppgift": 13
+    }
+  },
+  {
+    "id": "1.1830",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "3/0/0",
+    "t": "<p>En elpatron har effekten \\(P=U\\cdot I\\), där \\(P\\) är effekten i W, \\(U\\) är spänningen i V och \\(I\\) är strömmen i A.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Beräkna effekten vid \\(U=230\\) V och \\(I=10\\) A.</div><div>b) Lös ut \\(I\\) ur formeln.</div><div>c) Vilken ström går genom en elpatron på 3 000 W vid 230 V?</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(U=230\\) och \\(I=10\\)</p><div class=\"facit-matte\">\\[P=230\\cdot 10=2300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 300 W</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(U\\)</p><div class=\"facit-matte\">\\[\\frac{P}{U}=I\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(I=\\dfrac{P}{U}\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd \\(I=\\frac{P}{U}\\) med \\(P=3000\\) och \\(U=230\\)</p><div class=\"facit-matte\">\\[I=\\frac{3000}{230}\\approx 13{,}04\\]</div></li><li><p class=\"facit-rubrik\">Avrunda till en decimal</p><div class=\"facit-matte\">\\[I\\approx 13{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 13,0 A</p></div></div>",
+    "familj": "Lösa ut ur formler",
+    "geogebra": false,
+    "miniräknare": true,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      2300,
+      "P/U",
+      13.043478260869565
+    ],
+    "tolerans": [
+      1e-09,
+      null,
+      0.05
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "uttryck",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>En elpatron har effekten \\(P=U\\cdot I\\), där \\(P\\) är effekten i W, \\(U\\) är spänningen i V och \\(I\\) är strömmen i A.</p><p>Beräkna effekten vid \\(U=230\\) V och \\(I=10\\) A.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(U=230\\) och \\(I=10\\)</p><div class=\"facit-matte\">\\[P=230\\cdot 10=2300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 300 W</p></div>",
+        "ledtrad": "<p>Multiplicera spänningen med strömmen.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "svarEnhet": "W"
+      },
+      {
+        "etikett": "b",
+        "t": "<p>En elpatron har effekten \\(P=U\\cdot I\\), där \\(P\\) är effekten i W, \\(U\\) är spänningen i V och \\(I\\) är strömmen i A.</p><p>Lös ut \\(I\\) ur formeln.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(U\\)</p><div class=\"facit-matte\">\\[\\frac{P}{U}=I\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(I=\\dfrac{P}{U}\\)</p></div>",
+        "ledtrad": "<p>Vad ska du dela båda leden med för att \\(I\\) ska bli ensamt?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "c",
+        "t": "<p>En elpatron har effekten \\(P=U\\cdot I\\), där \\(P\\) är effekten i W, \\(U\\) är spänningen i V och \\(I\\) är strömmen i A.</p><p>Vilken ström går genom en elpatron på 3 000 W vid 230 V?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd \\(I=\\frac{P}{U}\\) med \\(P=3000\\) och \\(U=230\\)</p><div class=\"facit-matte\">\\[I=\\frac{3000}{230}\\approx 13{,}04\\]</div></li><li><p class=\"facit-rubrik\">Avrunda till en decimal</p><div class=\"facit-matte\">\\[I\\approx 13{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 13,0 A</p></div>",
+        "ledtrad": "<p>Använd formeln från b).</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "svarEnhet": "A",
+        "kgInstruktion": "Svara med en decimal."
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>\\(P\\) är produkten av \\(U\\) och \\(I\\). För att lösa ut \\(I\\) delar du med \\(U\\).</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Formler",
+      "uppgift": 14
+    }
+  },
+  {
+    "id": "1.1831",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "3/0/0",
+    "t": "<p>Till en golvvärmeslinga går det åt 6 m rör per m² golvyta plus 8 m anslutningsrör.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Skriv en formel för rörlängden \\(L\\) meter vid golvytan \\(A\\) m².</div><div>b) Beräkna rörlängden för 20 m².</div><div>c) Hur stor golvyta kan värmas med 200 m rör?</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">6 m per m² ger \\(6A\\) m. Lägg till anslutningsröret</p><div class=\"facit-matte\">\\[L=6A+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(L=6A+8\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(A=20\\)</p><div class=\"facit-matte\">\\[L=6\\cdot 20+8=128\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 128 m</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(L=200\\)</p><div class=\"facit-matte\">\\[200=6A+8\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 8 och dela med 6</p><div class=\"facit-matte\">\\[192=6A\\]</div><div class=\"facit-matte\">\\[A=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 m²</p></div></div>",
+    "familj": "Skriva och tolka formler",
+    "geogebra": false,
+    "miniräknare": true,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "L=6A+8",
+      128,
+      32
+    ],
+    "tolerans": [
+      null,
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "uttryck",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Till en golvvärmeslinga går det åt 6 m rör per m² golvyta plus 8 m anslutningsrör.</p><p>Skriv en formel för rörlängden \\(L\\) meter vid golvytan \\(A\\) m².</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">6 m per m² ger \\(6A\\) m. Lägg till anslutningsröret</p><div class=\"facit-matte\">\\[L=6A+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(L=6A+8\\)</p></div>",
+        "ledtrad": "<p>Hur många meter rör går det åt till \\(A\\) m²?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Till en golvvärmeslinga går det åt 6 m rör per m² golvyta plus 8 m anslutningsrör.</p><p>Beräkna rörlängden för 20 m².</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(A=20\\)</p><div class=\"facit-matte\">\\[L=6\\cdot 20+8=128\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 128 m</p></div>",
+        "ledtrad": "<p>Byt ut \\(A\\) mot 20.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "svarEnhet": "m"
+      },
+      {
+        "etikett": "c",
+        "t": "<p>Till en golvvärmeslinga går det åt 6 m rör per m² golvyta plus 8 m anslutningsrör.</p><p>Hur stor golvyta kan värmas med 200 m rör?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(L=200\\)</p><div class=\"facit-matte\">\\[200=6A+8\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 8 och dela med 6</p><div class=\"facit-matte\">\\[192=6A\\]</div><div class=\"facit-matte\">\\[A=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 m²</p></div>",
+        "ledtrad": "<p>Sätt \\(L=200\\) och lös ut \\(A\\).</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "svarEnhet": "m²"
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Rörlängden är 6 m för varje m² plus 8 m som alltid tillkommer.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Formler",
+      "uppgift": 15
+    }
+  },
+  {
+    "id": "1.1832",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ut den variabel som anges.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(s=v\\cdot t\\), lös ut \\(t\\).</div><div>b) \\(P=2a+2b\\), lös ut \\(a\\).</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(v\\)</p><div class=\"facit-matte\">\\[\\frac{s}{v}=t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=\\dfrac{s}{v}\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(2b\\) från båda leden</p><div class=\"facit-matte\">\\[P-2b=2a\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[a=\\frac{P-2b}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=\\dfrac{P-2b}{2}\\)</p></div></div>",
+    "familj": "Lösa ut ur formler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "s/v",
+      "(P-2b)/2"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "svarFormat": [
+      "uttryck",
+      "uttryck"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Lös ut den variabel som anges.</p><p>\\(s=v\\cdot t\\), lös ut \\(t\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(v\\)</p><div class=\"facit-matte\">\\[\\frac{s}{v}=t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=\\dfrac{s}{v}\\)</p></div>",
+        "ledtrad": "<p>\\(t\\) multipliceras med \\(v\\). Vilket räknesätt tar bort \\(v\\)?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Lös ut den variabel som anges.</p><p>\\(P=2a+2b\\), lös ut \\(a\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(2b\\) från båda leden</p><div class=\"facit-matte\">\\[P-2b=2a\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[a=\\frac{P-2b}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=\\dfrac{P-2b}{2}\\)</p></div>",
+        "ledtrad": "<p>Ta först bort \\(2b\\) från båda leden.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Gör samma sak med båda leden tills den sökta variabeln står ensam.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Formler",
+      "uppgift": 16
+    }
+  },
+  {
+    "id": "1.1833",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Flödet i en ledning är 0,5 liter per sekund. Hur många liter per timme är det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En timme är 3 600 sekunder</p><div class=\"facit-matte\">\\[60\\cdot 60=3600\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera flödet per sekund med antalet sekunder</p><div class=\"facit-matte\">\\[0{,}5\\cdot 3600=1800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 800 liter per timme</p></div>",
+    "familj": "Beräkningar med formler",
+    "geogebra": false,
+    "miniräknare": true,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1800,
+    "tolerans": 1e-09,
+    "svarEnhet": "l/h",
+    "spel": true,
+    "ledtrad": "<p>Hur många sekunder är en timme?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Formler",
+      "uppgift": 17
+    }
+  },
+  {
+    "id": "1.1834",
+    "kap": 1,
+    "omr": "monster_samband",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Undersök mönstret och ange det tal som är utelämnat.</p><p>\\(4\\quad 7\\quad 12\\quad 19\\quad \\_\\_\\quad 39\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Titta på skillnaderna mellan talen</p><div class=\"facit-matte\">\\[7-4=3,\\ \\ 12-7=5,\\ \\ 19-12=7\\]</div></li><li><p class=\"facit-rubrik\">Skillnaderna ökar med 2 varje gång: nästa är 9 och sedan 11</p><div class=\"facit-matte\">\\[19+9=28\\qquad 28+11=39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(28\\)</p></div>",
+    "familj": "Upptäcka och beskriva mönster",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 28,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Hur mycket ökar talen från ett tal till nästa? Ser du ett mönster i ökningarna?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Mönster och talföljder",
+      "uppgift": 1
+    }
+  },
+  {
+    "id": "1.1835",
+    "kap": 1,
+    "omr": "monster_samband",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "3/0/0",
+    "t": "<p>I ett rörställ ligger rören i rader. Figurerna visar hur antalet rör ökar. Figur 1 har 1 rad med 4 rör, figur 2 har 2 rader med 5 rör och figur 3 har 3 rader med 6 rör.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 354 106\" role=\"img\" aria-label=\"Rör i ett rörställ. figur 1 har 1 rader med 4 rör, figur 2 har 2 rader med 5 rör, figur 3 har 3 rader med 6 rör.\" style=\"width:100%;max-width:354px\"><rect x=\"1\" y=\"1\" width=\"352\" height=\"104\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"32\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"48\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"64\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"80\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"56.0\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 1</text><circle cx=\"126\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"126\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"158.0\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 2</text><circle cx=\"236\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"276.0\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 3</text></svg></span><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Hur många rör finns det i figur 5? <em>Endast svar krävs.</em></div><div>b) I figur 12 finns det 180 rör. Hur många rör finns det i figur 13? Motivera ditt svar.</div><div>c) Finns det någon figur i mönstret som består av exakt 300 rör? Motivera ditt svar.</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Figur \\(n\\) har \\(n\\) rader med \\(n+3\\) rör, alltså \\(n(n+3)\\) rör</p><div class=\"facit-matte\">\\[5\\cdot(5+3)=5\\cdot 8=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 rör</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera regeln för figur 12</p><div class=\"facit-matte\">\\[12\\cdot 15=180\\]</div></li><li><p class=\"facit-rubrik\">Figur 13 har 13 rader med 16 rör</p><div class=\"facit-matte\">\\[13\\cdot 16=208\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 208 rör</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva figurerna nära 300</p><div class=\"facit-matte\">\\[15\\cdot 18=270\\qquad 16\\cdot 19=304\\]</div></li><li><p class=\"facit-rubrik\">Antalet ökar för varje figur och hoppar från 270 till 304</p><p>Därför finns ingen figur med exakt 300 rör.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Figur 15 har 270 rör och figur 16 har 304 rör.</p></div></div>",
+    "familj": "Figurmönster i bilder",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      40,
+      208,
+      "Nej. Figur 15 har 270 rör och figur 16 har 304 rör, så 300 hoppas över."
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      null
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      null
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>I ett rörställ ligger rören i rader. Figurerna visar hur antalet rör ökar. Figur 1 har 1 rad med 4 rör, figur 2 har 2 rader med 5 rör och figur 3 har 3 rader med 6 rör.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 354 106\" role=\"img\" aria-label=\"Rör i ett rörställ. figur 1 har 1 rader med 4 rör, figur 2 har 2 rader med 5 rör, figur 3 har 3 rader med 6 rör.\" style=\"width:100%;max-width:354px\"><rect x=\"1\" y=\"1\" width=\"352\" height=\"104\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"32\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"48\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"64\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"80\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"56.0\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 1</text><circle cx=\"126\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"126\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"158.0\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 2</text><circle cx=\"236\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"276.0\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 3</text></svg></span><p>Hur många rör finns det i figur 5? <em>Endast svar krävs.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Figur \\(n\\) har \\(n\\) rader med \\(n+3\\) rör, alltså \\(n(n+3)\\) rör</p><div class=\"facit-matte\">\\[5\\cdot(5+3)=5\\cdot 8=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 rör</p></div>",
+        "ledtrad": "<p>Figur 5 har 5 rader. Hur många rör har varje rad?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1
+      },
+      {
+        "etikett": "b",
+        "t": "<p>I ett rörställ ligger rören i rader. Figurerna visar hur antalet rör ökar. Figur 1 har 1 rad med 4 rör, figur 2 har 2 rader med 5 rör och figur 3 har 3 rader med 6 rör.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 354 106\" role=\"img\" aria-label=\"Rör i ett rörställ. figur 1 har 1 rader med 4 rör, figur 2 har 2 rader med 5 rör, figur 3 har 3 rader med 6 rör.\" style=\"width:100%;max-width:354px\"><rect x=\"1\" y=\"1\" width=\"352\" height=\"104\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"32\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"48\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"64\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"80\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"56.0\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 1</text><circle cx=\"126\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"126\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"158.0\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 2</text><circle cx=\"236\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"276.0\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 3</text></svg></span><p>I figur 12 finns det 180 rör. Hur många rör finns det i figur 13?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera regeln för figur 12</p><div class=\"facit-matte\">\\[12\\cdot 15=180\\]</div></li><li><p class=\"facit-rubrik\">Figur 13 har 13 rader med 16 rör</p><div class=\"facit-matte\">\\[13\\cdot 16=208\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 208 rör</p></div>",
+        "ledtrad": "<p>Figur 13 har en rad till, och varje rad har ett rör till.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "c",
+        "t": "<p>I ett rörställ ligger rören i rader. Figurerna visar hur antalet rör ökar. Figur 1 har 1 rad med 4 rör, figur 2 har 2 rader med 5 rör och figur 3 har 3 rader med 6 rör.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 354 106\" role=\"img\" aria-label=\"Rör i ett rörställ. figur 1 har 1 rader med 4 rör, figur 2 har 2 rader med 5 rör, figur 3 har 3 rader med 6 rör.\" style=\"width:100%;max-width:354px\"><rect x=\"1\" y=\"1\" width=\"352\" height=\"104\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"32\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"48\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"64\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"80\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"56.0\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 1</text><circle cx=\"126\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"126\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"158.0\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 2</text><circle cx=\"236\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"276.0\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 3</text></svg></span><p>Finns det någon figur i mönstret som består av exakt 300 rör?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva figurerna nära 300</p><div class=\"facit-matte\">\\[15\\cdot 18=270\\qquad 16\\cdot 19=304\\]</div></li><li><p class=\"facit-rubrik\">Antalet ökar för varje figur och hoppar från 270 till 304</p><p>Därför finns ingen figur med exakt 300 rör.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Figur 15 har 270 rör och figur 16 har 304 rör.</p></div>",
+        "ledtrad": "<p>Räkna ut \\(n(n+3)\\) för några \\(n\\) nära 15.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "svarstyp": "alternativ",
+        "rättSvar": "Nej. Figur 15 har 270 rör och figur 16 har 304 rör, så 300 hoppas över.",
+        "alternativ": [
+          {
+            "txt": "Nej. Figur 15 har 270 rör och figur 16 har 304 rör, så 300 hoppas över.",
+            "ratt": true,
+            "kommentar": "\\(15\\cdot 18=270\\) och \\(16\\cdot 19=304\\). Ingen figur ligger mellan."
+          },
+          {
+            "txt": "Ja, figur 15 har 300 rör.",
+            "ratt": false,
+            "kommentar": "Figur 15 har \\(15\\cdot 18=270\\) rör."
+          },
+          {
+            "txt": "Ja, antalet rör ökar hela tiden och måste någon gång bli 300.",
+            "ratt": false,
+            "kommentar": "Antalet ökar i hopp, och hoppen kan gå förbi 300."
+          },
+          {
+            "txt": "Nej, eftersom 300 inte är delbart med 4.",
+            "ratt": false,
+            "kommentar": "Antalet är \\(n(n+3)\\), och det behöver inte vara delbart med 4 (figur 2 har 10 rör)."
+          }
+        ]
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Figur \\(n\\) har \\(n\\) rader. Hur många rör finns i varje rad?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Mönster och talföljder",
+      "uppgift": 2
+    }
+  },
+  {
+    "id": "1.1836",
+    "kap": 1,
+    "omr": "monster_samband",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "3/0/0",
+    "t": "<p>Rörledningar hängs upp med upphängningar. Vid 1 rörlängd behövs 3 upphängningar, vid 2 rörlängder 5 stycken och vid 3 rörlängder 7 stycken.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 150\" role=\"img\" aria-label=\"Rörlängder med upphängningar. En rörlängd har 3 upphängningar, två rörlängder 5 och tre rörlängder 7.\" style=\"width:100%;max-width:330px\"><rect x=\"1\" y=\"1\" width=\"328\" height=\"148\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"24\" y=\"30\" width=\"64\" height=\"12\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><path d=\"M18.0,18 L30.0,18 L24.0,28 z\" fill=\"#2f6fa8\"/><path d=\"M50.0,18 L62.0,18 L56.0,28 z\" fill=\"#2f6fa8\"/><path d=\"M82.0,18 L94.0,18 L88.0,28 z\" fill=\"#2f6fa8\"/><text x=\"100\" y=\"41\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"start\">1 rörlängd</text><rect x=\"24\" y=\"72\" width=\"128\" height=\"12\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"72\" x2=\"88\" y2=\"84\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><path d=\"M18.0,60 L30.0,60 L24.0,70 z\" fill=\"#2f6fa8\"/><path d=\"M50.0,60 L62.0,60 L56.0,70 z\" fill=\"#2f6fa8\"/><path d=\"M82.0,60 L94.0,60 L88.0,70 z\" fill=\"#2f6fa8\"/><path d=\"M114.0,60 L126.0,60 L120.0,70 z\" fill=\"#2f6fa8\"/><path d=\"M146.0,60 L158.0,60 L152.0,70 z\" fill=\"#2f6fa8\"/><text x=\"164\" y=\"83\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"start\">2 rörlängder</text><rect x=\"24\" y=\"114\" width=\"192\" height=\"12\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"114\" x2=\"88\" y2=\"126\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><line x1=\"152\" y1=\"114\" x2=\"152\" y2=\"126\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><path d=\"M18.0,102 L30.0,102 L24.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M50.0,102 L62.0,102 L56.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M82.0,102 L94.0,102 L88.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M114.0,102 L126.0,102 L120.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M146.0,102 L158.0,102 L152.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M178.0,102 L190.0,102 L184.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M210.0,102 L222.0,102 L216.0,112 z\" fill=\"#2f6fa8\"/><text x=\"228\" y=\"125\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"start\">3 rörlängder</text></svg></span><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Hur många upphängningar behövs för 6 rörlängder? <em>Endast svar krävs.</em></div><div>b) Hur många rörlängder kan hängas upp med 37 upphängningar?</div><div>c) Ange ett samband mellan antalet upphängningar \\(U\\) och antalet rörlängder \\(n\\). <em>Endast svar krävs.</em></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet ökar med 2 för varje rörlängd: 3, 5, 7, …</p><div class=\"facit-matte\">\\[2\\cdot 6+1=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 upphängningar</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(2n+1=37\\)</p><div class=\"facit-matte\">\\[2n+1=37\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 1 och dela med 2</p><div class=\"facit-matte\">\\[2n=36\\]</div><div class=\"facit-matte\">\\[n=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 rörlängder</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två upphängningar per rörlängd och en extra i ena änden</p><div class=\"facit-matte\">\\[U=2n+1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med figuren</p><div class=\"facit-matte\">\\[n=3:\\ 2\\cdot 3+1=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(U=2n+1\\)</p></div></div>",
+    "familj": "Figurmönster i bilder",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      13,
+      18,
+      "U=2n+1"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      null
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "uttryck"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Rörledningar hängs upp med upphängningar. Vid 1 rörlängd behövs 3 upphängningar, vid 2 rörlängder 5 stycken och vid 3 rörlängder 7 stycken.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 150\" role=\"img\" aria-label=\"Rörlängder med upphängningar. En rörlängd har 3 upphängningar, två rörlängder 5 och tre rörlängder 7.\" style=\"width:100%;max-width:330px\"><rect x=\"1\" y=\"1\" width=\"328\" height=\"148\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"24\" y=\"30\" width=\"64\" height=\"12\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><path d=\"M18.0,18 L30.0,18 L24.0,28 z\" fill=\"#2f6fa8\"/><path d=\"M50.0,18 L62.0,18 L56.0,28 z\" fill=\"#2f6fa8\"/><path d=\"M82.0,18 L94.0,18 L88.0,28 z\" fill=\"#2f6fa8\"/><text x=\"100\" y=\"41\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"start\">1 rörlängd</text><rect x=\"24\" y=\"72\" width=\"128\" height=\"12\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"72\" x2=\"88\" y2=\"84\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><path d=\"M18.0,60 L30.0,60 L24.0,70 z\" fill=\"#2f6fa8\"/><path d=\"M50.0,60 L62.0,60 L56.0,70 z\" fill=\"#2f6fa8\"/><path d=\"M82.0,60 L94.0,60 L88.0,70 z\" fill=\"#2f6fa8\"/><path d=\"M114.0,60 L126.0,60 L120.0,70 z\" fill=\"#2f6fa8\"/><path d=\"M146.0,60 L158.0,60 L152.0,70 z\" fill=\"#2f6fa8\"/><text x=\"164\" y=\"83\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"start\">2 rörlängder</text><rect x=\"24\" y=\"114\" width=\"192\" height=\"12\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"114\" x2=\"88\" y2=\"126\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><line x1=\"152\" y1=\"114\" x2=\"152\" y2=\"126\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><path d=\"M18.0,102 L30.0,102 L24.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M50.0,102 L62.0,102 L56.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M82.0,102 L94.0,102 L88.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M114.0,102 L126.0,102 L120.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M146.0,102 L158.0,102 L152.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M178.0,102 L190.0,102 L184.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M210.0,102 L222.0,102 L216.0,112 z\" fill=\"#2f6fa8\"/><text x=\"228\" y=\"125\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"start\">3 rörlängder</text></svg></span><p>Hur många upphängningar behövs för 6 rörlängder? <em>Endast svar krävs.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet ökar med 2 för varje rörlängd: 3, 5, 7, …</p><div class=\"facit-matte\">\\[2\\cdot 6+1=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 upphängningar</p></div>",
+        "ledtrad": "<p>Fortsätt räkna: 3, 5, 7, … eller använd regeln.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Rörledningar hängs upp med upphängningar. Vid 1 rörlängd behövs 3 upphängningar, vid 2 rörlängder 5 stycken och vid 3 rörlängder 7 stycken.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 150\" role=\"img\" aria-label=\"Rörlängder med upphängningar. En rörlängd har 3 upphängningar, två rörlängder 5 och tre rörlängder 7.\" style=\"width:100%;max-width:330px\"><rect x=\"1\" y=\"1\" width=\"328\" height=\"148\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"24\" y=\"30\" width=\"64\" height=\"12\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><path d=\"M18.0,18 L30.0,18 L24.0,28 z\" fill=\"#2f6fa8\"/><path d=\"M50.0,18 L62.0,18 L56.0,28 z\" fill=\"#2f6fa8\"/><path d=\"M82.0,18 L94.0,18 L88.0,28 z\" fill=\"#2f6fa8\"/><text x=\"100\" y=\"41\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"start\">1 rörlängd</text><rect x=\"24\" y=\"72\" width=\"128\" height=\"12\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"72\" x2=\"88\" y2=\"84\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><path d=\"M18.0,60 L30.0,60 L24.0,70 z\" fill=\"#2f6fa8\"/><path d=\"M50.0,60 L62.0,60 L56.0,70 z\" fill=\"#2f6fa8\"/><path d=\"M82.0,60 L94.0,60 L88.0,70 z\" fill=\"#2f6fa8\"/><path d=\"M114.0,60 L126.0,60 L120.0,70 z\" fill=\"#2f6fa8\"/><path d=\"M146.0,60 L158.0,60 L152.0,70 z\" fill=\"#2f6fa8\"/><text x=\"164\" y=\"83\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"start\">2 rörlängder</text><rect x=\"24\" y=\"114\" width=\"192\" height=\"12\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"114\" x2=\"88\" y2=\"126\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><line x1=\"152\" y1=\"114\" x2=\"152\" y2=\"126\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><path d=\"M18.0,102 L30.0,102 L24.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M50.0,102 L62.0,102 L56.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M82.0,102 L94.0,102 L88.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M114.0,102 L126.0,102 L120.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M146.0,102 L158.0,102 L152.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M178.0,102 L190.0,102 L184.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M210.0,102 L222.0,102 L216.0,112 z\" fill=\"#2f6fa8\"/><text x=\"228\" y=\"125\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"start\">3 rörlängder</text></svg></span><p>Hur många rörlängder kan hängas upp med 37 upphängningar?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(2n+1=37\\)</p><div class=\"facit-matte\">\\[2n+1=37\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 1 och dela med 2</p><div class=\"facit-matte\">\\[2n=36\\]</div><div class=\"facit-matte\">\\[n=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 rörlängder</p></div>",
+        "ledtrad": "<p>Använd regeln för antalet upphängningar och lös en ekvation.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "c",
+        "t": "<p>Rörledningar hängs upp med upphängningar. Vid 1 rörlängd behövs 3 upphängningar, vid 2 rörlängder 5 stycken och vid 3 rörlängder 7 stycken.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 150\" role=\"img\" aria-label=\"Rörlängder med upphängningar. En rörlängd har 3 upphängningar, två rörlängder 5 och tre rörlängder 7.\" style=\"width:100%;max-width:330px\"><rect x=\"1\" y=\"1\" width=\"328\" height=\"148\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"24\" y=\"30\" width=\"64\" height=\"12\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><path d=\"M18.0,18 L30.0,18 L24.0,28 z\" fill=\"#2f6fa8\"/><path d=\"M50.0,18 L62.0,18 L56.0,28 z\" fill=\"#2f6fa8\"/><path d=\"M82.0,18 L94.0,18 L88.0,28 z\" fill=\"#2f6fa8\"/><text x=\"100\" y=\"41\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"start\">1 rörlängd</text><rect x=\"24\" y=\"72\" width=\"128\" height=\"12\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"72\" x2=\"88\" y2=\"84\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><path d=\"M18.0,60 L30.0,60 L24.0,70 z\" fill=\"#2f6fa8\"/><path d=\"M50.0,60 L62.0,60 L56.0,70 z\" fill=\"#2f6fa8\"/><path d=\"M82.0,60 L94.0,60 L88.0,70 z\" fill=\"#2f6fa8\"/><path d=\"M114.0,60 L126.0,60 L120.0,70 z\" fill=\"#2f6fa8\"/><path d=\"M146.0,60 L158.0,60 L152.0,70 z\" fill=\"#2f6fa8\"/><text x=\"164\" y=\"83\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"start\">2 rörlängder</text><rect x=\"24\" y=\"114\" width=\"192\" height=\"12\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"114\" x2=\"88\" y2=\"126\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><line x1=\"152\" y1=\"114\" x2=\"152\" y2=\"126\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><path d=\"M18.0,102 L30.0,102 L24.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M50.0,102 L62.0,102 L56.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M82.0,102 L94.0,102 L88.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M114.0,102 L126.0,102 L120.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M146.0,102 L158.0,102 L152.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M178.0,102 L190.0,102 L184.0,112 z\" fill=\"#2f6fa8\"/><path d=\"M210.0,102 L222.0,102 L216.0,112 z\" fill=\"#2f6fa8\"/><text x=\"228\" y=\"125\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"start\">3 rörlängder</text></svg></span><p>Ange ett samband mellan antalet upphängningar \\(U\\) och antalet rörlängder \\(n\\). <em>Endast svar krävs.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två upphängningar per rörlängd och en extra i ena änden</p><div class=\"facit-matte\">\\[U=2n+1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med figuren</p><div class=\"facit-matte\">\\[n=3:\\ 2\\cdot 3+1=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(U=2n+1\\)</p></div>",
+        "ledtrad": "<p>Hur många upphängningar tillkommer för varje rörlängd? Hur många blir över?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Varje ny rörlängd ger 2 nya upphängningar. Hur många finns det från början?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Mönster och talföljder",
+      "uppgift": 3
+    }
+  },
+  {
+    "id": "1.1837",
+    "kap": 1,
+    "omr": "monster_samband",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "3/0/0",
+    "t": "<p>Talföljden \\(7,\\ 11,\\ 15,\\ 19,\\ \\ldots\\) fortsätter på samma sätt.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Ange de tre följande talen. <em>Endast svar krävs.</em></div><div>b) Ange en formel för tal nummer \\(n\\) i följden. <em>Endast svar krävs.</em></div><div>c) Vilket nummer har talet 63 i följden?</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen ökar med 4 varje gång</p><div class=\"facit-matte\">\\[19+4=23\\]</div><div class=\"facit-matte\">\\[23+4=27\\]</div><div class=\"facit-matte\">\\[27+4=31\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23, 27 och 31</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen 4 per steg ger \\(4n\\). Tal nummer 1 är \\(7=4\\cdot 1+3\\)</p><div class=\"facit-matte\">\\[4n+3\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med tal nummer 2</p><div class=\"facit-matte\">\\[4\\cdot 2+3=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4n+3\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(4n+3=63\\)</p><div class=\"facit-matte\">\\[4n+3=63\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 3 och dela med 4</p><div class=\"facit-matte\">\\[4n=60\\]</div><div class=\"facit-matte\">\\[n=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tal nummer 15</p></div></div>",
+    "familj": "Upptäcka och uttrycka generella samband",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      [
+        23,
+        27,
+        31
+      ],
+      "4n+3",
+      15
+    ],
+    "tolerans": [
+      [
+        1e-09,
+        1e-09,
+        1e-09
+      ],
+      null,
+      1e-09
+    ],
+    "svarFormat": [
+      [
+        "numeriskt",
+        "numeriskt",
+        "numeriskt"
+      ],
+      "uttryck",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Talföljden \\(7,\\ 11,\\ 15,\\ 19,\\ \\ldots\\) fortsätter på samma sätt.</p><p>Ange de tre följande talen. <em>Endast svar krävs.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen ökar med 4 varje gång</p><div class=\"facit-matte\">\\[19+4=23\\]</div><div class=\"facit-matte\">\\[23+4=27\\]</div><div class=\"facit-matte\">\\[27+4=31\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23, 27 och 31</p></div>",
+        "ledtrad": "<p>Hur mycket ökar talen från ett tal till nästa?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": [
+          "Femte talet",
+          "Sjätte talet",
+          "Sjunde talet"
+        ]
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Talföljden \\(7,\\ 11,\\ 15,\\ 19,\\ \\ldots\\) fortsätter på samma sätt.</p><p>Ange en formel för tal nummer \\(n\\) i följden. <em>Endast svar krävs.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen 4 per steg ger \\(4n\\). Tal nummer 1 är \\(7=4\\cdot 1+3\\)</p><div class=\"facit-matte\">\\[4n+3\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med tal nummer 2</p><div class=\"facit-matte\">\\[4\\cdot 2+3=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4n+3\\)</p></div>",
+        "ledtrad": "<p>Jämför talen med 4-gångertabellen: 4, 8, 12, … Vad ska läggas till?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "c",
+        "t": "<p>Talföljden \\(7,\\ 11,\\ 15,\\ 19,\\ \\ldots\\) fortsätter på samma sätt.</p><p>Vilket nummer har talet 63 i följden?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(4n+3=63\\)</p><div class=\"facit-matte\">\\[4n+3=63\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 3 och dela med 4</p><div class=\"facit-matte\">\\[4n=60\\]</div><div class=\"facit-matte\">\\[n=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tal nummer 15</p></div>",
+        "ledtrad": "<p>Använd formeln från b) och lös en ekvation.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Talen ökar med 4 varje gång.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Mönster och talföljder",
+      "uppgift": 4
+    }
+  },
+  {
+    "id": "1.1838",
+    "kap": 1,
+    "omr": "monster_samband",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "E",
+    "poang": "3/0/0",
+    "t": "<p>Tal nummer \\(n\\) i en talföljd ges av formeln \\(3n-1\\).</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Bestäm tal nummer 10. <em>Endast svar krävs.</em></div><div>b) Vilket nummer har talet 62?</div><div>c) Är 100 ett tal i talföljden? Motivera ditt svar.</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=10\\)</p><div class=\"facit-matte\">\\[3\\cdot 10-1=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(29\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(3n-1=62\\)</p><div class=\"facit-matte\">\\[3n=63\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[n=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nummer 21</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(3n-1=100\\)</p><div class=\"facit-matte\">\\[3n=101\\ \\Rightarrow\\ n=\\frac{101}{3}\\approx 33{,}7\\]</div></li><li><p class=\"facit-rubrik\">Numret måste vara ett heltal</p><p>Tal nummer 33 är 98 och tal nummer 34 är 101. 100 finns inte i följden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, \\(n=\\frac{101}{3}\\) är inte ett heltal.</p></div></div>",
+    "familj": "Upptäcka och uttrycka generella samband",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      29,
+      21,
+      "Nej, \\(3n-1=100\\) ger \\(n=\\frac{101}{3}\\), som inte är ett heltal."
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      null
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      null
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Tal nummer \\(n\\) i en talföljd ges av formeln \\(3n-1\\).</p><p>Bestäm tal nummer 10. <em>Endast svar krävs.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=10\\)</p><div class=\"facit-matte\">\\[3\\cdot 10-1=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(29\\)</p></div>",
+        "ledtrad": "<p>Byt ut \\(n\\) mot 10.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Tal nummer \\(n\\) i en talföljd ges av formeln \\(3n-1\\).</p><p>Vilket nummer har talet 62?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(3n-1=62\\)</p><div class=\"facit-matte\">\\[3n=63\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[n=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nummer 21</p></div>",
+        "ledtrad": "<p>Sätt \\(3n-1=62\\) och lös ekvationen.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "c",
+        "t": "<p>Tal nummer \\(n\\) i en talföljd ges av formeln \\(3n-1\\).</p><p>Är 100 ett tal i talföljden?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(3n-1=100\\)</p><div class=\"facit-matte\">\\[3n=101\\ \\Rightarrow\\ n=\\frac{101}{3}\\approx 33{,}7\\]</div></li><li><p class=\"facit-rubrik\">Numret måste vara ett heltal</p><p>Tal nummer 33 är 98 och tal nummer 34 är 101. 100 finns inte i följden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, \\(n=\\frac{101}{3}\\) är inte ett heltal.</p></div>",
+        "ledtrad": "<p>Lös \\(3n-1=100\\). Blir \\(n\\) ett heltal?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "svarstyp": "alternativ",
+        "rättSvar": "Nej, \\(3n-1=100\\) ger \\(n=\\frac{101}{3}\\), som inte är ett heltal.",
+        "alternativ": [
+          {
+            "txt": "Nej, \\(3n-1=100\\) ger \\(n=\\frac{101}{3}\\), som inte är ett heltal.",
+            "ratt": true,
+            "kommentar": "Numret i följden måste vara ett positivt heltal."
+          },
+          {
+            "txt": "Ja, tal nummer 33 är 100.",
+            "ratt": false,
+            "kommentar": "\\(3\\cdot 33-1=98\\)."
+          },
+          {
+            "txt": "Ja, tal nummer 34 är 100.",
+            "ratt": false,
+            "kommentar": "\\(3\\cdot 34-1=101\\)."
+          },
+          {
+            "txt": "Nej, eftersom 100 är ett jämnt tal.",
+            "ratt": false,
+            "kommentar": "Följden innehåller jämna tal, till exempel \\(3\\cdot 3-1=8\\)."
+          }
+        ]
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Sätt in \\(n\\) i formeln, eller sätt formeln lika med talet och lös ut \\(n\\).</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – grund",
+      "blad": "Mönster och talföljder",
+      "uppgift": 5
+    }
+  },
+  {
+    "id": "1.1839",
+    "kap": 1,
+    "omr": "algebraiska_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Beräkna värdet av \\(a^3-2a\\) då \\(a=4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=4\\)</p><div class=\"facit-matte\">\\[4^3-2\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Potensen först: \\(4^3=4\\cdot 4\\cdot 4=64\\)</p><div class=\"facit-matte\">\\[64-8=56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(56\\)</p></div>",
+    "familj": "Värdet av ett uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 56,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>\\(a^3\\) betyder \\(a\\cdot a\\cdot a\\). Räkna potensen före multiplikationen och subtraktionen.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 1 – Uttryck och förenkling",
+      "uppgift": 1
+    }
+  },
+  {
+    "id": "1.1840",
+    "kap": 1,
+    "omr": "algebraiska_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Vilket uttryck är lika med en femtedel av \\(a\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En femtedel av \\(a\\) är \\(\\frac{1}{5}\\cdot a\\)</p><div class=\"facit-matte\">\\[\\frac{1}{5}\\cdot a=\\frac{a}{5}=0{,}2a\\]</div></li><li><p class=\"facit-rubrik\">Jämför med de andra uttrycken</p><p>\\(\\frac{a}{0{,}2}=5a\\) och \\(\\frac{1}{5a}\\) är 1 delat med \\(5a\\). Ingen av dem är en femtedel av \\(a\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}2a\\)</p></div>",
+    "familj": "Teckna och tolka uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "begrepp"
+    ],
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(0{,}2a\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(a-\\frac{1}{5}\\)",
+        "ratt": false,
+        "kommentar": "Det är \\(a\\) minskat med en femtedel, inte en femtedel av \\(a\\)."
+      },
+      {
+        "txt": "\\(\\frac{5}{a}\\)",
+        "ratt": false,
+        "kommentar": "Det är 5 delat med \\(a\\)."
+      },
+      {
+        "txt": "\\(\\frac{1}{5a}\\)",
+        "ratt": false,
+        "kommentar": "Det är 1 delat med \\(5a\\), alltså en femtedel av \\(\\frac{1}{a}\\)."
+      },
+      {
+        "txt": "\\(0{,}2a\\)",
+        "ratt": true,
+        "kommentar": "En femtedel är \\(\\frac{1}{5}=0{,}2\\), så en femtedel av \\(a\\) är \\(0{,}2a\\)."
+      },
+      {
+        "txt": "\\(\\frac{a}{0{,}2}\\)",
+        "ratt": false,
+        "kommentar": "Att dela med 0,2 är samma sak som att multiplicera med 5, alltså \\(5a\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "spel": true,
+    "ledtrad": "<p>Skriv en femtedel som decimaltal. Pröva gärna med \\(a=10\\).</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 1 – Uttryck och förenkling",
+      "uppgift": 2
+    }
+  },
+  {
+    "id": "1.1841",
+    "kap": 1,
+    "omr": "algebraiska_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Du vet att \\(a=b+3\\). Vad är då \\(a-2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(a\\) med \\(b+3\\)</p><div class=\"facit-matte\">\\[a-2=(b+3)-2\\]</div></li><li><p class=\"facit-rubrik\">\\(3-2=1\\)</p><div class=\"facit-matte\">\\[b+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b+1\\)</p></div>",
+    "familj": "Teckna och tolka uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "b+1",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Byt ut \\(a\\) mot \\(b+3\\) och räkna ihop talen.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 1 – Uttryck och förenkling",
+      "uppgift": 3
+    }
+  },
+  {
+    "id": "1.1842",
+    "kap": 1,
+    "omr": "algebraiska_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Ett VVS-företag köper 4 radiatorer som kostar \\(a\\) kr per styck och en pump för \\(b\\) kr. Företaget betalar med 10 000 kr. Teckna ett uttryck för hur mycket pengar som blir över.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det kostar \\(4a\\) kr för radiatorerna och \\(b\\) kr för pumpen</p><div class=\"facit-matte\">\\[4a+b\\]</div></li><li><p class=\"facit-rubrik\">Dra bort hela kostnaden från 10 000 kr</p><div class=\"facit-matte\">\\[10\\,000-(4a+b)=10\\,000-4a-b\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((10\\,000-4a-b)\\) kr</p></div>",
+    "familj": "Teckna och tolka uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "modellering"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "10000-4a-b",
+    "tolerans": 1e-09,
+    "svarEnhet": "kr",
+    "spel": true,
+    "ledtrad": "<p>Skriv först vad allt kostar tillsammans. Dra sedan bort det från 10 000.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 1 – Uttryck och förenkling",
+      "uppgift": 4
+    }
+  },
+  {
+    "id": "1.1843",
+    "kap": 1,
+    "omr": "algebraiska_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Du vet att \\(3x+2y=14\\). Hur mycket är då \\(9x+6y\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(9x+6y\\) är 3 gånger \\(3x+2y\\)</p><div class=\"facit-matte\">\\[9x+6y=3(3x+2y)\\]</div></li><li><p class=\"facit-rubrik\">Byt ut \\(3x+2y\\) mot 14</p><div class=\"facit-matte\">\\[3\\cdot 14=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(42\\)</p></div>",
+    "familj": "Värdet av ett uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "begrepp"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 42,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Jämför koefficienterna: hur många gånger större är 9 än 3 och 6 än 2?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 1 – Uttryck och förenkling",
+      "uppgift": 5
+    }
+  },
+  {
+    "id": "1.1844",
+    "kap": 1,
+    "omr": "algebraiska_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Bestäm värdet av uttrycket \\(\\dfrac{30-x}{x}\\) om \\(x=-5\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-5\\); minus minus fem blir plus fem</p><div class=\"facit-matte\">\\[\\frac{30-(-5)}{-5}=\\frac{35}{-5}\\]</div></li><li><p class=\"facit-rubrik\">Positivt delat med negativt blir negativt</p><div class=\"facit-matte\">\\[\\frac{35}{-5}=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-7\\)</p></div>",
+    "familj": "Värdet av ett uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": -7,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Sätt parentes runt \\(-5\\) i täljaren. Vad blir \\(30-(-5)\\)?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 1 – Uttryck och förenkling",
+      "uppgift": 6
+    }
+  },
+  {
+    "id": "1.1845",
+    "kap": 1,
+    "omr": "algebraiska_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>\\(n\\) är ett heltal. Vilket eller vilka av uttrycken ger alltid ett udda tal?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(2n\\) är alltid jämnt, så \\(2n+1\\) är alltid udda</p><div class=\"facit-matte\">\\[n=1:\\ 3\\qquad n=2:\\ 5\\]</div></li><li><p class=\"facit-rubrik\">\\(n+1\\), \\(n+2\\) och \\(n-3\\) beror på om \\(n\\) är jämnt eller udda</p><p>Pröva \\(n=1\\) och \\(n=2\\): \\(n+1\\) ger 2 och 3, \\(n+2\\) ger 3 och 4, \\(n-3\\) ger \\(-2\\) och \\(-1\\).</p></li><li><p class=\"facit-rubrik\">\\(2(n+2)\\) är 2 gånger ett heltal</p><p>Det är alltid jämnt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bara \\(2n+1\\)</p></div>",
+    "familj": "Teckna och tolka uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "resonemang",
+      "begrepp"
+    ],
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(2n+1\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(n+1\\)",
+        "ratt": false,
+        "kommentar": "Udda bara när \\(n\\) är jämnt. \\(n=1\\) ger 2."
+      },
+      {
+        "txt": "\\(2n+1\\)",
+        "ratt": true,
+        "kommentar": "\\(2n\\) är alltid jämnt, och ett jämnt tal plus 1 är alltid udda."
+      },
+      {
+        "txt": "\\(n+2\\)",
+        "ratt": false,
+        "kommentar": "Udda bara när \\(n\\) är udda. \\(n=2\\) ger 4."
+      },
+      {
+        "txt": "\\(2(n+2)\\)",
+        "ratt": false,
+        "kommentar": "Två gånger ett heltal är alltid jämnt."
+      },
+      {
+        "txt": "\\(n-3\\)",
+        "ratt": false,
+        "kommentar": "Udda bara när \\(n\\) är jämnt. \\(n=3\\) ger 0."
+      }
+    ],
+    "visaAlternativ": true,
+    "spel": true,
+    "ledtrad": "<p>Pröva varje uttryck med ett jämnt och ett udda värde på \\(n\\).</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 1 – Uttryck och förenkling",
+      "uppgift": 7
+    }
+  },
+  {
+    "id": "1.1846",
+    "kap": 1,
+    "omr": "algebraiska_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>Om Lisa tjänade 1 500 kr mer skulle hennes månadslön vara en och en halv gång så hög som Kalles. Skriv ett uttryck för Lisas månadslön då Kalles månadslön är \\(x\\) kr.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lisas lön plus 1 500 kr är \\(1{,}5x\\)</p><div class=\"facit-matte\">\\[\\text{Lisas lön}+1500=1{,}5x\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 1 500 från båda leden</p><div class=\"facit-matte\">\\[\\text{Lisas lön}=1{,}5x-1500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((1{,}5x-1500)\\) kr</p></div>",
+    "familj": "Teckna och tolka uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "modellering"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "1.5x-1500",
+    "tolerans": null,
+    "svarEnhet": "kr",
+    "spel": true,
+    "ledtrad": "<p>Skriv det som en ekvation: Lisas lön + 1 500 = 1,5 gånger Kalles lön.</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 1 – Uttryck och förenkling",
+      "uppgift": 8
+    }
+  },
+  {
+    "id": "1.1847",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/2",
+    "t": "<p>Förenkla uttrycken så långt som möjligt.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(\\dfrac{4x^2+8}{6}\\)</div><div>b) \\(\\dfrac{5x+10}{x+2}\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 4 i täljaren</p><div class=\"facit-matte\">\\[\\frac{4(x^2+2)}{6}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><div class=\"facit-matte\">\\[\\frac{2(x^2+2)}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2(x^2+2)}{3}\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 5 i täljaren</p><div class=\"facit-matte\">\\[\\frac{5(x+2)}{x+2}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(x+2\\) (\\(x\\neq -2\\))</p><div class=\"facit-matte\">\\[5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\) (för \\(x\\neq -2\\))</p></div></div>",
+    "familj": "Bråk i uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "2(x^2+2)/3",
+      5
+    ],
+    "tolerans": [
+      null,
+      1e-09
+    ],
+    "svarFormat": [
+      "uttryck",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Förenkla uttrycken så långt som möjligt.</p><p>\\(\\dfrac{4x^2+8}{6}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 4 i täljaren</p><div class=\"facit-matte\">\\[\\frac{4(x^2+2)}{6}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><div class=\"facit-matte\">\\[\\frac{2(x^2+2)}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2(x^2+2)}{3}\\)</p></div>",
+        "ledtrad": "<p>Både täljaren och nämnaren är delbara med 2. Bryt ut i täljaren först.</p>",
+        "niva": "A",
+        "poang": "0/0/1",
+        "traningsniva": 4
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Förenkla uttrycken så långt som möjligt.</p><p>\\(\\dfrac{5x+10}{x+2}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 5 i täljaren</p><div class=\"facit-matte\">\\[\\frac{5(x+2)}{x+2}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(x+2\\) (\\(x\\neq -2\\))</p><div class=\"facit-matte\">\\[5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\) (för \\(x\\neq -2\\))</p></div>",
+        "ledtrad": "<p>Kan täljaren skrivas som ett tal gånger \\(x+2\\)?</p>",
+        "niva": "A",
+        "poang": "0/0/1",
+        "traningsniva": 4
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Bryt ut en gemensam faktor i täljaren och förkorta.</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 1 – Uttryck och förenkling",
+      "uppgift": 9
+    }
+  },
+  {
+    "id": "1.1848",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>Förenkla uttrycket så långt som möjligt.</p><p>\\[\\frac{3}{\\frac{x}{4}+\\frac{x}{2}}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop bråken i nämnaren med gemensam nämnare 4</p><div class=\"facit-matte\">\\[\\frac{x}{4}+\\frac{2x}{4}=\\frac{3x}{4}\\]</div></li><li><p class=\"facit-rubrik\">Att dela med \\(\\frac{3x}{4}\\) är att multiplicera med \\(\\frac{4}{3x}\\)</p><div class=\"facit-matte\">\\[3\\cdot\\frac{4}{3x}=\\frac{4}{x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{4}{x}\\) (för \\(x\\neq 0\\))</p></div>",
+    "familj": "Bråk i uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "4/x",
+    "tolerans": null,
+    "spel": true,
+    "ledtrad": "<p>Börja med nämnaren: \\(\\frac{x}{2}=\\frac{2x}{4}\\).</p>",
+    "traningsniva": 5,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 1 – Uttryck och förenkling",
+      "uppgift": 10
+    }
+  },
+  {
+    "id": "1.1849",
+    "kap": 1,
+    "omr": "algebraiska_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>Låt \\(x=-2\\) och \\(y=-3\\). Beräkna värdet av uttrycket.</p><p>\\[\\frac{x^3+y}{x^2}-xy\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-2\\) och \\(y=-3\\) med parenteser</p><div class=\"facit-matte\">\\[\\frac{(-2)^3+(-3)}{(-2)^2}-(-2)(-3)\\]</div></li><li><p class=\"facit-rubrik\">\\((-2)^3=-8\\), \\((-2)^2=4\\) och \\((-2)(-3)=6\\)</p><div class=\"facit-matte\">\\[\\frac{-8-3}{4}-6=\\frac{-11}{4}-6\\]</div></li><li><p class=\"facit-rubrik\">Skriv 6 som fjärdedelar: \\(6=\\frac{24}{4}\\)</p><div class=\"facit-matte\">\\[-\\frac{11}{4}-\\frac{24}{4}=-\\frac{35}{4}=-8{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{35}{4}=-8{,}75\\)</p></div>",
+    "familj": "Värdet av ett uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": -8.75,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Sätt in värdena med parenteser. En udda potens av ett negativt tal blir negativ.</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 1 – Uttryck och förenkling",
+      "uppgift": 11
+    }
+  },
+  {
+    "id": "1.1850",
+    "kap": 1,
+    "omr": "forenkla_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Förenkla uttrycket \\(4(x+3)-3(x-2)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 4 och \\(-3\\); \\(-3\\cdot(-2)=+6\\)</p><div class=\"facit-matte\">\\[4x+12-3x+6\\]</div></li><li><p class=\"facit-rubrik\">Samla: \\(4x-3x=x\\) och \\(12+6=18\\)</p><div class=\"facit-matte\">\\[x+18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+18\\)</p></div>",
+    "familj": "Uttryck med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "x+18",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera in \\(-3\\) i den andra parentesen. Vad blir \\(-3\\cdot(-2)\\)?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 2 – Parenteser och faktorisering",
+      "uppgift": 1
+    }
+  },
+  {
+    "id": "1.1851",
+    "kap": 1,
+    "omr": "forenkla_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Förenkla uttrycket \\(3(2a+b)+4-(1+3b)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och ta bort minusparentesen, där tecknen byts</p><div class=\"facit-matte\">\\[6a+3b+4-1-3b\\]</div></li><li><p class=\"facit-rubrik\">\\(3b\\) och \\(-3b\\) tar ut varandra; \\(4-1=3\\)</p><div class=\"facit-matte\">\\[6a+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6a+3\\)</p></div>",
+    "familj": "Uttryck med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "6a+3",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Minustecknet framför \\((1+3b)\\) byter tecken på både 1 och \\(3b\\).</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 2 – Parenteser och faktorisering",
+      "uppgift": 2
+    }
+  },
+  {
+    "id": "1.1852",
+    "kap": 1,
+    "omr": "forenkla_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Du vet att \\(x+5=a\\) och \\(x-5=b\\). Skriv ett uttryck för \\(a-b\\) och förenkla det.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(a\\) och \\(b\\) med sina uttryck</p><div class=\"facit-matte\">\\[a-b=(x+5)-(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Minusparentesen byter tecken: \\(x\\) och \\(-x\\) tar ut varandra</p><div class=\"facit-matte\">\\[x+5-x+5=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a-b=10\\)</p></div>",
+    "familj": "Uttryck i resonemang och problem",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 10,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Sätt parenteser runt uttrycken. Vad händer med \\(-5\\) när det står minus framför parentesen?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 2 – Parenteser och faktorisering",
+      "uppgift": 3
+    }
+  },
+  {
+    "id": "1.1853",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Förenkla uttrycket \\(12-(x+3)(x-2)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna och behåll en parentes runt produkten</p><div class=\"facit-matte\">\\[12-(x^2-2x+3x-6)\\]</div></li><li><p class=\"facit-rubrik\">Förenkla i parentesen: \\(-2x+3x=x\\)</p><div class=\"facit-matte\">\\[12-(x^2+x-6)\\]</div></li><li><p class=\"facit-rubrik\">Minus framför parentesen byter alla tecken</p><div class=\"facit-matte\">\\[12-x^2-x+6=-x^2-x+18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x^2-x+18\\)</p></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "-x^2-x+18",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut produkten inom en parentes först. Minustecknet framför gäller hela produkten.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 2 – Parenteser och faktorisering",
+      "uppgift": 4
+    }
+  },
+  {
+    "id": "1.1854",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Utveckla \\((3x-2)(x+4)\\) och förenkla så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((3x-2)\\) med varje term i \\((x+4)\\)</p><div class=\"facit-matte\">\\[3x^2+12x-2x-8\\]</div></li><li><p class=\"facit-rubrik\">\\(12x-2x=10x\\)</p><div class=\"facit-matte\">\\[3x^2+10x-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x^2+10x-8\\)</p></div>",
+    "familj": "Multiplicera två parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "3x^2+10x-8",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Fyra produkter. Tänk på tecknet hos \\(-2\\).</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 2 – Parenteser och faktorisering",
+      "uppgift": 5
+    }
+  },
+  {
+    "id": "1.1855",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\((x-4)^2-16\\)</div><div>b) \\((2a)^2-(a+1)(a-1)\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\) med \\(a=x\\), \\(b=4\\)</p><div class=\"facit-matte\">\\[x^2-8x+16-16\\]</div></li><li><p class=\"facit-rubrik\">\\(16-16=0\\)</p><div class=\"facit-matte\">\\[x^2-8x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-8x\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((2a)^2=4a^2\\) och Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[4a^2-(a^2-1)\\]</div></li><li><p class=\"facit-rubrik\">Minus framför parentesen byter båda tecknen</p><div class=\"facit-matte\">\\[4a^2-a^2+1=3a^2+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a^2+1\\)</p></div></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "x^2-8x",
+      "3a^2+1"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "förenklat_polynom",
+      "förenklat_polynom"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><p>\\((x-4)^2-16\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\) med \\(a=x\\), \\(b=4\\)</p><div class=\"facit-matte\">\\[x^2-8x+16-16\\]</div></li><li><p class=\"facit-rubrik\">\\(16-16=0\\)</p><div class=\"facit-matte\">\\[x^2-8x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-8x\\)</p></div>",
+        "ledtrad": "<p>Utveckla \\((x-4)^2\\) med kvadreringsregeln.</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><p>\\((2a)^2-(a+1)(a-1)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((2a)^2=4a^2\\) och Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[4a^2-(a^2-1)\\]</div></li><li><p class=\"facit-rubrik\">Minus framför parentesen byter båda tecknen</p><div class=\"facit-matte\">\\[4a^2-a^2+1=3a^2+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a^2+1\\)</p></div>",
+        "ledtrad": "<p>Behåll en parentes runt \\(a^2-1\\) när du subtraherar.</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Använd kvadreringsregeln eller konjugatregeln och samla sedan termerna.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 2 – Parenteser och faktorisering",
+      "uppgift": 6
+    }
+  },
+  {
+    "id": "1.1856",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>Förenkla uttrycket \\(5-3(4+x)(4-x)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\) med \\(a=4\\) och \\(b=x\\)</p><div class=\"facit-matte\">\\[(4+x)(4-x)=16-x^2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-3\\) i \\((16-x^2)\\)</p><div class=\"facit-matte\">\\[5-48+3x^2\\]</div></li><li><p class=\"facit-rubrik\">\\(5-48=-43\\)</p><div class=\"facit-matte\">\\[3x^2-43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x^2-43\\)</p></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "3x^2-43",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut produkten av parenteserna först. Sedan multiplicerar du med \\(-3\\).</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 2 – Parenteser och faktorisering",
+      "uppgift": 7
+    }
+  },
+  {
+    "id": "1.1857",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>En rektangulär plåt har sidorna \\((x+3)\\) cm och \\((x+5)\\) cm. Ur ett hörn klipps en rektangel på \\(3\\ \\text{cm}\\cdot 5\\ \\text{cm}\\) bort. Skriv ett uttryck för den återstående arean och förenkla det så långt som möjligt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"En rektangulär plåt med sidorna x plus 5 och x plus 3 centimeter. I ett hörn klipps en rektangel som är 5 centimeter gånger 3 centimeter bort.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"80,24 178,24 178,66 248,66 248,164 80,164\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"178\" y=\"24\" width=\"70\" height=\"42\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><text x=\"164\" y=\"186\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\"><tspan font-style=\"italic\">x</tspan> + 5</text><text x=\"72\" y=\"99\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"end\"><tspan font-style=\"italic\">x</tspan> + 3</text><text x=\"213\" y=\"17\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">5 cm</text><text x=\"256\" y=\"50\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"start\">3 cm</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela plåtens area</p><div class=\"facit-matte\">\\[(x+3)(x+5)=x^2+5x+3x+15\\]</div><div class=\"facit-matte\">\\[=x^2+8x+15\\]</div></li><li><p class=\"facit-rubrik\">Dra bort den urklippta biten, \\(3\\cdot 5=15\\) cm²</p><div class=\"facit-matte\">\\[x^2+8x+15-15=x^2+8x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x^2+8x)\\) cm²</p></div>",
+    "familj": "Multiplicera två parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "x^2+8x",
+    "tolerans": 1e-09,
+    "svarEnhet": "cm²",
+    "spel": true,
+    "ledtrad": "<p>Räkna ut hela plåtens area och dra bort den urklippta rektangeln.</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 2 – Parenteser och faktorisering",
+      "uppgift": 8
+    }
+  },
+  {
+    "id": "1.1858",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>Utveckla och förenkla uttrycket \\((3x-xy)(x-y)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((3x-xy)\\) med varje term i \\((x-y)\\)</p><div class=\"facit-matte\">\\[3x\\cdot x+3x\\cdot(-y)-xy\\cdot x-xy\\cdot(-y)\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut varje produkt; minus gånger minus ger plus</p><div class=\"facit-matte\">\\[3x^2-3xy-x^2y+xy^2\\]</div></li><li><p class=\"facit-rubrik\">Ingen av termerna har samma variabler och exponenter</p><p>Uttrycket kan inte förenklas mer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x^2-3xy-x^2y+xy^2\\)</p></div>",
+    "familj": "Multiplicera två parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "3x^2-3xy-x^2y+xy^2",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>\\(-xy\\cdot x=-x^2y\\) och \\(-xy\\cdot(-y)=xy^2\\).</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 2 – Parenteser och faktorisering",
+      "uppgift": 9
+    }
+  },
+  {
+    "id": "1.1859",
+    "kap": 1,
+    "omr": "faktorisering",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>Faktorisera \\(6x^2y-9xy\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensamma faktorer: talet 3, ett \\(x\\) och ett \\(y\\)</p><div class=\"facit-matte\">\\[6x^2y=3xy\\cdot 2x\\qquad 9xy=3xy\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(3xy\\)</p><div class=\"facit-matte\">\\[6x^2y-9xy=3xy(2x-3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3xy(2x-3)\\)</p></div>",
+    "familj": "Faktorisera uttryck med potenser och flera variabler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "största_faktor",
+    "rättSvar": "3xy(2x-3)",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Leta efter det största tal och de variabler som finns i båda termerna.</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 2 – Parenteser och faktorisering",
+      "uppgift": 10
+    }
+  },
+  {
+    "id": "1.1860",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Lös ekvationen \\(5x+3^2=4^3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut potenserna: \\(3^2=9\\) och \\(4^3=64\\)</p><div class=\"facit-matte\">\\[5x+9=64\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 9 och dela med 5</p><div class=\"facit-matte\">\\[5x=55\\]</div><div class=\"facit-matte\">\\[x=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=11\\)</p></div>",
+    "familj": "Lösa enkla ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 11,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut \\(3^2\\) och \\(4^3\\) först. Sedan är det en vanlig ekvation.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 3 – Ekvationer",
+      "uppgift": 1
+    }
+  },
+  {
+    "id": "1.1861",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Lös ekvationen.</p><p>\\[\\frac{6x+4}{2}=x+8\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje term i täljaren med 2</p><div class=\"facit-matte\">\\[3x+2=x+8\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(x\\) och 2</p><div class=\"facit-matte\">\\[2x=6\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "familj": "Ekvationer med nämnare",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Båda termerna i täljaren är delbara med 2. Du kan också multiplicera båda leden med 2.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 3 – Ekvationer",
+      "uppgift": 2
+    }
+  },
+  {
+    "id": "1.1862",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Lös ekvationerna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(\\dfrac{x+2}{5}=6\\)</div><div>b) \\(\\dfrac{6}{x}+\\dfrac{3}{x}=3\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med 5</p><div class=\"facit-matte\">\\[x+2=30\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 2</p><div class=\"facit-matte\">\\[x=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=28\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\neq 0\\). Samma nämnare: addera täljarna</p><div class=\"facit-matte\">\\[\\frac{9}{x}=3\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(x\\) och dela med 3</p><div class=\"facit-matte\">\\[9=3x\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div></div>",
+    "familj": "Ekvationer med nämnare",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      28,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Lös ekvationerna.</p><p>\\(\\dfrac{x+2}{5}=6\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med 5</p><div class=\"facit-matte\">\\[x+2=30\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 2</p><div class=\"facit-matte\">\\[x=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=28\\)</p></div>",
+        "ledtrad": "<p>Multiplicera båda leden med 5. Hela \\(x+2\\) blir kvar.</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Lös ekvationerna.</p><p>\\(\\dfrac{6}{x}+\\dfrac{3}{x}=3\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\neq 0\\). Samma nämnare: addera täljarna</p><div class=\"facit-matte\">\\[\\frac{9}{x}=3\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(x\\) och dela med 3</p><div class=\"facit-matte\">\\[9=3x\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+        "ledtrad": "<p>Bråken har samma nämnare. Lägg ihop dem först.</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Multiplicera bort nämnaren. Har bråken samma nämnare kan du lägga ihop dem först.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 3 – Ekvationer",
+      "uppgift": 3
+    }
+  },
+  {
+    "id": "1.1863",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Lös ekvationen.</p><p>\\[\\frac{6}{3x}+1=5\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förkorta bråket med 3</p><div class=\"facit-matte\">\\[\\frac{2}{x}+1=5\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 1</p><div class=\"facit-matte\">\\[\\frac{2}{x}=4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(x\\) och dela med 4 (\\(x\\neq 0\\))</p><div class=\"facit-matte\">\\[2=4x\\]</div><div class=\"facit-matte\">\\[x=\\frac{2}{4}=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}5\\)</p></div>",
+    "familj": "Ekvationer med nämnare",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.5,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Förenkla \\(\\frac{6}{3x}\\) först. Ta sedan bort 1 från båda leden.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 3 – Ekvationer",
+      "uppgift": 4
+    }
+  },
+  {
+    "id": "1.1864",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>Lös ekvationen.</p><p>\\[\\frac{8}{x+1}-3=1\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 3 till båda leden</p><div class=\"facit-matte\">\\[\\frac{8}{x+1}=4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(x+1\\) (\\(x\\neq -1\\))</p><div class=\"facit-matte\">\\[8=4(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Dela med 4 och subtrahera 1</p><div class=\"facit-matte\">\\[2=x+1\\]</div><div class=\"facit-matte\">\\[x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\)</p></div>",
+    "familj": "Ekvationer med nämnare",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Få bråket ensamt först. Multiplicera sedan med hela nämnaren \\(x+1\\).</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 3 – Ekvationer",
+      "uppgift": 5
+    }
+  },
+  {
+    "id": "1.1865",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>Lös ekvationen.</p><p>\\[\\frac{0{,}6}{x-0{,}2}=3\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(x-0{,}2\\)</p><div class=\"facit-matte\">\\[0{,}6=3(x-0{,}2)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 3</p><div class=\"facit-matte\">\\[0{,}6=3x-0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Addera 0,6 och dela med 3</p><div class=\"facit-matte\">\\[1{,}2=3x\\]</div><div class=\"facit-matte\">\\[x=0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}4\\)</p></div>",
+    "familj": "Ekvationer med nämnare",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.4,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera med nämnaren \\(x-0{,}2\\) och behåll den som en parentes.</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 3 – Ekvationer",
+      "uppgift": 6
+    }
+  },
+  {
+    "id": "1.1866",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>Lös ekvationen. Redovisa din lösning.</p><p>\\[\\frac{2x+1}{3}-\\frac{x+2}{4}=1\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera alla termer med den gemensamma nämnaren 12</p><div class=\"facit-matte\">\\[4(2x+1)-3(x+2)=12\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 4 och \\(-3\\)</p><div class=\"facit-matte\">\\[8x+4-3x-6=12\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna</p><div class=\"facit-matte\">\\[5x-2=12\\]</div></li><li><p class=\"facit-rubrik\">Addera 2 och dela med 5</p><div class=\"facit-matte\">\\[5x=14\\]</div><div class=\"facit-matte\">\\[x=\\frac{14}{5}=2{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2{,}8\\)</p></div>",
+    "familj": "Ekvationer med nämnare",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.8,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera alla termer med 12. Glöm inte att \\(-3\\) ska multipliceras med båda termerna i \\((x+2)\\).</p>",
+    "traningsniva": 5,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 3 – Ekvationer",
+      "uppgift": 7
+    }
+  },
+  {
+    "id": "1.1867",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>En av ekvationerna nedan saknar lösning. Vilken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(x\\) från båda leden i \\(2+x=x-2\\)</p><div class=\"facit-matte\">\\[2=-2\\]</div><p>Det stämmer aldrig, oavsett värdet på \\(x\\). Ekvationen saknar lösning.</p></li><li><p class=\"facit-rubrik\">De andra ekvationerna har lösningar</p><div class=\"facit-matte\">\\[x=4,\\quad x=-1,\\quad x=3,\\quad x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+x=x-2\\)</p></div>",
+    "familj": "Förstå ekvationer och lösningar",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(2+x=x-2\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(x+3=7\\)",
+        "ratt": false,
+        "kommentar": "Lösningen är \\(x=4\\)."
+      },
+      {
+        "txt": "\\(x+1=0\\)",
+        "ratt": false,
+        "kommentar": "Lösningen är \\(x=-1\\)."
+      },
+      {
+        "txt": "\\(2+x=x-2\\)",
+        "ratt": true,
+        "kommentar": "Subtrahera \\(x\\): \\(2=-2\\), vilket aldrig stämmer."
+      },
+      {
+        "txt": "\\(3=x\\)",
+        "ratt": false,
+        "kommentar": "Lösningen är \\(x=3\\)."
+      },
+      {
+        "txt": "\\(x-4=2x-8\\)",
+        "ratt": false,
+        "kommentar": "Lösningen är \\(x=4\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "spel": true,
+    "ledtrad": "<p>Försök lösa varje ekvation. Vad händer när \\(x\\)-termerna tar ut varandra?</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 3 – Ekvationer",
+      "uppgift": 8
+    }
+  },
+  {
+    "id": "1.1868",
+    "kap": 1,
+    "omr": "linjara_ekvationer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>Vilket av talen är en lösning till ekvationen \\(x^2-x-6=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva \\(x=3\\) i vänster led</p><div class=\"facit-matte\">\\[3^2-3-6=9-3-6=0\\]</div></li><li><p class=\"facit-rubrik\">Pröva de andra talen</p><div class=\"facit-matte\">\\[x=-3:\\ 6\\qquad x=-1:\\ -4\\]</div><div class=\"facit-matte\">\\[x=0:\\ -6\\qquad x=1:\\ -6\\]</div><p>Bara 3 ger värdet 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "familj": "Förstå ekvationer och lösningar",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "begrepp"
+    ],
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(3\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(-3\\)",
+        "ratt": false,
+        "kommentar": "\\((-3)^2-(-3)-6=9+3-6=6\\neq 0\\)."
+      },
+      {
+        "txt": "\\(-1\\)",
+        "ratt": false,
+        "kommentar": "\\((-1)^2-(-1)-6=1+1-6=-4\\neq 0\\)."
+      },
+      {
+        "txt": "\\(0\\)",
+        "ratt": false,
+        "kommentar": "\\(0-0-6=-6\\neq 0\\)."
+      },
+      {
+        "txt": "\\(1\\)",
+        "ratt": false,
+        "kommentar": "\\(1-1-6=-6\\neq 0\\)."
+      },
+      {
+        "txt": "\\(3\\)",
+        "ratt": true,
+        "kommentar": "\\(3^2-3-6=9-3-6=0\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "spel": true,
+    "ledtrad": "<p>Sätt in varje tal i \\(x^2-x-6\\). Vilket ger 0?</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 3 – Ekvationer",
+      "uppgift": 9
+    }
+  },
+  {
+    "id": "1.1869",
+    "kap": 1,
+    "omr": "monster_samband",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/3/0",
+    "t": "<p>Fyra isolerade rör med diametern 22 cm ligger på rad och bildar mönstret 22, 38, 54, … cm när de staplas ovanpå varandra (1 stapel, 2 staplade, …). Höjden ökar med 16 cm för varje nytt rör.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Hur hög är en stapel med fem rör? <em>Endast svar krävs.</em></div><div>b) Skriv en formel för stapelns höjd \\(h\\) cm med \\(n\\) rör.</div><div>c) Rummet är 3 m högt. Hur många rör kan som mest staplas?</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fortsätt mönstret med 16 cm per rör</p><div class=\"facit-matte\">\\[22,\\ 38,\\ 54,\\ 70,\\ 86\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 86 cm</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det första röret ger 22 cm och de \\(n-1\\) andra ger 16 cm var</p><div class=\"facit-matte\">\\[h=22+16(n-1)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 16 och räkna \\(22-16=6\\)</p><div class=\"facit-matte\">\\[h=22+16n-16=16n+6\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med tre rör</p><div class=\"facit-matte\">\\[16\\cdot 3+6=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=16n+6\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3 m = 300 cm. Höjden får vara högst 300 cm</p><div class=\"facit-matte\">\\[16n+6\\le 300\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 6 och dela med 16</p><div class=\"facit-matte\">\\[n\\le\\frac{294}{16}=18{,}375\\]</div></li><li><p class=\"facit-rubrik\">Antalet rör är ett heltal</p><p>18 rör ger \\(16\\cdot 18+6=294\\) cm, men 19 rör ger 310 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 rör</p></div></div>",
+    "familj": "Upptäcka och uttrycka generella samband",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      86,
+      "h=16n+6",
+      18
+    ],
+    "tolerans": [
+      1e-09,
+      null,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "uttryck",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Fyra isolerade rör med diametern 22 cm ligger på rad och bildar mönstret 22, 38, 54, … cm när de staplas ovanpå varandra (1 stapel, 2 staplade, …). Höjden ökar med 16 cm för varje nytt rör.</p><p>Hur hög är en stapel med fem rör? <em>Endast svar krävs.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fortsätt mönstret med 16 cm per rör</p><div class=\"facit-matte\">\\[22,\\ 38,\\ 54,\\ 70,\\ 86\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 86 cm</p></div>",
+        "ledtrad": "<p>Lägg till 16 cm för varje nytt rör.</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3,
+        "svarEnhet": "cm"
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Fyra isolerade rör med diametern 22 cm ligger på rad och bildar mönstret 22, 38, 54, … cm när de staplas ovanpå varandra (1 stapel, 2 staplade, …). Höjden ökar med 16 cm för varje nytt rör.</p><p>Skriv en formel för stapelns höjd \\(h\\) cm med \\(n\\) rör.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det första röret ger 22 cm och de \\(n-1\\) andra ger 16 cm var</p><div class=\"facit-matte\">\\[h=22+16(n-1)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 16 och räkna \\(22-16=6\\)</p><div class=\"facit-matte\">\\[h=22+16n-16=16n+6\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med tre rör</p><div class=\"facit-matte\">\\[16\\cdot 3+6=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=16n+6\\)</p></div>",
+        "ledtrad": "<p>Hur många av de \\(n\\) rören ger 16 cm var?</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3
+      },
+      {
+        "etikett": "c",
+        "t": "<p>Fyra isolerade rör med diametern 22 cm ligger på rad och bildar mönstret 22, 38, 54, … cm när de staplas ovanpå varandra (1 stapel, 2 staplade, …). Höjden ökar med 16 cm för varje nytt rör.</p><p>Rummet är 3 m högt. Hur många rör kan som mest staplas?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3 m = 300 cm. Höjden får vara högst 300 cm</p><div class=\"facit-matte\">\\[16n+6\\le 300\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 6 och dela med 16</p><div class=\"facit-matte\">\\[n\\le\\frac{294}{16}=18{,}375\\]</div></li><li><p class=\"facit-rubrik\">Antalet rör är ett heltal</p><p>18 rör ger \\(16\\cdot 18+6=294\\) cm, men 19 rör ger 310 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 rör</p></div>",
+        "ledtrad": "<p>Gör om 3 m till cm och använd formeln från b).</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Det första röret ger 22 cm och varje nytt rör ger 16 cm till.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 4 – Mönster, formler och problemlösning",
+      "uppgift": 1
+    }
+  },
+  {
+    "id": "1.1870",
+    "kap": 1,
+    "omr": "monster_samband",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Talföljden \\(5,\\ 8,\\ 13,\\ 20,\\ \\_\\_,\\ 40\\) följer ett mönster. Vilket tal är utelämnat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Titta på skillnaderna</p><div class=\"facit-matte\">\\[8-5=3,\\ \\ 13-8=5,\\ \\ 20-13=7\\]</div></li><li><p class=\"facit-rubrik\">Skillnaderna ökar med 2: nästa är 9 och sedan 11</p><div class=\"facit-matte\">\\[20+9=29\\qquad 29+11=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(29\\)</p></div>",
+    "familj": "Upptäcka och beskriva mönster",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 29,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Hur mycket ökar talen? Ser du ett mönster i ökningarna?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 4 – Mönster, formler och problemlösning",
+      "uppgift": 2
+    }
+  },
+  {
+    "id": "1.1871",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En servicebil kör 12 km på 8 minuter. Beräkna medelfarten i km/h.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En timme är 60 minuter, alltså 7,5 gånger så lång tid som 8 minuter</p><div class=\"facit-matte\">\\[\\frac{60}{8}=7{,}5\\]</div></li><li><p class=\"facit-rubrik\">På en timme hinner bilen 7,5 gånger så långt</p><div class=\"facit-matte\">\\[12\\cdot 7{,}5=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 km/h</p></div>",
+    "familj": "Beräkningar med formler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 90,
+    "tolerans": 1e-09,
+    "svarEnhet": "km/h",
+    "spel": true,
+    "ledtrad": "<p>Hur långt kör bilen på en hel timme med samma fart?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 4 – Mönster, formler och problemlösning",
+      "uppgift": 4
+    }
+  },
+  {
+    "id": "1.1872",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Celsius omvandlas exakt till Fahrenheit med \\(F=1{,}8C+32\\). En tumregel är \\(F=2C+28\\).</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Hur stort blir felet med tumregeln för 30 °C?</div><div>b) Vid vilken temperatur ger formlerna samma värde?</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt formel med \\(C=30\\)</p><div class=\"facit-matte\">\\[1{,}8\\cdot 30+32=54+32=86\\]</div></li><li><p class=\"facit-rubrik\">Tumregeln</p><div class=\"facit-matte\">\\[2\\cdot 30+28=60+28=88\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[88-86=2\\]</div><p>Tumregeln ger 2 °F för mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 °F (tumregeln ger för mycket)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt formlerna lika med varandra</p><div class=\"facit-matte\">\\[2C+28=1{,}8C+32\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(1{,}8C\\) och 28</p><div class=\"facit-matte\">\\[0{,}2C=4\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,2</p><div class=\"facit-matte\">\\[C=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 °C</p></div></div>",
+    "familj": "Beräkningar med formler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      2,
+      20
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Celsius omvandlas exakt till Fahrenheit med \\(F=1{,}8C+32\\). En tumregel är \\(F=2C+28\\).</p><p>Hur stort blir felet med tumregeln för 30 °C?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt formel med \\(C=30\\)</p><div class=\"facit-matte\">\\[1{,}8\\cdot 30+32=54+32=86\\]</div></li><li><p class=\"facit-rubrik\">Tumregeln</p><div class=\"facit-matte\">\\[2\\cdot 30+28=60+28=88\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[88-86=2\\]</div><p>Tumregeln ger 2 °F för mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 °F (tumregeln ger för mycket)</p></div>",
+        "ledtrad": "<p>Sätt in \\(C=30\\) i båda formlerna och jämför.</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3,
+        "svarEnhet": "°F"
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Celsius omvandlas exakt till Fahrenheit med \\(F=1{,}8C+32\\). En tumregel är \\(F=2C+28\\).</p><p>Vid vilken temperatur ger formlerna samma värde?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt formlerna lika med varandra</p><div class=\"facit-matte\">\\[2C+28=1{,}8C+32\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(1{,}8C\\) och 28</p><div class=\"facit-matte\">\\[0{,}2C=4\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,2</p><div class=\"facit-matte\">\\[C=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 °C</p></div>",
+        "ledtrad": "<p>Sätt de två uttrycken för \\(F\\) lika och lös ekvationen.</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3,
+        "svarEnhet": "°C"
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Räkna ut \\(F\\) med båda formlerna. I b) ska formlerna ge samma \\(F\\).</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 4 – Mönster, formler och problemlösning",
+      "uppgift": 5
+    }
+  },
+  {
+    "id": "1.1873",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>Arean av ett trapetsformat plåtstycke ges av \\(A=\\dfrac{(a+b)h}{2}\\). Lös ut \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med 2</p><div class=\"facit-matte\">\\[2A=(a+b)h\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med \\(h\\)</p><div class=\"facit-matte\">\\[\\frac{2A}{h}=a+b\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(b\\)</p><div class=\"facit-matte\">\\[a=\\frac{2A}{h}-b\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=\\dfrac{2A}{h}-b\\)</p></div>",
+    "familj": "Lösa ut ur formler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "2A/h-b",
+    "tolerans": null,
+    "spel": true,
+    "ledtrad": "<p>Ta bort nämnaren 2 först, sedan faktorn \\(h\\) och till sist \\(b\\).</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 4 – Mönster, formler och problemlösning",
+      "uppgift": 6
+    }
+  },
+  {
+    "id": "1.1874",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/2",
+    "t": "<p>Till en kurs anmälde sig 18 personer. 12 betalade fullt pris, 3 fick 20 % rabatt och 3 betalade halvt pris. Tillsammans betalade de 15 900 kr. Hur mycket betalade var och en av dem som betalade halvt pris?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt fullt pris vara \\(x\\) kr. 20 % rabatt ger \\(0{,}8x\\) och halvt pris \\(0{,}5x\\)</p><div class=\"facit-matte\">\\[12x+3\\cdot 0{,}8x+3\\cdot 0{,}5x=15\\,900\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[12x+2{,}4x+1{,}5x=15{,}9x=15\\,900\\]</div></li><li><p class=\"facit-rubrik\">Dela med 15,9</p><div class=\"facit-matte\">\\[x=1000\\]</div></li><li><p class=\"facit-rubrik\">Halvt pris</p><div class=\"facit-matte\">\\[0{,}5\\cdot 1000=500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 500 kr</p></div>",
+    "familj": "Problemlösning i flera steg",
+    "geogebra": false,
+    "miniräknare": true,
+    "självrättning": true,
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 500,
+    "tolerans": 1e-09,
+    "svarEnhet": "kr",
+    "spel": true,
+    "ledtrad": "<p>Låt fullt pris vara \\(x\\) kr. Vad kostar det med 20 % rabatt och med halvt pris?</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 4 – Mönster, formler och problemlösning",
+      "uppgift": 7
+    }
+  },
+  {
+    "id": "1.1875",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/2",
+    "t": "<p>En plåt har formen av en triangel med vinklarna A, B och C. Vinkel B är 40 % mindre än vinkel A och vinkel C är 60 % större än vinkel A. Bestäm vinklarna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 200\" role=\"img\" aria-label=\"En triangulär plåt med hörnen A, B och C.\" style=\"width:100%;max-width:260px\"><rect x=\"1\" y=\"1\" width=\"258\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40,170 240,170 101.7,77.6\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"28\" y=\"184\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">A</text><text x=\"252\" y=\"184\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">B</text><text x=\"101.7\" y=\"67.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">C</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt vinkel A vara \\(x\\). 40 % mindre ger \\(0{,}6x\\) och 60 % större ger \\(1{,}6x\\)</p><div class=\"facit-matte\">\\[x+0{,}6x+1{,}6x=180\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop och dela med 3,2</p><div class=\"facit-matte\">\\[3{,}2x=180\\]</div><div class=\"facit-matte\">\\[x=56{,}25\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut B och C</p><div class=\"facit-matte\">\\[B=0{,}6\\cdot 56{,}25=33{,}75\\]</div><div class=\"facit-matte\">\\[C=1{,}6\\cdot 56{,}25=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A = 56,25°, B = 33,75° och C = 90°</p></div>",
+    "familj": "Problemlösning i flera steg",
+    "geogebra": false,
+    "miniräknare": true,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      56.25,
+      33.75,
+      90
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "Vinkel A (°)",
+      "Vinkel B (°)",
+      "Vinkel C (°)"
+    ],
+    "spel": true,
+    "ledtrad": "<p>Skriv B och C med förändringsfaktorer gånger A. Vinkelsumman är 180°.</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 4 – Mönster, formler och problemlösning",
+      "uppgift": 8
+    }
+  },
+  {
+    "id": "1.1876",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>Antalet handskakningar när \\(n\\) personer hälsar på varandra är \\(H=\\dfrac{n(n-1)}{2}\\). Hur många personer hälsar om det blir 66 handskakningar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(H=66\\) och multiplicera med 2</p><div class=\"facit-matte\">\\[\\frac{n(n-1)}{2}=66\\ \\Rightarrow\\ n(n-1)=132\\]</div></li><li><p class=\"facit-rubrik\">Sök två heltal som följer på varandra och har produkten 132</p><div class=\"facit-matte\">\\[12\\cdot 11=132\\]</div><p>Alltså är \\(n=12\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera att 12 personer ger 66 handskakningar</p><div class=\"facit-matte\">\\[\\frac{12\\cdot 11}{2}=66\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 personer</p></div>",
+    "familj": "Beräkningar med formler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "problemlösning"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": 1e-09,
+    "svarEnhet": "personer",
+    "spel": true,
+    "ledtrad": "<p>Multiplicera med 2. Vilka två tal som följer på varandra har produkten 132?</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Blad 4 – Mönster, formler och problemlösning",
+      "uppgift": 9
+    }
+  },
+  {
+    "id": "1.1877",
+    "kap": 1,
+    "omr": "ekv_flera_variabeltermer",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Lös ekvationen \\(6x-9=3x+12\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(3x\\) från båda leden</p><div class=\"facit-matte\">\\[3x-9=12\\]</div></li><li><p class=\"facit-rubrik\">Addera 9</p><div class=\"facit-matte\">\\[3x=21\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[x=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
+    "familj": "Variabeltermer i båda leden",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 7,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Samla \\(x\\)-termerna i vänster led och talen i höger led.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Uppgifter på C–A-nivå",
+      "uppgift": 1
+    }
+  },
+  {
+    "id": "1.1878",
+    "kap": 1,
+    "omr": "ekv_parenteser",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Lös ekvationen \\(3(2x-5)=4x+9\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3</p><div class=\"facit-matte\">\\[6x-15=4x+9\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(4x\\) och addera 15</p><div class=\"facit-matte\">\\[2x=24\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[x=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=12\\)</p></div>",
+    "familj": "Ekvationer med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera in trean först.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Uppgifter på C–A-nivå",
+      "uppgift": 2
+    }
+  },
+  {
+    "id": "1.1879",
+    "kap": 1,
+    "omr": "algebraiska_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Beräkna värdet av \\(2a^2-5a\\) då \\(a=-3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=-3\\) med parentes</p><div class=\"facit-matte\">\\[2\\cdot(-3)^2-5\\cdot(-3)\\]</div></li><li><p class=\"facit-rubrik\">\\((-3)^2=9\\) och \\(-5\\cdot(-3)=15\\)</p><div class=\"facit-matte\">\\[2\\cdot 9+15=18+15=33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(33\\)</p></div>",
+    "familj": "Värdet av ett uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 33,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Räkna potensen först: \\((-3)^2\\) är positivt.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Uppgifter på C–A-nivå",
+      "uppgift": 3
+    }
+  },
+  {
+    "id": "1.1880",
+    "kap": 1,
+    "omr": "forenkla_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Förenkla uttrycket \\(5(x-2)-2(x-6)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 5 och \\(-2\\); \\(-2\\cdot(-6)=+12\\)</p><div class=\"facit-matte\">\\[5x-10-2x+12\\]</div></li><li><p class=\"facit-rubrik\">Samla: \\(5x-2x=3x\\) och \\(-10+12=2\\)</p><div class=\"facit-matte\">\\[3x+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x+2\\)</p></div>",
+    "familj": "Uttryck med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "3x+2",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera in \\(-2\\) i den andra parentesen.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Uppgifter på C–A-nivå",
+      "uppgift": 4
+    }
+  },
+  {
+    "id": "1.1881",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Utveckla \\((x+7)(x-4)\\) och förenkla så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((x+7)\\) med varje term i \\((x-4)\\)</p><div class=\"facit-matte\">\\[x^2-4x+7x-28\\]</div></li><li><p class=\"facit-rubrik\">\\(-4x+7x=3x\\)</p><div class=\"facit-matte\">\\[x^2+3x-28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+3x-28\\)</p></div>",
+    "familj": "Multiplicera två parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "x^2+3x-28",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Fyra produkter. \\(7\\cdot(-4)=-28\\).</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Uppgifter på C–A-nivå",
+      "uppgift": 5
+    }
+  },
+  {
+    "id": "1.1882",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Det behövs ungefär \\(P=0{,}05A+2\\) kW värmeeffekt till en villa, där \\(A\\) är golvytan i m².</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Vilken effekt behövs för 150 m²?</div><div>b) Hur stor golvyta har en villa som behöver 12 kW?</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(A=150\\)</p><div class=\"facit-matte\">\\[P=0{,}05\\cdot 150+2\\]</div></li><li><p class=\"facit-rubrik\">\\(0{,}05\\cdot 150=7{,}5\\)</p><div class=\"facit-matte\">\\[P=7{,}5+2=9{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9,5 kW</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(P=12\\)</p><div class=\"facit-matte\">\\[12=0{,}05A+2\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 2</p><div class=\"facit-matte\">\\[10=0{,}05A\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,05</p><div class=\"facit-matte\">\\[A=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 m²</p></div></div>",
+    "familj": "Beräkningar med formler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      9.5,
+      200
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Det behövs ungefär \\(P=0{,}05A+2\\) kW värmeeffekt till en villa, där \\(A\\) är golvytan i m².</p><p>Vilken effekt behövs för 150 m²?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(A=150\\)</p><div class=\"facit-matte\">\\[P=0{,}05\\cdot 150+2\\]</div></li><li><p class=\"facit-rubrik\">\\(0{,}05\\cdot 150=7{,}5\\)</p><div class=\"facit-matte\">\\[P=7{,}5+2=9{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9,5 kW</p></div>",
+        "ledtrad": "<p>Byt ut \\(A\\) mot 150. \\(0{,}05\\cdot 150\\) är 5 hundradelar av 150.</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3,
+        "svarEnhet": "kW"
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Det behövs ungefär \\(P=0{,}05A+2\\) kW värmeeffekt till en villa, där \\(A\\) är golvytan i m².</p><p>Hur stor golvyta har en villa som behöver 12 kW?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(P=12\\)</p><div class=\"facit-matte\">\\[12=0{,}05A+2\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 2</p><div class=\"facit-matte\">\\[10=0{,}05A\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,05</p><div class=\"facit-matte\">\\[A=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 m²</p></div>",
+        "ledtrad": "<p>Sätt \\(P=12\\) och lös ut \\(A\\).</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3,
+        "svarEnhet": "m²"
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Sätt in det kända värdet. I b) är \\(P=12\\) och \\(A\\) okänt.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Uppgifter på C–A-nivå",
+      "uppgift": 6
+    }
+  },
+  {
+    "id": "1.1883",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Lös ut den variabel som anges.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(v=\\dfrac{s}{t}\\), lös ut \\(s\\).</div><div>b) \\(P=2(a+b)\\), lös ut \\(b\\).</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(t\\)</p><div class=\"facit-matte\">\\[v\\cdot t=s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(s=v\\cdot t\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[\\frac{P}{2}=a+b\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(a\\)</p><div class=\"facit-matte\">\\[b=\\frac{P}{2}-a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\dfrac{P}{2}-a\\)</p></div></div>",
+    "familj": "Lösa ut ur formler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "v*t",
+      "P/2-a"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "svarFormat": [
+      "uttryck",
+      "uttryck"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Lös ut den variabel som anges.</p><p>\\(v=\\dfrac{s}{t}\\), lös ut \\(s\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(t\\)</p><div class=\"facit-matte\">\\[v\\cdot t=s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(s=v\\cdot t\\)</p></div>",
+        "ledtrad": "<p>\\(s\\) delas med \\(t\\). Vilket räknesätt tar bort det?</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Lös ut den variabel som anges.</p><p>\\(P=2(a+b)\\), lös ut \\(b\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[\\frac{P}{2}=a+b\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(a\\)</p><div class=\"facit-matte\">\\[b=\\frac{P}{2}-a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\dfrac{P}{2}-a\\)</p></div>",
+        "ledtrad": "<p>Dela först med 2, så försvinner tvåan framför parentesen.</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Gör samma sak med båda leden tills variabeln står ensam.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Uppgifter på C–A-nivå",
+      "uppgift": 7
+    }
+  },
+  {
+    "id": "1.1884",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Ett rör kostar \\(x\\) kr. En kopplingsdel kostar 45 kr mer än ett rör. Sex rör och fyra kopplingsdelar kostar tillsammans 1 380 kr. Vad kostar ett rör?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kopplingsdel kostar \\(x+45\\) kr</p><div class=\"facit-matte\">\\[6x+4(x+45)=1380\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 4 och samla</p><div class=\"facit-matte\">\\[10x+180=1380\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 180 och dela med 10</p><div class=\"facit-matte\">\\[10x=1200\\]</div><div class=\"facit-matte\">\\[x=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 kr</p></div>",
+    "familj": "Ställa upp och lösa ekvationer",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 120,
+    "tolerans": 1e-09,
+    "svarEnhet": "kr",
+    "spel": true,
+    "ledtrad": "<p>Skriv priset för en kopplingsdel med \\(x\\). Ställ upp kostnaden för sex rör och fyra kopplingsdelar.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Uppgifter på C–A-nivå",
+      "uppgift": 8
+    }
+  },
+  {
+    "id": "1.1885",
+    "kap": 1,
+    "omr": "monster_samband",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Talföljden \\(7,\\ 12,\\ 17,\\ 22,\\ \\ldots\\) fortsätter på samma sätt.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Skriv en formel för tal nummer \\(n\\). <em>Endast svar krävs.</em></div><div>b) Vilket nummer har talet 87?</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen 5 per steg ger \\(5n\\). Tal nummer 1 är \\(7=5\\cdot 1+2\\)</p><div class=\"facit-matte\">\\[5n+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5n+2\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(5n+2=87\\)</p><div class=\"facit-matte\">\\[5n=85\\]</div></li><li><p class=\"facit-rubrik\">Dela med 5</p><div class=\"facit-matte\">\\[n=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nummer 17</p></div></div>",
+    "familj": "Upptäcka och uttrycka generella samband",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "5n+2",
+      17
+    ],
+    "tolerans": [
+      null,
+      1e-09
+    ],
+    "svarFormat": [
+      "uttryck",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Talföljden \\(7,\\ 12,\\ 17,\\ 22,\\ \\ldots\\) fortsätter på samma sätt.</p><p>Skriv en formel för tal nummer \\(n\\). <em>Endast svar krävs.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen 5 per steg ger \\(5n\\). Tal nummer 1 är \\(7=5\\cdot 1+2\\)</p><div class=\"facit-matte\">\\[5n+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5n+2\\)</p></div>",
+        "ledtrad": "<p>Jämför med 5-gångertabellen: 5, 10, 15, … Vad ska läggas till?</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Talföljden \\(7,\\ 12,\\ 17,\\ 22,\\ \\ldots\\) fortsätter på samma sätt.</p><p>Vilket nummer har talet 87?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(5n+2=87\\)</p><div class=\"facit-matte\">\\[5n=85\\]</div></li><li><p class=\"facit-rubrik\">Dela med 5</p><div class=\"facit-matte\">\\[n=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nummer 17</p></div>",
+        "ledtrad": "<p>Använd formeln från a) och lös en ekvation.</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Talen ökar med 5 varje gång.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Uppgifter på C–A-nivå",
+      "uppgift": 9
+    }
+  },
+  {
+    "id": "1.1886",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>Lös ekvationen.</p><p>\\[\\frac{x+3}{2}-\\frac{x-1}{4}=3\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera alla termer med den gemensamma nämnaren 4</p><div class=\"facit-matte\">\\[2(x+3)-(x-1)=12\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in; minus framför \\((x-1)\\) byter båda tecknen</p><div class=\"facit-matte\">\\[2x+6-x+1=12\\]</div></li><li><p class=\"facit-rubrik\">Samla och lös</p><div class=\"facit-matte\">\\[x+7=12\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+    "familj": "Ekvationer med nämnare",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera alla termer med 4. Behåll parentesen runt \\(x-1\\).</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Uppgifter på C–A-nivå",
+      "uppgift": 10
+    }
+  },
+  {
+    "id": "1.1887",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>Lös ekvationen.</p><p>\\[\\frac{10}{x-1}-2=3\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 2 till båda leden</p><div class=\"facit-matte\">\\[\\frac{10}{x-1}=5\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(x-1\\) (\\(x\\neq 1\\))</p><div class=\"facit-matte\">\\[10=5(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Dela med 5 och addera 1</p><div class=\"facit-matte\">\\[2=x-1\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "familj": "Ekvationer med nämnare",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Få bråket ensamt först. Multiplicera sedan med hela nämnaren \\(x-1\\).</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Uppgifter på C–A-nivå",
+      "uppgift": 11
+    }
+  },
+  {
+    "id": "1.1888",
+    "kap": 1,
+    "omr": "ekv_brak",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/2",
+    "t": "<p>Förenkla uttrycken så långt som möjligt.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(\\dfrac{6x^2+9x}{3x}\\)</div><div>b) \\(\\dfrac{4a-8}{a-2}\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(3x\\) i täljaren</p><div class=\"facit-matte\">\\[\\frac{3x(2x+3)}{3x}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(3x\\) (\\(x\\neq 0\\))</p><div class=\"facit-matte\">\\[2x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x+3\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 4 i täljaren</p><div class=\"facit-matte\">\\[\\frac{4(a-2)}{a-2}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(a-2\\) (\\(a\\neq 2\\))</p><div class=\"facit-matte\">\\[4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4\\) (för \\(a\\neq 2\\))</p></div></div>",
+    "familj": "Bråk i uttryck",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      "2x+3",
+      4
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "förenklat_polynom",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Förenkla uttrycken så långt som möjligt.</p><p>\\(\\dfrac{6x^2+9x}{3x}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(3x\\) i täljaren</p><div class=\"facit-matte\">\\[\\frac{3x(2x+3)}{3x}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(3x\\) (\\(x\\neq 0\\))</p><div class=\"facit-matte\">\\[2x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x+3\\)</p></div>",
+        "ledtrad": "<p>Vad blir kvar av \\(6x^2\\) och \\(9x\\) när du bryter ut \\(3x\\)?</p>",
+        "niva": "A",
+        "poang": "0/0/1",
+        "traningsniva": 4
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Förenkla uttrycken så långt som möjligt.</p><p>\\(\\dfrac{4a-8}{a-2}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 4 i täljaren</p><div class=\"facit-matte\">\\[\\frac{4(a-2)}{a-2}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(a-2\\) (\\(a\\neq 2\\))</p><div class=\"facit-matte\">\\[4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4\\) (för \\(a\\neq 2\\))</p></div>",
+        "ledtrad": "<p>Kan täljaren skrivas som ett tal gånger \\(a-2\\)?</p>",
+        "niva": "A",
+        "poang": "0/0/1",
+        "traningsniva": 4
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Bryt ut en faktor i täljaren som också finns i nämnaren och förkorta.</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Uppgifter på C–A-nivå",
+      "uppgift": 12
+    }
+  },
+  {
+    "id": "1.1889",
+    "kap": 1,
+    "omr": "multiplicera_uttryck",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>Förenkla uttrycket \\((2x-3)^2-(2x+3)(2x-3)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\) med \\(a=2x\\), \\(b=3\\)</p><div class=\"facit-matte\">\\[(2x-3)^2=4x^2-12x+9\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[(2x+3)(2x-3)=4x^2-9\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera hela produkten; behåll parentesen</p><div class=\"facit-matte\">\\[4x^2-12x+9-(4x^2-9)\\]</div><div class=\"facit-matte\">\\[=4x^2-12x+9-4x^2+9\\]</div></li><li><p class=\"facit-rubrik\">\\(4x^2-4x^2=0\\) och \\(9+9=18\\)</p><div class=\"facit-matte\">\\[-12x+18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-12x+18\\)</p></div>",
+    "familj": "Uttryck och identiteter med parenteser",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "uttryck",
+    "svarFormat": "förenklat_polynom",
+    "rättSvar": "-12x+18",
+    "tolerans": 1e-09,
+    "spel": true,
+    "ledtrad": "<p>Använd kvadreringsregeln och konjugatregeln. Subtrahera hela konjugatprodukten.</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Uppgifter på C–A-nivå",
+      "uppgift": 13
+    }
+  },
+  {
+    "id": "1.1890",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>Priset på en värmepump höjdes med 20 % och sänktes sedan med 10 % till 19 440 kr. Vad kostade värmepumpen från början?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorerna är 1,20 och 0,90</p><div class=\"facit-matte\">\\[x\\cdot 1{,}20\\cdot 0{,}90=19\\,440\\]</div></li><li><p class=\"facit-rubrik\">\\(1{,}20\\cdot 0{,}90=1{,}08\\)</p><div class=\"facit-matte\">\\[1{,}08x=19\\,440\\]</div></li><li><p class=\"facit-rubrik\">Dela med 1,08</p><div class=\"facit-matte\">\\[x=18\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 000 kr</p></div>",
+    "familj": "Problemlösning i flera steg",
+    "geogebra": false,
+    "miniräknare": true,
+    "självrättning": true,
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 18000,
+    "tolerans": 1e-09,
+    "svarEnhet": "kr",
+    "spel": true,
+    "ledtrad": "<p>Låt ursprungspriset vara \\(x\\) kr. Vilken förändringsfaktor hör till +20 % och till −10 %?</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Uppgifter på C–A-nivå",
+      "uppgift": 14
+    }
+  },
+  {
+    "id": "1.1891",
+    "kap": 1,
+    "omr": "ekv_problemlosning",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/0/1",
+    "t": "<p>Karin har arbetat 10 år längre i branschen än Omar. För 5 år sedan hade hon arbetat tre gånger så länge som Omar. Hur länge har de arbetat nu?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt Omar ha arbetat \\(x\\) år nu. Då har Karin arbetat \\(x+10\\) år</p><p>För 5 år sedan: Omar \\(x-5\\), Karin \\(x+5\\).</p></li><li><p class=\"facit-rubrik\">För 5 år sedan var Karins tid tre gånger Omars</p><div class=\"facit-matte\">\\[x+5=3(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in och lös</p><div class=\"facit-matte\">\\[x+5=3x-15\\]</div><div class=\"facit-matte\">\\[20=2x\\]</div><div class=\"facit-matte\">\\[x=10\\]</div></li><li><p class=\"facit-rubrik\">Karin</p><div class=\"facit-matte\">\\[10+10=20\\]</div><p>Kontroll: för 5 år sedan 15 och 5 år, och \\(15=3\\cdot 5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Omar har arbetat 10 år och Karin 20 år.</p></div>",
+    "familj": "Problemlösning i flera steg",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true
+    ],
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      10,
+      20
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "Omar (år)",
+      "Karin (år)"
+    ],
+    "spel": true,
+    "ledtrad": "<p>Låt Omars tid nu vara \\(x\\) år. Hur lång var hans och Karins tid för 5 år sedan?</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Uppgifter på C–A-nivå",
+      "uppgift": 15
+    }
+  },
+  {
+    "id": "1.1892",
+    "kap": 1,
+    "omr": "formler",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/2/1",
+    "t": "<p>Värmeförlusten genom en vägg är \\(Q=U\\cdot A\\cdot \\Delta T\\), där \\(U\\) är värmegenomgångstalet, \\(A\\) väggarean i m² och \\(\\Delta T\\) temperaturskillnaden i °C.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Beräkna \\(Q\\) om \\(U=0{,}25\\), \\(A=120\\) och \\(\\Delta T=20\\).</div><div>b) Lös ut \\(\\Delta T\\) ur formeln.</div><div>c) Hur ändras \\(Q\\) om \\(A\\) fördubblas och \\(U\\) halveras? Motivera.</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[Q=0{,}25\\cdot 120\\cdot 20\\]</div></li><li><p class=\"facit-rubrik\">\\(0{,}25\\cdot 120=30\\)</p><div class=\"facit-matte\">\\[Q=30\\cdot 20=600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 W</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(U\\cdot A\\)</p><div class=\"facit-matte\">\\[\\Delta T=\\frac{Q}{U\\cdot A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\Delta T=\\dfrac{Q}{U\\cdot A}\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den nya formeln med \\(\\frac{U}{2}\\) och \\(2A\\)</p><div class=\"facit-matte\">\\[Q_{\\text{ny}}=\\frac{U}{2}\\cdot 2A\\cdot\\Delta T\\]</div></li><li><p class=\"facit-rubrik\">\\(\\frac{1}{2}\\cdot 2=1\\)</p><div class=\"facit-matte\">\\[Q_{\\text{ny}}=U\\cdot A\\cdot\\Delta T=Q\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(Q\\) ändras inte.</p></div></div>",
+    "familj": "Skriva och tolka formler",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      600,
+      "Q/(U*A)",
+      "\\(Q\\) ändras inte, eftersom \\(\\frac{U}{2}\\cdot 2A=U\\cdot A\\)."
+    ],
+    "tolerans": [
+      1e-09,
+      null,
+      null
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "uttryck",
+      null
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Värmeförlusten genom en vägg är \\(Q=U\\cdot A\\cdot \\Delta T\\), där \\(U\\) är värmegenomgångstalet, \\(A\\) väggarean i m² och \\(\\Delta T\\) temperaturskillnaden i °C.</p><p>Beräkna \\(Q\\) om \\(U=0{,}25\\), \\(A=120\\) och \\(\\Delta T=20\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[Q=0{,}25\\cdot 120\\cdot 20\\]</div></li><li><p class=\"facit-rubrik\">\\(0{,}25\\cdot 120=30\\)</p><div class=\"facit-matte\">\\[Q=30\\cdot 20=600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 W</p></div>",
+        "ledtrad": "<p>Multiplicera de tre talen. Börja med \\(0{,}25\\cdot 120\\).</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3,
+        "svarEnhet": "W"
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Värmeförlusten genom en vägg är \\(Q=U\\cdot A\\cdot \\Delta T\\), där \\(U\\) är värmegenomgångstalet, \\(A\\) väggarean i m² och \\(\\Delta T\\) temperaturskillnaden i °C.</p><p>Lös ut \\(\\Delta T\\) ur formeln.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(U\\cdot A\\)</p><div class=\"facit-matte\">\\[\\Delta T=\\frac{Q}{U\\cdot A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\Delta T=\\dfrac{Q}{U\\cdot A}\\)</p></div>",
+        "ledtrad": "<p>\\(\\Delta T\\) multipliceras med \\(U\\) och \\(A\\). Dela med båda.</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3,
+        "kgInstruktion": "Skriv \\(\\Delta T\\) som T i svaret."
+      },
+      {
+        "etikett": "c",
+        "t": "<p>Värmeförlusten genom en vägg är \\(Q=U\\cdot A\\cdot \\Delta T\\), där \\(U\\) är värmegenomgångstalet, \\(A\\) väggarean i m² och \\(\\Delta T\\) temperaturskillnaden i °C.</p><p>Hur ändras \\(Q\\) om \\(A\\) fördubblas och \\(U\\) halveras?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den nya formeln med \\(\\frac{U}{2}\\) och \\(2A\\)</p><div class=\"facit-matte\">\\[Q_{\\text{ny}}=\\frac{U}{2}\\cdot 2A\\cdot\\Delta T\\]</div></li><li><p class=\"facit-rubrik\">\\(\\frac{1}{2}\\cdot 2=1\\)</p><div class=\"facit-matte\">\\[Q_{\\text{ny}}=U\\cdot A\\cdot\\Delta T=Q\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(Q\\) ändras inte.</p></div>",
+        "ledtrad": "<p>Sätt in \\(\\frac{U}{2}\\) och \\(2A\\) i formeln.</p>",
+        "niva": "A",
+        "poang": "0/0/1",
+        "traningsniva": 4,
+        "svarstyp": "alternativ",
+        "rättSvar": "\\(Q\\) ändras inte, eftersom \\(\\frac{U}{2}\\cdot 2A=U\\cdot A\\).",
+        "alternativ": [
+          {
+            "txt": "\\(Q\\) ändras inte, eftersom \\(\\frac{U}{2}\\cdot 2A=U\\cdot A\\).",
+            "ratt": true,
+            "kommentar": "Faktorn 2 och faktorn \\(\\frac{1}{2}\\) tar ut varandra."
+          },
+          {
+            "txt": "\\(Q\\) fördubblas.",
+            "ratt": false,
+            "kommentar": "Det gäller bara om \\(U\\) inte ändras."
+          },
+          {
+            "txt": "\\(Q\\) halveras.",
+            "ratt": false,
+            "kommentar": "Det gäller bara om \\(A\\) inte ändras."
+          },
+          {
+            "txt": "\\(Q\\) blir fyra gånger så stort.",
+            "ratt": false,
+            "kommentar": "Fördubbling och halvering tar ut varandra."
+          }
+        ]
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>\\(Q\\) är en produkt av tre faktorer. Vad händer med en produkt om en faktor fördubblas och en annan halveras?</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Uppgifter på C–A-nivå",
+      "uppgift": 16
+    }
+  },
+  {
+    "id": "1.1893",
+    "kap": 1,
+    "omr": "monster_samband",
+    "kurs": [
+      "1a"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>I ett rörstativ ligger rören i rader. Figur \\(n\\) har \\(n+1\\) rader med \\(n+3\\) rör i varje rad.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 354 122\" role=\"img\" aria-label=\"Rör i ett rörställ. Figur 1 har 2 rader med 4 rör, figur 2 har 3 rader med 5 rör och figur 3 har 4 rader med 6 rör.\" style=\"width:100%;max-width:354px\"><rect x=\"1\" y=\"1\" width=\"352\" height=\"120\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"32\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"48\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"64\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"80\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"32\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"48\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"64\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"80\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"56.0\" y=\"108\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 1</text><circle cx=\"126\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"126\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"126\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"158.0\" y=\"108\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 2</text><circle cx=\"236\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"276.0\" y=\"108\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 3</text></svg></span><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Hur många rör finns i figur 6? <em>Endast svar krävs.</em></div><div>b) Skriv ett uttryck för antalet rör i figur \\(n\\) och förenkla det.</div><div>c) Finns det en figur med exakt 120 rör? Motivera.</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Figur 6 har 7 rader med 9 rör</p><div class=\"facit-matte\">\\[7\\cdot 9=63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63 rör</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rader gånger rör per rad</p><div class=\"facit-matte\">\\[(n+1)(n+3)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((n+1)\\) med varje term i \\((n+3)\\)</p><div class=\"facit-matte\">\\[n^2+3n+n+3=n^2+4n+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n^2+4n+3\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sök \\(n\\) så att \\((n+1)(n+3)=120\\)</p><p>Två tal som skiljer sig med 2 och har produkten 120.</p></li><li><p class=\"facit-rubrik\">\\(10\\cdot 12=120\\), alltså \\(n+1=10\\)</p><div class=\"facit-matte\">\\[n=9\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera: figur 9 har 10 rader med 12 rör</p><div class=\"facit-matte\">\\[(9+1)(9+3)=10\\cdot 12=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, figur 9 har exakt 120 rör.</p></div></div>",
+    "familj": "Figurmönster i bilder",
+    "geogebra": false,
+    "miniräknare": false,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "rättSvar": [
+      63,
+      "n^2+4n+3",
+      9
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "förenklat_polynom",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>I ett rörstativ ligger rören i rader. Figur \\(n\\) har \\(n+1\\) rader med \\(n+3\\) rör i varje rad.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 354 122\" role=\"img\" aria-label=\"Rör i ett rörställ. Figur 1 har 2 rader med 4 rör, figur 2 har 3 rader med 5 rör och figur 3 har 4 rader med 6 rör.\" style=\"width:100%;max-width:354px\"><rect x=\"1\" y=\"1\" width=\"352\" height=\"120\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"32\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"48\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"64\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"80\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"32\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"48\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"64\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"80\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"56.0\" y=\"108\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 1</text><circle cx=\"126\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"126\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"126\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"158.0\" y=\"108\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 2</text><circle cx=\"236\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"276.0\" y=\"108\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 3</text></svg></span><p>Hur många rör finns i figur 6? <em>Endast svar krävs.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Figur 6 har 7 rader med 9 rör</p><div class=\"facit-matte\">\\[7\\cdot 9=63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63 rör</p></div>",
+        "ledtrad": "<p>Sätt in \\(n=6\\) i \\(n+1\\) och \\(n+3\\).</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3
+      },
+      {
+        "etikett": "b",
+        "t": "<p>I ett rörstativ ligger rören i rader. Figur \\(n\\) har \\(n+1\\) rader med \\(n+3\\) rör i varje rad.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 354 122\" role=\"img\" aria-label=\"Rör i ett rörställ. Figur 1 har 2 rader med 4 rör, figur 2 har 3 rader med 5 rör och figur 3 har 4 rader med 6 rör.\" style=\"width:100%;max-width:354px\"><rect x=\"1\" y=\"1\" width=\"352\" height=\"120\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"32\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"48\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"64\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"80\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"32\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"48\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"64\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"80\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"56.0\" y=\"108\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 1</text><circle cx=\"126\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"126\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"126\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"158.0\" y=\"108\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 2</text><circle cx=\"236\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"276.0\" y=\"108\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 3</text></svg></span><p>Skriv ett uttryck för antalet rör i figur \\(n\\) och förenkla det.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rader gånger rör per rad</p><div class=\"facit-matte\">\\[(n+1)(n+3)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term i \\((n+1)\\) med varje term i \\((n+3)\\)</p><div class=\"facit-matte\">\\[n^2+3n+n+3=n^2+4n+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n^2+4n+3\\)</p></div>",
+        "ledtrad": "<p>Multiplicera ihop uttrycken för antal rader och antal rör per rad.</p>",
+        "niva": "A",
+        "poang": "0/0/1",
+        "traningsniva": 4
+      },
+      {
+        "etikett": "c",
+        "t": "<p>I ett rörstativ ligger rören i rader. Figur \\(n\\) har \\(n+1\\) rader med \\(n+3\\) rör i varje rad.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 354 122\" role=\"img\" aria-label=\"Rör i ett rörställ. Figur 1 har 2 rader med 4 rör, figur 2 har 3 rader med 5 rör och figur 3 har 4 rader med 6 rör.\" style=\"width:100%;max-width:354px\"><rect x=\"1\" y=\"1\" width=\"352\" height=\"120\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"32\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"48\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"64\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"80\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"32\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"48\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"64\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"80\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"56.0\" y=\"108\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 1</text><circle cx=\"126\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"126\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"126\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"158.0\" y=\"108\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 2</text><circle cx=\"236\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"78\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"276.0\" y=\"108\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 3</text></svg></span><p>Vilken figur har exakt 120 rör?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sök \\(n\\) så att \\((n+1)(n+3)=120\\)</p><p>Två tal som skiljer sig med 2 och har produkten 120.</p></li><li><p class=\"facit-rubrik\">\\(10\\cdot 12=120\\), alltså \\(n+1=10\\)</p><div class=\"facit-matte\">\\[n=9\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera: figur 9 har 10 rader med 12 rör</p><div class=\"facit-matte\">\\[(9+1)(9+3)=10\\cdot 12=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, figur 9 har exakt 120 rör.</p></div>",
+        "ledtrad": "<p>Vilka två tal som skiljer sig med 2 har produkten 120?</p>",
+        "niva": "A",
+        "poang": "0/0/1",
+        "traningsniva": 4
+      }
+    ],
+    "spel": true,
+    "ledtrad": "<p>Antalet rör är antalet rader gånger antalet rör per rad.</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "kallaBlad": {
+      "prov": "Repetition algebra VVS & ventilation – C–A",
+      "blad": "Uppgifter på C–A-nivå",
+      "uppgift": 17
+    }
   }
 ];

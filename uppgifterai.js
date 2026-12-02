@@ -5421,6 +5421,3038 @@ window.BANKAI = [
     "visaSomDelkort": true
   },
   {
+    "id": "0.45",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "Formulera ett sökproblem",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "(0, 0)",
+      2,
+      6
+    ],
+    "tolerans": [
+      null,
+      0,
+      0
+    ],
+    "t": "<p>Du har en hink som rymmer 4 liter och en som rymmer 3 liter, båda tomma, och en kran. Du kan fylla en hink, tömma en hink eller hälla från den ena till den andra tills den ena är full eller den andra tom. Ett tillstånd skrivs (x, y), där x är litrarna i 4-litershinken och y i 3-litershinken. Målet är 2 liter i 4-litershinken.</p><p>a) Vilket är starttillståndet?</p><p>b) Hur många olika tillstånd kan nås med ett drag från starttillståndet?</p><p>c) Hur många drag har en kortaste lösning?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda hinkarna är tomma</p><p>Starttillståndet är (0, 0).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> (0, 0).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från (0, 0)</p><p>Det går bara att fylla en av hinkarna: (0, 3) eller (4, 0). Att tömma eller hälla ändrar ingenting.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS över tillstånden</p><p>Sök nivå för nivå från (0, 0) tills ett måltillstånd hittas.</p></li><li><p class=\"facit-rubrik\">En kortaste lösning</p><p>(0, 0) → (0, 3) → (3, 0) → (3, 3) → (4, 2) → (0, 2) → (2, 0).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div></div></div></div>",
+    "ledtrad": "<p>Ett tillstånd beskriver hur mycket vatten som finns i båda hinkarna.</p>",
+    "spelIntro": "<p>Du har en hink som rymmer 4 liter och en som rymmer 3 liter, båda tomma, och en kran. Du kan fylla en hink, tömma en hink eller hälla från den ena till den andra tills den ena är full eller den andra tom. Ett tillstånd skrivs (x, y), där x är litrarna i 4-litershinken och y i 3-litershinken. Målet är 2 liter i 4-litershinken.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilket är starttillståndet?</p>",
+        "ledtrad": "<p>Hur mycket vatten finns i hinkarna innan du har gjort något?</p>",
+        "alternativ": [
+          {
+            "txt": "(0, 0)",
+            "ratt": true,
+            "kommentar": "Båda hinkarna är tomma från början."
+          },
+          {
+            "txt": "(4, 3)",
+            "ratt": false,
+            "kommentar": "I tillståndet (4, 3) finns det redan vatten, men båda hinkarna är tomma från början."
+          },
+          {
+            "txt": "(4, 0)",
+            "ratt": false,
+            "kommentar": "I tillståndet (4, 0) finns det redan vatten, men båda hinkarna är tomma från början."
+          },
+          {
+            "txt": "(2, 0)",
+            "ratt": false,
+            "kommentar": "I tillståndet (2, 0) finns det redan vatten, men båda hinkarna är tomma från början."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "(0, 0)",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda hinkarna är tomma</p><p>Starttillståndet är (0, 0).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> (0, 0).</p><ul><li><strong>(0, 0):</strong> Båda hinkarna är tomma från början.</li><li><strong>(4, 3):</strong> I tillståndet (4, 3) finns det redan vatten, men båda hinkarna är tomma från början.</li><li><strong>(4, 0):</strong> I tillståndet (4, 0) finns det redan vatten, men båda hinkarna är tomma från början.</li><li><strong>(2, 0):</strong> I tillståndet (2, 0) finns det redan vatten, men båda hinkarna är tomma från början.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Hur många olika tillstånd kan nås med ett drag från starttillståndet?</p>",
+        "ledtrad": "<p>Vilka drag ändrar något när båda hinkarna är tomma?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 2,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från (0, 0)</p><p>Det går bara att fylla en av hinkarna: (0, 3) eller (4, 0). Att tömma eller hälla ändrar ingenting.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många drag har en kortaste lösning?</p>",
+        "ledtrad": "<p>Rita upp tillstånden nivå för nivå: först alla efter ett drag, sedan efter två, och så vidare.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 6,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS över tillstånden</p><p>Sök nivå för nivå från (0, 0) tills ett måltillstånd hittas.</p></li><li><p class=\"facit-rubrik\">En kortaste lösning</p><p>(0, 0) → (0, 3) → (3, 0) → (3, 3) → (4, 2) → (0, 2) → (2, 0).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.46",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "Formulera ett sökproblem",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      "(4, 3)",
+      6
+    ],
+    "tolerans": [
+      0,
+      null,
+      0
+    ],
+    "t": "<p>Du har en hink som rymmer 5 liter och en som rymmer 3 liter, båda tomma, och en kran. Du kan fylla en hink, tömma en hink eller hälla från den ena till den andra tills den ena är full eller den andra tom. Ett tillstånd skrivs (x, y), där x är litrarna i 5-litershinken och y i 3-litershinken. Målet är 4 liter i 5-litershinken.</p><p>a) Hur många olika tillstånd kan nås med ett drag från (5, 0)?</p><p>b) Vilket av tillstånden är ett måltillstånd?</p><p>c) Hur många drag har en kortaste lösning?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från (5, 0)</p><p>(0, 0), (2, 3), (5, 3).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Måltestet</p><p>Ett tillstånd är ett mål när 4 liter finns i 5-litershinken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> (4, 3).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS över tillstånden</p><p>Sök nivå för nivå från (0, 0) tills ett måltillstånd hittas.</p></li><li><p class=\"facit-rubrik\">En kortaste lösning</p><p>(0, 0) → (5, 0) → (2, 3) → (2, 0) → (0, 2) → (5, 2) → (4, 3).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div></div></div></div>",
+    "ledtrad": "<p>Ett tillstånd beskriver hur mycket vatten som finns i båda hinkarna.</p>",
+    "spelIntro": "<p>Du har en hink som rymmer 5 liter och en som rymmer 3 liter, båda tomma, och en kran. Du kan fylla en hink, tömma en hink eller hälla från den ena till den andra tills den ena är full eller den andra tom. Ett tillstånd skrivs (x, y), där x är litrarna i 5-litershinken och y i 3-litershinken. Målet är 4 liter i 5-litershinken.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Hur många olika tillstånd kan nås med ett drag från (5, 0)?</p>",
+        "ledtrad": "<p>Pröva att fylla, tömma och hälla, och räkna bara drag som ändrar tillståndet.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 3,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från (5, 0)</p><p>(0, 0), (2, 3), (5, 3).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilket av tillstånden är ett måltillstånd?</p>",
+        "ledtrad": "<p>Vad kontrollerar måltestet?</p>",
+        "alternativ": [
+          {
+            "txt": "(4, 3)",
+            "ratt": true,
+            "kommentar": "Här innehåller rätt hink 4 liter."
+          },
+          {
+            "txt": "(3, 4)",
+            "ratt": false,
+            "kommentar": "I (3, 4) innehåller rätt hink inte 4 liter."
+          },
+          {
+            "txt": "(5, 0)",
+            "ratt": false,
+            "kommentar": "I (5, 0) innehåller rätt hink inte 4 liter."
+          },
+          {
+            "txt": "(5, 3)",
+            "ratt": false,
+            "kommentar": "I (5, 3) innehåller rätt hink inte 4 liter."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "(4, 3)",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Måltestet</p><p>Ett tillstånd är ett mål när 4 liter finns i 5-litershinken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> (4, 3).</p><ul><li><strong>(4, 3):</strong> Här innehåller rätt hink 4 liter.</li><li><strong>(3, 4):</strong> I (3, 4) innehåller rätt hink inte 4 liter.</li><li><strong>(5, 0):</strong> I (5, 0) innehåller rätt hink inte 4 liter.</li><li><strong>(5, 3):</strong> I (5, 3) innehåller rätt hink inte 4 liter.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Hur många drag har en kortaste lösning?</p>",
+        "ledtrad": "<p>Rita upp tillstånden nivå för nivå: först alla efter ett drag, sedan efter två, och så vidare.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 6,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS över tillstånden</p><p>Sök nivå för nivå från (0, 0) tills ett måltillstånd hittas.</p></li><li><p class=\"facit-rubrik\">En kortaste lösning</p><p>(0, 0) → (5, 0) → (2, 3) → (2, 0) → (0, 2) → (5, 2) → (4, 3).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      null,
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.47",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "C",
+    "poang": "1/1/0",
+    "familj": "Formulera ett sökproblem",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      24,
+      6
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "t": "<p>Du har en hink som rymmer 3 liter och en som rymmer 5 liter, båda tomma, och en kran. Du kan fylla en hink, tömma en hink eller hälla från den ena till den andra tills den ena är full eller den andra tom. Ett tillstånd skrivs (x, y), där x är litrarna i 3-litershinken och y i 5-litershinken. Målet är 4 liter i 5-litershinken.</p><p>a) Hur många olika tillstånd finns det om hinkarna alltid innehåller ett helt antal liter?</p><p>b) Hur många drag har en kortaste lösning?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna möjligheterna</p><p>x kan vara 0–3 (4 värden) och y 0–5 (6 värden): 4 · 6 = 24.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS över tillstånden</p><p>Sök nivå för nivå från (0, 0) tills ett måltillstånd hittas.</p></li><li><p class=\"facit-rubrik\">En kortaste lösning</p><p>(0, 0) → (0, 5) → (3, 2) → (0, 2) → (2, 0) → (2, 5) → (3, 4).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div></div></div></div>",
+    "ledtrad": "<p>Ett tillstånd beskriver hur mycket vatten som finns i båda hinkarna.</p>",
+    "spelIntro": "<p>Du har en hink som rymmer 3 liter och en som rymmer 5 liter, båda tomma, och en kran. Du kan fylla en hink, tömma en hink eller hälla från den ena till den andra tills den ena är full eller den andra tom. Ett tillstånd skrivs (x, y), där x är litrarna i 3-litershinken och y i 5-litershinken. Målet är 4 liter i 5-litershinken.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Hur många olika tillstånd finns det om hinkarna alltid innehåller ett helt antal liter?</p>",
+        "ledtrad": "<p>Hur många värden kan x och y ha var för sig?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 24,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna möjligheterna</p><p>x kan vara 0–3 (4 värden) och y 0–5 (6 värden): 4 · 6 = 24.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många drag har en kortaste lösning?</p>",
+        "ledtrad": "<p>Rita upp tillstånden nivå för nivå: först alla efter ett drag, sedan efter två, och så vidare.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 6,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS över tillstånden</p><p>Sök nivå för nivå från (0, 0) tills ett måltillstånd hittas.</p></li><li><p class=\"facit-rubrik\">En kortaste lösning</p><p>(0, 0) → (0, 5) → (3, 2) → (0, 2) → (2, 0) → (2, 5) → (3, 4).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "0.48",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "Formulera ett sökproblem",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "(5, 0)",
+      40,
+      8
+    ],
+    "tolerans": [
+      null,
+      0,
+      0
+    ],
+    "t": "<p>Du har en hink som rymmer 7 liter och en som rymmer 4 liter, båda tomma, och en kran. Du kan fylla en hink, tömma en hink eller hälla från den ena till den andra tills den ena är full eller den andra tom. Ett tillstånd skrivs (x, y), där x är litrarna i 7-litershinken och y i 4-litershinken. Målet är 5 liter i 7-litershinken.</p><p>a) Vilket av tillstånden är ett måltillstånd?</p><p>b) Hur många olika tillstånd finns det om hinkarna alltid innehåller ett helt antal liter?</p><p>c) Hur många drag har en kortaste lösning?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Måltestet</p><p>Ett tillstånd är ett mål när 5 liter finns i 7-litershinken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> (5, 0).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna möjligheterna</p><p>x kan vara 0–7 (8 värden) och y 0–4 (5 värden): 8 · 5 = 40.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS över tillstånden</p><p>Sök nivå för nivå från (0, 0) tills ett måltillstånd hittas.</p></li><li><p class=\"facit-rubrik\">En kortaste lösning</p><p>(0, 0) → (0, 4) → (4, 0) → (4, 4) → (7, 1) → (0, 1) → (1, 0) → (1, 4) → (5, 0).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8.</p></div></div></div></div>",
+    "ledtrad": "<p>Ett tillstånd beskriver hur mycket vatten som finns i båda hinkarna.</p>",
+    "spelIntro": "<p>Du har en hink som rymmer 7 liter och en som rymmer 4 liter, båda tomma, och en kran. Du kan fylla en hink, tömma en hink eller hälla från den ena till den andra tills den ena är full eller den andra tom. Ett tillstånd skrivs (x, y), där x är litrarna i 7-litershinken och y i 4-litershinken. Målet är 5 liter i 7-litershinken.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilket av tillstånden är ett måltillstånd?</p>",
+        "ledtrad": "<p>Vad kontrollerar måltestet?</p>",
+        "alternativ": [
+          {
+            "txt": "(5, 0)",
+            "ratt": true,
+            "kommentar": "Här innehåller rätt hink 5 liter."
+          },
+          {
+            "txt": "(4, 5)",
+            "ratt": false,
+            "kommentar": "I (4, 5) innehåller rätt hink inte 5 liter."
+          },
+          {
+            "txt": "(6, 0)",
+            "ratt": false,
+            "kommentar": "I (6, 0) innehåller rätt hink inte 5 liter."
+          },
+          {
+            "txt": "(7, 4)",
+            "ratt": false,
+            "kommentar": "I (7, 4) innehåller rätt hink inte 5 liter."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "(5, 0)",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Måltestet</p><p>Ett tillstånd är ett mål när 5 liter finns i 7-litershinken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> (5, 0).</p><ul><li><strong>(5, 0):</strong> Här innehåller rätt hink 5 liter.</li><li><strong>(4, 5):</strong> I (4, 5) innehåller rätt hink inte 5 liter.</li><li><strong>(6, 0):</strong> I (6, 0) innehåller rätt hink inte 5 liter.</li><li><strong>(7, 4):</strong> I (7, 4) innehåller rätt hink inte 5 liter.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Hur många olika tillstånd finns det om hinkarna alltid innehåller ett helt antal liter?</p>",
+        "ledtrad": "<p>Hur många värden kan x och y ha var för sig?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 40,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna möjligheterna</p><p>x kan vara 0–7 (8 värden) och y 0–4 (5 värden): 8 · 5 = 40.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många drag har en kortaste lösning?</p>",
+        "ledtrad": "<p>Rita upp tillstånden nivå för nivå: först alla efter ett drag, sedan efter två, och så vidare.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 8,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS över tillstånden</p><p>Sök nivå för nivå från (0, 0) tills ett måltillstånd hittas.</p></li><li><p class=\"facit-rubrik\">En kortaste lösning</p><p>(0, 0) → (0, 4) → (4, 0) → (4, 4) → (7, 1) → (0, 1) → (1, 0) → (1, 4) → (5, 0).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.49",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "Formulera ett sökproblem",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Ta geten över",
+      7,
+      "Vargen äter geten"
+    ],
+    "tolerans": [
+      null,
+      0,
+      null
+    ],
+    "t": "<p>En bonde ska ta en varg, en get och ett kålhuvud över en flod. Båten rymmer bonden och en sak till. Vargen äter geten och geten äter kålen om bonden inte är med. Ett tillstånd beskriver vilka som står på vilken strand.</p><p>a) Vilket drag är tillåtet från starttillståndet? Motivera.</p><p>b) Hur många överfärder behövs som minst, räknat i båda riktningarna?</p><p>c) Varför är tillståndet där vargen och geten står ensamma på en strand inte tillåtet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förbjudna tillstånd</p><p>Vargen och geten får inte vara ensamma, och inte heller geten och kålen. Bara om geten följer med blir det som står kvar säkert.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ta geten över.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kortaste lösning</p><p>Ta geten över, åk tillbaka, ta vargen över, ta geten tillbaka, ta kålhuvudet över, åk tillbaka och ta geten över.</p></li><li><p class=\"facit-rubrik\">Räkna</p><p>Det blir 7 överfärder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Regeln</p><p>Vargen äter geten om bonden inte är med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vargen äter geten.</p></div></div></div></div>",
+    "ledtrad": "<p>Ett tillstånd är vilka som står på vilken strand och var båten är.</p>",
+    "spelIntro": "<p>En bonde ska ta en varg, en get och ett kålhuvud över en flod. Båten rymmer bonden och en sak till. Vargen äter geten och geten äter kålen om bonden inte är med. Ett tillstånd beskriver vilka som står på vilken strand.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilket drag är tillåtet från starttillståndet?</p>",
+        "ledtrad": "<p>Vilka par får inte lämnas ensamma?</p>",
+        "alternativ": [
+          {
+            "txt": "Ta geten över",
+            "ratt": true,
+            "kommentar": "Vargen och kålen kan stå kvar tillsammans."
+          },
+          {
+            "txt": "Ta vargen över",
+            "ratt": false,
+            "kommentar": "Då äter geten kålen."
+          },
+          {
+            "txt": "Ta kålhuvudet över",
+            "ratt": false,
+            "kommentar": "Då äter vargen geten."
+          },
+          {
+            "txt": "Åka över ensam",
+            "ratt": false,
+            "kommentar": "Då äter vargen geten, eller geten kålen."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Ta geten över",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förbjudna tillstånd</p><p>Vargen och geten får inte vara ensamma, och inte heller geten och kålen. Bara om geten följer med blir det som står kvar säkert.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ta geten över.</p><ul><li><strong>Ta geten över:</strong> Vargen och kålen kan stå kvar tillsammans.</li><li><strong>Ta vargen över:</strong> Då äter geten kålen.</li><li><strong>Ta kålhuvudet över:</strong> Då äter vargen geten.</li><li><strong>Åka över ensam:</strong> Då äter vargen geten, eller geten kålen.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Hur många överfärder behövs som minst, räknat i båda riktningarna?</p>",
+        "ledtrad": "<p>Geten måste åka fram och tillbaka en gång.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 7,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kortaste lösning</p><p>Ta geten över, åk tillbaka, ta vargen över, ta geten tillbaka, ta kålhuvudet över, åk tillbaka och ta geten över.</p></li><li><p class=\"facit-rubrik\">Räkna</p><p>Det blir 7 överfärder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>"
+      },
+      {
+        "fraga": "<p>Varför är tillståndet där vargen och geten står ensamma på en strand inte tillåtet?</p>",
+        "ledtrad": "<p>Vad händer om bonden inte är med?</p>",
+        "alternativ": [
+          {
+            "txt": "Vargen äter geten",
+            "ratt": true,
+            "kommentar": "Därför ingår det tillståndet inte bland de tillåtna."
+          },
+          {
+            "txt": "Båten blir för tung",
+            "ratt": false,
+            "kommentar": "Båten har inget med vem som står på stranden att göra."
+          },
+          {
+            "txt": "Kålhuvudet försvinner",
+            "ratt": false,
+            "kommentar": "Det är geten som är i fara här."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Vargen äter geten",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Regeln</p><p>Vargen äter geten om bonden inte är med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vargen äter geten.</p><ul><li><strong>Vargen äter geten:</strong> Därför ingår det tillståndet inte bland de tillåtna.</li><li><strong>Båten blir för tung:</strong> Båten har inget med vem som står på stranden att göra.</li><li><strong>Kålhuvudet försvinner:</strong> Det är geten som är i fara här.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      "numeriskt",
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.50",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "Formulera ett sökproblem",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Tiden för den långsammaste av dem som går",
+      "Lampan måste föras tillbaka till dem som inte har gått över",
+      17
+    ],
+    "tolerans": [
+      null,
+      null,
+      0
+    ],
+    "t": "<p>Fyra personer ska över en smal bro i mörker. De har en ficklampa, och högst två kan gå samtidigt. Den som går måste ha lampan med sig, så någon måste gå tillbaka med den. Det tar Ali 1 minut, Bea 2 minuter, Cem 5 minuter, Dina 10 minuter. När två går tillsammans går de i den långsammares takt.</p><p>a) Vad är vägkostnaden för ett drag, alltså en tur över bron?</p><p>b) Varför måste någon gå tillbaka över bron?</p><p>c) Hur lång tid tar den snabbaste lösningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden för ett drag</p><p>När två går tillsammans tar turen lika lång tid som för den långsammare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tiden för den långsammaste av dem som går.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lampan styr handlingarna</p><p>En handling går bara att utföra på den sida där lampan är.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lampan måste föras tillbaka till dem som inte har gått över.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva strategier</p><p>Antingen följer den snabbaste med varje gång, eller så går de två långsammaste tillsammans så att deras tider bara räknas en gång.</p></li><li><p class=\"facit-rubrik\">Den snabbaste lösningen</p><p>Ali och Bea går över (2 min), Ali går tillbaka (1 min), Cem och Dina går över (10 min), Bea går tillbaka (2 min), Ali och Bea går över (2 min). Totalt 17 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 minuter.</p></div></div></div></div>",
+    "ledtrad": "<p>Ett tillstånd är vilka som står på startsidan och var lampan är.</p>",
+    "spelIntro": "<p>Fyra personer ska över en smal bro i mörker. De har en ficklampa, och högst två kan gå samtidigt. Den som går måste ha lampan med sig, så någon måste gå tillbaka med den. Det tar Ali 1 minut, Bea 2 minuter, Cem 5 minuter, Dina 10 minuter. När två går tillsammans går de i den långsammares takt.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vad är vägkostnaden för ett drag, alltså en tur över bron?</p>",
+        "ledtrad": "<p>Hur lång tid tar det när en snabb och en långsam går tillsammans?</p>",
+        "alternativ": [
+          {
+            "txt": "Tiden för den långsammaste av dem som går",
+            "ratt": true,
+            "kommentar": "De går tillsammans i den långsammares takt."
+          },
+          {
+            "txt": "Summan av tiderna för dem som går",
+            "ratt": false,
+            "kommentar": "De går samtidigt, så tiderna läggs inte ihop."
+          },
+          {
+            "txt": "Tiden för den snabbaste av dem som går",
+            "ratt": false,
+            "kommentar": "Den snabbaste måste vänta in den långsamma."
+          },
+          {
+            "txt": "En minut för varje tur",
+            "ratt": false,
+            "kommentar": "Turerna tar olika lång tid beroende på vem som går."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Tiden för den långsammaste av dem som går",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden för ett drag</p><p>När två går tillsammans tar turen lika lång tid som för den långsammare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tiden för den långsammaste av dem som går.</p><ul><li><strong>Tiden för den långsammaste av dem som går:</strong> De går tillsammans i den långsammares takt.</li><li><strong>Summan av tiderna för dem som går:</strong> De går samtidigt, så tiderna läggs inte ihop.</li><li><strong>Tiden för den snabbaste av dem som går:</strong> Den snabbaste måste vänta in den långsamma.</li><li><strong>En minut för varje tur:</strong> Turerna tar olika lång tid beroende på vem som går.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Varför måste någon gå tillbaka över bron?</p>",
+        "ledtrad": "<p>Var finns lampan efter den första turen?</p>",
+        "alternativ": [
+          {
+            "txt": "Lampan måste föras tillbaka till dem som inte har gått över",
+            "ratt": true,
+            "kommentar": "Utan lampa kan ingen gå över, och lampan finns hos dem som redan har gått."
+          },
+          {
+            "txt": "Bron rymmer bara en person",
+            "ratt": false,
+            "kommentar": "Två personer kan gå samtidigt."
+          },
+          {
+            "txt": "Det går fortare om alla går fram och tillbaka",
+            "ratt": false,
+            "kommentar": "Varje tur tillbaka kostar tid."
+          },
+          {
+            "txt": "Någon har glömt något på startsidan",
+            "ratt": false,
+            "kommentar": "Det är lampan som måste tillbaka."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Lampan måste föras tillbaka till dem som inte har gått över",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lampan styr handlingarna</p><p>En handling går bara att utföra på den sida där lampan är.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lampan måste föras tillbaka till dem som inte har gått över.</p><ul><li><strong>Lampan måste föras tillbaka till dem som inte har gått över:</strong> Utan lampa kan ingen gå över, och lampan finns hos dem som redan har gått.</li><li><strong>Bron rymmer bara en person:</strong> Två personer kan gå samtidigt.</li><li><strong>Det går fortare om alla går fram och tillbaka:</strong> Varje tur tillbaka kostar tid.</li><li><strong>Någon har glömt något på startsidan:</strong> Det är lampan som måste tillbaka.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Hur lång tid tar den snabbaste lösningen?</p>",
+        "ledtrad": "<p>Jämför att låta den snabbaste följa med varje gång med att låta de två långsammaste gå tillsammans.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 17,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva strategier</p><p>Antingen följer den snabbaste med varje gång, eller så går de två långsammaste tillsammans så att deras tider bara räknas en gång.</p></li><li><p class=\"facit-rubrik\">Den snabbaste lösningen</p><p>Ali och Bea går över (2 min), Ali går tillbaka (1 min), Cem och Dina går över (10 min), Bea går tillbaka (2 min), Ali och Bea går över (2 min). Totalt 17 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 minuter.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.51",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "C",
+    "poang": "0/2/0",
+    "familj": "Formulera ett sökproblem",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      15,
+      "Emil, den snabbaste, varje gång"
+    ],
+    "tolerans": [
+      0,
+      null
+    ],
+    "t": "<p>Fyra personer ska över en smal bro i mörker. De har en ficklampa, och högst två kan gå samtidigt. Den som går måste ha lampan med sig, så någon måste gå tillbaka med den. Det tar Emil 1 minut, Fia 3 minuter, Gus 4 minuter, Hana 6 minuter. När två går tillsammans går de i den långsammares takt.</p><p>a) Hur lång tid tar den snabbaste lösningen?</p><p>b) Vem går tillbaka med lampan i den snabbaste lösningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva strategier</p><p>Antingen följer den snabbaste med varje gång, eller så går de två långsammaste tillsammans så att deras tider bara räknas en gång.</p></li><li><p class=\"facit-rubrik\">Den snabbaste lösningen</p><p>Emil och Fia går över (3 min), Emil går tillbaka (1 min), Emil och Gus går över (4 min), Emil går tillbaka (1 min), Emil och Hana går över (6 min). Totalt 15 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 minuter.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den snabbaste lösningen</p><p>Emil och Fia går över (3 min), Emil går tillbaka (1 min), Emil och Gus går över (4 min), Emil går tillbaka (1 min), Emil och Hana går över (6 min).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Emil, den snabbaste, varje gång.</p></div></div></div></div>",
+    "ledtrad": "<p>Ett tillstånd är vilka som står på startsidan och var lampan är.</p>",
+    "spelIntro": "<p>Fyra personer ska över en smal bro i mörker. De har en ficklampa, och högst två kan gå samtidigt. Den som går måste ha lampan med sig, så någon måste gå tillbaka med den. Det tar Emil 1 minut, Fia 3 minuter, Gus 4 minuter, Hana 6 minuter. När två går tillsammans går de i den långsammares takt.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Hur lång tid tar den snabbaste lösningen?</p>",
+        "ledtrad": "<p>Jämför att låta den snabbaste följa med varje gång med att låta de två långsammaste gå tillsammans.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 15,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva strategier</p><p>Antingen följer den snabbaste med varje gång, eller så går de två långsammaste tillsammans så att deras tider bara räknas en gång.</p></li><li><p class=\"facit-rubrik\">Den snabbaste lösningen</p><p>Emil och Fia går över (3 min), Emil går tillbaka (1 min), Emil och Gus går över (4 min), Emil går tillbaka (1 min), Emil och Hana går över (6 min). Totalt 15 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 minuter.</p></div>"
+      },
+      {
+        "fraga": "<p>Vem går tillbaka med lampan i den snabbaste lösningen?</p>",
+        "ledtrad": "<p>Räkna ut båda strategierna och jämför.</p>",
+        "alternativ": [
+          {
+            "txt": "Emil, den snabbaste, varje gång",
+            "ratt": true,
+            "kommentar": "Emil och Fia går över (3 min), Emil går tillbaka (1 min), Emil och Gus går över (4 min), Emil går tillbaka (1 min), Emil och Hana går över (6 min)."
+          },
+          {
+            "txt": "Olika personer, så att de två långsammaste kan gå över tillsammans",
+            "ratt": false,
+            "kommentar": "Den strategin tar längre tid här."
+          },
+          {
+            "txt": "Hana, den långsammaste",
+            "ratt": false,
+            "kommentar": "Varje tur tillbaka med den långsammaste kostar mest tid."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Emil, den snabbaste, varje gång",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den snabbaste lösningen</p><p>Emil och Fia går över (3 min), Emil går tillbaka (1 min), Emil och Gus går över (4 min), Emil går tillbaka (1 min), Emil och Hana går över (6 min).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Emil, den snabbaste, varje gång.</p><ul><li><strong>Emil, den snabbaste, varje gång:</strong> Emil och Fia går över (3 min), Emil går tillbaka (1 min), Emil och Gus går över (4 min), Emil går tillbaka (1 min), Emil och Hana går över (6 min).</li><li><strong>Olika personer, så att de två långsammaste kan gå över tillsammans:</strong> Den strategin tar längre tid här.</li><li><strong>Hana, den långsammaste:</strong> Varje tur tillbaka med den långsammaste kostar mest tid.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "0.52",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Formulera ett sökproblem",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      4,
+      2,
+      3
+    ],
+    "tolerans": [
+      0,
+      0,
+      0
+    ],
+    "t": "<p>I 8-pusslet ligger åtta brickor och en tom ruta i ett rutnät med 3 · 3 rutor. Ett drag flyttar en bricka som ligger bredvid den tomma rutan in i den. Målet är att få brickorna i ordning. I målläget står brickorna 1–8 i ordning rad för rad, och den tomma rutan ligger nere till höger. Pilen i figuren visar ett drag: brickan 5 flyttas in i den tomma rutan.</p><div style=\"overflow-x:auto\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 190\" role=\"img\" aria-label=\"Till vänster ett läge där den tomma rutan ligger i mitten och en pil visar att brickan 5 flyttas in i den. Till höger målläget med brickorna 1–8 i ordning och den tomma rutan nere till höger.\" style=\"width:100%;max-width:390px;height:auto\"><title>Till vänster ett läge där den tomma rutan ligger i mitten och en pil visar att brickan 5 flyttas in i den. Till höger målläget med brickorna 1–8 i ordning och den tomma rutan nere till höger.</title><defs><marker id=\"pil8\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#a63d80\"/></marker></defs><text x=\"85\" y=\"18\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111827\">Ett läge</text><rect x=\"10\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"35\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">1</text><rect x=\"60\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"85\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"110\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"10\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"35\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"60\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/><rect x=\"110\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"10\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"35\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"60\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"85\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"110\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">6</text><text x=\"295\" y=\"18\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111827\">Målläget</text><rect x=\"220\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">1</text><rect x=\"270\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"320\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"345\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"220\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"270\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"320\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"345\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">6</text><rect x=\"220\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"270\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"320\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"121\" y1=\"103\" x2=\"99\" y2=\"103\" stroke=\"#a63d80\" stroke-width=\"4\" marker-end=\"url(#pil8)\"/></svg></div><p>a) Hur många drag finns när den tomma rutan ligger i mitten?</p><p>b) Hur många drag finns när den tomma rutan ligger i ett hörn?</p><p>c) Hur många drag finns när den tomma rutan ligger mitt på en kant?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grannar till mitten</p><p>Brickorna ovanför, nedanför, till vänster och till höger kan flyttas in.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grannar till ett hörn</p><p>Bara två brickor ligger bredvid ett hörn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grannar till en kantruta</p><p>Tre brickor ligger bredvid en ruta mitt på en kant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div></div></div></div>",
+    "ledtrad": "<p>Antalet drag är antalet brickor som ligger bredvid den tomma rutan.</p>",
+    "spelIntro": "<p>I 8-pusslet ligger åtta brickor och en tom ruta i ett rutnät med 3 · 3 rutor. Ett drag flyttar en bricka som ligger bredvid den tomma rutan in i den. Målet är att få brickorna i ordning. I målläget står brickorna 1–8 i ordning rad för rad, och den tomma rutan ligger nere till höger. Pilen i figuren visar ett drag: brickan 5 flyttas in i den tomma rutan.</p><div style=\"overflow-x:auto\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 190\" role=\"img\" aria-label=\"Till vänster ett läge där den tomma rutan ligger i mitten och en pil visar att brickan 5 flyttas in i den. Till höger målläget med brickorna 1–8 i ordning och den tomma rutan nere till höger.\" style=\"width:100%;max-width:390px;height:auto\"><title>Till vänster ett läge där den tomma rutan ligger i mitten och en pil visar att brickan 5 flyttas in i den. Till höger målläget med brickorna 1–8 i ordning och den tomma rutan nere till höger.</title><defs><marker id=\"pil8\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#a63d80\"/></marker></defs><text x=\"85\" y=\"18\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111827\">Ett läge</text><rect x=\"10\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"35\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">1</text><rect x=\"60\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"85\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"110\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"10\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"35\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"60\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/><rect x=\"110\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"10\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"35\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"60\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"85\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"110\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">6</text><text x=\"295\" y=\"18\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111827\">Målläget</text><rect x=\"220\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">1</text><rect x=\"270\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"320\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"345\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"220\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"270\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"320\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"345\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">6</text><rect x=\"220\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"270\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"320\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"121\" y1=\"103\" x2=\"99\" y2=\"103\" stroke=\"#a63d80\" stroke-width=\"4\" marker-end=\"url(#pil8)\"/></svg></div>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Hur många drag finns när den tomma rutan ligger i mitten?</p>",
+        "ledtrad": "<p>Hur många brickor ligger bredvid den tomma rutan?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 4,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grannar till mitten</p><p>Brickorna ovanför, nedanför, till vänster och till höger kan flyttas in.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många drag finns när den tomma rutan ligger i ett hörn?</p>",
+        "ledtrad": "<p>Hur många brickor ligger bredvid den tomma rutan?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 2,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grannar till ett hörn</p><p>Bara två brickor ligger bredvid ett hörn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många drag finns när den tomma rutan ligger mitt på en kant?</p>",
+        "ledtrad": "<p>Hur många brickor ligger bredvid den tomma rutan?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 3,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grannar till en kantruta</p><p>Tre brickor ligger bredvid en ruta mitt på en kant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.53",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "C",
+    "poang": "1/1/0",
+    "familj": "Formulera ett sökproblem",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      4
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "t": "<p>I 8-pusslet flyttas en bricka som ligger bredvid den tomma rutan in i den. I läget till vänster ligger den tomma rutan i ett hörn.</p><div style=\"overflow-x:auto\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 190\" role=\"img\" aria-label=\"Till vänster ett läge där den tomma rutan ligger i hörnet uppe till vänster. Till höger målläget med brickorna 1–8 i ordning.\" style=\"width:100%;max-width:390px;height:auto\"><title>Till vänster ett läge där den tomma rutan ligger i hörnet uppe till vänster. Till höger målläget med brickorna 1–8 i ordning.</title><defs><marker id=\"pil8\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#a63d80\"/></marker></defs><text x=\"85\" y=\"18\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111827\">Ett läge</text><rect x=\"10\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/><rect x=\"60\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"85\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">1</text><rect x=\"110\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"10\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"35\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"60\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"85\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"110\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">6</text><rect x=\"10\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"35\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"60\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"85\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"110\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">8</text><text x=\"295\" y=\"18\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111827\">Målläget</text><rect x=\"220\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">1</text><rect x=\"270\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"320\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"345\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"220\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"270\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"320\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"345\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">6</text><rect x=\"220\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"270\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"320\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/></svg></div><p>a) Hur många olika lägen kan nås med ett drag?</p><p>b) Hur många nya lägen kan nås med två drag, om man inte flyttar tillbaka samma bricka?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från ett hörn</p><p>Två brickor ligger bredvid hörnet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter första draget</p><p>Den tomma rutan ligger mitt på en kant och har tre grannar.</p></li><li><p class=\"facit-rubrik\">Andra draget</p><p>En av grannarna är brickan som just flyttades. Kvar blir 2 drag i var och en av de två grenarna: 2 · 2 = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div></div></div>",
+    "ledtrad": "<p>Rita de två första nivåerna i sökträdet.</p>",
+    "spelIntro": "<p>I 8-pusslet flyttas en bricka som ligger bredvid den tomma rutan in i den. I läget till vänster ligger den tomma rutan i ett hörn.</p><div style=\"overflow-x:auto\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 190\" role=\"img\" aria-label=\"Till vänster ett läge där den tomma rutan ligger i hörnet uppe till vänster. Till höger målläget med brickorna 1–8 i ordning.\" style=\"width:100%;max-width:390px;height:auto\"><title>Till vänster ett läge där den tomma rutan ligger i hörnet uppe till vänster. Till höger målläget med brickorna 1–8 i ordning.</title><defs><marker id=\"pil8\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#a63d80\"/></marker></defs><text x=\"85\" y=\"18\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111827\">Ett läge</text><rect x=\"10\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/><rect x=\"60\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"85\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">1</text><rect x=\"110\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"10\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"35\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"60\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"85\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"110\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">6</text><rect x=\"10\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"35\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"60\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"85\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"110\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">8</text><text x=\"295\" y=\"18\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111827\">Målläget</text><rect x=\"220\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">1</text><rect x=\"270\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"320\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"345\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"220\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"270\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"320\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"345\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">6</text><rect x=\"220\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"270\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"320\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/></svg></div>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Hur många olika lägen kan nås med ett drag?</p>",
+        "ledtrad": "<p>Hur många brickor ligger bredvid hörnet?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 2,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från ett hörn</p><p>Två brickor ligger bredvid hörnet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många nya lägen kan nås med två drag, om man inte flyttar tillbaka samma bricka?</p>",
+        "ledtrad": "<p>Var ligger den tomma rutan efter det första draget?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 4,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter första draget</p><p>Den tomma rutan ligger mitt på en kant och har tre grannar.</p></li><li><p class=\"facit-rubrik\">Andra draget</p><p>En av grannarna är brickan som just flyttades. Kvar blir 2 drag i var och en av de två grenarna: 2 · 2 = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "0.54",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "E",
+    "poang": "3/0/0",
+    "familj": "Formulera ett sökproblem",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      24,
+      2,
+      "Står roboten i rutan nere till höger?"
+    ],
+    "tolerans": [
+      0,
+      0,
+      null
+    ],
+    "t": "<p>En robot kan stå i varje ruta i ett rutnät med 4 rader och 6 kolumner utan väggar. Den kan flytta ett steg upp, ned, åt höger eller åt vänster. Den ska till rutan nere till höger.</p><p>a) Hur många tillstånd finns?</p><p>b) Hur många handlingar finns när roboten står i ett hörn?</p><p>c) Vilket är ett bra måltest?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tillstånd per ruta</p><p>4 · 6 = 24.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I ett hörn</p><p>Två av de fyra riktningarna leder utanför rutnätet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Måltest</p><p>Ett måltest svarar ja eller nej på frågan om ett tillstånd är målet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Står roboten i rutan nere till höger?</p></div></div></div></div>",
+    "ledtrad": "<p>Ett tillstånd är robotens ruta, och en handling är ett steg i en riktning.</p>",
+    "spelIntro": "<p>En robot kan stå i varje ruta i ett rutnät med 4 rader och 6 kolumner utan väggar. Den kan flytta ett steg upp, ned, åt höger eller åt vänster. Den ska till rutan nere till höger.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Hur många tillstånd finns?</p>",
+        "ledtrad": "<p>Vad beskriver ett tillstånd här?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 24,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tillstånd per ruta</p><p>4 · 6 = 24.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24.</p></div>"
+      },
+      {
+        "fraga": "<p>Hur många handlingar finns när roboten står i ett hörn?</p>",
+        "ledtrad": "<p>Vilka riktningar går ut ur rutnätet?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 2,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I ett hörn</p><p>Två av de fyra riktningarna leder utanför rutnätet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>"
+      },
+      {
+        "fraga": "<p>Vilket är ett bra måltest?</p>",
+        "ledtrad": "<p>Vad ska vara sant när roboten är framme?</p>",
+        "alternativ": [
+          {
+            "txt": "Står roboten i rutan nere till höger?",
+            "ratt": true,
+            "kommentar": "Måltestet kontrollerar om ett tillstånd är målet."
+          },
+          {
+            "txt": "Har roboten flyttat tio steg?",
+            "ratt": false,
+            "kommentar": "Antalet steg säger inte om roboten är framme."
+          },
+          {
+            "txt": "Står roboten bredvid en kant?",
+            "ratt": false,
+            "kommentar": "Många rutor ligger vid en kant."
+          },
+          {
+            "txt": "Har roboten flyttat åt höger?",
+            "ratt": false,
+            "kommentar": "Det är en handling, inte ett test av tillståndet."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Står roboten i rutan nere till höger?",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Måltest</p><p>Ett måltest svarar ja eller nej på frågan om ett tillstånd är målet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Står roboten i rutan nere till höger?</p><ul><li><strong>Står roboten i rutan nere till höger?:</strong> Måltestet kontrollerar om ett tillstånd är målet.</li><li><strong>Har roboten flyttat tio steg?:</strong> Antalet steg säger inte om roboten är framme.</li><li><strong>Står roboten bredvid en kant?:</strong> Många rutor ligger vid en kant.</li><li><strong>Har roboten flyttat åt höger?:</strong> Det är en handling, inte ett test av tillståndet.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.55",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Formulera ett sökproblem",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      [
+        "C",
+        "B",
+        "D",
+        "A"
+      ]
+    ],
+    "tolerans": [
+      [
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "t": "<p>En navigationsapp ska hitta vägen från Jönköping till Göteborg. Para ihop begreppen med exemplen.</p><p><strong>1.</strong> Tillstånd</p><p><strong>2.</strong> Handling</p><p><strong>3.</strong> Måltest</p><p><strong>4.</strong> Vägkostnad</p><p><strong>A.</strong> Den sammanlagda restiden längs vägen</p><p><strong>B.</strong> Köra vägen till en grannstad</p><p><strong>C.</strong> Den stad bilen befinner sig i</p><p><strong>D.</strong> Är bilen i Göteborg?</p><p>Para ihop begreppen 1–4 med exemplen A–D.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1. Tillstånd</p><p>Den stad bilen befinner sig i</p></li><li><p class=\"facit-rubrik\">2. Handling</p><p>Köra vägen till en grannstad</p></li><li><p class=\"facit-rubrik\">3. Måltest</p><p>Är bilen i Göteborg?</p></li><li><p class=\"facit-rubrik\">4. Vägkostnad</p><p>Den sammanlagda restiden längs vägen</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 – C, 2 – B, 3 – D, 4 – A.</p></div></div></div></div>",
+    "ledtrad": "<p>Varje exempel hör till exakt ett begrepp.</p>",
+    "spelIntro": "<p>En navigationsapp ska hitta vägen från Jönköping till Göteborg. Para ihop begreppen med exemplen.</p><p><strong>1.</strong> Tillstånd</p><p><strong>2.</strong> Handling</p><p><strong>3.</strong> Måltest</p><p><strong>4.</strong> Vägkostnad</p><p><strong>A.</strong> Den sammanlagda restiden längs vägen</p><p><strong>B.</strong> Köra vägen till en grannstad</p><p><strong>C.</strong> Den stad bilen befinner sig i</p><p><strong>D.</strong> Är bilen i Göteborg?</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilket exempel, A–D, hör till varje begrepp 1–4?</p>",
+        "ledtrad": "<p>Ett tillstånd beskriver ett läge, en handling ändrar läget, måltestet avgör om man är framme och vägkostnaden mäter vad vägen kostar.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "C",
+          "B",
+          "D",
+          "A"
+        ],
+        "tolerans": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "svarFormat": [
+          "namnordning",
+          "namnordning",
+          "namnordning",
+          "namnordning"
+        ],
+        "svarEnhet": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "svarEtiketter": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv en bokstav i varje ruta.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1. Tillstånd</p><p>Den stad bilen befinner sig i</p></li><li><p class=\"facit-rubrik\">2. Handling</p><p>Köra vägen till en grannstad</p></li><li><p class=\"facit-rubrik\">3. Måltest</p><p>Är bilen i Göteborg?</p></li><li><p class=\"facit-rubrik\">4. Vägkostnad</p><p>Den sammanlagda restiden längs vägen</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 – C, 2 – B, 3 – D, 4 – A.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      [
+        "namnordning",
+        "namnordning",
+        "namnordning",
+        "namnordning"
+      ]
+    ],
+    "svarEnhet": [
+      [
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a"
+    ],
+    "visaSomDelkort": true
+  },
+  {
+    "id": "0.56",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Formulera ett sökproblem",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      [
+        "B",
+        "D",
+        "A",
+        "C"
+      ]
+    ],
+    "tolerans": [
+      [
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "t": "<p>Ett program löser 8-pusslet, där en bricka bredvid den tomma rutan flyttas in i den tills brickorna står i ordning. Para ihop begreppen med exemplen.</p><div style=\"overflow-x:auto\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 190\" role=\"img\" aria-label=\"Till vänster ett läge där den tomma rutan ligger i mitten och en pil visar att brickan 5 flyttas in i den. Till höger målläget med brickorna 1–8 i ordning och den tomma rutan nere till höger.\" style=\"width:100%;max-width:390px;height:auto\"><title>Till vänster ett läge där den tomma rutan ligger i mitten och en pil visar att brickan 5 flyttas in i den. Till höger målläget med brickorna 1–8 i ordning och den tomma rutan nere till höger.</title><defs><marker id=\"pil8\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#a63d80\"/></marker></defs><text x=\"85\" y=\"18\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111827\">Ett läge</text><rect x=\"10\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"35\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">1</text><rect x=\"60\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"85\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"110\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"10\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"35\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"60\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/><rect x=\"110\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"10\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"35\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"60\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"85\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"110\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">6</text><text x=\"295\" y=\"18\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111827\">Målläget</text><rect x=\"220\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">1</text><rect x=\"270\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"320\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"345\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"220\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"270\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"320\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"345\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">6</text><rect x=\"220\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"270\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"320\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"121\" y1=\"103\" x2=\"99\" y2=\"103\" stroke=\"#a63d80\" stroke-width=\"4\" marker-end=\"url(#pil8)\"/></svg></div><p><strong>1.</strong> Tillstånd</p><p><strong>2.</strong> Handling</p><p><strong>3.</strong> Måltest</p><p><strong>4.</strong> Vägkostnad</p><p><strong>A.</strong> Står brickorna 1–8 i ordning?</p><p><strong>B.</strong> Hur brickorna ligger just nu</p><p><strong>C.</strong> Antalet drag</p><p><strong>D.</strong> Flytta en bricka in i den tomma rutan</p><p>Para ihop begreppen 1–4 med exemplen A–D.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1. Tillstånd</p><p>Hur brickorna ligger just nu</p></li><li><p class=\"facit-rubrik\">2. Handling</p><p>Flytta en bricka in i den tomma rutan</p></li><li><p class=\"facit-rubrik\">3. Måltest</p><p>Står brickorna 1–8 i ordning?</p></li><li><p class=\"facit-rubrik\">4. Vägkostnad</p><p>Antalet drag</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 – B, 2 – D, 3 – A, 4 – C.</p></div></div></div></div>",
+    "ledtrad": "<p>Varje exempel hör till exakt ett begrepp.</p>",
+    "spelIntro": "<p>Ett program löser 8-pusslet, där en bricka bredvid den tomma rutan flyttas in i den tills brickorna står i ordning. Para ihop begreppen med exemplen.</p><div style=\"overflow-x:auto\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 190\" role=\"img\" aria-label=\"Till vänster ett läge där den tomma rutan ligger i mitten och en pil visar att brickan 5 flyttas in i den. Till höger målläget med brickorna 1–8 i ordning och den tomma rutan nere till höger.\" style=\"width:100%;max-width:390px;height:auto\"><title>Till vänster ett läge där den tomma rutan ligger i mitten och en pil visar att brickan 5 flyttas in i den. Till höger målläget med brickorna 1–8 i ordning och den tomma rutan nere till höger.</title><defs><marker id=\"pil8\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#a63d80\"/></marker></defs><text x=\"85\" y=\"18\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111827\">Ett läge</text><rect x=\"10\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"35\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">1</text><rect x=\"60\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"85\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"110\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"10\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"35\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"60\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/><rect x=\"110\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"10\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"35\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"60\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"85\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"110\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"135\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">6</text><text x=\"295\" y=\"18\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#111827\">Målläget</text><rect x=\"220\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">1</text><rect x=\"270\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">2</text><rect x=\"320\" y=\"28\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"345\" y=\"61\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">3</text><rect x=\"220\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">4</text><rect x=\"270\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">5</text><rect x=\"320\" y=\"78\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"345\" y=\"111\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">6</text><rect x=\"220\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"245\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">7</text><rect x=\"270\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"295\" y=\"161\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#111827\">8</text><rect x=\"320\" y=\"128\" width=\"50\" height=\"50\" rx=\"5\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"121\" y1=\"103\" x2=\"99\" y2=\"103\" stroke=\"#a63d80\" stroke-width=\"4\" marker-end=\"url(#pil8)\"/></svg></div><p><strong>1.</strong> Tillstånd</p><p><strong>2.</strong> Handling</p><p><strong>3.</strong> Måltest</p><p><strong>4.</strong> Vägkostnad</p><p><strong>A.</strong> Står brickorna 1–8 i ordning?</p><p><strong>B.</strong> Hur brickorna ligger just nu</p><p><strong>C.</strong> Antalet drag</p><p><strong>D.</strong> Flytta en bricka in i den tomma rutan</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Vilket exempel, A–D, hör till varje begrepp 1–4?</p>",
+        "ledtrad": "<p>Ett tillstånd beskriver ett läge, en handling ändrar läget, måltestet avgör om man är framme och vägkostnaden mäter vad vägen kostar.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "flera_delar",
+        "rättSvar": [
+          "B",
+          "D",
+          "A",
+          "C"
+        ],
+        "tolerans": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "svarFormat": [
+          "namnordning",
+          "namnordning",
+          "namnordning",
+          "namnordning"
+        ],
+        "svarEnhet": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "svarEtiketter": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "svarsstruktur": "ordnad",
+        "kgInstruktion": "Skriv en bokstav i varje ruta.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1. Tillstånd</p><p>Hur brickorna ligger just nu</p></li><li><p class=\"facit-rubrik\">2. Handling</p><p>Flytta en bricka in i den tomma rutan</p></li><li><p class=\"facit-rubrik\">3. Måltest</p><p>Står brickorna 1–8 i ordning?</p></li><li><p class=\"facit-rubrik\">4. Vägkostnad</p><p>Antalet drag</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 – B, 2 – D, 3 – A, 4 – C.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      [
+        "namnordning",
+        "namnordning",
+        "namnordning",
+        "namnordning"
+      ]
+    ],
+    "svarEnhet": [
+      [
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a"
+    ],
+    "visaSomDelkort": true
+  },
+  {
+    "id": "0.57",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "Välj och jämför sökalgoritmer",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "BFS",
+      "A*",
+      "Minimax"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>a) En app ska hitta den väg i tunnelbanan som har färst byten. Vilken sökmetod passar bäst: BFS, DFS, A* eller minimax? Motivera.</p><p>b) Ett navigationsprogram ska hitta den snabbaste vägen. Vägarna har olika restid, och programmet vet fågelvägen till målet. Vilken sökmetod passar bäst: BFS, DFS, A* eller minimax? Motivera.</p><p>c) Ett program ska välja drag i fyra i rad mot en människa. Vilken sökmetod passar bäst: BFS, DFS, A* eller minimax? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Varje byte räknas lika, och BFS hittar en väg med färst steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A*</p><p>Stegen kostar olika, och fågelvägen är en heuristik som aldrig överskattar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A*.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimax</p><p>Människan väljer drag som är dåliga för programmet, så det är ett spel med en motståndare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad som krävs av lösningen och hur miljön ser ut.</p>",
+    "spelIntro": "",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>En app ska hitta den väg i tunnelbanan som har färst byten. Vilken sökmetod passar bäst?</p>",
+        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "alternativ": [
+          {
+            "txt": "BFS",
+            "ratt": true,
+            "kommentar": "Varje byte räknas lika, och BFS hittar en väg med färst steg."
+          },
+          {
+            "txt": "DFS",
+            "ratt": false,
+            "kommentar": "DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste."
+          },
+          {
+            "txt": "A*",
+            "ratt": false,
+            "kommentar": "A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar."
+          },
+          {
+            "txt": "Minimax",
+            "ratt": false,
+            "kommentar": "Minimax används när en motståndare väljer drag mot dig."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "BFS",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Varje byte räknas lika, och BFS hittar en väg med färst steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p><ul><li><strong>BFS:</strong> Varje byte räknas lika, och BFS hittar en väg med färst steg.</li><li><strong>DFS:</strong> DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste.</li><li><strong>A*:</strong> A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar.</li><li><strong>Minimax:</strong> Minimax används när en motståndare väljer drag mot dig.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Ett navigationsprogram ska hitta den snabbaste vägen. Vägarna har olika restid, och programmet vet fågelvägen till målet. Vilken sökmetod passar bäst?</p>",
+        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "alternativ": [
+          {
+            "txt": "BFS",
+            "ratt": false,
+            "kommentar": "BFS hittar en väg med färst steg när alla steg kostar lika mycket."
+          },
+          {
+            "txt": "DFS",
+            "ratt": false,
+            "kommentar": "DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste."
+          },
+          {
+            "txt": "A*",
+            "ratt": true,
+            "kommentar": "Stegen kostar olika, och fågelvägen är en heuristik som aldrig överskattar."
+          },
+          {
+            "txt": "Minimax",
+            "ratt": false,
+            "kommentar": "Minimax används när en motståndare väljer drag mot dig."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "A*",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A*</p><p>Stegen kostar olika, och fågelvägen är en heuristik som aldrig överskattar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A*.</p><ul><li><strong>BFS:</strong> BFS hittar en väg med färst steg när alla steg kostar lika mycket.</li><li><strong>DFS:</strong> DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste.</li><li><strong>A*:</strong> Stegen kostar olika, och fågelvägen är en heuristik som aldrig överskattar.</li><li><strong>Minimax:</strong> Minimax används när en motståndare väljer drag mot dig.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Ett program ska välja drag i fyra i rad mot en människa. Vilken sökmetod passar bäst?</p>",
+        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "alternativ": [
+          {
+            "txt": "BFS",
+            "ratt": false,
+            "kommentar": "BFS hittar en väg med färst steg när alla steg kostar lika mycket."
+          },
+          {
+            "txt": "DFS",
+            "ratt": false,
+            "kommentar": "DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste."
+          },
+          {
+            "txt": "A*",
+            "ratt": false,
+            "kommentar": "A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar."
+          },
+          {
+            "txt": "Minimax",
+            "ratt": true,
+            "kommentar": "Människan väljer drag som är dåliga för programmet, så det är ett spel med en motståndare."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Minimax",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimax</p><p>Människan väljer drag som är dåliga för programmet, så det är ett spel med en motståndare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p><ul><li><strong>BFS:</strong> BFS hittar en väg med färst steg när alla steg kostar lika mycket.</li><li><strong>DFS:</strong> DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste.</li><li><strong>A*:</strong> A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar.</li><li><strong>Minimax:</strong> Människan väljer drag som är dåliga för programmet, så det är ett spel med en motståndare.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.58",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "Välj och jämför sökalgoritmer",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "DFS",
+      "BFS",
+      "Minimax"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>a) En robot med mycket lite minne ska hitta någon utgång ur ett stort hus. Vägen behöver inte vara kortast. Vilken sökmetod passar bäst: BFS, DFS, A* eller minimax? Motivera.</p><p>b) Ett program ska hitta den kortaste vägen i en labyrint där alla steg är lika långa. Vilken sökmetod passar bäst: BFS, DFS, A* eller minimax? Motivera.</p><p>c) Ett schackprogram ska välja sitt nästa drag. Vilken sökmetod passar bäst: BFS, DFS, A* eller minimax? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">DFS</p><p>DFS sparar bara den gren den följer, och vilken utgång som helst duger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Alla steg kostar lika mycket, så BFS hittar en kortaste väg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimax</p><p>Schack har en motståndare, så programmet räknar med att motståndaren väljer sitt bästa drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad som krävs av lösningen och hur miljön ser ut.</p>",
+    "spelIntro": "",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>En robot med mycket lite minne ska hitta någon utgång ur ett stort hus. Vägen behöver inte vara kortast. Vilken sökmetod passar bäst?</p>",
+        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "alternativ": [
+          {
+            "txt": "BFS",
+            "ratt": false,
+            "kommentar": "BFS hittar en väg med färst steg när alla steg kostar lika mycket."
+          },
+          {
+            "txt": "DFS",
+            "ratt": true,
+            "kommentar": "DFS sparar bara den gren den följer, och vilken utgång som helst duger."
+          },
+          {
+            "txt": "A*",
+            "ratt": false,
+            "kommentar": "A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar."
+          },
+          {
+            "txt": "Minimax",
+            "ratt": false,
+            "kommentar": "Minimax används när en motståndare väljer drag mot dig."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "DFS",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">DFS</p><p>DFS sparar bara den gren den följer, och vilken utgång som helst duger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p><ul><li><strong>BFS:</strong> BFS hittar en väg med färst steg när alla steg kostar lika mycket.</li><li><strong>DFS:</strong> DFS sparar bara den gren den följer, och vilken utgång som helst duger.</li><li><strong>A*:</strong> A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar.</li><li><strong>Minimax:</strong> Minimax används när en motståndare väljer drag mot dig.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Ett program ska hitta den kortaste vägen i en labyrint där alla steg är lika långa. Vilken sökmetod passar bäst?</p>",
+        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "alternativ": [
+          {
+            "txt": "BFS",
+            "ratt": true,
+            "kommentar": "Alla steg kostar lika mycket, så BFS hittar en kortaste väg."
+          },
+          {
+            "txt": "DFS",
+            "ratt": false,
+            "kommentar": "DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste."
+          },
+          {
+            "txt": "A*",
+            "ratt": false,
+            "kommentar": "A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar."
+          },
+          {
+            "txt": "Minimax",
+            "ratt": false,
+            "kommentar": "Minimax används när en motståndare väljer drag mot dig."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "BFS",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Alla steg kostar lika mycket, så BFS hittar en kortaste väg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p><ul><li><strong>BFS:</strong> Alla steg kostar lika mycket, så BFS hittar en kortaste väg.</li><li><strong>DFS:</strong> DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste.</li><li><strong>A*:</strong> A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar.</li><li><strong>Minimax:</strong> Minimax används när en motståndare väljer drag mot dig.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Ett schackprogram ska välja sitt nästa drag. Vilken sökmetod passar bäst?</p>",
+        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "alternativ": [
+          {
+            "txt": "BFS",
+            "ratt": false,
+            "kommentar": "BFS hittar en väg med färst steg när alla steg kostar lika mycket."
+          },
+          {
+            "txt": "DFS",
+            "ratt": false,
+            "kommentar": "DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste."
+          },
+          {
+            "txt": "A*",
+            "ratt": false,
+            "kommentar": "A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar."
+          },
+          {
+            "txt": "Minimax",
+            "ratt": true,
+            "kommentar": "Schack har en motståndare, så programmet räknar med att motståndaren väljer sitt bästa drag."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Minimax",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimax</p><p>Schack har en motståndare, så programmet räknar med att motståndaren väljer sitt bästa drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p><ul><li><strong>BFS:</strong> BFS hittar en väg med färst steg när alla steg kostar lika mycket.</li><li><strong>DFS:</strong> DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste.</li><li><strong>A*:</strong> A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar.</li><li><strong>Minimax:</strong> Schack har en motståndare, så programmet räknar med att motståndaren väljer sitt bästa drag.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.59",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "C",
+    "poang": "1/2/0",
+    "familj": "Välj och jämför sökalgoritmer",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "A*",
+      "DFS",
+      "BFS"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>a) En figur i ett datorspel ska nå en skatt. Sand och vatten kostar mer att gå igenom, och avståndet till skatten är känt. Vilken sökmetod passar bäst: BFS, DFS, A* eller minimax? Motivera.</p><p>b) Ett program ska fylla i ett sudoku. Vilken korrekt lösning som helst duger. Vilken sökmetod passar bäst: BFS, DFS, A* eller minimax? Motivera.</p><p>c) Ett socialt nätverk ska räkna ut hur många vänskapssteg det är mellan två personer. Vilken sökmetod passar bäst: BFS, DFS, A* eller minimax? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A*</p><p>Terrängen gör att stegen kostar olika, och avståndet till skatten kan användas som h.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A*.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">DFS</p><p>DFS prövar en siffra i taget och backar när det tar stopp, och första lösningen duger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Varje vänskapssteg räknas lika, så BFS hittar det minsta antalet steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad som krävs av lösningen och hur miljön ser ut.</p>",
+    "spelIntro": "",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>En figur i ett datorspel ska nå en skatt. Sand och vatten kostar mer att gå igenom, och avståndet till skatten är känt. Vilken sökmetod passar bäst?</p>",
+        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "alternativ": [
+          {
+            "txt": "BFS",
+            "ratt": false,
+            "kommentar": "BFS hittar en väg med färst steg när alla steg kostar lika mycket."
+          },
+          {
+            "txt": "DFS",
+            "ratt": false,
+            "kommentar": "DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste."
+          },
+          {
+            "txt": "A*",
+            "ratt": true,
+            "kommentar": "Terrängen gör att stegen kostar olika, och avståndet till skatten kan användas som h."
+          },
+          {
+            "txt": "Minimax",
+            "ratt": false,
+            "kommentar": "Minimax används när en motståndare väljer drag mot dig."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "A*",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A*</p><p>Terrängen gör att stegen kostar olika, och avståndet till skatten kan användas som h.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A*.</p><ul><li><strong>BFS:</strong> BFS hittar en väg med färst steg när alla steg kostar lika mycket.</li><li><strong>DFS:</strong> DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste.</li><li><strong>A*:</strong> Terrängen gör att stegen kostar olika, och avståndet till skatten kan användas som h.</li><li><strong>Minimax:</strong> Minimax används när en motståndare väljer drag mot dig.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Ett program ska fylla i ett sudoku. Vilken korrekt lösning som helst duger. Vilken sökmetod passar bäst?</p>",
+        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "alternativ": [
+          {
+            "txt": "BFS",
+            "ratt": false,
+            "kommentar": "BFS hittar en väg med färst steg när alla steg kostar lika mycket."
+          },
+          {
+            "txt": "DFS",
+            "ratt": true,
+            "kommentar": "DFS prövar en siffra i taget och backar när det tar stopp, och första lösningen duger."
+          },
+          {
+            "txt": "A*",
+            "ratt": false,
+            "kommentar": "A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar."
+          },
+          {
+            "txt": "Minimax",
+            "ratt": false,
+            "kommentar": "Minimax används när en motståndare väljer drag mot dig."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "DFS",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">DFS</p><p>DFS prövar en siffra i taget och backar när det tar stopp, och första lösningen duger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p><ul><li><strong>BFS:</strong> BFS hittar en väg med färst steg när alla steg kostar lika mycket.</li><li><strong>DFS:</strong> DFS prövar en siffra i taget och backar när det tar stopp, och första lösningen duger.</li><li><strong>A*:</strong> A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar.</li><li><strong>Minimax:</strong> Minimax används när en motståndare väljer drag mot dig.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Ett socialt nätverk ska räkna ut hur många vänskapssteg det är mellan två personer. Vilken sökmetod passar bäst?</p>",
+        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "alternativ": [
+          {
+            "txt": "BFS",
+            "ratt": true,
+            "kommentar": "Varje vänskapssteg räknas lika, så BFS hittar det minsta antalet steg."
+          },
+          {
+            "txt": "DFS",
+            "ratt": false,
+            "kommentar": "DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste."
+          },
+          {
+            "txt": "A*",
+            "ratt": false,
+            "kommentar": "A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar."
+          },
+          {
+            "txt": "Minimax",
+            "ratt": false,
+            "kommentar": "Minimax används när en motståndare väljer drag mot dig."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "BFS",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Varje vänskapssteg räknas lika, så BFS hittar det minsta antalet steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p><ul><li><strong>BFS:</strong> Varje vänskapssteg räknas lika, så BFS hittar det minsta antalet steg.</li><li><strong>DFS:</strong> DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste.</li><li><strong>A*:</strong> A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar.</li><li><strong>Minimax:</strong> Minimax används när en motståndare väljer drag mot dig.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.60",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "C",
+    "poang": "1/2/0",
+    "familj": "Välj och jämför sökalgoritmer",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Minimax",
+      "A*",
+      "DFS"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>a) En robot spelar luffarschack mot ett barn. Vilken sökmetod passar bäst: BFS, DFS, A* eller minimax? Motivera.</p><p>b) En leveransdrönare ska flyga den billigaste vägen mellan flera mellanlandningar. Varje sträcka har olika kostnad, och avståndet till målet är känt. Vilken sökmetod passar bäst: BFS, DFS, A* eller minimax? Motivera.</p><p>c) Ett program ska leta efter en fil bland alla mappar på en hårddisk. Det finns så många mappar på varje nivå att minnet inte räcker för att spara en hel nivå. Vilken sökmetod passar bäst: BFS, DFS, A* eller minimax? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimax</p><p>Barnet är en motståndare som väljer egna drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A*</p><p>Sträckorna kostar olika, och avståndet till målet är en heuristik.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A*.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">DFS</p><p>DFS behöver bara spara mapparna längs den väg den följer just nu.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p></div></div></div></div>",
+    "ledtrad": "<p>Fråga dig vad som krävs av lösningen och hur miljön ser ut.</p>",
+    "spelIntro": "",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>En robot spelar luffarschack mot ett barn. Vilken sökmetod passar bäst?</p>",
+        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "alternativ": [
+          {
+            "txt": "BFS",
+            "ratt": false,
+            "kommentar": "BFS hittar en väg med färst steg när alla steg kostar lika mycket."
+          },
+          {
+            "txt": "DFS",
+            "ratt": false,
+            "kommentar": "DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste."
+          },
+          {
+            "txt": "A*",
+            "ratt": false,
+            "kommentar": "A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar."
+          },
+          {
+            "txt": "Minimax",
+            "ratt": true,
+            "kommentar": "Barnet är en motståndare som väljer egna drag."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Minimax",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimax</p><p>Barnet är en motståndare som väljer egna drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p><ul><li><strong>BFS:</strong> BFS hittar en väg med färst steg när alla steg kostar lika mycket.</li><li><strong>DFS:</strong> DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste.</li><li><strong>A*:</strong> A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar.</li><li><strong>Minimax:</strong> Barnet är en motståndare som väljer egna drag.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>En leveransdrönare ska flyga den billigaste vägen mellan flera mellanlandningar. Varje sträcka har olika kostnad, och avståndet till målet är känt. Vilken sökmetod passar bäst?</p>",
+        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "alternativ": [
+          {
+            "txt": "BFS",
+            "ratt": false,
+            "kommentar": "BFS hittar en väg med färst steg när alla steg kostar lika mycket."
+          },
+          {
+            "txt": "DFS",
+            "ratt": false,
+            "kommentar": "DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste."
+          },
+          {
+            "txt": "A*",
+            "ratt": true,
+            "kommentar": "Sträckorna kostar olika, och avståndet till målet är en heuristik."
+          },
+          {
+            "txt": "Minimax",
+            "ratt": false,
+            "kommentar": "Minimax används när en motståndare väljer drag mot dig."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "A*",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A*</p><p>Sträckorna kostar olika, och avståndet till målet är en heuristik.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A*.</p><ul><li><strong>BFS:</strong> BFS hittar en väg med färst steg när alla steg kostar lika mycket.</li><li><strong>DFS:</strong> DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste.</li><li><strong>A*:</strong> Sträckorna kostar olika, och avståndet till målet är en heuristik.</li><li><strong>Minimax:</strong> Minimax används när en motståndare väljer drag mot dig.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Ett program ska leta efter en fil bland alla mappar på en hårddisk. Det finns så många mappar på varje nivå att minnet inte räcker för att spara en hel nivå. Vilken sökmetod passar bäst?</p>",
+        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "alternativ": [
+          {
+            "txt": "BFS",
+            "ratt": false,
+            "kommentar": "BFS hittar en väg med färst steg när alla steg kostar lika mycket."
+          },
+          {
+            "txt": "DFS",
+            "ratt": true,
+            "kommentar": "DFS behöver bara spara mapparna längs den väg den följer just nu."
+          },
+          {
+            "txt": "A*",
+            "ratt": false,
+            "kommentar": "A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar."
+          },
+          {
+            "txt": "Minimax",
+            "ratt": false,
+            "kommentar": "Minimax används när en motståndare väljer drag mot dig."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "DFS",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">DFS</p><p>DFS behöver bara spara mapparna längs den väg den följer just nu.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p><ul><li><strong>BFS:</strong> BFS hittar en väg med färst steg när alla steg kostar lika mycket.</li><li><strong>DFS:</strong> DFS behöver bara spara mapparna längs den väg den följer just nu.</li><li><strong>A*:</strong> A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar.</li><li><strong>Minimax:</strong> Minimax används när en motståndare väljer drag mot dig.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.61",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "A",
+    "poang": "0/1/1",
+    "familj": "Välj och jämför sökalgoritmer",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Roboten kan hamna fel, så den måste titta efter varje steg och planera om",
+      "Det finns en motståndare som väljer egna drag"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "t": "<p>En robot ska ta sig genom ett lager. Golvet är halt, så ibland hamnar roboten i en annan ruta än den försökte köra till.</p><p>a) Varför räcker det inte att räkna ut en hel väg i förväg och sedan följa den? Motivera.</p><p>b) Vilken egenskap hos en miljö gör att minimax behövs i stället för A*?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stokastisk miljö</p><p>En plan räknar med att varje handling ger ett bestämt resultat. När golvet är halt kan roboten hamna någon annanstans, och då stämmer resten av planen inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Roboten kan hamna fel, så den måste titta efter varje steg och planera om.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flera agenter som tävlar</p><p>A* letar efter en väg som agenten själv bestämmer. I ett spel väljer motståndaren varannat drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns en motståndare som väljer egna drag.</p></div></div></div></div>",
+    "ledtrad": "<p>Jämför vad sökmetoden förutsätter med hur miljön ser ut.</p>",
+    "spelIntro": "<p>En robot ska ta sig genom ett lager. Golvet är halt, så ibland hamnar roboten i en annan ruta än den försökte köra till.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Varför räcker det inte att räkna ut en hel väg i förväg och sedan följa den?</p>",
+        "ledtrad": "<p>Vad händer med planen om roboten hamnar i fel ruta?</p>",
+        "alternativ": [
+          {
+            "txt": "Roboten kan hamna fel, så den måste titta efter varje steg och planera om",
+            "ratt": true,
+            "kommentar": "I en stokastisk miljö kan en handling ge ett annat resultat än planen räknar med."
+          },
+          {
+            "txt": "Vägen blir för lång för att räknas ut",
+            "ratt": false,
+            "kommentar": "Problemet är inte längden utan att resultatet är osäkert."
+          },
+          {
+            "txt": "BFS fungerar bara i labyrinter med väggar",
+            "ratt": false,
+            "kommentar": "Det är inte väggarna som är problemet."
+          },
+          {
+            "txt": "Roboten har ingen kamera",
+            "ratt": false,
+            "kommentar": "Det står inget om kameran. Problemet är det hala golvet."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 4,
+        "arbetsinsats": 1,
+        "niva": "A",
+        "poang": "0/0/1",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Roboten kan hamna fel, så den måste titta efter varje steg och planera om",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stokastisk miljö</p><p>En plan räknar med att varje handling ger ett bestämt resultat. När golvet är halt kan roboten hamna någon annanstans, och då stämmer resten av planen inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Roboten kan hamna fel, så den måste titta efter varje steg och planera om.</p><ul><li><strong>Roboten kan hamna fel, så den måste titta efter varje steg och planera om:</strong> I en stokastisk miljö kan en handling ge ett annat resultat än planen räknar med.</li><li><strong>Vägen blir för lång för att räknas ut:</strong> Problemet är inte längden utan att resultatet är osäkert.</li><li><strong>BFS fungerar bara i labyrinter med väggar:</strong> Det är inte väggarna som är problemet.</li><li><strong>Roboten har ingen kamera:</strong> Det står inget om kameran. Problemet är det hala golvet.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Vilken egenskap hos en miljö gör att minimax behövs i stället för A*?</p>",
+        "ledtrad": "<p>Vem väljer dragen i ett spel?</p>",
+        "alternativ": [
+          {
+            "txt": "Det finns en motståndare som väljer egna drag",
+            "ratt": true,
+            "kommentar": "Minimax räknar med att motståndaren väljer det som är sämst för dig."
+          },
+          {
+            "txt": "Stegen kostar olika mycket",
+            "ratt": false,
+            "kommentar": "Det hanterar A*."
+          },
+          {
+            "txt": "Miljön är kontinuerlig",
+            "ratt": false,
+            "kommentar": "Det avgör inte valet mellan A* och minimax."
+          },
+          {
+            "txt": "Miljön är delvis observerbar",
+            "ratt": false,
+            "kommentar": "Både A* och minimax förutsätter oftast att allt syns."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Det finns en motståndare som väljer egna drag",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flera agenter som tävlar</p><p>A* letar efter en väg som agenten själv bestämmer. I ett spel väljer motståndaren varannat drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns en motståndare som väljer egna drag.</p><ul><li><strong>Det finns en motståndare som väljer egna drag:</strong> Minimax räknar med att motståndaren väljer det som är sämst för dig.</li><li><strong>Stegen kostar olika mycket:</strong> Det hanterar A*.</li><li><strong>Miljön är kontinuerlig:</strong> Det avgör inte valet mellan A* och minimax.</li><li><strong>Miljön är delvis observerbar:</strong> Både A* och minimax förutsätter oftast att allt syns.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "0.62",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "Välj och jämför sökalgoritmer",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      81,
+      1024,
+      15
+    ],
+    "tolerans": [
+      0,
+      0,
+      0
+    ],
+    "t": "<p>I ett sökträd har varje nod lika många barn. Antalet barn kallas förgreningsfaktor. Roten ligger på djup 0.</p><p>a) Förgreningsfaktorn är 3. Hur många noder finns på djup 4?</p><p>b) Förgreningsfaktorn är 2. Hur många noder finns på djup 10?</p><p>c) Förgreningsfaktorn är 2. Hur många noder finns sammanlagt på djup 0–3?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje nivå tredubblas</p><p>3 · 3 · 3 · 3 = 3⁴ = 81.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 81.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje nivå fördubblas</p><p>2¹⁰ = 1 024.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 024.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nivå för nivå</p><p>1 + 2 + 4 + 8 = 15.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15.</p></div></div></div></div>",
+    "ledtrad": "<p>Antalet noder på djup d är förgreningsfaktorn upphöjt till d.</p>",
+    "spelIntro": "<p>I ett sökträd har varje nod lika många barn. Antalet barn kallas förgreningsfaktor. Roten ligger på djup 0.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Förgreningsfaktorn är 3. Hur många noder finns på djup 4?</p>",
+        "ledtrad": "<p>Hur många noder finns på djup 1 och djup 2?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 81,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje nivå tredubblas</p><p>3 · 3 · 3 · 3 = 3⁴ = 81.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 81.</p></div>"
+      },
+      {
+        "fraga": "<p>Förgreningsfaktorn är 2. Hur många noder finns på djup 10?</p>",
+        "ledtrad": "<p>Fördubbla tio gånger.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 1024,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje nivå fördubblas</p><p>2¹⁰ = 1 024.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 024.</p></div>"
+      },
+      {
+        "fraga": "<p>Förgreningsfaktorn är 2. Hur många noder finns sammanlagt på djup 0–3?</p>",
+        "ledtrad": "<p>Glöm inte roten.</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "numeriskt",
+        "rättSvar": 15,
+        "tolerans": 0,
+        "svarFormat": "numeriskt",
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nivå för nivå</p><p>1 + 2 + 4 + 8 = 15.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.63",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "C",
+    "poang": "0/3/0",
+    "familj": "Välj och jämför sökalgoritmer",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "BFS",
+      "Ja, den kan gå runt i en slinga",
+      "BFS sparar en hel nivå i kön, DFS bara grenen den följer"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>a) I ett sökträd ligger målet på djup 2 längst till höger. Trädets vänstra gren är 1 000 nivåer djup. Vilken sökning hittar målet först, BFS eller DFS (vänster gren först)? Motivera.</p><p>b) Kan DFS fastna för alltid i en graf om den inte sparar vilka noder den redan har besökt? Motivera.</p><p>c) Varför behöver BFS mycket mer minne än DFS i ett brett träd? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nivå för nivå eller gren för gren</p><p>BFS undersöker djup 0, 1 och 2 innan den går djupare. DFS följer den vänstra grenen ända ned först.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slingor</p><p>En graf kan ha vägar som leder tillbaka till samma nod. Utan att spara besökta noder vet DFS inte att den redan har varit där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, den kan gå runt i en slinga.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad som sparas</p><p>BFS måste spara alla noder på nästa nivå innan den kan gå vidare. DFS sparar bara vägen från roten till noden den står i, och grannarna längs den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS sparar en hel nivå i kön, DFS bara grenen den följer.</p></div></div></div></div>",
+    "ledtrad": "<p>Jämför hur BFS och DFS väljer nästa nod.</p>",
+    "spelIntro": "",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>I ett sökträd ligger målet på djup 2 längst till höger. Trädets vänstra gren är 1 000 nivåer djup. Vilken sökning hittar målet först?</p>",
+        "ledtrad": "<p>Vad gör DFS med den vänstra grenen?</p>",
+        "alternativ": [
+          {
+            "txt": "BFS",
+            "ratt": true,
+            "kommentar": "BFS tar en nivå i taget och når djup 2 snabbt."
+          },
+          {
+            "txt": "DFS (vänster gren först)",
+            "ratt": false,
+            "kommentar": "DFS går först ned genom alla 1 000 nivåerna i den vänstra grenen."
+          },
+          {
+            "txt": "De hittar målet lika snabbt",
+            "ratt": false,
+            "kommentar": "DFS fastnar länge i den djupa grenen."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "BFS",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nivå för nivå eller gren för gren</p><p>BFS undersöker djup 0, 1 och 2 innan den går djupare. DFS följer den vänstra grenen ända ned först.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p><ul><li><strong>BFS:</strong> BFS tar en nivå i taget och når djup 2 snabbt.</li><li><strong>DFS (vänster gren först):</strong> DFS går först ned genom alla 1 000 nivåerna i den vänstra grenen.</li><li><strong>De hittar målet lika snabbt:</strong> DFS fastnar länge i den djupa grenen.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Kan DFS fastna för alltid i en graf om den inte sparar vilka noder den redan har besökt?</p>",
+        "ledtrad": "<p>Vad händer i slingan A–B–C–A?</p>",
+        "alternativ": [
+          {
+            "txt": "Ja, den kan gå runt i en slinga",
+            "ratt": true,
+            "kommentar": "Utan en lista över besökta noder kommer DFS tillbaka till samma noder om och om igen."
+          },
+          {
+            "txt": "Nej, DFS stannar alltid",
+            "ratt": false,
+            "kommentar": "I en graf med slingor kan DFS gå runt i all oändlighet."
+          },
+          {
+            "txt": "Nej, bara BFS kan fastna",
+            "ratt": false,
+            "kommentar": "Båda behöver hålla reda på besökta noder i en graf med slingor."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Ja, den kan gå runt i en slinga",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slingor</p><p>En graf kan ha vägar som leder tillbaka till samma nod. Utan att spara besökta noder vet DFS inte att den redan har varit där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, den kan gå runt i en slinga.</p><ul><li><strong>Ja, den kan gå runt i en slinga:</strong> Utan en lista över besökta noder kommer DFS tillbaka till samma noder om och om igen.</li><li><strong>Nej, DFS stannar alltid:</strong> I en graf med slingor kan DFS gå runt i all oändlighet.</li><li><strong>Nej, bara BFS kan fastna:</strong> Båda behöver hålla reda på besökta noder i en graf med slingor.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Varför behöver BFS mycket mer minne än DFS i ett brett träd?</p>",
+        "ledtrad": "<p>Vad ligger i kön när BFS har kommit till djup 5?</p>",
+        "alternativ": [
+          {
+            "txt": "BFS sparar en hel nivå i kön, DFS bara grenen den följer",
+            "ratt": true,
+            "kommentar": "En nivå i ett brett träd kan innehålla väldigt många noder."
+          },
+          {
+            "txt": "BFS undersöker fler noder än som finns i trädet",
+            "ratt": false,
+            "kommentar": "Ingen sökning undersöker fler noder än som finns."
+          },
+          {
+            "txt": "DFS sparar ingenting",
+            "ratt": false,
+            "kommentar": "DFS sparar noderna längs den gren den följer."
+          },
+          {
+            "txt": "BFS använder en stack",
+            "ratt": false,
+            "kommentar": "BFS använder en kö."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "BFS sparar en hel nivå i kön, DFS bara grenen den följer",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad som sparas</p><p>BFS måste spara alla noder på nästa nivå innan den kan gå vidare. DFS sparar bara vägen från roten till noden den står i, och grannarna längs den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS sparar en hel nivå i kön, DFS bara grenen den följer.</p><ul><li><strong>BFS sparar en hel nivå i kön, DFS bara grenen den följer:</strong> En nivå i ett brett träd kan innehålla väldigt många noder.</li><li><strong>BFS undersöker fler noder än som finns i trädet:</strong> Ingen sökning undersöker fler noder än som finns.</li><li><strong>DFS sparar ingenting:</strong> DFS sparar noderna längs den gren den följer.</li><li><strong>BFS använder en stack:</strong> BFS använder en kö.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.64",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "C",
+    "poang": "2/1/0",
+    "familj": "Välj och jämför sökalgoritmer",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "Ja",
+      "Nej",
+      "Ja"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>Alla steg kostar lika mycket, om inget annat sägs.</p><p>a) Hittar BFS alltid en väg med färst steg, om det finns en väg? Motivera.</p><p>b) Hittar DFS alltid en väg med färst steg? Motivera.</p><p>c) Stegen kostar nu olika mycket. Hittar A* alltid den billigaste vägen om h aldrig överskattar? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nivå för nivå</p><p>BFS tar ut noderna i ordning efter avstånd från start.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gren för gren</p><p>DFS följer en gren ända ned innan den prövar nästa. Den första vägen kan vara en omväg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Optimal med en tillåten heuristik</p><p>När h aldrig överskattar kan A* inte ta ut målet innan en billigare väg har undersökts.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja.</p></div></div></div></div>",
+    "ledtrad": "<p>Tänk på i vilken ordning sökningen tar ut noderna.</p>",
+    "spelIntro": "<p>Alla steg kostar lika mycket, om inget annat sägs.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>Hittar BFS alltid en väg med färst steg, om det finns en väg?</p>",
+        "ledtrad": "<p>I vilken ordning tar BFS ut noderna?</p>",
+        "alternativ": [
+          {
+            "txt": "Ja",
+            "ratt": true,
+            "kommentar": "BFS tar ut noderna i ordning efter antal steg från start."
+          },
+          {
+            "txt": "Nej",
+            "ratt": false,
+            "kommentar": "BFS når alla noder på avstånd 1 före avstånd 2, och så vidare. Den första vägen till målet är därför kortast."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Ja",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nivå för nivå</p><p>BFS tar ut noderna i ordning efter avstånd från start.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja.</p><ul><li><strong>Ja:</strong> BFS tar ut noderna i ordning efter antal steg från start.</li><li><strong>Nej:</strong> BFS når alla noder på avstånd 1 före avstånd 2, och så vidare. Den första vägen till målet är därför kortast.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Hittar DFS alltid en väg med färst steg?</p>",
+        "ledtrad": "<p>Vad gör DFS om den första grenen är en omväg?</p>",
+        "alternativ": [
+          {
+            "txt": "Nej",
+            "ratt": true,
+            "kommentar": "DFS följer en gren så långt det går och kan hitta en lång väg först."
+          },
+          {
+            "txt": "Ja",
+            "ratt": false,
+            "kommentar": "DFS stoppar vid första vägen den hittar, och den kan vara lång."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 1,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Nej",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gren för gren</p><p>DFS följer en gren ända ned innan den prövar nästa. Den första vägen kan vara en omväg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p><ul><li><strong>Nej:</strong> DFS följer en gren så långt det går och kan hitta en lång väg först.</li><li><strong>Ja:</strong> DFS stoppar vid första vägen den hittar, och den kan vara lång.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>Stegen kostar nu olika mycket. Hittar A* alltid den billigaste vägen om h aldrig överskattar?</p>",
+        "ledtrad": "<p>Vad betyder det att h aldrig överskattar?</p>",
+        "alternativ": [
+          {
+            "txt": "Ja",
+            "ratt": true,
+            "kommentar": "En heuristik som aldrig överskattar gör att A* inte missar en billigare väg."
+          },
+          {
+            "txt": "Nej",
+            "ratt": false,
+            "kommentar": "Med en heuristik som aldrig överskattar hittar A* den billigaste vägen."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Ja",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Optimal med en tillåten heuristik</p><p>När h aldrig överskattar kan A* inte ta ut målet innan en billigare väg har undersökts.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja.</p><ul><li><strong>Ja:</strong> En heuristik som aldrig överskattar gör att A* inte missar en billigare väg.</li><li><strong>Nej:</strong> Med en heuristik som aldrig överskattar hittar A* den billigaste vägen.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "0.65",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Välj och jämför sökalgoritmer",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "B, A, D, C, E"
+    ],
+    "tolerans": [
+      null
+    ],
+    "t": "<p>Raderna nedan beskriver BFS, men de står i fel ordning.</p><p><strong>A.</strong> Ta ut den första noden ur kön.</p><p><strong>B.</strong> Lägg startnoden i kön.</p><p><strong>C.</strong> Lägg in nodens obesökta grannar sist i kön.</p><p><strong>D.</strong> Om noden är målet: stoppa.</p><p><strong>E.</strong> Upprepa från det första uttaget så länge kön inte är tom.</p><p>I vilken ordning ska raderna stå? Skriv bokstäverna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ordningen</p><p>B (lägg startnoden i kön) → A (ta ut den första noden ur kön) → D (om noden är målet: stoppa) → C (lägg in nodens obesökta grannar sist i kön) → E (upprepa från det första uttaget så länge kön inte är tom).</p></li><li><p class=\"facit-rubrik\">Varför</p><p>Startnoden läggs in en gång. Sedan tas den första noden ut, testas mot målet och får lägga in sina grannar sist i kön, om och om igen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B, A, D, C, E.</p></div></div></div></div>",
+    "ledtrad": "<p>Börja med det som görs en gång innan sökningen startar.</p>",
+    "spelIntro": "<p>Raderna nedan beskriver BFS, men de står i fel ordning.</p><p><strong>A.</strong> Ta ut den första noden ur kön.</p><p><strong>B.</strong> Lägg startnoden i kön.</p><p><strong>C.</strong> Lägg in nodens obesökta grannar sist i kön.</p><p><strong>D.</strong> Om noden är målet: stoppa.</p><p><strong>E.</strong> Upprepa från det första uttaget så länge kön inte är tom.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>I vilken ordning ska raderna stå?</p>",
+        "ledtrad": "<p>Vad måste finnas innan något kan tas ut? Vad görs med noden som tas ut?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "B, A, D, C, E",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ordningen</p><p>B (lägg startnoden i kön) → A (ta ut den första noden ur kön) → D (om noden är målet: stoppa) → C (lägg in nodens obesökta grannar sist i kön) → E (upprepa från det första uttaget så länge kön inte är tom).</p></li><li><p class=\"facit-rubrik\">Varför</p><p>Startnoden läggs in en gång. Sedan tas den första noden ut, testas mot målet och får lägga in sina grannar sist i kön, om och om igen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B, A, D, C, E.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnordning"
+    ],
+    "svarEnhet": [
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a"
+    ],
+    "visaSomDelkort": true
+  },
+  {
+    "id": "0.66",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Välj och jämför sökalgoritmer",
+    "formaga": [
+      "procedur"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "C, D, E, A, B"
+    ],
+    "tolerans": [
+      null
+    ],
+    "t": "<p>Raderna nedan beskriver DFS med en stack, men de står i fel ordning.</p><p><strong>A.</strong> Lägg nodens obesökta grannar överst i stacken.</p><p><strong>B.</strong> Upprepa från det första uttaget så länge stacken inte är tom.</p><p><strong>C.</strong> Lägg startnoden i stacken.</p><p><strong>D.</strong> Ta ut den översta noden ur stacken.</p><p><strong>E.</strong> Om noden är målet: stoppa.</p><p>I vilken ordning ska raderna stå? Skriv bokstäverna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ordningen</p><p>C (lägg startnoden i stacken) → D (ta ut den översta noden ur stacken) → E (om noden är målet: stoppa) → A (lägg nodens obesökta grannar överst i stacken) → B (upprepa från det första uttaget så länge stacken inte är tom).</p></li><li><p class=\"facit-rubrik\">Varför</p><p>Startnoden läggs i stacken. Sedan tas den översta noden ut, testas mot målet och får lägga sina grannar överst, om och om igen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C, D, E, A, B.</p></div></div></div></div>",
+    "ledtrad": "<p>Börja med det som görs en gång innan sökningen startar.</p>",
+    "spelIntro": "<p>Raderna nedan beskriver DFS med en stack, men de står i fel ordning.</p><p><strong>A.</strong> Lägg nodens obesökta grannar överst i stacken.</p><p><strong>B.</strong> Upprepa från det första uttaget så länge stacken inte är tom.</p><p><strong>C.</strong> Lägg startnoden i stacken.</p><p><strong>D.</strong> Ta ut den översta noden ur stacken.</p><p><strong>E.</strong> Om noden är målet: stoppa.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>I vilken ordning ska raderna stå?</p>",
+        "ledtrad": "<p>Vad måste finnas innan något kan tas ut? Vad görs med noden som tas ut?</p>",
+        "alternativ": [],
+        "visaAlternativ": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "kort_text",
+        "rättSvar": "C, D, E, A, B",
+        "tolerans": null,
+        "svarFormat": "namnordning",
+        "svarEnhet": null,
+        "kgInstruktion": "Skriv bokstäverna i ordning, åtskilda med kommatecken.",
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ordningen</p><p>C (lägg startnoden i stacken) → D (ta ut den översta noden ur stacken) → E (om noden är målet: stoppa) → A (lägg nodens obesökta grannar överst i stacken) → B (upprepa från det första uttaget så länge stacken inte är tom).</p></li><li><p class=\"facit-rubrik\">Varför</p><p>Startnoden läggs i stacken. Sedan tas den översta noden ut, testas mot målet och får lägga sina grannar överst, om och om igen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C, D, E, A, B.</p></div>"
+      }
+    ],
+    "svarFormat": [
+      "namnordning"
+    ],
+    "svarEnhet": [
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a"
+    ],
+    "visaSomDelkort": true
+  },
+  {
+    "id": "0.67",
+    "kap": 2,
+    "omr": "sokproblem",
+    "niva": "C",
+    "poang": "1/2/0",
+    "familj": "Välj och jämför sökalgoritmer",
+    "formaga": [
+      "begrepp"
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "DFS",
+      "DFS",
+      "Samma noder läggs in om och om igen, och sökningen kan gå runt i slingan"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "t": "<p>En elev har skrivit en BFS men gjort tre olika fel i tre versioner av programmet.</p><p>a) I den första versionen tar programmet alltid ut den senast inlagda noden. Vilken sökning blir det?</p><p>b) I den andra versionen läggs grannarna först i kön i stället för sist. Vilken sökning blir det?</p><p>c) I den tredje versionen sparas inte vilka noder som redan är besökta. Grafen har slingan A–B–C–A. Vad händer? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stack i stället för kö</p><p>Senast in, först ut är en stack. Då följer sökningen en gren i taget, som DFS.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön blir en stack</p><p>Om nya noder läggs först tas de ut före de äldre. Det är samma sak som en stack.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slingan</p><p>Från A läggs B in, från B läggs C in, och från C läggs A in igen, och så vidare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Samma noder läggs in om och om igen, och sökningen kan gå runt i slingan.</p></div></div></div></div>",
+    "ledtrad": "<p>Jämför varje fel med hur BFS ska fungera: kö, nya noder sist och en lista över besökta noder.</p>",
+    "spelIntro": "<p>En elev har skrivit en BFS men gjort tre olika fel i tre versioner av programmet.</p>",
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "fraga": "<p>I den första versionen tar programmet alltid ut den senast inlagda noden. Vilken sökning blir det?</p>",
+        "ledtrad": "<p>Vilken datastruktur tar ut det senast inlagda först?</p>",
+        "alternativ": [
+          {
+            "txt": "DFS",
+            "ratt": true,
+            "kommentar": "Den senast inlagda noden först är en stack, och det ger DFS."
+          },
+          {
+            "txt": "BFS",
+            "ratt": false,
+            "kommentar": "BFS tar ut den nod som lades in först."
+          },
+          {
+            "txt": "A*",
+            "ratt": false,
+            "kommentar": "A* tar ut noden med lägst f(n)."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "DFS",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "a",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stack i stället för kö</p><p>Senast in, först ut är en stack. Då följer sökningen en gren i taget, som DFS.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p><ul><li><strong>DFS:</strong> Den senast inlagda noden först är en stack, och det ger DFS.</li><li><strong>BFS:</strong> BFS tar ut den nod som lades in först.</li><li><strong>A*:</strong> A* tar ut noden med lägst f(n).</li></ul></div>"
+      },
+      {
+        "fraga": "<p>I den andra versionen läggs grannarna först i kön i stället för sist. Vilken sökning blir det?</p>",
+        "ledtrad": "<p>Vilka noder tas ut först om nya noder läggs först?</p>",
+        "alternativ": [
+          {
+            "txt": "DFS",
+            "ratt": true,
+            "kommentar": "Nya noder först betyder att de nyaste tas ut först, alltså som en stack."
+          },
+          {
+            "txt": "BFS",
+            "ratt": false,
+            "kommentar": "BFS lägger nya noder sist, så att de äldsta tas ut först."
+          },
+          {
+            "txt": "Ingen sökning alls",
+            "ratt": false,
+            "kommentar": "Programmet söker fortfarande, men i en annan ordning."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "DFS",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "b",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön blir en stack</p><p>Om nya noder läggs först tas de ut före de äldre. Det är samma sak som en stack.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p><ul><li><strong>DFS:</strong> Nya noder först betyder att de nyaste tas ut först, alltså som en stack.</li><li><strong>BFS:</strong> BFS lägger nya noder sist, så att de äldsta tas ut först.</li><li><strong>Ingen sökning alls:</strong> Programmet söker fortfarande, men i en annan ordning.</li></ul></div>"
+      },
+      {
+        "fraga": "<p>I den tredje versionen sparas inte vilka noder som redan är besökta. Grafen har slingan A–B–C–A. Vad händer?</p>",
+        "ledtrad": "<p>Vad händer när C lägger in sina grannar?</p>",
+        "alternativ": [
+          {
+            "txt": "Samma noder läggs in om och om igen, och sökningen kan gå runt i slingan",
+            "ratt": true,
+            "kommentar": "Utan en lista över besökta noder vet programmet inte att det redan har varit i A."
+          },
+          {
+            "txt": "Programmet hittar målet snabbare",
+            "ratt": false,
+            "kommentar": "Det blir mer arbete, inte mindre."
+          },
+          {
+            "txt": "Ingenting, BFS behöver inte spara besökta noder",
+            "ratt": false,
+            "kommentar": "I en graf med slingor behövs listan."
+          }
+        ],
+        "visaAlternativ": true,
+        "traningsniva": 3,
+        "arbetsinsats": 1,
+        "niva": "C",
+        "poang": "0/1/0",
+        "miniräknare": true,
+        "geogebra": false,
+        "självrättning": true,
+        "spel": true,
+        "svarstyp": "alternativ",
+        "rättSvar": "Samma noder läggs in om och om igen, och sökningen kan gå runt i slingan",
+        "tolerans": null,
+        "svarFormat": null,
+        "svarEnhet": null,
+        "etikett": "c",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slingan</p><p>Från A läggs B in, från B läggs C in, och från C läggs A in igen, och så vidare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Samma noder läggs in om och om igen, och sökningen kan gå runt i slingan.</p><ul><li><strong>Samma noder läggs in om och om igen, och sökningen kan gå runt i slingan:</strong> Utan en lista över besökta noder vet programmet inte att det redan har varit i A.</li><li><strong>Programmet hittar målet snabbare:</strong> Det blir mer arbete, inte mindre.</li><li><strong>Ingenting, BFS behöver inte spara besökta noder:</strong> I en graf med slingor behövs listan.</li></ul></div>"
+      }
+    ],
+    "svarFormat": [
+      null,
+      null,
+      null
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
     "id": "1.01",
     "kap": 2,
     "omr": "bfs",

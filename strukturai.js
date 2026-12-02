@@ -5,6 +5,7 @@ window.KAPNAMNAI = {
 window.OMRAI = {
   "2": {
     "agenter_miljoer": "Agenter och miljöer",
+    "sokproblem": "Sökproblem och val av algoritm",
     "ko_stack": "Köer och stackar",
     "bfs": "Bredden först (BFS)",
     "dfs": "Djupet först (DFS)",

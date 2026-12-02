@@ -12077,7 +12077,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Signalen är 1: \\(\\tan(2t+45^\\circ)=1\\)</p><p>Grundlösning \\(45^\\circ\\), tangens har perioden \\(180^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Alla lösningar</p><div class=\"facit-matte\">\\[2t+45^\\circ=45^\\circ+180^\\circ n\\ \\Rightarrow\\ t=90^\\circ n\\]</div></li><li><p class=\"facit-rubrik\">De två första med \\(t\\ge0\\)</p><div class=\"facit-matte\">\\[t=0^\\circ,\\quad t=90^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=0^\\circ\\) och \\(t=90^\\circ\\)</p></div>",
     "familj": "Trigonometriska ekvationer med multipel vinkel och fas",
     "formaga": [
-      "modellering",
       "procedur",
       "begrepp"
     ],
@@ -14305,7 +14304,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkor: \\(\\sin\\theta=\\tfrac12\\) med \\(\\theta=(2t+30)^\\circ\\)</p><div class=\"facit-matte\">\\[2t+30=30+360k\\quad\\text{eller}\\quad 2t+30=150+360k\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=180k\\quad\\text{eller}\\quad t=60+180k\\]</div></li><li><p class=\"facit-rubrik\">De två första med \\(t\\gt 0\\)</p><p>\\(t=0\\) räknas inte eftersom \\(t\\gt 0\\). Nästa är \\(t=60\\) och sedan \\(t=180\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=60\\) s och \\(t=180\\) s</p></div>",
     "familj": "Trigonometriska ekvationer med multipel vinkel och fas",
     "formaga": [
-      "modellering",
       "problemlösning",
       "procedur"
     ],
@@ -15040,8 +15038,7 @@ window.BANKMATO2 = [
     "familj": "Bestäm trigonometrisk funktion från graf och egenskaper",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -18274,7 +18271,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Läs av medellinje, amplitud, period och fas direkt ur modellen.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Största värdet är \\(3{,}2+1{,}1=\\boxed{4{,}3}\\) m.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Koefficienten framför \\(t-2\\) är \\(\\pi/6\\), så</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[T=\\frac{2\\pi}{\\pi/6}=\\boxed{12\\text{ h}}.\\]</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Cosinus är maximal när argumentet är 0.</p></li><li><p>Första gången är därför \\(t-2=0\\), alltså \\(\\boxed{t=2\\text{ h}}\\).</p></li></ol></div></div></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
-      "modellering",
       "procedur",
       "begrepp"
     ],
@@ -19449,9 +19445,8 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Modellen blir odefinierad när tangens argument är \\(\\pi/2\\).</p></li><li><div class=\"facit-berakning\"><p>Lös</p><div class=\"facit-matte\">\\[\\frac{\\pi}{6}(t-1)=\\frac{\\pi}{2}\\].</div></div></li><li><p>Då är \\(t-1=3\\), alltså \\(t=4\\).</p></li><li><p>Nästa asymptot ligger en hel period, 6 tidsenheter, senare.</p></li></ol></div></div>",
     "familj": "Period och asymptoter för tangensfunktioner",
     "formaga": [
-      "modellering",
-      "problemlösning",
-      "begrepp"
+      "begrepp",
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 4,
@@ -20040,9 +20035,9 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För en cosinus med positiv amplitud inträffar ett maximum när argumentet är 0.</p></li><li><div class=\"facit-berakning\"><p>Därför placeras fasreferensen direkt vid maximipunkten:</p><div class=\"facit-matte\">\\[c=1\\].</div></div></li><li><p>Perioden bestämmer B men behövs inte för just c.</p></li></ol></div></div>",
     "familj": "Fasförskjutning i trigonometriska funktioner",
     "formaga": [
-      "modellering",
       "begrepp",
-      "resonemang"
+      "resonemang",
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 1,
@@ -20197,7 +20192,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Jämför koefficienterna i</p><div class=\"facit-matte\">\\[a\\sin x+b\\cos x=R\\sin(x+v)\\].</div></div></li><li><p class=\"facit-metod\">Då gäller \\(R\\cos v=a\\) och \\(R\\sin v=b\\), vilket bestämmer både amplitud och fas.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En enda sinusfunktion skrivs \\(R\\sin(x+\\varphi)\\).</p></li><li><p>Koefficientjämförelse ger \\(R\\cos\\varphi=2\\) och \\(R\\sin\\varphi=2\\sqrt3\\).</p></li><li><p>Därför \\(R=4\\) och \\(\\varphi=\\pi/3\\).</p></li><li><div class=\"facit-berakning\"><p><strong>Resultant:</strong></p><div class=\"facit-matte\">\\[y=4\\sin(x+\\pi/3)\\].</div></div></li></ol></div></div>",
     "familj": "Skriva om kombinationer av sinus och cosinus",
     "formaga": [
-      "modellering",
       "procedur",
       "begrepp"
     ],
@@ -20559,8 +20553,7 @@ window.BANKMATO2 = [
     "familj": "Bestäm trigonometrisk funktion från graf och egenskaper",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "text",
     "rättSvar": null,
@@ -21952,8 +21945,7 @@ window.BANKMATO2 = [
     "familj": "Båglängd, sektorarea och radianer",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 1.2,
@@ -22016,8 +22008,7 @@ window.BANKMATO2 = [
     "familj": "Båglängd, sektorarea och radianer",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -22587,8 +22578,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båglängden: \\(b=rv\\), med v i radianer</p><div class=\"facit-matte\">\\[b=0{,}35\\cdot8{,}0=2{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,8 m</p></div>",
     "familj": "Båglängd, sektorarea och radianer",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 2.8,
@@ -23269,8 +23259,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båglängden: \\(b=rv\\), med v i radianer</p><div class=\"facit-matte\">\\[b=0{,}45\\cdot\\frac{2\\pi}{3}=0{,}30\\pi\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}30\\pi\\) m</p></div>",
     "familj": "Båglängd, sektorarea och radianer",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "uttryck",
     "rättSvar": "3*pi/10",
@@ -23302,8 +23291,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(33\\frac13=100/3\\) varv/min, alltså \\(5/9\\) varv/s.</p></li><li><p>På 0,90 s blir det</p></li><li><p>\\[\\frac59\\cdot0{,}90=\\frac12\\text{ varv}=\\boxed{\\pi\\text{ rad}}.\\]</p></li></ol></div>",
     "familj": "Båglängd, sektorarea och radianer",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "uttryck",
     "rättSvar": "pi",
@@ -23530,8 +23518,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Ett varv motsvarar \\(2\\pi\\) rad.</p></li><li><p>Vinkelhastigheten är därför \\(\\omega=2\\pi/T\\), och den tangentiella farten blir \\(v=r\\omega\\).</p></li><li><p>\\[v=2{,}5\\cdot\\frac{2\\pi}{12}\\approx 1{,}309\\text{ m/s}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{1{,}309\\text{ m/s}}\\).</p></div>",
     "familj": "Båglängd, sektorarea och radianer",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "familjNyckel": "cirkelsektorn__baglangd_sektorarea_och_radianer",
     "svarstyp": "numeriskt",
@@ -24350,7 +24337,7 @@ window.BANKMATO2 = [
     "familj": "Båglängd, sektorarea och radianer",
     "formaga": [
       "problemlösning",
-      "modellering"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -24392,7 +24379,7 @@ window.BANKMATO2 = [
   "familj": "Båglängd, sektorarea och radianer",
   "formaga": [
     "problemlösning",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": true,
@@ -24454,8 +24441,8 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\omega=\\frac{2\\pi}{24}\\approx0{,}262\\) rad/h.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Stockholm rör sig i en cirkel med radien \\(r=6\\,371\\cdot\\cos59{,}3^\\circ\\approx3\\,253\\) km kring jordaxeln.</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>Farten är båglängden per timme: \\(v=\\omega r\\approx0{,}2618\\cdot3\\,253\\approx852\\) km/h.</p></li><li><p>Med radianer blir båglängden helt enkelt vinkeln gånger radien.</p></li><li><p>Därför är radianer bekväma här.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) cirka 0,262 rad/h &nbsp; b) cirka 852 km/h</p></div>",
     "familj": "Omvandling mellan grader och radianer",
     "formaga": [
-      "modellering",
-      "problemlösning"
+      "problemlösning",
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -24525,7 +24512,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Farten är \\(\\frac{18}{3{,}6}=5{,}0\\) m/s och radien \\(0{,}35\\) m.</p></li><li><p>Vid rullning är farten båglängd per sekund: \\(v=\\omega r\\), så \\(\\omega=\\frac{5{,}0}{0{,}35}\\approx14{,}3\\) rad/s.</p></li><li><p>Ett varv är \\(2\\pi\\) rad: \\(\\frac{14{,}29}{2\\pi}\\cdot60\\approx136\\) varv per minut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 14,3 rad/s och cirka 136 varv/min</p></div>",
     "familj": "Omvandling mellan grader och radianer",
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "miniräknare": true,
@@ -24701,7 +24687,6 @@ window.BANKMATO2 = [
     "familj": "Tidpunkter och intervall i trigonometriska modeller",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "flera_delar",
@@ -25013,7 +24998,6 @@ window.BANKMATO2 = [
     "familj": "Tidpunkter och intervall i trigonometriska modeller",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "flera_delar",
@@ -25116,7 +25100,6 @@ window.BANKMATO2 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "flera_delar",
@@ -25272,7 +25255,6 @@ window.BANKMATO2 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "numeriskt",
@@ -25442,8 +25424,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Derivera modellen:</p></li><li><p>\\[T'(t)=4\\cdot\\frac\\pi{12}\\cos\\left(\\frac{\\pi t}{12}\\right)=\\frac\\pi3\\cos\\left(\\frac{\\pi t}{12}\\right).\\]</p></li><li><div class=\"facit-berakning\"><p>Vid</p><div class=\"facit-matte\">\\[t=3\\]:</div></div></li><li><p>\\[T'(3)=\\frac\\pi3\\cos\\frac\\pi4=\\boxed{\\frac{\\pi\\sqrt2}{6}}\\text{ °C/h}.\\]</p></li></ol></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "uttryck",
     "rättSvar": "pi*sqrt(2)/6",
@@ -25509,8 +25490,7 @@ window.BANKMATO2 = [
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
       "begrepp",
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -25582,7 +25562,6 @@ window.BANKMATO2 = [
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang",
       "problemlösning"
     ],
@@ -25648,7 +25627,6 @@ window.BANKMATO2 = [
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "flera_delar",
@@ -26107,8 +26085,7 @@ window.BANKMATO2 = [
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -26192,7 +26169,7 @@ window.BANKMATO2 = [
     "familj": "Tidpunkter och intervall i trigonometriska modeller",
     "formaga": [
       "begrepp",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 354.5,
@@ -26224,7 +26201,6 @@ window.BANKMATO2 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "uttryck",
@@ -26255,8 +26231,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nivån 3 m fås när sinusdelen är 0.</p></li><li><p>Efter \\(t=1\\) är nästa nollställe när argumentet är \\(\\pi\\):</p></li><li><p>\\[\\frac\\pi6(t-1)=\\pi\\Rightarrow t-1=6\\Rightarrow\\boxed{t=7}.\\]</p></li></ol></div>",
     "familj": "Tidpunkter och intervall i trigonometriska modeller",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 7,
@@ -26289,7 +26264,6 @@ window.BANKMATO2 = [
     "familj": "Tidpunkter och intervall i trigonometriska modeller",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "flera_delar",
@@ -26375,7 +26349,6 @@ window.BANKMATO2 = [
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "flera_delar",
@@ -26461,7 +26434,6 @@ window.BANKMATO2 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "resonemang",
       "problemlösning"
     ],
@@ -26493,8 +26465,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Här är modellen redan given, så uppgiften är att tolka tiden korrekt och sätta in den i hela vinkeluttrycket.</p></li><li><p>Efter insättning förenklas vinkeln och det trigonometriska värdet bestäms.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{6}\\).</p></div>",
     "familj": "Tidpunkter och intervall i trigonometriska modeller",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "familjNyckel": "trig_problemlosning_2__tidpunkter_och_intervall_i_trigonometriska_modeller",
     "svarstyp": "numeriskt",
@@ -26525,7 +26496,6 @@ window.BANKMATO2 = [
     "familj": "Tidpunkter och intervall i trigonometriska modeller",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "flera_delar",
@@ -26632,8 +26602,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[T'(t)=\\frac{7\\pi}{12}\\cos\\left(\\frac{\\pi t}{12}\\right).\\]</p></li><li><p>Vid \\(t=6\\) är argumentet \\(\\pi/2\\), så</p></li><li><p>\\[T'(6)=\\boxed{0}.\\]</p></li></ol></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 0,
@@ -26697,7 +26666,6 @@ window.BANKMATO2 = [
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang",
       "problemlösning"
     ],
@@ -26778,8 +26746,7 @@ window.BANKMATO2 = [
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -26864,7 +26831,6 @@ window.BANKMATO2 = [
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarstyp": "flera_delar",
@@ -26912,7 +26878,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> Kortare period betyder större vinkelfrekvens</p><div class=\"facit-matte\">\\[\\omega=2\\pi/T\\].</div></div></li><li><p>Modellen med perioden 12 h gör fler svängningar på samma tid.</p></li><li><p>Vid en medellinjepassage är lutningens belopp proportionellt mot \\(A\\omega\\), så även den maximala förändringshastigheten är större för 12 h-modellen.</p></li><li><p><strong>Slutsats:</strong> 12 h-modellen är horisontellt mer sammanpressad och förändras snabbare.</p></li></ol></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
-      "modellering",
       "resonemang",
       "begrepp"
     ],
@@ -27015,7 +26980,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Max och min ligger lika långt från medellinjen.</p></li><li><div class=\"facit-berakning\"><p>Medellinje</p><div class=\"facit-matte\">\\[D=(17+5)/2=11\\].</div></div></li><li><div class=\"facit-berakning\"><p>Amplitud</p><div class=\"facit-matte\">\\[A=(17-5)/2=6\\].</div></div></li><li><p>Max och min måste uppfylla \\(D+A=17\\) och \\(D-A=5\\).</p></li><li><p>När ekvationerna adderas fås \\(2D=22\\), alltså \\(D=11\\), och då blir \\(A=6\\).</p></li><li><p>Därför är dessa värden entydigt bestämda.</p></li></ol></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
-      "modellering",
       "resonemang",
       "begrepp"
     ],
@@ -27047,8 +27011,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Cosinus är 1 när vinkeln är 0.</p></li><li><p>Det sker vid \\(t=14\\), alltså <strong>kl. 14.00</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Minvärdet är \\(18-5=\\)<strong>13 °C</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T(8)=18+5\\cos(-\\pi/2)=\\)<strong>18 °C</strong>.</p></li></ol></div></div></div>",
     "familj": "Tidpunkter och intervall i trigonometriska modeller",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -27131,7 +27094,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Perioden fås när argumentet ökar med \\(2\\pi\\), inte genom att läsa av nämnaren direkt.</p></li><li><p>Vi kräver \\((\\pi/5)T=2\\pi\\), vilket ger \\(T=10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(\\boxed{10}\\). Felet är att eleven glömmer att cosinus behöver en argumentökning på \\(2\\pi\\) för ett helt varv.</p></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
-      "modellering",
       "resonemang",
       "begrepp"
     ],
@@ -27166,7 +27128,6 @@ window.BANKMATO2 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "flera_delar",
@@ -27214,9 +27175,9 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Värdena visar en hel period i fyra kvartsperioder: medellinje → max → medellinje → min.</p></li><li><p>Medellinjen är 2 och amplituden är 6.</p></li><li><div class=\"facit-berakning\"><p>Perioden 10 ger</p><div class=\"facit-matte\">\\[\\omega=2\\pi/10=\\pi/5\\].</div></div></li><li><p>Eftersom modellen passerar medellinjen uppåt vid \\(t=0\\) passar sinus utan fasförskjutning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{f(t)=2+6\\sin(\\pi t/5)}\\).</p></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
-      "modellering",
       "resonemang",
-      "begrepp"
+      "begrepp",
+      "procedur"
     ],
     "familjNyckel": "trig_problemlosning_2__tolka_och_bestamma_trigonometriska_modeller",
     "svarstyp": "manuell",
@@ -27248,7 +27209,6 @@ window.BANKMATO2 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "flera_delar",
@@ -27322,7 +27282,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Cosinus blir som minst när cosinusvärdet är −1.</p></li><li><p>Det sker första gången när argumentet är \\(\\pi\\).</p></li><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[\\pi t/6=\\pi\\].</div></div></li><li><div class=\"facit-berakning\"><p>Då fås</p><div class=\"facit-matte\">\\[t=6\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{6\\text{ h}}\\).</p></div>",
     "familj": "Tidpunkter och intervall i trigonometriska modeller",
     "formaga": [
-      "modellering",
       "begrepp",
       "procedur"
     ],
@@ -27355,8 +27314,7 @@ window.BANKMATO2 = [
     "familj": "Tidpunkter och intervall i trigonometriska modeller",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -27493,7 +27451,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Nivån ligger över medellinjen precis när sinus är positiv.</p></li><li><p>Under en hel sinusperiod är sinus positiv under halva perioden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{1/2}\\) av perioden, alltså 50 %.</p></div>",
     "familj": "Tidpunkter och intervall i trigonometriska modeller",
     "formaga": [
-      "modellering",
       "begrepp",
       "procedur"
     ],
@@ -27527,7 +27484,6 @@ window.BANKMATO2 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "flera_delar",
@@ -27616,7 +27572,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Sinus och cosinus har samma form men är fasförskjutna en fjärdedels period.</p></li><li><div class=\"facit-berakning\"><p>Här är perioden</p><div class=\"facit-matte\">\\[T=2\\pi/(\\pi/4)=8\\].</div></div></li><li><p>En fjärdedels period är därför 2.</p></li><li><p>Eftersom \\(\\cos u=\\sin(u+\\pi/2)\\) gäller \\(g(t)=f(t+2)\\).</p></li><li><p><strong>Slutsats:</strong> Den minsta positiva tidsförskjutningen är \\(\\boxed{2}\\) tidsenheter.</p></li></ol></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
-      "modellering",
       "begrepp",
       "procedur",
       "resonemang"
@@ -27681,7 +27636,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> En cosinusfunktion har maximum när dess argument är 0.</p></li><li><p>Lägg därför fasförskjutningen direkt på den kända maximipunkten.</p></li><li><div class=\"facit-berakning\"><p>Perioden 12 ger vinkelfrekvensen</p><div class=\"facit-matte\">\\[2\\pi/12=\\pi/6\\].</div></div></li><li><div class=\"facit-berakning\"><p>En enkel modell är därför</p><div class=\"facit-matte\">\\[f(t)=10+4\\cos(\\frac{\\pi}{6}(t-1))\\].</div></div></li><li><p><strong>Kontroll:</strong> Vid t=1 är cosinus 1, så f(1)=14, och efter 12 tidsenheter upprepas samma läge.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{f(t)=10+4\\cos(\\frac{\\pi}{6}(t-1))}\\).</p></div>",
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
-      "modellering",
       "begrepp",
       "procedur",
       "resonemang"
@@ -27718,8 +27672,8 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "procedur"
+      "procedur",
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
@@ -27751,8 +27705,8 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "procedur"
+      "procedur",
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
@@ -27784,8 +27738,8 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "procedur"
+      "procedur",
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "°C",
@@ -27817,8 +27771,8 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "procedur"
+      "procedur",
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "h",
@@ -27850,8 +27804,8 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "procedur"
+      "procedur",
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
@@ -27883,8 +27837,8 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "procedur"
+      "procedur",
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "min",
@@ -27916,7 +27870,6 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarFormat": "numeriskt",
@@ -27949,8 +27902,8 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "procedur"
+      "procedur",
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "h",
@@ -37728,8 +37681,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Derivera med kedjeregeln:</p></li></ol></div></div>\n<ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\nT'(x)=5\\cdot0{,}26\\cos(0,26x)=1{,}3\\cos(0,26x).\n\\]</p></li></ol>\n<div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Klockan 12.00 har</p><div class=\"facit-matte\">\\[x=4\\]:</div></div></li></ol></div></div>\n<ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\nT'(4)=1{,}3\\cos(1,04)\\approx 0{,}66.\n\\]</p></li></ol>\n<p class=\"facit-svar\"><strong>Temperaturen ökar då med cirka \\(0{,}66\\,{}^\\circ\\text{C}/\\text{h}\\).</strong></p></div></div>",
     "familj": "Derivering av trigonometriska funktioner",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -39353,7 +39305,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Hastigheten är derivatan av sträckfunktionen:</p></li><li><p>\\[v(t)=s'(t)=-0{,}08\\cdot5\\sin(5t)=-0{,}40\\sin(5t).\\]</p></li><li><p>Frågan gäller <em>fart</em>, alltså hastighetens belopp.</p></li><li><p>Eftersom \\(|\\sin(5t)|\\le1\\) kan \\(|v(t)|\\) aldrig bli större än 0,40.</p></li><li><p><strong>Största fart:</strong> \\(0{,}40\\text{ m/s}\\).</p></li></ol></div>",
     "familj": "Derivering av trigonometriska funktioner",
     "formaga": [
-      "modellering",
       "procedur",
       "begrepp"
     ],
@@ -40560,7 +40511,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Derivera innerfunktionen.</strong> Sätt \\(u(t)=0{,}4\\cos t\\). Då är \\(u'(t)=-0{,}4\\sin t\\).</p></li><li><p><strong>Använd kedjeregeln.</strong> \\[I'(t)=e^{u(t)}u'(t)\\]</p><p>\\[=e^{0{,}4\\cos t}(-0{,}4\\sin t).\\]</p></li><li><p><strong>Sätt in \\(t=\\pi/2\\).</strong> Eftersom \\(\\cos(\\pi/2)=0\\) och \\(\\sin(\\pi/2)=1\\) får vi \\[I'(\\pi/2)=e^0(-0{,}4)=-0{,}4.\\]</p><p><strong>Svar:</strong> \\(I'(\\pi/2)=-0{,}4\\).</p></li></ol></div>",
     "familj": "Kedjeregeln för trigonometriska och exponentiella funktioner",
     "formaga": [
-      "modellering",
       "procedur",
       "resonemang"
     ],
@@ -40941,8 +40891,8 @@ window.BANKMATO2 = [
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
-      "modellering",
-      "resonemang"
+      "resonemang",
+      "problemlösning"
     ],
     "svarstyp": "text",
     "rättSvar": null,
@@ -41065,7 +41015,6 @@ window.BANKMATO2 = [
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarstyp": "text",
@@ -41161,7 +41110,6 @@ window.BANKMATO2 = [
     "familj": "Tillämpad optimering med derivata",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarstyp": "text",
@@ -41192,7 +41140,6 @@ window.BANKMATO2 = [
     "familj": "Tillämpad optimering med derivata",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarstyp": "text",
@@ -41254,7 +41201,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Skriv arean med en variabel.</p></li><li><div class=\"facit-berakning\"><p>Om sidorna är x och 26−x blir</p><div class=\"facit-matte\">\\[A(x)=x(26-x)\\].</div></div></li><li><div class=\"facit-matte\">\\[A'(x)=26-2x=0\\Rightarrow x=13\\].</div></li><li><p>Andraderivatan är −2&lt;0, så arean är maximal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{13\\text{ cm}\\times13\\text{ cm}}\\).</p></div>",
     "familj": "Tillämpad optimering med derivata",
     "formaga": [
-      "modellering",
       "procedur",
       "resonemang"
     ],
@@ -41518,7 +41464,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Derivatan är</p><div class=\"facit-matte\">\\[N'(t)=200e^{0{,}2t}\\].</div></div></li><li><div class=\"facit-berakning\"><p>Vid t=5 blir</p><div class=\"facit-matte\">\\[N'(5)=200e\\approx544\\].</div></div></li><li><p>Tangentens lutning beskriver den momentana ökningen vid just den tidpunkten.</p></li><li><p><strong>Tolkning av enheten:</strong> Om \\(N\\) mäts i individer och \\(t\\) i år, mäts \\(N'\\) i individer per år.</p></li><li><p>Svaret 544 beskriver alltså en momentan takt, inte hur många individer som totalt har tillkommit under fem år.</p></li></ol></div>",
     "familj": "Tangentproblem i tillämpningar",
     "formaga": [
-      "modellering",
       "procedur",
       "begrepp"
     ],
@@ -41613,8 +41558,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[M'(t)=80e^{-0{,}5t}-40te^{-0{,}5t}=40e^{-0{,}5t}(2-t).\\]</p></li><li><div class=\"facit-berakning\"><p>Eftersom exponentialfaktorn är positiv fås punkt med horisontell tangent vid</p><div class=\"facit-matte\">\\[t=2\\].</div></div></li><li><p>Derivatan går från positiv till negativ, alltså maximum.</p></li><li><p>\\[M(2)=160e^{-1}=\\frac{160}{e}\\approx\\boxed{58{,}9}.\\]</p></li><li><p>Mängden är störst efter <strong>\\(\\boxed{2{,}0\\text{ h}}\\)</strong>.</p></li></ol></div>",
     "familj": "Tillämpad optimering med derivata",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "text",
     "rättSvar": null,
@@ -41645,7 +41589,6 @@ window.BANKMATO2 = [
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarstyp": "text",
@@ -41841,7 +41784,6 @@ window.BANKMATO2 = [
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarstyp": "flera_delar",
@@ -41897,7 +41839,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2\"><p>Höjden är konstant, så volymen är \\(V=5\\pi r^2\\). Kedjeregeln ger</p>\\[\\frac{dV}{dt}=10\\pi r\\frac{dr}{dt}.\\]<p>Vid \\(r=3\\) cm och \\(dr/dt=0{,}20\\) cm/s blir ökningen</p>\\[\\frac{dV}{dt}=10\\pi\\cdot3\\cdot0{,}20=6\\pi.\\]<p><strong>Svar:</strong> volymen ökar med ungefär 18,8 cm³/s.</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
-      "modellering",
       "procedur",
       "resonemang"
     ],
@@ -42063,7 +42004,6 @@ window.BANKMATO2 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "text",
@@ -42128,7 +42068,6 @@ window.BANKMATO2 = [
     "familj": "Geometrisk optimering med derivata",
     "formaga": [
       "procedur",
-      "resonemang",
       "problemlösning"
     ],
     "svarstyp": "text",
@@ -42159,7 +42098,6 @@ window.BANKMATO2 = [
     "familj": "Geometrisk optimering med derivata",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang",
       "problemlösning"
     ],
@@ -42193,7 +42131,6 @@ window.BANKMATO2 = [
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarstyp": "text",
@@ -42225,7 +42162,6 @@ window.BANKMATO2 = [
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarstyp": "numeriskt",
@@ -42291,7 +42227,6 @@ window.BANKMATO2 = [
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarstyp": "text",
@@ -42323,7 +42258,6 @@ window.BANKMATO2 = [
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarstyp": "numeriskt",
@@ -42357,7 +42291,6 @@ window.BANKMATO2 = [
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarstyp": "text",
@@ -42420,7 +42353,6 @@ window.BANKMATO2 = [
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarstyp": "flera_delar",
@@ -42614,7 +42546,6 @@ window.BANKMATO2 = [
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarstyp": "flera_delar",
@@ -42752,7 +42683,6 @@ window.BANKMATO2 = [
     "familj": "Tillämpad optimering med derivata",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarstyp": "text",
@@ -42784,7 +42714,6 @@ window.BANKMATO2 = [
   "familj": "Samband mellan förändringshastigheter",
   "formaga": [
     "procedur",
-    "modellering",
     "resonemang"
   ],
   "svarstyp": "numeriskt",
@@ -42912,7 +42841,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> x och y förändras samtidigt men är bundna av</p><div class=\"facit-matte\">\\[x^2+y^2=25\\].</div></div></li><li><p>Derivera hela sambandet med avseende på tiden.</p></li><li><div class=\"facit-matte\">\\[2x\\,dx/dt+2y\\,dy/dt=0\\].</div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">När x=3 och vi är i första kvadranten är</p><div class=\"facit-matte\">\\[y=4\\]</div></div></li><li><div class=\"facit-matte\">\\[dy/dt=-(3/4)\\cdot0{,}5=-0{,}375\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{-0{,}375\\text{ enheter/s}}\\).</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
-      "modellering",
       "procedur",
       "resonemang"
     ],
@@ -43041,7 +42969,6 @@ window.BANKMATO2 = [
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarstyp": "numeriskt",
@@ -43134,7 +43061,6 @@ window.BANKMATO2 = [
     "familj": "Tillämpad optimering med derivata",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarstyp": "text",
@@ -43283,7 +43209,6 @@ window.BANKMATO2 = [
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarstyp": "text",
@@ -43315,7 +43240,6 @@ window.BANKMATO2 = [
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarstyp": "numeriskt",
@@ -43347,9 +43271,9 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Med area xy=48 kan y skrivas 48/x.</p></li><li><p>Omkretsen blir \\(P(x)=2x+96/x\\), x&gt;0.</p></li><li><div class=\"facit-matte\">\\[P'(x)=2-96/x^2=0\\Rightarrow x^2=48\\Rightarrow x=4\\sqrt3\\].</div></li><li><div class=\"facit-berakning\"><p>Då är även</p><div class=\"facit-matte\">\\[y=4\\sqrt3\\].</div></div></li><li><p>Andraderivatan \\(192/x^3&gt;0\\), alltså är det ett minimum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P_{min}=16\\sqrt3\\approx27{,}7\\) cm.</p></div>",
     "familj": "Tillämpad optimering med derivata",
     "formaga": [
-      "modellering",
       "procedur",
-      "resonemang"
+      "resonemang",
+      "problemlösning"
     ],
     "familjNyckel": "derivata_problemlosning__tillampad_optimering_med_derivata",
     "svarstyp": "manuell",
@@ -43571,9 +43495,9 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt högra övre hörnet ha x-koordinaten \\(x&gt;0\\).</p></li><li><p>Då är bredden \\(2x\\) och höjden \\(12-x^2\\):</p></li><li><p>\\[A(x)=2x(12-x^2)=24x-2x^3.\\]</p></li><li><div class=\"facit-matte\">\\[A'(x)=24-6x^2=0\\Rightarrow x=2\\].</div></li><li><p>Då är höjden 8 och bredden 4, så största arean är \\(32\\).</p></li></ol></div></div>",
     "familj": "Geometrisk optimering med derivata",
     "formaga": [
-      "modellering",
       "problemlösning",
-      "resonemang"
+      "resonemang",
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 32,
@@ -43664,9 +43588,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T'(t)=-6e^{-0{,}1t}\\].</div></li><li><p>Därför \\(T'(10)=-6e^{-1}\\approx-2{,}21\\) °C per tidsenhet.</p></li><li><p>Minustecknet visar att temperaturen sjunker.</p></li><li><p><strong>Tolkning:</strong> Derivatan beskriver temperaturens momentana förändring, inte själva temperaturen.</p></li><li><p>Värdet \\(-2{,}21\\) betyder att modellen vid \\(t=10\\) minskar med ungefär 2,21 °C per tidsenhet.</p></li></ol></div>",
     "familj": "Tangentproblem i tillämpningar",
     "formaga": [
-      "modellering",
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": -2.21,
@@ -43821,9 +43743,9 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[s(2)=8-12+10=6\\].</div></li><li><p>Derivatan är \\(s'(t)=3t^2-6t+5\\), så \\(s'(2)=5\\).</p></li><li><div class=\"facit-berakning\"><p>Tangentapproximationen blir</p><div class=\"facit-matte\">\\[L(t)=6+5(t-2)\\].</div></div></li><li><p>Då \\(L(2,5)=6+2{,}5=8,5\\) m.</p></li><li><p><strong>Varför fungerar uppskattningen?</strong> Nära \\(t=2\\) ligger en slät kurva nära sin tangent.</p></li><li><p>Vi ersätter därför tillfälligt \\(s(t)\\) med den linjära modellen \\(L(t)=s(2)+s'(2)(t-2)\\).</p></li></ol></div>",
     "familj": "Tangentproblem i tillämpningar",
     "formaga": [
-      "modellering",
-      "problemlösning",
-      "resonemang"
+      "resonemang",
+      "procedur",
+      "begrepp"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 8.5,
@@ -43858,8 +43780,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m/s",
@@ -43891,8 +43812,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Tangentens lutning är derivatans värde.</p>",
@@ -43923,8 +43843,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Sätt derivatan lika med noll.</p>",
@@ -43955,8 +43874,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m/h",
@@ -43988,8 +43906,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr/st",
@@ -44021,8 +43938,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm först var derivatan är noll.</p>",
@@ -44053,8 +43969,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm²",
@@ -44086,8 +44001,7 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "s",
@@ -55469,7 +55383,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Profilen består av två kongruenta rätvinkliga trianglar.</p></li><li><p>Varje triangel har bas 2 m och höjd 2 m, alltså area \\(2\\cdot2/2=2\\) m².</p></li><li><p>Totalt blir tvärsnittsarean \\(4\\) m².</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Samma resultat fås genom att dela integralen vid</p><div class=\"facit-matte\">\\[x=2\\]</div></div></li></ol></div></div>",
     "familj": "Geometrisk area och area från graf med integral",
     "formaga": [
-      "modellering",
       "begrepp",
       "procedur"
     ],
@@ -57090,8 +57003,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean under kurvan: \\(A=\\int_a^bf(x)\\,dx\\) när \\(f(x)\\ge0\\)</p><div class=\"facit-matte\">\\[\\int_0^3kx\\,dx=k\\Big[\\frac{x^2}{2}\\Big]_0^3=\\frac{9k}{2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt arean lika med 9</p><div class=\"facit-matte\">\\[\\frac{9k}{2}=9\\quad\\Rightarrow\\quad k=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2\\)</p></div>",
     "familj": "Parameterproblem med area och integral",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 2,
@@ -57282,8 +57194,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Bredden är</p><div class=\"facit-matte\">\\[h=0{,}5\\].</div></div></li><li><p>Funktionsvärden:</p><div class=\"facit-matte\">\\[f(0)=1\\],</div></li><li><p>\\(f(0{,}5)\\approx0{,}7788\\),</p></li><li><p>\\(f(1)\\approx0{,}3679\\),</p></li><li><p>\\(f(1{,}5)\\approx0{,}1054\\),</p></li><li><p>\\(f(2)\\approx0{,}0183\\).</p></li><li><p>Varje trapets har arean \\(h\\cdot\\frac{\\text{vänster höjd}+\\text{höger höjd}}{2}\\).</p></li><li><p>Summan blir</p></li><li><p>\\[\\frac h2\\big(f_0+2f_1+2f_2+2f_3+f_4\\big)=0{,}25\\,(1+2\\cdot1{,}2521+0{,}0183)\\approx0{,}881.\\]</p></li><li><p>Ett digitalt verktyg ger \\(0{,}8821\\).</p></li><li><p>Trapetsmetoden underskattar här, eftersom grafen är konkav på största delen av intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 0,881</p></div>",
     "familj": "Geometrisk area och area från graf med integral",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -57772,8 +57683,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin är integralen av effekten: \\(E=\\int P(t)\\,dt\\)</p><div class=\"facit-matte\">\\[E=\\int_0^4(2t+5)\\,dt\\]</div></li><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion och sätt in gränserna</p><div class=\"facit-matte\">\\[\\Big[t^2+5t\\Big]_0^4=16+20=36\\]</div></li><li><p class=\"facit-rubrik\">Enheten är effektens enhet gånger tidens</p><div class=\"facit-matte\">\\[\\text{kW}\\cdot\\text{h}=\\text{kWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(\\int_0^4(2t+5)\\,dt\\) b) 36 c) kWh</p></div>",
     "familj": "Energi som integral av effekt",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -57858,7 +57768,6 @@ window.BANKMATO2 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "flera_delar",
@@ -57927,7 +57836,6 @@ window.BANKMATO2 = [
     "familj": "Energi som integral av effekt",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "flera_delar",
@@ -57995,8 +57903,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> En integral summerar en storhet per enhet, till exempel hastighet, flöde eller massa per meter.</p></li><li><p>Kontrollera därför också enheten i svaret.</p></li><li><p>Sträckan är integralen av hastigheten:</p></li><li><p>\\[s=\\int_0^6(4+0,5t^2)dt=[4t+t^3/6]_0^6=24+36=60.\\]</p></li></ol><p class=\"facit-svar\"><strong>60 m.</strong></p></div>",
     "familj": "Sträcka som integral av hastighet",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 60,
@@ -58119,7 +58026,6 @@ window.BANKMATO2 = [
   "familj": "Volym som integral av flöde",
   "formaga": [
     "procedur",
-    "modellering",
     "problemlösning"
   ],
   "svarstyp": "flera_delar",
@@ -58203,7 +58109,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är integralen av hastigheten: \\(s=\\int v(t)\\,dt\\)</p><div class=\"facit-matte\">\\[s=\\int_0^5(4t+2)\\,dt\\]</div></li><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion och sätt in gränserna</p><div class=\"facit-matte\">\\[\\Big[2t^2+2t\\Big]_0^5=50+10=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 m</p></div>",
     "familj": "Sträcka som integral av hastighet",
     "formaga": [
-      "modellering",
       "procedur",
       "begrepp"
     ],
@@ -58235,8 +58140,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den totala regnmängden fås genom att integrera intensiteten:</p></li><li><p>\\[R=\\int_0^{10}r(t)\\,dt.\\]</p></li><li><p>Numeriskt fås</p></li><li><p>\\[R\\approx\\boxed{40{,}37\\text{ mm}}.\\]</p></li></ol></div>",
     "familj": "Tillämpa integraler i modeller",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 40.37,
@@ -58267,7 +58171,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Hastigheten \\(r(t)\\) anger hur många milligram som ges <em>per minut</em>.</p></li><li><p>Den totala dosen fås därför genom att summera alla små bidrag \\(r(t)\\,dt\\), alltså genom en integral:</p></li><li><p>\\[D=\\int_0^8(6+0,5t)\\,dt=[6t+0,25t^2]_0^8=48+16=64.\\]</p></li><li><div class=\"facit-berakning\"><p>Enheten blir</p><div class=\"facit-matte\">\\[(\\text{mg/min})\\cdot\\text{min}=\\text{mg}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 64 mg.</p></div></div>",
     "familj": "Tillämpa integraler i modeller",
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarstyp": "numeriskt",
@@ -58367,8 +58270,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den totala mängden fås genom att integrera flödet:</p></li><li><p>\\[V=\\int_0^8(20+3t)dt=[20t+1,5t^2]_0^8=160+96=\\boxed{256\\text{ liter}}.\\]</p></li></ol></div>",
     "familj": "Volym som integral av flöde",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 256,
@@ -58399,8 +58301,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Energin fås genom att integrera effekten över tiden:</p></li><li><p>\\[E=\\int_0^{12}600\\sin\\left(\\frac{\\pi t}{12}\\right)dt.\\]</p></li><li><p>En primitiv funktion är</p></li><li><p>\\[-\\frac{7200}{\\pi}\\cos\\left(\\frac{\\pi t}{12}\\right).\\]</p></li><li><p>Alltså</p></li><li><p>\\[E=\\frac{14400}{\\pi}\\text{ Wh}\\approx4583{,}7\\text{ Wh}.\\]</p></li><li><p>\\[\\boxed{E\\approx4{,}58\\text{ kWh}}.\\]</p></li></ol></div></div>",
     "familj": "Energi som integral av effekt",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 4.583662361046586,
@@ -58462,8 +58363,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin är integralen av effekten: \\(E=\\int P(t)\\,dt\\)</p><div class=\"facit-matte\">\\[E=\\int_0^4(200+50t)\\,dt\\]</div></li><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion och sätt in gränserna</p><div class=\"facit-matte\">\\[\\Big[200t+25t^2\\Big]_0^4=800+400=1\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(\\int_0^4(200+50t)\\,dt\\) b) 1 200 Wh</p></div>",
     "familj": "Energi som integral av effekt",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -58537,7 +58437,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Effekt är energi per tidsenhet,</p><div class=\"facit-matte\">\\[P=dE/dt\\].</div></div></li><li><p>Därför fås den tillförda energin genom att summera effekten över tiden, alltså integrera:</p></li><li><p>\\[E=\\int_0^4P(t)\\,dt=\\int_0^4(200+50t)\\,dt.\\]</p></li><li><p>\\[E=[200t+25t^2]_0^4=800+400=1200\\text{ J}.\\]</p></li><li><p>Enhetskontroll: watt gånger sekund är joule.</p></li></ol></div>",
     "familj": "Energi som integral av effekt",
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarstyp": "numeriskt",
@@ -58600,7 +58499,6 @@ window.BANKMATO2 = [
     "familj": "Volym som integral av flöde",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "text",
@@ -58630,8 +58528,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\int_0^{10}(30-2t)dt=[30t-t^2]_0^{10}=300-100=\\boxed{200\\text{ L}}\\].</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[200+200=\\boxed{400\\text{ L}}\\].</div></li></ol></div></div></div>",
     "familj": "Volym som integral av flöde",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -58700,7 +58597,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymen är integralen av flödet: \\(V=\\int q(t)\\,dt\\)</p><div class=\"facit-matte\">\\[V=\\int_0^4 3t^2\\,dt\\]</div></li><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion och sätt in gränserna</p><div class=\"facit-matte\">\\[\\Big[t^3\\Big]_0^4=64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 64 liter</p></div>",
     "familj": "Volym som integral av flöde",
     "formaga": [
-      "modellering",
       "procedur",
       "begrepp"
     ],
@@ -58732,8 +58628,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2\"><p>Energin är integralen av effekten. Enheten blir kW·h, alltså kWh.</p><p>En primitiv funktion till effekten är \\[F(t)=2{,}5t-\\frac{7{,}2}{\\pi}\\cos\\left(\\frac{\\pi t}{6}\\right)+\\frac{0{,}08}{3}t^3.\\]</p><p>Därför blir energin \\[E=F(8)-F(0)\\]\\[=20+\\frac{10{,}8}{\\pi}+\\frac{40{,}96}{3}\\]\\[\\approx37{,}0911\\text{ kWh}.\\]</p><p><strong>Svar:</strong> cirka 37,1 kWh.</p></div>",
     "familj": "Tillämpa integraler i modeller",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 37.09108010411828,
@@ -58766,8 +58661,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Energin fås genom att integrera effekten över tiden:</p></li><li><p>\\[E=\\int_0^{12}600\\sin\\left(\\frac{\\pi t}{12}\\right)dt.\\]</p></li><li><p>En primitiv funktion är \\(-\\frac{7200}{\\pi}\\cos(\\pi t/12)\\).</p></li><li><p>Därför</p></li><li><p>\\[E=\\frac{14400}{\\pi}\\text{ Wh}\\approx4583{,}66\\text{ Wh}.\\]</p></li></ol>\n<p class=\"facit-svar\"><strong>\\(E\\approx4{,}58\\) kWh.</strong></p></div></div>",
     "familj": "Energi som integral av effekt",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 4.583662361046586,
@@ -58800,8 +58694,7 @@ window.BANKMATO2 = [
     "familj": "Volym som integral av flöde",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 340,
@@ -58945,8 +58838,7 @@ window.BANKMATO2 = [
     "familj": "Volym som integral av flöde",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 800,
@@ -58977,8 +58869,7 @@ window.BANKMATO2 = [
     "familj": "Volym som integral av flöde",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "text",
     "rättSvar": null,
@@ -59008,7 +58899,6 @@ window.BANKMATO2 = [
     "familj": "Volym som integral av flöde",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "numeriskt",
@@ -59039,7 +58929,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin är integralen av effekten: \\(E=\\int P(t)\\,dt\\)</p><div class=\"facit-matte\">\\[E=\\int_0^3(2t+5)\\,dt\\]</div></li><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion och sätt in gränserna</p><div class=\"facit-matte\">\\[\\Big[t^2+5t\\Big]_0^3=9+15=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 kWh</p></div>",
     "familj": "Energi som integral av effekt",
     "formaga": [
-      "modellering",
       "procedur",
       "begrepp"
     ],
@@ -59071,8 +58960,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> En integral summerar en storhet per enhet, till exempel hastighet, flöde eller massa per meter.</p></li><li><p>Kontrollera därför också enheten i svaret.</p></li><li><p>Massan fås genom att integrera massan per längdenhet:</p></li><li><p>\\[m=\\int_0^4(2+0,5x)dx=[2x+0,25x^2]_0^4=8+4=\\boxed{12\\text{ kg}}.\\]</p></li></ol></div>",
     "familj": "Tillämpa integraler i modeller",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 12,
@@ -59103,7 +58991,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nettoflödet är inflöde minus utflöde: \\((20+2t)-14=6+2t\\) liter per minut.</p></li><li><p>Integrera nettoflödet under de fem minuterna: \\[\\Delta V=\\int_0^5(6+2t)\\,dt\\] \\[=[6t+t^2]_0^5=55.\\]</p></li><li><p><strong>Svar:</strong> Vattenmängden ökar med \\(55\\) liter.</p></li></ol></div>",
     "familj": "Tillämpa integraler i modeller",
     "formaga": [
-      "modellering",
       "procedur",
       "begrepp"
     ],
@@ -59137,8 +59024,7 @@ window.BANKMATO2 = [
     "familj": "Tillämpa integraler i modeller",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 4120,
@@ -59169,8 +59055,7 @@ window.BANKMATO2 = [
     "familj": "Volym som integral av flöde",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -59259,8 +59144,7 @@ window.BANKMATO2 = [
     "familj": "Volym som integral av flöde",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 405,
@@ -59359,8 +59243,7 @@ window.BANKMATO2 = [
     "familj": "Energi som integral av effekt",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 2.291831180523293,
@@ -59392,8 +59275,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Tänk så här:</strong> Identifiera vilken statistisk storhet som frågan gäller och vad den betyder i sammanhanget.</p></li><li><p class=\"facit-metod\">Beräkna först, men avsluta med en tolkning med ord.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\bar T=\\frac1{12}\\int_0^{12}\\left(20+4\\sin\\frac{\\pi t}{12}\\right)dt.\\]</p></li><li><p>Konstantdelen ger 20.</p></li><li><p>Vidare</p></li><li><p>\\[\\int_0^{12}\\sin(\\pi t/12)dt=\\frac{24}{\\pi}.\\]</p></li><li><p>Alltså</p></li><li><p>\\[\\bar T=20+\\frac1{12}\\cdot4\\cdot\\frac{24}{\\pi}=\\boxed{20+\\frac8\\pi\\approx22{,}55^\\circ C}.\\]</p></li></ol></div><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll och insikt:</strong> Kontrollera att sannolikheter ligger mellan 0 och 1 och att spridningsmått inte kan vara negativa.</p></li></ol></div>",
     "familj": "Tillämpa integraler i modeller",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "text",
     "rättSvar": null,
@@ -59514,7 +59396,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Förflyttning är den tecknade integralen av hastigheten.</p></li><li><p>Negativa hastigheter ska därför inte göras positiva här.</p></li><li><p>\\[\\Delta s=\\int_0^4(t^2-4t+3)dt=\\left[\\frac{t^3}{3}-2t^2+3t\\right]_0^4=\\frac43.\\]</p></li><li><p><strong>Tolkning:</strong> Partikeln kan ha vänt under intervallet, men nettoläget har ändå förändrats \\(4/3\\) m i positiv riktning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{4/3\\text{ m}}\\).</p></div>",
     "familj": "Sträcka som integral av hastighet",
     "formaga": [
-      "modellering",
       "procedur",
       "begrepp"
     ],
@@ -59546,8 +59427,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Översätt först situationen till en integral.</p></li><li><p>Kontrollera sedan vad integralens tecken och enhet betyder i sammanhanget.</p></li><li><p>Energin i Wh är</p></li><li><p>\\[E=\\int_0^6 1200\\sin(\\pi t/6)dt=\\frac{14400}{\\pi}\\text{ Wh}.\\]</p></li><li><p>Detta är \\(14{,}4/\\pi\\approx4{,}58\\) kWh.</p></li></ol><p class=\"facit-svar\"><strong>Cirka 4,58 kWh.</strong></p></div>",
     "familj": "Energi som integral av effekt",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 4.583662361046586,
@@ -59580,9 +59460,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E=\\int_0^{10}P(t)dt=2500+30\\left[-\\frac{10}{\\pi}\\cos(\\pi t/10)\\right]_0^{10}=2500+\\frac{600}{\\pi}.\\]</p></li><li><p>Det är cirka \\(2691\\) J.</p></li><li><div class=\"facit-berakning\"><p><strong>Varför integrerar vi effekten?</strong> Effekt är energi per tid, alltså</p><div class=\"facit-matte\">\\[P=dE/dt\\].</div></div></li><li><div class=\"facit-berakning\"><p>Därför återfås energin genom</p><div class=\"facit-matte\">\\[E=\\int P(t)dt\\].</div></div></li><li><p>Enhetskontrollen ger W·s = J, vilket stämmer med det sökta arbetet.</p></li></ol></div>",
     "familj": "Energi som integral av effekt",
     "formaga": [
-      "modellering",
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 2691,
@@ -59766,7 +59644,6 @@ window.BANKMATO2 = [
     "familj": "Tillämpa integraler i modeller",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "flera_delar",
@@ -59835,9 +59712,9 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Marginalkostnaden beskriver hur totalkostnaden förändras.</p></li><li><p>Därför</p></li><li><p>\\[K(1000)=K(0)+\\int_0^{1000}(40+0,02x)dx.\\]</p></li><li><p>Integralen är \\(40\\,000+10\\,000=50\\,000\\) kr.</p></li><li><p>Med den fasta kostnaden blir totalen \\(62\\,000\\) kr.</p></li></ol></div></div>",
     "familj": "Tillämpa integraler i modeller",
     "formaga": [
-      "modellering",
       "problemlösning",
-      "resonemang"
+      "resonemang",
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 62000,
@@ -59951,8 +59828,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sträckan fås genom att integrera hastigheten:</p></li><li><p>\\[s=\\int_0^6(3t+2)dt=[1,5t^2+2t]_0^6=54+12=\\boxed{66\\text{ m}}.\\]</p></li></ol></div>",
     "familj": "Sträcka som integral av hastighet",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 66,
@@ -59982,8 +59858,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Inflödet under 10 min är</p></li><li><p>\\[\\int_0^{10}(5+0,4t)dt=[5t+0,2t^2]_0^{10}=50+20=70.\\]</p></li><li><p>Med 80 liter från början finns \\(\\boxed{150\\text{ liter}}\\).</p></li></ol></div>",
     "familj": "Volym som integral av flöde",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 150,
@@ -60043,7 +59918,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Volymen är \\(\\int_0^{10}12e^{-0,2t}dt=[-60e^{-0,2t}]_0^{10}=60(1-e^{-2})\\approx51,9\\) liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{51{,}9\\text{ liter}}\\).</p></div>",
     "familj": "Volym som integral av flöde",
     "formaga": [
-      "modellering",
       "procedur",
       "begrepp"
     ],
@@ -60076,7 +59950,6 @@ window.BANKMATO2 = [
     "familj": "Volym som integral av flöde",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "numeriskt",
@@ -60198,7 +60071,6 @@ window.BANKMATO2 = [
     "familj": "Tillämpa integraler i modeller",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "text",
@@ -60229,9 +60101,8 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En liten bit med längd dx har massan ungefär \\(\\rho(x)dx\\).</p></li><li><p>Summering längs hela stången ger</p></li><li><p>\\[m=\\int_0^3(2+0,4x)dx=[2x+0,2x^2]_0^3=6+1,8=7,8\\text{ kg}.\\]</p></li><li><p><strong>Enhetskontroll:</strong> Densiteten har enheten kg/m och \\(dx\\) har enheten m.</p></li><li><p>Produkten \\(\\rho(x)dx\\) får därför enheten kg, och integralen summerar massan av alla små delar längs stången.</p></li></ol></div>",
     "familj": "Tillämpa integraler i modeller",
     "formaga": [
-      "modellering",
-      "problemlösning",
-      "begrepp"
+      "begrepp",
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 7.8,
@@ -60263,7 +60134,6 @@ window.BANKMATO2 = [
     "familj": "Volym som integral av flöde",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "numeriskt",
@@ -60294,8 +60164,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Volymökningen fås genom att integrera inflödet under de första 10 minuterna: \\[\\Delta V=\\int_0^{10}q(t)\\,dt.\\]</p></li><li><p>En primitiv funktion är \\(18t-60\\cos(\\pi t/10)/\\pi\\). Insättning av gränserna ger \\(\\Delta V=180+120/\\pi\\).</p></li><li><p>Tanken innehåller redan 120 liter. <strong>Svar:</strong> Volymen blir \\(300+120/\\pi\\approx338{,}2\\) liter.</p></li></ol></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>På 20 minuter genomgår sinusdelen en hel period. Dess positiva och negativa bidrag till integralen tar ut varandra.</p></li><li><p>Totalt strömmar därför \\(18\\cdot20=360\\) liter in. Medelflödet är \\(360/20=18\\) liter per minut.</p></li><li><p><strong>Svar:</strong> Det genomsnittliga inflödet är \\(18\\) L/min.</p></li></ol></div></div></div></div>",
     "familj": "Volym som integral av flöde",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -60366,8 +60235,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2\"><p>Integralen av effekten ger energin. Eftersom effekten mäts i kW och tiden i timmar blir enheten kWh.</p>\\[E=\\int_0^8(0{,}8t-0{,}05t^2)\\,dt.\\]<p>En primitiv funktion är \\(0{,}4t^2-t^3/60\\), så</p>\\[E=0{,}4\\cdot8^2-\\frac{8^3}{60}\\]\\[=\\frac{256}{15}\\text{ kWh}\\approx17{,}0667\\text{ kWh}.\\]<p><strong>Svar:</strong> cirka 17,1 kWh.</p></div>",
     "familj": "Energi som integral av effekt",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 17.066666666666666,
@@ -60399,8 +60267,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sträckan fås genom att integrera hastigheten:</p></li><li><p>\\[s=\\int_0^{12}(4+0,5t)dt=\\left[4t+0,25t^2\\right]_0^{12}.\\]</p></li><li><p>\\[s=48+36=\\boxed{84\\text{ m}}.\\]</p></li></ol></div>",
     "familj": "Sträcka som integral av hastighet",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 84,
@@ -60430,7 +60297,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Hastigheten är noll vid t=0 och t=6 och blir negativ efter</p><div class=\"facit-matte\">\\[t=6\\]</div></div></li><li><p>Därför måste sträckan delas: \\(\\int_0^6v(t)dt-\\int_6^8v(t)dt\\).</p></li><li><p>Första delen är 36 m.</p></li><li><p>På intervallet 6–8 är integralen \\( -44/3\\) m, så den delen bidrar \\(44/3\\) m till sträckan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{152/3\\approx50{,}7\\text{ m}}\\).</p></div>",
     "familj": "Sträcka som integral av hastighet",
     "formaga": [
-      "modellering",
       "procedur",
       "begrepp"
     ],
@@ -60462,8 +60328,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Antalet detaljer fås genom att integrera produktionshastigheten:</p></li><li><p>\\[N=\\int_0^{10}(120+15t-0,5t^2)dt.\\]</p></li><li><p>\\[N=\\left[120t+7,5t^2-\\frac{t^3}{6}\\right]_0^{10}=1200+750-\\frac{1000}{6}.\\]</p></li><li><p>\\[N=\\boxed{\\frac{5350}{3}\\approx1783\\text{ detaljer}}.\\]</p></li></ol></div></div>",
     "familj": "Sträcka som integral av hastighet",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 1783,
@@ -60495,7 +60360,6 @@ window.BANKMATO2 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "resonemang",
       "problemlösning"
     ],
@@ -60558,7 +60422,6 @@ window.BANKMATO2 = [
     "familj": "Volym som integral av flöde",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "flera_delar",
@@ -60721,7 +60584,6 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom effekt mäts i joule per sekund är energin arean under effektkurvan:</p></li><li><p>\\[E=\\int_0^4 1000e^{-0{,}5t}\\,dt.\\]</p></li><li><p>En primitiv funktion är \\(-2000e^{-0{,}5t}\\), eftersom derivatan då ger tillbaka faktorn 1000:</p></li><li><p>\\[E=\\left[-2000e^{-0,5t}\\right]_0^4=2000(1-e^{-2})\\approx1729\\text{ J}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(1729\\) J.</p></div>",
     "familj": "Energi som integral av effekt",
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarstyp": "numeriskt",
@@ -60757,7 +60619,6 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarFormat": "numeriskt",
@@ -60790,7 +60651,6 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarFormat": "numeriskt",
@@ -60823,7 +60683,6 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarFormat": "numeriskt",
@@ -60856,7 +60715,6 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarFormat": "numeriskt",
@@ -60889,7 +60747,6 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarFormat": "numeriskt",
@@ -60922,7 +60779,6 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarFormat": "numeriskt",
@@ -60955,7 +60811,6 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarFormat": "numeriskt",
@@ -60987,7 +60842,6 @@ window.BANKMATO2 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarFormat": "numeriskt",
@@ -62945,8 +62799,7 @@ window.BANKMATO2 = [
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -63129,8 +62982,7 @@ window.BANKMATO2 = [
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [0.7134952031398099, 0.22313016014842982],
@@ -63441,8 +63293,7 @@ window.BANKMATO2 = [
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 68.2,
@@ -63573,8 +63424,7 @@ window.BANKMATO2 = [
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 982,
@@ -63605,9 +63455,7 @@ window.BANKMATO2 = [
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
       "begrepp",
-      "modellering",
-      "resonemang",
-      "problemlösning"
+      "resonemang"
     ],
     "svarstyp": "resonemang",
     "rättSvar": null,
@@ -63670,8 +63518,7 @@ window.BANKMATO2 = [
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "text",
     "rättSvar": null,
@@ -63795,8 +63642,7 @@ window.BANKMATO2 = [
     "familj": "Sannolikhet och kvantiler från täthetsfunktion",
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 95.4,
@@ -64610,8 +64456,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -64682,8 +64527,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -64766,8 +64610,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -64850,8 +64693,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -65223,8 +65065,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -65466,7 +65307,6 @@ window.BANKMATO2 = [
     "familj": "Rotationsvolymer",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "text",
@@ -65589,7 +65429,6 @@ window.BANKMATO2 = [
     "familj": "Rotationsvolymer",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "uttryck",
@@ -65714,7 +65553,6 @@ window.BANKMATO2 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "text",
@@ -66169,7 +66007,6 @@ window.BANKMATO2 = [
     "familj": "Rotationsvolymer",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "uttryck",
@@ -66201,7 +66038,6 @@ window.BANKMATO2 = [
     "familj": "Rotationsvolymer",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "uttryck",
@@ -66492,7 +66328,6 @@ window.BANKMATO2 = [
     "familj": "Rotationsvolymer",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "uttryck",
@@ -66524,7 +66359,6 @@ window.BANKMATO2 = [
     "familj": "Rotationsvolymer",
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarstyp": "uttryck",
@@ -94724,7 +94558,7 @@ window.BANKMATO2 = [
     "familj": "Tolka och bestämma trigonometriska modeller",
     "formaga": [
       "begrepp",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 5.5,
@@ -95060,7 +94894,7 @@ window.BANKMATO2 = [
     "familj": "Derivering av trigonometriska funktioner",
     "formaga": [
       "procedur",
-      "modellering"
+      "begrepp"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -96097,8 +95931,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Volymens ändringshastighet är derivatan:</p><div class=\"facit-matte\">\\[V'(t)=6t+2\\].</div></div></li><li><p>\\[V'(2)=6\\cdot2+2=14\\]</p></li><li><p>Volymen ökar med \\(14\\) liter per minut vid den tidpunkten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14\\) liter per minut</p></div>",
     "familj": "Samband mellan förändringshastigheter",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 14,
@@ -96172,8 +96005,7 @@ window.BANKMATO2 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -96219,8 +96051,8 @@ window.BANKMATO2 = [
     "tolerans": 0.06,
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "problemlösning"
+      "problemlösning",
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Uttryck höjden med \\(\\tan\\theta\\). Glöm inte att räkna om vinkelhastigheten till radianer.</p>",
@@ -96250,8 +96082,8 @@ window.BANKMATO2 = [
     "tolerans": 0.06,
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "problemlösning"
+      "problemlösning",
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Uttryck \\(x\\) med \\(\\tan\\theta\\) och använd att \\(\\dfrac{1}{\\cos^2\\theta}=1+\\tan^2\\theta\\).</p>",
@@ -96281,8 +96113,7 @@ window.BANKMATO2 = [
     "tolerans": 6e-13,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Derivera \\(F\\) med avseende på \\(r\\) och använd kedjeregeln.</p>",
@@ -96313,7 +96144,7 @@ window.BANKMATO2 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm först temperaturen. Derivera sedan sambandet med avseende på tiden.</p>",
@@ -96419,8 +96250,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden: \\(R=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{8^2+15^2}=\\sqrt{289}=17\\]</div></li><li><p class=\"facit-rubrik\">Sinusdelen varierar mellan \\(-17\\) och \\(17\\)</p><div class=\"facit-matte\">\\[8\\sin x+15\\cos x=17\\sin(x+v)\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 4 från båda gränserna</p><div class=\"facit-matte\">\\[h_{\\max}=17-4=13,\\qquad h_{\\min}=-17-4=-21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Högst \\(13\\) cm över märket och lägst \\(-21\\) cm, alltså 21 cm under märket</p></div>",
     "familj": "Skriva om kombinationer av sinus och cosinus",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -96594,8 +96424,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden: \\(R=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{20^2+21^2}=\\sqrt{841}=29\\]</div></li><li><p class=\"facit-rubrik\">Fasvinkeln: \\(\\tan v=\\tfrac{21}{20}\\), första kvadranten</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{21}{20}\\approx46{,}40^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Största utslag när \\(x+v=90^\\circ\\)</p><div class=\"facit-matte\">\\[x\\approx90^\\circ-46{,}40^\\circ\\approx43{,}6^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Största utslaget är \\(29\\) mm, vid \\(x\\approx43{,}6^\\circ\\)</p></div>",
     "familj": "Skriva om kombinationer av sinus och cosinus",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -97278,7 +97107,6 @@ window.BANKMATO2 = [
   "s": "<div class=\"facit-v2\"><p>\\(5\\tan v=10\\) ger \\(\\tan v=2\\), så \\(v=\\tan^{-1}2\\approx63{,}4^\\circ\\).</p><p>När \\(v\\) närmar sig 90° blir \\(\\tan v\\), och därmed höjden, hur stor som helst. Strålen blir då nästan parallell med väggen.</p></div>",
   "familj": "Tolka och använda tangenskurvan",
   "formaga": [
-    "modellering",
     "procedur"
   ],
   "miniräknare": true,
@@ -97595,7 +97423,6 @@ window.BANKMATO2 = [
   "s": "<div class=\"facit-v2\"><p>Sinus har maximum när argumentet är \\(90^\\circ\\): \\(30^\\circ(t-4)=90^\\circ\\) ger \\(t-4=3\\), alltså \\(t=7\\). Den högsta temperaturen är då \\(10+12=22\\) °C.</p></div>",
   "familj": "Tolka förskjutna kurvor i grafer",
   "formaga": [
-    "modellering",
     "procedur"
   ],
   "miniräknare": false,
@@ -98015,7 +97842,7 @@ window.BANKMATO2 = [
   "familj": "Tillämpningar med trigonometriska formler",
   "formaga": [
     "begrepp",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": false,
   "geogebra": false,
@@ -98044,8 +97871,7 @@ window.BANKMATO2 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in värdena i formeln</p><div class=\"facit-matte\">\\[R=\\frac{20^2\\cdot\\sin(2\\cdot30^\\circ)}{9{,}82}=\\frac{400\\sin60^\\circ}{9{,}82}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna</p><div class=\"facit-matte\">\\[R\\approx\\frac{346{,}4}{9{,}82}\\approx35{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35,3 m</p></div>",
   "familj": "Tillämpningar med trigonometriska formler",
   "formaga": [
-    "procedur",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -98235,7 +98061,7 @@ window.BANKMATO2 = [
   "familj": "Tillämpningar med trigonometriska formler",
   "formaga": [
     "problemlösning",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -98525,8 +98351,7 @@ window.BANKMATO2 = [
   "s": "<div class=\"facit-v2\"><p>\\(G(x)=\\dfrac{0{,}05x^2+20x+2000}{x}=0{,}05x+20+\\dfrac{2000}{x}\\).</p><p>När \\(x\\) blir stort går \\(\\dfrac{2000}{x}\\) mot 0, så asymptoten är \\(y=0{,}05x+20\\): \\(k=0{,}05\\) och \\(m=20\\). Den fasta kostnaden 2000 kr fördelas på allt fler enheter och betyder till slut nästan ingenting.</p></div>",
   "familj": "Tolka sneda asymptoter i grafer och tillämpningar",
   "formaga": [
-    "procedur",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -99258,8 +99083,7 @@ window.BANKMATO2 = [
   "s": "<div class=\"facit-v2\"><p>Den totala förflyttningen är \\(z+w=-2+6i\\).</p><p>Avståndet är \\(|-2+6i|=\\sqrt{4+36}=\\sqrt{40}\\approx6{,}32\\) km.</p></div>",
   "familj": "Räkna med komplexa tal som vektorer",
   "formaga": [
-    "procedur",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -99726,8 +99550,7 @@ window.BANKMATO2 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan har formen \\(a\\sin x+b\\cos x\\) med \\(a=b=2\\)</p><div class=\"facit-matte\">\\[y=2\\sin x+2\\cos x\\]</div></li><li><p class=\"facit-rubrik\">Amplituden: \\(R=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{2^2+2^2}=\\sqrt8=2\\sqrt2\\approx2{,}83\\]</div></li><li><p class=\"facit-rubrik\">Rimlighet</p><p>Vågorna är förskjutna en kvarts period, så amplituden blir större än 2 men mindre än 2 + 2 = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\sqrt2\\approx2{,}83\\)</p></div>",
   "familj": "Summor av svängningar i grafer",
   "formaga": [
-    "procedur",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -100139,8 +99962,8 @@ window.BANKMATO2 = [
   "s": "<div class=\"facit-v2\"><p>Sträckan är arean under grafen. Triangeln från 0 till 4 s: \\(\\tfrac12\\cdot4\\cdot10=20\\) m. Rektangeln från 4 till 8 s: \\(4\\cdot10=40\\) m.</p><p>Totalt 60 m, vilket är \\(\\displaystyle\\int_0^8v(t)\\,dt\\).</p></div>",
   "familj": "Areor och integraler ur grafer",
   "formaga": [
-    "modellering",
-    "procedur"
+    "procedur",
+    "begrepp"
   ],
   "miniräknare": false,
   "geogebra": false,
@@ -102266,7 +102089,7 @@ window.BANKMATO2 = [
     "poang": "0/1/0",
     "familj": "Rotationsvolymer",
     "formaga": [
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 3,
     "arbetsinsats": 3,
@@ -104480,8 +104303,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut tangens</p><div class=\"facit-matte\">\\[\\tan8^\\circ\\approx0{,}1405\\]</div></li><li><p class=\"facit-rubrik\">Skriv som procent</p><div class=\"facit-matte\">\\[0{,}1405=14{,}05\\ \\%\\approx14{,}1\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14,1 %</p></div>",
     "familj": "Tolka och använda tangenskurvan",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -104510,8 +104332,7 @@ window.BANKMATO2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationen</p><div class=\"facit-matte\">\\[20\\tan v=20\\ \\Rightarrow\\ \\tan v=1\\]</div></li><li><p class=\"facit-rubrik\">Lös</p><div class=\"facit-matte\">\\[v=45^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera i grafen</p><p>Kurvan når \\(h=20\\) vid \\(v=45^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45^\\circ\\)</p></div>",
     "familj": "Tolka och använda tangenskurvan",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -105901,8 +105722,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Använd produktregeln och faktorisera ut exponentialfaktorn, som alltid är positiv.</p>",
     "traningsniva": 4,
@@ -105938,8 +105758,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Derivera med produktregeln och faktorisera ut \\(e^{-0{,}018v}\\).</p>",
     "traningsniva": 4,
@@ -105975,8 +105794,7 @@ window.BANKMATO2 = [
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Derivera med produktregeln och faktorisera. Exponentialfaktorn är alltid positiv.</p>",
     "traningsniva": 4,
@@ -106013,7 +105831,6 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "modellering",
       "resonemang",
       "procedur"
     ],
@@ -106392,8 +106209,7 @@ window.BANKMATO2 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Eftersom hastigheten inte blir negativ behöver du inte dela upp intervallet. Integrera \\(v(t)\\) från 0 till 4.</p>",
     "traningsniva": 2,
@@ -106430,8 +106246,7 @@ window.BANKMATO2 = [
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera förändringshastigheten från 0 till 12. Sinusdelen bidrar totalt med 0 över två hela perioder.</p>",
@@ -106468,8 +106283,7 @@ window.BANKMATO2 = [
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Energi är integral av effekt över tid. Intervallet 0 till 6 motsvarar en hel period för sinustermen.</p>",
@@ -106506,8 +106320,9 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "modellering",
-      "resonemang"
+      "resonemang",
+      "procedur",
+      "problemlösning"
     ],
     "ledtrad": "<p>Vattenmängdens derivata är nettoflödet. Leta efter en tidpunkt där nettoflödet går från positivt till negativt och jämför även med ändpunkterna.</p>",
     "traningsniva": 5,

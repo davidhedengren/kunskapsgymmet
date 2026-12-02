@@ -114,8 +114,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Det rationella uttrycket</p><p>\\[R(x)=\\frac{x+3}{x^2-9}\\]</p><p>är inte definierat för alla reella \\(x\\).</p><p>a) Bestäm de värden på \\(x\\) som inte tillhör definitionsmängden.<br>b) Förklara varför dessa värden måste uteslutas även om uttrycket senare kan förkortas.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttrycket är odefinierat där nämnaren är noll</p><div class=\"facit-matte\">\\[x^2-9=0\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a-b)(a+b)\\)</p><div class=\"facit-matte\">\\[x^2-9=(x-3)(x+3)\\]</div><p>Produkten är noll när en faktor är noll: \\(x=3\\) eller \\(x=-3\\).</p></li><li><p class=\"facit-rubrik\">b) Förkortningen ändrar inte det ursprungliga uttrycket</p><div class=\"facit-matte\">\\[\\frac{x+3}{(x-3)(x+3)}=\\frac{1}{x-3}\\quad\\text{bara när }x\\ne-3\\]</div><p>Sätter man in \\(x=-3\\) i originalet blir nämnaren 0, och man får inte dividera med 0. Därför är \\(x=-3\\) förbjudet, även om faktorn \\(x+3\\) senare kan strykas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(x=-3\\) och \\(x=3\\). b) Originalets nämnare blir 0 för båda värdena, och förkortningen ändrar inte vilket uttryck man började med.</p></div>",
+    "t": "<p>Det rationella uttrycket</p><p>\\[R(x)=\\frac{x+3}{x^2-9}\\]</p><p>är inte definierat för alla reella \\(x\\).</p><p>a) Ange för vilka \\(x\\) uttrycket inte är definierat.<br>b) Förklara varför uttrycket inte är definierat för dessa värden, även om det kan förkortas.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttrycket är odefinierat där nämnaren är noll</p><div class=\"facit-matte\">\\[x^2-9=0\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a-b)(a+b)\\)</p><div class=\"facit-matte\">\\[x^2-9=(x-3)(x+3)\\]</div><p>Produkten är noll när en faktor är noll: \\(x=3\\) eller \\(x=-3\\).</p></li><li><p class=\"facit-rubrik\">b) Förkortningen ändrar inte det ursprungliga uttrycket</p><div class=\"facit-matte\">\\[\\frac{x+3}{(x-3)(x+3)}=\\frac{1}{x-3}\\quad\\text{bara när }x\\ne-3\\]</div><p>Sätter man in \\(x=-3\\) i originalet blir nämnaren 0, och man får inte dividera med 0. Därför är uttrycket inte definierat för \\(x=-3\\), även om faktorn \\(x+3\\) senare kan strykas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(x=-3\\) och \\(x=3\\). b) Originalets nämnare blir 0 för båda värdena, och förkortningen ändrar inte vilket uttryck man började med.</p></div>",
     "familj": "Förenkla och ange definitionsvillkor",
     "geogebra": false,
     "miniräknare": true,
@@ -314,8 +314,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förkorta så långt som möjligt och ange samtidigt vilka värden på \\(x\\) som inte är tillåtna i det ursprungliga uttrycket:</p><p>\\[\\frac{x^2-9}{x^2+5x+6}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln i täljaren</p><div class=\"facit-matte\">\\[x^2-9=(x-3)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren: två tal med summan 5 och produkten 6</p><p>Talen är 2 och 3.</p><div class=\"facit-matte\">\\[x^2+5x+6=(x+2)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Förbjudna värden: där originalets nämnare är noll</p><div class=\"facit-matte\">\\[(x+2)(x+3)=0\\quad\\Leftrightarrow\\quad x=-2\\ \\text{eller}\\ x=-3\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x+3)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-3)(x+3)}{(x+2)(x+3)}=\\frac{x-3}{x+2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x-3}{x+2}\\), där \\(x\\ne-3\\) och \\(x\\ne-2\\).</p></div>",
+    "t": "<p>Förkorta uttrycket så långt som möjligt:</p><p>\\[\\frac{x^2-9}{x^2+5x+6}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln i täljaren</p><div class=\"facit-matte\">\\[x^2-9=(x-3)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren: två tal med summan 5 och produkten 6</p><p>Talen är 2 och 3.</p><div class=\"facit-matte\">\\[x^2+5x+6=(x+2)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat där originalets nämnare är noll</p><div class=\"facit-matte\">\\[(x+2)(x+3)=0\\quad\\Leftrightarrow\\quad x=-2\\ \\text{eller}\\ x=-3\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x+3)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-3)(x+3)}{(x+2)(x+3)}=\\frac{x-3}{x+2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x-3}{x+2}\\), där \\(x\\ne-3\\) och \\(x\\ne-2\\).</p></div>",
     "familj": "Förkorta rationella uttryck",
     "geogebra": false,
     "miniräknare": true,
@@ -342,7 +342,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "ledtrad": "<p>Faktorisera täljaren med konjugatregeln och nämnaren som \\((x+a)(x+b)\\). De förbjudna värdena läser du av i originalets nämnare.</p>",
     "traningsniva": 2,
@@ -860,8 +860,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>Förenkla uttrycket så långt som möjligt och ange alla värden på \\(x\\) som måste uteslutas:</p><p>\\[\\frac{x^2-4}{x^2-x-2}\\div\\frac{x+2}{x-1}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljare och nämnare i första bråket</p><div class=\"facit-matte\">\\[x^2-4=(x-2)(x+2)\\]</div><div class=\"facit-matte\">\\[x^2-x-2=(x-2)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Division med ett bråk = multiplikation med det omvända bråket</p><div class=\"facit-matte\">\\[\\frac{(x-2)(x+2)}{(x-2)(x+1)}\\cdot\\frac{x-1}{x+2}\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x-2)\\) och \\((x+2)\\)</p><div class=\"facit-matte\">\\[\\frac{x-1}{x+1}\\]</div></li><li><p class=\"facit-rubrik\">Förbjudna värden: alla nämnare i originalet</p><div class=\"facit-matte\">\\[(x-2)(x+1)\\ne0\\ \\Rightarrow\\ x\\ne2,\\ x\\ne-1\\]</div><div class=\"facit-matte\">\\[x-1\\ne0\\ \\Rightarrow\\ x\\ne1\\]</div></li><li><p class=\"facit-rubrik\">Man får inte dela med noll: \\(\\tfrac{x+2}{x-1}\\ne0\\)</p><div class=\"facit-matte\">\\[x+2\\ne0\\quad\\Rightarrow\\quad x\\ne-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x-1}{x+1}\\), där \\(x\\ne-2,\\ -1,\\ 1,\\ 2\\)</p></div>",
+    "t": "<p>Förenkla uttrycket så långt som möjligt:</p><p>\\[\\frac{x^2-4}{x^2-x-2}\\div\\frac{x+2}{x-1}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljare och nämnare i första bråket</p><div class=\"facit-matte\">\\[x^2-4=(x-2)(x+2)\\]</div><div class=\"facit-matte\">\\[x^2-x-2=(x-2)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Division med ett bråk = multiplikation med det omvända bråket</p><div class=\"facit-matte\">\\[\\frac{(x-2)(x+2)}{(x-2)(x+1)}\\cdot\\frac{x-1}{x+2}\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x-2)\\) och \\((x+2)\\)</p><div class=\"facit-matte\">\\[\\frac{x-1}{x+1}\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat där någon nämnare i originalet är noll</p><div class=\"facit-matte\">\\[(x-2)(x+1)\\ne0\\ \\Rightarrow\\ x\\ne2,\\ x\\ne-1\\]</div><div class=\"facit-matte\">\\[x-1\\ne0\\ \\Rightarrow\\ x\\ne1\\]</div></li><li><p class=\"facit-rubrik\">Man får inte dela med noll: \\(\\tfrac{x+2}{x-1}\\ne0\\)</p><div class=\"facit-matte\">\\[x+2\\ne0\\quad\\Rightarrow\\quad x\\ne-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x-1}{x+1}\\), där \\(x\\ne-2,\\ -1,\\ 1,\\ 2\\)</p></div>",
     "familj": "Räkna med rationella uttryck",
     "geogebra": false,
     "miniräknare": true,
@@ -893,7 +893,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "ledtrad": "<p>Faktorisera först. Vid division med ett rationellt uttryck måste man dessutom komma ihåg att det uttryck man dividerar med inte får vara noll.</p>",
     "traningsniva": 3,
@@ -1138,8 +1138,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla uttrycket så långt som möjligt och ange vilka x-värden som måste uteslutas:</p><p>\\[\\frac{x^{2} - 9}{x - 3}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-9=(x-3)(x+3)\\)</p><div class=\"facit-matte\">\\[\\frac{x^2-9}{x-3}=\\frac{(x-3)(x+3)}{x-3}\\]</div></li><li><p class=\"facit-rubrik\">Stryk faktorn \\((x-3)\\) som finns både uppe och nere</p><div class=\"facit-matte\">\\[\\frac{(x-3)(x+3)}{x-3}=x+3\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren \\(x-3\\) får inte vara noll</p><p>\\(x=3\\) gör originalets nämnare noll och måste uteslutas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+3\\), där \\(x\\ne3\\).</p></div>",
+    "t": "<p>Förenkla uttrycket så långt som möjligt:</p><p>\\[\\frac{x^{2} - 9}{x - 3}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-9=(x-3)(x+3)\\)</p><div class=\"facit-matte\">\\[\\frac{x^2-9}{x-3}=\\frac{(x-3)(x+3)}{x-3}\\]</div></li><li><p class=\"facit-rubrik\">Stryk faktorn \\((x-3)\\) som finns både uppe och nere</p><div class=\"facit-matte\">\\[\\frac{(x-3)(x+3)}{x-3}=x+3\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren \\(x-3\\) får inte vara noll</p><p>\\(x=3\\) gör originalets nämnare noll, så uttrycket är inte definierat där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+3\\), där \\(x\\ne3\\).</p></div>",
     "familj": "Förenkla och ange definitionsvillkor",
     "geogebra": false,
     "miniräknare": true,
@@ -1165,7 +1165,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "ledtrad": "<p>Faktorisera täljare och nämnare innan du förkortar. Definitionsmängden beskriver tillåtna x-värden, värdemängden möjliga y-värden.</p>",
     "traningsniva": 2,
@@ -1377,8 +1377,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla uttrycket så långt som möjligt och ange vilka x-värden som måste uteslutas:</p><p>\\[\\frac{x^{2} - 4 x}{x}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut x ur täljaren</p><div class=\"facit-matte\">\\[x^2-4x=x(x-4)\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn x</p><div class=\"facit-matte\">\\[\\frac{x(x-4)}{x}=x-4\\]</div></li><li><p class=\"facit-rubrik\">Originalets nämnare är x</p><p>Man får inte dela med 0, så \\(x=0\\) måste uteslutas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x-4\\), där \\(x\\ne0\\).</p></div>",
+    "t": "<p>Förenkla uttrycket så långt som möjligt:</p><p>\\[\\frac{x^{2} - 4 x}{x}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut x ur täljaren</p><div class=\"facit-matte\">\\[x^2-4x=x(x-4)\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn x</p><div class=\"facit-matte\">\\[\\frac{x(x-4)}{x}=x-4\\]</div></li><li><p class=\"facit-rubrik\">Originalets nämnare är x</p><p>Man får inte dela med 0, så uttrycket är inte definierat för \\(x=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x-4\\), där \\(x\\ne0\\).</p></div>",
     "familj": "Förenkla och ange definitionsvillkor",
     "geogebra": false,
     "miniräknare": true,
@@ -1404,7 +1404,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "ledtrad": "<p>Faktorisera täljare och nämnare innan du förkortar. Definitionsmängden beskriver tillåtna x-värden, värdemängden möjliga y-värden.</p>",
     "traningsniva": 2,
@@ -1613,8 +1613,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla uttrycket så långt som möjligt och ange vilka x-värden som måste uteslutas:</p><p>\\[\\frac{x^{2} - 5 x + 6}{x - 2}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren: summa \\(-5\\), produkt 6</p><p>Talen \\(-2\\) och \\(-3\\) har summan \\(-5\\) och produkten 6.</p><div class=\"facit-matte\">\\[x^2-5x+6=(x-2)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x-2)\\) uppe och nere</p><div class=\"facit-matte\">\\[\\frac{(x-2)(x-3)}{x-2}=x-3\\]</div></li><li><p class=\"facit-rubrik\">Uteslut nollstället till originalets nämnare</p><div class=\"facit-matte\">\\[x-2=0\\quad\\Leftrightarrow\\quad x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x-3\\), där \\(x\\ne2\\).</p></div>",
+    "t": "<p>Förenkla uttrycket så långt som möjligt:</p><p>\\[\\frac{x^{2} - 5 x + 6}{x - 2}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren: summa \\(-5\\), produkt 6</p><p>Talen \\(-2\\) och \\(-3\\) har summan \\(-5\\) och produkten 6.</p><div class=\"facit-matte\">\\[x^2-5x+6=(x-2)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x-2)\\) uppe och nere</p><div class=\"facit-matte\">\\[\\frac{(x-2)(x-3)}{x-2}=x-3\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat där originalets nämnare är noll</p><div class=\"facit-matte\">\\[x-2=0\\quad\\Leftrightarrow\\quad x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x-3\\), där \\(x\\ne2\\).</p></div>",
     "familj": "Förenkla och ange definitionsvillkor",
     "geogebra": false,
     "miniräknare": true,
@@ -1640,7 +1640,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "ledtrad": "<p>Faktorisera täljare och nämnare innan du förkortar. Definitionsmängden beskriver tillåtna x-värden, värdemängden möjliga y-värden.</p>",
     "traningsniva": 2,
@@ -1837,7 +1837,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla uttrycket så långt som möjligt och ange vilka x-värden som måste uteslutas:</p><p>\\[\\frac{x^{2} - 1}{x + 1}.\\]</p>",
+    "t": "<p>Förenkla uttrycket så långt som möjligt:</p><p>\\[\\frac{x^{2} - 1}{x + 1}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-1=(x-1)(x+1)\\)</p><div class=\"facit-matte\">\\[\\frac{x^2-1}{x+1}=\\frac{(x-1)(x+1)}{x+1}\\]</div></li><li><p class=\"facit-rubrik\">Faktorn \\((x+1)\\) tar ut sig själv</p><div class=\"facit-matte\">\\[\\frac{(x-1)(x+1)}{x+1}=x-1\\]</div></li><li><p class=\"facit-rubrik\">\\(x=-1\\) gör originalets nämnare noll</p><div class=\"facit-matte\">\\[x+1=0\\quad\\Leftrightarrow\\quad x=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x-1\\), där \\(x\\ne-1\\).</p></div>",
     "familj": "Förenkla och ange definitionsvillkor",
     "geogebra": false,
@@ -1864,7 +1864,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "ledtrad": "<p>Faktorisera täljare och nämnare innan du förkortar. Definitionsmängden beskriver tillåtna x-värden, värdemängden möjliga y-värden.</p>",
     "traningsniva": 2,
@@ -2061,8 +2061,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla</p><p>\\[\\frac{x + 2}{x - 1} \\cdot \\frac{x - 1}{x + 4}.\\]</p><p>Ange också vilka värden som inte är tillåtna i det ursprungliga uttrycket.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\frac{(x+2)(x-1)}{(x-1)(x+4)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x-1)\\)</p><div class=\"facit-matte\">\\[\\frac{x+2}{x+4}\\]</div></li><li><p class=\"facit-rubrik\">Förbjudna värden från originalets nämnare</p><div class=\"facit-matte\">\\[x-1\\ne0\\Rightarrow x\\ne1,\\qquad x+4\\ne0\\Rightarrow x\\ne-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+2}{x+4}\\), där \\(x\\ne1\\) och \\(x\\ne-4\\)</p></div>",
+    "t": "<p>Förenkla</p><p>\\[\\frac{x + 2}{x - 1} \\cdot \\frac{x - 1}{x + 4}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\frac{(x+2)(x-1)}{(x-1)(x+4)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x-1)\\)</p><div class=\"facit-matte\">\\[\\frac{x+2}{x+4}\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat där originalets nämnare är noll</p><div class=\"facit-matte\">\\[x-1\\ne0\\Rightarrow x\\ne1,\\qquad x+4\\ne0\\Rightarrow x\\ne-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+2}{x+4}\\), där \\(x\\ne1\\) och \\(x\\ne-4\\)</p></div>",
     "familj": "Räkna med rationella uttryck",
     "geogebra": false,
     "miniräknare": true,
@@ -2099,7 +2099,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "Förenklat uttryck",
-      "Förbjudna x-värden"
+      "Uttrycket är inte definierat för x ="
     ]
   },
   {
@@ -2286,8 +2286,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla</p><p>\\[\\frac{x^{2} - 4}{x + 1} \\div \\frac{x - 2}{x + 1}.\\]</p><p>Ange också vilka värden som inte är tillåtna i det ursprungliga uttrycket.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk = multiplikation med det omvända bråket</p><div class=\"facit-matte\">\\[\\frac{x^2-4}{x+1}\\cdot\\frac{x+1}{x-2}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln i täljaren och förkortning</p><div class=\"facit-matte\">\\[\\frac{(x-2)(x+2)(x+1)}{(x+1)(x-2)}=x+2\\]</div></li><li><p class=\"facit-rubrik\">Förbjudna värden: nämnaren \\(x+1\\) och divisorn får inte vara noll</p><div class=\"facit-matte\">\\[x\\ne-1,\\qquad \\frac{x-2}{x+1}\\ne0\\Rightarrow x\\ne2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\), där \\(x\\ne-1\\) och \\(x\\ne2\\)</p></div>",
+    "t": "<p>Förenkla</p><p>\\[\\frac{x^{2} - 4}{x + 1} \\div \\frac{x - 2}{x + 1}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk = multiplikation med det omvända bråket</p><div class=\"facit-matte\">\\[\\frac{x^2-4}{x+1}\\cdot\\frac{x+1}{x-2}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln i täljaren och förkortning</p><div class=\"facit-matte\">\\[\\frac{(x-2)(x+2)(x+1)}{(x+1)(x-2)}=x+2\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren \\(x+1\\) och divisorn får inte vara noll</p><div class=\"facit-matte\">\\[x\\ne-1,\\qquad \\frac{x-2}{x+1}\\ne0\\Rightarrow x\\ne2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\), där \\(x\\ne-1\\) och \\(x\\ne2\\)</p></div>",
     "familj": "Räkna med rationella uttryck",
     "geogebra": false,
     "miniräknare": true,
@@ -2324,7 +2324,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "Förenklat uttryck",
-      "Förbjudna x-värden"
+      "Uttrycket är inte definierat för x ="
     ]
   },
   {
@@ -2508,7 +2508,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla</p><p>\\[\\frac{2 x}{x - 3} \\cdot \\frac{x + 1}{4 x}.\\]</p><p>Ange också vilka värden som inte är tillåtna i det ursprungliga uttrycket.</p>",
+    "t": "<p>Förenkla</p><p>\\[\\frac{2 x}{x - 3} \\cdot \\frac{x + 1}{4 x}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop till ett bråk</p><div class=\"facit-matte\">\\[\\frac{2x(x+1)}{4x(x-3)}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(2x\\)</p><div class=\"facit-matte\">\\[\\frac{2x(x+1)}{2\\cdot2x(x-3)}=\\frac{x+1}{2(x-3)}=\\frac{x+1}{2x-6}\\]</div></li><li><p class=\"facit-rubrik\">Originalets nämnare \\(x-3\\) och \\(4x\\) får inte vara noll</p><div class=\"facit-matte\">\\[x\\ne3,\\qquad x\\ne0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+1}{2x-6}\\), där \\(x\\ne0\\) och \\(x\\ne3\\)</p></div>",
     "familj": "Räkna med rationella uttryck",
     "geogebra": false,
@@ -2546,7 +2546,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "Förenklat uttryck",
-      "Förbjudna x-värden"
+      "Uttrycket är inte definierat för x ="
     ]
   },
   {
@@ -3198,7 +3198,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En bil kör 240 km med konstant fart. Restiden T mäts i timmar och farten v i km/h. Modellen är \\(T(v)=\\frac{240}{v}\\).</p><div class=\"deluppgift\"><b>a)</b> <p>Förklara varför \\(v=0\\) inte är tillåtet i modellen.</p></div><div class=\"deluppgift\"><b>b)</b> <p>Bestäm \\(v\\) om tiden är 4 timmar.</p></div><div class=\"deluppgift\"><b>c)</b> <p>Vad händer med tiden \\(T(v)\\) i modellen när \\(v\\) blir mycket stor?</p></div>",
+    "t": "<p>En bil kör 240 km med konstant fart. Restiden T mäts i timmar och farten v i km/h. Modellen är \\(T(v)=\\frac{240}{v}\\).</p><div class=\"deluppgift\"><b>a)</b> <p>Förklara varför \\(T(v)\\) inte är definierat för \\(v=0\\).</p></div><div class=\"deluppgift\"><b>b)</b> <p>Bestäm \\(v\\) om tiden är 4 timmar.</p></div><div class=\"deluppgift\"><b>c)</b> <p>Vad händer med tiden \\(T(v)\\) i modellen när \\(v\\) blir mycket stor?</p></div>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid \\(v=0\\) blir nämnaren noll</p><div class=\"facit-matte\">\\[T(0)=\\frac{240}{0}\\]</div><p>Division med noll är inte definierad.</p></li><li><p class=\"facit-rubrik\">Tolkning i verkligheten</p><p>Står bilen still blir resan aldrig klar, så det finns ingen restid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=0\\) gör nämnaren noll, och då saknar \\(T\\) värde.</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt modellen lika med 4 timmar</p><div class=\"facit-matte\">\\[\\frac{240}{v}=4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med v och dela med 4</p><div class=\"facit-matte\">\\[240=4v\\quad\\Rightarrow\\quad v=\\frac{240}{4}=60\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 240 km i 60 km/h</p><div class=\"facit-matte\">\\[\\frac{240}{60}=4\\ \\text{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 km/h</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren är fast, nämnaren växer</p><div class=\"facit-matte\">\\[v=240:\\ T=1,\\qquad v=2400:\\ T=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Kvoten närmar sig 0</p><div class=\"facit-matte\">\\[\\frac{240}{v}\\to0\\quad\\text{när}\\quad v\\to\\infty\\]</div><p>Tiden blir allt kortare men aldrig exakt 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tiden närmar sig 0, men blir aldrig 0.</p></div></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
@@ -3250,7 +3250,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En bil kör 240 km med konstant fart. Restiden T mäts i timmar och farten v i km/h. Modellen är \\(T(v)=\\frac{240}{v}\\).</p><p>Förklara varför \\(v=0\\) inte är tillåtet i modellen.</p>",
+        "t": "<p>En bil kör 240 km med konstant fart. Restiden T mäts i timmar och farten v i km/h. Modellen är \\(T(v)=\\frac{240}{v}\\).</p><p>Förklara varför \\(T(v)\\) inte är definierat för \\(v=0\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid \\(v=0\\) blir nämnaren noll</p><div class=\"facit-matte\">\\[T(0)=\\frac{240}{0}\\]</div><p>Division med noll är inte definierad.</p></li><li><p class=\"facit-rubrik\">Tolkning i verkligheten</p><p>Står bilen still blir resan aldrig klar, så det finns ingen restid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=0\\) gör nämnaren noll, och då saknar \\(T\\) värde.</p></div>",
         "ledtrad": "<p>Vad händer med uttrycket \\(\\frac{240}{v}\\) om du sätter in \\(v=0\\)? Vad skulle \\(v=0\\) betyda för bilresan?</p>",
         "niva": "C",
@@ -3430,7 +3430,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En fil på 600 MB överförs med konstant hastighet. Tiden T mäts i sekunder och överföringshastigheten v i MB/s. Modellen är \\(T(v)=\\frac{600}{v}\\).</p><div class=\"deluppgift\"><b>a)</b> <p>Förklara varför \\(v=0\\) inte är tillåtet i modellen.</p></div><div class=\"deluppgift\"><b>b)</b> <p>Bestäm \\(v\\) om tiden är 5 sekunder.</p></div><div class=\"deluppgift\"><b>c)</b> <p>Vad händer med tiden \\(T(v)\\) i modellen när \\(v\\) blir mycket stor?</p></div>",
+    "t": "<p>En fil på 600 MB överförs med konstant hastighet. Tiden T mäts i sekunder och överföringshastigheten v i MB/s. Modellen är \\(T(v)=\\frac{600}{v}\\).</p><div class=\"deluppgift\"><b>a)</b> <p>Förklara varför \\(T(v)\\) inte är definierat för \\(v=0\\).</p></div><div class=\"deluppgift\"><b>b)</b> <p>Bestäm \\(v\\) om tiden är 5 sekunder.</p></div><div class=\"deluppgift\"><b>c)</b> <p>Vad händer med tiden \\(T(v)\\) i modellen när \\(v\\) blir mycket stor?</p></div>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[T(0)=\\frac{600}{0}\\ \\text{är inte definierat}\\]</div></li><li><p class=\"facit-rubrik\">Vad det betyder för filen</p><p>Med hastigheten 0 MB/s överförs ingenting, så filen blir aldrig klar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=0\\) gör nämnaren noll, så \\(T\\) saknar värde.</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden ska vara 5 sekunder</p><div class=\"facit-matte\">\\[\\frac{600}{v}=5\\]</div></li><li><p class=\"facit-rubrik\">Lös ut v</p><div class=\"facit-matte\">\\[600=5v\\quad\\Rightarrow\\quad v=120\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 600 MB i 120 MB/s</p><div class=\"facit-matte\">\\[\\frac{600}{120}=5\\ \\text{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 MB/s</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela 600 med allt större tal</p><div class=\"facit-matte\">\\[\\frac{600}{600}=1,\\qquad \\frac{600}{6000}=0{,}1,\\qquad\\ldots\\]</div></li><li><p class=\"facit-rubrik\">Kvoten går mot 0</p><p>Tiden blir hur kort som helst, men aldrig noll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tiden närmar sig 0, men blir aldrig 0.</p></div></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
@@ -3482,7 +3482,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En fil på 600 MB överförs med konstant hastighet. Tiden T mäts i sekunder och överföringshastigheten v i MB/s. Modellen är \\(T(v)=\\frac{600}{v}\\).</p><p>Förklara varför \\(v=0\\) inte är tillåtet i modellen.</p>",
+        "t": "<p>En fil på 600 MB överförs med konstant hastighet. Tiden T mäts i sekunder och överföringshastigheten v i MB/s. Modellen är \\(T(v)=\\frac{600}{v}\\).</p><p>Förklara varför \\(T(v)\\) inte är definierat för \\(v=0\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[T(0)=\\frac{600}{0}\\ \\text{är inte definierat}\\]</div></li><li><p class=\"facit-rubrik\">Vad det betyder för filen</p><p>Med hastigheten 0 MB/s överförs ingenting, så filen blir aldrig klar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=0\\) gör nämnaren noll, så \\(T\\) saknar värde.</p></div>",
         "ledtrad": "<p>Vad händer med uttrycket \\(\\frac{600}{v}\\) om du sätter in \\(v=0\\)? Vad skulle \\(v=0\\) betyda för överföringen?</p>",
         "niva": "C",
@@ -4544,8 +4544,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla uttrycket och ange de värden på \\(x\\) som inte är tillåtna i originaluttrycket:</p><p>\\[\\frac{x^2-16}{x-4}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren \\(x^2-16\\) är en konjugatform</p><div class=\"facit-matte\">\\[x^2-16=x^2-4^2=(x-4)(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta bort den gemensamma faktorn \\((x-4)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-4)(x+4)}{x-4}=x+4\\]</div><p>Man stryker hela faktorer, aldrig enskilda termer som \\(x^2\\) och \\(x\\).</p></li><li><p class=\"facit-rubrik\">Förbjudet värde: originalets nämnare \\(x-4=0\\)</p><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+4\\); förbjudet värde \\(x=4\\).</p></div>",
+    "t": "<p>Förenkla uttrycket:</p><p>\\[\\frac{x^2-16}{x-4}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren \\(x^2-16\\) är en konjugatform</p><div class=\"facit-matte\">\\[x^2-16=x^2-4^2=(x-4)(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta bort den gemensamma faktorn \\((x-4)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-4)(x+4)}{x-4}=x+4\\]</div><p>Man stryker hela faktorer, aldrig enskilda termer som \\(x^2\\) och \\(x\\).</p></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat när \\(x-4=0\\)</p><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+4\\); inte definierat för \\(x=4\\).</p></div>",
     "familj": "Förkorta rationella uttryck",
     "geogebra": false,
     "miniräknare": true,
@@ -4570,7 +4570,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "ledtrad": "<p>Faktorisera täljare och nämnare innan du förkortar. Du får bara stryka gemensamma faktorer – aldrig enskilda termer som står i en summa.</p>",
     "traningsniva": 2,
@@ -4661,8 +4661,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla uttrycket och ange de värden på \\(x\\) som inte är tillåtna i originaluttrycket:</p><p>\\[\\frac{x^2+5x+6}{x+2}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren: summa 5, produkt 6</p><p>2 och 3 har summan 5 och produkten 6.</p><div class=\"facit-matte\">\\[x^2+5x+6=(x+2)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x+2)\\) uppe och nere</p><div class=\"facit-matte\">\\[\\frac{(x+2)(x+3)}{x+2}=x+3\\]</div></li><li><p class=\"facit-rubrik\">Förbjudet värde: \\(x+2=0\\)</p><div class=\"facit-matte\">\\[x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+3\\); förbjudet värde \\(x=-2\\).</p></div>",
+    "t": "<p>Förenkla uttrycket:</p><p>\\[\\frac{x^2+5x+6}{x+2}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren: summa 5, produkt 6</p><p>2 och 3 har summan 5 och produkten 6.</p><div class=\"facit-matte\">\\[x^2+5x+6=(x+2)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x+2)\\) uppe och nere</p><div class=\"facit-matte\">\\[\\frac{(x+2)(x+3)}{x+2}=x+3\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat när \\(x+2=0\\)</p><div class=\"facit-matte\">\\[x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+3\\); inte definierat för \\(x=-2\\).</p></div>",
     "familj": "Förkorta rationella uttryck",
     "geogebra": false,
     "miniräknare": true,
@@ -4687,7 +4687,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "ledtrad": "<p>Faktorisera täljare och nämnare innan du förkortar. Du får bara stryka gemensamma faktorer – aldrig enskilda termer som står i en summa.</p>",
     "traningsniva": 2,
@@ -4778,8 +4778,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla uttrycket och ange de värden på \\(x\\) som inte är tillåtna i originaluttrycket:</p><p>\\[\\frac{3x}{x^2}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(x^2\\) som \\(x\\cdot x\\)</p><div class=\"facit-matte\">\\[\\frac{3x}{x^2}=\\frac{3\\cdot x}{x\\cdot x}\\]</div></li><li><p class=\"facit-rubrik\">En faktor x tar ut sig</p><div class=\"facit-matte\">\\[\\frac{3\\cdot x}{x\\cdot x}=\\frac{3}{x}\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren \\(x^2\\) är noll bara när \\(x=0\\)</p><p>\\(x=0\\) är inte tillåtet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{x}\\); förbjudet värde \\(x=0\\).</p></div>",
+    "t": "<p>Förenkla uttrycket:</p><p>\\[\\frac{3x}{x^2}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(x^2\\) som \\(x\\cdot x\\)</p><div class=\"facit-matte\">\\[\\frac{3x}{x^2}=\\frac{3\\cdot x}{x\\cdot x}\\]</div></li><li><p class=\"facit-rubrik\">En faktor x tar ut sig</p><div class=\"facit-matte\">\\[\\frac{3\\cdot x}{x\\cdot x}=\\frac{3}{x}\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren \\(x^2\\) är noll bara när \\(x=0\\)</p><p>Uttrycket är inte definierat för \\(x=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{x}\\); inte definierat för \\(x=0\\).</p></div>",
     "familj": "Förkorta rationella uttryck",
     "geogebra": false,
     "miniräknare": true,
@@ -4804,7 +4804,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "ledtrad": "<p>Faktorisera täljare och nämnare innan du förkortar. Du får bara stryka gemensamma faktorer – aldrig enskilda termer som står i en summa.</p>",
     "traningsniva": 2,
@@ -4895,8 +4895,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla uttrycket och ange de värden på \\(x\\) som inte är tillåtna i originaluttrycket:</p><p>\\[\\frac{x^2-1}{x^2+x}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren: konjugatregeln</p><div class=\"facit-matte\">\\[x^2-1=(x-1)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren: bryt ut x</p><div class=\"facit-matte\">\\[x^2+x=x(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Förbjudna värden: originalets nämnare \\(x(x+1)=0\\)</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x=-1\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x+1)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-1)(x+1)}{x(x+1)}=\\frac{x-1}{x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x-1}{x}\\); förbjudna värden \\(x=0\\) och \\(x=-1\\).</p></div>",
+    "t": "<p>Förenkla uttrycket:</p><p>\\[\\frac{x^2-1}{x^2+x}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren: konjugatregeln</p><div class=\"facit-matte\">\\[x^2-1=(x-1)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren: bryt ut x</p><div class=\"facit-matte\">\\[x^2+x=x(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat när \\(x(x+1)=0\\)</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x=-1\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x+1)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-1)(x+1)}{x(x+1)}=\\frac{x-1}{x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x-1}{x}\\); inte definierat för \\(x=0\\) och \\(x=-1\\).</p></div>",
     "familj": "Förkorta rationella uttryck",
     "geogebra": false,
     "miniräknare": true,
@@ -4923,7 +4923,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "ledtrad": "<p>Faktorisera täljare och nämnare innan du förkortar. Du får bara stryka gemensamma faktorer – aldrig enskilda termer som står i en summa.</p>",
     "traningsniva": 2,
@@ -5014,8 +5014,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla uttrycket och ange de värden på \\(x\\) som inte är tillåtna i originaluttrycket:</p><p>\\[\\frac{2x}{x-3}\\cdot\\frac{x-3}{5}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop</p><div class=\"facit-matte\">\\[\\frac{2x(x-3)}{(x-3)\\cdot5}\\]</div></li><li><p class=\"facit-rubrik\">Faktorn \\((x-3)\\) tar ut sig</p><div class=\"facit-matte\">\\[\\frac{2x}{5}\\]</div></li><li><p class=\"facit-rubrik\">Förbjudet värde ur originalets nämnare</p><div class=\"facit-matte\">\\[x-3=0\\quad\\Rightarrow\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2x}{5}\\); förbjudet värde \\(x=3\\)</p></div>",
+    "t": "<p>Förenkla uttrycket:</p><p>\\[\\frac{2x}{x-3}\\cdot\\frac{x-3}{5}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop</p><div class=\"facit-matte\">\\[\\frac{2x(x-3)}{(x-3)\\cdot5}\\]</div></li><li><p class=\"facit-rubrik\">Faktorn \\((x-3)\\) tar ut sig</p><div class=\"facit-matte\">\\[\\frac{2x}{5}\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat där originalets nämnare är noll</p><div class=\"facit-matte\">\\[x-3=0\\quad\\Rightarrow\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2x}{5}\\); inte definierat för \\(x=3\\)</p></div>",
     "familj": "Räkna med rationella uttryck",
     "geogebra": false,
     "miniräknare": true,
@@ -5040,7 +5040,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "ledtrad": "<p>Faktorisera täljare och nämnare innan du förkortar. Du får bara stryka gemensamma faktorer – aldrig enskilda termer som står i en summa.</p>",
     "traningsniva": 2,
@@ -5134,8 +5134,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla uttrycket och ange de värden på \\(x\\) som inte är tillåtna i originaluttrycket:</p><p>\\[\\frac{x^2-4}{x+1}\\div\\frac{x-2}{x+1}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänd på bråket efter divisionstecknet och multiplicera</p><div class=\"facit-matte\">\\[\\frac{x^2-4}{x+1}\\cdot\\frac{x+1}{x-2}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-4=(x-2)(x+2)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-2)(x+2)}{x+1}\\cdot\\frac{x+1}{x-2}=x+2\\]</div></li><li><p class=\"facit-rubrik\">Två förbud</p><p>Nämnaren \\(x+1\\) ger \\(x\\ne-1\\). Divisorn \\(\\tfrac{x-2}{x+1}\\) får inte vara 0, vilket ger \\(x\\ne2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\); förbjudna värden \\(x=-1\\) och \\(x=2\\)</p></div>",
+    "t": "<p>Förenkla uttrycket:</p><p>\\[\\frac{x^2-4}{x+1}\\div\\frac{x-2}{x+1}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänd på bråket efter divisionstecknet och multiplicera</p><div class=\"facit-matte\">\\[\\frac{x^2-4}{x+1}\\cdot\\frac{x+1}{x-2}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-4=(x-2)(x+2)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-2)(x+2)}{x+1}\\cdot\\frac{x+1}{x-2}=x+2\\]</div></li><li><p class=\"facit-rubrik\">Två förbud</p><p>Nämnaren \\(x+1\\) ger \\(x\\ne-1\\). Divisorn \\(\\tfrac{x-2}{x+1}\\) får inte vara 0, vilket ger \\(x\\ne2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\); inte definierat för \\(x=-1\\) och \\(x=2\\)</p></div>",
     "familj": "Räkna med rationella uttryck",
     "geogebra": false,
     "miniräknare": true,
@@ -5162,7 +5162,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "ledtrad": "<p>Faktorisera täljare och nämnare innan du förkortar. Du får bara stryka gemensamma faktorer – aldrig enskilda termer som står i en summa.</p>",
     "traningsniva": 2,
@@ -5767,8 +5767,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Förenkla \\[\\frac{x^2-4}{x^2-x-2}\\div\\frac{x+2}{x-1}\\] och ange alla x-värden som inte ingår i definitionsmängden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln och faktorisering (summa \\(-1\\), produkt \\(-2\\))</p><div class=\"facit-matte\">\\[x^2-4=(x-2)(x+2)\\]</div><div class=\"facit-matte\">\\[x^2-x-2=(x-2)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med det omvända bråket och förkorta</p><div class=\"facit-matte\">\\[\\frac{(x-2)(x+2)}{(x-2)(x+1)}\\cdot\\frac{x-1}{x+2}=\\frac{x-1}{x+1}\\]</div></li><li><p class=\"facit-rubrik\">Värden som gör en nämnare noll</p><div class=\"facit-matte\">\\[x=2,\\quad x=-1,\\quad x=1\\]</div></li><li><p class=\"facit-rubrik\">Värdet som gör divisorn noll</p><div class=\"facit-matte\">\\[\\frac{x+2}{x-1}=0\\quad\\Leftrightarrow\\quad x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x-1}{x+1}\\); förbjudna värden \\(x=-2\\), \\(x=-1\\), \\(x=1\\) och \\(x=2\\)</p></div>",
+    "t": "<p>Förenkla \\[\\frac{x^2-4}{x^2-x-2}\\div\\frac{x+2}{x-1}\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln och faktorisering (summa \\(-1\\), produkt \\(-2\\))</p><div class=\"facit-matte\">\\[x^2-4=(x-2)(x+2)\\]</div><div class=\"facit-matte\">\\[x^2-x-2=(x-2)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med det omvända bråket och förkorta</p><div class=\"facit-matte\">\\[\\frac{(x-2)(x+2)}{(x-2)(x+1)}\\cdot\\frac{x-1}{x+2}=\\frac{x-1}{x+1}\\]</div></li><li><p class=\"facit-rubrik\">Värden som gör en nämnare noll</p><div class=\"facit-matte\">\\[x=2,\\quad x=-1,\\quad x=1\\]</div></li><li><p class=\"facit-rubrik\">Värdet som gör divisorn noll</p><div class=\"facit-matte\">\\[\\frac{x+2}{x-1}=0\\quad\\Leftrightarrow\\quad x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x-1}{x+1}\\); inte definierat för \\(x=-2\\), \\(x=-1\\), \\(x=1\\) och \\(x=2\\)</p></div>",
     "familj": "Räkna med rationella uttryck",
     "geogebra": false,
     "miniräknare": true,
@@ -5800,7 +5800,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "ledtrad": "<p>Definitionsmängden beskriver tillåtna x-värden, värdemängden möjliga y-värden. Kontrollera särskilt nämnare, rotuttryck och vad grafen faktiskt omfattar.</p>",
     "traningsniva": 4,
@@ -8229,8 +8229,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Förenkla så långt som möjligt:</p><p>\\[\\frac{x^2+x-2}{x^2+8x+15}\\div\\frac{x^2+5x+6}{x^2+4x-5}.\\]</p><p>Ange också samtliga förbjudna värden i originaluttrycket.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera alla fyra andragradsuttrycken</p><div class=\"facit-matte\">\\[x^2+x-2=(x+2)(x-1)\\]</div><div class=\"facit-matte\">\\[x^2+8x+15=(x+3)(x+5)\\]</div><div class=\"facit-matte\">\\[x^2+5x+6=(x+2)(x+3)\\]</div><div class=\"facit-matte\">\\[x^2+4x-5=(x+5)(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Division med ett bråk = multiplikation med det omvända bråket</p><div class=\"facit-matte\">\\[\\frac{(x+2)(x-1)}{(x+3)(x+5)}\\cdot\\frac{(x+5)(x-1)}{(x+2)(x+3)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x+2)\\) och \\((x+5)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-1)(x-1)}{(x+3)(x+3)}=\\frac{(x-1)^2}{(x+3)^2}\\]</div></li><li><p class=\"facit-rubrik\">Förbjudna värden: nämnarna och divisorns täljare</p><p>Nämnarna ger \\(x\\ne-3,\\ -5,\\ 1\\). Divisorn är noll när \\((x+2)(x+3)=0\\), vilket ger dessutom \\(x\\ne-2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{(x-1)^2}{(x+3)^2}\\); förbjudna värden \\(x=-5\\), \\(x=-3\\), \\(x=-2\\) och \\(x=1\\)</p></div>",
+    "t": "<p>Förenkla så långt som möjligt:</p><p>\\[\\frac{x^2+x-2}{x^2+8x+15}\\div\\frac{x^2+5x+6}{x^2+4x-5}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera alla fyra andragradsuttrycken</p><div class=\"facit-matte\">\\[x^2+x-2=(x+2)(x-1)\\]</div><div class=\"facit-matte\">\\[x^2+8x+15=(x+3)(x+5)\\]</div><div class=\"facit-matte\">\\[x^2+5x+6=(x+2)(x+3)\\]</div><div class=\"facit-matte\">\\[x^2+4x-5=(x+5)(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Division med ett bråk = multiplikation med det omvända bråket</p><div class=\"facit-matte\">\\[\\frac{(x+2)(x-1)}{(x+3)(x+5)}\\cdot\\frac{(x+5)(x-1)}{(x+2)(x+3)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x+2)\\) och \\((x+5)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-1)(x-1)}{(x+3)(x+3)}=\\frac{(x-1)^2}{(x+3)^2}\\]</div></li><li><p class=\"facit-rubrik\">Nämnarna och divisorns täljare får inte vara noll</p><p>Nämnarna ger \\(x\\ne-3,\\ -5,\\ 1\\). Divisorn är noll när \\((x+2)(x+3)=0\\), vilket ger dessutom \\(x\\ne-2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{(x-1)^2}{(x+3)^2}\\); inte definierat för \\(x=-5\\), \\(x=-3\\), \\(x=-2\\) och \\(x=1\\)</p></div>",
     "familj": "Räkna med rationella uttryck",
     "geogebra": false,
     "miniräknare": true,
@@ -8261,7 +8261,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "ledtrad": "<p>Definitionsmängden beskriver tillåtna x-värden, värdemängden möjliga y-värden. Kontrollera särskilt nämnare, rotuttryck och vad grafen faktiskt omfattar.</p>",
     "traningsniva": 4,
@@ -8377,8 +8377,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förkorta och ange förbjudna värden:</p><p>\\[\\frac{x^2-16}{x^2-3x-4}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren med konjugatregeln</p><div class=\"facit-matte\">\\[x^2-16=(x-4)(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren: summa \\(-3\\), produkt \\(-4\\)</p><p>Talen \\(-4\\) och \\(1\\) fungerar.</p><div class=\"facit-matte\">\\[x^2-3x-4=(x-4)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Förbjudna värden ur originalets nämnare</p><div class=\"facit-matte\">\\[(x-4)(x+1)=0\\quad\\Leftrightarrow\\quad x=4\\ \\text{eller}\\ x=-1\\]</div></li><li><p class=\"facit-rubrik\">Stryk faktorn \\((x-4)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-4)(x+4)}{(x-4)(x+1)}=\\frac{x+4}{x+1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+4}{x+1}\\), där \\(x\\ne4\\) och \\(x\\ne-1\\).</p></div>",
+    "t": "<p>Förkorta uttrycket:</p><p>\\[\\frac{x^2-16}{x^2-3x-4}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren med konjugatregeln</p><div class=\"facit-matte\">\\[x^2-16=(x-4)(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren: summa \\(-3\\), produkt \\(-4\\)</p><p>Talen \\(-4\\) och \\(1\\) fungerar.</p><div class=\"facit-matte\">\\[x^2-3x-4=(x-4)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat där originalets nämnare är noll</p><div class=\"facit-matte\">\\[(x-4)(x+1)=0\\quad\\Leftrightarrow\\quad x=4\\ \\text{eller}\\ x=-1\\]</div></li><li><p class=\"facit-rubrik\">Stryk faktorn \\((x-4)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-4)(x+4)}{(x-4)(x+1)}=\\frac{x+4}{x+1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+4}{x+1}\\), där \\(x\\ne4\\) och \\(x\\ne-1\\).</p></div>",
     "familj": "Förenkla och ange definitionsvillkor",
     "geogebra": false,
     "miniräknare": true,
@@ -8405,7 +8405,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "ledtrad": "<p>Definitionsmängden beskriver tillåtna x-värden, värdemängden möjliga y-värden. Kontrollera särskilt nämnare, rotuttryck och vad grafen faktiskt omfattar.</p>",
     "traningsniva": 2,
@@ -8468,7 +8468,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>Förenkla:</p><p>\\[\\frac{2}{x-1}+\\frac{3}{x+2}.\\]</p><p>Ange alla x-värden som inte ingår i definitionsmängden.</p>",
+    "t": "<p>Förenkla:</p><p>\\[\\frac{2}{x-1}+\\frac{3}{x+2}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare: \\((x-1)(x+2)\\)</p><div class=\"facit-matte\">\\[\\frac{2(x+2)}{(x-1)(x+2)}+\\frac{3(x-1)}{(x-1)(x+2)}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop täljarna</p><div class=\"facit-matte\">\\[2x+4+3x-3=5x+1\\]</div></li><li><p class=\"facit-rubrik\">Nämnarna får inte vara noll</p><div class=\"facit-matte\">\\[x\\ne1,\\qquad x\\ne-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5x+1}{(x-1)(x+2)}\\), där \\(x\\ne1\\) och \\(x\\ne-2\\)</p></div>",
     "familj": "Räkna med rationella uttryck",
     "geogebra": false,
@@ -8496,7 +8496,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "ledtrad": "<p>Definitionsmängden beskriver tillåtna x-värden, värdemängden möjliga y-värden. Kontrollera särskilt nämnare, rotuttryck och vad grafen faktiskt omfattar.</p>",
     "traningsniva": 3,
@@ -9958,8 +9958,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Lös ekvationen grafiskt: \\[\\frac{x+2}{x-1}=3.\\] Ange även vilket \\(x\\)-värde som inte tillhör uttryckets definitionsmängd.</p><p>Ange ekvationens lösning exakt eller med två decimaler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita vänsterledet och linjen \\(y=3\\)</p><p>I GeoGebra: skriv in \\(y=(x+2)/(x-1)\\) och \\(y=3\\) och använd Skärning.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"260\" viewBox=\"0 0 360 260\" role=\"img\" aria-label=\"Grafen till y = (x + 2)/(x − 1) har två grenar med ett avbrott vid x = 1. Den skär linjen y = 3 i x = 2,5.\"><title>Grafen till y = (x + 2)/(x − 1) har två grenar med ett avbrott vid x = 1. Den skär linjen y = 3 i x = 2,5.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"34.0\" y1=\"18\" x2=\"34.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"34.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−4</text><line x1=\"65.0\" y1=\"18\" x2=\"65.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"65.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−3</text><line x1=\"96.0\" y1=\"18\" x2=\"96.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"96.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−2</text><line x1=\"127.0\" y1=\"18\" x2=\"127.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"127.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−1</text><line x1=\"158.0\" y1=\"18\" x2=\"158.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"189.0\" y1=\"18\" x2=\"189.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"189.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">1</text><line x1=\"220.0\" y1=\"18\" x2=\"220.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"220.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">2</text><line x1=\"251.0\" y1=\"18\" x2=\"251.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"251.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">3</text><line x1=\"282.0\" y1=\"18\" x2=\"282.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"282.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">4</text><line x1=\"313.0\" y1=\"18\" x2=\"313.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"313.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">5</text><line x1=\"344.0\" y1=\"18\" x2=\"344.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"344.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">6</text><line x1=\"34\" y1=\"234.0\" x2=\"344\" y2=\"234.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"153.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−4</text><line x1=\"34\" y1=\"198.0\" x2=\"344\" y2=\"198.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"153.0\" y=\"202.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−2</text><line x1=\"34\" y1=\"162.0\" x2=\"344\" y2=\"162.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"34\" y1=\"126.0\" x2=\"344\" y2=\"126.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"153.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">2</text><line x1=\"34\" y1=\"90.0\" x2=\"344\" y2=\"90.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"153.0\" y=\"94.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">4</text><line x1=\"34\" y1=\"54.0\" x2=\"344\" y2=\"54.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"153.0\" y=\"58.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">6</text><line x1=\"34\" y1=\"18.0\" x2=\"344\" y2=\"18.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"153.0\" y=\"22.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">8</text><line x1=\"34\" y1=\"162.0\" x2=\"350\" y2=\"162.0\" stroke=\"#243447\" stroke-width=\"1.5\"/><line x1=\"158.0\" y1=\"234\" x2=\"158.0\" y2=\"10\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"356\" y=\"157.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"12\" text-anchor=\"end\">x</text><text x=\"164.0\" y=\"12\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"12\">y</text><text x=\"153.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\">0</text><polyline points=\"34.0,154.8 34.8,154.9 35.5,154.9 36.3,155.0 37.1,155.0 37.9,155.1 38.6,155.1 39.4,155.2 40.2,155.2 41.0,155.3 41.8,155.4 42.5,155.4 43.3,155.5 44.1,155.6 44.9,155.6 45.6,155.7 46.4,155.7 47.2,155.8 48.0,155.9 48.7,155.9 49.5,156.0 50.3,156.1 51.0,156.1 51.8,156.2 52.6,156.3 53.4,156.3 54.1,156.4 54.9,156.5 55.7,156.6 56.5,156.6 57.2,156.7 58.0,156.8 58.8,156.9 59.6,156.9 60.4,157.0 61.1,157.1 61.9,157.2 62.7,157.3 63.5,157.3 64.2,157.4 65.0,157.5 65.8,157.6 66.5,157.7 67.3,157.8 68.1,157.8 68.9,157.9 69.7,158.0 70.4,158.1 71.2,158.2 72.0,158.3 72.8,158.4 73.5,158.5 74.3,158.6 75.1,158.7 75.8,158.8 76.6,158.9 77.4,159.0 78.2,159.1 79.0,159.2 79.7,159.3 80.5,159.4 81.3,159.5 82.0,159.7 82.8,159.8 83.6,159.9 84.4,160.0 85.1,160.1 85.9,160.2 86.7,160.4 87.5,160.5 88.2,160.6 89.0,160.7 89.8,160.9 90.6,161.0 91.3,161.1 92.1,161.3 92.9,161.4 93.7,161.6 94.5,161.7 95.2,161.9 96.0,162.0 96.8,162.2 97.5,162.3 98.3,162.5 99.1,162.6 99.9,162.8 100.7,162.9 101.4,163.1 102.2,163.3 103.0,163.5 103.8,163.6 104.5,163.8 105.3,164.0 106.1,164.2 106.9,164.4 107.6,164.6 108.4,164.8 109.2,165.0 110.0,165.2 110.7,165.4 111.5,165.6 112.3,165.8 113.0,166.0 113.8,166.3 114.6,166.5 115.4,166.7 116.2,167.0 116.9,167.2 117.7,167.5 118.5,167.7 119.2,168.0 120.0,168.3 120.8,168.5 121.6,168.8 122.4,169.1 123.1,169.4 123.9,169.7 124.7,170.0 125.5,170.3 126.2,170.7 127.0,171.0 127.8,171.3 128.6,171.7 129.3,172.1 130.1,172.4 130.9,172.8 131.7,173.2 132.4,173.6 133.2,174.0 134.0,174.4 134.8,174.9 135.5,175.3 136.3,175.8 137.1,176.2 137.9,176.7 138.6,177.2 139.4,177.8 140.2,178.3 140.9,178.8 141.7,179.4 142.5,180.0 143.3,180.6 144.1,181.2 144.8,181.9 145.6,182.6 146.4,183.3 147.1,184.0 147.9,184.8 148.7,185.5 149.5,186.4 150.2,187.2 151.0,188.1 151.8,189.0 152.6,190.0 153.4,191.0 154.1,192.0 154.9,193.1 155.7,194.2 156.4,195.4 157.2,196.7 158.0,198.0 158.8,199.4 159.6,200.8 160.3,202.4 161.1,204.0 161.9,205.7 162.7,207.5 163.4,209.5 164.2,211.5 165.0,213.7 165.8,216.0 166.5,218.5 167.3,221.1 168.1,224.0 168.8,227.1 169.6,230.4 170.4,234.0 171.2,237.9\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.4\"/><polyline points=\"202.2,16.9 203.0,24.0 203.7,30.3 204.5,36.0 205.3,41.1 206.0,45.8 206.8,50.1 207.6,54.0 208.4,57.6 209.2,60.9 209.9,64.0 210.7,66.9 211.5,69.5 212.2,72.0 213.0,74.3 213.8,76.5 214.6,78.5 215.3,80.5 216.1,82.3 216.9,84.0 217.7,85.6 218.4,87.2 219.2,88.6 220.0,90.0 220.8,91.3 221.5,92.6 222.3,93.8 223.1,94.9 223.9,96.0 224.7,97.0 225.4,98.0 226.2,99.0 227.0,99.9 227.8,100.8 228.5,101.6 229.3,102.5 230.1,103.2 230.8,104.0 231.6,104.7 232.4,105.4 233.2,106.1 234.0,106.8 234.7,107.4 235.5,108.0 236.3,108.6 237.1,109.2 237.8,109.7 238.6,110.2 239.4,110.8 240.2,111.3 240.9,111.8 241.7,112.2 242.5,112.7 243.2,113.1 244.0,113.6 244.8,114.0 245.6,114.4 246.3,114.8 247.1,115.2 247.9,115.6 248.7,115.9 249.5,116.3 250.2,116.7 251.0,117.0 251.8,117.3 252.5,117.7 253.3,118.0 254.1,118.3 254.9,118.6 255.7,118.9 256.4,119.2 257.2,119.5 258.0,119.7 258.8,120.0 259.5,120.3 260.3,120.5 261.1,120.8 261.9,121.0 262.6,121.3 263.4,121.5 264.2,121.7 264.9,122.0 265.7,122.2 266.5,122.4 267.3,122.6 268.1,122.8 268.8,123.0 269.6,123.2 270.4,123.4 271.1,123.6 271.9,123.8 272.7,124.0 273.5,124.2 274.2,124.4 275.0,124.5 275.8,124.7 276.6,124.9 277.3,125.1 278.1,125.2 278.9,125.4 279.7,125.5 280.5,125.7 281.2,125.8 282.0,126.0 282.8,126.1 283.6,126.3 284.3,126.4 285.1,126.6 285.9,126.7 286.6,126.9 287.4,127.0 288.2,127.1 289.0,127.3 289.8,127.4 290.5,127.5 291.3,127.6 292.1,127.8 292.8,127.9 293.6,128.0 294.4,128.1 295.2,128.2 295.9,128.3 296.7,128.5 297.5,128.6 298.3,128.7 299.1,128.8 299.8,128.9 300.6,129.0 301.4,129.1 302.1,129.2 302.9,129.3 303.7,129.4 304.5,129.5 305.2,129.6 306.0,129.7 306.8,129.8 307.6,129.9 308.4,130.0 309.1,130.1 309.9,130.2 310.7,130.2 311.4,130.3 312.2,130.4 313.0,130.5 313.8,130.6 314.6,130.7 315.3,130.7 316.1,130.8 316.9,130.9 317.7,131.0 318.4,131.1 319.2,131.1 320.0,131.2 320.8,131.3 321.5,131.4 322.3,131.4 323.1,131.5 323.8,131.6 324.6,131.7 325.4,131.7 326.2,131.8 326.9,131.9 327.7,131.9 328.5,132.0 329.3,132.1 330.1,132.1 330.8,132.2 331.6,132.3 332.4,132.3 333.2,132.4 333.9,132.4 334.7,132.5 335.5,132.6 336.2,132.6 337.0,132.7 337.8,132.8 338.6,132.8 339.4,132.9 340.1,132.9 340.9,133.0 341.7,133.0 342.4,133.1 343.2,133.1 344.0,133.2\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.4\"/><text x=\"288.2\" y=\"119.1\" font-family=\"Arial,sans-serif\" fill=\"#c0392b\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">y = (x+2)/(x−1)</text><polyline points=\"34.0,108.0 34.8,108.0 35.5,108.0 36.3,108.0 37.1,108.0 37.9,108.0 38.6,108.0 39.4,108.0 40.2,108.0 41.0,108.0 41.8,108.0 42.5,108.0 43.3,108.0 44.1,108.0 44.9,108.0 45.6,108.0 46.4,108.0 47.2,108.0 48.0,108.0 48.7,108.0 49.5,108.0 50.3,108.0 51.0,108.0 51.8,108.0 52.6,108.0 53.4,108.0 54.1,108.0 54.9,108.0 55.7,108.0 56.5,108.0 57.2,108.0 58.0,108.0 58.8,108.0 59.6,108.0 60.4,108.0 61.1,108.0 61.9,108.0 62.7,108.0 63.5,108.0 64.2,108.0 65.0,108.0 65.8,108.0 66.5,108.0 67.3,108.0 68.1,108.0 68.9,108.0 69.7,108.0 70.4,108.0 71.2,108.0 72.0,108.0 72.8,108.0 73.5,108.0 74.3,108.0 75.1,108.0 75.8,108.0 76.6,108.0 77.4,108.0 78.2,108.0 79.0,108.0 79.7,108.0 80.5,108.0 81.3,108.0 82.0,108.0 82.8,108.0 83.6,108.0 84.4,108.0 85.1,108.0 85.9,108.0 86.7,108.0 87.5,108.0 88.2,108.0 89.0,108.0 89.8,108.0 90.6,108.0 91.3,108.0 92.1,108.0 92.9,108.0 93.7,108.0 94.5,108.0 95.2,108.0 96.0,108.0 96.8,108.0 97.5,108.0 98.3,108.0 99.1,108.0 99.9,108.0 100.7,108.0 101.4,108.0 102.2,108.0 103.0,108.0 103.8,108.0 104.5,108.0 105.3,108.0 106.1,108.0 106.9,108.0 107.6,108.0 108.4,108.0 109.2,108.0 110.0,108.0 110.7,108.0 111.5,108.0 112.3,108.0 113.0,108.0 113.8,108.0 114.6,108.0 115.4,108.0 116.2,108.0 116.9,108.0 117.7,108.0 118.5,108.0 119.2,108.0 120.0,108.0 120.8,108.0 121.6,108.0 122.4,108.0 123.1,108.0 123.9,108.0 124.7,108.0 125.5,108.0 126.2,108.0 127.0,108.0 127.8,108.0 128.6,108.0 129.3,108.0 130.1,108.0 130.9,108.0 131.7,108.0 132.4,108.0 133.2,108.0 134.0,108.0 134.8,108.0 135.5,108.0 136.3,108.0 137.1,108.0 137.9,108.0 138.6,108.0 139.4,108.0 140.2,108.0 140.9,108.0 141.7,108.0 142.5,108.0 143.3,108.0 144.1,108.0 144.8,108.0 145.6,108.0 146.4,108.0 147.1,108.0 147.9,108.0 148.7,108.0 149.5,108.0 150.2,108.0 151.0,108.0 151.8,108.0 152.6,108.0 153.4,108.0 154.1,108.0 154.9,108.0 155.7,108.0 156.4,108.0 157.2,108.0 158.0,108.0 158.8,108.0 159.6,108.0 160.3,108.0 161.1,108.0 161.9,108.0 162.7,108.0 163.4,108.0 164.2,108.0 165.0,108.0 165.8,108.0 166.5,108.0 167.3,108.0 168.1,108.0 168.8,108.0 169.6,108.0 170.4,108.0 171.2,108.0 171.9,108.0 172.7,108.0 173.5,108.0 174.3,108.0 175.0,108.0 175.8,108.0 176.6,108.0 177.4,108.0 178.2,108.0 178.9,108.0 179.7,108.0 180.5,108.0 181.2,108.0 182.0,108.0 182.8,108.0 183.6,108.0 184.3,108.0 185.1,108.0 185.9,108.0 186.7,108.0 187.4,108.0 188.2,108.0 189.0,108.0 189.8,108.0 190.6,108.0 191.3,108.0 192.1,108.0 192.9,108.0 193.7,108.0 194.4,108.0 195.2,108.0 196.0,108.0 196.8,108.0 197.5,108.0 198.3,108.0 199.1,108.0 199.8,108.0 200.6,108.0 201.4,108.0 202.2,108.0 203.0,108.0 203.7,108.0 204.5,108.0 205.3,108.0 206.0,108.0 206.8,108.0 207.6,108.0 208.4,108.0 209.2,108.0 209.9,108.0 210.7,108.0 211.5,108.0 212.2,108.0 213.0,108.0 213.8,108.0 214.6,108.0 215.3,108.0 216.1,108.0 216.9,108.0 217.7,108.0 218.4,108.0 219.2,108.0 220.0,108.0 220.8,108.0 221.5,108.0 222.3,108.0 223.1,108.0 223.9,108.0 224.7,108.0 225.4,108.0 226.2,108.0 227.0,108.0 227.8,108.0 228.5,108.0 229.3,108.0 230.1,108.0 230.8,108.0 231.6,108.0 232.4,108.0 233.2,108.0 234.0,108.0 234.7,108.0 235.5,108.0 236.3,108.0 237.1,108.0 237.8,108.0 238.6,108.0 239.4,108.0 240.2,108.0 240.9,108.0 241.7,108.0 242.5,108.0 243.2,108.0 244.0,108.0 244.8,108.0 245.6,108.0 246.3,108.0 247.1,108.0 247.9,108.0 248.7,108.0 249.5,108.0 250.2,108.0 251.0,108.0 251.8,108.0 252.5,108.0 253.3,108.0 254.1,108.0 254.9,108.0 255.7,108.0 256.4,108.0 257.2,108.0 258.0,108.0 258.8,108.0 259.5,108.0 260.3,108.0 261.1,108.0 261.9,108.0 262.6,108.0 263.4,108.0 264.2,108.0 264.9,108.0 265.7,108.0 266.5,108.0 267.3,108.0 268.1,108.0 268.8,108.0 269.6,108.0 270.4,108.0 271.1,108.0 271.9,108.0 272.7,108.0 273.5,108.0 274.2,108.0 275.0,108.0 275.8,108.0 276.6,108.0 277.3,108.0 278.1,108.0 278.9,108.0 279.7,108.0 280.5,108.0 281.2,108.0 282.0,108.0 282.8,108.0 283.6,108.0 284.3,108.0 285.1,108.0 285.9,108.0 286.6,108.0 287.4,108.0 288.2,108.0 289.0,108.0 289.8,108.0 290.5,108.0 291.3,108.0 292.1,108.0 292.8,108.0 293.6,108.0 294.4,108.0 295.2,108.0 295.9,108.0 296.7,108.0 297.5,108.0 298.3,108.0 299.1,108.0 299.8,108.0 300.6,108.0 301.4,108.0 302.1,108.0 302.9,108.0 303.7,108.0 304.5,108.0 305.2,108.0 306.0,108.0 306.8,108.0 307.6,108.0 308.4,108.0 309.1,108.0 309.9,108.0 310.7,108.0 311.4,108.0 312.2,108.0 313.0,108.0 313.8,108.0 314.6,108.0 315.3,108.0 316.1,108.0 316.9,108.0 317.7,108.0 318.4,108.0 319.2,108.0 320.0,108.0 320.8,108.0 321.5,108.0 322.3,108.0 323.1,108.0 323.8,108.0 324.6,108.0 325.4,108.0 326.2,108.0 326.9,108.0 327.7,108.0 328.5,108.0 329.3,108.0 330.1,108.0 330.8,108.0 331.6,108.0 332.4,108.0 333.2,108.0 333.9,108.0 334.7,108.0 335.5,108.0 336.2,108.0 337.0,108.0 337.8,108.0 338.6,108.0 339.4,108.0 340.1,108.0 340.9,108.0 341.7,108.0 342.4,108.0 343.2,108.0 344.0,108.0\" fill=\"none\" stroke=\"#1f6fb2\" stroke-width=\"2.4\"/><text x=\"71.2\" y=\"100.0\" font-family=\"Arial,sans-serif\" fill=\"#1f6fb2\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">y = 3</text><line x1=\"235.5\" y1=\"108.0\" x2=\"235.5\" y2=\"162.0\" stroke=\"#243447\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"235.5\" cy=\"108.0\" r=\"4.5\" fill=\"#f1c40f\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"228.5\" y=\"100.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">x = 2,5</text></svg></div></li><li><p class=\"facit-rubrik\">Läs av skärningen</p><div class=\"facit-matte\">\\[x=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Algebraisk kontroll</p><div class=\"facit-matte\">\\[x+2=3(x-1)\\ \\Rightarrow\\ x+2=3x-3\\]</div><div class=\"facit-matte\">\\[\\Rightarrow\\ 5=2x\\ \\Rightarrow\\ x=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är odefinierat där nämnaren är noll</p><div class=\"facit-matte\">\\[x-1=0\\quad\\Rightarrow\\quad x=1\\]</div><p>Där har grafen ett avbrott.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen är \\(x=2{,}5\\). Det förbjudna värdet är \\(x=1\\).</p></div>",
+    "t": "<p>Lös ekvationen grafiskt: \\[\\frac{x+2}{x-1}=3.\\] Ange även för vilket \\(x\\) uttrycket inte är definierat.</p><p>Ange ekvationens lösning exakt eller med två decimaler.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita vänsterledet och linjen \\(y=3\\)</p><p>I GeoGebra: skriv in \\(y=(x+2)/(x-1)\\) och \\(y=3\\) och använd Skärning.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"260\" viewBox=\"0 0 360 260\" role=\"img\" aria-label=\"Grafen till y = (x + 2)/(x − 1) har två grenar med ett avbrott vid x = 1. Den skär linjen y = 3 i x = 2,5.\"><title>Grafen till y = (x + 2)/(x − 1) har två grenar med ett avbrott vid x = 1. Den skär linjen y = 3 i x = 2,5.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"34.0\" y1=\"18\" x2=\"34.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"34.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−4</text><line x1=\"65.0\" y1=\"18\" x2=\"65.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"65.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−3</text><line x1=\"96.0\" y1=\"18\" x2=\"96.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"96.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−2</text><line x1=\"127.0\" y1=\"18\" x2=\"127.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"127.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−1</text><line x1=\"158.0\" y1=\"18\" x2=\"158.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"189.0\" y1=\"18\" x2=\"189.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"189.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">1</text><line x1=\"220.0\" y1=\"18\" x2=\"220.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"220.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">2</text><line x1=\"251.0\" y1=\"18\" x2=\"251.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"251.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">3</text><line x1=\"282.0\" y1=\"18\" x2=\"282.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"282.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">4</text><line x1=\"313.0\" y1=\"18\" x2=\"313.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"313.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">5</text><line x1=\"344.0\" y1=\"18\" x2=\"344.0\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"344.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">6</text><line x1=\"34\" y1=\"234.0\" x2=\"344\" y2=\"234.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"153.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−4</text><line x1=\"34\" y1=\"198.0\" x2=\"344\" y2=\"198.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"153.0\" y=\"202.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−2</text><line x1=\"34\" y1=\"162.0\" x2=\"344\" y2=\"162.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"34\" y1=\"126.0\" x2=\"344\" y2=\"126.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"153.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">2</text><line x1=\"34\" y1=\"90.0\" x2=\"344\" y2=\"90.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"153.0\" y=\"94.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">4</text><line x1=\"34\" y1=\"54.0\" x2=\"344\" y2=\"54.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"153.0\" y=\"58.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">6</text><line x1=\"34\" y1=\"18.0\" x2=\"344\" y2=\"18.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"153.0\" y=\"22.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">8</text><line x1=\"34\" y1=\"162.0\" x2=\"350\" y2=\"162.0\" stroke=\"#243447\" stroke-width=\"1.5\"/><line x1=\"158.0\" y1=\"234\" x2=\"158.0\" y2=\"10\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"356\" y=\"157.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"12\" text-anchor=\"end\">x</text><text x=\"164.0\" y=\"12\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"12\">y</text><text x=\"153.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\">0</text><polyline points=\"34.0,154.8 34.8,154.9 35.5,154.9 36.3,155.0 37.1,155.0 37.9,155.1 38.6,155.1 39.4,155.2 40.2,155.2 41.0,155.3 41.8,155.4 42.5,155.4 43.3,155.5 44.1,155.6 44.9,155.6 45.6,155.7 46.4,155.7 47.2,155.8 48.0,155.9 48.7,155.9 49.5,156.0 50.3,156.1 51.0,156.1 51.8,156.2 52.6,156.3 53.4,156.3 54.1,156.4 54.9,156.5 55.7,156.6 56.5,156.6 57.2,156.7 58.0,156.8 58.8,156.9 59.6,156.9 60.4,157.0 61.1,157.1 61.9,157.2 62.7,157.3 63.5,157.3 64.2,157.4 65.0,157.5 65.8,157.6 66.5,157.7 67.3,157.8 68.1,157.8 68.9,157.9 69.7,158.0 70.4,158.1 71.2,158.2 72.0,158.3 72.8,158.4 73.5,158.5 74.3,158.6 75.1,158.7 75.8,158.8 76.6,158.9 77.4,159.0 78.2,159.1 79.0,159.2 79.7,159.3 80.5,159.4 81.3,159.5 82.0,159.7 82.8,159.8 83.6,159.9 84.4,160.0 85.1,160.1 85.9,160.2 86.7,160.4 87.5,160.5 88.2,160.6 89.0,160.7 89.8,160.9 90.6,161.0 91.3,161.1 92.1,161.3 92.9,161.4 93.7,161.6 94.5,161.7 95.2,161.9 96.0,162.0 96.8,162.2 97.5,162.3 98.3,162.5 99.1,162.6 99.9,162.8 100.7,162.9 101.4,163.1 102.2,163.3 103.0,163.5 103.8,163.6 104.5,163.8 105.3,164.0 106.1,164.2 106.9,164.4 107.6,164.6 108.4,164.8 109.2,165.0 110.0,165.2 110.7,165.4 111.5,165.6 112.3,165.8 113.0,166.0 113.8,166.3 114.6,166.5 115.4,166.7 116.2,167.0 116.9,167.2 117.7,167.5 118.5,167.7 119.2,168.0 120.0,168.3 120.8,168.5 121.6,168.8 122.4,169.1 123.1,169.4 123.9,169.7 124.7,170.0 125.5,170.3 126.2,170.7 127.0,171.0 127.8,171.3 128.6,171.7 129.3,172.1 130.1,172.4 130.9,172.8 131.7,173.2 132.4,173.6 133.2,174.0 134.0,174.4 134.8,174.9 135.5,175.3 136.3,175.8 137.1,176.2 137.9,176.7 138.6,177.2 139.4,177.8 140.2,178.3 140.9,178.8 141.7,179.4 142.5,180.0 143.3,180.6 144.1,181.2 144.8,181.9 145.6,182.6 146.4,183.3 147.1,184.0 147.9,184.8 148.7,185.5 149.5,186.4 150.2,187.2 151.0,188.1 151.8,189.0 152.6,190.0 153.4,191.0 154.1,192.0 154.9,193.1 155.7,194.2 156.4,195.4 157.2,196.7 158.0,198.0 158.8,199.4 159.6,200.8 160.3,202.4 161.1,204.0 161.9,205.7 162.7,207.5 163.4,209.5 164.2,211.5 165.0,213.7 165.8,216.0 166.5,218.5 167.3,221.1 168.1,224.0 168.8,227.1 169.6,230.4 170.4,234.0 171.2,237.9\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.4\"/><polyline points=\"202.2,16.9 203.0,24.0 203.7,30.3 204.5,36.0 205.3,41.1 206.0,45.8 206.8,50.1 207.6,54.0 208.4,57.6 209.2,60.9 209.9,64.0 210.7,66.9 211.5,69.5 212.2,72.0 213.0,74.3 213.8,76.5 214.6,78.5 215.3,80.5 216.1,82.3 216.9,84.0 217.7,85.6 218.4,87.2 219.2,88.6 220.0,90.0 220.8,91.3 221.5,92.6 222.3,93.8 223.1,94.9 223.9,96.0 224.7,97.0 225.4,98.0 226.2,99.0 227.0,99.9 227.8,100.8 228.5,101.6 229.3,102.5 230.1,103.2 230.8,104.0 231.6,104.7 232.4,105.4 233.2,106.1 234.0,106.8 234.7,107.4 235.5,108.0 236.3,108.6 237.1,109.2 237.8,109.7 238.6,110.2 239.4,110.8 240.2,111.3 240.9,111.8 241.7,112.2 242.5,112.7 243.2,113.1 244.0,113.6 244.8,114.0 245.6,114.4 246.3,114.8 247.1,115.2 247.9,115.6 248.7,115.9 249.5,116.3 250.2,116.7 251.0,117.0 251.8,117.3 252.5,117.7 253.3,118.0 254.1,118.3 254.9,118.6 255.7,118.9 256.4,119.2 257.2,119.5 258.0,119.7 258.8,120.0 259.5,120.3 260.3,120.5 261.1,120.8 261.9,121.0 262.6,121.3 263.4,121.5 264.2,121.7 264.9,122.0 265.7,122.2 266.5,122.4 267.3,122.6 268.1,122.8 268.8,123.0 269.6,123.2 270.4,123.4 271.1,123.6 271.9,123.8 272.7,124.0 273.5,124.2 274.2,124.4 275.0,124.5 275.8,124.7 276.6,124.9 277.3,125.1 278.1,125.2 278.9,125.4 279.7,125.5 280.5,125.7 281.2,125.8 282.0,126.0 282.8,126.1 283.6,126.3 284.3,126.4 285.1,126.6 285.9,126.7 286.6,126.9 287.4,127.0 288.2,127.1 289.0,127.3 289.8,127.4 290.5,127.5 291.3,127.6 292.1,127.8 292.8,127.9 293.6,128.0 294.4,128.1 295.2,128.2 295.9,128.3 296.7,128.5 297.5,128.6 298.3,128.7 299.1,128.8 299.8,128.9 300.6,129.0 301.4,129.1 302.1,129.2 302.9,129.3 303.7,129.4 304.5,129.5 305.2,129.6 306.0,129.7 306.8,129.8 307.6,129.9 308.4,130.0 309.1,130.1 309.9,130.2 310.7,130.2 311.4,130.3 312.2,130.4 313.0,130.5 313.8,130.6 314.6,130.7 315.3,130.7 316.1,130.8 316.9,130.9 317.7,131.0 318.4,131.1 319.2,131.1 320.0,131.2 320.8,131.3 321.5,131.4 322.3,131.4 323.1,131.5 323.8,131.6 324.6,131.7 325.4,131.7 326.2,131.8 326.9,131.9 327.7,131.9 328.5,132.0 329.3,132.1 330.1,132.1 330.8,132.2 331.6,132.3 332.4,132.3 333.2,132.4 333.9,132.4 334.7,132.5 335.5,132.6 336.2,132.6 337.0,132.7 337.8,132.8 338.6,132.8 339.4,132.9 340.1,132.9 340.9,133.0 341.7,133.0 342.4,133.1 343.2,133.1 344.0,133.2\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.4\"/><text x=\"288.2\" y=\"119.1\" font-family=\"Arial,sans-serif\" fill=\"#c0392b\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">y = (x+2)/(x−1)</text><polyline points=\"34.0,108.0 34.8,108.0 35.5,108.0 36.3,108.0 37.1,108.0 37.9,108.0 38.6,108.0 39.4,108.0 40.2,108.0 41.0,108.0 41.8,108.0 42.5,108.0 43.3,108.0 44.1,108.0 44.9,108.0 45.6,108.0 46.4,108.0 47.2,108.0 48.0,108.0 48.7,108.0 49.5,108.0 50.3,108.0 51.0,108.0 51.8,108.0 52.6,108.0 53.4,108.0 54.1,108.0 54.9,108.0 55.7,108.0 56.5,108.0 57.2,108.0 58.0,108.0 58.8,108.0 59.6,108.0 60.4,108.0 61.1,108.0 61.9,108.0 62.7,108.0 63.5,108.0 64.2,108.0 65.0,108.0 65.8,108.0 66.5,108.0 67.3,108.0 68.1,108.0 68.9,108.0 69.7,108.0 70.4,108.0 71.2,108.0 72.0,108.0 72.8,108.0 73.5,108.0 74.3,108.0 75.1,108.0 75.8,108.0 76.6,108.0 77.4,108.0 78.2,108.0 79.0,108.0 79.7,108.0 80.5,108.0 81.3,108.0 82.0,108.0 82.8,108.0 83.6,108.0 84.4,108.0 85.1,108.0 85.9,108.0 86.7,108.0 87.5,108.0 88.2,108.0 89.0,108.0 89.8,108.0 90.6,108.0 91.3,108.0 92.1,108.0 92.9,108.0 93.7,108.0 94.5,108.0 95.2,108.0 96.0,108.0 96.8,108.0 97.5,108.0 98.3,108.0 99.1,108.0 99.9,108.0 100.7,108.0 101.4,108.0 102.2,108.0 103.0,108.0 103.8,108.0 104.5,108.0 105.3,108.0 106.1,108.0 106.9,108.0 107.6,108.0 108.4,108.0 109.2,108.0 110.0,108.0 110.7,108.0 111.5,108.0 112.3,108.0 113.0,108.0 113.8,108.0 114.6,108.0 115.4,108.0 116.2,108.0 116.9,108.0 117.7,108.0 118.5,108.0 119.2,108.0 120.0,108.0 120.8,108.0 121.6,108.0 122.4,108.0 123.1,108.0 123.9,108.0 124.7,108.0 125.5,108.0 126.2,108.0 127.0,108.0 127.8,108.0 128.6,108.0 129.3,108.0 130.1,108.0 130.9,108.0 131.7,108.0 132.4,108.0 133.2,108.0 134.0,108.0 134.8,108.0 135.5,108.0 136.3,108.0 137.1,108.0 137.9,108.0 138.6,108.0 139.4,108.0 140.2,108.0 140.9,108.0 141.7,108.0 142.5,108.0 143.3,108.0 144.1,108.0 144.8,108.0 145.6,108.0 146.4,108.0 147.1,108.0 147.9,108.0 148.7,108.0 149.5,108.0 150.2,108.0 151.0,108.0 151.8,108.0 152.6,108.0 153.4,108.0 154.1,108.0 154.9,108.0 155.7,108.0 156.4,108.0 157.2,108.0 158.0,108.0 158.8,108.0 159.6,108.0 160.3,108.0 161.1,108.0 161.9,108.0 162.7,108.0 163.4,108.0 164.2,108.0 165.0,108.0 165.8,108.0 166.5,108.0 167.3,108.0 168.1,108.0 168.8,108.0 169.6,108.0 170.4,108.0 171.2,108.0 171.9,108.0 172.7,108.0 173.5,108.0 174.3,108.0 175.0,108.0 175.8,108.0 176.6,108.0 177.4,108.0 178.2,108.0 178.9,108.0 179.7,108.0 180.5,108.0 181.2,108.0 182.0,108.0 182.8,108.0 183.6,108.0 184.3,108.0 185.1,108.0 185.9,108.0 186.7,108.0 187.4,108.0 188.2,108.0 189.0,108.0 189.8,108.0 190.6,108.0 191.3,108.0 192.1,108.0 192.9,108.0 193.7,108.0 194.4,108.0 195.2,108.0 196.0,108.0 196.8,108.0 197.5,108.0 198.3,108.0 199.1,108.0 199.8,108.0 200.6,108.0 201.4,108.0 202.2,108.0 203.0,108.0 203.7,108.0 204.5,108.0 205.3,108.0 206.0,108.0 206.8,108.0 207.6,108.0 208.4,108.0 209.2,108.0 209.9,108.0 210.7,108.0 211.5,108.0 212.2,108.0 213.0,108.0 213.8,108.0 214.6,108.0 215.3,108.0 216.1,108.0 216.9,108.0 217.7,108.0 218.4,108.0 219.2,108.0 220.0,108.0 220.8,108.0 221.5,108.0 222.3,108.0 223.1,108.0 223.9,108.0 224.7,108.0 225.4,108.0 226.2,108.0 227.0,108.0 227.8,108.0 228.5,108.0 229.3,108.0 230.1,108.0 230.8,108.0 231.6,108.0 232.4,108.0 233.2,108.0 234.0,108.0 234.7,108.0 235.5,108.0 236.3,108.0 237.1,108.0 237.8,108.0 238.6,108.0 239.4,108.0 240.2,108.0 240.9,108.0 241.7,108.0 242.5,108.0 243.2,108.0 244.0,108.0 244.8,108.0 245.6,108.0 246.3,108.0 247.1,108.0 247.9,108.0 248.7,108.0 249.5,108.0 250.2,108.0 251.0,108.0 251.8,108.0 252.5,108.0 253.3,108.0 254.1,108.0 254.9,108.0 255.7,108.0 256.4,108.0 257.2,108.0 258.0,108.0 258.8,108.0 259.5,108.0 260.3,108.0 261.1,108.0 261.9,108.0 262.6,108.0 263.4,108.0 264.2,108.0 264.9,108.0 265.7,108.0 266.5,108.0 267.3,108.0 268.1,108.0 268.8,108.0 269.6,108.0 270.4,108.0 271.1,108.0 271.9,108.0 272.7,108.0 273.5,108.0 274.2,108.0 275.0,108.0 275.8,108.0 276.6,108.0 277.3,108.0 278.1,108.0 278.9,108.0 279.7,108.0 280.5,108.0 281.2,108.0 282.0,108.0 282.8,108.0 283.6,108.0 284.3,108.0 285.1,108.0 285.9,108.0 286.6,108.0 287.4,108.0 288.2,108.0 289.0,108.0 289.8,108.0 290.5,108.0 291.3,108.0 292.1,108.0 292.8,108.0 293.6,108.0 294.4,108.0 295.2,108.0 295.9,108.0 296.7,108.0 297.5,108.0 298.3,108.0 299.1,108.0 299.8,108.0 300.6,108.0 301.4,108.0 302.1,108.0 302.9,108.0 303.7,108.0 304.5,108.0 305.2,108.0 306.0,108.0 306.8,108.0 307.6,108.0 308.4,108.0 309.1,108.0 309.9,108.0 310.7,108.0 311.4,108.0 312.2,108.0 313.0,108.0 313.8,108.0 314.6,108.0 315.3,108.0 316.1,108.0 316.9,108.0 317.7,108.0 318.4,108.0 319.2,108.0 320.0,108.0 320.8,108.0 321.5,108.0 322.3,108.0 323.1,108.0 323.8,108.0 324.6,108.0 325.4,108.0 326.2,108.0 326.9,108.0 327.7,108.0 328.5,108.0 329.3,108.0 330.1,108.0 330.8,108.0 331.6,108.0 332.4,108.0 333.2,108.0 333.9,108.0 334.7,108.0 335.5,108.0 336.2,108.0 337.0,108.0 337.8,108.0 338.6,108.0 339.4,108.0 340.1,108.0 340.9,108.0 341.7,108.0 342.4,108.0 343.2,108.0 344.0,108.0\" fill=\"none\" stroke=\"#1f6fb2\" stroke-width=\"2.4\"/><text x=\"71.2\" y=\"100.0\" font-family=\"Arial,sans-serif\" fill=\"#1f6fb2\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">y = 3</text><line x1=\"235.5\" y1=\"108.0\" x2=\"235.5\" y2=\"162.0\" stroke=\"#243447\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"235.5\" cy=\"108.0\" r=\"4.5\" fill=\"#f1c40f\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"228.5\" y=\"100.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">x = 2,5</text></svg></div></li><li><p class=\"facit-rubrik\">Läs av skärningen</p><div class=\"facit-matte\">\\[x=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Algebraisk kontroll</p><div class=\"facit-matte\">\\[x+2=3(x-1)\\ \\Rightarrow\\ x+2=3x-3\\]</div><div class=\"facit-matte\">\\[\\Rightarrow\\ 5=2x\\ \\Rightarrow\\ x=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är odefinierat där nämnaren är noll</p><div class=\"facit-matte\">\\[x-1=0\\quad\\Rightarrow\\quad x=1\\]</div><p>Där har grafen ett avbrott.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen är \\(x=2{,}5\\). Uttrycket är inte definierat för \\(x=1\\).</p></div>",
     "familj": "Lösa rationella ekvationer",
     "geogebra": true,
     "miniräknare": true,
@@ -9997,7 +9997,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "Ekvationens lösning",
-      "Förbjudet x-värde"
+      "Uttrycket är inte definierat för x ="
     ]
   },
   {
@@ -10009,8 +10009,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Lös ekvationen grafiskt: \\[\\frac{2x-1}{x+3}=-1.\\] Ange även vilket \\(x\\)-värde som inte tillhör uttryckets definitionsmängd.</p><p>Ange ekvationens lösning exakt eller med två decimaler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita \\(y=\\frac{2x-1}{x+3}\\) och den vågräta linjen \\(y=-1\\)</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"378.631\" height=\"260\" viewBox=\"0 0 378.631 260\" role=\"img\" aria-label=\"Grafen till y = (2x − 1)/(x + 3) har ett avbrott vid x = −3 och skär linjen y = −1 i x = −2/3.\"><title>Grafen till y = (2x − 1)/(x + 3) har ett avbrott vid x = −3 och skär linjen y = −1 i x = −2/3.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"34\" y1=\"18\" x2=\"34\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"34.0\" y=\"155.4\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−8</text><line x1=\"85.7\" y1=\"18\" x2=\"85.7\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"85.7\" y=\"155.4\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−6</text><line x1=\"137.3\" y1=\"18\" x2=\"137.3\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"137.3\" y=\"155.4\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−4</text><line x1=\"189\" y1=\"18\" x2=\"189\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"189.0\" y=\"155.4\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−2</text><line x1=\"240.7\" y1=\"18\" x2=\"240.7\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"292.3\" y1=\"18\" x2=\"292.3\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"292.3\" y=\"155.4\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">2</text><line x1=\"344\" y1=\"18\" x2=\"344\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"344.0\" y=\"155.4\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">4</text><line x1=\"34\" y1=\"234\" x2=\"344\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"235.7\" y=\"238.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−6</text><line x1=\"34\" y1=\"203.1\" x2=\"344\" y2=\"203.1\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"235.7\" y=\"207.1\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−4</text><line x1=\"34\" y1=\"172.3\" x2=\"344\" y2=\"172.3\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"235.7\" y=\"176.3\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−2</text><line x1=\"34\" y1=\"141.4\" x2=\"344\" y2=\"141.4\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"34\" y1=\"110.6\" x2=\"344\" y2=\"110.6\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"235.7\" y=\"114.6\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">2</text><line x1=\"34\" y1=\"79.7\" x2=\"344\" y2=\"79.7\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"235.7\" y=\"83.7\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">4</text><line x1=\"34\" y1=\"48.9\" x2=\"344\" y2=\"48.9\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"235.7\" y=\"52.9\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">6</text><line x1=\"34\" y1=\"18\" x2=\"344\" y2=\"18\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"235.7\" y=\"22.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">8</text><line x1=\"34\" y1=\"141.4\" x2=\"350\" y2=\"141.4\" stroke=\"#243447\" stroke-width=\"1.5\"/><line x1=\"240.7\" y1=\"234\" x2=\"240.7\" y2=\"10\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"356\" y=\"136.4\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"12\" text-anchor=\"end\">x</text><text x=\"246.7\" y=\"12\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"12\">y</text><text x=\"235.7\" y=\"155.4\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\">0</text><polyline points=\"34.0,89.0 34.8,88.8 35.5,88.7 36.3,88.6 37.1,88.4 37.9,88.3 38.6,88.2 39.4,88.0 40.2,87.9 41.0,87.7 41.7,87.6 42.5,87.4 43.3,87.3 44.1,87.1 44.9,87.0 45.6,86.8 46.4,86.7 47.2,86.5 48.0,86.4 48.7,86.2 49.5,86.0 50.3,85.9 51.1,85.7 51.8,85.5 52.6,85.3 53.4,85.2 54.2,85.0 54.9,84.8 55.7,84.6 56.5,84.4 57.3,84.2 58.0,84.0 58.8,83.8 59.6,83.6 60.3,83.4 61.1,83.2 61.9,83.0 62.7,82.8 63.4,82.6 64.2,82.4 65.0,82.2 65.8,81.9 66.5,81.7 67.3,81.5 68.1,81.2 68.9,81.0 69.7,80.7 70.4,80.5 71.2,80.2 72.0,80.0 72.8,79.7 73.5,79.4 74.3,79.2 75.1,78.9 75.8,78.6 76.6,78.3 77.4,78.0 78.2,77.7 79.0,77.4 79.7,77.1 80.5,76.8 81.3,76.5 82.1,76.2 82.8,75.8 83.6,75.5 84.4,75.2 85.2,74.8 85.9,74.5 86.7,74.1 87.5,73.7 88.2,73.3 89.0,72.9 89.8,72.5 90.6,72.1 91.4,71.7 92.1,71.3 92.9,70.9 93.7,70.4 94.4,70.0 95.2,69.5 96.0,69.0 96.8,68.5 97.5,68.1 98.3,67.5 99.1,67.0 99.9,66.5 100.7,65.9 101.4,65.4 102.2,64.8 103.0,64.2 103.8,63.6 104.5,63.0 105.3,62.4 106.1,61.7 106.9,61.0 107.6,60.3 108.4,59.6 109.2,58.9 109.9,58.1 110.7,57.4 111.5,56.6 112.3,55.7 113.1,54.9 113.8,54.0 114.6,53.1 115.4,52.2 116.1,51.2 116.9,50.2 117.7,49.2 118.5,48.1 119.2,47.0 120.0,45.9 120.8,44.7 121.6,43.5 122.3,42.2 123.1,40.9 123.9,39.5 124.7,38.1 125.4,36.6 126.2,35.0 127.0,33.4 127.8,31.7 128.6,30.0 129.3,28.1 130.1,26.2 130.9,24.2 131.6,22.0 132.4,19.8 133.2,17.5 134.0,15.0\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.4\"/><polyline points=\"185.1,237.6 185.9,233.3 186.7,229.3 187.5,225.5 188.2,221.9 189.0,218.6 189.8,215.4 190.6,212.5 191.3,209.7 192.1,207.0 192.9,204.5 193.7,202.1 194.4,199.8 195.2,197.7 196.0,195.6 196.8,193.6 197.5,191.8 198.3,190.0 199.1,188.3 199.9,186.6 200.6,185.1 201.4,183.5 202.2,182.1 203.0,180.7 203.7,179.4 204.5,178.1 205.3,176.8 206.1,175.6 206.8,174.5 207.6,173.4 208.4,172.3 209.2,171.2 209.9,170.2 210.7,169.3 211.5,168.3 212.3,167.4 213.0,166.5 213.8,165.7 214.6,164.8 215.3,164.0 216.1,163.3 216.9,162.5 217.7,161.8 218.4,161.0 219.2,160.3 220.0,159.7 220.8,159.0 221.5,158.4 222.3,157.7 223.1,157.1 223.9,156.5 224.7,155.9 225.4,155.4 226.2,154.8 227.0,154.3 227.8,153.8 228.5,153.3 229.3,152.8 230.1,152.3 230.8,151.8 231.6,151.3 232.4,150.9 233.2,150.4 234.0,150.0 234.7,149.6 235.5,149.1 236.3,148.7 237.1,148.3 237.8,147.9 238.6,147.6 239.4,147.2 240.2,146.8 240.9,146.5 241.7,146.1 242.5,145.8 243.2,145.4 244.0,145.1 244.8,144.7 245.6,144.4 246.4,144.1 247.1,143.8 247.9,143.5 248.7,143.2 249.4,142.9 250.2,142.6 251.0,142.3 251.8,142.1 252.6,141.8 253.3,141.5 254.1,141.3 254.9,141.0 255.6,140.7 256.4,140.5 257.2,140.2 258.0,140.0 258.8,139.8 259.5,139.5 260.3,139.3 261.1,139.1 261.9,138.8 262.6,138.6 263.4,138.4 264.2,138.2 264.9,138.0 265.7,137.8 266.5,137.6 267.3,137.4 268.1,137.2 268.8,137.0 269.6,136.8 270.4,136.6 271.1,136.4 271.9,136.2 272.7,136.0 273.5,135.9 274.2,135.7 275.0,135.5 275.8,135.3 276.6,135.2 277.4,135.0 278.1,134.8 278.9,134.7 279.7,134.5 280.4,134.4 281.2,134.2 282.0,134.0 282.8,133.9 283.6,133.7 284.3,133.6 285.1,133.5 285.9,133.3 286.6,133.2 287.4,133.0 288.2,132.9 289.0,132.7 289.8,132.6 290.5,132.5 291.3,132.3 292.1,132.2 292.8,132.1 293.6,132.0 294.4,131.8 295.2,131.7 296.0,131.6 296.7,131.5 297.5,131.3 298.3,131.2 299.1,131.1 299.8,131.0 300.6,130.9 301.4,130.8 302.2,130.6 302.9,130.5 303.7,130.4 304.5,130.3 305.2,130.2 306.0,130.1 306.8,130.0 307.6,129.9 308.3,129.8 309.1,129.7 309.9,129.6 310.7,129.5 311.4,129.4 312.2,129.3 313.0,129.2 313.8,129.1 314.5,129.0 315.3,128.9 316.1,128.8 316.9,128.7 317.7,128.6 318.4,128.5 319.2,128.5 320.0,128.4 320.8,128.3 321.5,128.2 322.3,128.1 323.1,128.0 323.9,127.9 324.6,127.9 325.4,127.8 326.2,127.7 326.9,127.6 327.7,127.5 328.5,127.4 329.3,127.4 330.1,127.3 330.8,127.2 331.6,127.1 332.4,127.1 333.1,127.0 333.9,126.9 334.7,126.8 335.5,126.8 336.2,126.7 337.0,126.6 337.8,126.5 338.6,126.5 339.4,126.4 340.1,126.3 340.9,126.3 341.7,126.2 342.4,126.1 343.2,126.1 344.0,126.0\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.4\"/><text x=\"331.1\" y=\"119.2\" font-family=\"Arial,sans-serif\" fill=\"#c0392b\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">y = (2x−1)/(x+3)</text><polyline points=\"34.0,156.9 34.8,156.9 35.5,156.9 36.3,156.9 37.1,156.9 37.9,156.9 38.6,156.9 39.4,156.9 40.2,156.9 41.0,156.9 41.7,156.9 42.5,156.9 43.3,156.9 44.1,156.9 44.9,156.9 45.6,156.9 46.4,156.9 47.2,156.9 48.0,156.9 48.7,156.9 49.5,156.9 50.3,156.9 51.1,156.9 51.8,156.9 52.6,156.9 53.4,156.9 54.2,156.9 54.9,156.9 55.7,156.9 56.5,156.9 57.3,156.9 58.0,156.9 58.8,156.9 59.6,156.9 60.3,156.9 61.1,156.9 61.9,156.9 62.7,156.9 63.4,156.9 64.2,156.9 65.0,156.9 65.8,156.9 66.5,156.9 67.3,156.9 68.1,156.9 68.9,156.9 69.7,156.9 70.4,156.9 71.2,156.9 72.0,156.9 72.8,156.9 73.5,156.9 74.3,156.9 75.1,156.9 75.8,156.9 76.6,156.9 77.4,156.9 78.2,156.9 79.0,156.9 79.7,156.9 80.5,156.9 81.3,156.9 82.1,156.9 82.8,156.9 83.6,156.9 84.4,156.9 85.2,156.9 85.9,156.9 86.7,156.9 87.5,156.9 88.2,156.9 89.0,156.9 89.8,156.9 90.6,156.9 91.4,156.9 92.1,156.9 92.9,156.9 93.7,156.9 94.4,156.9 95.2,156.9 96.0,156.9 96.8,156.9 97.5,156.9 98.3,156.9 99.1,156.9 99.9,156.9 100.7,156.9 101.4,156.9 102.2,156.9 103.0,156.9 103.8,156.9 104.5,156.9 105.3,156.9 106.1,156.9 106.9,156.9 107.6,156.9 108.4,156.9 109.2,156.9 109.9,156.9 110.7,156.9 111.5,156.9 112.3,156.9 113.1,156.9 113.8,156.9 114.6,156.9 115.4,156.9 116.1,156.9 116.9,156.9 117.7,156.9 118.5,156.9 119.2,156.9 120.0,156.9 120.8,156.9 121.6,156.9 122.3,156.9 123.1,156.9 123.9,156.9 124.7,156.9 125.4,156.9 126.2,156.9 127.0,156.9 127.8,156.9 128.6,156.9 129.3,156.9 130.1,156.9 130.9,156.9 131.6,156.9 132.4,156.9 133.2,156.9 134.0,156.9 134.8,156.9 135.5,156.9 136.3,156.9 137.1,156.9 137.8,156.9 138.6,156.9 139.4,156.9 140.2,156.9 140.9,156.9 141.7,156.9 142.5,156.9 143.3,156.9 144.1,156.9 144.8,156.9 145.6,156.9 146.4,156.9 147.1,156.9 147.9,156.9 148.7,156.9 149.5,156.9 150.2,156.9 151.0,156.9 151.8,156.9 152.6,156.9 153.4,156.9 154.1,156.9 154.9,156.9 155.7,156.9 156.4,156.9 157.2,156.9 158.0,156.9 158.8,156.9 159.6,156.9 160.3,156.9 161.1,156.9 161.9,156.9 162.7,156.9 163.4,156.9 164.2,156.9 165.0,156.9 165.8,156.9 166.5,156.9 167.3,156.9 168.1,156.9 168.8,156.9 169.6,156.9 170.4,156.9 171.2,156.9 171.9,156.9 172.7,156.9 173.5,156.9 174.3,156.9 175.1,156.9 175.8,156.9 176.6,156.9 177.4,156.9 178.2,156.9 178.9,156.9 179.7,156.9 180.5,156.9 181.2,156.9 182.0,156.9 182.8,156.9 183.6,156.9 184.4,156.9 185.1,156.9 185.9,156.9 186.7,156.9 187.5,156.9 188.2,156.9 189.0,156.9 189.8,156.9 190.6,156.9 191.3,156.9 192.1,156.9 192.9,156.9 193.7,156.9 194.4,156.9 195.2,156.9 196.0,156.9 196.8,156.9 197.5,156.9 198.3,156.9 199.1,156.9 199.9,156.9 200.6,156.9 201.4,156.9 202.2,156.9 203.0,156.9 203.7,156.9 204.5,156.9 205.3,156.9 206.1,156.9 206.8,156.9 207.6,156.9 208.4,156.9 209.2,156.9 209.9,156.9 210.7,156.9 211.5,156.9 212.3,156.9 213.0,156.9 213.8,156.9 214.6,156.9 215.3,156.9 216.1,156.9 216.9,156.9 217.7,156.9 218.4,156.9 219.2,156.9 220.0,156.9 220.8,156.9 221.5,156.9 222.3,156.9 223.1,156.9 223.9,156.9 224.7,156.9 225.4,156.9 226.2,156.9 227.0,156.9 227.8,156.9 228.5,156.9 229.3,156.9 230.1,156.9 230.8,156.9 231.6,156.9 232.4,156.9 233.2,156.9 234.0,156.9 234.7,156.9 235.5,156.9 236.3,156.9 237.1,156.9 237.8,156.9 238.6,156.9 239.4,156.9 240.2,156.9 240.9,156.9 241.7,156.9 242.5,156.9 243.2,156.9 244.0,156.9 244.8,156.9 245.6,156.9 246.4,156.9 247.1,156.9 247.9,156.9 248.7,156.9 249.4,156.9 250.2,156.9 251.0,156.9 251.8,156.9 252.6,156.9 253.3,156.9 254.1,156.9 254.9,156.9 255.6,156.9 256.4,156.9 257.2,156.9 258.0,156.9 258.8,156.9 259.5,156.9 260.3,156.9 261.1,156.9 261.9,156.9 262.6,156.9 263.4,156.9 264.2,156.9 264.9,156.9 265.7,156.9 266.5,156.9 267.3,156.9 268.1,156.9 268.8,156.9 269.6,156.9 270.4,156.9 271.1,156.9 271.9,156.9 272.7,156.9 273.5,156.9 274.2,156.9 275.0,156.9 275.8,156.9 276.6,156.9 277.4,156.9 278.1,156.9 278.9,156.9 279.7,156.9 280.4,156.9 281.2,156.9 282.0,156.9 282.8,156.9 283.6,156.9 284.3,156.9 285.1,156.9 285.9,156.9 286.6,156.9 287.4,156.9 288.2,156.9 289.0,156.9 289.8,156.9 290.5,156.9 291.3,156.9 292.1,156.9 292.8,156.9 293.6,156.9 294.4,156.9 295.2,156.9 296.0,156.9 296.7,156.9 297.5,156.9 298.3,156.9 299.1,156.9 299.8,156.9 300.6,156.9 301.4,156.9 302.2,156.9 302.9,156.9 303.7,156.9 304.5,156.9 305.2,156.9 306.0,156.9 306.8,156.9 307.6,156.9 308.3,156.9 309.1,156.9 309.9,156.9 310.7,156.9 311.4,156.9 312.2,156.9 313.0,156.9 313.8,156.9 314.5,156.9 315.3,156.9 316.1,156.9 316.9,156.9 317.7,156.9 318.4,156.9 319.2,156.9 320.0,156.9 320.8,156.9 321.5,156.9 322.3,156.9 323.1,156.9 323.9,156.9 324.6,156.9 325.4,156.9 326.2,156.9 326.9,156.9 327.7,156.9 328.5,156.9 329.3,156.9 330.1,156.9 330.8,156.9 331.6,156.9 332.4,156.9 333.1,156.9 333.9,156.9 334.7,156.9 335.5,156.9 336.2,156.9 337.0,156.9 337.8,156.9 338.6,156.9 339.4,156.9 340.1,156.9 340.9,156.9 341.7,156.9 342.4,156.9 343.2,156.9 344.0,156.9\" fill=\"none\" stroke=\"#1f6fb2\" stroke-width=\"2.4\"/><text x=\"85.7\" y=\"148.9\" font-family=\"Arial,sans-serif\" fill=\"#1f6fb2\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">y = −1</text><line x1=\"223.4\" y1=\"156.9\" x2=\"223.4\" y2=\"141.4\" stroke=\"#243447\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"223.4\" cy=\"156.9\" r=\"4.5\" fill=\"#f1c40f\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"230.4\" y=\"172.9\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">x = −2/3</text></svg></div></li><li><p class=\"facit-rubrik\">Läs av skärningen</p><div class=\"facit-matte\">\\[x\\approx-0{,}67\\]</div></li><li><p class=\"facit-rubrik\">Exakt värde algebraiskt</p><div class=\"facit-matte\">\\[2x-1=-(x+3)\\ \\Rightarrow\\ 3x=-2\\ \\Rightarrow\\ x=-\\tfrac23\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x+3=0\\quad\\Rightarrow\\quad x=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen är \\(x=-\\tfrac23\\). Det förbjudna värdet är \\(x=-3\\).</p></div>",
+    "t": "<p>Lös ekvationen grafiskt: \\[\\frac{2x-1}{x+3}=-1.\\] Ange även för vilket \\(x\\) uttrycket inte är definierat.</p><p>Ange ekvationens lösning exakt eller med två decimaler.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita \\(y=\\frac{2x-1}{x+3}\\) och den vågräta linjen \\(y=-1\\)</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"378.631\" height=\"260\" viewBox=\"0 0 378.631 260\" role=\"img\" aria-label=\"Grafen till y = (2x − 1)/(x + 3) har ett avbrott vid x = −3 och skär linjen y = −1 i x = −2/3.\"><title>Grafen till y = (2x − 1)/(x + 3) har ett avbrott vid x = −3 och skär linjen y = −1 i x = −2/3.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"34\" y1=\"18\" x2=\"34\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"34.0\" y=\"155.4\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−8</text><line x1=\"85.7\" y1=\"18\" x2=\"85.7\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"85.7\" y=\"155.4\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−6</text><line x1=\"137.3\" y1=\"18\" x2=\"137.3\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"137.3\" y=\"155.4\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−4</text><line x1=\"189\" y1=\"18\" x2=\"189\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"189.0\" y=\"155.4\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−2</text><line x1=\"240.7\" y1=\"18\" x2=\"240.7\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"292.3\" y1=\"18\" x2=\"292.3\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"292.3\" y=\"155.4\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">2</text><line x1=\"344\" y1=\"18\" x2=\"344\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"344.0\" y=\"155.4\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">4</text><line x1=\"34\" y1=\"234\" x2=\"344\" y2=\"234\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"235.7\" y=\"238.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−6</text><line x1=\"34\" y1=\"203.1\" x2=\"344\" y2=\"203.1\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"235.7\" y=\"207.1\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−4</text><line x1=\"34\" y1=\"172.3\" x2=\"344\" y2=\"172.3\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"235.7\" y=\"176.3\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">−2</text><line x1=\"34\" y1=\"141.4\" x2=\"344\" y2=\"141.4\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"34\" y1=\"110.6\" x2=\"344\" y2=\"110.6\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"235.7\" y=\"114.6\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">2</text><line x1=\"34\" y1=\"79.7\" x2=\"344\" y2=\"79.7\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"235.7\" y=\"83.7\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">4</text><line x1=\"34\" y1=\"48.9\" x2=\"344\" y2=\"48.9\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"235.7\" y=\"52.9\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">6</text><line x1=\"34\" y1=\"18\" x2=\"344\" y2=\"18\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"235.7\" y=\"22.0\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">8</text><line x1=\"34\" y1=\"141.4\" x2=\"350\" y2=\"141.4\" stroke=\"#243447\" stroke-width=\"1.5\"/><line x1=\"240.7\" y1=\"234\" x2=\"240.7\" y2=\"10\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"356\" y=\"136.4\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"12\" text-anchor=\"end\">x</text><text x=\"246.7\" y=\"12\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"12\">y</text><text x=\"235.7\" y=\"155.4\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"11\" text-anchor=\"end\">0</text><polyline points=\"34.0,89.0 34.8,88.8 35.5,88.7 36.3,88.6 37.1,88.4 37.9,88.3 38.6,88.2 39.4,88.0 40.2,87.9 41.0,87.7 41.7,87.6 42.5,87.4 43.3,87.3 44.1,87.1 44.9,87.0 45.6,86.8 46.4,86.7 47.2,86.5 48.0,86.4 48.7,86.2 49.5,86.0 50.3,85.9 51.1,85.7 51.8,85.5 52.6,85.3 53.4,85.2 54.2,85.0 54.9,84.8 55.7,84.6 56.5,84.4 57.3,84.2 58.0,84.0 58.8,83.8 59.6,83.6 60.3,83.4 61.1,83.2 61.9,83.0 62.7,82.8 63.4,82.6 64.2,82.4 65.0,82.2 65.8,81.9 66.5,81.7 67.3,81.5 68.1,81.2 68.9,81.0 69.7,80.7 70.4,80.5 71.2,80.2 72.0,80.0 72.8,79.7 73.5,79.4 74.3,79.2 75.1,78.9 75.8,78.6 76.6,78.3 77.4,78.0 78.2,77.7 79.0,77.4 79.7,77.1 80.5,76.8 81.3,76.5 82.1,76.2 82.8,75.8 83.6,75.5 84.4,75.2 85.2,74.8 85.9,74.5 86.7,74.1 87.5,73.7 88.2,73.3 89.0,72.9 89.8,72.5 90.6,72.1 91.4,71.7 92.1,71.3 92.9,70.9 93.7,70.4 94.4,70.0 95.2,69.5 96.0,69.0 96.8,68.5 97.5,68.1 98.3,67.5 99.1,67.0 99.9,66.5 100.7,65.9 101.4,65.4 102.2,64.8 103.0,64.2 103.8,63.6 104.5,63.0 105.3,62.4 106.1,61.7 106.9,61.0 107.6,60.3 108.4,59.6 109.2,58.9 109.9,58.1 110.7,57.4 111.5,56.6 112.3,55.7 113.1,54.9 113.8,54.0 114.6,53.1 115.4,52.2 116.1,51.2 116.9,50.2 117.7,49.2 118.5,48.1 119.2,47.0 120.0,45.9 120.8,44.7 121.6,43.5 122.3,42.2 123.1,40.9 123.9,39.5 124.7,38.1 125.4,36.6 126.2,35.0 127.0,33.4 127.8,31.7 128.6,30.0 129.3,28.1 130.1,26.2 130.9,24.2 131.6,22.0 132.4,19.8 133.2,17.5 134.0,15.0\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.4\"/><polyline points=\"185.1,237.6 185.9,233.3 186.7,229.3 187.5,225.5 188.2,221.9 189.0,218.6 189.8,215.4 190.6,212.5 191.3,209.7 192.1,207.0 192.9,204.5 193.7,202.1 194.4,199.8 195.2,197.7 196.0,195.6 196.8,193.6 197.5,191.8 198.3,190.0 199.1,188.3 199.9,186.6 200.6,185.1 201.4,183.5 202.2,182.1 203.0,180.7 203.7,179.4 204.5,178.1 205.3,176.8 206.1,175.6 206.8,174.5 207.6,173.4 208.4,172.3 209.2,171.2 209.9,170.2 210.7,169.3 211.5,168.3 212.3,167.4 213.0,166.5 213.8,165.7 214.6,164.8 215.3,164.0 216.1,163.3 216.9,162.5 217.7,161.8 218.4,161.0 219.2,160.3 220.0,159.7 220.8,159.0 221.5,158.4 222.3,157.7 223.1,157.1 223.9,156.5 224.7,155.9 225.4,155.4 226.2,154.8 227.0,154.3 227.8,153.8 228.5,153.3 229.3,152.8 230.1,152.3 230.8,151.8 231.6,151.3 232.4,150.9 233.2,150.4 234.0,150.0 234.7,149.6 235.5,149.1 236.3,148.7 237.1,148.3 237.8,147.9 238.6,147.6 239.4,147.2 240.2,146.8 240.9,146.5 241.7,146.1 242.5,145.8 243.2,145.4 244.0,145.1 244.8,144.7 245.6,144.4 246.4,144.1 247.1,143.8 247.9,143.5 248.7,143.2 249.4,142.9 250.2,142.6 251.0,142.3 251.8,142.1 252.6,141.8 253.3,141.5 254.1,141.3 254.9,141.0 255.6,140.7 256.4,140.5 257.2,140.2 258.0,140.0 258.8,139.8 259.5,139.5 260.3,139.3 261.1,139.1 261.9,138.8 262.6,138.6 263.4,138.4 264.2,138.2 264.9,138.0 265.7,137.8 266.5,137.6 267.3,137.4 268.1,137.2 268.8,137.0 269.6,136.8 270.4,136.6 271.1,136.4 271.9,136.2 272.7,136.0 273.5,135.9 274.2,135.7 275.0,135.5 275.8,135.3 276.6,135.2 277.4,135.0 278.1,134.8 278.9,134.7 279.7,134.5 280.4,134.4 281.2,134.2 282.0,134.0 282.8,133.9 283.6,133.7 284.3,133.6 285.1,133.5 285.9,133.3 286.6,133.2 287.4,133.0 288.2,132.9 289.0,132.7 289.8,132.6 290.5,132.5 291.3,132.3 292.1,132.2 292.8,132.1 293.6,132.0 294.4,131.8 295.2,131.7 296.0,131.6 296.7,131.5 297.5,131.3 298.3,131.2 299.1,131.1 299.8,131.0 300.6,130.9 301.4,130.8 302.2,130.6 302.9,130.5 303.7,130.4 304.5,130.3 305.2,130.2 306.0,130.1 306.8,130.0 307.6,129.9 308.3,129.8 309.1,129.7 309.9,129.6 310.7,129.5 311.4,129.4 312.2,129.3 313.0,129.2 313.8,129.1 314.5,129.0 315.3,128.9 316.1,128.8 316.9,128.7 317.7,128.6 318.4,128.5 319.2,128.5 320.0,128.4 320.8,128.3 321.5,128.2 322.3,128.1 323.1,128.0 323.9,127.9 324.6,127.9 325.4,127.8 326.2,127.7 326.9,127.6 327.7,127.5 328.5,127.4 329.3,127.4 330.1,127.3 330.8,127.2 331.6,127.1 332.4,127.1 333.1,127.0 333.9,126.9 334.7,126.8 335.5,126.8 336.2,126.7 337.0,126.6 337.8,126.5 338.6,126.5 339.4,126.4 340.1,126.3 340.9,126.3 341.7,126.2 342.4,126.1 343.2,126.1 344.0,126.0\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.4\"/><text x=\"331.1\" y=\"119.2\" font-family=\"Arial,sans-serif\" fill=\"#c0392b\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">y = (2x−1)/(x+3)</text><polyline points=\"34.0,156.9 34.8,156.9 35.5,156.9 36.3,156.9 37.1,156.9 37.9,156.9 38.6,156.9 39.4,156.9 40.2,156.9 41.0,156.9 41.7,156.9 42.5,156.9 43.3,156.9 44.1,156.9 44.9,156.9 45.6,156.9 46.4,156.9 47.2,156.9 48.0,156.9 48.7,156.9 49.5,156.9 50.3,156.9 51.1,156.9 51.8,156.9 52.6,156.9 53.4,156.9 54.2,156.9 54.9,156.9 55.7,156.9 56.5,156.9 57.3,156.9 58.0,156.9 58.8,156.9 59.6,156.9 60.3,156.9 61.1,156.9 61.9,156.9 62.7,156.9 63.4,156.9 64.2,156.9 65.0,156.9 65.8,156.9 66.5,156.9 67.3,156.9 68.1,156.9 68.9,156.9 69.7,156.9 70.4,156.9 71.2,156.9 72.0,156.9 72.8,156.9 73.5,156.9 74.3,156.9 75.1,156.9 75.8,156.9 76.6,156.9 77.4,156.9 78.2,156.9 79.0,156.9 79.7,156.9 80.5,156.9 81.3,156.9 82.1,156.9 82.8,156.9 83.6,156.9 84.4,156.9 85.2,156.9 85.9,156.9 86.7,156.9 87.5,156.9 88.2,156.9 89.0,156.9 89.8,156.9 90.6,156.9 91.4,156.9 92.1,156.9 92.9,156.9 93.7,156.9 94.4,156.9 95.2,156.9 96.0,156.9 96.8,156.9 97.5,156.9 98.3,156.9 99.1,156.9 99.9,156.9 100.7,156.9 101.4,156.9 102.2,156.9 103.0,156.9 103.8,156.9 104.5,156.9 105.3,156.9 106.1,156.9 106.9,156.9 107.6,156.9 108.4,156.9 109.2,156.9 109.9,156.9 110.7,156.9 111.5,156.9 112.3,156.9 113.1,156.9 113.8,156.9 114.6,156.9 115.4,156.9 116.1,156.9 116.9,156.9 117.7,156.9 118.5,156.9 119.2,156.9 120.0,156.9 120.8,156.9 121.6,156.9 122.3,156.9 123.1,156.9 123.9,156.9 124.7,156.9 125.4,156.9 126.2,156.9 127.0,156.9 127.8,156.9 128.6,156.9 129.3,156.9 130.1,156.9 130.9,156.9 131.6,156.9 132.4,156.9 133.2,156.9 134.0,156.9 134.8,156.9 135.5,156.9 136.3,156.9 137.1,156.9 137.8,156.9 138.6,156.9 139.4,156.9 140.2,156.9 140.9,156.9 141.7,156.9 142.5,156.9 143.3,156.9 144.1,156.9 144.8,156.9 145.6,156.9 146.4,156.9 147.1,156.9 147.9,156.9 148.7,156.9 149.5,156.9 150.2,156.9 151.0,156.9 151.8,156.9 152.6,156.9 153.4,156.9 154.1,156.9 154.9,156.9 155.7,156.9 156.4,156.9 157.2,156.9 158.0,156.9 158.8,156.9 159.6,156.9 160.3,156.9 161.1,156.9 161.9,156.9 162.7,156.9 163.4,156.9 164.2,156.9 165.0,156.9 165.8,156.9 166.5,156.9 167.3,156.9 168.1,156.9 168.8,156.9 169.6,156.9 170.4,156.9 171.2,156.9 171.9,156.9 172.7,156.9 173.5,156.9 174.3,156.9 175.1,156.9 175.8,156.9 176.6,156.9 177.4,156.9 178.2,156.9 178.9,156.9 179.7,156.9 180.5,156.9 181.2,156.9 182.0,156.9 182.8,156.9 183.6,156.9 184.4,156.9 185.1,156.9 185.9,156.9 186.7,156.9 187.5,156.9 188.2,156.9 189.0,156.9 189.8,156.9 190.6,156.9 191.3,156.9 192.1,156.9 192.9,156.9 193.7,156.9 194.4,156.9 195.2,156.9 196.0,156.9 196.8,156.9 197.5,156.9 198.3,156.9 199.1,156.9 199.9,156.9 200.6,156.9 201.4,156.9 202.2,156.9 203.0,156.9 203.7,156.9 204.5,156.9 205.3,156.9 206.1,156.9 206.8,156.9 207.6,156.9 208.4,156.9 209.2,156.9 209.9,156.9 210.7,156.9 211.5,156.9 212.3,156.9 213.0,156.9 213.8,156.9 214.6,156.9 215.3,156.9 216.1,156.9 216.9,156.9 217.7,156.9 218.4,156.9 219.2,156.9 220.0,156.9 220.8,156.9 221.5,156.9 222.3,156.9 223.1,156.9 223.9,156.9 224.7,156.9 225.4,156.9 226.2,156.9 227.0,156.9 227.8,156.9 228.5,156.9 229.3,156.9 230.1,156.9 230.8,156.9 231.6,156.9 232.4,156.9 233.2,156.9 234.0,156.9 234.7,156.9 235.5,156.9 236.3,156.9 237.1,156.9 237.8,156.9 238.6,156.9 239.4,156.9 240.2,156.9 240.9,156.9 241.7,156.9 242.5,156.9 243.2,156.9 244.0,156.9 244.8,156.9 245.6,156.9 246.4,156.9 247.1,156.9 247.9,156.9 248.7,156.9 249.4,156.9 250.2,156.9 251.0,156.9 251.8,156.9 252.6,156.9 253.3,156.9 254.1,156.9 254.9,156.9 255.6,156.9 256.4,156.9 257.2,156.9 258.0,156.9 258.8,156.9 259.5,156.9 260.3,156.9 261.1,156.9 261.9,156.9 262.6,156.9 263.4,156.9 264.2,156.9 264.9,156.9 265.7,156.9 266.5,156.9 267.3,156.9 268.1,156.9 268.8,156.9 269.6,156.9 270.4,156.9 271.1,156.9 271.9,156.9 272.7,156.9 273.5,156.9 274.2,156.9 275.0,156.9 275.8,156.9 276.6,156.9 277.4,156.9 278.1,156.9 278.9,156.9 279.7,156.9 280.4,156.9 281.2,156.9 282.0,156.9 282.8,156.9 283.6,156.9 284.3,156.9 285.1,156.9 285.9,156.9 286.6,156.9 287.4,156.9 288.2,156.9 289.0,156.9 289.8,156.9 290.5,156.9 291.3,156.9 292.1,156.9 292.8,156.9 293.6,156.9 294.4,156.9 295.2,156.9 296.0,156.9 296.7,156.9 297.5,156.9 298.3,156.9 299.1,156.9 299.8,156.9 300.6,156.9 301.4,156.9 302.2,156.9 302.9,156.9 303.7,156.9 304.5,156.9 305.2,156.9 306.0,156.9 306.8,156.9 307.6,156.9 308.3,156.9 309.1,156.9 309.9,156.9 310.7,156.9 311.4,156.9 312.2,156.9 313.0,156.9 313.8,156.9 314.5,156.9 315.3,156.9 316.1,156.9 316.9,156.9 317.7,156.9 318.4,156.9 319.2,156.9 320.0,156.9 320.8,156.9 321.5,156.9 322.3,156.9 323.1,156.9 323.9,156.9 324.6,156.9 325.4,156.9 326.2,156.9 326.9,156.9 327.7,156.9 328.5,156.9 329.3,156.9 330.1,156.9 330.8,156.9 331.6,156.9 332.4,156.9 333.1,156.9 333.9,156.9 334.7,156.9 335.5,156.9 336.2,156.9 337.0,156.9 337.8,156.9 338.6,156.9 339.4,156.9 340.1,156.9 340.9,156.9 341.7,156.9 342.4,156.9 343.2,156.9 344.0,156.9\" fill=\"none\" stroke=\"#1f6fb2\" stroke-width=\"2.4\"/><text x=\"85.7\" y=\"148.9\" font-family=\"Arial,sans-serif\" fill=\"#1f6fb2\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">y = −1</text><line x1=\"223.4\" y1=\"156.9\" x2=\"223.4\" y2=\"141.4\" stroke=\"#243447\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"223.4\" cy=\"156.9\" r=\"4.5\" fill=\"#f1c40f\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"230.4\" y=\"172.9\" font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">x = −2/3</text></svg></div></li><li><p class=\"facit-rubrik\">Läs av skärningen</p><div class=\"facit-matte\">\\[x\\approx-0{,}67\\]</div></li><li><p class=\"facit-rubrik\">Exakt värde algebraiskt</p><div class=\"facit-matte\">\\[2x-1=-(x+3)\\ \\Rightarrow\\ 3x=-2\\ \\Rightarrow\\ x=-\\tfrac23\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x+3=0\\quad\\Rightarrow\\quad x=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen är \\(x=-\\tfrac23\\). Uttrycket är inte definierat för \\(x=-3\\).</p></div>",
     "familj": "Lösa rationella ekvationer",
     "geogebra": true,
     "miniräknare": true,
@@ -10048,7 +10048,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "Ekvationens lösning",
-      "Förbjudet x-värde"
+      "Uttrycket är inte definierat för x ="
     ]
   },
   {
@@ -11507,8 +11507,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förkorta och ange det förbjudna värdet:</p><p>\\[\\frac{x^2-16}{x-4}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med nämnaren: vilket x är förbjudet?</p><div class=\"facit-matte\">\\[x-4=0\\quad\\Leftrightarrow\\quad x=4\\]</div></li><li><p class=\"facit-rubrik\">Skriv \\(16\\) som \\(4^2\\) och använd konjugatregeln</p><div class=\"facit-matte\">\\[x^2-16=(x-4)(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\((x-4)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-4)(x+4)}{x-4}=x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+4\\), där \\(x\\ne4\\).</p></div>",
+    "t": "<p>Förkorta uttrycket:</p><p>\\[\\frac{x^2-16}{x-4}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med nämnaren: när är den noll?</p><div class=\"facit-matte\">\\[x-4=0\\quad\\Leftrightarrow\\quad x=4\\]</div></li><li><p class=\"facit-rubrik\">Skriv \\(16\\) som \\(4^2\\) och använd konjugatregeln</p><div class=\"facit-matte\">\\[x^2-16=(x-4)(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\((x-4)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-4)(x+4)}{x-4}=x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+4\\), där \\(x\\ne4\\).</p></div>",
     "familj": "Förkorta rationella uttryck",
     "geogebra": false,
     "miniräknare": true,
@@ -11533,7 +11533,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "ledtrad": "<p>Börja alltid med nämnarna: vilka x-värden är inte tillåtna? Faktorisera sedan täljare och nämnare och förkorta bara gemensamma faktorer, inte termer i en summa.</p>",
     "traningsniva": 2,
@@ -11994,7 +11994,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vilka x-värden måste uteslutas ur definitionsmängden för \\(R(x)=\\frac{x+1}{x^2-9}\\)?</p>",
+    "t": "<p>För vilka \\(x\\) är \\(R(x)=\\frac{x+1}{x^2-9}\\) inte definierat?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren med konjugatregeln</p><div class=\"facit-matte\">\\[x^2-9=(x-3)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Båda faktorerna kan bli noll</p><div class=\"facit-matte\">\\[x=3\\quad\\text{och}\\quad x=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −3 och 3</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
@@ -12032,7 +12032,7 @@ window.BANKMATO1 = [
       {
         "txt": "Inga",
         "ratt": false,
-        "kommentar": "Nämnaren \\(x^2-9\\) blir noll för \\(x=\\pm3\\), så två värden måste uteslutas."
+        "kommentar": "Nämnaren \\(x^2-9\\) blir noll för \\(x=\\pm3\\), så uttrycket är inte definierat för två värden."
       }
     ]
   },
@@ -12046,7 +12046,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Uttrycket \\(R(x)=\\frac{2x}{x(x-5)}\\) kan förkortas. Vilka värden måste ändå uteslutas från det ursprungliga uttryckets definitionsmängd?</p>",
+    "t": "<p>Uttrycket \\(R(x)=\\frac{2x}{x(x-5)}\\) kan förkortas. För vilka \\(x\\) är det ursprungliga uttrycket inte definierat?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Titta på den ursprungliga nämnaren</p><div class=\"facit-matte\">\\[x(x-5)=0\\quad\\Leftrightarrow\\quad x=0\\ \\text{eller}\\ x=5\\]</div></li><li><p class=\"facit-rubrik\">Förkortningen ändrar inte definitionsmängden</p><p>Även om x kan strykas till \\(\\tfrac{2}{x-5}\\) gjorde \\(x=0\\) originalets nämnare noll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0 och 5</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
@@ -12379,7 +12379,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla uttrycket och ange samtidigt vilka \\(x\\)-värden som inte är tillåtna:</p><p>\\[\\frac{x^2-4}{x^2-x-2}.\\]</p>",
+    "t": "<p>Förenkla uttrycket:</p><p>\\[\\frac{x^2-4}{x^2-x-2}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Faktorisera:</p><p>\\[x^2-4=(x-2)(x+2),\\qquad x^2-x-2=(x-2)(x+1).\\]</p></li><li><p>Därför</p><p>\\[\\frac{x^2-4}{x^2-x-2}=\\frac{x+2}{x+1},\\]</p></li><li><p>men från ursprungsuttrycket måste \\(x\\ne2\\) och \\(x\\ne-1\\).</p></li></ol></div>",
     "familj": "Förenkla och ange definitionsvillkor",
     "geogebra": false,
@@ -12392,7 +12392,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm förbjudna värden innan du förkortar.</p>",
+    "ledtrad": "<p>Bestäm var uttrycket inte är definierat innan du förkortar.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": false,
@@ -12516,7 +12516,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Det rationella uttrycket är \\((x+1)/(x-4)\\).</p><p>Bestäm summan av alla reella x-värden som måste uteslutas ur definitionsmängden.</p>",
+    "t": "<p>Det rationella uttrycket är \\((x+1)/(x-4)\\).</p><p>Bestäm summan av alla reella x-värden för vilka uttrycket inte är definierat.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara nämnaren styr definitionsmängden</p><div class=\"facit-matte\">\\[x-4=0\\quad\\Rightarrow\\quad x=4\\]</div></li><li><p class=\"facit-rubrik\">Ett enda värde – summan är talet självt</p><div class=\"facit-matte\">\\[4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
@@ -12548,8 +12548,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Det rationella uttrycket är \\((2x-3)/(x^2-9)\\).</p><p>Bestäm summan av alla reella x-värden som måste uteslutas ur definitionsmängden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln i nämnaren</p><div class=\"facit-matte\">\\[x^2-9=(x-3)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Uteslutna värden och deras summa</p><div class=\"facit-matte\">\\[x=3,\\ x=-3:\\qquad 3+(-3)=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
+    "t": "<p>Det rationella uttrycket är \\((2x-3)/(x^2-9)\\).</p><p>Bestäm summan av alla reella x-värden för vilka uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln i nämnaren</p><div class=\"facit-matte\">\\[x^2-9=(x-3)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Värdena där uttrycket inte är definierat, och deras summa</p><div class=\"facit-matte\">\\[x=3,\\ x=-3:\\qquad 3+(-3)=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
     "miniräknare": false,
@@ -12580,8 +12580,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Det rationella uttrycket är \\((x^2+1)/(x^2-5x+6)\\).</p><p>Bestäm summan av alla reella x-värden som måste uteslutas ur definitionsmängden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren: summa \\(-5\\), produkt 6</p><div class=\"facit-matte\">\\[x^2-5x+6=(x-2)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Uteslutna värden och summan</p><div class=\"facit-matte\">\\[x=2,\\ x=3:\\qquad 2+3=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
+    "t": "<p>Det rationella uttrycket är \\((x^2+1)/(x^2-5x+6)\\).</p><p>Bestäm summan av alla reella x-värden för vilka uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren: summa \\(-5\\), produkt 6</p><div class=\"facit-matte\">\\[x^2-5x+6=(x-2)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Värdena där uttrycket inte är definierat, och deras summa</p><div class=\"facit-matte\">\\[x=2,\\ x=3:\\qquad 2+3=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
     "miniräknare": false,
@@ -12612,8 +12612,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Det rationella uttrycket är \\((x-7)/(x^2+x-12)\\).</p><p>Bestäm summan av alla reella x-värden som måste uteslutas ur definitionsmängden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren: summa 1, produkt \\(-12\\)</p><div class=\"facit-matte\">\\[x^2+x-12=(x+4)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Uteslutna värden och summan</p><div class=\"facit-matte\">\\[x=-4,\\ x=3:\\qquad -4+3=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div>",
+    "t": "<p>Det rationella uttrycket är \\((x-7)/(x^2+x-12)\\).</p><p>Bestäm summan av alla reella x-värden för vilka uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren: summa 1, produkt \\(-12\\)</p><div class=\"facit-matte\">\\[x^2+x-12=(x+4)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Värdena där uttrycket inte är definierat, och deras summa</p><div class=\"facit-matte\">\\[x=-4,\\ x=3:\\qquad -4+3=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
     "miniräknare": false,
@@ -12644,7 +12644,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Det rationella uttrycket är \\((x+2)/(x^3-x)\\).</p><p>Bestäm summan av alla reella x-värden som måste uteslutas ur definitionsmängden.</p>",
+    "t": "<p>Det rationella uttrycket är \\((x+2)/(x^3-x)\\).</p><p>Bestäm summan av alla reella x-värden för vilka uttrycket inte är definierat.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut x och använd konjugatregeln</p><div class=\"facit-matte\">\\[x^3-x=x(x^2-1)=x(x-1)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Tre värden gör nämnaren noll</p><div class=\"facit-matte\">\\[x=0,\\quad x=1,\\quad x=-1\\]</div></li><li><p class=\"facit-rubrik\">Summan</p><div class=\"facit-matte\">\\[0+1+(-1)=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
@@ -67877,7 +67877,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla uttrycket och ange vilket värde på \\(x\\) som inte är tillåtet i originaluttrycket:</p><p>\\[\\frac{5x^3-x^6}{x^3}.\\]</p>",
+    "t": "<p>Förenkla uttrycket:</p><p>\\[\\frac{5x^3-x^6}{x^3}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Originalets nämnare får inte vara noll</p><div class=\"facit-matte\">\\[x^3=0\\quad\\Leftrightarrow\\quad x=0\\]</div></li><li><p class=\"facit-rubrik\">Dela varje term i täljaren med \\(x^3\\)</p><div class=\"facit-matte\">\\[\\frac{5x^3}{x^3}-\\frac{x^6}{x^3}=5-x^{6-3}=5-x^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-x^3\\), med \\(x\\ne0\\)</p></div>",
     "familj": "Förenkla, utveckla och räkna med potenser",
     "geogebra": false,
@@ -67908,7 +67908,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudet x-värde"
+      "uttrycket är inte definierat för x ="
     ],
     "omrTidigare": [
       "polynom"
@@ -67927,8 +67927,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Förenkla uttrycket och ange vilka värden på \\(x\\) som inte är tillåtna i originaluttrycket:</p><p>\\[\\frac{2x^2+12x+18}{2(x^2-9)}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 2 och använd kvadreringsregeln i täljaren</p><div class=\"facit-matte\">\\[2x^2+12x+18=2(x^2+6x+9)=2(x+3)^2\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln i nämnaren</p><div class=\"facit-matte\">\\[2(x^2-9)=2(x-3)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Förbjudna värden: originalets nämnare är noll</p><div class=\"facit-matte\">\\[x=3\\quad\\text{eller}\\quad x=-3\\]</div></li><li><p class=\"facit-rubrik\">Stryk faktorerna 2 och \\((x+3)\\)</p><div class=\"facit-matte\">\\[\\frac{2(x+3)(x+3)}{2(x-3)(x+3)}=\\frac{x+3}{x-3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+3}{x-3}\\); förbjudna värden \\(x=-3\\) och \\(x=3\\).</p></div>",
+    "t": "<p>Förenkla uttrycket:</p><p>\\[\\frac{2x^2+12x+18}{2(x^2-9)}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 2 och använd kvadreringsregeln i täljaren</p><div class=\"facit-matte\">\\[2x^2+12x+18=2(x^2+6x+9)=2(x+3)^2\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln i nämnaren</p><div class=\"facit-matte\">\\[2(x^2-9)=2(x-3)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat där originalets nämnare är noll</p><div class=\"facit-matte\">\\[x=3\\quad\\text{eller}\\quad x=-3\\]</div></li><li><p class=\"facit-rubrik\">Stryk faktorerna 2 och \\((x+3)\\)</p><div class=\"facit-matte\">\\[\\frac{2(x+3)(x+3)}{2(x-3)(x+3)}=\\frac{x+3}{x-3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+3}{x-3}\\); inte definierat för \\(x=-3\\) och \\(x=3\\).</p></div>",
     "familj": "Förkorta rationella uttryck",
     "geogebra": false,
     "miniräknare": true,
@@ -67960,7 +67960,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "omrTidigare": [
       "rationella_uttryck"
@@ -68444,7 +68444,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Förenkla uttrycket och ange vilket värde på \\(x\\) som inte är tillåtet i originaluttrycket:</p><p>\\[\\frac{3x+24}{2x+16}.\\]</p>",
+    "t": "<p>Förenkla uttrycket:</p><p>\\[\\frac{3x+24}{2x+16}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 3 i täljaren och 2 i nämnaren</p><div class=\"facit-matte\">\\[\\frac{3x+24}{2x+16}=\\frac{3(x+8)}{2(x+8)}\\]</div></li><li><p class=\"facit-rubrik\">Den gemensamma faktorn \\((x+8)\\) tar ut sig</p><div class=\"facit-matte\">\\[\\frac{3(x+8)}{2(x+8)}=\\frac32\\]</div></li><li><p class=\"facit-rubrik\">Originalets nämnare får inte vara noll</p><div class=\"facit-matte\">\\[2x+16=0\\quad\\Leftrightarrow\\quad x=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac32\\), där \\(x\\ne-8\\).</p></div>",
     "familj": "Förkorta rationella uttryck",
     "geogebra": false,
@@ -68475,7 +68475,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudet x-värde"
+      "uttrycket är inte definierat för x ="
     ],
     "omrTidigare": [
       "rationella_uttryck"
@@ -69754,8 +69754,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Förenkla uttrycket och ange vilket värde på \\(x\\) som inte är tillåtet i originaluttrycket:</p><p>\\[\\frac{(x-3)(x+2)}{2x-6}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 2 i nämnaren</p><div class=\"facit-matte\">\\[2x-6=2(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Faktorn \\((x-3)\\) finns uppe och nere</p><div class=\"facit-matte\">\\[\\frac{(x-3)(x+2)}{2(x-3)}=\\frac{x+2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Förbjudet värde: originalets nämnare \\(2x-6=0\\)</p><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+2}{2}\\); förbjudet värde \\(x=3\\).</p></div>",
+    "t": "<p>Förenkla uttrycket:</p><p>\\[\\frac{(x-3)(x+2)}{2x-6}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 2 i nämnaren</p><div class=\"facit-matte\">\\[2x-6=2(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Faktorn \\((x-3)\\) finns uppe och nere</p><div class=\"facit-matte\">\\[\\frac{(x-3)(x+2)}{2(x-3)}=\\frac{x+2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat när \\(2x-6=0\\)</p><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+2}{2}\\); inte definierat för \\(x=3\\).</p></div>",
     "familj": "Förkorta rationella uttryck",
     "geogebra": false,
     "miniräknare": true,
@@ -69785,7 +69785,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudet x-värde"
+      "uttrycket är inte definierat för x ="
     ],
     "omrTidigare": [
       "rationella_uttryck"
@@ -69804,7 +69804,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För det rationella uttrycket</p><p>\\[\\frac{(x-5)(x+1)}{3x-15}\\]</p><p>finns ett x-värde som inte är tillåtet. Bestäm detta värde.</p>",
+    "t": "<p>För vilket \\(x\\) är det rationella uttrycket</p><p>\\[\\frac{(x-5)(x+1)}{3x-15}\\]</p><p>inte definierat?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[3x-15=0\\]</div></li><li><p class=\"facit-rubrik\">Addera 15 och dela med 3</p><div class=\"facit-matte\">\\[3x=15\\quad\\Rightarrow\\quad x=5\\]</div><p>Att faktorn \\((x-5)\\) också finns i täljaren ändrar inte förbudet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
@@ -69837,8 +69837,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Förenkla uttrycket och ange vilka x-värden som inte är tillåtna i originaluttrycket:</p><p>\\[\\frac{x^2+8x+16}{2x^2-32}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln baklänges i täljaren</p><div class=\"facit-matte\">\\[x^2+8x+16=x^2+2\\cdot4\\cdot x+4^2=(x+4)^2\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 2 och använd konjugatregeln i nämnaren</p><div class=\"facit-matte\">\\[2x^2-32=2(x^2-16)=2(x-4)(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Förbjudna värden ur originalets nämnare</p><div class=\"facit-matte\">\\[x=4\\quad\\text{eller}\\quad x=-4\\]</div></li><li><p class=\"facit-rubrik\">Stryk en faktor \\((x+4)\\)</p><div class=\"facit-matte\">\\[\\frac{(x+4)(x+4)}{2(x-4)(x+4)}=\\frac{x+4}{2(x-4)}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+4}{2(x-4)}\\); förbjudna värden \\(x=-4\\) och \\(x=4\\).</p></div>",
+    "t": "<p>Förenkla uttrycket:</p><p>\\[\\frac{x^2+8x+16}{2x^2-32}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln baklänges i täljaren</p><div class=\"facit-matte\">\\[x^2+8x+16=x^2+2\\cdot4\\cdot x+4^2=(x+4)^2\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 2 och använd konjugatregeln i nämnaren</p><div class=\"facit-matte\">\\[2x^2-32=2(x^2-16)=2(x-4)(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket är inte definierat där originalets nämnare är noll</p><div class=\"facit-matte\">\\[x=4\\quad\\text{eller}\\quad x=-4\\]</div></li><li><p class=\"facit-rubrik\">Stryk en faktor \\((x+4)\\)</p><div class=\"facit-matte\">\\[\\frac{(x+4)(x+4)}{2(x-4)(x+4)}=\\frac{x+4}{2(x-4)}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+4}{2(x-4)}\\); inte definierat för \\(x=-4\\) och \\(x=4\\).</p></div>",
     "familj": "Förkorta rationella uttryck",
     "geogebra": false,
     "miniräknare": true,
@@ -69870,7 +69870,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "omrTidigare": [
       "rationella_uttryck"
@@ -69889,7 +69889,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Uttrycket</p><p>\\[\\frac{x^2-10x+25}{3x^2-75}\\]</p><p>kan förkortas till \\(\\frac{x-5}{3(x+5)}\\). Vilka x-värden är ändå förbjudna eftersom de gjorde <em>originalets</em> nämnare noll?</p>",
+    "t": "<p>Uttrycket</p><p>\\[\\frac{x^2-10x+25}{3x^2-75}\\]</p><p>kan förkortas till \\(\\frac{x-5}{3(x+5)}\\). För vilka \\(x\\) är det ursprungliga uttrycket inte definierat?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera originalets nämnare</p><div class=\"facit-matte\">\\[3x^2-75=3(x^2-25)=3(x-5)(x+5)\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren är noll för två värden</p><div class=\"facit-matte\">\\[x=5\\quad\\text{eller}\\quad x=-5\\]</div></li><li><p class=\"facit-rubrik\">Förkortningen tar inte bort förbudet</p><p>Att faktorn \\(x-5\\) försvinner i det förkortade uttrycket ändrar inte att originalet delar med 0 när \\(x=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\) och \\(x=5\\)</p></div>",
     "familj": "Förenkla och ange definitionsvillkor",
     "geogebra": false,
@@ -71807,8 +71807,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Hur många reella x-värden måste uteslutas ur definitionsmängden för \\(R(x)=\\frac{x+2}{x^2+1}\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ</p><div class=\"facit-matte\">\\[x^2+1\\ge1\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren blir aldrig 0</p><p>Inget reellt x behöver uteslutas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
+    "t": "<p>För hur många reella \\(x\\) är \\(R(x)=\\frac{x+2}{x^2+1}\\) inte definierat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ</p><div class=\"facit-matte\">\\[x^2+1\\ge1\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren blir aldrig 0</p><p>Uttrycket är definierat för alla reella x.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
     "miniräknare": true,
@@ -71838,7 +71838,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla \\(\\frac{x^2-4x}{x-4}\\) och ange samtidigt vilket x-värde som inte är tillåtet i det ursprungliga uttrycket.</p><p>a) Förenklat uttryck<br>b) Förbjudet x-värde</p>",
+    "t": "<p>Förenkla \\(\\frac{x^2-4x}{x-4}\\). Ange också för vilket \\(x\\) uttrycket inte är definierat.</p><p>a) Förenklat uttryck<br>b) \\(x\\)-värde där uttrycket inte är definierat</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut x ur täljaren</p><div class=\"facit-matte\">\\[x^2-4x=x(x-4)\\]</div></li><li><p class=\"facit-rubrik\">a) Stryk \\((x-4)\\) uppe och nere</p><div class=\"facit-matte\">\\[\\frac{x(x-4)}{x-4}=x\\]</div></li><li><p class=\"facit-rubrik\">b) Originalets nämnare \\(x-4\\) får inte vara noll</p><div class=\"facit-matte\">\\[x-4=0\\quad\\Leftrightarrow\\quad x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(x\\) &nbsp; b) \\(x=4\\)</p></div>",
     "familj": "Förenkla och ange definitionsvillkor",
     "geogebra": false,
@@ -71854,7 +71854,7 @@ window.BANKMATO1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "Faktorisera täljaren först. Ett värde som gjorde den ursprungliga nämnaren noll förblir förbjudet.",
+    "ledtrad": "Faktorisera täljaren först. Uttrycket är fortfarande inte definierat där den ursprungliga nämnaren är noll.",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -116506,8 +116506,8 @@ window.BANKMATO1 = [
   "niva": "C",
   "poang": "0/1/0",
   "typ": "bryta ut x och känna igen en kvadrat",
-  "t": "<p>Förenkla uttrycket och ange vilka värden på \\(x\\) som inte är tillåtna i originaluttrycket:</p><p>\\[\\frac{x^2+5x}{x^2+10x+25}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut x i täljaren</p><div class=\"facit-matte\">\\[x^2+5x=x(x+5)\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren är en kvadrat enligt kvadreringsregeln</p><div class=\"facit-matte\">\\[x^2+10x+25=(x+5)^2\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med den gemensamma faktorn \\(x+5\\)</p><div class=\"facit-matte\">\\[\\frac{x(x+5)}{(x+5)^2}=\\frac{x}{x+5}\\]</div></li><li><p class=\"facit-rubrik\">Förbjudet värde i originaluttrycket</p><p>Nämnaren \\((x+5)^2\\) är 0 när \\(x=-5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x}{x+5}\\), och \\(x=-5\\) är inte tillåtet.</p></div>",
+  "t": "<p>Förenkla uttrycket:</p><p>\\[\\frac{x^2+5x}{x^2+10x+25}\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut x i täljaren</p><div class=\"facit-matte\">\\[x^2+5x=x(x+5)\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren är en kvadrat enligt kvadreringsregeln</p><div class=\"facit-matte\">\\[x^2+10x+25=(x+5)^2\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med den gemensamma faktorn \\(x+5\\)</p><div class=\"facit-matte\">\\[\\frac{x(x+5)}{(x+5)^2}=\\frac{x}{x+5}\\]</div></li><li><p class=\"facit-rubrik\">Var uttrycket inte är definierat</p><p>Nämnaren \\((x+5)^2\\) är 0 när \\(x=-5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x}{x+5}\\); inte definierat för \\(x=-5\\).</p></div>",
   "familj": "Förkorta rationella uttryck",
   "formaga": [
     "procedur"
@@ -116536,7 +116536,7 @@ window.BANKMATO1 = [
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
     "förenklat uttryck",
-    "förbjudna x-värden"
+    "uttrycket är inte definierat för x ="
   ]
 },
 {
@@ -116550,8 +116550,8 @@ window.BANKMATO1 = [
   "niva": "C",
   "poang": "0/1/0",
   "typ": "faktorisera en tredjegradstäljare",
-  "t": "<p>Förenkla uttrycket och ange vilka värden på \\(x\\) som inte är tillåtna i originaluttrycket:</p><p>\\[\\frac{x^3-4x^2+4x}{x^2-4}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut x och använd kvadreringsregeln i täljaren</p><div class=\"facit-matte\">\\[\\begin{gathered}x^3-4x^2+4x =x(x^2-4x+4)\\\\=x(x-2)^2\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren faktoriseras med konjugatregeln</p><div class=\"facit-matte\">\\[x^2-4=(x-2)(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(x-2\\)</p><div class=\"facit-matte\">\\[\\frac{x(x-2)^2}{(x-2)(x+2)}=\\frac{x(x-2)}{x+2}\\]</div></li><li><p class=\"facit-rubrik\">Förbjudna värden i originaluttrycket</p><p>Originalets nämnare är 0 när \\(x=2\\) och när \\(x=-2\\). Värdet 2 är förbjudet fast faktorn försvann.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x(x-2)}{x+2}\\), och \\(x=\\pm2\\) är inte tillåtna.</p></div>",
+  "t": "<p>Förenkla uttrycket:</p><p>\\[\\frac{x^3-4x^2+4x}{x^2-4}\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut x och använd kvadreringsregeln i täljaren</p><div class=\"facit-matte\">\\[\\begin{gathered}x^3-4x^2+4x =x(x^2-4x+4)\\\\=x(x-2)^2\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren faktoriseras med konjugatregeln</p><div class=\"facit-matte\">\\[x^2-4=(x-2)(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(x-2\\)</p><div class=\"facit-matte\">\\[\\frac{x(x-2)^2}{(x-2)(x+2)}=\\frac{x(x-2)}{x+2}\\]</div></li><li><p class=\"facit-rubrik\">Var uttrycket inte är definierat</p><p>Originalets nämnare är 0 när \\(x=2\\) och när \\(x=-2\\). Det gäller även 2, fast faktorn försvann.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x(x-2)}{x+2}\\); inte definierat för \\(x=\\pm2\\).</p></div>",
   "familj": "Förkorta rationella uttryck",
   "formaga": [
     "procedur"
@@ -116582,7 +116582,7 @@ window.BANKMATO1 = [
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
     "förenklat uttryck",
-    "förbjudna x-värden"
+    "uttrycket är inte definierat för x ="
   ]
 },
 {
@@ -116677,8 +116677,8 @@ window.BANKMATO1 = [
   "niva": "C",
   "poang": "0/1/0",
   "typ": "förkorta när faktorerna har omvänt tecken",
-  "t": "<p>Förenkla uttrycket och ange vilka värden på \\(x\\) som inte är tillåtna i originaluttrycket:</p><p>\\[\\frac{x^2-6x+9}{9-x^2}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren med kvadreringsregeln</p><div class=\"facit-matte\">\\[x^2-6x+9=(x-3)^2\\]</div></li><li><p class=\"facit-rubrik\">Skriv nämnaren så att faktorn \\(x-3\\) syns</p><div class=\"facit-matte\">\\[\\begin{gathered}9-x^2 =(3-x)(3+x)\\\\=-(x-3)(x+3)\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(x-3\\)</p><div class=\"facit-matte\">\\[\\frac{(x-3)^2}{-(x-3)(x+3)}=-\\frac{x-3}{x+3}=\\frac{3-x}{x+3}\\]</div></li><li><p class=\"facit-rubrik\">Förbjudna värden i originaluttrycket</p><p>\\(9-x^2=0\\) när \\(x=3\\) och när \\(x=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3-x}{x+3}\\), och \\(x=\\pm3\\) är inte tillåtna.</p></div>",
+  "t": "<p>Förenkla uttrycket:</p><p>\\[\\frac{x^2-6x+9}{9-x^2}\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren med kvadreringsregeln</p><div class=\"facit-matte\">\\[x^2-6x+9=(x-3)^2\\]</div></li><li><p class=\"facit-rubrik\">Skriv nämnaren så att faktorn \\(x-3\\) syns</p><div class=\"facit-matte\">\\[\\begin{gathered}9-x^2 =(3-x)(3+x)\\\\=-(x-3)(x+3)\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(x-3\\)</p><div class=\"facit-matte\">\\[\\frac{(x-3)^2}{-(x-3)(x+3)}=-\\frac{x-3}{x+3}=\\frac{3-x}{x+3}\\]</div></li><li><p class=\"facit-rubrik\">Var uttrycket inte är definierat</p><p>\\(9-x^2=0\\) när \\(x=3\\) och när \\(x=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3-x}{x+3}\\); inte definierat för \\(x=\\pm3\\).</p></div>",
   "familj": "Förkorta rationella uttryck",
   "formaga": [
     "procedur",
@@ -116710,7 +116710,7 @@ window.BANKMATO1 = [
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
     "förenklat uttryck",
-    "förbjudna x-värden"
+    "uttrycket är inte definierat för x ="
   ]
 },
 {
@@ -124931,7 +124931,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Vilka \\(x\\)-värden måste uteslutas ur definitionsmängden?</p><p>a) \\(\\dfrac{1}{(x-6)(x-3)}\\)</p><p>b) \\(\\dfrac{x-5}{x^2-49}\\)</p><p>c) \\(\\dfrac{2x+1}{x^2+3x-10}\\)</p><p>d) \\(\\dfrac{7}{x^3-1x}\\)</p>",
+    "t": "<p>För vilka \\(x\\) är uttrycket inte definierat?</p><p>a) \\(\\dfrac{1}{(x-6)(x-3)}\\)</p><p>b) \\(\\dfrac{x-5}{x^2-49}\\)</p><p>c) \\(\\dfrac{2x+1}{x^2+3x-10}\\)</p><p>d) \\(\\dfrac{7}{x^3-1x}\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett bråk är inte definierat när nämnaren är noll</p><div class=\"facit-matte\">\\[(x-6)(x-3)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[\\begin{aligned}&x-6=0\\;\\Rightarrow\\;x=6\\\\&x-3=0\\;\\Rightarrow\\;x=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\), \\(x=6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x^2-49=0\\;\\Rightarrow\\;x^2=49\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur – glöm inte den negativa lösningen</p><div class=\"facit-matte\">\\[x=\\pm7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-7\\), \\(x=7\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x^2+3x-10=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\tfrac p2\\pm\\sqrt{\\left(\\tfrac p2\\right)^2-q}\\)</p><p>Här är \\(p=3\\) och \\(q=-10\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-1{,}5\\pm\\sqrt{2{,}25+10}\\\\&=-1{,}5\\pm3{,}5\\end{aligned}\\]</div><p>Det ger \\(x=-5\\) och \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\), \\(x=2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x^3-1x=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut x</p><div class=\"facit-matte\">\\[x(x^2-1)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=0\\\\&\\text{eller}\\\\&x^2=1\\;\\Rightarrow\\;x=\\pm1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\), \\(x=0\\), \\(x=1\\)</p></div></div></div></div>",
     "ledtrad": "<p>När är ett bråk inte definierat? Sätt nämnaren lika med noll.</p>",
     "rättSvar": [
@@ -125000,7 +125000,7 @@ window.BANKMATO1 = [
       "d"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Vilka \\(x\\)-värden måste uteslutas ur definitionsmängden?</p>",
+    "spelIntro": "<p>För vilka \\(x\\) är uttrycket inte definierat?</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -125333,7 +125333,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Vilka \\(x\\)-värden måste uteslutas ur definitionsmängden?</p><p>a) \\(\\dfrac{7}{(x+3)(x-8)}\\)</p><p>b) \\(\\dfrac{x+6}{x^2-4}\\)</p><p>c) \\(\\dfrac{x-1}{x^2+x-20}\\)</p><p>d) \\(\\dfrac{3x-2}{x^3-36x}\\)</p>",
+    "t": "<p>För vilka \\(x\\) är uttrycket inte definierat?</p><p>a) \\(\\dfrac{7}{(x+3)(x-8)}\\)</p><p>b) \\(\\dfrac{x+6}{x^2-4}\\)</p><p>c) \\(\\dfrac{x-1}{x^2+x-20}\\)</p><p>d) \\(\\dfrac{3x-2}{x^3-36x}\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett bråk är inte definierat när nämnaren är noll</p><div class=\"facit-matte\">\\[(x+3)(x-8)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[\\begin{aligned}&x+3=0\\;\\Rightarrow\\;x=-3\\\\&x-8=0\\;\\Rightarrow\\;x=8\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\), \\(x=8\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x^2-4=0\\;\\Rightarrow\\;x^2=4\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur – glöm inte den negativa lösningen</p><div class=\"facit-matte\">\\[x=\\pm2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\), \\(x=2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x^2+x-20=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\tfrac p2\\pm\\sqrt{\\left(\\tfrac p2\\right)^2-q}\\)</p><p>Här är \\(p=1\\) och \\(q=-20\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-0{,}5\\pm\\sqrt{0{,}25+20}\\\\&=-0{,}5\\pm4{,}5\\end{aligned}\\]</div><p>Det ger \\(x=-5\\) och \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\), \\(x=4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x^3-36x=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut x</p><div class=\"facit-matte\">\\[x(x^2-36)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=0\\\\&\\text{eller}\\\\&x^2=36\\;\\Rightarrow\\;x=\\pm6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-6\\), \\(x=0\\), \\(x=6\\)</p></div></div></div></div>",
     "ledtrad": "<p>När är ett bråk inte definierat? Sätt nämnaren lika med noll.</p>",
     "rättSvar": [
@@ -125402,7 +125402,7 @@ window.BANKMATO1 = [
       "d"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Vilka \\(x\\)-värden måste uteslutas ur definitionsmängden?</p>",
+    "spelIntro": "<p>För vilka \\(x\\) är uttrycket inte definierat?</p>",
     "spelDelar": [
       {
         "etikett": "a",

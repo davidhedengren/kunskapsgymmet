@@ -73,7 +73,7 @@ window.BANKAI = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionen</p><p>En algoritm är en ändlig följd av entydiga steg som löser ett problem eller ger ett resultat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En ändlig följd av entydiga steg som löser ett problem.</p><ul><li><strong>En ändlig följd av entydiga steg som löser ett problem:</strong> En algoritm är en exakt beskrivning steg för steg, och den tar slut.</li><li><strong>Ett datorprogram skrivet i Python:</strong> Ett program kan innehålla en algoritm, men algoritmen kan också skrivas på papper eller i ett annat språk.</li><li><strong>En dator som kan lära sig själv:</strong> Det beskriver maskininlärning, inte vad en algoritm är.</li><li><strong>En gissning som oftast blir rätt:</strong> En algoritm följer bestämda steg. Den gissar inte.</li></ul></div>"
       },
       {
-        "fraga": "<p>Vilken beskrivning är en algoritm?</p>",
+        "fraga": "<p>Vilken av beskrivningarna är en algoritm?</p>",
         "ledtrad": "<p>Kan två personer följa beskrivningen och göra exakt samma sak?</p>",
         "alternativ": [
           {

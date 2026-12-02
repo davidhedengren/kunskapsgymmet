@@ -7531,7 +7531,7 @@ window.BANKMATO2 = [
     "poang": "0/2/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Uttrycket</p><p>\\[\\frac{1-\\sin^2x}{\\cos x}\\]</p><p>kan förenklas till \\(\\cos x\\). Ange vilka \\(x\\) som måste uteslutas och förklara varför.</p>",
+    "t": "<p>Uttrycket</p><p>\\[\\frac{1-\\sin^2x}{\\cos x}\\]</p><p>kan förenklas till \\(\\cos x\\). Ange för vilka \\(x\\) uttrycket inte är definierat och förklara varför.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ursprungsuttrycket kräver \\(\\cos x\\ne0\\).</p></li><li><p>Alltså måste</p></li><li><p>\\[x=90^\\circ+180^\\circ k,\\qquad k\\in\\mathbb Z\\]</p></li><li><p>uteslutas.</p></li><li><p>På alla andra \\(x\\) gäller \\(1-\\sin^2x=\\cos^2x\\), och då kan en faktor \\(\\cos x\\) förkortas.</p></li></ol></div>",
     "familj": "Visa och förenkla med formler för dubbla vinkeln",
     "formaga": [
@@ -106420,7 +106420,7 @@ window.BANKMATO2 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>Låt \\(f(x)=x^2+x\\). Förenkla</p><p>\\[\\frac{f(f(x))}{f(x)}\\]</p><p>så långt som möjligt och ange vilka x-värden som måste uteslutas.</p>",
+    "t": "<p>Låt \\(f(x)=x^2+x\\). Förenkla</p><p>\\[\\frac{f(f(x))}{f(x)}\\]</p><p>så långt som möjligt. Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[u=f(x)=x^2+x\\].</div></div></li><li><div class=\"facit-berakning\"><p>Då är</p><div class=\"facit-matte\">\\[f(f(x))=f(u)=u^2+u=u(u+1)\\].</div></div><p>\\[\\frac{f(f(x))}{f(x)}=\\frac{u(u+1)}{u}=u+1=x^2+x+1.\\]</p></li><li><p>Förkortningen kräver \\(u\\neq0\\).</p></li><li><p>Eftersom \\(x^2+x=x(x+1)\\) måste \\(x\\neq0,-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{x^2+x+1}\\), där \\(\\boxed{x\\neq0,-1}\\).</p></div>",
     "familj": "Beräkna sammansatta funktioner",
     "geogebra": false,
@@ -106449,7 +106449,7 @@ window.BANKMATO2 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "förenklat uttryck",
-      "förbjudna x-värden"
+      "uttrycket är inte definierat för x ="
     ],
     "ledtrad": "<p>Definitionsmängden beskriver tillåtna x-värden, värdemängden möjliga y-värden. Kontrollera särskilt nämnare, rotuttryck och vad grafen faktiskt omfattar.</p>",
     "traningsniva": 3,

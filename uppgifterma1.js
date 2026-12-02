@@ -25302,7 +25302,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "arbetsinsats": 3,
-    "t": "<p>Uttrycken är \\(A=30x^2-45x\\) och \\(B=20x^2-30x\\).</p>\n<p>a) Faktorisera båda så långt som möjligt.<br>b) Visa med de faktoriserade formerna att kvoten \\(A/B\\) är konstant där den är definierad.<br>c) Ange också vilka \\(x\\)-värden som måste undantas.</p>",
+    "t": "<p>Uttrycken är \\(A=30x^2-45x\\) och \\(B=20x^2-30x\\).</p>\n<p>a) Faktorisera båda så långt som möjligt.<br>b) Visa med de faktoriserade formerna att kvoten \\(A/B\\) är konstant där den är definierad.<br>c) Ange för vilka \\(x\\) kvoten \\(A/B\\) inte är definierad.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">A = 15x(2x − 3) och</p><div class=\"facit-matte\">\\[B=10 x \\left(2 x-3\\right)\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">När nämnaren inte är noll kan de gemensamma faktorerna förkortas, så</p><div class=\"facit-matte\">\\[\\frac{A}{B}=\\frac{15}{10}=\\frac{3}{2}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Nämnaren är noll för x = 0 och</p><div class=\"facit-matte\">\\[x=\\frac{3}{2}\\]</div></div></li><li><p>Kvoten är alltså konstant för alla övriga reella x, men saknar värde i dessa två punkter.</p></li></ol></div>",
     "ledtrad": "<p>Vilka faktorer är gemensamma, och när är nämnaren noll?</p>",
     "niva": "C",

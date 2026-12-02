@@ -8025,9 +8025,9 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "modellering",
       "resonemang",
-      "problemlösning"
+      "problemlösning",
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skriv sannolikheten som antalet gynnsamma tvåkulorsurval dividerat med alla tvåkulorsurval. Samma färg betyder två röda eller två blå.</p>"
@@ -12896,8 +12896,7 @@ window.BANKMATF1 = [
     "tolerans": 0.6,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Dela upp summan i tre summor och använd att \\(\\sum n=10\\) och \\(\\sum n^2=30\\) för \\(n=0,\\dots,4\\).</p>",
@@ -13127,7 +13126,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skriv värdet som 20 insättningar som hunnit växa olika många år: från 19 år ned till 0 år.</p>",
@@ -13156,8 +13155,7 @@ window.BANKMATF1 = [
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm först antalet platser på sista raden. Använd sedan summan av en aritmetisk talföljd.</p>",
@@ -13257,8 +13255,7 @@ window.BANKMATF1 = [
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>En ökning med 7 % ger förändringsfaktorn 1,07. År 11 ligger tio förändringssteg efter år 1.</p>",
@@ -13314,7 +13311,6 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang",
       "problemlösning"
     ],
@@ -13827,8 +13823,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skriv först mängden efter \\(n\\) steg som en exponentialmodell. Isolera potensen och ta sedan logaritm.</p>",
@@ -14157,8 +14152,8 @@ window.BANKMATF1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den sista insättningen har inte vuxit alls, den näst sista har vuxit ett år, och så vidare.</p></li><li><p>Den första har vuxit nio år.</p></li><li><p>\\[1\\,000+1\\,000\\cdot1{,}04+\\dots+1\\,000\\cdot1{,}04^9=1\\,000\\cdot\\frac{1{,}04^{10}-1}{1{,}04-1}\\approx12\\,006\\text{ kr}.\\]</p></li><li><p>Hon har satt in 10 000 kr, så räntan har gett cirka 2 006 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 12 006 kr</p></div>",
     "familj": "Talföljder i ekonomi, natur och samhälle",
     "formaga": [
-      "modellering",
-      "procedur"
+      "procedur",
+      "problemlösning"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -14225,8 +14220,7 @@ window.BANKMATF1 = [
     "tolerans": 0.005,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hela sträckan är summan av sträckorna under de tolv sekunderna. Vilken sorts talföljd bildar de?</p>",
@@ -14319,8 +14313,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -14400,8 +14393,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -14481,8 +14473,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -14580,8 +14571,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -14648,8 +14638,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -14785,8 +14774,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -14864,8 +14852,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -14931,7 +14918,6 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": [
@@ -15025,8 +15011,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -15093,8 +15078,7 @@ window.BANKMATF1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm först antalet varv.</p>",
@@ -15124,8 +15108,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -15191,7 +15174,6 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarFormat": [
@@ -15257,8 +15239,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -15348,7 +15329,6 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarFormat": [
@@ -15475,7 +15455,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Ställ upp en ekvation för hela planen och en för de 30 första månaderna. Använd \\(S_n=\\dfrac{n(2a_1+(n-1)d)}{2}\\).</p>",
@@ -15505,8 +15485,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -15568,8 +15547,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -15635,8 +15613,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -15704,8 +15681,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -15859,8 +15835,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -15941,8 +15916,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -16045,8 +16019,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -16226,7 +16199,6 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarFormat": [
@@ -16293,7 +16265,6 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarFormat": [
@@ -16353,7 +16324,6 @@ window.BANKMATF1 = [
     "tolerans": 60,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarFormat": "numeriskt",
@@ -16384,8 +16354,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -16451,8 +16420,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -16520,7 +16488,6 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarFormat": [
@@ -16600,8 +16567,8 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "problemlösning"
+      "problemlösning",
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -16661,8 +16628,7 @@ window.BANKMATF1 = [
     "tolerans": 0.6,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm förändringsfaktorn för en studs.</p>",
@@ -16692,8 +16658,8 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "begrepp"
+      "begrepp",
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -17426,7 +17392,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "resonemang"
     ],
     "ledtrad": "<p>I b: sätt in formeln för \\(a_n\\) i högerledet och förenkla. Skriv 2400 som ett bråk med nämnaren 11.</p>",
@@ -18199,7 +18164,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "resonemang",
       "problemlösning"
     ],
@@ -18546,7 +18510,6 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarFormat": [
@@ -18626,8 +18589,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -21529,8 +21491,7 @@ window.BANKMATF1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Arean är \\(A=\\pi r^2\\). Derivera med avseende på tiden: \\(\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}\\).</p>",
@@ -21716,7 +21677,6 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang",
       "problemlösning"
     ],
@@ -21838,7 +21798,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
@@ -21869,7 +21828,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
@@ -21900,7 +21858,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
@@ -21931,7 +21888,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
@@ -22129,7 +22085,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
@@ -22243,7 +22198,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
@@ -22387,7 +22341,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
@@ -22505,7 +22458,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
@@ -22566,7 +22518,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
@@ -22597,7 +22548,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
@@ -22765,7 +22715,6 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang",
       "problemlösning"
     ],
@@ -22854,7 +22803,6 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
@@ -22884,7 +22832,6 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
@@ -24353,8 +24300,6 @@ window.BANKMATF1 = [
     "självrättning": false,
     "formaga": [
       "begrepp",
-      "modellering",
-      "problemlösning",
       "resonemang"
     ],
     "ledtrad": "<p>Vilket tecken har temperaturskillnaden när föremålet är kallare än ugnen? Vilket tecken har derivatan när föremålet värms?</p>",
@@ -24438,9 +24383,8 @@ window.BANKMATF1 = [
     "självrättning": false,
     "formaga": [
       "begrepp",
-      "modellering",
       "resonemang",
-      "problemlösning"
+      "procedur"
     ],
     "ledtrad": "<p>Populationen är positiv. Då avgör den andra faktorn om högerledet är positivt eller negativt.</p>",
     "traningsniva": 2,
@@ -24939,7 +24883,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp",
       "resonemang",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Betrakta högerledet som en nedåtvänd andragradsfunktion av \\(P\\). Var ligger dess maximum mellan nollställena?</p>",
@@ -24998,7 +24942,6 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarFormat": "numeriskt",
@@ -25143,8 +25086,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vid halvering gäller \\(N(t)=N_0/2\\). Sätt därför \\(e^{-0{,}035t}=1/2\\).</p>",
@@ -25297,7 +25239,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "ledtrad": "<p>Hitta först modellens jämviktstemperatur. I b-delen löser du sedan en exponentialekvation.</p>",
@@ -25464,8 +25405,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Sätt \\(T=35\\) i den givna modellen och lös exponentialekvationen för \\(t\\).</p>",
@@ -25637,8 +25577,7 @@ window.BANKMATF1 = [
     "tolerans": 3,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "heltal",
     "ledtrad": "<p>Lösningen till \\(P'=0{,}08P\\) med \\(P(0)=250\\) är \\(P(t)=250e^{0{,}08t}\\). Sätt in \\(t=10\\).</p>",
@@ -25664,8 +25603,7 @@ window.BANKMATF1 = [
     "tolerans": 0.5,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Temperaturskillnaden mot 20 °C avtar exponentiellt. Skriv först \\(T(t)=20+60e^{-0{,}25t}\\).</p>",
@@ -25807,8 +25745,7 @@ window.BANKMATF1 = [
       "numeriskt"
     ],
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>I c-delen har modellen ett jämviktsvärde. Bestäm först vilket \\(M\\) som gör \\(M'=0\\).</p>",
     "spelDelning": "deluppgifter",
@@ -27621,8 +27558,7 @@ window.BANKMATF1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "ledtrad": "<p>Bestäm först den allmänna lösningen. Sätt sedan in \\(y(0)\\) och \\(y'(0)\\) och lös ut konstanterna. Skriv sedan \\(C_1\\cos3x+C_2\\sin3x\\) som \\(A\\cos(3x+\\varphi)\\) med \\(A=\\sqrt{C_1^2+C_2^2}\\).</p>",
     "traningsniva": 5,
@@ -27703,7 +27639,6 @@ window.BANKMATF1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv den kvarvarande andelen</p>\\[y=y_0e^{-kt},\\qquad \\frac{y}{y_0}=e^{-kt}\\]</li><li><p class=\"facit-rubrik\">Bestäm k från en halvering</p>\\[e^{-5730k}=\\frac12\\]\\[-5730k=\\ln(1/2)=-\\ln2\\]\\[k=\\frac{\\ln2}{5730}\\]</li><li><p class=\"facit-rubrik\">Lös för tiden när 30 procent återstår</p>\\[e^{-kt}=0{,}30\\]\\[t=\\frac{-\\ln0{,}30}{k}\\]\\[=5730\\frac{\\ln(1/0{,}30)}{\\ln2}\\]\\[\\approx9952{,}81\\text{ år}\\]</li><li><p class=\"facit-rubrik\">Avrunda till tiotal och kontrollera storleken</p><p>Det blir 9 950 år. Eftersom 30 % ligger mellan 50 % och 25 % ska åldern ligga mellan en och två halveringstider, alltså mellan 5 730 och 11 460 år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 9 950 år.</p></div>",
     "familj": "Lösa y' = ky och begynnelsevärdesproblem",
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "miniräknare": true,
@@ -27756,8 +27691,7 @@ window.BANKMATF1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd en fördubbling på 20 minuter</p>\\[y=y_0e^{kt}\\]\\[2y_0=y_0e^{20k}\\]\\[20k=\\ln2\\quad\\Rightarrow\\quad k=\\frac{\\ln2}{20}\\]\\[k\\approx0{,}0347\\text{ min}^{-1}\\]</li><li><p class=\"facit-rubrik\">Lös för tillväxtfaktorn 1 000</p>\\[e^{kt}=1000\\]\\[t=\\frac{\\ln1000}{\\ln2/20}\\]\\[\\approx199{,}3157\\text{ min}\\]</li><li><p class=\"facit-rubrik\">Kontrollera med antalet fördubblingar</p><p>Tio fördubblingar ger faktorn 2¹⁰=1 024 på 200 minuter. Svaret ska därför ligga strax under 200 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}0347\\) per minut och tiden är cirka 199,3 minuter.</p></div>",
     "familj": "Lösa y' = ky och begynnelsevärdesproblem",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -27839,8 +27773,7 @@ window.BANKMATF1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Låt tiden noll vara när Bertil börjar elda. Den andra temperaturmätningen bestämmer k.</p>",
@@ -27889,8 +27822,7 @@ window.BANKMATF1 = [
     "tolerans": [0.5, 0.005],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -27927,8 +27859,7 @@ window.BANKMATF1 = [
     "tolerans": 0.0005,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Beräkna först tidsintervallet mellan inventeringarna. Jämför sedan antalet par med startvärdet.</p>",
@@ -27954,8 +27885,7 @@ window.BANKMATF1 = [
     "tolerans": 0.0005,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Använd en exponentialfunktion med negativ exponent. Starttrycket kan förkortas när du använder halveringen.</p>",
@@ -28180,8 +28110,8 @@ window.BANKMATF1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd startskillnaden mot rummet</p>\\[T=20+Ce^{-kt}\\]\\[90=20+C\\quad\\Rightarrow\\quad C=70\\]</li><li><p class=\"facit-rubrik\">Bestäm k med femminutersmätningen</p>\\[70=20+70e^{-5k}\\]\\[e^{-5k}=50/70=5/7\\]\\[k=\\frac{\\ln(7/5)}5\\]</li><li><p class=\"facit-rubrik\">Lös för tiden till 40 °C</p>\\[40=20+70e^{-kt}\\]\\[e^{-kt}=2/7\\]\\[t=\\frac{\\ln(7/2)}{\\ln(7/5)/5}\\]\\[\\approx18{,}6161\\text{ min}\\]</li><li><p class=\"facit-rubrik\">Tolka tiden</p><p>Tiden räknas från att koppen ställs i rummet. Avsvalningen går långsammare när temperaturskillnaden blir mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 18,6 minuter.</p></div>",
     "familj": "Lösa inhomogena ekvationer av första ordningen",
     "formaga": [
-      "modellering",
-      "problemlösning"
+      "problemlösning",
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -28207,7 +28137,6 @@ window.BANKMATF1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm mängden som nås i längden</p>\\[0=1-0{,}05y\\quad\\Rightarrow\\quad y=20\\text{ kg}\\]<p>Vid 20 kg är koncentrationen 20/100=0,2 kg/l, samma som i inflödet.</p></li><li><p class=\"facit-rubrik\">Välj lösningen som börjar med rent vatten</p>\\[y=20+Ce^{-0{,}05t}\\]\\[0=20+C\\quad\\Rightarrow\\quad C=-20\\]\\[y=20(1-e^{-0{,}05t})\\]</li><li><p class=\"facit-rubrik\">Lös för tiden till 15 kg</p>\\[15=20(1-e^{-0{,}05t})\\]\\[e^{-0{,}05t}=1/4\\]\\[t=\\frac{\\ln4}{0{,}05}\\approx27{,}7259\\text{ min}\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 kg i längden; 15 kg efter cirka 27,7 minuter.</p></div>",
     "familj": "Lösa inhomogena ekvationer av första ordningen",
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "miniräknare": true,
@@ -28963,8 +28892,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,y_n)\\), där lutningen räknas i den gamla punkten. Gör ett steg i taget.</p>",
@@ -29128,7 +29056,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
@@ -29155,8 +29082,7 @@ window.BANKMATF1 = [
     "tolerans": 0.5,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Sätt in \\(t=9\\) i lösningen.</p>",
@@ -29216,7 +29142,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "ledtrad": "<p>Lös \\(v'=9{,}82-0{,}40v\\) med \\(v(0)=0\\). Sträckan är integralen av hastigheten.</p>",
@@ -29244,7 +29169,6 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "begrepp"
     ],
     "svarFormat": "numeriskt",
@@ -29363,7 +29287,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "resonemang",
       "problemlösning"
     ],
@@ -29452,8 +29375,7 @@ window.BANKMATF1 = [
     "självrättning": false,
     "formaga": [
       "begrepp",
-      "modellering",
-      "problemlösning"
+      "modellering"
     ],
     "ledtrad": "<p>Avsvalningen är proportionell mot temperaturskillnaden: \\(T'=-k(T-20)\\).</p>",
     "traningsniva": 2,
@@ -29480,8 +29402,7 @@ window.BANKMATF1 = [
     "självrättning": false,
     "formaga": [
       "begrepp",
-      "modellering",
-      "problemlösning"
+      "modellering"
     ],
     "ledtrad": "<p>Proportionell mot storleken betyder \\(P'=kP\\).</p>",
     "traningsniva": 1,
@@ -29565,8 +29486,7 @@ window.BANKMATF1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "ledtrad": "<p>\\(T(0)=80\\) ger C. Sätt sedan \\(T(10)=50\\) och lös ut k.</p>",
     "traningsniva": 3,
@@ -29593,7 +29513,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "resonemang"
     ],
     "ledtrad": "<p>Kontrollera genom att derivera den givna lösningen och sätta in den i differentialekvationen. Kontrollera också att \\(y(0)=1\\).</p>",
@@ -29622,7 +29541,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "resonemang"
     ],
     "ledtrad": "<p>Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,y_n)\\), där lutningen räknas i den gamla punkten. Gör ett steg i taget. Jämför sedan med det exakta värdet e.</p>",
@@ -29650,7 +29568,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "resonemang"
     ],
     "ledtrad": "<p>Kontrollera genom att derivera den givna lösningen och sätta in den i differentialekvationen. Termerna med \\(C_1\\) och \\(C_2\\) löser den homogena ekvationen.</p>",
@@ -29678,8 +29595,7 @@ window.BANKMATF1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "ledtrad": "<p>Sätt in \\(x=1\\) och \\(y=6\\) i \\(y=Ce^{4x}\\) och lös ut C.</p>",
     "traningsniva": 2,
@@ -29707,7 +29623,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "resonemang"
     ],
     "ledtrad": "<p>Kontrollera genom att derivera den givna lösningen och sätta in den i differentialekvationen. Kontrollera att vänsterledet blir 10.</p>",
@@ -29789,8 +29704,7 @@ window.BANKMATF1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "ledtrad": "<p>Det absoluta felet är skillnaden mellan det exakta och det approximativa värdet.</p>",
     "traningsniva": 3,
@@ -29871,8 +29785,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vid jämvikt är förändringshastigheten noll. Sätt högerledet lika med 0.</p>",
@@ -29899,8 +29812,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>\\(P'=kP\\) ger \\(P=P_0e^{kt}\\). Fördubbling betyder \\(e^{10k}=2\\).</p>",
@@ -29927,8 +29839,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Sätt \\(T(5)=50\\) och lös ut k med logaritmer.</p>",
@@ -29958,8 +29869,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": [
       "numeriskt",
@@ -30011,8 +29921,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>\\(P'=kP\\) ger \\(P=P_0e^{kt}\\).</p>",
@@ -30073,7 +29982,6 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": [
@@ -30161,7 +30069,6 @@ window.BANKMATF1 = [
     "tolerans": 0.001,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarFormat": "numeriskt",
@@ -30188,8 +30095,8 @@ window.BANKMATF1 = [
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "begrepp"
+      "begrepp",
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vid jämvikt är förändringshastigheten noll. Sätt högerledet lika med 0. Den positiva jämvikten är när parentesen är noll.</p>",
@@ -30218,8 +30125,8 @@ window.BANKMATF1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "problemlösning"
+      "problemlösning",
+      "procedur"
     ],
     "svarFormat": "uttryck",
     "ledtrad": "<p>Arbeta med temperaturskillnaden \\(T-20\\). Efter 10 minuter har den gått från 60 °C till 30 °C.</p>",
@@ -35559,8 +35466,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "sannolikhet",
@@ -35706,8 +35612,7 @@ window.BANKMATF1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "sannolikhet",
     "ledtrad": "<p>Vad är motsatsen till ”minst en trasig”?</p>",
@@ -35880,8 +35785,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "sannolikhet",
@@ -36327,8 +36231,7 @@ window.BANKMATF1 = [
     "familj": "Största gemensamma delare och minsta gemensamma multipel",
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 2,
     "ledtrad": "<p>Vilket är det minsta tal som är en multipel av båda intervallen?</p>",
@@ -36570,8 +36473,7 @@ window.BANKMATF1 = [
     "familj": "Största gemensamma delare och minsta gemensamma multipel",
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 2,
     "ledtrad": "<p>Vilket är det minsta tal som är en multipel av båda intervallen?</p>",
@@ -44177,8 +44079,7 @@ window.BANKMATF1 = [
     "familj": "Största gemensamma delare och minsta gemensamma multipel",
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 2,
     "ledtrad": "<p>Vilket är det minsta tal som är en multipel av båda intervallen?</p>",
@@ -44205,7 +44106,7 @@ window.BANKMATF1 = [
     "familj": "Största gemensamma delare och minsta gemensamma multipel",
     "formaga": [
       "problemlösning",
-      "modellering"
+      "procedur"
     ],
     "miniräknare": false,
     "geogebra": false,
@@ -46763,8 +46664,7 @@ window.BANKMATF1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
@@ -46792,8 +46692,7 @@ window.BANKMATF1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
@@ -46821,8 +46720,7 @@ window.BANKMATF1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
@@ -46850,8 +46748,7 @@ window.BANKMATF1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
@@ -46879,8 +46776,7 @@ window.BANKMATF1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
@@ -46908,8 +46804,7 @@ window.BANKMATF1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
@@ -46938,9 +46833,8 @@ window.BANKMATF1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering",
-      "resonemang"
+      "resonemang",
+      "begrepp"
     ],
     "traningsniva": 2,
     "svarFormat": "kort_text",
@@ -46967,9 +46861,8 @@ window.BANKMATF1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering",
-      "resonemang"
+      "resonemang",
+      "begrepp"
     ],
     "traningsniva": 2,
     "svarFormat": "kort_text",
@@ -46996,8 +46889,7 @@ window.BANKMATF1 = [
     "tolerans": 0.06,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Derivera \\(A=\\pi r^2\\) med avseende på tiden.</p>",
@@ -47022,8 +46914,7 @@ window.BANKMATF1 = [
     "tolerans": 0.6,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm radien ur arean. Se upp med enheterna.</p>",
@@ -47047,8 +46938,7 @@ window.BANKMATF1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Derivera \\(A=x^2\\) med avseende på tiden och räkna i meter.</p>",
@@ -47072,8 +46962,7 @@ window.BANKMATF1 = [
     "tolerans": 0.001,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>En kub har sex sidoytor. Bestäm sidan ur volymen.</p>",
@@ -47097,8 +46986,7 @@ window.BANKMATF1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Gå via kubens sida: bestäm först hur snabbt sidan växer.</p>",
@@ -47123,8 +47011,7 @@ window.BANKMATF1 = [
     "tolerans": 0.06,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>1 liter är 1 dm³. Bestäm radien ur volymen.</p>",
@@ -47315,8 +47202,7 @@ window.BANKMATF1 = [
     "tolerans": 60,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Derivera klotets volymformel med avseende på tiden.</p>",
@@ -47341,8 +47227,7 @@ window.BANKMATF1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "uttryck",
     "ledtrad": "<p>Bestäm först hur snabbt radien växer. Använd sedan areaformeln.</p>",
@@ -47367,8 +47252,7 @@ window.BANKMATF1 = [
     "tolerans": 6,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Fläcken är en mycket platt cylinder. Diametern ökar dubbelt så snabbt som radien.</p>",
@@ -47394,7 +47278,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Det konstanta flödet får du ur högens volym efter 1,0 minut.</p>",
@@ -47420,7 +47304,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Använd likformighet för att uttrycka vattenytans bredd i djupet \\(h\\).</p>",
@@ -47512,8 +47396,7 @@ window.BANKMATF1 = [
     "tolerans": 0.0006,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Längden är konstant. Derivera med kedjeregeln.</p>",
@@ -47583,8 +47466,7 @@ window.BANKMATF1 = [
     "tolerans": 0.006,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Om arean är konstant är dess derivata noll. Använd produktregeln.</p>",
@@ -47609,8 +47491,7 @@ window.BANKMATF1 = [
     "tolerans": 0.6,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skriv det skuggade områdets area som kvadratens area minus cirkelns.</p>",
@@ -47635,8 +47516,7 @@ window.BANKMATF1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Stegens längd är konstant. Derivera Pythagoras sats.</p>",
@@ -47687,7 +47567,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Uttryck avståndet med cosinussatsen som funktion av tiden.</p>",
@@ -48468,8 +48348,7 @@ window.BANKMATF1 = [
     "tolerans": [0.005, 0.05],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -48508,8 +48387,7 @@ window.BANKMATF1 = [
     "tolerans": [null, 0.05],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "uttryck",
@@ -48550,8 +48428,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
@@ -48581,8 +48458,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
@@ -48612,8 +48488,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
@@ -48643,8 +48518,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
@@ -48674,8 +48548,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
@@ -48705,8 +48578,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
@@ -48736,8 +48608,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
@@ -48767,8 +48638,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
@@ -49093,7 +48963,6 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarFormat": [
@@ -49157,8 +49026,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -49235,8 +49103,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -49304,8 +49171,7 @@ window.BANKMATF1 = [
     "tolerans": 0.06,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Ställ upp den logistiska lösningen och lös \\(y(t)=40\\).</p>",
@@ -49399,8 +49265,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -49464,8 +49329,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -49541,8 +49405,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "uttryck",
@@ -49616,8 +49479,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -49841,8 +49703,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
@@ -49869,8 +49730,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
@@ -49897,8 +49757,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
@@ -49925,8 +49784,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
@@ -49954,8 +49812,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
@@ -49983,8 +49840,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
@@ -50013,7 +49869,6 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp",
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "traningsniva": 2,
@@ -50041,8 +49896,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
@@ -50068,7 +49922,6 @@ window.BANKMATF1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur",
       "begrepp"
     ],
@@ -50096,7 +49949,6 @@ window.BANKMATF1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur",
       "begrepp"
     ],
@@ -50124,7 +49976,6 @@ window.BANKMATF1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur",
       "begrepp"
     ],
@@ -50152,7 +50003,6 @@ window.BANKMATF1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur",
       "begrepp"
     ],
@@ -50208,7 +50058,6 @@ window.BANKMATF1 = [
   "tolerans": null,
   "självrättning": true,
   "formaga": [
-    "modellering",
     "procedur",
     "begrepp"
   ],
@@ -50264,8 +50113,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -50320,8 +50168,7 @@ window.BANKMATF1 = [
     "tolerans": 0.06,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skriv lösningen \\(T=T_{\\text{omg}}+(T_0-T_{\\text{omg}})e^{-kt}\\) och bestäm \\(k\\) ur mätningen.</p>",
@@ -50352,8 +50199,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -50413,8 +50259,7 @@ window.BANKMATF1 = [
     "tolerans": 0.06,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur många gånger 30 s är 2 minuter?</p>",
@@ -50446,7 +50291,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -50507,7 +50352,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Räkna med skillnaden mot omgivningen. Hur mycket minskar den mellan minut 1 och minut 5?</p>",
@@ -50533,7 +50378,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm \\(k\\) ur de två mätningarna. Hur lång tid tar det för skillnaden att sjunka från 16,5 °C till 8,1 °C?</p>",
@@ -50609,8 +50454,7 @@ window.BANKMATF1 = [
     "tolerans": 0.06,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Lösningen är \\(T=T_{\\text{omg}}-(T_{\\text{omg}}-T_0)e^{-kt}\\).</p>",
@@ -50666,8 +50510,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -50733,8 +50576,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -50794,8 +50636,7 @@ window.BANKMATF1 = [
     "tolerans": 0.6,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Räkna med skillnaden mot ugnens temperatur.</p>",
@@ -50846,7 +50687,7 @@ window.BANKMATF1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm \\(e^{-k}\\) ur uppvärmningen inne. Börja sedan om med en ny omgivningstemperatur.</p>",
@@ -50877,8 +50718,7 @@ window.BANKMATF1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -51186,8 +51026,7 @@ window.BANKMATF1 = [
     "tolerans": 0.06,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Dela med massan. Lös den inhomogena ekvationen: konstant partikulärlösning plus homogen lösning.</p>",
@@ -52960,8 +52799,8 @@ window.BANKMATF1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt förändringen av hastigheten till noll</p>\\[0=9{,}8-0{,}5v\\]</li><li><p class=\"facit-rubrik\">Lös ut gränshastigheten</p>\\[0{,}5v=9{,}8\\]\\[v=\\frac{9{,}8}{0{,}5}=19{,}6\\text{ m/s}\\]</li><li><p class=\"facit-rubrik\">Kontrollera mot grafen</p><p>Kurvan planar ut strax under 20 m/s. Under 19,6 m/s är v′ positivt, och över denna hastighet är v′ negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19,6 m/s.</p></div>",
   "familj": "Jämviktslösningar, ansatser och grafer",
   "formaga": [
-    "modellering",
-    "procedur"
+    "procedur",
+    "begrepp"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -53196,8 +53035,7 @@ window.BANKMATF1 = [
   "s": "<div class=\"facit-v2\"><p>\\(y_p^{\\prime\\prime}=-A\\cos x\\). Insättning: \\(-A\\cos x+4A\\cos x=3A\\cos x=6\\cos x\\), så \\(A=2\\).</p><p>Den homogena delen \\(C_1\\cos2x+C_2\\sin2x\\) är fjäderns egensvängning. Den påtvingade svängningen följer kraftens takt.</p></div>",
   "familj": "Ansatser, superposition och långsiktigt beteende",
   "formaga": [
-    "procedur",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -54141,8 +53979,7 @@ window.BANKMATF1 = [
   "s": "<div class=\"facit-v2\"><p>\\(30\\,031=59\\cdot509\\). Det minsta primtalet som delar \\(N\\) är 59.</p><p>Beviset kräver inte att \\(N\\) är ett primtal. Det räcker att \\(N\\) har en primfaktor som inte finns bland 2, 3, 5, 7, 11 och 13, eftersom de alla ger resten 1. Här är det 59 (och 509).</p></div>",
   "familj": "Negation, lådprincip och bevissteg",
   "formaga": [
-    "problemlösning",
-    "resonemang"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -54240,8 +54077,7 @@ window.BANKMATF1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj tidsintervall och integrand</p><p>Under de första två sekunderna går t från 0 till 2. Hastigheten är icke-negativ, så integralen ger tillryggalagd sträcka.</p>\\[s=\\int_0^2 3t^2\\,dt\\]</li><li><p class=\"facit-rubrik\">Integrera och sätt in tiderna</p>\\[s=\\left[t^3\\right]_0^2=2^3-0^3=8\\]<p>Enheten blir (m/s)·s=m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 m.</p></div>",
   "familj": "Integraler med e, ln, sinus och tabeller",
   "formaga": [
-    "procedur",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -54293,8 +54129,7 @@ window.BANKMATF1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv medelvärdesintegralen</p>\\[T_{\\text{medel}}=\\frac1{12}\\int_0^{12}T(t)\\,dt\\]<p>Intervallets längd är 12 timmar. Vi integrerar hela det givna temperaturuttrycket.</p></li><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion</p>\\[F(t)=20t-\\frac{48}{\\pi}\\cos\\frac{\\pi t}{12}\\]<p>Faktorn 12/π kompenserar för den inre derivatan π/12.</p></li><li><p class=\"facit-rubrik\">Beräkna integralens värde</p>\\[F(12)=240+\\frac{48}{\\pi}\\]\\[F(0)=-\\frac{48}{\\pi}\\]\\[F(12)-F(0)=240+\\frac{96}{\\pi}\\]</li><li><p class=\"facit-rubrik\">Dividera med 12 och avrunda sist</p>\\[T_{\\text{medel}}=20+\\frac8\\pi\\]\\[\\approx22{,}54648\\ ^\\circ\\mathrm C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medeltemperaturen är cirka 22,5 °C.</p></div>",
   "familj": "Integraler med e, ln, sinus och tabeller",
   "formaga": [
-    "procedur",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -54561,8 +54396,7 @@ window.BANKMATF1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv mängden som funktion av tiden</p>\\[y=y_0e^{-0{,}25t}\\]</li><li><p class=\"facit-rubrik\">Beräkna andelen efter två timmar</p>\\[\\frac{y(2)}{y_0}=e^{-0{,}5}\\approx0{,}606531\\]</li><li><p class=\"facit-rubrik\">Omvandla andelen till procent</p>\\[100e^{-0{,}5}\\approx60{,}6531\\ \\%\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 60,7 %. </p></div>",
   "familj": "Tolka y' = ky i grafer och sammanhang",
   "formaga": [
-    "procedur",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -54665,8 +54499,7 @@ window.BANKMATF1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv lösningen och halveringsvillkoret</p>\\[y=y_0e^{-0{,}1t}\\]\\[\\frac{y_0}{2}=y_0e^{-0{,}1t}\\]</li><li><p class=\"facit-rubrik\">Förkorta startmängden och logaritmera</p>\\[\\frac12=e^{-0{,}1t}\\]\\[-\\ln2=-0{,}1t\\]</li><li><p class=\"facit-rubrik\">Beräkna halveringstiden</p>\\[t=\\frac{\\ln2}{0{,}1}\\approx6{,}93147\\text{ dygn}\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,9 dygn.</p></div>",
   "familj": "Lösa y' = ky och begynnelsevärdesproblem",
   "formaga": [
-    "procedur",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -55828,8 +55661,8 @@ window.BANKMATF1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svängningen sker kring den konstanta lösningen</p><div class=\"facit-matte\">\\[25y=30\\ \\Rightarrow\\ y=1{,}2\\]</div></li><li><p class=\"facit-rubrik\">Lösningarna</p><div class=\"facit-matte\">\\[y=C_1\\cos5t+C_2\\sin5t+1{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,2 cm</p></div>",
   "familj": "Inhomogena differentialekvationer av andra ordningen",
   "formaga": [
-    "modellering",
-    "procedur"
+    "procedur",
+    "begrepp"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -56199,8 +56032,8 @@ window.BANKMATF1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv som logistisk ekvation</p><div class=\"facit-matte\">\\[y'=0{,}3y\\left(1-\\frac{y}{600}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Snabbast vid halva bärförmågan</p><div class=\"facit-matte\">\\[\\frac{600}{2}=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 elever</p></div>",
   "familj": "Logistisk tillväxt",
   "formaga": [
-    "modellering",
-    "begrepp"
+    "begrepp",
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,

@@ -3279,6 +3279,16 @@ button.lank{background:none;border:0;padding:0;color:var(--accInk);font:inherit;
 .provres-rad.mellan .provres-stapel i{background:var(--acc)}
 .provres-rad.svag .provres-stapel i{background:var(--low)}
 .provres-pct{font-size:13px;font-weight:700;text-align:right}
+/* Förmågor per elev (matematik): andel rätt per förmåga i en tabell. */
+.formtab-skal{overflow-x:auto;margin:4px 0 6px}
+.formtab{border-collapse:separate;border-spacing:3px;font-size:12.5px;min-width:100%}
+.formtab th{font-weight:600;color:var(--ink2);text-align:center;padding:3px 4px;white-space:nowrap}
+.formtab th:first-child,.formtab td:first-child{text-align:left;white-space:nowrap;font-weight:600;padding-right:8px}
+.formtab td{text-align:center;padding:5px 4px;border-radius:6px;background:var(--surface3);color:var(--ink2);min-width:52px}
+.formtab td.bra{background:var(--goodSoft);color:var(--good);font-weight:700}
+.formtab td.mellan{background:color-mix(in srgb,var(--acc) 14%,transparent);color:var(--ink);font-weight:700}
+.formtab td.svag{background:var(--lowSoft);color:var(--low);font-weight:700}
+.formtab td small{display:block;font-size:10.5px;font-weight:400;color:var(--ink3)}
 .provform{display:grid;gap:16px}
 .provform-rad{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
 .provfalt{display:grid;gap:6px}
@@ -16863,9 +16873,64 @@ function provDatum(d){
 function provLokal(id){
   try{
     const d=JSON.parse(localStorage.getItem(PROV_LOKAL_KEY+ggAgare()+":"+id)||"null");
-    if(d && typeof d==="object") return {klara:d.klara|0,ratt:d.ratt|0,omr:d.omr||{},fel:Array.isArray(d.fel)?d.fel:[],gjorda:Array.isArray(d.gjorda)?d.gjorda:[]};
+    if(d && typeof d==="object") return {klara:d.klara|0,ratt:d.ratt|0,omr:d.omr||{},formaga:d.formaga&&typeof d.formaga==="object"?d.formaga:{},fel:Array.isArray(d.fel)?d.fel:[],gjorda:Array.isArray(d.gjorda)?d.gjorda:[]};
   }catch(_){}
-  return {klara:0,ratt:0,omr:{},fel:[],gjorda:[]};
+  return {klara:0,ratt:0,omr:{},formaga:{},fel:[],gjorda:[]};
+}
+
+/* Förmågor i matematik (användarbeslut 2026-12-02). Uppgifterna i
+   matematikbankerna är taggade med förmågor (formaga); delkort ärver
+   huvuduppgiftens taggar. Kommunikation bedöms inte i självrättade kort och
+   räknas därför inte. Fysik och AI har ogranskade taggar och visas inte. */
+const FORMAGOR=[["begrepp","Begrepp"],["procedur","Procedur"],["problemlösning","Problemlösning"],["modellering","Modellering"],["resonemang","Resonemang"]];
+const FORMAGA_MIN_SVAR=5;
+function formagaKurs(kurs){ return COURSES[kurs]?.subject==="Matematik"; }
+function formagorFor(t){
+  const lista=Array.isArray(t?.formaga)?t.formaga:(t?.formaga?[t.formaga]:[]);
+  return [...new Set(lista.map(x=>x==="problemlosning"?"problemlösning":String(x)))]
+    .filter(x=>FORMAGOR.some(f=>f[0]===x));
+}
+function formagaLagg(per,t,correct){
+  for(const f of formagorFor(t)){
+    per[f] ||= {f:0,r:0};
+    per[f].f+=1; if(correct) per[f].r+=1;
+  }
+  return per;
+}
+function formagaHar(per){ return !!per && FORMAGOR.some(([k])=>Number(per[k]?.f)>0); }
+function formagaTon(x){
+  const f=Number(x?.f)||0; if(f<FORMAGA_MIN_SVAR) return "";
+  const p=(Number(x.r)||0)/f; return p>=.75?" bra":p>=.55?" mellan":" svag";
+}
+/* Staplar för en grupp eller en elev: andel rätt per förmåga. */
+function formagaRaderHtml(per){
+  return FORMAGOR.filter(([k])=>Number(per?.[k]?.f)>0).map(([k,namn])=>{
+    const x=per[k], f=Number(x.f)||0, pct=Math.round((Number(x.r)||0)/f*100);
+    return `<div class="provres-rad${formagaTon(x)}"><span class="provres-namn">${namn}</span>
+      <span class="provres-stapel"><i style="width:${pct}%"></i></span><span class="provres-pct">${pct} %</span>
+      <small>${f} svar${f<FORMAGA_MIN_SVAR?" · för få svar för att säga något säkert":""}</small></div>`;
+  }).join("");
+}
+/* Tabell elev × förmåga. Rader: {namn, per}. */
+function formagaTabellHtml(rader){
+  const kol=FORMAGOR.filter(([k])=>rader.some(r=>Number(r.per?.[k]?.f)>0));
+  if(!kol.length) return "";
+  return `<div class="formtab-skal"><table class="formtab"><thead><tr><th scope="col">Elev</th>${kol.map(([,n])=>`<th scope="col">${n}</th>`).join("")}</tr></thead>
+    <tbody>${rader.map(r=>`<tr><th scope="row">${esc(r.namn||"Okänd")}</th>${kol.map(([k])=>{
+      const x=r.per?.[k], f=Number(x?.f)||0;
+      if(!f) return `<td>–</td>`;
+      const pct=Math.round((Number(x.r)||0)/f*100);
+      return `<td class="${formagaTon(x).trim()}" title="${Number(x.r)||0} rätt av ${f} svar">${pct} %<small>${f} svar</small></td>`;
+    }).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+/* Starkaste och svagaste förmåga med tillräckligt underlag, som kort text. */
+function formagaSammanfattning(per){
+  const ok=FORMAGOR.map(([k,n])=>({n,x:per?.[k]})).filter(o=>Number(o.x?.f)>=FORMAGA_MIN_SVAR)
+    .map(o=>({n:o.n,p:(Number(o.x.r)||0)/Number(o.x.f)})).sort((a,b)=>b.p-a.p);
+  if(ok.length<2) return "";
+  const b=ok[0], s=ok[ok.length-1];
+  if(b.p-s.p<.1) return "Ungefär lika säker i alla förmågor.";
+  return `Starkast i ${b.n.toLowerCase()} (${Math.round(b.p*100)} %), svagast i ${s.n.toLowerCase()} (${Math.round(s.p*100)} %).`;
 }
 function provSparaLokal(id,d){
   try{ localStorage.setItem(PROV_LOKAL_KEY+ggAgare()+":"+id,JSON.stringify(d)); }catch(_){}
@@ -17106,6 +17171,7 @@ function provRegistrera(t,correct){
   const o=t.omr||"ovrigt";
   d.omr[o] ||= {f:0,r:0};
   d.omr[o].f+=1; if(correct) d.omr[o].r+=1;
+  if(formagaKurs(p.kurs)) formagaLagg(d.formaga,t,correct);
   const id=t.id;
   d.fel=d.fel.filter(x=>x!==id);
   if(!correct){ d.fel.push(id); if(d.fel.length>30) d.fel=d.fel.slice(-30); }
@@ -17119,6 +17185,9 @@ function provRegistrera(t,correct){
 async function provRapportera(id){
   const d=provLokal(id);
   await provRpc("kg_prov_rapportera",{p_prov:Number(id),p_klara:d.klara,p_ratt:d.ratt,p_omr:d.omr});
+  // Förmågorna skickas separat (sql/2026-12-02-formagor-statistik.sql). Saknas
+  // funktionen i databasen svarar servern 404, och passet fungerar som förut.
+  if(formagaHar(d.formaga)) await provRpc("kg_prov_rapportera_formagor",{p_prov:Number(id),p_formaga:d.formaga});
 }
 function provEtikett(){
   const p=state.prov;
@@ -17210,18 +17279,30 @@ async function provVisaResultat(id){
   }).join("");
   const antal=Number(p.antal)||30;
   const elever=(r.elevlista||[]).slice().sort((a,b)=>(Number(b.klara)||0)-(Number(a.klara)||0));
+  // Förmågor (matematik). Finns bara när databasen har per_formaga och
+  // eleverna har tränat i passet efter att förmågorna började räknas.
+  const formElever=formagaKurs(p.kurs)
+    ? elever.filter(e=>formagaHar(e.formagor)).map(e=>({namn:e.namn,per:e.formagor})) : [];
+  const formHtml=formagaKurs(p.kurs) && (formagaHar(r.formagor) || formElever.length)
+    ? `<h4 class="provres-rubrik">Per förmåga</h4>
+      <div class="provres">${formagaRaderHtml(r.formagor||{})}</div>
+      ${formElever.length?`<details class="laralla" open><summary>Förmågor per elev (${formElever.length})</summary>
+        ${formagaTabellHtml(formElever.sort((a,b)=>String(a.namn||"").localeCompare(String(b.namn||""),"sv")))}</details>`:""}
+      <p class="menytext">Andel rätt per förmåga, räknat på de svar som eleverna har gett i passet. En uppgift kan pröva flera förmågor och räknas då för var och en. Färgen visas först vid minst ${FORMAGA_MIN_SVAR} svar.</p>`
+    : "";
   box.innerHTML=`<div class="provres-topp"><b>${Number(r.tranat)||0}/${Number(r.elever)||0}</b> elever har tränat ·
       ${Number(r.uppgifter)||0} uppgifter lösta</div>
     <h4 class="provres-rubrik">Per område</h4>
     <div class="provres">${rader}</div>
     <p class="menytext">Andel rätt per område bland elevernas svar. Låga staplar visar vad gruppen kan behöva repetera.</p>
+    ${formHtml}
     ${elever.length?`<details class="laralla"><summary>Per elev (${elever.length})</summary><div class="provres">${elever.map(e=>{
       const k=Number(e.klara)||0, pct=Math.min(100,Math.round(k/antal*100));
       return `<div class="provres-rad${k>=antal?" bra":k>0?" mellan":" svag"}">
         <span class="provres-namn">${esc(e.namn||"Okänd")}</span>
         <span class="provres-stapel"><i style="width:${pct}%"></i></span>
         <span class="provres-pct">${k}/${antal}</span>
-        <small>${k?larPct(e.ratt,k)+" rätt":"inte börjat"}${e.dold?" · har tagit bort passet":""}</small></div>`;}).join("")}</div></details>`:""}`;
+        <small>${k?larPct(e.ratt,k)+" rätt":"inte börjat"}${e.dold?" · har tagit bort passet":""}${formagaKurs(p.kurs)&&formagaSammanfattning(e.formagor)?" · "+esc(formagaSammanfattning(e.formagor)):""}</small></div>`;}).join("")}</div></details>`:""}`;
 }
 
 /* Kursens struktur och bank för formuläret, utan att byta kurs för läraren. */
@@ -18041,13 +18122,46 @@ async function larRitaElev(){
           <small>${larPct(p.ratt,p.klara)} rätt${p.aktiv?"":" · avslutat"}</small></div>`;}).join("")}</section>`:""}
     <div class="modal-fot"><span class="spacer"></span>
       <button class="btn sm quiet farligtext" onclick="larTaBortElev()">Ta bort eleven ur gruppen</button></div>`;
+  // Elevens senaste svar med uppgifts-id, för förmågorna i matematik
+  // (sql/2026-12-02-formagor-statistik.sql). Saknas funktionen visas inget.
+  const svarP=kurser.some(k=>formagaKurs(k.kurs))
+    ? klassRpc("kg_lar_elev_svar",{p_grupp:gruppId,p_user:elevId}).catch(()=>null) : Promise.resolve(null);
   // Områdesnamn kräver att kursen läses in; görs kurs för kurs.
   for(let i=0;i<kurser.length;i++){
     const k=kurser[i];
     const kd=await provKursData(k.kurs).catch(()=>null);
     const sek=box.querySelector("#larkurs-"+i); if(!sek || !aktuell() || !box.isConnected) return;
     sek.querySelector(".empty")?.replaceWith(larKursOmradenEl(k,kd,{id:elevId,namn:r.namn||"Elev"}));
+    if(formagaKurs(k.kurs) && kd){
+      const s=await svarP;
+      if(!aktuell() || !sek.isConnected) return;
+      const el=larKursFormagorEl(kd,s?.ok?s.kurser?.[k.kurs]:null);
+      if(el) sek.querySelector("h3")?.nextElementSibling?.after(el);
+    }
   }
+}
+/* Andel rätt per förmåga bland elevens senaste svar i kursen. svar är en lista
+   [id, rätt, ursprungsId]; delkort (”1.23a”) räknas med huvuduppgiftens förmågor. */
+function formagaPerSvar(bank,svar){
+  const karta=new Map(bank.map(t=>[String(t.id),t]));
+  const per={};
+  for(const s of (Array.isArray(svar)?svar:[])){
+    const id=String(s?.[0]??""), urs=s?.[2]!=null?String(s[2]):"";
+    const t=karta.get(urs)||karta.get(id)||karta.get(id.replace(/[a-zåäö]+$/i,""));
+    if(t) formagaLagg(per,t,s[1]===true);
+  }
+  return per;
+}
+function larKursFormagorEl(kd,svar){
+  if(!Array.isArray(svar) || !svar.length) return null;
+  const per=formagaPerSvar(kd.bank||[],svar);
+  if(!formagaHar(per)) return null;
+  const el=document.createElement("div");el.className="larformagor";
+  const sammanf=formagaSammanfattning(per);
+  el.innerHTML=`<h4>Förmågor</h4>${sammanf?`<p class="lartext liten">${esc(sammanf)}</p>`:""}
+    <div class="provres">${formagaRaderHtml(per)}</div>
+    <p class="lartext liten">Andel rätt per förmåga bland elevens senaste ${svar.length} svar i kursen. En uppgift kan pröva flera förmågor och räknas då för var och en.</p>`;
+  return el;
 }
 function larKursOmradenEl(k,kd,elev){
   const namn=o=>kd?.namn?.[o]||o;

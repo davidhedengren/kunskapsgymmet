@@ -6006,8 +6006,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Räkna ut \\(T(72)\\) och \\(T(90)\\) och jämför.</p>",
@@ -10480,8 +10479,7 @@ window.BANKMATO1 = [
     ],
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "ledtrad": "<p>Medelhastigheten är en sekantlutning. Hastigheten i ett ögonblick är gränsvärdet när intervallet krymper.</p>",
     "traningsniva": 3,
@@ -10852,8 +10850,7 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "ledtrad": "<p>Bestäm först om du söker lutning, startvärde, ett funktionsvärde eller ett x-värde. Sätt sedan in rätt storhet på rätt plats.</p>",
     "traningsniva": 4,
@@ -10884,8 +10881,7 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "ledtrad": "<p>De två skärningarna ligger ungefär vid \\(x=1{,}10\\) och \\(x=11{,}69\\).</p>",
     "traningsniva": 4,
@@ -10948,8 +10944,7 @@ window.BANKMATO1 = [
   "självrättning": false,
   "formaga": [
     "procedur",
-    "begrepp",
-    "modellering"
+    "begrepp"
   ],
   "ledtrad": "<p>Sätt uttrycket för \\(N(t)\\) lika med 5000. Isolera potensen och använd sedan logaritmer.</p>",
   "traningsniva": 2,
@@ -12932,8 +12927,8 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "begrepp",
+      "procedur"
     ],
     "ledtrad": "<p>Dividera täljare och nämnare med x.</p>",
     "traningsniva": 2,
@@ -13467,8 +13462,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": [
       "numeriskt",
@@ -16505,8 +16499,7 @@ window.BANKMATO1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Hastigheten är derivatan av höjden. Använd ett litet tidssteg och låt det gå mot 0.</p>",
     "traningsniva": 3,
@@ -19529,8 +19522,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Tänk så här: Målet är först att isolera exponentialtermen. När den står ensam kan båda leden logaritmeras, eftersom ln och exponentialfunktionen är inverser. Därefter blir exponenten en vanlig linjär eller algebraisk ekvation.</p>",
     "traningsniva": 2,
@@ -19696,8 +19688,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Viktigt steg: Först när exponentialtermen är ensam är logaritmeringen enkel att följa. Ta ln på båda sidor, förenkla med logaritmlagarna och lös den återstående ekvationen. Kontrollera till sist att eventuella definitionsvillkor är uppfyllda.</p>",
     "traningsniva": 2,
@@ -20196,8 +20187,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Tillväxthastigheten är derivatan av modellen. För \\(a^t\\) gäller \\(\\frac{d}{dt}a^t=a^t\\ln a\\), så</p>",
     "traningsniva": 3,
@@ -22770,8 +22760,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Tänk så här: Målet är först att isolera exponentialtermen. När den står ensam kan båda leden logaritmeras, eftersom ln och exponentialfunktionen är inverser. Därefter blir exponenten en vanlig linjär eller algebraisk ekvation.</p>",
     "traningsniva": 2,
@@ -22969,8 +22958,7 @@ window.BANKMATO1 = [
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Derivera med regeln för \\(a^t\\) och sätt derivatan lika med 300.</p>",
@@ -25956,8 +25944,7 @@ window.BANKMATO1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Rita \\(V(t)\\) och den vågräta linjen \\(y=40\\,000\\). Var skär de varandra?</p>",
@@ -25994,7 +25981,6 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
@@ -27014,8 +27000,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "spel": false,
     "svarFormat": "numeriskt",
@@ -28004,8 +27989,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Medelhastigheten är hur långt bilen kör delat med tiden det tar.</p>",
@@ -31128,8 +31112,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hastigheten är positiv, så sträckan är integralen av \\(v(t)\\) från 0 till 10.</p>",
@@ -31374,8 +31357,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Kontrollera att hastigheten är positiv på intervallet. Integrera sedan \\(v(t)\\) från 0 till 20.</p>",
@@ -31594,8 +31576,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera flödet i m³/min från 0 till 20 minuter. Enheten blir m³.</p>",
@@ -31665,7 +31646,6 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
@@ -31807,8 +31787,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": "uttryck",
     "ledtrad": "<p>Integrera flödet från 0 till 10. En primitiv funktion till \\(e^{-t/10}\\) har faktorn \\(-10\\).</p>",
@@ -31879,7 +31858,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering"
+      "problemlösning"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Använd areavillkoret för att skriva den ena sidan med hjälp av den andra. Skriv sedan omkretsen som en funktion av en variabel.</p>",
@@ -32022,8 +32001,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integralen av en förändringshastighet ger den ackumulerade förändringen. Bestäm rätt tidsintervall och kontrollera om tecknet ska behållas (förflyttning) eller absolutbelopp behövs (sträcka).</p>",
@@ -32230,8 +32208,7 @@ window.BANKMATO1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm först tidpunkten då flödet blir noll. Integrera därefter flödesfunktionen från \\(t=0\\) till den tidpunkten.</p>",
@@ -32304,7 +32281,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "modellering",
-      "problemlösning"
+      "procedur"
     ],
     "ledtrad": "<p>Skriv först intäkten som antal sålda gånger pris per enhet.</p>",
     "traningsniva": 4,
@@ -32446,7 +32423,6 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
@@ -32655,8 +32631,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": "uttryck",
     "ledtrad": "<p>Bestäm först skärningspunkterna genom att sätta funktionerna lika. Integrera sedan övre kurva minus undre kurva mellan dessa x-värden.</p>",
@@ -33085,8 +33060,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Sträckan är arean under hastighetsgrafen mellan 0 och 3 s.</p>",
@@ -33156,7 +33130,6 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "ledtrad": "<p>Bilda först skillnaden mellan positionerna. Eftersom avstånd är absolutbeloppet av skillnaden behöver du jämföra relevanta kandidater för \\(|s_1(t)-s_2(t)|\\), även ändpunkterna.</p>",
@@ -33291,8 +33264,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera hastigheten \\(5+2t\\) från 0 till 4 s.</p>",
@@ -33362,7 +33334,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bilda differensen \\(K_2-K_1\\). Bestäm dess kritiska punkter och jämför också med intervallets ändpunkter.</p>",
     "traningsniva": 4,
@@ -33501,8 +33473,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hastigheten är positiv under hela tidsintervallet, så sträckan är direkt integralen av hastigheten.</p>",
@@ -33708,8 +33679,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Effekten är i watt och tiden i sekunder. Integralen ger då energin i joule.</p>",
@@ -34003,7 +33973,6 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "uttryck",
@@ -34142,8 +34111,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Intensiteten är i mm per timme. Integrera den över de två timmarna.</p>",
@@ -34371,7 +34339,6 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": [
@@ -34449,8 +34416,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Här är vinstfunktionen redan given. Bestäm var derivatan är noll och kontrollera att punkten ger ett maximum. Tolka sedan x-enheten i situationen.</p>",
     "traningsniva": 2,
@@ -34582,7 +34548,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>När en hastighet anges per tidsenhet ger integralen över tiden den totala mängden.</p>",
@@ -34797,8 +34763,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Sträckan är arean under en positiv hastighetsgraf. Använd både trapetsarea och integral.</p>",
@@ -35021,8 +34986,7 @@ window.BANKMATO1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera hastigheten i mg/h över de fem timmarna. En primitiv funktion till \\(e^{0{,}2t}\\) innehåller faktorn \\(1/0{,}2\\).</p>",
@@ -35377,8 +35341,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Sträckan är arean under hastighetsgrafen från 0 till 5 s.</p>",
@@ -35511,8 +35474,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera flödet i liter/minut från 0 till 10 minuter.</p>",
@@ -35652,8 +35614,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "spelDelning": "deluppgifter",
     "spelDelar": [
@@ -35818,7 +35779,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Produktionstakten är i enheter per timme. Integrera den över 6 timmar.</p>",
@@ -35951,8 +35912,7 @@ window.BANKMATO1 = [
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera \\(8\\cdot2^{-t}\\) från 0 till 3. En primitiv funktion till \\(a^t\\) är \\(\\tfrac{a^t}{\\ln a}\\).</p>",
@@ -36085,8 +36045,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Viktigt steg: Integralen summerar små bidrag över intervallet. Sätt först upp rätt integral med rätt gränser och kontrollera enheten: hastighet gånger tid ger sträcka, effekt gånger tid ger energi och en flödeshastighet gånger tid ger ackumulerad mängd.</p>",
     "traningsniva": 4,
@@ -36221,7 +36180,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Viktigt steg: Här är den viktiga idén att gå från ”per tidsenhet” till en total förändring. Integrera förändringshastigheten över rätt tidsintervall och tolka därefter både tecken och enhet i resultatet.</p>",
     "traningsniva": 4,
@@ -36354,8 +36313,7 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "ledtrad": "<p>Tänk så här: När en förändringshastighet är given ger integralen den sammanlagda förändringen. Börja därför med att fråga vad integranden mäter och vilken enhet integralen får. Det gör det lättare att skilja exempelvis förflyttning från sträcka eller effekt från energi.</p>",
     "traningsniva": 4,
@@ -36388,8 +36346,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Hörnet ligger på linjen, så höjden är \\(12-2x\\). Skriv arean som funktion av x.</p>",
     "traningsniva": 2,
@@ -36764,8 +36721,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>När en förändringshastighet är given ger integralen den sammanlagda förändringen. Börja därför med att fråga vad integranden mäter och vilken enhet integralen får. Det gör det lättare att skilja exempelvis förflyttning från sträcka eller effekt från energi.</p>",
     "traningsniva": 3,
@@ -36798,8 +36754,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Maxhöjden nås när \\(h'(t)=0\\). Kontrollera sedan med \\(h''(t)\\) att den kritiska punkten är ett maximum.</p>",
     "traningsniva": 4,
@@ -36898,7 +36853,7 @@ window.BANKMATO1 = [
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera \\(200e^t\\) från 0 till 2. En primitiv funktion till \\(e^t\\) är \\(e^t\\).</p>",
@@ -36933,7 +36888,6 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "ledtrad": "<p>Tänk så här: En optimeringslösning består av tre delar: formulera målfunktionen, hitta möjliga extrempunkter med derivatan och kontrollera vilken kandidat som faktiskt uppfyller frågan. Avsluta med att tolka x-värdet i situationen.</p>",
@@ -37037,7 +36991,6 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "resonemang",
       "problemlösning"
     ],
@@ -37172,8 +37125,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integralen av \\(h'(t)\\) från 0 till 8 ger hur mycket nivån har ändrats.</p>",
@@ -37208,7 +37160,6 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "ledtrad": "<p>Låt ena sidan vara \\(x\\). Använd omkretsvillkoret för att skriva den andra sidan med \\(x\\), och bygg sedan areafunktionen \\(A(x)\\). Först därefter deriverar du och kontrollerar att den kritiska punkten ger ett maximum.</p>",
@@ -37311,8 +37262,7 @@ window.BANKMATO1 = [
     "tolerans": 0.001,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Beräkna först sträckan som en integral. Dela den sedan med tiden 4 s.</p>",
     "traningsniva": 3,
@@ -37347,7 +37297,6 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "ledtrad": "<p>En optimeringslösning består av tre delar: formulera målfunktionen, hitta möjliga extrempunkter med derivatan och kontrollera vilken kandidat som faktiskt uppfyller frågan. Avsluta med att tolka x-värdet i situationen.</p>",
@@ -37587,7 +37536,6 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "ledtrad": "<p>Förflyttning är den tecknade integralen av hastigheten. För total sträcka måste du dela vid hastighetens nollställen.</p>",
@@ -37622,7 +37570,6 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang",
       "problemlösning"
     ],
@@ -37724,7 +37671,6 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "resonemang"
     ],
     "ledtrad": "<p>Tänk så här: Integralen summerar små bidrag över intervallet. Sätt först upp rätt integral med rätt gränser och kontrollera enheten: hastighet gånger tid ger sträcka, effekt gånger tid ger energi och en flödeshastighet gånger tid ger ackumulerad mängd.</p>",
@@ -37759,7 +37705,6 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "ledtrad": "<p>Låt \\(x\\) meter av tråden gå till kvadraten. Skriv båda areorna i termer av \\(x\\) och minimera summan.</p>",
@@ -37900,7 +37845,6 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "resonemang"
     ],
     "familjTidigare": [
@@ -38003,9 +37947,8 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "modellering",
       "resonemang",
-      "problemlösning"
+      "begrepp"
     ],
     "ledtrad": "<p>Skilj på att den sammanlagda förändringen är 0 och att förändringshastigheten är 0 vid varje tidpunkt.</p>",
     "traningsniva": 4,
@@ -39015,7 +38958,6 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "uttryck",
@@ -39155,7 +39097,6 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "uttryck",
@@ -39655,8 +39596,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integralen av hastigheten ger förflyttningen med tecken. För total sträcka måste du hitta när hastigheten byter tecken och summera de positiva delsträckorna.</p>",
@@ -39824,8 +39764,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integralen av en förändringshastighet ger den ackumulerade förändringen. Bestäm rätt tidsintervall och kontrollera om tecknet ska behållas (förflyttning) eller absolutbelopp behövs (sträcka).</p>",
@@ -39964,8 +39903,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": "uttryck",
     "ledtrad": "<p>Bestäm först den sammanlagda förändringen som arean under grafen för \\(Q'\\). Lägg sedan förändringen till startvärdet \\(Q(0)=10\\).</p>",
@@ -40251,8 +40189,7 @@ window.BANKMATO1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vattenmängden är som störst när nettotillflödet byter tecken från positivt till negativt. Integrera sedan flödet fram till den tiden och lägg till startmängden.</p>",
@@ -40322,7 +40259,6 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "ledtrad": "<p>Skriv först skillnaden mellan löparnas positioner som en funktion \\(D(t)\\). Eftersom frågan gäller avstånd behöver du jämföra \\(|D(t)|\\) vid kritiska punkter och ändpunkter.</p>",
@@ -40462,8 +40398,7 @@ window.BANKMATO1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur mycket snabbare går det första föremålet? Integrera skillnaden \\(v_1-v_2\\) från 0 till 2.</p>",
@@ -40497,8 +40432,7 @@ window.BANKMATO1 = [
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skriv volymen som \\(V(x)=x(14-x)^2\\). Bestäm de kritiska punkterna och tänk på att bara \\(0&lt;x&lt;14\\) är fysiskt möjligt.</p>",
@@ -40532,8 +40466,7 @@ window.BANKMATO1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Multiplicera ut \\(V(x)\\), derivera och lös \\(V'(x)=0\\) med pq-formeln. Vilken rot ligger i intervallet?</p>",
@@ -40879,7 +40812,6 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
@@ -41217,8 +41149,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integralen av en förändringshastighet ger den ackumulerade förändringen. Bestäm rätt tidsintervall och kontrollera om tecknet ska behållas (förflyttning) eller absolutbelopp behövs (sträcka).</p>",
@@ -41252,8 +41183,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Integralen av en förändringshastighet ger den ackumulerade förändringen. Bestäm rätt tidsintervall och kontrollera om tecknet ska behållas (förflyttning) eller absolutbelopp behövs (sträcka).</p>",
     "traningsniva": 4,
@@ -41287,8 +41217,7 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "ledtrad": "<p>Från 0 till 2 bildas en triangel med bas 2 och höjd 4: area 4. Från 2 till 6 är grafen en linje från 4 till 2, alltså en trapets med area</p>",
     "traningsniva": 3,
@@ -41321,8 +41250,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Integralen av en förändringshastighet ger den ackumulerade förändringen. Bestäm rätt tidsintervall och kontrollera om tecknet ska behållas (förflyttning) eller absolutbelopp behövs (sträcka).</p>",
     "traningsniva": 5,
@@ -41355,9 +41283,9 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "modellering",
       "problemlösning",
-      "resonemang"
+      "resonemang",
+      "procedur"
     ],
     "ledtrad": "<p>Bilda skillnaden mellan cyklisternas sträckfunktioner. Avståndet är absolutbeloppet av skillnaden, så både kritiska punkter och intervallets ändpunkter behöver jämföras.</p>",
     "traningsniva": 5,
@@ -41426,8 +41354,7 @@ window.BANKMATO1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Skriv den andra kateten som \\(22-x\\) och använd triangelns areaformel.</p>",
     "traningsniva": 2,
@@ -41464,8 +41391,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Använd areavillkoret för att skriva den ena sidan med hjälp av den andra. Skriv sedan omkretsen som en funktion av en variabel.</p>",
     "traningsniva": 2,
@@ -42440,8 +42366,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Dela området under grafen i enkla geometriska figurer och summera deras areor.</p>",
@@ -42475,8 +42400,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Läs av hastigheten i brytpunkterna och beräkna arean under varje del av grafen.</p>",
@@ -42592,8 +42516,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Flödeshastighet i liter per minut integrerad över tid ger volym i liter.</p>",
@@ -42627,8 +42550,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera \\(N^{\\prime}(t)\\) från 0 till 4. Resultatet är förändringen i antal individer.</p>",
@@ -42665,8 +42587,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -42709,7 +42630,6 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarFormat": "numeriskt",
@@ -43068,8 +42988,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Halva omkretsen är 14, så sidorna är x och \\(14-x\\). Skriv arean och derivera.</p>",
@@ -43103,8 +43022,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skriv den andra sidan som \\(64/x\\) och bilda omkretsen som funktion av \\(x\\).</p>",
@@ -43193,8 +43111,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skriv den andra kateten som \\(20-x\\) och använd \\(A=bh/2\\).</p>",
@@ -43355,8 +43272,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Derivera \\(I(x)\\) och lös \\(I'(x)=0\\). Vad betyder x i sammanhanget?</p>",
@@ -43393,8 +43309,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Derivera höjdfunktionen för att hitta tidpunkten då höjden slutar öka. Beräkna sedan höjden vid den tidpunkten.</p>",
     "traningsniva": 2,
@@ -43436,8 +43351,7 @@ window.BANKMATO1 = [
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Derivera vinstfunktionen och lös \\(V'(x)=0\\). x räknas i hundratal plantor.</p>",
@@ -44312,8 +44226,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -44355,8 +44268,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Frågan gäller vilket \\(x\\)-värde som ger maximum, inte själva maxvärdet. Bestäm därför var \\(S^{\\prime}(x)=0\\).</p>",
@@ -44393,8 +44305,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -44439,8 +44350,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -44551,8 +44461,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Höjdfunktionen är redan given. Bestäm var \\(h^{\\prime}(x)=0\\) och kontrollera att det är ett maximum.</p>",
@@ -44586,8 +44495,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Derivera vinstfunktionen, lös \\(V'(x)=0\\) och sätt in x-värdet i \\(V(x)\\).</p>",
@@ -44621,8 +44529,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Frågan gäller tidpunkten. Bestäm därför vilket \\(t\\)-värde som gör \\(H^{\\prime}(t)=0\\).</p>",
@@ -44656,8 +44563,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "familjTidigare": [
@@ -44692,8 +44598,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Derivera \\(h(x)\\), lös \\(h^{\\prime}(x)=0\\) och beräkna höjden vid det x-värdet.</p>",
@@ -44727,8 +44632,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>På ett slutet intervall ska du jämföra funktionsvärdet i derivatans nollställe med värdena i båda ändpunkterna.</p>",
@@ -44763,7 +44667,6 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "ledtrad": "<p>På ett slutet intervall ska både punkter där derivatan är noll och intervallets ändpunkter kontrolleras. Här kan du också använda derivatans tecken för att se om funktionen växer eller avtar.</p>",
@@ -44797,8 +44700,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm derivatans nollställen och jämför sedan funktionsvärdena där med värdena i intervallets båda ändpunkter.</p>",
     "traningsniva": 3,
@@ -45200,8 +45102,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "uttryck",
     "ledtrad": "<p>Använd villkoret \\(r+h=18\\) för att skriva höjden i termer av radien. Sätt sedan in det i konens volymformel.</p>",
@@ -45235,8 +45136,9 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "modellering",
-      "resonemang"
+      "resonemang",
+      "procedur",
+      "problemlösning"
     ],
     "ledtrad": "<p>Låt \\(x\\) cm användas till kvadraten. Då är kvadratens sida \\(x/4\\) och arean \\(x^2/16\\).</p>",
     "traningsniva": 4,
@@ -45270,7 +45172,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Använd \\(xy=144\\) för att skriva den andra sidan som \\(144/x\\). Omkretsen innehåller två sidor av varje längd.</p>",
     "traningsniva": 2,
@@ -45402,8 +45304,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Använd omkretsen för att skriva den andra sidan som \\(20-x\\). Bilda sedan areafunktionen.</p>",
@@ -45472,8 +45373,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Derivera kostnaden per enhet. Vid ett minimum ska derivatan byta från negativ till positiv.</p>",
@@ -45508,7 +45408,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering"
+      "problemlösning"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Låt det högra övre hörnet ha \\(x\\)-koordinaten \\(x&gt;0\\). Rektangelns bredd är då \\(2x\\) och höjden \\(12-x^2\\).</p>",
@@ -45576,7 +45476,6 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "familjTidigare": [
@@ -45697,7 +45596,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering"
+      "problemlösning"
     ],
     "svarFormat": [
       "numeriskt",
@@ -45812,8 +45711,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Börja med att bilda vinstfunktionen \\(V(x)=R(x)-K(x)\\). Optimera sedan den funktionen.</p>",
@@ -46016,8 +45914,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Kontrollera först om derivatan kan bli 0. Om funktionen är växande på hela intervallet ligger minimum vid en ändpunkt.</p>",
@@ -46058,7 +45955,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering"
+      "problemlösning"
     ],
     "svarFormat": [
       "uttryck",
@@ -46642,8 +46539,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera flödet från \\(t=0\\) till \\(t=6\\). Enheten liter/minut gånger minut blir liter.</p>",
@@ -46678,8 +46574,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hastigheten är positiv under intervallet, så sträckan är \\(\\int_0^{10}v(t)\\,dt\\).</p>",
@@ -46713,8 +46608,7 @@ window.BANKMATO1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Ökningen under de fem åren är \\(\\int_0^5P^{\\prime}(t)\\,dt\\). Startpopulationen behövs inte när bara ökningen efterfrågas.</p>",
@@ -46749,7 +46643,6 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "svarFormat": "numeriskt",
@@ -46784,8 +46677,7 @@ window.BANKMATO1 = [
     "tolerans": 0.02,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Nettotakten är \\(q_A(t)-q_B(t)\\). Integrera denna från 0 till 12.</p>",
@@ -46822,8 +46714,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -46865,8 +46756,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Skriv höjden som \\(36-x\\) och använd triangelns areaformel.</p>",
     "traningsniva": 2,
@@ -46901,7 +46791,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering"
+      "problemlösning"
     ],
     "ledtrad": "<p>Skriv det andra talet som \\(45/x\\) och minimera summan \\(S(x)=x+45/x\\) för \\(x&gt;0\\).</p>",
     "traningsniva": 3,
@@ -46935,8 +46825,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>På ett slutet intervall måste du jämföra funktionsvärden både vid derivatans nollställen och vid ändpunkterna.</p>",
     "traningsniva": 4,
@@ -47010,8 +46899,7 @@ window.BANKMATO1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm derivatans nollställen och jämför också med intervallets ändpunkter.</p>",
     "traningsniva": 2,
@@ -47049,8 +46937,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Om basens sida är \\(x\\) blir höjden \\(24-x\\). Använd \\(V=\\frac13Bh\\) med \\(B=x^2\\).</p>",
     "traningsniva": 4,
@@ -47153,7 +47040,7 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "modellering"
+      "problemlösning"
     ],
     "ledtrad": "<p>Låt en variabel beskriva det större talet och använd summan 10 för att skriva det andra talet. Glöm inte att differensen ska vara positiv.</p>",
     "traningsniva": 5,
@@ -47187,7 +47074,7 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "modellering"
+      "problemlösning"
     ],
     "ledtrad": "<p>Radie, höjd och mantellängd bildar en rätvinklig triangel: \\(r^2+h^2=18^2\\). Skriv volymen med en enda variabel.</p>",
     "traningsniva": 5,
@@ -47226,8 +47113,7 @@ window.BANKMATO1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -47339,7 +47225,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering"
+      "problemlösning"
     ],
     "ledtrad": "<p>Om ena sidan är \\(x\\) blir den andra \\(72/x\\). Minimera omkretsen \\(2x+144/x\\).</p>",
     "traningsniva": 3,
@@ -47374,7 +47260,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering"
+      "problemlösning"
     ],
     "ledtrad": "<p>Använd \\(x^2+y^2=6^2\\) för det övre hörnet. Rektangelns bredd är \\(2x\\).</p>",
     "traningsniva": 4,
@@ -47415,8 +47301,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang",
-      "modellering"
+      "resonemang"
     ],
     "ledtrad": "<p>På ett slutet intervall måste du jämföra funktionsvärden både vid derivatans nollställen och vid ändpunkterna.</p>",
     "traningsniva": 4,
@@ -47460,8 +47345,7 @@ window.BANKMATO1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Derivatan är linjär. Sätt \\(V^{\\prime}(x)=0\\) och sätt sedan in x-värdet i vinstfunktionen.</p>",
     "traningsniva": 2,
@@ -47506,8 +47390,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Exponentialfaktorn är alltid positiv. Undersök därför när faktorn \\(1-0{,}4t\\) byter tecken.</p>",
     "traningsniva": 3,
@@ -47546,8 +47429,8 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "modellering",
-      "resonemang"
+      "resonemang",
+      "problemlösning"
     ],
     "ledtrad": "<p>Kateterna uppfyller \\(x^2+y^2=100\\). Du kan undvika en besvärlig rotderivata genom att maximera \\(A^2\\) i stället för \\(A\\).</p>",
     "traningsniva": 4,
@@ -47587,8 +47470,7 @@ window.BANKMATO1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Derivera modellen och bestäm var derivatan är 0. Kontrollera därefter att punkten ger ett minimum.</p>",
     "traningsniva": 2,
@@ -47737,8 +47619,7 @@ window.BANKMATO1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm derivatans nollställen i intervallet och jämför funktionsvärdena där med båda ändpunkterna.</p>",
     "traningsniva": 4,
@@ -48656,8 +48537,7 @@ window.BANKMATO1 = [
       true
     ],
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "spelDelning": "deluppgifter",
     "spelDelar": [
@@ -48729,8 +48609,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera flödet från 0 till 10 minuter.</p>",
@@ -48764,8 +48643,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integralen av \\(N^{\\prime}\\) ger ökningen. Lägg därefter till startvärdet 700.</p>",
@@ -48799,8 +48677,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm först när \\(q(t)=0\\). Integrera sedan från start till den tidpunkten.</p>",
@@ -48834,8 +48711,7 @@ window.BANKMATO1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm först fjäderkonstanten \\(k\\). Arbetet är \\(\\int F(x)dx\\).</p>",
@@ -48869,8 +48745,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "Mkr",
@@ -48905,8 +48780,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>En primitiv funktion till \\(12r^{-2}\\) är \\(-12/r\\). Sätt in de två gränserna i rätt ordning.</p>",
     "traningsniva": 3,
@@ -48940,8 +48814,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera accelerationen för att få hastigheten och bestäm konstanten med \\(v(1)=5\\). Integrera sedan hastigheten mellan 1 och 4.</p>",
@@ -49010,8 +48883,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Volymen är \\(\\int_0^6(8+2t)dt\\).</p>",
@@ -49045,8 +48917,7 @@ window.BANKMATO1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Energi fås genom att integrera effekt över tid. kW·h blir kWh.</p>",
@@ -49080,8 +48951,7 @@ window.BANKMATO1 = [
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera trafikflödet i bilar per timme över de sex timmarna.</p>",
@@ -49115,8 +48985,7 @@ window.BANKMATO1 = [
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Total nederbörd fås genom att integrera intensiteten över tiden.</p>",
@@ -49150,8 +49019,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först stopptiden ur \\(v(t)=0\\). Bromssträckan är integralen av hastigheten fram till dess.</p>",
     "traningsniva": 4,
@@ -49184,8 +49052,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera produktionstakten från 0 till 6 timmar.</p>",
@@ -49219,8 +49086,7 @@ window.BANKMATO1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera doseringstakten från 0 till 10 timmar.</p>",
@@ -49288,8 +49154,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integralen ger förändringen i vattenmängd. Lägg därefter till de 120 liter som fanns från början.</p>",
@@ -49323,8 +49188,7 @@ window.BANKMATO1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Arean under accelerationsgrafen ger hastighetsändringen. Lägg den till starthastigheten 2 m/s.</p>",
@@ -49358,8 +49222,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera kostnadstakten från månad 0 till månad 4. Enheten blir tusen kronor.</p>",
@@ -50051,8 +49914,7 @@ window.BANKMATO1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm derivatans nollställen som ligger i intervallet och jämför kostnaden där med kostnaden vid båda ändpunkterna.</p>",
@@ -50092,8 +49954,7 @@ window.BANKMATO1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Derivatan beskriver bollens vertikala hastighet. Vid högsta punkten är den 0.</p>",
     "traningsniva": 2,
@@ -50141,9 +50002,9 @@ window.BANKMATO1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "modellering",
       "resonemang",
-      "procedur"
+      "procedur",
+      "problemlösning"
     ],
     "ledtrad": "<p>Minimera avståndets kvadrat \\(D(x)=(x-3)^2+x^4\\). Då slipper du derivera en kvadratrot.</p>",
     "traningsniva": 4,
@@ -50185,8 +50046,9 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "modellering",
-      "resonemang"
+      "resonemang",
+      "procedur",
+      "problemlösning"
     ],
     "ledtrad": "<p>Skriv \\(y\\) med hjälp av \\(x\\) från ellipsens ekvation. Eftersom arean är positiv kan du maximera \\(A^2\\) i stället för \\(A\\).</p>",
     "traningsniva": 4,
@@ -50268,8 +50130,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm derivatans nollställen i intervallet och jämför höjderna där med höjderna vid ändpunkterna.</p>",
     "traningsniva": 4,
@@ -50302,8 +50163,7 @@ window.BANKMATO1 = [
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>På ett slutet intervall ska du jämföra vinstfunktionen både i inre kritiska punkter och vid ändpunkterna.</p>",
@@ -50377,8 +50237,8 @@ window.BANKMATO1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "procedur"
+      "procedur",
+      "problemlösning"
     ],
     "ledtrad": "<p>Låt det mindre talet vara \\(x\\). Skriv det större som \\(18-x\\) och bygg produkten som ska maximeras.</p>",
     "traningsniva": 4,
@@ -50628,8 +50488,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "modellering"
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Läs av grafens brytpunkter. Dela området under grafen i rektanglar, trianglar och parallelltrapets och summera.</p>",
@@ -50768,8 +50627,7 @@ window.BANKMATO1 = [
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera inflödet från 0 till 15 minuter. Integralens enhet blir liter.</p>",
@@ -50804,8 +50662,7 @@ window.BANKMATO1 = [
     "tolerans": 0.2,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Storheten är angiven i joule per sekund. Integrera därför \\(H(t)\\) från 0 till 10 sekunder.</p>",
@@ -50840,8 +50697,7 @@ window.BANKMATO1 = [
     "tolerans": 2,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera trafikflödet över hela tidsintervallet. Enheten \\((\\text{bilar/timme})\\cdot\\text{timme}\\) blir bilar.</p>",
@@ -51169,8 +51025,8 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "modellering",
-      "procedur"
+      "procedur",
+      "problemlösning"
     ],
     "ledtrad": "<p>Skriv först arean som bredd gånger höjd. Bredden är \\(2x\\) och höjden fås från parabelns y-värde.</p>",
     "traningsniva": 4,
@@ -51237,8 +51093,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Kontrollera både punkten där derivatan är noll och intervallets ändpunkter.</p>",
     "traningsniva": 2,
@@ -51271,8 +51126,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Här ligger derivatans nollställe i intervallets högra ändpunkt. Jämför därför de båda ändpunkternas funktionsvärden.</p>",
     "traningsniva": 2,
@@ -51339,8 +51193,7 @@ window.BANKMATO1 = [
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först det \\(x\\)-värde där derivatan är 0. Kom ihåg att \\(x\\) mäts i hundratal biljetter.</p>",
     "traningsniva": 2,
@@ -51374,8 +51227,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>En kubisk funktion kan ha fler än en punkt där derivatan är noll. Kontrollera alla sådana punkter och båda ändpunkterna.</p>",
     "traningsniva": 3,
@@ -51512,8 +51364,8 @@ window.BANKMATO1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "procedur"
+      "procedur",
+      "problemlösning"
     ],
     "ledtrad": "<p>Om \\(x\\) meter går till kvadraten blir dess sida \\(x/4\\). De återstående \\(20-x\\) metrarna är cirkelns omkrets.</p>",
     "traningsniva": 4,
@@ -51547,8 +51399,8 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "modellering",
-      "procedur"
+      "procedur",
+      "problemlösning"
     ],
     "ledtrad": "<p>Låt ena sidan vara \\(x\\). Använd omkretsvillkoret för att skriva den andra sidan med \\(x\\). Skriv sedan diagonalen eller dess kvadrat som funktion av \\(x\\), derivera och kontrollera punkten där derivatan är noll.</p>",
     "traningsniva": 4,
@@ -51587,7 +51439,6 @@ window.BANKMATO1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "ledtrad": "<p>Skriv det andra talet som \\(24-x\\). Minimera sedan summan av kvadraterna.</p>",
@@ -51630,8 +51481,8 @@ window.BANKMATO1 = [
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "procedur"
+      "procedur",
+      "problemlösning"
     ],
     "ledtrad": "<p>Använd Pythagoras sats för att koppla ihop sidlängderna. Du kan maximera \\(A^2\\) i stället för \\(A\\).</p>",
     "traningsniva": 3,
@@ -51816,9 +51667,9 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "modellering",
       "resonemang",
-      "procedur"
+      "procedur",
+      "problemlösning"
     ],
     "ledtrad": "<p>Skriv en godtycklig punkt på parabeln som \\((x,x^2+2)\\). Minimera avståndets kvadrat till \\((0,6)\\).</p>",
     "traningsniva": 5,
@@ -51851,8 +51702,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>På ett slutet intervall måste du jämföra funktionsvärden i derivatans nollställen och i båda ändpunkterna.</p>",
     "traningsniva": 4,
@@ -52130,8 +51980,7 @@ window.BANKMATO1 = [
     "tolerans": 0.02,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Area mellan två grafer fås genom att integrera övre funktion minus undre funktion.</p>",
     "traningsniva": 2,
@@ -52202,8 +52051,7 @@ window.BANKMATO1 = [
     "tolerans": 0.02,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Kontrollera först vilken graf som ligger överst på intervallet. Integrera sedan övre funktion minus undre funktion.</p>",
     "traningsniva": 3,
@@ -52237,8 +52085,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera inflödet från 0 till 8 minuter. Enheten blir liter.</p>",
@@ -52272,8 +52119,7 @@ window.BANKMATO1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integralen av hastigheten ger förflyttningen. Lägg sedan till startpositionen 120 m.</p>",
@@ -52307,8 +52153,7 @@ window.BANKMATO1 = [
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera produktionshastigheten över just intervallet från 2 till 5 minuter.</p>",
@@ -52342,8 +52187,7 @@ window.BANKMATO1 = [
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integralen ger förändringen, inte den slutliga populationen. Lägg förändringen till startvärdet 500.</p>",
@@ -52377,8 +52221,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera flödet från \\(t=0\\) till \\(t=10\\). Enheten blir liter.</p>",
@@ -52412,8 +52255,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hastighet multiplicerad med tid ger sträcka. Använd därför en integral över tidsintervallet.</p>",
@@ -52502,8 +52344,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera \\(r(t)\\) från 0 till 3 minuter. Enheten blir mg.</p>",
@@ -52537,8 +52378,7 @@ window.BANKMATO1 = [
     "tolerans": 0.02,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Integrera först accelerationen och använd \\(v(0)=4\\) för att bestämma hastighetsfunktionen. Integrera sedan hastigheten.</p>",
@@ -52572,8 +52412,7 @@ window.BANKMATO1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Arbetet fås genom att summera kraften över förflyttningen, alltså \\(\\int F(x)\\,dx\\) mellan de två längderna.</p>",
     "traningsniva": 2,
@@ -52608,8 +52447,7 @@ window.BANKMATO1 = [
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Integralen ger förändringen, inte slutvärdet. Lägg därför den beräknade ökningen till startvärdet 900.</p>",
     "traningsniva": 2,
@@ -52644,8 +52482,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm först när flödet blir noll. Det x-värdet blir integralens övre gräns.</p>",
@@ -52679,8 +52516,7 @@ window.BANKMATO1 = [
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först stopptiden ur \\(v(t)=0\\). Integrera sedan hastigheten fram till den tidpunkten.</p>",
     "traningsniva": 4,
@@ -52716,8 +52552,7 @@ window.BANKMATO1 = [
     "tolerans": 0.02,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Energi fås genom att integrera effekt över tid. Integrera polynomet term för term.</p>",
     "traningsniva": 2,
@@ -52753,8 +52588,7 @@ window.BANKMATO1 = [
     "tolerans": 0.15,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>En primitiv funktion till \\(e^{-0{,}5t}\\) behöver faktorn \\(-2\\).</p>",
     "traningsniva": 2,
@@ -52789,8 +52623,7 @@ window.BANKMATO1 = [
     "tolerans": 1.0,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Sätt upp integralen över tidsintervallet och beräkna den numeriskt med digitalt verktyg.</p>",
@@ -52833,8 +52666,7 @@ window.BANKMATO1 = [
       true
     ],
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Integrera respektive hastighetsfunktion för att få sträckorna från start. Sätt sedan sträckorna lika.</p>",
     "traningsniva": 4,
@@ -54220,8 +54052,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m/s",
@@ -54256,8 +54087,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "°C/h",
@@ -54292,8 +54122,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr/enhet",
@@ -54328,8 +54157,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "L/min",
@@ -54364,8 +54192,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m/s",
@@ -54400,8 +54227,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr/enhet",
@@ -54437,8 +54263,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "bakterier/h",
@@ -54470,8 +54295,7 @@ window.BANKMATO1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "individer/år",
@@ -55706,8 +55530,9 @@ window.BANKMATO1 = [
     "tolerans": 0.5,
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "resonemang"
+      "resonemang",
+      "procedur",
+      "problemlösning"
     ],
     "ledtrad": "<p>Integrera tillväxthastigheten och lägg till startvärdet 100.</p>",
     "traningsniva": 5,
@@ -55741,8 +55566,9 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "modellering",
-      "resonemang"
+      "resonemang",
+      "procedur",
+      "problemlösning"
     ],
     "ledtrad": "<p>Skriv båda talen med en variabel, bilda produkten som ska maximeras och derivera.</p>",
     "traningsniva": 5,
@@ -56138,8 +55964,7 @@ window.BANKMATO1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först triangelns tredje vinkel. Därefter finns ett känt sida–vinkel-par, så sinussatsen kan användas för båda avstånden.</p>",
     "traningsniva": 2,
@@ -56360,8 +56185,7 @@ window.BANKMATO1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm triangelns tredje vinkel och använd sedan sinussatsen med sidan 85 m som känt sida–vinkel-par.</p>",
     "traningsniva": 2,
@@ -56576,8 +56400,7 @@ window.BANKMATO1 = [
     "tolerans": 0.02,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Använd areasatsen med de två kantlängderna och vinkeln mellan dem.</p>",
     "traningsniva": 2,
@@ -56770,8 +56593,7 @@ window.BANKMATO1 = [
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Vilken sida är hypotenusa och vilken är motstående katet till vinkeln \\(37^\\circ\\)?</p>",
     "traningsniva": 2,
@@ -56804,8 +56626,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "familjTidigare": [
       "Formulera bivillkor i linjär optimering",
@@ -56933,8 +56754,7 @@ window.BANKMATO1 = [
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Rita de två förflyttningarna efter varandra. I triangeln är den inre vinkeln vid vändpunkten \\(120^\\circ\\), så cosinussatsen kan användas.</p>",
@@ -57181,8 +57001,7 @@ window.BANKMATO1 = [
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skriv hur mycket varje insättning är värd direkt efter den femte insättningen. Då syns en geometrisk summa med kvoten 1,03.</p>",
@@ -57318,7 +57137,6 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "ledtrad": "<p>Jämför målfunktionen \\(5x+5y\\) med kantens ekvation \\(x+y=8\\).</p>",
@@ -57348,8 +57166,7 @@ window.BANKMATO1 = [
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>En ökning med 5 % motsvarar kvoten 1,05. Frågan gäller totalsumman under åtta år.</p>",
@@ -57452,8 +57269,7 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "resonemang",
-      "modellering"
+      "resonemang"
     ],
     "ledtrad": "<p>Identifiera ett känt sida–motstående-vinkel-par. Använd \\(a/\\sin A=b/\\sin B\\) och var uppmärksam på att sinus kan ge två möjliga vinklar.</p>",
     "traningsniva": 4,
@@ -57619,8 +57435,7 @@ window.BANKMATO1 = [
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>När höjden är motstående katet och markavståndet närliggande katet passar tangens.</p>",
     "traningsniva": 2,
@@ -57790,8 +57605,7 @@ window.BANKMATO1 = [
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Vilken sida är motstående katet och vilken är hypotenusan? Använd sinus.</p>",
     "traningsniva": 2,
@@ -57986,8 +57800,7 @@ window.BANKMATO1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>När motstående och närliggande katet är kända passar tangens.</p>",
     "traningsniva": 2,
@@ -58182,8 +57995,7 @@ window.BANKMATO1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm först triangelns tredje vinkel. Sidan 4,8 km ligger mot den vinkeln; använd sedan sinussatsen för avståndet till fyr A.</p>",
@@ -58379,8 +58191,7 @@ window.BANKMATO1 = [
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "grader",
     "ledtrad": "<p>Tre sidlängder är kända. Skriv cosinussatsen med 40 m som sidan mittemot den sökta vinkeln.</p>",
@@ -58539,8 +58350,7 @@ window.BANKMATO1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Halvera den likbenta triangeln. Då halveras toppvinkeln och du får en rätvinklig triangel där halva bredden kan bestämmas med sinus.</p>",
@@ -58705,8 +58515,7 @@ window.BANKMATO1 = [
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm först ett avstånd från A eller B till bojen med sinussatsen. Använd sedan detta som hypotenusa när du bestämmer höjden mot strandlinjen.</p>",
@@ -58771,8 +58580,7 @@ window.BANKMATO1 = [
     "tolerans": 0.005,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Den första maxhöjden efter en studs är \\(2{,}0\\cdot0{,}70=1,4\\) m. Därefter multipliceras varje ny maxhöjd med 0,70.</p>",
@@ -58869,8 +58677,7 @@ window.BANKMATO1 = [
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Var noga med triangelns inre vinkel vid vändpunkten. Den är supplementvinkeln till \\(35^\\circ\\).</p>",
@@ -58948,8 +58755,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Frågan gäller det sammanlagda antalet i figur 1–7, alltså en geometrisk summa och inte bara den sjunde termen.</p>",
@@ -59077,8 +58883,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": null,
     "ledtrad": "<p>Dela figuren i trianglar eller sektorer och bestäm de längder/vinklar som behövs först. För en triangel med två sidor och mellanliggande vinkel kan \\(A=ab\\sin C/2\\) användas.</p>",
@@ -59476,8 +59281,7 @@ window.BANKMATO1 = [
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>En minskning med 8 % motsvarar förändringsfaktorn 0,92. Årsproduktionen bildar därför en geometrisk följd.</p>",
@@ -59586,7 +59390,6 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "modellering",
       "resonemang"
     ],
     "ledtrad": "<p>Skriv arean som en funktion av vinkeln: \\(T(C)=70\\sin C\\). Jämför sinusvärdet vid ändpunkterna och vid \\(90^\\circ\\).</p>",
@@ -59710,8 +59513,7 @@ window.BANKMATO1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Vilken trigonometrisk kvot innehåller både den motstående kateten \\(h\\) och den närliggande kateten 30 m?</p>",
     "traningsniva": 2,
@@ -59776,8 +59578,7 @@ window.BANKMATO1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Stegen är hypotenusan. Vilken trigonometrisk kvot kopplar hypotenusan till höjden mittemot vinkeln 68°?</p>",
     "traningsniva": 2,
@@ -59841,8 +59642,7 @@ window.BANKMATO1 = [
     "tolerans": 0.2,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Börja med triangelns tredje vinkel. När du har bestämt en sned sida kan det kortaste avståndet till stranden ses som en höjd i en rätvinklig triangel.</p>",
     "traningsniva": 3,
@@ -59908,8 +59708,7 @@ window.BANKMATO1 = [
     "tolerans": 0.2,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Rita triangeln som bildas av start, vändpunkt och slut. Vinkeln 60° i färdriktningen är inte triangelns inre vinkel vid vändpunkten.</p>",
     "traningsniva": 3,
@@ -59971,8 +59770,7 @@ window.BANKMATO1 = [
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Med tre kända sidor kan du först bestämma en vinkel med cosinussatsen. Därefter kan du använda två sidor och den mellanliggande vinkeln i areasatsen.</p>",
@@ -60098,8 +59896,7 @@ window.BANKMATO1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Vilken sida i den rätvinkliga triangeln är 120 m, och vilken sida ligger mittemot vinkeln 35°?</p>",
     "traningsniva": 2,
@@ -60163,8 +59960,7 @@ window.BANKMATO1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Du känner till två sidor och den mellanliggande vinkeln. Sök en sats som ger den tredje sidan direkt.</p>",
     "traningsniva": 2,
@@ -60225,8 +60021,7 @@ window.BANKMATO1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först höjden till vajerns fästpunkt. Glöm sedan inte att masttoppen ligger ytterligare 1,5 m högre.</p>",
     "traningsniva": 2,
@@ -60500,8 +60295,7 @@ window.BANKMATO1 = [
     "tolerans": 0.2,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först den tredje vinkeln. Para sedan sidan 100 m med vinkeln mittemot och gör samma sak med det sökta avståndet.</p>",
     "traningsniva": 3,
@@ -62166,8 +61960,7 @@ window.BANKMATO1 = [
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Direkt efter den sjätte insättningen har den första insättningen fått ränta i fem år, nästa i fyra år och så vidare. Skriv beloppen som en geometrisk summa.</p>",
@@ -62231,8 +62024,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm skärningen mellan \\(x+y=8\\) och \\(2x+y=12\\). Tillsammans med axelskärningarna får du alla hörnpunkter.</p>",
     "traningsniva": 3,
@@ -62261,8 +62053,7 @@ window.BANKMATO1 = [
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>En minskning med 6 % per år motsvarar kvoten \\(0{,}94\\). Här efterfrågas totalsumman för åtta år.</p>",
@@ -62419,8 +62210,7 @@ window.BANKMATO1 = [
     "tolerans": 0.005,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skriv först upp höjden efter varje studs. Tänk sedan på att den första sträckan bara går nedåt, medan varje studshöjd därefter passeras en gång uppåt och en gång nedåt.</p>",
@@ -62485,8 +62275,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först skärningen mellan de två resurslinjerna och jämför sedan målfunktionen i skärningspunkten och axelhörnen.</p>",
     "traningsniva": 3,
@@ -62732,7 +62521,6 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "begrepp",
-      "modellering",
       "resonemang"
     ],
     "ledtrad": "<p>Vinst per styck är bara ena delen. Ta också hänsyn till hur mycket av de begränsande resurserna varje vara kräver.</p>",
@@ -64076,8 +63864,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hörnpunkterna är redan markerade. Beräkna vinsten \\(8x+5y\\) i var och en och jämför.</p>",
@@ -64138,8 +63925,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm först skärningen mellan de två resurslinjerna. Jämför därefter vinsten i skärningspunkten och i de relevanta punkterna på axlarna.</p>",
@@ -64328,8 +64114,7 @@ window.BANKMATO1 = [
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Antalet lampor per rad multipliceras med 1,25. Det är alla 12 rader tillsammans som efterfrågas, alltså en geometrisk summa.</p>",
@@ -64360,8 +64145,7 @@ window.BANKMATO1 = [
     "tolerans": 0.005,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Det första fallet räknas en gång. Därefter räknas varje studshöjd både uppåt och nedåt innan nästa markträff.</p>",
@@ -64392,8 +64176,7 @@ window.BANKMATO1 = [
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Direkt efter den femte insättningen har den första insättningen fått ränta i fyra år, den andra i tre år och den sista inte alls.</p>",
@@ -64424,8 +64207,7 @@ window.BANKMATO1 = [
     "tolerans": 0.005,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Studshöjderna multipliceras med 0,7 varje gång. Utgå från den första studshöjden 1,4 m.</p>",
@@ -64489,7 +64271,7 @@ window.BANKMATO1 = [
     "formaga": [
       "begrepp",
       "resonemang",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Fundera på hur många år den första respektive den femte insättningen har hunnit få ränta.</p>",
     "traningsniva": 4,
@@ -64518,8 +64300,7 @@ window.BANKMATO1 = [
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Produktionen multipliceras med 1,05 varje vecka. Eftersom totalen för sex veckor efterfrågas ska de sex termerna summeras.</p>",
@@ -64549,8 +64330,7 @@ window.BANKMATO1 = [
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>12 % färre innebär förändringsfaktorn 0,88. De fem timmarnas produktion ska adderas.</p>",
     "traningsniva": 2,
@@ -64580,8 +64360,7 @@ window.BANKMATO1 = [
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>En minskning med 4 % ger kvoten 0,96. Skriv de sju årens bidrag som en geometrisk summa.</p>",
@@ -64989,8 +64768,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "spel": false,
     "ledtrad": "<p>Bestäm först triangelns tredje vinkel. Därefter finns ett känt sida–vinkel-par som kan användas i sinussatsen.</p>",
@@ -65022,8 +64800,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "spel": false,
     "ledtrad": "<p>När den andra färdsträckan ritas från slutet av den första blir triangelns inre vinkel \\(180^\\circ-40^\\circ\\). Därefter är två sidor och mellanliggande vinkel kända.</p>",
@@ -65055,8 +64832,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "spel": false,
     "ledtrad": "<p>Masten, marken och siktlinjen bildar en rätvinklig triangel. Vilket trigonometriskt samband kopplar samman höjden och avståndet 35 m?</p>",
@@ -65154,8 +64930,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "spel": false,
     "ledtrad": "<p>Rita först de två begränsningslinjerna och markera den gemensamma sidan som också uppfyller \\(x,y\\ge0\\). Jämför sedan vinsten i hörnpunkterna.</p>",
@@ -65184,8 +64959,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm det tillåtna området från de två resursvillkoren. Målfunktionen behöver bara jämföras i områdets hörnpunkter.</p>",
     "traningsniva": 3,
@@ -65214,8 +64988,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm skärningen mellan de två begränsningslinjerna och jämför intäkten där med intäkten i de relevanta punkterna på axlarna.</p>",
@@ -65306,8 +65079,7 @@ window.BANKMATO1 = [
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm hörnpunkterna för de två resursvillkoren och jämför \\(V=700x+500y\\) i dem.</p>",
     "traningsniva": 3,
@@ -65337,8 +65109,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Lös ekvationssystemet för de två begränsningslinjerna och jämför sedan målfunktionen i alla relevanta hörnpunkter.</p>",
@@ -65368,8 +65139,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Här ska kostnaden minimeras och det tillåtna området ligger ovanför båda linjerna. Kontrollera skärningspunkten och de relevanta axelpunkterna.</p>",
@@ -65562,8 +65332,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm de möjliga hörnpunkterna från villkoren och beräkna vinsten i dem. Observera särskilt punkten \\((0;40)\\).</p>",
@@ -65601,8 +65370,7 @@ window.BANKMATO1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "flera_delar",
     "ledtrad": "<p>Bestäm skärningspunkten mellan de två resurslinjerna och jämför vinsten där med vinsten på axlarna.</p>",
@@ -65632,8 +65400,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skärningen mellan de två aktiva resurslinjerna är en kandidat. Jämför även med hörnpunkterna på axlarna.</p>",
@@ -65663,8 +65430,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Tre begränsningar kan ge fler hörnpunkter än två. Bestäm alla relevanta skärningar som verkligen uppfyller samtliga villkor innan målfunktionen jämförs.</p>",
@@ -65785,8 +65551,7 @@ window.BANKMATO1 = [
     "tolerans": 0.2,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först den tredje vinkeln i triangeln. Därefter kan sidan 120 m kopplas till sin motstående vinkel i sinussatsen.</p>",
     "traningsniva": 2,
@@ -65816,8 +65581,7 @@ window.BANKMATO1 = [
     "tolerans": 0.2,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Två sidor och deras mellanliggande vinkel är kända. Använd areasatsen \\(T=ab\\sin C/2\\).</p>",
     "traningsniva": 2,
@@ -65850,8 +65614,7 @@ window.BANKMATO1 = [
     "tolerans": 0.02,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>De två färdsträckorna och vinkeln mellan dem bildar en triangel. Avståndet mellan båtarna är den tredje sidan.</p>",
     "traningsniva": 2,
@@ -66679,8 +66442,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -67003,7 +66765,6 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarFormat": "numeriskt",
@@ -67034,8 +66795,7 @@ window.BANKMATO1 = [
     "tolerans": 0.2,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
@@ -67070,8 +66830,7 @@ window.BANKMATO1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
@@ -67103,8 +66862,7 @@ window.BANKMATO1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
@@ -67136,8 +66894,7 @@ window.BANKMATO1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm²",
@@ -67172,8 +66929,7 @@ window.BANKMATO1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "grader",
     "svarEnhet": "°",
@@ -67204,8 +66960,7 @@ window.BANKMATO1 = [
     "tolerans": 0.15,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
@@ -67239,8 +66994,7 @@ window.BANKMATO1 = [
     "tolerans": 0.15,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "km",
@@ -67275,8 +67029,7 @@ window.BANKMATO1 = [
     "tolerans": 0.5,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m²",
@@ -68489,7 +68242,6 @@ window.BANKMATO1 = [
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "ledtrad": "<p>Sätt \\(f(x)=125\\). Isolera exponentialfaktorn och ta naturliga logaritmen.</p>",
@@ -68525,7 +68277,6 @@ window.BANKMATO1 = [
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "ledtrad": "<p>Derivera modellen. Värdet \\(f'(6)\\) beskriver den momentana tillväxthastigheten när \\(x=6\\).</p>",
@@ -68989,7 +68740,6 @@ window.BANKMATO1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "ledtrad": "<p>Beräkna \\(V(0)\\) och \\(V(3)\\). Dividera förändringen med 3 dygn och tolka tecknet.</p>",
@@ -70744,7 +70494,7 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "resonemang",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Arbeta med en allmän tangeringspunkt \\((t,a/t)\\) och bestäm tangentens båda axelskärningar.</p>",
     "traningsniva": 5,
@@ -70778,7 +70528,6 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "modellering",
       "procedur",
       "resonemang"
     ],
@@ -70815,7 +70564,7 @@ window.BANKMATO1 = [
     "självrättning": false,
     "formaga": [
       "resonemang",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm tangentens ekvation i den allmänna punkten \\((a,a^3)\\). Hitta sedan tangentens skärning med x-axeln.</p>",
     "traningsniva": 5,
@@ -70849,7 +70598,6 @@ window.BANKMATO1 = [
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarFormat": "numeriskt",
@@ -71059,8 +70807,7 @@ window.BANKMATO1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Du behöver integrera två gånger: först acceleration till hastighet och sedan hastighet till sträcka.</p>",
@@ -71200,8 +70947,8 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "procedur"
+      "procedur",
+      "problemlösning"
     ],
     "ledtrad": "<p>Om omkretsen är 60 cm gäller att summan av två intilliggande sidor är 30 cm.</p>",
     "traningsniva": 3,
@@ -72005,8 +71752,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "Sätt modellen lika med 4 och multiplicera bort nämnaren.",
     "traningsniva": 2,
@@ -72401,8 +72147,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "Sätt modellen lika med 5 och lös ekvationen.",
     "traningsniva": 2,
@@ -73730,7 +73475,6 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "ledtrad": "<p>Derivera modellen. Enheten för derivatan är bakterier per timme.</p>",
@@ -74157,7 +73901,6 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "ledtrad": "<p>Derivatan anger hur snabbt höjden förändras just då.</p>",
@@ -74815,7 +74558,6 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "ledtrad": "<p>Hastighet är derivatan av sträckan med avseende på tiden.</p>",
@@ -77287,7 +77029,6 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "ledtrad": "<p>Skriv rektangelns area som en funktion av \\(x\\) och bestäm var derivatan är 0.</p>",
@@ -78079,7 +77820,6 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "ledtrad": "<p>Beräkna förändringen i läge och dividera med förändringen i tid.</p>",
@@ -78552,8 +78292,7 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Derivera exponentialmodellen och använd att \\(e^0=1\\).</p>",
     "traningsniva": 2,
@@ -78588,7 +78327,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Försök skriva derivatan direkt i termer av \\(N(t)\\).</p>",
     "traningsniva": 2,
@@ -79099,7 +78838,6 @@ window.BANKMATO1 = [
     "tolerans": 0.5,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "ledtrad": "<p>Sätt in \\(t=5\\) i modellen och beräkna exponentialuttrycket.</p>",
@@ -79135,7 +78873,6 @@ window.BANKMATO1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "ledtrad": "<p>Börja med villkoret att det nya värdet ska vara dubbelt så stort som startvärdet.</p>",
@@ -79195,7 +78932,6 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "ledtrad": "<p>Derivera lägesfunktionen för att få hastighetsfunktionen.</p>",
@@ -79654,8 +79390,8 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "begrepp"
+      "begrepp",
+      "procedur"
     ],
     "ledtrad": "<p>Total sträcka kräver att du tar hänsyn till teckenbyte i hastigheten; negativa bidrag ska inte minska den färdade sträckan.</p>",
     "traningsniva": 2,
@@ -79723,7 +79459,6 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "ledtrad": "<p>Integrera flödeshastigheten över tidsintervallet.</p>",
@@ -79758,8 +79493,8 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "modellering",
-      "begrepp"
+      "begrepp",
+      "procedur"
     ],
     "ledtrad": "<p>I vertexformen syns direkt när den största höjden inträffar.</p>",
     "traningsniva": 1,
@@ -80091,7 +79826,6 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "ledtrad": "<p>Integrera förändringshastigheten över hela tidsintervallet.</p>",
@@ -80284,7 +80018,6 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "ledtrad": "<p>Bestäm var vinstfunktionens derivata är 0 och kontrollera att det är ett maximum.</p>",
@@ -80444,7 +80177,6 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "ledtrad": "<p>Integralen av förändringshastigheten ger förändringen, inte slutvärdet. Lägg därför till startvärdet.</p>",
@@ -80688,7 +80420,6 @@ window.BANKMATO1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "ledtrad": "<p>Börja med att skapa en funktion för skillnaden mellan modellerna.</p>",
@@ -82657,8 +82388,7 @@ window.BANKMATO1 = [
     "miniräknare": true,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Var går förändringshastigheten från negativ till positiv?</p>",
     "traningsniva": 3,
@@ -83050,8 +82780,7 @@ window.BANKMATO1 = [
     "miniräknare": true,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Var går förändringshastigheten från negativ till positiv?</p>",
     "traningsniva": 3,
@@ -83191,8 +82920,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först när bollen är som högst, alltså när derivatan är noll.</p>",
     "traningsniva": 2,
@@ -83349,8 +83077,7 @@ window.BANKMATO1 = [
     "miniräknare": true,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först det antal varor som ger störst vinst.</p>",
     "traningsniva": 2,
@@ -83420,8 +83147,7 @@ window.BANKMATO1 = [
     "miniräknare": true,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Läget är en primitiv funktion till hastigheten.</p>",
     "traningsniva": 2,
@@ -83456,8 +83182,7 @@ window.BANKMATO1 = [
     "miniräknare": true,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Volymen är en primitiv funktion till inflödet. Startvolymen bestämmer konstanten.</p>",
     "traningsniva": 2,
@@ -83906,8 +83631,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först när bollen är som högst, alltså när derivatan är noll.</p>",
     "traningsniva": 2,
@@ -84098,8 +83822,7 @@ window.BANKMATO1 = [
     "miniräknare": true,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först det antal varor som ger störst vinst.</p>",
     "traningsniva": 2,
@@ -85076,8 +84799,7 @@ window.BANKMATO1 = [
     "miniräknare": true,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm volymökningen under de tre minuterna. Hur hänger startvolym, volymökning och slutvolym ihop?</p>",
     "traningsniva": 2,
@@ -85490,8 +85212,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Vilket t-värde motsvarar år 2025?</p>",
     "traningsniva": 2,
@@ -86023,8 +85744,7 @@ window.BANKMATO1 = [
     "miniräknare": true,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Var går förändringshastigheten från negativ till positiv?</p>",
     "traningsniva": 3,
@@ -86376,8 +86096,7 @@ window.BANKMATO1 = [
     "miniräknare": true,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Var går förändringshastigheten från negativ till positiv?</p>",
     "traningsniva": 3,
@@ -87138,8 +86857,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först när bollen är som högst, alltså när derivatan är noll.</p>",
     "traningsniva": 2,
@@ -87589,8 +87307,7 @@ window.BANKMATO1 = [
     "miniräknare": true,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Läget är en primitiv funktion till hastigheten.</p>",
     "traningsniva": 2,
@@ -87659,8 +87376,7 @@ window.BANKMATO1 = [
     "miniräknare": true,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Volymen är en primitiv funktion till inflödet. Startvolymen bestämmer konstanten.</p>",
     "traningsniva": 2,
@@ -88656,8 +88372,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Vilket t-värde motsvarar år 2023?</p>",
     "traningsniva": 2,
@@ -88796,8 +88511,7 @@ window.BANKMATO1 = [
     "miniräknare": true,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först det antal varor som ger störst vinst.</p>",
     "traningsniva": 2,
@@ -89041,8 +88755,7 @@ window.BANKMATO1 = [
     "miniräknare": true,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Var går förändringshastigheten från negativ till positiv?</p>",
     "traningsniva": 3,
@@ -89564,7 +89277,7 @@ window.BANKMATO1 = [
     "familj": "Avstånd och triangulering",
     "formaga": [
       "problemlösning",
-      "modellering"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -91425,8 +91138,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Vid start är t = 0.</p>",
     "traningsniva": 2,
@@ -92461,7 +92173,7 @@ window.BANKMATO1 = [
     "familj": "Trigonometri i rätvinkliga trianglar",
     "formaga": [
       "problemlösning",
-      "modellering"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -92523,8 +92235,7 @@ window.BANKMATO1 = [
     "tolerans": 0.006,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vilken trigonometrisk funktion kopplar ihop motstående och närliggande katet?</p>",
@@ -92554,8 +92265,7 @@ window.BANKMATO1 = [
     "tolerans": 0.06,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Räkna först ut sträckan längs flygbanan.</p>",
@@ -92585,8 +92295,7 @@ window.BANKMATO1 = [
     "tolerans": 0.6,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur lång är sträckan längs ubåtens bana? Räkna om farten till m/s.</p>",
@@ -92617,7 +92326,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "modellering"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Rita en figur. Det kortaste avståndet från en punkt till en linje är vinkelrätt mot linjen.</p>",
@@ -94619,8 +94328,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Uttryck derivatan med hjälp av själva massan \\(m(t)\\). Vilket tecken har derivatan när massan minskar?</p>",
     "traningsniva": 2,
@@ -94655,8 +94363,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Vid start är t = 0.</p>",
     "traningsniva": 2,
@@ -95148,8 +94855,7 @@ window.BANKMATO1 = [
     "miniräknare": false,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först när bollen är som högst, alltså när derivatan är noll.</p>",
     "traningsniva": 2,
@@ -95477,8 +95183,7 @@ window.BANKMATO1 = [
     "miniräknare": true,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "ledtrad": "<p>Läget är en primitiv funktion till hastigheten.</p>",
     "traningsniva": 2,
@@ -95719,7 +95424,7 @@ window.BANKMATO1 = [
     "familj": "Derivata som förändringshastighet",
     "formaga": [
       "begrepp",
-      "modellering"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -97348,7 +97053,6 @@ window.BANKMATO1 = [
       true
     ],
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarsstruktur": "ordnad",
@@ -97540,7 +97244,6 @@ window.BANKMATO1 = [
       true
     ],
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarsstruktur": "ordnad",
@@ -97634,7 +97337,6 @@ window.BANKMATO1 = [
       true
     ],
     "formaga": [
-      "modellering",
       "procedur"
     ],
     "svarsstruktur": "ordnad",
@@ -98212,7 +97914,6 @@ window.BANKMATO1 = [
     ],
     "formaga": [
       "begrepp",
-      "modellering",
       "procedur",
       "resonemang"
     ],
@@ -98510,7 +98211,6 @@ window.BANKMATO1 = [
     ],
     "formaga": [
       "begrepp",
-      "modellering",
       "procedur",
       "resonemang"
     ],
@@ -98611,7 +98311,6 @@ window.BANKMATO1 = [
     ],
     "formaga": [
       "begrepp",
-      "modellering",
       "procedur",
       "resonemang"
     ],
@@ -98709,7 +98408,6 @@ window.BANKMATO1 = [
     ],
     "formaga": [
       "begrepp",
-      "modellering",
       "procedur",
       "resonemang"
     ],
@@ -98806,7 +98504,6 @@ window.BANKMATO1 = [
       false
     ],
     "formaga": [
-      "modellering",
       "procedur",
       "resonemang"
     ],
@@ -98998,7 +98695,6 @@ window.BANKMATO1 = [
     ],
     "formaga": [
       "begrepp",
-      "modellering",
       "procedur",
       "resonemang"
     ],
@@ -100186,8 +99882,7 @@ window.BANKMATO1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera – konstanten 20 försvinner</p><div class=\"facit-matte\">\\[T'(t)=60\\cdot(-0{,}05)e^{-0{,}05t}=-0{,}05\\cdot60e^{-0{,}05t}\\]</div></li><li><p class=\"facit-rubrik\">Skriv \\(60e^{-0{,}05t}=T(t)-20\\)</p><div class=\"facit-matte\">\\[T'(t)=-0{,}05\\bigl(T(t)-20\\bigr)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(T=50\\)</p><div class=\"facit-matte\">\\[T'=-0{,}05\\cdot(50-20)=-1{,}5\\ ^\\circ\\text{C/min}\\]</div><p>Teet svalnar med 1,5 °C per minut just då.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'=-1{,}5\\) °C/min</p></div>",
     "familj": "Derivatan är proportionell mot funktionsvärdet",
     "formaga": [
-      "procedur",
-      "modellering"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -101123,8 +100818,7 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av temperaturen kl. 2 och kl. 6</p><div class=\"facit-matte\">\\[T(2)=8\\ ^\\circ\\text{C},\\qquad T(6)=20\\ ^\\circ\\text{C}\\]</div></li><li><p class=\"facit-rubrik\">Medelförändring = sekantens lutning</p><div class=\"facit-matte\">\\[\\frac{20-8}{6-2}=\\frac{12}{4}=3\\ ^\\circ\\text{C/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 °C/h</p></div>",
   "familj": "Läsa av sekanter och tangenter i grafer",
   "formaga": [
-    "procedur",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": false,
   "geogebra": false,
@@ -102915,8 +102609,7 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är höjdens derivata</p><div class=\"facit-matte\">\\[h'(t)=12-9{,}8t\\]</div></li><li><p class=\"facit-rubrik\">Accelerationen är andraderivatan</p><div class=\"facit-matte\">\\[h''(t)=-9{,}8\\quad\\Rightarrow\\quad h''(1)=-9{,}8\\ \\text{m/s}^2\\]</div><p>Accelerationen är konstant och riktad nedåt: tyngdaccelerationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-9{,}8\\) m/s²</p></div>",
   "familj": "Andraderivatans tecken och grafens form",
   "formaga": [
-    "procedur",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -103524,8 +103217,7 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangeln ABD: Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\) med vinkeln 80°</p><div class=\"facit-matte\">\\[T_1=\\frac{32\\cdot25\\cdot\\sin80^\\circ}{2}\\approx393{,}9\\ \\text{m}^2\\]</div></li><li><p class=\"facit-rubrik\">Triangeln BCD: areasatsen med vinkeln 79°</p><div class=\"facit-matte\">\\[T_2=\\frac{28\\cdot30\\cdot\\sin79^\\circ}{2}\\approx412{,}3\\ \\text{m}^2\\]</div></li><li><p class=\"facit-rubrik\">Tomtens area är summan av trianglarna</p><div class=\"facit-matte\">\\[T_1+T_2\\approx806{,}2\\approx806\\ \\text{m}^2\\]</div><p>Diagonalens längd behövs inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(806{,}2\\approx806\\) m²</p></div>",
   "familj": "Areasatsen i sammansatta figurer och omvända problem",
   "formaga": [
-    "problemlösning",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -103673,8 +103365,7 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelfart = sträcka delat med tid</p><div class=\"facit-matte\">\\[v=\\frac{x^2-9}{2}\\div\\frac{x+3}{4}\\]</div></li><li><p class=\"facit-rubrik\">Division med ett bråk = multiplikation med det omvända bråket</p><div class=\"facit-matte\">\\[v=\\frac{(x+3)(x-3)}{2}\\cdot\\frac{4}{x+3}\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x+3)\\) och förkorta 4 med 2</p><div class=\"facit-matte\">\\[v=2(x-3)=2x-6\\ \\text{km/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x-6\\) km/h</p></div>",
   "familj": "Rationella uttryck i tillämpningar och grafer",
   "formaga": [
-    "procedur",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": false,
   "geogebra": false,
@@ -103783,8 +103474,7 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal bitar = repets längd delat med en bits längd</p><div class=\"facit-matte\">\\[\\frac{x^2-1}{6}\\div\\frac{x+1}{3}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och multiplikation med det omvända bråket</p><div class=\"facit-matte\">\\[\\frac{(x-1)(x+1)}{6}\\cdot\\frac{3}{x+1}\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x+1)\\) och förkorta 3 med 6</p><div class=\"facit-matte\">\\[\\frac{x-1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x-1}{2}\\) bitar</p></div>",
   "familj": "Rationella uttryck i tillämpningar och grafer",
   "formaga": [
-    "procedur",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -104029,7 +103719,6 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mått med ram: 2 dm på varje sida</p><div class=\"facit-matte\">\\[\\text{bredd } 2x+4,\\qquad\\text{höjd } x+4\\]</div></li><li><p class=\"facit-rubrik\">Hela arean</p><div class=\"facit-matte\">\\[(2x+4)(x+4)=2x^2+8x+4x+16\\]</div><div class=\"facit-matte\">\\[=2x^2+12x+16\\]</div></li><li><p class=\"facit-rubrik\">Ramens area: dra bort tavlans area \\(2x\\cdot x\\)</p><div class=\"facit-matte\">\\[2x^2+12x+16-2x^2=12x+16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12x+16\\)</p></div>",
   "familj": "Polynom i figurer och begrepp",
   "formaga": [
-    "modellering",
     "procedur"
   ],
   "miniräknare": false,
@@ -108414,8 +108103,8 @@ window.BANKMATO1 = [
   "t": "<p>Kostnaden i kronor för \\(n\\) specialdelar beskrivs av \\(K(n)=2n^2+5n+30\\). Hur mycket ökar kostnaden om beställningen ändras från \\(n\\) till \\(n+1\\) delar? Skriv ökningen som ett förenklat polynom i \\(n\\).</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden för \\(n+1\\) delar</p><div class=\"facit-matte\">\\[K(n+1)=2(n+1)^2+5(n+1)+30\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln och förenkling</p><div class=\"facit-matte\">\\[=2(n^2+2n+1)+5n+5+30=2n^2+9n+37\\]</div></li><li><p class=\"facit-rubrik\">Ökningen är skillnaden \\(K(n+1)-K(n)\\)</p><div class=\"facit-matte\">\\[(2n^2+9n+37)-(2n^2+5n+30)=4n+7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4n+7\\)</p></div>",
   "formaga": [
-    "modellering",
-    "problemlösning"
+    "procedur",
+    "begrepp"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -109768,7 +109457,7 @@ window.BANKMATO1 = [
     "poang": "0/1/0",
     "familj": "Grafisk optimering",
     "formaga": [
-      "modellering"
+      "procedur"
     ],
     "traningsniva": 3,
     "arbetsinsats": 3,
@@ -110020,8 +109709,7 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är höjdens derivata</p><div class=\"facit-matte\">\\[h'(t)=20-10t\\]</div></li><li><p class=\"facit-rubrik\">I toppen är \\(h'(t)=0\\)</p><div class=\"facit-matte\">\\[20-10t=0\\quad\\Rightarrow\\quad t=2\\]</div><p>Grafen visar också toppen vid \\(t=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 s</p></div>",
   "familj": "Lösa ekvationer med derivata",
   "formaga": [
-    "procedur",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": false,
   "geogebra": false,
@@ -116454,8 +116142,8 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ändringshastigheten är derivatan</p><div class=\"facit-matte\">\\[V'(t)=30-2t\\]</div></li><li><p class=\"facit-rubrik\">a) Sätt in \\(t=5\\)</p><div class=\"facit-matte\">\\[V'(5)=30-10=20\\ \\text{liter/min}\\]</div></li><li><p class=\"facit-rubrik\">b) Volymen slutar öka när derivatan är 0</p><div class=\"facit-matte\">\\[30-2t=0\\quad\\Rightarrow\\quad t=15\\]</div><p>Före \\(t=15\\) är derivatan positiv och efter är den negativ.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 20 liter per minut b) Efter 15 minuter.</p></div>",
   "familj": "Beräkna derivatans värde",
   "formaga": [
-    "modellering",
-    "begrepp"
+    "begrepp",
+    "procedur"
   ],
   "miniräknare": false,
   "geogebra": false,
@@ -116583,7 +116271,6 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningstakten är derivatan. Derivatan av \\(a^t\\) är \\(a^t\\ln a\\)</p><div class=\"facit-matte\">\\[P'(t)=2\\,400\\cdot1{,}035^t\\cdot\\ln1{,}035\\]</div></li><li><p class=\"facit-rubrik\">År 2030 motsvarar \\(t=10\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}P'(10) =2\\,400\\cdot1{,}035^{10}\\cdot\\ln1{,}035\\\\\\approx116{,}5\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 116 invånare per år.</p></div>",
   "familj": "Derivera a^x",
   "formaga": [
-    "modellering",
     "procedur"
   ],
   "miniräknare": true,
@@ -116777,7 +116464,7 @@ window.BANKMATO1 = [
   "familj": "Derivera a^x",
   "formaga": [
     "begrepp",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -117181,7 +116868,6 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt medelkostnaden lika med 65</p><div class=\"facit-matte\">\\[\\frac{5\\,000+40x}{x}=65\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med x, som är positivt</p><div class=\"facit-matte\">\\[\\begin{gathered}5\\,000+40x=65x\\quad \\Rightarrow 5\\,000=25x\\\\\\Rightarrow x=200\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">200 produkter ger medelkostnaden 65 kr</p><div class=\"facit-matte\">\\[M(200)=\\frac{5\\,000+8\\,000}{200}=65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 produkter.</p></div>",
   "familj": "Räkna med rationella uttryck",
   "formaga": [
-    "modellering",
     "procedur"
   ],
   "miniräknare": false,
@@ -117539,7 +117225,6 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bollens hastighet är derivatan av sträckan</p><div class=\"facit-matte\">\\[v(t)=s'(t)=6-1{,}5t\\]</div></li><li><p class=\"facit-rubrik\">Bollen stannar när hastigheten är 0</p><div class=\"facit-matte\">\\[6-1{,}5t=0\\quad\\Rightarrow\\quad t=4\\]</div></li><li><p class=\"facit-rubrik\">Sträckan vid den tidpunkten</p><div class=\"facit-matte\">\\[s(4)=6\\cdot4-0{,}75\\cdot16=24-12=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen stannar efter 4 s, när den har rullat 12 m.</p></div>",
   "familj": "Rörelse och hastighet",
   "formaga": [
-    "modellering",
     "procedur"
   ],
   "miniräknare": false,
@@ -117727,8 +117412,8 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den utrunna mängden är arean under flödesgrafen</p><div class=\"facit-matte\">\\[V=\\int_0^6(12-2t)\\,dt\\]</div></li><li><p class=\"facit-rubrik\">Beräkna integralen</p><div class=\"facit-matte\">\\[\\big[12t-t^2\\big]_0^6=72-36=36\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med triangelns area</p><div class=\"facit-matte\">\\[\\frac{6\\cdot12}{2}=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 liter.</p></div>",
   "familj": "Integral som area under en graf",
   "formaga": [
-    "modellering",
-    "begrepp"
+    "begrepp",
+    "procedur"
   ],
   "miniräknare": false,
   "geogebra": false,
@@ -117839,7 +117524,6 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean med areasatsen, eftersom två sidor och vinkeln mellan dem är kända</p><div class=\"facit-matte\">\\[A=\\frac12\\cdot14\\cdot9\\cdot\\sin110^\\circ\\approx59{,}20\\ \\text{m}^2\\]</div></li><li><p class=\"facit-rubrik\">Kostnaden är arean gånger priset per kvadratmeter</p><div class=\"facit-matte\">\\[59{,}20\\cdot85\\approx5\\,032\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 5 032 kr.</p></div>",
   "familj": "Areasatsen",
   "formaga": [
-    "modellering",
     "procedur"
   ],
   "miniräknare": true,
@@ -118408,7 +118092,6 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationen och lös ut cos v</p><div class=\"facit-matte\">\\[\\begin{gathered}20-18\\cos v=11\\\\\\Rightarrow -18\\cos v=-9\\quad \\Rightarrow \\cos v=\\frac12\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln i första kvadranten där \\(\\cos v=\\frac12\\)</p><div class=\"facit-matte\">\\[v=60^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Cosinus är också positiv i fjärde kvadranten</p><div class=\"facit-matte\">\\[v=360^\\circ-60^\\circ=300^\\circ\\]</div><p>Gondolen passerar 11 m en gång på väg upp och en gång på väg ner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=60^\\circ\\) och \\(v=300^\\circ\\)</p></div>",
   "familj": "Lösa trigonometriska ekvationer",
   "formaga": [
-    "modellering",
     "procedur"
   ],
   "miniräknare": false,
@@ -118455,8 +118138,7 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stegen är hypotenusa och avståndet till väggen är den närliggande kateten</p><div class=\"facit-matte\">\\[\\cos v=\\frac{1{,}8}{5{,}0}=0{,}36\\quad\\Rightarrow\\quad v\\approx68{,}9^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Höjden är den motstående kateten</p><div class=\"facit-matte\">\\[h=5{,}0\\cdot\\sin68{,}9^\\circ\\approx4{,}66\\ \\text{m}\\]</div><p>Kontroll med Pythagoras sats: \\(\\sqrt{5{,}0^2-1{,}8^2}\\approx4{,}66\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln är ungefär 68,9°, och stegen når ungefär 4,66 m upp.</p></div>",
   "familj": "Trigonometri i rätvinkliga trianglar",
   "formaga": [
-    "procedur",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -118503,7 +118185,7 @@ window.BANKMATO1 = [
   "familj": "Trigonometri i rätvinkliga trianglar",
   "formaga": [
     "problemlösning",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -118606,8 +118288,8 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Lutningen i procent är tangens för vinkeln</p><div class=\"facit-matte\">\\[\\tan v=\\frac{8}{100}=0{,}08\\quad\\Rightarrow\\quad v\\approx4{,}6^\\circ\\]</div></li><li><p class=\"facit-rubrik\">b) Sträckan längs vägen är hypotenusan</p><p>Höjdökningen är kateten mitt emot vinkeln.</p><div class=\"facit-matte\">\\[h=2\\,500\\cdot\\sin4{,}57^\\circ\\approx199\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) Ungefär 4,6° b) Ungefär 199 m</p></div>",
   "familj": "Trigonometri i rätvinkliga trianglar",
   "formaga": [
-    "modellering",
-    "begrepp"
+    "begrepp",
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -118939,7 +118621,6 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läget är en primitiv funktion till hastigheten</p><div class=\"facit-matte\">\\[s(t)=6t-t^2+C\\]</div></li><li><p class=\"facit-rubrik\">Startläget bestämmer konstanten</p><div class=\"facit-matte\">\\[s(0)=C=4\\quad\\Rightarrow\\quad s(t)=6t-t^2+4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in t = 5</p><div class=\"facit-matte\">\\[s(5)=30-25+4=9\\]</div><p>Föremålet vände när \\(v(t)=0\\), alltså vid \\(t=3\\), och var då 13 m från linjen. Därefter rörde det sig tillbaka.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 m från startlinjen.</p></div>",
   "familj": "Återskapa funktion från derivata",
   "formaga": [
-    "modellering",
     "procedur"
   ],
   "miniräknare": false,
@@ -119029,8 +118710,8 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymen är en primitiv funktion till flödet</p><div class=\"facit-matte\">\\[\\begin{gathered}V(t)=20t-2t^2+C,\\\\V(0)=50\\ \\Rightarrow\\ C=50\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Volymen slutar öka när flödet är 0</p><div class=\"facit-matte\">\\[20-4t=0\\quad\\Rightarrow\\quad t=5\\]</div><p>Före \\(t=5\\) strömmar vatten in, och efter rinner det ut. Därför är det ett maximum.</p></li><li><p class=\"facit-rubrik\">Volymen vid den tidpunkten</p><div class=\"facit-matte\">\\[V(5)=100-50+50=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 5 minuter, då är volymen 100 liter.</p></div>",
   "familj": "Återskapa funktion från derivata",
   "formaga": [
-    "modellering",
-    "problemlösning"
+    "procedur",
+    "begrepp"
   ],
   "miniräknare": false,
   "geogebra": false,
@@ -119127,8 +118808,7 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut så att uttrycket kan deriveras term för term</p><div class=\"facit-matte\">\\[\\begin{gathered}V(x) =x(900-120x+4x^2)\\\\=4x^3-120x^2+900x\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan är 0 i en extrempunkt</p><div class=\"facit-matte\">\\[\\begin{gathered}V'(x)=12x^2-240x+900=0\\\\\\Rightarrow x^2-20x+75=0\\end{gathered}\\]</div><div class=\"facit-matte\">\\[x=10\\pm\\sqrt{100-75}=10\\pm5\\]</div></li><li><p class=\"facit-rubrik\">Bara x = 5 ligger i intervallet</p><p>\\(x=15\\) ger ingen låda. Derivatan är positiv före \\(x=5\\) och negativ efter, så det är ett maximum.</p></li><li><p class=\"facit-rubrik\">Den största volymen</p><div class=\"facit-matte\">\\[V(5)=5\\cdot20^2=2\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen är störst när \\(x=5\\) cm. Då är den 2 000 cm³.</p></div>",
   "familj": "Största och minsta värde på ett intervall",
   "formaga": [
-    "modellering",
-    "problemlösning"
+    "procedur"
   ],
   "miniräknare": false,
   "geogebra": false,
@@ -119615,7 +119295,7 @@ window.BANKMATO1 = [
   "familj": "Avstånd och triangulering",
   "formaga": [
     "problemlösning",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -119755,8 +119435,7 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Golvets area</p><div class=\"facit-matte\">\\[\\begin{gathered}(x+4)(x+1) =x^2+x+4x+4\\\\=x^2+5x+4\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort mattans area</p><div class=\"facit-matte\">\\[x^2+5x+4-x^2=5x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x+4\\) m²</p></div>",
   "familj": "Polynom i figurer och begrepp",
   "formaga": [
-    "procedur",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": false,
   "geogebra": false,
@@ -120124,8 +119803,7 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ändringskvoten för den första perioden, som är 3 år</p><div class=\"facit-matte\">\\[\\frac{13\\,150-12\\,400}{2018-2015}=\\frac{750}{3}=250\\]</div></li><li><p class=\"facit-rubrik\">Ändringskvoten för den andra perioden, som är 5 år</p><div class=\"facit-matte\">\\[\\frac{14\\,650-13\\,150}{2023-2018}=\\frac{1\\,500}{5}=300\\]</div></li><li><p class=\"facit-rubrik\">Ökningen per år var störst 2018–2023</p><p>Ökningen var störst under den andra perioden, fast den totala ökningen måste delas med fler år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 250 invånare per år 2015–2018 och 300 invånare per år 2018–2023.</p></div>",
   "familj": "Genomsnittlig förändringshastighet i sammanhang",
   "formaga": [
-    "procedur",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": false,
   "geogebra": false,
@@ -120203,8 +119881,7 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna antalet vid båda tidpunkterna</p><div class=\"facit-matte\">\\[\\begin{gathered}N(2)=500\\cdot4=2\\,000,\\\\N(5)=500\\cdot32=16\\,000\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Ökningen delas med de 3 timmarna</p><div class=\"facit-matte\">\\[\\frac{16\\,000-2\\,000}{5-2}=\\frac{14\\,000}{3}\\approx4\\,667\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 4 667 bakterier per timme.</p></div>",
   "familj": "Genomsnittlig förändringshastighet i sammanhang",
   "formaga": [
-    "procedur",
-    "modellering"
+    "procedur"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -120607,7 +120284,6 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(Ce^{kt}\\) är \\(kCe^{kt}\\)</p><div class=\"facit-matte\">\\[M'(t)=200\\cdot(-0{,}25)e^{-0{,}25t}\\]</div><div class=\"facit-matte\">\\[=-50e^{-0{,}25t}\\]</div></li><li><p class=\"facit-rubrik\">Minskningen 10 mg/h betyder att derivatan är −10</p><div class=\"facit-matte\">\\[-50e^{-0{,}25t}=-10\\]</div><div class=\"facit-matte\">\\[e^{-0{,}25t}=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Ta naturliga logaritmen av båda leden</p><div class=\"facit-matte\">\\[-0{,}25t=\\ln0{,}2\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln0{,}2}{-0{,}25}\\approx6{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter ungefär 6,4 timmar.</p></div>",
   "familj": "Talet e i grafer och modeller",
   "formaga": [
-    "modellering",
     "procedur"
   ],
   "miniräknare": true,
@@ -120836,7 +120512,6 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avvikelsen kan vara uppåt eller nedåt</p><div class=\"facit-matte\">\\[T-21=2{,}5\\quad\\text{eller}\\quad T-21=-2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Lös båda ekvationerna</p><div class=\"facit-matte\">\\[T=23{,}5\\quad\\text{eller}\\quad T=18{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18,5 °C eller 23,5 °C</p></div>",
   "familj": "Ekvationer med absolutbelopp",
   "formaga": [
-    "modellering",
     "procedur"
   ],
   "miniräknare": false,
@@ -121145,7 +120820,6 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet nya per dag bildar en geometrisk talföljd</p><p>Första termen är 3, kvoten är 1,5 och antalet termer är 8.</p></li><li><p class=\"facit-rubrik\">Summaformeln</p><div class=\"facit-matte\">\\[S=\\frac{3(1{,}5^8-1)}{1{,}5-1}\\approx\\frac{3\\cdot24{,}63}{0{,}5}\\approx147{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 148 personer.</p></div>",
   "familj": "Geometriska summor i tillämpningar",
   "formaga": [
-    "modellering",
     "procedur"
   ],
   "miniräknare": true,
@@ -121344,7 +121018,6 @@ window.BANKMATO1 = [
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationen och lös ut sin v</p><div class=\"facit-matte\">\\[\\begin{gathered}60+35\\sin v=81\\\\\\Rightarrow \\sin v=\\frac{21}{35}=0{,}6\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Räknaren ger vinkeln i första kvadranten</p><div class=\"facit-matte\">\\[v=\\sin^{-1}0{,}6\\approx36{,}9^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Sinus är också positiv i andra kvadranten</p><div class=\"facit-matte\">\\[v=180^\\circ-36{,}87^\\circ\\approx143{,}1^\\circ\\]</div><p>Bladspetsen passerar 81 m en gång på väg upp och en gång på väg ner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v\\approx36{,}9^\\circ\\) och \\(v\\approx143{,}1^\\circ\\)</p></div>",
   "familj": "Lösa trigonometriska ekvationer",
   "formaga": [
-    "modellering",
     "procedur"
   ],
   "miniräknare": true,

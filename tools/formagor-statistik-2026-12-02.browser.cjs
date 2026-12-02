@@ -82,6 +82,34 @@ const out=process.env.REVIEW_OUT||'/tmp/formagor-statistik';fs.mkdirSync(out,{re
  assert.match(elev.html,/Förmågor/);assert.match(elev.html,/senaste 4 svar/);assert.equal(elev.tom,null);
  await page.setViewportSize({width:390,height:844});await page.screenshot({path:`${out}/elev-mobil.png`,fullPage:true});
 
+ // Gruppens flik ”Förmågor per elev” (sql/2026-12-02-formagor-grupp.sql)
+ const grupp=await page.evaluate(async()=>{
+   const kd=await provKursData('mato1');
+   const p=kd.bank.filter(x=>x.formaga?.includes('procedur')).slice(0,8), m=kd.bank.filter(x=>x.formaga?.includes('modellering')).slice(0,6);
+   const svar=[{id:'u1',namn:'Ali',svar:[...p.map(t=>[t.id,true,null]),...m.map((t,i)=>[t.id,i<2,null])]},
+               {id:'u2',namn:'Bea',svar:p.slice(0,3).map(t=>[t.id,false,null])},{id:'u3',namn:'Cem',svar:[]}];
+   larData.grupper=[{id:5,namn:'NA23',kod:'ABC',kurs:'mato1',larare:[]}];state.larGrupp=5;state.larGruppFlik='formagor';state.larElev=null;
+   document.body.innerHTML='<main style="padding:16px"><div id="largruppkropp"></div></main>';
+   const anrop=[];window.klassRpc=async(namn,kropp)=>{anrop.push([namn,kropp]);return {ok:true,elever:svar};};
+   await larRitaFormagor();
+   const html=document.getElementById('largruppkropp').innerHTML;
+   const kurser=[...document.querySelectorAll('#largruppkropp select option')].map(o=>o.value);
+   window.klassRpc=async()=>({saknas:true});await larRitaFormagor();
+   const saknas=document.getElementById('largruppkropp').textContent;
+   window.klassRpc=async()=>({ok:true,elever:svar});await larRitaFormagor();
+   return {anrop,html,kurser,saknas,ali:formagaPerSvar(kd.bank,svar[0].svar)};});
+ assert.deepEqual(grupp.anrop[0],['kg_lar_grupp_svar',{p_grupp:5,p_kurs:'mato1'}]);
+ assert.deepEqual(grupp.kurser.slice().sort(),['ma1','ma2','matf1','mato1','mato2'].sort(),'bara matematikkurser');
+ assert.match(grupp.html,/Hela gruppen/);assert.match(grupp.html,/Per elev \(2\)/);
+ assert.match(grupp.html,/larValjElev\('u1'\)/);assert.match(grupp.html,/1 elev har inte tränat kursen/);
+ assert.ok(grupp.ali.procedur.f>=8 && grupp.ali.modellering.f>=6);
+ assert.match(grupp.saknas,/2026-12-02-formagor-grupp\.sql/);
+ for(const [w,hh,namn] of [[1280,900,'grupp-dator'],[390,844,'grupp-mobil']]){
+   await page.setViewportSize({width:w,height:hh});
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'ingen sidledsrullning '+namn);
+   await page.screenshot({path:`${out}/${namn}.png`,fullPage:true});
+ }
+
  assert.deepEqual(errors,[]);
  console.log('OK: förmågor i passets sammanställning och på elevsidan. Bilder i',out);
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});

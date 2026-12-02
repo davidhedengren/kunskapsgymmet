@@ -16916,7 +16916,9 @@ function formagaTabellHtml(rader){
   const kol=FORMAGOR.filter(([k])=>rader.some(r=>Number(r.per?.[k]?.f)>0));
   if(!kol.length) return "";
   return `<div class="formtab-skal"><table class="formtab"><thead><tr><th scope="col">Elev</th>${kol.map(([,n])=>`<th scope="col">${n}</th>`).join("")}</tr></thead>
-    <tbody>${rader.map(r=>`<tr><th scope="row">${esc(r.namn||"Okänd")}</th>${kol.map(([k])=>{
+    <tbody>${rader.map(r=>`<tr><th scope="row">${r.id
+      ?`<button type="button" class="lank" onclick="larValjElev('${esc(String(r.id))}')">${esc(r.namn||"Okänd")}</button>`
+      :esc(r.namn||"Okänd")}</th>${kol.map(([k])=>{
       const x=r.per?.[k], f=Number(x?.f)||0;
       if(!f) return `<td>–</td>`;
       const pct=Math.round((Number(x.r)||0)/f*100);
@@ -17848,13 +17850,15 @@ async function larRitaGrupp(){
       <button class="${sub==="pass"?"pa":""}" onclick="state.larGruppFlik='pass';larRitaGrupp()">Träningspass</button>
       <button class="${sub==="elever"?"pa":""}" onclick="state.larGruppFlik='elever';larRitaGrupp()">Elever</button>
       <button class="${sub==="omraden"?"pa":""}" onclick="state.larGruppFlik='omraden';larRitaGrupp()">Gruppens statistik per område</button>
+      <button class="${sub==="formagor"?"pa":""}" onclick="state.larGruppFlik='formagor';larRitaGrupp()">Förmågor per elev</button>
     </div>
     <div id="largruppkropp"><div class="empty">Hämtar …</div></div>`;
   if(sub!=="live") larLiveStoppa();
   if(sub==="oversikt") larRitaOversikt();
   else if(sub==="live") larRitaLive();
   else if(sub==="pass"){document.getElementById("largruppkropp").innerHTML='<div id="provlarare-kropp"></div>';provRitaLararlista();}
-  else if(sub==="omraden") larRitaOmraden(); else larRitaElever();
+  else if(sub==="omraden") larRitaOmraden();
+  else if(sub==="formagor") larRitaFormagor(); else larRitaElever();
 }
 
 async function larBytKurs(falt){
@@ -18252,6 +18256,40 @@ async function larRitaOmraden(){
         <small>${o.elever} elever · ${o.f} försök · ${larPct(o.r,o.f)} rätt</small></div>`;}).join("")}</div>
     ${svagast.length?`<div class="modal-fot"><span class="spacer"></span>
       <button class="btn primary" onclick="larNyttPass(${Number(state.larGrupp)},larData.svagast.kurs,larData.svagast.omr)">Skapa träningspass med de ${svagast.length} svagaste</button></div>`:""}`;
+}
+
+/* Förmågor per elev i hela gruppen (matematik), räknat på varje elevs senaste svar
+   i kursen (sql/2026-12-02-formagor-grupp.sql). Klick på en elev öppnar elevsidan. */
+async function larRitaFormagor(){
+  const box=document.getElementById("largruppkropp"); if(!box) return;
+  const kurser=COURSE_ORDER.filter(id=>COURSES[id] && !UTAN_LARARVY.has(id) && formagaKurs(id));
+  const g=larGrupp(), gid=state.larGrupp;
+  if(!kurser.includes(state.larFormKurs))
+    state.larFormKurs=[g?.kurs,state.larKurs,state.course].find(k=>kurser.includes(k))||kurser[0];
+  const kurs=state.larFormKurs;
+  box.innerHTML=`<label class="provfalt larkursval"><span>Kurs</span>
+      <select class="admin-sok" onchange="state.larFormKurs=this.value;larRitaFormagor()">
+        ${kurser.map(id=>`<option value="${id}"${id===kurs?" selected":""}>${esc(COURSES[id].name)}</option>`).join("")}</select></label>
+    <div id="larform"><div class="empty">Hämtar …</div></div>`;
+  const [r,kd]=await Promise.all([klassRpc("kg_lar_grupp_svar",{p_grupp:gid,p_kurs:kurs}),provKursData(kurs).catch(()=>null)]);
+  const host=box.querySelector("#larform");
+  if(!box.isConnected || !host || state.larFormKurs!==kurs || state.larGrupp!==gid || state.larGruppFlik!=="formagor") return;
+  if(r?.saknas){ host.innerHTML=`<div class="empty">Databasen saknar funktionen för förmågor. Kör sql/2026-12-02-formagor-grupp.sql i Supabase.</div>`; return; }
+  if(!r?.ok || !kd){ host.innerHTML=`<div class="empty">Kunde inte hämta gruppens svar.</div>`; return; }
+  const rader=(r.elever||[]).map(e=>({id:e.id,namn:e.namn,antal:(e.svar||[]).length,per:formagaPerSvar(kd.bank,e.svar)}));
+  const medSvar=rader.filter(x=>formagaHar(x.per));
+  if(!medSvar.length){ host.innerHTML=`<div class="empty">Ingen i gruppen har tränat ${esc(larKursNamn(kurs))} än.</div>`; return; }
+  const grupp={};
+  for(const x of medSvar) for(const [k] of FORMAGOR) if(x.per[k]){
+    grupp[k] ||= {f:0,r:0}; grupp[k].f+=x.per[k].f; grupp[k].r+=x.per[k].r;
+  }
+  const utan=rader.length-medSvar.length;
+  host.innerHTML=`<h4 class="provres-rubrik">Hela gruppen</h4>
+    <div class="provres">${formagaRaderHtml(grupp)}</div>
+    <h4 class="provres-rubrik">Per elev (${medSvar.length})</h4>
+    ${formagaTabellHtml(medSvar.map(x=>({namn:x.namn,id:x.id,per:x.per})))}
+    ${utan?`<p class="lartext liten">${utan} ${utan===1?"elev har":"elever har"} inte tränat kursen och visas inte.</p>`:""}
+    <p class="lartext liten">Andel rätt per förmåga bland varje elevs senaste svar i kursen (upp till 300). En uppgift kan pröva flera förmågor och räknas då för var och en. Kommunikation räknas inte. Färgen visas först vid minst ${FORMAGA_MIN_SVAR} svar. Klicka på ett namn för att se eleven.</p>`;
 }
 
 /* ── Hantera gruppen ── */

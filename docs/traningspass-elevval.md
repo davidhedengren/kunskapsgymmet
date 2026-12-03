@@ -20,7 +20,7 @@ Klienten erbjuder elevval först när `kg_prov_elevval` uttryckligen returnerar 
 - De nya skapa-/redigera-RPC:erna validerar eleverna och anropar befintliga passfunktioner i samma transaktion. Nya mottagare måste finnas i lärarens egna grupper. Tidigare mottagare kan behållas vid redigering. Redigering låser passraden.
 - Elevens startsida och rapportering använder samma behörighetshjälpare. Lärarens resultatlista inkluderar individuella mottagare även innan de har börjat, samt tidigare resultat och kodanslutningar som förut.
 - Mottagarnamn lämnas endast i lärarens API, aldrig i elevens passobjekt. Elevurvalets API returnerar namn och grupp-ID:n, inga mejladresser eller träningsresultat.
-- Kod/länk är fortsatt en separat inbjudan: andra elever kan ansluta om läraren delar koden med dem. Individuellt urval begränsar automatisk tilldelning, inte den befintliga koddelningen.
+- Länken är fortsatt en separat inbjudan: andra elever kan ansluta om läraren delar den med dem (kodrutan togs bort 2026-12-03). Individuellt urval begränsar automatisk tilldelning, inte den befintliga koddelningen.
 
 ## Lokal verifiering
 

@@ -3246,7 +3246,7 @@ html[data-theme="dark"] .sol svg:not(.katex svg){background:#fff;border-radius:1
 .provkort-spar{margin-top:8px;height:7px;border-radius:99px;background:var(--surface3);overflow:hidden}
 .provkort-spar i{display:block;height:100%;border-radius:99px;background:var(--acc);transition:width .4s var(--ease)}
 .provkort.klart .provkort-spar i{background:var(--good)}
-.provkod-rad{margin:-14px 0 22px;text-align:right}
+.provkod-rad{margin:0 0 14px;text-align:right}
 .provbanner .provkod-rad{margin:0}
 button.lank{background:none;border:0;padding:0;color:var(--accInk);font:inherit;font-size:13px;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:560px){
@@ -3266,8 +3266,7 @@ button.lank{background:none;border:0;padding:0;color:var(--accInk);font:inherit;
   background:var(--surface);border:1px dashed var(--hair2);margin-bottom:12px}
 .provkodbox span{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--ink3)}
 .provkodbox b{font-size:16px;letter-spacing:.04em;flex:1}
-.provkodbox.stor b{font-size:24px}
-.provlank{font-family:var(--read);font-size:13px;color:var(--ink2);word-break:break-all;margin-top:-4px}
+.provkodbox b.provlank{font-family:var(--read);font-size:13px;font-weight:500;letter-spacing:0;color:var(--ink2);overflow-wrap:anywhere;min-width:0;flex:1 1 180px}
 .provres-topp{font-size:14px;margin-bottom:10px}
 .provres{display:grid;gap:7px}
 .provres-rad{display:grid;grid-template-columns:minmax(120px,1.4fr) 2fr 52px;align-items:center;gap:4px 10px}
@@ -6178,7 +6177,6 @@ function kontoMeny(ev){
     <div class="menyfalt">
       <button class="btn sm wide" onclick="oppnaMinaGrupper()">Mina lärares grupper</button>
       <button class="btn sm wide" onclick="oppnaHittaLarare()" style="margin-top:6px">Hitta min lärare</button>
-      <button class="btn sm wide" onclick="oppnaProvkod()" style="margin-top:6px">Gå med med kod</button>
       ${arNagonLarare()?"":`<button class="btn sm wide" onclick="oppnaMinSkola()" style="margin-top:6px">Min skola</button>
       ${arElevRoll?"":`<button class="btn sm wide quiet" onclick="oppnaLararprofil()" style="margin-top:6px">Jag är lärare</button>`}`}
     </div>
@@ -16982,13 +16980,13 @@ async function provRitaBanner(){
   const lista=(provLista||[]).filter(p=>!kursvy || p.kurs===state.course);
   const egen=document.getElementById("egen-traning-rubrik");if(egen)egen.hidden=!lista.length;
   if(!lista.length){
-    el.innerHTML = kursvy ? "" : `<div class="provkod-rad"><button class="lank" onclick="oppnaProvkod()">Har du fått en kod av din lärare?</button></div>`;
+    el.innerHTML = kursvy ? "" : `<div class="provkod-rad"><button class="lank" onclick="oppnaHittaLarare()">Hitta min lärare</button></div>`;
     return;
   }
   el.innerHTML=`<section class="provbanner" aria-label="Träningspass">
       ${kursvy?"":`<div class="laroversikt-huvud"><h2>Dina träningspass</h2><a class="lank" href="#egna-kurser" onclick="event.preventDefault();document.getElementById('egna-kurser').scrollIntoView({behavior:'smooth'})">Träna på egen hand ↓</a></div>`}
       ${lista.map(provKortHtml).join("")}
-      ${kursvy?"":`<div class="provkod-rad"><button class="lank" onclick="oppnaProvkod()">Har du fått en kod av din lärare?</button></div>`}
+      ${kursvy?"":`<div class="provkod-rad"><button class="lank" onclick="oppnaHittaLarare()">Hitta min lärare</button></div>`}
     </section>`;
 }
 async function provDolj(id){
@@ -17005,8 +17003,10 @@ async function provDolj(id){
   toast("Passet är borttaget från din startsida.");
 }
 
-/* ── Gå med via kod eller länk (?kod=KOD eller ?prov=KOD) ──
-   Koden kan gå till en lärares grupp eller till ett träningspass. */
+/* ── Gå med via lärarens länk (?kod=KOD eller ?prov=KOD) ──
+   Länken kan gå till en lärares grupp eller till ett träningspass. Rutan där
+   eleven skrev in koden togs bort 2026-12-03: eleverna använder Hitta min
+   lärare. Koden finns kvar i databasen eftersom länkarna bygger på den. */
 function provLasAdress(){
   try{
     const q=new URLSearchParams(location.search);
@@ -17043,43 +17043,8 @@ async function provAnslutVantande(){
     provLista=null; await provHamtaMina(); provRitaBanner();
     toast(provAnslutBesked(r,kod));
   }else if(r && !r.saknas){
-    toast("Koden hittades inte. Kontrollera koden med din lärare.");
+    toast("Länken fungerar inte. Be din lärare om en ny länk.");
   }
-}
-function oppnaProvkod(){
-  document.getElementById("kontomeny")?.remove();
-  if(!session){ loggaIn(); return; }
-  document.getElementById("provkodruta")?.remove();
-  const el=document.createElement("div");
-  el.className="modal"; el.id="provkodruta";
-  el.innerHTML=`<div class="modal-kort" role="dialog" aria-modal="true" aria-label="Gå med med kod" style="width:min(440px,100%)">
-      <div class="modal-topp"><div><div class="lbl">Från din lärare</div><h2>Gå med med kod</h2></div>
-        <button class="iconbtn" onclick="stangModal('provkodruta')" aria-label="Stäng">✕</button></div>
-      <p class="modal-text">Skriv koden du har fått av din lärare. Koden kan gå till en grupp eller till ett träningspass.
-        När du går med i en grupp kan läraren se din träning: hur mycket du tränar och vilka områden du behärskar.</p>
-      <input id="provkodfalt" class="kodfalt" autocomplete="off" spellcheck="false" placeholder="Kod"
-        onkeydown="if(event.key==='Enter')provGaMed()">
-      <div class="kodhjalp" id="provkodhjalp"></div>
-      <button class="lank" onclick="oppnaHittaLarare()">Har du ingen kod? Hitta din lärare via skolan</button>
-      <div class="modal-fot"><span class="spacer"></span>
-        <button class="btn" onclick="stangModal('provkodruta')">Avbryt</button>
-        <button class="btn primary" onclick="provGaMed()">Gå med</button></div>
-    </div>`;
-  document.body.appendChild(el);
-  el.addEventListener("click",e=>{ if(e.target===el) stangModal("provkodruta"); });
-  requestAnimationFrame(()=>el.classList.add("visa"));
-  setTimeout(()=>document.getElementById("provkodfalt")?.focus(),80);
-}
-async function provGaMed(){
-  const kod=(document.getElementById("provkodfalt")?.value||"").trim();
-  const h=document.getElementById("provkodhjalp");
-  if(!kod) return;
-  const r=await provAnslutKod(kod);
-  if(r?.saknas){ if(h){ h.textContent="Koder är inte aktiverade än."; h.className="kodhjalp fel"; } return; }
-  if(!r?.ok){ if(h){ h.textContent="Koden hittades inte."; h.className="kodhjalp fel"; } return; }
-  stangModal("provkodruta");
-  provLista=null; await provHamtaMina(); provRitaBanner();
-  toast(provAnslutBesked(r,kod));
 }
 function stangModal(id){
   const el=document.getElementById(id); if(!el) return;
@@ -17220,9 +17185,8 @@ async function provRitaLararlista(){
           <small>${esc(kurs?.code||p.kurs)}${p.spar?" "+esc(p.spar):""}${p.datum?" · till "+esc(provDatum(p.datum)):""}${p.alla?" · alla uppgifter":""}${grupper?" · "+esc(grupper):""}${p.elever?.length?" · "+p.elever.length+" individuellt valda":""}${p.klass?" · "+esc(p.klass):""}${p.aktiv?"":" · avslutat"}</small></span>
           <span class="pt-upp-chip">${Number(p.tranat)||0} har tränat</span></summary>
         <div class="provrad-kropp">
-          <div class="provkodbox"><span>Kod</span><b>${esc(p.kod)}</b>
-            <button class="btn sm" onclick="provKopiera('${esc(p.kod)}',false)">Kopiera kod</button>
-            <button class="btn sm" onclick="provKopiera('${esc(p.kod)}',true)">Kopiera länk</button></div>
+          <div class="provkodbox"><span>Länk</span><b class="provlank">${esc(provLank(p.kod))}</b>
+            <button class="btn sm" onclick="provKopiera('${esc(p.kod)}')">Kopiera länk</button></div>
           <div id="provres-${Number(p.id)}"><div class="empty">Hämtar resultat …</div></div>
           <div class="modal-fot">
             <button class="btn sm quiet farligtext" onclick="provTaBort(${Number(p.id)})">Ta bort</button>
@@ -17235,9 +17199,9 @@ async function provRitaLararlista(){
   if(state.larOppnaPass){const rad=kropp.querySelector(`[data-pass-id="${Number(state.larOppnaPass)}"]`);state.larOppnaPass=null;if(rad)rad.open=true;}
 }
 function provLank(kod){ return location.origin+location.pathname+"?kod="+encodeURIComponent(kod); }
-async function provKopiera(kod,lank){
-  const text=lank?provLank(kod):kod;
-  try{ await navigator.clipboard.writeText(text); toast(lank?"Länken är kopierad.":"Koden är kopierad."); }
+async function provKopiera(kod){
+  const text=provLank(kod);
+  try{ await navigator.clipboard.writeText(text); toast("Länken är kopierad."); }
   catch(_){ prompt("Kopiera:",text); }
 }
 async function provAvsluta(id,aktiv){
@@ -17405,7 +17369,7 @@ function provRitaSkapa(){
 
     <div class="provfalt" id="prov-mottagare"><span>Vilka ska få passet?</span>
       ${provMottagareHtml(s)}
-      <p class="menytext">Valda elever och hela valda grupper ser passet på sin startsida. Andra elever kan också gå med om du delar koden eller länken med dem.${s.datum?" Det visas till och med dagen efter slutdatumet.":""}</p></div>
+      <p class="menytext">Valda elever och hela valda grupper ser passet på sin startsida. Andra elever kan också gå med om du delar länken med dem.${s.datum?" Det visas till och med dagen efter slutdatumet.":""}</p></div>
 
     <div class="provfalt"><span>Nivåer som ska tränas</span>
       <div class="provchips">${["E","C","A"].map(L=>`<button type="button" class="valruta${s.nivaer.includes(L)?" vald":""}" onclick="provVaxlaNiva('${L}')"><span class="kryss" aria-hidden="true"></span><span class="valnamn">${L}</span></button>`).join("")}</div></div>
@@ -17467,9 +17431,9 @@ function provMottagareHtml(s){
       ${oppet?`<div id="prov-elever-${id}" class="prov-elevlista">${elever.length?elever.map(e=>`<label><input type="checkbox" data-prov-elev="${esc(e.id)}" data-grupp="${id}" ${alla||s.elever.includes(e.id)?"checked":""} onchange="provVaxlaElev(this.dataset.provElev,${id},this.checked)"><span>${esc(e.namn||"Elev")}</span></label>`).join(""):`<p class="menytext">Gruppen har inga valbara elever.</p>`}</div>`:""}</div>`;
   }).join("");
   const valda=s.elevlista.filter(e=>s.elever.includes(e.id));
-  return `${grupper||`<p class="menytext">Du har inga grupper än. <button class="lank" onclick="larStartKlasser()">Skapa en under Mina grupper</button>, eller dela passets kod.</p>`}
+  return `${grupper||`<p class="menytext">Du har inga grupper än. <button class="lank" onclick="larStartKlasser()">Skapa en under Mina grupper</button>, eller dela passets länk.</p>`}
     ${valda.length?`<div class="prov-valda"><b>Individuellt valda (${valda.length})</b><div class="provchips">${valda.map(e=>`<button type="button" class="btn sm" data-elev="${esc(e.id)}" onclick="provTaBortMottagare(this.dataset.elev)" aria-label="Ta bort ${esc(e.namn||'elev')} som individuell mottagare">${esc(e.namn||"Elev")} ×</button>`).join("")}</div></div>`:""}
-    ${!s.elevstod?`<p class="menytext">Individuellt elevval är inte tillgängligt just nu. Hela grupper och koder fungerar som tidigare.</p>`:""}`;
+    ${!s.elevstod?`<p class="menytext">Individuellt elevval är inte tillgängligt just nu. Hela grupper och länkar fungerar som tidigare.</p>`:""}`;
 }
 function provRitaMottagare(){
   // Behåll fokus vid tangentbordsval och scrollen i långa elevlistor.
@@ -17478,7 +17442,7 @@ function provRitaMottagare(){
   const group=active?.dataset.provGrupp;
   const scrolls=[...box.querySelectorAll('.prov-elevlista')].map(el=>[el.id,el.scrollTop]);
   box.innerHTML='<span>Vilka ska få passet?</span>'+provMottagareHtml(provSkapa)+
-    '<p class="menytext">Valda elever och hela valda grupper ser passet på sin startsida. Andra elever kan också gå med om du delar koden eller länken med dem.</p>';
+    '<p class="menytext">Valda elever och hela valda grupper ser passet på sin startsida. Andra elever kan också gå med om du delar länken med dem.</p>';
   scrolls.forEach(([id,top])=>{const el=document.getElementById(id);if(el)el.scrollTop=top;});
   const target=[...box.querySelectorAll('input')].find(el=>elev?el.dataset.provElev===elev&&el.dataset.grupp===grupp:group&&el.dataset.provGrupp===group);
   target?.focus({preventScroll:true});
@@ -17582,22 +17546,20 @@ async function provSkapaSkicka(){
   const valda=s.grupplista.filter(g=>s.grupper.includes(Number(g.id))).map(g=>g.namn);
   kropp.innerHTML=`<div class="provklar">
       <p class="modal-text">Träningspasset <b>${esc(s.titel)}</b> är skapat.${valda.length?` Eleverna i ${esc(valda.join(", "))} ser det direkt på sin startsida.`:""}
-        ${individuella.length?` ${esc(individuella.join(", "))} får passet individuellt.`:""} Du kan också dela koden eller länken, till exempel i Classroom eller Teams.</p>
-      <div class="provkodbox stor"><span>Kod</span><b>${esc(r.kod)}</b></div>
-      <div class="provlank">${esc(provLank(r.kod))}</div>
+        ${individuella.length?` ${esc(individuella.join(", "))} får passet individuellt.`:""} Du kan också dela länken, till exempel i Classroom eller Teams.</p>
+      <div class="provkodbox"><span>Länk</span><b class="provlank">${esc(provLank(r.kod))}</b></div>
       <div class="modal-fot">
-        <button class="btn" onclick="provKopiera('${esc(r.kod)}',false)">Kopiera kod</button>
-        <button class="btn" onclick="provKopiera('${esc(r.kod)}',true)">Kopiera länk</button>
+        <button class="btn" onclick="provKopiera('${esc(r.kod)}')">Kopiera länk</button>
         <span class="spacer"></span>
         <button class="btn primary" onclick="provRitaLararlista()">Klar</button></div>
     </div>`;
 }
 
 /* ═══════════════ Min sida för lärare ═══════════════
-   Lärarens grupper (egna grupper med kod), elevstatistik och träningspass.
+   Lärarens grupper (egna grupper med länk), elevstatistik och träningspass.
    Grupperna här är skilda från topplistans grupper: en elev kan vara med i
-   flera lärares grupper. Läraren ser medlemmarna i egna grupper: elever går med med kod/länk
-   eller väljs från skolans elevlista. Statistik gäller dessa medlemmar. Databasdelen finns i
+   flera lärares grupper. Läraren ser medlemmarna i egna grupper: elever går med via länk eller
+   Hitta min lärare eller väljs från skolans elevlista. Statistik gäller dessa medlemmar. Databasdelen finns i
    sql/2026-10-03-larargrupper.sql. */
 const LARARE_IKON='<svg class="pallmarke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" '
   +'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/>'
@@ -17794,7 +17756,7 @@ async function larSkapaGrupp(){
     if(r?.saknas){ toast("Lärarfunktionerna är inte aktiverade än. Kontakta administratören."); return; }
     if(!r?.ok){ toast(r?.code==="namn"?"Namnet ska vara 2–40 tecken.":"Kunde inte skapa gruppen. Försök igen."); return; }
     if(!f?.isConnected) return;
-    toast(`Gruppen ${r.namn} är skapad. Lägg till elever eller dela koden ${r.kod}.`);
+    toast(`Gruppen ${r.namn} är skapad. Lägg till elever eller dela gruppens länk.`);
     await larHamtaGrupper();
     if(f.isConnected) larValjGrupp(Number(r.id));
   }finally{larSkaparKlass=false; if(knapp) knapp.disabled=false; if(f) f.disabled=false;}
@@ -17820,8 +17782,7 @@ async function larRitaGrupp(){
   kropp.innerHTML=`<button class="lank larbak" onclick="larTillbaka()">← Mina grupper</button>
     <div class="largrupp-topp">
       <h2>${esc(g.namn)}</h2>${g.kurs?`<p class="lartext">${esc(larKursNamn(g.kurs))}</p>`:""}
-      <div class="provkodbox"><span>Kod</span><b>${esc(g.kod)}</b>
-        <button class="btn sm" onclick="larKopiera('${esc(g.kod)}','Koden är kopierad.')">Kopiera kod</button>
+      <div class="provkodbox"><span>Länk</span><b class="provlank">${esc(larGruppLank(g.kod))}</b>
         <button class="btn sm" onclick="larKopiera(larGruppLank('${esc(g.kod)}'),'Länken är kopierad.')">Kopiera länk</button></div>
       <div class="larverktyg">
         <button class="btn sm primary" onclick="larNyttPass(${Number(g.id)})">Skapa träningspass</button>
@@ -17834,7 +17795,7 @@ async function larRitaGrupp(){
       </div>
       <p class="lartext liten">Lärare: ${esc((g.larare||[]).join(", ")||"–")}</p>
       <button class="vaxel larsynlig${g.synlig!==false?" pa":""}" role="switch" aria-checked="${g.synlig!==false?"true":"false"}" onclick="larVaxlaSynlig(this)">
-        <span class="vtext">Synlig i skolans lista, så att eleverna kan gå med utan kod</span>
+        <span class="vtext">Synlig i skolans lista, så att eleverna kan gå med via Hitta min lärare</span>
         <span class="vspar" aria-hidden="true"><i></i></span></button>
       ${larData.kursstod?`<label class="provfalt larkursval"><span>Gruppens kurs</span><select class="admin-sok" onchange="larBytKurs(this)"><option value="">Välj kurs …</option>${larKursAlternativ(g.kurs)}</select></label>`:""}
       <div class="larklassrad"><span>Klass på topplistan: <b>${g.klass?esc(g.klass.namn):"ingen"}</b></span>
@@ -17939,7 +17900,7 @@ async function larRitaOversikt(){
       ${statRuta(elever?String(elever.filter(x=>Number(x.vecka)>0).length):"–","Aktiva senaste veckan")}
       ${statRuta(elever?String(elever.reduce((n,x)=>n+(Number(x.vecka)||0),0)):"–","Uppgifter senaste veckan")}
     </div><p class="lartext liten">Aktiviteten ovan gäller elevernas träning i alla kurser. Välj statistik per område för en viss kurs.</p>
-    ${!elever?`<p role="status">Elevstatistiken kunde inte hämtas. <button class="lank" onclick="larRitaOversikt()">Försök igen</button></p>`:!elever.length?`<div class="larvalkommen"><h3>Lägg till gruppens elever</h3><p>Välj hela klasser, kryssa i enskilda elever eller dela gruppens kod.</p><button class="btn primary" onclick="larOppnaElevval()">Lägg till elever</button></div>`:""}
+    ${!elever?`<p role="status">Elevstatistiken kunde inte hämtas. <button class="lank" onclick="larRitaOversikt()">Försök igen</button></p>`:!elever.length?`<div class="larvalkommen"><h3>Lägg till gruppens elever</h3><p>Välj hela klasser, kryssa i enskilda elever eller dela gruppens länk.</p><button class="btn primary" onclick="larOppnaElevval()">Lägg till elever</button></div>`:""}
     <div class="laroversikt-huvud"><h3>Aktuella träningspass</h3><button class="btn" onclick="state.larGruppFlik='pass';larRitaGrupp()">Visa alla pass</button></div>
     ${pass===null?`<p role="status">Träningspassen kunde inte hämtas. <button class="lank" onclick="larRitaOversikt()">Försök igen</button></p>`:pass.length?`<div class="largrid">${pass.map(x=>`<button class="larkort" onclick="larOppnaGruppPass(${Number(x.id)})"><span class="larkort-namn">${esc(x.titel)}</span><span class="larkort-meta">${esc(larKursNamn(x.kurs))}${x.datum?" · till "+esc(provDatum(x.datum)):""}</span><span>Visa resultat →</span></button>`).join("")}</div>`:`<p class="lartext">Inga aktiva pass än. Skapa ett pass när du vill ge gruppen något särskilt att träna på.</p>`}`;
 }
@@ -17964,7 +17925,7 @@ async function larOppnaElevval(){
   const klasser=[...new Map(larElevval.elever.filter(e=>e.klass).map(e=>[String(e.klass.id),e.klass])).values()]
     .sort((a,b)=>a.namn.localeCompare(b.namn,"sv"));
   box.innerHTML=`<h3>Lägg till elever i ${esc(larGrupp()?.namn||"gruppen")}</h3>
-    <p class="lartext">Välj en klass för att markera dess elever, eller välj elever en och en. Du kan kombinera flera klasser i samma grupp. Elever som inte finns här kan gå med med gruppens kod. <button class="lank" onclick="oppnaLararprofil()">Ändra min skola</button></p>
+    <p class="lartext">Välj en klass för att markera dess elever, eller välj elever en och en. Du kan kombinera flera klasser i samma grupp. Elever som inte finns här kan gå med via gruppens länk. <button class="lank" onclick="oppnaLararprofil()">Ändra min skola</button></p>
     <div class="larvalverktyg"><label for="lar-importklass">Välj elever från en klass</label>
       <select id="lar-importklass" class="admin-sok" ${r.klassimport&&klasser.length?"":"disabled"} onchange="larMarkeraKlass(this.value)"><option value="">Välj klass …</option>
         ${klasser.map(k=>`<option value="${Number(k.id)}">${esc(k.namn)} (${larElevval.elever.filter(e=>Number(e.klass?.id)===Number(k.id)&&!e.medlem).length} att lägga till)</option>`).join("")}</select></div>
@@ -17974,7 +17935,7 @@ async function larOppnaElevval(){
     <div class="larelevval">${larElevval.elever.map(e=>`<label data-elevnamn="${esc(String(e.namn||"").toLocaleLowerCase("sv"))}">
       <input type="checkbox" value="${esc(e.id)}" ${e.medlem?"checked disabled":""} onchange="larValjElevrad(this)">
       <span>${esc(e.namn||"Okänd")}<small>${esc([e.klass?.namn,...(e.grupper||[]).map(g=>g.namn)].filter(Boolean).join(" · ")||"Ingen av dina grupper")}</small></span></label>`).join("")}</div>
-    <p id="larelevval-tomt" class="lartext" ${larElevval.elever.length?"hidden":""}>Inga elever hittades. Eleverna behöver ange sin skola eller gå med med gruppens kod.</p>
+    <p id="larelevval-tomt" class="lartext" ${larElevval.elever.length?"hidden":""}>Inga elever hittades. Eleverna behöver ange sin skola eller gå med via gruppens länk.</p>
     <div class="larvalverktyg"><label for="lar-flytta-fran">Lägg till eller flytta</label>
       <select id="lar-flytta-fran" class="admin-sok"><option value="">Lägg till – behåll övriga grupper</option>
       ${(larData.grupper||[]).filter(g=>Number(g.id)!==Number(id)).map(g=>`<option value="${Number(g.id)}">Flytta från ${esc(g.namn)}</option>`).join("")}</select></div>
@@ -18043,7 +18004,7 @@ async function larRitaElever(ladda=true){
   }
   const lista=[...larData.elever[id]];
   if(!lista.length){
-    box.innerHTML=`<div class="empty">Gruppen har inga elever än. Klicka på ”Lägg till / flytta elever” eller dela koden <b>${esc(g?.kod||"")}</b> eller länken med gruppen.</div>`;
+    box.innerHTML=`<div class="empty">Gruppen har inga elever än. Klicka på ”Lägg till / flytta elever” eller dela gruppens länk.</div>`;
     return;
   }
   const s=LAR_SORT[state.larSort]?state.larSort:"namn";
@@ -18212,7 +18173,7 @@ async function larTaBortElev(){
   const lista=larData.elever[state.larGrupp]||[];
   const e=lista.find(x=>x.id===state.larElev);
   const ok=await larBekrafta("Ta bort eleven ur gruppen?",
-    `${esc(e?.namn||"Eleven")} tas bort ur gruppen och du kan inte längre se elevens träning. Eleven behåller all sin träning och kan gå med igen med koden.`,
+    `${esc(e?.namn||"Eleven")} tas bort ur gruppen och du kan inte längre se elevens träning. Eleven behåller all sin träning och kan gå med igen via Hitta min lärare eller gruppens länk.`,
     "Ta bort", true);
   if(!ok) return;
   const r=await klassRpc("kg_lar_ta_bort_elev",{p_grupp:state.larGrupp,p_user:state.larElev});
@@ -18345,8 +18306,7 @@ async function oppnaMinaGrupper(){
       <div class="modal-topp"><div><div class="lbl">Konto</div><h2>Mina lärares grupper</h2></div>
         <button class="iconbtn" onclick="stangModal('minagrupper')" aria-label="Stäng">✕</button></div>
       <div id="minagrupper-kropp"><div class="empty">Hämtar …</div></div>
-      <div class="modal-fot"><button class="btn" onclick="stangModal('minagrupper');oppnaProvkod()">Gå med med kod</button>
-        <button class="btn" onclick="oppnaHittaLarare()">Hitta min lärare</button>
+      <div class="modal-fot"><button class="btn" onclick="oppnaHittaLarare()">Hitta min lärare</button>
         <span class="spacer"></span><button class="btn primary" onclick="stangModal('minagrupper')">Stäng</button></div>
     </div>`;
   document.body.appendChild(el);
@@ -18359,12 +18319,12 @@ async function oppnaMinaGrupper(){
   box.innerHTML=lista.length?`<p class="modal-text">Lärarna i de här grupperna kan se din träning: hur mycket du tränar och vilka områden du behärskar.</p>
     <div class="minagrupper">${lista.map(g=>`<div class="minagrupp"><span><b>${esc(g.namn)}</b><small>${esc((g.larare||[]).join(", "))}</small></span>
       <button class="btn sm quiet" onclick="lamnaGrupp(${Number(g.id)},this)">Lämna</button></div>`).join("")}</div>`
-    :`<p class="modal-text">Du är inte med i någon lärares grupp. Har du fått en kod av din lärare kan du gå med här.</p>`;
+    :`<p class="modal-text">Du är inte med i någon lärares grupp. Klicka på Hitta min lärare för att gå med.</p>`;
 }
 async function lamnaGrupp(id,knapp){
   const rad=knapp?.closest(".minagrupp");
   const namn=rad?.querySelector("b")?.textContent||"gruppen";
-  const ok=await larBekrafta("Lämna gruppen?",`Du lämnar <b>${esc(namn)}</b>. Läraren kan då inte längre se din träning. Du kan gå med igen med koden.`,"Lämna");
+  const ok=await larBekrafta("Lämna gruppen?",`Du lämnar <b>${esc(namn)}</b>. Läraren kan då inte längre se din träning. Du kan gå med igen via Hitta min lärare eller lärarens länk.`,"Lämna");
   if(!ok) return;
   const r=await klassRpc("kg_grupp_lamna",{p_grupp:id});
   if(!r?.ok){ toast("Kunde inte lämna gruppen."); return; }
@@ -18383,7 +18343,7 @@ async function kgAdminKlassTillGrupp(id,namn){
            okand_klass:"Klassen finns inte."}[r?.code]||"Kunde inte koppla klassen.");
     return;
   }
-  toast(`${r.larare} har nu gruppen ${namn} med ${r.elever} elever. Kod: ${r.kod}`);
+  toast(`${r.larare} har nu gruppen ${namn} med ${r.elever} elever.`);
 }
 
 /* ═══════════════ Lärarprofil, skolor och rollval ═══════════════
@@ -18433,7 +18393,7 @@ async function oppnaLararprofil(franRollval){
       <div class="modal-topp"><div><div class="lbl">Lärare</div><h2>${larProfil?"Din lärarprofil":"Jag är lärare"}</h2></div>
         <button class="iconbtn" onclick="stangModal('larprofilruta')" aria-label="Stäng">✕</button></div>
       <p class="modal-text">Eleverna hittar dig via ditt namn och din skola. Du kan sedan skapa grupper, se dina elevers träning
-        och ge dem träningspass. Du kan välja elever från skolans elevlista. Elever kan också gå med med kod eller via skolans lista.</p>
+        och ge dem träningspass. Du kan välja elever från skolans elevlista. Elever kan också gå med via Hitta min lärare eller din länk.</p>
       <div class="provform">
         <label class="provfalt"><span>Fullständigt namn</span>
           <input class="admin-sok" id="larprofil-namn" maxlength="80" autocomplete="name" placeholder="Förnamn Efternamn" value="${esc(namn)}"></label>
@@ -18513,7 +18473,7 @@ function markeraRollval(roll){
 /* ── Eleven hittar sin lärare via skolan ── */
 async function oppnaHittaLarare(){
   document.getElementById("kontomeny")?.remove();
-  ["provkodruta","minagrupper"].forEach(id=>document.getElementById(id) && stangModal(id));
+  ["minagrupper"].forEach(id=>document.getElementById(id) && stangModal(id));
   if(!session){ loggaIn(); return; }
   document.getElementById("hittalarare")?.remove();
   const el=document.createElement("div");
@@ -18525,8 +18485,7 @@ async function oppnaHittaLarare(){
         hur mycket du tränar och vilka områden du behärskar.</p>
       <input class="admin-sok" id="hitta-sok" placeholder="Sök skola" autocomplete="off" oninput="hittaSokSkola(this.value)">
       <div id="hitta-lista" class="hitta-lista"><div class="empty">Hämtar skolor …</div></div>
-      <div class="modal-fot"><button class="btn quiet" onclick="stangModal('hittalarare');oppnaProvkod()">Jag har en kod</button>
-        <span class="spacer"></span><button class="btn primary" onclick="stangModal('hittalarare')">Klar</button></div>
+      <div class="modal-fot"><span class="spacer"></span><button class="btn primary" onclick="stangModal('hittalarare')">Klar</button></div>
     </div>`;
   document.body.appendChild(el);
   el.addEventListener("click",e=>{ if(e.target===el) stangModal("hittalarare"); });
@@ -18547,7 +18506,7 @@ function hittaSokSkola(sok){
     const lista=Array.isArray(r)?r:[];
     box.innerHTML=lista.length?lista.map(s=>`<button class="hitta-rad" onclick="hittaVisaSkola(${Number(s.id)},this)">
         <span><b>${esc(s.namn)}</b><small>${Number(s.larare)||0} ${Number(s.larare)===1?"lärare":"lärare"}</small></span><span aria-hidden="true">›</span></button>`).join("")
-      :`<div class="empty">${sok?"Ingen skola matchar sökningen.":"Inga skolor har lärare i Kunskapsgymmet än."} Fråga din lärare om en kod.</div>`;
+      :`<div class="empty">${sok?"Ingen skola matchar sökningen.":"Inga skolor har lärare i Kunskapsgymmet än."} Be din lärare om en länk.</div>`;
   },250);
 }
 async function hittaVisaSkola(id,knapp,namn){
@@ -18562,7 +18521,7 @@ async function hittaVisaSkola(id,knapp,namn){
         <div class="hitta-larnamn"><b>${esc(l.namn)}</b>${l.godkand?`<span class="pt-upp-chip" title="Kontot är godkänt som lärare">Godkänd lärare</span>`:""}</div>
         ${(l.grupper||[]).length?(l.grupper).map(g=>`<div class="minagrupp"><span><b>${esc(g.namn)}</b></span>
           ${g.med?`<span class="hitta-med">Du är med</span>`:`<button class="btn sm primary" onclick="hittaGaMed(${Number(g.id)},this)">Gå med</button>`}</div>`).join("")
-          :`<p class="lartext liten">Inga öppna grupper. Fråga läraren om en kod.</p>`}
+          :`<p class="lartext liten">Inga öppna grupper. Be läraren om en länk.</p>`}
       </div>`).join(""):`<div class="empty">Inga lärare på skolan än.</div>`}`;
 }
 async function hittaGaMed(id,knapp){
@@ -18582,7 +18541,7 @@ async function larVaxlaSynlig(knapp){
   if(!r?.ok){ toast("Kunde inte ändra gruppen."); return; }
   g.synlig=ny;
   if(knapp){ knapp.classList.toggle("pa",ny); knapp.setAttribute("aria-checked",ny?"true":"false"); }
-  toast(ny?"Gruppen syns i skolans lista.":"Gruppen syns inte längre i skolans lista. Eleverna behöver koden.");
+  toast(ny?"Gruppen syns i skolans lista.":"Gruppen syns inte längre i skolans lista. Eleverna behöver länken.");
 }
 
 /* ── Admin: lärarprofiler ── */

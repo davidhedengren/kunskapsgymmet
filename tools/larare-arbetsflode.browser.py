@@ -123,7 +123,7 @@ with sync_playwright() as p:
  page.wait_for_function('Array.isArray(provLista)&&provLista.length===0')
  assert page.locator('.provkort').count()==0
  assert page.locator('#egen-traning-rubrik').is_hidden()
- assert page.get_by_role('button',name='Har du fått en kod av din lärare?').count()==1
+ assert page.get_by_role('button',name='Hitta min lärare').count()==1
  page.locator('#course-fy1').click();page.wait_for_function('state.view==="dashboard"&&state.course==="fy1"')
  # Late requests must not populate a different user's cards.
  page.evaluate('''()=>{

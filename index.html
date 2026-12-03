@@ -17114,9 +17114,9 @@ async function provStarta(id){
   beginSession("prov");
   navRecord("training");nextTask();
 }
-/* Områdesval i träningspasset: teckna en väg genom passets områden i lärarens
-   ordning, men låt svaga områden komma tillbaka oftare och de eleven redan
-   behärskar komma mer sällan. */
+/* Områdesval i träningspasset: områdena blandas slumpmässigt, så att eleverna
+   inte får samma ordning (2026-12-03). Täckningen hålls jämn, svaga områden
+   kommer tillbaka oftare och de eleven redan behärskar mer sällan. */
 function provValjOmrade(pool){
   const p=state.prov, cp=ensureCourseProfile(), d=provLokal(p.id);
   const finns=[...new Set(pool.map(t=>t.omr||"ovrigt"))];
@@ -17124,18 +17124,15 @@ function provValjOmrade(pool){
   const ordning=p.omraden.filter(o=>finns.includes(o));
   const n=ordning.length;
   const tot=ordning.reduce((s,o)=>s+(d.omr[o]?.f||0),0);
-  const framsteg=Math.min(.999,provKlara(p)/(Number(p.antal)||30));
-  const vantat=Math.floor(framsteg*n);
-  return ordning.map((o,i)=>{
+  return ordning.map(o=>{
       const f=d.omr[o]?.f||0, r=d.omr[o]?.r||0;
       const andel=tot?f/tot:0;
       const traffsakerhet=f?r/f:.6;
       const k = (andel-1/n)*2.2                 /* jämn täckning */
-              + Math.abs(i-vantat)*.22          /* lärarens ordning som en röd tråd */
               + mastery(cp.areas,o)*.6          /* starka områden mer sällan */
               + traffsakerhet*.3
               + (o===state.lastArea?.35:0)
-              + Math.random()*.35;
+              + Math.random()*.6;
       return {o,k};
     }).sort((a,b)=>a.k-b.k)[0].o;
 }

@@ -110038,5 +110038,286 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Läs av gränserna i figuren. Vilken funktion har derivatan \\(\\sin x\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.744",
+    "kap": 3,
+    "omr": "sneda_asymptoter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "båda asymptoterna när funktionen redan är uppdelad",
+    "t": "<p>Funktionen \\(f\\) ges av</p><p>\\[f(x)=3x-2+\\frac{6}{x+4}.\\]</p><p>Bestäm grafens sneda och lodräta asymptot.</p>",
+    "kgInstruktion": "Skriv asymptoterna som y = … och x = ….",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sned asymptot: \\(y=kx+m\\) om \\(f(x)-(kx+m)\\to0\\) när \\(x\\to\\pm\\infty\\)</p><p>När \\(x\\) blir mycket stort eller mycket negativt går \\(\\dfrac{6}{x+4}\\) mot 0.</p><div class=\"facit-matte\">\\[y=3x-2\\]</div></li><li><p class=\"facit-rubrik\">Lodrät asymptot där nämnaren är noll</p><div class=\"facit-matte\">\\[x+4=0\\ \\Rightarrow\\ x=-4\\]</div><p>Täljaren är 6 och inte 0 där, så \\(f(x)\\) växer obegränsat nära \\(x=-4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sned asymptot \\(y=3x-2\\), lodrät asymptot \\(x=-4\\).</p></div>",
+    "familj": "Asymptoter med polynomdivision",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "uttryck",
+      "uttryck"
+    ],
+    "rättSvar": [
+      "y=3x-2",
+      "x=-4"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "sned asymptot",
+      "lodrät asymptot"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken del av \\(f(x)\\) går mot 0 när \\(x\\) blir stort?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.745",
+    "kap": 3,
+    "omr": "sneda_asymptoter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "den lodräta asymptoten",
+    "t": "<p>Funktionen \\(f(x)=\\dfrac{x^2+3}{x+5}\\) har en lodrät asymptot.</p><p>Bestäm den lodräta asymptoten.</p>",
+    "kgInstruktion": "Skriv asymptoten som x = ….",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lodrät asymptot där nämnaren är noll men inte täljaren</p><div class=\"facit-matte\">\\[x+5=0\\ \\Rightarrow\\ x=-5\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera täljaren</p><div class=\"facit-matte\">\\[(-5)^2+3=28\\ne0\\]</div><p>Nämnaren går mot 0 medan täljaren går mot 28, så \\(|f(x)|\\) blir obegränsat stort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lodräta asymptoten är \\(x=-5\\).</p></div>",
+    "familj": "Asymptoter med polynomdivision",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "x=-5",
+    "tolerans": null,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>För vilket \\(x\\) är nämnaren noll?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.746",
+    "kap": 3,
+    "omr": "sneda_asymptoter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "dela varje term med x",
+    "t": "<p>Bestäm den sneda asymptoten till</p><p>\\[f(x)=\\frac{4x^2-3x+2}{x}.\\]</p>",
+    "kgInstruktion": "Skriv asymptoten som y = ….",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje term i täljaren med \\(x\\)</p><div class=\"facit-matte\">\\[f(x)=\\frac{4x^2}{x}-\\frac{3x}{x}+\\frac2x=4x-3+\\frac2x\\]</div></li><li><p class=\"facit-rubrik\">Sned asymptot: \\(y=kx+m\\) om \\(f(x)-(kx+m)\\to0\\) när \\(x\\to\\pm\\infty\\)</p><p>\\(\\dfrac2x\\to0\\) när \\(x\\to\\pm\\infty\\).</p><div class=\"facit-matte\">\\[y=4x-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den sneda asymptoten är \\(y=4x-3\\).</p></div>",
+    "familj": "Asymptoter med polynomdivision",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "y=4x-3",
+    "tolerans": null,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv \\(f(x)\\) som tre bråk med nämnaren \\(x\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.747",
+    "kap": 3,
+    "omr": "sneda_asymptoter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "polynomdivision med figur",
+    "t": "<p>Figuren visar grafen till</p><p>\\[f(x)=\\frac{x^2-5x+9}{x-2}.\\]</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" role=\"img\" aria-label=\"Grafen till f(x) = (x² − 5x + 9)/(x − 2). Grafen har två grenar på var sin sida om x = 2.\" style=\"width:100%;max-width:380px\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"75.4\" y1=\"22.0\" x2=\"75.4\" y2=\"236.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"75.4\" y=\"160.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−2</text><line x1=\"201.0\" y1=\"22.0\" x2=\"201.0\" y2=\"236.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"201.0\" y=\"160.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"263.8\" y1=\"22.0\" x2=\"263.8\" y2=\"236.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"263.8\" y=\"160.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"326.6\" y1=\"22.0\" x2=\"326.6\" y2=\"236.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"326.6\" y=\"160.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"44.0\" y1=\"222.6\" x2=\"358.0\" y2=\"222.6\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"132.2\" y=\"226.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−6</text><line x1=\"44.0\" y1=\"195.9\" x2=\"358.0\" y2=\"195.9\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"132.2\" y=\"199.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−4</text><line x1=\"44.0\" y1=\"169.1\" x2=\"358.0\" y2=\"169.1\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"132.2\" y=\"173.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2</text><line x1=\"44.0\" y1=\"115.6\" x2=\"358.0\" y2=\"115.6\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"132.2\" y=\"119.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"44.0\" y1=\"88.9\" x2=\"358.0\" y2=\"88.9\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"132.2\" y=\"92.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"44.0\" y1=\"62.1\" x2=\"358.0\" y2=\"62.1\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"132.2\" y=\"66.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6</text><line x1=\"44.0\" y1=\"35.4\" x2=\"358.0\" y2=\"35.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"132.2\" y=\"39.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">8</text><line x1=\"44.0\" y1=\"142.4\" x2=\"366.0\" y2=\"142.4\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"362.0\" y=\"134.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"138.2\" y1=\"240.0\" x2=\"138.2\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"146.2\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"44.0,230.7 44.9,230.3 45.7,230.0 46.6,229.7 47.5,229.3 48.4,229.0 49.2,228.7 50.1,228.4 51.0,228.1 51.9,227.7 52.7,227.4 53.6,227.1 54.5,226.8 55.3,226.4 56.2,226.1 57.1,225.8 58.0,225.5 58.8,225.2 59.7,224.9 60.6,224.5 61.4,224.2 62.3,223.9 63.2,223.6 64.1,223.3 64.9,223.0 65.8,222.7 66.7,222.3 67.5,222.0 68.4,221.7 69.3,221.4 70.2,221.1 71.0,220.8 71.9,220.5 72.8,220.2 73.7,219.9 74.5,219.6 75.4,219.3 76.3,219.0 77.1,218.7 78.0,218.4 78.9,218.1 79.8,217.8 80.6,217.5 81.5,217.2 82.4,216.9 83.2,216.6 84.1,216.3 85.0,216.0 85.9,215.7 86.7,215.4 87.6,215.2 88.5,214.9 89.4,214.6 90.2,214.3 91.1,214.0 92.0,213.7 92.8,213.5 93.7,213.2 94.6,212.9 95.5,212.6 96.3,212.4 97.2,212.1 98.1,211.8 98.9,211.6 99.8,211.3 100.7,211.0 101.6,210.8 102.4,210.5 103.3,210.3 104.2,210.0 105.1,209.7 105.9,209.5 106.8,209.2 107.7,209.0 108.5,208.8 109.4,208.5 110.3,208.3 111.2,208.0 112.0,207.8 112.9,207.6 113.8,207.3 114.7,207.1 115.5,206.9 116.4,206.7 117.3,206.5 118.1,206.3 119.0,206.0 119.9,205.8 120.8,205.6 121.6,205.4 122.5,205.2 123.4,205.0 124.2,204.9 125.1,204.7 126.0,204.5 126.9,204.3 127.7,204.2 128.6,204.0 129.5,203.8 130.4,203.7 131.2,203.5 132.1,203.4 133.0,203.2 133.8,203.1 134.7,203.0 135.6,202.9 136.5,202.8 137.3,202.7 138.2,202.6 139.1,202.5 139.9,202.4 140.8,202.3 141.7,202.3 142.6,202.2 143.4,202.2 144.3,202.1 145.2,202.1 146.1,202.1 146.9,202.1 147.8,202.1 148.7,202.1 149.5,202.2 150.4,202.2 151.3,202.3 152.2,202.4 153.0,202.4 153.9,202.6 154.8,202.7 155.6,202.8 156.5,203.0 157.4,203.2 158.3,203.4 159.1,203.7 160.0,203.9 160.9,204.2 161.8,204.6 162.6,204.9 163.5,205.3 164.4,205.7 165.2,206.2 166.1,206.7 167.0,207.3 167.9,207.9 168.7,208.5 169.6,209.2 170.5,210.0 171.3,210.9 172.2,211.8 173.1,212.8 174.0,213.9 174.8,215.0 175.7,216.3 176.6,217.7 177.4,219.3 178.3,221.0 179.2,222.8 180.1,224.9 180.9,227.1 181.8,229.6 182.7,232.3 183.6,235.4\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"211.5,30.9 212.3,39.8 213.2,47.4 214.1,53.9 215.0,59.5 215.8,64.5 216.7,68.8 217.6,72.7 218.4,76.1 219.3,79.2 220.2,81.9 221.1,84.4 221.9,86.6 222.8,88.7 223.7,90.5 224.5,92.2 225.4,93.8 226.3,95.2 227.2,96.5 228.0,97.6 228.9,98.7 229.8,99.7 230.7,100.6 231.5,101.5 232.4,102.2 233.3,103.0 234.1,103.6 235.0,104.2 235.9,104.8 236.8,105.3 237.6,105.8 238.5,106.2 239.4,106.6 240.2,106.9 241.1,107.3 242.0,107.6 242.9,107.8 243.7,108.1 244.6,108.3 245.5,108.5 246.4,108.7 247.2,108.8 248.1,108.9 249.0,109.1 249.8,109.1 250.7,109.2 251.6,109.3 252.5,109.3 253.3,109.4 254.2,109.4 255.1,109.4 256.0,109.4 256.8,109.4 257.7,109.4 258.6,109.3 259.4,109.3 260.3,109.2 261.2,109.2 262.1,109.1 262.9,109.0 263.8,108.9 264.7,108.8 265.5,108.7 266.4,108.6 267.3,108.5 268.2,108.4 269.0,108.3 269.9,108.1 270.8,108.0 271.6,107.8 272.5,107.7 273.4,107.5 274.3,107.3 275.1,107.2 276.0,107.0 276.9,106.8 277.8,106.6 278.6,106.5 279.5,106.3 280.4,106.1 281.2,105.9 282.1,105.7 283.0,105.5 283.9,105.2 284.7,105.0 285.6,104.8 286.5,104.6 287.4,104.4 288.2,104.2 289.1,103.9 290.0,103.7 290.8,103.5 291.7,103.2 292.6,103.0 293.5,102.7 294.3,102.5 295.2,102.2 296.1,102.0 296.9,101.8 297.8,101.5 298.7,101.2 299.6,101.0 300.4,100.7 301.3,100.5 302.2,100.2 303.1,99.9 303.9,99.7 304.8,99.4 305.7,99.1 306.5,98.9 307.4,98.6 308.3,98.3 309.2,98.0 310.0,97.8 310.9,97.5 311.8,97.2 312.6,96.9 313.5,96.6 314.4,96.3 315.3,96.1 316.1,95.8 317.0,95.5 317.9,95.2 318.8,94.9 319.6,94.6 320.5,94.3 321.4,94.0 322.2,93.7 323.1,93.4 324.0,93.1 324.9,92.8 325.7,92.5 326.6,92.2 327.5,91.9 328.3,91.6 329.2,91.3 330.1,91.0 331.0,90.7 331.8,90.4 332.7,90.1 333.6,89.8 334.4,89.5 335.3,89.2 336.2,88.8 337.1,88.5 337.9,88.2 338.8,87.9 339.7,87.6 340.6,87.3 341.4,87.0 342.3,86.6 343.2,86.3 344.0,86.0 344.9,85.7 345.8,85.4 346.7,85.1 347.5,84.7 348.4,84.4 349.3,84.1 350.1,83.8 351.0,83.4 351.9,83.1 352.8,82.8 353.6,82.5 354.5,82.2 355.4,81.8 356.3,81.5 357.1,81.2 358.0,80.8\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"314.0\" y=\"56.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">y = f(x)</text></svg></span><p>Bestäm grafens sneda asymptot.</p>",
+    "kgInstruktion": "Skriv asymptoten som y = ….",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Polynomdivision: \\(f(x)=kx+m+\\dfrac{r}{x-a}\\)</p><p>Dela \\(x^2-5x+9\\) med \\(x-2\\).</p><div class=\"facit-matte\">\\[x^2-5x+9=(x-2)(x-3)+3\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera ut</p><div class=\"facit-matte\">\\[(x-2)(x-3)+3=x^2-5x+6+3\\]</div><div class=\"facit-matte\">\\[=x^2-5x+9\\]</div></li><li><p class=\"facit-rubrik\">Sned asymptot: \\(y=kx+m\\) om \\(f(x)-(kx+m)\\to0\\) när \\(x\\to\\pm\\infty\\)</p><div class=\"facit-matte\">\\[f(x)=x-3+\\frac{3}{x-2}\\]</div><p>Bråket går mot 0 när \\(x\\) blir stort, så asymptoten är \\(y=x-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den sneda asymptoten är \\(y=x-3\\).</p></div>",
+    "familj": "Asymptoter med polynomdivision",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "y=x-3",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv täljaren som \\((x-2)(x+c)+r\\). Vilka tal är \\(c\\) och \\(r\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.748",
+    "kap": 3,
+    "omr": "sneda_asymptoter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "negativ ledande koefficient",
+    "t": "<p>Bestäm den sneda asymptoten till</p><p>\\[f(x)=\\frac{3-2x^2}{x+1}.\\]</p>",
+    "kgInstruktion": "Skriv asymptoten som y = ….",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Polynomdivision: \\(f(x)=kx+m+\\dfrac{r}{x-a}\\)</p><p>Ordna täljaren efter fallande grad: \\(-2x^2+3\\). Dela med \\(x+1\\).</p><div class=\"facit-matte\">\\[-2x^2+3=(x+1)(-2x+2)+1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera ut</p><div class=\"facit-matte\">\\[(x+1)(-2x+2)=-2x^2+2x-2x+2=-2x^2+2\\]</div><div class=\"facit-matte\">\\[-2x^2+2+1=-2x^2+3\\]</div></li><li><p class=\"facit-rubrik\">Sned asymptot: \\(y=kx+m\\) om \\(f(x)-(kx+m)\\to0\\) när \\(x\\to\\pm\\infty\\)</p><div class=\"facit-matte\">\\[f(x)=-2x+2+\\frac{1}{x+1}\\]</div><div class=\"facit-matte\">\\[y=-2x+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den sneda asymptoten är \\(y=-2x+2\\).</p></div>",
+    "familj": "Asymptoter med polynomdivision",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "y=-2x+2",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv täljaren som \\(-2x^2+0x+3\\) innan du dividerar.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.749",
+    "kap": 3,
+    "omr": "sneda_asymptoter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "resten c i kx + m + c/(x + 1)",
+    "t": "<p>Funktionen \\(f(x)=\\dfrac{2x^2+3x+6}{x+1}\\) kan skrivas</p><p>\\[f(x)=2x+1+\\frac{c}{x+1}.\\]</p><p>Bestäm konstanten \\(c\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om till samma nämnare</p><div class=\"facit-matte\">\\[2x+1+\\frac{c}{x+1}=\\frac{(2x+1)(x+1)+c}{x+1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ut och jämför täljarna</p><div class=\"facit-matte\">\\[(2x+1)(x+1)+c=2x^2+3x+1+c\\]</div><div class=\"facit-matte\">\\[1+c=6\\ \\Rightarrow\\ c=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=5\\).</p></div>",
+    "familj": "Asymptoter med polynomdivision",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Multiplicera ut \\((2x+1)(x+1)\\) och jämför med täljaren.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.750",
+    "kap": 3,
+    "omr": "sneda_asymptoter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "omkretsen av en hage med arean 50 m²",
+    "t": "<p>En rektangulär hage ska ha arean 50 m². Ena sidan är \\(x\\) meter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" role=\"img\" aria-label=\"En rektangulär hage med arean 50 kvadratmeter. Ena sidan är x meter och den andra 50/x meter.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"90\" y=\"46\" width=\"220\" height=\"110\" fill=\"#e6f1e3\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><text x=\"200.0\" y=\"107.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">area 50 m²</text><text x=\"200.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">x</text><text x=\"322.0\" y=\"107.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">50/x</text><line x1=\"90.0\" y1=\"34.0\" x2=\"310.0\" y2=\"34.0\" stroke=\"#2f6fca\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\">staket runt hela hagen</text></svg></span><p>Omkretsen \\(O(x)\\) är staketets längd i meter. Bestäm den sneda asymptoten till grafen för \\(O\\).</p>",
+    "kgInstruktion": "Skriv asymptoten som y = ….",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna omkretsen</p><p>Den andra sidan är \\(\\dfrac{50}{x}\\) meter.</p><div class=\"facit-matte\">\\[O(x)=2x+2\\cdot\\frac{50}{x}=2x+\\frac{100}{x}\\]</div></li><li><p class=\"facit-rubrik\">Sned asymptot: \\(y=kx+m\\) om \\(f(x)-(kx+m)\\to0\\) när \\(x\\to\\pm\\infty\\)</p><p>\\(\\dfrac{100}{x}\\to0\\) när \\(x\\) blir stort.</p><div class=\"facit-matte\">\\[y=2x\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>En mycket lång och smal hage behöver ungefär \\(2x\\) meter staket, eftersom de korta sidorna nästan inte bidrar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den sneda asymptoten är \\(y=2x\\).</p></div>",
+    "familj": "Tolka sneda asymptoter i grafer och tillämpningar",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "y=2x",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Teckna först omkretsen som en funktion av \\(x\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.751",
+    "kap": 3,
+    "omr": "sneda_asymptoter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "gradskillnad två ger ingen sned asymptot",
+    "t": "<p>Elsa säger att \\(f(x)=\\dfrac{x^3+1}{x-1}\\) har en sned asymptot, eftersom täljaren har högre grad än nämnaren.</p><p>Har Elsa rätt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Polynomdivision</p><div class=\"facit-matte\">\\[x^3+1=(x-1)(x^2+x+1)+2\\]</div><div class=\"facit-matte\">\\[f(x)=x^2+x+1+\\frac{2}{x-1}\\]</div></li><li><p class=\"facit-rubrik\">Sned asymptot: \\(y=kx+m\\) om \\(f(x)-(kx+m)\\to0\\) när \\(x\\to\\pm\\infty\\)</p><p>För stora \\(x\\) närmar sig grafen parabeln \\(y=x^2+x+1\\). Ingen rät linje \\(y=kx+m\\) kommer nära grafen, så det finns ingen sned asymptot.</p></li><li><p class=\"facit-rubrik\">Gradskillnaden avgör</p><p>Täljaren har grad 3 och nämnaren grad 1. En sned asymptot kräver gradskillnaden 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, grafen närmar sig en parabel. Det finns ingen sned asymptot.</p></div>",
+    "familj": "Tolka sneda asymptoter i grafer och tillämpningar",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Nej. Kvoten blir \\(x^2+x+1\\) plus en rest, så grafen närmar sig en parabel och inte en rät linje.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Nej. Kvoten blir \\(x^2+x+1\\) plus en rest, så grafen närmar sig en parabel och inte en rät linje.",
+        "ratt": true,
+        "kommentar": "En sned asymptot kräver att täljarens grad är exakt ett högre än nämnarens."
+      },
+      {
+        "txt": "Ja. Asymptoten är \\(y=x^2+x+1\\).",
+        "ratt": false,
+        "kommentar": "Det är en parabel. En asymptot \\(y=kx+m\\) är en rät linje."
+      },
+      {
+        "txt": "Ja. Asymptoten är \\(y=x+1\\).",
+        "ratt": false,
+        "kommentar": "Skillnaden \\(f(x)-(x+1)\\) växer obegränsat, så grafen närmar sig inte linjen."
+      },
+      {
+        "txt": "Nej. Funktionen har bara den lodräta asymptoten \\(x=-1\\).",
+        "ratt": false,
+        "kommentar": "Nämnaren är noll när \\(x=1\\), inte \\(x=-1\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad blir kvoten när du delar \\(x^3+1\\) med \\(x-1\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

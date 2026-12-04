@@ -104989,7 +104989,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>Aktiviteten minskar från 600 Bq till 300 Bq på 4,5 timmar. Bestäm halveringstiden i timmar.</p>",
+    "t": "<p>Ett preparat i skolans laboratorium har aktiviteten 600 Bq. Efter 4,5 timmar har aktiviteten sjunkit till 300 Bq. Hur många timmar är halveringstiden?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halveringstiden är tiden det tar för aktiviteten att halveras</p><div class=\"facit-matte\">\\[600\\ \\mathrm{Bq}\\to300\\ \\mathrm{Bq}:\\quad T_{1/2}=4{,}5\\ \\mathrm h\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 h</p></div>",
     "familj": "Halveringstid i hela steg",
     "formaga": [
@@ -110103,7 +110103,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>Aktiviteten minskar från 1 200 Bq till 300 Bq på 23 timmar. Bestäm halveringstiden i timmar.</p>",
+    "t": "<p>Ett radioaktivt prov har aktiviteten 1 200 Bq. När Elsa mäter igen 23 timmar senare är aktiviteten 300 Bq. Bestäm halveringstiden i timmar.</p>",
     "s": "<div class=\"facit-v2\"><p>Följ hur aktiviteten eller antalet kärnor halveras.</p><p>\\[1200\\to600\\to300\\]\\[T=23/2=11{,}5\\ \\mathrm h\\]</p><p></p></div>",
     "familj": "Halveringstid ur diagram och mätdata",
     "formaga": [
@@ -111693,7 +111693,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>Aktiviteten minskar från 1 600 Bq till 400 Bq på 19 timmar. Bestäm halveringstiden i timmar.</p>",
+    "t": "<p>Mätningar visar att aktiviteten hos ett preparat sjunker från 1 600 Bq till 400 Bq på 19 timmar. Hur många timmar är halveringstiden?</p>",
     "s": "<div class=\"facit-v2\"><p>Följ hur aktiviteten eller antalet kärnor halveras.</p><p>\\[1600\\to800\\to400\\]\\[T=19/2=9{,}5\\ \\mathrm h\\]</p><p></p></div>",
     "familj": "Halveringstid ur diagram och mätdata",
     "formaga": [
@@ -111936,7 +111936,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>Aktiviteten minskar från 960 Bq till 120 Bq på 20 timmar. Bestäm halveringstiden i timmar.</p>",
+    "t": "<p>En klass följer hur aktiviteten hos ett preparat ändras. På 20 timmar sjunker den från 960 Bq till 120 Bq. Bestäm halveringstiden i timmar.</p>",
     "s": "<div class=\"facit-v2\"><p>Följ hur aktiviteten eller antalet kärnor halveras.</p><p>\\[960\\to480\\to240\\to120\\]</p><p>Tre halveringar tar 20 timmar. T = 20/3 ≈ 6,67 timmar.</p></div>",
     "familj": "Halveringstid ur diagram och mätdata",
     "formaga": [
@@ -116125,7 +116125,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>Aktiviteten minskar från 5,0 kBq till 1,2 kBq på 30 timmar. Bestäm halveringstiden i timmar.</p>",
+    "t": "<p>Aktiviteten hos ett prov minskar från 5,0 kBq till 1,2 kBq på 30 timmar. Bestäm halveringstiden i timmar.</p>",
     "s": "<div class=\"facit-v2\"><p>\\[1{,}2/5{,}0=2^{-30/T}\\]</p><p>\\[\\ln(0{,}24)=-(30/T)\\ln2\\]</p><p><div class=\"facit-v2\"><p>\\[T=-30\\ln2/\\ln(0{,}24)\\]</p><p>\\[T\\approx14{,}6\\ \\mathrm{h}\\]</p></div></p></div>",
     "familj": "Halveringstid ur diagram och mätdata",
     "formaga": [
@@ -122113,7 +122113,7 @@ window.BANK = [
     "omr": "fission",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>0,50 kg rent uran-235 klyvs fullständigt. Varje klyvning ger 190 MeV. Hur mycket energi frigörs i J? Uran-235:s molmassa är 235 g/mol.</p>",
+    "t": "<p>Anta att 0,50 kg rent uran-235 klyvs fullständigt. Varje klyvning ger 190 MeV. Hur mycket energi frigörs i J? Uran-235:s molmassa är 235 g/mol.</p>",
     "s": "<div class=\"facit-v2\"><p>\\[m=500\\ \\mathrm g\\]</p><p><div class=\"facit-v2\"><p>\\[N=(500/235)\\cdot6{,}022\\cdot10^{23}\\]</p><p>\\[N\\approx1{,}28\\cdot10^{24}\\]</p></div></p><p><div class=\"facit-v2\"><p>\\[E_f=190\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E_f\\approx3{,}04\\cdot10^{-11}\\ \\mathrm{J}\\]</p></div></p><p><div class=\"facit-v2\"><p>\\[E=N E_f\\]</p><p>\\[E\\approx3{,}9\\cdot10^{13}\\ \\mathrm{J}\\]</p></div></p></div>",
     "familj": "Fission och energiutvinning",
     "formaga": [
@@ -161615,7 +161615,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "2,56·10²¹ uran-235-kärnor klyvs. Varje klyvning ger 200 MeV. Hur mycket energi frigörs i J? ",
+        "fraga": "Alla 2,56·10²¹ kärnor i 1,0 g uran-235 klyvs. Varje klyvning ger 200 MeV. Hur mycket energi frigörs i J? ",
         "s": "<div class=\"facit-v2\"><p><div class=\"facit-v2\"><p>\\[E_f=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E_f\\approx3{,}2\\cdot10^{-11}\\ \\mathrm{J}\\]</p></div></p><p><div class=\"facit-v2\"><p>\\[E=2{,}56\\cdot10^{21}E_f\\]</p><p>\\[E\\approx82000000000\\ \\mathrm{J}\\]</p></div></p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 82022400000.0,
@@ -161628,7 +161628,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Räkna energi per klyvning och multiplicera med antalet.</p>",
-        "t": "<p>2,56·10²¹ uran-235-kärnor klyvs. Varje klyvning ger 200 MeV. Hur mycket energi frigörs i J?</p>",
+        "t": "<p>Alla 2,56·10²¹ kärnor i 1,0 g uran-235 klyvs. Varje klyvning ger 200 MeV. Hur mycket energi frigörs i J?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
@@ -161736,7 +161736,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "7,50·10¹⁸ uran-235-atomer klyvs på en sekund. En atom har massan 235,04 u. Hur stor massa klyvs på den sekunden i kg? ",
+        "fraga": "I reaktorn klyvs 7,50·10¹⁸ uran-235-atomer varje sekund. En atom har massan 235,04 u. Hur stor massa klyvs på den sekunden i kg? ",
         "s": "<div class=\"facit-v2\"><p><div class=\"facit-v2\"><p>\\[m_{atom}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_{atom}\\approx3{,}9\\cdot10^{-25}\\ \\mathrm{kg}\\]</p></div></p><p><div class=\"facit-v2\"><p>\\[m=N m_{atom}\\]</p><p>\\[m\\approx2{,}93\\cdot10^{-6}\\ \\mathrm{kg}\\]</p></div></p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 2.9271293999999994e-06,
@@ -161749,13 +161749,13 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Antalet atomer är provets massa delad med en atoms massa.</p>",
-        "t": "<p>7,50·10¹⁸ uran-235-atomer klyvs på en sekund. En atom har massan 235,04 u. Hur stor massa klyvs på den sekunden i kg?</p>",
+        "t": "<p>I reaktorn klyvs 7,50·10¹⁸ uran-235-atomer varje sekund. En atom har massan 235,04 u. Hur stor massa klyvs på den sekunden i kg?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "c",
-        "fraga": "2,92 mg uran-235 klyvs per sekund. Hur många kg klyvs under ett helt år? Ett år är 3,156·10⁷ s.",
+        "fraga": "I reaktorn klyvs 2,92 mg uran-235 per sekund. Hur många kg klyvs under ett helt år? Ett år är 3,156·10⁷ s.",
         "s": "<div class=\"facit-v2\"><p>\\[2{,}92\\ \\mathrm{mg}=2{,}92\\cdot10^{-6}\\ \\mathrm{kg}\\]</p><p><div class=\"facit-v2\"><p>\\[m=2{,}92\\cdot10^{-6}\\cdot3{,}156\\cdot10^7\\]</p><p>\\[m\\approx92{,}2\\ \\mathrm{kg}\\]</p></div></p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 92.1552,
@@ -161768,7 +161768,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Effekt är energi per sekund. Använd E = Pt.</p>",
-        "t": "<p>2,92 mg uran-235 klyvs per sekund. Hur många kg klyvs under ett helt år? Ett år är 3,156·10⁷ s.</p>",
+        "t": "<p>I reaktorn klyvs 2,92 mg uran-235 per sekund. Hur många kg klyvs under ett helt år? Ett år är 3,156·10⁷ s.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
@@ -162665,7 +162665,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>Aktiviteten minskar från 1 120 Bq till 140 Bq på 3,6 timmar. Bestäm halveringstiden i timmar.</p>",
+    "t": "<p>Ett kortlivat preparat har aktiviteten 1 120 Bq. Efter 3,6 timmar har aktiviteten sjunkit till 140 Bq. Hur många timmar är halveringstiden?</p>",
     "s": "<div class=\"facit-v2\"><p>Följ hur aktiviteten eller antalet kärnor halveras.</p><p>\\[1120\\to560\\to280\\to140\\]</p><p>Tre halveringar tar 3,6 timmar: T = 3,6/3 = 1,2 timmar.</p></div>",
     "id": "9.336",
     "miniräknare": true,
@@ -164759,7 +164759,7 @@ window.BANK = [
     "omr": "straldoser",
     "niva": "C",
     "poang": "(0/1/0)",
-    "t": "<p>5,0 kg kött ska få dosen 4,5 kGy av betapartiklar med energin 1,6 MeV per partikel. Hur många partiklar måste köttet absorbera?</p>",
+    "t": "<p>Kött kan bestrålas för att hålla längre. En köttbit med massan 5,0 kg ska få dosen 4,5 kGy av betapartiklar med energin 1,6 MeV per partikel. Hur många partiklar måste köttet absorbera?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla kilogray till gray</p><div class=\"facit-matte\">\\[D=4{,}5\\,\\mathrm{kGy}=4500\\,\\mathrm{Gy}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut energin: \\(E=Dm\\)</p><div class=\"facit-matte\">\\[E=4500\\,\\mathrm{J/kg}\\cdot5{,}0\\,\\mathrm{kg}=22500\\,\\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt till joule: \\(1\\,\\mathrm{eV}=1{,}602\\cdot10^{-19}\\,\\mathrm J\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}E_p&=1{,}6\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\,\\mathrm J\\\\&=2{,}5632\\cdot10^{-13}\\,\\mathrm J\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Partikelantal: \\(N=\\dfrac{E}{E_p}\\)</p><div class=\"facit-matte\">\\[N=\\frac{22500}{2{,}5632\\cdot10^{-13}}\\approx8{,}78\\cdot10^{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(8{,}78\\cdot10^{16}\\) betapartiklar.</p></div>",
     "id": "9.369",
     "miniräknare": true,
@@ -164998,7 +164998,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "8,97·10¹¹ betapartiklar sänds ut med medelenergin 700 keV. Hur stor energi avges totalt?",
+        "fraga": "Ett preparat sänder ut 8,97·10¹¹ betapartiklar med medelenergin 700 keV. Hur stor energi avges totalt?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronvolt till joule: \\(1\\,\\mathrm{eV}=1{,}602\\cdot10^{-19}\\,\\mathrm J\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}E_p&=700\\cdot10^3\\cdot1{,}602\\cdot10^{-19}\\,\\mathrm J\\\\&=1{,}1214\\cdot10^{-13}\\,\\mathrm J\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sammanlagd energi: \\(E=NE_p\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}E&=8{,}97\\cdot10^{11}\\cdot1{,}1214\\cdot10^{-13}\\,\\mathrm J\\\\&=0{,}10058958\\,\\mathrm J\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,101 J.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.10058958,
@@ -165011,13 +165011,13 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Uttryck energin per partikel i joule och multiplicera med antalet partiklar.</p>",
-        "t": "<p>8,97·10¹¹ betapartiklar sänds ut med medelenergin 700 keV. Hur stor energi avges totalt?</p>",
+        "t": "<p>Ett preparat sänder ut 8,97·10¹¹ betapartiklar med medelenergin 700 keV. Hur stor energi avges totalt?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "c",
-        "fraga": "100 g vävnad absorberar strålningsenergin 0,101 J. Bestäm den absorberade dosen.",
+        "fraga": "Vävnad med massan 100 g absorberar strålningsenergin 0,101 J. Bestäm den absorberade dosen.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla vävnadens massa</p><div class=\"facit-matte\">\\[m=100\\,\\mathrm g=0{,}100\\,\\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Absorberad dos: \\(D=\\dfrac{E}{m}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}D&=\\frac{0{,}101\\,\\mathrm J}{0{,}100\\,\\mathrm{kg}}\\\\&=1{,}01\\,\\mathrm{Gy}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,01 Gy.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 1.01,
@@ -165030,7 +165030,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Dosen anger energi per kilogram, så börja med att uttrycka massan i kilogram.</p>",
-        "t": "<p>100 g vävnad absorberar strålningsenergin 0,101 J. Bestäm den absorberade dosen.</p>",
+        "t": "<p>Vävnad med massan 100 g absorberar strålningsenergin 0,101 J. Bestäm den absorberade dosen.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -165137,7 +165137,7 @@ window.BANK = [
     "omr": "straldoser",
     "niva": "C",
     "poang": "(0/2/0)",
-    "t": "<p>a) Ett plutonium-239-prov har aktiviteten 37 kBq och halveringstiden 24 100 år. En atom har massan 239,05 u. Bestäm isotopens massa i kg.</p><p>b) 2,0 kg lungvävnad absorberar alfastrålning från plutonium-239 med aktiviteten 37 kBq. Varje sönderfall ger 5,23 MeV som tas upp i vävnaden. Viktfaktorn är 20. Bestäm den ekvivalenta dosen under ett år. Ett år är 3,156·10⁷ s. Antag att aktiviteten är konstant.</p>",
+    "t": "<p>a) Ett plutonium-239-prov har aktiviteten 37 kBq och halveringstiden 24 100 år. En atom har massan 239,05 u. Bestäm isotopens massa i kg.</p><p>b) Lungvävnad med massan 2,0 kg absorberar alfastrålning från plutonium-239 med aktiviteten 37 kBq. Varje sönderfall ger 5,23 MeV som tas upp i vävnaden. Viktfaktorn är 20. Bestäm den ekvivalenta dosen under ett år. Ett år är 3,156·10⁷ s. Antag att aktiviteten är konstant.</p>",
     "s": "<div class=\"facit-v2\"><p><strong>a)</strong></p><div class=\"facit-v2\"><p><div class=\"facit-v2\"><p>\\[T=760596000000\\]</p><p>\\[T\\approx761000000000\\ \\mathrm{s}\\]</p></div></p><p><div class=\"facit-v2\"><p>\\[\\lambda=\\ln2/T\\]</p><p>\\[\\lambda\\approx9{,}11\\cdot10^{-13}\\ \\mathrm{s^{-1}}\\]</p></div></p><p><div class=\"facit-v2\"><p>\\[N=37000/\\lambda\\]</p><p>\\[N\\approx4{,}06\\cdot10^{16}\\]</p></div></p><p><div class=\"facit-v2\"><p>\\[m=N\\cdot239{,}05\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m\\approx1{,}61\\cdot10^{-8}\\ \\mathrm{kg}\\]</p></div></p></div><p><strong>b)</strong></p><div class=\"facit-v2\"><p><div class=\"facit-v2\"><p>\\[N_{\\text{absorberade}}=37000\\cdot31560000\\cdot1\\]</p><p>\\[N_{\\text{absorberade}}\\approx1{,}17\\cdot10^{12}\\]</p></div></p><p><div class=\"facit-v2\"><p>\\[E_p=5{,}23\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E_p\\approx8{,}38\\cdot10^{-13}\\ \\mathrm{J}\\]</p></div></p><p><div class=\"facit-v2\"><p>\\[E=N E_p\\]</p><p>\\[E\\approx0{,}978\\ \\mathrm{J}\\]</p></div></p><p><div class=\"facit-v2\"><p>\\[D=E/2\\]</p><p>\\[D\\approx0{,}489\\ \\mathrm{Gy}\\]</p></div></p><p><div class=\"facit-v2\"><p>\\[H=20D\\]</p><p>\\[H\\approx9{,}78\\ \\mathrm{Sv}\\]</p></div></p></div></div>",
     "id": "9.375",
     "miniräknare": true,
@@ -165197,7 +165197,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "2,0 kg lungvävnad absorberar alfastrålning från plutonium-239 med aktiviteten 37 kBq. Varje sönderfall ger 5,23 MeV som tas upp i vävnaden. Viktfaktorn är 20. Bestäm den ekvivalenta dosen under ett år. Ett år är 3,156·10⁷ s. Antag att aktiviteten är konstant. ",
+        "fraga": "Lungvävnad med massan 2,0 kg absorberar alfastrålning från plutonium-239 med aktiviteten 37 kBq. Varje sönderfall ger 5,23 MeV som tas upp i vävnaden. Viktfaktorn är 20. Bestäm den ekvivalenta dosen under ett år. Ett år är 3,156·10⁷ s. Antag att aktiviteten är konstant. ",
         "s": "<div class=\"facit-v2\"><p><div class=\"facit-v2\"><p>\\[N_{\\text{absorberade}}=37000\\cdot31560000\\cdot1\\]</p><p>\\[N_{\\text{absorberade}}\\approx1{,}17\\cdot10^{12}\\]</p></div></p><p><div class=\"facit-v2\"><p>\\[E_p=5{,}23\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E_p\\approx8{,}38\\cdot10^{-13}\\ \\mathrm{J}\\]</p></div></p><p><div class=\"facit-v2\"><p>\\[E=N E_p\\]</p><p>\\[E\\approx0{,}978\\ \\mathrm{J}\\]</p></div></p><p><div class=\"facit-v2\"><p>\\[D=E/2\\]</p><p>\\[D\\approx0{,}489\\ \\mathrm{Gy}\\]</p></div></p><p><div class=\"facit-v2\"><p>\\[H=20D\\]</p><p>\\[H\\approx9{,}78\\ \\mathrm{Sv}\\]</p></div></p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 9.7836953112,
@@ -165210,7 +165210,7 @@ window.BANK = [
         "traningsniva": 3,
         "poang": "0/1/0",
         "ledtrad": "<p>Aktivitet och tid ger antal sönderfall. Räkna bara med den energi som vävnaden absorberar.</p>",
-        "t": "<p>2,0 kg lungvävnad absorberar alfastrålning från plutonium-239 med aktiviteten 37 kBq. Varje sönderfall ger 5,23 MeV som tas upp i vävnaden. Viktfaktorn är 20. Bestäm den ekvivalenta dosen under ett år. Ett år är 3,156·10⁷ s. Antag att aktiviteten är konstant.</p>",
+        "t": "<p>Lungvävnad med massan 2,0 kg absorberar alfastrålning från plutonium-239 med aktiviteten 37 kBq. Varje sönderfall ger 5,23 MeV som tas upp i vävnaden. Viktfaktorn är 20. Bestäm den ekvivalenta dosen under ett år. Ett år är 3,156·10⁷ s. Antag att aktiviteten är konstant.</p>",
         "arbetsinsats": 2,
         "miniräknare": true
       }

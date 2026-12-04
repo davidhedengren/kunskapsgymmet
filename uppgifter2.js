@@ -68733,5 +68733,150 @@ window.BANK2 = [
   "rättSvar": 90,
   "tolerans": 0,
   "svarEnhet": "%"
+},
+{
+  "id": "3.598",
+  "kap": 3,
+  "omr": "vaxelstrom_spole_kondensator",
+  "familj": "Resonans i LC-krets",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En seriekrets med en spole, en kondensator och ett motstånd drivs med konstant effektivspänning. Tabellen visar strömmen vid fem frekvenser. Vilken av de fem frekvenserna ger den bästa uppskattningen av resonansfrekvensen?</p><table class=\"data\"><thead><tr><th scope=\"col\">Frekvens (Hz)</th><th scope=\"col\">Ström (mA)</th></tr></thead><tbody><tr><td>400</td><td>31</td></tr><tr><td>450</td><td>53</td></tr><tr><td>500</td><td>82</td></tr><tr><td>550</td><td>51</td></tr><tr><td>600</td><td>34</td></tr></tbody></table>",
+  "ledtrad": "<p>Vilken storhet i tabellen når ett maximum vid resonans?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Identifiera strömtoppen</p><p>Vid resonans tar spolens och kondensatorns reaktanser ut varandra. Impedansen är då minst och strömmen störst.</p></li><li><p class=\"facit-rubrik\">Läs av tabellen</p><p>Det största uppmätta värdet är 82 mA vid 500 Hz. Mätningarna ger en uppskattning av resonansfrekvensen.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 500 Hz.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 500,
+  "tolerans": 0,
+  "svarEnhet": "Hz"
+},
+{
+  "id": "3.599",
+  "kap": 3,
+  "omr": "vaxelstrom_spole_kondensator",
+  "familj": "Resonans i LC-krets",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Ett oscilloskop visar spänningen över kondensatorn i en fritt svängande LC-krets. Spänningen når en positiv topp vid 0,40 ms. Nästa topp, som är negativ, kommer vid 0,90 ms. Vilken frekvens svänger kretsen med? Svara i kilohertz.</p>",
+  "ledtrad": "<p>En period går från en positiv topp till nästa positiva topp.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från positiv till negativ topp</p><p>Tidsskillnaden är 0,90 − 0,40 = 0,50 ms. Den motsvarar en halv period.</p></li><li><p class=\"facit-rubrik\">Använd f = 1/T</p><p>En hel period är 1,0 ms. Frekvensen är 1/(0,0010 s) = 1 000 Hz = 1,0 kHz.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 1,0 kHz.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 1,
+  "tolerans": 0,
+  "svarEnhet": "kHz",
+  "svarVardesiffror": 2
+},
+{
+  "id": "3.600",
+  "kap": 3,
+  "omr": "vaxelstrom_spole_kondensator",
+  "familj": "Resonans i LC-krets",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En radiomottagare har en fast spole och en kondensator som kan ställas in steglöst mellan 40 och 160 pF. När kapacitansen är 160 pF är resonansfrekvensen 0,80 MHz. Vilken av stationerna i listan kan mottagaren ställas in på?</p>",
+  "ledtrad": "<p>Bestäm frekvensen vid var och en av kondensatorns två ytterlägen.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bandets nedre gräns</p><p>Resonansfrekvensen f = 1/(2π√(LC)) är lägst vid störst kapacitans. Den nedre gränsen är alltså 0,80 MHz.</p></li><li><p class=\"facit-rubrik\">Bandets övre gräns</p><p>När kapacitansen minskar från 160 till 40 pF blir frekvensen dubbelt så stor. Intervallet sträcker sig till 1,60 MHz. Av alternativen ligger bara 1,20 MHz i intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Stationen på 1,20 MHz.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "alternativ": [
+    {
+      "txt": "1,20 MHz",
+      "ratt": true
+    },
+    {
+      "txt": "0,60 MHz",
+      "ratt": false
+    },
+    {
+      "txt": "1,80 MHz",
+      "ratt": false
+    },
+    {
+      "txt": "2,40 MHz",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "3.601",
+  "kap": 3,
+  "omr": "vaxelstrom_spole_kondensator",
+  "familj": "Resonans i LC-krets",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 4,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>I en ideal LC-krets växlar energin mellan kondensatorn och spolen. Vid ett visst ögonblick finns 36 % av kretsens totala energi i kondensatorn. Hur många procent av strömmens toppvärde är strömmens belopp då?</p>",
+  "ledtrad": "<p>Jämför spolens energi i detta ögonblick med dess största möjliga energi.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i spolen</p><p>I spolen finns då 64 % av den totala energin. Vid strömmens toppvärde finns hela energin i spolen.</p></li><li><p class=\"facit-rubrik\">Jämför strömmarna</p><p>Spolens energi är LI²/2. Därför är (I/I<sub>max</sub>)² = 0,64. Beloppet är √0,64 = 0,80 av toppvärdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 80 %.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 80,
+  "tolerans": 0,
+  "svarEnhet": "%",
+  "svarVardesiffror": 2
+},
+{
+  "id": "3.602",
+  "kap": 3,
+  "omr": "vaxelstrom_spole_kondensator",
+  "familj": "Resonans i LC-krets",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Vid resonans i en seriekrets är frekvensen 400 Hz. Kondensatorns reaktans är då 50 Ω. Vilken induktans har spolen? Svara i millihenry.</p>",
+  "ledtrad": "<p>Vilken reaktans måste spolen ha vid resonans?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Reaktanserna vid resonans</p><p>Spolens reaktans är lika stor som kondensatorns, alltså 50 Ω.</p></li><li><p class=\"facit-rubrik\">Lös ut L ur X<sub>L</sub> = 2πfL</p><p>L = 50/(2π · 400) H ≈ 0,0199 H. Med två värdesiffror är det 2,0 · 10¹ mH.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 20 mH.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 19.89436788648692,
+  "tolerans": 0,
+  "svarEnhet": "mH",
+  "svarVardesiffror": 2
 }
 ];

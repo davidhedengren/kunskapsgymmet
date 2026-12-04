@@ -192201,5 +192201,178 @@ window.BANKMA1 = [
     "1b",
     "1c"
   ]
+},
+{
+  "id": "7.797",
+  "kap": 7,
+  "omr": "skala_likformighet",
+  "familj": "Skala på en ritning",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En husritning har kopierats i mindre format. På kopian mäter hela skalstocken 30 mm. En bänk är 12 mm lång på samma kopia. Hur lång är bänken i verkligheten? Svara i meter.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En skalstock från 0 till 6 m, indelad i tre lika långa delar.\" viewBox=\"0 0 335 72\" style=\"max-width:100%;height:auto\"><rect width=\"335\" height=\"72\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><rect x=\"45\" y=\"23\" width=\"240\" height=\"13\" fill=\"#fff\" stroke=\"#293b48\"/><path d=\"M45 29.5h80m80 0h80\" stroke=\"#293b48\" stroke-width=\"13\"/><text x=\"45\" y=\"62\" text-anchor=\"middle\">0</text><text x=\"125\" y=\"62\" text-anchor=\"middle\">2</text><text x=\"205\" y=\"62\" text-anchor=\"middle\">4</text><text x=\"285\" y=\"62\" text-anchor=\"middle\">6 m</text></g></svg></span>",
+  "ledtrad": "<p>Använd skalstocken på just den kopia där bänken mättes.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs skalstocken</p><p>30 mm på kopian motsvarar 6 m i verkligheten. Varje millimeter motsvarar då 6/30 = 0,2 m.</p></li><li><p class=\"facit-rubrik\">Räkna om bänkens längd</p><p>12 · 0,2 m = 2,4 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 2,4 m.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 2.4,
+  "tolerans": 0,
+  "kurs": [
+    "1a"
+  ],
+  "svarEnhet": "m"
+},
+{
+  "id": "7.798",
+  "kap": 7,
+  "omr": "skala_likformighet",
+  "familj": "Skala på en ritning",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 1,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>På en monteringsritning är ett beslag förstorat. Avståndet mellan två skruvhål är 18 mm på beslaget och 54 mm på ritningen. Vilken skala har ritningen?</p>",
+  "ledtrad": "<p>Vilket av de två avstånden ska stå först i skalan?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför samma avstånd</p><p>Skalan anges som längd på ritningen i förhållande till verklig längd. Här blir det 54:18.</p></li><li><p class=\"facit-rubrik\">Förkorta förhållandet</p><p>Dela båda leden med 18. Skalan är 3:1.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 3:1.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "kurs": [
+    "1a"
+  ],
+  "alternativ": [
+    {
+      "txt": "2:1",
+      "ratt": false
+    },
+    {
+      "txt": "1:2",
+      "ratt": false
+    },
+    {
+      "txt": "3:1",
+      "ratt": true
+    },
+    {
+      "txt": "1:3",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "7.799",
+  "kap": 7,
+  "omr": "skala_likformighet",
+  "familj": "Skala på en ritning",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En scen är 12 m bred. På ett arbetsblad finns 16 cm i sidled för ritningen. Scenen ska ritas så stor som möjligt och ändå få plats. Vilken av skalorna i listan ska användas?</p>",
+  "ledtrad": "<p>Beräkna hur bred scenen skulle bli på papperet för de olika skalorna.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsen för ritningens bredd</p><p>12 m är 1 200 cm. För att få plats måste längderna delas med minst 1 200/16 = 75.</p></li><li><p class=\"facit-rubrik\">Välj bland de tillåtna skalorna</p><p>Skala 1:50 ger 24 cm och är för stor. Skala 1:80 ger 15 cm och utnyttjar mer av bredden än 1:100 eller 1:200.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 1:80.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "kurs": [
+    "1a"
+  ],
+  "alternativ": [
+    {
+      "txt": "1:200",
+      "ratt": false
+    },
+    {
+      "txt": "1:80",
+      "ratt": true
+    },
+    {
+      "txt": "1:50",
+      "ratt": false
+    },
+    {
+      "txt": "1:100",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "7.800",
+  "kap": 7,
+  "omr": "skala_likformighet",
+  "familj": "Skala på en ritning",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En golvläggare mäter arean av ett förråd på en ritning i skala 1:50. Arean på papperet är 32 cm². Hur många kvadratmeter golv ska täckas?</p>",
+  "ledtrad": "<p>Tänk dig en ruta på ritningen med sidan 1 cm.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean som motsvarar en ruta</p><p>En centimeter på papperet är 0,50 m i förrådet. En kvadratcentimeter motsvarar därför 0,50 · 0,50 = 0,25 m².</p></li><li><p class=\"facit-rubrik\">Hela golvet</p><p>32 · 0,25 m² = 8 m².</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 8 m².</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 8,
+  "tolerans": 0,
+  "kurs": [
+    "1a"
+  ],
+  "svarEnhet": "m²"
+},
+{
+  "id": "7.801",
+  "kap": 7,
+  "omr": "skala_likformighet",
+  "familj": "Skala på en ritning",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>På en planritning i skala 1:100 ligger två rör 26 mm från varandra, mätt mellan rörens mittpunkter. På detaljritningen ska samma avstånd vara 13 cm. Vilket tal ska stå i rutan för detaljritningens skala 1:□?</p>",
+  "ledtrad": "<p>Bestäm först avståndet mellan rören i verkligheten.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Verkligt avstånd</p><p>26 mm på planritningen motsvarar 2 600 mm eller 260 cm.</p></li><li><p class=\"facit-rubrik\">Detaljritningens skala</p><p>På detaljritningen motsvarar 13 cm ett verkligt avstånd på 260 cm. Eftersom 260/13 = 20 blir skalan 1:20.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 20.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 20,
+  "tolerans": 0,
+  "kurs": [
+    "1a"
+  ]
 }
 ];

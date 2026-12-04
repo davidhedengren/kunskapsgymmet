@@ -57237,5 +57237,138 @@ window.BANKMATF1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 100,
   "tolerans": 0
+},
+{
+  "id": "4.669",
+  "kap": 4,
+  "omr": "vad_ar_diffekv",
+  "familj": "Riktningsfält och jämvikter",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En lösningskurva till \\(y\\prime=t-y\\) går genom punkten \\((2,2)\\). Vilket påstående om kurvan är riktigt?</p>",
+  "ledtrad": "<p>Vad krävs i en enda punkt för en vågrät tangent? Vad krävs för en konstant lösning?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva lutningen i punkten</p><p>När t = y = 2 är t − y = 0. Kurvan har alltså en vågrät tangent där.</p></li><li><p class=\"facit-rubrik\">Pröva om lösningen kan vara konstant</p><p>För den konstanta funktionen y = 2 är derivatan alltid noll. Högerledet t − 2 är däremot noll bara vid t = 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Kurvan har en vågrät tangent vid t = 2.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "alternativ": [
+    {
+      "txt": "Kurvan är den konstanta lösningen y = 2.",
+      "ratt": false
+    },
+    {
+      "txt": "Kurvan har lutningen 1 vid t = 2.",
+      "ratt": false
+    },
+    {
+      "txt": "Kurvan går genom origo eftersom t − y är noll där.",
+      "ratt": false
+    },
+    {
+      "txt": "Kurvan har en vågrät tangent vid t = 2.",
+      "ratt": true
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "4.670",
+  "kap": 4,
+  "omr": "vad_ar_diffekv",
+  "familj": "Riktningsfält och jämvikter",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>I en behållare med omrörning förändras saltmängden enligt \\(m\\prime=a-0{,}06m\\), där \\(m\\) mäts i gram och \\(a\\) är tillförseln i gram per minut. Vilken tillförsel gör att saltmängden håller sig vid 150 g om den är 150 g från början?</p>",
+  "ledtrad": "<p>Vad är förändringstakten när mängden hålls konstant?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkoret för jämvikt</p><p>För att saltmängden ska vara konstant måste m′ vara noll vid m = 150.</p></li><li><p class=\"facit-rubrik\">Bestäm tillförseln</p><p>0 = a − 0,06 · 150 ger a = 9 g/min. Då tillförs lika mycket salt per minut som lämnar behållaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 9 g/min.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 9,
+  "tolerans": 0,
+  "svarEnhet": "g/min"
+},
+{
+  "id": "4.671",
+  "kap": 4,
+  "omr": "vad_ar_diffekv",
+  "familj": "Riktningsfält och jämvikter",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En population beskrivs av \\(y\\prime=0{,}1y(y-2)(5-y)\\), där \\(y\\) är antalet individer i tusental. Från början är \\(y=1{,}5\\). Vilket värde närmar sig \\(y\\) på lång sikt enligt modellen?</p>",
+  "ledtrad": "<p>Undersök tecknet på förändringstakten i intervallet där populationen startar.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta jämvikterna</p><p>Högerledet är noll vid y = 0, 2 och 5.</p></li><li><p class=\"facit-rubrik\">Följ lösningen från startvärdet</p><p>För 0 < y < 2 är faktorn y − 2 negativ och de övriga faktorerna positiva. Lösningen minskar mot närmaste jämvikt nedåt, y = 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 0.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 0,
+  "tolerans": 0
+},
+{
+  "id": "4.672",
+  "kap": 4,
+  "omr": "vad_ar_diffekv",
+  "familj": "Riktningsfält och jämvikter",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": true,
+  "självrättning": true,
+  "t": "<p>Figuren visar riktningsfältet till en differentialekvation. Två lösningar börjar strax över respektive strax under den vågräta jämviktslinjen. Vad händer med dem när t ökar?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Riktningsfält med negativa lutningar under y = 2, vågräta streck på y = 2 och positiva lutningar ovanför.\" viewBox=\"0 0 315 153\" style=\"max-width:100%;height:auto\"><rect width=\"315\" height=\"153\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><line x1=\"52\" y1=\"142\" x2=\"52\" y2=\"15\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"45\" y1=\"133\" x2=\"287\" y2=\"133\" stroke=\"#445367\" stroke-width=\"2\"/><text x=\"36\" y=\"20\" text-anchor=\"middle\">y</text><text x=\"296\" y=\"138\" text-anchor=\"middle\">t</text><text x=\"35\" y=\"138\" text-anchor=\"middle\">0</text><line x1=\"73.42229123600033\" y1=\"125.84458247200067\" x2=\"80.57770876399967\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"98.42229123600033\" y1=\"125.84458247200067\" x2=\"105.57770876399967\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"123.42229123600033\" y1=\"125.84458247200067\" x2=\"130.57770876399965\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"148.42229123600035\" y1=\"125.84458247200067\" x2=\"155.57770876399965\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"173.42229123600035\" y1=\"125.84458247200067\" x2=\"180.57770876399965\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"198.42229123600035\" y1=\"125.84458247200067\" x2=\"205.57770876399965\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"223.42229123600035\" y1=\"125.84458247200067\" x2=\"230.57770876399965\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"248.42229123600035\" y1=\"125.84458247200067\" x2=\"255.57770876399965\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"273.4222912360003\" y1=\"125.84458247200067\" x2=\"280.5777087639997\" y2=\"140.15541752799933\" stroke=\"#365870\" stroke-width=\"2\"/><text x=\"35\" y=\"113\" text-anchor=\"middle\">1</text><line x1=\"71.34314575050762\" y1=\"102.34314575050762\" x2=\"82.65685424949238\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"96.34314575050762\" y1=\"102.34314575050762\" x2=\"107.65685424949238\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"121.34314575050762\" y1=\"102.34314575050762\" x2=\"132.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"146.34314575050763\" y1=\"102.34314575050762\" x2=\"157.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"171.34314575050763\" y1=\"102.34314575050762\" x2=\"182.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"196.34314575050763\" y1=\"102.34314575050762\" x2=\"207.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"221.34314575050763\" y1=\"102.34314575050762\" x2=\"232.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"246.34314575050763\" y1=\"102.34314575050762\" x2=\"257.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"271.34314575050763\" y1=\"102.34314575050762\" x2=\"282.65685424949237\" y2=\"113.65685424949238\" stroke=\"#365870\" stroke-width=\"2\"/><text x=\"35\" y=\"88\" text-anchor=\"middle\">2</text><line x1=\"69.0\" y1=\"83.0\" x2=\"85.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"94.0\" y1=\"83.0\" x2=\"110.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"119.0\" y1=\"83.0\" x2=\"135.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"144.0\" y1=\"83.0\" x2=\"160.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"169.0\" y1=\"83.0\" x2=\"185.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"194.0\" y1=\"83.0\" x2=\"210.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"219.0\" y1=\"83.0\" x2=\"235.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"244.0\" y1=\"83.0\" x2=\"260.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"269.0\" y1=\"83.0\" x2=\"285.0\" y2=\"83.0\" stroke=\"#365870\" stroke-width=\"2\"/><text x=\"35\" y=\"63\" text-anchor=\"middle\">3</text><line x1=\"71.34314575050762\" y1=\"63.65685424949238\" x2=\"82.65685424949238\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"96.34314575050762\" y1=\"63.65685424949238\" x2=\"107.65685424949238\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"121.34314575050762\" y1=\"63.65685424949238\" x2=\"132.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"146.34314575050763\" y1=\"63.65685424949238\" x2=\"157.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"171.34314575050763\" y1=\"63.65685424949238\" x2=\"182.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"196.34314575050763\" y1=\"63.65685424949238\" x2=\"207.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"221.34314575050763\" y1=\"63.65685424949238\" x2=\"232.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"246.34314575050763\" y1=\"63.65685424949238\" x2=\"257.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"271.34314575050763\" y1=\"63.65685424949238\" x2=\"282.65685424949237\" y2=\"52.34314575050762\" stroke=\"#365870\" stroke-width=\"2\"/><text x=\"35\" y=\"38\" text-anchor=\"middle\">4</text><line x1=\"73.42229123600033\" y1=\"40.155417527999326\" x2=\"80.57770876399967\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"98.42229123600033\" y1=\"40.155417527999326\" x2=\"105.57770876399967\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"123.42229123600033\" y1=\"40.155417527999326\" x2=\"130.57770876399965\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"148.42229123600035\" y1=\"40.155417527999326\" x2=\"155.57770876399965\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"173.42229123600035\" y1=\"40.155417527999326\" x2=\"180.57770876399965\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"198.42229123600035\" y1=\"40.155417527999326\" x2=\"205.57770876399965\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"223.42229123600035\" y1=\"40.155417527999326\" x2=\"230.57770876399965\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"248.42229123600035\" y1=\"40.155417527999326\" x2=\"255.57770876399965\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/><line x1=\"273.4222912360003\" y1=\"40.155417527999326\" x2=\"280.5777087639997\" y2=\"25.844582472000674\" stroke=\"#365870\" stroke-width=\"2\"/></g></svg></span>",
+  "ledtrad": "<p>Följ strecken åt höger på var sin sida om jämvikten.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ovanför jämviktslinjen</p><p>Fältstrecken lutar uppåt åt höger. Lösningen ovanför jämvikten växer.</p></li><li><p class=\"facit-rubrik\">Nedanför jämviktslinjen</p><p>Här lutar strecken nedåt åt höger. Lösningen under jämvikten avtar. Båda rör sig bort från jämvikten, som därför är instabil.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Båda rör sig bort från jämviktslinjen.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "alternativ": [
+    {
+      "txt": "Båda rör sig bort från jämviktslinjen.",
+      "ratt": true
+    },
+    {
+      "txt": "Båda närmar sig jämviktslinjen.",
+      "ratt": false
+    },
+    {
+      "txt": "Båda växer.",
+      "ratt": false
+    },
+    {
+      "txt": "Båda avtar.",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
 }
 ];

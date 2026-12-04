@@ -239303,5 +239303,177 @@ window.BANK = [
   "rättSvar": 40,
   "tolerans": 0,
   "svarEnhet": "g"
+},
+{
+  "id": "8.812",
+  "kap": 8,
+  "omr": "potential",
+  "familj": "Elektrisk potential och spänning",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En voltmeters röda sladd sitter i punkten P och dess svarta sladd i Q. Mätaren visar −3,0 V. Potentialen i Q är +8,0 V. Vilken potential har P?</p>",
+  "ledtrad": "<p>Tecknet på mätaren visar vilken av punkterna som har lägst potential.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Voltmeterns tecken</p><p>Mätaren visar potentialen vid den röda sladden minus potentialen vid den svarta. Mätvärdet −3,0 V betyder att P ligger 3,0 V lägre än Q.</p></li><li><p class=\"facit-rubrik\">Bestäm potentialen</p><p>Utgå från potentialen i Q. Potentialen i P är 8,0 − 3,0 = 5,0 V.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 5,0 V.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 5,
+  "tolerans": 0,
+  "svarEnhet": "V",
+  "svarVardesiffror": 2
+},
+{
+  "id": "8.813",
+  "kap": 8,
+  "omr": "potential",
+  "familj": "Elektrisk potential och spänning",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En laddad kula flyttas i ett statiskt elektriskt fält från A till B, vidare till C och sedan tillbaka till A. Fältet utför arbetet +12 μJ från A till B och −5 μJ från B till C. Vilket arbete utför fältet på den sista sträckan, från C till A? Ange tecknet.</p>",
+  "ledtrad": "<p>Jämför kulans elektriska lägesenergi vid starten med lägesenergin när den kommer tillbaka.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela vägen tillbaka till A</p><p>Lägesenergin är densamma vid start och slut. Fältets sammanlagda arbete runt den slutna vägen är därför noll.</p></li><li><p class=\"facit-rubrik\">Räkna ut det återstående arbetet</p><p>De första två sträckorna ger tillsammans 12 − 5 = 7 μJ. På den sista sträckan måste arbetet vara −7 μJ.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> −7 μJ.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": -7,
+  "tolerans": 0,
+  "svarEnhet": "μJ",
+  "svarVardesiffror": 1
+},
+{
+  "id": "8.814",
+  "kap": 8,
+  "omr": "potential",
+  "familj": "Elektrisk potential och spänning",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 1,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Fyra metallplattor är märkta A, B, C och D. Tabellen visar deras potentialer. Mellan vilka två plattor kan en laddad provkula flyttas utan att dess elektriska lägesenergi ändras?</p><table class=\"data\"><thead><tr><th scope=\"col\">Platta</th><th scope=\"col\">Potential (V)</th></tr></thead><tbody><tr><td>A</td><td>+2</td></tr><tr><td>B</td><td>−2</td></tr><tr><td>C</td><td>0</td></tr><tr><td>D</td><td>−2</td></tr></tbody></table>",
+  "ledtrad": "<p>Jämför potentialerna i start- och slutpunkten.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkoret för samma lägesenergi</p><p>För en given laddning gäller ΔE = qΔV. När laddningen är skild från noll krävs att potentialskillnaden är noll.</p></li><li><p class=\"facit-rubrik\">Jämför plattorna</p><p>B och D har båda potentialen −2 V. Mellan dem är spänningen noll.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> B och D.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "alternativ": [
+    {
+      "txt": "A och D",
+      "ratt": false
+    },
+    {
+      "txt": "B och C",
+      "ratt": false
+    },
+    {
+      "txt": "B och D",
+      "ratt": true
+    },
+    {
+      "txt": "A och B",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "8.815",
+  "kap": 8,
+  "omr": "potential",
+  "familj": "Elektrisk potential och spänning",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>På en kopplingsritning har punkterna A och B potentialerna −6 V respektive +4 V. En tekniker väljer i stället A som nollnivå. Vilken potential ska hon då skriva vid B på ritningen?</p>",
+  "ledtrad": "<p>Hur många volt ovanför A ligger B?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna skillnaden</p><p>B ligger 4 − (−6) = 10 V högre än A.</p></li><li><p class=\"facit-rubrik\">Använd den nya nollnivån</p><p>När A har potentialen 0 V får B potentialen +10 V. Potentialskillnaden påverkas inte av var nollnivån läggs.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> +10 V.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 10,
+  "tolerans": 0,
+  "svarEnhet": "V",
+  "svarVardesiffror": 2
+},
+{
+  "id": "8.816",
+  "kap": 8,
+  "omr": "potential",
+  "familj": "Elektrisk potential och spänning",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Mellan två punkter ökar den elektriska potentialen med 12 V. En liten droppe som flyttas mellan punkterna får då 36 nJ lägre elektrisk lägesenergi. Vilken laddning har droppen? Svara med tecken i nanocoulomb.</p>",
+  "ledtrad": "<p>Vilket tecken måste laddningen ha om lägesenergin sjunker när potentialen ökar?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt tecken på ändringarna</p><p>ΔV = +12 V och ΔE = −36 nJ.</p></li><li><p class=\"facit-rubrik\">Lös ut laddningen ur ΔE = qΔV</p><p>q = ΔE/ΔV = −36 nJ / 12 V = −3 nC.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> −3 nC.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": -3,
+  "tolerans": 0,
+  "svarEnhet": "nC",
+  "svarVardesiffror": 2
+},
+{
+  "id": "8.817",
+  "kap": 8,
+  "omr": "potential",
+  "familj": "Elektrisk potential och spänning",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>I ett homogent elektriskt fält minskar potentialen med 6,0 V för varje centimeter i fältets riktning. Från startpunkten går man först 2,0 cm vinkelrätt mot fältet och sedan 3,0 cm i fältets riktning. Startpunkten har potentialen +20 V. Vilken potential har slutpunkten?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett homogent fält pekar åt höger. Vägen går först uppåt från startpunkten och sedan åt höger.\" viewBox=\"0 0 315 132\" style=\"max-width:100%;height:auto\"><rect width=\"315\" height=\"132\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><line x1=\"35\" y1=\"22\" x2=\"262\" y2=\"22\" stroke=\"#b4c6cf\" stroke-width=\"2\"/><path d=\"M253 18l9 4 -9 4\" stroke=\"#79909c\" fill=\"none\"/><line x1=\"35\" y1=\"48\" x2=\"262\" y2=\"48\" stroke=\"#b4c6cf\" stroke-width=\"2\"/><path d=\"M253 44l9 4 -9 4\" stroke=\"#79909c\" fill=\"none\"/><line x1=\"35\" y1=\"74\" x2=\"262\" y2=\"74\" stroke=\"#b4c6cf\" stroke-width=\"2\"/><path d=\"M253 70l9 4 -9 4\" stroke=\"#79909c\" fill=\"none\"/><line x1=\"35\" y1=\"100\" x2=\"262\" y2=\"100\" stroke=\"#b4c6cf\" stroke-width=\"2\"/><path d=\"M253 96l9 4 -9 4\" stroke=\"#79909c\" fill=\"none\"/><line x1=\"77\" y1=\"99\" x2=\"77\" y2=\"47\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"77\" y1=\"47\" x2=\"190\" y2=\"47\" stroke=\"#445367\" stroke-width=\"2\"/><circle cx=\"77\" cy=\"99\" r=\"4\" fill=\"#9b4228\"/><circle cx=\"190\" cy=\"47\" r=\"4\" fill=\"#9b4228\"/><text x=\"52\" y=\"122\" text-anchor=\"middle\">Start</text><text x=\"198\" y=\"39\" text-anchor=\"middle\">Slut</text><text x=\"288\" y=\"78\" text-anchor=\"middle\">E</text></g></svg></span>",
+  "ledtrad": "<p>Behandla de två förflyttningarna var för sig.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan tvärs mot fältet</p><p>Potentialen är konstant vid förflyttning vinkelrätt mot ett homogent fält.</p></li><li><p class=\"facit-rubrik\">Sträckan längs fältet</p><p>På 3,0 cm sjunker potentialen med 3,0 · 6,0 = 18 V. Slutpunkten har potentialen 20 − 18 = 2 V.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> +2 V.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 2,
+  "tolerans": 0,
+  "svarEnhet": "V",
+  "svarVardesiffror": 1
 }
 ];

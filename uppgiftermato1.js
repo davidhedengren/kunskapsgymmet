@@ -131299,5 +131299,177 @@ window.BANKMATO1 = [
     "1c"
   ],
   "svarEnhet": "min"
+},
+{
+  "id": "3.1274",
+  "kap": 3,
+  "omr": "extremvarde_modellering",
+  "familj": "Kostnad, intäkt och vinst",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Ett bageri kan ta emot upp till fyra extra beställningar på lördag. Beställningarna måste tas i den ordning de kom in. Varje beställning ger 300 kr i intäkt. Tabellen visar vad just den första, andra, tredje och fjärde beställningen kostar extra att utföra. Hur många ska bageriet ta emot för att få störst vinst?</p><table class=\"data\"><thead><tr><th scope=\"col\">Beställning</th><th scope=\"col\">Extra kostnad (kr)</th></tr></thead><tbody><tr><td>1</td><td>120</td></tr><tr><td>2</td><td>210</td></tr><tr><td>3</td><td>340</td></tr><tr><td>4</td><td>450</td></tr></tbody></table>",
+  "ledtrad": "<p>Se hur vinsten ändras när bageriet tar emot ytterligare en beställning.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinsten för varje extra beställning</p><p>Dra kostnaden från 300 kr för varje beställning. Tillskotten till vinsten blir 180, 90, −40 och −150 kr.</p></li><li><p class=\"facit-rubrik\">Välj när bageriet ska sluta</p><p>De två första ökar vinsten. Båda de följande minskar den.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 2 beställningar.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 2,
+  "tolerans": 0,
+  "kurs": [
+    "1b",
+    "1c"
+  ]
+},
+{
+  "id": "3.1275",
+  "kap": 3,
+  "omr": "extremvarde_modellering",
+  "familj": "Kostnad, intäkt och vinst",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En verkstad räknar med styckkostnaden \\(K(x)=12+x/5+180/x\\) kronor när den tillverkar \\(x\\) förpackningar åt gången. En omgång kan innehålla mellan 10 och 60 förpackningar. Vilken är den lägsta möjliga kostnaden per förpackning?</p>",
+  "ledtrad": "<p>Skilj mellan antalet förpackningar vid minimum och kostnaden som frågan gäller.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sök minimum</p><p>Derivatan är K′(x) = 1/5 − 180/x². Den är noll när x² = 900, alltså vid x = 30 i intervallet.</p></li><li><p class=\"facit-rubrik\">Beräkna styckkostnaden</p><p>Derivatan byter från negativ till positiv vid 30. Det antalet är möjligt och ger K(30) = 12 + 6 + 6 = 24 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 24 kr per förpackning.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 24,
+  "tolerans": 0,
+  "kurs": [
+    "1b",
+    "1c"
+  ],
+  "svarEnhet": "kr"
+},
+{
+  "id": "3.1276",
+  "kap": 3,
+  "omr": "extremvarde_modellering",
+  "familj": "Kostnad, intäkt och vinst",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En gårdsbutik provar längre öppettider. Om butiken håller öppet ytterligare \\(t\\) timmar en lördag beskrivs överskottet i hundratal kronor av \\(V(t)=t^3-12t^2+36t+60\\), där \\(0\\le t\\le7\\). Hur många extra timmar ger störst överskott enligt modellen?</p>",
+  "ledtrad": "<p>Undersök både intervallets ändpunkter och de tider då derivatan är noll.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta de stationära punkterna</p><p>V′(t) = 3t² − 24t + 36 = 3(t − 2)(t − 6). Derivatan är noll vid t = 2 och t = 6.</p></li><li><p class=\"facit-rubrik\">Jämför med intervallets ändpunkter</p><p>V(0) = 60, V(2) = 92, V(6) = 60 och V(7) = 67. Det största värdet fås vid två timmar.</p></li><li><p class=\"facit-rubrik\">Kontroll i grafen</p><p>Toppen vid två extra timmar ligger högre än kurvans båda ändpunkter.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Överskottet på intervallet från noll till sju extra timmar. Högsta punkten ligger vid två timmar.\" viewBox=\"0 0 315 169\" style=\"max-width:100%;height:auto\"><rect width=\"315\" height=\"169\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><line x1=\"45\" y1=\"140\" x2=\"275\" y2=\"140\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"45\" y1=\"140\" x2=\"45\" y2=\"21\" stroke=\"#445367\" stroke-width=\"2\"/><text x=\"285\" y=\"145\" text-anchor=\"middle\">t (h)</text><text x=\"104\" y=\"16\" text-anchor=\"middle\">V (hundratal kr)</text><line x1=\"45\" y1=\"140\" x2=\"45\" y2=\"144\" stroke=\"#445367\" stroke-width=\"2\"/><text x=\"45\" y=\"161\" text-anchor=\"middle\">0</text><line x1=\"105\" y1=\"140\" x2=\"105\" y2=\"144\" stroke=\"#445367\" stroke-width=\"2\"/><text x=\"105\" y=\"161\" text-anchor=\"middle\">2</text><line x1=\"165\" y1=\"140\" x2=\"165\" y2=\"144\" stroke=\"#445367\" stroke-width=\"2\"/><text x=\"165\" y=\"161\" text-anchor=\"middle\">4</text><line x1=\"225\" y1=\"140\" x2=\"225\" y2=\"144\" stroke=\"#445367\" stroke-width=\"2\"/><text x=\"225\" y=\"161\" text-anchor=\"middle\">6</text><line x1=\"255\" y1=\"140\" x2=\"255\" y2=\"144\" stroke=\"#445367\" stroke-width=\"2\"/><text x=\"255\" y=\"161\" text-anchor=\"middle\">7</text><line x1=\"42\" y1=\"140.0\" x2=\"255\" y2=\"140.0\" stroke=\"#ced4d8\" stroke-width=\"1\"/><text x=\"28\" y=\"144.0\" text-anchor=\"middle\">50</text><line x1=\"42\" y1=\"94.0\" x2=\"255\" y2=\"94.0\" stroke=\"#ced4d8\" stroke-width=\"1\"/><text x=\"28\" y=\"98.0\" text-anchor=\"middle\">70</text><line x1=\"42\" y1=\"48.0\" x2=\"255\" y2=\"48.0\" stroke=\"#ced4d8\" stroke-width=\"1\"/><text x=\"28\" y=\"52.0\" text-anchor=\"middle\">90</text><polyline points=\"45.0,117.0 46.5,112.9 48.0,109.0 49.5,105.2 51.0,101.5 52.5,98.0 54.0,94.6 55.5,91.3 57.0,88.1 58.5,85.1 60.0,82.2 61.5,79.4 63.0,76.8 64.5,74.2 66.0,71.8 67.5,69.5 69.0,67.2 70.5,65.1 72.0,63.2 73.5,61.3 75.0,59.5 76.5,57.8 78.0,56.3 79.5,54.8 81.0,53.4 82.5,52.1 84.0,51.0 85.5,49.9 87.0,48.9 88.5,48.0 90.0,47.1 91.5,46.4 93.0,45.8 94.5,45.2 96.0,44.7 97.5,44.3 99.0,44.0 100.5,43.7 102.0,43.5 103.5,43.4 105.0,43.4 106.5,43.4 108.0,43.5 109.5,43.7 111.0,43.9 112.5,44.2 114.0,44.6 115.5,45.0 117.0,45.5 118.5,46.0 120.0,46.6 121.5,47.2 123.0,47.9 124.5,48.6 126.0,49.4 127.5,50.2 129.0,51.1 130.5,52.0 132.0,52.9 133.5,53.9 135.0,54.9 136.5,56.0 138.0,57.0 139.5,58.2 141.0,59.3 142.5,60.5 144.0,61.7 145.5,62.9 147.0,64.1 148.5,65.4 150.0,66.7 151.5,68.0 153.0,69.3 154.5,70.6 156.0,72.0 157.5,73.3 159.0,74.7 160.5,76.1 162.0,77.4 163.5,78.8 165.0,80.2 166.5,81.6 168.0,83.0 169.5,84.3 171.0,85.7 172.5,87.1 174.0,88.4 175.5,89.8 177.0,91.1 178.5,92.4 180.0,93.7 181.5,95.0 183.0,96.3 184.5,97.5 186.0,98.7 187.5,99.9 189.0,101.1 190.5,102.2 192.0,103.4 193.5,104.4 195.0,105.5 196.5,106.5 198.0,107.5 199.5,108.4 201.0,109.3 202.5,110.2 204.0,111.0 205.5,111.8 207.0,112.5 208.5,113.2 210.0,113.8 211.5,114.4 213.0,114.9 214.5,115.4 216.0,115.8 217.5,116.2 219.0,116.5 220.5,116.7 222.0,116.9 223.5,117.0 225.0,117.0 226.5,117.0 228.0,116.9 229.5,116.7 231.0,116.4 232.5,116.1 234.0,115.7 235.5,115.2 237.0,114.6 238.5,114.0 240.0,113.3 241.5,112.4 243.0,111.5 244.5,110.5 246.0,109.4 247.5,108.3 249.0,107.0 250.5,105.6 252.0,104.1 253.5,102.6 255.0,100.9\" fill=\"none\" stroke=\"#28647c\" stroke-width=\"2.5\"/></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 2 timmar.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 2,
+  "tolerans": 0,
+  "kurs": [
+    "1b",
+    "1c"
+  ],
+  "svarEnhet": "h"
+},
+{
+  "id": "3.1277",
+  "kap": 3,
+  "omr": "extremvarde_modellering",
+  "familj": "Kostnad, intäkt och vinst",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "problemlösning"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En kursarrangör kan boka 10, 20, 30 eller 40 deltagarplatser. Överskottet före lokalhyra är \\(1900-4(x-25)^2\\) kronor för \\(x\\) bokade platser. Hur hög lokalhyra kan arrangören som mest betala utan att gå med förlust?</p>",
+  "ledtrad": "<p>Ta hänsyn till vilka gruppstorlekar som faktiskt går att boka.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj ett möjligt antal platser</p><p>Uttrycket blir störst när kvadraten är minst. Av de bokningsbara antalen ligger 20 och 30 närmast 25.</p></li><li><p class=\"facit-rubrik\">Räkna ut vad som finns kvar till hyran</p><p>Båda antalen ger 1 900 − 4 · 5² = 1 800 kr. Vid den hyran blir resultatet noll.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 1 800 kr.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 1800,
+  "tolerans": 0,
+  "kurs": [
+    "1b",
+    "1c"
+  ],
+  "svarEnhet": "kr"
+},
+{
+  "id": "3.1278",
+  "kap": 3,
+  "omr": "extremvarde_modellering",
+  "familj": "Kostnad, intäkt och vinst",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "problemlösning"
+  ],
+  "traningsniva": 4,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Två maskiner ska tillsammans göra 24 detaljer. Att göra \\(x\\) detaljer i maskin A kostar \\(x^2+4x\\) kronor. Att göra \\(y\\) detaljer i maskin B kostar \\(2y^2+4y\\) kronor. Hur många av detaljerna ska göras i maskin A för att den sammanlagda kostnaden ska bli så låg som möjligt?</p>",
+  "ledtrad": "<p>Låt fördelningen mellan maskinerna ingå i samma kostnadsfunktion.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv kostnaden med en variabel</p><p>Maskin B gör 24 − x detaljer. Den sammanlagda kostnaden blir K(x) = x² + 2(24 − x)² + 96 för 0 ≤ x ≤ 24.</p></li><li><p class=\"facit-rubrik\">Minimera kostnaden</p><p>K′(x) = 2x − 4(24 − x) = 6x − 96. Derivatan byter från negativ till positiv vid x = 16. Det är ett möjligt heltalsval.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 16 detaljer i maskin A.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 16,
+  "tolerans": 0,
+  "kurs": [
+    "1b",
+    "1c"
+  ]
+},
+{
+  "id": "3.1279",
+  "kap": 3,
+  "omr": "extremvarde_modellering",
+  "familj": "Kostnad, intäkt och vinst",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 4,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En odlare säljer grönsakslådor. Dagens vinst i kronor beskrivs av \\(V(x)=72x-2x^2-300\\) om \\(x\\) lådor säljs. Odlaren kan packa högst 14 lådor. Med en extra packstation höjs gränsen till 22. Hur mycket ökar den största möjliga dagsvinsten, före kostnaden för packstationen?</p>",
+  "ledtrad": "<p>Den högsta tillåtna produktionen behöver inte ge den högsta vinsten.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm bästa antal i båda fallen</p><p>V′(x) = 72 − 4x är positiv fram till 18 och negativ därefter. Den första gränsen ger därför högst vinst vid 14 lådor, den andra vid 18.</p></li><li><p class=\"facit-rubrik\">Jämför vinsterna</p><p>V(14) = 316 kr och V(18) = 348 kr. Ökningen är 348 − 316 = 32 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 32 kr per dag.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 32,
+  "tolerans": 0,
+  "kurs": [
+    "1b",
+    "1c"
+  ],
+  "svarEnhet": "kr"
 }
 ];

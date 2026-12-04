@@ -107071,5 +107071,398 @@ window.BANKMATO2 = [
     }
   ],
   "visaAlternativ": true
-}
+},
+  {
+    "id": "1.708",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "cos 2v ur sin v",
+    "t": "<p>För vinkeln \\(v\\) gäller \\(\\sin v=0{,}3\\).</p><p>Bestäm \\(\\cos 2v\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln för dubbla vinkeln: \\(\\cos2v=1-2\\sin^2v\\)</p><p>Den här formen behöver bara \\(\\sin v\\), så vi behöver inte veta \\(\\cos v\\) eller vilken kvadrant \\(v\\) ligger i.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(\\sin v=0{,}3\\)</p><div class=\"facit-matte\">\\[\\cos2v=1-2\\cdot0{,}3^2=1-2\\cdot0{,}09=0{,}82\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos2v=0{,}82\\)</p></div>",
+    "familj": "Tillämpningar med trigonometriska formler",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.82,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Det finns en form av formeln för \\(\\cos2v\\) där bara \\(\\sin v\\) ingår.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.709",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "rampens längd längs marken",
+    "t": "<p>En rullstolsramp är 2,5 m lång och lutar vinkeln \\(v\\) mot marken, där \\(\\sin v=0{,}28\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 190\" role=\"img\" aria-label=\"En rullstolsramp som är 2,5 meter lång lutar vinkeln v mot marken. Sträckan längs marken är okänd.\" style=\"width:100%;max-width:410px\"><rect x=\"1\" y=\"1\" width=\"408\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"50,150 362.0,150 362.0,59.0\" fill=\"#eef4fc\"/><line x1=\"50.0\" y1=\"150.0\" x2=\"362.0\" y2=\"59.0\" stroke=\"#2f6fca\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"150.0\" x2=\"362.0\" y2=\"150.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"362.0\" y1=\"150.0\" x2=\"362.0\" y2=\"59.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M351.0 150.0 L351.0 139.0 L362.0 139.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><path d=\"M96.0 150.0 A46 46 0 0 0 94.2 137.1\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"111.4\" y=\"146.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">v</text><text x=\"211.9\" y=\"129.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\">2,5 m</text><text x=\"206.0\" y=\"174.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">?</text></svg></span><p>Bestäm hur långt rampen sträcker sig längs marken.</p>",
+    "kgInstruktion": "Svara i meter.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2v+\\cos^2v=1\\)</p><p>Vinkeln \\(v\\) är spetsig, så \\(\\cos v\\) är positiv.</p><div class=\"facit-matte\">\\[\\cos v=\\sqrt{1-0{,}28^2}=\\sqrt{0{,}9216}=0{,}96\\]</div></li><li><p class=\"facit-rubrik\">Sträckan längs marken är närliggande katet: \\(\\cos v=\\dfrac{x}{2{,}5}\\)</p><div class=\"facit-matte\">\\[x=2{,}5\\cdot0{,}96=2{,}4\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rampen sträcker sig 2,4 m längs marken.</p></div>",
+    "familj": "Tillämpningar med trigonometriska formler",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.4,
+    "tolerans": 0.005,
+    "svarEnhet": "m",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Sträckan längs marken hör ihop med \\(\\cos v\\). Hur får du \\(\\cos v\\) när du vet \\(\\sin v\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.710",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "två möjliga takvinklar",
+    "t": "<p>Ett gavelröste har formen av en likbent triangel. Takbjälkarna är 5,0 m långa och möts i toppen med vinkeln \\(v\\). Gavelröstets area är 10 m².</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 200\" role=\"img\" aria-label=\"Ett gavelröste är en likbent triangel där två takbjälkar på 5,0 meter möts i toppen med vinkeln v. Arean är 10 kvadratmeter.\" style=\"width:100%;max-width:410px\"><rect x=\"1\" y=\"1\" width=\"408\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"205,40 137.9,174.2 272.1,174.2\" fill=\"#f6efe4\" stroke=\"#8a6a3c\" stroke-width=\"1.5\"/><line x1=\"205.0\" y1=\"40.0\" x2=\"137.9\" y2=\"174.2\" stroke=\"#8a6a3c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"205.0\" y1=\"40.0\" x2=\"272.1\" y2=\"174.2\" stroke=\"#8a6a3c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"107.9\" y1=\"174.2\" x2=\"302.1\" y2=\"174.2\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M191.6 66.8 A30 30 0 0 0 218.4 66.8\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"205.0\" y=\"89.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">v</text><text x=\"144.5\" y=\"98.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">5,0 m</text><text x=\"265.5\" y=\"98.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">5,0 m</text><text x=\"205.0\" y=\"155.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">T = 10 m²</text></svg></span><p>Bestäm alla möjliga värden på \\(v\\).</p>",
+    "kgInstruktion": "Svara i grader. Avrunda till en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{5{,}0\\cdot5{,}0\\cdot\\sin v}{2}=10\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\sin v\\)</p><div class=\"facit-matte\">\\[12{,}5\\sin v=10\\quad\\Rightarrow\\quad\\sin v=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sin v=0{,}8\\) har en spetsig och en trubbig lösning: \\(v\\) och \\(180^\\circ-v\\)</p><div class=\"facit-matte\">\\[v\\approx53{,}1^\\circ\\]</div><div class=\"facit-matte\">\\[v\\approx180^\\circ-53{,}1^\\circ=126{,}9^\\circ\\]</div><p>Båda vinklarna ger en triangel: en brant gavel med \\(53{,}1^\\circ\\) och en flack med \\(126{,}9^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v\\approx53{,}1^\\circ\\) eller \\(v\\approx126{,}9^\\circ\\)</p></div>",
+    "familj": "Tillämpningar med trigonometriska formler",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "grader",
+      "grader"
+    ],
+    "rättSvar": [
+      53.1,
+      126.9
+    ],
+    "tolerans": [
+      0.1,
+      0.1
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "v",
+      "v"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Använd areasatsen. Tänk på att två vinklar mellan \\(0^\\circ\\) och \\(180^\\circ\\) har samma sinusvärde.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.711",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vinkeln som ger en viss rektangelarea",
+    "t": "<p>Ur en halvcirkelformad skiva med radien 4 cm ska en rektangel sågas ut. Rektangelns ena sida ligger längs diametern och två hörn ligger på bågen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 225\" role=\"img\" aria-label=\"En halvcirkel med radien 4 centimeter. En rektangel har ena sidan längs diametern och två hörn på bågen. Radien till ett av hörnen bildar vinkeln v med diametern.\" style=\"width:100%;max-width:410px\"><rect x=\"1\" y=\"1\" width=\"408\" height=\"223\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M37 205 A168 168 0 0 1 373 205 Z\" fill=\"#f4f7fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"62.5\" y=\"116.0\" width=\"284.9\" height=\"89.0\" fill=\"#eef4fc\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><line x1=\"205.0\" y1=\"205.0\" x2=\"347.5\" y2=\"116.0\" stroke=\"#c8372d\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M239.0 205.0 A34 34 0 0 0 233.8 187.0\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"253.1\" y=\"196.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\">v</text><text x=\"265.0\" y=\"147.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\">4 cm</text><circle cx=\"205\" cy=\"205\" r=\"3\" fill=\"#172b3a\"/></svg></span><p>Rektangeln har bredden \\(8\\cos v\\) och höjden \\(4\\sin v\\), så arean är \\(A=32\\sin v\\cos v\\) cm², där \\(0^\\circ&lt;v&lt;90^\\circ\\).</p><p>Bestäm \\(v\\) så att rektangelns area blir 8 cm².</p>",
+    "kgInstruktion": "Svara i grader.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln för dubbla vinkeln: \\(\\sin2v=2\\sin v\\cos v\\)</p><div class=\"facit-matte\">\\[A=32\\sin v\\cos v=16\\cdot2\\sin v\\cos v\\]</div><div class=\"facit-matte\">\\[A=16\\sin2v\\]</div></li><li><p class=\"facit-rubrik\">Sätt arean till 8 cm²</p><div class=\"facit-matte\">\\[16\\sin2v=8\\quad\\Rightarrow\\quad\\sin2v=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">\\(2v\\) ligger mellan \\(0^\\circ\\) och \\(180^\\circ\\), så det finns två lösningar</p><div class=\"facit-matte\">\\[2v=30^\\circ\\quad\\text{eller}\\quad2v=180^\\circ-30^\\circ=150^\\circ\\]</div><div class=\"facit-matte\">\\[v=15^\\circ\\quad\\text{eller}\\quad v=75^\\circ\\]</div><p>Med \\(v=15^\\circ\\) blir rektangeln lång och låg, med \\(v=75^\\circ\\) smal och hög.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=15^\\circ\\) eller \\(v=75^\\circ\\)</p></div>",
+    "familj": "Tillämpningar med trigonometriska formler",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "grader",
+      "grader"
+    ],
+    "rättSvar": [
+      15,
+      75
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "v",
+      "v"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv om \\(32\\sin v\\cos v\\) med formeln för \\(\\sin2v\\). Vilka värden kan \\(2v\\) ha?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.712",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "när två spänningar är lika",
+    "t": "<p>Två växelspänningar beskrivs av \\(u_1=\\sin t\\) och \\(u_2=2\\cos t\\) (volt), där \\(t\\) är en vinkel i grader och \\(0^\\circ\\le t&lt;360^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" role=\"img\" aria-label=\"Graferna till u1 = sin t och u2 = 2 cos t för t mellan 0 och 360 grader. De skär varandra i två punkter.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"132.5\" y1=\"22.0\" x2=\"132.5\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"132.5\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">90°</text><line x1=\"221.0\" y1=\"22.0\" x2=\"221.0\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"221.0\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">180°</text><line x1=\"309.5\" y1=\"22.0\" x2=\"309.5\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"309.5\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">270°</text><line x1=\"398.0\" y1=\"22.0\" x2=\"398.0\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"398.0\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">360°</text><line x1=\"44.0\" y1=\"184.7\" x2=\"398.0\" y2=\"184.7\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"188.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2</text><line x1=\"44.0\" y1=\"146.8\" x2=\"398.0\" y2=\"146.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"150.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−1</text><line x1=\"44.0\" y1=\"71.2\" x2=\"398.0\" y2=\"71.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"75.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"33.3\" x2=\"398.0\" y2=\"33.3\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"37.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"44.0\" y1=\"109.0\" x2=\"406.0\" y2=\"109.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"402.0\" y=\"101.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">t</text><line x1=\"44.0\" y1=\"200.0\" x2=\"44.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">u (V)</text><polyline points=\"44.0,109.0 45.0,108.3 46.0,107.7 47.0,107.0 47.9,106.4 48.9,105.7 49.9,105.0 50.9,104.4 51.9,103.7 52.9,103.1 53.8,102.4 54.8,101.8 55.8,101.1 56.8,100.5 57.8,99.8 58.8,99.2 59.7,98.6 60.7,97.9 61.7,97.3 62.7,96.7 63.7,96.1 64.7,95.4 65.6,94.8 66.6,94.2 67.6,93.6 68.6,93.0 69.6,92.4 70.5,91.8 71.5,91.2 72.5,90.7 73.5,90.1 74.5,89.5 75.5,89.0 76.4,88.4 77.4,87.8 78.4,87.3 79.4,86.8 80.4,86.2 81.4,85.7 82.3,85.2 83.3,84.7 84.3,84.2 85.3,83.7 86.3,83.2 87.3,82.7 88.2,82.3 89.2,81.8 90.2,81.3 91.2,80.9 92.2,80.5 93.2,80.0 94.2,79.6 95.1,79.2 96.1,78.8 97.1,78.4 98.1,78.0 99.1,77.6 100.0,77.3 101.0,76.9 102.0,76.6 103.0,76.2 104.0,75.9 105.0,75.6 105.9,75.3 106.9,75.0 107.9,74.7 108.9,74.4 109.9,74.2 110.9,73.9 111.9,73.7 112.8,73.5 113.8,73.2 114.8,73.0 115.8,72.8 116.8,72.6 117.8,72.5 118.7,72.3 119.7,72.1 120.7,72.0 121.7,71.9 122.7,71.7 123.7,71.6 124.6,71.5 125.6,71.5 126.6,71.4 127.6,71.3 128.6,71.3 129.6,71.2 130.5,71.2 131.5,71.2 132.5,71.2 133.5,71.2 134.5,71.2 135.4,71.2 136.4,71.3 137.4,71.3 138.4,71.4 139.4,71.5 140.4,71.5 141.4,71.6 142.3,71.7 143.3,71.9 144.3,72.0 145.3,72.1 146.3,72.3 147.2,72.5 148.2,72.6 149.2,72.8 150.2,73.0 151.2,73.2 152.2,73.5 153.2,73.7 154.1,73.9 155.1,74.2 156.1,74.4 157.1,74.7 158.1,75.0 159.1,75.3 160.0,75.6 161.0,75.9 162.0,76.2 163.0,76.6 164.0,76.9 164.9,77.3 165.9,77.6 166.9,78.0 167.9,78.4 168.9,78.8 169.9,79.2 170.8,79.6 171.8,80.0 172.8,80.5 173.8,80.9 174.8,81.3 175.8,81.8 176.8,82.3 177.7,82.7 178.7,83.2 179.7,83.7 180.7,84.2 181.7,84.7 182.7,85.2 183.6,85.7 184.6,86.2 185.6,86.8 186.6,87.3 187.6,87.8 188.6,88.4 189.5,89.0 190.5,89.5 191.5,90.1 192.5,90.7 193.5,91.2 194.4,91.8 195.4,92.4 196.4,93.0 197.4,93.6 198.4,94.2 199.4,94.8 200.3,95.4 201.3,96.1 202.3,96.7 203.3,97.3 204.3,97.9 205.3,98.6 206.2,99.2 207.2,99.8 208.2,100.5 209.2,101.1 210.2,101.8 211.2,102.4 212.2,103.1 213.1,103.7 214.1,104.4 215.1,105.0 216.1,105.7 217.1,106.4 218.0,107.0 219.0,107.7 220.0,108.3 221.0,109.0 222.0,109.7 223.0,110.3 223.9,111.0 224.9,111.6 225.9,112.3 226.9,113.0 227.9,113.6 228.9,114.3 229.8,114.9 230.8,115.6 231.8,116.2 232.8,116.9 233.8,117.5 234.8,118.2 235.8,118.8 236.7,119.4 237.7,120.1 238.7,120.7 239.7,121.3 240.7,121.9 241.7,122.6 242.6,123.2 243.6,123.8 244.6,124.4 245.6,125.0 246.6,125.6 247.5,126.2 248.5,126.8 249.5,127.3 250.5,127.9 251.5,128.5 252.5,129.0 253.4,129.6 254.4,130.2 255.4,130.7 256.4,131.2 257.4,131.8 258.4,132.3 259.4,132.8 260.3,133.3 261.3,133.8 262.3,134.3 263.3,134.8 264.3,135.3 265.2,135.7 266.2,136.2 267.2,136.7 268.2,137.1 269.2,137.5 270.2,138.0 271.1,138.4 272.1,138.8 273.1,139.2 274.1,139.6 275.1,140.0 276.1,140.4 277.1,140.7 278.0,141.1 279.0,141.4 280.0,141.8 281.0,142.1 282.0,142.4 283.0,142.7 283.9,143.0 284.9,143.3 285.9,143.6 286.9,143.8 287.9,144.1 288.9,144.3 289.8,144.5 290.8,144.8 291.8,145.0 292.8,145.2 293.8,145.4 294.8,145.5 295.7,145.7 296.7,145.9 297.7,146.0 298.7,146.1 299.7,146.3 300.6,146.4 301.6,146.5 302.6,146.5 303.6,146.6 304.6,146.7 305.6,146.7 306.6,146.8 307.5,146.8 308.5,146.8 309.5,146.8 310.5,146.8 311.5,146.8 312.4,146.8 313.4,146.7 314.4,146.7 315.4,146.6 316.4,146.5 317.4,146.5 318.4,146.4 319.3,146.3 320.3,146.1 321.3,146.0 322.3,145.9 323.3,145.7 324.2,145.5 325.2,145.4 326.2,145.2 327.2,145.0 328.2,144.8 329.2,144.5 330.1,144.3 331.1,144.1 332.1,143.8 333.1,143.6 334.1,143.3 335.1,143.0 336.1,142.7 337.0,142.4 338.0,142.1 339.0,141.8 340.0,141.4 341.0,141.1 341.9,140.7 342.9,140.4 343.9,140.0 344.9,139.6 345.9,139.2 346.9,138.8 347.8,138.4 348.8,138.0 349.8,137.5 350.8,137.1 351.8,136.7 352.8,136.2 353.8,135.7 354.7,135.3 355.7,134.8 356.7,134.3 357.7,133.8 358.7,133.3 359.7,132.8 360.6,132.3 361.6,131.8 362.6,131.2 363.6,130.7 364.6,130.2 365.6,129.6 366.5,129.0 367.5,128.5 368.5,127.9 369.5,127.3 370.5,126.8 371.4,126.2 372.4,125.6 373.4,125.0 374.4,124.4 375.4,123.8 376.4,123.2 377.4,122.6 378.3,121.9 379.3,121.3 380.3,120.7 381.3,120.1 382.3,119.4 383.2,118.8 384.2,118.2 385.2,117.5 386.2,116.9 387.2,116.2 388.2,115.6 389.1,114.9 390.1,114.3 391.1,113.6 392.1,113.0 393.1,112.3 394.1,111.6 395.1,111.0 396.0,110.3 397.0,109.7 398.0,109.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"44.0,33.3 45.0,33.4 46.0,33.4 47.0,33.5 47.9,33.5 48.9,33.6 49.9,33.8 50.9,33.9 51.9,34.1 52.9,34.3 53.8,34.5 54.8,34.7 55.8,35.0 56.8,35.3 57.8,35.6 58.8,35.9 59.7,36.3 60.7,36.7 61.7,37.1 62.7,37.5 63.7,37.9 64.7,38.4 65.6,38.9 66.6,39.4 67.6,39.9 68.6,40.4 69.6,41.0 70.5,41.6 71.5,42.2 72.5,42.8 73.5,43.5 74.5,44.2 75.5,44.8 76.4,45.6 77.4,46.3 78.4,47.0 79.4,47.8 80.4,48.6 81.4,49.4 82.3,50.2 83.3,51.0 84.3,51.9 85.3,52.8 86.3,53.7 87.3,54.6 88.2,55.5 89.2,56.4 90.2,57.4 91.2,58.4 92.2,59.4 93.2,60.4 94.2,61.4 95.1,62.4 96.1,63.5 97.1,64.5 98.1,65.6 99.1,66.7 100.0,67.8 101.0,68.9 102.0,70.0 103.0,71.2 104.0,72.3 105.0,73.5 105.9,74.7 106.9,75.8 107.9,77.0 108.9,78.2 109.9,79.4 110.9,80.7 111.9,81.9 112.8,83.1 113.8,84.4 114.8,85.6 115.8,86.9 116.8,88.1 117.8,89.4 118.7,90.7 119.7,92.0 120.7,93.3 121.7,94.6 122.7,95.9 123.7,97.2 124.6,98.5 125.6,99.8 126.6,101.1 127.6,102.4 128.6,103.7 129.6,105.0 130.5,106.4 131.5,107.7 132.5,109.0 133.5,110.3 134.5,111.6 135.4,113.0 136.4,114.3 137.4,115.6 138.4,116.9 139.4,118.2 140.4,119.5 141.4,120.8 142.3,122.1 143.3,123.4 144.3,124.7 145.3,126.0 146.3,127.3 147.2,128.6 148.2,129.9 149.2,131.1 150.2,132.4 151.2,133.6 152.2,134.9 153.2,136.1 154.1,137.3 155.1,138.6 156.1,139.8 157.1,141.0 158.1,142.2 159.1,143.3 160.0,144.5 161.0,145.7 162.0,146.8 163.0,148.0 164.0,149.1 164.9,150.2 165.9,151.3 166.9,152.4 167.9,153.5 168.9,154.5 169.9,155.6 170.8,156.6 171.8,157.6 172.8,158.6 173.8,159.6 174.8,160.6 175.8,161.6 176.8,162.5 177.7,163.4 178.7,164.3 179.7,165.2 180.7,166.1 181.7,167.0 182.7,167.8 183.6,168.6 184.6,169.4 185.6,170.2 186.6,171.0 187.6,171.7 188.6,172.4 189.5,173.2 190.5,173.8 191.5,174.5 192.5,175.2 193.5,175.8 194.4,176.4 195.4,177.0 196.4,177.6 197.4,178.1 198.4,178.6 199.4,179.1 200.3,179.6 201.3,180.1 202.3,180.5 203.3,180.9 204.3,181.3 205.3,181.7 206.2,182.1 207.2,182.4 208.2,182.7 209.2,183.0 210.2,183.3 211.2,183.5 212.2,183.7 213.1,183.9 214.1,184.1 215.1,184.2 216.1,184.4 217.1,184.5 218.0,184.5 219.0,184.6 220.0,184.6 221.0,184.7 222.0,184.6 223.0,184.6 223.9,184.5 224.9,184.5 225.9,184.4 226.9,184.2 227.9,184.1 228.9,183.9 229.8,183.7 230.8,183.5 231.8,183.3 232.8,183.0 233.8,182.7 234.8,182.4 235.8,182.1 236.7,181.7 237.7,181.3 238.7,180.9 239.7,180.5 240.7,180.1 241.7,179.6 242.6,179.1 243.6,178.6 244.6,178.1 245.6,177.6 246.6,177.0 247.5,176.4 248.5,175.8 249.5,175.2 250.5,174.5 251.5,173.8 252.5,173.2 253.4,172.4 254.4,171.7 255.4,171.0 256.4,170.2 257.4,169.4 258.4,168.6 259.4,167.8 260.3,167.0 261.3,166.1 262.3,165.2 263.3,164.3 264.3,163.4 265.2,162.5 266.2,161.6 267.2,160.6 268.2,159.6 269.2,158.6 270.2,157.6 271.1,156.6 272.1,155.6 273.1,154.5 274.1,153.5 275.1,152.4 276.1,151.3 277.1,150.2 278.0,149.1 279.0,148.0 280.0,146.8 281.0,145.7 282.0,144.5 283.0,143.3 283.9,142.2 284.9,141.0 285.9,139.8 286.9,138.6 287.9,137.3 288.9,136.1 289.8,134.9 290.8,133.6 291.8,132.4 292.8,131.1 293.8,129.9 294.8,128.6 295.7,127.3 296.7,126.0 297.7,124.7 298.7,123.4 299.7,122.1 300.6,120.8 301.6,119.5 302.6,118.2 303.6,116.9 304.6,115.6 305.6,114.3 306.6,113.0 307.5,111.6 308.5,110.3 309.5,109.0 310.5,107.7 311.5,106.4 312.4,105.0 313.4,103.7 314.4,102.4 315.4,101.1 316.4,99.8 317.4,98.5 318.4,97.2 319.3,95.9 320.3,94.6 321.3,93.3 322.3,92.0 323.3,90.7 324.2,89.4 325.2,88.1 326.2,86.9 327.2,85.6 328.2,84.4 329.2,83.1 330.1,81.9 331.1,80.7 332.1,79.4 333.1,78.2 334.1,77.0 335.1,75.8 336.1,74.7 337.0,73.5 338.0,72.3 339.0,71.2 340.0,70.0 341.0,68.9 341.9,67.8 342.9,66.7 343.9,65.6 344.9,64.5 345.9,63.5 346.9,62.4 347.8,61.4 348.8,60.4 349.8,59.4 350.8,58.4 351.8,57.4 352.8,56.4 353.8,55.5 354.7,54.6 355.7,53.7 356.7,52.8 357.7,51.9 358.7,51.0 359.7,50.2 360.6,49.4 361.6,48.6 362.6,47.8 363.6,47.0 364.6,46.3 365.6,45.6 366.5,44.8 367.5,44.2 368.5,43.5 369.5,42.8 370.5,42.2 371.4,41.6 372.4,41.0 373.4,40.4 374.4,39.9 375.4,39.4 376.4,38.9 377.4,38.4 378.3,37.9 379.3,37.5 380.3,37.1 381.3,36.7 382.3,36.3 383.2,35.9 384.2,35.6 385.2,35.3 386.2,35.0 387.2,34.7 388.2,34.5 389.1,34.3 390.1,34.1 391.1,33.9 392.1,33.8 393.1,33.6 394.1,33.5 395.1,33.5 396.0,33.4 397.0,33.4 398.0,33.3\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"106.4\" cy=\"75.2\" r=\"5\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><circle cx=\"283.4\" cy=\"142.8\" r=\"5\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"191.5\" y=\"61.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">u₁ = sin t</text><text x=\"339.0\" y=\"27.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">u₂ = 2 cos t</text></svg></span><p>Bestäm de värden på \\(t\\) där spänningarna är lika stora.</p>",
+    "kgInstruktion": "Svara i grader. Avrunda till en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt spänningarna lika</p><div class=\"facit-matte\">\\[\\sin t=2\\cos t\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(\\cos t\\) och använd \\(\\tan t=\\dfrac{\\sin t}{\\cos t}\\)</p><p>\\(\\cos t\\) kan inte vara 0 här, för då vore \\(\\sin t=\\pm1\\) men \\(2\\cos t=0\\).</p><div class=\"facit-matte\">\\[\\tan t=2\\]</div></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[t\\approx63{,}4^\\circ+n\\cdot180^\\circ\\]</div><div class=\"facit-matte\">\\[t\\approx63{,}4^\\circ\\quad\\text{eller}\\quad t\\approx243{,}4^\\circ\\]</div><p>Det stämmer med de två skärningspunkterna i figuren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t\\approx63{,}4^\\circ\\) eller \\(t\\approx243{,}4^\\circ\\)</p></div>",
+    "familj": "Tillämpningar med trigonometriska formler",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "grader",
+      "grader"
+    ],
+    "rättSvar": [
+      63.4,
+      243.4
+    ],
+    "tolerans": [
+      0.1,
+      0.1
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "t",
+      "t"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Dela båda leden med \\(\\cos t\\). Vilken trigonometrisk funktion får du då?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.713",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "den andra kastvinkeln",
+    "t": "<p>Kastlängden för ett kast från marken är \\(R=\\dfrac{v_0^2\\sin2\\theta}{g}\\), där \\(\\theta\\) är kastvinkeln. Ett kast med vinkeln \\(20^\\circ\\) landar 25 m bort.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" role=\"img\" aria-label=\"Två kastbanor från samma punkt som landar 25 meter bort. Den flacka har kastvinkeln 20 grader och den branta har okänd vinkel.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"109.6\" y1=\"22.0\" x2=\"109.6\" y2=\"176.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"109.6\" y=\"194.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"175.1\" y1=\"22.0\" x2=\"175.1\" y2=\"176.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"175.1\" y=\"194.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">10</text><line x1=\"240.7\" y1=\"22.0\" x2=\"240.7\" y2=\"176.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"240.7\" y=\"194.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">15</text><line x1=\"306.2\" y1=\"22.0\" x2=\"306.2\" y2=\"176.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"306.2\" y=\"194.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">20</text><line x1=\"371.8\" y1=\"22.0\" x2=\"371.8\" y2=\"176.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"371.8\" y=\"194.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">25</text><line x1=\"44.0\" y1=\"137.5\" x2=\"398.0\" y2=\"137.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"141.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">5</text><line x1=\"44.0\" y1=\"99.0\" x2=\"398.0\" y2=\"99.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"103.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">10</text><line x1=\"44.0\" y1=\"60.5\" x2=\"398.0\" y2=\"60.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"64.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">15</text><line x1=\"44.0\" y1=\"22.0\" x2=\"398.0\" y2=\"22.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">20</text><line x1=\"44.0\" y1=\"176.0\" x2=\"406.0\" y2=\"176.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"402.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x (m)</text><line x1=\"44.0\" y1=\"180.0\" x2=\"44.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y (m)</text><polyline points=\"44.0,176.0 45.0,175.8 46.0,175.6 47.0,175.4 47.9,175.2 48.9,175.0 49.9,174.8 50.9,174.6 51.9,174.4 52.9,174.2 53.8,174.0 54.8,173.8 55.8,173.6 56.8,173.4 57.8,173.2 58.8,173.0 59.7,172.8 60.7,172.6 61.7,172.4 62.7,172.2 63.7,172.0 64.7,171.9 65.6,171.7 66.6,171.5 67.6,171.3 68.6,171.1 69.6,171.0 70.5,170.8 71.5,170.6 72.5,170.4 73.5,170.3 74.5,170.1 75.5,169.9 76.5,169.8 77.4,169.6 78.4,169.4 79.4,169.3 80.4,169.1 81.4,168.9 82.3,168.8 83.3,168.6 84.3,168.4 85.3,168.3 86.3,168.1 87.3,168.0 88.2,167.8 89.2,167.7 90.2,167.5 91.2,167.4 92.2,167.2 93.2,167.1 94.2,166.9 95.1,166.8 96.1,166.6 97.1,166.5 98.1,166.3 99.1,166.2 100.1,166.1 101.0,165.9 102.0,165.8 103.0,165.7 104.0,165.5 105.0,165.4 105.9,165.3 106.9,165.1 107.9,165.0 108.9,164.9 109.9,164.7 110.9,164.6 111.8,164.5 112.8,164.4 113.8,164.3 114.8,164.1 115.8,164.0 116.8,163.9 117.8,163.8 118.7,163.7 119.7,163.6 120.7,163.4 121.7,163.3 122.7,163.2 123.7,163.1 124.6,163.0 125.6,162.9 126.6,162.8 127.6,162.7 128.6,162.6 129.6,162.5 130.5,162.4 131.5,162.3 132.5,162.2 133.5,162.1 134.5,162.0 135.4,161.9 136.4,161.8 137.4,161.7 138.4,161.6 139.4,161.5 140.4,161.5 141.3,161.4 142.3,161.3 143.3,161.2 144.3,161.1 145.3,161.0 146.3,161.0 147.2,160.9 148.2,160.8 149.2,160.7 150.2,160.7 151.2,160.6 152.2,160.5 153.1,160.4 154.1,160.4 155.1,160.3 156.1,160.2 157.1,160.2 158.1,160.1 159.1,160.0 160.0,160.0 161.0,159.9 162.0,159.9 163.0,159.8 164.0,159.7 164.9,159.7 165.9,159.6 166.9,159.6 167.9,159.5 168.9,159.5 169.9,159.4 170.8,159.4 171.8,159.3 172.8,159.3 173.8,159.2 174.8,159.2 175.8,159.2 176.8,159.1 177.7,159.1 178.7,159.0 179.7,159.0 180.7,159.0 181.7,158.9 182.7,158.9 183.6,158.9 184.6,158.8 185.6,158.8 186.6,158.8 187.6,158.8 188.6,158.7 189.5,158.7 190.5,158.7 191.5,158.7 192.5,158.6 193.5,158.6 194.4,158.6 195.4,158.6 196.4,158.6 197.4,158.6 198.4,158.5 199.4,158.5 200.4,158.5 201.3,158.5 202.3,158.5 203.3,158.5 204.3,158.5 205.3,158.5 206.2,158.5 207.2,158.5 208.2,158.5 209.2,158.5 210.2,158.5 211.2,158.5 212.2,158.5 213.1,158.5 214.1,158.5 215.1,158.5 216.1,158.5 217.1,158.5 218.1,158.6 219.0,158.6 220.0,158.6 221.0,158.6 222.0,158.6 223.0,158.6 223.9,158.7 224.9,158.7 225.9,158.7 226.9,158.7 227.9,158.7 228.9,158.8 229.8,158.8 230.8,158.8 231.8,158.9 232.8,158.9 233.8,158.9 234.8,159.0 235.8,159.0 236.7,159.0 237.7,159.1 238.7,159.1 239.7,159.1 240.7,159.2 241.7,159.2 242.6,159.3 243.6,159.3 244.6,159.4 245.6,159.4 246.6,159.5 247.6,159.5 248.5,159.6 249.5,159.6 250.5,159.7 251.5,159.7 252.5,159.8 253.4,159.8 254.4,159.9 255.4,160.0 256.4,160.0 257.4,160.1 258.4,160.1 259.4,160.2 260.3,160.3 261.3,160.3 262.3,160.4 263.3,160.5 264.3,160.6 265.2,160.6 266.2,160.7 267.2,160.8 268.2,160.9 269.2,160.9 270.2,161.0 271.1,161.1 272.1,161.2 273.1,161.3 274.1,161.3 275.1,161.4 276.1,161.5 277.1,161.6 278.0,161.7 279.0,161.8 280.0,161.9 281.0,162.0 282.0,162.1 283.0,162.2 283.9,162.3 284.9,162.4 285.9,162.5 286.9,162.6 287.9,162.7 288.9,162.8 289.8,162.9 290.8,163.0 291.8,163.1 292.8,163.2 293.8,163.3 294.8,163.4 295.7,163.5 296.7,163.6 297.7,163.7 298.7,163.9 299.7,164.0 300.6,164.1 301.6,164.2 302.6,164.3 303.6,164.5 304.6,164.6 305.6,164.7 306.5,164.8 307.5,165.0 308.5,165.1 309.5,165.2 310.5,165.3 311.5,165.5 312.5,165.6 313.4,165.7 314.4,165.9 315.4,166.0 316.4,166.2 317.4,166.3 318.4,166.4 319.3,166.6 320.3,166.7 321.3,166.9 322.3,167.0 323.3,167.2 324.2,167.3 325.2,167.5 326.2,167.6 327.2,167.8 328.2,167.9 329.2,168.1 330.1,168.2 331.1,168.4 332.1,168.5 333.1,168.7 334.1,168.9 335.1,169.0 336.1,169.2 337.0,169.4 338.0,169.5 339.0,169.7 340.0,169.9 341.0,170.0 341.9,170.2 342.9,170.4 343.9,170.6 344.9,170.7 345.9,170.9 346.9,171.1 347.9,171.3 348.8,171.4 349.8,171.6 350.8,171.8 351.8,172.0 352.8,172.2 353.8,172.4 354.7,172.5 355.7,172.7 356.7,172.9 357.7,173.1 358.7,173.3 359.6,173.5 360.6,173.7 361.6,173.9 362.6,174.1 363.6,174.3 364.6,174.5 365.6,174.7 366.5,174.9 367.5,175.1 368.5,175.3 369.5,175.5 370.5,175.7 371.4,175.9\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"44.0,176.0 45.0,174.4 46.0,172.8 47.0,171.3 47.9,169.7 48.9,168.2 49.9,166.7 50.9,165.1 51.9,163.6 52.9,162.1 53.8,160.6 54.8,159.1 55.8,157.6 56.8,156.2 57.8,154.7 58.8,153.3 59.7,151.8 60.7,150.4 61.7,149.0 62.7,147.6 63.7,146.2 64.7,144.8 65.6,143.4 66.6,142.0 67.6,140.7 68.6,139.3 69.6,138.0 70.5,136.6 71.5,135.3 72.5,134.0 73.5,132.7 74.5,131.4 75.5,130.1 76.5,128.8 77.4,127.6 78.4,126.3 79.4,125.0 80.4,123.8 81.4,122.6 82.3,121.4 83.3,120.1 84.3,118.9 85.3,117.8 86.3,116.6 87.3,115.4 88.2,114.2 89.2,113.1 90.2,111.9 91.2,110.8 92.2,109.7 93.2,108.6 94.2,107.5 95.1,106.4 96.1,105.3 97.1,104.2 98.1,103.1 99.1,102.1 100.1,101.0 101.0,100.0 102.0,99.0 103.0,97.9 104.0,96.9 105.0,95.9 105.9,94.9 106.9,94.0 107.9,93.0 108.9,92.0 109.9,91.1 110.9,90.1 111.8,89.2 112.8,88.3 113.8,87.3 114.8,86.4 115.8,85.5 116.8,84.7 117.8,83.8 118.7,82.9 119.7,82.0 120.7,81.2 121.7,80.4 122.7,79.5 123.7,78.7 124.6,77.9 125.6,77.1 126.6,76.3 127.6,75.5 128.6,74.8 129.6,74.0 130.5,73.2 131.5,72.5 132.5,71.8 133.5,71.0 134.5,70.3 135.4,69.6 136.4,68.9 137.4,68.2 138.4,67.5 139.4,66.9 140.4,66.2 141.3,65.6 142.3,64.9 143.3,64.3 144.3,63.7 145.3,63.1 146.3,62.5 147.2,61.9 148.2,61.3 149.2,60.7 150.2,60.2 151.2,59.6 152.2,59.1 153.1,58.5 154.1,58.0 155.1,57.5 156.1,57.0 157.1,56.5 158.1,56.0 159.1,55.5 160.0,55.1 161.0,54.6 162.0,54.1 163.0,53.7 164.0,53.3 164.9,52.9 165.9,52.4 166.9,52.0 167.9,51.6 168.9,51.3 169.9,50.9 170.8,50.5 171.8,50.2 172.8,49.8 173.8,49.5 174.8,49.2 175.8,48.9 176.8,48.6 177.7,48.3 178.7,48.0 179.7,47.7 180.7,47.4 181.7,47.2 182.7,46.9 183.6,46.7 184.6,46.4 185.6,46.2 186.6,46.0 187.6,45.8 188.6,45.6 189.5,45.4 190.5,45.3 191.5,45.1 192.5,44.9 193.5,44.8 194.4,44.7 195.4,44.5 196.4,44.4 197.4,44.3 198.4,44.2 199.4,44.1 200.4,44.1 201.3,44.0 202.3,43.9 203.3,43.9 204.3,43.8 205.3,43.8 206.2,43.8 207.2,43.8 208.2,43.8 209.2,43.8 210.2,43.8 211.2,43.8 212.2,43.9 213.1,43.9 214.1,44.0 215.1,44.0 216.1,44.1 217.1,44.2 218.1,44.3 219.0,44.4 220.0,44.5 221.0,44.6 222.0,44.8 223.0,44.9 223.9,45.0 224.9,45.2 225.9,45.4 226.9,45.6 227.9,45.7 228.9,45.9 229.8,46.2 230.8,46.4 231.8,46.6 232.8,46.8 233.8,47.1 234.8,47.3 235.8,47.6 236.7,47.9 237.7,48.2 238.7,48.5 239.7,48.8 240.7,49.1 241.7,49.4 242.6,49.7 243.6,50.1 244.6,50.4 245.6,50.8 246.6,51.1 247.6,51.5 248.5,51.9 249.5,52.3 250.5,52.7 251.5,53.1 252.5,53.6 253.4,54.0 254.4,54.4 255.4,54.9 256.4,55.4 257.4,55.8 258.4,56.3 259.4,56.8 260.3,57.3 261.3,57.8 262.3,58.4 263.3,58.9 264.3,59.4 265.2,60.0 266.2,60.5 267.2,61.1 268.2,61.7 269.2,62.3 270.2,62.9 271.1,63.5 272.1,64.1 273.1,64.7 274.1,65.4 275.1,66.0 276.1,66.7 277.1,67.3 278.0,68.0 279.0,68.7 280.0,69.4 281.0,70.1 282.0,70.8 283.0,71.5 283.9,72.2 284.9,73.0 285.9,73.7 286.9,74.5 287.9,75.3 288.9,76.0 289.8,76.8 290.8,77.6 291.8,78.4 292.8,79.3 293.8,80.1 294.8,80.9 295.7,81.8 296.7,82.6 297.7,83.5 298.7,84.4 299.7,85.2 300.6,86.1 301.6,87.0 302.6,88.0 303.6,88.9 304.6,89.8 305.6,90.7 306.5,91.7 307.5,92.7 308.5,93.6 309.5,94.6 310.5,95.6 311.5,96.6 312.5,97.6 313.4,98.6 314.4,99.6 315.4,100.7 316.4,101.7 317.4,102.8 318.4,103.8 319.3,104.9 320.3,106.0 321.3,107.1 322.3,108.2 323.3,109.3 324.2,110.4 325.2,111.6 326.2,112.7 327.2,113.9 328.2,115.0 329.2,116.2 330.1,117.4 331.1,118.5 332.1,119.7 333.1,121.0 334.1,122.2 335.1,123.4 336.1,124.6 337.0,125.9 338.0,127.1 339.0,128.4 340.0,129.7 341.0,131.0 341.9,132.3 342.9,133.6 343.9,134.9 344.9,136.2 345.9,137.5 346.9,138.9 347.9,140.2 348.8,141.6 349.8,142.9 350.8,144.3 351.8,145.7 352.8,147.1 353.8,148.5 354.7,149.9 355.7,151.4 356.7,152.8 357.7,154.2 358.7,155.7 359.6,157.2 360.6,158.6 361.6,160.1 362.6,161.6 363.6,163.1 364.6,164.6 365.6,166.1 366.5,167.7 367.5,169.2 368.5,170.8 369.5,172.3 370.5,173.9 371.4,175.5\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"122.7\" y=\"151.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">20°</text><text x=\"99.1\" y=\"75.9\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">?</text><circle cx=\"371.8\" cy=\"176.0\" r=\"4.5\" fill=\"#172b3a\"/></svg></span><p>Bestäm den andra kastvinkel som ger samma kastlängd med samma utgångsfart.</p>",
+    "kgInstruktion": "Svara i grader.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma kastlängd betyder samma värde på \\(\\sin2\\theta\\)</p><div class=\"facit-matte\">\\[\\sin2\\theta=\\sin(2\\cdot20^\\circ)=\\sin40^\\circ\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sin(180^\\circ-x)=\\sin x\\) ger den andra vinkeln</p><div class=\"facit-matte\">\\[2\\theta=180^\\circ-40^\\circ=140^\\circ\\]</div><div class=\"facit-matte\">\\[\\theta=70^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kastvinkeln \\(70^\\circ\\) ger samma kastlängd.</p></div>",
+    "familj": "Tillämpningar med trigonometriska formler",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": 70,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Kastlängden beror bara på \\(\\sin2\\theta\\). Vilken annan vinkel än \\(40^\\circ\\) har samma sinusvärde?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.714",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vindkraftverkets bladspets",
+    "t": "<p>Navet på ett vindkraftverk sitter 12 m över marken och bladen är 8 m långa. När bladet har vridits vinkeln \\(v\\) är spetsens höjd \\(h=12+8\\sin v\\) meter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 225\" role=\"img\" aria-label=\"Ett vindkraftverk med navet 12 meter över marken och 8 meter långa blad. En streckad linje visar höjden 16 meter.\" style=\"width:100%;max-width:410px\"><rect x=\"1\" y=\"1\" width=\"408\" height=\"223\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"205.0\" x2=\"380.0\" y2=\"205.0\" stroke=\"#5b7a3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"163,205 177,205 173,97 167,97\" fill=\"#c9d3dc\"/><circle cx=\"170\" cy=\"97\" r=\"72\" fill=\"none\" stroke=\"#9aa9b6\" stroke-width=\"1.5\" stroke-dasharray=\"4 5\"/><line x1=\"170.0\" y1=\"97.0\" x2=\"237.7\" y2=\"72.4\" stroke=\"#172b3a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"97.0\" x2=\"114.8\" y2=\"50.7\" stroke=\"#172b3a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"97.0\" x2=\"157.5\" y2=\"167.9\" stroke=\"#172b3a\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"97\" r=\"5\" fill=\"#172b3a\"/><line x1=\"40.0\" y1=\"61.0\" x2=\"380.0\" y2=\"61.0\" stroke=\"#c8372d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><text x=\"378.0\" y=\"53.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">16 m</text><line x1=\"300.0\" y1=\"205.0\" x2=\"300.0\" y2=\"97.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"97.0\" x2=\"308.0\" y2=\"97.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"306.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">12 m</text><text x=\"198.6\" y=\"75.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">8 m</text></svg></span><p>Hur många gånger under ett varv, \\(0^\\circ\\le v&lt;360^\\circ\\), är spetsen 16 m över marken?</p>",
+    "kgInstruktion": "Svara med ett heltal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt höjden till 16 m</p><div class=\"facit-matte\">\\[12+8\\sin v=16\\quad\\Rightarrow\\quad\\sin v=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sin v=0{,}5\\) har två lösningar under ett varv</p><div class=\"facit-matte\">\\[v=30^\\circ\\quad\\text{eller}\\quad v=150^\\circ\\]</div><p>I figuren skär den streckade linjen spetsens cirkel i två punkter, en på väg upp och en på väg ned.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Två gånger.</p></div>",
+    "familj": "Parameterproblem med antal trigonometriska lösningar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Lös ut \\(\\sin v\\). Hur många vinklar under ett varv har det sinusvärdet?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.715",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tidvatten under ett dygn",
+    "t": "<p>I en hamn är vattendjupet \\(d=4+1{,}5\\sin(30^\\circ\\cdot t)\\) meter, där \\(t\\) är tiden i timmar efter midnatt. Grafen visar de första tolv timmarna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" role=\"img\" aria-label=\"Vattendjupet d i meter som funktion av tiden t i timmar under de första tolv timmarna. En streckad linje visar djupet 5,0 meter.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"132.5\" y1=\"22.0\" x2=\"132.5\" y2=\"186.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"132.5\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"221.0\" y1=\"22.0\" x2=\"221.0\" y2=\"186.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"221.0\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"309.5\" y1=\"22.0\" x2=\"309.5\" y2=\"186.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"309.5\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">9</text><line x1=\"398.0\" y1=\"22.0\" x2=\"398.0\" y2=\"186.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"398.0\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">12</text><line x1=\"44.0\" y1=\"133.1\" x2=\"398.0\" y2=\"133.1\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"137.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"44.0\" y1=\"80.2\" x2=\"398.0\" y2=\"80.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"84.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"44.0\" y1=\"53.7\" x2=\"398.0\" y2=\"53.7\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"57.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">5</text><line x1=\"44.0\" y1=\"27.3\" x2=\"398.0\" y2=\"27.3\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"31.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6</text><line x1=\"44.0\" y1=\"186.0\" x2=\"406.0\" y2=\"186.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"402.0\" y=\"178.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">t (h)</text><line x1=\"44.0\" y1=\"190.0\" x2=\"44.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">d (m)</text><line x1=\"44.0\" y1=\"53.7\" x2=\"398.0\" y2=\"53.7\" stroke=\"#c8372d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><text x=\"396.0\" y=\"46.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c8372d\">5,0 m</text><polyline points=\"44.0,80.2 45.0,79.5 46.0,78.8 47.0,78.1 47.9,77.4 48.9,76.7 49.9,76.0 50.9,75.4 51.9,74.7 52.9,74.0 53.8,73.3 54.8,72.6 55.8,71.9 56.8,71.3 57.8,70.6 58.8,69.9 59.7,69.3 60.7,68.6 61.7,67.9 62.7,67.3 63.7,66.6 64.7,66.0 65.6,65.3 66.6,64.7 67.6,64.1 68.6,63.4 69.6,62.8 70.5,62.2 71.5,61.6 72.5,61.0 73.5,60.4 74.5,59.8 75.5,59.2 76.5,58.6 77.4,58.0 78.4,57.4 79.4,56.9 80.4,56.3 81.4,55.8 82.3,55.2 83.3,54.7 84.3,54.2 85.3,53.6 86.3,53.1 87.3,52.6 88.2,52.1 89.2,51.7 90.2,51.2 91.2,50.7 92.2,50.2 93.2,49.8 94.2,49.4 95.1,48.9 96.1,48.5 97.1,48.1 98.1,47.7 99.1,47.3 100.0,46.9 101.0,46.5 102.0,46.2 103.0,45.8 104.0,45.5 105.0,45.2 106.0,44.8 106.9,44.5 107.9,44.2 108.9,43.9 109.9,43.7 110.9,43.4 111.8,43.2 112.8,42.9 113.8,42.7 114.8,42.5 115.8,42.2 116.8,42.1 117.8,41.9 118.7,41.7 119.7,41.5 120.7,41.4 121.7,41.2 122.7,41.1 123.7,41.0 124.6,40.9 125.6,40.8 126.6,40.7 127.6,40.7 128.6,40.6 129.6,40.6 130.5,40.5 131.5,40.5 132.5,40.5 133.5,40.5 134.5,40.5 135.4,40.6 136.4,40.6 137.4,40.7 138.4,40.7 139.4,40.8 140.4,40.9 141.3,41.0 142.3,41.1 143.3,41.2 144.3,41.4 145.3,41.5 146.3,41.7 147.2,41.9 148.2,42.1 149.2,42.2 150.2,42.5 151.2,42.7 152.2,42.9 153.2,43.2 154.1,43.4 155.1,43.7 156.1,43.9 157.1,44.2 158.1,44.5 159.1,44.8 160.0,45.2 161.0,45.5 162.0,45.8 163.0,46.2 164.0,46.5 164.9,46.9 165.9,47.3 166.9,47.7 167.9,48.1 168.9,48.5 169.9,48.9 170.8,49.4 171.8,49.8 172.8,50.2 173.8,50.7 174.8,51.2 175.8,51.7 176.8,52.1 177.7,52.6 178.7,53.1 179.7,53.6 180.7,54.2 181.7,54.7 182.7,55.2 183.6,55.8 184.6,56.3 185.6,56.9 186.6,57.4 187.6,58.0 188.6,58.6 189.5,59.2 190.5,59.8 191.5,60.4 192.5,61.0 193.5,61.6 194.4,62.2 195.4,62.8 196.4,63.4 197.4,64.1 198.4,64.7 199.4,65.3 200.3,66.0 201.3,66.6 202.3,67.3 203.3,67.9 204.3,68.6 205.3,69.3 206.2,69.9 207.2,70.6 208.2,71.3 209.2,71.9 210.2,72.6 211.2,73.3 212.2,74.0 213.1,74.7 214.1,75.4 215.1,76.0 216.1,76.7 217.1,77.4 218.1,78.1 219.0,78.8 220.0,79.5 221.0,80.2 222.0,80.9 223.0,81.6 223.9,82.3 224.9,83.0 225.9,83.7 226.9,84.3 227.9,85.0 228.9,85.7 229.8,86.4 230.8,87.1 231.8,87.8 232.8,88.4 233.8,89.1 234.8,89.8 235.8,90.5 236.7,91.1 237.7,91.8 238.7,92.5 239.7,93.1 240.7,93.8 241.7,94.4 242.6,95.1 243.6,95.7 244.6,96.3 245.6,97.0 246.6,97.6 247.6,98.2 248.5,98.8 249.5,99.4 250.5,100.0 251.5,100.6 252.5,101.2 253.4,101.8 254.4,102.4 255.4,103.0 256.4,103.5 257.4,104.1 258.4,104.6 259.4,105.2 260.3,105.7 261.3,106.2 262.3,106.7 263.3,107.3 264.3,107.8 265.2,108.2 266.2,108.7 267.2,109.2 268.2,109.7 269.2,110.1 270.2,110.6 271.1,111.0 272.1,111.5 273.1,111.9 274.1,112.3 275.1,112.7 276.1,113.1 277.1,113.5 278.0,113.8 279.0,114.2 280.0,114.6 281.0,114.9 282.0,115.2 282.9,115.5 283.9,115.9 284.9,116.2 285.9,116.4 286.9,116.7 287.9,117.0 288.9,117.2 289.8,117.5 290.8,117.7 291.8,117.9 292.8,118.1 293.8,118.3 294.8,118.5 295.7,118.7 296.7,118.9 297.7,119.0 298.7,119.1 299.7,119.3 300.6,119.4 301.6,119.5 302.6,119.6 303.6,119.7 304.6,119.7 305.6,119.8 306.6,119.8 307.5,119.8 308.5,119.9 309.5,119.9 310.5,119.9 311.5,119.8 312.4,119.8 313.4,119.8 314.4,119.7 315.4,119.7 316.4,119.6 317.4,119.5 318.4,119.4 319.3,119.3 320.3,119.1 321.3,119.0 322.3,118.9 323.3,118.7 324.2,118.5 325.2,118.3 326.2,118.1 327.2,117.9 328.2,117.7 329.2,117.5 330.1,117.2 331.1,117.0 332.1,116.7 333.1,116.4 334.1,116.2 335.1,115.9 336.1,115.5 337.0,115.2 338.0,114.9 339.0,114.6 340.0,114.2 341.0,113.8 341.9,113.5 342.9,113.1 343.9,112.7 344.9,112.3 345.9,111.9 346.9,111.5 347.9,111.0 348.8,110.6 349.8,110.1 350.8,109.7 351.8,109.2 352.8,108.7 353.8,108.2 354.7,107.8 355.7,107.3 356.7,106.7 357.7,106.2 358.7,105.7 359.6,105.2 360.6,104.6 361.6,104.1 362.6,103.5 363.6,103.0 364.6,102.4 365.6,101.8 366.5,101.2 367.5,100.6 368.5,100.0 369.5,99.4 370.5,98.8 371.4,98.2 372.4,97.6 373.4,97.0 374.4,96.3 375.4,95.7 376.4,95.1 377.4,94.4 378.3,93.8 379.3,93.1 380.3,92.5 381.3,91.8 382.3,91.1 383.2,90.5 384.2,89.8 385.2,89.1 386.2,88.4 387.2,87.8 388.2,87.1 389.1,86.4 390.1,85.7 391.1,85.0 392.1,84.3 393.1,83.7 394.1,83.0 395.1,82.3 396.0,81.6 397.0,80.9 398.0,80.2\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg></span><p>Hamnens djupmätare piper varje gång djupet är exakt 5,0 m. Hur många gånger piper den under dygnet, \\(0\\le t&lt;24\\)?</p>",
+    "kgInstruktion": "Svara med ett heltal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden: \\(30^\\circ\\cdot t\\) ökar med \\(360^\\circ\\) på 12 timmar</p><div class=\"facit-matte\">\\[\\text{period}=\\frac{360^\\circ}{30^\\circ}=12\\ \\text{h}\\]</div><p>Under ett dygn hinner djupet alltså gå igenom två hela perioder.</p></li><li><p class=\"facit-rubrik\">Djupet 5,0 m nås två gånger per period</p><div class=\"facit-matte\">\\[4+1{,}5\\sin(30^\\circ\\cdot t)=5\\]</div><div class=\"facit-matte\">\\[\\sin(30^\\circ\\cdot t)=\\tfrac{2}{3}\\]</div><p>Grafen skär linjen \\(d=5{,}0\\) två gånger under de första tolv timmarna.</p></li><li><p class=\"facit-rubrik\">Två perioder ger dubbelt så många skärningar</p><div class=\"facit-matte\">\\[2\\cdot2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fyra gånger.</p></div>",
+    "familj": "Parameterproblem med antal trigonometriska lösningar",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur lång är en period? Hur många perioder ryms på ett dygn?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.716",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ändpunkterna och exakt en lösning",
+    "t": "<p>Figuren visar \\(y=2\\cos x\\) i intervallet \\(0^\\circ\\le x&lt;360^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" role=\"img\" aria-label=\"Grafen till y = 2 cos x för x från 0 till 360 grader. Punkten vid x = 0 är ifylld och punkten vid x = 360 grader är ofylld.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"127.8\" y1=\"22.0\" x2=\"127.8\" y2=\"186.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"127.8\" y=\"122.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">90°</text><line x1=\"211.7\" y1=\"22.0\" x2=\"211.7\" y2=\"186.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"211.7\" y=\"122.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">180°</text><line x1=\"295.5\" y1=\"22.0\" x2=\"295.5\" y2=\"186.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"295.5\" y=\"122.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">270°</text><line x1=\"379.4\" y1=\"22.0\" x2=\"379.4\" y2=\"186.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"379.4\" y=\"122.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">360°</text><line x1=\"44.0\" y1=\"169.6\" x2=\"398.0\" y2=\"169.6\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"173.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2</text><line x1=\"44.0\" y1=\"136.8\" x2=\"398.0\" y2=\"136.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"140.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−1</text><line x1=\"44.0\" y1=\"71.2\" x2=\"398.0\" y2=\"71.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"75.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"38.4\" x2=\"398.0\" y2=\"38.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"42.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"44.0\" y1=\"104.0\" x2=\"406.0\" y2=\"104.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"402.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"44.0\" y1=\"190.0\" x2=\"44.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"44.0,38.4 45.0,38.4 46.0,38.4 47.0,38.5 47.9,38.6 48.9,38.7 49.9,38.8 50.9,38.9 51.9,39.1 52.9,39.3 53.8,39.5 54.8,39.7 55.8,40.0 56.8,40.3 57.8,40.6 58.8,40.9 59.7,41.2 60.7,41.6 61.7,42.0 62.7,42.4 63.7,42.8 64.7,43.2 65.6,43.7 66.6,44.2 67.6,44.7 68.6,45.2 69.6,45.8 70.5,46.3 71.5,46.9 72.5,47.5 73.5,48.2 74.5,48.8 75.5,49.5 76.5,50.2 77.4,50.9 78.4,51.6 79.4,52.3 80.4,53.1 81.4,53.8 82.3,54.6 83.3,55.4 84.3,56.2 85.3,57.1 86.3,57.9 87.3,58.8 88.2,59.7 89.2,60.6 90.2,61.5 91.2,62.4 92.2,63.4 93.2,64.3 94.2,65.3 95.1,66.3 96.1,67.3 97.1,68.3 98.1,69.3 99.1,70.3 100.0,71.4 101.0,72.4 102.0,73.5 103.0,74.6 104.0,75.6 105.0,76.7 105.9,77.8 106.9,79.0 107.9,80.1 108.9,81.2 109.9,82.3 110.9,83.5 111.8,84.6 112.8,85.8 113.8,87.0 114.8,88.1 115.8,89.3 116.8,90.5 117.8,91.7 118.7,92.9 119.7,94.1 120.7,95.2 121.7,96.4 122.7,97.6 123.7,98.9 124.6,100.1 125.6,101.3 126.6,102.5 127.6,103.7 128.6,104.9 129.6,106.1 130.5,107.3 131.5,108.5 132.5,109.7 133.5,110.9 134.5,112.1 135.4,113.3 136.4,114.5 137.4,115.7 138.4,116.9 139.4,118.1 140.4,119.3 141.4,120.4 142.3,121.6 143.3,122.8 144.3,123.9 145.3,125.1 146.3,126.2 147.2,127.3 148.2,128.5 149.2,129.6 150.2,130.7 151.2,131.8 152.2,132.9 153.2,134.0 154.1,135.0 155.1,136.1 156.1,137.1 157.1,138.2 158.1,139.2 159.1,140.2 160.0,141.2 161.0,142.2 162.0,143.2 163.0,144.1 164.0,145.1 164.9,146.0 165.9,146.9 166.9,147.8 167.9,148.7 168.9,149.6 169.9,150.5 170.8,151.3 171.8,152.1 172.8,153.0 173.8,153.8 174.8,154.5 175.8,155.3 176.8,156.0 177.7,156.8 178.7,157.5 179.7,158.2 180.7,158.8 181.7,159.5 182.7,160.1 183.6,160.7 184.6,161.3 185.6,161.9 186.6,162.5 187.6,163.0 188.6,163.5 189.5,164.0 190.5,164.5 191.5,165.0 192.5,165.4 193.5,165.8 194.4,166.2 195.4,166.6 196.4,166.9 197.4,167.3 198.4,167.6 199.4,167.9 200.4,168.1 201.3,168.4 202.3,168.6 203.3,168.8 204.3,169.0 205.3,169.1 206.2,169.3 207.2,169.4 208.2,169.5 209.2,169.5 210.2,169.6 211.2,169.6 212.2,169.6 213.1,169.6 214.1,169.5 215.1,169.5 216.1,169.4 217.1,169.3 218.1,169.1 219.0,169.0 220.0,168.8 221.0,168.6 222.0,168.4 223.0,168.1 223.9,167.9 224.9,167.6 225.9,167.3 226.9,167.0 227.9,166.6 228.9,166.2 229.8,165.8 230.8,165.4 231.8,165.0 232.8,164.5 233.8,164.1 234.8,163.6 235.8,163.0 236.7,162.5 237.7,162.0 238.7,161.4 239.7,160.8 240.7,160.2 241.7,159.5 242.6,158.9 243.6,158.2 244.6,157.5 245.6,156.8 246.6,156.1 247.5,155.3 248.5,154.6 249.5,153.8 250.5,153.0 251.5,152.2 252.5,151.4 253.4,150.5 254.4,149.7 255.4,148.8 256.4,147.9 257.4,147.0 258.4,146.1 259.4,145.1 260.3,144.2 261.3,143.2 262.3,142.2 263.3,141.3 264.3,140.3 265.2,139.2 266.2,138.2 267.2,137.2 268.2,136.1 269.2,135.1 270.2,134.0 271.1,132.9 272.1,131.8 273.1,130.7 274.1,129.6 275.1,128.5 276.1,127.4 277.1,126.3 278.0,125.1 279.0,124.0 280.0,122.8 281.0,121.7 282.0,120.5 283.0,119.3 283.9,118.1 284.9,117.0 285.9,115.8 286.9,114.6 287.9,113.4 288.9,112.2 289.8,111.0 290.8,109.8 291.8,108.6 292.8,107.4 293.8,106.2 294.8,105.0 295.7,103.7 296.7,102.5 297.7,101.3 298.7,100.1 299.7,98.9 300.6,97.7 301.6,96.5 302.6,95.3 303.6,94.1 304.6,92.9 305.6,91.7 306.5,90.5 307.5,89.4 308.5,88.2 309.5,87.0 310.5,85.9 311.5,84.7 312.5,83.5 313.4,82.4 314.4,81.3 315.4,80.1 316.4,79.0 317.4,77.9 318.4,76.8 319.3,75.7 320.3,74.6 321.3,73.5 322.3,72.5 323.3,71.4 324.2,70.4 325.2,69.3 326.2,68.3 327.2,67.3 328.2,66.3 329.2,65.3 330.1,64.4 331.1,63.4 332.1,62.5 333.1,61.5 334.1,60.6 335.1,59.7 336.1,58.8 337.0,58.0 338.0,57.1 339.0,56.3 340.0,55.5 341.0,54.7 341.9,53.9 342.9,53.1 343.9,52.3 344.9,51.6 345.9,50.9 346.9,50.2 347.9,49.5 348.8,48.8 349.8,48.2 350.8,47.6 351.8,47.0 352.8,46.4 353.8,45.8 354.7,45.3 355.7,44.7 356.7,44.2 357.7,43.7 358.7,43.3 359.6,42.8 360.6,42.4 361.6,42.0 362.6,41.6 363.6,41.2 364.6,40.9 365.6,40.6 366.5,40.3 367.5,40.0 368.5,39.8 369.5,39.5 370.5,39.3 371.4,39.1 372.4,39.0 373.4,38.8 374.4,38.7 375.4,38.6 376.4,38.5 377.4,38.4 378.3,38.4 379.3,38.4\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"44.0\" cy=\"38.4\" r=\"4.5\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"2\"/><circle cx=\"379.4\" cy=\"38.4\" r=\"4.5\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"2\"/></svg></span><p>Bestäm alla värden på \\(a\\) som gör att ekvationen \\(2\\cos x=a\\) har exakt en lösning i intervallet.</p>",
+    "kgInstruktion": "Ange båda värdena.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En vågrät linje \\(y=a\\) ger en lösning för varje skärning med grafen</p><p>För \\(-2&lt;a&lt;2\\) skär linjen grafen två gånger, en gång på var sida om \\(x=180^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Minsta värdet \\(y=-2\\) nås bara i \\(x=180^\\circ\\)</p><div class=\"facit-matte\">\\[a=-2\\ \\text{ger en lösning}\\]</div></li><li><p class=\"facit-rubrik\">Största värdet \\(y=2\\): \\(x=360^\\circ\\) ingår inte i intervallet</p><div class=\"facit-matte\">\\[a=2\\ \\text{ger bara}\\ x=0^\\circ\\]</div><p>Punkten vid \\(x=360^\\circ\\) är ofylld, så den räknas inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-2\\) eller \\(a=2\\)</p></div>",
+    "familj": "Parameterproblem med antal trigonometriska lösningar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      2,
+      -2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "a",
+      "a"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Följ en vågrät linje uppifrån och ned. Titta noga på grafens ändpunkter.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.717",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "typ": "exakt två lösningar på en halv period",
+    "t": "<p>Ekvationen \\(\\sin x=k\\) studeras i intervallet \\(0^\\circ\\le x\\le180^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 190\" role=\"img\" aria-label=\"Grafen till y = sin x för x från 0 till och med 180 grader. Båda ändpunkterna är ifyllda.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"119.2\" y1=\"22.0\" x2=\"119.2\" y2=\"156.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"119.2\" y=\"148.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">45°</text><line x1=\"194.3\" y1=\"22.0\" x2=\"194.3\" y2=\"156.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"194.3\" y=\"148.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">90°</text><line x1=\"269.5\" y1=\"22.0\" x2=\"269.5\" y2=\"156.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"269.5\" y=\"148.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">135°</text><line x1=\"344.6\" y1=\"22.0\" x2=\"344.6\" y2=\"156.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"344.6\" y=\"148.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">180°</text><line x1=\"44.0\" y1=\"86.8\" x2=\"378.0\" y2=\"86.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"90.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,5</text><line x1=\"44.0\" y1=\"43.6\" x2=\"378.0\" y2=\"43.6\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"47.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"130.1\" x2=\"386.0\" y2=\"130.1\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"382.0\" y=\"122.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"44.0\" y1=\"160.0\" x2=\"44.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"44.0,130.1 44.9,129.2 45.9,128.4 46.8,127.6 47.7,126.7 48.6,125.9 49.6,125.0 50.5,124.2 51.4,123.4 52.4,122.5 53.3,121.7 54.2,120.9 55.1,120.0 56.1,119.2 57.0,118.4 57.9,117.5 58.8,116.7 59.8,115.9 60.7,115.1 61.6,114.2 62.6,113.4 63.5,112.6 64.4,111.8 65.3,110.9 66.3,110.1 67.2,109.3 68.1,108.5 69.0,107.7 70.0,106.9 70.9,106.1 71.8,105.3 72.8,104.5 73.7,103.7 74.6,102.9 75.5,102.1 76.5,101.3 77.4,100.5 78.3,99.7 79.3,98.9 80.2,98.1 81.1,97.4 82.0,96.6 83.0,95.8 83.9,95.1 84.8,94.3 85.8,93.5 86.7,92.8 87.6,92.0 88.5,91.3 89.5,90.5 90.4,89.8 91.3,89.0 92.2,88.3 93.2,87.6 94.1,86.8 95.0,86.1 96.0,85.4 96.9,84.7 97.8,84.0 98.7,83.3 99.7,82.6 100.6,81.9 101.5,81.2 102.4,80.5 103.4,79.8 104.3,79.1 105.2,78.4 106.2,77.8 107.1,77.1 108.0,76.4 108.9,75.8 109.9,75.1 110.8,74.5 111.7,73.9 112.7,73.2 113.6,72.6 114.5,72.0 115.4,71.4 116.4,70.7 117.3,70.1 118.2,69.5 119.2,68.9 120.1,68.3 121.0,67.8 121.9,67.2 122.9,66.6 123.8,66.0 124.7,65.5 125.6,64.9 126.6,64.4 127.5,63.8 128.4,63.3 129.4,62.8 130.3,62.3 131.2,61.7 132.1,61.2 133.1,60.7 134.0,60.2 134.9,59.7 135.9,59.2 136.8,58.8 137.7,58.3 138.6,57.8 139.6,57.4 140.5,56.9 141.4,56.5 142.3,56.0 143.3,55.6 144.2,55.2 145.1,54.8 146.1,54.4 147.0,54.0 147.9,53.6 148.8,53.2 149.8,52.8 150.7,52.4 151.6,52.1 152.6,51.7 153.5,51.4 154.4,51.0 155.3,50.7 156.3,50.4 157.2,50.0 158.1,49.7 159.0,49.4 160.0,49.1 160.9,48.8 161.8,48.5 162.8,48.3 163.7,48.0 164.6,47.7 165.5,47.5 166.5,47.2 167.4,47.0 168.3,46.8 169.2,46.6 170.2,46.3 171.1,46.1 172.0,45.9 173.0,45.8 173.9,45.6 174.8,45.4 175.7,45.2 176.7,45.1 177.6,44.9 178.5,44.8 179.5,44.7 180.4,44.5 181.3,44.4 182.2,44.3 183.2,44.2 184.1,44.1 185.0,44.0 185.9,43.9 186.9,43.9 187.8,43.8 188.7,43.8 189.7,43.7 190.6,43.7 191.5,43.6 192.4,43.6 193.4,43.6 194.3,43.6 195.2,43.6 196.2,43.6 197.1,43.6 198.0,43.7 198.9,43.7 199.9,43.8 200.8,43.8 201.7,43.9 202.7,43.9 203.6,44.0 204.5,44.1 205.4,44.2 206.4,44.3 207.3,44.4 208.2,44.5 209.1,44.7 210.1,44.8 211.0,44.9 211.9,45.1 212.9,45.2 213.8,45.4 214.7,45.6 215.6,45.8 216.6,45.9 217.5,46.1 218.4,46.3 219.3,46.6 220.3,46.8 221.2,47.0 222.1,47.2 223.1,47.5 224.0,47.7 224.9,48.0 225.8,48.3 226.8,48.5 227.7,48.8 228.6,49.1 229.6,49.4 230.5,49.7 231.4,50.0 232.3,50.4 233.3,50.7 234.2,51.0 235.1,51.4 236.0,51.7 237.0,52.1 237.9,52.4 238.8,52.8 239.8,53.2 240.7,53.6 241.6,54.0 242.5,54.4 243.5,54.8 244.4,55.2 245.3,55.6 246.3,56.0 247.2,56.5 248.1,56.9 249.0,57.4 250.0,57.8 250.9,58.3 251.8,58.8 252.8,59.2 253.7,59.7 254.6,60.2 255.5,60.7 256.5,61.2 257.4,61.7 258.3,62.3 259.2,62.8 260.2,63.3 261.1,63.8 262.0,64.4 263.0,64.9 263.9,65.5 264.8,66.0 265.7,66.6 266.7,67.2 267.6,67.8 268.5,68.3 269.5,68.9 270.4,69.5 271.3,70.1 272.2,70.7 273.2,71.4 274.1,72.0 275.0,72.6 275.9,73.2 276.9,73.9 277.8,74.5 278.7,75.1 279.7,75.8 280.6,76.4 281.5,77.1 282.4,77.8 283.4,78.4 284.3,79.1 285.2,79.8 286.1,80.5 287.1,81.2 288.0,81.9 288.9,82.6 289.9,83.3 290.8,84.0 291.7,84.7 292.6,85.4 293.6,86.1 294.5,86.8 295.4,87.6 296.4,88.3 297.3,89.0 298.2,89.8 299.1,90.5 300.1,91.3 301.0,92.0 301.9,92.8 302.9,93.5 303.8,94.3 304.7,95.1 305.6,95.8 306.6,96.6 307.5,97.4 308.4,98.1 309.3,98.9 310.3,99.7 311.2,100.5 312.1,101.3 313.1,102.1 314.0,102.9 314.9,103.7 315.8,104.5 316.8,105.3 317.7,106.1 318.6,106.9 319.6,107.7 320.5,108.5 321.4,109.3 322.3,110.1 323.3,110.9 324.2,111.8 325.1,112.6 326.0,113.4 327.0,114.2 327.9,115.1 328.8,115.9 329.8,116.7 330.7,117.5 331.6,118.4 332.5,119.2 333.5,120.0 334.4,120.9 335.3,121.7 336.2,122.5 337.2,123.4 338.1,124.2 339.0,125.0 340.0,125.9 340.9,126.7 341.8,127.6 342.7,128.4 343.7,129.2 344.6,130.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"44.0\" cy=\"130.1\" r=\"4.5\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"2\"/><circle cx=\"344.6\" cy=\"130.1\" r=\"4.5\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"2\"/></svg></span><p>Avgör för vilka värden på \\(k\\) ekvationen har exakt två lösningar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen till \\(y=\\sin x\\) är en båge från 0 upp till 1 och ned till 0</p><p>En vågrät linje \\(y=k\\) med \\(0&lt;k&lt;1\\) skär bågen två gånger.</p></li><li><p class=\"facit-rubrik\">Toppen: \\(k=1\\) ger bara \\(x=90^\\circ\\)</p><p>Linjen tangerar bågen, så det blir en lösning.</p></li><li><p class=\"facit-rubrik\">Ändpunkterna: \\(k=0\\) ger \\(x=0^\\circ\\) och \\(x=180^\\circ\\)</p><p>Båda ingår eftersom intervallet har \\(\\le\\) i båda ändar. Negativa \\(k\\) ger inga lösningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\le k&lt;1\\)</p></div>",
+    "familj": "Parameterproblem med antal trigonometriska lösningar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(0\\le k&lt;1\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(0\\le k&lt;1\\)",
+        "ratt": true,
+        "kommentar": "För \\(0&lt;k&lt;1\\) skär linjen bågen två gånger. För \\(k=0\\) är både \\(0^\\circ\\) och \\(180^\\circ\\) lösningar, eftersom båda ändpunkterna ingår."
+      },
+      {
+        "txt": "\\(0&lt;k&lt;1\\)",
+        "ratt": false,
+        "kommentar": "\\(k=0\\) saknas. Både \\(x=0^\\circ\\) och \\(x=180^\\circ\\) ingår i intervallet, så \\(k=0\\) ger två lösningar."
+      },
+      {
+        "txt": "\\(0&lt;k\\le1\\)",
+        "ratt": false,
+        "kommentar": "För \\(k=1\\) finns bara lösningen \\(x=90^\\circ\\)."
+      },
+      {
+        "txt": "\\(-1&lt;k&lt;1\\)",
+        "ratt": false,
+        "kommentar": "\\(\\sin x\\) är aldrig negativ när \\(0^\\circ\\le x\\le180^\\circ\\), så negativa \\(k\\) ger inga lösningar."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Följ en vågrät linje \\(y=k\\) i figuren. Vad händer vid toppen och vid ändpunkterna?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  }
 ];

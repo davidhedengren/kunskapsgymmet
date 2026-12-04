@@ -99230,7 +99230,7 @@ window.BANK = [
     "niva": "C",
     "typ": "jämföra elektron och proton accelererade genom samma spänning, ur text, sökt fart",
     "poang": "(0/1/0)",
-    "t": "<p>En elektron och en proton är stillastående och accelereras sedan var för sig genom spänningen 400 V.</p>\n<ol><li>Hur stor rörelseenergi får vardera partikeln?</li><li>Vilken fart får elektronen?</li>\n<li>Hur många gånger större är elektronens fart än protonens?</li></ol>",
+    "t": "<p>En elektron och en proton accelereras var för sig från vila genom spänningen 400 V.</p>\n<ol><li>Hur stor rörelseenergi får vardera partikeln?</li><li>Vilken fart får elektronen?</li>\n<li>Hur många gånger större är elektronens fart än protonens?</li></ol>",
     "s": "<div class=\"facit-v2\"><p><strong>a)</strong></p><div class=\"facit-v2\"><p>Elektronen och protonen har lika stor laddning. När de startar från vila får båda rörelseenergin \\(E_k=eU\\). Vid 400 V blir det <strong>400 eV för vardera partikeln</strong>, alltså \\(6{,}408\\cdot10^{-17}\\,\\mathrm J\\).</p></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(400\\) eV.</p><p><strong>b)</strong></p><div class=\"facit-v2\"><p>Lös ut farten ur \\(E_k=mv^2/2\\):</p><p>\\[v=\\sqrt{2E_k/m_e}\\]</p><p>\\[v=\\sqrt{\\frac{2\\cdot6{,}408\\cdot10^{-17}}{9{,}11\\cdot10^{-31}}}\\]</p><p>Elektronens fart är ungefär \\(1{,}19\\cdot10^7\\,\\mathrm{m/s}\\).</p></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}19\\cdot10^{7}\\) m/s.</p><p><strong>c)</strong></p><div class=\"facit-v2\"><p>De har samma rörelseenergi. Ur \\(v=\\sqrt{2E_k/m}\\) ser vi att den lättare partikeln går snabbare.</p><p>\\[\\frac{v_e}{v_p}=\\sqrt{\\frac{m_p}{m_e}}\\]</p><p>\\[\\sqrt{\\frac{1{,}67\\cdot10^{-27}}{9{,}11\\cdot10^{-31}}}\\approx42{,}8\\]</p><p>Elektronens fart är alltså ungefär <strong>43 gånger större</strong>.</p></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(43\\).</p></div>",
     "familj": "Elektronvolt och accelererade partiklar",
     "formaga": [
@@ -99272,7 +99272,7 @@ window.BANK = [
     "familjNyckelTidigare": "potential__elektrisk_potentialenergi_och_spanning",
     "ledtrad": "<p>Båda partiklarna har laddningsbeloppet \\(e\\) och får samma rörelseenergi.</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En elektron och en proton är stillastående och accelereras sedan var för sig genom spänningen 400 V.</p>",
+    "spelIntro": "<p>En elektron och en proton accelereras var för sig från vila genom spänningen 400 V.</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -99470,7 +99470,7 @@ window.BANK = [
     "niva": "E",
     "typ": "bestämma spänning från energiändring",
     "poang": "(1/0/0)",
-    "t": "<p>En positiv laddning på \\(3{,}0\\,\\mu\\mathrm C\\) förlorar \\(0{,}003\\,\\mathrm J\\) elektrisk potentiell energi när den rör sig mellan två punkter. Bestäm storleken av potentialskillnaden.</p>",
+    "t": "<p>När en laddning på \\(+3{,}0\\,\\mu\\mathrm C\\) rör sig mellan två punkter minskar dess elektriska potentiella energi med \\(0{,}003\\,\\mathrm J\\). Hur stor är potentialskillnaden mellan punkterna?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Använd sambandet mellan energiändring, laddning och potentialskillnad.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[|U|=\\frac{|\\Delta E|}{q}=\\frac{0{,}003}{3{,}0\\cdot10^{-6}}=1000\\ \\mathrm V\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(1000\\ \\mathrm V\\).</p></div>",
     "familj": "Potentialskillnad och energi (W = qU)",
     "formaga": [
@@ -99501,7 +99501,7 @@ window.BANK = [
     "niva": "E",
     "typ": "elektronvolt och potentialskillnad",
     "poang": "(1/0/0)",
-    "t": "<p>En stillastående elektron accelereras genom potentialskillnaden \\(350\\,\\mathrm V\\). Hur stor rörelseenergi får elektronen i eV?</p>",
+    "t": "<p>En elektron accelereras från vila genom potentialskillnaden \\(350\\,\\mathrm V\\). Vilken rörelseenergi får den, uttryckt i eV?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Definitionen av elektronvolt gör detta direkt: en elementarladdning som passerar 1 V ändrar energin med 1 eV.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[E_k=eU=350\\ \\mathrm{eV}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(350\\ \\mathrm{eV}\\).</p></div>",
     "familj": "Elektronvolt och accelererade partiklar",
     "formaga": [
@@ -100499,7 +100499,7 @@ window.BANK = [
     "niva": "E",
     "typ": "tolka energiförändring när potential ändras",
     "poang": "(1/0/0)",
-    "t": "<p>En positiv laddning \\(q=5,0\\,\\mu\\mathrm C\\) flyttas till en punkt där potentialen är lägre med \\(100\\,\\mathrm V\\). Bestäm förändringen i laddningens elektriska potentiella energi.</p>",
+    "t": "<p>En positiv laddning \\(q=5{,}0\\,\\mu\\mathrm C\\) flyttas till en punkt där potentialen är lägre med \\(100\\,\\mathrm V\\). Bestäm förändringen i laddningens elektriska potentiella energi.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">För en positiv laddning följer potentialenergin potentialen: \\(\\Delta E_p=q\\Delta V\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{aligned}\\Delta E_p&=5{,}0\\cdot10^{-6}(-100)\\\\&=-5\\cdot10^{-4}\\ \\mathrm J\\end{aligned}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\cdot10^{-4}\\ \\mathrm J\\); energin minskar.</p></div>",
     "familj": "Potentialskillnad och energi (W = qU)",
     "formaga": [
@@ -100530,7 +100530,7 @@ window.BANK = [
     "niva": "E",
     "typ": "tecken på potentialenergi för negativ laddning",
     "poang": "(1/0/0)",
-    "t": "<p>En partikel med laddningen \\(-2e\\) förflyttas från en punkt med potentialen \\(0\\,\\mathrm V\\) till en punkt med potentialen \\(+150\\,\\mathrm V\\). Bestäm förändringen i partikelns elektriska potentiella energi i eV.</p>",
+    "t": "<p>En negativ jon med laddningen \\(-2e\\) går från potentialen \\(0\\,\\mathrm V\\) till \\(+150\\,\\mathrm V\\). Hur mycket ändras jonens elektriska potentiella energi, uttryckt i eV?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Potentialenergin är \\(E_p=qV\\).</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">En negativ laddning får lägre potentiell energi när potentialen ökar.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{aligned}\\Delta E_p&=q\\Delta V\\\\&=(-2e)(150\\,\\mathrm V)\\\\&=-300{,}0\\ \\mathrm{eV}\\end{aligned}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(-300{,}0\\ \\mathrm{eV}\\).</p></div>",
     "familj": "Potentialskillnad och energi (W = qU)",
     "formaga": [
@@ -100653,7 +100653,7 @@ window.BANK = [
     "niva": "E",
     "typ": "tolka energiförändring när potential ändras",
     "poang": "(1/0/0)",
-    "t": "<p>En positiv laddning \\(q=5,0\\,\\mu\\mathrm C\\) flyttas till en punkt där potentialen är lägre med \\(80\\,\\mathrm V\\). Bestäm förändringen i laddningens elektriska potentiella energi.</p>",
+    "t": "<p>En laddning på \\(+5{,}0\\,\\mu\\mathrm C\\) rör sig till en punkt med 80 V lägre potential. Hur mycket ändras dess elektriska potentiella energi?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">För en positiv laddning följer potentialenergin potentialen: \\(\\Delta E_p=q\\Delta V\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\Delta E_p=5{,}0\\cdot10^{-6}(-80)=-4\\cdot10^{-4}\\ \\mathrm J\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4\\cdot10^{-4}\\ \\mathrm J\\); energin minskar.</p></div>",
     "familj": "Potentialskillnad och energi (W = qU)",
     "formaga": [
@@ -102570,7 +102570,7 @@ window.BANK = [
     "niva": "E",
     "typ": "tolka energiförändring när potential ändras",
     "poang": "(1/0/0)",
-    "t": "<p>En positiv laddning \\(q=5,0\\,\\mu\\mathrm C\\) flyttas till en punkt där potentialen är lägre med \\(140\\,\\mathrm V\\). Bestäm förändringen i laddningens elektriska potentiella energi.</p>",
+    "t": "<p>Potentialen sjunker med \\(140\\,\\mathrm V\\) när en laddning på \\(+5{,}0\\,\\mu\\mathrm C\\) flyttas mellan två punkter. Bestäm förändringen i laddningens elektriska potentiella energi.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">För en positiv laddning följer potentialenergin potentialen: \\(\\Delta E_p=q\\Delta V\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{aligned}\\Delta E_p&=5{,}0\\cdot10^{-6}(-140)\\\\&=-7\\cdot10^{-4}\\ \\mathrm J\\end{aligned}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(-7\\cdot10^{-4}\\ \\mathrm J\\); energin minskar.</p></div>",
     "familj": "Potentialskillnad och energi (W = qU)",
     "formaga": [
@@ -102660,7 +102660,7 @@ window.BANK = [
     "niva": "E",
     "typ": "tecken på potentialenergi för negativ laddning",
     "poang": "(1/0/0)",
-    "t": "<p>En partikel med laddningen \\(-2e\\) flyttas från potentialen \\(0\\,\\mathrm V\\) till potentialen \\(+175\\,\\mathrm V\\). Bestäm förändringen i partikelns elektriska potentiella energi i eV.</p>",
+    "t": "<p>I ett försök rör sig en partikel med laddningen \\(-2e\\) från potentialen \\(0\\,\\mathrm V\\) till \\(+175\\,\\mathrm V\\). Bestäm förändringen i partikelns elektriska potentiella energi i eV.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Potentialenergin är \\(E_p=qV\\).</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">En negativ laddning får lägre potentiell energi när potentialen ökar.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{aligned}\\Delta E_p&=q\\Delta V\\\\&=(-2e)(175\\,\\mathrm V)\\\\&=-350\\ \\mathrm{eV}\\end{aligned}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(-350\\ \\mathrm{eV}\\).</p></div>",
     "familj": "Potentialskillnad och energi (W = qU)",
     "formaga": [

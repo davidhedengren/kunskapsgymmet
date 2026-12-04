@@ -110,6 +110,32 @@ const out=process.env.REVIEW_OUT||'/tmp/formagor-statistik';fs.mkdirSync(out,{re
    await page.screenshot({path:`${out}/${namn}.png`,fullPage:true});
  }
 
+ // Elevens egen vy: ”Min utveckling” (2026-12-04)
+ await page.goto(process.env.REVIEW_URL||'http://localhost:8031');await page.waitForFunction(()=>typeof selectCourse==='function');
+ const mu=await page.evaluate(async()=>{
+   await selectCourse('mato1',{render:false});
+   const b=state.data.bank, p=b.filter(x=>x.formaga?.includes('procedur')).slice(0,7), r=b.filter(x=>x.formaga?.includes('resonemang')).slice(0,5);
+   const cp=ensureCourseProfile();
+   cp.history=[...p.map((t,i)=>({id:t.id,ok:i<6,at:Date.now(),area:t.omr})),...r.map((t,i)=>({id:t.id,ok:i<1,at:Date.now(),area:t.omr}))];
+   showProgress(false);
+   const html=document.querySelector('.mu-formagor')?.innerHTML||'';
+   cp.history=[];showProgress(false);const tom=!document.querySelector('.mu-formagor');
+   await selectCourse('fy1',{render:false});ensureCourseProfile().history=cp.history=[{id:'1.1',ok:true,at:Date.now()}];showProgress(false);
+   const fy=!document.querySelector('.mu-formagor');
+   return {html,tom,fy};});
+ assert.match(mu.html,/Procedur/);assert.match(mu.html,/Resonemang/);assert.match(mu.html,/senaste 12 svar/);
+ assert.match(mu.html,/Vad betyder förmågorna\?/);assert.ok(mu.tom,'ingen ruta utan svar');assert.ok(mu.fy,'fysik visar inga förmågor');
+ await page.evaluate(async()=>{await selectCourse('mato1',{render:false});
+   const b=state.data.bank,cp=ensureCourseProfile();
+   cp.history=b.filter(x=>x.formaga?.length).slice(0,40).map((t,i)=>({id:t.id,ok:i%3!==0,at:Date.now(),area:t.omr}));
+   showProgress(false);document.querySelector('.mu-formagor-info').open=true;document.querySelector('.mu-formagor').scrollIntoView();});
+ for(const [w,hh,namn] of [[1280,900,'elev-mu-dator'],[390,844,'elev-mu-mobil']]){
+   await page.setViewportSize({width:w,height:hh});
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'ingen sidledsrullning '+namn);
+   await page.evaluate(()=>document.querySelector('.mu-formagor').scrollIntoView());
+   await page.screenshot({path:`${out}/${namn}.png`});
+ }
+
  assert.deepEqual(errors,[]);
  console.log('OK: förmågor i passets sammanställning och på elevsidan. Bilder i',out);
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});

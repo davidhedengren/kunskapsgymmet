@@ -3288,6 +3288,10 @@ button.lank{background:none;border:0;padding:0;color:var(--accInk);font:inherit;
 .formtab td.mellan{background:color-mix(in srgb,var(--acc) 14%,transparent);color:var(--ink);font-weight:700}
 .formtab td.svag{background:var(--lowSoft);color:var(--low);font-weight:700}
 .formtab td small{display:block;font-size:10.5px;font-weight:400;color:var(--ink3)}
+.mu-formagor .provres{margin:4px 0 10px}
+.mu-formagor-sammanf{font-size:14px;font-weight:600;margin:0 0 10px}
+.mu-formagor-info summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--accInk)}
+.mu-formagor-info ul{margin:8px 0 0;padding-left:18px;font-size:13px;color:var(--ink2);line-height:1.5}
 .provform{display:grid;gap:16px}
 .provform-rad{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
 .provfalt{display:grid;gap:6px}
@@ -16440,6 +16444,31 @@ document.addEventListener("keydown",e=>{
   if(e.key==="Escape" && document.getElementById("matarhjalp")) stangMatarhjalp();
 });
 
+/* Elevens egna förmågor i ”Min utveckling” (matematik, användarbeslut 2026-12-04).
+   Samma beräkning som i lärarvyn: andel rätt per förmåga bland de senaste svaren i
+   kursen (historiken, högst 300), med uppgifternas förmågetaggar. */
+const FORMAGA_FORKLARING={
+  begrepp:"förstå vad matematiska ord, symboler och samband betyder",
+  procedur:"räkna och använda metoder säkert",
+  "problemlösning":"hitta en egen väg när metoden inte är given",
+  modellering:"beskriva verkliga situationer med matematik och bedöma om det blir rimligt",
+  resonemang:"förklara och motivera varför något stämmer"
+};
+function formagaElevHtml(){
+  const h=ensureCourseProfile().history||[];
+  const per=formagaPerSvar(state.data?.bank||[],h.map(x=>[x?.id,x?.ok===true,x?.ursprungsId??null]));
+  if(!formagaHar(per)) return "";
+  const s=formagaSammanfattning(per);
+  return `<div class="sec"><h2>Förmågor</h2></div>
+    <div class="card pad mu-block mu-formagor">
+      ${s?`<p class="mu-formagor-sammanf">${esc(s)}</p>`:""}
+      <div class="provres">${formagaRaderHtml(per)}</div>
+      <p class="menytext">Andel rätt bland dina senaste ${h.length} svar i kursen. En uppgift kan pröva flera förmågor och räknas då för var och en. Färgen visas när du har minst ${FORMAGA_MIN_SVAR} svar.</p>
+      <details class="mu-formagor-info"><summary>Vad betyder förmågorna?</summary>
+        <ul>${FORMAGOR.map(([k,n])=>`<li><b>${n}</b>: ${FORMAGA_FORKLARING[k]}.</li>`).join("")}</ul></details>
+    </div>`;
+}
+
 function showProgress(record){
   if(!state.course) return renderHome();
   if(record!==false) navRecord("progress");
@@ -16537,6 +16566,8 @@ function showProgress(record){
         </details>`;
       }).join("")}
     </div>
+
+    ${formagaKurs(state.course)?formagaElevHtml():""}
 
     <div class="sec"><h2>Medaljer</h2>
       <span class="rankmeta">${BADGES.filter(b=>badgeState(b).on).length} av ${BADGES.length}</span></div>

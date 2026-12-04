@@ -132343,5 +132343,316 @@ window.BANKMATO1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vilket tal ska ersätta \\(x\\) i \\(x^2\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.619",
+    "kap": 4,
+    "omr": "trig_ekvationer",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "den andra sinuslösningen ur enhetscirkeln",
+    "t": "<p>Ekvationen \\(\\sin x=0{,}8\\) har lösningen \\(x\\approx53{,}1^\\circ\\) i intervallet \\(0^\\circ\\le x&lt;360^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"Enhetscirkeln med linjen y = 0,8. Den skär cirkeln i P, vid vinkeln 53,1 grader, och i Q i andra kvadranten.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"90.0\" y1=\"125.0\" x2=\"330.0\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"237.0\" x2=\"210.0\" y2=\"13.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"125\" r=\"92\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"332.0\" y=\"119.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><text x=\"218.0\" y=\"21.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><text x=\"306.0\" y=\"141.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">1</text><text x=\"204.0\" y=\"29.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">1</text><line x1=\"30.0\" y1=\"51.4\" x2=\"340.0\" y2=\"51.4\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"30.0\" y=\"45.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">y = 0,8</text><line x1=\"210.0\" y1=\"125.0\" x2=\"265.2\" y2=\"51.4\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M240.0 125.0 A30 30 0 0 0 228.0 101.0\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><text x=\"256.5\" y=\"106.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">53,1°</text><circle cx=\"265.2\" cy=\"51.4\" r=\"5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"273.2\" y=\"43.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">P</text><circle cx=\"154.8\" cy=\"51.4\" r=\"5\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"146.8\" y=\"43.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">Q</text></svg></span><p>Bestäm den andra lösningen i intervallet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjen \\(y=0{,}8\\) skär enhetscirkeln i två punkter</p><p>Sinusvärdet är y-koordinaten. P och Q ligger symmetriskt kring y-axeln.</p></li><li><p class=\"facit-rubrik\">Symmetri i enhetscirkeln: \\(\\sin(180^\\circ-v)=\\sin v\\)</p><div class=\"facit-matte\">\\[x=180^\\circ-53{,}1^\\circ=126{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra lösningen är \\(x\\approx126{,}9^\\circ\\).</p></div>",
+    "familj": "Lösa trigonometriska ekvationer",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": 126.9,
+    "tolerans": 0.05,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Var finns den andra punkten på enhetscirkeln med samma y-koordinat?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.620",
+    "kap": 4,
+    "omr": "trig_ekvationer",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "den andra cosinuslösningen ur en graf",
+    "t": "<p>Figuren visar grafen till \\(y=\\cos x\\) och linjen \\(y=0{,}3\\). Den första skärningspunkten är \\(x\\approx72{,}5^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" role=\"img\" aria-label=\"Grafen till y = cos x för x från 0 till 360 grader och linjen y = 0,3. Den första skärningspunkten är vid 72,5 grader.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"123.1\" y1=\"22.0\" x2=\"123.1\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"123.1\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">90°</text><line x1=\"210.2\" y1=\"22.0\" x2=\"210.2\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"210.2\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">180°</text><line x1=\"297.2\" y1=\"22.0\" x2=\"297.2\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"297.2\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">270°</text><line x1=\"384.3\" y1=\"22.0\" x2=\"384.3\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"384.3\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">360°</text><line x1=\"36.0\" y1=\"181.5\" x2=\"394.0\" y2=\"181.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"185.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−1</text><line x1=\"36.0\" y1=\"36.5\" x2=\"394.0\" y2=\"36.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"40.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"36.0\" y1=\"109.0\" x2=\"402.0\" y2=\"109.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"398.0\" y=\"101.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"36.0\" y1=\"200.0\" x2=\"36.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><line x1=\"36.0\" y1=\"87.2\" x2=\"394.0\" y2=\"87.2\" stroke=\"#c8372d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><text x=\"392.0\" y=\"80.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c8372d\">y = 0,3</text><polyline points=\"36.0,36.5 37.0,36.5 38.0,36.5 39.0,36.6 40.0,36.7 41.0,36.8 42.0,36.9 43.0,37.1 44.0,37.2 45.0,37.4 45.9,37.7 46.9,37.9 47.9,38.2 48.9,38.5 49.9,38.8 50.9,39.1 51.9,39.5 52.9,39.8 53.9,40.2 54.9,40.7 55.9,41.1 56.9,41.6 57.9,42.1 58.9,42.6 59.9,43.1 60.9,43.7 61.9,44.2 62.8,44.8 63.8,45.5 64.8,46.1 65.8,46.7 66.8,47.4 67.8,48.1 68.8,48.8 69.8,49.6 70.8,50.3 71.8,51.1 72.8,51.9 73.8,52.7 74.8,53.5 75.8,54.4 76.8,55.2 77.8,56.1 78.8,57.0 79.8,57.9 80.8,58.9 81.7,59.8 82.7,60.8 83.7,61.8 84.7,62.7 85.7,63.8 86.7,64.8 87.7,65.8 88.7,66.9 89.7,67.9 90.7,69.0 91.7,70.1 92.7,71.2 93.7,72.3 94.7,73.5 95.7,74.6 96.7,75.7 97.7,76.9 98.7,78.1 99.6,79.3 100.6,80.4 101.6,81.6 102.6,82.9 103.6,84.1 104.6,85.3 105.6,86.5 106.6,87.8 107.6,89.0 108.6,90.3 109.6,91.5 110.6,92.8 111.6,94.1 112.6,95.3 113.6,96.6 114.6,97.9 115.6,99.2 116.5,100.5 117.5,101.8 118.5,103.1 119.5,104.4 120.5,105.7 121.5,107.0 122.5,108.3 123.5,109.6 124.5,110.9 125.5,112.2 126.5,113.5 127.5,114.8 128.5,116.1 129.5,117.3 130.5,118.6 131.5,119.9 132.5,121.2 133.5,122.5 134.4,123.8 135.4,125.0 136.4,126.3 137.4,127.6 138.4,128.8 139.4,130.1 140.4,131.3 141.4,132.5 142.4,133.8 143.4,135.0 144.4,136.2 145.4,137.4 146.4,138.6 147.4,139.8 148.4,140.9 149.4,142.1 150.4,143.3 151.4,144.4 152.4,145.5 153.3,146.6 154.3,147.7 155.3,148.8 156.3,149.9 157.3,151.0 158.3,152.0 159.3,153.1 160.3,154.1 161.3,155.1 162.3,156.1 163.3,157.1 164.3,158.1 165.3,159.0 166.3,159.9 167.3,160.9 168.3,161.8 169.3,162.6 170.2,163.5 171.2,164.4 172.2,165.2 173.2,166.0 174.2,166.8 175.2,167.6 176.2,168.3 177.2,169.1 178.2,169.8 179.2,170.5 180.2,171.2 181.2,171.8 182.2,172.5 183.2,173.1 184.2,173.7 185.2,174.3 186.2,174.8 187.2,175.3 188.2,175.9 189.1,176.4 190.1,176.8 191.1,177.3 192.1,177.7 193.1,178.1 194.1,178.5 195.1,178.8 196.1,179.2 197.1,179.5 198.1,179.8 199.1,180.1 200.1,180.3 201.1,180.5 202.1,180.7 203.1,180.9 204.1,181.1 205.1,181.2 206.0,181.3 207.0,181.4 208.0,181.4 209.0,181.5 210.0,181.5 211.0,181.5 212.0,181.5 213.0,181.4 214.0,181.3 215.0,181.2 216.0,181.1 217.0,181.0 218.0,180.8 219.0,180.6 220.0,180.4 221.0,180.1 222.0,179.9 223.0,179.6 224.0,179.3 224.9,178.9 225.9,178.6 226.9,178.2 227.9,177.8 228.9,177.4 229.9,176.9 230.9,176.5 231.9,176.0 232.9,175.5 233.9,175.0 234.9,174.4 235.9,173.8 236.9,173.2 237.9,172.6 238.9,172.0 239.9,171.3 240.9,170.7 241.8,170.0 242.8,169.3 243.8,168.5 244.8,167.8 245.8,167.0 246.8,166.2 247.8,165.4 248.8,164.6 249.8,163.7 250.8,162.9 251.8,162.0 252.8,161.1 253.8,160.2 254.8,159.3 255.8,158.3 256.8,157.4 257.8,156.4 258.8,155.4 259.8,154.4 260.7,153.4 261.7,152.3 262.7,151.3 263.7,150.2 264.7,149.1 265.7,148.0 266.7,146.9 267.7,145.8 268.7,144.7 269.7,143.6 270.7,142.4 271.7,141.3 272.7,140.1 273.7,138.9 274.7,137.7 275.7,136.5 276.7,135.3 277.6,134.1 278.6,132.9 279.6,131.6 280.6,130.4 281.6,129.2 282.6,127.9 283.6,126.6 284.6,125.4 285.6,124.1 286.6,122.8 287.6,121.6 288.6,120.3 289.6,119.0 290.6,117.7 291.6,116.4 292.6,115.1 293.6,113.8 294.6,112.5 295.6,111.2 296.5,109.9 297.5,108.6 298.5,107.3 299.5,106.0 300.5,104.7 301.5,103.4 302.5,102.1 303.5,100.8 304.5,99.5 305.5,98.2 306.5,97.0 307.5,95.7 308.5,94.4 309.5,93.1 310.5,91.9 311.5,90.6 312.5,89.4 313.4,88.1 314.4,86.9 315.4,85.6 316.4,84.4 317.4,83.2 318.4,82.0 319.4,80.8 320.4,79.6 321.4,78.4 322.4,77.2 323.4,76.1 324.4,74.9 325.4,73.8 326.4,72.6 327.4,71.5 328.4,70.4 329.4,69.3 330.4,68.2 331.3,67.2 332.3,66.1 333.3,65.1 334.3,64.0 335.3,63.0 336.3,62.0 337.3,61.0 338.3,60.1 339.3,59.1 340.3,58.2 341.3,57.3 342.3,56.4 343.3,55.5 344.3,54.6 345.3,53.8 346.3,52.9 347.3,52.1 348.3,51.3 349.2,50.5 350.2,49.8 351.2,49.0 352.2,48.3 353.2,47.6 354.2,46.9 355.2,46.3 356.2,45.6 357.2,45.0 358.2,44.4 359.2,43.8 360.2,43.3 361.2,42.7 362.2,42.2 363.2,41.7 364.2,41.2 365.2,40.8 366.2,40.4 367.2,40.0 368.1,39.6 369.1,39.2 370.1,38.9 371.1,38.5 372.1,38.2 373.1,38.0 374.1,37.7 375.1,37.5 376.1,37.3 377.1,37.1 378.1,37.0 379.1,36.8 380.1,36.7 381.1,36.6 382.1,36.6 383.1,36.5 384.1,36.5 385.1,36.5 386.0,36.5 387.0,36.6 388.0,36.7 389.0,36.8 390.0,36.9 391.0,37.0 392.0,37.2 393.0,37.4 394.0,37.6\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"106.1\" cy=\"87.2\" r=\"4.5\" fill=\"#172b3a\"/><text x=\"112.1\" y=\"77.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">72,5°</text><circle cx=\"314.2\" cy=\"87.2\" r=\"4.5\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"318.2\" y=\"109.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">?</text></svg></span><p>Bestäm den andra lösningen till \\(\\cos x=0{,}3\\) i intervallet \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinusgrafen är symmetrisk kring \\(x=180^\\circ\\)</p><p>Den andra skärningspunkten ligger lika långt från 360° som den första ligger från 0°.</p></li><li><p class=\"facit-rubrik\">Symmetri i enhetscirkeln: \\(\\cos(360^\\circ-v)=\\cos v\\)</p><div class=\"facit-matte\">\\[x=360^\\circ-72{,}5^\\circ=287{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra lösningen är \\(x\\approx287{,}5^\\circ\\).</p></div>",
+    "familj": "Lösa trigonometriska ekvationer",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": 287.5,
+    "tolerans": 0.05,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Grafen är symmetrisk. Hur långt från 360° ligger den andra skärningspunkten?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.621",
+    "kap": 4,
+    "omr": "trig_ekvationer",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "antalet lösningar under två varv",
+    "t": "<p>Figuren visar grafen till \\(y=\\sin x\\) och linjen \\(y=0{,}5\\) för \\(0^\\circ\\le x&lt;720^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" role=\"img\" aria-label=\"Grafen till y = sin x för x från 0 till 720 grader och linjen y = 0,5.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"123.1\" y1=\"22.0\" x2=\"123.1\" y2=\"176.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"123.1\" y=\"117.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">180°</text><line x1=\"210.2\" y1=\"22.0\" x2=\"210.2\" y2=\"176.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"210.2\" y=\"117.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">360°</text><line x1=\"297.2\" y1=\"22.0\" x2=\"297.2\" y2=\"176.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"297.2\" y=\"117.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">540°</text><line x1=\"384.3\" y1=\"22.0\" x2=\"384.3\" y2=\"176.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"384.3\" y=\"117.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">720°</text><line x1=\"36.0\" y1=\"163.2\" x2=\"394.0\" y2=\"163.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"167.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−1</text><line x1=\"36.0\" y1=\"34.8\" x2=\"394.0\" y2=\"34.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"38.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"36.0\" y1=\"99.0\" x2=\"402.0\" y2=\"99.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"398.0\" y=\"91.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"36.0\" y1=\"180.0\" x2=\"36.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><line x1=\"36.0\" y1=\"66.9\" x2=\"394.0\" y2=\"66.9\" stroke=\"#c8372d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><text x=\"392.0\" y=\"59.9\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c8372d\">y = 0,5</text><polyline points=\"36.0,99.0 37.0,96.7 38.0,94.4 39.0,92.1 40.0,89.8 41.0,87.6 42.0,85.3 43.0,83.1 44.0,80.8 45.0,78.6 45.9,76.5 46.9,74.3 47.9,72.2 48.9,70.1 49.9,68.1 50.9,66.1 51.9,64.2 52.9,62.2 53.9,60.4 54.9,58.6 55.9,56.8 56.9,55.1 57.9,53.5 58.9,51.9 59.9,50.3 60.9,48.9 61.9,47.5 62.8,46.1 63.8,44.8 64.8,43.6 65.8,42.5 66.8,41.5 67.8,40.5 68.8,39.6 69.8,38.7 70.8,38.0 71.8,37.3 72.8,36.7 73.8,36.2 74.8,35.8 75.8,35.4 76.8,35.2 77.8,35.0 78.8,34.9 79.8,34.8 80.8,34.9 81.7,35.0 82.7,35.3 83.7,35.6 84.7,36.0 85.7,36.4 86.7,37.0 87.7,37.6 88.7,38.3 89.7,39.1 90.7,40.0 91.7,40.9 92.7,41.9 93.7,43.0 94.7,44.2 95.7,45.4 96.7,46.7 97.7,48.1 98.7,49.5 99.6,51.0 100.6,52.5 101.6,54.2 102.6,55.8 103.6,57.6 104.6,59.3 105.6,61.2 106.6,63.1 107.6,65.0 108.6,67.0 109.6,69.0 110.6,71.0 111.6,73.1 112.6,75.3 113.6,77.4 114.6,79.6 115.6,81.8 116.5,84.0 117.5,86.3 118.5,88.5 119.5,90.8 120.5,93.1 121.5,95.4 122.5,97.7 123.5,100.0 124.5,102.3 125.5,104.6 126.5,106.9 127.5,109.2 128.5,111.4 129.5,113.7 130.5,115.9 131.5,118.1 132.5,120.3 133.5,122.5 134.4,124.6 135.4,126.7 136.4,128.7 137.4,130.8 138.4,132.7 139.4,134.7 140.4,136.6 141.4,138.4 142.4,140.2 143.4,141.9 144.4,143.6 145.4,145.2 146.4,146.8 147.4,148.3 148.4,149.8 149.4,151.1 150.4,152.4 151.4,153.7 152.4,154.8 153.3,155.9 154.3,157.0 155.3,157.9 156.3,158.8 157.3,159.6 158.3,160.3 159.3,160.9 160.3,161.5 161.3,162.0 162.3,162.4 163.3,162.7 164.3,162.9 165.3,163.1 166.3,163.2 167.3,163.1 168.3,163.1 169.3,162.9 170.2,162.6 171.2,162.3 172.2,161.9 173.2,161.3 174.2,160.8 175.2,160.1 176.2,159.4 177.2,158.5 178.2,157.6 179.2,156.7 180.2,155.6 181.2,154.5 182.2,153.3 183.2,152.1 184.2,150.7 185.2,149.3 186.2,147.9 187.2,146.4 188.2,144.8 189.1,143.1 190.1,141.4 191.1,139.7 192.1,137.9 193.1,136.0 194.1,134.1 195.1,132.2 196.1,130.2 197.1,128.1 198.1,126.1 199.1,124.0 200.1,121.8 201.1,119.7 202.1,117.5 203.1,115.2 204.1,113.0 205.1,110.8 206.0,108.5 207.0,106.2 208.0,103.9 209.0,101.6 210.0,99.3 211.0,97.0 212.0,94.7 213.0,92.4 214.0,90.1 215.0,87.9 216.0,85.6 217.0,83.4 218.0,81.1 219.0,78.9 220.0,76.8 221.0,74.6 222.0,72.5 223.0,70.4 224.0,68.4 224.9,66.4 225.9,64.4 226.9,62.5 227.9,60.6 228.9,58.8 229.9,57.0 230.9,55.3 231.9,53.7 232.9,52.1 233.9,50.5 234.9,49.1 235.9,47.6 236.9,46.3 237.9,45.0 238.9,43.8 239.9,42.7 240.9,41.6 241.8,40.6 242.8,39.7 243.8,38.9 244.8,38.1 245.8,37.4 246.8,36.8 247.8,36.3 248.8,35.8 249.8,35.5 250.8,35.2 251.8,35.0 252.8,34.9 253.8,34.8 254.8,34.9 255.8,35.0 256.8,35.2 257.8,35.5 258.8,35.9 259.8,36.4 260.7,36.9 261.7,37.5 262.7,38.2 263.7,39.0 264.7,39.8 265.7,40.8 266.7,41.8 267.7,42.8 268.7,44.0 269.7,45.2 270.7,46.5 271.7,47.9 272.7,49.3 273.7,50.8 274.7,52.3 275.7,53.9 276.7,55.6 277.6,57.3 278.6,59.1 279.6,60.9 280.6,62.8 281.6,64.7 282.6,66.7 283.6,68.7 284.6,70.8 285.6,72.8 286.6,75.0 287.6,77.1 288.6,79.3 289.6,81.5 290.6,83.7 291.6,86.0 292.6,88.2 293.6,90.5 294.6,92.8 295.6,95.1 296.5,97.4 297.5,99.7 298.5,102.0 299.5,104.3 300.5,106.6 301.5,108.9 302.5,111.1 303.5,113.4 304.5,115.6 305.5,117.8 306.5,120.0 307.5,122.2 308.5,124.3 309.5,126.4 310.5,128.5 311.5,130.5 312.5,132.5 313.4,134.4 314.4,136.3 315.4,138.2 316.4,140.0 317.4,141.7 318.4,143.4 319.4,145.0 320.4,146.6 321.4,148.1 322.4,149.6 323.4,150.9 324.4,152.3 325.4,153.5 326.4,154.7 327.4,155.8 328.4,156.8 329.4,157.8 330.4,158.7 331.3,159.5 332.3,160.2 333.3,160.9 334.3,161.4 335.3,161.9 336.3,162.3 337.3,162.7 338.3,162.9 339.3,163.1 340.3,163.2 341.3,163.2 342.3,163.1 343.3,162.9 344.3,162.7 345.3,162.3 346.3,161.9 347.3,161.4 348.3,160.8 349.2,160.2 350.2,159.5 351.2,158.7 352.2,157.8 353.2,156.8 354.2,155.8 355.2,154.7 356.2,153.5 357.2,152.2 358.2,150.9 359.2,149.5 360.2,148.1 361.2,146.6 362.2,145.0 363.2,143.3 364.2,141.7 365.2,139.9 366.2,138.1 367.2,136.3 368.1,134.4 369.1,132.4 370.1,130.4 371.1,128.4 372.1,126.3 373.1,124.2 374.1,122.1 375.1,119.9 376.1,117.8 377.1,115.5 378.1,113.3 379.1,111.1 380.1,108.8 381.1,106.5 382.1,104.2 383.1,101.9 384.1,99.6 385.1,97.3 386.0,95.0 387.0,92.7 388.0,90.4 389.0,88.2 390.0,85.9 391.0,83.7 392.0,81.4 393.0,79.2 394.0,77.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg></span><p>Hur många lösningar har ekvationen \\(\\sin x=0{,}5\\) i intervallet \\(0^\\circ\\le x&lt;720^\\circ\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lösningarna är skärningspunkterna mellan \\(y=\\sin x\\) och \\(y=0{,}5\\)</p><p>Under ett varv, från 0° till 360°, skär linjen grafen två gånger.</p></li><li><p class=\"facit-rubrik\">Sinus har perioden \\(360^\\circ\\): \\(\\sin(x+360^\\circ)=\\sin x\\)</p><p>Under nästa varv upprepas samma två skärningar.</p><div class=\"facit-matte\">\\[2+2=4\\]</div><p>Lösningarna är \\(30^\\circ\\), \\(150^\\circ\\), \\(390^\\circ\\) och \\(510^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ekvationen har 4 lösningar.</p></div>",
+    "familj": "Lösa trigonometriska ekvationer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna skärningspunkterna i figuren. Hur många blir det per varv?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.622",
+    "kap": 4,
+    "omr": "trig_ekvationer",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ventilen på ett cykelhjul",
+    "t": "<p>Ventilen på ett cykelhjul befinner sig \\(h(v)=35-30\\cos v\\) cm över marken, där \\(v\\) är hur många grader hjulet har vridit sig från det läge där ventilen är längst ner. Navet sitter 35 cm över marken.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 205\" role=\"img\" aria-label=\"Ett cykelhjul på marken. Ventilen sitter en bit in från däcket, och vinkeln v räknas från lägsta läget.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"203\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"192.0\" x2=\"380.0\" y2=\"192.0\" stroke=\"#5b7a3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"110\" r=\"80\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"5\"/><circle cx=\"210\" cy=\"110\" r=\"68\" fill=\"none\" stroke=\"#b8c4cf\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><circle cx=\"210\" cy=\"110\" r=\"5\" fill=\"#172b3a\"/><line x1=\"210.0\" y1=\"110.0\" x2=\"210.0\" y2=\"178.0\" stroke=\"#172b3a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"210.0\" y1=\"110.0\" x2=\"262.1\" y2=\"66.3\" stroke=\"#c8372d\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"262.1\" cy=\"66.3\" r=\"6\" fill=\"#c8372d\"/><text x=\"252.1\" y=\"62.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">ventil</text><path d=\"M210 136 A26 26 0 0 0 229.9 93.3\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><text x=\"244.0\" y=\"144.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">v</text><text x=\"200.0\" y=\"102.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">nav</text><text x=\"320.0\" y=\"22.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">h(v) = 35 − 30 cos v</text></svg></span><p>För vilka vinklar \\(v\\) i intervallet \\(0^\\circ\\le v&lt;360^\\circ\\) är ventilen lika högt som navet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationen \\(h(v)=35\\)</p><div class=\"facit-matte\">\\[35-30\\cos v=35\\]</div><div class=\"facit-matte\">\\[\\cos v=0\\]</div></li><li><p class=\"facit-rubrik\">Cosinus är x-koordinaten på enhetscirkeln: \\(\\cos v=0\\) på y-axeln</p><div class=\"facit-matte\">\\[v=90^\\circ\\ \\text{eller}\\ v=270^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Ventilen är lika högt som navet efter ett kvarts varv och efter tre kvarts varv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ventilen är lika högt som navet när \\(v=90^\\circ\\) och \\(v=270^\\circ\\).</p></div>",
+    "familj": "Lösa trigonometriska ekvationer",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "grader",
+      "grader"
+    ],
+    "rättSvar": [
+      90,
+      270
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "v",
+      "v"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Sätt \\(h(v)=35\\). Vad måste \\(\\cos v\\) vara då?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.623",
+    "kap": 4,
+    "omr": "trig_ekvationer",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "två lösningar ur ett givet referensvärde",
+    "t": "<p>Det gäller att \\(\\sin36{,}9^\\circ\\approx0{,}6\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"Enhetscirkeln med linjen y = −0,6. Den skär cirkeln i P i tredje kvadranten och i Q i fjärde kvadranten.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"90.0\" y1=\"125.0\" x2=\"330.0\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"237.0\" x2=\"210.0\" y2=\"13.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"125\" r=\"92\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"332.0\" y=\"119.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><text x=\"218.0\" y=\"21.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><text x=\"306.0\" y=\"141.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">1</text><text x=\"204.0\" y=\"29.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">1</text><line x1=\"30.0\" y1=\"180.2\" x2=\"340.0\" y2=\"180.2\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"30.0\" y=\"174.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">y = −0,6</text><circle cx=\"136.4\" cy=\"180.2\" r=\"5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"128.4\" y=\"198.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">P</text><circle cx=\"283.6\" cy=\"180.2\" r=\"5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"291.6\" y=\"198.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">Q</text></svg></span><p>Använd det för att lösa \\(\\sin x=-0{,}6\\) i intervallet \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativt sinusvärde: punkterna ligger under x-axeln</p><p>Linjen \\(y=-0{,}6\\) skär enhetscirkeln i tredje och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Tredje kvadranten: \\(\\sin(180^\\circ+v)=-\\sin v\\)</p><div class=\"facit-matte\">\\[x=180^\\circ+36{,}9^\\circ=216{,}9^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Fjärde kvadranten: \\(\\sin(360^\\circ-v)=-\\sin v\\)</p><div class=\"facit-matte\">\\[x=360^\\circ-36{,}9^\\circ=323{,}1^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningarna är \\(x\\approx216{,}9^\\circ\\) och \\(x\\approx323{,}1^\\circ\\).</p></div>",
+    "familj": "Lösa trigonometriska ekvationer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "grader",
+      "grader"
+    ],
+    "rättSvar": [
+      216.9,
+      323.1
+    ],
+    "tolerans": [
+      0.05,
+      0.05
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>I vilka kvadranter är sinus negativt? Utgå från vinkeln 36,9°.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.624",
+    "kap": 4,
+    "omr": "trig_ekvationer",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ett steg före ett exakt värde",
+    "t": "<p>Lös ekvationen \\(2\\sin x=-\\sqrt2\\) i intervallet \\(0^\\circ\\le x&lt;360^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"Enhetscirkeln med linjen y = minus roten ur två delat med två, som skär cirkeln i två punkter under x-axeln.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"90.0\" y1=\"125.0\" x2=\"330.0\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"237.0\" x2=\"210.0\" y2=\"13.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"125\" r=\"92\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"332.0\" y=\"119.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><text x=\"218.0\" y=\"21.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><text x=\"306.0\" y=\"141.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">1</text><text x=\"204.0\" y=\"29.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">1</text><line x1=\"30.0\" y1=\"190.1\" x2=\"340.0\" y2=\"190.1\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"30.0\" y=\"184.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">y = −√2/2</text><circle cx=\"144.9\" cy=\"190.1\" r=\"5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><circle cx=\"275.1\" cy=\"190.1\" r=\"5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[\\sin x=-\\frac{\\sqrt2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Exakt värde: \\(\\sin45^\\circ=\\dfrac{\\sqrt2}{2}\\)</p><p>Sinus är negativt, så lösningarna ligger i tredje och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Symmetri i enhetscirkeln: \\(\\sin(180^\\circ+45^\\circ)=\\sin(360^\\circ-45^\\circ)=-\\sin45^\\circ\\)</p><div class=\"facit-matte\">\\[x=180^\\circ+45^\\circ=225^\\circ\\]</div><div class=\"facit-matte\">\\[x=360^\\circ-45^\\circ=315^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningarna är \\(x=225^\\circ\\) och \\(x=315^\\circ\\).</p></div>",
+    "familj": "Lösa trigonometriska ekvationer",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "grader",
+      "grader"
+    ],
+    "rättSvar": [
+      225,
+      315
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Lös först ut \\(\\sin x\\). Vilken vinkel i första kvadranten har sinusvärdet \\(\\frac{\\sqrt2}{2}\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.625",
+    "kap": 4,
+    "omr": "trig_ekvationer",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "i vilka kvadranter lösningarna ligger",
+    "t": "<p>Ekvationen \\(\\cos x=-0{,}7\\) har två lösningar i intervallet \\(0^\\circ\\le x&lt;360^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"Enhetscirkeln med de fyra kvadranterna utskrivna: första uppe till höger, andra uppe till vänster, tredje nere till vänster och fjärde nere till höger.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"90.0\" y1=\"125.0\" x2=\"330.0\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"237.0\" x2=\"210.0\" y2=\"13.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"125\" r=\"92\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"332.0\" y=\"119.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><text x=\"218.0\" y=\"21.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><text x=\"306.0\" y=\"141.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">1</text><text x=\"204.0\" y=\"29.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">1</text><text x=\"262.0\" y=\"81.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">första</text><text x=\"158.0\" y=\"81.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">andra</text><text x=\"158.0\" y=\"177.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">tredje</text><text x=\"262.0\" y=\"177.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">fjärde</text></svg></span><p>I vilka kvadranter ligger lösningarna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är x-koordinaten på enhetscirkeln: \\(\\cos x=-0{,}7\\)</p><p>Punkterna ligger på den lodräta linjen \\(x=-0{,}7\\), till vänster om y-axeln.</p></li><li><p class=\"facit-rubrik\">Två skärningar till vänster om y-axeln</p><p>Den ena ligger ovanför x-axeln (andra kvadranten) och den andra under (tredje kvadranten).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningarna ligger i andra och tredje kvadranten.</p></div>",
+    "familj": "Lösa trigonometriska ekvationer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "I andra och tredje kvadranten",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "I andra och tredje kvadranten",
+        "ratt": true,
+        "kommentar": "Där är x-koordinaten på enhetscirkeln negativ."
+      },
+      {
+        "txt": "I första och andra kvadranten",
+        "ratt": false,
+        "kommentar": "Det gäller för \\(\\sin x\\) positivt. Här är det cosinus som är negativt."
+      },
+      {
+        "txt": "I tredje och fjärde kvadranten",
+        "ratt": false,
+        "kommentar": "Där är sinus negativt, inte cosinus."
+      },
+      {
+        "txt": "I första och fjärde kvadranten",
+        "ratt": false,
+        "kommentar": "Där är cosinus positivt."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken koordinat på enhetscirkeln är \\(\\cos x\\)? Var är den negativ?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.626",
+    "kap": 4,
+    "omr": "trig_ekvationer",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en ekvation i ett begränsat intervall",
+    "t": "<p>Lös ekvationen \\(\\sin x=\\dfrac12\\) i intervallet \\(90^\\circ\\le x\\le270^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" role=\"img\" aria-label=\"Grafen till y = sin x och linjen y = 0,5. Intervallet från 90 till 270 grader är markerat.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"123.1\" y1=\"22.0\" x2=\"123.1\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"123.1\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">90°</text><line x1=\"210.2\" y1=\"22.0\" x2=\"210.2\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"210.2\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">180°</text><line x1=\"297.2\" y1=\"22.0\" x2=\"297.2\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"297.2\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">270°</text><line x1=\"384.3\" y1=\"22.0\" x2=\"384.3\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"384.3\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">360°</text><line x1=\"36.0\" y1=\"181.5\" x2=\"394.0\" y2=\"181.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"185.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−1</text><line x1=\"36.0\" y1=\"36.5\" x2=\"394.0\" y2=\"36.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"40.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"36.0\" y1=\"109.0\" x2=\"402.0\" y2=\"109.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"398.0\" y=\"101.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"36.0\" y1=\"200.0\" x2=\"36.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><line x1=\"36.0\" y1=\"72.8\" x2=\"394.0\" y2=\"72.8\" stroke=\"#c8372d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><text x=\"392.0\" y=\"65.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c8372d\">y = 0,5</text><polyline points=\"36.0,109.0 37.0,107.7 38.0,106.4 39.0,105.1 40.0,103.8 41.0,102.5 42.0,101.2 43.0,99.9 44.0,98.6 45.0,97.3 45.9,96.1 46.9,94.8 47.9,93.5 48.9,92.2 49.9,91.0 50.9,89.7 51.9,88.5 52.9,87.2 53.9,86.0 54.9,84.8 55.9,83.5 56.9,82.3 57.9,81.1 58.9,79.9 59.9,78.7 60.9,77.6 61.9,76.4 62.8,75.2 63.8,74.1 64.8,73.0 65.8,71.8 66.8,70.7 67.8,69.6 68.8,68.5 69.8,67.5 70.8,66.4 71.8,65.4 72.8,64.3 73.8,63.3 74.8,62.3 75.8,61.3 76.8,60.4 77.8,59.4 78.8,58.5 79.8,57.5 80.8,56.6 81.7,55.7 82.7,54.9 83.7,54.0 84.7,53.2 85.7,52.3 86.7,51.5 87.7,50.8 88.7,50.0 89.7,49.3 90.7,48.5 91.7,47.8 92.7,47.1 93.7,46.5 94.7,45.8 95.7,45.2 96.7,44.6 97.7,44.0 98.7,43.4 99.6,42.9 100.6,42.4 101.6,41.9 102.6,41.4 103.6,40.9 104.6,40.5 105.6,40.1 106.6,39.7 107.6,39.3 108.6,39.0 109.6,38.6 110.6,38.3 111.6,38.1 112.6,37.8 113.6,37.6 114.6,37.4 115.6,37.2 116.5,37.0 117.5,36.9 118.5,36.7 119.5,36.6 120.5,36.6 121.5,36.5 122.5,36.5 123.5,36.5 124.5,36.5 125.5,36.6 126.5,36.6 127.5,36.7 128.5,36.8 129.5,37.0 130.5,37.1 131.5,37.3 132.5,37.5 133.5,37.8 134.4,38.0 135.4,38.3 136.4,38.6 137.4,38.9 138.4,39.3 139.4,39.6 140.4,40.0 141.4,40.4 142.4,40.9 143.4,41.3 144.4,41.8 145.4,42.3 146.4,42.8 147.4,43.4 148.4,43.9 149.4,44.5 150.4,45.1 151.4,45.7 152.4,46.4 153.3,47.0 154.3,47.7 155.3,48.4 156.3,49.2 157.3,49.9 158.3,50.7 159.3,51.4 160.3,52.2 161.3,53.1 162.3,53.9 163.3,54.7 164.3,55.6 165.3,56.5 166.3,57.4 167.3,58.3 168.3,59.3 169.3,60.2 170.2,61.2 171.2,62.2 172.2,63.2 173.2,64.2 174.2,65.2 175.2,66.3 176.2,67.3 177.2,68.4 178.2,69.5 179.2,70.6 180.2,71.7 181.2,72.8 182.2,73.9 183.2,75.1 184.2,76.2 185.2,77.4 186.2,78.6 187.2,79.8 188.2,81.0 189.1,82.2 190.1,83.4 191.1,84.6 192.1,85.8 193.1,87.1 194.1,88.3 195.1,89.6 196.1,90.8 197.1,92.1 198.1,93.3 199.1,94.6 200.1,95.9 201.1,97.2 202.1,98.5 203.1,99.7 204.1,101.0 205.1,102.3 206.0,103.6 207.0,104.9 208.0,106.2 209.0,107.5 210.0,108.8 211.0,110.1 212.0,111.4 213.0,112.7 214.0,114.0 215.0,115.3 216.0,116.6 217.0,117.9 218.0,119.2 219.0,120.5 220.0,121.8 221.0,123.0 222.0,124.3 223.0,125.6 224.0,126.8 224.9,128.1 225.9,129.4 226.9,130.6 227.9,131.8 228.9,133.1 229.9,134.3 230.9,135.5 231.9,136.7 232.9,137.9 233.9,139.1 234.9,140.3 235.9,141.4 236.9,142.6 237.9,143.7 238.9,144.9 239.9,146.0 240.9,147.1 241.8,148.2 242.8,149.3 243.8,150.4 244.8,151.4 245.8,152.5 246.8,153.5 247.8,154.5 248.8,155.5 249.8,156.5 250.8,157.5 251.8,158.5 252.8,159.4 253.8,160.3 254.8,161.2 255.8,162.1 256.8,163.0 257.8,163.9 258.8,164.7 259.8,165.5 260.7,166.3 261.7,167.1 262.7,167.9 263.7,168.6 264.7,169.4 265.7,170.1 266.7,170.8 267.7,171.5 268.7,172.1 269.7,172.7 270.7,173.3 271.7,173.9 272.7,174.5 273.7,175.0 274.7,175.6 275.7,176.1 276.7,176.6 277.6,177.0 278.6,177.5 279.6,177.9 280.6,178.3 281.6,178.6 282.6,179.0 283.6,179.3 284.6,179.6 285.6,179.9 286.6,180.2 287.6,180.4 288.6,180.6 289.6,180.8 290.6,181.0 291.6,181.1 292.6,181.2 293.6,181.3 294.6,181.4 295.6,181.5 296.5,181.5 297.5,181.5 298.5,181.5 299.5,181.4 300.5,181.4 301.5,181.3 302.5,181.2 303.5,181.0 304.5,180.9 305.5,180.7 306.5,180.5 307.5,180.3 308.5,180.0 309.5,179.7 310.5,179.4 311.5,179.1 312.5,178.8 313.4,178.4 314.4,178.0 315.4,177.6 316.4,177.2 317.4,176.7 318.4,176.3 319.4,175.8 320.4,175.3 321.4,174.7 322.4,174.2 323.4,173.6 324.4,173.0 325.4,172.4 326.4,171.7 327.4,171.1 328.4,170.4 329.4,169.7 330.4,168.9 331.3,168.2 332.3,167.4 333.3,166.7 334.3,165.9 335.3,165.1 336.3,164.2 337.3,163.4 338.3,162.5 339.3,161.6 340.3,160.7 341.3,159.8 342.3,158.9 343.3,157.9 344.3,156.9 345.3,156.0 346.3,155.0 347.3,153.9 348.3,152.9 349.2,151.9 350.2,150.8 351.2,149.7 352.2,148.7 353.2,147.6 354.2,146.5 355.2,145.3 356.2,144.2 357.2,143.1 358.2,141.9 359.2,140.8 360.2,139.6 361.2,138.4 362.2,137.2 363.2,136.0 364.2,134.8 365.2,133.6 366.2,132.3 367.2,131.1 368.1,129.9 369.1,128.6 370.1,127.4 371.1,126.1 372.1,124.8 373.1,123.6 374.1,122.3 375.1,121.0 376.1,119.7 377.1,118.4 378.1,117.1 379.1,115.8 380.1,114.5 381.1,113.3 382.1,112.0 383.1,110.7 384.1,109.4 385.1,108.1 386.0,106.8 387.0,105.5 388.0,104.2 389.0,102.9 390.0,101.6 391.0,100.3 392.0,99.0 393.0,97.7 394.0,96.4\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><rect x=\"123.1\" y=\"22.0\" width=\"174.2\" height=\"174.0\" fill=\"#f6e3a6\" fill-opacity=\"0.35\"/><text x=\"210.2\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#8a6a1a\" font-weight=\"bold\">intervallet</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\sin30^\\circ=\\dfrac12\\)</p><p>I ett helt varv är lösningarna \\(30^\\circ\\) och \\(180^\\circ-30^\\circ=150^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Välj lösningarna i intervallet</p><p>\\(30^\\circ\\) ligger utanför intervallet, men \\(150^\\circ\\) ligger innanför.</p><div class=\"facit-matte\">\\[x=150^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen är \\(x=150^\\circ\\).</p></div>",
+    "familj": "Lösa trigonometriska ekvationer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": 150,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Bestäm först båda lösningarna i ett helt varv. Vilken av dem ligger i intervallet?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

@@ -55821,5 +55821,205 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     }
   ],
   "visaAlternativ": true
+},
+{
+  "id": "5.183",
+  "kap": 5,
+  "omr": "samhallsvetenskapsprogrammet",
+  "familj": "Samhällsvetenskap: statistik",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "modellering"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>I en kommun bor 70 % av invånarna i tätorten och resten på landsbygden. En enkät om busstrafiken besvaras av lika många från båda områdena. I tätorten vill 60 % ha fler kvällsturer, på landsbygden 30 %. Anta att svaren är representativa inom varje område. Hur stor andel av kommunens invånare uppskattas vilja ha fler kvällsturer?</p>",
+  "ledtrad": "<p>Utgå från 100 invånare fördelade som i kommunen.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väg svaren efter befolkningen</p><p>För varje 100 invånare finns det 70 i tätorten och 30 på landsbygden. Bland dem uppskattas 0,60 · 70 = 42 respektive 0,30 · 30 = 9 vilja ha fler turer.</p></li><li><p class=\"facit-rubrik\">Lägg ihop bidragen</p><p>Det ger 51 av 100, alltså 51 %. Ett enkelt medelvärde av svaren skulle ge de två områdena lika stor vikt.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 51 %.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 51,
+  "tolerans": 0,
+  "kurs": [
+    "2b"
+  ],
+  "svarEnhet": "%"
+},
+{
+  "id": "5.184",
+  "kap": 5,
+  "omr": "samhallsvetenskapsprogrammet",
+  "familj": "Samhällsvetenskap: modeller, ekvationssystem och geometri",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "modellering"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En tidning har 2 500 digitala prenumeranter när en kampanj börjar. Prognosen räknar med 8 % fler prenumeranter varje månad. Vid slutet av den första månaden räknas först ökningen och sedan dras 200 provprenumeranter bort. Därefter fortsätter ökningen från det nya antalet. Vid vilket månadsslut har tidningen för första gången minst 3 000 prenumeranter enligt prognosen?</p>",
+  "ledtrad": "<p>Gör först en separat beräkning för kampanjens första månad.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta hänsyn till provprenumerationerna</p><p>Efter den första månaden ger modellen 2 500 · 1,08 − 200 = 2 500 prenumeranter.</p></li><li><p class=\"facit-rubrik\">Räkna från det nya utgångsläget</p><p>Vid slutet av månad två är antalet 2 700 och vid slutet av månad tre 2 916. Vid slutet av månad fyra ger modellen cirka 3 149. Då passeras gränsen för första gången.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Vid slutet av månad 4.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 4,
+  "tolerans": 0,
+  "kurs": [
+    "2b"
+  ]
+},
+{
+  "id": "5.185",
+  "kap": 5,
+  "omr": "samhallsvetenskapsprogrammet",
+  "familj": "Samhällsvetenskap: statistik",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>I två stadsdelar frågar kommunen hur de boende tar sig till arbetet. En rubrik lyder ”Fler cyklar i Väster än i Öster”. Tabellen visar svaren. Vilken tolkning får stöd av tabellen?</p><table class=\"data\"><thead><tr><th scope=\"col\">Stadsdel</th><th scope=\"col\">Antal svar</th><th scope=\"col\">Cyklar till arbetet</th></tr></thead><tbody><tr><td>Väster</td><td>600</td><td>120</td></tr><tr><td>Öster</td><td>300</td><td>90</td></tr></tbody></table>",
+  "ledtrad": "<p>Undersök vad ”fler” kan betyda när olika många har svarat.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför antalen</p><p>120 svarande cyklar i Väster och 90 i Öster. Antalet är större i Väster.</p></li><li><p class=\"facit-rubrik\">Jämför andelarna</p><p>I Väster cyklar 120/600 = 20 % av de svarande, i Öster 90/300 = 30 %. Tabellen beskriver de svarande.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Fler svarande cyklar i Väster, men andelen är högre i Öster.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "kurs": [
+    "2b"
+  ],
+  "alternativ": [
+    {
+      "txt": "Både antalet och andelen som cyklar är högre bland de svarande i Väster.",
+      "ratt": false
+    },
+    {
+      "txt": "Dubbelt så stor andel av de svarande cyklar i Öster som i Väster.",
+      "ratt": false
+    },
+    {
+      "txt": "Tabellen visar att exakt 25 % av de svarande cyklar.",
+      "ratt": false
+    },
+    {
+      "txt": "Fler svarande cyklar i Väster, men andelen är högre i Öster.",
+      "ratt": true
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "5.186",
+  "kap": 5,
+  "omr": "samhallsvetenskapsprogrammet",
+  "familj": "Samhällsvetenskap: modeller, ekvationssystem och geometri",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "modellering"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En kommun får 54 ansökningar om föreningsbidrag. Varje ansökan gäller antingen 4 000 kr eller 7 000 kr. För att bevilja alla ansökningar fullt ut behöver kommunen 276 000 kr. Hur många ansökningar gäller det högre beloppet?</p>",
+  "ledtrad": "<p>Vad händer med totalsumman varje gång en ansökan på 4 000 kr ersätts med en på 7 000 kr?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med om alla sökt det lägre beloppet</p><p>Då hade summan varit 54 · 4 000 = 216 000 kr.</p></li><li><p class=\"facit-rubrik\">Bestäm antalet högre belopp</p><p>Det fattas 60 000 kr upp till den givna summan. Varje ansökan på 7 000 kr ökar summan med 3 000 kr. Det finns 60 000/3 000 = 20 sådana ansökningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 20 ansökningar.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 20,
+  "tolerans": 0,
+  "kurs": [
+    "2b"
+  ]
+},
+{
+  "id": "5.187",
+  "kap": 5,
+  "omr": "samhallsvetenskapsprogrammet",
+  "familj": "Samhällsvetenskap: statistik",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En forskare utgår från en regressionslinje för tio kommuner. Linjen förutsäger valdeltagandet i procent som y = 52 + 0,4x, där x är andelen invånare med eftergymnasial utbildning, i procent. I en kommun ligger det uppmätta valdeltagandet på 71 %, tre procentenheter över linjen. Hur stor andel har eftergymnasial utbildning i kommunen?</p>",
+  "ledtrad": "<p>Vilket valdeltagande skulle modellen ha gett för just den här kommunen?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm värdet på linjen</p><p>Det uppmätta värdet ligger över linjen. Modellens värde för kommunen är därför 71 − 3 = 68 %.</p></li><li><p class=\"facit-rubrik\">Lös ut utbildningsandelen</p><p>52 + 0,4x = 68 ger x = 16/0,4 = 40. Utbildningsandelen är 40 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 40 %.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 40,
+  "tolerans": 0,
+  "kurs": [
+    "2b"
+  ],
+  "svarEnhet": "%"
+},
+{
+  "id": "5.188",
+  "kap": 5,
+  "omr": "samhallsvetenskapsprogrammet",
+  "familj": "Samhällsvetenskap: statistik",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "problemlösning"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Ett arkiv delar in ett material i korta och långa intervjuer. De korta har medellängden 12 minuter, de långa 30 minuter. Medellängden för samtliga intervjuer är 18 minuter. Hur stor andel av intervjuerna är långa? Välj ett svar.</p>",
+  "ledtrad": "<p>Hur långt ligger det gemensamma medelvärdet från vart och ett av de två gruppmedelvärdena?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt p vara andelen långa intervjuer</p><p>Medellängden blir 12(1 − p) + 30p = 18.</p></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><p>12 + 18p = 18 ger p = 6/18 = 1/3. Två korta intervjuer per lång ger samma medellängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> En tredjedel.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "kurs": [
+    "2b"
+  ],
+  "alternativ": [
+    {
+      "txt": "En tredjedel.",
+      "ratt": true
+    },
+    {
+      "txt": "En fjärdedel.",
+      "ratt": false
+    },
+    {
+      "txt": "Hälften.",
+      "ratt": false
+    },
+    {
+      "txt": "Två tredjedelar.",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
 }
 ];

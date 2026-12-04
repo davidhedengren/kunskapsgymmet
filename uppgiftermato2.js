@@ -107716,5 +107716,167 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Hur mycket ändras effekten per volt just vid 10 V? Multiplicera med hur snabbt spänningen ändras.</p>",
     "tillagd": "mängdträning 2026-12-04"
-  }
+  },
+{
+  "id": "4.637",
+  "kap": 5,
+  "omr": "polynomdivision",
+  "familj": "Polynomdivision",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Vid en polynomdivision är täljaren \\(2x^4-3x^3+5x^2-x+4\\). Kvoten är \\(x^2+1\\) och resten är \\(2x+1\\). Vilket polynom har man dividerat med?</p>",
+  "ledtrad": "<p>Hur hänger täljaren ihop med divisorn, kvoten och resten?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort resten</p><p>Täljaren minus resten är lika med divisorn gånger kvoten. Subtrahera 2x + 1 från täljaren. Då får du 2x⁴ − 3x³ + 5x² − 3x + 3.</p></li><li><p class=\"facit-rubrik\">Dividera med den kända kvoten</p><p>Första termen i divisionen med x² + 1 är 2x². Efter subtraktion återstår −3x³ + 3x² − 3x + 3. Nästa term är −3x och då återstår 3x² + 3. Den sista termen är 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> \\(2x^2-3x+3\\).</p></div>",
+  "svarstyp": "uttryck",
+  "svarFormat": "uttryck",
+  "rättSvar": "2*x^2-3*x+3",
+  "tolerans": null,
+  "kurs": [
+    "2c"
+  ]
+},
+{
+  "id": "4.638",
+  "kap": 5,
+  "omr": "polynomdivision",
+  "familj": "Polynomdivision",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Ett polynom \\(P\\) divideras med \\(x-3\\). Kvoten är \\(x^2+2\\) och resten är 4. Vilket värde har \\(P(1)\\)?</p>",
+  "ledtrad": "<p>Hur kan du återställa det ursprungliga polynomet från divisor, kvot och rest?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bygg upp polynomet</p><p>Sambandet för division är P(x) = (x − 3)(x² + 2) + 4.</p></li><li><p class=\"facit-rubrik\">Sätt in x = 1</p><p>P(1) = (−2) · 3 + 4 = −2.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> −2.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": -2,
+  "tolerans": 0,
+  "kurs": [
+    "2c"
+  ]
+},
+{
+  "id": "4.639",
+  "kap": 5,
+  "omr": "polynomdivision",
+  "familj": "Restsatsen",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Vid division av \\(P(x)=x^3+ax+1\\) med \\(x+2\\) blir resten 3. Vilken rest får man om samma polynom i stället divideras med \\(x-1\\)?</p>",
+  "ledtrad": "<p>Vilket x-värde behöver du för vardera divisorn?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd den kända resten</p><p>Restsatsen ger P(−2) = 3. Då är −8 − 2a + 1 = 3, så a = −5.</p></li><li><p class=\"facit-rubrik\">Byt divisor</p><p>Vid division med x − 1 är resten P(1) = 1 − 5 + 1 = −3.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> −3.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": -3,
+  "tolerans": 0,
+  "kurs": [
+    "2c"
+  ]
+},
+{
+  "id": "4.640",
+  "kap": 5,
+  "omr": "polynomdivision",
+  "familj": "Polynomdivision",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En elev skriver \\(x^3+2x^2+4=(x^2+1)(x+1)+(x^2-x+3)\\) och säger att resten är \\(x^2-x+3\\). Likheten stämmer. Vad är resten när divisionen med \\(x^2+1\\) har slutförts?</p>",
+  "ledtrad": "<p>Jämför graden på den föreslagna resten med graden på divisorn.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Granska graden</p><p>Restens grad måste vara lägre än divisorns grad. Uttrycket x² − x + 3 kan fortfarande delas en gång med x² + 1.</p></li><li><p class=\"facit-rubrik\">Gör sista subtraktionen</p><p>(x² − x + 3) − (x² + 1) = −x + 2. Graden är nu ett.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> \\(2-x\\).</p></div>",
+  "svarstyp": "uttryck",
+  "svarFormat": "uttryck",
+  "rättSvar": "2-x",
+  "tolerans": null,
+  "kurs": [
+    "2c"
+  ]
+},
+{
+  "id": "4.641",
+  "kap": 5,
+  "omr": "polynomdivision",
+  "familj": "Restsatsen",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Polynomen \\(P\\) och \\(Q\\) ger resterna 2 respektive 3 när de divideras med \\(x-4\\). Vilken rest ger \\(P(x)Q(x)-P(x)\\) vid division med \\(x-4\\)?</p>",
+  "ledtrad": "<p>Du kan använda de givna resterna utan att känna till alla koefficienter.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka de två givna resterna</p><p>Restsatsen ger P(4) = 2 och Q(4) = 3.</p></li><li><p class=\"facit-rubrik\">Beräkna det nya polynomets värde</p><p>Vid x = 4 får vi 2 · 3 − 2 = 4. Det är också resten vid division med x − 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 4.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 4,
+  "tolerans": 0,
+  "kurs": [
+    "2c"
+  ]
+},
+{
+  "id": "4.642",
+  "kap": 5,
+  "omr": "polynomdivision",
+  "familj": "Polynomdivision",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "problemlösning"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En rektangel har bredden \\(x+2\\) och arean \\(x^3+5x^2+ax+6\\), där \\(x>0\\). Längden ska kunna skrivas som ett polynom i \\(x\\). Vilket värde måste \\(a\\) ha?</p>",
+  "ledtrad": "<p>Vad måste gälla vid polynomdivisionen om längden ska vara ett polynom?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Översätt kravet på längden</p><p>Längden är arean delad med x + 2. För att kvoten ska vara ett polynom måste resten vara noll.</p></li><li><p class=\"facit-rubrik\">Använd restsatsen</p><p>Sätt in −2 i areapolynomet. Då får vi −8 + 20 − 2a + 6 = 0, vilket ger a = 9. Som kontroll är arean då (x + 2)(x² + 3x + 3).</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 9.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 9,
+  "tolerans": 0,
+  "kurs": [
+    "2c"
+  ]
+}
 ];

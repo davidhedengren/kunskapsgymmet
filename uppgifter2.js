@@ -69203,5 +69203,99 @@ window.BANK2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>I sondens system är det stationen som rör sig. Hur lång är den då?</p>",
     "tillagd": "mängdträning 2026-12-04"
-  }
+  },
+{
+  "id": "5.487",
+  "kap": 5,
+  "omr": "kosmologi",
+  "familj": "Hubbles lag",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En galax ligger 40 Mpc bort. Hubblekonstanten är 70 km/(s·Mpc). Galaxens uppmätta hastighet bort från oss är 2 500 km/s. Vilken hastighet längs siktlinjen har galaxen utöver den som Hubbles lag ger? Ange hastigheten med tecken och välj riktningen bort från oss som positiv.</p>",
+  "ledtrad": "<p>Den uppmätta hastigheten är summan av två bidrag.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna expansionens bidrag</p><p>Enligt v = H₀d ger expansionen 70 · 40 = 2 800 km/s bort från oss.</p></li><li><p class=\"facit-rubrik\">Jämför med mätningen</p><p>Det extra bidraget är 2 500 − 2 800 = −300 km/s. Galaxens egenrörelse har alltså en komponent mot oss även om den totalt avlägsnar sig.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> −300 km/s.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": -300,
+  "tolerans": 0,
+  "svarEnhet": "km/s",
+  "svarVardesiffror": 2
+},
+{
+  "id": "5.488",
+  "kap": 5,
+  "omr": "kosmologi",
+  "familj": "Rödförskjutning och universums ålder",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Två spektrallinjer från samma galax har våglängderna 400 och 600 nm i laboratoriet. I galaxens spektrum ligger den kortare linjen vid 420 nm. Vid vilken våglängd ska astronomen leta efter den andra linjen om båda påverkas av samma kosmologiska rödförskjutning?</p>",
+  "ledtrad": "<p>Vad är gemensamt för linjerna när rymden har utvidgats lika mycket för båda?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm hur mycket ljuset har sträckts ut</p><p>Kvoten mellan observerad våglängd och laboratorievåglängd är 420/400 = 1,05 för den första linjen.</p></li><li><p class=\"facit-rubrik\">Använd samma faktor</p><p>Den andra linjen ska ligga vid 1,05 · 600 = 630 nm. Förskjutningen i nanometer blir olika för de två linjerna.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 630 nm.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 630,
+  "tolerans": 0,
+  "svarEnhet": "nm",
+  "svarVardesiffror": 2
+},
+{
+  "id": "5.489",
+  "kap": 5,
+  "omr": "kosmologi",
+  "familj": "Universums framtid",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>I två modeller av universums expansion följer astronomer avståndet mellan två galaxer som enbart följer expansionen. Tabellen visar avståndet vid tre tidpunkter med lika lång tid emellan. Vilken slutsats stöds av tabellen?</p><table class=\"data\"><thead><tr><th scope=\"col\">Modell</th><th scope=\"col\">Första (Mpc)</th><th scope=\"col\">Andra (Mpc)</th><th scope=\"col\">Tredje (Mpc)</th></tr></thead><tbody><tr><td>A</td><td>40</td><td>48</td><td>54</td></tr><tr><td>B</td><td>40</td><td>46</td><td>54</td></tr></tbody></table>",
+  "ledtrad": "<p>Jämför ändringen under första intervallet med ändringen under det andra.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför avståndsökningen under lika lång tid</p><p>I modell A ökar avståndet först med 8 Mpc och sedan med 6 Mpc. I B ökar det först med 6 Mpc och sedan med 8 Mpc.</p></li><li><p class=\"facit-rubrik\">Tolka ändringen i medelhastighet</p><p>Båda avstånden fortsätter att öka. Ökningen per tidsintervall avtar i A och tilltar i B.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Expansionens medelhastighet mellan galaxerna minskar i A och ökar i B.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "alternativ": [
+    {
+      "txt": "Expansionen stannar i A under det andra intervallet.",
+      "ratt": false
+    },
+    {
+      "txt": "Båda modellerna har samma medelhastighet i varje enskilt intervall.",
+      "ratt": false
+    },
+    {
+      "txt": "Medelhastigheten ökar i A och minskar i B.",
+      "ratt": false
+    },
+    {
+      "txt": "Medelhastigheten minskar i A och ökar i B.",
+      "ratt": true
+    }
+  ],
+  "visaAlternativ": true
+}
 ];

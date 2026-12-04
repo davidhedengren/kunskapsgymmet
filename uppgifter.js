@@ -241433,5 +241433,82 @@ window.BANK = [
   "tolerans": 0,
   "svarEnhet": "V",
   "svarVardesiffror": 1
+},
+{
+  "id": "9.587",
+  "kap": 9,
+  "omr": "medicinska_metoder",
+  "familj": "Strålning i medicin",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En gammakamera registrerar 960 pulser på 40 s när den är riktad mot ett testföremål med ett spårämne. Utan testföremålet registreras 90 bakgrundspulser på 30 s. Hur många pulser från själva testföremålet förväntas under en bildtagning på 2,0 minuter? Anta att pulsfrekvenserna är konstanta.</p>",
+  "ledtrad": "<p>Mättiderna är olika. Räkna om båda mätningarna till samma tidsenhet.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför pulser per sekund</p><p>Med testföremålet registreras 960/40 = 24 pulser/s. Bakgrunden är 90/30 = 3 pulser/s. Föremålets bidrag är alltså 21 pulser/s.</p></li><li><p class=\"facit-rubrik\">Räkna om till bildtagningstiden</p><p>Under 120 s väntas 21 · 120 = 2 520 pulser från föremålet.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Cirka 2 500 pulser.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 2520,
+  "tolerans": 0,
+  "svarVardesiffror": 2
+},
+{
+  "id": "9.588",
+  "kap": 9,
+  "omr": "medicinska_metoder",
+  "familj": "Strålning i medicin",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Två lika stora områden på en röntgenbild av ett testföremål får lika många inkommande fotoner. Detektorn registrerar i genomsnitt 900 fotoner bakom område A och 600 bakom B. När bara stödplattan ligger kvar registreras 1 200 fotoner bakom vardera området. Hur många procentenheter högre är andelen fotoner som testföremålet tar bort ur strålen i B än i A?</p>",
+  "ledtrad": "<p>Jämför båda områdena med samma referensmätning.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd mätningen utan testföremålet</p><p>Bakom A saknas 1 200 − 900 = 300 fotoner jämfört med referensen. Det motsvarar 25 %. Bakom B saknas 600 fotoner, alltså 50 %.</p></li><li><p class=\"facit-rubrik\">Jämför andelarna</p><p>Skillnaden är 50 − 25 = 25 procentenheter.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 25 procentenheter.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 25,
+  "tolerans": 0,
+  "svarEnhet": "procentenheter",
+  "svarVardesiffror": 2
+},
+{
+  "id": "9.589",
+  "kap": 9,
+  "omr": "medicinska_metoder",
+  "familj": "Strålning i medicin",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "problemlösning"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En PET-kamera registrerar två fotoner från samma händelse. De går åt motsatta håll längs en rät linje till detektorerna A och B. Fotonen når A 0,40 ns före B. Hur många centimeter från mittpunkten mellan detektorerna inträffade händelsen? Anta att fotonerna rör sig med ljusets hastighet.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Två fotoner går från händelsen åt varsitt håll. Detektorerna A och B och deras mittpunkt är markerade.\" viewBox=\"0 0 320 112\" style=\"max-width:100%;height:auto\"><rect width=\"320\" height=\"112\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><rect x=\"22\" y=\"46\" width=\"14\" height=\"44\" fill=\"#7892a7\"/><rect x=\"284\" y=\"46\" width=\"14\" height=\"44\" fill=\"#7892a7\"/><line x1=\"36\" y1=\"68\" x2=\"284\" y2=\"68\" stroke=\"#7c909c\" stroke-width=\"1\"/><line x1=\"160\" y1=\"55\" x2=\"160\" y2=\"79\" stroke=\"#445367\" stroke-width=\"2\"/><circle cx=\"118\" cy=\"68\" r=\"4\" fill=\"#9b4228\"/><text x=\"29\" y=\"35\" text-anchor=\"middle\">A</text><text x=\"291\" y=\"35\" text-anchor=\"middle\">B</text><text x=\"118\" y=\"47\" text-anchor=\"middle\">Händelse</text><text x=\"164\" y=\"102\" text-anchor=\"middle\">Mittpunkt</text><path d=\"M92 68H51l8 -4m-8 4 8 4 M188 68h82l-8 -4m8 4 -8 4\" stroke=\"#28647c\" stroke-width=\"2\" fill=\"none\"/></g></svg></span>",
+  "ledtrad": "<p>Jämför de båda vägarnas längder när händelsen flyttas en centimeter från mitten.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden i väg</p><p>Vägskillnaden är cΔt ≈ 3,00 · 10⁸ · 0,40 · 10⁻⁹ m = 0,12 m.</p></li><li><p class=\"facit-rubrik\">Avstånd från mittpunkten</p><p>För varje centimeter närmare A blir vägen till A en centimeter kortare och vägen till B en centimeter längre. Avståndet från mitten är därför hälften av vägskillnaden, alltså 6,0 cm åt A.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 6,0 cm från mitten åt A.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 5.99584916,
+  "tolerans": 0,
+  "svarEnhet": "cm",
+  "svarVardesiffror": 2
 }
 ];

@@ -57869,5 +57869,145 @@ window.BANKMATF1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vilka två delar måste ett induktionsbevis ha? Kontrollera den del som inte redan är gjord.</p>",
     "tillagd": "mängdträning 2026-12-04"
-  }
+  },
+{
+  "id": "4.673",
+  "kap": 4,
+  "omr": "homogena_forsta",
+  "familj": "Lösa y' = ky och begynnelsevärdesproblem",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Ljusstyrkan hos en lampa under ett försök följer \\(L\\prime=-kL\\) med konstant \\(k>0\\). Klockan 10.00 är ljusstyrkan 81 enheter och klockan 10.20 är den 36 enheter. Vilken ljusstyrka hade lampan klockan 10.10 enligt modellen?</p>",
+  "ledtrad": "<p>Använd att det gått lika lång tid på båda sidor om det sökta värdet.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför två lika långa tidsintervall</p><p>För en lösning till L′ = −kL är förändringsfaktorn densamma för varje intervall på tio minuter.</p></li><li><p class=\"facit-rubrik\">Bestäm värdet i mitten</p><p>Om mittvärdet är M gäller M/81 = 36/M. Då är M² = 81 · 36 och M = 9 · 6 = 54 eftersom ljusstyrkan är positiv.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 54 enheter.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 54,
+  "tolerans": 0
+},
+{
+  "id": "4.674",
+  "kap": 4,
+  "omr": "homogena_forsta",
+  "familj": "Tolka y' = ky i grafer och sammanhang",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En mängd avtar enligt \\(y\\prime=-0{,}25y\\), där tiden mäts i timmar. Vid en mätning ritar en elev tangenten till lösningskurvan och följer tangenten till tidsaxeln. Hur många timmar efter mätningen skär tangenten tidsaxeln, om mängden vid mätningen är positiv?</p>",
+  "ledtrad": "<p>Låt mängden vid mätningen vara okänd och uttryck tangentens lutning med hjälp av den.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv tangenten från mättillfället</p><p>Kalla mängden vid mätningen för M. Då är lutningen −0,25M per timme. Efter h timmar ger tangenten värdet M − 0,25Mh.</p></li><li><p class=\"facit-rubrik\">Hitta tangentens nollställe</p><p>Sätt M − 0,25Mh = 0. Eftersom M är positivt kan vi dividera med M. Det ger h = 4 timmar. Lösningskurvan själv förblir positiv.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 4 timmar.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 4,
+  "tolerans": 0,
+  "svarEnhet": "h"
+},
+{
+  "id": "4.675",
+  "kap": 4,
+  "omr": "homogena_forsta",
+  "familj": "Lösa y' = ky och begynnelsevärdesproblem",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Funktionerna \\(f\\) och \\(g\\) löser båda \\(y\\prime=0{,}3y\\). Vid \\(x=1\\) gäller \\(f(1)=8\\) och \\(g(1)=12\\). När \\(f(x)=20\\), vilket värde har då \\(g(x)\\)?</p>",
+  "ledtrad": "<p>Jämför lösningarna vid samma x-värde.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför lösningsformerna</p><p>Båda lösningarna har formen \\(Ce^{0{,}3x}\\) med olika konstant C. Kvoten g(x)/f(x) är därför konstant.</p></li><li><p class=\"facit-rubrik\">Använd den kända kvoten</p><p>Vid x = 1 är kvoten 12/8 = 1,5. När f(x) är 20 är g(x) alltså 1,5 · 20 = 30.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 30.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 30,
+  "tolerans": 0
+},
+{
+  "id": "4.676",
+  "kap": 4,
+  "omr": "homogena_forsta",
+  "familj": "Tolka y' = ky i grafer och sammanhang",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "modellering"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En givare visar hur tryckskillnaden \\(p\\) mellan en behållare och omgivningen avtar. Vilken rad i tabellen kan komma från en lösning till \\(p\\prime=kp\\) med konstant \\(k\\)? Tryckskillnaden anges i kPa.</p><table class=\"data\"><thead><tr><th scope=\"col\">Rad</th><th scope=\"col\">0 min</th><th scope=\"col\">1 min</th><th scope=\"col\">3 min</th></tr></thead><tbody><tr><td>A</td><td>64</td><td>48</td><td>32</td></tr><tr><td>B</td><td>64</td><td>48</td><td>27</td></tr><tr><td>C</td><td>64</td><td>32</td><td>16</td></tr><tr><td>D</td><td>64</td><td>56</td><td>40</td></tr></tbody></table>",
+  "ledtrad": "<p>Lägg märke till att de två intervallen i tabellen har olika längd.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två minuter motsvarar två enminutersintervall</p><p>Om faktorn från 0 till 1 min är r måste faktorn från 1 till 3 min vara r².</p></li><li><p class=\"facit-rubrik\">Pröva rad B</p><p>Från 64 till 48 är faktorn 3/4. Efter ytterligare två minuter blir värdet 48 · (3/4)² = 27. I de andra raderna följer det tredje värdet inte den faktorn som de två första värdena bestämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Rad B.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "alternativ": [
+    {
+      "txt": "Rad B.",
+      "ratt": true
+    },
+    {
+      "txt": "Rad A.",
+      "ratt": false
+    },
+    {
+      "txt": "Rad C.",
+      "ratt": false
+    },
+    {
+      "txt": "Rad D.",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "4.677",
+  "kap": 4,
+  "omr": "homogena_forsta",
+  "familj": "Lösa y' = ky och begynnelsevärdesproblem",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "modellering"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Mängden färgämne i en tank uppfyller \\(m\\prime=-0{,}2m\\), där tiden mäts i timmar. När en pump startas finns 60 g kvar. Pumpen fördubblar bortförselhastigheten vid varje given mängd. Hur lång tid tar det från pumpstart tills 15 g återstår? Svara i timmar med en decimal.</p>",
+  "ledtrad": "<p>Skriv en ny differentialekvation och använd den mängd som finns när pumpen startar.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ändra proportionalitetskonstanten</p><p>Efter pumpstart gäller m′ = −0,4m. Med tiden t från pumpstart blir m(t) = \\(60e^{-0{,}4t}\\).</p></li><li><p class=\"facit-rubrik\">Lös exponentialekvationen</p><p>\\(60e^{-0{,}4t}\\) = 15 ger t = ln(4)/0,4 ≈ 3,47 timmar. Avrundat till en decimal är det 3,5 timmar.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 3,5 h.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 3.465735902799726,
+  "tolerans": 0.05,
+  "svarEnhet": "h"
+}
 ];

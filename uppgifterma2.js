@@ -22760,7 +22760,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "typ": "välj system till en text",
-  "t": "<p>Två tal har summan 15. Det ena talet är dubbelt så stort som det andra. Vilket ekvationssystem beskriver detta?</p>",
+  "t": "<p>Två tal har summan 15. Det ena talet är dubbelt så stort som det andra. Låt \\(x\\) vara det större talet och \\(y\\) det mindre. Vilket ekvationssystem beskriver detta?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ett ekvationssystem med en obekant för varje okänd storhet</p><p>Låt x vara det större talet och y det mindre.</p><div class=\"facit-matte\">\\[x+y=15,\\qquad x=2y\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+y=15\\) och \\(x=2y\\)</p></div>",
   "familj": "Ekvationssystem i text och med parametrar",
   "formaga": [
@@ -22790,7 +22790,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     {
       "txt": "2x + y = 15 och x = y",
       "ratt": false,
-      "kommentar": "Då är talen lika stora."
+      "kommentar": "Ekvationen x = y betyder att talen är lika stora. Det större talet x ska vara dubbelt så stort som y."
     },
     {
       "txt": "x · y = 15 och x = 2y",

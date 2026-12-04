@@ -4218,7 +4218,7 @@ async function synkaProfil(){
   }
 }
 
-const BANK_VERSION="2026-12-02-formagor-matf1";
+const BANK_VERSION="2026-12-04-felrapporter";
 
 const PASS_KEY="kunskapsgymmet-pagaende-pass";
 const PASS_LIVSTID=12*3600*1000;
@@ -10336,7 +10336,10 @@ function kedjaDelning(syskon,foralder){
       while(m<l.length-1 && m<listor[j].length && norm(l[m])===norm(listor[j][m])) m++;
       n=Math.max(n,m);
     }
-    return l.slice(n).join("");
+    /* Figurer i klara och hoppade delar döljs (.kedja-klar). En figur som bara en tidigare del
+       visade ska därför finnas kvar i den här delen (felrapport Fy1 8.158, 2026-12-04). */
+    const figurer=l.slice(k,n).filter(b=>/<(svg|img|table)\b|class="fig\b/i.test(b));
+    return figurer.join("")+l.slice(n).join("");
   });
   return {intro:listor[0].slice(0,k).join(""), delar:listor.map(l=>l.slice(k).join("")), kort};
 }
@@ -11429,7 +11432,10 @@ function faktoriseratSvarRatt(anv,facit){
 /* Kravet gäller uttryckets form, inte bara dess talvärde. Exempelvis är
    2lg3 lika med lg9, men först det senare är en enda logaritm. */
 function enLogaritmSvarRatt(anv,facit){
-  let s=normalizeMathInput(hogerled(anv));
+  /* "lgx^2" utan mellanslag och parentes är lg(x^2) (felrapport Ma2 2.26, 2026-12-04).
+     Bara ett argument utan + och −, så att "lgx+1" inte tolkas som lg(x+1). */
+  const utanParentes=String(hogerled(anv)).trim().match(/^(lg|ln|log)\s*([^()+\-−\s][^()+\-−]*)$/i);
+  let s=normalizeMathInput(utanParentes?`${utanParentes[1]}(${utanParentes[2].trim()})`:hogerled(anv));
   const helaParentesen=x=>{
     if(x[0]!=="(" || x.at(-1)!==")") return false;
     let depth=0;
@@ -12293,9 +12299,12 @@ function elementLista(x){
 }
 function namnListaRatt(anv,facit,format){
   if(!stadaSvar(anv)) return false;
-  const a=elementLista(anv);
+  const a0=elementLista(anv);
   return String(facit).split("|").some(alt=>{
     const f=elementLista(alt);
+    /* Noder med en bokstav får skrivas utan skiljetecken, "SACDG" (felrapport AI 1.94, 2026-12-04). */
+    const a=f.length>1 && f.every(v=>/^[A-ZÅÄÖ]$/.test(v)) && /^[A-Za-zÅÄÖåäö\s]+$/.test(stadaSvar(anv))
+      ? stadaSvar(anv).toUpperCase().replace(/\bOCH\b/g," ").replace(/[^A-ZÅÄÖ]/g,"").split("") : a0;
     if(!f.length) return !a.length || (a.length===1 && a[0]==="0");
     if(a.length!==f.length) return false;
     if(format==="namnmangd"){

@@ -58141,5 +58141,101 @@ window.BANKMATF1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 6,
   "tolerans": 0
+},
+{
+  "id": "1.819",
+  "kap": 1,
+  "omr": "mangdoperatorer",
+  "familj": "Union, snitt, differens och komplement",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "problemlösning"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En bokcirkel väljer bland åtta böcker. Av dem ingår fem i Alvas lista \\(A\\) och fyra i Bos lista \\(B\\). En bok saknas på båda listorna. Hur många böcker finns på exakt en av listorna?</p>",
+  "ledtrad": "<p>Hur många olika böcker innehåller unionen av listorna?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna böckerna som finns på båda listorna</p><p>Sju böcker finns på minst en lista. Listorna innehåller sammanlagt 5 + 4 = 9 anteckningar. Skillnaden 9 − 7 = 2 motsvarar de böcker som räknats två gånger.</p></li><li><p class=\"facit-rubrik\">Ta bort de gemensamma böckerna</p><p>Av de sju böckerna på minst en lista finns 7 − 2 = 5 på exakt en lista.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 5 böcker.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 5,
+  "tolerans": 0
+},
+{
+  "id": "1.820",
+  "kap": 1,
+  "omr": "mangdoperatorer",
+  "familj": "Union, snitt, differens och komplement",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Grundmängden är heltalen från 1 till och med 12. Mängden \\(A\\) innehåller de jämna talen och \\(B\\) innehåller multiplarna av 3. Bestäm komplementet till \\(A\\cup B\\). Svara med en mängd.</p>",
+  "ledtrad": "<p>Börja med talen som ligger utanför A. Vilka av dem ligger också utanför B?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka komplementet</p><p>Ett tal utanför unionen ska varken vara jämnt eller delbart med 3.</p></li><li><p class=\"facit-rubrik\">Välj bland de udda talen</p><p>De udda talen är 1, 3, 5, 7, 9 och 11. När 3 och 9 tas bort återstår 1, 5, 7 och 11.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> \\(\\{1,5,7,11\\}\\).</p></div>",
+  "svarstyp": "uttryck",
+  "svarFormat": "mängd",
+  "rättSvar": "{1,5,7,11}",
+  "tolerans": null
+},
+{
+  "id": "1.821",
+  "kap": 1,
+  "omr": "mangdoperatorer",
+  "familj": "Union, snitt, differens och komplement",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Om två mängder vet du att \\(A\\setminus B=\\{1,4\\}\\), \\(A\\cap B=\\{3\\}\\) och \\(A\\cup B=\\{1,2,3,4,5\\}\\). Bestäm \\(B\\). Svara med en mängd.</p>",
+  "ledtrad": "<p>Vilka av unionens element kan du direkt utesluta ur B?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort elementen som bara finns i A</p><p>Ur unionen tar vi bort 1 och 4. De ligger i A men inte i B.</p></li><li><p class=\"facit-rubrik\">Kontrollera återstoden</p><p>Talen 2 och 5 finns bara i B. Talet 3 finns i båda mängderna och ska också ingå i B.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> \\(\\{2,3,5\\}\\).</p></div>",
+  "svarstyp": "uttryck",
+  "svarFormat": "mängd",
+  "rättSvar": "{2,3,5}",
+  "tolerans": null
+},
+{
+  "id": "1.822",
+  "kap": 1,
+  "omr": "mangdoperatorer",
+  "familj": "Union, snitt, differens och komplement",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>På en tallinje är \\(A=[-2,4]\\) och \\(B=(1,5]\\). Hur många heltal ingår i \\(A\\setminus B\\)?</p>",
+  "ledtrad": "<p>Undersök särskilt vad som händer med talet 1.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm vilken del av A som blir kvar</p><p>Ta bort alla tal i A som också ligger i B. Talet 1 finns i A men ingår inte i B. Kvar blir det slutna intervallet [−2, 1].</p></li><li><p class=\"facit-rubrik\">Räkna heltalen</p><p>Heltalen i intervallet är −2, −1, 0 och 1. De är fyra stycken.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 4 heltal.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 4,
+  "tolerans": 0
 }
 ];

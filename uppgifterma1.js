@@ -192707,5 +192707,123 @@ window.BANKMA1 = [
     }
   ],
   "visaAlternativ": true
+},
+{
+  "id": "3.682",
+  "kap": 3,
+  "omr": "forandringsfaktor",
+  "familj": "Räkna med förändringsfaktor",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En fotoklubb har 50 medlemmar. Under det första året ökar medlemsantalet med 20 %. Under det andra året ökar det med ytterligare 18 personer. Med hur många procent ökade medlemsantalet under det andra året?</p>",
+  "ledtrad": "<p>Vilket medlemsantal är utgångspunkt för det andra årets förändring?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet vid andra årets början</p><p>Efter första året har klubben 50 · 1,20 = 60 medlemmar.</p></li><li><p class=\"facit-rubrik\">Jämför med rätt antal</p><p>Andra årets ökning är 18 av 60. Det motsvarar 18/60 = 0,30, alltså 30 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 30 %.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 30,
+  "tolerans": 0,
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ],
+  "svarEnhet": "%"
+},
+{
+  "id": "3.683",
+  "kap": 3,
+  "omr": "forandringsfaktor",
+  "familj": "Räkna med förändringsfaktor",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "modellering"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En rektangulär bild ska få 8 % större area. Bredden ökas med 20 %. Vilken förändringsfaktor ska då användas för höjden?</p>",
+  "ledtrad": "<p>Hur hänger areans förändringsfaktor ihop med de båda sidornas faktorer?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv hur arean förändras</p><p>Arean är bredden gånger höjden. Om höjdens förändringsfaktor är h får arean faktorn 1,20 · h.</p></li><li><p class=\"facit-rubrik\">Bestäm höjdens faktor</p><p>Ekvationen 1,20 · h = 1,08 ger h = 1,08/1,20 = 0,90. Höjden ska alltså minska med 10 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 0,90.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 0.9,
+  "tolerans": 0,
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ]
+},
+{
+  "id": "3.684",
+  "kap": 3,
+  "omr": "forandringsfaktor",
+  "familj": "Räkna med förändringsfaktor",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Två lika stora vattentankar är halvfulla. Under en vecka ökar vattenmängden i den ena med 30 % och minskar i den andra med 10 %. Vilken förändringsfaktor får den sammanlagda vattenmängden?</p>",
+  "ledtrad": "<p>Pröva med 100 liter i varje tank från början.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utgå från lika stora mängder</p><p>Kalla vattenmängden i vardera tanken från början för V. Tillsammans innehåller de då 2V.</p></li><li><p class=\"facit-rubrik\">Jämför den nya summan med den gamla</p><p>Efter en vecka finns 1,30V + 0,90V = 2,20V. Förändringsfaktorn för hela mängden är 2,20V/(2V) = 1,10.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 1,10.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 1.1,
+  "tolerans": 0,
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ]
+},
+{
+  "id": "3.685",
+  "kap": 3,
+  "omr": "forandringsfaktor",
+  "familj": "Räkna med förändringsfaktor",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "modellering"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Ett löplopp är lika långt varje år. Lo springer i år med 25 % högre medelfart än förra året. Med hur många procent har hennes tid på sträckan minskat?</p>",
+  "ledtrad": "<p>Tänk dig att Lo förra året sprang 10 km på en timme. Hur länge skulle samma sträcka ta i år?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relatera tiden till farten</p><p>Tiden är sträckan delad med medelfarten. När farten multipliceras med 1,25 och sträckan är densamma multipliceras tiden med 1/1,25.</p></li><li><p class=\"facit-rubrik\">Tolka tidsfaktorn</p><p>1/1,25 = 0,80. Den nya tiden är 80 % av den gamla, så minskningen är 20 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 20 %.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 20,
+  "tolerans": 0,
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ],
+  "svarEnhet": "%"
 }
 ];

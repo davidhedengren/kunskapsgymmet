@@ -108666,5 +108666,140 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Var möter rabattkanten gången? Det ger integrationsgränserna.</p>",
     "tillagd": "mängdträning 2026-12-04"
-  }
+  },
+{
+  "id": "4.657",
+  "kap": 5,
+  "omr": "konjugat_raknesatt",
+  "familj": "Konjugat och absolutbelopp av komplexa tal",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Två komplexa tal är varandras konjugat. De ligger på avståndet 6 från varandra i det komplexa talplanet och båda har realdelen 4. Vad är talens produkt?</p>",
+  "ledtrad": "<p>Var ligger den reella axeln i förhållande till de båda talen?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm imaginärdelarna</p><p>Konjugaten har samma realdel och motsatta imaginärdelar. Avståndet mellan dem är 6, så de ligger 3 enheter på var sin sida om den reella axeln.</p></li><li><p class=\"facit-rubrik\">Multiplicera konjugaten</p><p>Talen är 4 + 3i och 4 − 3i. Deras produkt är 4² − (3i)² = 16 + 9 = 25.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 25.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 25,
+  "tolerans": 0,
+  "kurs": [
+    "2c"
+  ]
+},
+{
+  "id": "4.658",
+  "kap": 5,
+  "omr": "konjugat_raknesatt",
+  "familj": "Division av komplexa tal",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>För vilket reellt tal \\(a\\) är kvoten \\(\\frac{3+ai}{1-i}\\) rent imaginär?</p>",
+  "ledtrad": "<p>Förläng med nämnarens konjugat och leta efter kvotens realdel.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör nämnaren reell</p><p>Förläng med 1 + i. Täljaren blir (3 + ai)(1 + i) = (3 − a) + (3 + a)i och nämnaren blir 2.</p></li><li><p class=\"facit-rubrik\">Låt realdelen bli noll</p><p>(3 − a)/2 = 0 ger a = 3. Kvoten blir då 3i.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 3.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 3,
+  "tolerans": 0,
+  "kurs": [
+    "2c"
+  ]
+},
+{
+  "id": "4.659",
+  "kap": 5,
+  "omr": "konjugat_raknesatt",
+  "familj": "Konjugat och absolutbelopp av komplexa tal",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En punkt motsvarar talet \\(z=-2+5i\\). Punkten speglas först i den reella axeln. Därefter flyttas den speglade punkten tre enheter uppåt i det komplexa talplanet. Vilket tal motsvarar slutpunkten?</p>",
+  "ledtrad": "<p>Vilken koordinat ändras av speglingen, och vilken ändras av förflyttningen?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spegla punkten</p><p>Spegling i den reella axeln byter tecken på imaginärdelen. Den speglade punkten motsvarar −2 − 5i.</p></li><li><p class=\"facit-rubrik\">Flytta den speglade punkten</p><p>Tre enheter uppåt ökar imaginärdelen med 3. Slutpunkten motsvarar −2 − 5i + 3i = −2 − 2i.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> \\(-2-2i\\).</p></div>",
+  "svarstyp": "uttryck",
+  "svarFormat": "uttryck",
+  "rättSvar": "-2-2i",
+  "tolerans": null,
+  "kurs": [
+    "2c"
+  ]
+},
+{
+  "id": "4.660",
+  "kap": 5,
+  "omr": "konjugat_raknesatt",
+  "familj": "Konjugat och absolutbelopp av komplexa tal",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>För ett komplext tal \\(z\\) gäller \\(|z|=5\\) och \\(|z-4|=5\\). Vilken realdel har \\(z\\)?</p>",
+  "ledtrad": "<p>Vilka två punkter mäts avstånden från?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka absolutbeloppen som avstånd</p><p>Punkten för z ligger lika långt från origo och från punkten 4 på den reella axeln.</p></li><li><p class=\"facit-rubrik\">Bestäm realdelen</p><p>Punkterna med lika avstånd ligger på mittpunktsnormalen till sträckan från 0 till 4. Den skär den reella axeln vid 2 och är lodrät. Alla punkter på den har realdelen 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 2.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 2,
+  "tolerans": 0,
+  "kurs": [
+    "2c"
+  ]
+},
+{
+  "id": "4.661",
+  "kap": 5,
+  "omr": "konjugat_raknesatt",
+  "familj": "Konjugat och absolutbelopp av komplexa tal",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Talet \\(w\\) har imaginärdelen 4. Hur mycket större är realdelen av \\((3+2i)\\bar w\\) än realdelen av \\((3+2i)w\\)?</p>",
+  "ledtrad": "<p>Vilka två termer ger reella tal när du multiplicerar parenteserna?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talet och dess konjugat</p><p>Låt w = a + 4i. Då är konjugatet a − 4i. I båda produkterna bidrar 3 · a med samma realdel.</p></li><li><p class=\"facit-rubrik\">Jämför de övriga reella termerna</p><p>I produkten med konjugatet ger 2i · (−4i) = 8. I produkten med w ger 2i · 4i = −8. Skillnaden mellan realdelarna blir därför 8 − (−8) = 16.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 16.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 16,
+  "tolerans": 0,
+  "kurs": [
+    "2c"
+  ]
+}
 ];

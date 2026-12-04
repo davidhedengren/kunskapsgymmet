@@ -106673,6 +106673,59 @@ window.BANKMATO2 = [
       "Tolka och jämföra funktioner"
     ],
     "idTidigare": "mato1 1.958"
-  }
-
+  },
+{
+  "id": "1.706",
+  "kap": 1,
+  "omr": "trig_problemlosning_1",
+  "familj": "Parameterproblem med antal trigonometriska lösningar",
+  "t": "<p>För hur många heltalsvärden på k har ekvationen \\(2\\sin x=k\\) exakt två lösningar i intervallet \\(0\\le x<2\\pi\\)?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Möjliga höjder på sinuskurvan</p><p>Två lösningar kräver −2 < k < 2. Vid ändvärdena finns bara en lösning per period.</p></li><li><p class=\"facit-rubrik\">Heltalen i det öppna intervallet</p><p>Värdena är −1, 0 och 1. Även vid k = 0 finns två lösningar, x = 0 och x = π.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 3 heltalsvärden.</p></div>",
+  "ledtrad": "<p>Betrakta en hel period och lägg märke till vilken ändpunkt som ingår.</p>",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 3,
+  "kurs": [
+    "2c"
+  ]
+},
+{
+  "id": "1.707",
+  "kap": 1,
+  "omr": "trig_problemlosning_1",
+  "familj": "Tillämpningar med trigonometriska formler",
+  "t": "<p>En givare har signalen \\(s(t)=3\\sin t+4\\cos t\\). Tiden t kan anta alla värden från 0 till \\(2\\pi\\). Vilket är signalens största värde?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv signalen som en förskjuten sinuskurva</p><p>Sätt s(t) = R sin(t + v). Additionsformeln ger R cos v = 3 och R sin v = 4.</p></li><li><p class=\"facit-rubrik\">Bestäm amplituden</p><p>Kvadrering och addition ger R² = 3² + 4² = 25. Under ett helt varv antar sinus värdet 1, så det största värdet är 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 5.</p></div>",
+  "ledtrad": "<p>Utveckla sin(t + v) och jämför koefficienterna.</p>",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "problemlösning"
+  ],
+  "traningsniva": 4,
+  "arbetsinsats": 2,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 5,
+  "kurs": [
+    "2c"
+  ]
+}
 ];

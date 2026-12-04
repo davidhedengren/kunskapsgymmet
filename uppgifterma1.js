@@ -191676,5 +191676,364 @@ window.BANKMA1 = [
       "blad": "Uppgifter på C–A-nivå",
       "uppgift": 17
     }
-  }
+  },
+{
+  "id": "0.1388",
+  "kap": 0,
+  "omr": "proportionalitet_grunder",
+  "familj": "Direkt proportionalitet",
+  "t": "<p>En rulle med 4 m kabel väger 360 g utan förpackning. Vad väger 6 m av samma kabel?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan per meter</p><p>360/4 = 90 g/m.</p></li><li><p class=\"facit-rubrik\">Sex meter kabel</p><p>6 · 90 = 540 g.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 540 g.</p></div>",
+  "ledtrad": "<p>Bestäm först massan av en meter.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 1,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 540,
+  "svarEnhet": "g",
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ]
+},
+{
+  "id": "0.1389",
+  "kap": 0,
+  "omr": "proportionalitet_grunder",
+  "familj": "Proportionalitetskonstant och samband",
+  "t": "<p>Tabellen visar tre mätningar. Kraften är proportionell mot förlängningen. Hur många newton ökar kraften för varje centimeter?</p><table class=\"data\"><thead><tr><th scope=\"col\">Förlängning (cm)</th><th scope=\"col\">Kraft (N)</th></tr></thead><tbody><tr><td>2</td><td>6</td></tr><tr><td>5</td><td>15</td></tr><tr><td>8</td><td>24</td></tr></tbody></table>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten mellan kraft och förlängning</p><p>6/2 = 15/5 = 24/8 = 3 N/cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 3 N/cm.</p></div>",
+  "ledtrad": "<p>Dividera kraften med motsvarande förlängning.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 3,
+  "svarEnhet": "N/cm",
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ]
+},
+{
+  "id": "0.1390",
+  "kap": 0,
+  "omr": "proportionalitet_grunder",
+  "familj": "Direkt proportionalitet",
+  "t": "<p>I en färgblandning går det 2 delar blått på 3 delar vitt. Hur många deciliter blå färg behövs till 15 dl färdig blandning?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen blått</p><p>Två av fem lika stora delar är blå.</p></li><li><p class=\"facit-rubrik\">Mängden blått</p><p>15 · 2/5 = 6 dl.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 6 dl.</p></div>",
+  "ledtrad": "<p>Räkna hur många delar hela blandningen består av.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 6,
+  "svarEnhet": "dl",
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ]
+},
+{
+  "id": "0.1391",
+  "kap": 0,
+  "omr": "proportionalitet_grunder",
+  "familj": "Proportionella samband",
+  "t": "<p>Tre fraktbolag anger priset för två paketvikter i tabellen. För vilket bolag är båda priserna förenliga med att priset är proportionellt mot vikten?</p><table class=\"data\"><thead><tr><th scope=\"col\">Bolag</th><th scope=\"col\">2 kg</th><th scope=\"col\">5 kg</th></tr></thead><tbody><tr><td>Al</td><td>40 kr</td><td>90 kr</td></tr><tr><td>Bok</td><td>34 kr</td><td>85 kr</td></tr><tr><td>Ek</td><td>30 kr</td><td>80 kr</td></tr></tbody></table>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset per kilogram</p><p>För Al är priserna 20 respektive 18 kr/kg. För Bok är båda 17 kr/kg. För Ek är de 15 respektive 16 kr/kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Bok.</p></div>",
+  "ledtrad": "<p>Jämför priset per kilogram vid båda vikterna.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "alternativ",
+  "tolerans": null,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": null,
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ],
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "Ek",
+      "ratt": false
+    },
+    {
+      "txt": "Bok",
+      "ratt": true
+    },
+    {
+      "txt": "Al",
+      "ratt": false
+    }
+  ]
+},
+{
+  "id": "0.1392",
+  "kap": 0,
+  "omr": "proportionalitet_grunder",
+  "familj": "Proportionalitetskonstant och samband",
+  "t": "<p>En modell för en fröblandning är \\(m=18A\\), där \\(m\\) är massan i gram och \\(A\\) är ytan i kvadratmeter. Hur stor yta räcker 450 g till?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean ur modellen</p><p>Dela båda leden med 18. Då är A = 450/18 = 25.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 25 m².</p></div>",
+  "ledtrad": "<p>Vilken storhet ska stå ensam i formeln?</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": true,
+  "självrättning": true,
+  "rättSvar": 25,
+  "svarEnhet": "m²",
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ]
+},
+{
+  "id": "0.1393",
+  "kap": 0,
+  "omr": "proportionalitet_grunder",
+  "familj": "Direkt proportionalitet",
+  "t": "<p>En bild är 12 cm bred och 8 cm hög. Den förstoras med samma faktor i båda riktningarna. Vilken höjd får bilden när bredden är 15 cm?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förstoringsfaktorn</p><p>Den nya bredden delad med den gamla är 15/12 = 5/4.</p></li><li><p class=\"facit-rubrik\">Höjden förändras med samma faktor</p><p>8 · 5/4 = 10 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 10 cm.</p></div>",
+  "ledtrad": "<p>Sidornas förhållande bevaras.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 10,
+  "svarEnhet": "cm",
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ]
+},
+{
+  "id": "0.1394",
+  "kap": 0,
+  "omr": "proportionalitet_grunder",
+  "familj": "Proportionella samband",
+  "t": "<p>En luftmätare visar ett värde som är direkt proportionellt mot den verkliga halten. Vid den verkliga halten 40 visar mätaren 50. Vilken är den verkliga halten när mätaren visar 75? Båda värdena anges i samma enhet.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma skalfaktor för båda halterna</p><p>Mätvärdet ökar med faktorn 75/50 = 1,5. Den verkliga halten ökar med samma faktor.</p></li><li><p class=\"facit-rubrik\">Den verkliga halten</p><p>40 · 1,5 = 60.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 60.</p></div>",
+  "ledtrad": "<p>Jämför de båda visningarna innan du räknar om halten.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 60,
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ]
+},
+{
+  "id": "0.1395",
+  "kap": 0,
+  "omr": "proportionalitet_grunder",
+  "familj": "Proportionalitet i problemlösning",
+  "t": "<p>Två packlinjer håller var sin jämn takt. Linje A fyller 45 kartonger på 9 minuter och linje B fyller 42 kartonger på 6 minuter. Hur många minuter behöver de tillsammans för att fylla 96 kartonger?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Takten för varje linje</p><p>45/9 = 5 och 42/6 = 7 kartonger per minut.</p></li><li><p class=\"facit-rubrik\">Gemensam tid</p><p>Linjerna fyller tillsammans 12 kartonger per minut. Tiden blir 96/12 = 8 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 8 minuter.</p></div>",
+  "ledtrad": "<p>Lägg ihop takterna när de har samma enhet.</p>",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 8,
+  "svarEnhet": "min",
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ]
+},
+{
+  "id": "0.1396",
+  "kap": 0,
+  "omr": "proportionalitet_grunder",
+  "familj": "Proportionalitetskonstant och samband",
+  "t": "<p>Ett löpband håller jämn fart. Tabellen visar två tidpunkter efter starten. Hur många meter hinner bandet på 30 sekunder?</p><table class=\"data\"><thead><tr><th scope=\"col\">Tid (s)</th><th scope=\"col\">Sträckräknare (m)</th></tr></thead><tbody><tr><td>8</td><td>27</td></tr><tr><td>20</td><td>57</td></tr></tbody></table>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan mellan mätningarna</p><p>57 − 27 = 30 m på 20 − 8 = 12 s.</p></li><li><p class=\"facit-rubrik\">Sträckan på 30 sekunder</p><p>Farten är 30/12 = 2,5 m/s. Bandet hinner 2,5 · 30 = 75 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 75 m.</p></div>",
+  "ledtrad": "<p>Använd förändringen mellan mätningarna. Räknaren behöver inte ha stått på noll.</p>",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 75,
+  "svarEnhet": "m",
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ]
+},
+{
+  "id": "0.1397",
+  "kap": 0,
+  "omr": "proportionalitet_grunder",
+  "familj": "Proportionalitet i problemlösning",
+  "t": "<p>En mätserie samplas med 48 mätvärden per sekund. Varje mätvärde tar 2 byte. Hur många hela sekunder ryms i 4 800 byte om inget annat sparas?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minnet per sekund</p><p>48 · 2 = 96 byte/s.</p></li><li><p class=\"facit-rubrik\">Antalet sekunder</p><p>4 800/96 = 50 s.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 50 s.</p></div>",
+  "ledtrad": "<p>Räkna först på en sekund.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": true,
+  "självrättning": true,
+  "rättSvar": 50,
+  "svarEnhet": "s",
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ]
+},
+{
+  "id": "0.1398",
+  "kap": 0,
+  "omr": "proportionalitet_grunder",
+  "familj": "Proportionella samband",
+  "t": "<p>En modell förutsäger att dubbelt så stor massa ger dubbelt så stor volym för provbitar av samma material. Vilken mätning i tabellen avviker från det proportionella samband som de tre andra följer?</p><table class=\"data\"><thead><tr><th scope=\"col\">Provbit</th><th scope=\"col\">Massa (g)</th><th scope=\"col\">Volym (cm³)</th></tr></thead><tbody><tr><td>A</td><td>4</td><td>2</td></tr><tr><td>B</td><td>8</td><td>4</td></tr><tr><td>C</td><td>12</td><td>8</td></tr><tr><td>D</td><td>16</td><td>8</td></tr></tbody></table>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför kvoten volym genom massa</p><p>A, B och D ger alla 0,5 cm³/g. C ger 8/12 cm³/g.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Provbit C.</p></div>",
+  "ledtrad": "<p>En gemensam proportionalitetskonstant måste passa tre rader.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "alternativ",
+  "tolerans": null,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": null,
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ],
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "Provbit B",
+      "ratt": false
+    },
+    {
+      "txt": "Provbit D",
+      "ratt": false
+    },
+    {
+      "txt": "Provbit C",
+      "ratt": true
+    },
+    {
+      "txt": "Provbit A",
+      "ratt": false
+    }
+  ]
+}
 ];

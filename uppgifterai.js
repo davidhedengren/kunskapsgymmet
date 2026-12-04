@@ -84562,5 +84562,459 @@ window.BANKAI = [
       "b",
       "c"
     ]
-  }
+  },
+{
+  "id": "4.96",
+  "kap": 3,
+  "omr": "ml_grunder",
+  "familj": "Typer av inlärning",
+  "t": "<p>Ett arkiv har tusentals ljudinspelningar utan etiketter. Målet är att samla inspelningar med liknande ljud i grupper. Vilken typ av inlärning passar uppgiften?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilka uppgifter finns för träningen?</p><p>Inspelningarna saknar färdiga gruppnamn. Modellen får själv hitta likheter i materialet.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Oövervakad inlärning.</p></div>",
+  "ledtrad": "<p>Finns det något facit för varje inspelning?</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 1,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "alternativ",
+  "tolerans": null,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": null,
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "Oövervakad inlärning",
+      "ratt": true
+    },
+    {
+      "txt": "Övervakad inlärning",
+      "ratt": false
+    },
+    {
+      "txt": "Förstärkningsinlärning",
+      "ratt": false
+    }
+  ]
+},
+{
+  "id": "4.97",
+  "kap": 3,
+  "omr": "ml_grunder",
+  "familj": "Träning, test och överanpassning",
+  "t": "<p>En modell ska känna igen fågelarter hos fåglar den aldrig har sett. Varje fågel har filmats, och ur varje film har man tagit 50 nästan likadana bilder. Hur bör man dela upp bilderna för ett rättvisande test?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad ska testet mäta?</p><p>Målet är att känna igen arten hos nya individer.</p></li><li><p class=\"facit-rubrik\">Håll varje individ i en enda grupp</p><p>Om bilder av samma fågel finns i både träning och test kan modellen dra nytta av återkommande detaljer i filmen.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Lägg alla bilder av en viss fågel i samma grupp.</p></div>",
+  "ledtrad": "<p>Fundera på vad enheten för testet är när samma fågel har fotograferats många gånger.</p>",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "alternativ",
+  "tolerans": null,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": null,
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "Lägg var tionde bild ur varje film i testgruppen.",
+      "ratt": false
+    },
+    {
+      "txt": "Låt varje bild ingå i båda grupperna.",
+      "ratt": false
+    },
+    {
+      "txt": "Lägg alla bilder av en viss fågel i samma grupp, antingen träning eller test.",
+      "ratt": true
+    }
+  ]
+},
+{
+  "id": "4.98",
+  "kap": 3,
+  "omr": "ml_grunder",
+  "familj": "Träning, test och överanpassning",
+  "t": "<p>Tabellen visar en modells fel på träningsdata och på separata valideringsdata. Vid vilket av de tre träningstillfällena fungerar modellen bäst på valideringsdata?</p><table class=\"data\"><thead><tr><th scope=\"col\">Tillfälle</th><th scope=\"col\">Träningsfel</th><th scope=\"col\">Valideringsfel</th></tr></thead><tbody><tr><td>1</td><td>20 %</td><td>15 %</td></tr><tr><td>2</td><td>9 %</td><td>9 %</td></tr><tr><td>3</td><td>2 %</td><td>13 %</td></tr></tbody></table>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför valideringsfelen</p><p>Felen är 15 %, 9 % och 13 %. Det lägsta är 9 % vid tillfälle 2.</p></li><li><p class=\"facit-rubrik\">Tolka det sista träningstillfället</p><p>Träningsfelet fortsätter att sjunka medan valideringsfelet ökar. Det är ett tecken på överanpassning.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Tillfälle 2.</p></div>",
+  "ledtrad": "<p>Vilken kolumn beskriver hur modellen klarar data som den inte tränas på?</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 2
+},
+{
+  "id": "4.99",
+  "kap": 3,
+  "omr": "ml_grunder",
+  "familj": "Typer av inlärning",
+  "t": "<p>Ett växthus styr sina luckor automatiskt. Efter varje val får systemet en poäng utifrån hur nära måltemperaturen det hamnade. Ingen anger i förväg vilken lucka det skulle ha öppnat. Vad i beskrivningen är belöningen?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Återkoppling efter en handling</p><p>Poängen efter att luckan har justerats talar om hur bra resultatet blev. Den kan användas för att lära en strategi.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Poängen efter justeringen.</p></div>",
+  "ledtrad": "<p>Skilj mellan vad systemet observerar, gör och får tillbaka.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "alternativ",
+  "tolerans": null,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": null,
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "Poängen efter justeringen",
+      "ratt": true
+    },
+    {
+      "txt": "Valet av lucka",
+      "ratt": false
+    },
+    {
+      "txt": "Temperaturen före justeringen",
+      "ratt": false
+    }
+  ]
+},
+{
+  "id": "4.100",
+  "kap": 3,
+  "omr": "regression",
+  "familj": "Linjär regression",
+  "t": "<p>En regressionsmodell förutsäger 23 minuters restid. Resan tar 28 minuter. Residualen definieras som uppmätt värde minus modellvärde. Vad blir residualen i minuter?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Residualens tecken</p><p>Uppmätt tid minus förutsagd tid ger 28 − 23 = 5 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 5 minuter.</p></div>",
+  "ledtrad": "<p>En längre resa än den förutsagda ska ge ett positivt värde.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 1,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 5
+},
+{
+  "id": "4.101",
+  "kap": 3,
+  "omr": "regression",
+  "familj": "Linjär regression",
+  "t": "<p>Tabellen visar avvikelserna mellan uppmätta och förutsagda värden för två modeller. Hur stort är det minsta medelkvadratfelet av de två?</p><table class=\"data\"><thead><tr><th scope=\"col\">Modell</th><th scope=\"col\">Fel 1</th><th scope=\"col\">Fel 2</th><th scope=\"col\">Fel 3</th></tr></thead><tbody><tr><td>A</td><td>−2</td><td>2</td><td>−2</td></tr><tr><td>B</td><td>0</td><td>0</td><td>4</td></tr></tbody></table>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera varje fel</p><p>För A blir kvadraterna 4, 4 och 4. För B blir de 0, 0 och 16.</p></li><li><p class=\"facit-rubrik\">Jämför medelvärdena</p><p>Modell A ger 12/3 = 4 och modell B ger 16/3. Det mindre värdet är 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 4, för modell A.</p></div>",
+  "ledtrad": "<p>Beräkna medelvärdet av de kvadrerade felen för varje modell.</p>",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 4
+},
+{
+  "id": "4.102",
+  "kap": 3,
+  "omr": "regression",
+  "familj": "Gradientnedstigning",
+  "t": "<p>Vid gradientnedstigning ändras vikten enligt \\(w_{ny}=w-\\eta g\\). Vikten är 3, gradienten g är −4 och steglängden η är 0,25. Vilket värde får vikten efter ett steg?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>\\(w_{ny}=3-0{,}25\\cdot(-4)=3+1=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 4.</p></div>",
+  "ledtrad": "<p>Kontrollera tecknet på gradienten innan du subtraherar.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 4
+},
+{
+  "id": "4.103",
+  "kap": 3,
+  "omr": "regression",
+  "familj": "Gradientnedstigning",
+  "t": "<p>En modell har en enda vikt w. Vid den nuvarande vikten är förlustfunktionens derivata positiv. Vilken ändring ger lägre förlust om steget väljs tillräckligt litet?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs derivatans tecken</p><p>Förlusten ökar lokalt när w ökar. Ett tillräckligt litet steg åt andra hållet sänker därför förlusten.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Minska w.</p></div>",
+  "ledtrad": "<p>Åt vilket håll lutar förlustkurvan när man går åt höger?</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "alternativ",
+  "tolerans": null,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": null,
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "Öka w.",
+      "ratt": false
+    },
+    {
+      "txt": "Behåll w på samma värde.",
+      "ratt": false
+    },
+    {
+      "txt": "Minska w.",
+      "ratt": true
+    }
+  ]
+},
+{
+  "id": "4.104",
+  "kap": 3,
+  "omr": "knn_kmeans",
+  "familj": "Klassificera med kNN",
+  "t": "<p>Grannarna till en ny punkt står i ordning efter avstånd, med den närmaste först. kNN använder enkel majoritet. Vilket är det minsta udda värdet på k som ger klass blå?</p><table class=\"data\"><thead><tr><th scope=\"col\">Granne</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th></tr></thead><tbody><tr><td>Klass</td><td>Röd</td><td>Blå</td><td>Blå</td><td>Röd</td><td>Röd</td></tr></tbody></table>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rösta med en granne</p><p>För k = 1 avgör den röda grannen.</p></li><li><p class=\"facit-rubrik\">Rösta med tre grannar</p><p>Bland de tre närmaste finns två blå och en röd. Därför räcker k = 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 3.</p></div>",
+  "ledtrad": "<p>Pröva de udda k-värdena från det minsta.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 3
+},
+{
+  "id": "4.105",
+  "kap": 3,
+  "omr": "knn_kmeans",
+  "familj": "Klassificera med kNN",
+  "t": "<p>I en kNN-modell mäts avstånd i ett koordinatsystem med längd i meter och massa i kilogram. Bara längdmåtten byts från meter till centimeter. Vad händer med längdskillnaderna i avståndsberäkningen om värdena används direkt?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbytet</p><p>En skillnad på 1 meter blir talet 100 i centimeter. Massans talvärden är oförändrade.</p></li><li><p class=\"facit-rubrik\">Avståndet påverkas</p><p>Längdskillnaderna får större vikt och ordningen mellan grannarna kan ändras.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Längdskillnadernas talvärden blir 100 gånger så stora.</p></div>",
+  "ledtrad": "<p>Jämför talvärdet för samma längdskillnad före och efter bytet.</p>",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "alternativ",
+  "tolerans": null,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": null,
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "De blir 100 gånger så stora.",
+      "ratt": true
+    },
+    {
+      "txt": "De blir 100 gånger så små.",
+      "ratt": false
+    },
+    {
+      "txt": "De är oförändrade.",
+      "ratt": false
+    }
+  ]
+},
+{
+  "id": "4.106",
+  "kap": 3,
+  "omr": "knn_kmeans",
+  "familj": "Klustring med k-means",
+  "t": "<p>Ett kluster på en tallinje har tre punkter och centrum 8. Punkten 14 läggs till. Vilket blir det nya centrumet vid nästa uppdatering med k-means?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan av de första punkterna</p><p>Medelvärdet 8 för tre punkter ger summan 3 · 8 = 24.</p></li><li><p class=\"facit-rubrik\">Uppdatera centrumet</p><p>Med den nya punkten blir medelvärdet (24 + 14)/4 = 9,5.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 9,5.</p></div>",
+  "ledtrad": "<p>Återskapa summan innan du tar det nya medelvärdet.</p>",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 9.5
+},
+{
+  "id": "4.107",
+  "kap": 3,
+  "omr": "knn_kmeans",
+  "familj": "Klustring med k-means",
+  "t": "<p>Två kluster på en tallinje har centrum 2 och 10. En ny punkt med koordinaten 7 ska tilldelas sitt närmaste centrum. Hur långt är det från punkten till det centrum den tilldelas?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånden till centrumen</p><p>|7 − 2| = 5 och |7 − 10| = 3. Punkten tilldelas centrum 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 3 längdenheter.</p></div>",
+  "ledtrad": "<p>Jämför båda avstånden.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 1,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 3
+},
+{
+  "id": "4.108",
+  "kap": 3,
+  "omr": "neurala",
+  "familj": "Viktad summa och bias",
+  "t": "<p>En neuron ger det viktade värdet \\(z=2x-y+b\\). För indata x = 3 och y = 4 ska z bli 7. Vilket bias b behövs?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skilj ut bidraget från indata</p><p>2 · 3 − 4 = 2.</p></li><li><p class=\"facit-rubrik\">Bestäm bias</p><p>2 + b = 7 ger b = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 5.</p></div>",
+  "ledtrad": "<p>Räkna först ut summan utan bias.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 5
+},
+{
+  "id": "4.109",
+  "kap": 3,
+  "omr": "neurala",
+  "familj": "Aktiveringsfunktioner",
+  "t": "<p>Ett nätverk använder ReLU, som ger 0 för negativa värden och annars lämnar värdet oförändrat. De tre neuronerna får värdena −3, 0 och 5 före aktiveringen. Vad är summan av deras utvärden?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aktivera varje neuron</p><p>ReLU ger i tur och ordning 0, 0 och 5.</p></li><li><p class=\"facit-rubrik\">Summera utvärdena</p><p>0 + 0 + 5 = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 5.</p></div>",
+  "ledtrad": "<p>Använd regeln separat för varje neuron.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 1,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 5
+},
+{
+  "id": "4.110",
+  "kap": 3,
+  "omr": "neurala",
+  "familj": "Aktiveringsfunktioner",
+  "t": "<p>En neuron ger utsignalen 1 när \\(3x-8\\ge 0\\) och annars 0. Vilket är det minsta heltalsvärdet på x som ger utsignalen 1?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkoret för aktivering</p><p>3x − 8 ≥ 0 motsvarar x ≥ 8/3.</p></li><li><p class=\"facit-rubrik\">Välj ett heltal</p><p>2 ligger under gränsen och 3 ligger över den.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 3.</p></div>",
+  "ledtrad": "<p>Skriv först ett villkor för att neuronen ska aktiveras.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 3
+},
+{
+  "id": "4.111",
+  "kap": 3,
+  "omr": "neurala",
+  "familj": "Viktad summa och bias",
+  "t": "<p>Två neuroner får samma indata x. Den första ger \\(h=2x+1\\). Den andra använder både x och h och ger \\(z=h-x\\). Hur mycket ökar z när x ökar med 4?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in den första neuronens uttryck</p><p>z = (2x + 1) − x = x + 1.</p></li><li><p class=\"facit-rubrik\">Förändringen av utsignalen</p><p>Konstanten ligger kvar. En ökning av x med 4 ökar därmed z med 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 4.</p></div>",
+  "ledtrad": "<p>Uttryck först den andra neuronens utsignal enbart med x.</p>",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 4
+}
 ];

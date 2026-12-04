@@ -239203,5 +239203,30 @@ window.BANK = [
     "svarEnhet": "km",
     "svarVardesiffror": 2,
     "tolerans": 0.5
-  }
+  },
+{
+  "id": "4.1005",
+  "kap": 4,
+  "omr": "newton1",
+  "familj": "Kraftresultant och kraftjämvikt",
+  "t": "<p>En vagn rullar åt vänster med konstant hastighet. Figuren visar alla horisontella krafter på vagnen. Hur stor är den vänsterriktade kraften F?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 130\" role=\"img\" aria-label=\"En vagn med två krafter åt höger och en åt vänster\"><rect width=\"340\" height=\"130\" rx=\"7\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#222\"><rect x=\"141\" y=\"46\" width=\"57\" height=\"46\" fill=\"#e1e9ed\" stroke=\"#24333b\"/><circle cx=\"153\" cy=\"99\" r=\"6\"/><circle cx=\"185\" cy=\"99\" r=\"6\"/><path d=\"M140 69H58m8 -5 -8 5 8 5 M198 56h91m-8 -5 8 5 -8 5 M198 81h55m-8 -5 8 5 -8 5\" fill=\"none\" stroke=\"#204c62\" stroke-width=\"3\"/><text x=\"85\" y=\"61\">F</text><text x=\"223\" y=\"45\">18 N</text><text x=\"212\" y=\"104\">7 N</text></g></svg></span>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstant hastighet ger kraftjämvikt</p><p>Enligt Newtons första lag är den resulterande kraften noll.</p></li><li><p class=\"facit-rubrik\">Horisontella krafter</p><p>De högerriktade krafterna är tillsammans 18 + 7 = 25 N. Den vänsterriktade kraften måste vara lika stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 25 N.</p></div>",
+  "ledtrad": "<p>Skilj mellan vagnens rörelseriktning och riktningen på den resulterande kraften.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": true,
+  "självrättning": true,
+  "rättSvar": 25,
+  "svarEnhet": "N"
+}
 ];

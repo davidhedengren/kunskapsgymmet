@@ -4220,7 +4220,7 @@ async function synkaProfil(){
   }
 }
 
-const BANK_VERSION="2026-12-04-delkort-alla";
+const BANK_VERSION="2026-12-04-passvariation";
 
 const PASS_KEY="kunskapsgymmet-pagaende-pass";
 const PASS_LIVSTID=12*3600*1000;
@@ -9558,13 +9558,34 @@ function uppatNiva(area,cp=ensureCourseProfile()){
   return T>=1 && T<5 ? String(T+1) : null;
 }
 /* Före område och nivå: ta bort kort och ursprungsuppgifter som redan visats i passet. */
-function mjukaUppgifter(pool,h){
-  const historik=state.passHistory?.length ? state.passHistory.map(x=>x.task.id) : state.lastIds;
-  const iPasset=new Set(historik.map(String));
-  const tillU=new Map(pool.map(t=>[String(t.id),String(t.ursprungsId||t.id)]));
-  const uPasset=new Set(historik.map(id=>tillU.get(String(id))||String(id)));
-  const kvar=pool.filter(t=>!iPasset.has(String(t.id)) && !uPasset.has(String(t.ursprungsId||t.id)));
-  return kvar.length ? kvar : farskaUppgifter(pool,h);
+function mjukaUppgifter(pool,sedda){
+  const rakna=new Map();
+  let senaste=null;
+  const historik=state.passHistory||[];
+  if(historik.length){
+    for(const {task} of historik){
+      const id=String(task.ursprungsId||task.id);
+      // En kedja a–c är ett besök på uppgiften.
+      if(id!==senaste || !task.ursprungsId) rakna.set(id,(rakna.get(id)||0)+1);
+      senaste=id;
+    }
+  }else if(state.lastIds.length){
+    const tillU=new Map(pool.map(t=>[String(t.id),String(t.ursprungsId||t.id)]));
+    for(const id of state.lastIds){
+      senaste=tillU.get(String(id))||String(id);
+      rakna.set(senaste,(rakna.get(senaste)||0)+1);
+    }
+  }
+  const andra=pool.filter(t=>String(t.ursprungsId||t.id)!==senaste);
+  const bas=andra.length ? andra : pool;
+  const frekvens=t=>rakna.get(String(t.ursprungsId||t.id))||0;
+  const min=Math.min(...bas.map(frekvens));
+  const kvar=bas.filter(t=>frekvens(t)===min);
+  // Före första visningen ligger förra passet fortfarande i aktuelltPass.
+  const forra=new Set((historik.length ? sedda.foregaendePass : sedda.aktuelltPass)||[]);
+  if(!forra.size) return kvar;
+  const nya=kvar.filter(t=>!forra.has(String(t.ursprungsId||t.id)));
+  return nya.length ? nya : kvar;
 }
 
 /* Nivåläget i ett område, för tränarens kommentarer under passet:
@@ -9645,11 +9666,24 @@ function lasSedda(){
   }catch(_){}
   return {seq:0,ids:{}};
 }
-function noteraSedd(id){
+function noteraSedd(id,ursprung=id){
   if(!id) return;
   const h=lasSedda();
   h.seq+=1;
   h.ids[id]=h.seq;
+  // Byt först när passet faktiskt visar sin första uppgift. Ett avbrutet
+  // passval eller en omladdning ska inte radera det pass vi jämför med.
+  if(!state.passHistory?.length){
+    h.foregaendePass=h.aktuelltPass||[];
+    h.aktuelltPass=[];
+  }
+  // Ett pass som påbörjades före uppdateringen har bara sin sparade korthistorik.
+  h.aktuelltPass ||= [...new Set((state.passHistory||[]).map(({task})=>String(task.ursprungsId||task.id)))].slice(-SEDDA_MAX);
+  const key=String(ursprung);
+  if(!h.aktuelltPass.includes(key)){
+    h.aktuelltPass.push(key);
+    if(h.aktuelltPass.length>SEDDA_MAX) h.aktuelltPass.shift();
+  }
   const nycklar=Object.keys(h.ids);
   if(nycklar.length>SEDDA_MAX){
     nycklar.sort((a,b)=>h.ids[a]-h.ids[b])
@@ -9732,7 +9766,7 @@ function chooseTask(){
 
   /* Nivåmotorn: nivån där eleven har ungefär passets målchans att lyckas,
      vägd med hur färskt nivåns innehåll är (osedda kort, se nivaHink). */
-  const uAlder=state.prov ? null : ursprungsAlder(sedda,pool);
+  const uAlder=state.prov ? null : ursprungsAlder(sedda,availableTasks());
   const hinkar=Object.fromEntries(NIVAER.map(L=>[L,state.prov
     ? {farsk:buckets[L].length?1:0,kandidater:buckets[L]} : nivaHink(buckets[L],sedda,uAlder)]));
   const farsk=Object.fromEntries(NIVAER.map(L=>[L,hinkar[L].farsk]));
@@ -9749,6 +9783,16 @@ function chooseTask(){
 
   let cands=hinkar[level].kandidater.length ? hinkar[level].kandidater : buckets[level];
   if(state.prov){ const hogre=provNivaKandidater(pool,area); if(hogre) cands=hogre; }
+  if(!state.prov){
+    // En uppgift med många delkort får en lott precis som en enskild fråga.
+    const perUrsprung=new Map();
+    for(const t of cands){
+      const key=t.ursprungsId||t.id;
+      if(!perUrsprung.has(key)) perUrsprung.set(key,[]);
+      perUrsprung.get(key).push(t);
+    }
+    cands=[...perUrsprung.values()].map(d=>d[Math.floor(Math.random()*d.length)]);
+  }
   // Aldrig sedda uppgifter (och sådana som legat länge) får ett litet försprång.
   const nyhet=t=>{
     const a=uppgiftsAlder(sedda,t.id);
@@ -10498,7 +10542,7 @@ function visaUppgift(t){
   stangKalla();
   state.lastIds.push(t.id);
   if(state.lastIds.length>60) state.lastIds.shift();
-  noteraSedd(t.id);
+  noteraSedd(t.id,t.ursprungsId||t.id);
   state.passHistory ||= [];
   state.passHistory.push({task:t,completed:false});
   state.passIndex=state.passHistory.length-1;state.passLive=null;

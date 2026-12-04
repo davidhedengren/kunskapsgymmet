@@ -68392,5 +68392,272 @@ window.BANK2 = [
   "svarVardesiffror": 2,
   "rättSvar": 33.54101966249685,
   "tolerans": 0.51
+},
+{
+  "id": "3.585",
+  "kap": 3,
+  "omr": "vaxelstrom_spole_kondensator",
+  "familj": "Induktiv och kapacitiv reaktans",
+  "t": "<p>Vid 80 Hz har en ideal spole reaktansen 30 Ω. Vilken reaktans har spolen vid 240 Hz?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Induktiv reaktans</p><p>\\(X_L=2\\pi fL\\). Frekvensen tredubblas medan induktansen är densamma.</p></li><li><p class=\"facit-rubrik\">Ny reaktans</p><p>3 · 30 Ω = 90 Ω.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 90 Ω.</p></div>",
+  "ledtrad": "<p>På vilket sätt ingår frekvensen i spolens reaktans?</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 1,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": true,
+  "självrättning": true,
+  "rättSvar": 90,
+  "svarEnhet": "Ω"
+},
+{
+  "id": "3.586",
+  "kap": 3,
+  "omr": "vaxelstrom_spole_kondensator",
+  "familj": "Induktiv och kapacitiv reaktans",
+  "t": "<p>En ideal kondensator har reaktansen 120 Ω vid 50 Hz. Vid vilken frekvens är reaktansen 30 Ω?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kapacitiv reaktans</p><p>\\(X_C=1/(2\\pi fC)\\). När reaktansen blir en fjärdedel måste frekvensen bli fyra gånger så hög.</p></li><li><p class=\"facit-rubrik\">Ny frekvens</p><p>4 · 50 Hz = 200 Hz.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 200 Hz.</p></div>",
+  "ledtrad": "<p>Produkten av frekvens och kapacitiv reaktans är konstant för samma kondensator.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": true,
+  "självrättning": true,
+  "rättSvar": 200,
+  "svarEnhet": "Hz"
+},
+{
+  "id": "3.587",
+  "kap": 3,
+  "omr": "vaxelstrom_spole_kondensator",
+  "familj": "Reaktans och frekvens i grafer och kretsar",
+  "t": "<p>Två ideala komponenter undersöks var för sig. Vilken komponent är spolen?</p><table class=\"data\"><thead><tr><th scope=\"col\">Frekvens (Hz)</th><th scope=\"col\">P (Ω)</th><th scope=\"col\">Q (Ω)</th></tr></thead><tbody><tr><td>100</td><td>18</td><td>72</td></tr><tr><td>200</td><td>36</td><td>36</td></tr></tbody></table>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensberoendet</p><p>Spolens reaktans ökar när frekvensen ökar. Kondensatorns reaktans minskar.</p></li><li><p class=\"facit-rubrik\">Avläsning</p><p>För P fördubblas reaktansen när frekvensen fördubblas.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Komponent P.</p></div>",
+  "ledtrad": "<p>Följ samma komponent från den första raden till den andra.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 1,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "alternativ",
+  "tolerans": null,
+  "miniräknare": true,
+  "självrättning": true,
+  "rättSvar": null,
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "Ingen av komponenterna",
+      "ratt": false
+    },
+    {
+      "txt": "Komponent P",
+      "ratt": true
+    },
+    {
+      "txt": "Komponent Q",
+      "ratt": false
+    },
+    {
+      "txt": "Båda komponenterna",
+      "ratt": false
+    }
+  ]
+},
+{
+  "id": "3.588",
+  "kap": 3,
+  "omr": "vaxelstrom_spole_kondensator",
+  "familj": "Induktiv och kapacitiv reaktans",
+  "t": "<p>En ideal spole ansluts till 100 Hz. Spänningens effektivvärde är 6,0 V och strömmens effektivvärde är 0,15 A. Bestäm induktansen i millihenry. Avrunda till hela millihenry.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Reaktans ur mätvärdena</p><p>\\(X_L=U/I=6{,}0/0{,}15=40\\,\\Omega\\).</p></li><li><p class=\"facit-rubrik\">Induktans ur reaktansen</p><p>\\(L=X_L/(2\\pi f)=40/(200\\pi)\\,\\mathrm H\\approx 63{,}7\\,\\mathrm{mH}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 64 mH.</p></div>",
+  "ledtrad": "<p>Bestäm först komponentens reaktans.</p>",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0.5,
+  "miniräknare": true,
+  "självrättning": true,
+  "rättSvar": 64,
+  "svarEnhet": "mH"
+},
+{
+  "id": "3.589",
+  "kap": 3,
+  "omr": "vaxelstrom_spole_kondensator",
+  "familj": "Induktiv och kapacitiv reaktans",
+  "t": "<p>En sinusformad spänning med effektivvärdet 8,0 V läggs över en ideal kondensator på 25 μF. Vid vilken frekvens blir strömmens effektivvärde 0,40 A? Avrunda till hela hertz.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensatorns reaktans</p><p>\\(X_C=U/I=8{,}0/0{,}40=20\\,\\Omega\\).</p></li><li><p class=\"facit-rubrik\">Lös ut frekvensen</p><p>\\(f=1/(2\\pi CX_C)=1/(2\\pi\\cdot25\\cdot10^{-6}\\cdot20)\\,\\mathrm{Hz}\\approx318{,}3\\,\\mathrm{Hz}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 318 Hz.</p></div>",
+  "ledtrad": "<p>Skriv kapacitansen i farad innan du sätter in den.</p>",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0.5,
+  "miniräknare": true,
+  "självrättning": true,
+  "rättSvar": 318,
+  "svarEnhet": "Hz"
+},
+{
+  "id": "3.590",
+  "kap": 3,
+  "omr": "vaxelstrom_spole_kondensator",
+  "familj": "Resonans i LC-krets",
+  "t": "<p>En ideal LC-krets svänger med frekvensen 900 Hz. Kapacitansen görs nio gånger så stor medan induktansen behålls. Vilken blir den nya svängningsfrekvensen?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resonansfrekvens</p><p>\\(f_0=1/(2\\pi\\sqrt{LC})\\). När kapacitansen blir nio gånger så stor blir nämnaren tre gånger så stor.</p></li><li><p class=\"facit-rubrik\">Den nya frekvensen</p><p>900/3 = 300 Hz.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 300 Hz.</p></div>",
+  "ledtrad": "<p>Hur ändras kvadratroten när talet under rottecknet multipliceras med nio?</p>",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": true,
+  "självrättning": true,
+  "rättSvar": 300,
+  "svarEnhet": "Hz"
+},
+{
+  "id": "3.591",
+  "kap": 3,
+  "omr": "vaxelstrom_spole_kondensator",
+  "familj": "Resonans i LC-krets",
+  "t": "<p>En LC-krets ska behålla sin resonansfrekvens när spolen byts ut. Den nya spolen har dubbelt så stor induktans. Den gamla kondensatorn var på 12 μF. Vilken kapacitans ska den nya kondensatorn ha?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkoret för oförändrad frekvens</p><p>I \\(f_0=1/(2\\pi\\sqrt{LC})\\) måste produkten LC vara konstant.</p></li><li><p class=\"facit-rubrik\">Kompensera för den nya spolen</p><p>Dubbel induktans kräver halv kapacitans. 12/2 = 6 μF.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 6 μF.</p></div>",
+  "ledtrad": "<p>Vilken produkt avgör resonansfrekvensen?</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": true,
+  "självrättning": true,
+  "rättSvar": 6,
+  "svarEnhet": "μF"
+},
+{
+  "id": "3.592",
+  "kap": 3,
+  "omr": "vaxelstrom_spole_kondensator",
+  "familj": "Reaktans och frekvens i grafer och kretsar",
+  "t": "<p>Tabellen gäller en seriekrets med resistor, ideal spole och ideal kondensator. Spänningens effektivvärde hålls konstant. Vid vilken av de tre frekvenserna blir strömmen störst?</p><table class=\"data\"><thead><tr><th scope=\"col\">Frekvens (Hz)</th><th scope=\"col\">Spole (Ω)</th><th scope=\"col\">Kondensator (Ω)</th></tr></thead><tbody><tr><td>100</td><td>20</td><td>80</td></tr><tr><td>200</td><td>40</td><td>40</td></tr><tr><td>400</td><td>80</td><td>20</td></tr></tbody></table>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strömmen vid resonans</p><p>Impedansen är minst när de båda reaktanserna tar ut varandra.</p></li><li><p class=\"facit-rubrik\">Jämförelse i tabellen</p><p>Vid 200 Hz är såväl den induktiva som den kapacitiva reaktansen 40 Ω.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 200 Hz.</p></div>",
+  "ledtrad": "<p>Jämför skillnaden mellan reaktanserna vid varje frekvens.</p>",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": true,
+  "självrättning": true,
+  "rättSvar": 200,
+  "svarEnhet": "Hz"
+},
+{
+  "id": "3.593",
+  "kap": 3,
+  "omr": "vaxelstrom_spole_kondensator",
+  "familj": "Reaktans och frekvens i grafer och kretsar",
+  "t": "<p>Vid en viss frekvens har komponenterna i en seriekrets resistansen 12 Ω, den induktiva reaktansen 21 Ω och den kapacitiva reaktansen 16 Ω. Spänningens effektivvärde är 26 V. Bestäm strömmens effektivvärde.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekretsens impedans</p><p>\\(Z=\\sqrt{R^2+(X_L-X_C)^2}=\\sqrt{12^2+5^2}\\,\\Omega=13\\,\\Omega\\).</p></li><li><p class=\"facit-rubrik\">Ström från effektivvärdena</p><p>\\(I=U/Z=26/13\\,\\mathrm A=2\\,\\mathrm A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 2 A.</p></div>",
+  "ledtrad": "<p>Spolens och kondensatorns reaktanser har motsatt verkan.</p>",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": true,
+  "självrättning": true,
+  "rättSvar": 2,
+  "svarEnhet": "A"
+},
+{
+  "id": "3.594",
+  "kap": 3,
+  "omr": "vaxelstrom_spole_kondensator",
+  "familj": "Resonans i LC-krets",
+  "t": "<p>Vid 100 Hz har en spole reaktansen 15 Ω och en kondensator reaktansen 60 Ω. Komponenterna kopplas i serie. Vid vilken frekvens är deras reaktanser lika stora?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ändra frekvensen med en faktor</p><p>Om frekvensen multipliceras med k blir reaktanserna 15k Ω respektive 60/k Ω.</p></li><li><p class=\"facit-rubrik\">Villkoret för resonans</p><p>15k = 60/k ger k² = 4. Frekvensen är positiv, alltså k = 2 och f = 200 Hz.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 200 Hz.</p></div>",
+  "ledtrad": "<p>När frekvensen ändras ökar den ena reaktansen samtidigt som den andra minskar.</p>",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "problemlösning"
+  ],
+  "traningsniva": 4,
+  "arbetsinsats": 2,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": true,
+  "självrättning": true,
+  "rättSvar": 200,
+  "svarEnhet": "Hz"
 }
 ];

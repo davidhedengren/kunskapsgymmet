@@ -57002,5 +57002,96 @@ window.BANKMATF1 = [
     "geogebra": false,
     "manuellKomplettering": true,
     "typ": "bestäm lutningen som halverar ett område"
-  }
+  },
+{
+  "id": "4.666",
+  "kap": 4,
+  "omr": "vad_ar_diffekv",
+  "familj": "Grundläggande analys av differentialekvationer",
+  "t": "<p>Temperaturen T i en behållare ändras med tiden t enligt \\(T'=k(18-T)\\). När temperaturen är 10 °C stiger den med 2 °C per minut. Vilket värde har k när t mäts i minuter?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in både temperatur och förändringstakt</p><p>Vid mätningen är T = 10 och T′ = 2. Då gäller 2 = k(18 − 10).</p></li><li><p class=\"facit-rubrik\">Bestäm konstanten</p><p>k = 2/8 = 0,25 per minut.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 0,25 per minut.</p></div>",
+  "ledtrad": "<p>Vad är funktionsvärdet och vad är derivatan vid mätningen?</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 0.25
+},
+{
+  "id": "4.667",
+  "kap": 4,
+  "omr": "vad_ar_diffekv",
+  "familj": "Riktningsfält och jämvikter",
+  "t": "<p>En modell uppfyller \\(y'=y(y-4)\\). För vilket av värdena i alternativen är en lösningskurva avtagande?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tecknet på derivatan</p><p>Derivatan är negativ när faktorerna y och y − 4 har olika tecken.</p></li><li><p class=\"facit-rubrik\">Intervallet mellan nollställena</p><p>Det inträffar när 0 < y < 4. Av de fyra värdena ligger bara 2 i intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> y = 2.</p></div>",
+  "ledtrad": "<p>Undersök tecknet på var och en av de två faktorerna.</p>",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "alternativ",
+  "tolerans": null,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": null,
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "y = 5",
+      "ratt": false
+    },
+    {
+      "txt": "y = 2",
+      "ratt": true
+    },
+    {
+      "txt": "y = −1",
+      "ratt": false
+    },
+    {
+      "txt": "y = 4",
+      "ratt": false
+    }
+  ]
+},
+{
+  "id": "4.668",
+  "kap": 4,
+  "omr": "vad_ar_diffekv",
+  "familj": "Grundläggande analys av differentialekvationer",
+  "t": "<p>I en tank finns från början 60 liter vatten. Inloppet ger 8 liter per minut. Utflödet, mätt i liter per minut, är vid varje tidpunkt 0,05 gånger den aktuella volymen i liter. Hur snabbt ökar volymen vid starten?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringstakten är inflöde minus utflöde</p><p>Med volymen V i liter och tiden i minuter gäller V′ = 8 − 0,05V.</p></li><li><p class=\"facit-rubrik\">Begynnelsevillkoret</p><p>V(0) = 60 ger V′(0) = 8 − 3 = 5 l/min.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 5 l/min.</p></div>",
+  "ledtrad": "<p>Vilka två flöden bidrar till förändringen av volymen?</p>",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "modellering"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "geogebra": false,
+  "spel": true,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "tolerans": 0,
+  "miniräknare": false,
+  "självrättning": true,
+  "rättSvar": 5,
+  "svarEnhet": "l/min"
+}
 ];

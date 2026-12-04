@@ -131127,5 +131127,177 @@ window.BANKMATO1 = [
     "svarstyp": "uttryck",
     "tolerans": null,
     "svarFormat": "förenklat_polynom"
-  }
+  },
+{
+  "id": "2.1286",
+  "kap": 2,
+  "omr": "tangenter",
+  "familj": "Bestäm tangentens lutning",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En datalogger visar hur temperaturen T ändras med tiden t. I en viss punkt har programmet ritat tangenten till temperaturkurvan. Tabellen ger två punkter på just tangenten. Hur snabbt ändras temperaturen i tangeringsögonblicket?</p><table class=\"data\"><thead><tr><th scope=\"col\">t (min)</th><th scope=\"col\">T på tangenten (°C)</th></tr></thead><tbody><tr><td>7</td><td>24</td></tr><tr><td>11</td><td>18</td></tr></tbody></table>",
+  "ledtrad": "<p>Använd temperaturändringen med tecken.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen bestäms på tangenten</p><p>Temperaturen på linjen ändras från 24 till 18 °C på 11 − 7 = 4 minuter.</p></li><li><p class=\"facit-rubrik\">Förändringstakten i tangeringspunkten</p><p>(18 − 24)/4 = −1,5 °C/min. Minustecknet visar att temperaturen sjunker.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> −1,5 °C/min.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": -1.5,
+  "tolerans": 0,
+  "kurs": [
+    "1b",
+    "1c"
+  ],
+  "svarEnhet": "°C/min"
+},
+{
+  "id": "2.1287",
+  "kap": 2,
+  "omr": "tangenter",
+  "familj": "Bestäm tangentens lutning",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Ett ritprogram ska foga ihop kurvan \\(y=x^2+1\\) med ett rakt linjestycke som börjar i punkten (2, 5). Linjestycket har ekvationen \\(y=5+k(x-2)\\). Vilket värde ska k ha för att linjen ska fortsätta i kurvans riktning utan ett hörn?</p>",
+  "ledtrad": "<p>Vad behöver stämma i skarven utöver punkternas läge?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kravet i skarven</p><p>Kurvan och linjen går redan genom samma punkt. För att undvika ett hörn måste de också ha samma lutning där.</p></li><li><p class=\"facit-rubrik\">Lutningen vid x = 2</p><p>Kurvans derivata är 2x, som har värdet 4 i skarven. Linjens lutning är k.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> k = 4.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 4,
+  "tolerans": 0,
+  "kurs": [
+    "1b",
+    "1c"
+  ]
+},
+{
+  "id": "2.1288",
+  "kap": 2,
+  "omr": "tangenter",
+  "familj": "Bestäm tangentens lutning",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En funktion f har tangenten \\(y=4x-1\\) vid \\(x=2\\). I samma koordinatsystem ritas \\(g(x)=3-f(x)\\). Vilken lutning har tangenten till grafen för g vid \\(x=2\\)?</p>",
+  "ledtrad": "<p>Hur förändras lutningen när alla funktionsvärden byter tecken?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs lutningen för f</p><p>Koefficienten framför x i tangentens ekvation är 4, så f′(2) = 4.</p></li><li><p class=\"facit-rubrik\">Derivera det nya uttrycket</p><p>Konstantens derivata är 0. Därför är g′(2) = −f′(2) = −4.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> −4.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": -4,
+  "tolerans": 0,
+  "kurs": [
+    "1b",
+    "1c"
+  ]
+},
+{
+  "id": "2.1289",
+  "kap": 2,
+  "omr": "tangenter",
+  "familj": "Bestäm tangentens lutning",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Tabellen visar en cyklists sträcka strax före och efter 5,0 s. Uppskatta tangentens lutning vid 5,0 s med en symmetrisk differenskvot över de två närmaste tidpunkterna på var sin sida.</p><table class=\"data\"><thead><tr><th scope=\"col\">Tid (s)</th><th scope=\"col\">Sträcka (m)</th></tr></thead><tbody><tr><td>4,8</td><td>10,84</td></tr><tr><td>4,9</td><td>11,41</td></tr><tr><td>5,0</td><td>12,00</td></tr><tr><td>5,1</td><td>12,61</td></tr><tr><td>5,2</td><td>13,24</td></tr></tbody></table>",
+  "ledtrad": "<p>Använd hela tidsskillnaden mellan de valda raderna.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj lika stora tidssteg åt båda håll</p><p>De närmaste tidpunkterna är 4,9 s och 5,1 s.</p></li><li><p class=\"facit-rubrik\">Beräkna sekantens lutning</p><p>(12,61 − 11,41)/(5,1 − 4,9) = 1,20/0,20 = 6 m/s. Det är en uppskattning av tangentlutningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Cirka 6 m/s.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 6,
+  "tolerans": 0,
+  "kurs": [
+    "1b",
+    "1c"
+  ],
+  "svarEnhet": "m/s"
+},
+{
+  "id": "2.1290",
+  "kap": 2,
+  "omr": "tangenter",
+  "familj": "Bestäm tangentens lutning",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En ljusbåge har i en modell höjden \\(h(x)=4-0{,}25x^2\\), där x är det vågräta avståndet i meter från mitten, räknat positivt åt höger. Vid vilket x-värde har bågen en tangent med lutningen −1,5?</p>",
+  "ledtrad": "<p>Derivera höjden med avseende på avståndet.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen längs bågen</p><p>Derivatan är h′(x) = −0,5x.</p></li><li><p class=\"facit-rubrik\">Sök platsen med den givna lutningen</p><p>−0,5x = −1,5 ger x = 3 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 3 m till höger om mitten.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 3,
+  "tolerans": 0,
+  "kurs": [
+    "1b",
+    "1c"
+  ],
+  "svarEnhet": "m"
+},
+{
+  "id": "2.1291",
+  "kap": 2,
+  "omr": "tangenter",
+  "familj": "Bestäm tangentens lutning",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Efter 15 minuter har en deg volymen 320 ml och jäser då med hastigheten 6 ml per minut. En bagare använder tangenten till volymkurvan vid denna tidpunkt för att uppskatta när volymen når 350 ml. Hur många minuter efter jäsningens början blir det enligt uppskattningen?</p>",
+  "ledtrad": "<p>Skilj mellan tiden som återstår och tiden från starten.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ tangenten från den kända punkten</p><p>Volymen behöver öka med 350 − 320 = 30 ml. Med tangentens lutning tar det 30/6 = 5 minuter.</p></li><li><p class=\"facit-rubrik\">Räkna från jäsningens början</p><p>Lägg de fem minuterna till de 15 som redan har gått. Uppskattningen är 20 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Cirka 20 minuter efter starten.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 20,
+  "tolerans": 0,
+  "kurs": [
+    "1b",
+    "1c"
+  ],
+  "svarEnhet": "min"
+}
 ];

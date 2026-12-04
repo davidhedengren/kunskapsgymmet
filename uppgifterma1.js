@@ -192035,5 +192035,171 @@ window.BANKMA1 = [
       "ratt": false
     }
   ]
+},
+{
+  "id": "2.646",
+  "kap": 2,
+  "omr": "representationer",
+  "familj": "Tabeller och matematiska modeller",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En fotobutik tar lika mycket betalt för varje utskrift och dessutom en fast avgift per beställning. Tabellen visar två beställningar. Hur stor är den fasta avgiften?</p><table class=\"data\"><thead><tr><th scope=\"col\">Antal utskrifter</th><th scope=\"col\">Pris (kr)</th></tr></thead><tbody><tr><td>5</td><td>28</td></tr><tr><td>15</td><td>48</td></tr></tbody></table>",
+  "ledtrad": "<p>Jämför vad som ändras mellan beställningarna.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pris per utskrift</p><p>Skillnaden är 48 − 28 = 20 kr för 10 extra utskrifter. En utskrift kostar 2 kr.</p></li><li><p class=\"facit-rubrik\">Den fasta delen av priset</p><p>Fem utskrifter kostar 10 kr. Av de 28 kronorna återstår då 18 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 18 kr.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 18,
+  "tolerans": 0,
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ],
+  "svarEnhet": "kr"
+},
+{
+  "id": "2.647",
+  "kap": 2,
+  "omr": "representationer",
+  "familj": "Tabeller och matematiska modeller",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "modellering"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Vid en föreställning räknas hur många platser som fortfarande är lediga. Tabellen visar tre avläsningar. Vilken modell passar alla tre? Här är t tiden i timmar efter att bokningen öppnat och L antalet lediga platser.</p><table class=\"data\"><thead><tr><th scope=\"col\">t (h)</th><th scope=\"col\">L</th></tr></thead><tbody><tr><td>0</td><td>160</td></tr><tr><td>2</td><td>80</td></tr><tr><td>4</td><td>40</td></tr></tbody></table>",
+  "ledtrad": "<p>Undersök både skillnaden och kvoten mellan två avläsningar.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringen på två timmar</p><p>Antalet lediga platser halveras från 160 till 80 och från 80 till 40.</p></li><li><p class=\"facit-rubrik\">Antalet halveringar</p><p>Efter t timmar har det gått t/2 tvåtimmarsperioder.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> \\(L=160\\cdot (1/2)^{t/2}\\).</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ],
+  "alternativ": [
+    {
+      "txt": "\\(L=80\\cdot(1/2)^{t/2}\\)",
+      "ratt": false
+    },
+    {
+      "txt": "\\(L=160\\cdot(1/2)^{t/2}\\)",
+      "ratt": true
+    },
+    {
+      "txt": "\\(L=160-40t\\)",
+      "ratt": false
+    },
+    {
+      "txt": "\\(L=160\\cdot(1/2)^t\\)",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "2.648",
+  "kap": 2,
+  "omr": "representationer",
+  "familj": "Tabeller och matematiska modeller",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 1,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Tabellen visar priset för ett förvaringsskåp vid olika hyrtider. En elev använder modellen ”10 kr per påbörjad timme”. Vilken är den kortaste tiden i tabellen som får fel pris med elevens modell?</p><table class=\"data\"><thead><tr><th scope=\"col\">Tid (min)</th><th scope=\"col\">Pris (kr)</th></tr></thead><tbody><tr><td>15</td><td>10</td></tr><tr><td>30</td><td>10</td></tr><tr><td>45</td><td>15</td></tr><tr><td>60</td><td>15</td></tr><tr><td>90</td><td>20</td></tr></tbody></table>",
+  "ledtrad": "<p>Kontrollera tiderna från den kortaste till den längsta.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priser enligt modellen</p><p>Vid 15 och 30 minuter ger modellen 10 kr, vilket stämmer.</p></li><li><p class=\"facit-rubrik\">Den första avvikelsen</p><p>45 minuter ligger fortfarande i den första timmen. Modellen ger 10 kr, men tabellen visar 15 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 45 minuter.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 45,
+  "tolerans": 0,
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ],
+  "svarEnhet": "min"
+},
+{
+  "id": "2.649",
+  "kap": 2,
+  "omr": "representationer",
+  "familj": "Tabeller och matematiska modeller",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En provbit krymper lika många millimeter för varje dygn under den första veckan. En anteckning i tabellen har skrivits av fel. Vilken längd ska stå i stället för det felaktiga värdet?</p><table class=\"data\"><thead><tr><th scope=\"col\">Dygn</th><th scope=\"col\">Längd (mm)</th></tr></thead><tbody><tr><td>0</td><td>80</td></tr><tr><td>2</td><td>76</td></tr><tr><td>4</td><td>73</td></tr><tr><td>6</td><td>68</td></tr></tbody></table>",
+  "ledtrad": "<p>Leta efter en och samma förändring per dygn som passar tre av mätningarna.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringen per dygn</p><p>Från dygn 0 till 2 minskar längden med 4 mm. Vid dygn 6 har den minskat med 12 mm. Båda ger 2 mm per dygn.</p></li><li><p class=\"facit-rubrik\">Kontroll av dygn 4</p><p>Efter fyra dygn blir längden 80 − 4 · 2 = 72 mm.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 72 mm vid dygn 4.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 72,
+  "tolerans": 0,
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ],
+  "svarEnhet": "mm"
+},
+{
+  "id": "2.650",
+  "kap": 2,
+  "omr": "representationer",
+  "familj": "Tabeller och matematiska modeller",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 1,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En färja tar högst 48 passagerare per tur. Alla 145 personer i kön vill åka. Tabellen visar hur många som kan ha åkt när ett visst antal turer är klara. Hur många turer behövs minst?</p><table class=\"data\"><thead><tr><th scope=\"col\">Antal turer</th><th scope=\"col\">Högsta antal passagerare totalt</th></tr></thead><tbody><tr><td>1</td><td>48</td></tr><tr><td>2</td><td>96</td></tr><tr><td>3</td><td>144</td></tr></tbody></table>",
+  "ledtrad": "<p>Jämför antalet som väntar med färjans sammanlagda kapacitet.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre fulla turer</p><p>Efter tre turer har högst 144 personer kunnat åka.</p></li><li><p class=\"facit-rubrik\">Den sista passageraren</p><p>En person är kvar. Det behövs en fjärde tur.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 4 turer.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 4,
+  "tolerans": 0,
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ]
 }
 ];

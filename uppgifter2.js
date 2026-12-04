@@ -68659,5 +68659,79 @@ window.BANK2 = [
   "självrättning": true,
   "rättSvar": 200,
   "svarEnhet": "Hz"
+},
+{
+  "id": "3.595",
+  "kap": 3,
+  "omr": "vaxelstrom",
+  "familj": "Transformatorn och kraftöverföring",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En ideal transformator har 600 varv på primärsidan, som ansluts till 24 V växelspänning. På sekundärsidan finns uttag efter 100, 150 och 300 varv, räknat från en gemensam anslutning. Vilket uttag ska användas tillsammans med den gemensamma anslutningen för att få 6,0 V?</p>",
+  "ledtrad": "<p>Jämför den önskade spänningen med primärspänningen.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spänningen per varv</p><p>På primärsidan är den 24/600 = 0,040 V per varv. Den är lika stor på sekundärsidan.</p></li><li><p class=\"facit-rubrik\">Välj antal varv</p><p>6,0/0,040 = 150 varv.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Uttaget efter 150 varv.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 150,
+  "tolerans": 0
+},
+{
+  "id": "3.596",
+  "kap": 3,
+  "omr": "vaxelstrom",
+  "familj": "Transformatorn och kraftöverföring",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En överföringsledning har resistansen 0,80 Ω sammanlagt för fram- och återledaren. Effekten som matas in i ledningen är 12 kW vid 300 V. Man höjer spänningen till 600 V och matar in samma effekt. Med hur många watt minskar värmeförlusten i ledningen? Anta effektfaktor 1 och använd effektivvärden.</p>",
+  "ledtrad": "<p>Räkna ut strömmen vid båda spänningarna innan du jämför förlusterna.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strömmarna vid de två spänningarna</p><p>I = P/U ger först 12 000/300 = 40 A och sedan 12 000/600 = 20 A.</p></li><li><p class=\"facit-rubrik\">Skillnaden i värmeförlust</p><p>Förlusteffekten är RI². Minskningen är 0,80 · (40² − 20²) W = 960 W.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 960 W.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 960,
+  "tolerans": 0,
+  "svarEnhet": "W"
+},
+{
+  "id": "3.597",
+  "kap": 3,
+  "omr": "vaxelstrom",
+  "familj": "Transformatorn och kraftöverföring",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Vid ett belastningsprov mäts växelspänning och ström på båda sidor av en transformator. Värdena i tabellen är effektivvärden. Effektfaktorn är 1 på båda sidor. Vilken verkningsgrad har transformatorn vid provet?</p><table class=\"data\"><thead><tr><th scope=\"col\">Sida</th><th scope=\"col\">Spänning (V)</th><th scope=\"col\">Ström (A)</th></tr></thead><tbody><tr><td>Primär</td><td>120</td><td>0,50</td></tr><tr><td>Sekundär</td><td>18</td><td>3,0</td></tr></tbody></table>",
+  "ledtrad": "<p>Identifiera först vilken sida som tar emot effekt och vilken som levererar den till lasten.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillförd och avgiven effekt</p><p>Primärsidan tar emot 120 · 0,50 = 60 W. Sekundärsidan levererar 18 · 3,0 = 54 W.</p></li><li><p class=\"facit-rubrik\">Andelen som når lasten</p><p>η = 54/60 = 0,90, vilket motsvarar 90 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 90 %.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 90,
+  "tolerans": 0,
+  "svarEnhet": "%"
 }
 ];

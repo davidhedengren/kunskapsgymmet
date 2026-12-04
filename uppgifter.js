@@ -239228,5 +239228,80 @@ window.BANK = [
   "självrättning": true,
   "rättSvar": 25,
   "svarEnhet": "N"
+},
+{
+  "id": "6.566",
+  "kap": 6,
+  "omr": "arkimedes",
+  "familj": "Flytande föremål",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En flytbrygga har lodräta sidor vid vattenytan. Vattenlinjen omsluter arean 3,0 m². När en last ställs på bryggan sjunker den 4,0 cm djupare och flyter åter i vila. Vilken massa har lasten? Vattnets densitet är 1 000 kg/m³.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tvärsnitt av en flytbrygga med två vattenlinjer och mått på skillnaden mellan dem.\" viewBox=\"0 0 350 151\" style=\"max-width:100%;height:auto\"><rect width=\"350\" height=\"151\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><rect x=\"66\" y=\"33\" width=\"172\" height=\"82\" fill=\"#e1e9ed\" stroke=\"#435361\" stroke-width=\"2\"/><line x1=\"24\" y1=\"62\" x2=\"272\" y2=\"62\" stroke=\"#29708b\" stroke-width=\"2\"/><path d=\"M24 89H272\" stroke=\"#445367\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"281\" y1=\"62\" x2=\"281\" y2=\"89\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"277\" y1=\"62\" x2=\"285\" y2=\"62\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"277\" y1=\"89\" x2=\"285\" y2=\"89\" stroke=\"#445367\" stroke-width=\"2\"/><text x=\"313\" y=\"81\" text-anchor=\"middle\">4,0 cm</text><text x=\"149\" y=\"139\" text-anchor=\"middle\">Streckad linje: före lastning</text></g></svg></span>",
+  "ledtrad": "<p>Utgå från skillnaden mellan vattenlinjerna. Bryggans egen massa behövs inte.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Extra undanträngd volym</p><p>Med lodräta sidor är volymökningen 3,0 · 0,040 = 0,120 m³.</p></li><li><p class=\"facit-rubrik\">Ny jämvikt</p><p>Ökningen i lyftkraft bär lastens tyngd. Lastens massa är lika stor som massan av det extra undanträngda vattnet, 1 000 · 0,120 = 120 kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 120 kg.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 120,
+  "tolerans": 0,
+  "svarEnhet": "kg"
+},
+{
+  "id": "6.567",
+  "kap": 6,
+  "omr": "arkimedes",
+  "familj": "Flytande föremål",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Ett slutet provrör med ballast flyter upprätt i två olika vätskor. I vatten tränger röret undan 24 cm³. I den andra vätskan tränger det undan 30 cm³. Vattnets densitet är 1,00 g/cm³. Vilken densitet har den andra vätskan?</p>",
+  "ledtrad": "<p>Vilken storhet är lika stor när samma provrör flyter i båda vätskorna?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma rör i båda försöken</p><p>Rörets massa är lika med den undanträngda vätskans massa. I vatten är den 1,00 · 24 = 24 g.</p></li><li><p class=\"facit-rubrik\">Bestäm densiteten</p><p>I den andra vätskan motsvarar 30 cm³ också 24 g. Densiteten är 24/30 = 0,80 g/cm³.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 0,80 g/cm³.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 0.8,
+  "tolerans": 0,
+  "svarEnhet": "g/cm³"
+},
+{
+  "id": "6.568",
+  "kap": 6,
+  "omr": "arkimedes",
+  "familj": "Flytande föremål",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 4,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En träkloss flyter i vatten i en skål på en våg. Klossen lyfts upp med en tråd fäst i ett stativ utanför vågen. När hälften av klossens tyngd bärs av tråden är klossen stilla och delvis nedsänkt. Klossen har massan 80 g. Hur många gram mindre visar vågen nu än när klossen flöt fritt? Inget vatten har spillts.</p>",
+  "ledtrad": "<p>Följ vilken del av klossens tyngd som överförs till skålen via vattnet.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klossens tyngd fördelas</p><p>Från början bars hela tyngden av vattnet. När tråden tar hälften behöver vattnet bara bära den andra hälften.</p></li><li><p class=\"facit-rubrik\">Vågens avläsning</p><p>Den del som nu bärs av stativet motsvarar massan 80/2 = 40 g. Vågens avläsning minskar med 40 g.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 40 g mindre.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 40,
+  "tolerans": 0,
+  "svarEnhet": "g"
 }
 ];

@@ -55558,5 +55558,141 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 27,
     "svarEnhet": "min",
     "tolerans": 0.02
-  }
+  },
+{
+  "id": "4.2152",
+  "kap": 4,
+  "omr": "standardavvikelse",
+  "familj": "Uppskatta och tolka spridning",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En våg visar alltid 0,4 kg för mycket. Efter en kontroll drar man av 0,4 kg från vart och ett av 18 mätvärden. Före korrigeringen var deras standardavvikelse 1,2 kg. Vilken är standardavvikelsen efter korrigeringen?</p>",
+  "ledtrad": "<p>Tänk på vad som händer med medelvärdet samtidigt som värdena ändras.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla värden förskjuts lika långt</p><p>Medelvärdet minskar också med 0,4 kg. Varje mätvärdes avstånd till medelvärdet är därför oförändrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 1,2 kg.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 1.2,
+  "tolerans": 0,
+  "kurs": [
+    "2a",
+    "2b",
+    "2c"
+  ],
+  "svarEnhet": "kg"
+},
+{
+  "id": "4.2153",
+  "kap": 4,
+  "omr": "standardavvikelse",
+  "familj": "Uppskatta och tolka spridning",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Fem leveranser tog 2, 4, 6, 8 och 10 dagar. Vilken ändring behåller medelvärdet och minskar standardavvikelsen?</p>",
+  "ledtrad": "<p>Kontrollera först summan och sedan värdenas avstånd till medelvärdet.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behåll summan</p><p>När 2 och 10 ersätts med 4 och 8 är summan fortfarande 12. Medelvärdet ligger kvar på 6 dagar.</p></li><li><p class=\"facit-rubrik\">Jämför avstånden till 6</p><p>De ändrade värdena går från avståndet 4 till avståndet 2. Båda hamnar närmare medelvärdet, medan de övriga ligger kvar. Spridningen minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Ersätt 2 och 10 med 4 och 8.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "kurs": [
+    "2a",
+    "2b",
+    "2c"
+  ],
+  "alternativ": [
+    {
+      "txt": "Ersätt 4 och 8 med 2 och 10.",
+      "ratt": false
+    },
+    {
+      "txt": "Lägg till 1 dag på varje leveranstid.",
+      "ratt": false
+    },
+    {
+      "txt": "Ersätt enbart 10 med 8.",
+      "ratt": false
+    },
+    {
+      "txt": "Ersätt 2 och 10 med 4 och 8.",
+      "ratt": true
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "4.2154",
+  "kap": 4,
+  "omr": "standardavvikelse",
+  "familj": "Uppskatta och tolka spridning",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Två markeringar på en mätsticka ligger precis en standardavvikelse under respektive över mätseriens medelvärde. Markeringarna sitter vid 14,6 cm och 15,8 cm. Hur stor är standardavvikelsen?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Två markeringar på var sin sida om medelvärdet\" viewBox=\"0 0 350 115\" style=\"max-width:100%;height:auto\"><rect width=\"350\" height=\"115\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><line x1=\"40\" y1=\"65\" x2=\"310\" y2=\"65\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"65\" y1=\"57\" x2=\"65\" y2=\"73\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"175\" y1=\"57\" x2=\"175\" y2=\"73\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"285\" y1=\"57\" x2=\"285\" y2=\"73\" stroke=\"#445367\" stroke-width=\"2\"/><text x=\"65\" y=\"99\" text-anchor=\"middle\">14,6 cm</text><text x=\"175\" y=\"46\" text-anchor=\"middle\">Medelvärde</text><text x=\"285\" y=\"99\" text-anchor=\"middle\">15,8 cm</text></g></svg></span>",
+  "ledtrad": "<p>Hur många standardavvikelser går det från den nedre till den övre markeringen?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet mellan markeringarna</p><p>15,8 − 14,6 = 1,2 cm.</p></li><li><p class=\"facit-rubrik\">Två standardavvikelser ryms mellan dem</p><p>Standardavvikelsen är 1,2/2 = 0,6 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 0,6 cm.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 0.6,
+  "tolerans": 0,
+  "kurs": [
+    "2a",
+    "2b",
+    "2c"
+  ],
+  "svarEnhet": "cm"
+},
+{
+  "id": "4.2155",
+  "kap": 4,
+  "omr": "standardavvikelse",
+  "familj": "Uppskatta och tolka spridning",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "problemlösning"
+  ],
+  "traningsniva": 4,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": true,
+  "självrättning": true,
+  "t": "<p>Vid en kontrollmätning får en tekniker värdena 6, 10 och 14 mm. I ett räkneförsök lägger hon sedan till mätvärdet 10 mm flera gånger. Hur många sådana värden måste hon minst lägga till för att stickprovsstandardavvikelsen Sx ska bli mindre än 2,0 mm?</p>",
+  "ledtrad": "<p>Börja med de tre ursprungliga värdena. Följ Sx i GeoGebra när du lägger till ett värde i taget.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bygg ut mätserien i GeoGebra</p><p>Skriv 6, 10 och 14 i kalkylbladets första kolumn. Markera värdena och välj analys av en variabel. Läs av Sx. Lägg sedan till 10 i en ny rad åt gången och ta med den nya raden i analysen.</p></li><li><p class=\"facit-rubrik\">Hitta gränsen</p><p>Med fem extra tior är Sx cirka 2,14 mm. Med sex är den exakt 2,00 mm och med sju cirka 1,89 mm.</p></li><li><p class=\"facit-rubrik\">Tolka villkoret</p><p>Tiorna ligger vid seriens medelvärde, så spridningen minskar för varje tillägg. Det är först med sju extra värden som Sx ligger under gränsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 7 extra mätvärden.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 7,
+  "tolerans": 0,
+  "kurs": [
+    "2a",
+    "2b",
+    "2c"
+  ]
+}
 ];

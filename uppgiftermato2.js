@@ -106727,5 +106727,131 @@ window.BANKMATO2 = [
   "kurs": [
     "2c"
   ]
+},
+{
+  "id": "4.633",
+  "kap": 5,
+  "omr": "andragradsekv_komplexa",
+  "familj": "Rötter i det komplexa talplanet",
+  "niva": "E",
+  "poang": "1/0/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Punkten P i figuren visar den ena roten till en andragradsekvation med reella koefficienter. Hur stort är avståndet mellan de båda rötterna i det komplexa talplanet?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Komplext talplan med en rot vid minus två plus tre i.\" viewBox=\"0 0 350 225\" style=\"max-width:100%;height:auto\"><rect width=\"350\" height=\"225\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><line x1=\"80\" y1=\"24\" x2=\"80\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"208\" x2=\"264\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"103\" y1=\"24\" x2=\"103\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"185\" x2=\"264\" y2=\"185\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"126\" y1=\"24\" x2=\"126\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"162\" x2=\"264\" y2=\"162\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"149\" y1=\"24\" x2=\"149\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"139\" x2=\"264\" y2=\"139\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"172\" y1=\"24\" x2=\"172\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"116\" x2=\"264\" y2=\"116\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"195\" y1=\"24\" x2=\"195\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"93\" x2=\"264\" y2=\"93\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"218\" y1=\"24\" x2=\"218\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"70\" x2=\"264\" y2=\"70\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"241\" y1=\"24\" x2=\"241\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"47\" x2=\"264\" y2=\"47\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"264\" y1=\"24\" x2=\"264\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"24\" x2=\"264\" y2=\"24\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"70.8\" y1=\"116\" x2=\"275.5\" y2=\"116\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"172\" y1=\"214.89999999999998\" x2=\"172\" y2=\"12.5\" stroke=\"#445367\" stroke-width=\"2\"/><text x=\"295\" y=\"121\" text-anchor=\"middle\">Re z</text><text x=\"189\" y=\"15\" text-anchor=\"middle\">Im z</text><text x=\"195\" y=\"134\" text-anchor=\"middle\">1</text><text x=\"157\" y=\"97\" text-anchor=\"middle\">1</text><text x=\"160\" y=\"134\" text-anchor=\"middle\">0</text><circle cx=\"126\" cy=\"47\" r=\"4\" fill=\"#9b4228\"/><text x=\"138\" y=\"40\" text-anchor=\"middle\">P</text></g></svg></span>",
+  "ledtrad": "<p>Använd symmetrin för ett par konjugerade rötter.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spegling i den reella axeln</p><p>P har imaginärdel 3. Den andra roten är konjugatet och har samma realdel men imaginärdel −3.</p></li><li><p class=\"facit-rubrik\">Avståndet mellan punkterna</p><p>Punkterna ligger på samma lodräta linje. Avståndet är 3 − (−3) = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 6 längdenheter.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 6,
+  "tolerans": 0,
+  "kurs": [
+    "2c"
+  ]
+},
+{
+  "id": "4.634",
+  "kap": 5,
+  "omr": "andragradsekv_komplexa",
+  "familj": "Rötter i det komplexa talplanet",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Rötterna till \\(z^2+6z+13=0\\) är ändpunkter på en sträcka i det komplexa talplanet. Vilken realdel har sträckans mittpunkt?</p>",
+  "ledtrad": "<p>Sök summan av rötterna innan du räknar ut deras medelvärde.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötternas summa</p><p>Om rötterna är u och v ger faktoriseringen (z − u)(z − v) koefficienten −(u + v) = 6.</p></li><li><p class=\"facit-rubrik\">Mittpunkten är medelvärdet</p><p>Mittpunkten motsvarar (u + v)/2 = −6/2 = −3. Dess realdel är −3.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> −3.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": -3,
+  "tolerans": 0,
+  "kurs": [
+    "2c"
+  ]
+},
+{
+  "id": "4.635",
+  "kap": 5,
+  "omr": "andragradsekv_komplexa",
+  "familj": "Rötter i det komplexa talplanet",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Figuren visar två rötter till en andragradsekvation. Båda punkterna flyttas två steg åt vänster. Vilken ekvation med ledande koefficient 1 får de flyttade punkterna som rötter?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett komplext talplan med två punkter vid tre plus i och tre minus i.\" viewBox=\"0 0 350 225\" style=\"max-width:100%;height:auto\"><rect width=\"350\" height=\"225\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><line x1=\"80\" y1=\"24\" x2=\"80\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"208\" x2=\"264\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"103\" y1=\"24\" x2=\"103\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"185\" x2=\"264\" y2=\"185\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"126\" y1=\"24\" x2=\"126\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"162\" x2=\"264\" y2=\"162\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"149\" y1=\"24\" x2=\"149\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"139\" x2=\"264\" y2=\"139\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"172\" y1=\"24\" x2=\"172\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"116\" x2=\"264\" y2=\"116\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"195\" y1=\"24\" x2=\"195\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"93\" x2=\"264\" y2=\"93\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"218\" y1=\"24\" x2=\"218\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"70\" x2=\"264\" y2=\"70\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"241\" y1=\"24\" x2=\"241\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"47\" x2=\"264\" y2=\"47\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"264\" y1=\"24\" x2=\"264\" y2=\"208\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"24\" x2=\"264\" y2=\"24\" stroke=\"#c5cbd0\" stroke-width=\"1\"/><line x1=\"70.8\" y1=\"116\" x2=\"275.5\" y2=\"116\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"172\" y1=\"214.89999999999998\" x2=\"172\" y2=\"12.5\" stroke=\"#445367\" stroke-width=\"2\"/><text x=\"295\" y=\"121\" text-anchor=\"middle\">Re z</text><text x=\"189\" y=\"15\" text-anchor=\"middle\">Im z</text><text x=\"195\" y=\"134\" text-anchor=\"middle\">1</text><text x=\"157\" y=\"97\" text-anchor=\"middle\">1</text><text x=\"160\" y=\"134\" text-anchor=\"middle\">0</text><circle cx=\"241\" cy=\"93\" r=\"4\" fill=\"#9b4228\"/><text x=\"253\" y=\"86\" text-anchor=\"middle\">A</text><circle cx=\"241\" cy=\"139\" r=\"4\" fill=\"#9b4228\"/><text x=\"253\" y=\"132\" text-anchor=\"middle\">B</text></g></svg></span>",
+  "ledtrad": "<p>Flytta först punkterna och bilda sedan de två rotfaktorerna.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta realdelarna</p><p>Punkterna 3 + i och 3 − i blir 1 + i och 1 − i.</p></li><li><p class=\"facit-rubrik\">Bygg ekvationen av faktorerna</p><p>(z − 1 − i)(z − 1 + i) = (z − 1)² + 1 = z² − 2z + 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> z² − 2z + 2 = 0.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "kurs": [
+    "2c"
+  ],
+  "alternativ": [
+    {
+      "txt": "z² − 6z + 10 = 0",
+      "ratt": false
+    },
+    {
+      "txt": "z² − 2z + 2 = 0",
+      "ratt": true
+    },
+    {
+      "txt": "z² + 2z + 2 = 0",
+      "ratt": false
+    },
+    {
+      "txt": "z² − 2z = 0",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "4.636",
+  "kap": 5,
+  "omr": "andragradsekv_komplexa",
+  "familj": "Rötter i det komplexa talplanet",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "problemlösning"
+  ],
+  "traningsniva": 4,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Ekvationen \\(z^2-4z+c=0\\) har två icke-reella rötter, där c är reellt. Båda ligger på cirkeln med centrum i origo och radie 5 i det komplexa talplanet. Bestäm c.</p>",
+  "ledtrad": "<p>Hur hänger produkten av ett komplext tal och dess konjugat ihop med avståndet till origo?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugerade rötter</p><p>Skriv rötterna som u och dess konjugat. Deras produkt är |u|².</p></li><li><p class=\"facit-rubrik\">Koppla cirkelns radie till konstanttermen</p><p>Cirkeln ger |u| = 5. Konstanttermen i andragradsekvationen med ledande koefficient 1 är rötternas produkt, alltså c = 25.</p></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Ekvationen kan skrivas (z − 2)² = −21. De två rötterna har båda avståndet √(4 + 21) = 5 från origo.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> c = 25.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 25,
+  "tolerans": 0,
+  "kurs": [
+    "2c"
+  ]
 }
 ];

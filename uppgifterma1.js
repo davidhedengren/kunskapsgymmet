@@ -1842,8 +1842,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Kan två olika sätt att skriva ett tal motsvara samma punkt?</p>",
     "manuellKomplettering": true,
@@ -2053,7 +2052,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Vilka tecken måste talen ha? Låt det positiva talet bestämma det andra genom summan.</p>",
     "svarFormat": "numeriskt",
@@ -2453,7 +2452,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Börja med att skilja på −x² och (−x)². Kontrollera sedan var olikheterna blir likheter.</p>",
     "svarFormat": "numeriskt",
@@ -2548,7 +2547,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Undersök vilka teckenkombinationer som kan uppfylla båda villkoren. Kontrollera att ditt största värde verkligen går att nå.</p>",
     "svarFormat": "numeriskt",
@@ -3528,7 +3527,7 @@ window.BANKMA1 = [
     "familj": "Bråk som del av en helhet",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 2,
@@ -3693,7 +3692,7 @@ window.BANKMA1 = [
     "familj": "Jämföra och ordna bråk",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 4,
@@ -4122,7 +4121,7 @@ window.BANKMA1 = [
     "familj": "Jämföra och ordna bråk",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "bråk",
     "rättSvar": "11/2",
@@ -5083,7 +5082,7 @@ window.BANKMA1 = [
     "familj": "Bråk i problemlösning",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 60,
@@ -5258,7 +5257,7 @@ window.BANKMA1 = [
     "familj": "Bråk i problemlösning",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 24,
@@ -6433,7 +6432,7 @@ window.BANKMA1 = [
     "familj": "Bråk som del av en helhet",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -6512,7 +6511,7 @@ window.BANKMA1 = [
     "familj": "Jämföra och ordna bråk",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -7357,7 +7356,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Gå systematiskt igenom vilka sammanhängande delar parentesen kan omsluta. Flera placeringar kan ge samma värde.</p>",
@@ -7390,7 +7389,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skilj på ett tal plus en produkt och ett tal gånger en summa. Räkna samma värde bara en gång.</p>",
@@ -7456,7 +7455,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Den största faktorn och den största differensen konkurrerar om samma tal. Jämför flera möjliga val.</p>",
@@ -7489,7 +7488,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skriv uttrycken med bråkstreck så att det syns vad som ingår i varje nämnare. Använd att det bara finns fem möjliga värden på b.</p>",
@@ -8419,7 +8418,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>En ökning av det tal som subtraheras påverkar differensen åt vilket håll?</p>",
     "traningsniva": 2,
@@ -11381,7 +11380,7 @@ window.BANKMA1 = [
     "rättSvar": null,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Vad ska ingå i nämnaren i de två fallen?</p>",
     "manuellKomplettering": true,
@@ -12699,7 +12698,7 @@ window.BANKMA1 = [
     "familj": "Skriva tal i grundpotensform",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -13436,7 +13435,7 @@ window.BANKMA1 = [
     "familj": "Välja och kontrollera beräkningar med prefix",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -14448,7 +14447,7 @@ window.BANKMA1 = [
     "familj": "Längd, massa och tid",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 12,
@@ -16646,8 +16645,8 @@ window.BANKMA1 = [
     "poang": "0/2/0",
     "familj": "Enheter, rimlighet och felanalys",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "procedur",
+      "problemlösning"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -18784,8 +18783,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "familj": "Normalisera och jämföra i grundpotensform",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -19021,8 +19019,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "familj": "Normalisera och jämföra i grundpotensform",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -19705,7 +19702,7 @@ window.BANKMA1 = [
     "familj": "Välja och kontrollera beräkningar med prefix",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -19739,7 +19736,7 @@ window.BANKMA1 = [
     "familj": "Välja och kontrollera beräkningar med prefix",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -19773,7 +19770,7 @@ window.BANKMA1 = [
     "familj": "Välja och kontrollera beräkningar med prefix",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -19807,7 +19804,7 @@ window.BANKMA1 = [
     "familj": "Välja och kontrollera beräkningar med prefix",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -19841,7 +19838,7 @@ window.BANKMA1 = [
     "familj": "Välja och kontrollera beräkningar med prefix",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -19875,7 +19872,7 @@ window.BANKMA1 = [
     "familj": "Välja och kontrollera beräkningar med prefix",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -19909,7 +19906,7 @@ window.BANKMA1 = [
     "familj": "Välja och kontrollera beräkningar med prefix",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -19943,7 +19940,7 @@ window.BANKMA1 = [
     "familj": "Välja och kontrollera beräkningar med prefix",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -19977,7 +19974,7 @@ window.BANKMA1 = [
     "familj": "Välja och kontrollera beräkningar med prefix",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -20011,7 +20008,7 @@ window.BANKMA1 = [
     "familj": "Välja och kontrollera beräkningar med prefix",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -21884,7 +21881,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Avrunda talen till jämna tal och räkna i huvudet. Hur stort borde svaret ungefär vara?</p>",
     "traningsniva": 1,
@@ -21917,7 +21914,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Avrunda talen till jämna tal och räkna i huvudet. Hur stort borde svaret ungefär vara?</p>",
     "traningsniva": 1,
@@ -21950,7 +21947,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Avrunda talen till jämna tal och räkna i huvudet. Hur stort borde svaret ungefär vara?</p>",
     "traningsniva": 2,
@@ -22017,7 +22014,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Avrunda talen till jämna tal och räkna i huvudet. Hur stort borde svaret ungefär vara?</p>",
     "traningsniva": 2,
@@ -22771,7 +22768,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Jämför andelarna genom att skriva båda som decimaler, procent eller likvärdiga bråk.</p>",
     "svarFormat": "kort_text",
@@ -22961,7 +22958,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Jämför koncentratets del med hela blandningen, inte bara talen 2 och 3.</p>",
     "traningsniva": 2,
@@ -23393,8 +23390,7 @@ window.BANKMA1 = [
   "tolerans": null,
   "självrättning": true,
   "formaga": [
-    "begrepp",
-    "resonemang"
+    "begrepp"
   ],
   "ledtrad": "<p>Skriv båda andelarna i samma form innan du jämför dem.</p>",
   "spel": true,
@@ -23795,7 +23791,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Förläng båda förhållandena så att B får samma tal i båda.</p>",
     "spel": true,
@@ -24010,8 +24006,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Beräkna y/x i varje kolumn. Vid proportionalitet ska kvoten vara konstant.</p>",
     "spel": true,
@@ -24106,7 +24101,6 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "resonemang",
       "procedur"
     ],
     "ledtrad": "<p>Jämför samma storhet: beräkna priset för 1 kg i båda butikerna.</p>",
@@ -24663,8 +24657,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "familj": "Teckna och tolka uttryck",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -24696,8 +24689,7 @@ window.BANKMA1 = [
     "poang": "1/1/0",
     "familj": "Förenkla uttryck",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -24764,8 +24756,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "familj": "Förenkla uttryck",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -24987,8 +24978,7 @@ window.BANKMA1 = [
     "poang": "2/1/0",
     "familj": "Uttryck och identiteter med parenteser",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -25066,8 +25056,8 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "familj": "Uttryck och identiteter med parenteser",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "begrepp",
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 15,
@@ -25102,7 +25092,7 @@ window.BANKMA1 = [
     "familj": "Uttryck och identiteter med parenteser",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 5,
@@ -25135,7 +25125,7 @@ window.BANKMA1 = [
     "familj": "Uttryck och identiteter med parenteser",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -25439,8 +25429,7 @@ window.BANKMA1 = [
     "arbetsinsats": 3,
     "familj": "Beräkningar med formler",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [10, 14, 120],
@@ -25480,7 +25469,7 @@ window.BANKMA1 = [
     "familj": "Lösa ut ur formler",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -25578,8 +25567,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familj": "Beräkningar med formler",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -25631,7 +25619,7 @@ window.BANKMA1 = [
     "familj": "Lösa ut ur formler",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -25828,8 +25816,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "familj": "Förstå ekvationer och lösningar",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -25862,7 +25849,7 @@ window.BANKMA1 = [
     "familj": "Problemlösning i flera steg",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -25995,7 +25982,7 @@ window.BANKMA1 = [
     "familj": "Förstå ekvationer och lösningar",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -26280,8 +26267,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "familj": "Skriva intervall med olikhetstecken",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -26392,7 +26378,7 @@ window.BANKMA1 = [
     "familj": "Olikheter i vardagsproblem",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -26531,7 +26517,7 @@ window.BANKMA1 = [
     "familj": "Resonemang om olikheter",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 7,
@@ -26693,7 +26679,7 @@ window.BANKMA1 = [
     "familj": "Uttryck i resonemang och problem",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -26875,7 +26861,7 @@ window.BANKMA1 = [
     "familj": "Värdet av ett uttryck",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -27013,7 +26999,7 @@ window.BANKMA1 = [
     "familj": "Multiplicera två parenteser",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -27147,7 +27133,7 @@ window.BANKMA1 = [
     "familj": "Uttryck och identiteter med parenteser",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 11,
@@ -27180,7 +27166,7 @@ window.BANKMA1 = [
     "familj": "Uttryck och identiteter med parenteser",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 3,
@@ -27248,7 +27234,7 @@ window.BANKMA1 = [
     "familj": "Uttryck och identiteter med parenteser",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -27424,8 +27410,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "familj": "Faktorisering i resonemang och problem",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "uttryck",
     "rättSvar": "2a+3",
@@ -27457,8 +27442,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "familj": "Faktorisering i resonemang och problem",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -27589,7 +27573,7 @@ window.BANKMA1 = [
     "familj": "Faktorisering i resonemang och problem",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 4,
@@ -27687,7 +27671,7 @@ window.BANKMA1 = [
     "familj": "Faktorisering i resonemang och problem",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "resonemang",
     "rättSvar": null,
@@ -27720,7 +27704,7 @@ window.BANKMA1 = [
     "familj": "Faktorisering i resonemang och problem",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -27785,8 +27769,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "familj": "Beräkningar med formler",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -27820,7 +27803,7 @@ window.BANKMA1 = [
     "familj": "Beräkningar med formler",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 30.6,
@@ -27887,7 +27870,7 @@ window.BANKMA1 = [
     "familj": "Beräkningar med formler",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": -40,
@@ -27920,7 +27903,7 @@ window.BANKMA1 = [
     "familj": "Beräkningar med formler",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 3,
@@ -27953,8 +27936,7 @@ window.BANKMA1 = [
     "arbetsinsats": 3,
     "familj": "Beräkningar med formler",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -28062,7 +28044,7 @@ window.BANKMA1 = [
     "familj": "Beräkningar med formler",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -28143,7 +28125,7 @@ window.BANKMA1 = [
     "familj": "Förstå ekvationer och lösningar",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "modellering"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -28176,7 +28158,7 @@ window.BANKMA1 = [
     "familj": "Problemlösning i flera steg",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -28254,7 +28236,7 @@ window.BANKMA1 = [
     "familj": "Problemlösning i flera steg",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 14,
@@ -28354,7 +28336,7 @@ window.BANKMA1 = [
     "familj": "Förstå ekvationer och lösningar",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -28453,8 +28435,7 @@ window.BANKMA1 = [
   "arbetsinsats": 2,
   "familj": "Ekvationer med parenteser",
   "formaga": [
-    "problemlösning",
-    "resonemang"
+    "procedur"
   ],
   "svarstyp": "bråk",
   "rättSvar": "10/3",
@@ -28753,8 +28734,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "familj": "Skriva intervall med olikhetstecken",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -28785,8 +28765,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "familj": "Skriva intervall med olikhetstecken",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -28850,7 +28829,7 @@ window.BANKMA1 = [
     "familj": "Resonemang om olikheter",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 1,
@@ -28914,7 +28893,7 @@ window.BANKMA1 = [
     "familj": "Resonemang om olikheter",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 12,
@@ -28979,7 +28958,7 @@ window.BANKMA1 = [
     "familj": "Olikheter i vardagsproblem",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -29184,7 +29163,7 @@ window.BANKMA1 = [
     "familj": "Uttryck i resonemang och problem",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 29,
@@ -29354,7 +29333,7 @@ window.BANKMA1 = [
     "familj": "Uttryck i resonemang och problem",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -29564,7 +29543,7 @@ window.BANKMA1 = [
     "familj": "Uttryck och identiteter med parenteser",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -29708,8 +29687,7 @@ window.BANKMA1 = [
     "poang": "2/1/0",
     "familj": "Uttryck och identiteter med parenteser",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -29957,7 +29935,7 @@ window.BANKMA1 = [
     "familj": "Faktorisering i resonemang och problem",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -29990,7 +29968,7 @@ window.BANKMA1 = [
     "familj": "Faktorisering i resonemang och problem",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -30220,7 +30198,7 @@ window.BANKMA1 = [
     "familj": "Faktorisering i resonemang och problem",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "resonemang",
     "rättSvar": null,
@@ -30351,8 +30329,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familj": "Beräkningar med formler",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -30837,7 +30814,7 @@ window.BANKMA1 = [
     "familj": "Förstå ekvationer och lösningar",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -30903,7 +30880,7 @@ window.BANKMA1 = [
     "familj": "Antal lösningar och parametrar",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -30980,8 +30957,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "familj": "Teckna och tolka uttryck",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -31047,7 +31023,7 @@ window.BANKMA1 = [
     "familj": "Uttryck i resonemang och problem",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "resonemang",
     "rättSvar": null,
@@ -31278,7 +31254,7 @@ window.BANKMA1 = [
     "familj": "Jämföra kostnader med ekvationer",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -31368,8 +31344,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "familj": "Teckna och tolka uttryck",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -31803,7 +31778,7 @@ window.BANKMA1 = [
     "familj": "Olikheter i vardagsproblem",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -32016,8 +31991,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familj": "Antal lösningar och parametrar",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -32118,7 +32092,7 @@ window.BANKMA1 = [
     "familj": "Resonemang om olikheter",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -33541,7 +33515,7 @@ window.BANKMA1 = [
     "familj": "Faktorisering i resonemang och problem",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -33574,7 +33548,7 @@ window.BANKMA1 = [
     "familj": "Faktorisering i resonemang och problem",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -34260,8 +34234,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familj": "Olikheter i vardagsproblem",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 6,
@@ -35257,8 +35230,7 @@ window.BANKMA1 = [
     "poang": "0/2/0",
     "familj": "Faktorisering i resonemang och problem",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -35307,8 +35279,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familj": "Lösa ut ur formler",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "resonemang",
     "rättSvar": null,
@@ -36359,7 +36330,7 @@ window.BANKMA1 = [
     "familj": "Jämföra kostnader med ekvationer",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -36408,7 +36379,7 @@ window.BANKMA1 = [
     "familj": "Problemlösning i flera steg",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -36457,7 +36428,7 @@ window.BANKMA1 = [
     "familj": "Problemlösning i flera steg",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 78,
@@ -36561,7 +36532,7 @@ window.BANKMA1 = [
     "familj": "Problemlösning i flera steg",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 1.67,
@@ -36664,7 +36635,7 @@ window.BANKMA1 = [
     "familj": "Problemlösning i flera steg",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -36710,7 +36681,7 @@ window.BANKMA1 = [
     "familj": "Problemlösning i flera steg",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -36957,7 +36928,7 @@ window.BANKMA1 = [
     "familj": "Uttryck i resonemang och problem",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -37286,8 +37257,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "familj": "Faktorisering i resonemang och problem",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -37613,7 +37583,7 @@ window.BANKMA1 = [
     "familj": "Lösa ut ur formler",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -37646,7 +37616,7 @@ window.BANKMA1 = [
     "familj": "Lösa ut ur formler",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -37780,8 +37750,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "familj": "Tal i ett intervall",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -37887,8 +37856,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "familj": "Skriva intervall med olikhetstecken",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -38422,8 +38390,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "familj": "Resonemang om olikheter",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -39471,7 +39438,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Ett jämnt tal kan skrivas 2n. Hur mycket skiljer det mellan två jämna tal som följer på varandra?</p>",
@@ -39505,7 +39472,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "år",
@@ -39540,7 +39507,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm först sidorna med en ekvation för omkretsen. Frågan gäller sedan arean.</p>",
@@ -39574,7 +39541,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Om x är antalet barnbiljetter, hur många vuxenbiljetter är det då?</p>",
@@ -39608,7 +39575,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Använd ett uttryck för antalet mynt av den ena sorten och räkna ut det sammanlagda värdet.</p>",
@@ -39642,7 +39609,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kWh",
@@ -39677,7 +39644,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "km",
@@ -39712,7 +39679,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
@@ -39747,7 +39714,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vilken totalsumma krävs för att medelvärdet av fem prov ska bli 16?</p>",
@@ -39781,7 +39748,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skriv vattenmängden i varje pool som ett uttryck i tiden t.</p>",
@@ -39815,7 +39782,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kg",
@@ -39850,7 +39817,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Låt x vara antalet suddgummin. Frågan gäller sedan pennorna.</p>",
@@ -39884,7 +39851,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Multiplicera båda leden med ett tal som tar bort båda nämnarna.</p>",
@@ -39918,7 +39885,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
@@ -39952,8 +39919,7 @@ window.BANKMA1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Lösningen är känd. Vad händer om du sätter in x = 10 i ekvationen?</p>",
@@ -39986,8 +39952,7 @@ window.BANKMA1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Lös den ekvation som inte innehåller c först.</p>",
@@ -40021,7 +39986,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Använd antalet billiga böcker som variabel och uttryck det andra antalet med den.</p>",
@@ -40055,7 +40020,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "år",
@@ -40090,7 +40055,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Låt x vara antalet sålda av A. Vilken vinst ger B-produkterna?</p>",
@@ -40124,7 +40089,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "mil",
@@ -40159,7 +40124,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
@@ -40194,7 +40159,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Uttryck antalet tiokronor med antalet tjugokronor x.</p>",
@@ -40227,8 +40192,7 @@ window.BANKMA1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
@@ -40263,7 +40227,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm först när de har lika mycket. Vad händer månaden därefter?</p>",
@@ -40297,7 +40261,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Ett tvåsiffrigt tal med siffrorna a och b har värdet 10a + b.</p>",
@@ -40331,7 +40295,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>När Kim hinner ikapp har båda sprungit lika långt. Hur länge har Alex sprungit då?</p>",
@@ -40365,7 +40329,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skriv längden för varje ljus som ett uttryck i tiden. Kontrollera att ljusen inte hunnit brinna ut.</p>",
@@ -40399,7 +40363,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "år",
@@ -40434,7 +40398,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur mycket skulle intäkten ha blivit om alla 400 var förköpsbiljetter? Vad står skillnaden för?</p>",
@@ -40468,7 +40432,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
@@ -40503,7 +40467,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
@@ -40538,7 +40502,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
@@ -40573,7 +40537,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur länge har pump B varit igång när pump A har varit igång i t minuter?</p>",
@@ -40607,7 +40571,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skriv det nya bråket med x och multiplicera bort nämnarna.</p>",
@@ -40640,8 +40604,8 @@ window.BANKMA1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "begrepp",
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Förenkla först. När gäller en likhet för alla x?</p>",
@@ -40675,7 +40639,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "liter",
@@ -40710,7 +40674,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "km",
@@ -40745,7 +40709,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skriv alla fyra talen med det minsta talet x.</p>",
@@ -40779,7 +40743,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vad betyder det att båda termometrarna visar samma tal? Ersätt F med C.</p>",
@@ -40813,7 +40777,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Skriv båda beskrivningarna som uttryck med förändringsfaktorer.</p>",
@@ -40847,7 +40811,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur många kulor har var och en efter att Anna gett bort 6?</p>",
@@ -40881,7 +40845,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Antalet böcker är detsamma i båda fallen. Skriv det på två sätt.</p>",
@@ -40915,7 +40879,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Du behöver inte veta de två minsta vinklarna var för sig, bara deras summa.</p>",
@@ -40950,7 +40914,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur många grader per minut rör sig respektive visare? Hur stort försprång har timvisaren?</p>",
@@ -40984,7 +40948,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "km",
@@ -41019,7 +40983,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "km/h",
@@ -41054,7 +41018,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Jämför A med vart och ett av de andra alternativen för sig. Vilket villkor är strängast?</p>",
@@ -41089,7 +41053,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Minutvisaren måste först komma ikapp timvisaren och sedan dra ifrån 90°. Hur många grader måste den ta in totalt?</p>",
@@ -41123,7 +41087,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
@@ -41160,8 +41124,8 @@ window.BANKMA1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "begrepp",
+      "procedur"
     ],
     "svarFormat": [
       "numeriskt",
@@ -41351,7 +41315,7 @@ window.BANKMA1 = [
     "familj": "Teckna och tolka uttryck",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -42364,7 +42328,7 @@ window.BANKMA1 = [
     "familj": "Förstå ekvationer och lösningar",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -43633,8 +43597,7 @@ window.BANKMA1 = [
     "självrättning": false,
     "formaga": [
       "begrepp",
-      "modellering",
-      "resonemang"
+      "modellering"
     ],
     "ledtrad": "<p>Vad får du om du sätter \\(t=0\\)? Titta sedan på enheten för koefficienten framför \\(t\\).</p>",
     "traningsniva": 2,
@@ -43789,7 +43752,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "svarFormat": [
       "numeriskt",
@@ -43986,7 +43949,7 @@ window.BANKMA1 = [
     "familj": "Grafisk lösning av olikheter och sammansatta ekvationer",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -44205,7 +44168,7 @@ window.BANKMA1 = [
     ],
     "formaga": [
       "modellering",
-      "resonemang"
+      "procedur"
     ],
     "svarsstruktur": "ordnad",
     "ledtrad": "<p>Vilken del av kostnaden gäller innan gränsen 120 km passeras? För sträckor över 120 km: hur många kilometer är faktiskt avgiftsbelagda?</p>",
@@ -46731,8 +46694,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarFormat": "intervall",
     "ledtrad": "<p>Översätt “båda sidlängderna är positiva” till två olikheter: en för \\(x\\) och en för \\(10-x\\).</p>",
@@ -47571,7 +47533,7 @@ window.BANKMA1 = [
     "familj": "Grafisk lösning av olikheter och sammansatta ekvationer",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -47728,8 +47690,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familj": "Lösa f(x) = a grafiskt",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -47811,8 +47772,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "familj": "Avläsa grafer i sammanhang",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -47844,8 +47804,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familj": "Avläsa grafer i sammanhang",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 4.7,
@@ -48016,8 +47975,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarFormat": [
       "numeriskt",
@@ -49111,7 +49069,7 @@ window.BANKMA1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "familjTidigare": [
       "Bestämma linjär funktion från villkor",
@@ -49285,7 +49243,7 @@ window.BANKMA1 = [
     "familj": "Grafisk lösning av olikheter och sammansatta ekvationer",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "resonemang",
     "rättSvar": null,
@@ -49414,8 +49372,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familj": "Lösa f(x) = g(x) grafiskt",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "resonemang",
     "rättSvar": null,
@@ -49494,7 +49451,7 @@ window.BANKMA1 = [
     "familj": "Grafisk lösning av olikheter och sammansatta ekvationer",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "resonemang",
     "rättSvar": null,
@@ -49593,8 +49550,7 @@ window.BANKMA1 = [
     "självrättning": false,
     "formaga": [
       "begrepp",
-      "modellering",
-      "resonemang"
+      "modellering"
     ],
     "ledtrad": "<p>Pröva att öka \\(x\\) med 1 km och jämför kostnaden. Sätt sedan \\(x=0\\) för att tolka den andra termen.</p>",
     "traningsniva": 2,
@@ -50066,7 +50022,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "resonemang"
+      "problemlösning"
     ],
     "antalSvar": 2,
     "svarFormat": "lösningsmängd",
@@ -50324,8 +50280,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
-      "resonemang"
+      "modellering"
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -50438,7 +50393,7 @@ window.BANKMA1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "familjTidigare": [
       "Bestämma linjär funktion från villkor",
@@ -50661,7 +50616,7 @@ window.BANKMA1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "familjTidigare": [
       "Bestämma linjär funktion från villkor",
@@ -50911,7 +50866,7 @@ window.BANKMA1 = [
     ],
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarsstruktur": "ordnad",
     "svarFormat": [
@@ -52471,8 +52426,7 @@ window.BANKMA1 = [
       false
     ],
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -52544,7 +52498,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "ledtrad": "<p>Bestäm skärningspunktens x- och y-koordinat i termer av \\(a\\). “I första kvadranten och inte på axlarna” betyder att båda ska vara större än 0; behandla även fallet då linjerna är parallella.</p>",
     "traningsniva": 5,
@@ -52781,7 +52735,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "svarFormat": [
       "numeriskt",
@@ -53304,7 +53258,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "antalSvar": 2,
     "svarFormat": "lösningsmängd",
@@ -53885,7 +53839,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "modellering"
     ],
     "svarFormat": "intervall",
     "ledtrad": "<p>Registreringen börjar när tiden är 0 och slutar när 35 sekunder har gått. Ska ändpunkterna ingå?</p>",
@@ -55349,8 +55303,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarEtiketter": [
       [
@@ -55566,7 +55519,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "resonemang"
+      "problemlösning"
     ],
     "ledtrad": "<p>Skriv \\(f(f(x))=a(ax+b)+b\\) och jämför koefficienten framför x och konstanttermen med \\(9x-8\\).</p>",
     "traningsniva": 5,
@@ -56066,8 +56019,7 @@ window.BANKMA1 = [
     ],
     "formaga": [
       "procedur",
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -59776,8 +59728,7 @@ window.BANKMA1 = [
     "tolerans": 0.02,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Eftersom \\(f(0)=C\\) får du först C=50. Använd sedan \\(f(2)=72\\) för att lösa \\(50a^2=72\\).</p>",
@@ -61257,7 +61208,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "modellering"
     ],
     "ledtrad": "<p>Faktorn 0,88 anger både att värdet minskar och hur stor andel som återstår efter ett steg. Skillnaden upp till 1 ger minskningen.</p>",
     "svarFormat": "procent",
@@ -64096,7 +64047,7 @@ window.BANKMA1 = [
     "familj": "Skalning med potensfunktioner",
     "formaga": [
       "modellering",
-      "resonemang"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -64718,7 +64669,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Basåret är 100. Hur många indexenheter över 100 ligger index 124?</p>",
     "traningsniva": 1,
@@ -64936,7 +64887,7 @@ window.BANKMA1 = [
     "familj": "Använda potensregler",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 19,
@@ -65045,7 +64996,7 @@ window.BANKMA1 = [
     "familj": "Använda potensregler",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -65117,7 +65068,7 @@ window.BANKMA1 = [
     "familj": "Använda potensregler",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -65486,8 +65437,7 @@ window.BANKMA1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarsstruktur": "ordnad",
     "ledtrad": "<p>Använd index 150 som faktorn 1,50 i a. I b ska den verkliga skillnaden jämföras med det indexjusterade priset, inte med ursprungspriset.</p>",
@@ -66920,8 +66870,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "antalSvar": 3,
     "svarsstruktur": "mängd",
@@ -67465,8 +67414,8 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "procedur",
+      "problemlösning"
     ],
     "ledtrad": "<p>15 procentenheter mer än 25 % betyder att målet är 40 %. Låt \\(x\\) vara antalet nya killar och tänk på att även det totala medlemsantalet förändras.</p>",
     "traningsniva": 3,
@@ -68207,7 +68156,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "modellering",
-      "resonemang"
+      "problemlösning"
     ],
     "familjTidigare": [
       "Ränta på ränta",
@@ -69408,8 +69357,8 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "familj": "Använda potensregler",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "begrepp",
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -70084,7 +70033,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "ledtrad": "<p>Översätt båda årstyperna till faktorer. Produkten av två faktorer \\(1+p/100\\) och tre faktorer \\(1+(p-4)/100\\) ska ge samma totalfaktor som \\(1{,}06^5\\).</p>",
     "traningsniva": 4,
@@ -70460,8 +70409,7 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "familj": "Använda potensregler",
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "resonemang",
     "rättSvar": null,
@@ -70601,7 +70549,7 @@ window.BANKMA1 = [
     "familj": "Använda potensregler",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 5,
@@ -73633,7 +73581,7 @@ window.BANKMA1 = [
     "familj": "Använda potensregler",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -74824,8 +74772,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Jämför 4 % av 20 000 kr med 3,6 % av 20 000 kr plus årsavgiften 600 kr.</p>",
     "traningsniva": 2,
@@ -74918,8 +74865,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Räkna första årets räntekostnad för båda lånen och kom ihåg att lägga 700 kr till kostnaden för lån B.</p>",
     "traningsniva": 2,
@@ -75014,8 +74960,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "familjTidigare": [
       "Ränta på ränta",
@@ -75048,7 +74993,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "familjTidigare": "Ränta och ränta på ränta",
     "ledtrad": "<p>Jämför faktorn 1,04 med två halvårsfaktorer: 1,02 gånger 1,02.</p>",
@@ -75077,8 +75022,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "familjTidigare": [
       "Ränta på ränta",
@@ -75617,8 +75561,7 @@ window.BANKMA1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "procent",
     "ledtrad": "<p>Ställ upp en ekvation för förändringsfaktorn per år. Hur många gånger används faktorn?</p>",
@@ -75650,8 +75593,7 @@ window.BANKMA1 = [
     "tolerans": 0.06,
     "självrättning": true,
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "procent",
     "ledtrad": "<p>Dividera först bort startvärdet. Hur löser du \\(x^{10}=a\\)?</p>",
@@ -75682,8 +75624,8 @@ window.BANKMA1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "begrepp",
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vad händer med volymen om alla sidor i en kub fördubblas?</p>",
@@ -75715,7 +75657,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
@@ -75747,8 +75689,7 @@ window.BANKMA1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
@@ -75780,8 +75721,7 @@ window.BANKMA1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
@@ -77595,7 +77535,7 @@ window.BANKMA1 = [
     "formaga": [
       "problemlösning",
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -79059,8 +78999,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Upprepade procentuella förändringar multipliceras, de adderas inte.</p>",
     "traningsniva": 2,
@@ -79087,7 +79026,7 @@ window.BANKMA1 = [
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -80148,7 +80087,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "ledtrad": "<p>Höjden från topphörnet delar basen 10 cm i två lika delar. Börja med att bestämma höjden i en av de rätvinkliga trianglarna.</p>",
     "traningsniva": 3,
@@ -80205,8 +80144,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Jämför två längder: den gångna vägen \\(30+40\\) och den direkta sträckan mellan start och mål.</p>",
     "traningsniva": 3,
@@ -80240,8 +80178,7 @@ window.BANKMA1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "svarsstruktur": "ordnad",
     "ledtrad": "<p>Höjden är motstående katet i båda trianglarna. Bestäm först höjden med den stora triangeln; använd sedan samma höjd i den lilla.</p>",
@@ -80457,7 +80394,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Likställ de kvadrerade avstånden från \\((x,0)\\) till A och B. Då slipper du kvadratrötter.</p>",
@@ -80523,7 +80460,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "antalSvar": 2,
     "svarsstruktur": "mängd",
@@ -80561,8 +80498,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarFormat": [
       "numeriskt",
@@ -80641,8 +80577,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "resonemang"
+      "problemlösning"
     ],
     "svarFormat": [
       [
@@ -80897,8 +80832,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Vilken sida ligger mittemot den minsta vinkeln? Bestäm sedan hypotenusan med Pythagoras sats.</p>",
     "traningsniva": 3,
@@ -81376,8 +81310,7 @@ window.BANKMA1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "svarEtiketter": [
       "vinkel (°)",
@@ -81419,8 +81352,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "svarEtiketter": [
       "sin v",
@@ -81468,7 +81400,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "ledtrad": "<p>Skriv kateterna som \\(3k\\) och \\(4k\\). Vilket villkor ger arean 96 cm²?</p>",
     "traningsniva": 4,
@@ -81513,8 +81445,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>25° och 65° summerar till 90°. Hur byts sinus och cosinus när man går till komplementvinkeln?</p>",
     "traningsniva": 3,
@@ -81545,8 +81476,7 @@ window.BANKMA1 = [
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Den sökta kateten är motstående till 35° och 3,0 är hypotenusan.</p>",
     "traningsniva": 1,
@@ -81575,8 +81505,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Tolka \\(\\sin v=5/13\\) som motstående/hypotenusa. Vilken längd får den närliggande kateten?</p>",
     "traningsniva": 3,
@@ -82415,7 +82344,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "ledtrad": "<p>Bestäm först diagonalen i rektangeln 30×40. Den blir sedan en katet i en ny rätvinklig triangel.</p>",
     "traningsniva": 3,
@@ -82530,7 +82459,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "ledtrad": "<p>Använd först triangelns area för att bestämma den andra kateten. Först därefter kan du använda Pythagoras sats.</p>",
     "traningsniva": 3,
@@ -82652,8 +82581,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först diagonalen i en kvadratisk sidoyta. Använd sedan den diagonalen och en kubkant i en ny rätvinklig triangel.</p>",
     "traningsniva": 3,
@@ -82816,7 +82744,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "ledtrad": "<p>Motstående sidor i en parallellogram motsvarar samma vektor.</p>",
     "traningsniva": 3,
@@ -82941,8 +82869,7 @@ window.BANKMA1 = [
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först varje vektors riktning mot positiva x-axeln med arctan. Vinkeln mellan dem är skillnaden mellan riktningsvinklarna.</p>",
     "traningsniva": 4,
@@ -83664,7 +83591,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Summavektorn är \\((4+k,4)\\). Kravet på längden 10 ger en ekvation med två möjliga tecken; villkoret ”till höger” avgör vilket.</p>",
     "traningsniva": 4,
@@ -83830,7 +83757,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "resonemang"
+      "problemlösning"
     ],
     "ledtrad": "<p>Kvadrera båda längdvillkoren. När ekvationerna subtraheras försvinner kvadrattermerna och du får en linjär relation mellan a och b.</p>",
     "traningsniva": 5,
@@ -84079,8 +84006,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Det första längdvillkoret ger två möjliga x. Testa sedan båda i det andra längdvillkoret.</p>",
@@ -84408,7 +84334,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "ledtrad": "<p>Den lilla cirkelns diameter är kvadratens sida. Kvadratens diagonal är samtidigt den stora cirkelns diameter.</p>",
     "traningsniva": 4,
@@ -84465,7 +84391,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Höjden delar basen 6 i två lika delar. Vilka blir närliggande katet och hypotenusa till 60°?</p>",
     "traningsniva": 3,
@@ -85247,8 +85173,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarFormat": [
       [
@@ -85364,8 +85289,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "antalSvar": 2,
     "svarsstruktur": "mängd",
@@ -85433,7 +85357,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "resonemang"
+      "problemlösning"
     ],
     "ledtrad": "<p>Jämför kvadrerade längder så slipper du rottecken. Efter att k-värdena hittats måste längden beräknas för båda.</p>",
     "traningsniva": 5,
@@ -85821,8 +85745,7 @@ window.BANKMA1 = [
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Längden påverkas av skalärens belopp \\(|-3|\\), inte av dess tecken.</p>",
     "traningsniva": 2,
@@ -86338,7 +86261,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "ledtrad": "<p>Dividera relationen med \\(\\cos v\\). Då får du ett katetförhållande utan att behöva bestämma vinkeln.</p>",
     "traningsniva": 4,
@@ -86367,8 +86290,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först \\(\\cos v\\) genom att komplettera 5–12–13-triangeln.</p>",
     "traningsniva": 3,
@@ -86511,7 +86433,7 @@ window.BANKMA1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Under vridningen är det garderobens diagonal som avgör den största höjden.</p>",
     "traningsniva": 3,
@@ -86910,7 +86832,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "begrepp"
     ],
     "svarsstruktur": "ordnad",
     "ledtrad": "<p>I b behöver du först ta reda på vinkeln \\(v\\) ur \\(\\sin v=0,6\\). Jämför noga \\(2\\sin v\\) med \\(\\sin(2v)\\).</p>",
@@ -86966,7 +86888,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "ledtrad": "<p>Diagonalen delar kvadraten i en rätvinklig triangel med två lika långa kateter \\(s\\).</p>",
     "traningsniva": 4,
@@ -87086,7 +87008,7 @@ window.BANKMA1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "ledtrad": "<p>Uttryck först basen och hypotenusan i en triangel med höjd \\(h\\) och markvinkel \\(v\\). Skriv sedan omkretsen som en funktion av \\(v\\).</p>",
     "traningsniva": 5,
@@ -93962,8 +93884,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Pröva med en kvadrat med sidan 1 m och en med sidan 2 m.</p>",
     "traningsniva": 2,
@@ -94153,7 +94074,7 @@ window.BANKMA1 = [
     "familj": "Omkrets och area av månghörningar",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -94223,7 +94144,7 @@ window.BANKMA1 = [
     "familj": "Cirkelns omkrets och area",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -94976,8 +94897,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Kan ett tal i kvadrat bli negativt?</p>",
     "traningsniva": 2,
@@ -95357,8 +95277,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Olika färg kan ske i två ordningar: vit–svart eller svart–vit. Efter första draget finns 9 kulor kvar.</p>",
     "traningsniva": 3,
@@ -95759,8 +95678,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "svarsstruktur": "ordnad",
     "spelDelning": "deluppgifter",
@@ -95886,8 +95804,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>”Minst ett vinstkort” är enklast via motsatsen: två nitkort.</p>",
     "traningsniva": 3,
@@ -95918,8 +95835,7 @@ window.BANKMA1 = [
     "tolerans": 0.0001,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Räkna först sannolikheten att alla tre fungerar. ”Minst en fungerar inte” är komplementet.</p>",
     "traningsniva": 3,
@@ -95986,7 +95902,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först om summan B+C är jämn eller udda. Vilken paritet måste A då ha?</p>",
     "traningsniva": 3,
@@ -96056,8 +95972,7 @@ window.BANKMA1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Larmet uteblir bara i ett enda fall: alla tre sensorer missar samtidigt.</p>",
     "traningsniva": 3,
@@ -96376,8 +96291,7 @@ window.BANKMA1 = [
     "tolerans": 0.0001,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>”Minst en underkänd” är motsatsen till att alla fem blir godkända.</p>",
     "traningsniva": 3,
@@ -96410,7 +96324,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Villkoret ”produkten är jämn” tar bort alla utfall där båda tärningarna är udda. Räkna sedan hur många av de återstående utfallen som också har jämn summa.</p>",
     "traningsniva": 4,
@@ -96527,8 +96441,7 @@ window.BANKMA1 = [
     ],
     "formaga": [
       "procedur",
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -96570,8 +96483,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Exakt två gröna och en gul kan komma i tre ordningar. Räkna en ordning och jämför de andra.</p>",
     "traningsniva": 4,
@@ -96603,7 +96515,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Låt \\(p\\) vara sannolikheten att en pilkastare får högsta poäng. Skriv den totala sannolikheten för ”högsta poäng eller dam” som en summa av de två vägarna.</p>",
     "traningsniva": 5,
@@ -96669,7 +96581,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Börja med komplementet: sannolikheten att varken \\(A\\) eller \\(B\\) inträffar är 0,10.</p>",
     "traningsniva": 4,
@@ -97190,7 +97102,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarEtiketter": [
       "Sannolikhet för vinst",
@@ -97261,7 +97173,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Begränsa först utfallsrummet till de par där minst en kula är röd. Jämför sedan hur många av dessa par som är röd–röd.</p>",
     "traningsniva": 5,
@@ -97297,7 +97209,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Jämför särskilt den andra faktorn: utan återläggning finns 8 kulor kvar, med återläggning finns fortfarande 9.</p>",
     "traningsniva": 4,
@@ -97537,8 +97449,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Vilken del av datainsamlingen blir osäker när deltagarna ska återge detaljer långt tillbaka i tiden?</p>",
     "traningsniva": 2,
@@ -98053,8 +97964,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarsstruktur": "ordnad",
     "svarFormat": [
@@ -98284,8 +98194,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Sök en händelse som direkt kan förklara både paraplyanvändningen och de blöta gatorna.</p>",
     "traningsniva": 1,
@@ -98382,8 +98291,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Vilken egenskap hos själva branden kan påverka båda variablerna?</p>",
     "traningsniva": 2,
@@ -98606,8 +98514,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Hur mycket kan en enda observation flytta medelvärdet när gruppen är liten?</p>",
     "traningsniva": 2,
@@ -99015,7 +98922,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Vilka elever har ingen möjlighet alls att hamna i urvalet?</p>",
     "traningsniva": 2,
@@ -99080,8 +98987,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Skilj på vilka som får enkäten och vilka som faktiskt lämnar data.</p>",
     "traningsniva": 2,
@@ -99113,7 +99019,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Fundera på om människor som befinner sig i en simhall kan skilja sig från hela befolkningen just i den egenskap som mäts.</p>",
     "traningsniva": 2,
@@ -99146,8 +99052,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Slumpning minskar systematiska fel men tar inte bort slumpvariation.</p>",
     "traningsniva": 2,
@@ -99588,8 +99493,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Vad betyder \\(\\frac58\\) i första draget? Hur många kulor av varje färg finns kvar efter det?</p>",
     "traningsniva": 3,
@@ -99659,8 +99563,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Varje par grenar från samma nod ska summera till 1. I c är det kortare att räkna sannolikheten för två blå och ta komplementet.</p>",
     "traningsniva": 3,
@@ -99861,7 +99764,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Beräkna först \\(P(\\text{båda röda})\\) och \\(P(\\text{minst en röd})\\). Den sökta sannolikheten är den första dividerad med den andra.</p>",
     "traningsniva": 5,
@@ -99892,8 +99795,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Det finns bara ett sätt att få ingen blå kula: båda måste vara röda.</p>",
     "traningsniva": 3,
@@ -99958,8 +99860,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Exakt två träffar kan komma i tre olika ordningar. Börja med sannolikheten för en av ordningarna.</p>",
     "traningsniva": 3,
@@ -100118,7 +100019,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "antalSvar": 2,
     "ledtrad": "<p>Skriv ett uttryck för ”minst en fungerar” och ett för ”exakt en fungerar”. De två ekvationerna kan kombineras för att få både \\(p+q\\) och \\(pq\\).</p>",
@@ -100314,8 +100215,7 @@ window.BANKMA1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "svarsstruktur": "ordnad",
     "spelDelning": "deluppgifter",
@@ -100400,8 +100300,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Räkna sannolikheten att ingen av de nio fågelmammorna är i sitt bo: varje bo bidrar då med faktorn 0,75.</p>",
     "traningsniva": 3,
@@ -100502,8 +100401,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Komplementet är att varken den fyrsidiga eller den sexsidiga tärningen visar 2.</p>",
     "traningsniva": 3,
@@ -100537,8 +100435,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "resonemang",
-      "problemlösning"
+      "procedur"
     ],
     "svarsstruktur": "ordnad",
     "ledtrad": "<p>Generaliserar du ”ingen framgång” från fem försök till \\(n\\) försök får du en potens med exponenten \\(n\\).</p>",
@@ -100630,8 +100527,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Räkna först sannolikheten att ingen start misslyckas, alltså att alla fyra lyckas.</p>",
     "traningsniva": 3,
@@ -100670,7 +100566,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>I a: uttryck sannolikheten för ”ingen defekt bland två”. I b: använd samma komplementidé med \\(n\\) detaljer och sök det minsta heltal som uppfyller kravet.</p>",
     "traningsniva": 5,
@@ -100976,7 +100872,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Börja med ekvationen \\(2p(1-p)=0{,}42\\). I b måste både exakt två och exakt tre lyckade försök räknas med.</p>",
     "traningsniva": 5,
@@ -101089,8 +100985,7 @@ window.BANKMA1 = [
     "tolerans": 0.0001,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Komplementet till ”minst en sexa” är ”ingen sexa i något av de fem kasten”.</p>",
     "traningsniva": 3,
@@ -101533,8 +101428,8 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": false,
     "formaga": [
-      "resonemang",
-      "problemlösning"
+      "problemlösning",
+      "procedur"
     ],
     "ledtrad": "<p>Skriv de tre möjliga ordningarna med två röda och en blå. Kontrollera hur sannolikheten förändras längs varje väg utan återläggning.</p>",
     "traningsniva": 5,
@@ -101699,8 +101594,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "modellering",
-      "resonemang"
+      "modellering"
     ],
     "svarsstruktur": "ordnad",
     "svarFormat": [
@@ -103062,8 +102956,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Skilj på vad stickprovet faktiskt visar och hur säkert den lilla skillnaden kan generaliseras till hela populationen.</p>",
     "traningsniva": 2,
@@ -103481,8 +103374,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Skilj på ett genomsnitt över många upprepningar och vad som måste ske i ett enskilt stickprov.</p>",
     "traningsniva": 2,
@@ -104238,8 +104130,8 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "resonemang",
-      "begrepp"
+      "begrepp",
+      "procedur"
     ],
     "ledtrad": "<p>Den första kulan kan vara röd eller blå. Beräkna sannolikheten för ”andra röd” längs båda vägarna och addera.</p>",
     "traningsniva": 4,
@@ -104302,8 +104194,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Ta med båda ordningarna som ger en röd och en blå.</p>",
     "traningsniva": 3,
@@ -104397,8 +104288,8 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "resonemang",
-      "begrepp"
+      "begrepp",
+      "procedur"
     ],
     "ledtrad": "<p>Jämför sannolikheten för ordningarna röd–blå och blå–röd inom det givna villkoret.</p>",
     "traningsniva": 4,
@@ -105365,8 +105256,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Ett stickprov är bara en del av populationen. Fundera på om två slumpurval måste råka innehålla exakt samma sammansättning.</p>",
     "traningsniva": 2,
@@ -105398,8 +105288,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Skilj på <strong>slumpmässig osäkerhet</strong> och <strong>systematiskt urvalsfel</strong>. Påverkas de på samma sätt av ett större n?</p>",
     "traningsniva": 2,
@@ -105432,7 +105321,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Om osäkerheten är proportionell mot \\(1/\\sqrt n\\), måste \\(\\sqrt n\\) fördubblas för att osäkerheten ska halveras.</p>",
@@ -105464,8 +105353,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Representativitet beror på hur deltagarna valts, inte bara på hur många de är.</p>",
     "traningsniva": 2,
@@ -105497,8 +105385,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Att gå från 100 till 400 fyrdubblar n och halverar ungefär \\(1/\\sqrt n\\).</p>",
     "traningsniva": 2,
@@ -105729,8 +105616,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Dela upp händelsen i ”exakt tre kronor” och ”exakt fyra kronor”.</p>",
     "traningsniva": 3,
@@ -106025,8 +105911,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>En sannolikhet ligger alltid mellan 0 och 1, eller mellan 0 % och 100 %.</p>",
     "traningsniva": 2,
@@ -106547,8 +106432,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Påverkar utfallet av den första händelsen sannolikheten för den andra?</p>",
     "traningsniva": 1,
@@ -107106,8 +106990,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Vad händer med antalet kulor av varje sort efter den första dragningen?</p>",
     "traningsniva": 2,
@@ -107564,8 +107447,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Vilken händelse täcker precis alla utfall som inte ingår i den första?</p>",
     "traningsniva": 2,
@@ -108140,7 +108022,7 @@ window.BANKMA1 = [
     "familj": "Sannolikhet med träddiagram",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -108336,7 +108218,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Skriv alla risker i samma form, till exempel decimalform, innan du jämför.</p>",
     "traningsniva": 1,
@@ -108628,8 +108510,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Tänk på skillnaden mellan hur mycket risken ändras i procentenheter och i procent.</p>",
     "traningsniva": 2,
@@ -108657,7 +108538,7 @@ window.BANKMA1 = [
     "familj": "Bedöma risk och säkerhet",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -108693,8 +108574,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Positiv korrelation: båda variablerna tenderar att öka tillsammans. Negativ: den ena minskar när den andra ökar. r nära ±1 betyder starkt linjärt samband.</p>",
     "traningsniva": 1,
@@ -108723,8 +108603,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Positiv korrelation: båda variablerna tenderar att öka tillsammans. Negativ: den ena minskar när den andra ökar. r nära ±1 betyder starkt linjärt samband.</p>",
     "traningsniva": 1,
@@ -108753,8 +108632,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Positiv korrelation: båda variablerna tenderar att öka tillsammans. Negativ: den ena minskar när den andra ökar. r nära ±1 betyder starkt linjärt samband.</p>",
     "traningsniva": 1,
@@ -108783,8 +108661,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Positiv korrelation: båda variablerna tenderar att öka tillsammans. Negativ: den ena minskar när den andra ökar. r nära ±1 betyder starkt linjärt samband.</p>",
     "traningsniva": 1,
@@ -108813,8 +108690,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Positiv korrelation: båda variablerna tenderar att öka tillsammans. Negativ: den ena minskar när den andra ökar. r nära ±1 betyder starkt linjärt samband.</p>",
     "traningsniva": 1,
@@ -108843,8 +108719,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Positiv korrelation: båda variablerna tenderar att öka tillsammans. Negativ: den ena minskar när den andra ökar. r nära ±1 betyder starkt linjärt samband.</p>",
     "traningsniva": 2,
@@ -108904,8 +108779,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Positiv korrelation: båda variablerna tenderar att öka tillsammans. Negativ: den ena minskar när den andra ökar. r nära ±1 betyder starkt linjärt samband.</p>",
     "traningsniva": 2,
@@ -108934,8 +108808,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Positiv korrelation: båda variablerna tenderar att öka tillsammans. Negativ: den ena minskar när den andra ökar. r nära ±1 betyder starkt linjärt samband.</p>",
     "traningsniva": 2,
@@ -108964,8 +108837,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
     "traningsniva": 1,
@@ -108998,8 +108870,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
     "traningsniva": 1,
@@ -109032,8 +108903,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
     "traningsniva": 1,
@@ -109066,8 +108936,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
     "traningsniva": 1,
@@ -109100,8 +108969,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
     "traningsniva": 1,
@@ -109134,8 +109002,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
     "traningsniva": 1,
@@ -109168,8 +109035,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
     "traningsniva": 2,
@@ -109202,8 +109068,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
     "traningsniva": 2,
@@ -109236,8 +109101,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
     "traningsniva": 1,
@@ -109305,8 +109169,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
     "traningsniva": 2,
@@ -109339,8 +109202,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
     "traningsniva": 2,
@@ -109373,8 +109235,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
     "traningsniva": 2,
@@ -109407,8 +109268,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
     "traningsniva": 2,
@@ -109441,8 +109301,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
     "traningsniva": 1,
@@ -109475,8 +109334,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
     "traningsniva": 1,
@@ -109508,8 +109366,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
     "traningsniva": 1,
@@ -109541,8 +109398,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
     "traningsniva": 1,
@@ -109574,8 +109430,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
     "traningsniva": 1,
@@ -109607,8 +109462,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
     "traningsniva": 1,
@@ -109640,8 +109494,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
     "traningsniva": 2,
@@ -109739,8 +109592,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
     "traningsniva": 2,
@@ -109772,8 +109624,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
     "traningsniva": 1,
@@ -109805,8 +109656,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
     "traningsniva": 2,
@@ -109838,8 +109688,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
     "traningsniva": 1,
@@ -109871,8 +109720,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
     "traningsniva": 1,
@@ -109905,8 +109753,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
     "traningsniva": 1,
@@ -109939,8 +109786,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
     "traningsniva": 1,
@@ -109973,8 +109819,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
     "traningsniva": 1,
@@ -110007,8 +109852,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
     "traningsniva": 1,
@@ -110041,8 +109885,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
     "traningsniva": 2,
@@ -110109,8 +109952,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
     "traningsniva": 2,
@@ -110143,8 +109985,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
     "traningsniva": 2,
@@ -110178,8 +110019,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
     "traningsniva": 1,
@@ -110212,8 +110052,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
     "traningsniva": 2,
@@ -110246,8 +110085,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
     "traningsniva": 2,
@@ -110314,8 +110152,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Felmarginalen anger hur mycket resultatet kan skilja sig från det verkliga värdet på grund av slumpen i urvalet.</p>",
     "traningsniva": 1,
@@ -110347,8 +110184,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Felmarginalen anger hur mycket resultatet kan skilja sig från det verkliga värdet på grund av slumpen i urvalet.</p>",
     "traningsniva": 1,
@@ -110380,8 +110216,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Felmarginalen anger hur mycket resultatet kan skilja sig från det verkliga värdet på grund av slumpen i urvalet.</p>",
     "traningsniva": 2,
@@ -110413,8 +110248,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Felmarginalen anger hur mycket resultatet kan skilja sig från det verkliga värdet på grund av slumpen i urvalet.</p>",
     "traningsniva": 2,
@@ -110446,8 +110280,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Felmarginalen anger hur mycket resultatet kan skilja sig från det verkliga värdet på grund av slumpen i urvalet.</p>",
     "traningsniva": 2,
@@ -110835,8 +110668,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Hur mycket kan resultatet variera vid få försök?</p>",
     "traningsniva": 2,
@@ -111065,8 +110897,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Har alla elever samma chans att komma med i urvalet?</p>",
     "traningsniva": 2,
@@ -111095,8 +110926,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Vem väljer att ringa in?</p>",
     "traningsniva": 2,
@@ -111125,8 +110955,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Liknar golfklubbens medlemmar kommunens invånare i allmänhet?</p>",
     "traningsniva": 2,
@@ -111317,8 +111146,8 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "procedur",
+      "problemlösning"
     ],
     "ledtrad": "<p>Jämför två intilliggande termer. Hur mycket ökar antalet stickor när figurnumret ökar med 1?</p>",
     "traningsniva": 3,
@@ -111482,8 +111311,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur",
       "begrepp",
-      "modellering",
-      "resonemang"
+      "modellering"
     ],
     "ledtrad": "<p>Bestäm först när modellen når 24 liter. Tiden börjar vid 0 och volymen minskar hela tiden.</p>",
     "traningsniva": 3,
@@ -111898,7 +111726,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -112772,8 +112600,8 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "procedur",
+      "problemlösning"
     ],
     "ledtrad": "<p>Försök skriva varje term som produkten av två intilliggande heltal och jämför med termnumret.</p>",
     "traningsniva": 4,
@@ -112939,8 +112767,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Vilka personer hade över huvud taget möjlighet och motivation att svara?</p>",
     "traningsniva": 2,
@@ -113704,7 +113531,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "modellering",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Vad händer om du fortsätter lägga till 40 cm år efter år under mycket lång tid?</p>",
     "traningsniva": 2,
@@ -113854,8 +113681,7 @@ window.BANKMA1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "modellering",
-      "resonemang"
+      "modellering"
     ],
     "ledtrad": "<p>Efter beräkningarna: fråga vilka verkliga faktorer som saknas när all restid skrivs som sträcka delad med en enda hastighet.</p>",
     "traningsniva": 3,
@@ -114408,8 +114234,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Använd ett tillräckligt stort fönster för hela intervallet 0–20. Sluta inte söka efter den första skärningen.</p>",
     "traningsniva": 3,
@@ -114607,8 +114432,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Gör vänsterledet och högerledet till var sin y-funktion.</p>",
     "traningsniva": 2,
@@ -115309,8 +115133,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Skillnad mellan två procenttal mäts i procentenheter. Relativ procentuell ökning dividerar förändringen med startvärdet.</p>",
     "traningsniva": 2,
@@ -115443,7 +115266,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Använd ett startpris på 100 kr eller multiplicera förändringsfaktorerna.</p>",
     "traningsniva": 2,
@@ -115626,8 +115449,7 @@ window.BANKMA1 = [
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Procentuell minskning beräknas med det första alternativets 42 kg som jämförelsevärde.</p>",
     "traningsniva": 1,
@@ -115659,8 +115481,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>För B måste du lägga ihop den löpande mängden och engångsinsatsen innan du jämför.</p>",
     "traningsniva": 2,
@@ -116367,7 +116188,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -116850,8 +116671,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Skilj på om kvoten 8/4 är matematisk korrekt och hur starkt underlag 12 personer ger för en större population.</p>",
     "traningsniva": 3,
@@ -118340,7 +118160,7 @@ window.BANKMA1 = [
     "familj": "Minustecken framför parentes",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -118718,7 +118538,7 @@ window.BANKMA1 = [
     "familj": "Ekvationer med nämnare",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -119665,7 +119485,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Jämför en grov uppskattning av väggarean med hur stor area en burk täcker. Kontrollera sedan med de exakta måtten.</p>",
     "traningsniva": 3,
@@ -120289,7 +120109,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "resonemang"
+      "procedur"
     ],
     "svarsstruktur": "ordnad",
     "ledtrad": "<p>Gör tjockleken till meter och densiteten till kg/m³ innan du multiplicerar area · tjocklek · densitet.</p>",
@@ -120395,7 +120215,8 @@ window.BANKMA1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "resonemang"
+      "begrepp",
+      "procedur"
     ],
     "svarsstruktur": "ordnad",
     "svarFormat": [
@@ -120678,8 +120499,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "familj": "Dosering och flöden",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -120739,7 +120559,7 @@ window.BANKMA1 = [
     "familj": "Dosering och flöden",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -121090,8 +120910,7 @@ window.BANKMA1 = [
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Mängden löst ämne är oförändrad. Det är bara totalvolymen som minskar.</p>",
     "traningsniva": 3,
@@ -121176,8 +120995,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familj": "Formler i yrkesarbete",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 187,
@@ -121253,7 +121071,7 @@ window.BANKMA1 = [
     "familj": "Formler i yrkesarbete",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 130,
@@ -121542,8 +121360,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "familj": "Dosering och flöden",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -121633,8 +121450,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Vid spädning med vatten ändras inte mängden löst ämne. Sätt därför mängden löst ämne före och efter lika.</p>",
     "traningsniva": 3,
@@ -121842,7 +121658,7 @@ window.BANKMA1 = [
     "familj": "Formler i yrkesarbete",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "resonemang",
     "rättSvar": null,
@@ -122411,8 +122227,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familj": "Dosering och flöden",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "rättSvar": 2,
@@ -122607,7 +122422,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Efter varje avtappning försvinner samma andel av både lösning och löst ämne eftersom blandningen är väl blandad.</p>",
@@ -123345,7 +123160,7 @@ window.BANKMA1 = [
     "självrättning": false,
     "formaga": [
       "procedur",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Välj avrundningar som gör huvudräkningen enkel men behåller rätt storleksordning. Det finns inte alltid ett enda godtagbart överslag.</p>",
     "traningsniva": 3,
@@ -123376,7 +123191,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Utgå från hur varje approximation ändrar en eller båda faktorerna. Du behöver inte multiplicera exakt för att se vilket håll felet går åt.</p>",
     "traningsniva": 3,
@@ -123979,7 +123794,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Garantin måste klara fallet där alla tre delarnas avvikelser har samma tecken. Hur stor blir då den totala avvikelsen?</p>",
     "traningsniva": 4,
@@ -124040,7 +123855,7 @@ window.BANKMA1 = [
     ],
     "självrättning": true,
     "formaga": [
-      "resonemang"
+      "procedur"
     ],
     "svarsstruktur": "ordnad",
     "ledtrad": "<p>Gör tid till sekunder och volym till liter. Använd sambandet volym = flöde · aktiv tid.</p>",
@@ -124711,7 +124526,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -124830,7 +124645,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "svarEtiketter": [
       "Målvärde C (mm)",
@@ -125608,7 +125423,8 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "resonemang"
+      "procedur",
+      "problemlösning"
     ],
     "ledtrad": "<p>När x liter av den gamla blandningen tappas ur försvinner bara 25 % av x som glykol. Påfyllningen är däremot ren glykol.</p>",
     "traningsniva": 4,
@@ -125783,7 +125599,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "procedur",
-      "resonemang"
+      "problemlösning"
     ],
     "ledtrad": "<p>Avdunstningen ändrar totalvolymen men inte mängden löst ämne. Bestäm därför först hur mycket löst ämne som måste finnas efter avdunstningen.</p>",
     "traningsniva": 5,
@@ -125845,8 +125661,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Addera mängden löst ämne från de båda lösningarna och dividera med den nya totalvolymen.</p>",
     "traningsniva": 3,
@@ -125937,7 +125752,8 @@ window.BANKMA1 = [
     "självrättning": false,
     "formaga": [
       "modellering",
-      "problemlösning"
+      "problemlösning",
+      "resonemang"
     ],
     "ledtrad": "<p>Efter att du har härlett olikheten: fundera på vilket M i intervallet som gör högerledet minst och därför gör garantin svårast att uppfylla.</p>",
     "traningsniva": 5,
@@ -127856,7 +127672,8 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "procedur",
+      "resonemang"
     ],
     "ledtrad": "<p>Kontrollera vad procenten ska vara procent <em>av</em>.</p>",
     "traningsniva": 3,
@@ -129563,8 +129380,7 @@ window.BANKMA1 = [
   "tolerans": null,
   "självrättning": true,
   "formaga": [
-    "begrepp",
-    "resonemang"
+    "begrepp"
   ],
   "ledtrad": "<p>Utgå från vad ungefär en liter vatten väger.</p>",
   "traningsniva": 1,
@@ -129615,8 +129431,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Gör ett snabbt överslag med avrundade tal och jämför med svaret.</p>",
     "traningsniva": 1,
@@ -129708,8 +129523,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Gör ett snabbt överslag med avrundade tal och jämför med svaret.</p>",
     "traningsniva": 2,
@@ -130043,7 +129857,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Jämför mätvärdet med det tillåtna intervallet: nominellt mått minus tolerans upp till nominellt mått plus tolerans.</p>",
     "traningsniva": 1,
@@ -130073,8 +129887,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Jämför mätvärdet med det tillåtna intervallet: nominellt mått minus tolerans upp till nominellt mått plus tolerans.</p>",
     "traningsniva": 1,
@@ -130104,8 +129917,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Jämför mätvärdet med det tillåtna intervallet: nominellt mått minus tolerans upp till nominellt mått plus tolerans.</p>",
     "traningsniva": 2,
@@ -130627,8 +130439,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Tänk på om spillet ska läggas till eller dras bort, och vad procentsatsen räknas på.</p>",
     "traningsniva": 1,
@@ -130658,8 +130469,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Tänk på om spillet ska läggas till eller dras bort, och vad procentsatsen räknas på.</p>",
     "traningsniva": 2,
@@ -131792,8 +131602,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Tänk på vad som händer om beräkningen avrundas åt fel håll.</p>",
     "traningsniva": 1,
@@ -132460,8 +132269,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Vilket instrument har rätt mätområde och tillräcklig noggrannhet för uppgiften?</p>",
     "traningsniva": 1,
@@ -132491,8 +132299,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Vilket instrument har rätt mätområde och tillräcklig noggrannhet för uppgiften?</p>",
     "traningsniva": 1,
@@ -132522,8 +132329,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Vilket instrument har rätt mätområde och tillräcklig noggrannhet för uppgiften?</p>",
     "traningsniva": 2,
@@ -132553,8 +132359,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Vilket instrument har rätt mätområde och tillräcklig noggrannhet för uppgiften?</p>",
     "traningsniva": 2,
@@ -132704,8 +132509,8 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "resonemang",
-      "procedur"
+      "procedur",
+      "begrepp"
     ],
     "ledtrad": "<p>Jämför inte bara antalet räddningar. Beräkna räddningar dividerat med antal straffar för båda.</p>",
     "spel": true,
@@ -132740,8 +132545,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Bestäm först hur stor del av hela figuren som är färgad i A respektive B.</p>",
     "spel": true,
@@ -132940,7 +132744,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Oljan ingår i den färdiga blandningens totalmängd. Nämnaren är därför 12 + x, inte bara 12.</p>",
     "spel": true,
@@ -132972,7 +132776,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>När du lägger till en svensk låt ökar både antalet svenska låtar och det totala antalet låtar.</p>",
     "spel": true,
@@ -133004,7 +132808,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Antalet röda ändras inte, men nämnaren minskar när blå kulor tas bort.</p>",
     "spel": true,
@@ -133201,8 +133005,8 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "resonemang",
-      "procedur"
+      "procedur",
+      "begrepp"
     ],
     "ledtrad": "<p>För att jämföra koncentrationen behöver du jämföra koncentrat/hela blandningen.</p>",
     "spel": true,
@@ -133301,8 +133105,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "resonemang",
-      "problemlösning"
+      "procedur"
     ],
     "ledtrad": "<p>Förläng förhållandena så att B får samma värde i båda.</p>",
     "spel": true,
@@ -133337,7 +133140,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Skriv antalen som 5k och 4k. Vad händer med flickornas antal när 6 lämnar?</p>",
     "spel": true,
@@ -133369,7 +133172,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Beskriv den ursprungliga legeringen som 7k kg koppar och 3k kg zink. Kopparmängden ändras inte när zink tillsätts.</p>",
     "spel": true,
@@ -133401,7 +133204,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Beskriv ursprungsantalen som 2k och 3k. Efter flytten ökar den ena gruppen med 6 och den andra minskar med 6.</p>",
     "spel": true,
@@ -133463,8 +133266,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Vid direkt proportionalitet ska kvoten y/x vara densamma för alla värdepar.</p>",
     "spel": true,
@@ -133758,8 +133560,7 @@ window.BANKMA1 = [
     "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "ledtrad": "<p>Ett direkt proportionellt samband har formen y = kx och värdet 0 när x = 0.</p>",
     "spel": true,
@@ -134157,8 +133958,7 @@ window.BANKMA1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Division och multiplikation har samma prioritet. I vilken ordning ska de då göras?</p>",
     "svarFormat": "heltal",
@@ -134419,7 +134219,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Pröva olika placeringar. Vilken del av uttrycket vill du ska multipliceras med den sista tvåan?</p>",
     "svarFormat": "heltal",
@@ -134536,7 +134336,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Numrera talen från 1 till 5 och gå igenom alla sätt att välja var parentesen börjar och slutar. Räkna ut varje fall.</p>",
     "svarFormat": "heltal",
@@ -135210,7 +135010,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Para ihop termerna två och två. Vad blir varje par, och hur många par finns det?</p>",
     "svarFormat": "heltal",
@@ -135243,7 +135043,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Vilka tal tar ut varandra? Vilka tal blir kvar?</p>",
     "svarFormat": "heltal",
@@ -135745,7 +135545,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Tänk på vilka bråk med nämnaren 8 som har tre decimaler. Vad är \\(\\frac18\\) i decimalform?</p>",
     "svarFormat": "decimalform",
@@ -136069,8 +135869,7 @@ window.BANKMA1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Beräkna både Kims svar och det exakta svaret.</p>",
     "svarFormat": "decimalform",
@@ -136100,7 +135899,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Vilken är den största tjocklek en bok kan ha om den avrundas till 3,8 cm?</p>",
     "svarFormat": "heltal",
@@ -136232,7 +136031,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Bestäm först vilka värden \\(x\\) kan ha. Vilka värden kan då \\(2x\\) ha?</p>",
     "svarFormat": "heltal",
@@ -136571,8 +136370,7 @@ window.BANKMA1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Vad är hälften av 40?</p>",
     "svarFormat": "heltal",
@@ -136605,7 +136403,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Avrundades faktorerna åt samma håll? Beräkna gärna det exakta värdet.</p>",
     "traningsniva": 3,
@@ -136670,8 +136468,7 @@ window.BANKMA1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Dela 1 000 med det exakta priset. Kan man köpa en del av en biljett?</p>",
     "svarFormat": "heltal",
@@ -137551,7 +137348,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Undersök de första termerna: \\(\\frac12\\), \\(\\frac12+\\frac16\\), \\(\\frac12+\\frac16+\\frac1{12}\\). Ser du ett mönster? Eller: skriv \\(\\frac1{n(n+1)}\\) som \\(\\frac1n-\\frac1{n+1}\\).</p>",
     "svarFormat": "bråk",
@@ -137584,7 +137381,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Skriv varje bråk som 1 minus ett stambråk.</p>",
     "svarFormat": "bråk",
@@ -137873,7 +137670,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Jämför andelarna, inte antalen. Skriv båda i decimalform.</p>",
     "traningsniva": 3,
@@ -137973,7 +137770,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Tänk dig att företaget har 100 anställda. Hur många kvinnor och män arbetar då deltid?</p>",
     "svarFormat": "heltal",
@@ -139125,8 +138922,7 @@ window.BANKMA1 = [
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Räkna ut båda summorna. Varför blir de olika?</p>",
     "svarFormat": "heltal",
@@ -139417,7 +139213,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Har båda faktorerna avrundats åt samma håll? Om inte, räkna ut det exakta värdet.</p>",
     "traningsniva": 4,
@@ -139768,7 +139564,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Tänk dig en grupp på till exempel 10 000 personer. Hur många av dem är sjuka och testar positivt? Hur många är friska och testar positivt?</p>",
     "svarFormat": "heltal",
@@ -140032,7 +139828,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Pröva med sidorna 2 cm och 3 cm. Vilka blir areorna?</p>",
     "svarFormat": "kort_text",
@@ -140429,7 +140225,8 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur",
+      "problemlösning"
     ],
     "ledtrad": "<p>Vilka nämnare kan förlängas till 10, 100 eller 1 000? Vilka primfaktorer har de?</p>",
     "svarFormat": "heltal",
@@ -140745,7 +140542,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Hur många siffror har mönstret? Vilken rest får du när du delar 100 med det?</p>",
     "svarFormat": "heltal",
@@ -140955,8 +140752,7 @@ window.BANKMA1 = [
     "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Beräkna det exakta värdet. Hur stor är skillnaden i förhållande till det exakta värdet?</p>",
     "svarFormat": "decimalform",
@@ -140984,8 +140780,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Avrunda för att kunna räkna i huvudet:</p></li></ol><ul><li>slag per timme: \\(70\\cdot60\\approx4\\,000\\)</li><li>timmar per år: \\(24\\cdot365\\approx9\\,000\\)</li><li>år: 80</li></ul><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[4\\,000\\cdot9\\,000\\cdot80=2\\,880\\,000\\,000\\approx3\\cdot10^9.\\]</p></li><li><p>En exakt beräkning med de givna antagandena ger \\(70\\cdot60\\cdot24\\cdot365\\cdot80\\approx2{,}94\\cdot10^9\\).</p></li><li><p>Överslaget stämmer alltså bra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ungefär \\(3\\cdot10^9\\) slag</p></div>",
     "familj": "Överslag och rimlighet",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -141150,7 +140945,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "ledtrad": "<p>Dela upp i grupper om tre. Vilket värde får varje grupp?</p>",
     "svarFormat": "heltal",
@@ -144056,7 +143851,7 @@ window.BANKMA1 = [
   "familj": "Jämföra och välja bråktal",
   "formaga": [
     "begrepp",
-    "resonemang"
+    "procedur"
   ],
   "miniräknare": false,
   "geogebra": false,
@@ -144095,7 +143890,7 @@ window.BANKMA1 = [
   "familj": "Jämföra och välja bråktal",
   "formaga": [
     "begrepp",
-    "resonemang"
+    "procedur"
   ],
   "miniräknare": false,
   "geogebra": false,
@@ -144134,7 +143929,7 @@ window.BANKMA1 = [
   "familj": "Jämföra och välja bråktal",
   "formaga": [
     "begrepp",
-    "resonemang"
+    "procedur"
   ],
   "miniräknare": false,
   "geogebra": false,
@@ -151481,8 +151276,8 @@ window.BANKMA1 = [
   "s": "<div class=\"facit-v2\"><p>Lösningen \\(x=2\\) stämmer med Los felaktiga ekvation. Sätt in den där för att hitta k.</p><div class=\"facit-matte\">\\[\\begin{gathered}2(4+2)=3(2-4)+k\\\\12=-6+k\\quad\\Rightarrow\\quad k=18\\\\2(2x-2)=3x-12+18\\\\4x-4=3x+6\\\\x=10\\end{gathered}\\]</div><p>Det felaktiga ledet \\(2x+2\\) ska vara \\(2x-2\\), eftersom \\(-(x+2)=-x-2\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\).</p></div>",
   "familj": "Minustecken framför parentes",
   "formaga": [
-    "resonemang",
-    "procedur"
+    "procedur",
+    "problemlösning"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -151512,8 +151307,8 @@ window.BANKMA1 = [
   "s": "<div class=\"facit-v2\"><p>Om likheten ska gälla för alla x måste både x-koefficienterna och de konstanta termerna vara lika.</p><div class=\"facit-matte\">\\[\\begin{gathered}\\text{VL}=(2a+4)x-6a+4\\\\\\text{HL}=(a+9)x-2a-18+b\\\\2a+4=a+9\\quad\\Rightarrow\\quad a=5\\\\-6\\cdot5+4=-2\\cdot5-18+b\\\\-26=-28+b\\quad\\Rightarrow\\quad b=2\\end{gathered}\\]</div><p>Med \\(a=5\\) och \\(b=2\\) blir båda leden \\(14x-26\\), oavsett x.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=2\\).</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
-    "resonemang",
-    "procedur"
+    "procedur",
+    "problemlösning"
   ],
   "miniräknare": true,
   "geogebra": false,
@@ -152227,7 +152022,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "familj": "Kausalitet och bakomliggande variabler",
     "formaga": [
-      "resonemang"
+      "begrepp"
     ],
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -154774,7 +154569,8 @@ window.BANKMA1 = [
     "familj": "Beroende händelser i problemlösning",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur",
+      "problemlösning"
     ],
     "miniräknare": false,
     "geogebra": false,
@@ -154923,8 +154719,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan återläggning: räkna med det som finns kvar efter förra dragningen, och multiplicera längs grenen</p><p>\\(\\frac37\\cdot\\frac26\\) följer grenen röd och sedan röd igen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sannolikheten att båda kulorna är röda.</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "miniräknare": false,
     "geogebra": false,
@@ -154974,8 +154769,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med återläggning:</p></li><li><div class=\"facit-matte\">\\[\\left(\\frac5{12}\\right)^2=\\frac{25}{144}\\approx0{,}1736\\]</div></li><li><p>Utan återläggning:</p></li><li><div class=\"facit-matte\">\\[\\frac5{12}\\cdot\\frac4{11}=\\frac{20}{132}\\approx0{,}1515\\]</div></li><li><div class=\"facit-matte\">\\[17{,}36\\,\\%-15{,}15\\,\\%\\approx2{,}2\\ \\text{procentenheter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,2 procentenheter.</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -155301,8 +155095,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A:\\ 1{,}5^{1/5}\\approx1{,}0845\\ (8{,}4\\,\\%)\\]</div></li><li><div class=\"facit-matte\">\\[B:\\ 1{,}4^{1/4}\\approx1{,}0878\\ (8{,}8\\,\\%)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Företag B.</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "formaga": [
-      "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -157604,8 +157397,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{1{,}18}{1{,}23}\\approx0{,}96\\]</div></li><li><p>Priserna har stigit mer än lönerna, så reallönen har minskat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reallönen har minskat.</p></div>",
     "familj": "Procentuell förändring av index",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "miniräknare": false,
     "geogebra": false,
@@ -158550,7 +158342,7 @@ window.BANKMA1 = [
     "familj": "Läsa och felsöka program",
     "formaga": [
       "procedur",
-      "resonemang"
+      "begrepp"
     ],
     "miniräknare": false,
     "geogebra": false,
@@ -160689,8 +160481,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett proportionellt samband är en rät linje genom origo</p><p>Linjen skär y-axeln vid 40 kr: en resa på 0 km kostar 40 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej</p></div>",
     "familj": "Proportionella samband",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "miniräknare": false,
     "geogebra": false,
@@ -163059,8 +162850,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med 24 kartonger överskrids maxlasten. Man avrundar alltid nedåt när en gräns inte får passeras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "miniräknare": false,
     "geogebra": false,
@@ -165572,7 +165362,7 @@ window.BANKMA1 = [
     "familj": "Multiplikationsprincipen",
     "formaga": [
       "begrepp",
-      "resonemang"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -166242,7 +166032,7 @@ window.BANKMA1 = [
     "familj": "Ekvationslösning med digitalt verktyg",
     "formaga": [
       "modellering",
-      "resonemang"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": true,
@@ -166432,7 +166222,7 @@ window.BANKMA1 = [
     "familj": "Bedöma urval och representativitet",
     "formaga": [
       "problemlösning",
-      "resonemang"
+      "procedur"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -167082,8 +166872,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbytet multiplicerar båda variablerna med positiva tal</p><p>Längden i meter är längden i cm delad med 100. Vikten i gram är vikten i kg gånger 1 000. Varje punkt flyttas alltså, men alla längder ändras med samma faktor och alla vikter med samma faktor.</p></li><li><p class=\"facit-rubrik\">Diagrammet kan se annorlunda ut, men ordningen är densamma</p><p>Längderna och vikterna skalas med olika faktorer, så punktmolnet kan se mer utdraget åt något håll i det nya diagrammet. Eleven som var längst är ändå fortfarande längst och den som var tyngst fortfarande tyngst. Sambandet lutar fortfarande uppåt.</p></li><li><p class=\"facit-rubrik\">Regel: r ändras inte när en variabel multipliceras med ett positivt tal</p><p>Korrelationskoefficienten räknar med hur långt varje värde ligger från medelvärdet, mätt i antal standardavvikelser. När alla längder delas med 100 delas både avvikelserna och standardavvikelsen med 100, så antalet standardavvikelser blir detsamma. Samma sak gäller vikterna och faktorn 1 000. Därför är \\(r\\) oförändrad. Bara en multiplikation med ett negativt tal skulle byta tecken på \\(r\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(r=0{,}72\\).</p></div>",
     "familj": "Tolka korrelation",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "miniräknare": true,
     "geogebra": false,
@@ -167850,8 +167639,7 @@ window.BANKMA1 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla varje ekvation och se vad som blir kvar när x-termerna tas bort</p><p>\\(2(x+3)=2x+5\\) ger \\(2x+6=2x+5\\), alltså \\(6=5\\). Det stämmer aldrig, så ekvationen saknar lösning.</p><p>\\(2(x+3)=2x+6\\) gäller för alla x, och de andra två har lösningen x = 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(x+3)=2x+5\\)</p></div>",
     "familj": "Förstå ekvationer och lösningar",
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "miniräknare": false,
     "geogebra": false,
@@ -184347,8 +184135,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "svarFormat": null,
@@ -185641,8 +185428,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "resonemang"
+      "procedur"
     ],
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
@@ -189365,7 +189151,8 @@ window.BANKMA1 = [
       true
     ],
     "formaga": [
-      "procedur"
+      "procedur",
+      "resonemang"
     ],
     "svarstyp": "flera_delar",
     "svarsstruktur": "ordnad",
@@ -190522,8 +190309,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "självrättning": true,
     "formaga": [
-      "begrepp",
-      "resonemang"
+      "begrepp"
     ],
     "svarstyp": "alternativ",
     "svarFormat": null,

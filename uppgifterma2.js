@@ -55685,5 +55685,141 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "2b",
     "2c"
   ]
+},
+{
+  "id": "4.2156",
+  "kap": 4,
+  "omr": "kvartiler_percentiler",
+  "familj": "Median, kvartiler och kvartilavstånd",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En klubb har mätt hopplängder vid två träningspass. Vid första passet var den undre kvartilen 4,2 m och kvartilavståndet 0,8 m. Vid andra passet var den övre kvartilen 5,3 m och kvartilavståndet 0,6 m. Hur mycket högre låg den undre kvartilen vid det andra passet? Svara i centimeter.</p>",
+  "ledtrad": "<p>Skilj mellan ett kvartilvärde och avståndet mellan kvartilerna.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den undre kvartilen vid pass två</p><p>Övre kvartilen minus kvartilavståndet ger 5,3 − 0,6 = 4,7 m.</p></li><li><p class=\"facit-rubrik\">Jämför med pass ett</p><p>Skillnaden är 4,7 − 4,2 = 0,5 m, alltså 50 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 50 cm.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 50,
+  "tolerans": 0,
+  "kurs": [
+    "2a",
+    "2b",
+    "2c"
+  ],
+  "svarEnhet": "cm"
+},
+{
+  "id": "4.2157",
+  "kap": 4,
+  "omr": "kvartiler_percentiler",
+  "familj": "Percentiler",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "problemlösning"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Ett fraktföretag vill att den 90:e percentilen för leveranstiden ska vara högst två dygn. Det betyder här att minst 90 % av paketen ska komma fram inom två dygn. Tabellen visar hur lång tid leveranserna tog. Hur många av de försenade paketen skulle i stället ha behövt komma fram inom två dagar för att företaget precis skulle nå målet?</p><table class=\"data\"><thead><tr><th scope=\"col\">Leveranstid (dygn)</th><th scope=\"col\">Antal paket</th></tr></thead><tbody><tr><td>1</td><td>30</td></tr><tr><td>2</td><td>38</td></tr><tr><td>3</td><td>9</td></tr><tr><td>4</td><td>3</td></tr></tbody></table>",
+  "ledtrad": "<p>Jämför antalet paket på högst två dagar med det antal som krävs för att den 90:e percentilen ska vara högst två dagar.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm gränsen</p><p>Totalt levererades 80 paket. Minst 0,90 · 80 = 72 måste ha kommit fram på högst två dagar.</p></li><li><p class=\"facit-rubrik\">Räkna alla leveranser som klarar gränsen</p><p>På en eller två dagar kom 30 + 38 = 68 paket. Det fattas 72 − 68 = 4 paket.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 4 paket.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 4,
+  "tolerans": 0,
+  "kurs": [
+    "2a",
+    "2b",
+    "2c"
+  ]
+},
+{
+  "id": "4.2158",
+  "kap": 4,
+  "omr": "kvartiler_percentiler",
+  "familj": "Median, kvartiler och kvartilavstånd",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": true,
+  "självrättning": true,
+  "t": "<p>Nio körtider i minuter är sorterade i tabellen. Tiden 21 minuter är felskriven och ska vara 35 minuter. Hur många minuter ökar kvartilavståndet när felet rättas? Beräkna kvartilerna som medianerna i de två halvorna när det mittersta värdet har tagits bort.</p><table class=\"data\"><thead><tr><th scope=\"col\">Körtider (min)</th></tr></thead><tbody><tr><td>10, 12, 14, 16, 18, 20, 21, 25, 30</td></tr></tbody></table>",
+  "ledtrad": "<p>Sortera tiderna på nytt innan du beräknar de nya kvartilerna.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Före rättningen</p><p>Den undre halvan är 10, 12, 14, 16 och den övre är 20, 21, 25, 30. Kvartilerna är 13 och 23 minuter.</p></li><li><p class=\"facit-rubrik\">Sortera om efter rättningen</p><p>Övre halvan blir 20, 25, 30, 35. Övre kvartilen blir 27,5 minuter. Undre kvartilen ligger kvar på 13, så kvartilavståndet ökar med 27,5 − 23 = 4,5 minuter.</p></li><li><p class=\"facit-rubrik\">Kontroll i GeoGebra</p><p>Skriv de nio sorterade tiderna i cell A1 till A9 i kalkylbladet. Beräkna Median(A1:A4) och Median(A6:A9). Gör likadant med den nya sorterade listan i kolumn B och jämför kvartilavstånden.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 4,5 minuter.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 4.5,
+  "tolerans": 0,
+  "kurs": [
+    "2a",
+    "2b",
+    "2c"
+  ],
+  "svarEnhet": "min"
+},
+{
+  "id": "4.2159",
+  "kap": 4,
+  "omr": "kvartiler_percentiler",
+  "familj": "Percentiler",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En skola har 20 elever i grupp A och 80 i grupp B. I A fick 18 elever högst 12 poäng. I B fick 60 elever högst 12 poäng. Den 80:e percentilen definieras här som det minsta resultat som minst 80 % av eleverna ligger på eller under. Vad kan man säga om den 80:e percentilen när grupperna slås ihop?</p>",
+  "ledtrad": "<p>Räkna elever i båda grupperna innan du jämför med procentgränsen.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop antalen</p><p>Av 100 elever fick 18 + 60 = 78 högst 12 poäng.</p></li><li><p class=\"facit-rubrik\">Jämför med definitionen</p><p>Vid 12 poäng har man ännu inte nått 80 %. Därför måste den 80:e percentilen ligga över 12 poäng.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Den är högre än 12 poäng.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "kurs": [
+    "2a",
+    "2b",
+    "2c"
+  ],
+  "alternativ": [
+    {
+      "txt": "Den är med säkerhet 13 poäng.",
+      "ratt": false
+    },
+    {
+      "txt": "Den är högre än 12 poäng.",
+      "ratt": true
+    },
+    {
+      "txt": "Den är precis 12 poäng.",
+      "ratt": false
+    },
+    {
+      "txt": "Den är lägre än 12 poäng.",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
 }
 ];

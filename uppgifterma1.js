@@ -192374,5 +192374,172 @@ window.BANKMA1 = [
   "kurs": [
     "1a"
   ]
+},
+{
+  "id": "2.651",
+  "kap": 2,
+  "omr": "bestamma_linjar_funktion",
+  "familj": "Linjär funktion från villkor",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "modellering"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>I en metallskena sitter numrerade hål på en rak linje med samma avstånd mellan hålens mittpunkter. Mittpunkten i hål 4 ligger 32 mm från vänsterkanten och mittpunkten i hål 10 ligger 74 mm från samma kant. Ett nytt hål ska borras mitt emellan hål 1 och hål 2. Hur långt från vänsterkanten ska dess mittpunkt ligga?</p>",
+  "ledtrad": "<p>Räkna mellanrummen mellan de numrerade hålen.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm avståndet mellan två hål</p><p>Från hål 4 till hål 10 är det sex mellanrum. Varje mellanrum är (74 − 32)/6 = 7 mm.</p></li><li><p class=\"facit-rubrik\">Placera det nya hålet</p><p>Hål 1 ligger 32 − 3 · 7 = 11 mm från kanten. Mitt emellan hål 1 och 2 är avståndet 11 + 7/2 = 14,5 mm.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 14,5 mm.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 14.5,
+  "tolerans": 0,
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ],
+  "svarEnhet": "mm"
+},
+{
+  "id": "2.652",
+  "kap": 2,
+  "omr": "bestamma_linjar_funktion",
+  "familj": "Linjär funktion från villkor",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "modellering"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En firma tar en fast startavgift och ett fast pris per meter för att lägga en kabel. En sträcka på 8 m kostar 1 240 kr och 18 m kostar 1 940 kr. En kund har 2 520 kr. Hur många hela meter kan kunden som mest beställa?</p>",
+  "ledtrad": "<p>Dela upp priset i den fasta avgiften och kostnaden för själva kabelsträckan.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm meterpris och startavgift</p><p>Tio extra meter kostar 700 kr. Meterpriset är därför 70 kr och startavgiften är 1 240 − 8 · 70 = 680 kr.</p></li><li><p class=\"facit-rubrik\">Använd budgeten</p><p>Efter startavgiften återstår 1 840 kr. 26 meter kostar 1 820 kr utöver startavgiften, medan 27 meter kostar 1 890 kr. Alltså räcker budgeten till 26 hela meter.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 26 m.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 26,
+  "tolerans": 0,
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ],
+  "svarEnhet": "m"
+},
+{
+  "id": "2.653",
+  "kap": 2,
+  "omr": "bestamma_linjar_funktion",
+  "familj": "Linjär funktion från villkor",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>På en skylt vid en vandringsled står hur långt det är kvar till målet. Efter 20 minuter har en vandrare 8,4 km kvar och efter 50 minuter 6,0 km. Hon går i jämn fart. Vilken formel ger återstående sträcka i kilometer om t räknas i minuter från den andra avläsningen?</p>",
+  "ledtrad": "<p>Markera den avläsning som hör till t = 0.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lutningen</p><p>Den återstående sträckan minskar med 2,4 km på 30 minuter. Lutningen är −0,08 km/min.</p></li><li><p class=\"facit-rubrik\">Välj rätt nollpunkt för tiden</p><p>När den nya tiden t är noll återstår 6,0 km. Därför är s = 6,0 − 0,08t.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> s = 6,0 − 0,08t.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ],
+  "alternativ": [
+    {
+      "txt": "s = 8,4 − 0,08t",
+      "ratt": false
+    },
+    {
+      "txt": "s = 6,0 + 0,08t",
+      "ratt": false
+    },
+    {
+      "txt": "s = 6,0 − 0,8t",
+      "ratt": false
+    },
+    {
+      "txt": "s = 6,0 − 0,08t",
+      "ratt": true
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "2.654",
+  "kap": 2,
+  "omr": "bestamma_linjar_funktion",
+  "familj": "Linjär funktion från villkor",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "problemlösning"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Två verkstäder hyr ut cyklar. Verkstad A tar 90 kr i grundavgift och 30 kr per timme. Hos verkstad B ökar priset också linjärt. Där kostar två timmar 170 kr och sex timmar 250 kr. Vid hur många timmar är priset lika hos båda verkstäderna?</p>",
+  "ledtrad": "<p>Bestäm först priset hos B som en funktion av hyrestiden.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv priset hos B</p><p>Fyra extra timmar kostar 80 kr. Timpriset är 20 kr och grundavgiften är 170 − 2 · 20 = 130 kr.</p></li><li><p class=\"facit-rubrik\">Sätt priserna lika</p><p>90 + 30t = 130 + 20t ger 10t = 40 och t = 4. Då kostar båda 210 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 4 timmar.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 4,
+  "tolerans": 0,
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ],
+  "svarEnhet": "h"
+},
+{
+  "id": "2.655",
+  "kap": 2,
+  "omr": "bestamma_linjar_funktion",
+  "familj": "Linjär funktion från tabell",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "modellering"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Ett räcke byggs av likadana sektioner mellan två ändstycken. Tabellen visar räckets totala längd. På en ny ritning är båda ändstyckena 5 cm längre än förut. Vilken total längd får det nya räcket med sju sektioner?</p><table class=\"data\"><thead><tr><th scope=\"col\">Sektioner</th><th scope=\"col\">Längd (cm)</th></tr></thead><tbody><tr><td>3</td><td>150</td></tr><tr><td>5</td><td>240</td></tr></tbody></table>",
+  "ledtrad": "<p>Undersök vilka längder som ändras när antalet sektioner ökar och vilka som ändras på den nya ritningen.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm längden per sektion</p><p>Skillnaden 240 − 150 = 90 cm motsvarar två sektioner. Varje sektion är 45 cm.</p></li><li><p class=\"facit-rubrik\">Ta med båda ändringarna</p><p>Från fem till sju sektioner tillkommer 90 cm. Ändstyckena ger dessutom 2 · 5 = 10 cm. Den nya längden är 240 + 90 + 10 = 340 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 340 cm.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 340,
+  "tolerans": 0,
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ],
+  "svarEnhet": "cm"
 }
 ];

@@ -57370,5 +57370,221 @@ window.BANKMATF1 = [
     }
   ],
   "visaAlternativ": true
+},
+{
+  "id": "2.726",
+  "kap": 2,
+  "omr": "indirekta_bevis",
+  "familj": "Motsägelsebevis",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Fem olika positiva heltal har summan 22. En elev vill visa med motsägelse att minst ett av talen är större än 5. Vilken beräkning ger motsägelsen om alla fem talen antas vara högst 5?</p>",
+  "ledtrad": "<p>Vilka fem olika tal är möjliga under antagandet?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd att talen är olika</p><p>Med fem olika positiva heltal som alla är högst 5 finns bara talen 1, 2, 3, 4 och 5 att välja.</p></li><li><p class=\"facit-rubrik\">Jämför summorna</p><p>Summan måste då vara 15, men den är 22 enligt uppgiften. Antagandet är alltså falskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 1 + 2 + 3 + 4 + 5 = 15, men summan ska vara 22.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "alternativ": [
+    {
+      "txt": "22/5 = 4,4, och det är mindre än 5.",
+      "ratt": false
+    },
+    {
+      "txt": "22 − 5 = 17, och 17 är udda.",
+      "ratt": false
+    },
+    {
+      "txt": "1 + 2 + 3 + 4 + 5 = 15, men summan ska vara 22.",
+      "ratt": true
+    },
+    {
+      "txt": "5 · 5 = 25, och 22 är mindre än 25.",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "2.727",
+  "kap": 2,
+  "omr": "indirekta_bevis",
+  "familj": "Kontraposition och motexempel",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En elev påstår att om tre arbetslag har en gemensam medlem två och två, så måste någon tillhöra alla tre lagen. I det första laget finns bara Ada och Bo. I det andra finns bara Bo och Cleo. Vilket tredje lag ger ett motexempel?</p>",
+  "ledtrad": "<p>Vad måste gälla både för varje par av lag och för de tre lagen tillsammans?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uppfyll förutsättningen</p><p>Första och andra laget delar redan Bo. Ett tredje lag med Ada och Cleo delar Ada med första laget och Cleo med andra.</p></li><li><p class=\"facit-rubrik\">Gör slutsatsen falsk</p><p>Bo är den enda som tillhör både första och andra laget. Han är inte med i det tredje. Alla par delar därför en medlem, men ingen tillhör alla tre lagen.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Laget med Ada och Cleo.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "alternativ": [
+    {
+      "txt": "Cleo och Dani.",
+      "ratt": false
+    },
+    {
+      "txt": "Ada och Cleo.",
+      "ratt": true
+    },
+    {
+      "txt": "Bo och Cleo.",
+      "ratt": false
+    },
+    {
+      "txt": "Ada och Dani.",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "2.728",
+  "kap": 2,
+  "omr": "indirekta_bevis",
+  "familj": "Kontraposition och motexempel",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>För heltal \\(a\\) och \\(b\\) vill man visa att om \\(a+b\\) är udda så är \\(a-b\\) udda. Vilket resonemang genomför beviset med kontraposition?</p>",
+  "ledtrad": "<p>Vilket påstående om summan följer om du antar att differensen är jämn?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänd på implikationen och negera båda leden</p><p>Det räcker att visa att om a − b är jämnt, så är a + b jämnt.</p></li><li><p class=\"facit-rubrik\">Knyt ihop uttrycken</p><p>a + b = (a − b) + 2b. Om a − b är jämnt är båda termerna jämna. Summan är då jämn.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Anta att a − b är jämnt och skriv a + b som (a − b) + 2b.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "alternativ": [
+    {
+      "txt": "Anta att a − b är jämnt. Då är a + b = (a − b) + 2b också jämnt.",
+      "ratt": true
+    },
+    {
+      "txt": "Anta att a − b är udda. Då är a + b också udda, vilket är kontrapositionen.",
+      "ratt": false
+    },
+    {
+      "txt": "Anta att båda talen är jämna. Då blir både summan och differensen jämna, vilket täcker alla fall.",
+      "ratt": false
+    },
+    {
+      "txt": "Anta att a + b är udda. Då måste båda talen vara udda.",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "2.729",
+  "kap": 2,
+  "omr": "indirekta_bevis",
+  "familj": "Negation, lådprincip och bevissteg",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En elev ska visa att om tre heltal har udda summa, så är minst ett av talen udda. I sitt motsägelsebevis antar hon att alla tre är udda och får en udda summa. Vilket antagande ska hon använda i stället, tillsammans med att summan är udda?</p>",
+  "ledtrad": "<p>Vilket enda fall skulle göra slutsatsen ”minst ett är udda” falsk?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negera slutsatsen</p><p>Negationen till ”minst ett är udda” är ”inget är udda”. För heltal betyder det att alla tre är jämna.</p></li><li><p class=\"facit-rubrik\">Fullfölj motsägelsen</p><p>Tre jämna heltal har jämn summa. Det motsäger villkoret att summan är udda.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Alla tre är jämna. Då måste summan vara jämn.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "alternativ": [
+    {
+      "txt": "Minst ett är jämnt. Då måste summan vara jämn.",
+      "ratt": false
+    },
+    {
+      "txt": "Exakt ett är udda. Då måste summan vara jämn.",
+      "ratt": false
+    },
+    {
+      "txt": "Två är jämna och ett är udda. Då måste summan vara jämn.",
+      "ratt": false
+    },
+    {
+      "txt": "Alla tre är jämna. Då måste summan vara jämn.",
+      "ratt": true
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "2.730",
+  "kap": 2,
+  "omr": "indirekta_bevis",
+  "familj": "Motsägelsebevis",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En ändlig lista med positiva tal har medelvärdet 12. Ett av talen är 17. Anta att alla övriga tal är minst 12. Om man drar bort 12 från varje tal, vilken är den skarpaste undre gräns för summan av differenserna som följer av att ett tal är 17 och resten minst 12?</p>",
+  "ledtrad": "<p>Ta först med bidraget från 17 och undersök sedan vilka tecken de andra bidragen får ha.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bidragen under antagandet</p><p>Talet 17 ger differensen 5. Alla andra differenser är minst noll, så deras summa tillsammans med 5 är minst 5.</p></li><li><p class=\"facit-rubrik\">Jämför med det givna medelvärdet</p><p>Summan av differenserna från medelvärdet är noll. Under antagandet blir summan minst 5, så något tal måste i själva verket vara mindre än 12.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 5.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 5,
+  "tolerans": 0
+},
+{
+  "id": "2.731",
+  "kap": 2,
+  "omr": "indirekta_bevis",
+  "familj": "Kontraposition och motexempel",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Någon hävdar att för alla positiva tal \\(a,b\\) gäller följande: om \\(a+b>10\\) så är både \\(a>5\\) och \\(b>5\\). Låt \\(a=4\\). Vilket är det minsta positiva heltal \\(b\\) som ger ett motexempel?</p>",
+  "ledtrad": "<p>Ett motexempel måste både uppfylla förutsättningen och göra slutsatsen falsk.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör förutsättningen sann</p><p>Med a = 4 krävs 4 + b > 10, alltså b > 6.</p></li><li><p class=\"facit-rubrik\">Kontrollera att slutsatsen är falsk</p><p>Det minsta möjliga heltalet är 7. Paret (4, 7) har summa 11, men a är inte större än 5. Därmed faller påståendet.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 7.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 7,
+  "tolerans": 0
 }
 ];

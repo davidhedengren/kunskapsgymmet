@@ -68878,5 +68878,98 @@ window.BANK2 = [
   "tolerans": 0,
   "svarEnhet": "mH",
   "svarVardesiffror": 2
+},
+{
+  "id": "4.542",
+  "kap": 4,
+  "omr": "de_broglie",
+  "familj": "Materievågor i experiment och jämförelser",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>I två försök har neutronerna de Broglie-våglängderna 0,12 nm och 0,18 nm. Hur många gånger så stor är rörelseenergin i det första försöket som i det andra? Räkna med icke-relativistiska farter.</p>",
+  "ledtrad": "<p>Hur beror energin på rörelsemängden när massan är densamma?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför rörelsemängderna med λ = h/p</p><p>Den kortare våglängden hör till den större rörelsemängden. Kvoten p₁/p₂ är 0,18/0,12 = 1,5.</p></li><li><p class=\"facit-rubrik\">Använd E = p²/(2m)</p><p>Partiklarna har samma massa. Energikvoten är därför 1,5² = 2,25.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Cirka 2,3 gånger.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 2.25,
+  "tolerans": 0,
+  "svarVardesiffror": 2
+},
+{
+  "id": "4.543",
+  "kap": 4,
+  "omr": "de_broglie",
+  "familj": "Materievågor i experiment och jämförelser",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "problemlösning"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Ett instrument registrerar en partikelstråle endast om partiklarnas de Broglie-våglängd är minst 0,20 nm. Vid farten 600 m/s har partiklarna våglängden 0,15 nm. Hur mycket måste farten minst sänkas för att samma sorts partiklar ska kunna registreras? Räkna med icke-relativistiska farter.</p>",
+  "ledtrad": "<p>Bestäm först farten precis vid instrumentets gräns.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sök den högsta fart som klarar gränsen</p><p>För samma partikelmassa är λv = h/m konstant. Vid gränsen är farten 600 · 0,15/0,20 = 450 m/s.</p></li><li><p class=\"facit-rubrik\">Beräkna sänkningen</p><p>Farten måste sänkas med minst 600 − 450 = 150 m/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 150 m/s.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 150,
+  "tolerans": 0,
+  "svarEnhet": "m/s",
+  "svarVardesiffror": 2
+},
+{
+  "id": "4.544",
+  "kap": 4,
+  "omr": "de_broglie",
+  "familj": "Materievågor i experiment och jämförelser",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>I ett försök med elektrondiffraktion är radien hos en viss ring på skärmen proportionell mot elektronernas de Broglie-våglängd. Elektronerna accelereras från vila. Först är ringens radie 18 mm. Vilken av ändringarna skulle minska radien till 9 mm om försöksuppställningen i övrigt är oförändrad? Räkna med icke-relativistiska farter.</p>",
+  "ledtrad": "<p>Undersök först vilken rörelsemängd som ger den önskade ringradien.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halvera ringens radie</p><p>Då måste även våglängden halveras. Sambandet λ = h/p ger att elektronernas rörelsemängd behöver fördubblas.</p></li><li><p class=\"facit-rubrik\">Koppla rörelsemängden till spänningen</p><p>Rörelseenergin p²/(2m) måste fyrdubblas. Den energi elektronen får är eU, så accelerationsspänningen måste fyrdubblas.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Fyrdubbla accelerationsspänningen.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "alternativ": [
+    {
+      "txt": "Fyrdubbla accelerationsspänningen.",
+      "ratt": true
+    },
+    {
+      "txt": "Fördubbla accelerationsspänningen.",
+      "ratt": false
+    },
+    {
+      "txt": "Halvera accelerationsspänningen.",
+      "ratt": false
+    },
+    {
+      "txt": "Sänk accelerationsspänningen till en fjärdedel.",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
 }
 ];

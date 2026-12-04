@@ -106853,5 +106853,223 @@ window.BANKMATO2 = [
   "kurs": [
     "2c"
   ]
+},
+{
+  "id": "2.738",
+  "kap": 2,
+  "omr": "radianbegreppet",
+  "familj": "Omvandling mellan grader och radianer",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En vridknapp har stopp vid \\(-135^\\circ\\) och \\(+135^\\circ\\). Den står på \\(+110^\\circ\\) och ska vridas till \\(-95^\\circ\\). Vilken vridning i radianer för knappen dit utan att passera ett stopp? Positiv riktning är moturs.</p>",
+  "ledtrad": "<p>Undersök först åt vilket håll knappen kan vridas hela vägen.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj en möjlig väg</p><p>Knappen måste vridas medurs från +110° genom noll till −95°. Vägen moturs runt den andra sidan blockeras av stoppet vid +135°.</p></li><li><p class=\"facit-rubrik\">Räkna om vridningen</p><p>Ändringen är −95° − 110° = −205°. I radianer är det −205π/180 = −41π/36.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> \\(-41\\pi/36\\) rad.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "kurs": [
+    "2c"
+  ],
+  "alternativ": [
+    {
+      "txt": "\\(-31\\pi/36\\)",
+      "ratt": false
+    },
+    {
+      "txt": "\\(41\\pi/36\\)",
+      "ratt": false
+    },
+    {
+      "txt": "\\(-41\\pi/36\\)",
+      "ratt": true
+    },
+    {
+      "txt": "\\(31\\pi/36\\)",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "2.739",
+  "kap": 2,
+  "omr": "radianbegreppet",
+  "familj": "Omvandling mellan grader och radianer",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "modellering"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Ett roterande hjul filmas när det gör 150 varv per minut. Hjulet får vrida sig högst \\(\\pi/12\\) radianer mellan två bilder. Hur många bilder per sekund måste kameran minst ta om tiden mellan bilderna är konstant?</p>",
+  "ledtrad": "<p>Skriv först rotationshastigheten i radianer per sekund.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkel per sekund</p><p>150 varv/min är 2,5 varv/s, alltså 5π rad/s.</p></li><li><p class=\"facit-rubrik\">Dela en sekund i tillräckligt många intervall</p><p>Antalet intervall per sekund måste vara minst 5π/(π/12) = 60. Vid 60 bilder/s vrids hjulet precis π/12 mellan bilderna.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 60 bilder per sekund.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 60,
+  "tolerans": 0,
+  "kurs": [
+    "2c"
+  ]
+},
+{
+  "id": "2.740",
+  "kap": 2,
+  "omr": "radianbegreppet",
+  "familj": "Omvandling mellan grader och radianer",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "problemlösning"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En löparbana svänger längs två cirkelbågar som har samma medelpunkt. Löparna på innerbanan och ytterbanan svänger genom samma vinkel. Radierna skiljer sig med 1,20 m och den yttre bågen är 2,10 m längre än den inre. Hur stor är svängens vinkel i radianer?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Två cirkelbågar med samma medelpunkt och vinkel v. Skillnaden mellan radierna är 1,20 m.\" viewBox=\"0 0 211 161\" style=\"max-width:100%;height:auto\"><rect width=\"211\" height=\"161\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><path d=\"M121 126 A67 67 0 0 0 42.06 60.07\" fill=\"none\" stroke=\"#32667a\" stroke-width=\"2.5\"/><path d=\"M158 126 A104 104 0 0 0 35.46 23.67\" fill=\"none\" stroke=\"#32667a\" stroke-width=\"2.5\"/><line x1=\"54\" y1=\"126\" x2=\"166\" y2=\"126\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"54\" y1=\"126\" x2=\"34.57117993420536\" y2=\"18.74553179074087\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"121\" y1=\"132\" x2=\"158\" y2=\"132\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"121\" y1=\"129\" x2=\"121\" y2=\"136\" stroke=\"#445367\" stroke-width=\"2\"/><line x1=\"158\" y1=\"129\" x2=\"158\" y2=\"136\" stroke=\"#445367\" stroke-width=\"2\"/><text x=\"145\" y=\"154\" text-anchor=\"middle\">1,20 m</text><text x=\"77\" y=\"114\" text-anchor=\"middle\">v</text></g></svg></span>",
+  "ledtrad": "<p>Skriv ett uttryck för varje båglängd och jämför dem.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båglängderna med samma vinkel</p><p>Om den inre radien är r och vinkeln är v radianer blir längderna rv och (r + 1,20)v.</p></li><li><p class=\"facit-rubrik\">Använd skillnaden mellan längderna</p><p>Skillnaden är 1,20v = 2,10. Därför är v = 2,10/1,20 = 1,75 rad.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 1,75 rad.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 1.75,
+  "tolerans": 0,
+  "kurs": [
+    "2c"
+  ],
+  "svarEnhet": "rad"
+},
+{
+  "id": "2.741",
+  "kap": 2,
+  "omr": "radianbegreppet",
+  "familj": "Omvandling mellan grader och radianer",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "modellering"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En ljuskägla sveper med konstant fart ett helt varv på 24 s. När tidtagningen börjar har den redan vridits \\(30^\\circ\\) moturs från norr. Vilket uttryck anger den totala vinkeln i radianer från norr efter ytterligare \\(t\\) sekunder om ljuskäglan fortsätter moturs?</p>",
+  "ledtrad": "<p>Håll isär vinkeln från början och den vinkel som tillkommer per sekund.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvinkel</p><p>30° motsvarar π/6 rad.</p></li><li><p class=\"facit-rubrik\">Vinkelhastighet</p><p>På 24 s tillkommer 2π rad. Det är π/12 rad per sekund, så vinkeln är π/6 + πt/12.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> \\(\\pi/6+\\pi t/12\\) rad.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "kurs": [
+    "2c"
+  ],
+  "alternativ": [
+    {
+      "txt": "\\(\\pi/12+\\pi t/6\\)",
+      "ratt": false
+    },
+    {
+      "txt": "\\(30+\\pi t/12\\)",
+      "ratt": false
+    },
+    {
+      "txt": "\\(\\pi/6+24t\\)",
+      "ratt": false
+    },
+    {
+      "txt": "\\(\\pi/6+\\pi t/12\\)",
+      "ratt": true
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "2.742",
+  "kap": 2,
+  "omr": "radianbegreppet",
+  "familj": "Omvandling mellan grader och radianer",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "problemlösning"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En maskin har två remskivor. Den stora har radien 12 cm och den lilla radien 8 cm. Remmen glider inte. Hur många grader vrids den lilla skivan när den stora vrids \\(2\\pi/3\\) radianer?</p>",
+  "ledtrad": "<p>Jämför den sträcka som passerar längs de båda skivornas kanter.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma remlängd vid båda skivorna</p><p>Den stora skivans kant flyttar sig 12 · 2π/3 = 8π cm. Lika mycket rem passerar den lilla skivan.</p></li><li><p class=\"facit-rubrik\">Vinkeln vid den lilla skivan</p><p>8π/8 = π rad. Det är 180°.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 180°.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 180,
+  "tolerans": 0,
+  "kurs": [
+    "2c"
+  ],
+  "svarEnhet": "°"
+},
+{
+  "id": "2.743",
+  "kap": 2,
+  "omr": "radianbegreppet",
+  "familj": "Omvandling mellan grader och radianer",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En elev uppskattar längden på en båge med radien 20 cm och medelpunktsvinkeln \\(72^\\circ\\). Eleven skriver \\(s=20\\cdot72=1\\,440\\) cm. Vilken kontroll ger både en förklaring till felet och rätt båglängd?</p>",
+  "ledtrad": "<p>Hur stor del av ett helt varv är 72°?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera andelen av cirkeln</p><p>72/360 = 1/5. Bågen är en femtedel av omkretsen 40π cm, alltså 8π cm.</p></li><li><p class=\"facit-rubrik\">Förklara felet</p><p>I s = rv ska v anges i radianer. Här är 72° = 2π/5 rad, vilket också ger s = 8π cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Bågen är en femtedel av omkretsen och har längden 8π cm.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "kurs": [
+    "2c"
+  ],
+  "alternativ": [
+    {
+      "txt": "Talet 72 ska användas direkt, men resultatet ska delas med 360.",
+      "ratt": false
+    },
+    {
+      "txt": "Formeln kräver radianer. Bågen är en femtedel av omkretsen och är 8π cm.",
+      "ratt": true
+    },
+    {
+      "txt": "Formeln kräver radianer. Bågen är en femtedel av diametern och är 8 cm.",
+      "ratt": false
+    },
+    {
+      "txt": "Talet 72 ska användas direkt, men radien ska ersättas med diametern.",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
 }
 ];

@@ -83698,7 +83698,7 @@ window.BANK = [
     "omr": "strom",
     "niva": "E",
     "poang": "(2/0/0)",
-    "t": "<p>Laddningen 18 mC passerar en punkt i en kabel under 4,0 s.</p><p>Hur stor är strömmen i kabeln?</p>",
+    "t": "<p>Laddningen 18 mC passerar en punkt i en kabel under 4,0 s.</p><p>Beräkna strömmen i kabeln.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><div class=\"facit-arbete\"><p class=\"facit-metod\">Ström är laddning som passerar per tidsenhet, \\(I=Q/t\\).</p><p class=\"facit-metod\">Skriv laddningen i coulomb innan du sätter in värdena.</p><div class=\"facit-matte\">\\[\\begin{aligned}Q&=18\\ \\mathrm{mC}\\\\&=0{,}018\\ \\mathrm C\\end{aligned}\\]\\[\\begin{aligned}I&=\\frac Qt\\\\&=\\frac{0{,}018}{4{,}0}\\\\&=0{,}0045\\ \\mathrm A\\\\&=4{,}5\\ \\mathrm{mA}\\end{aligned}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen är \\(4{,}5\\ \\mathrm{mA}\\).</p></div>",
     "familj": "Ström och laddning i kretsar",
     "formaga": [
@@ -91176,7 +91176,7 @@ window.BANK = [
     "omr": "strom",
     "niva": "E",
     "poang": "(2/0/0)",
-    "t": "<p>Genom en ledning går den konstanta strömmen 0,8 A under 180 s.</p><p>a) Hur stor laddning passerar ledningen?</p><p>b) Hur många elektroner passerar ledningen under den tiden?</p>",
+    "t": "<p>Motorn i en dammsugarrobot drar den konstanta strömmen 0,8 A under 180 s.</p><p>a) Hur stor laddning passerar genom motorn?</p><p>b) Hur många elektroner passerar genom motorn under den tiden?</p>",
     "s": "<div class=\"facit-v2\"><p><strong>a)</strong></p></div><div class=\"facit-v2\"><p>Laddningen är strömmen gånger tiden.</p><p>\\[Q=It=0{,}8\\cdot180=144\\ \\mathrm C\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 144 C.</p></div><div class=\"facit-v2\"><p><strong>b)</strong></p></div><div class=\"facit-v2\"><p>Först bestämmer vi laddningen som passerar.</p><p>\\[Q=It=0{,}8\\cdot180=144\\ \\mathrm C\\]</p><p>Varje elektron har laddningsbeloppet \\(1{,}602\\cdot10^{-19}\\ \\mathrm C\\).</p><p>\\[n=\\frac{144}{1{,}602\\cdot10^{-19}}\\approx8{,}99\\cdot10^{20}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(8{,}99\\cdot10^{20}\\) elektroner.</p></div>",
     "familj": "Ström och laddning i kretsar",
     "formaga": [
@@ -91216,7 +91216,7 @@ window.BANK = [
         "s": "<div class=\"facit-v2\"><p>Laddningen är strömmen gånger tiden.</p><p>\\[Q=It=0{,}8\\cdot180=144\\ \\mathrm C\\]</p><p><strong>Svar:</strong> 144 C.</p></div>",
         "ledtrad": "<p>Använd laddning per tid.</p>",
         "niva": "E",
-        "fraga": "Hur stor laddning passerar ledningen?",
+        "fraga": "Hur stor laddning passerar genom motorn?",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
@@ -91226,7 +91226,7 @@ window.BANK = [
         "s": "<div class=\"facit-v2\"><p>Först bestämmer vi laddningen som passerar.</p><p>\\[Q=It=0{,}8\\cdot180=144\\ \\mathrm C\\]</p><p>Varje elektron har laddningsbeloppet \\(1{,}602\\cdot10^{-19}\\ \\mathrm C\\).</p><p>\\[n=\\frac{144}{1{,}602\\cdot10^{-19}}\\approx8{,}99\\cdot10^{20}\\]</p><p><strong>Svar:</strong> Cirka \\(8{,}99\\cdot10^{20}\\) elektroner.</p></div>",
         "ledtrad": "<p>Bestäm först laddningen. Dela sedan med en elektrons laddningsbelopp.</p>",
         "niva": "E",
-        "fraga": "Hur många elektroner passerar ledningen under den tiden?",
+        "fraga": "Hur många elektroner passerar genom motorn under den tiden?",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 2
@@ -91243,7 +91243,7 @@ window.BANK = [
       "Ohms lag"
     ],
     "manuellKomplettering": false,
-    "spelIntro": "<p>Genom en ledning går den konstanta strömmen 0,8 A under 180 s.</p>"
+    "spelIntro": "<p>Motorn i en dammsugarrobot drar den konstanta strömmen 0,8 A under 180 s.</p>"
   },
   {
     "id": "8.84",
@@ -91389,7 +91389,7 @@ window.BANK = [
     "niva": "E",
     "typ": "koppla ström till transporterad laddning",
     "poang": "(1/0/0)",
-    "t": "<p>Genom en ledning går den konstanta strömmen 0,90 A under 150 s.</p><p>Hur stor laddning passerar?</p>",
+    "t": "<p>En mobilladdare ger den konstanta strömmen 0,90 A under 150 s.</p><p>Hur stor laddning passerar genom laddsladden?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Ström är laddning per tid, \\(I=Q/t\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[Q=It=0{,}9\\cdot150=135\\ \\mathrm C\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(135\\ \\mathrm C\\).</p></div>",
     "familj": "Ström och laddning i kretsar",
     "formaga": [
@@ -91484,7 +91484,7 @@ window.BANK = [
     "omr": "strom",
     "niva": "E",
     "poang": "(3/0/0)",
-    "t": "<p>Man vill mäta strömmen genom och spänningen över en resistor.</p>\n<ol><li>Hur kopplar man in en amperemeter? Förklara med ord.</li>\n<li>Hur kopplar man in en voltmeter?</li>\n<li>Varför bör en amperemeter ha mycket låg resistans?</li></ol>",
+    "t": "<p>Man vill mäta strömmen genom och spänningen över en resistor.</p>\n<ol><li>Hur kopplar man in en amperemeter?</li>\n<li>Hur kopplar man in en voltmeter?</li>\n<li>Varför bör en amperemeter ha mycket låg resistans?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a</span><div class=\"facit-arbete\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Amperemetern kopplas i serie med resistorn så att all ström genom resistorn även går genom mätaren.</p></div></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b</span><div class=\"facit-arbete\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Voltmetern kopplas parallellt över resistorn, mellan samma två punkter.</p></div></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c</span><div class=\"facit-arbete\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Amperemeterns resistans ska vara nära noll så att den inte sänker kretsströmmen.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Voltmetern ska omvänt ha mycket hög resistans för att dra försumbar ström.</p></div></div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Amperemeter kopplas i serie och ska ha låg resistans; voltmeter kopplas parallellt och ska ha hög resistans.</p></div>",
     "familj": "Kretsar och mätinstrument",
     "formaga": [
@@ -91503,7 +91503,7 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Hur kopplar man in en amperemeter? Förklara med ord.",
+        "fraga": "Hur kopplar man in en amperemeter?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a</span><div class=\"facit-arbete\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Amperemetern kopplas i serie med resistorn så att all ström genom resistorn även går genom mätaren.</p></div></div></div></div></div>",
         "ledtrad": "<p>Hur kan all ström genom motståndet också gå genom mätaren?</p>",
         "niva": "E",
@@ -91512,7 +91512,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Hur kopplar man in en voltmeter för att mäta spänningen över motståndet?",
+        "fraga": "Hur kopplar man in en voltmeter?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">b</span><div class=\"facit-arbete\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Voltmetern kopplas parallellt över resistorn, mellan samma två punkter.</p></div></div></div></div></div>",
         "ledtrad": "<p>Vilka två punkter vill du mäta spänningen mellan?</p>",
         "niva": "E",
@@ -95169,7 +95169,7 @@ window.BANK = [
     "niva": "E",
     "typ": "räkna om ström och tid till laddning och antal elektroner, ur text, sökt laddning",
     "poang": "(2/0/0)",
-    "t": "<p>Genom en ledning går den konstanta strömmen 0,35 A under 120 s.</p><p>a) Hur stor laddning passerar ledningen?</p><p>b) Hur många elektroner passerar ledningen under den tiden?</p>",
+    "t": "<p>En cykellampa lyser i 120 s, och strömmen genom den är 0,35 A.</p><p>a) Hur stor laddning passerar genom lampan?</p><p>b) Hur många elektroner passerar genom lampan under den tiden?</p>",
     "s": "<div class=\"facit-v2\"><p><strong>a)</strong></p></div><div class=\"facit-v2\"><p>Laddningen är strömmen gånger tiden.</p><p>\\[Q=It=0{,}35\\cdot120=42\\ \\mathrm C\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 42 C.</p></div><div class=\"facit-v2\"><p><strong>b)</strong></p></div><div class=\"facit-v2\"><p>Först bestämmer vi laddningen som passerar.</p><p>\\[Q=It=0{,}35\\cdot120=42\\ \\mathrm C\\]</p><p>Varje elektron har laddningsbeloppet \\(1{,}602\\cdot10^{-19}\\ \\mathrm C\\).</p><p>\\[n=\\frac{42}{1{,}602\\cdot10^{-19}}\\approx2{,}62\\cdot10^{20}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(2{,}62\\cdot10^{20}\\) elektroner.</p></div>",
     "familj": "Ström och laddning i kretsar",
     "formaga": [
@@ -95209,7 +95209,7 @@ window.BANK = [
         "s": "<div class=\"facit-v2\"><p>Laddningen är strömmen gånger tiden.</p><p>\\[Q=It=0{,}35\\cdot120=42\\ \\mathrm C\\]</p><p><strong>Svar:</strong> 42 C.</p></div>",
         "ledtrad": "<p>Använd laddning per tid.</p>",
         "niva": "E",
-        "fraga": "Hur stor laddning passerar ledningen?",
+        "fraga": "Hur stor laddning passerar genom lampan?",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1
@@ -95219,7 +95219,7 @@ window.BANK = [
         "s": "<div class=\"facit-v2\"><p>Först bestämmer vi laddningen som passerar.</p><p>\\[Q=It=0{,}35\\cdot120=42\\ \\mathrm C\\]</p><p>Varje elektron har laddningsbeloppet \\(1{,}602\\cdot10^{-19}\\ \\mathrm C\\).</p><p>\\[n=\\frac{42}{1{,}602\\cdot10^{-19}}\\approx2{,}62\\cdot10^{20}\\]</p><p><strong>Svar:</strong> Cirka \\(2{,}62\\cdot10^{20}\\) elektroner.</p></div>",
         "ledtrad": "<p>Bestäm först laddningen. Dela sedan med en elektrons laddningsbelopp.</p>",
         "niva": "E",
-        "fraga": "Hur många elektroner passerar ledningen under den tiden?",
+        "fraga": "Hur många elektroner passerar genom lampan under den tiden?",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 2
@@ -95236,7 +95236,7 @@ window.BANK = [
       "Ohms lag"
     ],
     "manuellKomplettering": false,
-    "spelIntro": "<p>Genom en ledning går den konstanta strömmen 0,35 A under 120 s.</p>"
+    "spelIntro": "<p>En cykellampa lyser i 120 s, och strömmen genom den är 0,35 A.</p>"
   },
   {
     "id": "8.111",
@@ -95333,7 +95333,7 @@ window.BANK = [
     "niva": "E",
     "typ": "koppla ström till transporterad laddning",
     "poang": "(1/0/0)",
-    "t": "<p>Genom en ledning går den konstanta strömmen 0,60 A under 210 s.</p><p>Hur stor laddning passerar?</p>",
+    "t": "<p>En leksaksbil kör i 210 s, och motorn drar då den konstanta strömmen 0,60 A.</p><p>Hur stor laddning har passerat genom motorn?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Ström är laddning per tid, \\(I=Q/t\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[Q=It=0{,}6\\cdot210=126\\ \\mathrm C\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(126\\ \\mathrm C\\).</p></div>",
     "familj": "Ström och laddning i kretsar",
     "formaga": [
@@ -185501,7 +185501,7 @@ window.BANK = [
     "niva": "E",
     "typ": "elektroner genom ledare",
     "poang": "(3/0/0)",
-    "t": "<ol type=\"a\"><li>Hur många elektroner per sekund passerar ett tvärsnitt när strömmen är 1,60 A?</li><li>En laddstation laddar med 6,7 A i 5,0 h. Hur stor laddning passerar?</li><li>1 200 natriumjoner (+e) passerar ett cellmembran på 3,7 µs. Hur stor ström motsvarar det?</li></ol>",
+    "t": "<ol type=\"a\"><li>Hur många elektroner per sekund passerar ett tvärsnitt när strömmen är 1,60 A?</li><li>En laddstation laddar med 6,7 A i 5,0 h. Hur stor laddning passerar?</li><li>Genom ett cellmembran passerar 1 200 natriumjoner med laddningen +e på 3,7 µs. Hur stor ström motsvarar det?</li></ol>",
     "s": "<div class=\"facit-v2\"><p><strong>a)</strong></p></div><div class=\"facit-v2\"><p>Strömmen 1,60 A betyder att laddningen 1,60 C passerar varje sekund. Dela med en elektrons laddningsbelopp.</p><p>\\[n=\\frac{1{,}60}{1{,}602\\cdot10^{-19}}\\approx9{,}99\\cdot10^{18}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(9{,}99\\cdot10^{18}\\) elektroner per sekund.</p></div><div class=\"facit-v2\"><p><strong>b)</strong></p></div><div class=\"facit-v2\"><p>5,0 timmar är \\(5{,}0\\cdot3600=18\\,000\\ \\mathrm s\\).</p><p>\\[Q=It=6{,}7\\cdot18\\,000=120\\,600\\ \\mathrm C\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(1{,}2\\cdot10^5\\ \\mathrm C\\).</p></div><div class=\"facit-v2\"><p><strong>c)</strong></p></div><div class=\"facit-v2\"><p>Varje jon har laddningen +e. Den sammanlagda laddningen blir:</p><p>\\[Q=1200\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[Q=1{,}9224\\cdot10^{-16}\\ \\mathrm C\\]</p><p>Tiden 3,7 µs är \\(3{,}7\\cdot10^{-6}\\ \\mathrm s\\).</p><p>\\[I=\\frac{Q}{t}=\\frac{1{,}9224\\cdot10^{-16}}{3{,}7\\cdot10^{-6}}\\]</p><p>\\[I\\approx5{,}2\\cdot10^{-11}\\ \\mathrm A\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(5{,}2\\cdot10^{-11}\\ \\mathrm A\\).</p></div>",
     "id": "8.464",
     "miniräknare": true,
@@ -185565,8 +185565,8 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "1 200 natriumjoner (+e) passerar ett cellmembran på 3,7 µs. Hur stor ström motsvarar det?",
-        "t": "<p>1 200 natriumjoner (+e) passerar ett cellmembran på 3,7 µs. Hur stor ström motsvarar det?</p>",
+        "fraga": "Genom ett cellmembran passerar 1 200 natriumjoner med laddningen +e på 3,7 µs. Hur stor ström motsvarar det?",
+        "t": "<p>Genom ett cellmembran passerar 1 200 natriumjoner med laddningen +e på 3,7 µs. Hur stor ström motsvarar det?</p>",
         "s": "<div class=\"facit-v2\"><p>Varje jon har laddningen +e. Den sammanlagda laddningen blir:</p><p>\\[Q=1200\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[Q=1{,}9224\\cdot10^{-16}\\ \\mathrm C\\]</p><p>Tiden 3,7 µs är \\(3{,}7\\cdot10^{-6}\\ \\mathrm s\\).</p><p>\\[I=\\frac{Q}{t}=\\frac{1{,}9224\\cdot10^{-16}}{3{,}7\\cdot10^{-6}}\\]</p><p>\\[I\\approx5{,}2\\cdot10^{-11}\\ \\mathrm A\\]</p><p><strong>Svar:</strong> Cirka \\(5{,}2\\cdot10^{-11}\\ \\mathrm A\\).</p></div>",
         "ledtrad": "<p>\\(I=\\dfrac{ne}t\\).</p>",
         "niva": "E",
@@ -185673,7 +185673,7 @@ window.BANK = [
     "niva": "E",
     "typ": "blixturladdning",
     "poang": "(1/0/0)",
-    "t": "<p>Vid ett blixtnedslag passerar laddningen 2,5 C under 0,20 ms.</p><p>Hur stor är medelströmmen?</p>",
+    "t": "<p>Vid ett blixtnedslag passerar laddningen 2,5 C under 0,20 ms.</p><p>Beräkna medelströmmen.</p>",
     "s": "<div class=\"facit-v2\"><p>Tiden 0,20 ms är \\(0{,}20\\cdot10^{-3}=0{,}00020\\ \\mathrm s\\). Medelström är laddning delad med tid.</p><p>\\[I=\\frac{2{,}5}{0{,}00020}=12\\,500\\ \\mathrm A\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(1{,}3\\cdot10^4\\ \\mathrm A\\). Även det oavrundade värdet 12 500 A godtas.</p></div>",
     "id": "8.466",
     "miniräknare": true,
@@ -185858,7 +185858,7 @@ window.BANK = [
     "niva": "C",
     "typ": "elektroner i ringaccelerator",
     "poang": "(0/2/0)",
-    "t": "<p>\\(9{,}5\\cdot10^{10}\\) elektroner färdas runt en cirkulär bana med diametern 20 km med farten \\(0{,}999c\\). Vilken ström motsvarar det?</p>",
+    "t": "<p>I en ringaccelerator färdas \\(9{,}5\\cdot10^{10}\\) elektroner runt en cirkulär bana med diametern 20 km med farten \\(0{,}999c\\). Vilken ström motsvarar det?</p>",
     "s": "<div class=\"facit-v2\"><p>Ett varv har längden π gånger diametern. 20 km är 20 000 m. Varvtiden blir:</p><p>\\[T=\\frac{\\pi\\cdot20\\,000}{0{,}999\\cdot2{,}998\\cdot10^8}\\]</p><p>\\[T\\approx2{,}10\\cdot10^{-4}\\ \\mathrm s\\]</p><p>Laddningens storlek som passerar en punkt under ett varv är:</p><p>\\[Q=9{,}5\\cdot10^{10}\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[Q=1{,}5219\\cdot10^{-8}\\ \\mathrm C\\]</p><p>Strömmen fås av laddning per varvtid:</p><p>\\[I=\\frac{Q}{T}\\approx7{,}3\\cdot10^{-5}\\ \\mathrm A\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(7{,}3\\cdot10^{-5}\\ \\mathrm A\\).</p></div>",
     "id": "8.471",
     "miniräknare": true,

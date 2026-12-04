@@ -2428,6 +2428,11 @@ html[data-theme="dark"] .verktygsikon.utan-raknare .urtag{stroke:#2a2b31}
 html[data-theme="dark"] .tbody svg:not(.katex svg),
 html[data-theme="dark"] .sol svg:not(.katex svg){background:#fff;border-radius:14px;padding:10px}
 .tbody table{max-width:100%;border-collapse:collapse}
+@media(max-width:640px){
+  .tbody table.data{display:block;width:fit-content;max-width:100%;overflow-x:auto}
+  .tbody table.data td[style*="min-width"]{min-width:3em!important}
+}
+
 .tbody td,.tbody th{border:1px solid var(--hair2);padding:7px 10px}
 .katex{font-size:1.07em}
 .katex-display{overflow-x:auto;overflow-y:hidden;padding:4px 2px;margin:1em 0}
@@ -4215,7 +4220,7 @@ async function synkaProfil(){
   }
 }
 
-const BANK_VERSION="2026-12-04-ma5-delkort";
+const BANK_VERSION="2026-12-04-delkort-alla";
 
 const PASS_KEY="kunskapsgymmet-pagaende-pass";
 const PASS_LIVSTID=12*3600*1000;
@@ -7447,6 +7452,11 @@ function expandGameTask(t){
       // Flera rötter är normalt en mängd. Namngivna storheter kan kräva ordning.
       q.svarsstruktur=del?.svarsstruktur || "mängd";
       q.antalSvar=q.rättSvar.length;
+      // Ett gemensamt resonemang för delkortet bedöms efter det sista
+      // namngivna svaret. Explicita flaggor per fält behåller sin betydelse.
+      if(q.svarsstruktur==="ordnad" && q.manuellKomplettering===true){
+        q.manuellKomplettering=q.rättSvar.map((_,j)=>j===q.rättSvar.length-1);
+      }
     }else{
       delete q.svarsstruktur;
       delete q.svarstyp;
@@ -15424,9 +15434,10 @@ function visaDelfacit(i,delIndex,komplettering){
   const ruta=document.getElementById("delfacit-"+i);
   if(ruta){
     const nyckel = delIndex!==undefined ? delIndex : i;
+    const antalDelar = svarsPlan(t)?.delar.length ?? answerLayout(t).n;
     ruta.hidden=false;
     ruta.innerHTML=`<div class="lbl">${komplettering?"Jämför med facit":"Facit för den här delen"}</div>
-      <div class="delfacit-txt">${delfacitText(t,nyckel,komplettering && i===answerLayout(t).n-1)}</div>
+      <div class="delfacit-txt">${delfacitText(t,nyckel,nyckel===antalDelar-1)}</div>
       ${komplettering?`<div class="hint" style="margin-top:8px">Uträkningen stämmer. Stämmer även resten av din lösning?</div>`:""}
       <div class="aacts">
         <button class="btn soft sm" onclick="bedomDel(${i},true,${delIndex??-1})">${komplettering?"Ja, den stämmer":"Jag hade rätt"}</button>
@@ -15436,14 +15447,14 @@ function visaDelfacit(i,delIndex,komplettering){
   }
 }
 
-function delfacitText(t,i,sistaKomplettering=false){
+function delfacitText(t,i,sistaDelen=false){
   const d=t.delfacit||t.facitDelar||t.delsvar;
   if(Array.isArray(d)&&d[i]) return d[i];
   if(t.spelDelar?.[i]?.s) return t.spelDelar[i].s;
   if(Array.isArray(t.spelDelar) && t.spelDelar.length>1) return "En separat lösning för den här delen saknas.";
   // Även en heluppgift kan ha stegvis rättade svar utan spelDelar. Hela
   // facit får inte visas innan resterande svarsfält är besvarade.
-  if(!sistaKomplettering && Array.isArray(t.rättSvar) && t.rättSvar.length>1 && t.svarsstruktur!=="mängd")
+  if(!sistaDelen && Array.isArray(t.rättSvar) && t.rättSvar.length>1 && t.svarsstruktur!=="mängd")
     return "En separat lösning för den här delen saknas.";
   return t.s||"Facit saknas.";
 }

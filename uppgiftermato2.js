@@ -16007,7 +16007,9 @@ window.BANKMATO2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Grafen har största värdet 5 och minsta värdet −1.</p></li><li><p>Alltså</p></li><li><p>\\[A=\\frac{5-(-1)}2=3,\\qquad B=\\frac{5+(-1)}2=2.\\]</p></li><li><p>Avståndet mellan två toppar är \\(4\\pi\\), så perioden är \\(4\\pi\\).</p></li><li><p>Därför</p></li><li><p>\\[k=\\frac{2\\pi}{4\\pi}=\\frac12.\\]</p></li><li><p>Eftersom grafen har en topp vid \\(x=0\\) blir</p></li><li><p>\\[\\boxed{f(x)=3\\cos(x/2)+2}.\\]</p></li></ol></div>",
         "niva": "C",
         "traningsniva": 3,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["A", "k", "B"]
       },
       {
         "etikett": "b",
@@ -19019,7 +19021,9 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Amplitud", "Medellinje", "Period"]
       },
       {
         "etikett": "b",
@@ -81225,7 +81229,7 @@ window.BANKMATO2 = [
     "poang": "3/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Bestäm \\(z\\) i polär form om</p><p>a) \\(|z|=4\\) och \\(\\arg z=5\\pi/6\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(|z|=3\\) och \\(\\arg z=-\\pi/3\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(|z|=2\\sqrt2\\) och \\(\\arg z=3\\pi/4\\)</p>",
+    "t": "<p>Talet \\(z\\) är ett komplext tal.</p><ol type=\"a\"><li>Skriv \\(z\\) i polär form när \\(|z|=4\\) och \\(\\arg z=5\\pi/6\\).</li><li>Skriv \\(z\\) i polär form när \\(|z|=3\\) och \\(\\arg z=-\\pi/3\\).</li><li>Skriv \\(z\\) i polär form när \\(|z|=2\\sqrt2\\) och \\(\\arg z=3\\pi/4\\).</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Formel från formelbladet:</strong> I polär form är \\(z=r(\\cos v+i\\sin v)\\), och vid multiplikation adderas argumenten medan vid division subtraheras de.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(4(\\cos\\frac{5\\pi}6+i\\sin\\frac{5\\pi}6)\\)</strong><br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) <strong>\\(3(\\cos(-\\pi/3)+i\\sin(-\\pi/3))\\)</strong><br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) <strong>\\(2\\sqrt2(\\cos\\frac{3\\pi}4+i\\sin\\frac{3\\pi}4)\\)</strong></p></li></ol></div></div></div></div>",
     "familj": "Absolutbelopp och argument för komplexa tal",
     "formaga": [
@@ -81251,11 +81255,11 @@ window.BANKMATO2 = [
     "familjNyckel": "polar_form__absolutbelopp_och_argument_for_komplexa_tal",
     "ledtrad": "<p>Polär form är \\(r(\\cos v+i\\sin v)\\) med beloppet r och argumentet v.</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Bestäm \\(z\\) i polär form om</p>",
+    "spelIntro": "<p>Talet \\(z\\) är ett komplext tal.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(|z|=4\\) och \\(\\arg z=5\\pi/6\\)</p>",
+        "fraga": "Skriv \\(z\\) i polär form när \\(|z|=4\\) och \\(\\arg z=5\\pi/6\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Formel från formelbladet: I polär form är \\(z=r(\\cos v+i\\sin v)\\), och vid multiplikation adderas argumenten medan vid division subtraheras de.</p></li></ol><div class=\"spel-en-del\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4(\\cos\\frac{5\\pi}6+i\\sin\\frac{5\\pi}6)\\]</div></li></ol></div></div>",
         "niva": "E",
         "poang": "1/0/0",
@@ -81264,7 +81268,7 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(|z|=3\\) och \\(\\arg z=-\\pi/3\\)</p>",
+        "fraga": "Skriv \\(z\\) i polär form när \\(|z|=3\\) och \\(\\arg z=-\\pi/3\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Formel från formelbladet: I polär form är \\(z=r(\\cos v+i\\sin v)\\), och vid multiplikation adderas argumenten medan vid division subtraheras de.</p></li></ol><div class=\"spel-en-del\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(3(\\cos(-\\pi/3)+i\\sin(-\\pi/3))\\)</p></li></ol></div></div>",
         "niva": "E",
         "poang": "1/0/0",
@@ -81273,7 +81277,7 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(|z|=2\\sqrt2\\) och \\(\\arg z=3\\pi/4\\)</p>",
+        "fraga": "Skriv \\(z\\) i polär form när \\(|z|=2\\sqrt2\\) och \\(\\arg z=3\\pi/4\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Formel från formelbladet: I polär form är \\(z=r(\\cos v+i\\sin v)\\), och vid multiplikation adderas argumenten medan vid division subtraheras de.</p></li></ol><div class=\"spel-en-del\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2\\sqrt2(\\cos\\frac{3\\pi}4+i\\sin\\frac{3\\pi}4)\\]</div></li></ol></div></div>",
         "niva": "E",
         "poang": "1/0/0",
@@ -84002,7 +84006,7 @@ window.BANKMATO2 = [
     "miniräknare": false,
     "geogebra": false,
     "t": "<p>Lös och ange alla komplexa rötter i polär form.</p><p>a) \\(z^2=9\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(z^2=-16\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(z^3=8\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(z^4=16\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(3\\left(\\cos0+i\\sin0\\right)\\), \\(3\\left(\\cos\\pi+i\\sin\\pi\\right)\\)</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(4\\left(\\cos(\\pi/2)+i\\sin(\\pi/2)\\right)\\), \\(4\\left(\\cos(3\\pi/2)+i\\sin(3\\pi/2)\\right)\\)</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(2\\left(\\cos(0)+i\\sin(0)\\right),\\ 2\\left(\\cos(2\\pi/3)+i\\sin(2\\pi/3)\\right),\\ 2\\left(\\cos(4\\pi/3)+i\\sin(4\\pi/3)\\right)\\)</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(2\\left(\\cos(k\\pi/2)+i\\sin(k\\pi/2)\\right)\\), \\(k=0,1,2,3\\)</strong>.</p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(3\\left(\\cos0+i\\sin0\\right)\\), \\(3\\left(\\cos\\pi+i\\sin\\pi\\right)\\)</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(4\\left(\\cos(\\pi/2)+i\\sin(\\pi/2)\\right)\\), \\(4\\left(\\cos(3\\pi/2)+i\\sin(3\\pi/2)\\right)\\)</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(2\\left(\\cos(0)+i\\sin(0)\\right)\\), \\(2\\left(\\cos(2\\pi/3)+i\\sin(2\\pi/3)\\right)\\) och \\(2\\left(\\cos(4\\pi/3)+i\\sin(4\\pi/3)\\right)\\)</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(2\\left(\\cos(k\\pi/2)+i\\sin(k\\pi/2)\\right)\\), \\(k=0,1,2,3\\)</strong>.</p></li></ol></div></div></div></div>",
     "familj": "Komplexa rötter med de Moivres formel",
     "formaga": [
       "procedur"
@@ -84052,7 +84056,7 @@ window.BANKMATO2 = [
       {
         "etikett": "c",
         "fraga": "<p>\\(z^3=8\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(2\\left(\\cos(0)+i\\sin(0)\\right),\\ 2\\left(\\cos(2\\pi/3)+i\\sin(2\\pi/3)\\right),\\ 2\\left(\\cos(4\\pi/3)+i\\sin(4\\pi/3)\\right)\\).</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(2\\left(\\cos(0)+i\\sin(0)\\right)\\), \\(2\\left(\\cos(2\\pi/3)+i\\sin(2\\pi/3)\\right)\\) och \\(2\\left(\\cos(4\\pi/3)+i\\sin(4\\pi/3)\\right)\\).</p></li></ol></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,

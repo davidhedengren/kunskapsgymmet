@@ -6635,7 +6635,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "vad påverkar perioden",
     "poang": "(3/1/0)",
-    "t": "<p>En vikt i en fjäder svänger med perioden 1,00 s och amplituden 5,00 cm. Vilken blir perioden om</p><ol type=\"a\"><li>amplituden fördubblas?</li><li>massan fördubblas?</li><li>fjäderkonstanten fördubblas?</li><li>försöket flyttas till månen?</li></ol>",
+    "t": "<p>En vikt i en fjäder svänger med perioden 1,00 s och amplituden 5,00 cm.</p><ol type=\"a\"><li>Vilken blir perioden om amplituden fördubblas?</li><li>Vilken blir perioden om massan fördubblas?</li><li>Vilken blir perioden om fjäderkonstanten fördubblas?</li><li>Vilken blir perioden om försöket flyttas till månen?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Perioden beror inte på amplituden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}00\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T\\sim\\sqrt m\\): \\(1{,}00\\sqrt2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}41\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T\\sim\\dfrac1{\\sqrt k}\\): \\(\\dfrac{1{,}00}{\\sqrt2}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}707\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Perioden beror inte på \\(g\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}00\\) s</p></li></ol></div>",
     "id": "2.475",
     "miniräknare": true,
@@ -6678,12 +6678,12 @@ window.BANK2 = [
       "s"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En vikt i en fjäder svänger med perioden 1,00 s och amplituden 5,00 cm. Vilken blir perioden om</p>",
+    "spelIntro": "<p>En vikt i en fjäder svänger med perioden 1,00 s och amplituden 5,00 cm.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "amplituden fördubblas?",
-        "t": "<p>En vikt i en fjäder svänger med perioden 1,00 s och amplituden 5,00 cm. Vilken blir perioden om</p><p>amplituden fördubblas?</p>",
+        "fraga": "Vilken blir perioden om amplituden fördubblas?",
+        "t": "<p>En vikt i en fjäder svänger med perioden 1,00 s och amplituden 5,00 cm.</p><p>Vilken blir perioden om amplituden fördubblas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Perioden beror inte på amplituden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}00\\) s</p></div>",
         "ledtrad": "<p>Finns amplituden i formeln?</p>",
         "niva": "E",
@@ -6692,8 +6692,8 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "fraga": "massan fördubblas?",
-        "t": "<p>En vikt i en fjäder svänger med perioden 1,00 s och amplituden 5,00 cm. Vilken blir perioden om</p><p>massan fördubblas?</p>",
+        "fraga": "Vilken blir perioden om massan fördubblas?",
+        "t": "<p>En vikt i en fjäder svänger med perioden 1,00 s och amplituden 5,00 cm.</p><p>Vilken blir perioden om massan fördubblas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T\\sim\\sqrt m\\): \\(1{,}00\\sqrt2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}41\\) s</p></div>",
         "ledtrad": "<p>\\(T\\sim\\sqrt m\\).</p>",
         "niva": "E",
@@ -6702,8 +6702,8 @@ window.BANK2 = [
       },
       {
         "etikett": "c",
-        "fraga": "fjäderkonstanten fördubblas?",
-        "t": "<p>En vikt i en fjäder svänger med perioden 1,00 s och amplituden 5,00 cm. Vilken blir perioden om</p><p>fjäderkonstanten fördubblas?</p>",
+        "fraga": "Vilken blir perioden om fjäderkonstanten fördubblas?",
+        "t": "<p>En vikt i en fjäder svänger med perioden 1,00 s och amplituden 5,00 cm.</p><p>Vilken blir perioden om fjäderkonstanten fördubblas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T\\sim\\dfrac1{\\sqrt k}\\): \\(\\dfrac{1{,}00}{\\sqrt2}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}707\\) s</p></div>",
         "ledtrad": "<p>\\(T\\sim\\dfrac{1}{\\sqrt k}\\).</p>",
         "niva": "E",
@@ -6712,8 +6712,8 @@ window.BANK2 = [
       },
       {
         "etikett": "d",
-        "fraga": "försöket flyttas till månen?",
-        "t": "<p>En vikt i en fjäder svänger med perioden 1,00 s och amplituden 5,00 cm. Vilken blir perioden om</p><p>försöket flyttas till månen?</p>",
+        "fraga": "Vilken blir perioden om försöket flyttas till månen?",
+        "t": "<p>En vikt i en fjäder svänger med perioden 1,00 s och amplituden 5,00 cm.</p><p>Vilken blir perioden om försöket flyttas till månen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Perioden beror inte på \\(g\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}00\\) s</p></div>",
         "ledtrad": "<p>Finns \\(g\\) i formeln?</p>",
         "niva": "C",
@@ -13340,7 +13340,9 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">De vågräta avstånden från P till högtalarna är 1,0 m och 2,0 m.</p></li><li><p class=\"facit-metod\">Använd Pythagoras sats.</p></li><li><div class=\"facit-matte\">\\[r_1=\\sqrt{4{,}0^2+1{,}0^2}=4{,}12\\ \\mathrm m\\]\\[r_2=\\sqrt{4{,}0^2+2{,}0^2}=4{,}47\\ \\mathrm m\\]</div></li></ol></div></div>",
         "ledtrad": "<p>Bestäm först vägskillnaden mellan vågorna. Jämför sedan vägskillnaden med våglängden för att avgöra om interferensen är konstruktiv eller destruktiv.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Närmaste högtalaren", "Bortre högtalaren"]
       },
       {
         "etikett": "b",
@@ -38150,7 +38152,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "våglängder för pianosträng",
     "poang": "(3/0/0)",
-    "t": "<p>En pianosträng är 75 cm lång. Bestäm våglängden för</p><ol type=\"a\"><li>grundtonen</li><li>första övertonen</li><li>andra övertonen</li></ol>",
+    "t": "<p>En 75 cm lång pianosträng är fast i båda ändarna.</p><ol type=\"a\"><li>Vilken våglängd har grundtonen?</li><li>Vilken våglängd har den första övertonen?</li><li>Vilken våglängd har den andra övertonen?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=2l\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}5\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=l\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}75\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{2l}{3}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}50\\) m</p></li></ol></div>",
     "id": "2.391",
     "miniräknare": true,
@@ -38189,12 +38191,12 @@ window.BANK2 = [
       "m"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En pianosträng är 75 cm lång. Bestäm våglängden för</p>",
+    "spelIntro": "<p>En 75 cm lång pianosträng är fast i båda ändarna.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "grundtonen",
-        "t": "<p>En pianosträng är 75 cm lång. Bestäm våglängden för</p><p>grundtonen</p>",
+        "fraga": "Vilken våglängd har grundtonen?",
+        "t": "<p>En 75 cm lång pianosträng är fast i båda ändarna.</p><p>Vilken våglängd har grundtonen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=2l\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}5\\) m</p></div>",
         "ledtrad": "<p>En buk.</p>",
         "niva": "E",
@@ -38203,8 +38205,8 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "fraga": "första övertonen",
-        "t": "<p>En pianosträng är 75 cm lång. Bestäm våglängden för</p><p>första övertonen</p>",
+        "fraga": "Vilken våglängd har den första övertonen?",
+        "t": "<p>En 75 cm lång pianosträng är fast i båda ändarna.</p><p>Vilken våglängd har den första övertonen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=l\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}75\\) m</p></div>",
         "ledtrad": "<p>Två bukar.</p>",
         "niva": "E",
@@ -38213,8 +38215,8 @@ window.BANK2 = [
       },
       {
         "etikett": "c",
-        "fraga": "andra övertonen",
-        "t": "<p>En pianosträng är 75 cm lång. Bestäm våglängden för</p><p>andra övertonen</p>",
+        "fraga": "Vilken våglängd har den andra övertonen?",
+        "t": "<p>En 75 cm lång pianosträng är fast i båda ändarna.</p><p>Vilken våglängd har den andra övertonen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{2l}{3}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}50\\) m</p></div>",
         "ledtrad": "<p>Tre bukar.</p>",
         "niva": "E",
@@ -49387,7 +49389,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "fart ur de Broglie-våglängd",
     "poang": "(2/0/0)",
-    "t": "<p>En partikel har de Broglie-våglängden 1,00 nm. Bestäm farten om partikeln är</p><ol type=\"a\"><li>en elektron.</li><li>en proton.</li></ol>",
+    "t": "<p>En partikel har de Broglie-våglängden 1,00 nm.</p><ol type=\"a\"><li>Bestäm farten hos en elektron.</li><li>Bestäm farten hos en proton.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{h}{m_e\\lambda}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}27\\cdot10^{5}\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{h}{m_p\\lambda}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(396\\) m/s</p></li></ol></div>",
     "id": "4.500",
     "miniräknare": true,
@@ -49420,12 +49422,12 @@ window.BANK2 = [
       "m/s"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En partikel har de Broglie-våglängden 1,00 nm. Bestäm farten om partikeln är</p>",
+    "spelIntro": "<p>En partikel har de Broglie-våglängden 1,00 nm.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "en elektron.",
-        "t": "<p>En partikel har de Broglie-våglängden 1,00 nm. Bestäm farten om partikeln är</p><p>en elektron.</p>",
+        "fraga": "Bestäm farten hos en elektron.",
+        "t": "<p>En partikel har de Broglie-våglängden 1,00 nm.</p><p>Bestäm farten hos en elektron.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{h}{m_e\\lambda}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}27\\cdot10^{5}\\) m/s</p></div>",
         "ledtrad": "<p>Lös ut \\(v\\).</p>",
         "niva": "E",
@@ -49434,8 +49436,8 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "fraga": "en proton.",
-        "t": "<p>En partikel har de Broglie-våglängden 1,00 nm. Bestäm farten om partikeln är</p><p>en proton.</p>",
+        "fraga": "Bestäm farten hos en proton.",
+        "t": "<p>En partikel har de Broglie-våglängden 1,00 nm.</p><p>Bestäm farten hos en proton.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{h}{m_p\\lambda}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(396\\) m/s</p></div>",
         "ledtrad": "<p>Lös ut \\(v\\).</p>",
         "niva": "E",
@@ -49560,7 +49562,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "rörelseenergi ur våglängd",
     "poang": "(2/1/0)",
-    "t": "<p>En partikel har de Broglie-våglängden 0,30 nm. Beräkna rörelseenergin om partikeln är</p><ol type=\"a\"><li>en elektron.</li><li>en neutron.</li></ol>",
+    "t": "<p>En partikel har de Broglie-våglängden 0,30 nm.</p><ol type=\"a\"><li>Beräkna rörelseenergin hos en elektron.</li><li>Beräkna rörelseenergin hos en neutron.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_k=\\dfrac{p^2}{2m}=\\dfrac{(h/\\lambda)^2}{2m_e}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}7\\cdot10^{-18}\\) J</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_k=\\dfrac{(h/\\lambda)^2}{2m_n}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}5\\cdot10^{-21}\\) J</p></li></ol></div>",
     "id": "4.503",
     "miniräknare": true,
@@ -49593,12 +49595,12 @@ window.BANK2 = [
       "J"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En partikel har de Broglie-våglängden 0,30 nm. Beräkna rörelseenergin om partikeln är</p>",
+    "spelIntro": "<p>En partikel har de Broglie-våglängden 0,30 nm.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "en elektron.",
-        "t": "<p>En partikel har de Broglie-våglängden 0,30 nm. Beräkna rörelseenergin om partikeln är</p><p>en elektron.</p>",
+        "fraga": "Beräkna rörelseenergin hos en elektron.",
+        "t": "<p>En partikel har de Broglie-våglängden 0,30 nm.</p><p>Beräkna rörelseenergin hos en elektron.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_k=\\dfrac{p^2}{2m}=\\dfrac{(h/\\lambda)^2}{2m_e}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}7\\cdot10^{-18}\\) J</p></div>",
         "ledtrad": "<p>\\(E_k=\\dfrac{p^2}{2m}\\).</p>",
         "niva": "E",
@@ -49607,8 +49609,8 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "fraga": "en neutron.",
-        "t": "<p>En partikel har de Broglie-våglängden 0,30 nm. Beräkna rörelseenergin om partikeln är</p><p>en neutron.</p>",
+        "fraga": "Beräkna rörelseenergin hos en neutron.",
+        "t": "<p>En partikel har de Broglie-våglängden 0,30 nm.</p><p>Beräkna rörelseenergin hos en neutron.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_k=\\dfrac{(h/\\lambda)^2}{2m_n}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}5\\cdot10^{-21}\\) J</p></div>",
         "ledtrad": "<p>\\(E_k=\\dfrac{p^2}{2m}\\).</p>",
         "niva": "E",
@@ -50717,7 +50719,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "strålningsmaximum för olika temperaturer",
     "poang": "(3/0/0)",
-    "t": "<p>Vid vilken våglängd har strålningen sitt maximum för</p><ol type=\"a\"><li>solens yta, 5 800 K?</li><li>solens kärna, 15 miljoner K?</li><li>den kosmiska bakgrundsstrålningen, 2,7 K?</li></ol>",
+    "t": "<p>Använd Wiens förskjutningslag och anta att strålningen följer en svartkroppskurva.</p><ol type=\"a\"><li>Vid vilken våglängd är intensiteten störst för solens yta, 5 800 K?</li><li>Vid vilken våglängd är intensiteten störst för solens kärna, 15 miljoner K?</li><li>Vid vilken våglängd är intensiteten störst för den kosmiska bakgrundsstrålningen, 2,7 K?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda_{max}=\\dfrac{2{,}898\\cdot10^{-3}}{5\\,800}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}0\\cdot10^{-7}\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda_{max}=\\dfrac{2{,}898\\cdot10^{-3}}{15\\cdot10^6}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}9\\cdot10^{-10}\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda_{max}=\\dfrac{2{,}898\\cdot10^{-3}}{2{,}7}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0011\\) m</p></li></ol></div>",
     "id": "4.474",
     "miniräknare": true,
@@ -50755,12 +50757,12 @@ window.BANK2 = [
       "m"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Vid vilken våglängd har strålningen sitt maximum för</p>",
+    "spelIntro": "<p>Använd Wiens förskjutningslag och anta att strålningen följer en svartkroppskurva.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "solens yta, 5 800 K?",
-        "t": "<p>Vid vilken våglängd har strålningen sitt maximum för</p><p>solens yta, 5 800 K?</p>",
+        "fraga": "Vid vilken våglängd är intensiteten störst för solens yta, 5 800 K?",
+        "t": "<p>Använd Wiens förskjutningslag och anta att strålningen följer en svartkroppskurva.</p><p>Vid vilken våglängd är intensiteten störst för solens yta, 5 800 K?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda_{max}=\\dfrac{2{,}898\\cdot10^{-3}}{5\\,800}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}0\\cdot10^{-7}\\) m</p></div>",
         "ledtrad": "<p>Wiens lag.</p>",
         "niva": "E",
@@ -50769,8 +50771,8 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "fraga": "solens kärna, 15 miljoner K?",
-        "t": "<p>Vid vilken våglängd har strålningen sitt maximum för</p><p>solens kärna, 15 miljoner K?</p>",
+        "fraga": "Vid vilken våglängd är intensiteten störst för solens kärna, 15 miljoner K?",
+        "t": "<p>Använd Wiens förskjutningslag och anta att strålningen följer en svartkroppskurva.</p><p>Vid vilken våglängd är intensiteten störst för solens kärna, 15 miljoner K?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda_{max}=\\dfrac{2{,}898\\cdot10^{-3}}{15\\cdot10^6}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}9\\cdot10^{-10}\\) m</p></div>",
         "ledtrad": "<p>Wiens lag.</p>",
         "niva": "E",
@@ -50779,8 +50781,8 @@ window.BANK2 = [
       },
       {
         "etikett": "c",
-        "fraga": "den kosmiska bakgrundsstrålningen, 2,7 K?",
-        "t": "<p>Vid vilken våglängd har strålningen sitt maximum för</p><p>den kosmiska bakgrundsstrålningen, 2,7 K?</p>",
+        "fraga": "Vid vilken våglängd är intensiteten störst för den kosmiska bakgrundsstrålningen, 2,7 K?",
+        "t": "<p>Använd Wiens förskjutningslag och anta att strålningen följer en svartkroppskurva.</p><p>Vid vilken våglängd är intensiteten störst för den kosmiska bakgrundsstrålningen, 2,7 K?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda_{max}=\\dfrac{2{,}898\\cdot10^{-3}}{2{,}7}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0011\\) m</p></div>",
         "ledtrad": "<p>Wiens lag.</p>",
         "niva": "E",
@@ -51744,7 +51746,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "ljushastighet i material",
     "poang": "(3/0/0)",
-    "t": "<p>Beräkna ljusets hastighet i</p><ol type=\"a\"><li>vatten (brytningsindex 1,33)</li><li>diamant (brytningsindex 2,42)</li><li>plexiglas (brytningsindex 1,60)</li></ol>",
+    "t": "<p>När ljus går genom ett material beror hastigheten på materialets brytningsindex.</p><ol type=\"a\"><li>Beräkna ljusets hastighet i vatten (brytningsindex 1,33).</li><li>Beräkna ljusets hastighet i diamant (brytningsindex 2,42).</li><li>Beräkna ljusets hastighet i plexiglas (brytningsindex 1,60).</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{3{,}00\\cdot10^8}{1{,}33}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}26\\cdot10^{8}\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{3{,}00\\cdot10^8}{2{,}42}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}24\\cdot10^{8}\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{3{,}00\\cdot10^8}{1{,}60}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}88\\cdot10^{8}\\) m/s</p></li></ol></div>",
     "id": "4.378",
     "miniräknare": true,
@@ -51782,12 +51784,12 @@ window.BANK2 = [
       "m/s"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Beräkna ljusets hastighet i</p>",
+    "spelIntro": "<p>När ljus går genom ett material beror hastigheten på materialets brytningsindex.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "vatten (brytningsindex 1,33)",
-        "t": "<p>Beräkna ljusets hastighet i</p><p>vatten (brytningsindex 1,33)</p>",
+        "fraga": "Beräkna ljusets hastighet i vatten (brytningsindex 1,33).",
+        "t": "<p>När ljus går genom ett material beror hastigheten på materialets brytningsindex.</p><p>Beräkna ljusets hastighet i vatten (brytningsindex 1,33).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{3{,}00\\cdot10^8}{1{,}33}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}26\\cdot10^{8}\\) m/s</p></div>",
         "ledtrad": "<p>\\(v=\\dfrac cn\\).</p>",
         "niva": "E",
@@ -51796,8 +51798,8 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "fraga": "diamant (brytningsindex 2,42)",
-        "t": "<p>Beräkna ljusets hastighet i</p><p>diamant (brytningsindex 2,42)</p>",
+        "fraga": "Beräkna ljusets hastighet i diamant (brytningsindex 2,42).",
+        "t": "<p>När ljus går genom ett material beror hastigheten på materialets brytningsindex.</p><p>Beräkna ljusets hastighet i diamant (brytningsindex 2,42).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{3{,}00\\cdot10^8}{2{,}42}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}24\\cdot10^{8}\\) m/s</p></div>",
         "ledtrad": "<p>\\(v=\\dfrac cn\\).</p>",
         "niva": "E",
@@ -51806,8 +51808,8 @@ window.BANK2 = [
       },
       {
         "etikett": "c",
-        "fraga": "plexiglas (brytningsindex 1,60)",
-        "t": "<p>Beräkna ljusets hastighet i</p><p>plexiglas (brytningsindex 1,60)</p>",
+        "fraga": "Beräkna ljusets hastighet i plexiglas (brytningsindex 1,60).",
+        "t": "<p>När ljus går genom ett material beror hastigheten på materialets brytningsindex.</p><p>Beräkna ljusets hastighet i plexiglas (brytningsindex 1,60).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{3{,}00\\cdot10^8}{1{,}60}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}88\\cdot10^{8}\\) m/s</p></div>",
         "ledtrad": "<p>\\(v=\\dfrac cn\\).</p>",
         "niva": "E",
@@ -53793,7 +53795,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "vad påverkar pendelns period",
     "poang": "(3/0/0)",
-    "t": "<p>En plan pendel har perioden 4,00 s. Vilken blir perioden om</p><ol type=\"a\"><li>massan fördubblas?</li><li>längden fördubblas?</li><li>längden halveras?</li></ol>",
+    "t": "<p>En plan pendel har perioden 4,00 s.</p><ol type=\"a\"><li>Vilken blir perioden om massan fördubblas?</li><li>Vilken blir perioden om längden fördubblas?</li><li>Vilken blir perioden om längden halveras?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Perioden beror inte på massan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}00\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4{,}00\\sqrt2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}66\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{4{,}00}{\\sqrt2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}83\\) s</p></li></ol></div>",
     "id": "2.494",
     "miniräknare": true,
@@ -53831,12 +53833,12 @@ window.BANK2 = [
       "s"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En plan pendel har perioden 4,00 s. Vilken blir perioden om</p>",
+    "spelIntro": "<p>En plan pendel har perioden 4,00 s.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "massan fördubblas?",
-        "t": "<p>En plan pendel har perioden 4,00 s. Vilken blir perioden om</p><p>massan fördubblas?</p>",
+        "fraga": "Vilken blir perioden om massan fördubblas?",
+        "t": "<p>En plan pendel har perioden 4,00 s.</p><p>Vilken blir perioden om massan fördubblas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Perioden beror inte på massan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}00\\) s</p></div>",
         "ledtrad": "<p>Finns massan i formeln?</p>",
         "niva": "E",
@@ -53845,8 +53847,8 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "fraga": "längden fördubblas?",
-        "t": "<p>En plan pendel har perioden 4,00 s. Vilken blir perioden om</p><p>längden fördubblas?</p>",
+        "fraga": "Vilken blir perioden om längden fördubblas?",
+        "t": "<p>En plan pendel har perioden 4,00 s.</p><p>Vilken blir perioden om längden fördubblas?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4{,}00\\sqrt2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}66\\) s</p></div>",
         "ledtrad": "<p>\\(T\\sim\\sqrt l\\).</p>",
         "niva": "E",
@@ -53855,8 +53857,8 @@ window.BANK2 = [
       },
       {
         "etikett": "c",
-        "fraga": "längden halveras?",
-        "t": "<p>En plan pendel har perioden 4,00 s. Vilken blir perioden om</p><p>längden halveras?</p>",
+        "fraga": "Vilken blir perioden om längden halveras?",
+        "t": "<p>En plan pendel har perioden 4,00 s.</p><p>Vilken blir perioden om längden halveras?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{4{,}00}{\\sqrt2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}83\\) s</p></div>",
         "ledtrad": "<p>\\(T\\sim\\sqrt l\\).</p>",
         "niva": "E",

@@ -4402,7 +4402,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Lös uppgifterna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(\\frac7{12}\\) av 180</div><div>b) \\(\\frac{11}{15}\\) av 225</div><div>c) \\(\\frac9{14}\\) av 196</div></div>",
+    "t": "<ol type=\"a\"><li>Beräkna \\(\\frac7{12}\\) av 180.</li><li>Beräkna \\(\\frac{11}{15}\\) av 225.</li><li>Beräkna \\(\\frac9{14}\\) av 196.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac7{12}\\cdot180=7\\cdot15=105\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{11}{15}\\cdot225=11\\cdot15=165\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac9{14}\\cdot196=9\\cdot14=126\\]</div></li></ol></div></div></div>",
     "ledtrad": "<p>Vad är en tolftedel av 180?</p>",
     "niva": "E",
@@ -4429,7 +4429,7 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>\\(\\frac7{12}\\) av 180</p>",
+        "t": "<p>Beräkna \\(\\frac7{12}\\) av 180.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac7{12}\\cdot180=7\\cdot15=105\\]</div></li></ol></div>",
         "ledtrad": "<p>Vad är en tolftedel av 180?</p>",
         "niva": "E",
@@ -4437,7 +4437,7 @@ window.BANKMA1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>\\(\\frac{11}{15}\\) av 225</p>",
+        "t": "<p>Beräkna \\(\\frac{11}{15}\\) av 225.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{11}{15}\\cdot225=11\\cdot15=165\\]</div></li></ol></div>",
         "ledtrad": "<p>Vad är en femtondel av 225?</p>",
         "niva": "E",
@@ -4445,7 +4445,7 @@ window.BANKMA1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>\\(\\frac9{14}\\) av 196</p>",
+        "t": "<p>Beräkna \\(\\frac9{14}\\) av 196.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac9{14}\\cdot196=9\\cdot14=126\\]</div></li></ol></div>",
         "ledtrad": "<p>Vad är en fjortondel av 196?</p>",
         "niva": "E",
@@ -43463,7 +43463,9 @@ window.BANKMA1 = [
         "poang": "1/0/0",
         "ledtrad": "<p>Räkna först ut vad de tre böckerna kostar utan frakt. Skillnaden mot 174 kr måste vara den fasta avgiften.</p>",
         "traningsniva": 2,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["n = 0", "n = 3", "n = 8"]
       }
     ],
     "familjTidigare": [
@@ -44517,7 +44519,9 @@ window.BANKMA1 = [
         "poang": "1/0/0",
         "ledtrad": "<p>I \\(C\\cdot a^x\\) är C startvärdet och a förändringsfaktorn. För en faktor 0,88: hur stor del saknas upp till 1?</p>",
         "traningsniva": 2,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Ökar eller minskar?", "Förändring i procent"]
       }
     ],
     "familjTidigare": [
@@ -44846,7 +44850,9 @@ window.BANKMA1 = [
         "poang": "1/0/0",
         "ledtrad": "<p>En ökning med ett fast antal kronor ger en linjär modell. En ökning med 8,5 % betyder att värdet multipliceras med \\(1{,}085\\) varje år.</p>",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Företag A", "Företag B"]
       },
       {
         "etikett": "b",
@@ -44857,7 +44863,9 @@ window.BANKMA1 = [
         "poang": "1/0/0",
         "ledtrad": "<p>En ökning med ett fast antal kronor ger en linjär modell. En ökning med 8,5 % betyder att värdet multipliceras med \\(1{,}085\\) varje år.</p>",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Företag A", "Företag B"]
       },
       {
         "etikett": "c",
@@ -46243,7 +46251,9 @@ window.BANKMA1 = [
         "poang": "0/1/0",
         "ledtrad": "<p>Hur mycket vatten har totalt försvunnit? Dela upp den mängden i de första 4 minuterna och de följande 6 minuterna.</p>",
         "traningsniva": 4,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["0 ≤ t ≤ 4", "4 < t ≤ 10"]
       },
       {
         "etikett": "c",
@@ -46253,7 +46263,9 @@ window.BANKMA1 = [
         "poang": "0/1/0",
         "ledtrad": "<p>Hur mycket vatten har totalt försvunnit? Dela upp den mängden i de första 4 minuterna och de följande 6 minuterna.</p>",
         "traningsniva": 4,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["t = 0", "t = 4", "t = 10"]
       }
     ],
     "familjTidigare": [
@@ -46773,7 +46785,9 @@ window.BANKMA1 = [
         "poang": "0/1/0",
         "ledtrad": "<p>Använd att triangelns vinklar tillsammans är 180°. Därefter ska vart och ett av de tre vinkeluttrycken vara positivt.</p>",
         "traningsniva": 4,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Definitionsmängd", "Värdemängd"]
       }
     ],
     "familjTidigare": [
@@ -50337,7 +50351,9 @@ window.BANKMA1 = [
         "poang": "0/1/0",
         "ledtrad": "<p>Använd de två mätpunkterna för att bestämma förändringen i liter per minut. När modellen är klar, lös \\(V(t)=0\\) och fundera på när en vattenmängd kan vara fysisk.</p>",
         "traningsniva": 4,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Tid till tom behållare", "Tidsintervall"]
       }
     ]
   },
@@ -50813,7 +50829,9 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation: \\(y=kx+m\\), där \\(m\\) är skärningen med y-axeln</p><div class=\"facit-matte\">\\[y=3x-5:\\quad k=3,\\ m=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3,\\ m=-5\\)</p></div>",
         "ledtrad": "<p>Utgå från räta linjens ekvation \\(y=kx+m\\), som finns på formelbladet. \\(k\\) är riktningskoefficienten och \\(m\\) är \\(y\\)-värdet där linjen skär \\(y\\)-axeln.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["k", "m"]
       },
       {
         "etikett": "b",
@@ -50821,7 +50839,9 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation: \\(y=kx+m\\), där \\(m\\) är skärningen med y-axeln</p><div class=\"facit-matte\">\\[y=-2x+7:\\quad k=-2,\\ m=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-2,\\ m=7\\)</p></div>",
         "ledtrad": "<p>Utgå från räta linjens ekvation \\(y=kx+m\\), som finns på formelbladet. \\(k\\) är riktningskoefficienten och \\(m\\) är \\(y\\)-värdet där linjen skär \\(y\\)-axeln.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["k", "m"]
       },
       {
         "etikett": "c",
@@ -50829,7 +50849,9 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation: \\(y=kx+m\\), där \\(m\\) är skärningen med y-axeln</p><div class=\"facit-matte\">\\[y=0{,}5x-4:\\quad k=0{,}5,\\ m=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}5,\\ m=-4\\)</p></div>",
         "ledtrad": "<p>Utgå från räta linjens ekvation \\(y=kx+m\\), som finns på formelbladet. \\(k\\) är riktningskoefficienten och \\(m\\) är \\(y\\)-värdet där linjen skär \\(y\\)-axeln.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["k", "m"]
       }
     ],
     "ledtrad": "<p>Skriv varje ekvation i formen \\(y=kx+m\\). Talet framför \\(x\\) är \\(k\\) och konstanttermen är \\(m\\).</p>",
@@ -52306,7 +52328,9 @@ window.BANKMA1 = [
         "poang": "0/1/0",
         "ledtrad": "<p>Bestäm först båda ekvationerna från grafen. För den algebraiska skärningspunkten sätter du sedan linjernas y-uttryck lika.</p>",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Linje A", "Linje B"]
       },
       {
         "etikett": "b",
@@ -54366,7 +54390,9 @@ window.BANKMA1 = [
         "poang": "1/0/0",
         "ledtrad": "<p>Gör först om watt till kilowatt. Skriv sedan totalkostnad = inköpspris + effekt i kW · elpris · tid.</p>",
         "traningsniva": 4,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Lampa A", "Lampa B"]
       },
       {
         "etikett": "b",
@@ -61070,7 +61096,9 @@ window.BANKMA1 = [
         "poang": "1/0/0",
         "ledtrad": "<p>Avståndet är redan 40 km när t=0. Därefter tillkommer 70 km för varje timme.</p>",
         "traningsniva": 2,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["t = 0", "t = 2", "t = 4"]
       }
     ],
     "familjTidigare": [
@@ -65782,7 +65810,9 @@ window.BANKMA1 = [
         "poang": "0/1/0",
         "ledtrad": "<p>Börja med kvoten nytt/gammalt. När du går tillbaka är jämförelsebasen den nya, lägre nivån.</p>",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Förändringsfaktor", "Minskning i procent"]
       },
       {
         "etikett": "b",
@@ -73842,7 +73872,9 @@ window.BANKMA1 = [
         "poang": "1/0/0",
         "ledtrad": "<p>Skulderna före betalningarna är 120 000, 110 000, …, 10 000 kr. Deras medelvärde kan användas för att få den totala räntan direkt.</p>",
         "traningsniva": 4,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Första månaden", "Tolfte månaden"]
       },
       {
         "etikett": "b",
@@ -81129,7 +81161,9 @@ window.BANKMA1 = [
         "poang": "0/1/0",
         "ledtrad": "<p>Tolka \\(\\tan v=8/15\\) som ett förhållande mellan två kateter. Välj först ett par katetlängder som har just det förhållandet.</p>",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["sin v", "cos v"]
       }
     ],
     "familjTidigare": [
@@ -82044,7 +82078,9 @@ window.BANKMA1 = [
         "poang": "1/0/0",
         "ledtrad": "<p>Börja med den stora triangeln för att få den gemensamma höjden \\(x\\). I 45°-triangeln blir kateterna lika långa.</p>",
         "traningsniva": 4,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["x", "y"]
       },
       {
         "etikett": "b",
@@ -83042,7 +83078,9 @@ window.BANKMA1 = [
         "poang": "1/0/0",
         "ledtrad": "<p>Läs först av spetsarnas koordinater. Längden av \\((3,3)\\) fås med Pythagoras och dess riktning mot x-axeln med tangens.</p>",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Vektor u", "Vektor v"]
       },
       {
         "etikett": "b",
@@ -84620,7 +84658,9 @@ window.BANKMA1 = [
         "poang": "1/0/0",
         "ledtrad": "<p>Rita summan med spets-mot-svans-regeln. Koordinatmässigt adderas komponenterna.</p>",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Vektor u", "Vektor v"]
       },
       {
         "etikett": "b",
@@ -85219,7 +85259,9 @@ window.BANKMA1 = [
         "poang": "0/1/0",
         "ledtrad": "<p>Del a ger två möjliga x. Behåll båda och beräkna den nya längden för vart och ett innan du jämför.</p>",
         "traningsniva": 4,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["x = 5", "x = −5"]
       },
       {
         "etikett": "c",
@@ -85298,8 +85340,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "spel": true,
     "svarEtiketter": [
-      "mindre a",
-      "större a"
+      "Ett värde på a",
+      "Det andra värdet"
     ],
     "familjTidigare": [
       "Beräkna en vektors längd"
@@ -99588,7 +99630,9 @@ window.BANKMA1 = [
         "poang": "1/0/0",
         "ledtrad": "<p>Varje par grenar från samma nod ska summera till 1. I c är det kortare att räkna sannolikheten för två blå och ta komplementet.</p>",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Blå efter röd", "Blå i första draget"]
       },
       {
         "etikett": "b",
@@ -100910,7 +100954,9 @@ window.BANKMA1 = [
         "poang": "0/0/1",
         "ledtrad": "<p>Minst två lyckade försök kan betyda exakt två eller alla tre. Hur många ordningar finns det med exakt två lyckade försök?</p>",
         "traningsniva": 5,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["p = 0,3", "p = 0,7"]
       },
       {
         "etikett": "c",
@@ -111383,7 +111429,9 @@ window.BANKMA1 = [
         "poang": "0/1/0",
         "ledtrad": "<p>Skriv varje pris som startavgift + kilometerpris · sträcka. Jämför sedan modellerna vid de sträckor som visas.</p>",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Cell B2", "Cell C2"]
       },
       {
         "etikett": "b",
@@ -111763,7 +111811,9 @@ window.BANKMA1 = [
         "poang": "1/0/0",
         "ledtrad": "<p>Formulera först antalet stickor i figur n. I sista delen söker du största heltalet n som inte kräver fler än 3 000 stickor.</p>",
         "traningsniva": 4,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Figur 1", "Figur 2", "Figur 3", "Figur 4"]
       },
       {
         "etikett": "b",
@@ -113482,7 +113532,9 @@ window.BANKMA1 = [
         "poang": "0/1/0",
         "ledtrad": "<p>Sätt kostnadsmodellerna lika för brytpunkten. För heltalsfrågan behöver du sedan kontrollera vilket heltal som ligger direkt efter brytpunkten.</p>",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Cell B2", "Cell C2"]
       },
       {
         "etikett": "b",
@@ -120261,7 +120313,9 @@ window.BANKMA1 = [
         "poang": "1/0/0",
         "ledtrad": "<p>Subtrahera felmarginalen för den nedre gränsen och addera den för den övre.</p>",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Nedre gräns", "Övre gräns"]
       },
       {
         "etikett": "b",
@@ -120271,7 +120325,9 @@ window.BANKMA1 = [
         "poang": "1/0/0",
         "ledtrad": "<p>Subtrahera felmarginalen för den nedre gränsen och addera den för den övre.</p>",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Nedre gräns", "Övre gräns"]
       },
       {
         "etikett": "c",
@@ -120281,7 +120337,9 @@ window.BANKMA1 = [
         "poang": "1/0/0",
         "ledtrad": "<p>Subtrahera felmarginalen för den nedre gränsen och addera den för den övre.</p>",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Nedre gräns", "Övre gräns"]
       }
     ],
     "familjTidigare": [
@@ -122162,7 +122220,9 @@ window.BANKMA1 = [
         "poang": "0/1/0",
         "ledtrad": "<p>Vid en garanti måste även de ogynnsammaste ändpunkterna klara kravet. Lägg ihop minvärden respektive maxvärden.</p>",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Minsta längd", "Största längd"]
       },
       {
         "etikett": "b",
@@ -124315,7 +124375,9 @@ window.BANKMA1 = [
         "poang": "0/1/0",
         "ledtrad": "<p>Jämför inte bara de absoluta felmarginalerna. Dividera varje felmarginal med sitt eget mätvärde.</p>",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Första mätningen", "Andra mätningen"]
       },
       {
         "etikett": "b",
@@ -124469,7 +124531,9 @@ window.BANKMA1 = [
         "poang": "1/0/0",
         "ledtrad": "<p>Hela intervallbredden är två felmarginaler, inte en.</p>",
         "traningsniva": 2,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Nedre gräns", "Övre gräns"]
       },
       {
         "etikett": "b",
@@ -124565,7 +124629,9 @@ window.BANKMA1 = [
         "poang": "1/0/0",
         "ledtrad": "<p>För en garanterad gräns summerar du de två minvärdena respektive de två maxvärdena.</p>",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Minsta längd", "Största längd"]
       },
       {
         "etikett": "b",
@@ -124575,7 +124641,9 @@ window.BANKMA1 = [
         "poang": "0/1/0",
         "ledtrad": "<p>För en garanterad gräns summerar du de två minvärdena respektive de två maxvärdena.</p>",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Minsta totallängd", "Största totallängd"]
       },
       {
         "etikett": "c",
@@ -124935,7 +125003,9 @@ window.BANKMA1 = [
         "poang": "1/0/0",
         "ledtrad": "<p>Beräkna bemanningen för varje pass var för sig. Personaltimmar är antal personer multiplicerat med passets längd.</p>",
         "traningsniva": 2,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Kvällstid", "Nattetid"]
       },
       {
         "etikett": "c",

@@ -412,7 +412,7 @@ window.BANKMATF1 = [
     "typ": "komplement och differens i ändliga mängder",
     "poang": "5/0/0",
     "t": "<p>Låt grundmängden vara \\(G=\\{0,1,2,\\ldots,20\\}\\), \\(A=\\{0,1,5,8,13,20\\}\\) och \\(M=\\{0,3,7,11,14\\}\\). Bestäm</p><ol type=\"a\"><li>\\(A\\cap M\\)</li><li>\\(M^c\\)</li><li>\\(M\\cup A^c\\)</li><li>\\(M\\setminus A\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Komplementet består av de element i grundmängden som inte ligger i den aktuella mängden.</p></li><li><p>Börja därför med att hålla reda på hela grundmängden och stryk sedan elementen som redan finns i mängden.</p></li></ol><ol type=\"a\"><li><strong>\\(\\{0\\}\\)</strong>.</li><li><strong>\\(\\{1,2,4,5,6,8,9,10,12,13,15,16,17,18,19,20\\}\\)</strong>.</li><li>Eftersom \\(A^c=G\\setminus A\\) fås <strong>\\(\\{0,2,3,4,6,7,9,10,11,12,14,15,16,17,18,19\\}\\)</strong>.</li><li><strong>\\(\\{3,7,11,14\\}\\)</strong>.</li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Komplementet består av de element i grundmängden som inte ligger i den aktuella mängden.</p></li><li><p>Börja därför med att hålla reda på hela grundmängden och stryk sedan elementen som redan finns i mängden.</p></li></ol><ol type=\"a\"><li><strong>\\(\\{0\\}\\)</strong>.</li><li><strong>\\(\\{1,2,4,5,\\allowbreak 6,8,9,10,\\allowbreak 12,13,15,16,\\allowbreak 17,18,19,20\\}\\)</strong>.</li><li>Eftersom \\(A^c=G\\setminus A\\) fås <strong>\\(\\{0,2,3,4,\\allowbreak 6,7,9,10,\\allowbreak 11,12,14,15,\\allowbreak 16,17,18,19\\}\\)</strong>.</li><li><strong>\\(\\{3,7,11,14\\}\\)</strong>.</li></ol></div>",
     "id": "1.08",
     "miniräknare": true,
     "geogebra": false,
@@ -458,13 +458,13 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>Låt grundmängden vara \\(G=\\{0,1,2,\\ldots,20\\}\\), \\(A=\\{0,1,5,8,13,20\\}\\) och \\(M=\\{0,3,7,11,14\\}\\). Bestäm</p><div class=\"spel-en-del\">\\(M^c\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> \\(M^c\\) består av alla element i grundmängden \\(G\\) som inte ligger i \\(M\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,2,4,5,6,8,9,10,12,13,15,16,17,18,19,20\\}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> \\(M^c\\) består av alla element i grundmängden \\(G\\) som inte ligger i \\(M\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,2,4,5,\\allowbreak 6,8,9,10,\\allowbreak 12,13,15,16,\\allowbreak 17,18,19,20\\}\\).</p></div>",
         "niva": "E"
       },
       {
         "etikett": "c",
         "t": "<p>Låt grundmängden vara \\(G=\\{0,1,2,\\ldots,20\\}\\), \\(A=\\{0,1,5,8,13,20\\}\\) och \\(M=\\{0,3,7,11,14\\}\\). Bestäm</p><div class=\"spel-en-del\">\\(M\\cup A^c\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Bilda först \\(A^c=G\\setminus A\\), och lägg sedan till elementen i \\(M\\).</p></li><li><p>Varje element skrivs bara en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0,2,3,4,6,7,9,10,11,12,14,15,16,17,18,19\\}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Bilda först \\(A^c=G\\setminus A\\), och lägg sedan till elementen i \\(M\\).</p></li><li><p>Varje element skrivs bara en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0,2,3,4,\\allowbreak 6,7,9,10,\\allowbreak 11,12,14,15,\\allowbreak 16,17,18,19\\}\\).</p></div>",
         "niva": "E"
       },
       {
@@ -11953,7 +11953,9 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Differensen är 4.</p></li><li><p>Fortsätt därför med 4 i taget: <strong>23, 27, 31</strong>.</p></li></ol></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1
+        "traningsniva": 1,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Femte termen", "Sjätte termen", "Sjunde termen"]
       },
       {
         "etikett": "b",
@@ -13234,7 +13236,9 @@ window.BANKMATF1 = [
         "t": "<p>En aritmetisk talföljd har 10 termer. De två första är 4 och 11.</p><div class=\"spel-en-del\">Bestäm de två sista termerna.</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> Differensen är</p><div class=\"facit-matte\">\\[d=11-4=7\\].</div></div></li><li><div class=\"facit-berakning\"><p>Den n:te termen är</p><div class=\"facit-matte\">\\[a_n=4+(n-1)7\\].</div></div></li><li><p>\\[a_9=60,\\qquad a_{10}=67.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 och 67.</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Nionde termen", "Tionde termen"]
       },
       {
         "etikett": "b",
@@ -17827,7 +17831,9 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_2=10\\],</div></li><li><div class=\"facit-matte\">\\[a_3=34\\],</div></li><li><div class=\"facit-matte\">\\[a_4=106\\].</div></li></ol></div>",
         "niva": "E",
         "poang": "2/0/0",
-        "traningsniva": 2
+        "traningsniva": 2,
+        "svarsstruktur": "ordnad",
+        "svarEtiketter": ["Andra termen", "Tredje termen", "Fjärde termen"]
       },
       {
         "etikett": "b",

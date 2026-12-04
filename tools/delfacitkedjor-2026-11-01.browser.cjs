@@ -74,6 +74,54 @@ const {chromium}=require('playwright'),path=require('path'),assert=require('node
    await p.getByRole('button',{name:'Ja, den stämmer'}).click();
    assert.equal(await p.evaluate(()=>state.answered),true);
   }
+  await p.evaluate(async()=>{
+   await selectCourse('ma1');beginSession();
+   const q=expandGameTask(state.data.bank.find(x=>x.id==='2.179'))[0];
+   visaUppgift(kedjaStarta(q));
+  });
+  assert.equal(await p.locator('label[for="ans-0"]').innerText(),'k');
+  assert.equal(await p.locator('label[for="ans-1"]').innerText(),'m');
+  await p.locator('#ans-0').fill('-5');
+  await p.evaluate(()=>checkAnswer());
+  assert.equal(await p.evaluate(()=>state.partResults[0]),false);
+  // Bredd och längd har bestämda roller. Två lösningar till samma ekvation får byta plats.
+  await p.evaluate(async()=>{
+   await selectCourse('ma2');beginSession();visaUppgift(state.data.bank.find(x=>x.id==='2.292'));
+  });
+  await p.locator('#ans-0').fill('11');await p.evaluate(()=>checkAnswer());
+  assert.equal(await p.evaluate(()=>state.partResults[0]),false);
+  await p.evaluate(async()=>{
+   await selectCourse('ma1');beginSession();visaUppgift(state.data.bank.find(x=>x.id==='4.138'));
+  });
+  await p.locator('#ans-0').fill('6');await p.locator('#ans-1').fill('-7');await p.evaluate(()=>checkAnswer());
+  assert.deepEqual(await p.evaluate(()=>state.partResults),[true,true]);
+  // En gemensam motivering hör till hela delkortet med tre namngivna svar.
+  await p.evaluate(async()=>{
+   await selectCourse('ma2');beginSession();
+   const q=state.data.bank.find(x=>x.id==='2.718');
+   visaUppgift(kedjaStarta(expandGameTask(q)[0]));
+  });
+  for(const [i,v] of ['10','1','8'].entries()){
+   await p.locator('#ans-'+i).fill(v);await p.evaluate(()=>checkAnswer());
+   assert.equal(await p.locator('.delfacit-txt:visible').count(),i===2?1:0);
+  }
+  assert.match(await p.locator('.delfacit-txt:visible').innerText(),/beröringspunkt/);
+  // Sista delen i en heluppgift är en fristående förklaring med manuell bedömning.
+  await p.evaluate(async()=>{
+   await selectCourse('ma1');beginSession();visaUppgift(state.data.bank.find(x=>x.id==='2.58'));
+  });
+  for(const [i,v] of ['0','8','3 ligger utanför intervallet'].entries()){
+   await p.locator('#ans-'+i).fill(v);await p.evaluate(()=>checkAnswer());
+  }
+  assert.match(await p.locator('.delfacit-txt:visible').innerText(),/utanför/);
+  await p.evaluate(async()=>{
+   await selectCourse('ai');beginSession();
+   const q=expandGameTask(state.data.bank.find(x=>x.id==='1.28'))[1];
+   kedjaAteruppta(q,null);visaUppgift(q);
+  });
+  const tabell=p.locator('.task .tbody table:visible');
+  assert.equal(await tabell.count(),1);
+  assert.match(await tabell.innerText(),/Lägg in F/);
   assert.deepEqual(errors,[]);console.log('Kedjor och delfacit: mobil/dator, 15 familjer, saknade delfacit och dolda delar kontrollerade.');
  }finally{await b.close();}
 })().catch(e=>{console.error(e);process.exitCode=1});

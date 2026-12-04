@@ -6797,33 +6797,38 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lös ekvationen \\(4|x+2|=8\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 4 så att beloppet står ensamt</p><div class=\"facit-matte\">\\[4|x+2|=8\\quad\\Rightarrow\\quad|x+2|=2\\]</div></li><li><p class=\"facit-rubrik\">\\(x+2\\) är 2 eller \\(-2\\)</p><div class=\"facit-matte\">\\[x+2=2\\quad\\text{eller}\\quad x+2=-2\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 2</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\) eller \\(x=0\\)</p></div>",
-    "familj": "Ekvationer med absolutbelopp",
+    "t": "<p>En maskin slipar axlar som ska vara 20 mm i diameter. På skärmen visas \\(d=</p><p>x-20</p><p>\\), där \\(x\\) är den uppmätta diametern i millimeter. Skärmen visar 0,3. Vad kan operatören säga om diametern? Välj ett alternativ.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet till 20 mm</p><p>Både 19,7 och 20,3 ligger 0,3 från 20 på tallinjen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Diametern kan vara 19,7 mm eller 20,3 mm.</p></div>",
+    "familj": "Absolutbelopp och funktioner med absolutbelopp",
     "geogebra": false,
     "miniräknare": false,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "modellering",
+      "resonemang"
     ],
-    "ledtrad": "<p>Dela båda leden med 4 först.</p>",
+    "ledtrad": "<p>Tänk på vad absolutbeloppet mäter.</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1,
+    "arbetsinsats": 2,
     "spel": true,
-    "familjTidigare": [
-      "Lösa ekvationer med absolutbelopp"
+    "alternativ": [
+      {
+        "txt": "Den måste vara 20,3 mm.",
+        "ratt": false
+      },
+      {
+        "txt": "Den kan vara 19,7 mm eller 20,3 mm.",
+        "ratt": true
+      },
+      {
+        "txt": "Den kan vara vilket värde som helst mellan 19,7 mm och 20,3 mm.",
+        "ratt": false
+      }
     ],
-    "svarstyp": "uttryck",
-    "rättSvar": [
-      -4.0,
-      0.0
-    ],
-    "tolerans": null,
-    "svarFormat": [
-      "numeriskt",
-      "numeriskt"
-    ],
-    "svarsstruktur": "mängd"
+    "visaAlternativ": true
   },
   {
     "id": "1.165",
@@ -11206,37 +11211,30 @@ window.BANKMATO1 = [
   {
     "id": "1.281",
     "kap": 1,
-    "omr": "algebra_polynom",
+    "omr": "polynomfunktioner",
     "kurs": [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>Utveckla och förenkla</p><p>\\[(x-4)(x+3).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term med varje term</p><div class=\"facit-matte\">\\[(x-4)(x+3)=x^2+3x-4x-12\\]</div></li><li><p class=\"facit-rubrik\">\\(3x-4x=-x\\)</p><div class=\"facit-matte\">\\[x^2-x-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-x-12\\)</p></div>",
-    "familj": "Förenkla, utveckla och räkna med potenser",
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Två modeller beskriver vattennivån i en bäck under ett två timmar långt regn. Nivån i centimeter ges av \\(A(t)=18+2t\\) respektive \\(B(t)=18+2t+t(2-t)\\), där \\(t\\) är tiden i timmar från regnets början. Modellerna stämmer lika bra vid början och slutet av regnet. När under regnet skiljer sig modellernas värden mest? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden är \\(B(t)-A(t)=t(2-t)\\)</p><p>Den är noll vid båda ändpunkterna och positiv mellan dem.</p></li><li><p class=\"facit-rubrik\">Kvadratkomplettera skillnaden</p><p>\\(2t-t^2=1-(t-1)^2\\). Skillnaden är störst när kvadraten är noll, alltså vid \\(t=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter en timme. Då skiljer sig nivåerna med 1 cm.</p></div>",
+    "familj": "Andragradsfunktioner och extremvärden",
     "geogebra": false,
-    "miniräknare": true,
-    "svarstyp": "uttryck",
-    "rättSvar": "x^2-x-12",
+    "miniräknare": false,
+    "svarstyp": "resonemang",
+    "rättSvar": null,
     "tolerans": null,
-    "självrättning": true,
+    "självrättning": false,
     "formaga": [
-      "procedur"
+      "modellering",
+      "resonemang"
     ],
-    "svarFormat": "uttryck",
-    "familjTidigare": [
-      "Polynombegrepp, polynomvärden och förenkling",
-      "Polynombegrepp och polynomvärden"
-    ],
-    "ledtrad": "<p>Viktigt steg: Samla och ordna termerna efter grad. Om uttrycket ska lösas som en ekvation är faktorisering särskilt värdefull, eftersom varje faktor sedan kan sättas lika med noll.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
-    "spel": true,
-    "omrTidigare": [
-      "polynom"
-    ]
+    "ledtrad": "<p>Skriv skillnaden mellan modellernas värden som en funktion av tiden.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
+    "spel": false
   },
   {
     "id": "1.282",
@@ -28996,35 +28994,81 @@ window.BANKMATO1 = [
   {
     "id": "2.415",
     "kap": 2,
-    "omr": "talet_e",
+    "omr": "exp_tillampningar",
     "kurs": [
       "1b",
       "1c"
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Bestäm tangentens ekvation till \\(f(x)=e^x\\) i punkten där \\(x=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten</p><div class=\"facit-matte\">\\[f(0)=e^0=1\\quad\\Rightarrow\\quad(0,\\,1)\\]</div></li><li><p class=\"facit-rubrik\">Lutningen: \\(f'(x)=e^x\\)</p><div class=\"facit-matte\">\\[f'(0)=1\\]</div></li><li><p class=\"facit-rubrik\">Tangenten genom \\((0,\\,1)\\) med lutningen 1</p><div class=\"facit-matte\">\\[y=x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=x+1\\)</p></div>",
-    "familj": "Tangenter och lutning för e^kx",
+    "t": "<p>Under den första timmen säljs 80 biljetter till en föreställning. Arrangören räknar med att det sammanlagda antalet sålda biljetter därefter fördubblas varje timme. Salongen har 500 platser och varje plats kan bara säljas en gång.</p><p>a) Hur många biljetter är sålda efter tre timmar enligt modellen?</p><p>b) Undersök vid vilken hel timme modellen först ger ett omöjligt antal sålda biljetter. Förklara varför.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellen efter tre timmar</p><p>Efter två timmar ger modellen 160 biljetter och efter tre timmar 320.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 320 biljetter.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med salongens 500 platser</p><p>Modellen ger i tur och ordning 80, 160, 320 och 640 biljetter efter en, två, tre och fyra timmar. Först det fjärde värdet överskrider antalet platser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter fyra timmar. Det skulle krävas 640 platser.</p></div></div></div></div>",
+    "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "uttryck",
-    "rättSvar": "y=x+1",
-    "tolerans": null,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      320,
+      "C"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "modellering",
+      "resonemang"
     ],
-    "svarFormat": "uttryck",
-    "ledtrad": "<p>Beräkna \\(f(0)\\) och \\(f'(0)\\) och använd enpunktsformen.</p>",
+    "ledtrad": "<p>Den första fördubblingen sker mellan slutet av den första och slutet av den andra timmen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "omrTidigare": [
-      "exponential_ln_derivata"
+    "svarFormat": [
+      "numeriskt",
+      "val"
     ],
-    "familjTidigare": [
-      "Lösa exponentialekvationer med naturlig logaritm"
+    "svarsstruktur": "ordnad",
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>Under den första timmen säljs 80 biljetter till en föreställning. Arrangören räknar med att det sammanlagda antalet sålda biljetter därefter fördubblas varje timme. Salongen har 500 platser och varje plats kan bara säljas en gång.</p>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Under den första timmen säljs 80 biljetter till en föreställning. Arrangören räknar med att det sammanlagda antalet sålda biljetter därefter fördubblas varje timme. Salongen har 500 platser och varje plats kan bara säljas en gång.</p><p>Hur många biljetter är sålda efter tre timmar enligt modellen?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellen efter tre timmar</p><p>Efter två timmar ger modellen 160 biljetter och efter tre timmar 320.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 320 biljetter.</p></div>",
+        "ledtrad": "<p>Den första fördubblingen sker mellan slutet av den första och slutet av den andra timmen.</p>",
+        "svarEnhet": "biljetter",
+        "miniräknare": false,
+        "geogebra": false,
+        "traningsniva": 2,
+        "arbetsinsats": 1,
+        "poang": "1/0/0"
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Under den första timmen säljs 80 biljetter till en föreställning. Arrangören räknar med att det sammanlagda antalet sålda biljetter därefter fördubblas varje timme. Salongen har 500 platser och varje plats kan bara säljas en gång.</p><p>Vid vilken hel timme ger modellen först ett omöjligt antal sålda biljetter? Välj den förklaring som stämmer.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med salongens 500 platser</p><p>Modellen ger i tur och ordning 80, 160, 320 och 640 biljetter efter en, två, tre och fyra timmar. Först det fjärde värdet överskrider antalet platser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter fyra timmar. Det skulle krävas 640 platser.</p></div>",
+        "ledtrad": "<p>Jämför varje timmes värde med antalet platser.</p>",
+        "miniräknare": false,
+        "geogebra": false,
+        "traningsniva": 2,
+        "arbetsinsats": 2,
+        "alternativ": [
+          {
+            "txt": "Efter två timmar, eftersom antalet då har fördubblats.",
+            "ratt": false
+          },
+          {
+            "txt": "Efter tre timmar, eftersom 320 biljetter är fler än hälften av platserna.",
+            "ratt": false
+          },
+          {
+            "txt": "Efter fyra timmar, eftersom 640 biljetter är fler än antalet platser.",
+            "ratt": true
+          }
+        ],
+        "poang": "1/0/0"
+      }
     ]
   },
   {
@@ -42051,33 +42095,30 @@ window.BANKMATO1 = [
   {
     "id": "3.316",
     "kap": 3,
-    "omr": "integralberakning",
+    "omr": "integral_tillampningar",
     "kurs": [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>Beräkna integralen \\[\\int_{1}^{3} (x^{2})\\,dx.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{x^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Integralkalkylens huvudsats: \\(\\int_a^b f(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[F(3)-F(1)=9-\\frac13=\\frac{26}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{26}{3}\\)</p></div>",
-    "familj": "Beräkna bestämda integraler",
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Två lika stora solpaneler är riktade åt olika håll. Mellan klockan 8 och 12 ger panel A sammanlagt 0,8 kWh mer än B. Mellan 12 och 16 ger B i genomsnitt 0,3 kW mer än A. Vilken panel ger mest energi under hela perioden och hur stor är skillnaden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eftermiddagens energiskillnad</p><p>Panel B ger \\(4\\cdot0{,}3=1{,}2\\) kWh mer än A under de fyra timmarna.</p></li><li><p class=\"facit-rubrik\">Väg samman perioderna</p><p>Av B:s försprång återstår \\(1{,}2-0{,}8=0{,}4\\) kWh när förmiddagen räknas med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Panel B ger sammanlagt 0,4 kWh mer.</p></div>",
+    "familj": "Tolka integraler i tillämpningar",
     "geogebra": false,
     "miniräknare": false,
-    "svarstyp": "bråk",
-    "rättSvar": "26/3",
+    "svarstyp": "resonemang",
+    "rättSvar": null,
     "tolerans": null,
-    "självrättning": true,
+    "självrättning": false,
     "formaga": [
-      "procedur"
+      "modellering",
+      "resonemang"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Bestäm en primitiv funktion till \\(x^2\\) och sätt in den övre gränsen minus den undre.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
-    "spel": true,
-    "omrTidigare": [
-      "integraler"
-    ]
+    "ledtrad": "<p>Hur många kWh skiljer det mellan panelerna under eftermiddagen?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
+    "spel": false
   },
   {
     "id": "3.317",
@@ -68294,17 +68335,17 @@ window.BANKMATO1 = [
   },
   {
     "id": "2.545",
-    "kap": 3,
-    "omr": "problemlosning_derivata",
+    "kap": 2,
+    "omr": "exp_tillampningar",
     "kurs": [
       "1b",
       "1c"
     ],
-    "niva": "C",
-    "poang": "0/2/0",
-    "t": "<p>Pojkars längd modelleras av \\(f(x)=78e^{0{,}07x}\\).</p><p>Undersök om modellen även är rimlig för pojkar som går på gymnasiet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nej.</p></li><li><p>Exempelvis ger modellen vid 16 års ålder en längd på drygt 239 cm, vilket är orimligt som generell modell för gymnasiepojkar.</p></li><li><p>Modellen kan därför inte extrapoleras så långt.</p></li></ol></div>",
-    "familj": "Tolka derivata i modeller",
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I en modell för yngre pojkars längd är \\(f(x)=78e^{0{,}07x}\\), där \\(x\\) är åldern i år och \\(f(x)\\) är längden i centimeter. Undersök om modellen ger en rimlig längd även för en pojke i gymnasieåldern.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva en gymnasieålder</p><p>Vid 16 års ålder ger modellen \\(78e^{0{,}07\\cdot16}\\approx239\\) cm.</p></li><li><p class=\"facit-rubrik\">Jämför med en vanlig längd</p><p>Närmare 2,4 m är orimligt som typisk längd för en 16-åring.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellen fungerar dåligt för pojkar i gymnasieåldern.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "resonemang",
@@ -68315,17 +68356,11 @@ window.BANKMATO1 = [
       "modellering",
       "resonemang"
     ],
-    "ledtrad": "<p>Pröva modellen vid en gymnasieålder, till exempel 16 eller 18 år. Jämför modellens längd med vad som är rimligt för en människa.</p>",
-    "traningsniva": 3,
+    "ledtrad": "<p>Pröva modellen för en 16-åring.</p>",
+    "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": false,
-    "kalla": "NP Ma3c vt 2022, uppgift 21c",
-    "omrTidigare": [
-      "derivata_tillampningar"
-    ],
-    "familjTidigare": [
-      "Utvärdera giltighetsområde för modell"
-    ]
+    "kalla": "NP Ma3c vt 2022, uppgift 21c"
   },
   {
     "id": "2.546",
@@ -83617,37 +83652,49 @@ window.BANKMATO1 = [
   {
     "id": "3.912",
     "kap": 3,
-    "omr": "storsta_minsta",
+    "omr": "extremvarde_modellering",
     "kurs": [
       "1b",
       "1c"
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En boll kastas rakt upp. Höjden över marken är \\(h(t)=-5t^2+30t+2\\) meter efter \\(t\\) sekunder. Hur högt når bollen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bollen är som högst när \\(h'(t)=0\\)</p><div class=\"facit-matte\">\\[h'(t)=-10t+30=0\\quad\\Rightarrow\\quad t=3\\]</div></li><li><p class=\"facit-rubrik\">Höjden efter 3 s</p><div class=\"facit-matte\">\\[h(3)=-45+90+2=47\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 47 m</p></div>",
-    "familj": "Extremvärden och värdemängd",
+    "t": "<p>Under en klar dag beskrivs en solpanels effekt av \\(P(t)=420-15(t-5)^2\\) watt för \\(1\\le t\\le9\\). Tiden \\(t\\) räknas i timmar efter klockan 07.00. Hur dags ger panelen högst effekt? Välj ett alternativ.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Maximera effekten</p><p>Termen som dras bort är minst när \\(t=5\\). Då är effekten 420 W.</p></li><li><p class=\"facit-rubrik\">Räkna från klockan 07.00</p><p>Fem timmar senare är klockan 12.00.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klockan 12.00.</p></div>",
+    "familj": "Energi och produktion",
     "geogebra": false,
     "miniräknare": false,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "modellering",
+      "begrepp"
     ],
-    "ledtrad": "<p>Bestäm först när bollen är som högst, alltså när derivatan är noll.</p>",
+    "ledtrad": "<p>När är kvadraten i uttrycket som minst?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "omrTidigare": [
-      "extremvardesproblem"
+    "alternativ": [
+      {
+        "txt": "Klockan 05.00.",
+        "ratt": false
+      },
+      {
+        "txt": "Klockan 07.00.",
+        "ratt": false
+      },
+      {
+        "txt": "Klockan 12.00.",
+        "ratt": true
+      },
+      {
+        "txt": "Klockan 16.00.",
+        "ratt": false
+      }
     ],
-    "familjTidigare": [
-      "Bestäm parameter från extremvärde"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 47.0,
-    "tolerans": null,
-    "svarFormat": "numeriskt",
-    "svarEnhet": "m"
+    "visaAlternativ": true
   },
   {
     "id": "3.913",
@@ -83657,31 +83704,27 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>Två positiva tal har summan 40. Hur stor kan deras produkt högst bli?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen x och \\(40-x\\)</p><div class=\"facit-matte\">\\[P(x)=x(40-x)=40x-x^2\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(P'(x)=0\\)</p><div class=\"facit-matte\">\\[P'(x)=40-2x=0\\quad\\Rightarrow\\quad x=20\\]</div></li><li><p class=\"facit-rubrik\">Största produkten vid \\(x=20\\)</p><div class=\"facit-matte\">\\[P(20)=20\\cdot20=400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400</p></div>",
-    "familj": "Rektanglar och trianglar i figurer",
+    "niva": "C",
+    "poang": "1/2/0",
+    "t": "<p>Till en konsert säljs 200 biljetter när priset är 100 kr. Arrangören räknar med att sälja 10 biljetter färre för varje prishöjning med 10 kr. Vilket av priserna 100, 110, …, 200 kr ger störst biljettintäkt enligt modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intäkten är pris gånger antal</p><p>Efter \\(x\\) höjningar är intäkten \\((100+10x)(200-10x)=20000+1000x-100x^2\\).</p></li><li><p class=\"facit-rubrik\">Hitta maximum</p><p>Derivatan \\(1000-200x\\) byter från positiv till negativ vid \\(x=5\\). Fem höjningar är tillåtet och ger priset \\(100+5\\cdot10=150\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 150 kr.</p></div>",
+    "familj": "Kostnad, intäkt och vinst",
     "geogebra": false,
     "miniräknare": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 150,
+    "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "modellering",
+      "problemlösning"
     ],
-    "ledtrad": "<p>Skriv det andra talet med hjälp av det första.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "ledtrad": "<p>Låt x vara antalet prishöjningar. Hur påverkas både priset och antalet sålda biljetter?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
     "spel": true,
-    "omrTidigare": [
-      "extremvardesproblem"
-    ],
-    "familjTidigare": [
-      "Bestäm parameter från extremvärde"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 400,
-    "tolerans": null,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr"
   },
   {
     "id": "3.914",
@@ -85510,37 +85553,30 @@ window.BANKMATO1 = [
   {
     "id": "3.965",
     "kap": 3,
-    "omr": "integralberakning",
+    "omr": "integral_tillampningar",
     "kurs": [
       "1b",
       "1c"
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Bestäm \\(\\int_{-3}^{0} 2x\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Under x-axeln: integralen blir negativ</p><p>Grafen \\(y=2x\\) och x-axeln bildar en triangel med bas 3 och höjd 6 mellan \\(x=-3\\) och \\(x=0\\).</p></li><li><p class=\"facit-rubrik\">Triangelns area med minustecken</p><div class=\"facit-matte\">\\[-\\frac{3\\cdot6}{2}=-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-9\\)</p></div>",
-    "familj": "Integralkalkylens huvudsats",
+    "t": "<p>Efter en cykeltur visar cykeldatorn medelfarten 18 km/h för 30 minuter i rörelse. Under turen stod cykeln också stilla i 10 minuter. Kim beräknar sträckan till \\(18\\cdot40/60=12\\) km. Undersök om Kim har använt medelfarten på rätt sätt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelfarten gäller tiden i rörelse</p><p>Den tillryggalagda sträckan är \\(18\\cdot30/60=9\\) km. Under stoppet är farten noll och ingen sträcka tillkommer.</p></li><li><p class=\"facit-rubrik\">Kontrollera hela restiden</p><p>Medelfarten för alla 40 minuter blir \\(9/(40/60)=13{,}5\\) km/h.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Cykeldatorns medelfart ska multipliceras med 30 minuter uttryckta i timmar. Sträckan är 9 km.</p></div>",
+    "familj": "Tolka integraler i tillämpningar",
     "geogebra": false,
-    "miniräknare": false,
-    "självrättning": true,
+    "miniräknare": true,
+    "svarstyp": "resonemang",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": false,
     "formaga": [
-      "procedur",
-      "begrepp"
+      "modellering",
+      "resonemang"
     ],
-    "ledtrad": "<p>Ligger grafen ovanför eller under x-axeln när x är negativt?</p>",
+    "ledtrad": "<p>Vilken tidsperiod hör den visade medelfarten till?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true,
-    "omrTidigare": [
-      "integraler"
-    ],
-    "familjTidigare": [
-      "Derivera ackumulationsfunktion"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": -9.0,
-    "tolerans": null,
-    "svarFormat": "numeriskt"
+    "spel": false
   },
   {
     "id": "3.966",
@@ -85585,30 +85621,26 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Beräkna \\(\\int_0^6 x^2\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{x^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Integralkalkylens huvudsats: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\frac{216}{3}-0=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72</p></div>",
-    "familj": "Integralens egenskaper",
+    "poang": "2/0/0",
+    "t": "<p>Diagrammet visar hur vattenflödet ur en slang ändras under fyra minuter. Uppskatta med hjälp av diagrammet hur många liter som rinner ut.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Flödet ökar linjärt från 0 till 4 liter per minut under de första två minuterna och är sedan konstant till minut fyra.\" style=\"width:100%;max-width:360px;height:auto\"><g fill=\"currentColor\" font-family=\"sans-serif\" font-size=\"12\"><text x=\"12\" y=\"17\">Flöde (liter/minut)</text><text x=\"242\" y=\"190\">Tid (minuter)</text><path d=\"M42 34 V154 M42 154 H306\" fill=\"none\" stroke=\"#a1a1aa\" stroke-width=\"0.7\"/><text x=\"42\" y=\"171\" text-anchor=\"middle\">0</text><text x=\"32\" y=\"158\" text-anchor=\"end\">0</text><path d=\"M108 34 V154 M42 127 H306\" fill=\"none\" stroke=\"#a1a1aa\" stroke-width=\"0.7\"/><text x=\"108\" y=\"171\" text-anchor=\"middle\">1</text><text x=\"32\" y=\"131\" text-anchor=\"end\">1</text><path d=\"M174 34 V154 M42 100 H306\" fill=\"none\" stroke=\"#a1a1aa\" stroke-width=\"0.7\"/><text x=\"174\" y=\"171\" text-anchor=\"middle\">2</text><text x=\"32\" y=\"104\" text-anchor=\"end\">2</text><path d=\"M240 34 V154 M42 73 H306\" fill=\"none\" stroke=\"#a1a1aa\" stroke-width=\"0.7\"/><text x=\"240\" y=\"171\" text-anchor=\"middle\">3</text><text x=\"32\" y=\"77\" text-anchor=\"end\">3</text><path d=\"M306 34 V154 M42 46 H306\" fill=\"none\" stroke=\"#a1a1aa\" stroke-width=\"0.7\"/><text x=\"306\" y=\"171\" text-anchor=\"middle\">4</text><text x=\"32\" y=\"50\" text-anchor=\"end\">4</text><path d=\"M42 29 V154 H316\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M42 154 L174 46 H306\" fill=\"none\" stroke=\"#266393\" stroke-width=\"3\"/></g></svg>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De två första minuterna</p><p>Flödet ökar linjärt från 0 till 4 liter per minut. Triangelns area motsvarar \\(2\\cdot4/2=4\\) liter.</p></li><li><p class=\"facit-rubrik\">De sista två minuterna</p><p>Flödet är 4 liter per minut, vilket ger \\(2\\cdot4=8\\) liter till.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 12 liter.</p></div>",
+    "familj": "Integral som area under en graf",
     "geogebra": false,
     "miniräknare": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "begrepp",
+      "modellering"
     ],
-    "ledtrad": "<p>Höj exponenten med 1 och dividera med den nya exponenten.</p>",
+    "ledtrad": "<p>Dela området under grafen i en triangel och en rektangel.</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1,
+    "arbetsinsats": 2,
     "spel": true,
-    "omrTidigare": [
-      "integraler"
-    ],
-    "familjTidigare": [
-      "Integralens linearitet"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 72.0,
-    "tolerans": null,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "svarEnhet": "liter"
   },
   {
     "id": "3.968",
@@ -87362,37 +87394,30 @@ window.BANKMATO1 = [
   {
     "id": "3.1016",
     "kap": 3,
-    "omr": "primitiva",
+    "omr": "integral_tillampningar",
     "kurs": [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>Vatten rinner in i en tank med hastigheten \\(q(t)=4t\\) liter per minut, där t är antalet minuter från start. Från början finns 10 liter i tanken. Hur mycket vatten finns efter 3 minuter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera inflödet för att få volymen</p><p>Volymens derivata är inflödet, så V′(t) = 4t. En primitiv funktion är V(t) = 2t²+C.</p></li><li><p class=\"facit-rubrik\">Använd startvolymen och beräkna volymen efter tre minuter</p><p>Från början finns 10 liter: V(0) = C = 10. Därför blir</p><div class=\"facit-matte\">\\[V(3)=2\\cdot3^2+10=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 28 liter.</strong></p></div>",
-    "familj": "Bestämma primitiva funktioner",
+    "niva": "C",
+    "poang": "1/2/0",
+    "t": "<p>Vid en lekplats mäter kommunen vattenflödet från en kran. Vid minut 0, 1 och 2 är flödet 2, 6 respektive 4 liter per minut. Nora uppskattar vattenmängden under de två minuterna genom att dra räta linjer mellan mätpunkterna. Hur många liter ger hennes modell? Kan man av mätningarna avgöra om det verkligen kom så mycket vatten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean under de två linjestyckena</p><p>Första minuten ger \\((2+6)/2=4\\) liter. Andra minuten ger \\((6+4)/2=5\\) liter.</p></li><li><p class=\"facit-rubrik\">Mellan mätpunkterna</p><p>Flödet kan ha legat över eller under linjerna under delar av tiden. Tre ögonblicksvärden bestämmer inte den verkliga volymen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellen ger 9 liter. Den verkliga mängden kan vara både större och mindre.</p></div>",
+    "familj": "Ackumulerad mängd från förändringshastighet",
     "geogebra": false,
-    "miniräknare": true,
-    "självrättning": true,
-    "formaga": [
-      "procedur"
-    ],
-    "ledtrad": "<p>Volymen är en primitiv funktion till inflödet. Startvolymen bestämmer konstanten.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
-    "spel": true,
-    "omrTidigare": [
-      "primitiva_funktioner"
-    ],
-    "familjTidigare": [
-      "Enkel primitiv funktion"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 28.0,
+    "miniräknare": false,
+    "svarstyp": "resonemang",
+    "rättSvar": null,
     "tolerans": null,
-    "svarFormat": "numeriskt",
-    "svarEnhet": "liter"
+    "självrättning": false,
+    "formaga": [
+      "modellering",
+      "resonemang"
+    ],
+    "ledtrad": "<p>Vilket medelflöde ger en rät linje mellan två uppmätta flöden?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
+    "spel": false
   },
   {
     "id": "3.1017",
@@ -87473,30 +87498,26 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Tangenten till \\(f(x)=x^2\\) i punkten där \\(x=3\\) skär x-axeln. Bestäm skärningspunktens x-koordinat.</p><div class=\"fig smal\"><svg width=\"420\" height=\"320\" viewBox=\"0 0 420 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Grafen till funktionen med punkten där tangenten dras\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"35.9\" y1=\"26\" x2=\"35.9\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"35.9\" y1=\"255.5\" x2=\"35.9\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"35.9\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−2</text><line x1=\"85.7\" y1=\"26\" x2=\"85.7\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"85.7\" y1=\"255.5\" x2=\"85.7\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"85.7\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−1</text><line x1=\"135.4\" y1=\"26\" x2=\"135.4\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"185.1\" y1=\"26\" x2=\"185.1\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"185.1\" y1=\"255.5\" x2=\"185.1\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"185.1\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">1</text><line x1=\"234.9\" y1=\"26\" x2=\"234.9\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"234.9\" y1=\"255.5\" x2=\"234.9\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"234.9\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">2</text><line x1=\"284.6\" y1=\"26\" x2=\"284.6\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"284.6\" y1=\"255.5\" x2=\"284.6\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"284.6\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">3</text><line x1=\"334.3\" y1=\"26\" x2=\"334.3\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"334.3\" y1=\"255.5\" x2=\"334.3\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"334.3\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">4</text><line x1=\"384.1\" y1=\"26\" x2=\"384.1\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"384.1\" y1=\"255.5\" x2=\"384.1\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"384.1\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">5</text><line x1=\"26\" y1=\"258.5\" x2=\"394\" y2=\"258.5\" stroke=\"#eceef2\"/><line x1=\"26\" y1=\"201.9\" x2=\"394\" y2=\"201.9\" stroke=\"#eceef2\"/><line x1=\"132.4\" y1=\"201.9\" x2=\"138.4\" y2=\"201.9\" stroke=\"#24262b\"/><text x=\"129.4\" y=\"205.9\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">5</text><line x1=\"26\" y1=\"145.2\" x2=\"394\" y2=\"145.2\" stroke=\"#eceef2\"/><line x1=\"132.4\" y1=\"145.2\" x2=\"138.4\" y2=\"145.2\" stroke=\"#24262b\"/><text x=\"129.4\" y=\"149.2\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">10</text><line x1=\"26\" y1=\"88.5\" x2=\"394\" y2=\"88.5\" stroke=\"#eceef2\"/><line x1=\"132.4\" y1=\"88.5\" x2=\"138.4\" y2=\"88.5\" stroke=\"#24262b\"/><text x=\"129.4\" y=\"92.5\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">15</text><line x1=\"26\" y1=\"31.9\" x2=\"394\" y2=\"31.9\" stroke=\"#eceef2\"/><line x1=\"132.4\" y1=\"31.9\" x2=\"138.4\" y2=\"31.9\" stroke=\"#24262b\"/><text x=\"129.4\" y=\"35.9\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">20</text><line x1=\"20\" y1=\"258.5\" x2=\"400\" y2=\"258.5\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M407 258.5 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><text x=\"398\" y=\"249.5\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\">x</text><line x1=\"135.4\" y1=\"300\" x2=\"135.4\" y2=\"20\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M135.4 13 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"144.4\" y=\"22\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\">y</text><polyline points=\"26.0,203.7 26.9,204.6 27.8,205.5 28.8,206.4 29.7,207.3 30.6,208.2 31.5,209.1 32.4,209.9 33.4,210.8 34.3,211.7 35.2,212.5 36.1,213.4 37.0,214.2 38.0,215.0 38.9,215.8 39.8,216.6 40.7,217.4 41.6,218.2 42.6,219.0 43.5,219.8 44.4,220.6 45.3,221.3 46.2,222.1 47.2,222.8 48.1,223.6 49.0,224.3 49.9,225.0 50.8,225.8 51.8,226.5 52.7,227.2 53.6,227.9 54.5,228.5 55.4,229.2 56.4,229.9 57.3,230.6 58.2,231.2 59.1,231.9 60.0,232.5 61.0,233.1 61.9,233.8 62.8,234.4 63.7,235.0 64.6,235.6 65.6,236.2 66.5,236.8 67.4,237.3 68.3,237.9 69.2,238.5 70.2,239.0 71.1,239.6 72.0,240.1 72.9,240.6 73.8,241.2 74.8,241.7 75.7,242.2 76.6,242.7 77.5,243.2 78.4,243.7 79.4,244.1 80.3,244.6 81.2,245.1 82.1,245.5 83.0,246.0 84.0,246.4 84.9,246.8 85.8,247.3 86.7,247.7 87.6,248.1 88.6,248.5 89.5,248.9 90.4,249.2 91.3,249.6 92.2,250.0 93.2,250.4 94.1,250.7 95.0,251.0 95.9,251.4 96.8,251.7 97.8,252.0 98.7,252.3 99.6,252.7 100.5,253.0 101.4,253.2 102.4,253.5 103.3,253.8 104.2,254.1 105.1,254.3 106.0,254.6 107.0,254.8 107.9,255.1 108.8,255.3 109.7,255.5 110.6,255.7 111.6,255.9 112.5,256.1 113.4,256.3 114.3,256.5 115.2,256.7 116.2,256.8 117.1,257.0 118.0,257.1 118.9,257.3 119.8,257.4 120.8,257.5 121.7,257.7 122.6,257.8 123.5,257.9 124.4,258.0 125.4,258.1 126.3,258.1 127.2,258.2 128.1,258.3 129.0,258.3 130.0,258.4 130.9,258.4 131.8,258.5 132.7,258.5 133.6,258.5 134.6,258.5 135.5,258.5 136.4,258.5 137.3,258.5 138.2,258.5 139.2,258.5 140.1,258.4 141.0,258.4 141.9,258.3 142.8,258.3 143.8,258.2 144.7,258.1 145.6,258.1 146.5,258.0 147.4,257.9 148.4,257.8 149.3,257.6 150.2,257.5 151.1,257.4 152.0,257.3 153.0,257.1 153.9,257.0 154.8,256.8 155.7,256.6 156.6,256.5 157.6,256.3 158.5,256.1 159.4,255.9 160.3,255.7 161.2,255.5 162.2,255.2 163.1,255.0 164.0,254.8 164.9,254.5 165.8,254.3 166.8,254.0 167.7,253.8 168.6,253.5 169.5,253.2 170.4,252.9 171.4,252.6 172.3,252.3 173.2,252.0 174.1,251.7 175.0,251.3 176.0,251.0 176.9,250.6 177.8,250.3 178.7,249.9 179.6,249.6 180.6,249.2 181.5,248.8 182.4,248.4 183.3,248.0 184.2,247.6 185.2,247.2 186.1,246.8 187.0,246.3 187.9,245.9 188.8,245.4 189.8,245.0 190.7,244.5 191.6,244.1 192.5,243.6 193.4,243.1 194.4,242.6 195.3,242.1 196.2,241.6 197.1,241.1 198.0,240.6 199.0,240.0 199.9,239.5 200.8,238.9 201.7,238.4 202.6,237.8 203.6,237.2 204.5,236.7 205.4,236.1 206.3,235.5 207.2,234.9 208.2,234.3 209.1,233.7 210.0,233.0 210.9,232.4 211.8,231.8 212.8,231.1 213.7,230.5 214.6,229.8 215.5,229.1 216.4,228.4 217.4,227.8 218.3,227.1 219.2,226.4 220.1,225.6 221.0,224.9 222.0,224.2 222.9,223.5 223.8,222.7 224.7,222.0 225.6,221.2 226.6,220.5 227.5,219.7 228.4,218.9 229.3,218.1 230.2,217.3 231.2,216.5 232.1,215.7 233.0,214.9 233.9,214.1 234.8,213.2 235.8,212.4 236.7,211.5 237.6,210.7 238.5,209.8 239.4,208.9 240.4,208.1 241.3,207.2 242.2,206.3 243.1,205.4 244.0,204.5 245.0,203.5 245.9,202.6 246.8,201.7 247.7,200.7 248.6,199.8 249.6,198.8 250.5,197.8 251.4,196.9 252.3,195.9 253.2,194.9 254.2,193.9 255.1,192.9 256.0,191.9 256.9,190.9 257.8,189.8 258.8,188.8 259.7,187.8 260.6,186.7 261.5,185.6 262.4,184.6 263.4,183.5 264.3,182.4 265.2,181.3 266.1,180.2 267.0,179.1 268.0,178.0 268.9,176.9 269.8,175.8 270.7,174.6 271.6,173.5 272.6,172.3 273.5,171.2 274.4,170.0 275.3,168.8 276.2,167.6 277.2,166.4 278.1,165.3 279.0,164.0 279.9,162.8 280.8,161.6 281.8,160.4 282.7,159.1 283.6,157.9 284.5,156.6 285.4,155.4 286.4,154.1 287.3,152.8 288.2,151.5 289.1,150.3 290.0,149.0 291.0,147.6 291.9,146.3 292.8,145.0 293.7,143.7 294.6,142.3 295.6,141.0 296.5,139.6 297.4,138.3 298.3,136.9 299.2,135.5 300.2,134.1 301.1,132.8 302.0,131.4 302.9,129.9 303.8,128.5 304.8,127.1 305.7,125.7 306.6,124.2 307.5,122.8 308.4,121.3 309.4,119.9 310.3,118.4 311.2,116.9 312.1,115.4 313.0,113.9 314.0,112.4 314.9,110.9 315.8,109.4 316.7,107.9 317.6,106.4 318.6,104.8 319.5,103.3 320.4,101.7 321.3,100.1 322.2,98.6 323.2,97.0 324.1,95.4 325.0,93.8 325.9,92.2 326.8,90.6 327.8,89.0 328.7,87.4 329.6,85.7 330.5,84.1 331.4,82.4 332.4,80.8 333.3,79.1 334.2,77.4 335.1,75.8 336.0,74.1 337.0,72.4 337.9,70.7 338.8,69.0 339.7,67.2 340.6,65.5 341.6,63.8 342.5,62.0 343.4,60.3 344.3,58.5 345.2,56.8 346.2,55.0 347.1,53.2 348.0,51.4 348.9,49.6 349.8,47.8 350.8,46.0 351.7,44.2 352.6,42.4 353.5,40.5 354.4,38.7 355.4,36.8 356.3,35.0 357.2,33.1 358.1,31.2 359.0,29.4 360.0,27.5 360.9,25.6 361.8,23.7 362.7,21.7\" fill=\"none\" stroke=\"#8a63c9\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"295.5\" y=\"37.7\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\" fill=\"#8a63c9\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">y = f(x)</text><line x1=\"252.1\" y1=\"200.9\" x2=\"317.1\" y2=\"112.1\" stroke=\"#d9822b\" stroke-width=\"2.2\" stroke-dasharray=\"7 4\"/><circle cx=\"284.6\" cy=\"156.5\" r=\"4.5\" fill=\"#24262b\"/><text x=\"264.6\" y=\"143.5\" font-family=\"Arial\" font-size=\"18.79\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">P</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens ekvation i \\((3,\\,9)\\)</p><div class=\"facit-matte\">\\[k=f'(3)=6:\\qquad y=6x-9\\]</div></li><li><p class=\"facit-rubrik\">Skärning med x-axeln: \\(y=0\\)</p><div class=\"facit-matte\">\\[6x=9\\quad\\Rightarrow\\quad x=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1{,}5\\)</p></div>",
+    "poang": "2/0/0",
+    "t": "<p>Vattennivån i en hamn är 1,4 m klockan 12.00 och stiger då med 0,2 m per timme. Vilken vattennivå klockan 12.30 ger tangenten till nivåkurvan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd tangentens lutning</p><p>På en halv timme ger tangenten ökningen \\(0{,}2\\cdot0{,}5=0{,}1\\) m.</p></li><li><p class=\"facit-rubrik\">Lägg till ökningen</p><p>Nivån blir \\(1{,}4+0{,}1=1{,}5\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 m.</p></div>",
     "familj": "Tangentens ekvation",
     "geogebra": false,
     "miniräknare": false,
-    "självrättning": true,
-    "formaga": [
-      "procedur"
-    ],
-    "ledtrad": "<p>Bestäm tangentens ekvation först och sätt sedan y = 0.</p>",
-    "traningsniva": 3,
-    "arbetsinsats": 1,
-    "spel": true,
-    "omrTidigare": [
-      "tangenter_derivata"
-    ],
-    "familjTidigare": [
-      "Bestäm tangent till kubisk funktion"
-    ],
     "svarstyp": "numeriskt",
     "rättSvar": 1.5,
     "tolerans": null,
-    "svarFormat": "numeriskt"
+    "självrättning": true,
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "ledtrad": "<p>Hur stor del av en timme har gått?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m"
   },
   {
     "id": "3.1020",
@@ -87725,71 +87746,88 @@ window.BANKMATO1 = [
   {
     "id": "3.1026",
     "kap": 3,
-    "omr": "integral_area",
+    "omr": "problemlosning_derivata",
     "kurs": [
       "1b",
       "1c"
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(\\int_0^3 4x^3\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=x^4\\]</div></li><li><p class=\"facit-rubrik\">Integralkalkylens huvudsats: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[3^4-0=81\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 81</p></div>",
-    "familj": "Integral som area under en graf",
+    "t": "<p>Under en halvtimme mättes temperaturen i en ugn varje minut. När mätningen avslutades var temperaturen 180 °C och steg med 2 °C per minut. Vera säger att temperaturen måste vara 200 °C tio minuter senare. Vilket antagande gör Vera? Välj ett alternativ.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng förändringen med en rät linje</p><p>Prognosen \\(180+2\\cdot10=200\\) bygger på att temperaturen fortsätter öka med 2 °C per minut under de tio minuterna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vera räknar med oförändrad ökningstakt.</p></div>",
+    "familj": "Tolka derivata i modeller",
     "geogebra": false,
     "miniräknare": false,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "modellering",
+      "resonemang"
     ],
-    "ledtrad": "<p>Vilken funktion har derivatan \\(4x^3\\)?</p>",
+    "ledtrad": "<p>Är den sista uppmätta förändringshastigheten känd även för de kommande minuterna?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1,
+    "arbetsinsats": 2,
     "spel": true,
-    "omrTidigare": [
-      "integraler"
+    "alternativ": [
+      {
+        "txt": "Att temperaturen har varit konstant under mätningen.",
+        "ratt": false
+      },
+      {
+        "txt": "Att temperaturen fortsätter att öka med 2 °C per minut.",
+        "ratt": true
+      },
+      {
+        "txt": "Att temperaturen ökar med 2 % varje minut.",
+        "ratt": false
+      }
     ],
-    "familjTidigare": [
-      "Begrepp om bestämd integral"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 81,
-    "tolerans": null,
-    "svarFormat": "numeriskt"
+    "visaAlternativ": true
   },
   {
     "id": "3.1027",
     "kap": 3,
-    "omr": "integral_area",
+    "omr": "integral_tillampningar",
     "kurs": [
       "1b",
       "1c"
     ],
     "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>Integralen \\(\\int_0^5 2x\\,dx\\) kan tolkas som arean av en triangel. Bestäm integralens värde genom att beräkna triangelns area.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Under \\(y=2x\\) bildas en triangel</p><p>Basen är 5 och höjden \\(2\\cdot5=10\\).</p></li><li><p class=\"facit-rubrik\">Triangelns area: bas · höjd / 2</p><div class=\"facit-matte\">\\[\\frac{5\\cdot10}{2}=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25</p></div>",
-    "familj": "Integral som area under en graf",
+    "poang": "1/0/0",
+    "t": "<p>Vid en laddstolpe mäts effekten \\(P(t)\\) i kW och tiden \\(t\\) i timmar. Vad beskriver \\(\\int_0^2 P(t)\\,dt\\)? Välj ett alternativ.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt gånger tid ger energi</p><p>När man summerar effekten över tidsintervallet får man den överförda energin i kWh.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin som laddstolpen levererar under de två första timmarna.</p></div>",
+    "familj": "Tolka integraler i tillämpningar",
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur",
-      "begrepp"
+      "modellering",
+      "resonemang"
     ],
-    "ledtrad": "<p>Rita grafen till \\(y=2x\\). Vilken figur bildas under grafen?</p>",
+    "ledtrad": "<p>Vilken enhet får effekt multiplicerad med tid?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "omrTidigare": [
-      "integraler"
+    "alternativ": [
+      {
+        "txt": "Effekten precis efter två timmar.",
+        "ratt": false
+      },
+      {
+        "txt": "Den energi som laddstolpen levererar under de två första timmarna.",
+        "ratt": true
+      },
+      {
+        "txt": "Laddstolpens medeleffekt under de två första timmarna.",
+        "ratt": false
+      }
     ],
-    "familjTidigare": [
-      "Begrepp om bestämd integral"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 25.0,
-    "tolerans": null,
-    "svarFormat": "numeriskt"
+    "visaAlternativ": true
   },
   {
     "id": "3.1028",
@@ -87863,36 +87901,32 @@ window.BANKMATO1 = [
   {
     "id": "3.1030",
     "kap": 3,
-    "omr": "integralberakning",
+    "omr": "integral_tillampningar",
     "kurs": [
       "1b",
       "1c"
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(\\int_0^6 x^2\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\) med \\(n=2\\)</p><div class=\"facit-matte\">\\[\\int_0^6x^2\\,dx=\\left[\\frac{x^3}{3}\\right]_0^6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna 6 och 0</p><div class=\"facit-matte\">\\[\\frac{216}{3}-0=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72</p></div>",
-    "familj": "Area mellan två grafer",
+    "t": "<p>Under en timme ger ett batteri först 6 kW i 30 minuter och sedan 2 kW i 30 minuter. Hur mycket energi lämnar batteriet under hela timmen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi för de två halvtimmarna</p><p>Först lämnar batteriet \\(6\\cdot0{,}5=3\\) kWh och sedan \\(2\\cdot0{,}5=1\\) kWh. Tillsammans blir det 4 kWh.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 kWh.</p></div>",
+    "familj": "Tolka integraler i tillämpningar",
     "geogebra": false,
     "miniräknare": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "begrepp",
+      "modellering"
     ],
-    "ledtrad": "<p>Höj exponenten med 1 och dividera med den nya exponenten.</p>",
+    "ledtrad": "<p>Gör om en halvtimme till timmar innan du räknar.</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1,
+    "arbetsinsats": 2,
     "spel": true,
-    "omrTidigare": [
-      "integraler"
-    ],
-    "familjTidigare": [
-      "Area mellan parabel och linje"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 72.0,
-    "tolerans": null,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kWh"
   },
   {
     "id": "3.1031",
@@ -88137,85 +88171,62 @@ window.BANKMATO1 = [
   {
     "id": "3.1038",
     "kap": 3,
-    "omr": "extrempunkter",
-    "kurs": [
-      "1b",
-      "1c"
-    ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>För en funktion gäller \\(f'(x)=3(x+4)\\). Har \\(f\\) ett lokalt maximum eller ett lokalt minimum där \\(x=-4\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är 0 när \\(x=-4\\)</p><div class=\"facit-matte\">\\[3(x+4)=0\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell för den linjära derivatan</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}x &  & -4 & \\\\ \\hline f'(x) & - & 0 & +\\\\ f(x) & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett lokalt minimum</p></div>",
-    "familj": "Teckenstudium",
-    "geogebra": false,
-    "miniräknare": true,
-    "självrättning": true,
-    "formaga": [
-      "procedur"
-    ],
-    "ledtrad": "<p>Vilket tecken har derivatan strax till vänster och strax till höger om punkten?</p>",
-    "traningsniva": 1,
-    "arbetsinsats": 1,
-    "spel": true,
-    "omrTidigare": [
-      "grafanalys_derivata"
-    ],
-    "familjTidigare": [
-      "Globalt min/max på slutet intervall"
-    ],
-    "svarstyp": "alternativ",
-    "rättSvar": null,
-    "tolerans": null,
-    "alternativ": [
-      {
-        "txt": "Ett lokalt minimum",
-        "ratt": true
-      },
-      {
-        "txt": "Ett lokalt maximum",
-        "ratt": false,
-        "kommentar": "Derivatan går från − till + vid \\(x=-4\\), inte från + till −."
-      },
-      {
-        "txt": "En terrasspunkt",
-        "ratt": false,
-        "kommentar": "Derivatan byter tecken vid \\(x=-4\\), så det är ingen terrasspunkt."
-      }
-    ]
-  },
-  {
-    "id": "3.1039",
-    "kap": 3,
-    "omr": "extrempunkter",
+    "omr": "extremvarde_modellering",
     "kurs": [
       "1b",
       "1c"
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Funktionen \\(f\\) har derivatan \\(f'(x)=x^2-36\\). Bestäm x-koordinaten för funktionens lokala maximipunkt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(x^2-36=0\\): båda kvadratrötterna</p><div class=\"facit-matte\">\\[x^2=36\\quad\\Rightarrow\\quad x=-6\\ \\text{eller}\\ x=6\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell för \\(f'(x)=x^2-36\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}x &  & -6 &  & 6 & \\\\ \\hline f'(x) & + & 0 & - & 0 & +\\\\ f(x) & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Från + till − ger lokalt maximum vid \\(x=-6\\)</p><p>Derivatan är positiv till vänster om −6 och negativ mellan −6 och 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-6\\)</p></div>",
-    "familj": "Teckenstudium",
+    "t": "<p>En pump kan köras med flödet \\(q\\) mellan 2 och 8 liter per sekund. Energin per pumpad liter ges av \\(E(q)=(q-5)^2+12\\) joule. Vid vilket flöde är energin per liter minst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadraten \\((q-5)^2\\) är minst när \\(q=5\\)</p><p>Då blir kvadraten noll. Flödet 5 liter per sekund ligger inom pumpens arbetsområde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 liter per sekund.</p></div>",
+    "familj": "Energi och produktion",
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "begrepp",
+      "modellering"
     ],
-    "ledtrad": "<p>Lös \\(f'(x)=0\\) först, till exempel genom att faktorisera.</p>",
-    "traningsniva": 3,
+    "ledtrad": "<p>Vilket är det minsta möjliga värdet på kvadraten?</p>",
+    "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "omrTidigare": [
-      "grafanalys_derivata"
+    "svarFormat": "numeriskt",
+    "svarEnhet": "l/s"
+  },
+  {
+    "id": "3.1039",
+    "kap": 3,
+    "omr": "extremvarde_modellering",
+    "kurs": [
+      "1b",
+      "1c"
     ],
-    "familjTidigare": [
-      "Globalt min/max på slutet intervall"
-    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Ett löpband transporterar förpackningar. Vid hastigheten \\(v\\) meter per sekund kommer \\(120v\\) förpackningar fram per minut. Andelen som klarar kontrollen är \\(1-0{,}2v\\). Bandet kan köras mellan 1 och 4 meter per sekund. Vid vilken hastighet klarar flest förpackningar per minut kontrollen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet godkända per minut</p><p>\\(G(v)=120v(1-0{,}2v)=120v-24v^2\\).</p></li><li><p class=\"facit-rubrik\">Maximera \\(G\\) på intervallet</p><p>\\(G'(v)=120-48v\\) byter från positiv till negativ vid \\(v=2{,}5\\), som är en tillåten hastighet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 m/s.</p></div>",
+    "familj": "Energi och produktion",
+    "geogebra": false,
+    "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": -6,
+    "rättSvar": 2.5,
     "tolerans": null,
-    "svarFormat": "numeriskt"
+    "självrättning": true,
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "ledtrad": "<p>Multiplicera antalet förpackningar med andelen som klarar kontrollen.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.1040",
@@ -88289,36 +88300,30 @@ window.BANKMATO1 = [
   {
     "id": "3.1042",
     "kap": 3,
-    "omr": "integralberakning",
+    "omr": "integral_tillampningar",
     "kurs": [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Beräkna \\(\\int_1^3 3x^2\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=x^3\\]</div></li><li><p class=\"facit-rubrik\">Integralkalkylens huvudsats: \\(\\int_a^b f(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[3^3-1^3=27-1=26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26</p></div>",
-    "familj": "Beräkna bestämda integraler",
+    "niva": "C",
+    "poang": "1/2/0",
+    "t": "<p>En tank rymmer 100 liter och innehåller 70 liter från början. En pump fyller på med flödet \\(q(t)=2t\\) liter per minut, där \\(t\\) är antalet minuter från start. En elev räknar med att tanken innehåller 106 liter efter sex minuter. Förklara hur eleven kan ha fått värdet och vad som händer om pumpen fortsätter när tanken är full. Tanken saknar lock och avlopp.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillförd volym</p><p>\\(\\int_0^6 2t\\,dt=36\\) liter. Tillsammans med de 70 litrarna från början ger det 106 liter.</p></li><li><p class=\"facit-rubrik\">Tankens kapacitet</p><p>Efter att tanken blivit full rinner överskottet över kanten. Efter sex minuter har \\(106-100=6\\) liter runnit över.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pumpen har tillfört 36 liter. Tanken innehåller 100 liter och 6 liter har runnit över.</p></div>",
+    "familj": "Ackumulerad mängd från förändringshastighet",
     "geogebra": false,
     "miniräknare": false,
-    "självrättning": true,
-    "formaga": [
-      "procedur"
-    ],
-    "ledtrad": "<p>Vilken funktion har derivatan \\(3x^2\\)?</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 1,
-    "spel": true,
-    "omrTidigare": [
-      "integraler"
-    ],
-    "familjTidigare": [
-      "Integrera exponentialfunktion exakt"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 26,
+    "svarstyp": "resonemang",
+    "rättSvar": null,
     "tolerans": null,
-    "svarFormat": "numeriskt"
+    "självrättning": false,
+    "formaga": [
+      "modellering",
+      "resonemang"
+    ],
+    "ledtrad": "<p>Skilj mellan det som pumpen levererar och det som ryms i tanken.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
+    "spel": false
   },
   {
     "id": "3.1043",
@@ -88497,37 +88502,32 @@ window.BANKMATO1 = [
   {
     "id": "3.1048",
     "kap": 3,
-    "omr": "storsta_minsta",
+    "omr": "extremvarde_modellering",
     "kurs": [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Ett företags vinst per dag är \\(V(x)=-2x^2+60x-50\\) kr när \\(x\\) varor tillverkas. Bestäm den största möjliga vinsten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(V'(x)=0\\)</p><div class=\"facit-matte\">\\[V'(x)=-4x+60=0\\quad\\Rightarrow\\quad x=15\\]</div></li><li><p class=\"facit-rubrik\">Största vinsten vid 15 varor</p><div class=\"facit-matte\">\\[V(15)=-450+900-50=400\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 kr</p></div>",
-    "familj": "Extremvärden och värdemängd",
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En fabrik tar ut \\(q\\) kubikmeter vatten per timme. Den dagliga energibesparingen i kWh jämfört med den gamla pumpen ges av \\(B(q)=48q-3q^2\\). Leveransavtalet kräver ett flöde mellan 9 och 12 kubikmeter per timme. Hur stor kan den dagliga besparingen bli?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök \\(B'(q)=48-6q\\)</p><p>Derivatan är negativ för alla tillåtna flöden. Besparingen är därför störst vid \\(q=9\\).</p></li><li><p class=\"facit-rubrik\">Sätt in det tillåtna flödet</p><p>\\(B(9)=48\\cdot9-3\\cdot9^2=189\\) kWh.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 189 kWh per dag.</p></div>",
+    "familj": "Energi och produktion",
     "geogebra": false,
     "miniräknare": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 189,
+    "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "modellering",
+      "problemlösning"
     ],
-    "ledtrad": "<p>Bestäm först det antal varor som ger störst vinst.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka flöden tillåter avtalet, och hur ändras besparingen på det intervallet?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
     "spel": true,
-    "omrTidigare": [
-      "extremvardesproblem"
-    ],
-    "familjTidigare": [
-      "Klassiskt extremvärdesproblem med två tal"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 400,
-    "tolerans": null,
     "svarFormat": "numeriskt",
-    "svarEnhet": "kr"
+    "svarEnhet": "kWh"
   },
   {
     "id": "3.1049",
@@ -88844,36 +88844,30 @@ window.BANKMATO1 = [
   {
     "id": "3.1058",
     "kap": 3,
-    "omr": "extrempunkter",
+    "omr": "extremvarde_modellering",
     "kurs": [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Funktionen \\(f\\) har derivatan \\(f'(x)=(x+6)(x-7)\\). Bestäm x-koordinaten för funktionens lokala maximipunkt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen till \\(f'(x)=(x+6)(x-7)\\)</p><div class=\"facit-matte\">\\[x=-6\\quad\\text{och}\\quad x=7\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell: \\(f'\\) är positiv före \\(-6\\) och efter 7</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}x &  & -6 &  & 7 & \\\\ \\hline f'(x) & + & 0 & - & 0 & +\\\\ f(x) & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Från + till − ger lokalt maximum vid \\(x=-6\\)</p><p>Vid 7 går derivatan i stället från − till +, vilket ger minimum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-6\\)</p></div>",
-    "familj": "Teckenstudium",
+    "niva": "C",
+    "poang": "1/2/0",
+    "t": "<p>Ett rosteri kan sälja hela sin dagsproduktion till 180 kr per kilo. Kostnaden för att rosta \\(x\\) kilo är \\(K(x)=x^2+40x+900\\) kronor. Maskinen klarar högst 60 kg per dag. Hur många kilo ska rosteriet producera för att få störst vinst? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinsten är \\(V(x)=180x-K(x)\\)</p><p>Det ger \\(V(x)=-x^2+140x-900\\) för \\(0\\le x\\le60\\).</p></li><li><p class=\"facit-rubrik\">Undersök \\(V'(x)=140-2x\\)</p><p>Derivatan är positiv på hela intervallet, även vid 60 kg. Vinsten växer alltså ända fram till maskinens kapacitetsgräns.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 kg per dag.</p></div>",
+    "familj": "Kostnad, intäkt och vinst",
     "geogebra": false,
     "miniräknare": true,
-    "självrättning": true,
-    "formaga": [
-      "procedur"
-    ],
-    "ledtrad": "<p>Gör en teckentabell för derivatan. Var byter den tecken från plus till minus?</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 1,
-    "spel": true,
-    "omrTidigare": [
-      "grafanalys_derivata"
-    ],
-    "familjTidigare": [
-      "Extrempunkter och karaktär"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": -6,
+    "svarstyp": "resonemang",
+    "rättSvar": null,
     "tolerans": null,
-    "svarFormat": "numeriskt"
+    "självrättning": false,
+    "formaga": [
+      "modellering",
+      "resonemang"
+    ],
+    "ledtrad": "<p>Skriv vinsten som intäkten minus kostnaden.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
+    "spel": false
   },
   {
     "id": "3.1059",
@@ -92564,36 +92558,45 @@ window.BANKMATO1 = [
   {
     "id": "2.770",
     "kap": 2,
-    "omr": "talet_e",
+    "omr": "exp_tillampningar",
     "kurs": [
       "1b",
       "1c"
     ],
     "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=e^{2x}+3x\\). Bestäm \\(f'(0)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Termvis derivering</p><div class=\"facit-matte\">\\[(e^{2x})'=2e^{2x},\\qquad (3x)'=3\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(x=0\\)</p><div class=\"facit-matte\">\\[f'(0)=2\\cdot1+3=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
-    "familj": "Derivera e^kx",
+    "poang": "1/0/0",
+    "t": "<p>Te svalnar i ett rum där temperaturen är 20 °C. Under de första minuterna beskrivs teets temperatur av \\(T(t)=80\\cdot0{,}95^t\\), där \\(t\\) är tiden i minuter. Varför passar modellen dåligt om koppen får stå i rummet i flera timmar? Välj ett alternativ.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellens temperatur efter lång tid</p><p>Potensen \\(0{,}95^t\\) närmar sig noll. I rummet väntas teet i stället närma sig rumstemperaturen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellen ger till slut en temperatur under 20 °C.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
     "miniräknare": false,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "modellering",
+      "resonemang"
     ],
-    "ledtrad": "<p>Derivera varje term för sig.</p>",
+    "ledtrad": "<p>Vilken temperatur närmar sig teet i rummet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "omrTidigare": [
-      "exponential_ln_derivata"
+    "alternativ": [
+      {
+        "txt": "Modellen ger samma temperatur varje minut.",
+        "ratt": false
+      },
+      {
+        "txt": "Teet når 0 °C redan efter 20 minuter enligt modellen.",
+        "ratt": false
+      },
+      {
+        "txt": "Modellen ger till slut en temperatur under rumstemperaturen.",
+        "ratt": true
+      }
     ],
-    "familjTidigare": [
-      "Exponentialmodell"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 5,
-    "tolerans": null,
-    "svarFormat": "numeriskt"
+    "visaAlternativ": true
   },
   {
     "id": "2.771",
@@ -92888,36 +92891,30 @@ window.BANKMATO1 = [
   {
     "id": "3.1070",
     "kap": 3,
-    "omr": "integral_area",
+    "omr": "problemlosning_derivata",
     "kurs": [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Beräkna \\(\\int_0^3 4x^3\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilken funktion har derivatan \\(4x^3\\)?</p><div class=\"facit-matte\">\\[F(x)=x^4\\]</div></li><li><p class=\"facit-rubrik\">Övre minus undre gräns</p><div class=\"facit-matte\">\\[3^4-0^4=81\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 81</p></div>",
-    "familj": "Integral som area under en graf",
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Två modeller beskriver vattennivån i en damm under ett regn. I båda modellerna är nivån 40 cm klockan 12 och 52 cm klockan 14. Erik menar att nivån därför måste stiga lika snabbt klockan 13 i båda modellerna. Har han rätt? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ändringskvoten över två timmar</p><p>Båda modellerna har medelökningen \\((52-40)/2=6\\) cm per timme.</p></li><li><p class=\"facit-rubrik\">Lutningen vid en tidpunkt</p><p>I den ena modellen kan nivån stiga jämnt. I den andra kan den ligga kvar den första halvtimmen, stiga 12 cm under nästa timme och sedan ligga kvar. Vid klockan 13 är takterna då 6 respektive 12 cm per timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Samma ändringskvot över två timmar räcker inte för att bestämma derivatan klockan 13.</p></div>",
+    "familj": "Tolka derivata i modeller",
     "geogebra": false,
     "miniräknare": false,
-    "självrättning": true,
-    "formaga": [
-      "procedur"
-    ],
-    "ledtrad": "<p>Vilken funktion har derivatan \\(4x^3\\)?</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 1,
-    "spel": true,
-    "omrTidigare": [
-      "area_med_integral"
-    ],
-    "familjTidigare": [
-      "Area som differens mellan rektangel och integral"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 81,
+    "svarstyp": "resonemang",
+    "rättSvar": null,
     "tolerans": null,
-    "svarFormat": "numeriskt"
+    "självrättning": false,
+    "formaga": [
+      "modellering",
+      "resonemang"
+    ],
+    "ledtrad": "<p>Vilken förändringshastighet går att bestämma med hjälp av de två nivåerna?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
+    "spel": false
   },
   {
     "id": "3.1071",
@@ -93298,36 +93295,30 @@ window.BANKMATO1 = [
   {
     "id": "3.1072",
     "kap": 3,
-    "omr": "integral_area",
+    "omr": "integral_tillampningar",
     "kurs": [
       "1b",
       "1c"
     ],
     "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Beräkna \\(\\int_0^3(2x+3)\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion term för term</p><div class=\"facit-matte\">\\[F(x)=x^2+3x\\]</div></li><li><p class=\"facit-rubrik\">Integralkalkylens huvudsats: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[F(3)-F(0)=9+9=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18</p></div>",
-    "familj": "Integralens egenskaper",
+    "poang": "2/0/0",
+    "t": "<p>En besökare säger att en konsertlokal har tagit emot högst 80 personer under en timme eftersom antalet personer inne bara ökade med 80. Vid båda dörrarna räknas alla som går in och ut. Har besökaren rätt? Ge ett exempel med antal inpasseringar och utpasseringar som visar hur du tänker.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnad mellan in- och utpasseringar</p><p>Om \\(I\\) personer går in och \\(U\\) går ut gäller \\(I-U=80\\).</p></li><li><p class=\"facit-rubrik\">Pröva ett möjligt besöksflöde</p><p>Om 120 personer går in och 40 går ut ökar antalet inne med 80, trots att fler än 80 har gått in.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Ökningen anger skillnaden mellan antalet som gick in och antalet som gick ut.</p></div>",
+    "familj": "Ackumulerad mängd från förändringshastighet",
     "geogebra": false,
     "miniräknare": false,
-    "självrättning": true,
-    "formaga": [
-      "procedur"
-    ],
-    "ledtrad": "<p>Ta fram en primitiv funktion term för term.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 1,
-    "spel": true,
-    "omrTidigare": [
-      "integral_egenskaper"
-    ],
-    "familjTidigare": [
-      "Integral för linjär funktion"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 18.0,
+    "svarstyp": "resonemang",
+    "rättSvar": null,
     "tolerans": null,
-    "svarFormat": "numeriskt"
+    "självrättning": false,
+    "formaga": [
+      "modellering",
+      "resonemang"
+    ],
+    "ledtrad": "<p>Hur hänger förändringen inne i lokalen ihop med de två räknarnas värden?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": false
   },
   {
     "id": "3.1073",
@@ -94202,80 +94193,51 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Två positiva tal har summan 40. Hur stor kan deras produkt högst bli?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen x och \\(40-x\\)</p><div class=\"facit-matte\">\\[P(x)=x(40-x)=40x-x^2\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(P'(x)=0\\)</p><div class=\"facit-matte\">\\[P'(x)=40-2x=0\\quad\\Rightarrow\\quad x=20\\]</div></li><li><p class=\"facit-rubrik\">Största produkten vid \\(x=20\\)</p><div class=\"facit-matte\">\\[P(20)=20\\cdot20=400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400</p></div>",
-    "familj": "Rektanglar och trianglar i figurer",
+    "t": "<p>Ett tryckeri kan trycka 10, 16, 25 eller 50 affischer per omgång. Kostnaden per affisch blir \\(K(n)=2+n/8+50/n\\) kronor när en omgång innehåller \\(n\\) affischer. Ägaren säger att 25 affischer per omgång är det enda valet som ger lägst kostnad. Stämmer det? Visa hur du avgör det.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva de två mellersta storlekarna</p><p>\\(K(16)=2+2+3{,}125=7{,}125\\) kr. För 25 affischer blir kostnaden \\(2+3{,}125+2=7{,}125\\) kr.</p></li><li><p class=\"facit-rubrik\">Jämför med 10 och 50 affischer</p><p>\\(K(10)=8{,}25\\) kr och \\(K(50)=9{,}25\\) kr. Båda är dyrare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Både 16 och 25 affischer per omgång ger lägst kostnad.</p></div>",
+    "familj": "Kostnad, intäkt och vinst",
     "geogebra": false,
     "miniräknare": true,
-    "självrättning": true,
+    "svarstyp": "resonemang",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": false,
     "formaga": [
-      "procedur"
+      "modellering",
+      "resonemang"
     ],
-    "ledtrad": "<p>Skriv det andra talet med hjälp av det första.</p>",
+    "ledtrad": "<p>Jämför de fyra tillåtna omgångsstorlekarna utan att avrunda för tidigt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true,
-    "omrTidigare": [
-      "extremvardesproblem"
-    ],
-    "familjTidigare": [
-      "Variant: extremvärde och värdemängd"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 400,
-    "tolerans": null,
-    "svarFormat": "numeriskt"
+    "spel": false
   },
   {
     "id": "3.1077",
-    "kap": 2,
-    "omr": "tangenter",
+    "kap": 3,
+    "omr": "extremvarde_modellering",
     "kurs": [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Bestäm tangentens ekvation till \\(f(x)=x^2+1\\) i punkten där \\(x=2\\). Ange \\(k\\) och \\(m\\) i \\(y=kx+m\\).</p><div class=\"fig smal\"><svg width=\"420\" height=\"320\" viewBox=\"0 0 420 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Grafen till funktionen med punkten där tangenten dras\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"37.5\" y1=\"26\" x2=\"37.5\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"37.5\" y1=\"255.5\" x2=\"37.5\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"37.5\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−2</text><line x1=\"95.0\" y1=\"26\" x2=\"95.0\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"95.0\" y1=\"255.5\" x2=\"95.0\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"95.0\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−1</text><line x1=\"152.5\" y1=\"26\" x2=\"152.5\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"210.0\" y1=\"26\" x2=\"210.0\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"210.0\" y1=\"255.5\" x2=\"210.0\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"210.0\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">1</text><line x1=\"267.5\" y1=\"26\" x2=\"267.5\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"267.5\" y1=\"255.5\" x2=\"267.5\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"267.5\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">2</text><line x1=\"325.0\" y1=\"26\" x2=\"325.0\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"325.0\" y1=\"255.5\" x2=\"325.0\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"325.0\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">3</text><line x1=\"382.5\" y1=\"26\" x2=\"382.5\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"382.5\" y1=\"255.5\" x2=\"382.5\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"382.5\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">4</text><line x1=\"26\" y1=\"258.5\" x2=\"394\" y2=\"258.5\" stroke=\"#eceef2\"/><line x1=\"26\" y1=\"169.4\" x2=\"394\" y2=\"169.4\" stroke=\"#eceef2\"/><line x1=\"149.5\" y1=\"169.4\" x2=\"155.5\" y2=\"169.4\" stroke=\"#24262b\"/><text x=\"146.5\" y=\"173.4\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">5</text><line x1=\"26\" y1=\"80.2\" x2=\"394\" y2=\"80.2\" stroke=\"#eceef2\"/><line x1=\"149.5\" y1=\"80.2\" x2=\"155.5\" y2=\"80.2\" stroke=\"#24262b\"/><text x=\"146.5\" y=\"84.2\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">10</text><line x1=\"20\" y1=\"258.5\" x2=\"400\" y2=\"258.5\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M407 258.5 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><text x=\"398\" y=\"249.5\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\">x</text><line x1=\"152.5\" y1=\"300\" x2=\"152.5\" y2=\"20\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M152.5 13 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"161.5\" y=\"22\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\">y</text><polyline points=\"26.0,154.4 26.9,155.6 27.8,156.9 28.8,158.1 29.7,159.3 30.6,160.5 31.5,161.7 32.4,162.9 33.4,164.1 34.3,165.3 35.2,166.5 36.1,167.6 37.0,168.8 38.0,169.9 38.9,171.1 39.8,172.2 40.7,173.3 41.6,174.4 42.6,175.5 43.5,176.6 44.4,177.7 45.3,178.7 46.2,179.8 47.2,180.8 48.1,181.9 49.0,182.9 49.9,183.9 50.8,184.9 51.8,185.9 52.7,186.9 53.6,187.9 54.5,188.9 55.4,189.9 56.4,190.8 57.3,191.8 58.2,192.7 59.1,193.7 60.0,194.6 61.0,195.5 61.9,196.4 62.8,197.3 63.7,198.2 64.6,199.1 65.6,199.9 66.5,200.8 67.4,201.6 68.3,202.5 69.2,203.3 70.2,204.1 71.1,204.9 72.0,205.7 72.9,206.5 73.8,207.3 74.8,208.1 75.7,208.9 76.6,209.6 77.5,210.4 78.4,211.1 79.4,211.8 80.3,212.6 81.2,213.3 82.1,214.0 83.0,214.7 84.0,215.4 84.9,216.0 85.8,216.7 86.7,217.4 87.6,218.0 88.6,218.6 89.5,219.3 90.4,219.9 91.3,220.5 92.2,221.1 93.2,221.7 94.1,222.3 95.0,222.9 95.9,223.4 96.8,224.0 97.8,224.5 98.7,225.1 99.6,225.6 100.5,226.1 101.4,226.6 102.4,227.1 103.3,227.6 104.2,228.1 105.1,228.6 106.0,229.1 107.0,229.5 107.9,230.0 108.8,230.4 109.7,230.8 110.6,231.2 111.6,231.7 112.5,232.1 113.4,232.4 114.3,232.8 115.2,233.2 116.2,233.6 117.1,233.9 118.0,234.3 118.9,234.6 119.8,234.9 120.8,235.3 121.7,235.6 122.6,235.9 123.5,236.2 124.4,236.4 125.4,236.7 126.3,237.0 127.2,237.2 128.1,237.5 129.0,237.7 130.0,238.0 130.9,238.2 131.8,238.4 132.7,238.6 133.6,238.8 134.6,239.0 135.5,239.1 136.4,239.3 137.3,239.5 138.2,239.6 139.2,239.7 140.1,239.9 141.0,240.0 141.9,240.1 142.8,240.2 143.8,240.3 144.7,240.4 145.6,240.4 146.5,240.5 147.4,240.6 148.4,240.6 149.3,240.6 150.2,240.7 151.1,240.7 152.0,240.7 153.0,240.7 153.9,240.7 154.8,240.7 155.7,240.6 156.6,240.6 157.6,240.6 158.5,240.5 159.4,240.4 160.3,240.4 161.2,240.3 162.2,240.2 163.1,240.1 164.0,240.0 164.9,239.9 165.8,239.7 166.8,239.6 167.7,239.5 168.6,239.3 169.5,239.1 170.4,239.0 171.4,238.8 172.3,238.6 173.2,238.4 174.1,238.2 175.0,238.0 176.0,237.7 176.9,237.5 177.8,237.2 178.7,237.0 179.6,236.7 180.6,236.4 181.5,236.2 182.4,235.9 183.3,235.6 184.2,235.3 185.2,234.9 186.1,234.6 187.0,234.3 187.9,233.9 188.8,233.6 189.8,233.2 190.7,232.8 191.6,232.4 192.5,232.1 193.4,231.7 194.4,231.2 195.3,230.8 196.2,230.4 197.1,230.0 198.0,229.5 199.0,229.1 199.9,228.6 200.8,228.1 201.7,227.6 202.6,227.1 203.6,226.6 204.5,226.1 205.4,225.6 206.3,225.1 207.2,224.5 208.2,224.0 209.1,223.4 210.0,222.9 210.9,222.3 211.8,221.7 212.8,221.1 213.7,220.5 214.6,219.9 215.5,219.3 216.4,218.6 217.4,218.0 218.3,217.4 219.2,216.7 220.1,216.0 221.0,215.4 222.0,214.7 222.9,214.0 223.8,213.3 224.7,212.6 225.6,211.8 226.6,211.1 227.5,210.4 228.4,209.6 229.3,208.9 230.2,208.1 231.2,207.3 232.1,206.5 233.0,205.7 233.9,204.9 234.8,204.1 235.8,203.3 236.7,202.5 237.6,201.6 238.5,200.8 239.4,199.9 240.4,199.1 241.3,198.2 242.2,197.3 243.1,196.4 244.0,195.5 245.0,194.6 245.9,193.7 246.8,192.7 247.7,191.8 248.6,190.8 249.6,189.9 250.5,188.9 251.4,187.9 252.3,186.9 253.2,185.9 254.2,184.9 255.1,183.9 256.0,182.9 256.9,181.9 257.8,180.8 258.8,179.8 259.7,178.7 260.6,177.7 261.5,176.6 262.4,175.5 263.4,174.4 264.3,173.3 265.2,172.2 266.1,171.1 267.0,169.9 268.0,168.8 268.9,167.6 269.8,166.5 270.7,165.3 271.6,164.1 272.6,162.9 273.5,161.7 274.4,160.5 275.3,159.3 276.2,158.1 277.2,156.9 278.1,155.6 279.0,154.4 279.9,153.1 280.8,151.8 281.8,150.6 282.7,149.3 283.6,148.0 284.5,146.7 285.4,145.4 286.4,144.0 287.3,142.7 288.2,141.4 289.1,140.0 290.0,138.6 291.0,137.3 291.9,135.9 292.8,134.5 293.7,133.1 294.6,131.7 295.6,130.3 296.5,128.9 297.4,127.4 298.3,126.0 299.2,124.5 300.2,123.1 301.1,121.6 302.0,120.1 302.9,118.6 303.8,117.1 304.8,115.6 305.7,114.1 306.6,112.6 307.5,111.1 308.4,109.5 309.4,108.0 310.3,106.4 311.2,104.8 312.1,103.3 313.0,101.7 314.0,100.1 314.9,98.5 315.8,96.8 316.7,95.2 317.6,93.6 318.6,91.9 319.5,90.3 320.4,88.6 321.3,87.0 322.2,85.3 323.2,83.6 324.1,81.9 325.0,80.2 325.9,78.5 326.8,76.7 327.8,75.0 328.7,73.3 329.6,71.5 330.5,69.7 331.4,68.0 332.4,66.2 333.3,64.4 334.2,62.6 335.1,60.8 336.0,59.0 337.0,57.1 337.9,55.3 338.8,53.5 339.7,51.6 340.6,49.8 341.6,47.9 342.5,46.0 343.4,44.1 344.3,42.2 345.2,40.3 346.2,38.4 347.1,36.5 348.0,34.5 348.9,32.6 349.8,30.6 350.8,28.7 351.7,26.7 352.6,24.7 353.5,22.7 354.4,20.7\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"287.2\" y=\"36.7\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\" fill=\"#2b6cb0\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">y = f(x)</text><line x1=\"233.0\" y1=\"212.2\" x2=\"302.0\" y2=\"126.5\" stroke=\"#c0392b\" stroke-width=\"2.2\" stroke-dasharray=\"7 4\"/><circle cx=\"267.5\" cy=\"169.4\" r=\"4.5\" fill=\"#24262b\"/><text x=\"247.5\" y=\"156.4\" font-family=\"Arial\" font-size=\"18.79\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">P</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutning och punkt i \\(x=2\\)</p><div class=\"facit-matte\">\\[k=f'(2)=4,\\qquad f(2)=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in punkten i \\(y=kx+m\\) och lös ut m</p><div class=\"facit-matte\">\\[5=8+m\\quad\\Rightarrow\\quad m=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\), \\(m=-3\\)</p></div>",
-    "familj": "Tangentens lutning och punkt med given lutning",
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En cyklist testar ett nytt däck. Vid lufttrycket \\(p\\) bar ges den energi som går förlorad per kilometer av \\(E(p)=2(p-5)^2+30\\) kilojoule. På grus får trycket vara högst 4 bar och lägst 2 bar. Enligt tillverkaren förloras minst energi vid 5 bar. Vilket tryck ger minst förlust på grus och hur mycket större är förlusten där än vid 5 bar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimera kvadraten på intervallet</p><p>På intervallet \\(2\\le p\\le4\\) ligger 4 närmast 5. Där blir förlusten \\(2(4-5)^2+30=32\\) kJ per kilometer.</p></li><li><p class=\"facit-rubrik\">Jämför med tillverkarens värde</p><p>Vid 5 bar är förlusten 30 kJ per kilometer. Skillnaden är \\(32-30=2\\) kJ per kilometer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 bar. Förlusten ökar med 2 kJ per kilometer.</p></div>",
+    "familj": "Energi och produktion",
     "geogebra": false,
     "miniräknare": false,
-    "självrättning": [
-      true,
-      true
-    ],
+    "svarstyp": "resonemang",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": false,
     "formaga": [
-      "procedur"
+      "modellering",
+      "resonemang"
     ],
-    "ledtrad": "<p>Lutningen får du med derivatan och punkten med funktionsvärdet.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 1,
-    "spel": true,
-    "omrTidigare": [
-      "tangenter_derivata"
-    ],
-    "familjTidigare": [
-      "Variant: parallella tangenter i symmetriska nollställen"
-    ],
-    "svarstyp": "flera_delar",
-    "rättSvar": [
-      4,
-      -3
-    ],
-    "tolerans": [
-      null,
-      null
-    ],
-    "svarFormat": [
-      "numeriskt",
-      "numeriskt"
-    ],
-    "svarsstruktur": "ordnad",
-    "svarEtiketter": [
-      "k",
-      "m"
-    ]
+    "ledtrad": "<p>Vilket tillåtet tryck ligger närmast 5 bar?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
+    "spel": false
   },
   {
     "id": "3.1078",
@@ -94349,36 +94311,30 @@ window.BANKMATO1 = [
   {
     "id": "3.1080",
     "kap": 2,
-    "omr": "talet_e",
+    "omr": "exp_tillampningar",
     "kurs": [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>Antalet bakterier är \\(N(t)=300e^{0{,}1t}\\) efter \\(t\\) timmar. Hur snabbt växer antalet vid start?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera modellen</p><div class=\"facit-matte\">\\[N'(t)=30e^{0{,}1t}\\]</div></li><li><p class=\"facit-rubrik\">Start: \\(t=0\\)</p><div class=\"facit-matte\">\\[N'(0)=30\\cdot1=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 bakterier per timme</p></div>",
-    "familj": "Derivera e^kx",
+    "niva": "C",
+    "poang": "1/2/0",
+    "t": "<p>En odling innehåller 120 bakterier vid försökets början. Efter en timme finns 132. Liv antar att antalet ökar med samma procent varje timme. Efter fyra timmar räknar hon till 150 bakterier. Hur många fler eller färre bakterier ger modellen då? Vad säger jämförelsen om Livs antagande?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxtfaktorn är \\(132/120=1{,}10\\)</p><p>Modellen ger \\(120\\cdot1{,}10^4\\approx176\\) bakterier efter fyra timmar.</p></li><li><p class=\"facit-rubrik\">Jämför med räkningen</p><p>Modellen ger ungefär \\(176-150=26\\) fler. Under de fyra timmarna blev den genomsnittliga procentuella ökningen lägre än under den första timmen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 26 fler. En konstant ökning med 10 % per timme överskattar antalet efter fyra timmar.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
-    "miniräknare": false,
-    "självrättning": true,
-    "formaga": [
-      "procedur"
-    ],
-    "ledtrad": "<p>Vid start är t = 0.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
-    "spel": true,
-    "omrTidigare": [
-      "exponential_ln_derivata"
-    ],
-    "familjTidigare": [
-      "Variant: bestäm lutning från funktionsvärde"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 30.0,
+    "miniräknare": true,
+    "svarstyp": "resonemang",
+    "rättSvar": null,
     "tolerans": null,
-    "svarFormat": "numeriskt"
+    "självrättning": false,
+    "formaga": [
+      "modellering",
+      "resonemang"
+    ],
+    "ledtrad": "<p>Bestäm först förändringsfaktorn för den första timmen.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
+    "spel": false
   },
   {
     "id": "2.815",
@@ -94527,114 +94483,81 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Tangenten till \\(f(x)=x^2\\) i punkten där \\(x=3\\) skär x-axeln. Bestäm skärningspunktens x-koordinat.</p><div class=\"fig smal\"><svg width=\"420\" height=\"320\" viewBox=\"0 0 420 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Grafen till funktionen med punkten där tangenten dras\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"35.9\" y1=\"26\" x2=\"35.9\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"35.9\" y1=\"255.5\" x2=\"35.9\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"35.9\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−2</text><line x1=\"85.7\" y1=\"26\" x2=\"85.7\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"85.7\" y1=\"255.5\" x2=\"85.7\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"85.7\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−1</text><line x1=\"135.4\" y1=\"26\" x2=\"135.4\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"185.1\" y1=\"26\" x2=\"185.1\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"185.1\" y1=\"255.5\" x2=\"185.1\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"185.1\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">1</text><line x1=\"234.9\" y1=\"26\" x2=\"234.9\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"234.9\" y1=\"255.5\" x2=\"234.9\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"234.9\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">2</text><line x1=\"284.6\" y1=\"26\" x2=\"284.6\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"284.6\" y1=\"255.5\" x2=\"284.6\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"284.6\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">3</text><line x1=\"334.3\" y1=\"26\" x2=\"334.3\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"334.3\" y1=\"255.5\" x2=\"334.3\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"334.3\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">4</text><line x1=\"384.1\" y1=\"26\" x2=\"384.1\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"384.1\" y1=\"255.5\" x2=\"384.1\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"384.1\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">5</text><line x1=\"26\" y1=\"258.5\" x2=\"394\" y2=\"258.5\" stroke=\"#eceef2\"/><line x1=\"26\" y1=\"201.9\" x2=\"394\" y2=\"201.9\" stroke=\"#eceef2\"/><line x1=\"132.4\" y1=\"201.9\" x2=\"138.4\" y2=\"201.9\" stroke=\"#24262b\"/><text x=\"129.4\" y=\"205.9\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">5</text><line x1=\"26\" y1=\"145.2\" x2=\"394\" y2=\"145.2\" stroke=\"#eceef2\"/><line x1=\"132.4\" y1=\"145.2\" x2=\"138.4\" y2=\"145.2\" stroke=\"#24262b\"/><text x=\"129.4\" y=\"149.2\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">10</text><line x1=\"26\" y1=\"88.5\" x2=\"394\" y2=\"88.5\" stroke=\"#eceef2\"/><line x1=\"132.4\" y1=\"88.5\" x2=\"138.4\" y2=\"88.5\" stroke=\"#24262b\"/><text x=\"129.4\" y=\"92.5\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">15</text><line x1=\"26\" y1=\"31.9\" x2=\"394\" y2=\"31.9\" stroke=\"#eceef2\"/><line x1=\"132.4\" y1=\"31.9\" x2=\"138.4\" y2=\"31.9\" stroke=\"#24262b\"/><text x=\"129.4\" y=\"35.9\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">20</text><line x1=\"20\" y1=\"258.5\" x2=\"400\" y2=\"258.5\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M407 258.5 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><text x=\"398\" y=\"249.5\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\">x</text><line x1=\"135.4\" y1=\"300\" x2=\"135.4\" y2=\"20\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M135.4 13 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"144.4\" y=\"22\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\">y</text><polyline points=\"26.0,203.7 26.9,204.6 27.8,205.5 28.8,206.4 29.7,207.3 30.6,208.2 31.5,209.1 32.4,209.9 33.4,210.8 34.3,211.7 35.2,212.5 36.1,213.4 37.0,214.2 38.0,215.0 38.9,215.8 39.8,216.6 40.7,217.4 41.6,218.2 42.6,219.0 43.5,219.8 44.4,220.6 45.3,221.3 46.2,222.1 47.2,222.8 48.1,223.6 49.0,224.3 49.9,225.0 50.8,225.8 51.8,226.5 52.7,227.2 53.6,227.9 54.5,228.5 55.4,229.2 56.4,229.9 57.3,230.6 58.2,231.2 59.1,231.9 60.0,232.5 61.0,233.1 61.9,233.8 62.8,234.4 63.7,235.0 64.6,235.6 65.6,236.2 66.5,236.8 67.4,237.3 68.3,237.9 69.2,238.5 70.2,239.0 71.1,239.6 72.0,240.1 72.9,240.6 73.8,241.2 74.8,241.7 75.7,242.2 76.6,242.7 77.5,243.2 78.4,243.7 79.4,244.1 80.3,244.6 81.2,245.1 82.1,245.5 83.0,246.0 84.0,246.4 84.9,246.8 85.8,247.3 86.7,247.7 87.6,248.1 88.6,248.5 89.5,248.9 90.4,249.2 91.3,249.6 92.2,250.0 93.2,250.4 94.1,250.7 95.0,251.0 95.9,251.4 96.8,251.7 97.8,252.0 98.7,252.3 99.6,252.7 100.5,253.0 101.4,253.2 102.4,253.5 103.3,253.8 104.2,254.1 105.1,254.3 106.0,254.6 107.0,254.8 107.9,255.1 108.8,255.3 109.7,255.5 110.6,255.7 111.6,255.9 112.5,256.1 113.4,256.3 114.3,256.5 115.2,256.7 116.2,256.8 117.1,257.0 118.0,257.1 118.9,257.3 119.8,257.4 120.8,257.5 121.7,257.7 122.6,257.8 123.5,257.9 124.4,258.0 125.4,258.1 126.3,258.1 127.2,258.2 128.1,258.3 129.0,258.3 130.0,258.4 130.9,258.4 131.8,258.5 132.7,258.5 133.6,258.5 134.6,258.5 135.5,258.5 136.4,258.5 137.3,258.5 138.2,258.5 139.2,258.5 140.1,258.4 141.0,258.4 141.9,258.3 142.8,258.3 143.8,258.2 144.7,258.1 145.6,258.1 146.5,258.0 147.4,257.9 148.4,257.8 149.3,257.6 150.2,257.5 151.1,257.4 152.0,257.3 153.0,257.1 153.9,257.0 154.8,256.8 155.7,256.6 156.6,256.5 157.6,256.3 158.5,256.1 159.4,255.9 160.3,255.7 161.2,255.5 162.2,255.2 163.1,255.0 164.0,254.8 164.9,254.5 165.8,254.3 166.8,254.0 167.7,253.8 168.6,253.5 169.5,253.2 170.4,252.9 171.4,252.6 172.3,252.3 173.2,252.0 174.1,251.7 175.0,251.3 176.0,251.0 176.9,250.6 177.8,250.3 178.7,249.9 179.6,249.6 180.6,249.2 181.5,248.8 182.4,248.4 183.3,248.0 184.2,247.6 185.2,247.2 186.1,246.8 187.0,246.3 187.9,245.9 188.8,245.4 189.8,245.0 190.7,244.5 191.6,244.1 192.5,243.6 193.4,243.1 194.4,242.6 195.3,242.1 196.2,241.6 197.1,241.1 198.0,240.6 199.0,240.0 199.9,239.5 200.8,238.9 201.7,238.4 202.6,237.8 203.6,237.2 204.5,236.7 205.4,236.1 206.3,235.5 207.2,234.9 208.2,234.3 209.1,233.7 210.0,233.0 210.9,232.4 211.8,231.8 212.8,231.1 213.7,230.5 214.6,229.8 215.5,229.1 216.4,228.4 217.4,227.8 218.3,227.1 219.2,226.4 220.1,225.6 221.0,224.9 222.0,224.2 222.9,223.5 223.8,222.7 224.7,222.0 225.6,221.2 226.6,220.5 227.5,219.7 228.4,218.9 229.3,218.1 230.2,217.3 231.2,216.5 232.1,215.7 233.0,214.9 233.9,214.1 234.8,213.2 235.8,212.4 236.7,211.5 237.6,210.7 238.5,209.8 239.4,208.9 240.4,208.1 241.3,207.2 242.2,206.3 243.1,205.4 244.0,204.5 245.0,203.5 245.9,202.6 246.8,201.7 247.7,200.7 248.6,199.8 249.6,198.8 250.5,197.8 251.4,196.9 252.3,195.9 253.2,194.9 254.2,193.9 255.1,192.9 256.0,191.9 256.9,190.9 257.8,189.8 258.8,188.8 259.7,187.8 260.6,186.7 261.5,185.6 262.4,184.6 263.4,183.5 264.3,182.4 265.2,181.3 266.1,180.2 267.0,179.1 268.0,178.0 268.9,176.9 269.8,175.8 270.7,174.6 271.6,173.5 272.6,172.3 273.5,171.2 274.4,170.0 275.3,168.8 276.2,167.6 277.2,166.4 278.1,165.3 279.0,164.0 279.9,162.8 280.8,161.6 281.8,160.4 282.7,159.1 283.6,157.9 284.5,156.6 285.4,155.4 286.4,154.1 287.3,152.8 288.2,151.5 289.1,150.3 290.0,149.0 291.0,147.6 291.9,146.3 292.8,145.0 293.7,143.7 294.6,142.3 295.6,141.0 296.5,139.6 297.4,138.3 298.3,136.9 299.2,135.5 300.2,134.1 301.1,132.8 302.0,131.4 302.9,129.9 303.8,128.5 304.8,127.1 305.7,125.7 306.6,124.2 307.5,122.8 308.4,121.3 309.4,119.9 310.3,118.4 311.2,116.9 312.1,115.4 313.0,113.9 314.0,112.4 314.9,110.9 315.8,109.4 316.7,107.9 317.6,106.4 318.6,104.8 319.5,103.3 320.4,101.7 321.3,100.1 322.2,98.6 323.2,97.0 324.1,95.4 325.0,93.8 325.9,92.2 326.8,90.6 327.8,89.0 328.7,87.4 329.6,85.7 330.5,84.1 331.4,82.4 332.4,80.8 333.3,79.1 334.2,77.4 335.1,75.8 336.0,74.1 337.0,72.4 337.9,70.7 338.8,69.0 339.7,67.2 340.6,65.5 341.6,63.8 342.5,62.0 343.4,60.3 344.3,58.5 345.2,56.8 346.2,55.0 347.1,53.2 348.0,51.4 348.9,49.6 349.8,47.8 350.8,46.0 351.7,44.2 352.6,42.4 353.5,40.5 354.4,38.7 355.4,36.8 356.3,35.0 357.2,33.1 358.1,31.2 359.0,29.4 360.0,27.5 360.9,25.6 361.8,23.7 362.7,21.7\" fill=\"none\" stroke=\"#8a63c9\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"295.5\" y=\"37.7\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\" fill=\"#8a63c9\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">y = f(x)</text><line x1=\"252.1\" y1=\"200.9\" x2=\"317.1\" y2=\"112.1\" stroke=\"#d9822b\" stroke-width=\"2.2\" stroke-dasharray=\"7 4\"/><circle cx=\"284.6\" cy=\"156.5\" r=\"4.5\" fill=\"#24262b\"/><text x=\"264.6\" y=\"143.5\" font-family=\"Arial\" font-size=\"18.79\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">P</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens ekvation</p><div class=\"facit-matte\">\\[(3,\\,9),\\ k=6:\\qquad y-9=6(x-3)\\Rightarrow y=6x-9\\]</div></li><li><p class=\"facit-rubrik\">Var är y = 0?</p><div class=\"facit-matte\">\\[x=\\frac{9}{6}=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1{,}5\\)</p></div>",
-    "familj": "Tangentens lutning och punkt med given lutning",
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En tank fylls med vatten. Efter 10 minuter finns 80 liter i tanken och inflödet är 4 liter per minut. Under de följande fem minuterna ökar inflödet hela tiden. Inget vatten rinner ut. Ger tangenten till volymkurvan vid 10 minuter ett för högt eller för lågt värde på volymen efter 15 minuter? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens prognos</p><p>Tangenten ger \\(80+5\\cdot4=100\\) liter.</p></li><li><p class=\"facit-rubrik\">Inflödet fortsätter att öka</p><p>Efter minut 10 är inflödet större än 4 liter per minut. Det tillkommer därför mer än 20 liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangenten ger ett för lågt värde. Efter 15 minuter finns mer än 100 liter i tanken.</p></div>",
+    "familj": "Tangentens ekvation",
     "geogebra": false,
     "miniräknare": false,
-    "självrättning": true,
-    "formaga": [
-      "procedur"
-    ],
-    "ledtrad": "<p>Bestäm tangentens ekvation först och sätt sedan y = 0.</p>",
-    "traningsniva": 3,
-    "arbetsinsats": 1,
-    "spel": true,
-    "omrTidigare": [
-      "tangenter_derivata"
-    ],
-    "familjTidigare": [
-      "Bestäm tangent från given lutning"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 1.5,
+    "svarstyp": "resonemang",
+    "rättSvar": null,
     "tolerans": null,
-    "svarFormat": "numeriskt"
+    "självrättning": false,
+    "formaga": [
+      "modellering",
+      "resonemang"
+    ],
+    "ledtrad": "<p>Jämför inflödet under de fem minuterna med tangentens lutning.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
+    "spel": false
   },
   {
     "id": "3.1084",
-    "kap": 2,
-    "omr": "tangenter",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
     "kurs": [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>Bestäm det x-värde där tangenten till \\(f(x)=x^2-6x\\) har lutningen 2.</p><div class=\"fig smal\"><svg width=\"420\" height=\"320\" viewBox=\"0 0 420 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Grafen till funktionen\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"35.9\" y1=\"26\" x2=\"35.9\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"35.9\" y1=\"58.5\" x2=\"35.9\" y2=\"64.5\" stroke=\"#24262b\"/><text x=\"35.9\" y=\"76.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−2</text><line x1=\"85.6\" y1=\"26\" x2=\"85.6\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"85.6\" y1=\"58.5\" x2=\"85.6\" y2=\"64.5\" stroke=\"#24262b\"/><text x=\"85.6\" y=\"76.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−1</text><line x1=\"135.3\" y1=\"26\" x2=\"135.3\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"184.9\" y1=\"26\" x2=\"184.9\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"184.9\" y1=\"58.5\" x2=\"184.9\" y2=\"64.5\" stroke=\"#24262b\"/><text x=\"184.9\" y=\"76.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">1</text><line x1=\"234.6\" y1=\"26\" x2=\"234.6\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"234.6\" y1=\"58.5\" x2=\"234.6\" y2=\"64.5\" stroke=\"#24262b\"/><text x=\"234.6\" y=\"76.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">2</text><line x1=\"284.2\" y1=\"26\" x2=\"284.2\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"284.2\" y1=\"58.5\" x2=\"284.2\" y2=\"64.5\" stroke=\"#24262b\"/><text x=\"284.2\" y=\"76.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">3</text><line x1=\"333.9\" y1=\"26\" x2=\"333.9\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"333.9\" y1=\"58.5\" x2=\"333.9\" y2=\"64.5\" stroke=\"#24262b\"/><text x=\"333.9\" y=\"76.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">4</text><line x1=\"383.6\" y1=\"26\" x2=\"383.6\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"383.6\" y1=\"58.5\" x2=\"383.6\" y2=\"64.5\" stroke=\"#24262b\"/><text x=\"383.6\" y=\"76.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">5</text><line x1=\"26\" y1=\"280.4\" x2=\"394\" y2=\"280.4\" stroke=\"#eceef2\"/><line x1=\"132.3\" y1=\"280.4\" x2=\"138.3\" y2=\"280.4\" stroke=\"#24262b\"/><text x=\"129.3\" y=\"284.4\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−10</text><line x1=\"26\" y1=\"236.6\" x2=\"394\" y2=\"236.6\" stroke=\"#eceef2\"/><line x1=\"132.3\" y1=\"236.6\" x2=\"138.3\" y2=\"236.6\" stroke=\"#24262b\"/><text x=\"129.3\" y=\"240.6\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−8</text><line x1=\"26\" y1=\"192.8\" x2=\"394\" y2=\"192.8\" stroke=\"#eceef2\"/><line x1=\"132.3\" y1=\"192.8\" x2=\"138.3\" y2=\"192.8\" stroke=\"#24262b\"/><text x=\"129.3\" y=\"196.8\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−6</text><line x1=\"26\" y1=\"149.1\" x2=\"394\" y2=\"149.1\" stroke=\"#eceef2\"/><line x1=\"132.3\" y1=\"149.1\" x2=\"138.3\" y2=\"149.1\" stroke=\"#24262b\"/><text x=\"129.3\" y=\"153.1\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−4</text><line x1=\"26\" y1=\"105.3\" x2=\"394\" y2=\"105.3\" stroke=\"#eceef2\"/><line x1=\"132.3\" y1=\"105.3\" x2=\"138.3\" y2=\"105.3\" stroke=\"#24262b\"/><text x=\"129.3\" y=\"109.3\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−2</text><line x1=\"26\" y1=\"61.5\" x2=\"394\" y2=\"61.5\" stroke=\"#eceef2\"/><line x1=\"20\" y1=\"61.5\" x2=\"400\" y2=\"61.5\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M407 61.5 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><text x=\"398\" y=\"52.5\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\">x</text><line x1=\"135.3\" y1=\"300\" x2=\"135.3\" y2=\"20\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M135.3 13 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"144.3\" y=\"22\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\">y</text><polyline points=\"120.8,21.3 121.7,23.9 122.6,26.6 123.5,29.2 124.4,31.8 125.4,34.4 126.3,37.0 127.2,39.6 128.1,42.1 129.0,44.7 130.0,47.2 130.9,49.7 131.8,52.2 132.7,54.7 133.6,57.2 134.6,59.6 135.5,62.1 136.4,64.5 137.3,66.9 138.2,69.3 139.2,71.7 140.1,74.0 141.0,76.4 141.9,78.7 142.8,81.0 143.8,83.3 144.7,85.6 145.6,87.9 146.5,90.1 147.4,92.4 148.4,94.6 149.3,96.8 150.2,99.0 151.1,101.2 152.0,103.4 153.0,105.5 153.9,107.7 154.8,109.8 155.7,111.9 156.6,114.0 157.6,116.1 158.5,118.1 159.4,120.2 160.3,122.2 161.2,124.2 162.2,126.2 163.1,128.2 164.0,130.2 164.9,132.1 165.8,134.1 166.8,136.0 167.7,137.9 168.6,139.8 169.5,141.7 170.4,143.6 171.4,145.4 172.3,147.2 173.2,149.1 174.1,150.9 175.0,152.7 176.0,154.4 176.9,156.2 177.8,157.9 178.7,159.7 179.6,161.4 180.6,163.1 181.5,164.8 182.4,166.4 183.3,168.1 184.2,169.7 185.2,171.4 186.1,173.0 187.0,174.6 187.9,176.2 188.8,177.7 189.8,179.3 190.7,180.8 191.6,182.3 192.5,183.8 193.4,185.3 194.4,186.8 195.3,188.3 196.2,189.7 197.1,191.1 198.0,192.6 199.0,194.0 199.9,195.3 200.8,196.7 201.7,198.1 202.6,199.4 203.6,200.7 204.5,202.0 205.4,203.3 206.3,204.6 207.2,205.9 208.2,207.1 209.1,208.4 210.0,209.6 210.9,210.8 211.8,212.0 212.8,213.2 213.7,214.3 214.6,215.5 215.5,216.6 216.4,217.7 217.4,218.8 218.3,219.9 219.2,221.0 220.1,222.0 221.0,223.1 222.0,224.1 222.9,225.1 223.8,226.1 224.7,227.1 225.6,228.0 226.6,229.0 227.5,229.9 228.4,230.8 229.3,231.7 230.2,232.6 231.2,233.5 232.1,234.4 233.0,235.2 233.9,236.0 234.8,236.9 235.8,237.7 236.7,238.4 237.6,239.2 238.5,240.0 239.4,240.7 240.4,241.4 241.3,242.1 242.2,242.8 243.1,243.5 244.0,244.2 245.0,244.8 245.9,245.5 246.8,246.1 247.7,246.7 248.6,247.3 249.6,247.9 250.5,248.4 251.4,249.0 252.3,249.5 253.2,250.0 254.2,250.5 255.1,251.0 256.0,251.4 256.9,251.9 257.8,252.3 258.8,252.8 259.7,253.2 260.6,253.6 261.5,253.9 262.4,254.3 263.4,254.7 264.3,255.0 265.2,255.3 266.1,255.6 267.0,255.9 268.0,256.2 268.9,256.4 269.8,256.7 270.7,256.9 271.6,257.1 272.6,257.3 273.5,257.5 274.4,257.7 275.3,257.8 276.2,258.0 277.2,258.1 278.1,258.2 279.0,258.3 279.9,258.4 280.8,258.4 281.8,258.5 282.7,258.5 283.6,258.5 284.5,258.5 285.4,258.5 286.4,258.5 287.3,258.4 288.2,258.4 289.1,258.3 290.0,258.2 291.0,258.1 291.9,258.0 292.8,257.9 293.7,257.7 294.6,257.6 295.6,257.4 296.5,257.2 297.4,257.0 298.3,256.8 299.2,256.5 300.2,256.3 301.1,256.0 302.0,255.7 302.9,255.4 303.8,255.1 304.8,254.8 305.7,254.5 306.6,254.1 307.5,253.7 308.4,253.3 309.4,252.9 310.3,252.5 311.2,252.1 312.1,251.6 313.0,251.2 314.0,250.7 314.9,250.2 315.8,249.7 316.7,249.2 317.6,248.6 318.6,248.1 319.5,247.5 320.4,246.9 321.3,246.3 322.2,245.7 323.2,245.1 324.1,244.4 325.0,243.8 325.9,243.1 326.8,242.4 327.8,241.7 328.7,241.0 329.6,240.3 330.5,239.5 331.4,238.8 332.4,238.0 333.3,237.2 334.2,236.4 335.1,235.6 336.0,234.7 337.0,233.9 337.9,233.0 338.8,232.1 339.7,231.2 340.6,230.3 341.6,229.4 342.5,228.4 343.4,227.5 344.3,226.5 345.2,225.5 346.2,224.5 347.1,223.5 348.0,222.4 348.9,221.4 349.8,220.3 350.8,219.3 351.7,218.2 352.6,217.1 353.5,215.9 354.4,214.8 355.4,213.6 356.3,212.5 357.2,211.3 358.1,210.1 359.0,208.9 360.0,207.6 360.9,206.4 361.8,205.1 362.7,203.9 363.6,202.6 364.6,201.3 365.5,199.9 366.4,198.6 367.3,197.3 368.2,195.9 369.2,194.5 370.1,193.1 371.0,191.7 371.9,190.3 372.8,188.9 373.8,187.4 374.7,185.9 375.6,184.4 376.5,182.9 377.4,181.4 378.4,179.9 379.3,178.4 380.2,176.8 381.1,175.2 382.0,173.6 383.0,172.0 383.9,170.4 384.8,168.8 385.7,167.1 386.6,165.5 387.6,163.8 388.5,162.1 389.4,160.4 390.3,158.6 391.2,156.9 392.2,155.1 393.1,153.4 394.0,151.6\" fill=\"none\" stroke=\"#d9822b\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"326.8\" y=\"167.6\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\" fill=\"#d9822b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">y = f(x)</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt derivatan lika med 2</p><div class=\"facit-matte\">\\[2x-6=2\\]</div></li><li><p class=\"facit-rubrik\">Addera 6 och dela med 2</p><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
-    "familj": "Tangentens lutning och punkt med given lutning",
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Två sensorer mäter temperaturen i samma kylrum. Den ena visar hela tiden 1,5 °C mer än den andra. Kan deras temperaturkurvor ändå ge samma förändringshastighet vid varje tidpunkt? Förklara med hjälp av derivata eller ändringskvot.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sambandet mellan visningarna</p><p>Om den ena kurvan är \\(T(t)\\) är den andra \\(T(t)+1{,}5\\).</p></li><li><p class=\"facit-rubrik\">Derivera sambandet</p><p>En konstant har derivatan noll. Båda kurvorna får derivatan \\(T'(t)\\) där den finns.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja. En konstant skillnad i temperatur påverkar inte förändringshastigheten.</p></div>",
+    "familj": "Tolka derivata i modeller",
     "geogebra": false,
     "miniräknare": false,
-    "självrättning": true,
-    "formaga": [
-      "procedur"
-    ],
-    "ledtrad": "<p>Tangentens lutning är derivatans värde.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
-    "spel": true,
-    "omrTidigare": [
-      "tangenter_derivata"
-    ],
-    "familjTidigare": [
-      "Bestäm tangent från given lutning"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 4.0,
+    "svarstyp": "resonemang",
+    "rättSvar": null,
     "tolerans": null,
-    "svarFormat": "numeriskt"
+    "självrättning": false,
+    "formaga": [
+      "modellering",
+      "resonemang"
+    ],
+    "ledtrad": "<p>Vad händer med temperaturskillnaden när du jämför två tidpunkter?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
+    "spel": false
   },
   {
     "id": "3.1085",
     "kap": 3,
-    "omr": "extrempunkter",
+    "omr": "extremvarde_modellering",
     "kurs": [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>För en funktion \\(f\\) gäller \\(f'(x)=(x+4)^2\\). Vilken sorts punkt har grafen där \\(x=-4\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ: \\((x+4)^2\\ge0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}x &  & -4 & \\\\ \\hline f'(x) & + & 0 & +\\\\ f(x) & \\nearrow & \\text{terrass} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan är 0 men byter inte tecken</p><p>Grafen planar ut i \\(x=-4\\) och fortsätter sedan uppåt: en terrasspunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En terrasspunkt</p></div>",
-    "familj": "Teckenstudium",
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>En verkstad kan tillverka högst 100 reservdelar per dag. Om \\(x\\) delar tillverkas och säljs blir vinsten före en ny avgift \\(V(x)=120x-x^2\\) kronor. Avgiften är \\(a\\) kronor per såld del och kan anges i ören. För vilka avgifter \\(a\\ge0\\) ger exakt 50 delar minst lika stor vinst som varje annat helt antal delar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinstökningen från \\(x\\) till \\(x+1\\) delar</p><p>Efter avgiften är vinsten \\(W(x)=(120-a)x-x^2\\). Skillnaden blir \\(W(x+1)-W(x)=119-a-2x\\).</p></li><li><p class=\"facit-rubrik\">Pröva stegen före och efter 50</p><p>Steget från 49 till 50 ska ge minst noll: \\(21-a\\ge0\\). Steget från 50 till 51 ska ge högst noll: \\(19-a\\le0\\).</p></li><li><p class=\"facit-rubrik\">Alla andra antal</p><p>Vinstökningen minskar med 2 kr för varje steg. Tidigare steg är därför lönsamma och senare steg sänker vinsten. Vid en intervallgräns delar två antal förstaplatsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från och med 19 kr till och med 21 kr per del.</p></div>",
+    "familj": "Kostnad, intäkt och vinst",
     "geogebra": false,
     "miniräknare": true,
-    "självrättning": true,
-    "formaga": [
-      "procedur"
-    ],
-    "ledtrad": "<p>Byter derivatan tecken när x passerar punkten?</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 1,
-    "spel": true,
-    "omrTidigare": [
-      "grafanalys_derivata"
-    ],
-    "familjTidigare": [
-      "Derivatans tecken och extrempunkt"
-    ],
-    "svarstyp": "alternativ",
+    "svarstyp": "resonemang",
     "rättSvar": null,
     "tolerans": null,
-    "alternativ": [
-      {
-        "txt": "En terrasspunkt",
-        "ratt": true
-      },
-      {
-        "txt": "En maximipunkt",
-        "ratt": false,
-        "kommentar": "Derivatan är positiv på båda sidor, så den går inte från + till −."
-      },
-      {
-        "txt": "En minimipunkt",
-        "ratt": false,
-        "kommentar": "Derivatan är positiv på båda sidor, så den går inte från − till +."
-      }
-    ]
+    "självrättning": false,
+    "formaga": [
+      "modellering",
+      "resonemang"
+    ],
+    "ledtrad": "<p>Jämför vinsten vid 50 delar med vinsten vid 49 och 51. Varför räcker de jämförelserna?</p>",
+    "traningsniva": 5,
+    "arbetsinsats": 4,
+    "spel": false
   },
   {
     "id": "3.1086",
@@ -94727,31 +94650,27 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>\\(F\\) är en primitiv funktion till \\(f(x)=4x^3\\) och \\(F(1)=3\\). Bestäm \\(F(2)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=x^4+C\\]</div></li><li><p class=\"facit-rubrik\">\\(F(1)=3\\) ger C</p><div class=\"facit-matte\">\\[1+C=3\\quad\\Rightarrow\\quad C=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[F(2)=16+2=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18</p></div>",
-    "familj": "Integralkalkylens huvudsats",
-    "geogebra": false,
-    "miniräknare": false,
+    "niva": "C",
+    "poang": "1/2/0",
+    "t": "<p>Vatten strömmar in i en bassäng. Efter \\(t\\) minuter är inflödet \\(q(t)=6+4e^{-t^2}\\) liter per minut. Under de tre första minuterna rinner inget vatten ut. En badvakt uppskattar att det har kommit in 30 liter genom att använda startflödet för alla tre minuterna. Hur många liter för stor är uppskattningen? Avrunda till tiondels liter.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera det avtagande flödet</p><p>En numerisk beräkning ger \\(\\int_0^3(6+4e^{-t^2})\\,dt\\approx21{,}545\\) liter.</p></li><li><p class=\"facit-rubrik\">Jämför med uppskattningen</p><p>Skillnaden är \\(30-21{,}545\\approx8{,}5\\) liter. Startflödet är det högsta flödet under de tre minuterna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,5 liter.</p></div>",
+    "familj": "Integraler med digitalt verktyg",
+    "geogebra": true,
+    "miniräknare": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8.5,
+    "tolerans": 0.049,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "modellering",
+      "problemlösning"
     ],
-    "ledtrad": "<p>Bestäm C med villkoret innan du sätter in x = 2.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "ledtrad": "<p>Beräkna först den tillförda volymen som en bestämd integral med ett digitalt verktyg.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
     "spel": true,
-    "omrTidigare": [
-      "primitiva_funktioner"
-    ],
-    "familjTidigare": [
-      "Integral som ändring i primitiv funktion"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 18,
-    "tolerans": null,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "svarEnhet": "liter"
   },
   {
     "id": "3.1089",
@@ -94847,31 +94766,26 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>En boll kastas rakt upp. Höjden över marken är \\(h(t)=-5t^2+30t+2\\) meter efter \\(t\\) sekunder. Hur högt når bollen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bollen är som högst när \\(h'(t)=0\\)</p><div class=\"facit-matte\">\\[h'(t)=-10t+30=0\\quad\\Rightarrow\\quad t=3\\]</div></li><li><p class=\"facit-rubrik\">Höjden efter 3 s</p><div class=\"facit-matte\">\\[h(3)=-45+90+2=47\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 47 m</p></div>",
-    "familj": "Extremvärden och värdemängd",
+    "poang": "2/0/0",
+    "t": "<p>En maskin värms upp under fyra minuter. Temperaturen i grader Celsius ges av \\(T(t)=50+6t-t^2\\), där \\(0\\le t\\le4\\). Vid vilken tidpunkt är temperaturen högst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Temperaturändringen är \\(T'(t)=6-2t\\)</p><p>Derivatan är noll när \\(t=3\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera tecknet</p><p>Derivatan är positiv fram till tre minuter och negativ därefter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 3 minuter.</p></div>",
+    "familj": "Största och minsta värde på ett intervall",
     "geogebra": false,
     "miniräknare": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": null,
     "självrättning": true,
     "formaga": [
+      "modellering",
       "procedur"
     ],
-    "ledtrad": "<p>Bestäm först när bollen är som högst, alltså när derivatan är noll.</p>",
+    "ledtrad": "<p>Undersök när temperaturen går från att öka till att minska.</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1,
+    "arbetsinsats": 2,
     "spel": true,
-    "omrTidigare": [
-      "extremvardesproblem"
-    ],
-    "familjTidigare": [
-      "Bestäm parameter och beräkna area"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 47.0,
-    "tolerans": null,
     "svarFormat": "numeriskt",
-    "svarEnhet": "m"
+    "svarEnhet": "min"
   },
   {
     "id": "3.1092",
@@ -94881,32 +94795,27 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>En rektangel har omkretsen 48 cm. Hur stor kan arean högst bli?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva omkretsen är 24</p><div class=\"facit-matte\">\\[A(x)=x(24-x)=24x-x^2\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(A'(x)=0\\)</p><div class=\"facit-matte\">\\[A'(x)=24-2x=0\\quad\\Rightarrow\\quad x=12\\]</div></li><li><p class=\"facit-rubrik\">Kvadrat med sidan 12 cm</p><div class=\"facit-matte\">\\[A=12\\cdot12=144\\ \\text{cm}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 144 cm²</p></div>",
-    "familj": "Rektanglar och trianglar i figurer",
+    "niva": "C",
+    "poang": "1/2/0",
+    "t": "<p>Ett hotell har 80 rum. Till priset 900 kr bokas alla rum. Hotellet räknar med fyra färre bokningar för varje prishöjning med 100 kr. Städning kostar 100 kr per bokat rum. Vilket rumspris ger störst överskott efter städning om priset höjs i steg om 100 kr?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överskott efter \\(x\\) prishöjningar</p><p>För \\(0\\le x\\le20\\) blir överskottet \\((800+100x)(80-4x)=64000+4800x-400x^2\\).</p></li><li><p class=\"facit-rubrik\">Maximera överskottet</p><p>Derivatan \\(4800-800x\\) byter från positiv till negativ vid \\(x=6\\). Det ger priset \\(900+6\\cdot100\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 500 kr per rum.</p></div>",
+    "familj": "Kostnad, intäkt och vinst",
     "geogebra": false,
     "miniräknare": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1500,
+    "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "modellering",
+      "problemlösning"
     ],
-    "ledtrad": "<p>Bestäm först det x som ger störst area, och beräkna sedan arean.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "ledtrad": "<p>Vilket belopp återstår av priset per rum när städningen är betald?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
     "spel": true,
-    "omrTidigare": [
-      "extremvardesproblem"
-    ],
-    "familjTidigare": [
-      "Bestäm parameter och beräkna area"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 144.0,
-    "tolerans": null,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm²"
+    "svarEnhet": "kr"
   },
   {
     "id": "3.1093",
@@ -95071,31 +94980,27 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Beräkna \\(\\int_0^6 x^2\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En primitiv funktion till \\(x^2\\) är \\(\\tfrac{x^3}{3}\\)</p><div class=\"facit-matte\">\\[\\frac{6^3}{3}-\\frac{0^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(6^3=216\\)</p><div class=\"facit-matte\">\\[\\frac{216}{3}=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72</p></div>",
-    "familj": "Area mellan två grafer",
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Ett flöde beskrivs av \\(q(t)=3t^2\\) liter per minut, där \\(t\\) är tiden i minuter från start. När har sammanlagt 27 liter runnit ut?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samlad volym efter \\(b\\) minuter</p><p>\\(\\int_0^b3t^2\\,dt=b^3\\).</p></li><li><p class=\"facit-rubrik\">Bestäm tiden</p><p>\\(b^3=27\\) ger \\(b=3\\). Flödet är positivt efter start, så volymen nås bara en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 3 minuter.</p></div>",
+    "familj": "Beräkna bestämda integraler",
     "geogebra": false,
     "miniräknare": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": null,
     "självrättning": true,
     "formaga": [
+      "modellering",
       "procedur"
     ],
-    "ledtrad": "<p>Höj exponenten med 1 och dividera med den nya exponenten.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken övre integrationsgräns ger volymen 27 liter?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
     "spel": true,
-    "omrTidigare": [
-      "integraler"
-    ],
-    "familjTidigare": [
-      "Area mellan linje och kurva"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 72.0,
-    "tolerans": null,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "svarEnhet": "min"
   },
   {
     "id": "3.1098",
@@ -95204,36 +95109,30 @@ window.BANKMATO1 = [
   {
     "id": "3.1101",
     "kap": 3,
-    "omr": "extrempunkter",
+    "omr": "storsta_minsta",
     "kurs": [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>För en funktion \\(f\\) gäller \\(f'(x)=(x-3)^2(x-4)\\). Hur många lokala extrempunkter har \\(f\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratfaktorn \\((x-3)^2\\) byter inte tecken</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}x &  & 3 &  & 4 & \\\\ \\hline f'(x) & - & 0 & - & 0 & +\\\\ f(x) & \\searrow & \\text{terrass} & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Bara nollstället \\(x=4\\) ger en extrempunkt</p><p>Där går derivatan från − till +: en minimipunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
-    "familj": "Teckenstudium",
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Under sex timmar ges temperaturen i ett växthus av \\(T(t)=18+(t-3)^3/8\\) grader Celsius, där \\(t\\) är tiden i timmar. Ali säger att temperaturen är som högst efter tre timmar eftersom \\(T'(3)=0\\). Har han rätt? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är \\(T'(t)=3(t-3)^2/8\\)</p><p>Den är positiv både före och efter \\(t=3\\). Temperaturen fortsätter alltså att stiga efter tre timmar.</p></li><li><p class=\"facit-rubrik\">Jämför tidpunkterna</p><p>Efter tre timmar är det 18 °C. Efter sex timmar är det \\(18+27/8\\) °C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Temperaturen är som högst efter sex timmar.</p></div>",
+    "familj": "Största och minsta värde på ett intervall",
     "geogebra": false,
-    "miniräknare": true,
-    "självrättning": true,
-    "formaga": [
-      "procedur"
-    ],
-    "ledtrad": "<p>Undersök om derivatan byter tecken vid varje nollställe.</p>",
-    "traningsniva": 3,
-    "arbetsinsats": 1,
-    "spel": true,
-    "omrTidigare": [
-      "grafanalys_derivata"
-    ],
-    "familjTidigare": [
-      "Tolka graf till derivatan"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 1,
+    "miniräknare": false,
+    "svarstyp": "resonemang",
+    "rättSvar": null,
     "tolerans": null,
-    "svarFormat": "numeriskt"
+    "självrättning": false,
+    "formaga": [
+      "modellering",
+      "resonemang"
+    ],
+    "ledtrad": "<p>Vad händer med derivatans tecken på var sin sida om 3?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
+    "spel": false
   },
   {
     "id": "3.1102",
@@ -95521,32 +95420,25 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>Flödet ut ur ett kärl avtar och är \\(q(t)=12-2t\\) liter/minut för \\(0\\le t\\le6\\). Hur många liter rinner ut under den tiden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volym = integralen av flödet</p><div class=\"facit-matte\">\\[\\int_0^6(12-2t)\\,dt\\]</div></li><li><p class=\"facit-rubrik\">Primitiv funktion och gränserna</p><div class=\"facit-matte\">\\[\\left[12t-t^2\\right]_0^6=72-36=36\\ \\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 liter</p></div>",
-    "familj": "Sträcka och förflyttning från hastighet",
+    "niva": "C",
+    "poang": "1/2/0",
+    "t": "<p>En elmätare visar att en stuga har använt 12 kWh mellan klockan 8 och 12. Ägaren räknar med samma medeleffekt under resten av dygnet och uppskattar dygnets förbrukning till 72 kWh. Värmen stängdes av klockan 12. Beräkna medeleffekten under mätningen och förklara vad ägaren behöver veta för att kunna bedöma sin uppskattning.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medeleffekten under mätningen</p><p>\\(12/4=3\\) kW. Samma medeleffekt i 24 timmar skulle ge \\(3\\cdot24=72\\) kWh.</p></li><li><p class=\"facit-rubrik\">Pröva antagandet om övriga timmar</p><p>Under dygnets övriga 20 timmar måste förbrukningen sammanlagt vara omkring 60 kWh för att uppskattningen ska stämma. Avstängd värme kan sänka förbrukningen. Uppgifter om uppvärmning och övrig elanvändning även före klockan 8 behövs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 kW. Uppskattningen förutsätter ungefär samma medeleffekt även under de 20 timmar som saknar mätning.</p></div>",
+    "familj": "Ackumulerad mängd från förändringshastighet",
     "geogebra": false,
-    "miniräknare": false,
-    "självrättning": true,
-    "formaga": [
-      "procedur"
-    ],
-    "ledtrad": "<p>Ställ upp en integral av flödet över tidsintervallet.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
-    "spel": true,
-    "omrTidigare": [
-      "integraltillampningar"
-    ],
-    "familjTidigare": [
-      "Från acceleration till sträcka med startvillkor"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 36,
+    "miniräknare": true,
+    "svarstyp": "resonemang",
+    "rättSvar": null,
     "tolerans": null,
-    "svarFormat": "numeriskt",
-    "svarEnhet": "liter"
+    "självrättning": false,
+    "formaga": [
+      "modellering",
+      "resonemang"
+    ],
+    "ledtrad": "<p>Vilka timmar bygger uppskattningen på?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
+    "spel": false
   },
   {
     "id": "3.1109",
@@ -95587,37 +95479,30 @@ window.BANKMATO1 = [
   {
     "id": "3.1110",
     "kap": 3,
-    "omr": "integralberakning",
+    "omr": "problemlosning_derivata",
     "kurs": [
       "1b",
       "1c"
     ],
     "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>Bestäm \\(\\int_{-2}^{2} 3x\\,dx\\) utan att beräkna någon primitiv funktion.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen \\(y=3x\\) är symmetrisk kring origo</p><p>Triangeln till vänster ligger under x-axeln och är lika stor som triangeln till höger.</p></li><li><p class=\"facit-rubrik\">Bidragen tar ut varandra</p><div class=\"facit-matte\">\\[\\int_{-2}^{2}3x\\,dx=-6+6=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
-    "familj": "Area med integraler",
+    "poang": "1/0/0",
+    "t": "<p>Ett kafé säljer kaffe mellan klockan 8 och 16. En modell beskriver antalet sålda koppar sedan öppningen. Modellens graf lutar nedåt den sista halvtimmen. Kan grafen stämma under den halvtimmen? Förklara.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka en nedåtgående graf</p><p>Då skulle det sammanlagda antalet redan sålda koppar minska. Det kan ligga kvar på samma värde när ingen köper kaffe, eller öka när fler koppar säljs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Det sammanlagda antalet sålda koppar kan inte minska.</p></div>",
+    "familj": "Tolka derivata i modeller",
     "geogebra": false,
-    "miniräknare": true,
-    "självrättning": true,
+    "miniräknare": false,
+    "svarstyp": "resonemang",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": false,
     "formaga": [
-      "begrepp",
+      "modellering",
       "resonemang"
     ],
-    "ledtrad": "<p>Rita grafen och jämför områdena på var sin sida om origo.</p>",
+    "ledtrad": "<p>Vad händer med det sammanlagda antalet när försäljningen upphör för dagen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true,
-    "omrTidigare": [
-      "integraler"
-    ],
-    "familjTidigare": [
-      "Bestäm horisontell nivå från area"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 0,
-    "tolerans": null,
-    "svarFormat": "numeriskt"
+    "spel": false
   },
   {
     "id": "3.1111",
@@ -95812,66 +95697,68 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>En rektangel har ett hörn i origo och det motsatta hörnet på linjen \\(y=10-2x\\), där \\(x\\gt0\\) och \\(y\\gt0\\). Bestäm det x som ger störst area.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden är y-värdet på linjen</p><div class=\"facit-matte\">\\[A(x)=x(10-2x)=10x-2x^2\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(A'(x)=0\\)</p><div class=\"facit-matte\">\\[A'(x)=10-4x=0\\quad\\Rightarrow\\quad x=2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2{,}5\\)</p></div>",
-    "familj": "Rektanglar och trianglar i figurer",
+    "niva": "C",
+    "poang": "1/3/0",
+    "t": "<p>En fabrik behöver leverera 80 ton pellets under två arbetspass. Under det första passet krävs \\(3x^2+120\\) kWh för att producera \\(x\\) ton. Under det andra krävs \\(2y^2+180\\) kWh för \\(y\\) ton. Vart och ett av passen klarar högst 45 ton. Hur ska produktionen fördelas för att den sammanlagda energiåtgången ska bli så liten som möjligt? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De två kapacitetsgränserna</p><p>Med \\(y=80-x\\) måste \\(35\\le x\\le45\\) för att båda passen ska klara sin del.</p></li><li><p class=\"facit-rubrik\">Minimera energin på det tillåtna intervallet</p><p>\\(E(x)=3x^2+2(80-x)^2+300\\) ger \\(E'(x)=10x-320\\). Derivatan är positiv på hela det tillåtna intervallet. Mer produktion i första passet höjer alltså energibehovet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 ton under det första passet och 45 ton under det andra.</p></div>",
+    "familj": "Energi och produktion",
     "geogebra": false,
     "miniräknare": true,
-    "självrättning": true,
-    "formaga": [
-      "procedur",
-      "problemlösning"
-    ],
-    "ledtrad": "<p>Rektangelns höjd är y-värdet på linjen.</p>",
-    "traningsniva": 3,
-    "arbetsinsats": 2,
-    "spel": true,
-    "omrTidigare": [
-      "extremvardesproblem"
-    ],
-    "familjTidigare": [
-      "Optimera rektangel med omkretsvillkor"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 2.5,
+    "svarstyp": "resonemang",
+    "rättSvar": null,
     "tolerans": null,
-    "svarFormat": "numeriskt"
+    "självrättning": false,
+    "formaga": [
+      "modellering",
+      "resonemang"
+    ],
+    "ledtrad": "<p>Skriv energin som en funktion av produktionen under det första passet. Vilka värden kan den anta?</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": false
   },
   {
     "id": "3.1115",
     "kap": 3,
-    "omr": "integralberakning",
+    "omr": "integral_tillampningar",
     "kurs": [
       "1b",
       "1c"
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm den övre gränsen \\(b\\) så att \\(\\int_0^b 3\\,dx=24\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstant integrand: rektangel med höjd · bredd: bredden är b</p><div class=\"facit-matte\">\\[\\int_0^b3\\,dx=3\\cdot b\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(3b=24\\)</p><div class=\"facit-matte\">\\[b=\\frac{24}{3}=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=8\\)</p></div>",
-    "familj": "Integralkalkylens huvudsats",
+    "t": "<p>Klockan 10 finns 18 liter i en dunk. Enligt en modell rinner 3 liter ut varje minut. En elev använder modellen och får −6 liter klockan 10.08. Fram till vilket klockslag kan modellen beskriva vattenmängden? Välj ett alternativ.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När dunken blir tom</p><p>Mängden efter \\(t\\) minuter är \\(18-3t\\) liter. Den blir noll efter \\(18/3=6\\) minuter. Därefter finns inget vatten kvar som kan rinna ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till klockan 10.06.</p></div>",
+    "familj": "Ackumulerad mängd från förändringshastighet",
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "modellering",
+      "resonemang"
     ],
-    "ledtrad": "<p>Beräkna integralen uttryckt i b och lös ekvationen.</p>",
+    "ledtrad": "<p>Hur länge räcker de 18 litrarna?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "omrTidigare": [
-      "integraler"
+    "alternativ": [
+      {
+        "txt": "Klockan 10.06.",
+        "ratt": true
+      },
+      {
+        "txt": "Klockan 10.08.",
+        "ratt": false
+      },
+      {
+        "txt": "Klockan 10.18.",
+        "ratt": false
+      }
     ],
-    "familjTidigare": [
-      "Använd analysens huvudsats baklänges"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 8.0,
-    "tolerans": null,
-    "svarFormat": "numeriskt"
+    "visaAlternativ": true
   },
   {
     "id": "3.1116",
@@ -95916,32 +95803,27 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>En pump fyller en bassäng med 4 liter per minut. Hur lång tid tar det att fylla 60 liter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstant flöde: mängd = flöde · tid</p><div class=\"facit-matte\">\\[4t=60\\quad\\Rightarrow\\quad t=15\\ \\text{minuter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 minuter</p></div>",
-    "familj": "Ackumulerad mängd från förändringshastighet",
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En hiss startar på bottenvåningen och kör först uppåt och sedan nedåt utan andra riktningsbyten. För hela färden är integralen av hastigheten 6 m när uppåt räknas som positiv riktning. På vägen ned åker hissen 4 m. Hur lång sträcka har den färdats sammanlagt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förflyttning med tecken</p><p>Om sträckan uppåt är \\(u\\) meter gäller \\(u-4=6\\). Hissen åkte alltså 10 m uppåt.</p></li><li><p class=\"facit-rubrik\">Sammanlagd sträcka</p><p>Lägg ihop båda sträckorna: \\(10+4=14\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 m.</p></div>",
+    "familj": "Tolka integraler i tillämpningar",
     "geogebra": false,
     "miniräknare": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 14,
+    "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "begrepp",
+      "problemlösning"
     ],
-    "ledtrad": "<p>Mängden är flöde gånger tid.</p>",
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad säger integralen om hissens läge i förhållande till starten?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
     "spel": true,
-    "omrTidigare": [
-      "integraltillampningar"
-    ],
-    "familjTidigare": [
-      "Maximera ackumulerad mängd från flöde"
-    ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 15,
-    "tolerans": null,
     "svarFormat": "numeriskt",
-    "svarEnhet": "minuter"
+    "svarEnhet": "m"
   },
   {
     "id": "3.1118",

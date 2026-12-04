@@ -113919,7 +113919,7 @@ window.BANKMATO1 = [
   "spel": true,
   "självrättning": true,
   "t": "<p>En temperatur T(t) mäts i °C och t i minuter. Vid t = 5 gäller T(5) = 40 och T′(5) = −2. Temperatur i Fahrenheit beräknas med F = 1,8T+32.</p><p>Använd tangenten för att uppskatta temperaturen 45 sekunder senare.</p>",
-  "kgInstruktion": "Svara i °f. Avrunda till en decimal.",
+  "kgInstruktion": "Svara i °F. Avrunda till en decimal.",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla sekunder till minuter innan tangenten används</p><p>45 sekunder är 0,75 minuter. Tangenten ger därför T(5,75) ≈ 40−2·0,75 = 38,5 °C.</p></li><li><p class=\"facit-rubrik\">Omvandla den nya temperaturen till Fahrenheit</p><p>Omvandla det uppskattade temperaturvärdet, inte derivatan ensam.</p><div class=\"facit-matte\">\\[F\\approx1{,}8\\cdot38{,}5+32=101{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: Cirka 101,3 °F.</strong></p></div>",
   "ledtrad": "<p>Tiden måste först uttryckas i samma enhet som derivatan.</p>",
   "rättSvar": 101.3,

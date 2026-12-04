@@ -120600,7 +120600,7 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>En tråd med resistansen 15,0 Ω delas i två delar. Den ena delen har tre gånger så stor resistans som den andra.</p>Hur stor resistans har den längre delen?",
+        "fraga": "Hur stor resistans har den längre delen?",
         "s": "<div class=\"facit-v2\"><p>För samma tråd är resistansen proportionell mot längden. Förhållandet 3:1 ger totalt fyra lika stora delar.</p><p>\\[R_{\\text{lång}}=\\frac34\\cdot15{,}0=11{,}25\\ \\Omega\\]</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 11.25,
@@ -120613,12 +120613,12 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Delarnas resistanser har förhållandet 3:1. Hur många lika stora delar består summan av?</p>",
-        "t": "<p><p>En tråd med resistansen 15,0 Ω delas i två delar. Den ena delen har tre gånger så stor resistans som den andra.</p>Hur stor resistans har den längre delen?</p>",
+        "t": "<p>En tråd med resistansen 15,0 Ω delas i två delar. Den ena delen har tre gånger så stor resistans som den andra.</p><p>Hur stor resistans har den längre delen?</p>",
         "arbetsinsats": 1
       },
       {
         "etikett": "b",
-        "fraga": "<p>En tråd med resistansen 15,0 Ω delas i två delar. Den ena delen har tre gånger så stor resistans som den andra.</p>Hur stor resistans har den kortare delen?",
+        "fraga": "Hur stor resistans har den kortare delen?",
         "s": "<div class=\"facit-v2\"><p>Den kortare delen motsvarar en av de fyra lika stora delarna.</p><p>\\[R_{\\text{kort}}=\\frac14\\cdot15{,}0=3{,}75\\ \\Omega\\]</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 3.75,
@@ -120631,7 +120631,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Delarnas resistanser har förhållandet 3:1 och summan är 15,0 Ω.</p>",
-        "t": "<p><p>En tråd med resistansen 15,0 Ω delas i två delar. Den ena delen har tre gånger så stor resistans som den andra.</p>Hur stor resistans har den kortare delen?</p>",
+        "t": "<p>En tråd med resistansen 15,0 Ω delas i två delar. Den ena delen har tre gånger så stor resistans som den andra.</p><p>Hur stor resistans har den kortare delen?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -121099,7 +121099,7 @@ window.BANK = [
     "omr": "kretsar",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>En 75 m lång koppartråd ger strömmen 2,4 A vid en viss spänning. En del klipps bort. Den återstående tråden ger strömmen 3,1 A vid samma spänning. Resistiviteten är oförändrad.</p><p>Hur mycket tråd finns kvar?</p>",
+    "t": "<p>En 75 m lång koppartråd ger strömmen 2,4 A vid en viss spänning. En del klipps bort. Den återstående tråden ger strömmen 3,1 A vid samma spänning.</p><p>Hur mycket tråd finns kvar?</p>",
     "s": "<div class=\"facit-v2\"><p>Trådarna har samma area och resistivitet, så resistansen är proportionell mot längden. Vid samma spänning ger Ohms lag \\(R=U/I\\).</p><p>Därför blir längdkvoten omvänd mot strömkvoten:</p><p>\\[\\frac{L_{\\text{ny}}}{75}=\\frac{2{,}4}{3{,}1}\\]</p><p>\\[L_{\\text{ny}}=75\\cdot\\frac{2{,}4}{3{,}1}\\approx58{,}1\\ \\mathrm m\\]</p><p>Det finns cirka 58 m tråd kvar.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(58\\) m.</p></div>",
     "id": "8.431",
     "miniräknare": true,
@@ -121254,7 +121254,7 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>En kopparstav och en järnstav har samma längd och tvärsnittsarea.</p>Stavarna seriekopplas till 12 V. Hur stor spänning ligger över kopparstaven?",
+        "fraga": "Stavarna seriekopplas till 12 V. Hur stor spänning ligger över kopparstaven?",
         "s": "<div class=\"facit-v2\"><p>Med samma längd och area har resistanserna förhållandet 1,7:10. I serie är strömmen samma, så spänningarna fördelas i samma förhållande som resistanserna.</p><p>\\[U_{\\mathrm{Cu}}=12\\cdot\\frac{1{,}7}{1{,}7+10}\\approx1{,}74\\ \\mathrm V\\]</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 1.7435897435897436,
@@ -121267,13 +121267,13 @@ window.BANK = [
         "traningsniva": 3,
         "poang": "0/1/0",
         "ledtrad": "<p>Stavarna har samma längd och area. I serie är strömmen lika genom båda stavarna.</p>",
-        "t": "<p><p>En kopparstav och en järnstav har samma längd och tvärsnittsarea.</p>Stavarna seriekopplas till 12 V. Hur stor spänning ligger över kopparstaven?</p>",
+        "t": "<p>En kopparstav och en järnstav har samma längd och tvärsnittsarea.</p><p>Stavarna seriekopplas till 12 V. Hur stor spänning ligger över kopparstaven?</p>",
         "arbetsinsats": 2,
         "kgInstruktion": "Resistiviteten är 1,7·10⁻⁸ Ωm för koppar och 1,0·10⁻⁷ Ωm för järn."
       },
       {
         "etikett": "b",
-        "fraga": "<p>En kopparstav och en järnstav har samma längd och tvärsnittsarea.</p>Stavarna parallellkopplas. Den totala strömmen är 5,0 A. Hur stor ström går genom kopparstaven?",
+        "fraga": "Stavarna parallellkopplas. Den totala strömmen är 5,0 A. Hur stor ström går genom kopparstaven?",
         "s": "<div class=\"facit-v2\"><p>Vid parallellkoppling är spänningen samma över stavarna. Lägre resistans ger större ström, så strömmarnas förhållande är omvänt mot resistansernas. Kopparstaven får andelen 10/(10 + 1,7) av strömmen.</p><p>\\[I_{\\mathrm{Cu}}=5{,}0\\cdot\\frac{10}{10+1{,}7}\\approx4{,}27\\ \\mathrm A\\]</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 4.273504273504273,
@@ -121286,7 +121286,7 @@ window.BANK = [
         "traningsniva": 3,
         "poang": "0/1/0",
         "ledtrad": "<p>I parallell är spänningen samma över stavarna. Vilken stav får störst ström?</p>",
-        "t": "<p><p>En kopparstav och en järnstav har samma längd och tvärsnittsarea.</p>Stavarna parallellkopplas. Den totala strömmen är 5,0 A. Hur stor ström går genom kopparstaven?</p>",
+        "t": "<p>En kopparstav och en järnstav har samma längd och tvärsnittsarea.</p><p>Stavarna parallellkopplas. Den totala strömmen är 5,0 A. Hur stor ström går genom kopparstaven?</p>",
         "arbetsinsats": 2,
         "kgInstruktion": "Resistiviteten är 1,7·10⁻⁸ Ωm för koppar och 1,0·10⁻⁷ Ωm för järn."
       }
@@ -121640,7 +121640,7 @@ window.BANK = [
     "omr": "kretsar",
     "niva": "E",
     "poang": "(2/0/0)",
-    "t": "<p>Ett cellmembran har resistansen 5,0·10⁹ Ω och spänningen 75 mV. Strömmen genom membranet består av natriumjoner, Na⁺. Jonerna är positiva och enkeljoniserade.</p><p>a) Hur stor är strömmen genom membranet?</p><p>b) Hur många natriumjoner passerar på 0,50 s?</p>",
+    "t": "<p>Ett cellmembran har resistansen 5,0·10⁹ Ω och spänningen 75 mV. Strömmen genom membranet består av natriumjoner, Na⁺, som var och en har laddningen +e.</p><p>a) Hur stor är strömmen genom membranet?</p><p>b) Hur många natriumjoner passerar på 0,50 s?</p>",
     "s": "<div class=\"facit-v2\"><p><strong>a)</strong></p><div class=\"facit-v2\"><p>75 mV = 0,075 V. Ohms lag ger</p><p>\\[\\begin{aligned}I&=U/R\\\\&=\\frac{0{,}075}{5{,}0\\cdot10^9}\\\\&=1{,}5\\cdot10^{-11}\\ \\mathrm A\\end{aligned}\\]</p><p>Det är 15 pA.</p></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}5\\cdot10^{-11}\\) A.</p><p><strong>b)</strong></p><div class=\"facit-v2\"><p>Omvandla strömmen: 15 pA = 1,5·10⁻¹¹ A. Den laddning som passerar är</p><p>\\[\\begin{aligned}Q&=It\\\\&=1{,}5\\cdot10^{-11}\\cdot0{,}50\\\\&=7{,}5\\cdot10^{-12}\\ \\mathrm C\\end{aligned}\\]</p><p>Varje natriumjon har laddningen e, så antalet är</p><p>\\[\\begin{aligned}N&=Q/e\\\\&=\\frac{7{,}5\\cdot10^{-12}}{1{,}602\\cdot10^{-19}}\\\\&\\approx4{,}68\\cdot10^7\\end{aligned}\\]</p><p>Cirka 4,7·10⁷ natriumjoner passerar.</p></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}7\\cdot10^{7}\\).</p></div>",
     "id": "8.473",
     "miniräknare": true,
@@ -121676,7 +121676,7 @@ window.BANK = [
       null
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Ett cellmembran har resistansen 5,0·10⁹ Ω och spänningen 75 mV. Strömmen genom membranet består av natriumjoner, Na⁺. Jonerna är positiva och enkeljoniserade.</p>",
+    "spelIntro": "<p>Ett cellmembran har resistansen 5,0·10⁹ Ω och spänningen 75 mV. Strömmen genom membranet består av natriumjoner, Na⁺, som var och en har laddningen +e.</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -121698,7 +121698,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Strömmen genom ett cellmembran är 15 pA och består av natriumjoner, Na⁺. Jonerna är positiva och enkeljoniserade. Hur många joner passerar på 0,50 s?",
+        "fraga": "Strömmen genom ett cellmembran är 15 pA och består av natriumjoner, Na⁺, som var och en har laddningen +e. Hur många joner passerar på 0,50 s?",
         "s": "<div class=\"facit-v2\"><p>Omvandla strömmen: 15 pA = 1,5·10⁻¹¹ A. Den laddning som passerar är</p><p>\\[\\begin{aligned}Q&=It\\\\&=1{,}5\\cdot10^{-11}\\cdot0{,}50\\\\&=7{,}5\\cdot10^{-12}\\ \\mathrm C\\end{aligned}\\]</p><p>Varje natriumjon har laddningen e, så antalet är</p><p>\\[\\begin{aligned}N&=Q/e\\\\&=\\frac{7{,}5\\cdot10^{-12}}{1{,}602\\cdot10^{-19}}\\\\&\\approx4{,}68\\cdot10^7\\end{aligned}\\]</p><p>Cirka 4,7·10⁷ natriumjoner passerar.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 46816479.400749065,
@@ -121711,7 +121711,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Beräkna laddningen som passerar med Q=It och dividera med en jons laddning.</p>",
-        "t": "<p>Strömmen genom ett cellmembran är 15 pA och består av natriumjoner, Na⁺. Jonerna är positiva och enkeljoniserade. Hur många joner passerar på 0,50 s?</p>",
+        "t": "<p>Strömmen genom ett cellmembran är 15 pA och består av natriumjoner, Na⁺, som var och en har laddningen +e. Hur många joner passerar på 0,50 s?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -204555,7 +204555,7 @@ window.BANK = [
   "niva": "E",
   "typ": "beräkning",
   "poang": "(1/0/0)",
-  "t": "<p>Amperemetern visar 2,5 A. Resistorn har resistansen 120 Ω. Vad visar voltmetern?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 315\" role=\"img\" aria-label=\"Amperemeter i serie med resistorn och voltmeter över samma komponent.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"315\" fill=\"white\"/><path d=\"M65 95L129 95\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"95\" r=\"21\" fill=\"#f0f6fc\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"150\" y=\"101\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">A</text><path d=\"M171 95L300 95\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"22\" rx=\"0\" fill=\"white\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"330\" y=\"67\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">R</text><path d=\"M360 95L435 95\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M65 95L65 270\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M435 95L435 270\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M65 270L230 270\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M250 270L435 270\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M230 250L230 290\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M250 260L250 280\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"217\" y=\"244\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">+</text><text x=\"263\" y=\"244\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">−</text><path d=\"M265 95L265 185\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M265 185L309 185\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"185\" r=\"21\" fill=\"#f0f6fc\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"330\" y=\"191\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">V</text><path d=\"M351 185L405 185\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M405 185L405 95\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"265\" cy=\"95\" r=\"3\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"405\" cy=\"95\" r=\"3\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/></svg></span>",
+  "t": "<p>Amperemetern visar 2,5 A, och resistorn har resistansen 120 Ω. Vad visar voltmetern?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 315\" role=\"img\" aria-label=\"Amperemeter i serie med resistorn och voltmeter över samma komponent.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"315\" fill=\"white\"/><path d=\"M65 95L129 95\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"95\" r=\"21\" fill=\"#f0f6fc\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"150\" y=\"101\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">A</text><path d=\"M171 95L300 95\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"22\" rx=\"0\" fill=\"white\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"330\" y=\"67\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">R</text><path d=\"M360 95L435 95\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M65 95L65 270\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M435 95L435 270\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M65 270L230 270\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M250 270L435 270\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M230 250L230 290\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M250 260L250 280\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"217\" y=\"244\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">+</text><text x=\"263\" y=\"244\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">−</text><path d=\"M265 95L265 185\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M265 185L309 185\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"185\" r=\"21\" fill=\"#f0f6fc\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"330\" y=\"191\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">V</text><path d=\"M351 185L405 185\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M405 185L405 95\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"265\" cy=\"95\" r=\"3\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"405\" cy=\"95\" r=\"3\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/></svg></span>",
   "s": "<div class=\"facit-v2\"><p>Voltmetern mäter spänningen över resistorn. Strömmen genom resistorn är 2,5 A.</p>\\[U=RI=120\\cdot2{,}5=300\\,\\mathrm V\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(300\\) V.</p></div>",
   "familj": "Ohms lag",
   "formaga": [
@@ -204610,7 +204610,7 @@ window.BANK = [
   "niva": "E",
   "typ": "beräkning",
   "poang": "(1/0/0)",
-  "t": "<p>Voltmetern visar 24,0 V. Resistorn har resistansen 3,2 kΩ. Vad visar amperemetern?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 315\" role=\"img\" aria-label=\"Amperemeter i serie med resistorn och voltmeter över samma komponent.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"315\" fill=\"white\"/><g transform=\"translate(480 0) scale(-1 1)\"><path d=\"M65 95L129 95\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"95\" r=\"21\" fill=\"#f0f6fc\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M171 95L300 95\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"22\" rx=\"0\" fill=\"white\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M360 95L435 95\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M65 95L65 270\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M435 95L435 270\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M65 270L230 270\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M250 270L435 270\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M230 250L230 290\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M250 260L250 280\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M265 95L265 185\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M265 185L309 185\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"185\" r=\"21\" fill=\"#f0f6fc\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M351 185L405 185\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M405 185L405 95\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"265\" cy=\"95\" r=\"3\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"405\" cy=\"95\" r=\"3\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/></g><text x=\"330.0\" y=\"101\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">A</text><text x=\"150.0\" y=\"67\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">R</text><text x=\"263.0\" y=\"244\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">+</text><text x=\"217.0\" y=\"244\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">−</text><text x=\"150.0\" y=\"191\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">V</text></svg></span>",
+  "t": "<p>Voltmetern visar 24,0 V, och resistorn har resistansen 3,2 kΩ. Vad visar amperemetern?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 315\" role=\"img\" aria-label=\"Amperemeter i serie med resistorn och voltmeter över samma komponent.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"315\" fill=\"white\"/><g transform=\"translate(480 0) scale(-1 1)\"><path d=\"M65 95L129 95\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"95\" r=\"21\" fill=\"#f0f6fc\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M171 95L300 95\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"22\" rx=\"0\" fill=\"white\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M360 95L435 95\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M65 95L65 270\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M435 95L435 270\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M65 270L230 270\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M250 270L435 270\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M230 250L230 290\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M250 260L250 280\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M265 95L265 185\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M265 185L309 185\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"185\" r=\"21\" fill=\"#f0f6fc\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M351 185L405 185\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M405 185L405 95\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"265\" cy=\"95\" r=\"3\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"405\" cy=\"95\" r=\"3\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/></g><text x=\"330.0\" y=\"101\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">A</text><text x=\"150.0\" y=\"67\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">R</text><text x=\"263.0\" y=\"244\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">+</text><text x=\"217.0\" y=\"244\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">−</text><text x=\"150.0\" y=\"191\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">V</text></svg></span>",
   "s": "<div class=\"facit-v2\"><p>Omvandla resistansen: 3,2 kΩ = 3 200 Ω.</p>\\[I=\\frac{U}{R}=\\frac{24{,}0}{3200}=0{,}0075\\,\\mathrm A\\]<p>Amperemetern visar <strong>7,5 mA</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}5\\) mA.</p></div>",
   "familj": "Ohms lag",
   "formaga": [

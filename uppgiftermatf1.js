@@ -57586,5 +57586,288 @@ window.BANKMATF1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 7,
   "tolerans": 0
-}
+},
+  {
+    "id": "2.732",
+    "kap": 2,
+    "omr": "induktionsbevis",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "nya handskakningar när en person kommer",
+    "t": "<p>På ett möte skakar alla hand med alla andra en gång. Med \\(n\\) personer blir det \\(H(n)=\\dfrac{n(n-1)}{2}\\) handskakningar. Tio personer har redan skakat hand när en elfte person kommer.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 225\" role=\"img\" aria-label=\"Tio personer står i en ring. En elfte person kommer till och skakar hand med var och en av dem.\" style=\"width:100%;max-width:410px\"><rect x=\"1\" y=\"1\" width=\"408\" height=\"223\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"254.5\" y1=\"135.1\" x2=\"365.0\" y2=\"112.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"226.7\" y1=\"174.4\" x2=\"365.0\" y2=\"112.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"181.1\" y1=\"190.0\" x2=\"365.0\" y2=\"112.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"135.1\" y1=\"175.7\" x2=\"365.0\" y2=\"112.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"106.2\" y1=\"137.2\" x2=\"365.0\" y2=\"112.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"105.5\" y1=\"88.9\" x2=\"365.0\" y2=\"112.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"133.3\" y1=\"49.6\" x2=\"365.0\" y2=\"112.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"178.9\" y1=\"34.0\" x2=\"365.0\" y2=\"112.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"224.9\" y1=\"48.3\" x2=\"365.0\" y2=\"112.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"253.8\" y1=\"86.8\" x2=\"365.0\" y2=\"112.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"254.5\" cy=\"135.1\" r=\"9\" fill=\"#c9d3dc\" stroke=\"#172b3a\"/><circle cx=\"226.7\" cy=\"174.4\" r=\"9\" fill=\"#c9d3dc\" stroke=\"#172b3a\"/><circle cx=\"181.1\" cy=\"190.0\" r=\"9\" fill=\"#c9d3dc\" stroke=\"#172b3a\"/><circle cx=\"135.1\" cy=\"175.7\" r=\"9\" fill=\"#c9d3dc\" stroke=\"#172b3a\"/><circle cx=\"106.2\" cy=\"137.2\" r=\"9\" fill=\"#c9d3dc\" stroke=\"#172b3a\"/><circle cx=\"105.5\" cy=\"88.9\" r=\"9\" fill=\"#c9d3dc\" stroke=\"#172b3a\"/><circle cx=\"133.3\" cy=\"49.6\" r=\"9\" fill=\"#c9d3dc\" stroke=\"#172b3a\"/><circle cx=\"178.9\" cy=\"34.0\" r=\"9\" fill=\"#c9d3dc\" stroke=\"#172b3a\"/><circle cx=\"224.9\" cy=\"48.3\" r=\"9\" fill=\"#c9d3dc\" stroke=\"#172b3a\"/><circle cx=\"253.8\" cy=\"86.8\" r=\"9\" fill=\"#c9d3dc\" stroke=\"#172b3a\"/><circle cx=\"365\" cy=\"112\" r=\"11\" fill=\"#c8372d\"/><text x=\"365.0\" y=\"144.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">ny</text></svg></span><p>Hur många nya handskakningar blir det?</p>",
+    "kgInstruktion": "Svara med ett heltal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den nya personen skakar hand med alla som redan är där</p><p>Det står tio personer i ringen, så det blir tio nya handskakningar.</p></li><li><p class=\"facit-rubrik\">Kontroll med formeln: \\(H(11)-H(10)\\)</p><div class=\"facit-matte\">\\[\\frac{11\\cdot10}{2}-\\frac{10\\cdot9}{2}=55-45=10\\]</div><p>Det är just detta som används i induktionssteget: \\(H(k+1)=H(k)+k\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tio nya handskakningar.</p></div>",
+    "familj": "Delar av induktionsbevis",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 10,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka skakar den nya personen hand med?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.733",
+    "kap": 2,
+    "omr": "induktionsbevis",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "algebran i handskakningssteget",
+    "t": "<p>Formeln \\(H(n)=\\dfrac{n(n-1)}{2}\\) för antalet handskakningar ska visas med induktion. I steget antar man att \\(H(k)=\\dfrac{k(k-1)}{2}\\). När person nummer \\(k+1\\) kommer blir det \\(k\\) nya handskakningar.</p><p>Vilket uttryck är \\(\\dfrac{k(k-1)}{2}+k\\) lika med?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(k\\) med nämnaren 2</p><div class=\"facit-matte\">\\[\\frac{k(k-1)}{2}+k=\\frac{k(k-1)}{2}+\\frac{2k}{2}\\]</div><div class=\"facit-matte\">\\[=\\frac{k^2-k+2k}{2}\\]</div></li><li><p class=\"facit-rubrik\">Förenkla och bryt ut \\(k\\)</p><div class=\"facit-matte\">\\[\\frac{k^2+k}{2}=\\frac{k(k+1)}{2}=\\frac{(k+1)k}{2}\\]</div><p>Det är \\(H(k+1)=\\dfrac{(k+1)\\big((k+1)-1\\big)}{2}\\), så formeln gäller också för \\(n=k+1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{(k+1)k}{2}\\)</p></div>",
+    "familj": "Delar av induktionsbevis",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(\\dfrac{(k+1)k}{2}\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(\\dfrac{(k+1)k}{2}\\)",
+        "ratt": true,
+        "kommentar": "Det är formeln med \\(n=k+1\\), så steget är klart."
+      },
+      {
+        "txt": "\\(\\dfrac{k(k-1)+k}{2}\\)",
+        "ratt": false,
+        "kommentar": "Termen \\(k\\) måste också skrivas med nämnaren 2, alltså som \\(\\dfrac{2k}{2}\\)."
+      },
+      {
+        "txt": "\\(\\dfrac{(k+1)(k+2)}{2}\\)",
+        "ratt": false,
+        "kommentar": "Det är formeln för \\(1+2+\\cdots+(k+1)\\). Pröva med \\(k=2\\): det ska bli 3, inte 6."
+      },
+      {
+        "txt": "\\(\\dfrac{k^2+1}{2}\\)",
+        "ratt": false,
+        "kommentar": "Pröva med \\(k=2\\): \\(H(3)=3\\), men uttrycket ger \\(\\dfrac52\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Gör liknämnigt och förenkla täljaren. Jämför med formeln där \\(n=k+1\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.734",
+    "kap": 2,
+    "omr": "induktionsbevis",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kuber som läggs till i ett torn",
+    "t": "<p>Ett torn byggs av kuber. Lager nummer \\(n\\), räknat uppifrån, är en kvadrat med \\(n\\cdot n\\) kuber.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 190\" role=\"img\" aria-label=\"Ett torn av kuber sett framifrån. Lager 1 har 1 kub, lager 2 har 4 kuber och lager 3 har 9 kuber.\" style=\"width:100%;max-width:410px\"><rect x=\"1\" y=\"1\" width=\"408\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"96.0\" y=\"40\" width=\"26\" height=\"26\" fill=\"#dbe9f7\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"178.0\" y=\"58.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#172b3a\">lager 1: 1 · 1 = 1 kub</text><rect x=\"83.0\" y=\"80\" width=\"26\" height=\"26\" fill=\"#dbe9f7\" stroke=\"#2f6fca\" stroke-width=\"2\"/><rect x=\"109.0\" y=\"80\" width=\"26\" height=\"26\" fill=\"#dbe9f7\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"178.0\" y=\"98.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#172b3a\">lager 2: 2 · 2 = 4 kuber</text><rect x=\"70.0\" y=\"120\" width=\"26\" height=\"26\" fill=\"#dbe9f7\" stroke=\"#2f6fca\" stroke-width=\"2\"/><rect x=\"96.0\" y=\"120\" width=\"26\" height=\"26\" fill=\"#dbe9f7\" stroke=\"#2f6fca\" stroke-width=\"2\"/><rect x=\"122.0\" y=\"120\" width=\"26\" height=\"26\" fill=\"#dbe9f7\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"178.0\" y=\"138.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#172b3a\">lager 3: 3 · 3 = 9 kuber</text><text x=\"109.0\" y=\"178.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">⋮</text></svg></span><p>Tornet har \\(k\\) lager och byggs ut med ett lager till under de andra. Hur många kuber läggs till?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det nya lagret har nummer \\(k+1\\)</p><p>Lager nummer \\(n\\) har \\(n^2\\) kuber. Med \\(n=k+1\\) blir det \\((k+1)^2\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med figuren</p><p>Från 2 till 3 lager läggs lager 3 till: \\(3^2=9\\) kuber.</p><p>I ett induktionsbevis av \\(1^2+2^2+\\cdots+n^2=\\dfrac{n(n+1)(2n+1)}{6}\\) är det just denna term som läggs till i steget.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((k+1)^2\\)</p></div>",
+    "familj": "Delar av induktionsbevis",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\((k+1)^2\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\((k+1)^2\\)",
+        "ratt": true,
+        "kommentar": "Det nya lagret är lager nummer \\(k+1\\), en kvadrat med \\(k+1\\) kuber i varje led."
+      },
+      {
+        "txt": "\\(k^2\\)",
+        "ratt": false,
+        "kommentar": "Det är antalet kuber i det understa lagret innan tornet byggs ut."
+      },
+      {
+        "txt": "\\(k^2+1\\)",
+        "ratt": false,
+        "kommentar": "Pröva med \\(k=2\\): lager 3 har 9 kuber, men \\(k^2+1=5\\)."
+      },
+      {
+        "txt": "\\(2k+1\\)",
+        "ratt": false,
+        "kommentar": "Det är skillnaden mellan två lager, \\((k+1)^2-k^2\\), inte antalet kuber i det nya lagret."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket nummer får det nya lagret? Hur många kuber har ett lager med det numret?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.735",
+    "kap": 2,
+    "omr": "induktionsbevis",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kontroll av en summaformel för n = 3",
+    "t": "<p>Påståendet</p><p>\\[1\\cdot2+2\\cdot3+\\cdots+n(n+1)\\]\\[=\\frac{n(n+1)(n+2)}{3}\\]</p><p>ska bevisas med induktion. Innan dess kontrollerar Moa formeln för \\(n=3\\).</p><p>Bestäm vänsterledets värde när \\(n=3\\).</p>",
+    "kgInstruktion": "Svara med ett heltal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänsterledet för \\(n=3\\) har tre termer</p><div class=\"facit-matte\">\\[1\\cdot2+2\\cdot3+3\\cdot4=2+6+12=20\\]</div></li><li><p class=\"facit-rubrik\">Högerledet för \\(n=3\\)</p><div class=\"facit-matte\">\\[\\frac{3\\cdot4\\cdot5}{3}=20\\]</div><p>Leden är lika. Det visar inte formeln för alla \\(n\\), men det är en bra kontroll innan beviset skrivs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vänsterledet är 20.</p></div>",
+    "familj": "Delar av induktionsbevis",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv ut alla termer fram till \\(n(n+1)\\) med \\(n=3\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.736",
+    "kap": 2,
+    "omr": "induktionsbevis",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "L-brickor på ett golv med en ruta borttagen",
+    "t": "<p>Ett kvadratiskt golv har \\(2^n\\cdot2^n\\) rutor där en ruta är borttagen. Med induktion kan man visa att resten alltid kan täckas med L-formade brickor med tre rutor var. Figuren visar fallet \\(n=2\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 182\" role=\"img\" aria-label=\"Ett golv med 4 gånger 4 rutor där hörnrutan är borttagen. Resten täcks av fem L-formade brickor med tre rutor var.\" style=\"width:100%;max-width:330px\"><rect x=\"1\" y=\"1\" width=\"328\" height=\"180\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"22\" width=\"34\" height=\"34\" fill=\"#172b3a\"/><rect x=\"74\" y=\"22\" width=\"34\" height=\"34\" fill=\"#f6d9a8\" stroke=\"#9aa9b6\" stroke-width=\"0.8\"/><rect x=\"40\" y=\"56\" width=\"34\" height=\"34\" fill=\"#f6d9a8\" stroke=\"#9aa9b6\" stroke-width=\"0.8\"/><rect x=\"74\" y=\"56\" width=\"34\" height=\"34\" fill=\"#f6d9a8\" stroke=\"#9aa9b6\" stroke-width=\"0.8\"/><line x1=\"74.0\" y1=\"22.0\" x2=\"108.0\" y2=\"22.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"74.0\" y1=\"22.0\" x2=\"74.0\" y2=\"56.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"22.0\" x2=\"108.0\" y2=\"56.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"56.0\" x2=\"74.0\" y2=\"56.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"90.0\" x2=\"74.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"56.0\" x2=\"40.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"74.0\" y1=\"90.0\" x2=\"108.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"56.0\" x2=\"108.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><rect x=\"108\" y=\"56\" width=\"34\" height=\"34\" fill=\"#cfe3c4\" stroke=\"#9aa9b6\" stroke-width=\"0.8\"/><rect x=\"74\" y=\"90\" width=\"34\" height=\"34\" fill=\"#cfe3c4\" stroke=\"#9aa9b6\" stroke-width=\"0.8\"/><rect x=\"108\" y=\"90\" width=\"34\" height=\"34\" fill=\"#cfe3c4\" stroke=\"#9aa9b6\" stroke-width=\"0.8\"/><line x1=\"108.0\" y1=\"56.0\" x2=\"142.0\" y2=\"56.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"56.0\" x2=\"108.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"56.0\" x2=\"142.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"74.0\" y1=\"90.0\" x2=\"108.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"74.0\" y1=\"124.0\" x2=\"108.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"74.0\" y1=\"90.0\" x2=\"74.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"124.0\" x2=\"142.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"90.0\" x2=\"142.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><rect x=\"108\" y=\"22\" width=\"34\" height=\"34\" fill=\"#d6e4f5\" stroke=\"#9aa9b6\" stroke-width=\"0.8\"/><rect x=\"142\" y=\"22\" width=\"34\" height=\"34\" fill=\"#d6e4f5\" stroke=\"#9aa9b6\" stroke-width=\"0.8\"/><rect x=\"142\" y=\"56\" width=\"34\" height=\"34\" fill=\"#d6e4f5\" stroke=\"#9aa9b6\" stroke-width=\"0.8\"/><line x1=\"108.0\" y1=\"22.0\" x2=\"142.0\" y2=\"22.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"56.0\" x2=\"142.0\" y2=\"56.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"22.0\" x2=\"108.0\" y2=\"56.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"22.0\" x2=\"176.0\" y2=\"22.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"176.0\" y1=\"22.0\" x2=\"176.0\" y2=\"56.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"90.0\" x2=\"176.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"56.0\" x2=\"142.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"176.0\" y1=\"56.0\" x2=\"176.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"90\" width=\"34\" height=\"34\" fill=\"#f1cfd0\" stroke=\"#9aa9b6\" stroke-width=\"0.8\"/><rect x=\"40\" y=\"124\" width=\"34\" height=\"34\" fill=\"#f1cfd0\" stroke=\"#9aa9b6\" stroke-width=\"0.8\"/><rect x=\"74\" y=\"124\" width=\"34\" height=\"34\" fill=\"#f1cfd0\" stroke=\"#9aa9b6\" stroke-width=\"0.8\"/><line x1=\"40.0\" y1=\"90.0\" x2=\"74.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"90.0\" x2=\"40.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"74.0\" y1=\"90.0\" x2=\"74.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"158.0\" x2=\"74.0\" y2=\"158.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"124.0\" x2=\"40.0\" y2=\"158.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"74.0\" y1=\"124.0\" x2=\"108.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"74.0\" y1=\"158.0\" x2=\"108.0\" y2=\"158.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"124.0\" x2=\"108.0\" y2=\"158.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><rect x=\"142\" y=\"90\" width=\"34\" height=\"34\" fill=\"#e3d7f0\" stroke=\"#9aa9b6\" stroke-width=\"0.8\"/><rect x=\"108\" y=\"124\" width=\"34\" height=\"34\" fill=\"#e3d7f0\" stroke=\"#9aa9b6\" stroke-width=\"0.8\"/><rect x=\"142\" y=\"124\" width=\"34\" height=\"34\" fill=\"#e3d7f0\" stroke=\"#9aa9b6\" stroke-width=\"0.8\"/><line x1=\"142.0\" y1=\"90.0\" x2=\"176.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"90.0\" x2=\"142.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"176.0\" y1=\"90.0\" x2=\"176.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"124.0\" x2=\"142.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"158.0\" x2=\"142.0\" y2=\"158.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"124.0\" x2=\"108.0\" y2=\"158.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"158.0\" x2=\"176.0\" y2=\"158.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"176.0\" y1=\"124.0\" x2=\"176.0\" y2=\"158.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"84.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#172b3a\">4 × 4-golv</text><text x=\"200.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#172b3a\">5 brickor</text></svg></span><p>Hur många brickor behövs när \\(n=3\\)?</p>",
+    "kgInstruktion": "Svara med ett heltal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal rutor som ska täckas</p><div class=\"facit-matte\">\\[2^3\\cdot2^3-1=64-1=63\\]</div></li><li><p class=\"facit-rubrik\">Varje bricka täcker tre rutor</p><div class=\"facit-matte\">\\[\\frac{63}{3}=21\\]</div><p>Allmänt behövs \\(\\dfrac{4^n-1}{3}\\) brickor. För \\(n=2\\) ger det \\(\\dfrac{15}{3}=5\\), som i figuren.</p></li><li><p class=\"facit-rubrik\">Idén i induktionssteget</p><p>Dela golvet i fyra lika stora kvadrater. Lägg en bricka i mitten så att den täcker en ruta i var och en av de tre kvadraterna som inte har det borttagna hålet. Då är varje del ett mindre golv med en ruta borttagen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 brickor</p></div>",
+    "familj": "Matematiska induktionsbevis",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 21,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många rutor ska täckas? Hur många rutor täcker en bricka?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.737",
+    "kap": 2,
+    "omr": "induktionsbevis",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "Hanois torn med fem skivor",
+    "t": "<p>I Hanois torn ska alla skivor flyttas från pinne A till pinne C. En skiva flyttas åt gången, och en större skiva får aldrig ligga på en mindre. Det minsta antalet drag \\(T_n\\) för \\(n\\) skivor uppfyller \\(T_1=1\\) och \\(T_{n+1}=2T_n+1\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 205\" role=\"img\" aria-label=\"Hanois torn med fem skivor på pinne A och två tomma pinnar B och C.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"203\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"390.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"170.0\" x2=\"90.0\" y2=\"60.0\" stroke=\"#8a6a3c\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"90.0\" y=\"194.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"210.0\" y1=\"170.0\" x2=\"210.0\" y2=\"60.0\" stroke=\"#8a6a3c\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"194.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><line x1=\"330.0\" y1=\"170.0\" x2=\"330.0\" y2=\"60.0\" stroke=\"#8a6a3c\" stroke-width=\"6\" stroke-linecap=\"round\"/><text x=\"330.0\" y=\"194.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><rect x=\"40.0\" y=\"154\" width=\"100\" height=\"14\" rx=\"5\" fill=\"#2f6fca\" stroke=\"#172b3a\"/><rect x=\"49.0\" y=\"138\" width=\"82\" height=\"14\" rx=\"5\" fill=\"#3f8fd0\" stroke=\"#172b3a\"/><rect x=\"58.0\" y=\"122\" width=\"64\" height=\"14\" rx=\"5\" fill=\"#58a7d8\" stroke=\"#172b3a\"/><rect x=\"67.0\" y=\"106\" width=\"46\" height=\"14\" rx=\"5\" fill=\"#7cbfe0\" stroke=\"#172b3a\"/><rect x=\"76.0\" y=\"90\" width=\"28\" height=\"14\" rx=\"5\" fill=\"#a6d6ea\" stroke=\"#172b3a\"/></svg></span><p>Bestäm \\(T_5\\).</p>",
+    "kgInstruktion": "Svara med ett heltal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd \\(T_{n+1}=2T_n+1\\) steg för steg</p><div class=\"facit-matte\">\\[T_2=2\\cdot1+1=3,\\quad T_3=2\\cdot3+1=7\\]</div><div class=\"facit-matte\">\\[T_4=2\\cdot7+1=15,\\quad T_5=2\\cdot15+1=31\\]</div></li><li><p class=\"facit-rubrik\">Mönstret \\(T_n=2^n-1\\)</p><div class=\"facit-matte\">\\[T_5=2^5-1=31\\]</div><p>Formeln \\(T_n=2^n-1\\) kan visas med induktion: om \\(T_k=2^k-1\\) så är \\(T_{k+1}=2(2^k-1)+1=2^{k+1}-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T_5=31\\)</p></div>",
+    "familj": "Matematiska induktionsbevis",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 31,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna fram \\(T_2\\), \\(T_3\\) och så vidare med regeln.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.738",
+    "kap": 2,
+    "omr": "induktionsbevis",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "konstanten i delbarhetssteget",
+    "t": "<p>Man vill visa med induktion att \\(6^n-1\\) är delbart med 5 för alla heltal \\(n\\ge1\\). I steget antas att \\(6^k-1\\) är delbart med 5, och man skriver</p><p>\\[6^{k+1}-1=6\\left(6^k-1\\right)+c.\\]</p><p>Bestäm talet \\(c\\).</p>",
+    "kgInstruktion": "Svara med ett heltal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla högerledet</p><div class=\"facit-matte\">\\[6\\left(6^k-1\\right)+c=6^{k+1}-6+c\\]</div></li><li><p class=\"facit-rubrik\">Jämför med vänsterledet \\(6^{k+1}-1\\)</p><div class=\"facit-matte\">\\[-6+c=-1\\quad\\Rightarrow\\quad c=5\\]</div></li><li><p class=\"facit-rubrik\">Varför det avslutar steget</p><p>Både \\(6\\left(6^k-1\\right)\\) och 5 är delbara med 5, så summan \\(6^{k+1}-1\\) är det också.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=5\\)</p></div>",
+    "familj": "Delar av induktionsbevis",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Multiplicera in 6 i parentesen. Vad måste läggas till för att få \\(6^{k+1}-1\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.739",
+    "kap": 2,
+    "omr": "induktionsbevis",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "steget fungerar men inte basfallet",
+    "t": "<p>Påstående: \\(n^2+n+1\\) är ett jämnt tal för alla positiva heltal \\(n\\).</p><p>Steget fungerar: om \\(k^2+k+1\\) är jämnt, så är \\((k+1)^2+(k+1)+1=\\left(k^2+k+1\\right)+2k+2\\) också jämnt.</p><p>Avgör om påståendet är sant.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva basfallet \\(n=1\\)</p><div class=\"facit-matte\">\\[1^2+1+1=3\\]</div><p>3 är udda, så påståendet är falskt redan för \\(n=1\\).</p></li><li><p class=\"facit-rubrik\">Båda delarna behövs</p><p>Ett induktionsbevis kräver både ett basfall och ett steg. Steget ensamt visar ingenting.</p><p>Här är \\(n^2+n=n(n+1)\\) alltid jämnt, eftersom ett av två på varandra följande tal är jämnt. Därför är \\(n^2+n+1\\) alltid udda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Basfallet \\(n=1\\) ger 3, som är udda, så påståendet är falskt.</p></div>",
+    "familj": "Delar av induktionsbevis",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Nej, basfallet stämmer inte: \\(n=1\\) ger 3, som är udda.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Nej, basfallet stämmer inte: \\(n=1\\) ger 3, som är udda.",
+        "ratt": true,
+        "kommentar": "Utan ett basfall som stämmer finns ingen första bricka som faller. Talet är i själva verket alltid udda."
+      },
+      {
+        "txt": "Ja, eftersom induktionssteget fungerar.",
+        "ratt": false,
+        "kommentar": "Steget visar bara att om det gäller för ett \\(k\\) så gäller det för nästa. Det måste börja någonstans."
+      },
+      {
+        "txt": "Ja, för det gäller i alla fall för stora \\(n\\).",
+        "ratt": false,
+        "kommentar": "Pröva \\(n=10\\): \\(100+10+1=111\\), som är udda."
+      },
+      {
+        "txt": "Det går inte att avgöra utan att pröva alla heltal.",
+        "ratt": false,
+        "kommentar": "Det räcker att hitta ett motexempel för att visa att påståendet är falskt, och \\(n=1\\) är ett."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka två delar måste ett induktionsbevis ha? Kontrollera den del som inte redan är gjord.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  }
 ];

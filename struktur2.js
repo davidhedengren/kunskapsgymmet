@@ -22,7 +22,7 @@ window.OMR2 = {
   "3": {
     "elektriska_falt": "Elektriska fält",
     "kast_elfalt": "Kaströrelse i elektriska fält",
-    "magnetism": "Magnetism",
+    "magnetism": "Kraft på ledare i magnetfält",
     "orsted": "Magnetfält kring strömledare",
     "spolar": "Spolar",
     "laddade_partiklar": "Laddade partiklar i magnetfält",

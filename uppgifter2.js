@@ -67665,5 +67665,730 @@ window.BANK2 = [
   "tolerans": 0.0832777777778,
   "svarVardesiffror": 2,
   "svarEnhet": "cm"
+},
+{
+  "id": "3.568",
+  "kap": 3,
+  "omr": "magnetism",
+  "niva": "E",
+  "typ": "bestäm två kraftriktningar i pappersplanet",
+  "poang": "(2/0/0)",
+  "t": "<p>Två raka ledare ligger i varsitt magnetfält. Pilarna visar strömriktningen. Åt vilket håll verkar kraften på ledaren i A respektive B? Välj ett alternativ.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"484\" height=\"180\" viewBox=\"0 0 484 180\" role=\"img\" aria-label=\"A visar ström åt höger och fält in i papperet. B visar ström snett uppåt åt höger och fält ut ur papperet.\"><title>A visar ström åt höger och fält in i papperet. B visar ström snett uppåt åt höger och fält ut ur papperet.</title><text x=\"14\" y=\"24\" text-anchor=\"start\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">A</text><rect x=\"12\" y=\"34\" width=\"214\" height=\"105\" fill=\"#edf5f8\" stroke=\"none\"/><line x1=\"30.60\" y1=\"46.60\" x2=\"37.40\" y2=\"53.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"30.60\" y1=\"53.40\" x2=\"37.40\" y2=\"46.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"54.60\" y1=\"46.60\" x2=\"61.40\" y2=\"53.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"54.60\" y1=\"53.40\" x2=\"61.40\" y2=\"46.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"78.60\" y1=\"46.60\" x2=\"85.40\" y2=\"53.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"78.60\" y1=\"53.40\" x2=\"85.40\" y2=\"46.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"102.60\" y1=\"46.60\" x2=\"109.40\" y2=\"53.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"102.60\" y1=\"53.40\" x2=\"109.40\" y2=\"46.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"126.60\" y1=\"46.60\" x2=\"133.40\" y2=\"53.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"126.60\" y1=\"53.40\" x2=\"133.40\" y2=\"46.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"150.60\" y1=\"46.60\" x2=\"157.40\" y2=\"53.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"150.60\" y1=\"53.40\" x2=\"157.40\" y2=\"46.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"174.60\" y1=\"46.60\" x2=\"181.40\" y2=\"53.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"174.60\" y1=\"53.40\" x2=\"181.40\" y2=\"46.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"198.60\" y1=\"46.60\" x2=\"205.40\" y2=\"53.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"198.60\" y1=\"53.40\" x2=\"205.40\" y2=\"46.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"30.60\" y1=\"70.60\" x2=\"37.40\" y2=\"77.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"30.60\" y1=\"77.40\" x2=\"37.40\" y2=\"70.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"54.60\" y1=\"70.60\" x2=\"61.40\" y2=\"77.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"54.60\" y1=\"77.40\" x2=\"61.40\" y2=\"70.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"78.60\" y1=\"70.60\" x2=\"85.40\" y2=\"77.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"78.60\" y1=\"77.40\" x2=\"85.40\" y2=\"70.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"102.60\" y1=\"70.60\" x2=\"109.40\" y2=\"77.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"102.60\" y1=\"77.40\" x2=\"109.40\" y2=\"70.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"126.60\" y1=\"70.60\" x2=\"133.40\" y2=\"77.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"126.60\" y1=\"77.40\" x2=\"133.40\" y2=\"70.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"150.60\" y1=\"70.60\" x2=\"157.40\" y2=\"77.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"150.60\" y1=\"77.40\" x2=\"157.40\" y2=\"70.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"174.60\" y1=\"70.60\" x2=\"181.40\" y2=\"77.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"174.60\" y1=\"77.40\" x2=\"181.40\" y2=\"70.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"198.60\" y1=\"70.60\" x2=\"205.40\" y2=\"77.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"198.60\" y1=\"77.40\" x2=\"205.40\" y2=\"70.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"30.60\" y1=\"94.60\" x2=\"37.40\" y2=\"101.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"30.60\" y1=\"101.40\" x2=\"37.40\" y2=\"94.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"54.60\" y1=\"94.60\" x2=\"61.40\" y2=\"101.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"54.60\" y1=\"101.40\" x2=\"61.40\" y2=\"94.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"78.60\" y1=\"94.60\" x2=\"85.40\" y2=\"101.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"78.60\" y1=\"101.40\" x2=\"85.40\" y2=\"94.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"102.60\" y1=\"94.60\" x2=\"109.40\" y2=\"101.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"102.60\" y1=\"101.40\" x2=\"109.40\" y2=\"94.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"126.60\" y1=\"94.60\" x2=\"133.40\" y2=\"101.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"126.60\" y1=\"101.40\" x2=\"133.40\" y2=\"94.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"150.60\" y1=\"94.60\" x2=\"157.40\" y2=\"101.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"150.60\" y1=\"101.40\" x2=\"157.40\" y2=\"94.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"174.60\" y1=\"94.60\" x2=\"181.40\" y2=\"101.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"174.60\" y1=\"101.40\" x2=\"181.40\" y2=\"94.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"198.60\" y1=\"94.60\" x2=\"205.40\" y2=\"101.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"198.60\" y1=\"101.40\" x2=\"205.40\" y2=\"94.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"30.60\" y1=\"118.60\" x2=\"37.40\" y2=\"125.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"30.60\" y1=\"125.40\" x2=\"37.40\" y2=\"118.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"54.60\" y1=\"118.60\" x2=\"61.40\" y2=\"125.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"54.60\" y1=\"125.40\" x2=\"61.40\" y2=\"118.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"78.60\" y1=\"118.60\" x2=\"85.40\" y2=\"125.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"78.60\" y1=\"125.40\" x2=\"85.40\" y2=\"118.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"102.60\" y1=\"118.60\" x2=\"109.40\" y2=\"125.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"102.60\" y1=\"125.40\" x2=\"109.40\" y2=\"118.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"126.60\" y1=\"118.60\" x2=\"133.40\" y2=\"125.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"126.60\" y1=\"125.40\" x2=\"133.40\" y2=\"118.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"150.60\" y1=\"118.60\" x2=\"157.40\" y2=\"125.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"150.60\" y1=\"125.40\" x2=\"157.40\" y2=\"118.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"174.60\" y1=\"118.60\" x2=\"181.40\" y2=\"125.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"174.60\" y1=\"125.40\" x2=\"181.40\" y2=\"118.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"198.60\" y1=\"118.60\" x2=\"205.40\" y2=\"125.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"198.60\" y1=\"125.40\" x2=\"205.40\" y2=\"118.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"23.00\" y1=\"87.00\" x2=\"191.00\" y2=\"87.00\" stroke=\"#973d22\" stroke-width=\"4\"/><polygon points=\"205.00,87.00 191.00,93.44 191.00,80.56\" fill=\"#973d22\"/><text x=\"164\" y=\"79\" text-anchor=\"middle\" fill=\"#973d22\" font-family=\"Arial, sans-serif\" font-size=\"17\">I</text><text x=\"119\" y=\"163\" text-anchor=\"middle\" fill=\"#226585\" font-family=\"Arial, sans-serif\" font-size=\"17\">B in i papperet</text><g transform=\"translate(242,0)\"><text x=\"14\" y=\"24\" text-anchor=\"start\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">B</text><rect x=\"12\" y=\"34\" width=\"214\" height=\"105\" fill=\"#edf5f8\" stroke=\"none\"/><circle cx=\"34\" cy=\"50\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"58\" cy=\"50\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"82\" cy=\"50\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"50\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"50\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"154\" cy=\"50\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"178\" cy=\"50\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"202\" cy=\"50\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"74\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"58\" cy=\"74\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"82\" cy=\"74\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"74\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"74\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"154\" cy=\"74\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"178\" cy=\"74\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"202\" cy=\"74\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"98\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"58\" cy=\"98\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"82\" cy=\"98\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"98\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"98\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"154\" cy=\"98\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"178\" cy=\"98\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"202\" cy=\"98\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"122\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"58\" cy=\"122\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"82\" cy=\"122\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"122\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"122\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"154\" cy=\"122\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"178\" cy=\"122\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"202\" cy=\"122\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><line x1=\"39.00\" y1=\"112.00\" x2=\"179.15\" y2=\"51.55\" stroke=\"#973d22\" stroke-width=\"4\"/><polygon points=\"192.00,46.00 181.70,57.46 176.59,45.63\" fill=\"#973d22\"/><text x=\"190\" y=\"86\" text-anchor=\"middle\" fill=\"#973d22\" font-family=\"Arial, sans-serif\" font-size=\"17\">I</text><text x=\"119\" y=\"163\" text-anchor=\"middle\" fill=\"#226585\" font-family=\"Arial, sans-serif\" font-size=\"17\">B ut ur papperet</text></g></svg></span>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd högerhandsregeln i A</p><p>Ström åt höger och fält in i papperet ger kraft uppåt.</p></li><li><p class=\"facit-rubrik\">Vrid handen efter ledaren i B</p><p>Med fältet ut ur papperet ligger kraften 90° medurs från strömpilen. Den pekar snett nedåt åt höger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A uppåt, B snett nedåt åt höger.</p></div>",
+  "familj": "Riktningen på kraften på en ledare",
+  "familjNyckel": "magnetism__riktningsfragor_kraft_pa_ledare_i_magnetfalt",
+  "formaga": [
+    "begrepp"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "självrättning": true,
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "ledtrad": "<p>Tänk dig först att strömpilen i B pekar rakt åt höger. Vrid sedan både ledaren och kraftpilen till figurens läge.</p>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "A uppåt, B snett nedåt åt höger",
+      "ratt": true
+    },
+    {
+      "txt": "A nedåt, B snett uppåt åt vänster",
+      "ratt": false,
+      "kommentar": "Båda dessa riktningar fås om kraftens riktning vänds."
+    },
+    {
+      "txt": "A uppåt, B snett uppåt åt höger",
+      "ratt": false,
+      "kommentar": "I B pekar detta längs strömmen. Kraften ska vara vinkelrät mot ledaren."
+    },
+    {
+      "txt": "A nedåt, B snett nedåt åt vänster",
+      "ratt": false,
+      "kommentar": "I A går fältet in i papperet. Kontrollera vilken sida av ledaren kraften pekar mot."
+    }
+  ]
+},
+{
+  "id": "3.569",
+  "kap": 3,
+  "omr": "magnetism",
+  "niva": "E",
+  "typ": "tolka ström vinkelrät mot pappersplanet",
+  "poang": "(2/0/0)",
+  "t": "<p>I A går strömmen ut ur papperet (⊙). I B går den in i papperet (⊗). Fältlinjerna visar magnetfältets riktning. Vilka riktningar har krafterna? Välj ett alternativ.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"484\" height=\"180\" viewBox=\"0 0 484 180\" role=\"img\" aria-label=\"A visar ström ut ur papperet och fält nedåt. B visar ström in i papperet och fält åt höger.\"><title>A visar ström ut ur papperet och fält nedåt. B visar ström in i papperet och fält åt höger.</title><text x=\"14\" y=\"24\" text-anchor=\"start\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">A</text><rect x=\"12\" y=\"34\" width=\"214\" height=\"105\" fill=\"#edf5f8\" stroke=\"none\"/><line x1=\"42.00\" y1=\"44.00\" x2=\"42.00\" y2=\"118.00\" stroke=\"#226585\" stroke-width=\"2.4\"/><polygon points=\"42.00,128.00 37.40,118.00 46.60,118.00\" fill=\"#226585\"/><line x1=\"81.00\" y1=\"44.00\" x2=\"81.00\" y2=\"118.00\" stroke=\"#226585\" stroke-width=\"2.4\"/><polygon points=\"81.00,128.00 76.40,118.00 85.60,118.00\" fill=\"#226585\"/><line x1=\"120.00\" y1=\"44.00\" x2=\"120.00\" y2=\"118.00\" stroke=\"#226585\" stroke-width=\"2.4\"/><polygon points=\"120.00,128.00 115.40,118.00 124.60,118.00\" fill=\"#226585\"/><line x1=\"159.00\" y1=\"44.00\" x2=\"159.00\" y2=\"118.00\" stroke=\"#226585\" stroke-width=\"2.4\"/><polygon points=\"159.00,128.00 154.40,118.00 163.60,118.00\" fill=\"#226585\"/><line x1=\"198.00\" y1=\"44.00\" x2=\"198.00\" y2=\"118.00\" stroke=\"#226585\" stroke-width=\"2.4\"/><polygon points=\"198.00,128.00 193.40,118.00 202.60,118.00\" fill=\"#226585\"/><circle cx=\"120\" cy=\"84\" r=\"11\" fill=\"white\" stroke=\"#973d22\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"84\" r=\"2.7\" fill=\"#973d22\" stroke=\"none\" stroke-width=\"2\"/><text x=\"144\" y=\"90\" text-anchor=\"middle\" fill=\"#973d22\" font-family=\"Arial, sans-serif\" font-size=\"17\">I</text><text x=\"118\" y=\"163\" text-anchor=\"middle\" fill=\"#226585\" font-family=\"Arial, sans-serif\" font-size=\"17\">B nedåt</text><g transform=\"translate(242,0)\"><text x=\"14\" y=\"24\" text-anchor=\"start\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">B</text><rect x=\"12\" y=\"34\" width=\"214\" height=\"105\" fill=\"#edf5f8\" stroke=\"none\"/><line x1=\"24.00\" y1=\"50.00\" x2=\"197.00\" y2=\"50.00\" stroke=\"#226585\" stroke-width=\"2.4\"/><polygon points=\"207.00,50.00 197.00,54.60 197.00,45.40\" fill=\"#226585\"/><line x1=\"24.00\" y1=\"74.00\" x2=\"197.00\" y2=\"74.00\" stroke=\"#226585\" stroke-width=\"2.4\"/><polygon points=\"207.00,74.00 197.00,78.60 197.00,69.40\" fill=\"#226585\"/><line x1=\"24.00\" y1=\"98.00\" x2=\"197.00\" y2=\"98.00\" stroke=\"#226585\" stroke-width=\"2.4\"/><polygon points=\"207.00,98.00 197.00,102.60 197.00,93.40\" fill=\"#226585\"/><line x1=\"24.00\" y1=\"122.00\" x2=\"197.00\" y2=\"122.00\" stroke=\"#226585\" stroke-width=\"2.4\"/><polygon points=\"207.00,122.00 197.00,126.60 197.00,117.40\" fill=\"#226585\"/><circle cx=\"120\" cy=\"84\" r=\"11\" fill=\"white\" stroke=\"#973d22\" stroke-width=\"2\"/><line x1=\"113.00\" y1=\"77.00\" x2=\"127.00\" y2=\"91.00\" stroke=\"#973d22\" stroke-width=\"2\"/><line x1=\"113.00\" y1=\"91.00\" x2=\"127.00\" y2=\"77.00\" stroke=\"#973d22\" stroke-width=\"2\"/><text x=\"144\" y=\"90\" text-anchor=\"middle\" fill=\"#973d22\" font-family=\"Arial, sans-serif\" font-size=\"17\">I</text><text x=\"118\" y=\"163\" text-anchor=\"middle\" fill=\"#226585\" font-family=\"Arial, sans-serif\" font-size=\"17\">B åt höger</text></g></svg></span>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs symbolerna som pilar</p><p>Punkten är en pilspets på väg mot dig. Krysset är bakändan på en pil på väg från dig.</p></li><li><p class=\"facit-rubrik\">Använd högerhandsregeln</p><p>Ström utåt och fält nedåt ger kraft åt höger i A. Ström inåt och fält åt höger ger kraft nedåt i B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A åt höger, B nedåt.</p></div>",
+  "familj": "Riktningen på kraften på en ledare",
+  "familjNyckel": "magnetism__riktningsfragor_kraft_pa_ledare_i_magnetfalt",
+  "formaga": [
+    "begrepp"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "självrättning": true,
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "ledtrad": "<p>De långa pilarna visar fältet. Börja med att avgöra om strömmen går mot dig eller från dig.</p>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "A åt vänster, B uppåt",
+      "ratt": false,
+      "kommentar": "Båda krafterna har här vänts åt motsatt håll."
+    },
+    {
+      "txt": "A åt höger, B nedåt",
+      "ratt": true
+    },
+    {
+      "txt": "A nedåt, B åt höger",
+      "ratt": false,
+      "kommentar": "Dessa pilar följer magnetfältet. Kraften står vinkelrätt mot fältet."
+    },
+    {
+      "txt": "A uppåt, B åt vänster",
+      "ratt": false,
+      "kommentar": "I A måste kraften ligga vinkelrätt mot den lodräta fältlinjen."
+    }
+  ]
+},
+{
+  "id": "3.570",
+  "kap": 3,
+  "omr": "magnetism",
+  "niva": "E",
+  "typ": "bestäm lodrät kraft från en vy ovanifrån",
+  "poang": "(1/0/0)",
+  "t": "<p>Figuren visar en vågrät ledare sedd ovanifrån. Strömmen går österut och magnetfältet är vågrätt mot norr. Vilken riktning har kraften på ledaren?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"350\" height=\"155\" viewBox=\"0 0 350 155\" role=\"img\" aria-label=\"Vy ovanifrån. Norr är uppåt och öster åt höger. Ledaren går österut och fältet norrut.\"><title>Vy ovanifrån. Norr är uppåt och öster åt höger. Ledaren går österut och fältet norrut.</title><rect x=\"12\" y=\"10\" width=\"326\" height=\"133\" fill=\"#edf5f8\" stroke=\"none\"/><line x1=\"65.00\" y1=\"125.00\" x2=\"65.00\" y2=\"45.00\" stroke=\"#226585\" stroke-width=\"2.4\"/><polygon points=\"65.00,35.00 69.60,45.00 60.40,45.00\" fill=\"#226585\"/><line x1=\"152.00\" y1=\"125.00\" x2=\"152.00\" y2=\"45.00\" stroke=\"#226585\" stroke-width=\"2.4\"/><polygon points=\"152.00,35.00 156.60,45.00 147.40,45.00\" fill=\"#226585\"/><line x1=\"240.00\" y1=\"125.00\" x2=\"240.00\" y2=\"45.00\" stroke=\"#226585\" stroke-width=\"2.4\"/><polygon points=\"240.00,35.00 244.60,45.00 235.40,45.00\" fill=\"#226585\"/><line x1=\"35.00\" y1=\"81.00\" x2=\"288.00\" y2=\"81.00\" stroke=\"#973d22\" stroke-width=\"4\"/><polygon points=\"302.00,81.00 288.00,87.44 288.00,74.56\" fill=\"#973d22\"/><text x=\"281\" y=\"70\" text-anchor=\"middle\" fill=\"#973d22\" font-family=\"Arial, sans-serif\" font-size=\"17\">I</text><text x=\"155\" y=\"28\" text-anchor=\"middle\" fill=\"#226585\" font-family=\"Arial, sans-serif\" font-size=\"17\">Norr</text><text x=\"303\" y=\"106\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">Öster</text></svg></span>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Orientera figuren</p><p>Både strömmen och fältet ligger i det vågräta planet. Kraften är därför lodrät.</p></li><li><p class=\"facit-rubrik\">Använd högerhandsregeln</p><p>Österut följt av norrut ger en kraft ut ur kartplanet, mot den som ser uppställningen ovanifrån.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lodrätt uppåt.</p></div>",
+  "familj": "Riktningen på kraften på en ledare",
+  "familjNyckel": "magnetism__riktningsfragor_kraft_pa_ledare_i_magnetfalt",
+  "formaga": [
+    "begrepp"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "självrättning": true,
+  "traningsniva": 1,
+  "arbetsinsats": 1,
+  "ledtrad": "<p>Tänk på vilket håll ut ur en karta som ligger plant på ett bord motsvarar.</p>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "Mot norr",
+      "ratt": false,
+      "kommentar": "Det är fältets riktning."
+    },
+    {
+      "txt": "Lodrätt nedåt",
+      "ratt": false,
+      "kommentar": "Den riktningen skulle kraften ha om strömmen gick västerut."
+    },
+    {
+      "txt": "Lodrätt uppåt",
+      "ratt": true
+    },
+    {
+      "txt": "Mot väster",
+      "ratt": false,
+      "kommentar": "Den riktningen är parallell med ledaren."
+    }
+  ]
+},
+{
+  "id": "3.571",
+  "kap": 3,
+  "omr": "magnetism",
+  "niva": "E",
+  "typ": "beräkna kraft och välja ström för en given kraft",
+  "poang": "(2/0/0)",
+  "t": "<p>En rak ledare går vinkelrätt genom ett homogent magnetfält på 38 mT. Den del av ledaren som ligger i fältet är 9,5 cm lång. Strömmen är 3,4 A.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"160\" viewBox=\"0 0 460 160\" role=\"img\" aria-label=\"Ström åt höger genom en 9,5 cm bred fältzon. Kryss visar fält in i papperet.\"><title>Ström åt höger genom en 9,5 cm bred fältzon. Kryss visar fält in i papperet.</title><rect x=\"96\" y=\"20\" width=\"238\" height=\"76\" fill=\"#edf5f8\" stroke=\"none\"/><line x1=\"115.60\" y1=\"30.60\" x2=\"122.40\" y2=\"37.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"115.60\" y1=\"37.40\" x2=\"122.40\" y2=\"30.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"139.60\" y1=\"30.60\" x2=\"146.40\" y2=\"37.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"139.60\" y1=\"37.40\" x2=\"146.40\" y2=\"30.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"163.60\" y1=\"30.60\" x2=\"170.40\" y2=\"37.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"163.60\" y1=\"37.40\" x2=\"170.40\" y2=\"30.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"187.60\" y1=\"30.60\" x2=\"194.40\" y2=\"37.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"187.60\" y1=\"37.40\" x2=\"194.40\" y2=\"30.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"211.60\" y1=\"30.60\" x2=\"218.40\" y2=\"37.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"211.60\" y1=\"37.40\" x2=\"218.40\" y2=\"30.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"235.60\" y1=\"30.60\" x2=\"242.40\" y2=\"37.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"235.60\" y1=\"37.40\" x2=\"242.40\" y2=\"30.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"259.60\" y1=\"30.60\" x2=\"266.40\" y2=\"37.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"259.60\" y1=\"37.40\" x2=\"266.40\" y2=\"30.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"283.60\" y1=\"30.60\" x2=\"290.40\" y2=\"37.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"283.60\" y1=\"37.40\" x2=\"290.40\" y2=\"30.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"307.60\" y1=\"30.60\" x2=\"314.40\" y2=\"37.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"307.60\" y1=\"37.40\" x2=\"314.40\" y2=\"30.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"115.60\" y1=\"54.60\" x2=\"122.40\" y2=\"61.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"115.60\" y1=\"61.40\" x2=\"122.40\" y2=\"54.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"139.60\" y1=\"54.60\" x2=\"146.40\" y2=\"61.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"139.60\" y1=\"61.40\" x2=\"146.40\" y2=\"54.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"163.60\" y1=\"54.60\" x2=\"170.40\" y2=\"61.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"163.60\" y1=\"61.40\" x2=\"170.40\" y2=\"54.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"187.60\" y1=\"54.60\" x2=\"194.40\" y2=\"61.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"187.60\" y1=\"61.40\" x2=\"194.40\" y2=\"54.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"211.60\" y1=\"54.60\" x2=\"218.40\" y2=\"61.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"211.60\" y1=\"61.40\" x2=\"218.40\" y2=\"54.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"235.60\" y1=\"54.60\" x2=\"242.40\" y2=\"61.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"235.60\" y1=\"61.40\" x2=\"242.40\" y2=\"54.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"259.60\" y1=\"54.60\" x2=\"266.40\" y2=\"61.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"259.60\" y1=\"61.40\" x2=\"266.40\" y2=\"54.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"283.60\" y1=\"54.60\" x2=\"290.40\" y2=\"61.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"283.60\" y1=\"61.40\" x2=\"290.40\" y2=\"54.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"307.60\" y1=\"54.60\" x2=\"314.40\" y2=\"61.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"307.60\" y1=\"61.40\" x2=\"314.40\" y2=\"54.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"115.60\" y1=\"78.60\" x2=\"122.40\" y2=\"85.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"115.60\" y1=\"85.40\" x2=\"122.40\" y2=\"78.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"139.60\" y1=\"78.60\" x2=\"146.40\" y2=\"85.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"139.60\" y1=\"85.40\" x2=\"146.40\" y2=\"78.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"163.60\" y1=\"78.60\" x2=\"170.40\" y2=\"85.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"163.60\" y1=\"85.40\" x2=\"170.40\" y2=\"78.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"187.60\" y1=\"78.60\" x2=\"194.40\" y2=\"85.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"187.60\" y1=\"85.40\" x2=\"194.40\" y2=\"78.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"211.60\" y1=\"78.60\" x2=\"218.40\" y2=\"85.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"211.60\" y1=\"85.40\" x2=\"218.40\" y2=\"78.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"235.60\" y1=\"78.60\" x2=\"242.40\" y2=\"85.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"235.60\" y1=\"85.40\" x2=\"242.40\" y2=\"78.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"259.60\" y1=\"78.60\" x2=\"266.40\" y2=\"85.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"259.60\" y1=\"85.40\" x2=\"266.40\" y2=\"78.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"283.60\" y1=\"78.60\" x2=\"290.40\" y2=\"85.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"283.60\" y1=\"85.40\" x2=\"290.40\" y2=\"78.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"307.60\" y1=\"78.60\" x2=\"314.40\" y2=\"85.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"307.60\" y1=\"85.40\" x2=\"314.40\" y2=\"78.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"20.00\" y1=\"59.00\" x2=\"435.00\" y2=\"59.00\" stroke=\"#973d22\" stroke-width=\"3\"/><line x1=\"170.00\" y1=\"59.00\" x2=\"253.00\" y2=\"59.00\" stroke=\"#973d22\" stroke-width=\"4\"/><polygon points=\"268.00,59.00 253.00,65.90 253.00,52.10\" fill=\"#973d22\"/><text x=\"396\" y=\"48\" text-anchor=\"middle\" fill=\"#973d22\" font-family=\"Arial, sans-serif\" font-size=\"17\">3,4 A</text><line x1=\"96.00\" y1=\"114.00\" x2=\"334.00\" y2=\"114.00\" stroke=\"#536670\" stroke-width=\"1.4\"/><line x1=\"96.00\" y1=\"109.00\" x2=\"96.00\" y2=\"119.00\" stroke=\"#536670\" stroke-width=\"2\"/><line x1=\"334.00\" y1=\"109.00\" x2=\"334.00\" y2=\"119.00\" stroke=\"#536670\" stroke-width=\"2\"/><text x=\"215.0\" y=\"136\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">9,5 cm</text></svg></span><p>a) Hur stor är den magnetiska kraften på ledaren? Ange svaret i mN.</p><p>b) Hur stor ska strömmen vara för att kraften ska bli 21 mN?</p>",
+  "s": "<p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraft på en vinkelrät ledare, F = BIℓ</p><p>Med SI-enheter blir kraften 0,038 · 3,4 · 0,095 N = 0,012274 N. Ström åt höger och fält in i papperet ger kraft uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 mN.</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut strömmen, I = F/(Bℓ)</p><p>Den önskade kraften är 0,021 N. Strömmen blir 0,021/(0,038 · 0,095) A ≈ 5,82 A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,8 A.</p></div>",
+  "familj": "Kraft på en strömförande ledare",
+  "familjNyckel": "magnetism__kraft_pa_en_stromforande_ledare",
+  "formaga": [
+    "procedur"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "självrättning": true,
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "ledtrad": "<p>Skriv flödestätheten i tesla och den aktiva ledarlängden i meter.</p>",
+  "svarstyp": "flera_delar",
+  "svarFormat": [
+    "numeriskt",
+    "numeriskt"
+  ],
+  "svarEnhet": [
+    "mN",
+    "A"
+  ],
+  "rättSvar": [
+    12.274,
+    5.8171745152354575
+  ],
+  "tolerans": [
+    0.5,
+    0.05
+  ],
+  "svarVardesiffror": [
+    2,
+    2
+  ],
+  "svarsstruktur": "ordnad",
+  "svarEtiketter": [
+    "a",
+    "b"
+  ],
+  "spelDelning": "deluppgifter",
+  "spelIntro": "<p>En rak ledare går vinkelrätt genom ett homogent magnetfält på 38 mT. Den del av ledaren som ligger i fältet är 9,5 cm lång. Strömmen är 3,4 A.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"160\" viewBox=\"0 0 460 160\" role=\"img\" aria-label=\"Ström åt höger genom en 9,5 cm bred fältzon. Kryss visar fält in i papperet.\"><title>Ström åt höger genom en 9,5 cm bred fältzon. Kryss visar fält in i papperet.</title><rect x=\"96\" y=\"20\" width=\"238\" height=\"76\" fill=\"#edf5f8\" stroke=\"none\"/><line x1=\"115.60\" y1=\"30.60\" x2=\"122.40\" y2=\"37.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"115.60\" y1=\"37.40\" x2=\"122.40\" y2=\"30.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"139.60\" y1=\"30.60\" x2=\"146.40\" y2=\"37.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"139.60\" y1=\"37.40\" x2=\"146.40\" y2=\"30.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"163.60\" y1=\"30.60\" x2=\"170.40\" y2=\"37.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"163.60\" y1=\"37.40\" x2=\"170.40\" y2=\"30.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"187.60\" y1=\"30.60\" x2=\"194.40\" y2=\"37.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"187.60\" y1=\"37.40\" x2=\"194.40\" y2=\"30.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"211.60\" y1=\"30.60\" x2=\"218.40\" y2=\"37.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"211.60\" y1=\"37.40\" x2=\"218.40\" y2=\"30.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"235.60\" y1=\"30.60\" x2=\"242.40\" y2=\"37.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"235.60\" y1=\"37.40\" x2=\"242.40\" y2=\"30.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"259.60\" y1=\"30.60\" x2=\"266.40\" y2=\"37.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"259.60\" y1=\"37.40\" x2=\"266.40\" y2=\"30.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"283.60\" y1=\"30.60\" x2=\"290.40\" y2=\"37.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"283.60\" y1=\"37.40\" x2=\"290.40\" y2=\"30.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"307.60\" y1=\"30.60\" x2=\"314.40\" y2=\"37.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"307.60\" y1=\"37.40\" x2=\"314.40\" y2=\"30.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"115.60\" y1=\"54.60\" x2=\"122.40\" y2=\"61.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"115.60\" y1=\"61.40\" x2=\"122.40\" y2=\"54.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"139.60\" y1=\"54.60\" x2=\"146.40\" y2=\"61.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"139.60\" y1=\"61.40\" x2=\"146.40\" y2=\"54.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"163.60\" y1=\"54.60\" x2=\"170.40\" y2=\"61.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"163.60\" y1=\"61.40\" x2=\"170.40\" y2=\"54.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"187.60\" y1=\"54.60\" x2=\"194.40\" y2=\"61.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"187.60\" y1=\"61.40\" x2=\"194.40\" y2=\"54.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"211.60\" y1=\"54.60\" x2=\"218.40\" y2=\"61.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"211.60\" y1=\"61.40\" x2=\"218.40\" y2=\"54.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"235.60\" y1=\"54.60\" x2=\"242.40\" y2=\"61.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"235.60\" y1=\"61.40\" x2=\"242.40\" y2=\"54.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"259.60\" y1=\"54.60\" x2=\"266.40\" y2=\"61.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"259.60\" y1=\"61.40\" x2=\"266.40\" y2=\"54.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"283.60\" y1=\"54.60\" x2=\"290.40\" y2=\"61.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"283.60\" y1=\"61.40\" x2=\"290.40\" y2=\"54.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"307.60\" y1=\"54.60\" x2=\"314.40\" y2=\"61.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"307.60\" y1=\"61.40\" x2=\"314.40\" y2=\"54.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"115.60\" y1=\"78.60\" x2=\"122.40\" y2=\"85.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"115.60\" y1=\"85.40\" x2=\"122.40\" y2=\"78.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"139.60\" y1=\"78.60\" x2=\"146.40\" y2=\"85.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"139.60\" y1=\"85.40\" x2=\"146.40\" y2=\"78.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"163.60\" y1=\"78.60\" x2=\"170.40\" y2=\"85.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"163.60\" y1=\"85.40\" x2=\"170.40\" y2=\"78.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"187.60\" y1=\"78.60\" x2=\"194.40\" y2=\"85.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"187.60\" y1=\"85.40\" x2=\"194.40\" y2=\"78.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"211.60\" y1=\"78.60\" x2=\"218.40\" y2=\"85.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"211.60\" y1=\"85.40\" x2=\"218.40\" y2=\"78.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"235.60\" y1=\"78.60\" x2=\"242.40\" y2=\"85.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"235.60\" y1=\"85.40\" x2=\"242.40\" y2=\"78.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"259.60\" y1=\"78.60\" x2=\"266.40\" y2=\"85.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"259.60\" y1=\"85.40\" x2=\"266.40\" y2=\"78.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"283.60\" y1=\"78.60\" x2=\"290.40\" y2=\"85.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"283.60\" y1=\"85.40\" x2=\"290.40\" y2=\"78.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"307.60\" y1=\"78.60\" x2=\"314.40\" y2=\"85.40\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"307.60\" y1=\"85.40\" x2=\"314.40\" y2=\"78.60\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"20.00\" y1=\"59.00\" x2=\"435.00\" y2=\"59.00\" stroke=\"#973d22\" stroke-width=\"3\"/><line x1=\"170.00\" y1=\"59.00\" x2=\"253.00\" y2=\"59.00\" stroke=\"#973d22\" stroke-width=\"4\"/><polygon points=\"268.00,59.00 253.00,65.90 253.00,52.10\" fill=\"#973d22\"/><text x=\"396\" y=\"48\" text-anchor=\"middle\" fill=\"#973d22\" font-family=\"Arial, sans-serif\" font-size=\"17\">3,4 A</text><line x1=\"96.00\" y1=\"114.00\" x2=\"334.00\" y2=\"114.00\" stroke=\"#536670\" stroke-width=\"1.4\"/><line x1=\"96.00\" y1=\"109.00\" x2=\"96.00\" y2=\"119.00\" stroke=\"#536670\" stroke-width=\"2\"/><line x1=\"334.00\" y1=\"109.00\" x2=\"334.00\" y2=\"119.00\" stroke=\"#536670\" stroke-width=\"2\"/><text x=\"215.0\" y=\"136\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">9,5 cm</text></svg></span>",
+  "spelDelar": [
+    {
+      "etikett": "a",
+      "fraga": "<p>Hur stor är den magnetiska kraften på ledaren? Ange svaret i mN.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraft på en vinkelrät ledare, F = BIℓ</p><p>Med SI-enheter blir kraften 0,038 · 3,4 · 0,095 N = 0,012274 N. Ström åt höger och fält in i papperet ger kraft uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 mN.</p></div>",
+      "ledtrad": "<p>Skriv flödestätheten i tesla och den aktiva ledarlängden i meter.</p>",
+      "traningsniva": 2,
+      "arbetsinsats": 1
+    },
+    {
+      "etikett": "b",
+      "fraga": "<p>Hur stor ska strömmen vara för att kraften ska bli 21 mN?</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut strömmen, I = F/(Bℓ)</p><p>Den önskade kraften är 0,021 N. Strömmen blir 0,021/(0,038 · 0,095) A ≈ 5,82 A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,8 A.</p></div>",
+      "ledtrad": "<p>Fältet och längden är desamma. Lös ut strömmen ur kraftsambandet.</p>",
+      "traningsniva": 2,
+      "arbetsinsats": 1
+    }
+  ]
+},
+{
+  "id": "3.572",
+  "kap": 3,
+  "omr": "magnetism",
+  "niva": "C",
+  "typ": "kraft i jordens lutande magnetfält",
+  "poang": "(0/2/0)",
+  "t": "<p>En 100 m lång vågrät ledare för strömmen 12 A rakt mot norr. Jordens magnetfält är 52 µT och pekar mot norr och nedåt, 71° under horisontalplanet. Vilken kraft verkar på ledaren? Välj storlek och riktning.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"186\" viewBox=\"0 0 460 186\" role=\"img\" aria-label=\"Sidovy. Norr är åt höger. Strömmen går norrut och fältet lutar 71 grader nedåt mot norr.\"><title>Sidovy. Norr är åt höger. Strömmen går norrut och fältet lutar 71 grader nedåt mot norr.</title><rect x=\"20\" y=\"49\" width=\"420\" height=\"112\" fill=\"#f3f5f2\" stroke=\"none\"/><line x1=\"20.00\" y1=\"49.00\" x2=\"439.00\" y2=\"49.00\" stroke=\"#536670\" stroke-width=\"2\"/><line x1=\"65.00\" y1=\"49.00\" x2=\"366.00\" y2=\"49.00\" stroke=\"#973d22\" stroke-width=\"3\"/><polygon points=\"379.00,49.00 366.00,54.98 366.00,43.02\" fill=\"#973d22\"/><text x=\"360\" y=\"33\" text-anchor=\"middle\" fill=\"#973d22\" font-family=\"Arial, sans-serif\" font-size=\"17\">I, norr</text><line x1=\"150.00\" y1=\"49.00\" x2=\"180.93\" y2=\"138.82\" stroke=\"#226585\" stroke-width=\"3\"/><polygon points=\"184.84,150.17 175.71,140.62 186.15,137.03\" fill=\"#226585\"/><text x=\"208\" y=\"151\" text-anchor=\"middle\" fill=\"#226585\" font-family=\"Arial, sans-serif\" font-size=\"17\">B</text><path d=\"M 197 49 A 47 47 0 0 1 165.30 93.44\" fill=\"none\" stroke=\"#536670\" stroke-width=\"1.5\"/><text x=\"218\" y=\"94\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">71°</text><text x=\"30\" y=\"178\" text-anchor=\"start\" fill=\"#536670\" font-family=\"Arial, sans-serif\" font-size=\"15\">Sett från sidan</text></svg></span>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältkomponenten vinkelrät mot ledaren, B⊥ = B sin 71°</p><p>Fältets horisontella komponent går längs ledaren. Den lodräta komponenten pekar nedåt.</p></li><li><p class=\"facit-rubrik\">Magnetisk kraft, F = B⊥Iℓ</p><p>52 · 10⁻⁶ · sin 71° · 12 · 100 N ≈ 0,059 N. Ström norrut och fält nedåt ger kraft åt väster.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 59 mN åt väster.</p></div>",
+  "familj": "Kraft på en strömförande ledare",
+  "familjNyckel": "magnetism__kraft_pa_en_stromforande_ledare",
+  "formaga": [
+    "problemlosning"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "självrättning": true,
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "ledtrad": "<p>Dela upp jordfältet i en vågrät och en lodrät komponent. Vilken av dem är vinkelrät mot strömmen?</p>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "20 mN åt väster",
+      "ratt": false,
+      "kommentar": "20 mN fås om den horisontella fältkomponenten används. Den är parallell med ledaren."
+    },
+    {
+      "txt": "59 mN åt öster",
+      "ratt": false,
+      "kommentar": "Storleken stämmer. Prova högerhandsregeln med ström mot norr och fält nedåt."
+    },
+    {
+      "txt": "20 mN lodrätt nedåt",
+      "ratt": false,
+      "kommentar": "Kraften ska vara vinkelrät mot både nordriktningen och den lodräta fältkomponenten."
+    },
+    {
+      "txt": "59 mN åt väster",
+      "ratt": true
+    }
+  ]
+},
+{
+  "id": "3.573",
+  "kap": 3,
+  "omr": "magnetism",
+  "niva": "C",
+  "typ": "bestäm kraft på en böjd ledare med skalstreck",
+  "poang": "(0/2/0)",
+  "t": "<p>Den böjda delen av en ledare går från A till B och ligger helt i ett homogent magnetfält på 1,7 mT, riktat in i papperet. Strömmen är 2,0 A från A till B. Använd skalstrecket. Vilken är den sammanlagda magnetiska kraften på delen AB?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"191\" viewBox=\"0 0 420 191\" role=\"img\" aria-label=\"Böjd ledare från A till B i ett fält in i papperet. Ändpunkterna ligger på samma höjd, tre skalstreckslängder isär.\"><title>Böjd ledare från A till B i ett fält in i papperet. Ändpunkterna ligger på samma höjd, tre skalstreckslängder isär.</title><rect x=\"20\" y=\"14\" width=\"380\" height=\"119\" fill=\"#edf5f8\" stroke=\"none\"/><line x1=\"38.60\" y1=\"34.10\" x2=\"45.40\" y2=\"40.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"38.60\" y1=\"40.90\" x2=\"45.40\" y2=\"34.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"62.60\" y1=\"34.10\" x2=\"69.40\" y2=\"40.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"62.60\" y1=\"40.90\" x2=\"69.40\" y2=\"34.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"86.60\" y1=\"34.10\" x2=\"93.40\" y2=\"40.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"86.60\" y1=\"40.90\" x2=\"93.40\" y2=\"34.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"110.60\" y1=\"34.10\" x2=\"117.40\" y2=\"40.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"110.60\" y1=\"40.90\" x2=\"117.40\" y2=\"34.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"134.60\" y1=\"34.10\" x2=\"141.40\" y2=\"40.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"134.60\" y1=\"40.90\" x2=\"141.40\" y2=\"34.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"158.60\" y1=\"34.10\" x2=\"165.40\" y2=\"40.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"158.60\" y1=\"40.90\" x2=\"165.40\" y2=\"34.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"182.60\" y1=\"34.10\" x2=\"189.40\" y2=\"40.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"182.60\" y1=\"40.90\" x2=\"189.40\" y2=\"34.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"206.60\" y1=\"34.10\" x2=\"213.40\" y2=\"40.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"206.60\" y1=\"40.90\" x2=\"213.40\" y2=\"34.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"230.60\" y1=\"34.10\" x2=\"237.40\" y2=\"40.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"230.60\" y1=\"40.90\" x2=\"237.40\" y2=\"34.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"254.60\" y1=\"34.10\" x2=\"261.40\" y2=\"40.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"254.60\" y1=\"40.90\" x2=\"261.40\" y2=\"34.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"278.60\" y1=\"34.10\" x2=\"285.40\" y2=\"40.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"278.60\" y1=\"40.90\" x2=\"285.40\" y2=\"34.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"302.60\" y1=\"34.10\" x2=\"309.40\" y2=\"40.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"302.60\" y1=\"40.90\" x2=\"309.40\" y2=\"34.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"326.60\" y1=\"34.10\" x2=\"333.40\" y2=\"40.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"326.60\" y1=\"40.90\" x2=\"333.40\" y2=\"34.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"350.60\" y1=\"34.10\" x2=\"357.40\" y2=\"40.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"350.60\" y1=\"40.90\" x2=\"357.40\" y2=\"34.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"374.60\" y1=\"34.10\" x2=\"381.40\" y2=\"40.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"374.60\" y1=\"40.90\" x2=\"381.40\" y2=\"34.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"38.60\" y1=\"58.10\" x2=\"45.40\" y2=\"64.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"38.60\" y1=\"64.90\" x2=\"45.40\" y2=\"58.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"62.60\" y1=\"58.10\" x2=\"69.40\" y2=\"64.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"62.60\" y1=\"64.90\" x2=\"69.40\" y2=\"58.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"86.60\" y1=\"58.10\" x2=\"93.40\" y2=\"64.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"86.60\" y1=\"64.90\" x2=\"93.40\" y2=\"58.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"110.60\" y1=\"58.10\" x2=\"117.40\" y2=\"64.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"110.60\" y1=\"64.90\" x2=\"117.40\" y2=\"58.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"134.60\" y1=\"58.10\" x2=\"141.40\" y2=\"64.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"134.60\" y1=\"64.90\" x2=\"141.40\" y2=\"58.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"158.60\" y1=\"58.10\" x2=\"165.40\" y2=\"64.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"158.60\" y1=\"64.90\" x2=\"165.40\" y2=\"58.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"182.60\" y1=\"58.10\" x2=\"189.40\" y2=\"64.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"182.60\" y1=\"64.90\" x2=\"189.40\" y2=\"58.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"206.60\" y1=\"58.10\" x2=\"213.40\" y2=\"64.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"206.60\" y1=\"64.90\" x2=\"213.40\" y2=\"58.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"230.60\" y1=\"58.10\" x2=\"237.40\" y2=\"64.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"230.60\" y1=\"64.90\" x2=\"237.40\" y2=\"58.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"254.60\" y1=\"58.10\" x2=\"261.40\" y2=\"64.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"254.60\" y1=\"64.90\" x2=\"261.40\" y2=\"58.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"278.60\" y1=\"58.10\" x2=\"285.40\" y2=\"64.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"278.60\" y1=\"64.90\" x2=\"285.40\" y2=\"58.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"302.60\" y1=\"58.10\" x2=\"309.40\" y2=\"64.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"302.60\" y1=\"64.90\" x2=\"309.40\" y2=\"58.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"326.60\" y1=\"58.10\" x2=\"333.40\" y2=\"64.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"326.60\" y1=\"64.90\" x2=\"333.40\" y2=\"58.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"350.60\" y1=\"58.10\" x2=\"357.40\" y2=\"64.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"350.60\" y1=\"64.90\" x2=\"357.40\" y2=\"58.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"374.60\" y1=\"58.10\" x2=\"381.40\" y2=\"64.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"374.60\" y1=\"64.90\" x2=\"381.40\" y2=\"58.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"38.60\" y1=\"82.10\" x2=\"45.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"38.60\" y1=\"88.90\" x2=\"45.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"62.60\" y1=\"82.10\" x2=\"69.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"62.60\" y1=\"88.90\" x2=\"69.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"86.60\" y1=\"82.10\" x2=\"93.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"86.60\" y1=\"88.90\" x2=\"93.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"110.60\" y1=\"82.10\" x2=\"117.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"110.60\" y1=\"88.90\" x2=\"117.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"134.60\" y1=\"82.10\" x2=\"141.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"134.60\" y1=\"88.90\" x2=\"141.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"158.60\" y1=\"82.10\" x2=\"165.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"158.60\" y1=\"88.90\" x2=\"165.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"182.60\" y1=\"82.10\" x2=\"189.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"182.60\" y1=\"88.90\" x2=\"189.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"206.60\" y1=\"82.10\" x2=\"213.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"206.60\" y1=\"88.90\" x2=\"213.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"230.60\" y1=\"82.10\" x2=\"237.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"230.60\" y1=\"88.90\" x2=\"237.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"254.60\" y1=\"82.10\" x2=\"261.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"254.60\" y1=\"88.90\" x2=\"261.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"278.60\" y1=\"82.10\" x2=\"285.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"278.60\" y1=\"88.90\" x2=\"285.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"302.60\" y1=\"82.10\" x2=\"309.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"302.60\" y1=\"88.90\" x2=\"309.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"326.60\" y1=\"82.10\" x2=\"333.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"326.60\" y1=\"88.90\" x2=\"333.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"350.60\" y1=\"82.10\" x2=\"357.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"350.60\" y1=\"88.90\" x2=\"357.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"374.60\" y1=\"82.10\" x2=\"381.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"374.60\" y1=\"88.90\" x2=\"381.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"38.60\" y1=\"106.10\" x2=\"45.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"38.60\" y1=\"112.90\" x2=\"45.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"62.60\" y1=\"106.10\" x2=\"69.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"62.60\" y1=\"112.90\" x2=\"69.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"86.60\" y1=\"106.10\" x2=\"93.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"86.60\" y1=\"112.90\" x2=\"93.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"110.60\" y1=\"106.10\" x2=\"117.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"110.60\" y1=\"112.90\" x2=\"117.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"134.60\" y1=\"106.10\" x2=\"141.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"134.60\" y1=\"112.90\" x2=\"141.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"158.60\" y1=\"106.10\" x2=\"165.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"158.60\" y1=\"112.90\" x2=\"165.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"182.60\" y1=\"106.10\" x2=\"189.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"182.60\" y1=\"112.90\" x2=\"189.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"206.60\" y1=\"106.10\" x2=\"213.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"206.60\" y1=\"112.90\" x2=\"213.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"230.60\" y1=\"106.10\" x2=\"237.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"230.60\" y1=\"112.90\" x2=\"237.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"254.60\" y1=\"106.10\" x2=\"261.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"254.60\" y1=\"112.90\" x2=\"261.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"278.60\" y1=\"106.10\" x2=\"285.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"278.60\" y1=\"112.90\" x2=\"285.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"302.60\" y1=\"106.10\" x2=\"309.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"302.60\" y1=\"112.90\" x2=\"309.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"326.60\" y1=\"106.10\" x2=\"333.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"326.60\" y1=\"112.90\" x2=\"333.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"350.60\" y1=\"106.10\" x2=\"357.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"350.60\" y1=\"112.90\" x2=\"357.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"374.60\" y1=\"106.10\" x2=\"381.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"374.60\" y1=\"112.90\" x2=\"381.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><path d=\"M 75 82 C 96 20 154 29 179 82 S 247 137 285 82\" fill=\"none\" stroke=\"#973d22\" stroke-width=\"4\"/><line x1=\"169.00\" y1=\"65.00\" x2=\"174.22\" y2=\"74.49\" stroke=\"#973d22\" stroke-width=\"3\"/><polygon points=\"180.00,85.00 169.38,77.15 179.05,71.83\" fill=\"#973d22\"/><circle cx=\"75\" cy=\"82\" r=\"4\" fill=\"#172c39\" stroke=\"#172c39\" stroke-width=\"2\"/><circle cx=\"285\" cy=\"82\" r=\"4\" fill=\"#172c39\" stroke=\"#172c39\" stroke-width=\"2\"/><text x=\"54\" y=\"83\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">A</text><text x=\"294\" y=\"106\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">B</text><text x=\"150\" y=\"76\" text-anchor=\"middle\" fill=\"#973d22\" font-family=\"Arial, sans-serif\" font-size=\"17\">I</text><line x1=\"75.00\" y1=\"151.00\" x2=\"145.00\" y2=\"151.00\" stroke=\"#536670\" stroke-width=\"1.4\"/><line x1=\"75.00\" y1=\"146.00\" x2=\"75.00\" y2=\"156.00\" stroke=\"#536670\" stroke-width=\"2\"/><line x1=\"145.00\" y1=\"146.00\" x2=\"145.00\" y2=\"156.00\" stroke=\"#536670\" stroke-width=\"2\"/><text x=\"110.0\" y=\"173\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">1,0 cm</text></svg></span>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summera bidragen längs ledaren</p><p>Uppåtgående och nedåtgående strömbitar ger motriktade sidokrafter som tar ut varandra. Den sammanlagda förflyttningen åt höger är tre skalstreck, 3,0 cm.</p></li><li><p class=\"facit-rubrik\">Magnetisk kraft, F = BIℓ</p><p>F = 0,0017 · 2,0 · 0,030 N = 0,000102 N. Högerhandsregeln för ström åt höger ger kraft uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,10 mN uppåt.</p></div>",
+  "familj": "Kraft på en strömförande ledare",
+  "familjNyckel": "magnetism__kraft_pa_en_stromforande_ledare",
+  "formaga": [
+    "problemlosning"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "självrättning": true,
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "ledtrad": "<p>Tänk dig ledaren som många korta bitar. Vilka kraftbidrag tar ut varandra när A och B ligger på samma höjd?</p>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "0,10 mN nedåt",
+      "ratt": false,
+      "kommentar": "Storleken stämmer. En ström åt höger i ett fält in i papperet ger kraft uppåt."
+    },
+    {
+      "txt": "0,10 mN uppåt",
+      "ratt": true
+    },
+    {
+      "txt": "0,034 mN uppåt",
+      "ratt": false,
+      "kommentar": "Det motsvarar bara en skalstreckslängd."
+    },
+    {
+      "txt": "0 N",
+      "ratt": false,
+      "kommentar": "Kraftbidragen från bågens upp- och nedgång tar delvis ut varandra, men ledaren går också från vänster till höger."
+    }
+  ]
+},
+{
+  "id": "3.574",
+  "kap": 3,
+  "omr": "magnetism",
+  "niva": "C",
+  "typ": "jämför krafter på tre delar av en böjd ledare",
+  "poang": "(0/2/0)",
+  "t": "<p>Ledaren PQRS ligger i papperets plan i ett homogent magnetfält åt höger. Strömmen går från P till S. Delarna PQ och RS är lika långa. Vilket påstående om den magnetiska kraften stämmer?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"165\" viewBox=\"0 0 400 165\" role=\"img\" aria-label=\"U-formad ledare. Strömmen går ned längs PQ, åt höger längs QR och upp längs RS. Fältet är riktat åt höger.\"><title>U-formad ledare. Strömmen går ned längs PQ, åt höger längs QR och upp längs RS. Fältet är riktat åt höger.</title><rect x=\"14\" y=\"13\" width=\"370\" height=\"145\" fill=\"#edf5f8\" stroke=\"none\"/><line x1=\"28.00\" y1=\"31.00\" x2=\"359.00\" y2=\"31.00\" stroke=\"#226585\" stroke-width=\"1.8\"/><polygon points=\"369.00,31.00 359.00,35.60 359.00,26.40\" fill=\"#226585\"/><line x1=\"28.00\" y1=\"76.00\" x2=\"359.00\" y2=\"76.00\" stroke=\"#226585\" stroke-width=\"1.8\"/><polygon points=\"369.00,76.00 359.00,80.60 359.00,71.40\" fill=\"#226585\"/><line x1=\"28.00\" y1=\"144.00\" x2=\"359.00\" y2=\"144.00\" stroke=\"#226585\" stroke-width=\"1.8\"/><polygon points=\"369.00,144.00 359.00,148.60 359.00,139.40\" fill=\"#226585\"/><line x1=\"87.00\" y1=\"41.00\" x2=\"87.00\" y2=\"112.00\" stroke=\"#973d22\" stroke-width=\"4\"/><line x1=\"87.00\" y1=\"112.00\" x2=\"301.00\" y2=\"112.00\" stroke=\"#973d22\" stroke-width=\"4\"/><line x1=\"301.00\" y1=\"112.00\" x2=\"301.00\" y2=\"41.00\" stroke=\"#973d22\" stroke-width=\"4\"/><line x1=\"87.00\" y1=\"49.00\" x2=\"87.00\" y2=\"76.00\" stroke=\"#973d22\" stroke-width=\"4\"/><polygon points=\"87.00,88.00 81.48,76.00 92.52,76.00\" fill=\"#973d22\"/><line x1=\"168.00\" y1=\"112.00\" x2=\"195.00\" y2=\"112.00\" stroke=\"#973d22\" stroke-width=\"4\"/><polygon points=\"207.00,112.00 195.00,117.52 195.00,106.48\" fill=\"#973d22\"/><line x1=\"301.00\" y1=\"98.00\" x2=\"301.00\" y2=\"72.00\" stroke=\"#973d22\" stroke-width=\"4\"/><polygon points=\"301.00,60.00 306.52,72.00 295.48,72.00\" fill=\"#973d22\"/><text x=\"70\" y=\"50\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">P</text><text x=\"71\" y=\"129\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">Q</text><text x=\"318\" y=\"128\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">R</text><text x=\"318\" y=\"50\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">S</text><text x=\"348\" y=\"56\" text-anchor=\"middle\" fill=\"#226585\" font-family=\"Arial, sans-serif\" font-size=\"17\">B</text></svg></span>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med fältriktningen</p><p>QR ligger längs fältet och har kraften noll. För PQ och RS gäller F = BIℓ. Längderna är lika och strömmen är densamma.</p></li><li><p class=\"facit-rubrik\">Bestäm riktningarna</p><p>Ström nedåt i PQ ger kraft ut ur papperet. Ström uppåt i RS ger kraft in i papperet. De två krafterna tar ut varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften på PQ går ut ur papperet och kraften på RS in i papperet. Nettokraften är noll.</p></div>",
+  "familj": "Riktningen på kraften på en ledare",
+  "familjNyckel": "magnetism__riktningsfragor_kraft_pa_ledare_i_magnetfalt",
+  "formaga": [
+    "begrepp"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "självrättning": true,
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "ledtrad": "<p>Gå längs ledaren från P. Jämför först varje del med magnetfältet och använd sedan högerhandsregeln.</p>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "PQ och RS får båda en kraft ut ur papperet.",
+      "ratt": false,
+      "kommentar": "Strömmen går åt motsatt håll i PQ och RS."
+    },
+    {
+      "txt": "Bara QR påverkas av en kraft.",
+      "ratt": false,
+      "kommentar": "QR är parallell med fältet. Just den delen är kraftfri."
+    },
+    {
+      "txt": "Kraften på PQ går ut ur papperet och kraften på RS in i papperet. Nettokraften är noll.",
+      "ratt": true
+    },
+    {
+      "txt": "Alla tre delarna är var för sig kraftfria.",
+      "ratt": false,
+      "kommentar": "PQ och RS är vinkelräta mot fältet. Var och en påverkas av en kraft."
+    }
+  ]
+},
+{
+  "id": "3.575",
+  "kap": 3,
+  "omr": "magnetism",
+  "niva": "C",
+  "typ": "strömmen när två upphängningstrådar blir slaka",
+  "poang": "(0/2/0)",
+  "t": "<p>En vågrät kopparledare med massan 1,02 g hänger i två lätta trådar. Hela ledaren är 8,0 cm lång och ligger i ett homogent magnetfält på 32 mT, vinkelrätt in i papperet. Strömmen ökas långsamt åt höger. Vid vilken ström blir trådarna precis slaka? Använd g = 9,82 m/s².</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"425\" height=\"191\" viewBox=\"0 0 425 191\" role=\"img\" aria-label=\"En vågrät ledare hänger i två trådar. Ström åt höger och fält in i papperet. Ledarlängden mellan trådarna är 8,0 cm.\"><title>En vågrät ledare hänger i två trådar. Ström åt höger och fält in i papperet. Ledarlängden mellan trådarna är 8,0 cm.</title><rect x=\"39\" y=\"77\" width=\"340\" height=\"65\" fill=\"#edf5f8\" stroke=\"none\"/><line x1=\"49.60\" y1=\"82.10\" x2=\"56.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"49.60\" y1=\"88.90\" x2=\"56.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"73.60\" y1=\"82.10\" x2=\"80.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"73.60\" y1=\"88.90\" x2=\"80.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"97.60\" y1=\"82.10\" x2=\"104.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"97.60\" y1=\"88.90\" x2=\"104.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"121.60\" y1=\"82.10\" x2=\"128.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"121.60\" y1=\"88.90\" x2=\"128.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"145.60\" y1=\"82.10\" x2=\"152.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"145.60\" y1=\"88.90\" x2=\"152.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"169.60\" y1=\"82.10\" x2=\"176.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"169.60\" y1=\"88.90\" x2=\"176.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"193.60\" y1=\"82.10\" x2=\"200.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"193.60\" y1=\"88.90\" x2=\"200.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"217.60\" y1=\"82.10\" x2=\"224.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"217.60\" y1=\"88.90\" x2=\"224.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"241.60\" y1=\"82.10\" x2=\"248.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"241.60\" y1=\"88.90\" x2=\"248.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"265.60\" y1=\"82.10\" x2=\"272.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"265.60\" y1=\"88.90\" x2=\"272.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"289.60\" y1=\"82.10\" x2=\"296.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"289.60\" y1=\"88.90\" x2=\"296.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"313.60\" y1=\"82.10\" x2=\"320.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"313.60\" y1=\"88.90\" x2=\"320.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"337.60\" y1=\"82.10\" x2=\"344.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"337.60\" y1=\"88.90\" x2=\"344.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"361.60\" y1=\"82.10\" x2=\"368.40\" y2=\"88.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"361.60\" y1=\"88.90\" x2=\"368.40\" y2=\"82.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"49.60\" y1=\"106.10\" x2=\"56.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"49.60\" y1=\"112.90\" x2=\"56.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"73.60\" y1=\"106.10\" x2=\"80.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"73.60\" y1=\"112.90\" x2=\"80.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"97.60\" y1=\"106.10\" x2=\"104.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"97.60\" y1=\"112.90\" x2=\"104.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"121.60\" y1=\"106.10\" x2=\"128.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"121.60\" y1=\"112.90\" x2=\"128.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"145.60\" y1=\"106.10\" x2=\"152.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"145.60\" y1=\"112.90\" x2=\"152.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"169.60\" y1=\"106.10\" x2=\"176.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"169.60\" y1=\"112.90\" x2=\"176.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"193.60\" y1=\"106.10\" x2=\"200.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"193.60\" y1=\"112.90\" x2=\"200.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"217.60\" y1=\"106.10\" x2=\"224.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"217.60\" y1=\"112.90\" x2=\"224.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"241.60\" y1=\"106.10\" x2=\"248.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"241.60\" y1=\"112.90\" x2=\"248.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"265.60\" y1=\"106.10\" x2=\"272.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"265.60\" y1=\"112.90\" x2=\"272.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"289.60\" y1=\"106.10\" x2=\"296.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"289.60\" y1=\"112.90\" x2=\"296.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"313.60\" y1=\"106.10\" x2=\"320.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"313.60\" y1=\"112.90\" x2=\"320.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"337.60\" y1=\"106.10\" x2=\"344.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"337.60\" y1=\"112.90\" x2=\"344.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"361.60\" y1=\"106.10\" x2=\"368.40\" y2=\"112.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"361.60\" y1=\"112.90\" x2=\"368.40\" y2=\"106.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"49.60\" y1=\"130.10\" x2=\"56.40\" y2=\"136.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"49.60\" y1=\"136.90\" x2=\"56.40\" y2=\"130.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"73.60\" y1=\"130.10\" x2=\"80.40\" y2=\"136.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"73.60\" y1=\"136.90\" x2=\"80.40\" y2=\"130.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"97.60\" y1=\"130.10\" x2=\"104.40\" y2=\"136.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"97.60\" y1=\"136.90\" x2=\"104.40\" y2=\"130.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"121.60\" y1=\"130.10\" x2=\"128.40\" y2=\"136.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"121.60\" y1=\"136.90\" x2=\"128.40\" y2=\"130.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"145.60\" y1=\"130.10\" x2=\"152.40\" y2=\"136.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"145.60\" y1=\"136.90\" x2=\"152.40\" y2=\"130.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"169.60\" y1=\"130.10\" x2=\"176.40\" y2=\"136.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"169.60\" y1=\"136.90\" x2=\"176.40\" y2=\"130.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"193.60\" y1=\"130.10\" x2=\"200.40\" y2=\"136.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"193.60\" y1=\"136.90\" x2=\"200.40\" y2=\"130.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"217.60\" y1=\"130.10\" x2=\"224.40\" y2=\"136.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"217.60\" y1=\"136.90\" x2=\"224.40\" y2=\"130.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"241.60\" y1=\"130.10\" x2=\"248.40\" y2=\"136.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"241.60\" y1=\"136.90\" x2=\"248.40\" y2=\"130.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"265.60\" y1=\"130.10\" x2=\"272.40\" y2=\"136.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"265.60\" y1=\"136.90\" x2=\"272.40\" y2=\"130.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"289.60\" y1=\"130.10\" x2=\"296.40\" y2=\"136.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"289.60\" y1=\"136.90\" x2=\"296.40\" y2=\"130.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"313.60\" y1=\"130.10\" x2=\"320.40\" y2=\"136.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"313.60\" y1=\"136.90\" x2=\"320.40\" y2=\"130.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"337.60\" y1=\"130.10\" x2=\"344.40\" y2=\"136.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"337.60\" y1=\"136.90\" x2=\"344.40\" y2=\"130.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"361.60\" y1=\"130.10\" x2=\"368.40\" y2=\"136.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"361.60\" y1=\"136.90\" x2=\"368.40\" y2=\"130.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"42.00\" y1=\"19.00\" x2=\"378.00\" y2=\"19.00\" stroke=\"#536670\" stroke-width=\"3\"/><line x1=\"71.00\" y1=\"20.00\" x2=\"71.00\" y2=\"107.00\" stroke=\"#536670\" stroke-width=\"2\"/><line x1=\"350.00\" y1=\"20.00\" x2=\"350.00\" y2=\"107.00\" stroke=\"#536670\" stroke-width=\"2\"/><line x1=\"71.00\" y1=\"107.00\" x2=\"350.00\" y2=\"107.00\" stroke=\"#973d22\" stroke-width=\"5\"/><line x1=\"164.00\" y1=\"107.00\" x2=\"218.00\" y2=\"107.00\" stroke=\"#973d22\" stroke-width=\"4\"/><polygon points=\"232.00,107.00 218.00,113.44 218.00,100.56\" fill=\"#973d22\"/><text x=\"247\" y=\"71\" text-anchor=\"middle\" fill=\"#973d22\" font-family=\"Arial, sans-serif\" font-size=\"17\">I</text><line x1=\"71.00\" y1=\"153.00\" x2=\"350.00\" y2=\"153.00\" stroke=\"#536670\" stroke-width=\"1.4\"/><line x1=\"71.00\" y1=\"148.00\" x2=\"71.00\" y2=\"158.00\" stroke=\"#536670\" stroke-width=\"2\"/><line x1=\"350.00\" y1=\"148.00\" x2=\"350.00\" y2=\"158.00\" stroke=\"#536670\" stroke-width=\"2\"/><text x=\"210.5\" y=\"175\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">8,0 cm</text></svg></span>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämvikt när trådspänningen är noll, BIℓ = mg</p><p>Kraften på ledaren är riktad uppåt. När trådarna precis slackar bär den magnetiska kraften hela tyngden.</p></li><li><p class=\"facit-rubrik\">Lös ut strömmen, I = mg/(Bℓ)</p><p>I = (0,00102 · 9,82)/(0,032 · 0,080) A ≈ 3,91 A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,9 A.</p></div>",
+  "familj": "Kraft på en strömförande ledare",
+  "familjNyckel": "magnetism__kraft_pa_en_stromforande_ledare",
+  "formaga": [
+    "problemlosning"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "självrättning": true,
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "ledtrad": "<p>Vilka krafter återstår på ledaren i det ögonblick då trådarna slutar bära den?</p>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "svarEnhet": "A",
+  "svarVardesiffror": 2,
+  "rättSvar": 3.9126562500000004,
+  "tolerans": 0.05
+},
+{
+  "id": "3.576",
+  "kap": 3,
+  "omr": "magnetism",
+  "niva": "C",
+  "typ": "bestäm magnetfältet med två dynamometeravläsningar",
+  "poang": "(0/2/0)",
+  "t": "<p>En vågrät ledare hänger i en dynamometer. Ledaren är vinkelrät mot fältet och 10 cm ligger i fältet. När strömmen är 3,8 A visar dynamometern 0,462 N. När strömmen vänds visar den 0,538 N. Hur stor är den magnetiska flödestätheten? Ange svaret i mT.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"410\" height=\"193\" viewBox=\"0 0 410 193\" role=\"img\" aria-label=\"Ledare upphängd i en dynamometer. Ledaren är 10 cm lång i fältet som går in i papperet. Strömriktningen kan vändas.\"><title>Ledare upphängd i en dynamometer. Ledaren är 10 cm lång i fältet som går in i papperet. Strömriktningen kan vändas.</title><rect x=\"56\" y=\"86\" width=\"280\" height=\"61\" fill=\"#edf5f8\" stroke=\"none\"/><line x1=\"72.60\" y1=\"89.10\" x2=\"79.40\" y2=\"95.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"72.60\" y1=\"95.90\" x2=\"79.40\" y2=\"89.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"96.60\" y1=\"89.10\" x2=\"103.40\" y2=\"95.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"96.60\" y1=\"95.90\" x2=\"103.40\" y2=\"89.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"120.60\" y1=\"89.10\" x2=\"127.40\" y2=\"95.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"120.60\" y1=\"95.90\" x2=\"127.40\" y2=\"89.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"144.60\" y1=\"89.10\" x2=\"151.40\" y2=\"95.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"144.60\" y1=\"95.90\" x2=\"151.40\" y2=\"89.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"168.60\" y1=\"89.10\" x2=\"175.40\" y2=\"95.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"168.60\" y1=\"95.90\" x2=\"175.40\" y2=\"89.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"192.60\" y1=\"89.10\" x2=\"199.40\" y2=\"95.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"192.60\" y1=\"95.90\" x2=\"199.40\" y2=\"89.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"216.60\" y1=\"89.10\" x2=\"223.40\" y2=\"95.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"216.60\" y1=\"95.90\" x2=\"223.40\" y2=\"89.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"240.60\" y1=\"89.10\" x2=\"247.40\" y2=\"95.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"240.60\" y1=\"95.90\" x2=\"247.40\" y2=\"89.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"264.60\" y1=\"89.10\" x2=\"271.40\" y2=\"95.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"264.60\" y1=\"95.90\" x2=\"271.40\" y2=\"89.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"288.60\" y1=\"89.10\" x2=\"295.40\" y2=\"95.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"288.60\" y1=\"95.90\" x2=\"295.40\" y2=\"89.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"312.60\" y1=\"89.10\" x2=\"319.40\" y2=\"95.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"312.60\" y1=\"95.90\" x2=\"319.40\" y2=\"89.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"72.60\" y1=\"113.10\" x2=\"79.40\" y2=\"119.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"72.60\" y1=\"119.90\" x2=\"79.40\" y2=\"113.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"96.60\" y1=\"113.10\" x2=\"103.40\" y2=\"119.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"96.60\" y1=\"119.90\" x2=\"103.40\" y2=\"113.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"120.60\" y1=\"113.10\" x2=\"127.40\" y2=\"119.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"120.60\" y1=\"119.90\" x2=\"127.40\" y2=\"113.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"144.60\" y1=\"113.10\" x2=\"151.40\" y2=\"119.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"144.60\" y1=\"119.90\" x2=\"151.40\" y2=\"113.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"168.60\" y1=\"113.10\" x2=\"175.40\" y2=\"119.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"168.60\" y1=\"119.90\" x2=\"175.40\" y2=\"113.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"192.60\" y1=\"113.10\" x2=\"199.40\" y2=\"119.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"192.60\" y1=\"119.90\" x2=\"199.40\" y2=\"113.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"216.60\" y1=\"113.10\" x2=\"223.40\" y2=\"119.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"216.60\" y1=\"119.90\" x2=\"223.40\" y2=\"113.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"240.60\" y1=\"113.10\" x2=\"247.40\" y2=\"119.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"240.60\" y1=\"119.90\" x2=\"247.40\" y2=\"113.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"264.60\" y1=\"113.10\" x2=\"271.40\" y2=\"119.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"264.60\" y1=\"119.90\" x2=\"271.40\" y2=\"113.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"288.60\" y1=\"113.10\" x2=\"295.40\" y2=\"119.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"288.60\" y1=\"119.90\" x2=\"295.40\" y2=\"113.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"312.60\" y1=\"113.10\" x2=\"319.40\" y2=\"119.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"312.60\" y1=\"119.90\" x2=\"319.40\" y2=\"113.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"72.60\" y1=\"137.10\" x2=\"79.40\" y2=\"143.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"72.60\" y1=\"143.90\" x2=\"79.40\" y2=\"137.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"96.60\" y1=\"137.10\" x2=\"103.40\" y2=\"143.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"96.60\" y1=\"143.90\" x2=\"103.40\" y2=\"137.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"120.60\" y1=\"137.10\" x2=\"127.40\" y2=\"143.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"120.60\" y1=\"143.90\" x2=\"127.40\" y2=\"137.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"144.60\" y1=\"137.10\" x2=\"151.40\" y2=\"143.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"144.60\" y1=\"143.90\" x2=\"151.40\" y2=\"137.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"168.60\" y1=\"137.10\" x2=\"175.40\" y2=\"143.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"168.60\" y1=\"143.90\" x2=\"175.40\" y2=\"137.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"192.60\" y1=\"137.10\" x2=\"199.40\" y2=\"143.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"192.60\" y1=\"143.90\" x2=\"199.40\" y2=\"137.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"216.60\" y1=\"137.10\" x2=\"223.40\" y2=\"143.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"216.60\" y1=\"143.90\" x2=\"223.40\" y2=\"137.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"240.60\" y1=\"137.10\" x2=\"247.40\" y2=\"143.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"240.60\" y1=\"143.90\" x2=\"247.40\" y2=\"137.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"264.60\" y1=\"137.10\" x2=\"271.40\" y2=\"143.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"264.60\" y1=\"143.90\" x2=\"271.40\" y2=\"137.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"288.60\" y1=\"137.10\" x2=\"295.40\" y2=\"143.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"288.60\" y1=\"143.90\" x2=\"295.40\" y2=\"137.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"312.60\" y1=\"137.10\" x2=\"319.40\" y2=\"143.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"312.60\" y1=\"143.90\" x2=\"319.40\" y2=\"137.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"176.00\" y1=\"14.00\" x2=\"244.00\" y2=\"14.00\" stroke=\"#536670\" stroke-width=\"3\"/><rect x=\"190\" y=\"26\" width=\"38\" height=\"47\" fill=\"#f3f5f2\" stroke=\"#172c39\"/><line x1=\"209.00\" y1=\"15.00\" x2=\"209.00\" y2=\"26.00\" stroke=\"#172c39\" stroke-width=\"2\"/><line x1=\"209.00\" y1=\"73.00\" x2=\"209.00\" y2=\"91.00\" stroke=\"#172c39\" stroke-width=\"2\"/><line x1=\"209.00\" y1=\"91.00\" x2=\"92.00\" y2=\"115.00\" stroke=\"#536670\" stroke-width=\"2\"/><line x1=\"209.00\" y1=\"91.00\" x2=\"324.00\" y2=\"115.00\" stroke=\"#536670\" stroke-width=\"2\"/><line x1=\"92.00\" y1=\"115.00\" x2=\"324.00\" y2=\"115.00\" stroke=\"#973d22\" stroke-width=\"4\"/><text x=\"273\" y=\"52\" text-anchor=\"start\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"15\">Dynamometer</text><line x1=\"92.00\" y1=\"159.00\" x2=\"324.00\" y2=\"159.00\" stroke=\"#536670\" stroke-width=\"1.4\"/><line x1=\"92.00\" y1=\"154.00\" x2=\"92.00\" y2=\"164.00\" stroke=\"#536670\" stroke-width=\"2\"/><line x1=\"324.00\" y1=\"154.00\" x2=\"324.00\" y2=\"164.00\" stroke=\"#536670\" stroke-width=\"2\"/><text x=\"208.0\" y=\"181\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">10 cm</text></svg></span>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dynamometerns två avläsningar, ΔT = 2F</p><p>Den magnetiska kraften växlar riktning. Avläsningarna ligger lika långt på var sin sida om tyngden. Kraftens storlek är (0,538 − 0,462)/2 N = 0,038 N.</p></li><li><p class=\"facit-rubrik\">Magnetfältet, B = F/(Iℓ)</p><p>B = 0,038/(3,8 · 0,10) T = 0,10 T.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 mT.</p></div>",
+  "familj": "Kraft på en strömförande ledare",
+  "familjNyckel": "magnetism__kraft_pa_en_stromforande_ledare",
+  "formaga": [
+    "problemlosning"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "självrättning": true,
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "ledtrad": "<p>Rita krafterna på ledaren före och efter att strömmen vänds. Vad motsvarar skillnaden mellan avläsningarna?</p>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "svarEnhet": "mT",
+  "svarVardesiffror": 2,
+  "rättSvar": 100,
+  "tolerans": 0.99
+},
+{
+  "id": "3.577",
+  "kap": 3,
+  "omr": "magnetism",
+  "niva": "C",
+  "typ": "bestäm flödestätheten ur en mätserie",
+  "poang": "(0/2/0)",
+  "t": "<p>En ledare är vinkelrät mot ett homogent fält. Längden i fältet är 15 cm. Kraftgivaren är inte nollställd. Hur stor är flödestätheten enligt mätserien? Ange svaret i mT.</p><table><thead><tr><th>Ström (A)</th><th>Kraftgivarens utslag (mN)</th></tr></thead><tbody><tr><td>0,0</td><td>8</td></tr><tr><td>1,0</td><td>20</td></tr><tr><td>2,0</td><td>32</td></tr><tr><td>3,0</td><td>44</td></tr></tbody></table>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm kraftökningen per ampere, ΔF/ΔI</p><p>Givaren visar 8 mN redan utan ström. Från 0 till 3,0 A ökar utslaget med 36 mN. Ökningen är 12 mN/A.</p></li><li><p class=\"facit-rubrik\">Magnetisk kraft, F = BIℓ</p><p>Lutningen är Bℓ. Det ger B = 0,012/0,15 T = 0,080 T.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 mT.</p></div>",
+  "familj": "Kraft på en strömförande ledare",
+  "familjNyckel": "magnetism__kraft_pa_en_stromforande_ledare",
+  "formaga": [
+    "problemlosning"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "självrättning": true,
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "ledtrad": "<p>Vilken skillnad mellan två mätvärden kan du använda även om givaren har ett nollfel?</p>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "svarEnhet": "mT",
+  "svarVardesiffror": 2,
+  "rättSvar": 80,
+  "tolerans": 1
+},
+{
+  "id": "3.578",
+  "kap": 3,
+  "omr": "magnetism",
+  "niva": "E",
+  "typ": "kraft när vinkeln mäts från normalen",
+  "poang": "(2/0/0)",
+  "t": "<p>I figuren bildar ledaren vinkeln 25° med den streckade linjen, som är vinkelrät mot magnetfältet. Fältet är 0,35 T och strömmen är 2,6 A. Av ledaren ligger 12 cm i fältet. Hur stor är kraften? Ange svaret i mN.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"179\" viewBox=\"0 0 380 179\" role=\"img\" aria-label=\"Magnetfältet pekar åt höger. Ledaren lutar 25 grader åt höger från en streckad linje vinkelrät mot fältet.\"><title>Magnetfältet pekar åt höger. Ledaren lutar 25 grader åt höger från en streckad linje vinkelrät mot fältet.</title><rect x=\"12\" y=\"9\" width=\"355\" height=\"157\" fill=\"#edf5f8\" stroke=\"none\"/><line x1=\"25.00\" y1=\"45.00\" x2=\"340.00\" y2=\"45.00\" stroke=\"#226585\" stroke-width=\"1.8\"/><polygon points=\"350.00,45.00 340.00,49.60 340.00,40.40\" fill=\"#226585\"/><line x1=\"25.00\" y1=\"99.00\" x2=\"340.00\" y2=\"99.00\" stroke=\"#226585\" stroke-width=\"1.8\"/><polygon points=\"350.00,99.00 340.00,103.60 340.00,94.40\" fill=\"#226585\"/><line x1=\"25.00\" y1=\"150.00\" x2=\"340.00\" y2=\"150.00\" stroke=\"#226585\" stroke-width=\"1.8\"/><polygon points=\"350.00,150.00 340.00,154.60 340.00,145.40\" fill=\"#226585\"/><line x1=\"138.00\" y1=\"138.00\" x2=\"138.00\" y2=\"21.00\" stroke=\"#536670\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"138.00\" y1=\"138.00\" x2=\"184.53\" y2=\"37.79\" stroke=\"#973d22\" stroke-width=\"4\"/><polygon points=\"190.00,26.00 189.95,40.31 179.10,35.27\" fill=\"#973d22\"/><path d=\"M138 85 A53 53 0 0 1 160.4 90\" fill=\"none\" stroke=\"#536670\" stroke-width=\"2\"/><text x=\"152\" y=\"74\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"15\">25°</text><text x=\"203\" y=\"30\" text-anchor=\"middle\" fill=\"#973d22\" font-family=\"Arial, sans-serif\" font-size=\"17\">I</text><text x=\"330\" y=\"37\" text-anchor=\"middle\" fill=\"#226585\" font-family=\"Arial, sans-serif\" font-size=\"17\">B</text></svg></span>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkel mellan ström och magnetfält, α = 90° − 25°</p><p>I kraftformeln ska vinkeln mätas från fältriktningen. Den vinkeln är 65°.</p></li><li><p class=\"facit-rubrik\">Magnetisk kraft, F = BIℓ sin α</p><p>F = 0,35 · 2,6 · 0,12 · sin 65° N ≈ 0,09897 N.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 99 mN.</p></div>",
+  "familj": "Kraft på en strömförande ledare",
+  "familjNyckel": "magnetism__kraft_pa_en_stromforande_ledare",
+  "formaga": [
+    "procedur"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "självrättning": true,
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "ledtrad": "<p>Från vilken linje har vinkeln i figuren mätts?</p>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "svarEnhet": "mN",
+  "svarVardesiffror": 2,
+  "rättSvar": 98.96881034440217,
+  "tolerans": 0.55
+},
+{
+  "id": "3.579",
+  "kap": 3,
+  "omr": "magnetism",
+  "niva": "C",
+  "typ": "summera krafter från två motriktade fält",
+  "poang": "(0/2/0)",
+  "t": "<p>En rak ledare för strömmen 3,0 A åt höger genom två fältzoner. Kryss visar fält in i papperet och punkter fält ut ur papperet. Utanför zonerna är fältet försumbart. Hur stor är den sammanlagda magnetiska kraften och åt vilket håll verkar den?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"430\" height=\"171\" viewBox=\"0 0 430 171\" role=\"img\" aria-label=\"Ström genom två angränsande fältzoner. Till vänster går fältet in i och till höger ut ur papperet.\"><title>Ström genom två angränsande fältzoner. Till vänster går fältet in i och till höger ut ur papperet.</title><rect x=\"23\" y=\"36\" width=\"202\" height=\"79\" fill=\"#edf5f8\" stroke=\"none\"/><line x1=\"36.60\" y1=\"48.10\" x2=\"43.40\" y2=\"54.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"36.60\" y1=\"54.90\" x2=\"43.40\" y2=\"48.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"60.60\" y1=\"48.10\" x2=\"67.40\" y2=\"54.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"60.60\" y1=\"54.90\" x2=\"67.40\" y2=\"48.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"84.60\" y1=\"48.10\" x2=\"91.40\" y2=\"54.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"84.60\" y1=\"54.90\" x2=\"91.40\" y2=\"48.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"108.60\" y1=\"48.10\" x2=\"115.40\" y2=\"54.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"108.60\" y1=\"54.90\" x2=\"115.40\" y2=\"48.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"132.60\" y1=\"48.10\" x2=\"139.40\" y2=\"54.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"132.60\" y1=\"54.90\" x2=\"139.40\" y2=\"48.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"156.60\" y1=\"48.10\" x2=\"163.40\" y2=\"54.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"156.60\" y1=\"54.90\" x2=\"163.40\" y2=\"48.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"180.60\" y1=\"48.10\" x2=\"187.40\" y2=\"54.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"180.60\" y1=\"54.90\" x2=\"187.40\" y2=\"48.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"204.60\" y1=\"48.10\" x2=\"211.40\" y2=\"54.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"204.60\" y1=\"54.90\" x2=\"211.40\" y2=\"48.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"36.60\" y1=\"72.10\" x2=\"43.40\" y2=\"78.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"36.60\" y1=\"78.90\" x2=\"43.40\" y2=\"72.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"60.60\" y1=\"72.10\" x2=\"67.40\" y2=\"78.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"60.60\" y1=\"78.90\" x2=\"67.40\" y2=\"72.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"84.60\" y1=\"72.10\" x2=\"91.40\" y2=\"78.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"84.60\" y1=\"78.90\" x2=\"91.40\" y2=\"72.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"108.60\" y1=\"72.10\" x2=\"115.40\" y2=\"78.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"108.60\" y1=\"78.90\" x2=\"115.40\" y2=\"72.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"132.60\" y1=\"72.10\" x2=\"139.40\" y2=\"78.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"132.60\" y1=\"78.90\" x2=\"139.40\" y2=\"72.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"156.60\" y1=\"72.10\" x2=\"163.40\" y2=\"78.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"156.60\" y1=\"78.90\" x2=\"163.40\" y2=\"72.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"180.60\" y1=\"72.10\" x2=\"187.40\" y2=\"78.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"180.60\" y1=\"78.90\" x2=\"187.40\" y2=\"72.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"204.60\" y1=\"72.10\" x2=\"211.40\" y2=\"78.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"204.60\" y1=\"78.90\" x2=\"211.40\" y2=\"72.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"36.60\" y1=\"96.10\" x2=\"43.40\" y2=\"102.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"36.60\" y1=\"102.90\" x2=\"43.40\" y2=\"96.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"60.60\" y1=\"96.10\" x2=\"67.40\" y2=\"102.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"60.60\" y1=\"102.90\" x2=\"67.40\" y2=\"96.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"84.60\" y1=\"96.10\" x2=\"91.40\" y2=\"102.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"84.60\" y1=\"102.90\" x2=\"91.40\" y2=\"96.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"108.60\" y1=\"96.10\" x2=\"115.40\" y2=\"102.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"108.60\" y1=\"102.90\" x2=\"115.40\" y2=\"96.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"132.60\" y1=\"96.10\" x2=\"139.40\" y2=\"102.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"132.60\" y1=\"102.90\" x2=\"139.40\" y2=\"96.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"156.60\" y1=\"96.10\" x2=\"163.40\" y2=\"102.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"156.60\" y1=\"102.90\" x2=\"163.40\" y2=\"96.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"180.60\" y1=\"96.10\" x2=\"187.40\" y2=\"102.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"180.60\" y1=\"102.90\" x2=\"187.40\" y2=\"96.10\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"204.60\" y1=\"96.10\" x2=\"211.40\" y2=\"102.90\" stroke=\"#226585\" stroke-width=\"2\"/><line x1=\"204.60\" y1=\"102.90\" x2=\"211.40\" y2=\"96.10\" stroke=\"#226585\" stroke-width=\"2\"/><rect x=\"230\" y=\"36\" width=\"135\" height=\"79\" fill=\"#edf5f8\" stroke=\"none\"/><circle cx=\"249.5\" cy=\"51.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"273.5\" cy=\"51.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"297.5\" cy=\"51.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"321.5\" cy=\"51.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"345.5\" cy=\"51.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"249.5\" cy=\"75.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"273.5\" cy=\"75.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"297.5\" cy=\"75.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"321.5\" cy=\"75.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"345.5\" cy=\"75.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"249.5\" cy=\"99.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"273.5\" cy=\"99.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"297.5\" cy=\"99.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"321.5\" cy=\"99.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"345.5\" cy=\"99.5\" r=\"2.7\" fill=\"#226585\" stroke=\"none\" stroke-width=\"2\"/><text x=\"122\" y=\"24\" text-anchor=\"middle\" fill=\"#226585\" font-family=\"Arial, sans-serif\" font-size=\"17\">30 mT</text><text x=\"296\" y=\"24\" text-anchor=\"middle\" fill=\"#226585\" font-family=\"Arial, sans-serif\" font-size=\"17\">20 mT</text><line x1=\"9.00\" y1=\"76.00\" x2=\"397.00\" y2=\"76.00\" stroke=\"#973d22\" stroke-width=\"4\"/><polygon points=\"410.00,76.00 397.00,81.98 397.00,70.02\" fill=\"#973d22\"/><text x=\"398\" y=\"61\" text-anchor=\"middle\" fill=\"#973d22\" font-family=\"Arial, sans-serif\" font-size=\"17\">I</text><line x1=\"23.00\" y1=\"129.00\" x2=\"225.00\" y2=\"129.00\" stroke=\"#536670\" stroke-width=\"1.4\"/><line x1=\"23.00\" y1=\"124.00\" x2=\"23.00\" y2=\"134.00\" stroke=\"#536670\" stroke-width=\"2\"/><line x1=\"225.00\" y1=\"124.00\" x2=\"225.00\" y2=\"134.00\" stroke=\"#536670\" stroke-width=\"2\"/><text x=\"124.0\" y=\"151\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">12 cm</text><line x1=\"230.00\" y1=\"129.00\" x2=\"365.00\" y2=\"129.00\" stroke=\"#536670\" stroke-width=\"1.4\"/><line x1=\"230.00\" y1=\"124.00\" x2=\"230.00\" y2=\"134.00\" stroke=\"#536670\" stroke-width=\"2\"/><line x1=\"365.00\" y1=\"124.00\" x2=\"365.00\" y2=\"134.00\" stroke=\"#536670\" stroke-width=\"2\"/><text x=\"297.5\" y=\"151\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">8,0 cm</text></svg></span>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Magnetisk kraft i varje zon, F = BIℓ</p><p>Vänster zon ger 0,030 · 3,0 · 0,12 N = 10,8 mN uppåt. Höger zon ger 0,020 · 3,0 · 0,080 N = 4,8 mN nedåt.</p></li><li><p class=\"facit-rubrik\">Resultant, F = F₁ − F₂</p><p>Kraften uppåt är störst. Skillnaden är 10,8 − 4,8 = 6,0 mN.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0 mN uppåt.</p></div>",
+  "familj": "Kraft på en strömförande ledare",
+  "familjNyckel": "magnetism__kraft_pa_en_stromforande_ledare",
+  "formaga": [
+    "problemlosning"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "självrättning": true,
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "ledtrad": "<p>Bestäm kraftens riktning i en zon i taget innan du lägger ihop bidragen.</p>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "6,0 mN uppåt",
+      "ratt": true
+    },
+    {
+      "txt": "6,0 mN nedåt",
+      "ratt": false,
+      "kommentar": "Kraften är störst i den vänstra zonen. Använd högerhandsregeln där."
+    },
+    {
+      "txt": "16 mN uppåt",
+      "ratt": false,
+      "kommentar": "Fälten har motsatt riktning, så de två kraftbeloppen ska subtraheras."
+    },
+    {
+      "txt": "0 N",
+      "ratt": false,
+      "kommentar": "Både flödestätheten och ledarlängden skiljer sig mellan zonerna."
+    }
+  ]
+},
+{
+  "id": "3.580",
+  "kap": 3,
+  "omr": "magnetism",
+  "niva": "C",
+  "typ": "tolka en våg under en magnet",
+  "poang": "(0/2/0)",
+  "t": "<p>En magnet står på en våg. En rak ledare hålls av ett separat stativ och rör varken magneten eller vågen. När strömmen slås på verkar en uppåtriktad magnetisk kraft på 19,6 mN på ledaren. Hur ändras vågens visning? Använd g = 9,82 m/s².</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons tredje lag</p><p>Magneten påverkas av en lika stor kraft nedåt som ledaren påverkas av uppåt. Vågen måste därför trycka hårdare på magneten.</p></li><li><p class=\"facit-rubrik\">Ändring av vågens massvisning, Δm = F/g</p><p>Δm = 0,0196/9,82 kg ≈ 0,0020 kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den ökar med 2,0 g.</p></div>",
+  "familj": "Kraft på en strömförande ledare",
+  "familjNyckel": "magnetism__kraft_pa_en_stromforande_ledare",
+  "formaga": [
+    "problemlosning"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "självrättning": true,
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "ledtrad": "<p>Skilj på kraften på ledaren och kraften på föremålet som står på vågen.</p>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "Den minskar med 2,0 g",
+      "ratt": false,
+      "kommentar": "Magneten påverkas av motkraften till kraften på ledaren."
+    },
+    {
+      "txt": "Den är oförändrad",
+      "ratt": false,
+      "kommentar": "Magneten tar emot en kraft även om ledaren saknar mekanisk kontakt med vågen."
+    },
+    {
+      "txt": "Den ökar med 2,0 g",
+      "ratt": true
+    },
+    {
+      "txt": "Den ökar med 19,6 g",
+      "ratt": false,
+      "kommentar": "Omvandla först mN till N och dividera sedan med g."
+    }
+  ]
+},
+{
+  "id": "3.581",
+  "kap": 3,
+  "omr": "magnetism",
+  "niva": "E",
+  "typ": "jämför två möjliga vinklar i ett magnetfält",
+  "poang": "(2/0/0)",
+  "t": "<p>En ledare i ett homogent fält kan vridas genom 180°. När vinkeln mellan strömmen och fältet är 40° visar en givare kraftens storlek. Vid vilken annan vinkel i samma intervall visar givaren lika stor kraft?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vinkelräta komponenter, F = BIℓ sin α</p><p>Strömmen, ledarlängden och flödestätheten är oförändrade. Sinus är lika stor för två vinklar som ligger lika långt från 90°.</p></li><li><p class=\"facit-rubrik\">Den andra vinkeln, α₂ = 180° − α₁</p><p>180° − 40° = 140°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140°.</p></div>",
+  "familj": "Kraft på en strömförande ledare",
+  "familjNyckel": "magnetism__kraft_pa_en_stromforande_ledare",
+  "formaga": [
+    "begrepp"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "självrättning": true,
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "ledtrad": "<p>Skissa ledaren på var sin sida om riktningen för maximal kraft.</p>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "50°",
+      "ratt": false,
+      "kommentar": "Den kompletterande vinkeln till 90° ger i allmänhet en annan sinus."
+    },
+    {
+      "txt": "80°",
+      "ratt": false,
+      "kommentar": "Att fördubbla vinkeln ger inte samma vinkelräta komponent."
+    },
+    {
+      "txt": "140°",
+      "ratt": true
+    },
+    {
+      "txt": "160°",
+      "ratt": false,
+      "kommentar": "Jämför hur långt vinklarna ligger från 90°."
+    }
+  ]
+},
+{
+  "id": "3.582",
+  "kap": 3,
+  "omr": "orsted",
+  "niva": "C",
+  "typ": "jämför fält från magneter och från två ledare",
+  "poang": "(0/2/0)",
+  "t": "<p>I A ger vardera magneten ett fält på 10 mT i P. I B och C ger vardera ledaren 10 µT i P. Kryss betyder ström in i papperet och punkt betyder ström ut ur papperet. I de två sista figurerna är vinkeln mellan linjerna från P till ledarna 90°. Vilka riktningar har de tre resulterande magnetfälten?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"540\" height=\"148\" viewBox=\"0 0 540 148\" role=\"img\" aria-label=\"A har en sydpol till vänster om P och en nordpol under P. I B och C ligger två ledare symmetriskt nedanför P. Strömmarna går in/in i B och in/ut i C.\"><title>A har en sydpol till vänster om P och en nordpol under P. I B och C ligger två ledare symmetriskt nedanför P. Strömmarna går in/in i B och in/ut i C.</title><g transform=\"translate(4,0)\"><text x=\"78\" y=\"21\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">A</text><rect x=\"8\" y=\"52\" width=\"68\" height=\"24\" fill=\"#eff2f4\" stroke=\"#172c39\"/><line x1=\"42.00\" y1=\"52.00\" x2=\"42.00\" y2=\"76.00\" stroke=\"#172c39\" stroke-width=\"2\"/><text x=\"25\" y=\"70\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"15\">N</text><text x=\"59\" y=\"70\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"15\">S</text><circle cx=\"113\" cy=\"64\" r=\"3\" fill=\"#172c39\" stroke=\"#172c39\" stroke-width=\"2\"/><text x=\"127\" y=\"59\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"16\">P</text><rect x=\"100\" y=\"82\" width=\"26\" height=\"54\" fill=\"#eff2f4\" stroke=\"#172c39\"/><line x1=\"100.00\" y1=\"108.00\" x2=\"126.00\" y2=\"108.00\" stroke=\"#172c39\" stroke-width=\"2\"/><text x=\"113\" y=\"101\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"15\">N</text><text x=\"113\" y=\"128\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"15\">S</text></g><g transform=\"translate(182,0)\"><text x=\"78\" y=\"21\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">B</text><line x1=\"31.00\" y1=\"108.00\" x2=\"88.00\" y2=\"51.00\" stroke=\"#536670\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"88.00\" y1=\"51.00\" x2=\"145.00\" y2=\"108.00\" stroke=\"#536670\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"81.00\" y1=\"58.00\" x2=\"88.00\" y2=\"65.00\" stroke=\"#536670\" stroke-width=\"1\"/><line x1=\"88.00\" y1=\"65.00\" x2=\"95.00\" y2=\"58.00\" stroke=\"#536670\" stroke-width=\"1\"/><circle cx=\"88\" cy=\"51\" r=\"3\" fill=\"#172c39\" stroke=\"#172c39\" stroke-width=\"2\"/><text x=\"102\" y=\"49\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"16\">P</text><circle cx=\"31\" cy=\"108\" r=\"10\" fill=\"white\" stroke=\"#973d22\" stroke-width=\"2\"/><line x1=\"25.00\" y1=\"102.00\" x2=\"37.00\" y2=\"114.00\" stroke=\"#973d22\" stroke-width=\"2\"/><line x1=\"25.00\" y1=\"114.00\" x2=\"37.00\" y2=\"102.00\" stroke=\"#973d22\" stroke-width=\"2\"/><circle cx=\"145\" cy=\"108\" r=\"10\" fill=\"white\" stroke=\"#973d22\" stroke-width=\"2\"/><line x1=\"139.00\" y1=\"102.00\" x2=\"151.00\" y2=\"114.00\" stroke=\"#973d22\" stroke-width=\"2\"/><line x1=\"139.00\" y1=\"114.00\" x2=\"151.00\" y2=\"102.00\" stroke=\"#973d22\" stroke-width=\"2\"/></g><g transform=\"translate(360,0)\"><text x=\"78\" y=\"21\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">C</text><line x1=\"31.00\" y1=\"108.00\" x2=\"88.00\" y2=\"51.00\" stroke=\"#536670\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"88.00\" y1=\"51.00\" x2=\"145.00\" y2=\"108.00\" stroke=\"#536670\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"81.00\" y1=\"58.00\" x2=\"88.00\" y2=\"65.00\" stroke=\"#536670\" stroke-width=\"1\"/><line x1=\"88.00\" y1=\"65.00\" x2=\"95.00\" y2=\"58.00\" stroke=\"#536670\" stroke-width=\"1\"/><circle cx=\"88\" cy=\"51\" r=\"3\" fill=\"#172c39\" stroke=\"#172c39\" stroke-width=\"2\"/><text x=\"102\" y=\"49\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"16\">P</text><circle cx=\"31\" cy=\"108\" r=\"10\" fill=\"white\" stroke=\"#973d22\" stroke-width=\"2\"/><line x1=\"25.00\" y1=\"102.00\" x2=\"37.00\" y2=\"114.00\" stroke=\"#973d22\" stroke-width=\"2\"/><line x1=\"25.00\" y1=\"114.00\" x2=\"37.00\" y2=\"102.00\" stroke=\"#973d22\" stroke-width=\"2\"/><circle cx=\"145\" cy=\"108\" r=\"10\" fill=\"white\" stroke=\"#973d22\" stroke-width=\"2\"/><circle cx=\"145\" cy=\"108\" r=\"2.7\" fill=\"#973d22\" stroke=\"none\" stroke-width=\"2\"/></g></svg></span>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stavmagneterna i A</p><p>Utanför magneterna går fältet från nordpol mot sydpol. Bidragen i P pekar åt vänster och uppåt. Beloppet blir √2 · 10 mT ≈ 14 mT.</p></li><li><p class=\"facit-rubrik\">Ledarna i B och C</p><p>I B går båda fälten medurs kring sina ledare. Vid P pekar de snett nedåt åt höger respektive snett uppåt åt höger. I C vänds det högra bidraget. Resultanten blir åt höger i B och nedåt i C. Båda har beloppet √2 · 10 µT ≈ 14 µT.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A snett uppåt åt vänster, B åt höger, C nedåt.</p></div>",
+  "familj": "Resulterande magnetfält",
+  "familjNyckel": "orsted__resulterande_magnetfalt",
+  "formaga": [
+    "begrepp"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "självrättning": true,
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "ledtrad": "<p>Rita två små fältpilar i varje punkt P. För en ledare är fältpilen tangent till en cirkel kring ledaren.</p>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "A snett uppåt åt höger, B åt höger, C nedåt",
+      "ratt": false,
+      "kommentar": "Fältet utanför den vänstra magneten går mot dess sydpol."
+    },
+    {
+      "txt": "A snett uppåt åt vänster, B nedåt, C åt höger",
+      "ratt": false,
+      "kommentar": "När strömmarna går åt samma håll tar de lodräta komponenterna i B ut varandra."
+    },
+    {
+      "txt": "A snett uppåt åt vänster, B åt höger, C nedåt",
+      "ratt": true
+    },
+    {
+      "txt": "A snett nedåt åt vänster, B åt vänster, C uppåt",
+      "ratt": false,
+      "kommentar": "En nordpol ger fält bort från polen. En ström in i papperet ger medurs fält."
+    }
+  ]
+},
+{
+  "id": "3.583",
+  "kap": 3,
+  "omr": "orsted",
+  "niva": "E",
+  "typ": "summera magnetfält i en kvadrats mitt",
+  "poang": "(2/0/0)",
+  "t": "<p>Tre långa ledare går vinkelrätt in i papperet i hörnen A, B och C. Varje ledare ger flödestätheten 15 mT i kvadratens mitt P. Vilket är det sammanlagda magnetfältet i P?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"168\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Tre ledare i en kvadrat. A uppe till vänster, B uppe till höger, C nere till höger. Alla strömmar går in i papperet.\"><title>Tre ledare i en kvadrat. A uppe till vänster, B uppe till höger, C nere till höger. Alla strömmar går in i papperet.</title><rect x=\"111\" y=\"26\" width=\"108\" height=\"108\" fill=\"white\" stroke=\"#536670\"/><line x1=\"111.00\" y1=\"26.00\" x2=\"219.00\" y2=\"134.00\" stroke=\"#536670\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"111.00\" y1=\"134.00\" x2=\"219.00\" y2=\"26.00\" stroke=\"#536670\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><circle cx=\"111\" cy=\"26\" r=\"9\" fill=\"white\" stroke=\"#973d22\" stroke-width=\"2\"/><line x1=\"106.00\" y1=\"21.00\" x2=\"116.00\" y2=\"31.00\" stroke=\"#973d22\" stroke-width=\"2\"/><line x1=\"106.00\" y1=\"31.00\" x2=\"116.00\" y2=\"21.00\" stroke=\"#973d22\" stroke-width=\"2\"/><text x=\"92\" y=\"31\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">A</text><circle cx=\"219\" cy=\"26\" r=\"9\" fill=\"white\" stroke=\"#973d22\" stroke-width=\"2\"/><line x1=\"214.00\" y1=\"21.00\" x2=\"224.00\" y2=\"31.00\" stroke=\"#973d22\" stroke-width=\"2\"/><line x1=\"214.00\" y1=\"31.00\" x2=\"224.00\" y2=\"21.00\" stroke=\"#973d22\" stroke-width=\"2\"/><text x=\"238\" y=\"31\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">B</text><circle cx=\"219\" cy=\"134\" r=\"9\" fill=\"white\" stroke=\"#973d22\" stroke-width=\"2\"/><line x1=\"214.00\" y1=\"129.00\" x2=\"224.00\" y2=\"139.00\" stroke=\"#973d22\" stroke-width=\"2\"/><line x1=\"214.00\" y1=\"139.00\" x2=\"224.00\" y2=\"129.00\" stroke=\"#973d22\" stroke-width=\"2\"/><text x=\"238\" y=\"139\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">C</text><circle cx=\"165\" cy=\"80\" r=\"3\" fill=\"#172c39\" stroke=\"#172c39\" stroke-width=\"2\"/><text x=\"165\" y=\"61\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">P</text></svg></span>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför A och C</p><p>Ledarna ligger i motsatta hörn och har ström åt samma håll. Deras fält i P är lika stora och motriktade.</p></li><li><p class=\"facit-rubrik\">Bestäm fältet från B</p><p>P ligger snett nedåt åt vänster från B. Tangenten i den medurs fältriktningen pekar därför snett uppåt åt vänster.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 mT snett uppåt åt vänster.</p></div>",
+  "familj": "Resulterande magnetfält",
+  "familjNyckel": "orsted__resulterande_magnetfalt",
+  "formaga": [
+    "begrepp"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "självrättning": true,
+  "traningsniva": 2,
+  "arbetsinsats": 1,
+  "ledtrad": "<p>Leta först efter två ledare vars bidrag tar ut varandra.</p>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "visaAlternativ": true,
+  "alternativ": [
+    {
+      "txt": "0 mT",
+      "ratt": false,
+      "kommentar": "Två bidrag tar ut varandra. Ett tredje återstår."
+    },
+    {
+      "txt": "15 mT snett uppåt åt vänster",
+      "ratt": true
+    },
+    {
+      "txt": "15 mT snett nedåt åt höger",
+      "ratt": false,
+      "kommentar": "För en ström in i papperet går fältet medurs runt ledaren."
+    },
+    {
+      "txt": "45 mT snett uppåt åt vänster",
+      "ratt": false,
+      "kommentar": "De tre fältbidragen är vektorer med olika riktningar."
+    }
+  ]
+},
+{
+  "id": "3.584",
+  "kap": 3,
+  "omr": "orsted",
+  "niva": "C",
+  "typ": "summera tre fält när en ström vänds",
+  "poang": "(0/2/0)",
+  "t": "<p>Tre långa ledare går genom hörnen A, B och C i en kvadrat. I A går strömmen ut ur papperet, i B och C in i papperet. Varje ledare ger ett magnetfält på 15 mT i kvadratens mitt P. Hur stor är den resulterande flödestätheten i P? Ange svaret i mT.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"168\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Tre ledare i en kvadrat. A uppe till vänster, B uppe till höger, C nere till höger. A har ström ut ur papperet.\"><title>Tre ledare i en kvadrat. A uppe till vänster, B uppe till höger, C nere till höger. A har ström ut ur papperet.</title><rect x=\"111\" y=\"26\" width=\"108\" height=\"108\" fill=\"white\" stroke=\"#536670\"/><line x1=\"111.00\" y1=\"26.00\" x2=\"219.00\" y2=\"134.00\" stroke=\"#536670\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><line x1=\"111.00\" y1=\"134.00\" x2=\"219.00\" y2=\"26.00\" stroke=\"#536670\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><circle cx=\"111\" cy=\"26\" r=\"9\" fill=\"white\" stroke=\"#973d22\" stroke-width=\"2\"/><circle cx=\"111\" cy=\"26\" r=\"2.7\" fill=\"#973d22\" stroke=\"none\" stroke-width=\"2\"/><text x=\"92\" y=\"31\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">A</text><circle cx=\"219\" cy=\"26\" r=\"9\" fill=\"white\" stroke=\"#973d22\" stroke-width=\"2\"/><line x1=\"214.00\" y1=\"21.00\" x2=\"224.00\" y2=\"31.00\" stroke=\"#973d22\" stroke-width=\"2\"/><line x1=\"214.00\" y1=\"31.00\" x2=\"224.00\" y2=\"21.00\" stroke=\"#973d22\" stroke-width=\"2\"/><text x=\"238\" y=\"31\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">B</text><circle cx=\"219\" cy=\"134\" r=\"9\" fill=\"white\" stroke=\"#973d22\" stroke-width=\"2\"/><line x1=\"214.00\" y1=\"129.00\" x2=\"224.00\" y2=\"139.00\" stroke=\"#973d22\" stroke-width=\"2\"/><line x1=\"214.00\" y1=\"139.00\" x2=\"224.00\" y2=\"129.00\" stroke=\"#973d22\" stroke-width=\"2\"/><text x=\"238\" y=\"139\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">C</text><circle cx=\"165\" cy=\"80\" r=\"3\" fill=\"#172c39\" stroke=\"#172c39\" stroke-width=\"2\"/><text x=\"165\" y=\"61\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">P</text></svg></span>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera fälten från A och C</p><p>Båda dessa bidrag pekar nu snett uppåt åt höger. Tillsammans ger de 30 mT. Bidraget från B är 15 mT snett uppåt åt vänster.</p></li><li><p class=\"facit-rubrik\">Vinkelräta bidrag, B = √(B₁² + B₂²)</p><p>B = √(30² + 15²) mT ≈ 33,54 mT. Resultanten ligger arctan(15/30) ≈ 27° från den större fältpilen mot den mindre, alltså cirka 72° uppåt från horisontalen åt höger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34 mT.</p></div>",
+  "familj": "Resulterande magnetfält",
+  "familjNyckel": "orsted__resulterande_magnetfalt",
+  "formaga": [
+    "problemlosning"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "självrättning": true,
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "ledtrad": "<p>Markera fältpilarna i P. Två pilar sammanfaller och den tredje är vinkelrät mot dem.</p>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "svarEnhet": "mT",
+  "svarVardesiffror": 2,
+  "rättSvar": 33.54101966249685,
+  "tolerans": 0.51
 }
 ];

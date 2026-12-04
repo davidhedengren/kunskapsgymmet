@@ -82993,7 +82993,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Kraften är omvänt proportionell mot avståndet i kvadrat.</p>",
-        "t": "<p>Kraften mellan två kulor är 0,239733 mN när avståndet är 3,0 cm. Avståndet ökas till 6,0 cm. Laddningarna ändras inte.</p><p>Hur stor blir kraften om avståndet fördubblas?</p>",
+        "t": "<p>Kraften mellan två laddade kulor är 0,24 mN när avståndet är 3,0 cm. Laddningarna ändras inte.</p><p>Hur stor blir kraften om avståndet fördubblas?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -83145,7 +83145,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Dela den större kraften med den mindre.</p>",
-        "t": "<p>Två protoner påverkar varandra med en elektrisk kraft på \\(2{,}3072\\cdot10^{-24}\\,\\mathrm N\\) och en gravitationskraft på \\(1{,}86801\\cdot10^{-60}\\,\\mathrm N\\).</p><p>Hur många gånger större är den elektriska kraften?</p>",
+        "t": "<p>Två protoner påverkar varandra med en elektrisk kraft på \\(2{,}31\\cdot10^{-24}\\,\\mathrm N\\) och en gravitationskraft på \\(1{,}87\\cdot10^{-60}\\,\\mathrm N\\).</p><p>Hur många gånger större är den elektriska kraften?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -83307,7 +83307,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Vad säger Newtons tredje lag om två kroppar som påverkar varandra?</p>",
-        "t": "<p>Två laddade kulor dras mot varandra. Kraften på den vänstra är 1,4046875·10⁻⁴ N.</p><p>Vilket påstående om kraften på den högra kulan stämmer?</p>",
+        "t": "<p>Två laddade kulor dras mot varandra. Kraften på den vänstra är 1,4·10⁻⁴ N.</p><p>Vilket påstående om kraften på den högra kulan stämmer?</p>",
         "alternativ": [
           {
             "txt": "Den är lika stor, enligt Newtons tredje lag.",
@@ -96733,7 +96733,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Krafterna går åt samma håll. Hur beräknas summan?</p>",
-        "t": "<p>En kula påverkas av två elektriska krafter åt höger: \\(99{,}8889\\,\\mu\\mathrm N\\) och \\(28{,}768\\,\\mu\\mathrm N\\).</p><p>Hur stor är den resulterande kraften på mittkulan?</p>",
+        "t": "<p>En kula påverkas av två elektriska krafter åt höger: \\(99{,}9\\,\\mu\\mathrm N\\) och \\(28{,}8\\,\\mu\\mathrm N\\).</p><p>Hur stor är den resulterande kraften på mittkulan?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -194889,7 +194889,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Multiplicera den givna laddningen med 10.</p>",
-        "t": "<p>Laddningen Q är 0,126561 µC. En annan laddning är tio gånger så stor.</p><p>Bestäm laddningen 10Q.</p>",
+        "t": "<p>Laddningen Q är 0,127 µC. En annan laddning är tio gånger så stor.</p><p>Bestäm laddningen 10Q.</p>",
         "arbetsinsats": 1
       }
     ],
@@ -195017,7 +195017,7 @@ window.BANK = [
         "traningsniva": 3,
         "poang": "0/1/0",
         "ledtrad": "<p>Rita krafterna på den hängande kulan. Vilka krafter måste tråden balansera?</p>",
-        "t": "<p>En stillastående kula med massan 7,50 g och laddningen +32,0 nC hänger i en tråd. En kula med laddningen −58,0 nC hålls rakt under den. Avståndet mellan mittpunkterna är 2,00 cm.</p><p>Hur stor är spännkraften i tråden?</p><div class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 350\" width=\"460\" height=\"350\" role=\"img\" aria-label=\"En positiv kula hänger i en tråd, med en negativ kula rakt under\"><path d=\"M140 30 H300 M220 30 V110\" stroke=\"#566f85\" stroke-width=\"2\" fill=\"none\"/><text x=\"270\" y=\"70\" font-size=\"19\">tråd</text><circle cx=\"220\" cy=\"135\" r=\"23\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"220\" y=\"144\" text-anchor=\"middle\" font-size=\"28\" fill=\"#bf2835\">+</text><text x=\"164\" y=\"144\" text-anchor=\"end\" font-size=\"19\">hängande kula</text><circle cx=\"220\" cy=\"265\" r=\"23\" fill=\"#e0edf9\" stroke=\"#2563a5\" stroke-width=\"2\"/><text x=\"220\" y=\"274\" text-anchor=\"middle\" font-size=\"28\" fill=\"#2563a5\">−</text><path d=\"M327 135 H341 M327 265 H341 M334 135 V265\" stroke=\"#566f85\" fill=\"none\"/><text x=\"357\" y=\"205\" font-size=\"19\">avstånd</text></svg></div>",
+        "t": "<p>En kula med massan 7,50 g och laddningen +32,0 nC hänger stilla i en tråd. En kula med laddningen −58,0 nC hålls rakt under den. Avståndet mellan mittpunkterna är 2,00 cm.</p><p>Hur stor är spännkraften i tråden?</p><div class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 350\" width=\"460\" height=\"350\" role=\"img\" aria-label=\"En positiv kula hänger i en tråd, med en negativ kula rakt under\"><path d=\"M140 30 H300 M220 30 V110\" stroke=\"#566f85\" stroke-width=\"2\" fill=\"none\"/><text x=\"270\" y=\"70\" font-size=\"19\">tråd</text><circle cx=\"220\" cy=\"135\" r=\"23\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"220\" y=\"144\" text-anchor=\"middle\" font-size=\"28\" fill=\"#bf2835\">+</text><text x=\"164\" y=\"144\" text-anchor=\"end\" font-size=\"19\">hängande kula</text><circle cx=\"220\" cy=\"265\" r=\"23\" fill=\"#e0edf9\" stroke=\"#2563a5\" stroke-width=\"2\"/><text x=\"220\" y=\"274\" text-anchor=\"middle\" font-size=\"28\" fill=\"#2563a5\">−</text><path d=\"M327 135 H341 M327 265 H341 M334 135 V265\" stroke=\"#566f85\" fill=\"none\"/><text x=\"357\" y=\"205\" font-size=\"19\">avstånd</text></svg></div>",
         "arbetsinsats": 2
       },
       {
@@ -195035,7 +195035,7 @@ window.BANK = [
         "traningsniva": 4,
         "poang": "0/1/0",
         "ledtrad": "<p>Hur stor elektrisk kraft kan tråden bära efter att tyngdkraften räknats bort?</p>",
-        "t": "<p>En stillastående kula med massan 4,50 g och laddningen +45,0 nC hänger i en tråd som tål högst 0,15 N. En kula med laddningen −78,0 nC hålls rakt under den.</p><p>Hur litet får avståndet mellan kulornas mittpunkter vara utan att tråden går av?</p><div class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 350\" width=\"460\" height=\"350\" role=\"img\" aria-label=\"En positiv kula hänger i en tråd, med en negativ kula rakt under\"><path d=\"M140 30 H300 M220 30 V110\" stroke=\"#566f85\" stroke-width=\"2\" fill=\"none\"/><text x=\"270\" y=\"70\" font-size=\"19\">tråd</text><circle cx=\"220\" cy=\"135\" r=\"23\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"220\" y=\"144\" text-anchor=\"middle\" font-size=\"28\" fill=\"#bf2835\">+</text><text x=\"164\" y=\"144\" text-anchor=\"end\" font-size=\"19\">hängande kula</text><circle cx=\"220\" cy=\"265\" r=\"23\" fill=\"#e0edf9\" stroke=\"#2563a5\" stroke-width=\"2\"/><text x=\"220\" y=\"274\" text-anchor=\"middle\" font-size=\"28\" fill=\"#2563a5\">−</text><path d=\"M327 135 H341 M327 265 H341 M334 135 V265\" stroke=\"#566f85\" fill=\"none\"/><text x=\"357\" y=\"205\" font-size=\"19\">avstånd</text></svg></div>",
+        "t": "<p>En kula med massan 4,50 g och laddningen +45,0 nC hänger stilla i en tråd som tål högst 0,15 N. En kula med laddningen −78,0 nC hålls rakt under den.</p><p>Hur litet får avståndet mellan kulornas mittpunkter vara utan att tråden går av?</p><div class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 350\" width=\"460\" height=\"350\" role=\"img\" aria-label=\"En positiv kula hänger i en tråd, med en negativ kula rakt under\"><path d=\"M140 30 H300 M220 30 V110\" stroke=\"#566f85\" stroke-width=\"2\" fill=\"none\"/><text x=\"270\" y=\"70\" font-size=\"19\">tråd</text><circle cx=\"220\" cy=\"135\" r=\"23\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"220\" y=\"144\" text-anchor=\"middle\" font-size=\"28\" fill=\"#bf2835\">+</text><text x=\"164\" y=\"144\" text-anchor=\"end\" font-size=\"19\">hängande kula</text><circle cx=\"220\" cy=\"265\" r=\"23\" fill=\"#e0edf9\" stroke=\"#2563a5\" stroke-width=\"2\"/><text x=\"220\" y=\"274\" text-anchor=\"middle\" font-size=\"28\" fill=\"#2563a5\">−</text><path d=\"M327 135 H341 M327 265 H341 M334 135 V265\" stroke=\"#566f85\" fill=\"none\"/><text x=\"357\" y=\"205\" font-size=\"19\">avstånd</text></svg></div>",
         "arbetsinsats": 2
       }
     ],
@@ -195594,7 +195594,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Dela den givna kraften med protonens massa.</p>",
-        "t": "<p>En proton påverkas av den elektriska kraften \\(2{,}8804\\cdot10^{-13}\\,\\mathrm N\\).</p><p>Hur stor acceleration ger den elektriska kraften på protonen?</p>",
+        "t": "<p>En proton påverkas av den elektriska kraften \\(2{,}88\\cdot10^{-13}\\,\\mathrm N\\).</p><p>Hur stor acceleration ger den elektriska kraften på protonen?</p>",
         "arbetsinsats": 1
       }
     ],

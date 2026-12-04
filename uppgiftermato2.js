@@ -109065,5 +109065,351 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Var skär linjen x-axeln? Räkna areorna på var sida för sig.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.670",
+    "kap": 5,
+    "omr": "avlasa_rita",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en skuggad cirkelskiva kring origo",
+    "t": "<p>Figuren visar ett skuggat område i det komplexa talplanet. Cirkeln hör till området.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 348\" role=\"img\" aria-label=\"En skuggad cirkelskiva med medelpunkt i origo och radien 4. Randen hör till området.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"346\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"40.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"189.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−5</text><line x1=\"98.8\" y1=\"24.0\" x2=\"98.8\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"98.8\" y=\"189.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−3</text><line x1=\"157.6\" y1=\"24.0\" x2=\"157.6\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"157.6\" y=\"189.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"216.4\" y1=\"24.0\" x2=\"216.4\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"216.4\" y=\"189.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"275.2\" y1=\"24.0\" x2=\"275.2\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"275.2\" y=\"189.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"334.0\" y1=\"24.0\" x2=\"334.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"334.0\" y=\"189.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"40.0\" y1=\"318.0\" x2=\"334.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"181.0\" y=\"322.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−5i</text><line x1=\"40.0\" y1=\"259.2\" x2=\"334.0\" y2=\"259.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"181.0\" y=\"263.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−3i</text><line x1=\"40.0\" y1=\"200.4\" x2=\"334.0\" y2=\"200.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"181.0\" y=\"204.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−i</text><line x1=\"40.0\" y1=\"141.6\" x2=\"334.0\" y2=\"141.6\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"181.0\" y=\"145.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">i</text><line x1=\"40.0\" y1=\"82.8\" x2=\"334.0\" y2=\"82.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"181.0\" y=\"86.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3i</text><line x1=\"40.0\" y1=\"24.0\" x2=\"334.0\" y2=\"24.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"181.0\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">5i</text><line x1=\"40.0\" y1=\"171.0\" x2=\"342.0\" y2=\"171.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"338.0\" y=\"163.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"187.0\" y1=\"322.0\" x2=\"187.0\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"195.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><circle cx=\"187.0\" cy=\"171.0\" r=\"117.6\" fill=\"#cfe0f2\" fill-opacity=\"0.55\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/></svg></span><p>Vilket villkor beskriver området?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(|z|\\) är avståndet från \\(z\\) till origo</p><p>Skivan har medelpunkten 0 och radien 4.</p></li><li><p class=\"facit-rubrik\">Cirkeln och området innanför: \\(|z|\\le r\\)</p><p>Punkterna i området ligger högst 4 från origo, och cirkeln är med.</p><div class=\"facit-matte\">\\[|z|\\le4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Området beskrivs av \\(|z|\\le4\\).</p></div>",
+    "familj": "Tolka ortslinjer och områden i figurer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(|z|\\le4\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(|z|\\le4\\)",
+        "ratt": true,
+        "kommentar": "Alla punkter i skivan ligger högst 4 från origo."
+      },
+      {
+        "txt": "\\(|z|=4\\)",
+        "ratt": false,
+        "kommentar": "Det är bara cirkeln, inte området innanför den."
+      },
+      {
+        "txt": "\\(|z|\\ge4\\)",
+        "ratt": false,
+        "kommentar": "Det är cirkeln och allt utanför den."
+      },
+      {
+        "txt": "\\(|z-4|\\le4\\)",
+        "ratt": false,
+        "kommentar": "Det är en skiva med medelpunkten 4, men här ligger medelpunkten i origo."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur långt från origo ligger punkterna i det skuggade området?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.671",
+    "kap": 5,
+    "omr": "avlasa_rita",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "avståndet från en fyr till en båt",
+    "t": "<p>På en karta är varje ruta 1 km. En fyr står i punkten \\(1+2i\\) och en segelbåt ligger i punkten \\(7+10i\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 407\" role=\"img\" aria-label=\"En fyr i punkten 1 + 2i och en segelbåt i punkten 7 + 10i. Varje ruta är 1 kilometer.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"405\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"40.0\" y2=\"377.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"365.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"98.8\" y1=\"24.0\" x2=\"98.8\" y2=\"377.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"98.8\" y=\"365.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"157.6\" y1=\"24.0\" x2=\"157.6\" y2=\"377.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"157.6\" y=\"365.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"216.4\" y1=\"24.0\" x2=\"216.4\" y2=\"377.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"216.4\" y=\"365.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"275.2\" y1=\"24.0\" x2=\"275.2\" y2=\"377.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"275.2\" y=\"365.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">7</text><line x1=\"334.0\" y1=\"24.0\" x2=\"334.0\" y2=\"377.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"334.0\" y=\"365.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">9</text><line x1=\"40.0\" y1=\"377.0\" x2=\"334.0\" y2=\"377.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"63.4\" y=\"381.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−i</text><line x1=\"40.0\" y1=\"318.2\" x2=\"334.0\" y2=\"318.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"63.4\" y=\"322.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">i</text><line x1=\"40.0\" y1=\"259.3\" x2=\"334.0\" y2=\"259.3\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"63.4\" y=\"263.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3i</text><line x1=\"40.0\" y1=\"200.5\" x2=\"334.0\" y2=\"200.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"63.4\" y=\"204.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">5i</text><line x1=\"40.0\" y1=\"141.7\" x2=\"334.0\" y2=\"141.7\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"63.4\" y=\"145.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">7i</text><line x1=\"40.0\" y1=\"82.8\" x2=\"334.0\" y2=\"82.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"63.4\" y=\"86.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">9i</text><line x1=\"40.0\" y1=\"24.0\" x2=\"334.0\" y2=\"24.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"63.4\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">11i</text><line x1=\"40.0\" y1=\"347.6\" x2=\"342.0\" y2=\"347.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"338.0\" y=\"339.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"69.4\" y1=\"381.0\" x2=\"69.4\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"77.4\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><circle cx=\"98.8\" cy=\"288.8\" r=\"4.5\" fill=\"#c8372d\"/><text x=\"106.8\" y=\"304.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">fyr 1 + 2i</text><circle cx=\"275.2\" cy=\"53.4\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"267.2\" y=\"43.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">båt 7 + 10i</text></svg></span><p>Hur långt från fyren är båten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet mellan två punkter: \\(|z_1-z_2|\\)</p><div class=\"facit-matte\">\\[|(7+10i)-(1+2i)|=|6+8i|\\]</div></li><li><p class=\"facit-rubrik\">Absolutbelopp: \\(|a+bi|=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[|6+8i|=\\sqrt{6^2+8^2}=\\sqrt{100}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båten är 10 km från fyren.</p></div>",
+    "familj": "Ortslinjer och områden i komplexa talplanet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 10,
+    "tolerans": 1e-09,
+    "svarEnhet": "km",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur skriver du avståndet mellan två komplexa tal med absolutbelopp?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.672",
+    "kap": 5,
+    "omr": "avlasa_rita",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ser båten fyrens ljus",
+    "t": "<p>En fyr står i punkten \\(-1+2i\\) på en karta där varje ruta är 1 km. Ljuset syns på högst 3 km avstånd. En båt ligger i punkten \\(1+4i\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 348\" role=\"img\" aria-label=\"En fyr i punkten −1 + 2i med en streckad cirkel med radien 3 och en båt i punkten 1 + 4i.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"346\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"40.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"262.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−5</text><line x1=\"76.8\" y1=\"24.0\" x2=\"76.8\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"76.8\" y=\"262.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−4</text><line x1=\"113.5\" y1=\"24.0\" x2=\"113.5\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"113.5\" y=\"262.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−3</text><line x1=\"150.2\" y1=\"24.0\" x2=\"150.2\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"150.2\" y=\"262.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−2</text><line x1=\"187.0\" y1=\"24.0\" x2=\"187.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"187.0\" y=\"262.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"260.5\" y1=\"24.0\" x2=\"260.5\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"260.5\" y=\"262.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"297.2\" y1=\"24.0\" x2=\"297.2\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"297.2\" y=\"262.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"334.0\" y1=\"24.0\" x2=\"334.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"334.0\" y=\"262.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"40.0\" y1=\"318.0\" x2=\"334.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"322.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2i</text><line x1=\"40.0\" y1=\"281.2\" x2=\"334.0\" y2=\"281.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"285.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−i</text><line x1=\"40.0\" y1=\"207.8\" x2=\"334.0\" y2=\"207.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"211.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">i</text><line x1=\"40.0\" y1=\"171.0\" x2=\"334.0\" y2=\"171.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"175.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2i</text><line x1=\"40.0\" y1=\"134.2\" x2=\"334.0\" y2=\"134.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"138.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3i</text><line x1=\"40.0\" y1=\"97.5\" x2=\"334.0\" y2=\"97.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"101.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4i</text><line x1=\"40.0\" y1=\"60.8\" x2=\"334.0\" y2=\"60.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"64.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">5i</text><line x1=\"40.0\" y1=\"24.0\" x2=\"334.0\" y2=\"24.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6i</text><line x1=\"40.0\" y1=\"244.5\" x2=\"342.0\" y2=\"244.5\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"338.0\" y=\"236.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"223.8\" y1=\"322.0\" x2=\"223.8\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"231.8\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><circle cx=\"187.0\" cy=\"171.0\" r=\"110.2\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><circle cx=\"187.0\" cy=\"171.0\" r=\"4.5\" fill=\"#c8372d\"/><text x=\"195.0\" y=\"187.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">fyr</text><circle cx=\"260.5\" cy=\"97.5\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"268.5\" y=\"89.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">båt 1 + 4i</text></svg></span><p>Ser båten fyrens ljus?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljuset syns i området \\(|z-(-1+2i)|\\le3\\)</p><p>Båten ser ljuset om avståndet till fyren är högst 3 km.</p></li><li><p class=\"facit-rubrik\">Avståndet: \\(|z_1-z_2|\\)</p><div class=\"facit-matte\">\\[(1+4i)-(-1+2i)=2+2i\\]</div></li><li><p class=\"facit-rubrik\">Absolutbelopp: \\(|a+bi|=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[|2+2i|=\\sqrt{2^2+2^2}=\\sqrt8\\approx2{,}8\\]</div><p>Avståndet är mindre än 3 km, så båten ligger innanför cirkeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, båten ser ljuset. Avståndet är ungefär 2,8 km.</p></div>",
+    "familj": "Ortslinjer och områden i komplexa talplanet",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Ja, avståndet är ungefär 2,8 km.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Ja, avståndet är ungefär 2,8 km.",
+        "ratt": true,
+        "kommentar": "\\(|2+2i|=\\sqrt8\\approx2{,}8\\), som är mindre än 3."
+      },
+      {
+        "txt": "Nej, avståndet är 4 km.",
+        "ratt": false,
+        "kommentar": "Avståndet är inte summan av skillnaderna 2 och 2. Använd Pythagoras sats."
+      },
+      {
+        "txt": "Nej, avståndet är 6 km.",
+        "ratt": false,
+        "kommentar": "Det blir så om man räknar med punkten \\(1-2i\\). Fyren står i \\(-1+2i\\)."
+      },
+      {
+        "txt": "Det går inte att avgöra utan att mäta i figuren.",
+        "ratt": false,
+        "kommentar": "Avståndet kan räknas med absolutbeloppet."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna avståndet mellan båten och fyren och jämför med 3 km.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.673",
+    "kap": 5,
+    "omr": "avlasa_rita",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "gränsen mellan två mobilmaster",
+    "t": "<p>Två mobilmaster står i punkterna 2 och 6 i det komplexa talplanet. Punkterna \\(z\\) som ligger lika långt från båda masterna uppfyller</p><p>\\[|z-2|=|z-6|.\\]</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" role=\"img\" aria-label=\"Två mobilmaster på den reella axeln, mast A i punkten 2 och mast B i punkten 6.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"40.0\" y2=\"230.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"159.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"98.8\" y1=\"24.0\" x2=\"98.8\" y2=\"230.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"98.8\" y=\"159.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"128.2\" y1=\"24.0\" x2=\"128.2\" y2=\"230.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"128.2\" y=\"159.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"157.6\" y1=\"24.0\" x2=\"157.6\" y2=\"230.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"157.6\" y=\"159.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"187.0\" y1=\"24.0\" x2=\"187.0\" y2=\"230.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"187.0\" y=\"159.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"216.4\" y1=\"24.0\" x2=\"216.4\" y2=\"230.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"216.4\" y=\"159.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"245.8\" y1=\"24.0\" x2=\"245.8\" y2=\"230.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"245.8\" y=\"159.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"275.2\" y1=\"24.0\" x2=\"275.2\" y2=\"230.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"275.2\" y=\"159.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">7</text><line x1=\"304.6\" y1=\"24.0\" x2=\"304.6\" y2=\"230.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"304.6\" y=\"159.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">8</text><line x1=\"334.0\" y1=\"24.0\" x2=\"334.0\" y2=\"230.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"334.0\" y=\"159.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">9</text><line x1=\"40.0\" y1=\"230.0\" x2=\"334.0\" y2=\"230.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"63.4\" y=\"234.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−3i</text><line x1=\"40.0\" y1=\"200.6\" x2=\"334.0\" y2=\"200.6\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"63.4\" y=\"204.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2i</text><line x1=\"40.0\" y1=\"171.1\" x2=\"334.0\" y2=\"171.1\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"63.4\" y=\"175.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−i</text><line x1=\"40.0\" y1=\"112.3\" x2=\"334.0\" y2=\"112.3\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"63.4\" y=\"116.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">i</text><line x1=\"40.0\" y1=\"82.9\" x2=\"334.0\" y2=\"82.9\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"63.4\" y=\"86.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2i</text><line x1=\"40.0\" y1=\"53.4\" x2=\"334.0\" y2=\"53.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"63.4\" y=\"57.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3i</text><line x1=\"40.0\" y1=\"24.0\" x2=\"334.0\" y2=\"24.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"63.4\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4i</text><line x1=\"40.0\" y1=\"141.7\" x2=\"342.0\" y2=\"141.7\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"338.0\" y=\"133.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"69.4\" y1=\"234.0\" x2=\"69.4\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"77.4\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><path d=\"M119.2 141.7 L128.2 107.7 L137.2 141.7\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.4\"/><circle cx=\"128.2\" cy=\"107.7\" r=\"4\" fill=\"#c8372d\"/><path d=\"M236.8 141.7 L245.8 107.7 L254.8 141.7\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.4\"/><circle cx=\"245.8\" cy=\"107.7\" r=\"4\" fill=\"#c8372d\"/><text x=\"128.2\" y=\"95.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">mast A</text><text x=\"245.8\" y=\"95.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">mast B</text></svg></span><p>Punkterna bildar en linje. Vilken realdel har punkterna på linjen?</p>",
+    "kgInstruktion": "Svara med ett tal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(|z-a|\\) är avståndet från \\(z\\) till punkten \\(a\\)</p><p>Villkoret säger att \\(z\\) ligger lika långt från 2 som från 6.</p></li><li><p class=\"facit-rubrik\">Lika långt från två punkter: mittpunktsnormalen</p><p>Punkterna ligger på den linje som går genom mittpunkten mellan 2 och 6 och är vinkelrät mot den reella axeln.</p><div class=\"facit-matte\">\\[\\operatorname{Re}z=\\frac{2+6}{2}=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med punkten \\(4+3i\\)</p><div class=\"facit-matte\">\\[|4+3i-2|=|2+3i|=\\sqrt{13}\\]</div><div class=\"facit-matte\">\\[|4+3i-6|=|-2+3i|=\\sqrt{13}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alla punkter på linjen har realdelen 4.</p></div>",
+    "familj": "Ortslinjer och områden i komplexa talplanet",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad betyder \\(|z-2|\\) och \\(|z-6|\\) som avstånd? Var ligger punkterna som har lika långt till båda?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.674",
+    "kap": 5,
+    "omr": "avlasa_rita",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "radien för en cirkel genom origo",
+    "t": "<p>En cirkel i det komplexa talplanet har medelpunkten \\(3-4i\\) och går genom origo.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 348\" role=\"img\" aria-label=\"En cirkel med medelpunkten 3 − 4i som går genom origo.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"346\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"40.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"91.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−3</text><line x1=\"89.0\" y1=\"24.0\" x2=\"89.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"89.0\" y=\"91.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"138.0\" y1=\"24.0\" x2=\"138.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"138.0\" y=\"91.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"187.0\" y1=\"24.0\" x2=\"187.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"187.0\" y=\"91.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"236.0\" y1=\"24.0\" x2=\"236.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"236.0\" y=\"91.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"285.0\" y1=\"24.0\" x2=\"285.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"285.0\" y=\"91.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">7</text><line x1=\"334.0\" y1=\"24.0\" x2=\"334.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"334.0\" y=\"91.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">9</text><line x1=\"40.0\" y1=\"318.0\" x2=\"334.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"107.5\" y=\"322.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−10i</text><line x1=\"40.0\" y1=\"269.0\" x2=\"334.0\" y2=\"269.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"107.5\" y=\"273.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−8i</text><line x1=\"40.0\" y1=\"220.0\" x2=\"334.0\" y2=\"220.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"107.5\" y=\"224.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−6i</text><line x1=\"40.0\" y1=\"171.0\" x2=\"334.0\" y2=\"171.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"107.5\" y=\"175.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−4i</text><line x1=\"40.0\" y1=\"122.0\" x2=\"334.0\" y2=\"122.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"107.5\" y=\"126.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2i</text><line x1=\"40.0\" y1=\"24.0\" x2=\"334.0\" y2=\"24.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"107.5\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2i</text><line x1=\"40.0\" y1=\"73.0\" x2=\"342.0\" y2=\"73.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"338.0\" y=\"65.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"113.5\" y1=\"322.0\" x2=\"113.5\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"121.5\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><circle cx=\"187.0\" cy=\"171.0\" r=\"122.5\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><circle cx=\"187.0\" cy=\"171.0\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"195.0\" y=\"187.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">3 − 4i</text><circle cx=\"113.5\" cy=\"73.0\" r=\"4.5\" fill=\"#c8372d\"/></svg></span><p>Bestäm cirkelns radie.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien är avståndet från medelpunkten till origo: \\(r=|3-4i|\\)</p><p>Origo ligger på cirkeln.</p></li><li><p class=\"facit-rubrik\">Absolutbelopp: \\(|a+bi|=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[r=\\sqrt{3^2+(-4)^2}=\\sqrt{25}=5\\]</div><p>Cirkeln beskrivs alltså av \\(|z-(3-4i)|=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien är 5.</p></div>",
+    "familj": "Ortslinjer och områden i komplexa talplanet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Origo ligger på cirkeln. Vilket avstånd är då radien?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.675",
+    "kap": 5,
+    "omr": "avlasa_rita",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en ring kring 2i",
+    "t": "<p>Figuren visar ett ringformat område mellan två cirklar. Båda cirklarna hör till området.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 348\" role=\"img\" aria-label=\"Ett skuggat ringformat område mellan två cirklar med medelpunkten 2i och radierna 1 och 3. Båda cirklarna hör till området.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"346\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"40.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"262.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−4</text><line x1=\"76.8\" y1=\"24.0\" x2=\"76.8\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"76.8\" y=\"262.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−3</text><line x1=\"113.5\" y1=\"24.0\" x2=\"113.5\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"113.5\" y=\"262.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−2</text><line x1=\"150.2\" y1=\"24.0\" x2=\"150.2\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"150.2\" y=\"262.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"223.8\" y1=\"24.0\" x2=\"223.8\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"223.8\" y=\"262.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"260.5\" y1=\"24.0\" x2=\"260.5\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"260.5\" y=\"262.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"297.2\" y1=\"24.0\" x2=\"297.2\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"297.2\" y=\"262.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"334.0\" y1=\"24.0\" x2=\"334.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"334.0\" y=\"262.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"40.0\" y1=\"318.0\" x2=\"334.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"181.0\" y=\"322.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2i</text><line x1=\"40.0\" y1=\"281.2\" x2=\"334.0\" y2=\"281.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"181.0\" y=\"285.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−i</text><line x1=\"40.0\" y1=\"207.8\" x2=\"334.0\" y2=\"207.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"181.0\" y=\"211.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">i</text><line x1=\"40.0\" y1=\"171.0\" x2=\"334.0\" y2=\"171.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"181.0\" y=\"175.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2i</text><line x1=\"40.0\" y1=\"134.2\" x2=\"334.0\" y2=\"134.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"181.0\" y=\"138.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3i</text><line x1=\"40.0\" y1=\"97.5\" x2=\"334.0\" y2=\"97.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"181.0\" y=\"101.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4i</text><line x1=\"40.0\" y1=\"60.8\" x2=\"334.0\" y2=\"60.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"181.0\" y=\"64.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">5i</text><line x1=\"40.0\" y1=\"24.0\" x2=\"334.0\" y2=\"24.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"181.0\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6i</text><line x1=\"40.0\" y1=\"244.5\" x2=\"342.0\" y2=\"244.5\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"338.0\" y=\"236.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"187.0\" y1=\"322.0\" x2=\"187.0\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"195.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><path d=\"M76.8 171.0 a110.2 110.2 0 1 0 220.5 0 a110.2 110.2 0 1 0 -220.5 0 Z M150.2 171.0 a36.8 36.8 0 1 1 73.5 0 a36.8 36.8 0 1 1 -73.5 0 Z\" fill=\"#cfe0f2\" fill-opacity=\"0.6\" fill-rule=\"evenodd\" stroke=\"none\"/><circle cx=\"187.0\" cy=\"171.0\" r=\"110.2\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><circle cx=\"187.0\" cy=\"171.0\" r=\"36.8\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><circle cx=\"187.0\" cy=\"171.0\" r=\"3.5\" fill=\"#172b3a\"/></svg></span><p>Vilket villkor beskriver området?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkel med medelpunkt \\(c\\) och radie \\(r\\): \\(|z-c|=r\\)</p><p>Båda cirklarna har medelpunkten \\(2i\\). Radierna är 1 och 3.</p></li><li><p class=\"facit-rubrik\">Området mellan cirklarna</p><p>Punkterna i ringen ligger minst 1 och högst 3 från \\(2i\\), och cirklarna är med.</p><div class=\"facit-matte\">\\[1\\le|z-2i|\\le3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Området beskrivs av \\(1\\le|z-2i|\\le3\\).</p></div>",
+    "familj": "Tolka ortslinjer och områden i figurer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(1\\le|z-2i|\\le3\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(1\\le|z-2i|\\le3\\)",
+        "ratt": true,
+        "kommentar": "Punkterna ligger minst 1 och högst 3 från medelpunkten \\(2i\\)."
+      },
+      {
+        "txt": "\\(1\\le|z+2i|\\le3\\)",
+        "ratt": false,
+        "kommentar": "Det är en ring kring \\(-2i\\). Medelpunkten här ligger i \\(2i\\)."
+      },
+      {
+        "txt": "\\(|z-2i|\\le3\\)",
+        "ratt": false,
+        "kommentar": "Det är hela skivan. Hålet i mitten saknas."
+      },
+      {
+        "txt": "\\(1\\le|z|\\le3\\)",
+        "ratt": false,
+        "kommentar": "Det är en ring kring origo, men här ligger medelpunkten i \\(2i\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Var ligger medelpunkten? Hur långt från den ligger punkterna i ringen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.676",
+    "kap": 5,
+    "omr": "avlasa_rita",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "där en cirkel skär den imaginära axeln",
+    "t": "<p>Cirkeln \\(|z-3|=5\\) skär den imaginära axeln i punkterna \\(P\\) och \\(Q\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 348\" role=\"img\" aria-label=\"Cirkeln med medelpunkten 3 och radien 5. Den skär den imaginära axeln i punkterna P och Q.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"346\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"187.0\" y1=\"24.0\" x2=\"187.0\" y2=\"318.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"187.0\" y=\"189.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"40.0\" y1=\"171.0\" x2=\"342.0\" y2=\"171.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"338.0\" y=\"163.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"113.5\" y1=\"322.0\" x2=\"113.5\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"121.5\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><circle cx=\"187.0\" cy=\"171.0\" r=\"122.5\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><circle cx=\"187.0\" cy=\"171.0\" r=\"3.5\" fill=\"#172b3a\"/><circle cx=\"113.5\" cy=\"73.0\" r=\"4.5\" fill=\"#c8372d\"/><text x=\"121.5\" y=\"65.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">P</text><circle cx=\"113.5\" cy=\"269.0\" r=\"4.5\" fill=\"#c8372d\"/><text x=\"121.5\" y=\"287.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">Q</text></svg></span><p>Bestäm imaginärdelarna för \\(P\\) och \\(Q\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkter på den imaginära axeln: \\(z=bi\\)</p><p>Realdelen är 0.</p></li><li><p class=\"facit-rubrik\">Absolutbelopp: \\(|a+bi|=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[|bi-3|=|-3+bi|=\\sqrt{3^2+b^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt avståndet lika med radien 5</p><div class=\"facit-matte\">\\[\\sqrt{9+b^2}=5\\]</div><div class=\"facit-matte\">\\[9+b^2=25\\ \\Rightarrow\\ b^2=16\\ \\Rightarrow\\ b=\\pm4\\]</div><p>Punkterna är \\(4i\\) och \\(-4i\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Imaginärdelarna är 4 och −4.</p></div>",
+    "familj": "Ortslinjer och områden i komplexa talplanet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      4,
+      -4
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "Im P",
+      "Im Q"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>En punkt på den imaginära axeln skrivs \\(bi\\). Vilket avstånd har den till 3?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.677",
+    "kap": 5,
+    "omr": "avlasa_rita",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en cirkel som flyttas",
+    "t": "<p>Cirkeln \\(|z|=2\\) flyttas så att medelpunkten hamnar i \\(-1+3i\\). Radien är densamma.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 385\" role=\"img\" aria-label=\"Den streckade cirkeln |z| = 2 flyttas så att medelpunkten hamnar i −1 + 3i. Den flyttade cirkeln är heldragen.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"383\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"40.0\" y2=\"355.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"262.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−5</text><line x1=\"76.8\" y1=\"24.0\" x2=\"76.8\" y2=\"355.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"76.8\" y=\"262.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−4</text><line x1=\"113.5\" y1=\"24.0\" x2=\"113.5\" y2=\"355.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"113.5\" y=\"262.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−3</text><line x1=\"150.2\" y1=\"24.0\" x2=\"150.2\" y2=\"355.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"150.2\" y=\"262.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−2</text><line x1=\"187.0\" y1=\"24.0\" x2=\"187.0\" y2=\"355.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"187.0\" y=\"262.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"260.5\" y1=\"24.0\" x2=\"260.5\" y2=\"355.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"260.5\" y=\"262.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"297.2\" y1=\"24.0\" x2=\"297.2\" y2=\"355.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"297.2\" y=\"262.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"334.0\" y1=\"24.0\" x2=\"334.0\" y2=\"355.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"334.0\" y=\"262.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"40.0\" y1=\"355.0\" x2=\"334.0\" y2=\"355.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"359.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−3i</text><line x1=\"40.0\" y1=\"318.2\" x2=\"334.0\" y2=\"318.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"322.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2i</text><line x1=\"40.0\" y1=\"281.4\" x2=\"334.0\" y2=\"281.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"285.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−i</text><line x1=\"40.0\" y1=\"207.9\" x2=\"334.0\" y2=\"207.9\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"211.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">i</text><line x1=\"40.0\" y1=\"171.1\" x2=\"334.0\" y2=\"171.1\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"175.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2i</text><line x1=\"40.0\" y1=\"134.3\" x2=\"334.0\" y2=\"134.3\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"138.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3i</text><line x1=\"40.0\" y1=\"97.6\" x2=\"334.0\" y2=\"97.6\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"101.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4i</text><line x1=\"40.0\" y1=\"60.8\" x2=\"334.0\" y2=\"60.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"64.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">5i</text><line x1=\"40.0\" y1=\"24.0\" x2=\"334.0\" y2=\"24.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"217.8\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6i</text><line x1=\"40.0\" y1=\"244.7\" x2=\"342.0\" y2=\"244.7\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"338.0\" y=\"236.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"223.8\" y1=\"359.0\" x2=\"223.8\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"231.8\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><circle cx=\"223.8\" cy=\"244.7\" r=\"73.5\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><circle cx=\"187.0\" cy=\"134.3\" r=\"73.5\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><line x1=\"223.8\" y1=\"244.7\" x2=\"191.0\" y2=\"144.3\" stroke=\"#c8372d\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M197.6 151.9 L191.0 144.3 L190.2 154.3\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"1.8\"/><circle cx=\"187.0\" cy=\"134.3\" r=\"3.5\" fill=\"#2f6fca\"/><text x=\"179.0\" y=\"126.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">−1 + 3i</text></svg></span><p>Vilket villkor beskriver den flyttade cirkeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkel med medelpunkt \\(c\\) och radie \\(r\\): \\(|z-c|=r\\)</p><div class=\"facit-matte\">\\[|z-(-1+3i)|=2\\]</div></li><li><p class=\"facit-rubrik\">Lös upp parentesen</p><div class=\"facit-matte\">\\[|z+1-3i|=2\\]</div><p>Ett plustecken framför 1 betyder att medelpunkten har realdelen −1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den flyttade cirkeln är \\(|z+1-3i|=2\\).</p></div>",
+    "familj": "Tolka ortslinjer och områden i figurer",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(|z+1-3i|=2\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(|z+1-3i|=2\\)",
+        "ratt": true,
+        "kommentar": "Det är \\(|z-(-1+3i)|=2\\), en cirkel med medelpunkten \\(-1+3i\\) och radien 2."
+      },
+      {
+        "txt": "\\(|z-1+3i|=2\\)",
+        "ratt": false,
+        "kommentar": "Det är \\(|z-(1-3i)|=2\\), med medelpunkten \\(1-3i\\)."
+      },
+      {
+        "txt": "\\(|z+1-3i|=4\\)",
+        "ratt": false,
+        "kommentar": "Radien ska vara 2, inte \\(2^2\\)."
+      },
+      {
+        "txt": "\\(|z|=2+\\sqrt{10}\\)",
+        "ratt": false,
+        "kommentar": "Det är fortfarande en cirkel kring origo. Medelpunkten måste flyttas."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv först villkoret som \\(|z-c|=r\\). Vilket tal är \\(c\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

@@ -69987,5 +69987,372 @@ window.BANK2 = [
   "rättSvar": 12,
   "tolerans": 0,
   "svarVardesiffror": 2
-}
+},
+  {
+    "id": "2.628",
+    "kap": 2,
+    "omr": "vagrorelser",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "pulser med motsatt riktning som möts",
+    "t": "<p>Två lika stora pulser rör sig mot varandra på en lina. Den ena är riktad uppåt och den andra nedåt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Två lika stora triangulära pulser på samma lina, en uppåt och en nedåt, som rör sig mot varandra.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"110.0\" x2=\"390.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M70 110 L110.0 60 L150 110\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M270 110 L310.0 160 L350 110\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"120.0\" y1=\"40.0\" x2=\"165.0\" y2=\"40.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M155.8 43.9 L165.0 40.0 L155.8 36.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><line x1=\"300.0\" y1=\"180.0\" x2=\"255.0\" y2=\"180.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M264.2 176.1 L255.0 180.0 L264.2 183.9\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.2\"/></svg></span><p>Hur ser linan ut i det ögonblick då pulserna ligger exakt över varandra?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Superpositionsprincipen: \\(y=y_1+y_2\\)</p><p>När pulserna överlappar adderas deras utslag i varje punkt.</p></li><li><p class=\"facit-rubrik\">Lika stora utslag med motsatt tecken: \\(y_1+(-y_1)=0\\)</p><p>I just det ögonblicket är linan rak. Efter mötet fortsätter pulserna som förut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linan är helt rak i det ögonblicket.</p></div>",
+    "familj": "Superposition av pulser",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Linan är helt rak.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Linan är helt rak.",
+        "ratt": true,
+        "kommentar": "Utslagen är lika stora men har motsatt tecken, så de tar ut varandra i varje punkt."
+      },
+      {
+        "txt": "Det blir en puls som är dubbelt så hög.",
+        "ratt": false,
+        "kommentar": "Det händer när två likadana pulser åt samma håll möts."
+      },
+      {
+        "txt": "Pulserna studsar mot varandra och vänder.",
+        "ratt": false,
+        "kommentar": "Pulser går rakt igenom varandra. De studsar inte."
+      },
+      {
+        "txt": "Den största pulsen tar över, och den andra försvinner.",
+        "ratt": false,
+        "kommentar": "Pulserna är lika stora, och ingen av dem försvinner. Båda finns kvar efter mötet."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer när man adderar ett utslag uppåt och ett lika stort utslag nedåt?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.629",
+    "kap": 2,
+    "omr": "vagrorelser",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "pulserna efter mötet",
+    "t": "<p>Två pulser av olika höjd rör sig mot varandra på en lina och möts.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Två uppåtriktade pulser av olika höjd rör sig mot varandra. Den nedre linan visar frågan om hur det ser ut efter mötet.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><text x=\"210.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">före mötet</text><line x1=\"30.0\" y1=\"70.0\" x2=\"390.0\" y2=\"70.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M70 70 L100.0 40 L130 70\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M280 70 L310.0 55 L340 70\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"140.0\" y1=\"38.0\" x2=\"180.0\" y2=\"38.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M170.8 41.9 L180.0 38.0 L170.8 34.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><line x1=\"280.0\" y1=\"48.0\" x2=\"240.0\" y2=\"48.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M249.2 44.1 L240.0 48.0 L249.2 51.9\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><text x=\"210.0\" y=\"138.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">efter mötet?</text><line x1=\"30.0\" y1=\"180.0\" x2=\"390.0\" y2=\"180.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" font-size=\"26\" text-anchor=\"middle\" fill=\"#9aa9b6\" font-weight=\"bold\">?</text></svg></span><p>Hur ser pulserna ut när de har passerat varandra?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Superpositionsprincipen: \\(y=y_1+y_2\\) bara under mötet</p><p>Medan pulserna överlappar adderas utslagen.</p></li><li><p class=\"facit-rubrik\">Efter mötet: \\(y=y_1\\) och \\(y=y_2\\) på var sitt ställe igen</p><p>Pulserna har gått igenom varandra. Den högre pulsen fortsätter åt höger och den lägre åt vänster, med samma form som förut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pulserna ser ut som före mötet och fortsätter åt samma håll som innan.</p></div>",
+    "familj": "Superposition av pulser",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Som före mötet, och de fortsätter åt samma håll som innan.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Som före mötet, och de fortsätter åt samma håll som innan.",
+        "ratt": true,
+        "kommentar": "Pulser påverkar inte varandra varaktigt. Efter mötet har de samma form och riktning som förut."
+      },
+      {
+        "txt": "Lägre än före mötet, eftersom de har förlorat energi när de möttes.",
+        "ratt": false,
+        "kommentar": "Pulserna passerar genom varandra utan att förlora energi."
+      },
+      {
+        "txt": "Som före mötet, men de har vänt och rör sig tillbaka.",
+        "ratt": false,
+        "kommentar": "Pulserna studsar inte mot varandra. De går rakt igenom varandra."
+      },
+      {
+        "txt": "De har slagits ihop till en enda högre puls.",
+        "ratt": false,
+        "kommentar": "Utslagen adderas bara medan pulserna överlappar."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Påverkar pulserna varandra efter att de har mötts?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.630",
+    "kap": 2,
+    "omr": "vagrorelser",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "utslaget i en punkt när två pulser möts",
+    "t": "<p>Figuren visar två pulser på en lina vid tiden \\(t=0\\). Båda pulserna rör sig med farten 10 cm/s mot varandra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ett rutnät med en rektangulär puls uppåt till vänster och en nedåt till höger. Punkten P ligger mitt emellan.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"30.0\" x2=\"40.0\" y2=\"150.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"30.0\" x2=\"80.0\" y2=\"150.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"30.0\" x2=\"120.0\" y2=\"150.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"30.0\" x2=\"160.0\" y2=\"150.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"30.0\" x2=\"200.0\" y2=\"150.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"30.0\" x2=\"240.0\" y2=\"150.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"30.0\" x2=\"280.0\" y2=\"150.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"320.0\" y1=\"30.0\" x2=\"320.0\" y2=\"150.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"360.0\" y1=\"30.0\" x2=\"360.0\" y2=\"150.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"30.0\" x2=\"360.0\" y2=\"30.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"50.0\" x2=\"360.0\" y2=\"50.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"70.0\" x2=\"360.0\" y2=\"70.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"90.0\" x2=\"360.0\" y2=\"90.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"360.0\" y2=\"110.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"130.0\" x2=\"360.0\" y2=\"130.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"360.0\" y2=\"150.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"110.0\" x2=\"360.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M40 110 V50 H120 V110\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"3\"/><path d=\"M280 110 V130 H360 V110\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"3\"/><line x1=\"128.0\" y1=\"70.0\" x2=\"160.0\" y2=\"70.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M150.8 73.9 L160.0 70.0 L150.8 66.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><line x1=\"272.0\" y1=\"120.0\" x2=\"240.0\" y2=\"120.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M249.2 116.1 L240.0 120.0 L249.2 123.9\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><circle cx=\"200\" cy=\"110\" r=\"5\" fill=\"#172b3a\"/><text x=\"200.0\" y=\"148.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">P</text><text x=\"200.0\" y=\"172.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1 ruta = 10 cm åt sidan och 1,0 cm i höjd</text></svg></span><p>Hur stort är linans utslag i punkten P vid tiden \\(t=3{,}0\\) s?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Farten 10 cm/s är en ruta per sekund. Den vänstra pulsen är 3,0 cm hög, den högra 1,0 cm djup. Sökt: utslaget i P vid 3,0 s.</p></li><li><p class=\"facit-rubrik\">Sträcka, hastighet och tid: \\(s=vt\\)</p><div class=\"facit-matte\">\\[s=10\\ \\text{cm/s}\\cdot3{,}0\\ \\text{s}=30\\ \\text{cm}\\]</div><p>Varje puls har flyttat sig tre rutor. Den vänstra täcker nu rutorna 3 till 5 och den högra också rutorna 3 till 5. Båda ligger över P.</p></li><li><p class=\"facit-rubrik\">Superpositionsprincipen: \\(y=y_1+y_2\\)</p><div class=\"facit-matte\">\\[y=3{,}0\\ \\text{cm}+(-1{,}0\\ \\text{cm})=2{,}0\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utslaget i P är 2,0 cm uppåt.</p></div>",
+    "familj": "Superposition av pulser",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.0,
+    "tolerans": 0,
+    "svarEnhet": "cm",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många rutor har varje puls flyttat sig på 3,0 s? Vilka pulser ligger då över P?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.631",
+    "kap": 2,
+    "omr": "vagrorelser",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "avståndet till kajen ur ekot",
+    "t": "<p>En våg går från en boj mot en kaj, reflekteras och kommer tillbaka till bojen efter 5,0 s. Vågen rör sig med farten 0,60 m/s.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 185\" role=\"img\" aria-label=\"En våg går från en boj till en kaj, reflekteras och kommer tillbaka till bojen.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"183\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"330\" y=\"40\" width=\"60\" height=\"120\" fill=\"#c9b79a\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"360.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">kaj</text><path d=\"M110 70 q 8 -10 16 0 q 8 10 16 0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\"/><path d=\"M142 70 q 8 -10 16 0 q 8 10 16 0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\"/><path d=\"M174 70 q 8 -10 16 0 q 8 10 16 0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\"/><path d=\"M206 70 q 8 -10 16 0 q 8 10 16 0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\"/><path d=\"M238 70 q 8 -10 16 0 q 8 10 16 0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\"/><path d=\"M270 70 q 8 -10 16 0 q 8 10 16 0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\"/><path d=\"M302 70 q 8 -10 16 0 q 8 10 16 0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\"/><path d=\"M60 108 L80 108 L76 88 L64 88 Z\" fill=\"#c8372d\" stroke=\"#172b3a\"/><line x1=\"70.0\" y1=\"88.0\" x2=\"70.0\" y2=\"70.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"70.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">boj</text><line x1=\"120.0\" y1=\"46.0\" x2=\"320.0\" y2=\"46.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M310.8 49.9 L320.0 46.0 L310.8 42.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><line x1=\"320.0\" y1=\"140.0\" x2=\"120.0\" y2=\"140.0\" stroke=\"#2f6fca\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M129.2 136.1 L120.0 140.0 L129.2 143.9\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><text x=\"220.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">fram och tillbaka på 5,0 s</text></svg></span><p>Hur långt är det från bojen till kajen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(v=0{,}60\\) m/s, tiden fram och tillbaka \\(t=5{,}0\\) s. Sökt: avståndet \\(d\\).</p></li><li><p class=\"facit-rubrik\">Sträcka, hastighet och tid: \\(s=vt\\)</p><div class=\"facit-matte\">\\[s=0{,}60\\ \\text{m/s}\\cdot5{,}0\\ \\text{s}=3{,}0\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Vågen går sträckan två gånger: \\(d=\\dfrac s2\\)</p><div class=\"facit-matte\">\\[d=\\frac{3{,}0\\ \\text{m}}{2}=1{,}5\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är 1,5 m från bojen till kajen.</p></div>",
+    "familj": "Reflektion, brytning och diffraktion",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.5,
+    "tolerans": 0,
+    "svarEnhet": "m",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vågen går både fram till kajen och tillbaka. Hur lång blir hela sträckan?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.632",
+    "kap": 2,
+    "omr": "vagrorelser",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vattenvågor in över grunt vatten",
+    "t": "<p>Vattenvågor går från djupt till grunt vatten. På det grunda vattnet går vågorna långsammare.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Vågfronter som går från djupt till grunt vatten. I det grunda området ligger vågfronterna tätare.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"30\" width=\"190\" height=\"140\" fill=\"#cfe5f7\"/><rect x=\"210\" y=\"30\" width=\"190\" height=\"140\" fill=\"#e7f2fb\"/><line x1=\"50.0\" y1=\"34.0\" x2=\"50.0\" y2=\"166.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"34.0\" x2=\"100.0\" y2=\"166.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"34.0\" x2=\"150.0\" y2=\"166.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"34.0\" x2=\"200.0\" y2=\"166.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"34.0\" x2=\"230.0\" y2=\"166.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"262.0\" y1=\"34.0\" x2=\"262.0\" y2=\"166.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"294.0\" y1=\"34.0\" x2=\"294.0\" y2=\"166.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"326.0\" y1=\"34.0\" x2=\"326.0\" y2=\"166.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"358.0\" y1=\"34.0\" x2=\"358.0\" y2=\"166.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"390.0\" y1=\"34.0\" x2=\"390.0\" y2=\"166.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"115.0\" y=\"22.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">djupt</text><text x=\"305.0\" y=\"22.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">grunt</text><line x1=\"60.0\" y1=\"186.0\" x2=\"360.0\" y2=\"186.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M350.8 189.9 L360.0 186.0 L350.8 182.1\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\"/></svg></span><p>Vad händer med vågornas frekvens och våglängd?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen ändras inte vid en gräns</p><p>Varje vågtopp som kommer fram till gränsen fortsätter in på det grunda vattnet. Lika många toppar per sekund passerar.</p></li><li><p class=\"facit-rubrik\">Vågekvationen: \\(v=f\\lambda\\), alltså \\(\\lambda=\\dfrac vf\\)</p><p>Samma \\(f\\) och lägre \\(v\\) ger kortare \\(\\lambda\\). Vågfronterna ligger tätare i figuren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är densamma, och våglängden blir kortare.</p></div>",
+    "familj": "Reflektion, brytning och diffraktion",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Frekvensen är densamma och våglängden blir kortare.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Frekvensen är densamma och våglängden blir kortare.",
+        "ratt": true,
+        "kommentar": "Lika många vågor per sekund måste passera gränsen. Med lägre fart blir då avståndet mellan topparna kortare."
+      },
+      {
+        "txt": "Frekvensen blir lägre och våglängden är densamma.",
+        "ratt": false,
+        "kommentar": "Frekvensen bestäms av det som skapar vågorna, och den ändras inte vid gränsen."
+      },
+      {
+        "txt": "Både frekvensen och våglängden blir mindre.",
+        "ratt": false,
+        "kommentar": "Frekvensen ändras inte vid gränsen. Bara våglängden ändras."
+      },
+      {
+        "txt": "Frekvensen är densamma och våglängden blir längre.",
+        "ratt": false,
+        "kommentar": "Med \\(\\lambda=\\dfrac vf\\) och lägre \\(v\\) blir våglängden kortare, inte längre."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många vågtoppar per sekund kommer fram till gränsen, och hur många går vidare?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.633",
+    "kap": 2,
+    "omr": "vagrorelser",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "våglängden på grunt vatten i en vågtank",
+    "t": "<p>I en vågtank går vattenvågor från en djup del till en grund del. På det djupa vattnet är våglängden 8,0 cm och farten 0,40 m/s. På det grunda vattnet är farten 0,25 m/s.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"En vågtank med en djup del där våglängden är 8,0 centimeter och en grund del där våglängden söks.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"30\" width=\"190\" height=\"130\" fill=\"#cfe5f7\"/><rect x=\"210\" y=\"30\" width=\"190\" height=\"130\" fill=\"#e7f2fb\"/><line x1=\"40.0\" y1=\"34.0\" x2=\"40.0\" y2=\"156.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"34.0\" x2=\"120.0\" y2=\"156.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"34.0\" x2=\"200.0\" y2=\"156.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"34.0\" x2=\"250.0\" y2=\"156.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"34.0\" x2=\"300.0\" y2=\"156.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"34.0\" x2=\"350.0\" y2=\"156.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"398.0\" y1=\"34.0\" x2=\"398.0\" y2=\"156.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"178.0\" x2=\"120.0\" y2=\"178.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"172.0\" x2=\"40.0\" y2=\"184.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"172.0\" x2=\"120.0\" y2=\"184.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">λ = 8,0 cm</text><text x=\"115.0\" y=\"22.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">v = 0,40 m/s</text><text x=\"305.0\" y=\"22.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">v = 0,25 m/s</text><text x=\"325.0\" y=\"182.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">λ = ?</text></svg></span><p>Bestäm våglängden på det grunda vattnet.</p>",
+    "kgInstruktion": "Svara i cm.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(\\lambda_1=0{,}080\\) m, \\(v_1=0{,}40\\) m/s, \\(v_2=0{,}25\\) m/s. Frekvensen är densamma. Sökt: \\(\\lambda_2\\).</p></li><li><p class=\"facit-rubrik\">Vågekvationen: \\(v=f\\lambda\\) på det djupa vattnet</p><div class=\"facit-matte\">\\[f=\\frac{v_1}{\\lambda_1}=\\frac{0{,}40\\ \\text{m/s}}{0{,}080\\ \\text{m}}=5{,}0\\ \\text{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Samma frekvens på det grunda vattnet: \\(\\lambda_2=\\dfrac{v_2}{f}\\)</p><div class=\"facit-matte\">\\[\\lambda_2=\\frac{0{,}25\\ \\text{m/s}}{5{,}0\\ \\text{Hz}}=0{,}050\\ \\text{m}=5{,}0\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden på det grunda vattnet är 5,0 cm.</p></div>",
+    "familj": "Reflektion, brytning och diffraktion",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 5.0,
+    "tolerans": 0,
+    "svarEnhet": "cm",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken storhet är densamma på båda sidor om gränsen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.634",
+    "kap": 2,
+    "omr": "vagrorelser",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ljud runt ett hörn men inte ljus",
+    "t": "<p>Du står i korridoren bredvid en öppen dörr. Inne i klassrummet spelar en högtalare musik. Du hör musiken men kan inte se högtalaren.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 205\" role=\"img\" aria-label=\"Sett uppifrån: en högtalare i ett klassrum, en öppen dörr och en person i korridoren bredvid dörren.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"203\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"20\" width=\"200\" height=\"170\" fill=\"#f4f6f8\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"216\" y=\"20\" width=\"10\" height=\"70\" fill=\"#172b3a\"/><rect x=\"216\" y=\"140\" width=\"10\" height=\"50\" fill=\"#172b3a\"/><rect x=\"60\" y=\"60\" width=\"34\" height=\"50\" rx=\"4\" fill=\"#4a5b6a\"/><circle cx=\"77\" cy=\"85\" r=\"10\" fill=\"#c9d3dc\"/><path d=\"M226 90 A 40 40 0 0 1 226 140\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"1.8\"/><path d=\"M236 82 A 60 60 0 0 1 236 148\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"1.8\"/><path d=\"M246 74 A 80 80 0 0 1 246 156\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"1.8\"/><circle cx=\"340\" cy=\"60\" r=\"9\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"340.0\" y1=\"69.0\" x2=\"340.0\" y2=\"105.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"105.0\" x2=\"330.0\" y2=\"130.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"105.0\" x2=\"350.0\" y2=\"130.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"80.0\" x2=\"325.0\" y2=\"92.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"120.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">klassrum</text><text x=\"330.0\" y=\"175.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">korridor</text></svg></span><p>Varför böjer ljudet av runt dörröppningen men inte ljuset?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diffraktion: stor böjning när öppningen är ungefär \\(\\lambda\\)</p><p>En våg böjer av kraftigt bakom en öppning som inte är mycket större än våglängden.</p></li><li><p class=\"facit-rubrik\">Vågekvationen: \\(v=f\\lambda\\) ger ljudets våglängd</p><p>Ljud har våglängder från några centimeter till några meter, ungefär som en dörr. Synligt ljus har våglängder under en mikrometer, mycket mindre än dörren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudets våglängd är ungefär lika stor som dörröppningen, men ljusets är mycket mindre.</p></div>",
+    "familj": "Reflektion, brytning och diffraktion",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Ljudets våglängd är ungefär lika stor som dörröppningen, men ljusets är mycket mindre.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Ljudets våglängd är ungefär lika stor som dörröppningen, men ljusets är mycket mindre.",
+        "ratt": true,
+        "kommentar": "Diffraktionen märks när öppningen inte är mycket större än våglängden."
+      },
+      {
+        "txt": "Ljud är en longitudinell våg och ljus är en transversell våg.",
+        "ratt": false,
+        "kommentar": "Både longitudinella och transversella vågor böjer av. Det som avgör är våglängden."
+      },
+      {
+        "txt": "Ljud går mycket långsammare än ljus.",
+        "ratt": false,
+        "kommentar": "Farten avgör inte hur mycket en våg böjer av. Det är våglängden jämfört med öppningen som räknas."
+      },
+      {
+        "txt": "Ljuset är för svagt för att nå runt hörnet.",
+        "ratt": false,
+        "kommentar": "Ljusets styrka avgör inte. Även starkt ljus går nästan rakt genom en dörröppning."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Jämför våglängden för ljud och för ljus med dörrens bredd.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.635",
+    "kap": 2,
+    "omr": "vagrorelser",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "amplituden ur en figur",
+    "t": "<p>Figuren visar en vattenvåg. Den vertikala skillnaden mellan en vågtopp och nästa vågdal är 30 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"En vattenvåg. Den vertikala skillnaden mellan en vågtopp och nästa vågdal är markerad till 30 centimeter.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"100.0\" x2=\"404.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"400.0\" y=\"92.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"30.0\" y1=\"184.0\" x2=\"30.0\" y2=\"12.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"22.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"30.0,138.6 31.0,137.2 32.0,135.8 33.0,134.3 34.1,132.8 35.1,131.3 36.1,129.7 37.1,128.1 38.1,126.4 39.1,124.8 40.2,123.1 41.2,121.3 42.2,119.5 43.2,117.8 44.2,115.9 45.2,114.1 46.3,112.3 47.3,110.4 48.3,108.5 49.3,106.6 50.3,104.8 51.3,102.9 52.4,101.0 53.4,99.0 54.4,97.1 55.4,95.2 56.4,93.4 57.5,91.5 58.5,89.6 59.5,87.7 60.5,85.9 61.5,84.1 62.5,82.2 63.6,80.5 64.6,78.7 65.6,76.9 66.6,75.2 67.6,73.6 68.6,71.9 69.7,70.3 70.7,68.7 71.7,67.2 72.7,65.7 73.7,64.2 74.7,62.8 75.8,61.4 76.8,60.1 77.8,58.8 78.8,57.6 79.8,56.4 80.8,55.3 81.8,54.3 82.9,53.2 83.9,52.3 84.9,51.4 85.9,50.6 86.9,49.8 87.9,49.1 89.0,48.4 90.0,47.8 91.0,47.3 92.0,46.9 93.0,46.5 94.0,46.1 95.1,45.9 96.1,45.7 97.1,45.5 98.1,45.5 99.1,45.5 100.1,45.5 101.2,45.7 102.2,45.9 103.2,46.1 104.2,46.5 105.2,46.9 106.2,47.3 107.3,47.8 108.3,48.4 109.3,49.1 110.3,49.8 111.3,50.6 112.4,51.4 113.4,52.3 114.4,53.2 115.4,54.3 116.4,55.3 117.4,56.4 118.5,57.6 119.5,58.8 120.5,60.1 121.5,61.4 122.5,62.8 123.5,64.2 124.6,65.7 125.6,67.2 126.6,68.7 127.6,70.3 128.6,71.9 129.6,73.6 130.7,75.2 131.7,76.9 132.7,78.7 133.7,80.5 134.7,82.2 135.7,84.1 136.8,85.9 137.8,87.7 138.8,89.6 139.8,91.5 140.8,93.4 141.8,95.2 142.9,97.1 143.9,99.0 144.9,101.0 145.9,102.9 146.9,104.8 147.9,106.6 148.9,108.5 150.0,110.4 151.0,112.3 152.0,114.1 153.0,115.9 154.0,117.8 155.1,119.5 156.1,121.3 157.1,123.1 158.1,124.8 159.1,126.4 160.1,128.1 161.1,129.7 162.2,131.3 163.2,132.8 164.2,134.3 165.2,135.8 166.2,137.2 167.2,138.6 168.3,139.9 169.3,141.2 170.3,142.4 171.3,143.6 172.3,144.7 173.3,145.7 174.4,146.8 175.4,147.7 176.4,148.6 177.4,149.4 178.4,150.2 179.4,150.9 180.5,151.6 181.5,152.2 182.5,152.7 183.5,153.1 184.5,153.5 185.6,153.9 186.6,154.1 187.6,154.3 188.6,154.5 189.6,154.5 190.6,154.5 191.6,154.5 192.7,154.3 193.7,154.1 194.7,153.9 195.7,153.5 196.7,153.1 197.8,152.7 198.8,152.2 199.8,151.6 200.8,150.9 201.8,150.2 202.8,149.4 203.8,148.6 204.9,147.7 205.9,146.8 206.9,145.7 207.9,144.7 208.9,143.6 209.9,142.4 211.0,141.2 212.0,139.9 213.0,138.6 214.0,137.2 215.0,135.8 216.0,134.3 217.1,132.8 218.1,131.3 219.1,129.7 220.1,128.1 221.1,126.4 222.2,124.8 223.2,123.1 224.2,121.3 225.2,119.5 226.2,117.8 227.2,115.9 228.3,114.1 229.3,112.3 230.3,110.4 231.3,108.5 232.3,106.6 233.3,104.8 234.3,102.9 235.4,101.0 236.4,99.0 237.4,97.1 238.4,95.2 239.4,93.4 240.4,91.5 241.5,89.6 242.5,87.7 243.5,85.9 244.5,84.1 245.5,82.2 246.6,80.5 247.6,78.7 248.6,76.9 249.6,75.2 250.6,73.6 251.6,71.9 252.7,70.3 253.7,68.7 254.7,67.2 255.7,65.7 256.7,64.2 257.7,62.8 258.8,61.4 259.8,60.1 260.8,58.8 261.8,57.6 262.8,56.4 263.8,55.3 264.9,54.3 265.9,53.2 266.9,52.3 267.9,51.4 268.9,50.6 269.9,49.8 270.9,49.1 272.0,48.4 273.0,47.8 274.0,47.3 275.0,46.9 276.0,46.5 277.0,46.1 278.1,45.9 279.1,45.7 280.1,45.5 281.1,45.5 282.1,45.5 283.2,45.5 284.2,45.7 285.2,45.9 286.2,46.1 287.2,46.5 288.2,46.9 289.2,47.3 290.3,47.8 291.3,48.4 292.3,49.1 293.3,49.8 294.3,50.6 295.3,51.4 296.4,52.3 297.4,53.2 298.4,54.3 299.4,55.3 300.4,56.4 301.4,57.6 302.5,58.8 303.5,60.1 304.5,61.4 305.5,62.8 306.5,64.2 307.6,65.7 308.6,67.2 309.6,68.7 310.6,70.3 311.6,71.9 312.6,73.6 313.7,75.2 314.7,76.9 315.7,78.7 316.7,80.5 317.7,82.2 318.7,84.1 319.8,85.9 320.8,87.7 321.8,89.6 322.8,91.5 323.8,93.4 324.8,95.2 325.9,97.1 326.9,99.0 327.9,101.0 328.9,102.9 329.9,104.8 330.9,106.6 332.0,108.5 333.0,110.4 334.0,112.3 335.0,114.1 336.0,115.9 337.0,117.8 338.1,119.5 339.1,121.3 340.1,123.1 341.1,124.8 342.1,126.4 343.1,128.1 344.2,129.7 345.2,131.3 346.2,132.8 347.2,134.3 348.2,135.8 349.2,137.2 350.3,138.6 351.3,139.9 352.3,141.2 353.3,142.4 354.3,143.6 355.3,144.7 356.4,145.7 357.4,146.8 358.4,147.7 359.4,148.6 360.4,149.4 361.4,150.2 362.4,150.9 363.5,151.6 364.5,152.2 365.5,152.7 366.5,153.1 367.5,153.5 368.5,153.9 369.6,154.1 370.6,154.3 371.6,154.5 372.6,154.5 373.6,154.5 374.7,154.5 375.7,154.3 376.7,154.1 377.7,153.9 378.7,153.5 379.7,153.1 380.8,152.7 381.8,152.2 382.8,151.6 383.8,150.9 384.8,150.2 385.8,149.4 386.8,148.6 387.9,147.7 388.9,146.8 389.9,145.7 390.9,144.7 391.9,143.6 392.9,142.4 394.0,141.2 395.0,139.9 396.0,138.6\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"98.6\" y1=\"45.5\" x2=\"98.6\" y2=\"154.5\" stroke=\"#c8372d\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"91.0\" y1=\"45.5\" x2=\"106.2\" y2=\"45.5\" stroke=\"#c8372d\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"91.0\" y1=\"154.5\" x2=\"106.2\" y2=\"154.5\" stroke=\"#c8372d\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"90.6\" y=\"129.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">30 cm</text></svg></span><p>Bestäm vågens amplitud.</p>",
+    "kgInstruktion": "Svara i cm.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Topp till dal: 30 cm. Sökt: amplituden \\(A\\).</p></li><li><p class=\"facit-rubrik\">Amplitud: \\(A=\\dfrac{\\text{topp till dal}}{2}\\)</p><p>Amplituden är största utslaget från jämviktsläget, alltså från mitten till toppen.</p><div class=\"facit-matte\">\\[A=\\frac{30\\ \\text{cm}}{2}=15\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 15 cm.</p></div>",
+    "familj": "Våghastighet och vågens form",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 15,
+    "tolerans": 0,
+    "svarEnhet": "cm",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Amplituden räknas från jämviktsläget, inte från dalen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.636",
+    "kap": 2,
+    "omr": "vagrorelser",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "publikvågen på en arena",
+    "t": "<p>På en fotbollsarena gör publiken vågen. Vågen går 120 m runt läktaren på 6,0 s.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 175\" role=\"img\" aria-label=\"Publik på en läktare. Några personer står upp med armarna i luften, och vågen rör sig åt höger.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"40\" cy=\"86\" r=\"7\" fill=\"#7d8b97\"/><line x1=\"40.0\" y1=\"93.0\" x2=\"40.0\" y2=\"114.0\" stroke=\"#7d8b97\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"65\" cy=\"86\" r=\"7\" fill=\"#7d8b97\"/><line x1=\"65.0\" y1=\"93.0\" x2=\"65.0\" y2=\"114.0\" stroke=\"#7d8b97\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"86\" r=\"7\" fill=\"#7d8b97\"/><line x1=\"90.0\" y1=\"93.0\" x2=\"90.0\" y2=\"114.0\" stroke=\"#7d8b97\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"115\" cy=\"86\" r=\"7\" fill=\"#7d8b97\"/><line x1=\"115.0\" y1=\"93.0\" x2=\"115.0\" y2=\"114.0\" stroke=\"#7d8b97\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"68\" r=\"7\" fill=\"#c8372d\"/><line x1=\"140.0\" y1=\"75.0\" x2=\"140.0\" y2=\"96.0\" stroke=\"#c8372d\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"140.0\" y1=\"80.0\" x2=\"134.0\" y2=\"60.0\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"140.0\" y1=\"80.0\" x2=\"146.0\" y2=\"60.0\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"165\" cy=\"68\" r=\"7\" fill=\"#c8372d\"/><line x1=\"165.0\" y1=\"75.0\" x2=\"165.0\" y2=\"96.0\" stroke=\"#c8372d\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"80.0\" x2=\"159.0\" y2=\"60.0\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"80.0\" x2=\"171.0\" y2=\"60.0\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"190\" cy=\"68\" r=\"7\" fill=\"#c8372d\"/><line x1=\"190.0\" y1=\"75.0\" x2=\"190.0\" y2=\"96.0\" stroke=\"#c8372d\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"80.0\" x2=\"184.0\" y2=\"60.0\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"80.0\" x2=\"196.0\" y2=\"60.0\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"215\" cy=\"86\" r=\"7\" fill=\"#7d8b97\"/><line x1=\"215.0\" y1=\"93.0\" x2=\"215.0\" y2=\"114.0\" stroke=\"#7d8b97\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"240\" cy=\"86\" r=\"7\" fill=\"#7d8b97\"/><line x1=\"240.0\" y1=\"93.0\" x2=\"240.0\" y2=\"114.0\" stroke=\"#7d8b97\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"265\" cy=\"86\" r=\"7\" fill=\"#7d8b97\"/><line x1=\"265.0\" y1=\"93.0\" x2=\"265.0\" y2=\"114.0\" stroke=\"#7d8b97\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"290\" cy=\"86\" r=\"7\" fill=\"#7d8b97\"/><line x1=\"290.0\" y1=\"93.0\" x2=\"290.0\" y2=\"114.0\" stroke=\"#7d8b97\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"315\" cy=\"86\" r=\"7\" fill=\"#7d8b97\"/><line x1=\"315.0\" y1=\"93.0\" x2=\"315.0\" y2=\"114.0\" stroke=\"#7d8b97\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"340\" cy=\"86\" r=\"7\" fill=\"#7d8b97\"/><line x1=\"340.0\" y1=\"93.0\" x2=\"340.0\" y2=\"114.0\" stroke=\"#7d8b97\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"365\" cy=\"86\" r=\"7\" fill=\"#7d8b97\"/><line x1=\"365.0\" y1=\"93.0\" x2=\"365.0\" y2=\"114.0\" stroke=\"#7d8b97\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"116\" width=\"380\" height=\"14\" fill=\"#c9d3dc\"/><line x1=\"200.0\" y1=\"40.0\" x2=\"290.0\" y2=\"40.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M280.8 43.9 L290.0 40.0 L280.8 36.1\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><text x=\"245.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">vågen</text><text x=\"210.0\" y=\"158.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">120 m runt läktaren på 6,0 s</text></svg></span><p>Bestäm vågens hastighet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(s=120\\) m, \\(t=6{,}0\\) s. Sökt: vågens hastighet \\(v\\).</p></li><li><p class=\"facit-rubrik\">Hastighet: \\(v=\\dfrac st\\)</p><div class=\"facit-matte\">\\[v=\\frac{120\\ \\text{m}}{6{,}0\\ \\text{s}}=20\\ \\text{m/s}\\]</div><p>Ingen person springer runt arenan. Var och en reser sig och sätter sig, men vågen flyttar sig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vågen har hastigheten 20 m/s.</p></div>",
+    "familj": "Våghastighet och vågens form",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 0,
+    "svarEnhet": "m/s",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vågen flyttar sig en viss sträcka på en viss tid.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.637",
+    "kap": 2,
+    "omr": "vagrorelser",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "hastigheten för en våg i en slinky",
+    "t": "<p>En elev för handen fram och tillbaka i ena änden av en slinky 3,0 gånger per sekund. Avståndet mellan två förtätningar är 25 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 190\" role=\"img\" aria-label=\"En slinky med förtätningar och förtunningar. Avståndet mellan två förtätningar är 25 centimeter.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><ellipse cx=\"35\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"40\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"45\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"50\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"55\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"68\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"81\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"94\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"107\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"120\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"125\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"130\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"135\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"140\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"145\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"158\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"171\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"184\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"197\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"210\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"215\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"220\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"225\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"230\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"235\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"248\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"261\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"274\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"287\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"300\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"305\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"310\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"315\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"320\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"325\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"338\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"351\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"364\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"377\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><ellipse cx=\"390\" cy=\"90\" rx=\"3\" ry=\"24\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><line x1=\"45.0\" y1=\"140.0\" x2=\"135.0\" y2=\"140.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"45.0\" y1=\"134.0\" x2=\"45.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"135.0\" y1=\"134.0\" x2=\"135.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"90.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">25 cm</text><text x=\"210.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">förtätningar och förtunningar</text><text x=\"210.0\" y=\"172.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\">handen: 3,0 svängningar per sekund</text></svg></span><p>Bestäm vågens hastighet.</p>",
+    "kgInstruktion": "Svara i m/s.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(f=3{,}0\\) Hz, \\(\\lambda=0{,}25\\) m (avståndet mellan två förtätningar). Sökt: \\(v\\).</p></li><li><p class=\"facit-rubrik\">Vågekvationen: \\(v=f\\lambda\\)</p><div class=\"facit-matte\">\\[v=3{,}0\\ \\text{Hz}\\cdot0{,}25\\ \\text{m}=0{,}75\\ \\text{m/s}\\]</div><p>Vågen är longitudinell: slingorna rör sig fram och tillbaka längs slinkyn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vågen har hastigheten 0,75 m/s.</p></div>",
+    "familj": "Våghastighet och vågens form",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.75,
+    "tolerans": 0,
+    "svarEnhet": "m/s",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad motsvarar våglängden i en longitudinell våg?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  }
 ];

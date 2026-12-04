@@ -109411,5 +109411,354 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Skriv först villkoret som \\(|z-c|=r\\). Vilket tal är \\(c\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.678",
+    "kap": 5,
+    "omr": "andragradsekv_komplexa",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken ekvation som saknar reella lösningar",
+    "t": "<p>Vilken av ekvationerna har lösningar som inte är reella?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">pq-formeln: \\(z=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><p>Lösningarna är inte reella när talet under rottecknet, \\(\\left(\\frac p2\\right)^2-q\\), är negativt.</p></li><li><p class=\"facit-rubrik\">Talet under rottecknet för \\(z^2+2z+5=0\\)</p><div class=\"facit-matte\">\\[p=2,\\ q=5:\\quad 1^2-5=-4&lt;0\\]</div><p>Roten ur \\(-4\\) är inget reellt tal, så lösningarna \\(z=-1\\pm2i\\) är inte reella.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ekvationen \\(z^2+2z+5=0\\).</p></div>",
+    "familj": "Andragradsekvationer med komplexa lösningar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(z^2+2z+5=0\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(z^2+2z+5=0\\)",
+        "ratt": true,
+        "kommentar": "Under rottecknet står \\(1-5=-4\\), som är negativt."
+      },
+      {
+        "txt": "\\(z^2+6z+5=0\\)",
+        "ratt": false,
+        "kommentar": "Under rottecknet står \\(9-5=4\\). Lösningarna \\(-1\\) och \\(-5\\) är reella."
+      },
+      {
+        "txt": "\\(z^2-4z+4=0\\)",
+        "ratt": false,
+        "kommentar": "Under rottecknet står \\(4-4=0\\). Ekvationen har den reella dubbelroten \\(2\\)."
+      },
+      {
+        "txt": "\\(z^2-9=0\\)",
+        "ratt": false,
+        "kommentar": "Lösningarna \\(3\\) och \\(-3\\) är reella."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Titta på talet under rottecknet i pq-formeln.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.679",
+    "kap": 5,
+    "omr": "andragradsekv_komplexa",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "roten ur ett negativt tal",
+    "t": "<p>Skriv \\(\\sqrt{-49}\\) med den imaginära enheten \\(i\\).</p>",
+    "kgInstruktion": "Skriv i för den imaginära enheten.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den imaginära enheten: \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[\\sqrt{-49}=\\sqrt{49}\\cdot\\sqrt{-1}=7i\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[(7i)^2=49i^2=-49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sqrt{-49}=7i\\).</p></div>",
+    "familj": "Andragradsekvationer med komplexa lösningar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "7*i",
+    "tolerans": null,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Dela upp \\(-49\\) som \\(49\\cdot(-1)\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.680",
+    "kap": 5,
+    "omr": "andragradsekv_komplexa",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "pröva om 2 − i är en lösning",
+    "t": "<p>Är \\(z=2-i\\) en lösning till ekvationen \\(z^2-4z+5=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\)</p><div class=\"facit-matte\">\\[(2-i)^2=4-4i+i^2=3-4i\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(z=2-i\\) i vänsterledet</p><div class=\"facit-matte\">\\[(3-4i)-4(2-i)+5\\]</div><div class=\"facit-matte\">\\[=3-4i-8+4i+5=0\\]</div><p>Vänsterledet blir 0, så \\(z=2-i\\) är en lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, \\(z=2-i\\) är en lösning.</p></div>",
+    "familj": "Andragradsekvationer med komplexa lösningar",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Ja, insättning ger 0.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Ja, insättning ger 0.",
+        "ratt": true,
+        "kommentar": "Vänsterledet blir \\((3-4i)-(8-4i)+5=0\\)."
+      },
+      {
+        "txt": "Nej, bara \\(2+i\\) är en lösning.",
+        "ratt": false,
+        "kommentar": "Båda konjugaten \\(2\\pm i\\) är lösningar när koefficienterna är reella."
+      },
+      {
+        "txt": "Nej, ekvationen har bara reella lösningar.",
+        "ratt": false,
+        "kommentar": "Under rottecknet står \\(4-5=-1\\), så lösningarna är inte reella."
+      },
+      {
+        "txt": "Nej, insättning ger \\(-8i\\).",
+        "ratt": false,
+        "kommentar": "Kontrollera tecknen: \\(-4(2-i)=-8+4i\\), och \\(4i\\) tar ut \\(-4i\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Beräkna \\((2-i)^2\\) och sätt in i vänsterledet.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.681",
+    "kap": 5,
+    "omr": "andragradsekv_komplexa",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "(z − 3)² = −16 utan pq-formeln",
+    "t": "<p>Lös ekvationen \\((z-3)^2=-16\\).</p>",
+    "kgInstruktion": "Skriv i för den imaginära enheten. Skriv en lösning i varje fält.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen som blir \\(-16\\) i kvadrat är \\(\\pm4i\\)</p><div class=\"facit-matte\">\\[z-3=\\pm\\sqrt{-16}=\\pm4i\\]</div></li><li><p class=\"facit-rubrik\">Addera 3 till båda leden</p><div class=\"facit-matte\">\\[z=3\\pm4i\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[(3+4i-3)^2=(4i)^2=16i^2=-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=3+4i\\) eller \\(z=3-4i\\).</p></div>",
+    "familj": "Andragradsekvationer med komplexa lösningar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "uttryck",
+      "uttryck"
+    ],
+    "rättSvar": [
+      "3+4*i",
+      "3-4*i"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "z",
+      "z"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka tal blir \\(-16\\) när de kvadreras?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.682",
+    "kap": 5,
+    "omr": "andragradsekv_komplexa",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "imaginärdelen hos den undre roten",
+    "t": "<p>Ekvationen \\(z^2-2z+17=0\\) har två rötter. I det komplexa talplanet ligger den ena ovanför och den andra under den reella axeln.</p><p>Vilken imaginärdel har roten som ligger under den reella axeln?</p>",
+    "kgInstruktion": "Imaginärdelen är det reella talet framför i.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">pq-formeln: \\(z=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[p=-2,\\ q=17\\]</div><div class=\"facit-matte\">\\[z=1\\pm\\sqrt{1-17}=1\\pm\\sqrt{-16}\\]</div></li><li><p class=\"facit-rubrik\">Roten ur ett negativt tal: \\(\\sqrt{-a}=i\\sqrt a\\) när \\(a&gt;0\\)</p><div class=\"facit-matte\">\\[z=1\\pm4i\\]</div></li><li><p class=\"facit-rubrik\">Under den reella axeln är imaginärdelen negativ</p><p>Roten \\(1-4i\\) har imaginärdelen \\(-4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Imaginärdelen är \\(-4\\).</p></div>",
+    "familj": "Rötter i det komplexa talplanet",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": -4,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Lös ekvationen. Vilken rot har negativ imaginärdel?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.683",
+    "kap": 5,
+    "omr": "andragradsekv_komplexa",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "felet i en elevs lösning",
+    "t": "<p>Jonas löser ekvationen \\(z^2+6z+13=0\\) så här:</p><p>\\[z=-3\\pm\\sqrt{9-13}=-3\\pm\\sqrt4=-3\\pm2\\]</p><p>Vad har Jonas gjort fel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">pq-formeln: \\(z=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[p=6,\\ q=13:\\quad z=-3\\pm\\sqrt{9-13}\\]</div></li><li><p class=\"facit-rubrik\">Talet under rottecknet är negativt</p><div class=\"facit-matte\">\\[9-13=-4\\]</div><p>Jonas har tappat minustecknet och fått \\(\\sqrt4\\).</p></li><li><p class=\"facit-rubrik\">Roten ur ett negativt tal: \\(\\sqrt{-a}=i\\sqrt a\\) när \\(a&gt;0\\)</p><div class=\"facit-matte\">\\[z=-3\\pm\\sqrt{-4}=-3\\pm2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Han har räknat \\(9-13\\) som \\(4\\). Rätt lösningar är \\(z=-3\\pm2i\\).</p></div>",
+    "familj": "Andragradsekvationer med komplexa lösningar",
+    "formaga": [
+      "resonemang",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Han har räknat \\(9-13\\) som \\(4\\). Det ska vara \\(-4\\), och lösningarna blir \\(-3\\pm2i\\).",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Han har räknat \\(9-13\\) som \\(4\\). Det ska vara \\(-4\\), och lösningarna blir \\(-3\\pm2i\\).",
+        "ratt": true,
+        "kommentar": "Under rottecknet står ett negativt tal, så lösningarna är inte reella."
+      },
+      {
+        "txt": "Han ska ha \\(+3\\) i stället för \\(-3\\) först.",
+        "ratt": false,
+        "kommentar": "Med \\(p=6\\) är \\(-\\frac p2=-3\\). Det steget är rätt."
+      },
+      {
+        "txt": "Under rottecknet ska det stå \\(36-13\\).",
+        "ratt": false,
+        "kommentar": "Det är \\(\\left(\\frac p2\\right)^2=3^2=9\\), inte \\(p^2\\), som ska stå där."
+      },
+      {
+        "txt": "Ekvationen saknar lösningar, så han borde ha stannat.",
+        "ratt": false,
+        "kommentar": "Den saknar reella lösningar men har två komplexa lösningar."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna ut \\(9-13\\) själv.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.684",
+    "kap": 5,
+    "omr": "andragradsekv_komplexa",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "välj rötterna bland punkter i talplanet",
+    "t": "<p>Vilka två punkter i figuren är lösningarna till \\(z^2+2z+10=0\\)?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 308\" role=\"img\" aria-label=\"Fem punkter i det komplexa talplanet: A = −1 + 3i, B = 1 + 3i, C = −1 − 3i, D = 1 − 3i och E = 3 + i.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"306\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"40.0\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"169.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−4</text><line x1=\"71.8\" y1=\"24.0\" x2=\"71.8\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"71.8\" y=\"169.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−3</text><line x1=\"103.5\" y1=\"24.0\" x2=\"103.5\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"103.5\" y=\"169.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−2</text><line x1=\"135.2\" y1=\"24.0\" x2=\"135.2\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"135.2\" y=\"169.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"198.8\" y1=\"24.0\" x2=\"198.8\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"198.8\" y=\"169.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"230.5\" y1=\"24.0\" x2=\"230.5\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"230.5\" y=\"169.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"262.2\" y1=\"24.0\" x2=\"262.2\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"262.2\" y=\"169.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"294.0\" y1=\"24.0\" x2=\"294.0\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"294.0\" y=\"169.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"40.0\" y1=\"278.0\" x2=\"294.0\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"282.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−4i</text><line x1=\"40.0\" y1=\"246.2\" x2=\"294.0\" y2=\"246.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"250.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−3i</text><line x1=\"40.0\" y1=\"214.5\" x2=\"294.0\" y2=\"214.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"218.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2i</text><line x1=\"40.0\" y1=\"182.8\" x2=\"294.0\" y2=\"182.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"186.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−i</text><line x1=\"40.0\" y1=\"119.2\" x2=\"294.0\" y2=\"119.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"123.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">i</text><line x1=\"40.0\" y1=\"87.5\" x2=\"294.0\" y2=\"87.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"91.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2i</text><line x1=\"40.0\" y1=\"55.8\" x2=\"294.0\" y2=\"55.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"59.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3i</text><line x1=\"40.0\" y1=\"24.0\" x2=\"294.0\" y2=\"24.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4i</text><line x1=\"40.0\" y1=\"151.0\" x2=\"302.0\" y2=\"151.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"298.0\" y=\"143.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"167.0\" y1=\"282.0\" x2=\"167.0\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"175.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><circle cx=\"135.2\" cy=\"55.8\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"127.2\" y=\"47.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">A</text><circle cx=\"198.8\" cy=\"55.8\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"206.8\" y=\"47.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">B</text><circle cx=\"135.2\" cy=\"246.2\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"127.2\" y=\"264.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">C</text><circle cx=\"198.8\" cy=\"246.2\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"206.8\" y=\"264.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">D</text><circle cx=\"262.2\" cy=\"119.2\" r=\"4.5\" fill=\"#c8372d\"/><text x=\"270.2\" y=\"111.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">E</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">pq-formeln: \\(z=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[p=2,\\ q=10\\]</div><div class=\"facit-matte\">\\[z=-1\\pm\\sqrt{1-10}=-1\\pm\\sqrt{-9}\\]</div></li><li><p class=\"facit-rubrik\">Roten ur ett negativt tal: \\(\\sqrt{-a}=i\\sqrt a\\) när \\(a&gt;0\\)</p><div class=\"facit-matte\">\\[z=-1\\pm3i\\]</div></li><li><p class=\"facit-rubrik\">Läs av i figuren</p><p>\\(-1+3i\\) är punkten A och \\(-1-3i\\) är punkten C. De ligger speglade i den reella axeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A och C.</p></div>",
+    "familj": "Rötter i det komplexa talplanet",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "A och C",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "A och C",
+        "ratt": true,
+        "kommentar": "Lösningarna är \\(-1+3i\\) och \\(-1-3i\\)."
+      },
+      {
+        "txt": "B och D",
+        "ratt": false,
+        "kommentar": "Punkterna \\(1\\pm3i\\) får man om man glömmer minustecknet i \\(-\\frac p2\\)."
+      },
+      {
+        "txt": "A och B",
+        "ratt": false,
+        "kommentar": "Två komplexa lösningar till en ekvation med reella koefficienter är varandras konjugat. A och B är inte det."
+      },
+      {
+        "txt": "C och E",
+        "ratt": false,
+        "kommentar": "E har realdelen 3, men båda lösningarna har realdelen \\(-1\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Lös ekvationen och leta upp punkterna med rätt realdel och imaginärdel.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.685",
+    "kap": 5,
+    "omr": "andragradsekv_komplexa",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "q när imaginärdelen är given",
+    "t": "<p>Ekvationen \\(z^2+2z+q=0\\) har två rötter med imaginärdelarna \\(5\\) och \\(-5\\).</p><p>Bestäm \\(q\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">pq-formeln: \\(z=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[p=2:\\quad z=-1\\pm\\sqrt{1-q}\\]</div></li><li><p class=\"facit-rubrik\">Roten ur \\(1-q\\) ska bli \\(5i\\)</p><div class=\"facit-matte\">\\[\\sqrt{1-q}=5i\\ \\Rightarrow\\ 1-q=(5i)^2=-25\\]</div><div class=\"facit-matte\">\\[q=26\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[z^2+2z+26=0\\]</div><div class=\"facit-matte\">\\[z=-1\\pm\\sqrt{1-26}=-1\\pm5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q=26\\).</p></div>",
+    "familj": "Andragradsekvationer med komplexa lösningar",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 26,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Ställ upp pq-formeln med \\(q\\) kvar. Vad måste stå under rottecknet för att man ska få \\(\\pm5i\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

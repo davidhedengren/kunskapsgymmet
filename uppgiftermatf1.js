@@ -6678,7 +6678,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "koefficient i binomialutveckling",
     "poang": "2/2/0",
-    "t": "<p>Bestäm koefficienten framför</p><ol type=\"a\"><li>\\(x^7y^4\\) i \\((x+y)^{11}\\)</li><li>\\(x^5y^8\\) i \\((2x+y^2)^9\\).</li></ol>",
+    "t": "<p>Använd binomialsatsen eller resonera om termerna i utvecklingen.</p><ol type=\"a\"><li>Bestäm koefficienten framför \\(x^7y^4\\) i \\((x+y)^{11}\\).</li><li>Bestäm koefficienten framför \\(x^5y^8\\) i \\((2x+y^2)^9\\).</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj vilka faktorer som ger \\(y\\)</p><p>I produkten av elva parenteser måste fyra bidra med \\(y\\) och de övriga sju med \\(x\\). De fyra platserna kan väljas på \\(\\binom{11}{4}=330\\) sätt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koefficienten är 330.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><div class=\"spel-en-del\"><p>För \\(y^8\\) behövs fyra faktorer \\(y^2\\), alltså fem faktorer \\(2x\\). Koefficienten blir <strong>\\(\\binom94 2^5=4032\\)</strong>.</p></div></div></div></div></div>",
     "id": "1.36",
     "miniräknare": true,
@@ -6708,21 +6708,24 @@ window.BANKMATF1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Bestäm koefficienten framför</p><div class=\"spel-en-del\">\\(x^7y^4\\) i \\((x+y)^{11}\\).</div>",
+        "t": "<p>Använd binomialsatsen eller resonera om termerna i utvecklingen.</p><p>Bestäm koefficienten framför \\(x^7y^4\\) i \\((x+y)^{11}\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj vilka faktorer som ger \\(y\\)</p><p>I produkten av elva parenteser måste fyra bidra med \\(y\\) och de övriga sju med \\(x\\). De fyra platserna kan väljas på \\(\\binom{11}{4}=330\\) sätt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koefficienten är 330.</p></div>",
         "niva": "C",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "fraga": "Bestäm koefficienten framför \\(x^7y^4\\) i \\((x+y)^{11}\\)."
       },
       {
         "etikett": "b",
-        "t": "<p>Bestäm koefficienten framför</p><div class=\"spel-en-del\">\\(x^5y^8\\) i \\((2x+y^2)^9\\).</div>",
+        "t": "<p>Använd binomialsatsen eller resonera om termerna i utvecklingen.</p><p>Bestäm koefficienten framför \\(x^5y^8\\) i \\((2x+y^2)^9\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"spel-en-del\"><p>För \\(y^8\\) behövs fyra faktorer \\(y^2\\), alltså fem faktorer \\(2x\\). Koefficienten blir <strong>\\(\\binom94 2^5=4032\\)</strong>.</p></div></div>",
         "niva": "C",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "fraga": "Bestäm koefficienten framför \\(x^5y^8\\) i \\((2x+y^2)^9\\)."
       }
     ],
     "ledtrad": "<p>Den allmänna termen i \\((a+b)^n\\) är \\(\\binom nk a^{n-k}b^k\\). Välj k så att x får rätt exponent och glöm inte konstanterna och tecknen.</p>",
-    "traningsniva": 3
+    "traningsniva": 3,
+    "spelIntro": "<p>Använd binomialsatsen eller resonera om termerna i utvecklingen.</p>"
   },
   {
     "kap": 1,
@@ -8732,7 +8735,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "delbarhetsregler",
     "poang": "3/0/0",
-    "t": "<p>Avgör om talet 2772 är delbart med</p><ol type=\"a\"><li>4</li><li>9</li><li>11.</li></ol>",
+    "t": "<p>Använd delbarhetsreglerna för att undersöka talet 2772.</p><ol type=\"a\"><li>Är talet delbart med 4?</li><li>Är talet delbart med 9?</li><li>Är talet delbart med 11?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De två sista siffrorna är 72 och \\(72\\) är delbart med 4.</p></li><li><p>Alltså är 2772 delbart med 4.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Siffersumman är \\(2+7+7+2=18\\), som är delbar med 9.</p></li><li><p>Alltså är 2772 delbart med 9.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den alternerande summan är \\(2-7+7-2=0\\), som är delbar med 11.</p></li><li><p>Alltså är 2772 också delbart med 11.</p></li></ol></div></div></div></div>",
     "id": "2.160",
     "miniräknare": false,
@@ -8765,24 +8768,27 @@ window.BANKMATF1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Avgör om talet 2772 är delbart med</p><div class=\"spel-en-del\">4</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bryt ned talet i primfaktorer genom att dela med små primtal i tur och ordning.</p></li><li><p>Fortsätt tills alla faktorer är primtal; produkten ger sedan en kontroll av faktoriseringen.</p></li></ol><div class=\"spel-en-del\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De två sista siffrorna är 72 och \\(72\\) är delbart med 4.</p></li><li><p>Alltså är 2772 delbart med 4.</p></li></ol></div></div></div></div>",
+        "t": "<p>Använd delbarhetsreglerna för att undersöka talet 2772.</p><p>Är talet delbart med 4?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök de två sista siffrorna</p><p>De två sista siffrorna är 72 och \\(72\\) är delbart med 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 2772 är delbart med 4.</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "fraga": "Är talet delbart med 4?"
       },
       {
         "etikett": "b",
-        "t": "<p>Avgör om talet 2772 är delbart med</p><div class=\"spel-en-del\">9</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bryt ned talet i primfaktorer genom att dela med små primtal i tur och ordning.</p></li><li><p>Fortsätt tills alla faktorer är primtal; produkten ger sedan en kontroll av faktoriseringen.</p></li></ol><div class=\"spel-en-del\"><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Siffersumman är \\(2+7+7+2=18\\), som är delbar med 9.</p></li><li><p>Alltså är 2772 delbart med 9.</p></li></ol></div></div></div></div>",
+        "t": "<p>Använd delbarhetsreglerna för att undersöka talet 2772.</p><p>Är talet delbart med 9?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna siffersumman</p><p>Siffersumman är \\(2+7+7+2=18\\), som är delbar med 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 2772 är delbart med 9.</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "fraga": "Är talet delbart med 9?"
       },
       {
         "etikett": "c",
-        "t": "<p>Avgör om talet 2772 är delbart med</p><div class=\"spel-en-del\">11.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bryt ned talet i primfaktorer genom att dela med små primtal i tur och ordning.</p></li><li><p>Fortsätt tills alla faktorer är primtal; produkten ger sedan en kontroll av faktoriseringen.</p></li></ol><div class=\"spel-en-del\"><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den alternerande summan är \\(2-7+7-2=0\\), som är delbar med 11.</p></li><li><p>Alltså är 2772 också delbart med 11.</p></li></ol></div></div></div></div>",
+        "t": "<p>Använd delbarhetsreglerna för att undersöka talet 2772.</p><p>Är talet delbart med 11?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna den alternerande siffersumman</p><p>Den alternerande summan är \\(2-7+7-2=0\\), som är delbar med 11.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 2772 är delbart med 11.</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "fraga": "Är talet delbart med 11?"
       }
     ],
     "ledtrad": "<p>Välj mellan delbarhetsregel, primtalsfaktorisering, SGD och MGM beroende på vad frågan efterfrågar.</p>",
@@ -8792,7 +8798,8 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Delbarhet, primtalsfaktorisering och SGD/MGM"
-    ]
+    ],
+    "spelIntro": "<p>Använd delbarhetsreglerna för att undersöka talet 2772.</p>"
   },
   {
     "kap": 2,
@@ -11825,7 +11832,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "hitta explicit formel ur differensmönster",
     "poang": "0/2/0",
-    "t": "<p>Talföljden börjar \\(2,5,10,17,26,\\ldots\\).</p><ol type=\"a\"><li>Bestäm en explicit formel för \\(a_n\\).</li><li>Bestäm \\(a_{20}\\).</li></ol>",
+    "t": "<p>Talföljden ges av ett andragradspolynom i \\(n\\). De första termerna är \\(2,5,10,17,26,\\ldots\\), med \\(a_1=2\\).</p><ol type=\"a\"><li>Bestäm en explicit formel för \\(a_n\\).</li><li>Bestäm \\(a_{20}\\).</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Differenserna är \\(3,5,7,9,\\ldots\\), alltså de udda talen från 3 och framåt.</p></li><li><p>Det stämmer med följden \\(n^2+1\\):</p></li><li><p>\\[1^2+1=2,\\quad 2^2+1=5,\\quad 3^2+1=10.\\]</p></li><li><p>Alltså <strong>\\(a_n=n^2+1\\)</strong> och <strong>\\(a_{20}=401\\)</strong>.</p></li></ol></div></div>",
     "id": "2.55",
     "miniräknare": true,
@@ -11864,24 +11871,27 @@ window.BANKMATF1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Talföljden börjar \\(2,5,10,17,26,\\ldots\\).</p><div class=\"spel-en-del\">Bestäm en explicit formel för \\(a_n\\).</div>",
+        "t": "<p>Talföljden ges av ett andragradspolynom i \\(n\\). De första termerna är \\(2,5,10,17,26,\\ldots\\), med \\(a_1=2\\).</p><p>Bestäm en explicit formel för \\(a_n\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Differenserna är 3, 5, 7, 9, ... vilket passar \\(n^2+1\\).</p></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[1^2+1=2\\],</div></div></li><li><div class=\"facit-matte\">\\[2^2+1=5\\],</div></li><li><div class=\"facit-matte\">\\[3^2+1=10\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=n^2+1\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "fraga": "Bestäm en explicit formel för \\(a_n\\)."
       },
       {
         "etikett": "b",
-        "t": "<p>Talföljden har den explicita formeln \\(a_n=n^2+1\\).</p><div class=\"spel-en-del\">Bestäm \\(a_{20}\\).</div>",
+        "t": "<p>Talföljden ges av ett andragradspolynom i \\(n\\). De första termerna är \\(2,5,10,17,26,\\ldots\\), med \\(a_1=2\\).</p><p>Talföljden har den explicita formeln \\(a_n=n^2+1\\). Bestäm \\(a_{20}\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[a_{20}=20^2+1=401.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 401.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "traningsniva": 2
+        "traningsniva": 2,
+        "fraga": "Talföljden har den explicita formeln \\(a_n=n^2+1\\). Bestäm \\(a_{20}\\)."
       }
     ],
     "omrTidigare": [
       "talfoljder_sigma"
-    ]
+    ],
+    "spelIntro": "<p>Talföljden ges av ett andragradspolynom i \\(n\\). De första termerna är \\(2,5,10,17,26,\\ldots\\), med \\(a_1=2\\).</p>"
   },
   {
     "kap": 2,
@@ -12390,7 +12400,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "teleskopsumma",
     "poang": "0/3/0",
-    "t": "<ol type=\"a\"><li>Visa att \\(\\displaystyle\\sum_{k=1}^{n}\\frac{1}{k(k+1)}=\\frac{n}{n+1}\\) genom att först skriva om varje term som en differens.</li><li>Bestäm summan för \\(n=99\\).</li></ol>",
+    "t": "<p>För positiva heltal \\(n\\) betecknar \\(S_n\\) summan \\(\\displaystyle\\sum_{k=1}^{n}\\frac{1}{k(k+1)}\\).</p><ol type=\"a\"><li>Visa att \\(S_n=\\dfrac{n}{n+1}\\) genom att skriva varje term som en differens.</li><li>Bestäm \\(S_{99}\\).</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Om varje term kan skrivas som en differens mellan två närliggande uttryck tar termerna ut varandra parvis.</p></li><li><p>En sådan summa kallas teleskopsumma.</p></li><li><p>Vi söker en uppdelning av formen</p></li><li><p>\\[\\frac{1}{k(k+1)}=\\frac1k-\\frac1{k+1}.\\]</p></li><li><p>Kontrollera genom att sätta på gemensam nämnare:</p></li><li><p>\\[\\frac1k-\\frac1{k+1}=\\frac{(k+1)-k}{k(k+1)}=\\frac{1}{k(k+1)}.\\]</p></li><li><p>Uppdelningen stämmer.</p></li><li><p>Summan blir därför</p></li><li><p>\\[\\sum_{k=1}^{n}\\left(\\frac1k-\\frac1{k+1}\\right)=\\left(\\frac11-\\frac12\\right)+\\left(\\frac12-\\frac13\\right)+\\cdots+\\left(\\frac1n-\\frac1{n+1}\\right).\\]</p></li><li><p>Varje negativ term möter en lika stor positiv term i nästa parentes.</p></li><li><p>Kvar blir bara den första och den sista:</p></li><li><p>\\[1-\\frac{1}{n+1}=\\frac{n+1-1}{n+1}=\\frac{n}{n+1}.\\]</p></li><li><p>För \\(n=99\\) fås</p></li><li><p>\\[\\frac{99}{100}=\\mathbf{0{,}99}.\\]</p></li></ol></div>",
     "id": "2.153",
     "miniräknare": true,
@@ -12429,24 +12439,27 @@ window.BANKMATF1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<div class=\"spel-en-del\">Visa att \\(\\displaystyle\\sum_{k=1}^{n}\\frac{1}{k(k+1)}=\\frac{n}{n+1}\\) genom att först skriva om varje term som en differens.</div>",
+        "t": "<p>För positiva heltal \\(n\\) betecknar \\(S_n\\) summan \\(\\displaystyle\\sum_{k=1}^{n}\\frac{1}{k(k+1)}\\).</p><p>Visa att \\(S_n=\\dfrac{n}{n+1}\\) genom att skriva varje term som en differens.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Skriv</p><div class=\"facit-matte\">\\[\\frac1{k(k+1)}=\\frac1k-\\frac1{k+1}\\].</div></div></li><li><div class=\"facit-berakning\"><p>I summan tar alla mellanliggande termer ut varandra och kvar blir</p><div class=\"facit-matte\">\\[1-\\frac1{n+1}=\\frac n{n+1}\\].</div></div></li></ol></div>",
         "niva": "C",
         "poang": "0/2/0",
-        "traningsniva": 4
+        "traningsniva": 4,
+        "fraga": "Visa att \\(S_n=\\dfrac{n}{n+1}\\) genom att skriva varje term som en differens."
       },
       {
         "etikett": "b",
-        "t": "<div class=\"spel-en-del\">Använd \\(\\displaystyle\\sum_{k=1}^{n}\\frac{1}{k(k+1)}=\\frac{n}{n+1}\\) för att bestämma summan när \\(n=99\\).</div>",
+        "t": "<p>För positiva heltal \\(n\\) betecknar \\(S_n\\) summan \\(\\displaystyle\\sum_{k=1}^{n}\\frac{1}{k(k+1)}\\).</p><p>Använd formeln \\(S_n=\\dfrac{n}{n+1}\\) för att bestämma \\(S_{99}\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\frac{99}{99+1}=\\frac{99}{100}.\\]</p></li></ol></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "fraga": "Använd formeln \\(S_n=\\dfrac{n}{n+1}\\) för att bestämma \\(S_{99}\\)."
       }
     ],
     "omrTidigare": [
       "talfoljder_sigma"
-    ]
+    ],
+    "spelIntro": "<p>För positiva heltal \\(n\\) betecknar \\(S_n\\) summan \\(\\displaystyle\\sum_{k=1}^{n}\\frac{1}{k(k+1)}\\).</p>"
   },
   {
     "kap": 2,
@@ -14030,7 +14043,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "identifiera följdtyp och kvot",
     "poang": "2/0/0",
-    "t": "<p>Avgör om följden är aritmetisk eller geometrisk och ange differens eller kvot:</p><p>\\[160,\\ 80,\\ 40,\\ 20,\\ldots\\]</p>",
+    "t": "<p>Följden är \\(160,80,40,20,\\ldots\\).</p><ol type=\"a\"><li>Är följden aritmetisk eller geometrisk?</li><li>Bestäm differensen eller kvoten för följden.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en geometrisk talföljd multipliceras varje term med samma kvot \\(q\\).</p></li><li><p>Använd därför \\(a_n=a_1q^{n-1}\\) och lös baklänges om den sökta storheten är \\(a_1\\),</p></li><li><p>\\(q\\) eller \\(n\\).</p></li><li><p>Kvoten mellan efterföljande termer är konstant:</p></li><li><p>\\[\\frac{80}{160}=\\frac{40}{80}=\\frac{20}{40}=\\frac12.\\]</p></li><li><p>Följden är därför <strong>geometrisk med kvoten \\(q=\\frac12\\)</strong>.</p></li></ol></div>",
     "id": "2.185",
     "miniräknare": true,
@@ -14064,24 +14077,27 @@ window.BANKMATF1 = [
     "spelDelar": [
       {
         "etikett": "typ",
-        "t": "<p>Följden är \\(160,80,40,20,\\ldots\\).</p><div class=\"spel-en-del\"><strong>Är följden aritmetisk eller geometrisk?</strong></div>",
+        "t": "<p>Följden är \\(160,80,40,20,\\ldots\\).</p><p>Är följden aritmetisk eller geometrisk?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kvoten mellan efterföljande termer är konstant, så följden är geometrisk.</p></li></ol></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1
+        "traningsniva": 1,
+        "fraga": "Är följden aritmetisk eller geometrisk?"
       },
       {
         "etikett": "q",
-        "t": "<p>Följden är \\(160,80,40,20,\\ldots\\) och är geometrisk.</p><div class=\"spel-en-del\"><strong>Bestäm kvoten \\(q\\).</strong></div>",
+        "t": "<p>Följden är \\(160,80,40,20,\\ldots\\).</p><p>Följden är geometrisk. Bestäm kvoten \\(q\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[q=80/160=1/2\\].</div></li></ol></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1
+        "traningsniva": 1,
+        "fraga": "Följden är geometrisk. Bestäm kvoten \\(q\\)."
       }
     ],
     "omrTidigare": [
       "aritmetiska_geometriska"
-    ]
+    ],
+    "spelIntro": "<p>Följden är \\(160,80,40,20,\\ldots\\).</p>"
   },
   {
     "kap": 2,
@@ -17442,24 +17458,27 @@ window.BANKMATF1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En följd ges av \\(P_{n+1}=0{,}75P_n+25\\).</p><div class=\"spel-en-del\">Bestäm följdens gränsvärde.</div>",
+        "t": "<p>En diskret modell ges av \\(P_0=20\\) och \\(P_{n+1}=0{,}75P_n+25\\).</p><p>Bestäm följdens gränsvärde.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt \\(P_{n+1}=P_n=L\\): \\(L=0{,}75L+25\\), vilket ger \\(L=100\\).</p></li></ol></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "fraga": "Bestäm följdens gränsvärde."
       },
       {
         "etikett": "b",
-        "t": "<p>En följd ges av \\(P_{n+1}=0{,}75P_n+25\\) och har jämviktsvärdet 100.</p><div class=\"spel-en-del\">Visa att följden konvergerar mot 100 och förklara varför startvärdet inte påverkar gränsvärdet.</div>",
+        "t": "<p>En diskret modell ges av \\(P_0=20\\) och \\(P_{n+1}=0{,}75P_n+25\\).</p><p>Visa att följden konvergerar mot 100 och förklara varför startvärdet inte påverkar gränsvärdet.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[Q_n=P_n-100\\].</div></div></li><li><p>Då blir \\(Q_{n+1}=0{,}75Q_n\\), alltså \\(Q_n=Q_0\\cdot0{,}75^n\\to0\\).</p></li><li><p>Därför \\(P_n\\to100\\), oberoende av det ändliga startvärdet.</p></li></ol></div>",
         "niva": "A",
         "poang": "0/0/2",
-        "traningsniva": 5
+        "traningsniva": 5,
+        "fraga": "Visa att följden konvergerar mot 100 och förklara varför startvärdet inte påverkar gränsvärdet."
       }
     ],
     "omrTidigare": [
       "rekursiva_talfoljder"
-    ]
+    ],
+    "spelIntro": "<p>En diskret modell ges av \\(P_0=20\\) och \\(P_{n+1}=0{,}75P_n+25\\).</p>"
   },
   {
     "kap": 2,
@@ -17602,7 +17621,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "rekursiv modell med procent och tillskott",
     "poang": "0/2/0",
-    "t": "<p>Ett konto innehåller från början 10 000 kr. I slutet av varje år läggs först 3 % ränta till och därefter sätts 2 000 kr in. Skriv en rekursionsformel för saldot \\(a_n\\) efter \\(n\\) år och beräkna \\(a_3\\).</p>",
+    "t": "<p>Ett konto innehåller från början 10 000 kr. I slutet av varje år läggs först 3 % ränta till och därefter sätts 2 000 kr in. Låt \\(a_n\\) vara saldot efter \\(n\\) år.</p><ol type=\"a\"><li>Skriv en rekursionsformel för saldot \\(a_n\\).</li><li>Bestäm \\(a_3\\).</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Startvärdet är</p><div class=\"facit-matte\">\\[a_0=10000\\].</div></div></li><li><p>Varje år multipliceras saldot först med 1,03 och därefter sätts 2000 kr in:</p></li><li><p>\\[a_{n+1}=1{,}03a_n+2000.\\]</p></li><li><p>Sedan</p></li><li><p>\\[a_1=12300,\\quad a_2=14669,\\quad a_3=17109{,}07.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{n+1}=1{,}03a_n+2000\\), \\(a_0=10000\\), och \\(a_3=17109{,}07\\) kr.</p></div>",
     "id": "2.110",
     "miniräknare": true,
@@ -17642,24 +17661,27 @@ window.BANKMATF1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett konto innehåller från början 10 000 kr. Varje år läggs först 3 % ränta till och därefter sätts 2 000 kr in.</p><div class=\"spel-en-del\"><strong>Skriv en rekursionsformel för saldot \\(a_n\\).</strong></div>",
+        "t": "<p>Ett konto innehåller från början 10 000 kr. I slutet av varje år läggs först 3 % ränta till och därefter sätts 2 000 kr in. Låt \\(a_n\\) vara saldot efter \\(n\\) år.</p><p>Skriv en rekursionsformel för saldot \\(a_n\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[a_0=10000,\\qquad a_{n+1}=1{,}03a_n+2000.\\]</p></li></ol></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "fraga": "Skriv en rekursionsformel för saldot \\(a_n\\)."
       },
       {
         "etikett": "b",
-        "t": "<p>Ett konto följer rekursionen \\(a_0=10000\\), \\(a_{n+1}=1{,}03a_n+2000\\).</p><div class=\"spel-en-del\"><strong>Bestäm \\(a_3\\).</strong></div>",
+        "t": "<p>Ett konto innehåller från början 10 000 kr. I slutet av varje år läggs först 3 % ränta till och därefter sätts 2 000 kr in. Låt \\(a_n\\) vara saldot efter \\(n\\) år.</p><p>Ett konto följer rekursionen \\(a_0=10000\\), \\(a_{n+1}=1{,}03a_n+2000\\). Bestäm \\(a_3\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_1=12300\\],</div></li><li><div class=\"facit-matte\">\\[a_2=14669\\],</div></li><li><div class=\"facit-matte\">\\[a_3=17109{,}07\\].</div></li></ol></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 2
+        "traningsniva": 2,
+        "fraga": "Ett konto följer rekursionen \\(a_0=10000\\), \\(a_{n+1}=1{,}03a_n+2000\\). Bestäm \\(a_3\\)."
       }
     ],
     "omrTidigare": [
       "rekursiva_talfoljder"
-    ]
+    ],
+    "spelIntro": "<p>Ett konto innehåller från början 10 000 kr. I slutet av varje år läggs först 3 % ränta till och därefter sätts 2 000 kr in. Låt \\(a_n\\) vara saldot efter \\(n\\) år.</p>"
   },
   {
     "kap": 2,
@@ -17693,7 +17715,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "explicit formel från linjär rekursion",
     "poang": "0/2/0",
-    "t": "<p>En talföljd uppfyller \\(a_1=4\\) och \\(a_{n+1}=3a_n\\). Skriv en explicit formel och bestäm \\(a_7\\).</p>",
+    "t": "<p>En talföljd uppfyller \\(a_1=4\\) och \\(a_{n+1}=3a_n\\).</p><ol type=\"a\"><li>Skriv en explicit formel för \\(a_n\\).</li><li>Bestäm \\(a_7\\).</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>Varje term fås genom multiplikation med 3.</p></li><li><p>Följden är geometrisk:</p></li><li><p>\\[a_n=4\\cdot3^{n-1}.\\]</p></li><li><p>\\[a_7=4\\cdot3^6=2916.\\]</p></li></ol></div>",
     "id": "2.131",
     "miniräknare": true,
@@ -17729,24 +17751,27 @@ window.BANKMATF1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En talföljd uppfyller \\(a_1=4\\) och \\(a_{n+1}=3a_n\\).</p><div class=\"spel-en-del\"><strong>Skriv en explicit formel för \\(a_n\\).</strong></div>",
+        "t": "<p>En talföljd uppfyller \\(a_1=4\\) och \\(a_{n+1}=3a_n\\).</p><p>Skriv en explicit formel för \\(a_n\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Följden är geometrisk med första term 4 och kvot 3, alltså</p><div class=\"facit-matte\">\\[a_n=4\\cdot3^{n-1}\\].</div></div></li></ol></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "fraga": "Skriv en explicit formel för \\(a_n\\)."
       },
       {
         "etikett": "b",
-        "t": "<p>Följden har formeln \\(a_n=4\\cdot3^{n-1}\\).</p><div class=\"spel-en-del\"><strong>Bestäm \\(a_7\\).</strong></div>",
+        "t": "<p>En talföljd uppfyller \\(a_1=4\\) och \\(a_{n+1}=3a_n\\).</p><p>Följden har formeln \\(a_n=4\\cdot3^{n-1}\\). Bestäm \\(a_7\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[a_7=4\\cdot3^6=2916.\\]</p></li></ol></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 2
+        "traningsniva": 2,
+        "fraga": "Följden har formeln \\(a_n=4\\cdot3^{n-1}\\). Bestäm \\(a_7\\)."
       }
     ],
     "omrTidigare": [
       "rekursiva_talfoljder"
-    ]
+    ],
+    "spelIntro": "<p>En talföljd uppfyller \\(a_1=4\\) och \\(a_{n+1}=3a_n\\).</p>"
   },
   {
     "kap": 2,
@@ -17977,7 +18002,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "rekursiv ekonomisk modell",
     "poang": "0/2/0",
-    "t": "<p>Ett sparkonto innehåller 5000 kr. I slutet av varje år får kontot 4 % ränta och därefter sätts 1200 kr in.</p><p>Låt \\(S_n\\) vara saldot efter \\(n\\) år.</p><ol type=\"a\"><li>Skriv en rekursionsformel.</li><li>Bestäm \\(S_3\\).</li></ol>",
+    "t": "<p>Ett sparkonto innehåller 5000 kr. I slutet av varje år får kontot 4 % ränta och därefter sätts 1200 kr in.</p><p>Låt \\(S_n\\) vara saldot efter \\(n\\) år.</p><ol type=\"a\"><li>Skriv en rekursionsformel för saldot \\(S_n\\).</li><li>Bestäm \\(S_3\\).</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Först multipliceras saldot med \\(1{,}04\\), sedan läggs 1200 kr till:</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[S_0=5000,\\qquad S_{n+1}=1{,}04S_n+1200.\\]</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">b)</span></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[S_1=6400\\]</p></li><li><p>\\[S_2=1{,}04\\cdot6400+1200=7856\\]</p></li><li><p>\\[S_3=1{,}04\\cdot7856+1200=9370{,}24.\\]</p></li></ol><p class=\"facit-svar\"><strong>Efter tre år är saldot 9370,24 kr.</strong></p></div>",
     "id": "2.178",
     "miniräknare": true,
@@ -18017,24 +18042,27 @@ window.BANKMATF1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett sparkonto innehåller 5000 kr. Varje år får kontot 4 % ränta och därefter sätts 1200 kr in.</p><div class=\"spel-en-del\">Skriv en rekursionsformel för saldot \\(S_n\\).</div>",
+        "t": "<p>Ett sparkonto innehåller 5000 kr. I slutet av varje år får kontot 4 % ränta och därefter sätts 1200 kr in.</p><p>Låt \\(S_n\\) vara saldot efter \\(n\\) år.</p><p>Skriv en rekursionsformel för saldot \\(S_n\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[S_0=5000,\\qquad S_{n+1}=1{,}04S_n+1200.\\]</p></li></ol></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "fraga": "Skriv en rekursionsformel för saldot \\(S_n\\)."
       },
       {
         "etikett": "b",
-        "t": "<p>Saldot följer \\(S_0=5000\\), \\(S_{n+1}=1{,}04S_n+1200\\).</p><div class=\"spel-en-del\">Bestäm \\(S_3\\).</div>",
+        "t": "<p>Ett sparkonto innehåller 5000 kr. I slutet av varje år får kontot 4 % ränta och därefter sätts 1200 kr in.</p><p>Låt \\(S_n\\) vara saldot efter \\(n\\) år.</p><p>Saldot följer \\(S_0=5000\\), \\(S_{n+1}=1{,}04S_n+1200\\). Bestäm \\(S_3\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_1=6400\\],</div></li><li><div class=\"facit-matte\">\\[S_2=7856\\],</div></li><li><div class=\"facit-matte\">\\[S_3=9370{,}24\\].</div></li></ol></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 2
+        "traningsniva": 2,
+        "fraga": "Saldot följer \\(S_0=5000\\), \\(S_{n+1}=1{,}04S_n+1200\\). Bestäm \\(S_3\\)."
       }
     ],
     "omrTidigare": [
       "rekursiva_talfoljder"
-    ]
+    ],
+    "spelIntro": "<p>Ett sparkonto innehåller 5000 kr. I slutet av varje år får kontot 4 % ränta och därefter sätts 1200 kr in.</p><p>Låt \\(S_n\\) vara saldot efter \\(n\\) år.</p>"
   },
   {
     "kap": 2,
@@ -25721,7 +25749,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "familj": "Modellering med differentialekvationer",
-    "t": "<p>Antalet mördarsniglar \\(M(t)\\) i en trädgård modelleras först av</p><p>\\[M'=0{,}03M,\\qquad M(0)=175.\\]</p><ol type=\"a\"><li>Bestäm \\(M(t)\\).</li><li>Bestäm antalet sniglar efter 5 dygn.</li></ol><p>Ägaren börjar därefter ta bort 24 sniglar per dygn. Modellen ändras då till</p><p>\\[M'=0{,}03M-24,\\qquad M(0)=175.\\]</p><ol type=\"a\" start=\"3\"><li>Bestäm antalet sniglar efter 5 dygn enligt den nya modellen.</li></ol>",
+    "t": "<p>Antalet mördarsniglar \\(M(t)\\) i en trädgård modelleras först av</p><p>\\[M'=0{,}03M,\\qquad M(0)=175.\\]</p><ol type=\"a\"><li>Bestäm \\(M(t)\\).</li><li>Bestäm antalet sniglar efter 5 dygn.</li></ol><p>Anta i stället att ägaren tar bort 24 sniglar per dygn från början. Modellen blir då</p><p>\\[M'=0{,}03M-24,\\qquad M(0)=175.\\]</p><ol type=\"a\" start=\"3\"><li>Bestäm antalet sniglar efter 5 dygn enligt den nya modellen.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Första modellen ger direkt</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[M(t)=175e^{0{,}03t}.\\]</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[M(5)=175e^{0{,}15}\\approx203\\].</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>I den nya modellen är jämviktsvärdet</p><div class=\"facit-matte\">\\[M=800\\].</div></div></li><li><p>Därför</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[M(t)=800+Ce^{0{,}03t}.\\]</p></li><li><p>Villkoret \\(M(0)=175\\) ger \\(C=-625\\), så</p></li><li><p>\\[M(5)=800-625e^{0{,}15}\\approx73{,}9.\\]</p></li></ol></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -25752,32 +25780,36 @@ window.BANKMATF1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Antalet mördarsniglar \\(M(t)\\) i en trädgård modelleras av</p><p>\\[M'=0{,}03M,\\qquad M(0)=175.\\]</p><div class=\"spel-en-del\">Bestäm \\(M(t)\\).</div>",
+        "t": "<p>Antalet sniglar i en trädgård betecknas med \\(M(t)\\), där \\(t\\) är tiden i dygn. Från början finns det 175 sniglar.</p><p>Utan bekämpning gäller \\(M'=0{,}03M\\). Bestäm \\(M(t)\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För \\(M'=0{,}03M\\) med \\(M(0)=175\\) fås direkt</p></li></ol><p class=\"facit-svar\"><strong>\\[M(t)=175e^{0{,}03t}.\\]</strong></p></div>",
         "niva": "E",
         "traningsniva": 2,
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "fraga": "Utan bekämpning gäller \\(M'=0{,}03M\\). Bestäm \\(M(t)\\)."
       },
       {
         "etikett": "b",
-        "t": "<p>Antalet mördarsniglar \\(M(t)\\) i en trädgård modelleras av</p><p>\\[M'=0{,}03M,\\qquad M(0)=175.\\]</p><div class=\"spel-en-del\">Bestäm antalet sniglar efter 5 dygn.</div>",
+        "t": "<p>Antalet sniglar i en trädgård betecknas med \\(M(t)\\), där \\(t\\) är tiden i dygn. Från början finns det 175 sniglar.</p><p>Utan bekämpning gäller \\(M'=0{,}03M\\). Hur många sniglar finns det efter fem dygn enligt modellen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Modellen är</p><div class=\"facit-matte\">\\[M(t)=175e^{0{,}03t}\\].</div></div></li><li><p>Därför</p></li><li><p>\\[M(5)=175e^{0{,}15}\\approx203.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 203 sniglar.</p></div>",
         "niva": "E",
         "traningsniva": 2,
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "fraga": "Utan bekämpning gäller \\(M'=0{,}03M\\). Hur många sniglar finns det efter fem dygn enligt modellen?"
       },
       {
         "etikett": "c",
-        "t": "<p>Antalet mördarsniglar \\(M(t)\\) i en trädgård modelleras av</p><p>\\[M'=0{,}03M-24,\\qquad M(0)=175,\\]</p><p>där 24 sniglar tas bort per dygn.</p><div class=\"spel-en-del\">Bestäm antalet sniglar efter 5 dygn enligt modellen.</div>",
+        "t": "<p>Antalet sniglar i en trädgård betecknas med \\(M(t)\\), där \\(t\\) är tiden i dygn. Från början finns det 175 sniglar.</p><p>Om 24 sniglar tas bort per dygn blir modellen \\(M'=0{,}03M-24\\). Hur många sniglar finns det då efter fem dygn om det fortfarande finns 175 från början?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Jämviktsvärdet fås ur \\(0=0{,}03M-24\\), alltså \\(M=800\\).</p></li><li><p>Därför är</p></li><li><p>\\[M(t)=800+Ce^{0{,}03t}.\\]</p></li><li><p>Villkoret \\(M(0)=175\\) ger \\(C=-625\\), så</p></li><li><p>\\[M(5)=800-625e^{0{,}15}\\approx73{,}9.\\]</p></li></ol></div>",
         "niva": "C",
         "traningsniva": 4,
-        "poang": "0/2/0"
+        "poang": "0/2/0",
+        "fraga": "Om 24 sniglar tas bort per dygn blir modellen \\(M'=0{,}03M-24\\). Hur många sniglar finns det då efter fem dygn om det fortfarande finns 175 från början?"
       }
     ],
     "omrTidigare": [
       "forsta_ordningen"
-    ]
+    ],
+    "spelIntro": "<p>Antalet sniglar i en trädgård betecknas med \\(M(t)\\), där \\(t\\) är tiden i dygn. Från början finns det 175 sniglar.</p>"
   },
   {
     "id": "4.488",
@@ -28673,7 +28705,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "lutning i punkter",
     "poang": "3/0/0",
-    "t": "<p>För differentialekvationen \\(y'=2x-y\\), bestäm riktningsfältets lutning i punkterna</p><ol type=\"a\"><li>\\((0,1)\\)</li><li>\\((1,0)\\)</li><li>\\((2,3)\\).</li></ol>",
+    "t": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=2x-y\\).</p><ol type=\"a\"><li>Bestäm lutningen i punkten \\((0,1)\\).</li><li>Bestäm lutningen i punkten \\((1,0)\\).</li><li>Bestäm lutningen i punkten \\((2,3)\\).</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I ett riktningsfält är linjeelementets lutning lika med differentialekvationens högerled i just den punkten.</p></li><li><p>Sätt därför in punktens koordinater i uttrycket för \\(y'\\).</p></li><li><p>Lutningen fås genom att sätta in punktens koordinater i \\(2x-y\\).</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2\\cdot0-1=-1\\].</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2\\cdot1-0=2\\].</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2\\cdot2-3=1\\].</div></li></ol></div></div></div>",
     "id": "4.134",
     "miniräknare": false,
@@ -28703,9 +28735,35 @@ window.BANKMATF1 = [
       "(2,3)"
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{"etikett": "a", "t": "<p>För differentialekvationen \\(y'=2x-y\\), bestäm riktningsfältets lutning i punkten</p><div class=\"spel-en-del\">\\((0,1)\\)</div>", "s": "<div class=\"facit-v2\"><p>Sätt in punktens koordinater i differentialekvationens högerled. Lutningen blir</p>\\[2\\cdot0-1=-1.\\]</div>", "niva": "E", "poang": "1/0/0"}, {"etikett": "b", "t": "<p>För differentialekvationen \\(y'=2x-y\\), bestäm riktningsfältets lutning i punkten</p><div class=\"spel-en-del\">\\((1,0)\\)</div>", "s": "<div class=\"facit-v2\"><p>Sätt in punktens koordinater i differentialekvationens högerled. Lutningen blir</p>\\[2\\cdot1-0=2.\\]</div>", "niva": "E", "poang": "1/0/0"}, {"etikett": "c", "t": "<p>För differentialekvationen \\(y'=2x-y\\), bestäm riktningsfältets lutning i punkten</p><div class=\"spel-en-del\">\\((2,3)\\).</div>", "s": "<div class=\"facit-v2\"><p>Sätt in punktens koordinater i differentialekvationens högerled. Lutningen blir</p>\\[2\\cdot2-3=1.\\]</div>", "niva": "E", "poang": "1/0/0"}],
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=2x-y\\).</p><p>Bestäm lutningen i punkten \\((0,1)\\).</p>",
+        "s": "<div class=\"facit-v2\"><p>Sätt in punktens koordinater i differentialekvationens högerled. Lutningen blir</p>\\[2\\cdot0-1=-1.\\]</div>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "fraga": "Bestäm lutningen i punkten \\((0,1)\\)."
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=2x-y\\).</p><p>Bestäm lutningen i punkten \\((1,0)\\).</p>",
+        "s": "<div class=\"facit-v2\"><p>Sätt in punktens koordinater i differentialekvationens högerled. Lutningen blir</p>\\[2\\cdot1-0=2.\\]</div>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "fraga": "Bestäm lutningen i punkten \\((1,0)\\)."
+      },
+      {
+        "etikett": "c",
+        "t": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=2x-y\\).</p><p>Bestäm lutningen i punkten \\((2,3)\\).</p>",
+        "s": "<div class=\"facit-v2\"><p>Sätt in punktens koordinater i differentialekvationens högerled. Lutningen blir</p>\\[2\\cdot2-3=1.\\]</div>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "fraga": "Bestäm lutningen i punkten \\((2,3)\\)."
+      }
+    ],
     "ledtrad": "<p>Lutningen i en punkt får du genom att sätta in punktens koordinater i högerledet.</p>",
-    "traningsniva": 1
+    "traningsniva": 1,
+    "spelIntro": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=2x-y\\).</p>"
   },
   {
     "kap": 4,
@@ -28904,7 +28962,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "lutning i riktningsfält med x-kvadrat",
     "poang": "3/0/0",
-    "t": "<p>För differentialekvationen \\(y'=y-x^2\\), bestäm lutningen i punkterna</p><ol type=\"a\"><li>\\((0,2)\\)</li><li>\\((1,1)\\)</li><li>\\((2,3)\\).</li></ol>",
+    "t": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=y-x^2\\).</p><ol type=\"a\"><li>Bestäm lutningen i punkten \\((0,2)\\).</li><li>Bestäm lutningen i punkten \\((1,1)\\).</li><li>Bestäm lutningen i punkten \\((2,3)\\).</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I ett riktningsfält är linjeelementets lutning lika med differentialekvationens högerled i just den punkten.</p></li><li><p>Sätt därför in punktens koordinater i uttrycket för \\(y'\\).</p></li><li><p>Sätt in koordinaterna i \\(y-x^2\\).</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2-0^2=2\\].</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1-1^2=0\\].</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3-2^2=-1\\].</div></li></ol></div></div></div>",
     "id": "4.172",
     "miniräknare": false,
@@ -28934,9 +28992,35 @@ window.BANKMATF1 = [
       "(2,3)"
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{"etikett": "a", "t": "<p>För differentialekvationen \\(y'=y-x^2\\), bestäm lutningen i punkten</p><div class=\"spel-en-del\">\\((0,2)\\)</div>", "s": "<div class=\"facit-v2\"><p>Sätt in punktens koordinater i differentialekvationens högerled. Lutningen blir</p>\\[2-0^2=2.\\]</div>", "niva": "E", "poang": "1/0/0"}, {"etikett": "b", "t": "<p>För differentialekvationen \\(y'=y-x^2\\), bestäm lutningen i punkten</p><div class=\"spel-en-del\">\\((1,1)\\)</div>", "s": "<div class=\"facit-v2\"><p>Sätt in punktens koordinater i differentialekvationens högerled. Lutningen blir</p>\\[1-1^2=0.\\]</div>", "niva": "E", "poang": "1/0/0"}, {"etikett": "c", "t": "<p>För differentialekvationen \\(y'=y-x^2\\), bestäm lutningen i punkten</p><div class=\"spel-en-del\">\\((2,3)\\).</div>", "s": "<div class=\"facit-v2\"><p>Sätt in punktens koordinater i differentialekvationens högerled. Lutningen blir</p>\\[3-2^2=-1.\\]</div>", "niva": "E", "poang": "1/0/0"}],
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=y-x^2\\).</p><p>Bestäm lutningen i punkten \\((0,2)\\).</p>",
+        "s": "<div class=\"facit-v2\"><p>Sätt in punktens koordinater i differentialekvationens högerled. Lutningen blir</p>\\[2-0^2=2.\\]</div>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "fraga": "Bestäm lutningen i punkten \\((0,2)\\)."
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=y-x^2\\).</p><p>Bestäm lutningen i punkten \\((1,1)\\).</p>",
+        "s": "<div class=\"facit-v2\"><p>Sätt in punktens koordinater i differentialekvationens högerled. Lutningen blir</p>\\[1-1^2=0.\\]</div>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "fraga": "Bestäm lutningen i punkten \\((1,1)\\)."
+      },
+      {
+        "etikett": "c",
+        "t": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=y-x^2\\).</p><p>Bestäm lutningen i punkten \\((2,3)\\).</p>",
+        "s": "<div class=\"facit-v2\"><p>Sätt in punktens koordinater i differentialekvationens högerled. Lutningen blir</p>\\[3-2^2=-1.\\]</div>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "fraga": "Bestäm lutningen i punkten \\((2,3)\\)."
+      }
+    ],
     "ledtrad": "<p>Lutningen i en punkt får du genom att sätta in punktens koordinater i högerledet.</p>",
-    "traningsniva": 1
+    "traningsniva": 1,
+    "spelIntro": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=y-x^2\\).</p>"
   },
   {
     "kap": 4,
@@ -35909,7 +35993,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "skidskytte",
     "poang": "2/2/0",
-    "t": "<p>En skidskytt träffar 95 % av skotten liggande och 83 % stående. Hon skjuter 10 skott liggande och 10 stående. Skotten är oberoende.</p><ol type=\"a\"><li>Hur stor är sannolikheten att hon skjuter fullt (inga bom) stående?</li><li>Hur stor är sannolikheten att hon skjuter fullt på alla 20 skotten?</li><li>Hur stor är sannolikheten att hon får exakt en bom totalt?</li></ol>",
+    "t": "<p>En skidskytt träffar 95 % av skotten liggande och 83 % stående. Hon skjuter 10 skott liggande och 10 stående. Skotten är oberoende.</p><ol type=\"a\"><li>Hur stor är sannolikheten att hon träffar med alla tio stående skott?</li><li>Hur stor är sannolikheten att hon träffar med alla 20 skott?</li><li>Hur stor är sannolikheten att hon får exakt en bom totalt?</li></ol>",
     "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Alla tio stående skott ska träffa.</p><div class=\"facit-matte\">\\[0{,}83^{10}\\approx0{,}155\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}155\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Fullt i båda omgångarna kräver både tio träffar stående och tio liggande. Multiplicera sannolikheterna.</p><div class=\"facit-matte\">\\[0{,}83^{10}\\cdot0{,}95^{10}\\approx0{,}093\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}0929\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Dela upp efter om den enda bommen kommer stående eller liggande. Fallen kan inte inträffa samtidigt, så deras sannolikheter adderas. Bommen stående: \\(10\\cdot0{,}17\\cdot0{,}83^9\\cdot0{,}95^{10}\\). Bommen liggande: \\(0{,}83^{10}\\cdot10\\cdot0{,}05\\cdot0{,}95^9\\). Summa \\(\\approx0{,}190+0{,}049\\approx0{,}239\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}239\\)</p></div></div></div></div>",
     "id": "1.727",
@@ -35948,8 +36032,8 @@ window.BANKMATF1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Hur stor är sannolikheten att alla 10 skotten träffar?",
-        "t": "<p>En skidskytt träffar 83 % av skotten stående. Hon skjuter 10 stående skott. Skotten är oberoende.</p><p>Avrundade svar ska ha minst två värdesiffror.</p><p>Hur stor är sannolikheten att alla 10 skotten träffar?</p>",
+        "fraga": "Hur stor är sannolikheten att hon träffar med alla tio stående skott?",
+        "t": "<p>En skidskytt träffar 95 % av skotten liggande och 83 % stående. Hon skjuter 10 skott liggande och 10 stående. Skotten är oberoende.</p><p>Hur stor är sannolikheten att hon träffar med alla tio stående skott?</p>",
         "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla tio stående skott ska träffa.</p><div class=\"facit-matte\">\\[0{,}83^{10}\\approx0{,}155\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}155\\)</p></div>",
         "ledtrad": "<p>Alla tio stående skott ska träffa.</p>",
@@ -35959,8 +36043,8 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Hur stor är sannolikheten att hon skjuter fullt på alla 20 skotten?",
-        "t": "<p>En skidskytt träffar 95 % av skotten liggande och 83 % stående. Hon skjuter 10 skott liggande och 10 stående. Skotten är oberoende.</p><p>Hur stor är sannolikheten att hon skjuter fullt på alla 20 skotten?</p>",
+        "fraga": "Hur stor är sannolikheten att hon träffar med alla 20 skott?",
+        "t": "<p>En skidskytt träffar 95 % av skotten liggande och 83 % stående. Hon skjuter 10 skott liggande och 10 stående. Skotten är oberoende.</p><p>Hur stor är sannolikheten att hon träffar med alla 20 skott?</p>",
         "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Fullt i båda omgångarna kräver både tio träffar stående och tio liggande. Multiplicera sannolikheterna.</p><div class=\"facit-matte\">\\[0{,}83^{10}\\cdot0{,}95^{10}\\approx0{,}093\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}0929\\)</p></div>",
         "ledtrad": "<p>Båda serierna ska bli fulla.</p>",
@@ -42359,7 +42443,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "dela in i grupper",
     "poang": "1/4/0",
-    "t": "<p>En tränare har 10 spelare.</p><ol type=\"a\"><li>På hur många sätt kan spelarna delas i en grupp med 4 och en grupp med 6?</li><li>På hur många sätt kan spelarna delas i två lag med fem i varje? Lagen har inga namn.</li><li>På hur många sätt kan lagen bildas? Lagen har inga namn och de två bästa ska vara i olika lag.</li></ol>",
+    "t": "<p>En tränare har tio spelare.</p><ol type=\"a\"><li>På hur många sätt kan spelarna delas i en grupp med 4 och en grupp med 6?</li><li>På hur många sätt kan spelarna delas i två lag med fem i varje? Lagen har inga namn.</li><li>Spelarna ska bilda två lag med fem i varje. Lagen har inga namn. På hur många sätt kan lagen bildas om de två bästa spelarna ska vara i olika lag?</li></ol>",
     "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>När fyra är valda är gruppen med sex bestämd:</p><div class=\"facit-matte\">\\[\\binom{10}{4}=210\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 210 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>\\(\\binom{10}{5}=252\\) räknar varje indelning två gånger: att välja ABCDE ger samma indelning som att välja FGHIJ.</p><div class=\"facit-matte\">\\[\\dfrac{252}{2}=126\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 126 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2\"><p>Utgå från laget med den bästa spelaren. De fyra lagkamraterna väljs bland de åtta spelare som inte är de två bästa. Det andra laget bestäms då automatiskt, så varje indelning räknas en gång.</p><div class=\"facit-matte\">\\[\\binom84=70\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 70 sätt.</p></div></div></div></div>",
     "id": "1.657",
     "miniräknare": true,
@@ -42393,12 +42477,12 @@ window.BANKMATF1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En tränare har 10 spelare.</p>",
+    "spelIntro": "<p>En tränare har tio spelare.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "På hur många sätt kan spelarna delas i en grupp med 4 och en grupp med 6?",
-        "t": "<p>En tränare har 10 spelare.</p><p>På hur många sätt kan spelarna delas i en grupp med 4 och en grupp med 6?</p>",
+        "t": "<p>En tränare har tio spelare.</p><p>På hur många sätt kan spelarna delas i en grupp med 4 och en grupp med 6?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>När fyra är valda är gruppen med sex bestämd:</p><div class=\"facit-matte\">\\[\\binom{10}{4}=210\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 210 sätt</p></div>",
         "ledtrad": "<p>När den ena gruppen är vald, är då den andra bestämd?</p>",
         "niva": "E",
@@ -42408,7 +42492,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "fraga": "På hur många sätt kan spelarna delas i två lag med fem i varje? Lagen har inga namn.",
-        "t": "<p>En tränare har 10 spelare.</p><p>På hur många sätt kan spelarna delas i två lag med fem i varje? Lagen har inga namn.</p>",
+        "t": "<p>En tränare har tio spelare.</p><p>På hur många sätt kan spelarna delas i två lag med fem i varje? Lagen har inga namn.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>\\(\\binom{10}{5}=252\\) räknar varje indelning två gånger: att välja ABCDE ger samma indelning som att välja FGHIJ.</p><div class=\"facit-matte\">\\[\\dfrac{252}{2}=126\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 126 sätt</p></div>",
         "ledtrad": "<p>Om du väljer det ena laget, har du då samtidigt valt det andra? Räknas samma indelning flera gånger?</p>",
         "niva": "C",
@@ -42417,8 +42501,8 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "c",
-        "fraga": "På hur många sätt kan lagen bildas?",
-        "t": "<p>Tio spelare ska delas i två lag med fem i varje. Lagen har inga namn. De två bästa spelarna ska vara i olika lag.</p><p>På hur många sätt kan lagen bildas?</p>",
+        "fraga": "Spelarna ska bilda två lag med fem i varje. Lagen har inga namn. På hur många sätt kan lagen bildas om de två bästa spelarna ska vara i olika lag?",
+        "t": "<p>En tränare har tio spelare.</p><p>Spelarna ska bilda två lag med fem i varje. Lagen har inga namn. På hur många sätt kan lagen bildas om de två bästa spelarna ska vara i olika lag?</p>",
         "s": "<div class=\"facit-v2\"><p>Utgå från laget med den bästa spelaren. De fyra lagkamraterna väljs bland de åtta spelare som inte är de två bästa. Det andra laget bestäms då automatiskt, så varje indelning räknas en gång.</p><div class=\"facit-matte\">\\[\\binom84=70\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 70 sätt.</p></div>",
         "ledtrad": "<p>Utgå från laget där den bästa spelaren finns. Vilka får inte väljas dit?</p>",
         "niva": "C",
@@ -48464,7 +48548,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "approximation av modell",
     "poang": "2/2/0",
-    "t": "<p>Temperaturen \\(T(t)\\) °C under ett dygn ges av \\(T(t)=21+8{,}0\\sin\\dfrac{\\pi(t-8)}{24}\\), där \\(t\\) är timmar efter midnatt.</p><ol type=\"a\"><li>Bestäm \\(T^{\\prime}(6)\\).</li><li>Använd den linjära approximationen kring \\(t=6\\) för att uppskatta temperaturen klockan 06.15.</li></ol>",
+    "t": "<p>Temperaturen \\(T(t)\\) °C under ett dygn ges av \\(T(t)=21+8{,}0\\sin\\dfrac{\\pi(t-8)}{24}\\), där \\(t\\) är timmar efter midnatt.</p><ol type=\"a\"><li>Bestäm \\(T^{\\prime}(6)\\).</li><li>Använd linjär approximation kring \\(t=6\\) för att uppskatta temperaturen klockan 06.15.</li></ol>",
     "kgInstruktion": "a) Avrunda till två decimaler. b) Avrunda till en decimal.",
     "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera temperaturmodellen med kedjeregeln</p>\\[T^{\\prime}(t)=8\\cdot\\frac\\pi{24}\\cos\\frac{\\pi(t-8)}{24}\\]\\[=\\frac\\pi3\\cos\\frac{\\pi(t-8)}{24}\\]</li><li><p class=\"facit-rubrik\">Sätt in t = 6</p>\\[\\frac{\\pi(6-8)}{24}=-\\frac\\pi{12}\\]\\[T^{\\prime}(6)=\\frac\\pi3\\cos(-\\pi/12)\\]\\[\\approx1{,}01151516\\]</li><li><p class=\"facit-rubrik\">Avrunda och ange förändring per timme</p><p>Derivatan anger hur många grader per timme temperaturen ökar just då.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T^{\\prime}(6)\\approx1{,}01\\) °C/h.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna temperaturen vid klockan 06.00</p>\\[T(6)=21+8\\sin(-\\pi/12)\\]\\[\\approx18{,}929448\\text{ °C}\\]</li><li><p class=\"facit-rubrik\">Omvandla tiden och använd tangentens lutning</p>\\[\\Delta t=15/60=0{,}25\\text{ h}\\]<p>Lutningen från a används utan mellanavrundning.</p>\\[L(6{,}25)=T(6)+T^{\\prime}(6)\\cdot0{,}25\\]\\[\\approx19{,}182326\\text{ °C}\\]</li><li><p class=\"facit-rubrik\">Avrunda till en decimal</p><p>Andra decimalen är 8. Temperaturen avrundas därför uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen uppskattas till \\(19{,}2\\) °C.</p></div></div></div></div>",
     "id": "3.316",
@@ -48472,8 +48556,14 @@ window.BANKMATF1 = [
     "geogebra": false,
     "familj": "Linjär approximation med derivata",
     "svarstyp": "flera_delar",
-    "rättSvar": [1.0115151599274625, 19.182326429161698],
-    "tolerans": [0.005, 0.05],
+    "rättSvar": [
+      1.0115151599274625,
+      19.182326429161698
+    ],
+    "tolerans": [
+      0.005,
+      0.05
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -48489,13 +48579,36 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Temperaturen \\(T(t)\\) °C under ett dygn ges av \\(T(t)=21+8{,}0\\sin\\dfrac{\\pi(t-8)}{24}\\), där \\(t\\) är timmar efter midnatt.</p>",
-    "spelDelar": [{"etikett": "a", "fraga": "Bestäm \\(T^{\\prime}(6)\\).", "t": "<p>Temperaturen \\(T(t)\\) °C under ett dygn ges av \\(T(t)=21+8{,}0\\sin\\dfrac{\\pi(t-8)}{24}\\), där \\(t\\) är timmar efter midnatt.</p><p>Bestäm \\(T^{\\prime}(6)\\).</p>",
-"kgInstruktion": "Avrunda till två decimaler.", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera temperaturmodellen med kedjeregeln</p>\\[T^{\\prime}(t)=8\\cdot\\frac\\pi{24}\\cos\\frac{\\pi(t-8)}{24}\\]\\[=\\frac\\pi3\\cos\\frac{\\pi(t-8)}{24}\\]</li><li><p class=\"facit-rubrik\">Sätt in t = 6</p>\\[\\frac{\\pi(6-8)}{24}=-\\frac\\pi{12}\\]\\[T^{\\prime}(6)=\\frac\\pi3\\cos(-\\pi/12)\\]\\[\\approx1{,}01151516\\]</li><li><p class=\"facit-rubrik\">Avrunda och ange förändring per timme</p><p>Derivatan anger hur många grader per timme temperaturen ökar just då.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T^{\\prime}(6)\\approx1{,}01\\) °C/h.</p></div>", "ledtrad": "<p>Derivera sinus med kedjeregeln. Argumentet ska räknas i radianer.</p>", "niva": "E", "poang": "1/1/0", "traningsniva": 2}, {"etikett": "b", "fraga": "Använd den givna temperaturen och förändringstakten för att uppskatta temperaturen klockan 06.15.", "t": "<p>Klockan 06.00 är temperaturen 18,93 °C. Just då ökar den med 1,01 °C per timme.</p><p>Använd linjär approximation för att uppskatta temperaturen klockan 06.15.</p>",
-"kgInstruktion": "Avrunda till en decimal.", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla tiden till samma enhet som lutningen</p>\\[\\Delta t=\\frac{15}{60}=0{,}25\\text{ h}\\]</li><li><p class=\"facit-rubrik\">Använd de givna tangentvärdena</p>\\[\\Delta T\\approx1{,}01\\cdot0{,}25\\]\\[=0{,}2525\\text{ °C}\\]\\[L(6{,}25)\\approx18{,}93+0{,}2525\\]\\[=19{,}1825\\text{ °C}\\]</li><li><p class=\"facit-rubrik\">Avrunda temperaturen till en decimal</p><p>Andra decimalen är 8, så första decimalen avrundas uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen uppskattas till \\(19{,}2\\) °C klockan 06.15.</p></div>", "ledtrad": "<p>Omvandla 15 minuter till timmar. Multiplicera tiden med den givna lutningen och addera starttemperaturen.</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 2}],
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "fraga": "Bestäm \\(T^{\\prime}(6)\\).",
+        "t": "<p>Temperaturen \\(T(t)\\) °C under ett dygn ges av \\(T(t)=21+8{,}0\\sin\\dfrac{\\pi(t-8)}{24}\\), där \\(t\\) är timmar efter midnatt.</p><p>Bestäm \\(T^{\\prime}(6)\\).</p>",
+        "kgInstruktion": "Avrunda till två decimaler.",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera temperaturmodellen med kedjeregeln</p>\\[T^{\\prime}(t)=8\\cdot\\frac\\pi{24}\\cos\\frac{\\pi(t-8)}{24}\\]\\[=\\frac\\pi3\\cos\\frac{\\pi(t-8)}{24}\\]</li><li><p class=\"facit-rubrik\">Sätt in t = 6</p>\\[\\frac{\\pi(6-8)}{24}=-\\frac\\pi{12}\\]\\[T^{\\prime}(6)=\\frac\\pi3\\cos(-\\pi/12)\\]\\[\\approx1{,}01151516\\]</li><li><p class=\"facit-rubrik\">Avrunda och ange förändring per timme</p><p>Derivatan anger hur många grader per timme temperaturen ökar just då.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T^{\\prime}(6)\\approx1{,}01\\) °C/h.</p></div>",
+        "ledtrad": "<p>Derivera sinus med kedjeregeln. Argumentet ska räknas i radianer.</p>",
+        "niva": "E",
+        "poang": "1/1/0",
+        "traningsniva": 2
+      },
+      {
+        "etikett": "b",
+        "fraga": "Klockan 06.00 är temperaturen 18,93 °C. Just då ökar den med 1,01 °C per timme. Använd linjär approximation för att uppskatta temperaturen klockan 06.15.",
+        "t": "<p>Temperaturen \\(T(t)\\) °C under ett dygn ges av \\(T(t)=21+8{,}0\\sin\\dfrac{\\pi(t-8)}{24}\\), där \\(t\\) är timmar efter midnatt.</p><p>Klockan 06.00 är temperaturen 18,93 °C. Just då ökar den med 1,01 °C per timme. Använd linjär approximation för att uppskatta temperaturen klockan 06.15.</p>",
+        "kgInstruktion": "Avrunda till en decimal.",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla tiden till samma enhet som lutningen</p>\\[\\Delta t=\\frac{15}{60}=0{,}25\\text{ h}\\]</li><li><p class=\"facit-rubrik\">Använd de givna tangentvärdena</p>\\[\\Delta T\\approx1{,}01\\cdot0{,}25\\]\\[=0{,}2525\\text{ °C}\\]\\[L(6{,}25)\\approx18{,}93+0{,}2525\\]\\[=19{,}1825\\text{ °C}\\]</li><li><p class=\"facit-rubrik\">Avrunda temperaturen till en decimal</p><p>Andra decimalen är 8, så första decimalen avrundas uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen uppskattas till \\(19{,}2\\) °C klockan 06.15.</p></div>",
+        "ledtrad": "<p>Omvandla 15 minuter till timmar. Multiplicera tiden med den givna lutningen och addera starttemperaturen.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2
+      }
+    ],
     "ledtrad": "<p>Den linjära approximationen kring \\(t=6\\) är \\(T(6)+T^{\\prime}(6)(t-6)\\).</p>",
-    "traningsniva": 3
-  ,
-    "svarEnhet": ["°C/h", "°C"]
+    "traningsniva": 3,
+    "svarEnhet": [
+      "°C/h",
+      "°C"
+    ]
   },
   {
     "kap": 3,
@@ -56701,5 +56814,187 @@ window.BANKMATF1 = [
     "svarstyp": "text",
     "svarFormat": "uttryck",
     "tolerans": null
+  },
+  {
+    "id": "3.358",
+    "kap": 3,
+    "omr": "linjar_approximation",
+    "familj": "Linjär approximation med derivata",
+    "niva": "A",
+    "poang": "0/1/2",
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "formaga": [
+      "begrepp",
+      "resonemang",
+      "problemlösning"
+    ],
+    "t": "<p>För \\(x>0\\) ges funktionen \\(f(x)=x^p\\), där \\(p\\) är ett reellt tal. Tangenten vid \\(x=1\\) används för att uppskatta \\(f(x)\\). För vilka värden på \\(p\\) ger tangenten ett värde som är minst lika stort som \\(f(x)\\) för varje \\(x>0\\)? Motivera och ta med eventuella gränsfall.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm tangenten och undersök krökningen</p><p>\\(f(1)=1\\) och \\(f'(1)=p\\), så tangenten är \\(L(x)=1+p(x-1)\\). Andraderivatan är \\(p(p-1)x^{p-2}\\). Eftersom \\(x>0\\) avgör \\(p(p-1)\\) dess tecken.</p></li><li><p class=\"facit-rubrik\">Jämför på hela intervallet</p><p>För \\(0\\lt p\\lt1\\) är andraderivatan negativ. Grafen är konkav och ligger under tangenten på båda sidor om \\(x=1\\). För \\(p\\lt0\\) eller \\(p>1\\) är den strikt konvex och ligger över tangenten utanför tangeringspunkten.</p></li><li><p class=\"facit-rubrik\">Pröva ändpunkterna</p><p>För \\(p=0\\) är funktionen konstant och för \\(p=1\\) är den linjär. I båda fallen sammanfaller grafen med tangenten överallt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\le p\\le1\\).</p></div>",
+    "ledtrad": "<p>Vilken faktor i andraderivatan bestämmer om grafen böjer uppåt eller nedåt?</p>",
+    "spel": true,
+    "självrättning": true,
+    "rättSvar": "0<=p<=1",
+    "svarFormat": "intervall",
+    "svarstyp": "text",
+    "tolerans": null,
+    "miniräknare": false,
+    "geogebra": false,
+    "manuellKomplettering": true,
+    "typ": "tangentens läge för en familj av potensfunktioner"
+  },
+  {
+    "id": "3.359",
+    "kap": 3,
+    "omr": "linjar_approximation",
+    "familj": "Linjär approximation med derivata",
+    "niva": "A",
+    "poang": "0/1/2",
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "formaga": [
+      "begrepp",
+      "resonemang",
+      "problemlösning"
+    ],
+    "t": "<p>Använd tangenten till \\(y=\\sqrt{x}\\) vid \\(x=9\\) för att få en övre gräns \\(U\\) för \\(\\sqrt{10}\\). Noor påstår att hon kan använda samma tangent för att få en undre gräns genom att beräkna \\(10/U\\). Bestäm båda gränserna exakt och motivera varför de gäller.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens värde vid 10</p><p>Lutningen vid 9 är \\(1/(2\\sqrt9)=1/6\\). Därför är \\(U=3+(10-9)/6=19/6\\).</p></li><li><p class=\"facit-rubrik\">Avgör åt vilket håll felet går</p><p>För \\(x>0\\) är andraderivatan \\(-1/(4x^{3/2})\\) negativ. Tangenten ligger därför strikt över grafen vid \\(x=10\\), så \\(U>\\sqrt{10}>0\\).</p></li><li><p class=\"facit-rubrik\">Använd samma olikhet en gång till</p><p>Division av det positiva talet 10 med den större nämnaren ger det mindre värdet: \\(10/U\\lt10/\\sqrt{10}=\\sqrt{10}\\). Den undre gränsen blir \\(10/(19/6)=60/19\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60/19\\lt\\sqrt{10}\\lt19/6\\).</p></div>",
+    "ledtrad": "<p>Hur påverkas en kvot med positiv täljare när nämnaren blir större?</p>",
+    "spel": true,
+    "självrättning": true,
+    "rättSvar": [
+      "60/19",
+      "19/6"
+    ],
+    "svarFormat": [
+      "bråk",
+      "bråk"
+    ],
+    "svarstyp": "flera_delar",
+    "tolerans": null,
+    "miniräknare": false,
+    "geogebra": false,
+    "manuellKomplettering": [
+      false,
+      true
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "Undre gräns",
+      "Övre gräns"
+    ],
+    "typ": "exakta gränser för en kvadratrot"
+  },
+  {
+    "id": "3.360",
+    "kap": 3,
+    "omr": "linjar_approximation",
+    "familj": "Linjär approximation med derivata",
+    "niva": "A",
+    "poang": "0/1/2",
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "formaga": [
+      "begrepp",
+      "resonemang",
+      "problemlösning"
+    ],
+    "t": "<p>Ett batteri laddas i tio minuter. Efter \\(t\\) minuter har det tagit emot \\(E(t)\\) Wh. Laddeffekten avtar under hela perioden. Vid start är \\(E(0)=0\\) och laddningstakten är 7 Wh/min. Efter tio minuter är \\(E(10)=40\\) och laddningstakten är 2 Wh/min.</p><p>Använd sekanten mellan mätpunkterna och tangenterna i de båda ändpunkterna. Vilka gränser kan du sätta för \\(E(6)\\) med hjälp av linjerna? Ange den bästa undre och den bästa övre gränsen och motivera ditt val.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avgör var linjerna ligger</p><p>Laddningstakten är derivatan av energin. När den avtar är grafen konkav. Sekanten ligger under grafen mellan mätpunkterna, medan båda tangenterna ligger över grafen.</p></li><li><p class=\"facit-rubrik\">Beräkna sekantens värde</p><p>Sekantens lutning är \\((40-0)/10=4\\) Wh/min. Vid sex minuter ger den \\(4\\cdot6=24\\) Wh.</p></li><li><p class=\"facit-rubrik\">Jämför båda tangentvärdena</p><p>Tangenten vid starten ger \\(7\\cdot6=42\\) Wh. Tangenten vid tio minuter ger \\(40+2(6-10)=32\\) Wh. Av de två övre gränserna är 32 den snävare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den undre gränsen är 24 Wh och den övre är 32 Wh.</p></div>",
+    "ledtrad": "<p>Rita en kurva med avtagande lutning genom mätpunkterna. Var hamnar de tre räta linjerna vid sex minuter?</p>",
+    "spel": true,
+    "självrättning": true,
+    "rättSvar": [
+      24,
+      32
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarstyp": "flera_delar",
+    "tolerans": null,
+    "miniräknare": false,
+    "geogebra": false,
+    "manuellKomplettering": [
+      false,
+      true
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "Undre gräns (Wh)",
+      "Övre gräns (Wh)"
+    ],
+    "typ": "gränser för laddad energi med tangenter och sekant"
+  },
+  {
+    "id": "3.361",
+    "kap": 3,
+    "omr": "integraler_area",
+    "familj": "Integraler, area och medelvärde",
+    "niva": "A",
+    "poang": "0/1/2",
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "formaga": [
+      "begrepp",
+      "resonemang",
+      "problemlösning"
+    ],
+    "t": "<p>Linjen \\(y=k\\) och kurvan \\(y=x^2\\) avgränsar tillsammans med de lodräta linjerna \\(x=0\\) och \\(x=2\\) ett område. Räkna med hela arean mellan linjen och kurvan för \\(0\\le x\\le2\\), även där de byter plats.</p><p>Vilket värde på \\(k\\) i intervallet \\(0\\le k\\le4\\) ger minst area? Bestäm även den minsta arean och visa att den är minst.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela vid skärningspunkten</p><p>Linjen och kurvan skär varandra där \\(x=\\sqrt{k}\\). Till vänster om skärningen ligger linjen över kurvan. Till höger ligger kurvan över linjen.</p></li><li><p class=\"facit-rubrik\">Skriv arean som en funktion av \\(k\\)</p><p>\\(A(k)=\\int_0^{\\sqrt k}(k-x^2)\\,dx+\\int_{\\sqrt k}^2(x^2-k)\\,dx\\).</p><p>Den första integralen är \\(2k^{3/2}/3\\) och den andra är \\(8/3-2k+2k^{3/2}/3\\). Tillsammans ger de \\(A(k)=8/3-2k+4k^{3/2}/3\\).</p></li><li><p class=\"facit-rubrik\">Visa att minimipunkten ger minst area</p><p>\\(A'(k)=-2+2\\sqrt{k}\\). Derivatan är negativ för \\(0\\lt k\\lt1\\) och positiv för \\(1\\lt k\\lt4\\). Arean avtar alltså fram till \\(k=1\\) och växer sedan. Insättning ger \\(A(1)=8/3-2+4/3=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=1\\) ger den minsta arean, 2 areaenheter.</p></div>",
+    "ledtrad": "<p>Var byter linjen och kurvan plats för ett givet värde på \\(k\\)?</p>",
+    "spel": true,
+    "självrättning": true,
+    "rättSvar": [
+      1,
+      2
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarstyp": "flera_delar",
+    "tolerans": null,
+    "miniräknare": true,
+    "geogebra": false,
+    "manuellKomplettering": [
+      false,
+      true
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "Värde på k",
+      "Minsta area"
+    ],
+    "typ": "minimera arean mellan en linje och en parabel"
+  },
+  {
+    "id": "3.362",
+    "kap": 3,
+    "omr": "integraler_area",
+    "familj": "Integraler, area och medelvärde",
+    "niva": "A",
+    "poang": "0/1/2",
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "formaga": [
+      "begrepp",
+      "resonemang",
+      "problemlösning"
+    ],
+    "t": "<p>Kurvan \\(y=2x-x^2\\) och \\(x\\)-axeln avgränsar ett område. En rät linje genom origo, \\(y=kx\\) med \\(0\\lt k\\lt2\\), delar området i två delar. Figuren visar en möjlig lutning.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 432 218\" role=\"img\" aria-label=\"En nedåtvänd parabel skär x-axeln vid 0 och 2. En linje från origo skär parabeln igen vid parabelns topp i exemplet. Den färgade delen ligger ovanför linjen.\"><path d=\"M40 180 Q205 -60 370 180 Z\" fill=\"#e1edf4\"/><path d=\"M40 180 Q122.5 60 205 60 Z\" fill=\"#91bbd0\"/><path d=\"M21 180H400m-7 -4 7 4-7 4M40 193V16m-4 7 4-7 4 7\" fill=\"none\" stroke=\"#293b46\" stroke-width=\"1.7\"/><path d=\"M40 180 Q205 -60 370 180\" stroke=\"#17465e\" fill=\"none\" stroke-width=\"2.7\"/><path d=\"M40 180L255 23.6\" fill=\"none\" stroke=\"#803e23\" stroke-width=\"2.3\" stroke-dasharray=\"7 3\"/><g fill=\"#203540\" font-size=\"16\" font-family=\"sans-serif\"><text x=\"27\" y=\"200\">0</text><text x=\"364\" y=\"201\">2</text><text x=\"406\" y=\"185\">x</text><text x=\"21\" y=\"21\">y</text><text x=\"259\" y=\"30\" fill=\"#803e23\">y = kx</text><text x=\"293\" y=\"90\">y = 2x − x²</text></g></svg></div><p>Bestäm det exakta värde på \\(k\\) som ger två lika stora delar. Motivera ditt svar med integraler.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna halva arean</p><p>Kurvan skär \\(x\\)-axeln vid 0 och 2. Hela arean är \\(\\int_0^2(2x-x^2)\\,dx=[x^2-x^3/3]_0^2=4/3\\). Varje del ska ha arean \\(2/3\\).</p></li><li><p class=\"facit-rubrik\">Hitta området ovanför linjen</p><p>Ekvationen \\(2x-x^2=kx\\) ger \\(x=0\\) eller \\(x=2-k\\). Mellan skärningarna ligger kurvan över linjen. Sätt \\(b=2-k\\). Då är arean ovanför linjen \\(\\int_0^b(bx-x^2)\\,dx=b^3/2-b^3/3=b^3/6\\).</p></li><li><p class=\"facit-rubrik\">Bestäm lutningen</p><p>\\(b^3/6=2/3\\) ger \\(b^3=4\\) och \\(k=2-\\sqrt[3]{4}\\). Eftersom \\(0\\lt\\sqrt[3]{4}\\lt2\\) ligger lutningen i det angivna intervallet. Ekvationen har bara en reell lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2-\\sqrt[3]{4}\\).</p></div>",
+    "ledtrad": "<p>Uttryck den andra skärningspunktens x-koordinat med hjälp av \\(k\\). Vilken del kan du sedan beräkna med en enda integral?</p>",
+    "spel": true,
+    "självrättning": true,
+    "rättSvar": "2-4^(1/3)",
+    "svarFormat": "uttryck",
+    "svarstyp": "text",
+    "tolerans": null,
+    "miniräknare": true,
+    "geogebra": false,
+    "manuellKomplettering": true,
+    "typ": "bestäm lutningen som halverar ett område"
   }
 ];

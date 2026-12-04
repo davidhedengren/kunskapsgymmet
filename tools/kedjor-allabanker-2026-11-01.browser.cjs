@@ -13,24 +13,26 @@ const {chromium}=require('playwright'),path=require('path'),assert=require('node
   await page.goto(process.env.REVIEW_URL||'http://127.0.0.1:8217');
   await page.waitForFunction(()=>typeof selectCourse==='function'&&typeof nerdamer==='function');
   let totalGroups=0,totalParts=0;
-  for(const course of ['ma1','ma2','mato1','mato2','matf1','fy1','fy2']){
+  for(const course of ['ma1','ma2','mato1','mato2','matf1','fy1','fy2','ai']){
    await page.evaluate(course=>selectCourse(course),course);
    const report=await page.evaluate(()=>{
     const contents=html=>{const d=document.createElement('div');d.innerHTML=html||'';
-     return {text:(d.textContent||'').replace(/\s+/g,''),figures:[...d.querySelectorAll('svg,img')].map(x=>x.outerHTML)};};
+     return {text:(d.textContent||'').replace(/\s+/g,''),figures:[...d.querySelectorAll('svg,img,table')].map(x=>x.outerHTML)};};
     let groups=0,parts=0,missing=[];
     for(const parent of state.data.bank){
      if(parent.spel===false||parent.spelDelning!=='deluppgifter'||!Array.isArray(parent.spelDelar))continue;
      const cards=expandGameTask(parent);if(cards.length<2||!cards[0].ursprungsId)continue;
      groups++;const layout=kedjaDelning(cards,parent);
-     let shown=layout.intro;
-     cards.forEach((card,i)=>{parts++;const before=contents(card.t),after=contents(layout.intro+layout.delar[i]);
-      // I en pågående kedja behålls tidigare frågor på skärmen och nästa
-      // del kan därför använda kortvarianten utan att repetera gemensamma block.
-      shown+=i===0?layout.delar[i]:layout.kort[i];const accumulated=contents(shown);
-      let from=0;for(const ch of before.text){from=accumulated.text.indexOf(ch,from);if(from<0)break;from++;}
-      const figureGone=before.figures.some(f=>!accumulated.figures.includes(f));
-      if(before.text!==after.text||JSON.stringify(before.figures)!==JSON.stringify(after.figures)||from<0||figureGone)missing.push(card.id);
+     cards.forEach((card,i)=>{
+      parts++;
+      const original=contents(card.t);
+      for(const body of [layout.delar[i],layout.kort[i]]){
+       // Tidigare delar är hopfällda även när eleven återupptar ett pass.
+       const shown=contents(layout.intro+body);
+       if(original.text!==shown.text||JSON.stringify(original.figures)!==JSON.stringify(shown.figures)){
+        missing.push(card.id);break;
+       }
+      }
      });
     }
     return {groups,parts,missing};

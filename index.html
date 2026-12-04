@@ -2418,13 +2418,10 @@ html[data-theme="dark"] .verktygsikon.utan-raknare .urtag{stroke:#2a2b31}
 .tbody p{margin:0 0 18px}
 /* Deluppgifter i frågetexten heter a), b), c) som i Uppgiftslabbet, svarsrutorna och facit (2026-11-24).
    Förut visades <ol> som 1. 2. 3. och <ol type="a"> som a. b. c. Facits steglistor behåller sina siffror. */
-.tbody ol:not(.facit-steglista){padding-left:0;list-style:none;counter-reset:kgdel}
-.tbody ol[start="2"]:not(.facit-steglista){counter-reset:kgdel 1}
-.tbody ol[start="3"]:not(.facit-steglista){counter-reset:kgdel 2}
-.tbody ol[start="4"]:not(.facit-steglista){counter-reset:kgdel 3}
+.tbody ol:not(.facit-steglista){padding-left:0;list-style:none}
 .tbody ol:not(.facit-steglista)>li{position:relative;padding-left:1.85em;margin:0 0 10px}
 .tbody ol:not(.facit-steglista)>li:last-child{margin-bottom:0}
-.tbody ol:not(.facit-steglista)>li::before{counter-increment:kgdel;content:counter(kgdel,lower-alpha) ")";
+.tbody ol:not(.facit-steglista)>li::before{content:counter(list-item,lower-alpha) ")";
   position:absolute;left:0;font-weight:700;color:var(--ink2)}
 .tbody p:last-child{margin-bottom:0}
 .tbody svg:not(.katex svg){display:block;max-width:100%;height:auto;margin:22px auto}
@@ -4218,7 +4215,7 @@ async function synkaProfil(){
   }
 }
 
-const BANK_VERSION="2026-12-04-ma5-sprak-facit";
+const BANK_VERSION="2026-12-04-ma5-delkort";
 
 const PASS_KEY="kunskapsgymmet-pagaende-pass";
 const PASS_LIVSTID=12*3600*1000;
@@ -10326,22 +10323,10 @@ function kedjaDelning(syskon,foralder){
     const lv=kedjaLararversion(syskon,foralder)||kedjaGemensammaMeningar(listor,norm);
     if(lv) return lv;
   }
-  /* "hel": delens text utan den gemensamma inledningen. "kort": dessutom utan de inledande
-     block som en tidigare del redan visat (t.ex. när b och c beskriver samma kloss men a har ett
-     eget nivå 1-underlag). Den första delen som visas i kedjan använder alltid "hel". */
-  const kort=listor.map((l,i)=>{
-    let n=k;
-    for(let j=0;j<i;j++){
-      let m=k;
-      while(m<l.length-1 && m<listor[j].length && norm(l[m])===norm(listor[j][m])) m++;
-      n=Math.max(n,m);
-    }
-    /* Figurer i klara och hoppade delar döljs (.kedja-klar). En figur som bara en tidigare del
-       visade ska därför finnas kvar i den här delen (felrapport Fy1 8.158, 2026-12-04). */
-    const figurer=l.slice(k,n).filter(b=>/<(svg|img|table)\b|class="fig\b/i.test(b));
-    return figurer.join("")+l.slice(n).join("");
-  });
-  return {intro:listor[0].slice(0,k).join(""), delar:listor.map(l=>l.slice(k).join("")), kort};
+  // Tidigare delar är hopfällda. Endast innehåll som fortfarande syns i
+  // den gemensamma inledningen kan tas bort från den aktuella frågan.
+  const delar=listor.map(l=>l.slice(k).join(""));
+  return {intro:listor[0].slice(0,k).join(""),delar,kort:delar};
 }
 const KEDJA_UNDER=.93;
 function kedjaStarta(t){
@@ -15441,7 +15426,7 @@ function visaDelfacit(i,delIndex,komplettering){
     const nyckel = delIndex!==undefined ? delIndex : i;
     ruta.hidden=false;
     ruta.innerHTML=`<div class="lbl">${komplettering?"Jämför med facit":"Facit för den här delen"}</div>
-      <div class="delfacit-txt">${delfacitText(t,nyckel)}</div>
+      <div class="delfacit-txt">${delfacitText(t,nyckel,komplettering && i===answerLayout(t).n-1)}</div>
       ${komplettering?`<div class="hint" style="margin-top:8px">Uträkningen stämmer. Stämmer även resten av din lösning?</div>`:""}
       <div class="aacts">
         <button class="btn soft sm" onclick="bedomDel(${i},true,${delIndex??-1})">${komplettering?"Ja, den stämmer":"Jag hade rätt"}</button>
@@ -15451,14 +15436,14 @@ function visaDelfacit(i,delIndex,komplettering){
   }
 }
 
-function delfacitText(t,i){
+function delfacitText(t,i,sistaKomplettering=false){
   const d=t.delfacit||t.facitDelar||t.delsvar;
   if(Array.isArray(d)&&d[i]) return d[i];
   if(t.spelDelar?.[i]?.s) return t.spelDelar[i].s;
   if(Array.isArray(t.spelDelar) && t.spelDelar.length>1) return "En separat lösning för den här delen saknas.";
   // Även en heluppgift kan ha stegvis rättade svar utan spelDelar. Hela
   // facit får inte visas innan resterande svarsfält är besvarade.
-  if(Array.isArray(t.rättSvar) && t.rättSvar.length>1 && t.svarsstruktur!=="mängd")
+  if(!sistaKomplettering && Array.isArray(t.rättSvar) && t.rättSvar.length>1 && t.svarsstruktur!=="mängd")
     return "En separat lösning för den här delen saknas.";
   return t.s||"Facit saknas.";
 }

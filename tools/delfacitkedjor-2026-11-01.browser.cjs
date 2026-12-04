@@ -60,6 +60,20 @@ const {chromium}=require('playwright'),path=require('path'),assert=require('node
    const r=await p.evaluate(id=>{const q=state.data.bank.find(x=>x.id===id),parts=expandGameTask(q);return {first:parts[0].s,later:parts.at(-1).s}},id);
    assert.ok(r.first);assert.ok(r.later);assert.ok(!r.first.includes(avoid),id+' '+avoid);
   }
+  await p.evaluate(async()=>{await selectCourse('matf1');beginSession();});
+  for(const [id,answers] of [['3.358',['0≤p≤1']],['3.359',['60/19','19/6']],['3.360',['24','32']],['3.361',['1','2']],['3.362',['2-4^(1/3)']]]){
+   await p.evaluate(id=>visaUppgift(state.data.bank.find(x=>x.id===id)),id);
+   for(const [i,answer] of answers.entries()){
+    await p.locator('#ans-'+i).fill(answer);
+    await p.evaluate(()=>checkAnswer());
+    assert.equal(await p.evaluate(i=>state.partResults[i],i),true,id);
+    if(i<answers.length-1)assert.equal(await p.locator('.delfacit-txt:visible').count(),0);
+   }
+   const facit=p.locator('.delfacit-txt:visible');
+   assert.equal(await facit.locator('.facit-steglista').count(),1,id);
+   await p.getByRole('button',{name:'Ja, den stämmer'}).click();
+   assert.equal(await p.evaluate(()=>state.answered),true);
+  }
   assert.deepEqual(errors,[]);console.log('Kedjor och delfacit: mobil/dator, 15 familjer, saknade delfacit och dolda delar kontrollerade.');
  }finally{await b.close();}
 })().catch(e=>{console.error(e);process.exitCode=1});

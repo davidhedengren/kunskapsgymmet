@@ -58009,5 +58009,137 @@ window.BANKMATF1 = [
   "rättSvar": 3.465735902799726,
   "tolerans": 0.05,
   "svarEnhet": "h"
+},
+{
+  "id": "1.815",
+  "kap": 1,
+  "omr": "mangdlara_grund",
+  "familj": "Mängder, element och mängdbyggare",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Låt \\(a\\) vara ett heltal. För vilka värden på \\(a\\) har mängden \\(\\{a,a^2,2\\}\\) exakt två element? Ange samtliga värden som en mängd.</p>",
+  "ledtrad": "<p>En mängd räknar lika värden som ett och samma element.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök när två av uttrycken är lika</p><p>a = a² ger a = 0 eller a = 1. Likheten a = 2 ger a = 2, medan a² = 2 saknar heltalslösning.</p></li><li><p class=\"facit-rubrik\">Kontrollera antalet element</p><p>För a = 0, 1 och 2 blir mängderna {0, 2}, {1, 2} respektive {2, 4}. Alla har exakt två element.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> \\(\\{0,1,2\\}\\).</p></div>",
+  "svarstyp": "uttryck",
+  "svarFormat": "mängd",
+  "rättSvar": "{0,1,2}",
+  "tolerans": null
+},
+{
+  "id": "1.816",
+  "kap": 1,
+  "omr": "mangdlara_grund",
+  "familj": "Mängder, element och mängdbyggare",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Mängden \\(A=\\{\\{1,2\\},\\{2,3\\},3\\}\\) har tre element. Vilket av alternativen är en delmängd av \\(A\\)?</p>",
+  "ledtrad": "<p>Vilka tre objekt skiljs åt av kommatecknen på den yttersta nivån?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs elementen på den yttersta nivån</p><p>De tre elementen är mängden {1, 2}, mängden {2, 3} och talet 3.</p></li><li><p class=\"facit-rubrik\">Kontrollera varje element i alternativet</p><p>I {{1, 2}, 3} är både {1, 2} och 3 element i A. De övriga alternativen innehåller talet 1, talet 2 eller mängden {3}, som inte är element i A.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> \\(\\{\\{1,2\\},3\\}\\).</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "alternativ": [
+    {
+      "txt": "{{1, 2}, 3}",
+      "ratt": true
+    },
+    {
+      "txt": "{1, 2, 3}",
+      "ratt": false
+    },
+    {
+      "txt": "{2, {2, 3}}",
+      "ratt": false
+    },
+    {
+      "txt": "{{3}}",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "1.817",
+  "kap": 1,
+  "omr": "mangdlara_grund",
+  "familj": "Mängder, element och mängdbyggare",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>På en tavla står alla tvåsiffriga positiva heltal med siffersumman 7. En elev vill beskriva mängden med uttrycket 10a + b, där a är tiotalssiffran och b entalssiffran. Vilket alternativ ger precis talen på tavlan?</p>",
+  "ledtrad": "<p>Kontrollera både siffersumman och att den första siffran inte är noll.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck båda siffrorna med en variabel</p><p>Villkoret a + b = 7 ger b = 7 − a. Talen har därför formen 10a + (7 − a) = 9a + 7.</p></li><li><p class=\"facit-rubrik\">Avgränsa tiotalssiffran</p><p>a är minst 1 eftersom talet har två siffror och högst 7 eftersom b inte kan vara negativ. Det första talet blir 16 och det sista 70.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 9a + 7 för heltal a från 1 till och med 7.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "alternativ": [
+    {
+      "txt": "9a + 7 för heltal 0 ≤ a ≤ 7.",
+      "ratt": false
+    },
+    {
+      "txt": "11a + 7 för heltal 1 ≤ a ≤ 7.",
+      "ratt": false
+    },
+    {
+      "txt": "9a + 7 för heltal 1 ≤ a ≤ 6.",
+      "ratt": false
+    },
+    {
+      "txt": "9a + 7 för heltal 1 ≤ a ≤ 7.",
+      "ratt": true
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "1.818",
+  "kap": 1,
+  "omr": "mangdlara_grund",
+  "familj": "Mängder, element och mängdbyggare",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>På en tallinje markeras mängden \\(M=\\{x\\in\\mathbb Z:\\ |x-2|<4\\}\\). Samma punkter ska beskrivas med villkoret \\(a\\le x\\le b\\), där \\(a\\) och \\(b\\) är heltal och \\(x\\) fortfarande är ett heltal. Hur stor är skillnaden \\(b-a\\)?</p>",
+  "ledtrad": "<p>Börja med de två punkter som ligger exakt fyra steg från 2.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Översätt avståndet</p><p>Avståndet till 2 är mindre än 4. Det ger det öppna intervallet −2 < x < 6.</p></li><li><p class=\"facit-rubrik\">Ta med precis de tillåtna heltalen</p><p>Det minsta är −1 och det största är 5. Skillnaden mellan ändpunkterna blir 5 − (−1) = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 6.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 6,
+  "tolerans": 0
 }
 ];

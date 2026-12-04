@@ -69868,5 +69868,124 @@ window.BANK2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Både spänning och ström har sina toppvärden samtidigt. Hur stort är toppvärdet jämfört med effektivvärdet?</p>",
     "tillagd": "mängdträning 2026-12-04"
-  }
+  },
+{
+  "id": "4.545",
+  "kap": 4,
+  "omr": "em_vagor",
+  "familj": "Våglängd och frekvens",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "problemlösning"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En ljuspuls går genom 12 m glasfiber. En annan puls går samtidigt lika långt i vakuum. I fibern färdas pulsen med hastigheten 2,0 · 10⁸ m/s. Hur många nanosekunder senare kommer pulsen i fibern fram?</p>",
+  "ledtrad": "<p>Beräkna en gångtid för varje väg innan du jämför dem.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna gångtiderna</p><p>I fibern tar det 12/(2,0 · 10⁸) s = 60 ns. I vakuum blir tiden ungefär 12/(3,0 · 10⁸) s = 40 ns.</p></li><li><p class=\"facit-rubrik\">Jämför ankomsttiderna</p><p>Pulsen i fibern behöver cirka 60 − 40 = 20 ns längre tid.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Cirka 20 ns.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 19.972308576221753,
+  "tolerans": 0,
+  "svarEnhet": "ns",
+  "svarVardesiffror": 2
+},
+{
+  "id": "4.546",
+  "kap": 4,
+  "omr": "em_vagor",
+  "familj": "Spektrum och tillämpningar",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En ljuskälla sänder samtidigt ut ljus med frekvenserna 500 THz och 600 THz. Ljuset passerar ett filter som bara släpper igenom våglängder mellan 550 och 650 nm i luft. Vilken del av ljuset kommer igenom? Räkna med ljusets hastighet i vakuum.</p>",
+  "ledtrad": "<p>En högre frekvens ger en kortare våglängd.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Översätt frekvens till våglängd</p><p>Med λ = c/f blir våglängden cirka 600 nm för 500 THz och cirka 500 nm för 600 THz.</p></li><li><p class=\"facit-rubrik\">Jämför med filtrets intervall</p><p>600 nm ligger mellan 550 och 650 nm. Det ljuset har frekvensen 500 THz. Det andra ljuset stoppas.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Bara ljuset med frekvensen 500 THz.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "alternativ": [
+    {
+      "txt": "Båda delarna av ljuset.",
+      "ratt": false
+    },
+    {
+      "txt": "Ingen av de två delarna.",
+      "ratt": false
+    },
+    {
+      "txt": "Bara ljuset med frekvensen 500 THz.",
+      "ratt": true
+    },
+    {
+      "txt": "Bara ljuset med frekvensen 600 THz.",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "4.547",
+  "kap": 4,
+  "omr": "em_vagor",
+  "familj": "Våglängd och frekvens",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En radiosändare skickar en kort signal som innehåller 240 hela svängningar. Signalens våglängd i luft är 1,25 m. Hur lång tid tar det från det att signalens början når en mottagare tills dess slut når samma mottagare? Svara i mikrosekunder.</p>",
+  "ledtrad": "<p>Skilj på en svängnings längd och hela signalens längd.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm signalens längd i rummet</p><p>240 våglängder upptar 240 · 1,25 = 300 m längs färdvägen.</p></li><li><p class=\"facit-rubrik\">Räkna om längden till en tid</p><p>I luft är vågens hastighet ungefär 3,00 · 10⁸ m/s. Tiden för 300 m att passera mottagaren är cirka 1,00 · 10⁻⁶ s = 1,00 μs.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Cirka 1,00 μs.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 1.000692285594456,
+  "tolerans": 0,
+  "svarEnhet": "μs",
+  "svarVardesiffror": 3
+},
+{
+  "id": "4.548",
+  "kap": 4,
+  "omr": "em_vagor",
+  "familj": "Spektrum och tillämpningar",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Två lasrar ger lika stor effekt i smala ljusstrålar. Den ena har våglängden 450 nm och den andra 675 nm. Under en kort tid sänder den första ut 8,0 miljarder fotoner. Hur många miljarder fotoner sänder den andra ut under lika lång tid?</p>",
+  "ledtrad": "<p>Håll isär strålens totala energi och energin hos en enskild foton.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför energin</p><p>Lika effekt under lika lång tid ger lika stor total energi. Energin per foton är hc/λ, så en foton vid 675 nm har 450/675 = 2/3 så mycket energi som en vid 450 nm.</p></li><li><p class=\"facit-rubrik\">Jämför antalet fotoner</p><p>Den andra lasern behöver då sända 3/2 så många fotoner. Det blir 8,0 · 3/2 = 12 miljarder.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 12 miljarder fotoner.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 12,
+  "tolerans": 0,
+  "svarVardesiffror": 2
+}
 ];

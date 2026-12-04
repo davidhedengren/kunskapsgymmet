@@ -108225,5 +108225,185 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Räkna skärningspunkterna. Ingår \\(x=360^\\circ\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
-  }
+  },
+{
+  "id": "4.643",
+  "kap": 5,
+  "omr": "imaginara_tal",
+  "familj": "Imaginära tal och potenser av i",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En talföljd ges av \\(a_n=i^{n+1}\\). Vilket är det minsta heltalet \\(n\\) större än 42 för vilket \\(a_n=-1\\)?</p>",
+  "ledtrad": "<p>Skilj mellan följdens index och exponenten i potensen.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta rätt plats i cykeln</p><p>i² = −1 och potenserna upprepas med perioden fyra. Exponenten n + 1 måste därför ge resten 2 vid division med 4.</p></li><li><p class=\"facit-rubrik\">Hitta första tillåtna index</p><p>Efter n = 42 är de första exponenterna 44, 45 och 46. Först 46 ger resten 2. Då är n = 45.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 45.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 45,
+  "tolerans": 0,
+  "kurs": [
+    "2c"
+  ]
+},
+{
+  "id": "4.644",
+  "kap": 5,
+  "omr": "imaginara_tal",
+  "familj": "Imaginära tal och potenser av i",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Talet \\(a\\) är reellt. Produkten \\((a+i)(2-i)\\) ska ligga på den imaginära axeln i det komplexa talplanet. Vilket värde måste \\(a\\) ha?</p>",
+  "ledtrad": "<p>Vilken del av ett komplext tal är noll på den imaginära axeln?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skilj realdel från imaginärdel</p><p>Multiplikationen ger 2a − ai + 2i − i² = (2a + 1) + (2 − a)i.</p></li><li><p class=\"facit-rubrik\">Använd axelns egenskap</p><p>På den imaginära axeln är realdelen noll. Ekvationen 2a + 1 = 0 ger a = −0,5.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> −0,5.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": -0.5,
+  "tolerans": 0,
+  "kurs": [
+    "2c"
+  ]
+},
+{
+  "id": "4.645",
+  "kap": 5,
+  "omr": "imaginara_tal",
+  "familj": "Imaginära tal och potenser av i",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>I ett ritprogram multipliceras ett komplext tal med \\(i\\) för varje kvarts varv moturs. En figur har vridits tre kvarts varv moturs och en av dess punkter ligger nu vid \\(1+2i\\). Vilket komplext tal motsvarade punkten före vridningen?</p>",
+  "ledtrad": "<p>Hur mycket återstår till ett helt varv?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör vridningen baklänges</p><p>Tre kvarts varv moturs kan göras ogjorda med ytterligare ett kvarts varv moturs. Då har figuren gått ett helt varv.</p></li><li><p class=\"facit-rubrik\">Multiplicera slutpunkten med i</p><p>i(1 + 2i) = i + 2i² = −2 + i.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> \\(-2+i\\).</p></div>",
+  "svarstyp": "uttryck",
+  "svarFormat": "uttryck",
+  "rättSvar": "-2+i",
+  "tolerans": null,
+  "kurs": [
+    "2c"
+  ]
+},
+{
+  "id": "4.646",
+  "kap": 5,
+  "omr": "imaginara_tal",
+  "familj": "Imaginära tal och potenser av i",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Två rent imaginära tal är \\(3i\\) och \\(bi\\), där \\(b>0\\). Summan av talens kvadrater är \\(-25\\). Bestäm \\(b\\).</p>",
+  "ledtrad": "<p>Vad händer med i när hela talet bi kvadreras?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera talen var för sig</p><p>(3i)² = −9 och (bi)² = −b². Villkoret blir −9 − b² = −25.</p></li><li><p class=\"facit-rubrik\">Använd teckenvillkoret</p><p>Då är b² = 16. Eftersom b är positivt återstår b = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 4.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 4,
+  "tolerans": 0,
+  "kurs": [
+    "2c"
+  ]
+},
+{
+  "id": "4.647",
+  "kap": 5,
+  "omr": "imaginara_tal",
+  "familj": "Imaginära tal och potenser av i",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "resonemang"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En elev använder huvudvärdena för kvadratrötterna och skriver \\(\\sqrt{-4}\\,\\sqrt{-9}=\\sqrt{(-4)(-9)}=6\\). Vilket alternativ ger rätt produkt och förklarar vad som händer i uträkningen?</p>",
+  "ledtrad": "<p>Skriv först varje kvadratrot som en multipel av i.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna rötterna var för sig</p><p>Huvudvärdena är 2i och 3i. Deras produkt är 6i² = −6.</p></li><li><p class=\"facit-rubrik\">Granska rotregeln</p><p>Regeln för att samla två reella kvadratrötter under samma rottecken gäller för icke-negativa radikander. Här ger den fel tecken.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Produkten är −6 eftersom 2i · 3i = 6i².</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "kurs": [
+    "2c"
+  ],
+  "alternativ": [
+    {
+      "txt": "Produkten kan väljas till 6 eller −6 även när huvudvärdena är bestämda.",
+      "ratt": false
+    },
+    {
+      "txt": "Produkten är −6. De två faktorerna i ger tillsammans −1.",
+      "ratt": true
+    },
+    {
+      "txt": "Produkten är 6. Två huvudvärden ger alltid en positiv produkt.",
+      "ratt": false
+    },
+    {
+      "txt": "Produkten är 6i. Vid multiplikationen behålls bara ett i.",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "4.648",
+  "kap": 5,
+  "omr": "imaginara_tal",
+  "familj": "Imaginära tal och potenser av i",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En följd börjar med \\(z_0=2\\). Varje nytt tal fås genom att först multiplicera det föregående med \\(i\\) och sedan lägga till 1. Vad är imaginärdelen av \\(z_3\\)?</p>",
+  "ledtrad": "<p>Gör båda räkneoperationerna i varje steg innan du går vidare.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ regeln två steg</p><p>z₁ = 2i + 1. Sedan är z₂ = i(1 + 2i) + 1 = −1 + i.</p></li><li><p class=\"facit-rubrik\">Beräkna det tredje talet</p><p>z₃ = i(−1 + i) + 1 = −i − 1 + 1 = −i. Imaginärdelen är koefficienten −1.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> −1.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": -1,
+  "tolerans": 0,
+  "kurs": [
+    "2c"
+  ]
+}
 ];

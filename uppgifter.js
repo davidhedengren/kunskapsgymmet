@@ -243067,5 +243067,83 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vilka krafter verkar på bollen när den har lämnat handen?</p>",
     "tillagd": "mängdträning 2026-12-04"
-  }
+  },
+{
+  "id": "3.750",
+  "kap": 3,
+  "omr": "acceleration",
+  "familj": "Medelacceleration",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En vagn rullar genom en fotocell på väg åt höger och passerar samma fotocell igen 2,0 s senare på väg åt vänster. Tabellen visar farten vid de två passagerna. Bestäm vagnens medelacceleration mellan passagerna. Räkna åt höger som positiv riktning.</p><table class=\"data\"><thead><tr><th scope=\"col\">Passage</th><th scope=\"col\">Fart (m/s)</th></tr></thead><tbody><tr><td>Första</td><td>2,4</td></tr><tr><td>Andra</td><td>0,8</td></tr></tbody></table>",
+  "ledtrad": "<p>Fotocellen visar farten. Lägg till rörelseriktningen innan du beräknar förändringen.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt tecken på hastigheterna</p><p>Första hastigheten är +2,4 m/s och den andra är −0,8 m/s. Hastighetsändringen blir −0,8 − 2,4 = −3,2 m/s.</p></li><li><p class=\"facit-rubrik\">Medelacceleration</p><p>Hastighetsändringen delad med hela tiden ger −3,2/2,0 = −1,6 m/s². Medelaccelerationen är riktad åt vänster.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> −1,6 m/s².</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": -1.6,
+  "tolerans": 0,
+  "svarEnhet": "m/s²",
+  "svarVardesiffror": 2
+},
+{
+  "id": "3.751",
+  "kap": 3,
+  "omr": "acceleration",
+  "familj": "Medelacceleration",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "problemlösning"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En skridskoåkare ökar sin hastighet rakt fram med accelerationen 1,2 m/s² under 4,0 s. Därefter fortsätter hon med samma hastighet en stund. För hela tiden från start till slutet av den jämna farten är medelaccelerationen 0,40 m/s². Hur länge åkte hon med jämn fart?</p>",
+  "ledtrad": "<p>Vilken hastighetsändring hör till medelaccelerationen för hela åkningen?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta hastighetsändringen</p><p>Under de första fyra sekunderna ökar hastigheten med 1,2 · 4,0 = 4,8 m/s. Därefter ändras den inte mer.</p></li><li><p class=\"facit-rubrik\">Skilj mellan hela tiden och den sökta tiden</p><p>Hela tiden är 4,8/0,40 = 12 s. Efter accelerationen återstår 12 − 4,0 = 8,0 s med jämn fart.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 8,0 s.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 8,
+  "tolerans": 0,
+  "svarEnhet": "s",
+  "svarVardesiffror": 2
+},
+{
+  "id": "3.752",
+  "kap": 3,
+  "omr": "acceleration",
+  "familj": "Hastighet och tid vid konstant acceleration",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "procedur"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En hiss startar från vila och accelererar uppåt med 0,80 m/s² i 2,5 s. Sedan bromsar den med konstant acceleration tills hastigheten är 0,50 m/s uppåt. Bromsningen tar 1,5 s. Vilken acceleration har hissen under bromsningen? Räkna uppåt som positiv riktning.</p>",
+  "ledtrad": "<p>Bestäm först hastigheten vid övergången mellan de två delarna av rörelsen.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten när bromsningen börjar</p><p>Från vila ökar hastigheten till 0,80 · 2,5 = 2,0 m/s uppåt.</p></li><li><p class=\"facit-rubrik\">Beräkna accelerationen under bromsningen</p><p>Hissen rör sig fortfarande uppåt när den bromsat. Accelerationen är (0,50 − 2,0)/1,5 = −1,0 m/s².</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> −1,0 m/s².</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": -1,
+  "tolerans": 0,
+  "svarEnhet": "m/s²",
+  "svarVardesiffror": 2
+}
 ];

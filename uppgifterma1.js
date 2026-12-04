@@ -192541,5 +192541,171 @@ window.BANKMA1 = [
     "1c"
   ],
   "svarEnhet": "cm"
+},
+{
+  "id": "2.656",
+  "kap": 2,
+  "omr": "definitionsmangd_vardemangd",
+  "familj": "Bestämma definitions- och värdemängd",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En våg avrundar massan till närmaste tiondels kilogram. Om massan ligger precis mitt emellan två visningar avrundar vågen uppåt. Vilket intervall innehåller precis de massor som visas som 2,4 kg?</p>",
+  "ledtrad": "<p>Vilken visning får du vid exakt 2,35 kg och vid exakt 2,45 kg?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta gränserna mellan två visningar</p><p>Mitt emellan 2,3 och 2,4 ligger 2,35. Mitt emellan 2,4 och 2,5 ligger 2,45.</p></li><li><p class=\"facit-rubrik\">Pröva båda gränserna</p><p>2,35 avrundas uppåt till 2,4 och ingår. 2,45 avrundas uppåt till 2,5 och ingår inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Från och med 2,35 kg till men inte med 2,45 kg.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "kurs": [
+    "1b",
+    "1c"
+  ],
+  "alternativ": [
+    {
+      "txt": "2,35 ≤ m < 2,45",
+      "ratt": true
+    },
+    {
+      "txt": "2,35 < m ≤ 2,45",
+      "ratt": false
+    },
+    {
+      "txt": "2,35 ≤ m ≤ 2,45",
+      "ratt": false
+    },
+    {
+      "txt": "2,30 ≤ m < 2,50",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "2.657",
+  "kap": 2,
+  "omr": "definitionsmangd_vardemangd",
+  "familj": "Bestämma definitions- och värdemängd",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En maskin stansar ut kvadrater ur en remsa som är 12 cm bred. Kvadratens sida kan ställas in på varje helt antal millimeter från 10 mm upp till remsans hela bredd. Vilken av areorna i listan tillhör funktionens värdemängd?</p>",
+  "ledtrad": "<p>Undersök vilken sidlängd varje area skulle kräva.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Översätt inställningarna till millimeter</p><p>Sidan kan vara ett heltal mellan 10 och 120 mm. Arean i mm² måste då vara kvadraten av något av dessa heltal.</p></li><li><p class=\"facit-rubrik\">Pröva alternativen</p><p>12,25 cm² är 1 225 mm² = 35² mm². Arean 0,81 cm² kräver sidan 9 mm och 146,41 cm² kräver 121 mm. För 10,00 cm² krävs √1 000 mm, som inte är ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 12,25 cm².</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "kurs": [
+    "1b",
+    "1c"
+  ],
+  "alternativ": [
+    {
+      "txt": "0,81 cm²",
+      "ratt": false
+    },
+    {
+      "txt": "146,41 cm²",
+      "ratt": false
+    },
+    {
+      "txt": "10,00 cm²",
+      "ratt": false
+    },
+    {
+      "txt": "12,25 cm²",
+      "ratt": true
+    }
+  ],
+  "visaAlternativ": true
+},
+{
+  "id": "2.658",
+  "kap": 2,
+  "omr": "definitionsmangd_vardemangd",
+  "familj": "Bestämma definitions- och värdemängd",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "begrepp"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>En funktion har uttrycket \\(f(x)=(x-2)^2\\). I ett spel kan \\(x\\) bara vara ett av heltalen från 0 till och med 5. Hur många olika värden ingår i funktionens värdemängd?</p>",
+  "ledtrad": "<p>Kan olika tillåtna x ge samma funktionsvärde?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna utfallen</p><p>För x = 0, 1, 2, 3, 4 och 5 blir funktionsvärdena i tur och ordning 4, 1, 0, 1, 4 och 9.</p></li><li><p class=\"facit-rubrik\">Räkna olika värden</p><p>Värdemängden är {0, 1, 4, 9}. Både 1 och 4 uppkommer två gånger men räknas bara en gång var.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 4 olika värden.</p></div>",
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 4,
+  "tolerans": 0,
+  "kurs": [
+    "1b",
+    "1c"
+  ]
+},
+{
+  "id": "2.659",
+  "kap": 2,
+  "omr": "definitionsmangd_vardemangd",
+  "familj": "Definitionsmängd i sammanhang",
+  "niva": "C",
+  "poang": "0/1/0",
+  "formaga": [
+    "modellering"
+  ],
+  "traningsniva": 3,
+  "arbetsinsats": 2,
+  "spel": true,
+  "miniräknare": false,
+  "geogebra": false,
+  "självrättning": true,
+  "t": "<p>Ett rektangulärt odlingsland har omkretsen 18 m. Den ena sidan betecknas med x meter och den andra ska vara minst 2 m lång. Sidan x ska vara minst lika lång som den andra sidan. Vilken är definitionsmängden för x i den här modellen?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rektangulärt odlingsland med en sida betecknad x och omkretsen 18 m.\" viewBox=\"0 0 286 139\" style=\"max-width:100%;height:auto\"><rect width=\"286\" height=\"139\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><rect x=\"57\" y=\"34\" width=\"172\" height=\"65\" fill=\"#ecf1f3\" stroke=\"#3b5565\" stroke-width=\"2.5\"/><text x=\"143\" y=\"25\" text-anchor=\"middle\">x</text><text x=\"143\" y=\"126\" text-anchor=\"middle\">Omkrets 18 m</text></g></svg></span>",
+  "ledtrad": "<p>Skriv först den andra sidans längd med hjälp av x.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck den andra sidan med x</p><p>De två olika sidlängderna har summan 18/2 = 9 m. Den andra sidan är 9 − x.</p></li><li><p class=\"facit-rubrik\">Kombinera villkoren</p><p>9 − x ≥ 2 ger x ≤ 7. Villkoret x ≥ 9 − x ger x ≥ 4,5. Båda gränserna är tillåtna.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 4,5 ≤ x ≤ 7, där x mäts i meter.</p></div>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "kurs": [
+    "1b",
+    "1c"
+  ],
+  "alternativ": [
+    {
+      "txt": "4,5 ≤ x ≤ 9",
+      "ratt": false
+    },
+    {
+      "txt": "4,5 ≤ x ≤ 7",
+      "ratt": true
+    },
+    {
+      "txt": "2 ≤ x ≤ 7",
+      "ratt": false
+    },
+    {
+      "txt": "4,5 < x < 7",
+      "ratt": false
+    }
+  ],
+  "visaAlternativ": true
 }
 ];

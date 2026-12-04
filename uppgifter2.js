@@ -70354,5 +70354,353 @@ window.BANK2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vad motsvarar våglängden i en longitudinell våg?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.549",
+    "kap": 4,
+    "omr": "atomstruktur",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "natriumlampans gula ljus",
+    "t": "<p>En natriumlampa lyser gult. Ljuset kommer från övergångar från en nivå som ligger 2,10 eV över grundnivån ned till grundnivån.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 205\" role=\"img\" aria-label=\"En natriumlampa och två nivåer i natriumatomen. Den övre ligger 2,10 elektronvolt över grundnivån.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"203\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"110\" cy=\"90\" r=\"40\" fill=\"#ffd95a\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"96\" y=\"128\" width=\"28\" height=\"30\" fill=\"#9aa9b6\" stroke=\"#172b3a\"/><line x1=\"160.0\" y1=\"60.0\" x2=\"190.0\" y2=\"60.0\" stroke=\"#e0a800\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"75.0\" x2=\"200.0\" y2=\"75.0\" stroke=\"#e0a800\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"90.0\" x2=\"210.0\" y2=\"90.0\" stroke=\"#e0a800\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"105.0\" x2=\"220.0\" y2=\"105.0\" stroke=\"#e0a800\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"120.0\" x2=\"230.0\" y2=\"120.0\" stroke=\"#e0a800\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"60.0\" x2=\"390.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"150.0\" x2=\"390.0\" y2=\"150.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"268.0\" y1=\"62.0\" x2=\"268.0\" y2=\"148.0\" stroke=\"#e0a800\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M264.1 138.8 L268.0 148.0 L271.9 138.8\" fill=\"none\" stroke=\"#e0a800\" stroke-width=\"2.2\"/><text x=\"282.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#172b3a\">2,10 eV över grundnivån</text><text x=\"282.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#172b3a\">grundnivån</text><text x=\"110.0\" y=\"190.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">natriumlampa</text></svg></span><p>Bestäm ljusets våglängd.</p>",
+    "kgInstruktion": "Svara i nm.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(E=2{,}10\\) eV \\(=2{,}10\\cdot1{,}602\\cdot10^{-19}\\) J \\(\\approx3{,}36\\cdot10^{-19}\\) J. Sökt: \\(\\lambda\\).</p></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda=\\dfrac{hc}{E}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^{8}}{3{,}36\\cdot10^{-19}}\\ \\text{m}\\]</div><div class=\"facit-matte\">\\[\\lambda\\approx5{,}9\\cdot10^{-7}\\ \\text{m}=590\\ \\text{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är ungefär 590 nm.</p></div>",
+    "familj": "Spektrallinjer och fotoner",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 590.4746447892514,
+    "tolerans": 0.5,
+    "svarEnhet": "nm",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Gör om energin till joule. Vilket samband kopplar fotonens energi till våglängden?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.550",
+    "kap": 4,
+    "omr": "atomstruktur",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "spektrallinjer från nivån n = 4",
+    "t": "<p>En väteatom är exciterad till nivån \\(n=4\\). Elektronen kan falla tillbaka till grundtillståndet i ett eller flera steg.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" role=\"img\" aria-label=\"Väteatomens fyra lägsta energinivåer, n = 1 till n = 4, inte skalenligt. Elektronen är på nivån n = 4.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"205.0\" x2=\"60.0\" y2=\"20.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"16.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">E (eV)</text><line x1=\"90.0\" y1=\"200.0\" x2=\"300.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">−13,6</text><text x=\"308.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\">n = 1</text><line x1=\"90.0\" y1=\"130.0\" x2=\"300.0\" y2=\"130.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">−3,4</text><text x=\"308.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\">n = 2</text><line x1=\"90.0\" y1=\"85.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"90.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">−1,51</text><text x=\"308.0\" y=\"90.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\">n = 3</text><line x1=\"90.0\" y1=\"45.0\" x2=\"300.0\" y2=\"45.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">−0,85</text><text x=\"308.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\">n = 4</text><circle cx=\"200\" cy=\"45\" r=\"6\" fill=\"#c8372d\"/><text x=\"300.0\" y=\"224.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6b78\">(inte skalenligt)</text></svg></span><p>Hur många olika spektrallinjer kan bildas?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje par av nivåer ger en linje: \\(\\dbinom{4}{2}=\\dfrac{4\\cdot3}{2}\\)</p><p>Elektronen kan hoppa mellan vilka två nivåer som helst nedåt.</p></li><li><p class=\"facit-rubrik\">Räkna övergångarna</p><p>Från \\(n=4\\): till 3, 2 och 1. Från \\(n=3\\): till 2 och 1. Från \\(n=2\\): till 1.</p><div class=\"facit-matte\">\\[3+2+1=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det kan bildas 6 olika spektrallinjer.</p></div>",
+    "familj": "Energinivåer i väteatomen",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 6,
+    "tolerans": 0,
+    "svarEnhet": "linjer",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna alla möjliga hopp nedåt mellan två nivåer.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.551",
+    "kap": 4,
+    "omr": "atomstruktur",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "väteatomen faller från n = 3 till grundtillståndet",
+    "t": "<p>Figuren visar väteatomens tre lägsta energinivåer. Elektronen faller direkt från \\(n=3\\) till \\(n=1\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" role=\"img\" aria-label=\"Väteatomens tre lägsta energinivåer med en pil från n = 3 ned till n = 1.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"205.0\" x2=\"60.0\" y2=\"20.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"16.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">E (eV)</text><line x1=\"90.0\" y1=\"200.0\" x2=\"300.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">−13,6</text><text x=\"308.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\">n = 1</text><line x1=\"90.0\" y1=\"72.5\" x2=\"300.0\" y2=\"72.5\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"77.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">−3,4</text><text x=\"308.0\" y=\"77.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\">n = 2</text><line x1=\"90.0\" y1=\"48.9\" x2=\"300.0\" y2=\"48.9\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"53.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">−1,51</text><text x=\"308.0\" y=\"53.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\">n = 3</text><line x1=\"200.0\" y1=\"48.9\" x2=\"200.0\" y2=\"200.0\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M196.1 190.8 L200.0 200.0 L203.9 190.8\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.4\"/></svg></span><p>Hur stor energi har den foton som sänds ut?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(E_3=-1{,}51\\) eV, \\(E_1=-13{,}6\\) eV. Sökt: fotonens energi.</p></li><li><p class=\"facit-rubrik\">Övergång mellan nivåer: \\(E_{\\text{foton}}=E_{\\text{övre}}-E_{\\text{undre}}\\)</p><div class=\"facit-matte\">\\[E_{\\text{foton}}=-1{,}51\\ \\text{eV}-(-13{,}6\\ \\text{eV})\\approx12\\ \\text{eV}\\]</div><p>Fotonen har hög energi. Den är ultraviolett.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonen har energin ungefär 12 eV.</p></div>",
+    "familj": "Energinivåer i väteatomen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 12.09,
+    "tolerans": 0.01,
+    "svarEnhet": "eV",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Fotonens energi är skillnaden mellan nivåerna.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.552",
+    "kap": 4,
+    "omr": "atomstruktur",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken foton kan en tänkt atom absorbera",
+    "t": "<p>En tänkt atom har bara de tre energinivåerna i figuren. Atomen är i grundtillståndet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" role=\"img\" aria-label=\"En tänkt atom med energinivåerna −8,0, −3,0 och −1,5 elektronvolt. Atomen är i grundtillståndet.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"205.0\" x2=\"60.0\" y2=\"20.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"16.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">E (eV)</text><line x1=\"90.0\" y1=\"200.0\" x2=\"300.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">−8,0</text><text x=\"308.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\">grundtillstånd</text><line x1=\"90.0\" y1=\"93.8\" x2=\"300.0\" y2=\"93.8\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"98.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">−3,0</text><line x1=\"90.0\" y1=\"61.9\" x2=\"300.0\" y2=\"61.9\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"66.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">−1,5</text></svg></span><p>Vilken av fotonerna kan atomen absorbera?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Övergång mellan nivåer: \\(E_{\\text{foton}}=E_{\\text{övre}}-E_{\\text{undre}}\\)</p><p>En foton absorberas bara om dess energi exakt lyfter elektronen till en annan nivå, eller lossar den helt.</p></li><li><p class=\"facit-rubrik\">Möjliga hopp från grundtillståndet</p><div class=\"facit-matte\">\\[-3{,}0-(-8{,}0)=5{,}0\\ \\text{eV}\\]</div><div class=\"facit-matte\">\\[-1{,}5-(-8{,}0)=6{,}5\\ \\text{eV}\\]</div><p>Bland alternativen passar bara 5,0 eV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonen med energin 5,0 eV kan absorberas.</p></div>",
+    "familj": "Spektrallinjer och fotoner",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "En foton med energin 5,0 eV",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "En foton med energin 5,0 eV",
+        "ratt": true,
+        "kommentar": "Den lyfter elektronen från −8,0 eV till −3,0 eV."
+      },
+      {
+        "txt": "En foton med energin 3,0 eV",
+        "ratt": false,
+        "kommentar": "3,0 eV är nivåns energivärde utan minustecken, inte en skillnad mellan två nivåer."
+      },
+      {
+        "txt": "En foton med energin 1,5 eV",
+        "ratt": false,
+        "kommentar": "1,5 eV är skillnaden mellan de två övre nivåerna, men atomen är i grundtillståndet."
+      },
+      {
+        "txt": "En foton med energin 4,0 eV",
+        "ratt": false,
+        "kommentar": "Ingen nivå ligger 4,0 eV över grundtillståndet, så fotonen absorberas inte."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka energier krävs för att lyfta elektronen från grundtillståndet till de andra nivåerna?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.553",
+    "kap": 4,
+    "omr": "atomstruktur",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vitt ljus genom kall natriumgas",
+    "t": "<p>Vitt ljus går genom en behållare med kall natriumgas och sedan genom ett prisma.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" role=\"img\" aria-label=\"Vitt ljus går genom kall natriumgas och sedan genom ett prisma.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"40\" cy=\"40\" r=\"14\" fill=\"#fffbe8\" stroke=\"#172b3a\"/><line x1=\"58.0\" y1=\"40.0\" x2=\"120.0\" y2=\"40.0\" stroke=\"#c9a200\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M110.8 43.9 L120.0 40.0 L110.8 36.1\" fill=\"none\" stroke=\"#c9a200\" stroke-width=\"2.2\"/><rect x=\"122\" y=\"22\" width=\"90\" height=\"36\" rx=\"8\" fill=\"#fff2b8\" stroke=\"#172b3a\"/><text x=\"167.0\" y=\"45.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">kall Na-gas</text><line x1=\"214.0\" y1=\"40.0\" x2=\"276.0\" y2=\"40.0\" stroke=\"#c9a200\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M266.8 43.9 L276.0 40.0 L266.8 36.1\" fill=\"none\" stroke=\"#c9a200\" stroke-width=\"2.2\"/><path d=\"M280 22 L310 58 L250 58 Z\" fill=\"#e6eef6\" stroke=\"#172b3a\"/><text x=\"330.0\" y=\"45.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#172b3a\">prisma</text><rect x=\"60\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(270,85%,55%)\"/><rect x=\"63\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(267,85%,55%)\"/><rect x=\"66\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(265,85%,55%)\"/><rect x=\"69\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(262,85%,55%)\"/><rect x=\"72\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(259,85%,55%)\"/><rect x=\"75\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(256,85%,55%)\"/><rect x=\"78\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(254,85%,55%)\"/><rect x=\"81\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(251,85%,55%)\"/><rect x=\"84\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(248,85%,55%)\"/><rect x=\"87\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(246,85%,55%)\"/><rect x=\"90\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(243,85%,55%)\"/><rect x=\"93\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(240,85%,55%)\"/><rect x=\"96\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(238,85%,55%)\"/><rect x=\"99\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(235,85%,55%)\"/><rect x=\"102\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(232,85%,55%)\"/><rect x=\"105\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(230,85%,55%)\"/><rect x=\"108\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(227,85%,55%)\"/><rect x=\"111\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(224,85%,55%)\"/><rect x=\"114\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(221,85%,55%)\"/><rect x=\"117\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(219,85%,55%)\"/><rect x=\"120\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(216,85%,55%)\"/><rect x=\"123\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(213,85%,55%)\"/><rect x=\"126\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(211,85%,55%)\"/><rect x=\"129\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(208,85%,55%)\"/><rect x=\"132\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(205,85%,55%)\"/><rect x=\"135\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(202,85%,55%)\"/><rect x=\"138\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(200,85%,55%)\"/><rect x=\"141\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(197,85%,55%)\"/><rect x=\"144\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(194,85%,55%)\"/><rect x=\"147\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(192,85%,55%)\"/><rect x=\"150\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(189,85%,55%)\"/><rect x=\"153\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(186,85%,55%)\"/><rect x=\"156\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(184,85%,55%)\"/><rect x=\"159\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(181,85%,55%)\"/><rect x=\"162\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(178,85%,55%)\"/><rect x=\"165\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(176,85%,55%)\"/><rect x=\"168\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(173,85%,55%)\"/><rect x=\"171\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(170,85%,55%)\"/><rect x=\"174\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(167,85%,55%)\"/><rect x=\"177\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(165,85%,55%)\"/><rect x=\"180\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(162,85%,55%)\"/><rect x=\"183\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(159,85%,55%)\"/><rect x=\"186\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(157,85%,55%)\"/><rect x=\"189\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(154,85%,55%)\"/><rect x=\"192\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(151,85%,55%)\"/><rect x=\"195\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(148,85%,55%)\"/><rect x=\"198\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(146,85%,55%)\"/><rect x=\"201\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(143,85%,55%)\"/><rect x=\"204\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(140,85%,55%)\"/><rect x=\"207\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(138,85%,55%)\"/><rect x=\"210\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(135,85%,55%)\"/><rect x=\"213\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(132,85%,55%)\"/><rect x=\"216\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(130,85%,55%)\"/><rect x=\"219\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(127,85%,55%)\"/><rect x=\"222\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(124,85%,55%)\"/><rect x=\"225\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(122,85%,55%)\"/><rect x=\"228\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(119,85%,55%)\"/><rect x=\"231\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(116,85%,55%)\"/><rect x=\"234\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(113,85%,55%)\"/><rect x=\"237\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(111,85%,55%)\"/><rect x=\"240\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(108,85%,55%)\"/><rect x=\"243\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(105,85%,55%)\"/><rect x=\"246\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(103,85%,55%)\"/><rect x=\"249\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(100,85%,55%)\"/><rect x=\"252\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(97,85%,55%)\"/><rect x=\"255\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(94,85%,55%)\"/><rect x=\"258\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(92,85%,55%)\"/><rect x=\"261\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(89,85%,55%)\"/><rect x=\"264\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(86,85%,55%)\"/><rect x=\"267\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(84,85%,55%)\"/><rect x=\"270\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(81,85%,55%)\"/><rect x=\"273\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(78,85%,55%)\"/><rect x=\"276\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(76,85%,55%)\"/><rect x=\"279\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(73,85%,55%)\"/><rect x=\"282\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(70,85%,55%)\"/><rect x=\"285\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(68,85%,55%)\"/><rect x=\"288\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(65,85%,55%)\"/><rect x=\"291\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(62,85%,55%)\"/><rect x=\"294\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(59,85%,55%)\"/><rect x=\"297\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(57,85%,55%)\"/><rect x=\"300\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(54,85%,55%)\"/><rect x=\"303\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(51,85%,55%)\"/><rect x=\"306\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(49,85%,55%)\"/><rect x=\"309\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(46,85%,55%)\"/><rect x=\"312\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(43,85%,55%)\"/><rect x=\"315\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(40,85%,55%)\"/><rect x=\"318\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(38,85%,55%)\"/><rect x=\"321\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(35,85%,55%)\"/><rect x=\"324\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(32,85%,55%)\"/><rect x=\"327\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(30,85%,55%)\"/><rect x=\"330\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(27,85%,55%)\"/><rect x=\"333\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(24,85%,55%)\"/><rect x=\"336\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(22,85%,55%)\"/><rect x=\"339\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(19,85%,55%)\"/><rect x=\"342\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(16,85%,55%)\"/><rect x=\"345\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(14,85%,55%)\"/><rect x=\"348\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(11,85%,55%)\"/><rect x=\"351\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(8,85%,55%)\"/><rect x=\"354\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(5,85%,55%)\"/><rect x=\"357\" y=\"110\" width=\"3\" height=\"34\" fill=\"hsl(3,85%,55%)\"/><text x=\"56.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">vitt ljus</text><rect x=\"60\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(270,85%,55%)\"/><rect x=\"63\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(267,85%,55%)\"/><rect x=\"66\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(265,85%,55%)\"/><rect x=\"69\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(262,85%,55%)\"/><rect x=\"72\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(259,85%,55%)\"/><rect x=\"75\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(256,85%,55%)\"/><rect x=\"78\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(254,85%,55%)\"/><rect x=\"81\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(251,85%,55%)\"/><rect x=\"84\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(248,85%,55%)\"/><rect x=\"87\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(246,85%,55%)\"/><rect x=\"90\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(243,85%,55%)\"/><rect x=\"93\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(240,85%,55%)\"/><rect x=\"96\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(238,85%,55%)\"/><rect x=\"99\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(235,85%,55%)\"/><rect x=\"102\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(232,85%,55%)\"/><rect x=\"105\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(230,85%,55%)\"/><rect x=\"108\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(227,85%,55%)\"/><rect x=\"111\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(224,85%,55%)\"/><rect x=\"114\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(221,85%,55%)\"/><rect x=\"117\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(219,85%,55%)\"/><rect x=\"120\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(216,85%,55%)\"/><rect x=\"123\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(213,85%,55%)\"/><rect x=\"126\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(211,85%,55%)\"/><rect x=\"129\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(208,85%,55%)\"/><rect x=\"132\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(205,85%,55%)\"/><rect x=\"135\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(202,85%,55%)\"/><rect x=\"138\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(200,85%,55%)\"/><rect x=\"141\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(197,85%,55%)\"/><rect x=\"144\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(194,85%,55%)\"/><rect x=\"147\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(192,85%,55%)\"/><rect x=\"150\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(189,85%,55%)\"/><rect x=\"153\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(186,85%,55%)\"/><rect x=\"156\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(184,85%,55%)\"/><rect x=\"159\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(181,85%,55%)\"/><rect x=\"162\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(178,85%,55%)\"/><rect x=\"165\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(176,85%,55%)\"/><rect x=\"168\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(173,85%,55%)\"/><rect x=\"171\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(170,85%,55%)\"/><rect x=\"174\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(167,85%,55%)\"/><rect x=\"177\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(165,85%,55%)\"/><rect x=\"180\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(162,85%,55%)\"/><rect x=\"183\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(159,85%,55%)\"/><rect x=\"186\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(157,85%,55%)\"/><rect x=\"189\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(154,85%,55%)\"/><rect x=\"192\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(151,85%,55%)\"/><rect x=\"195\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(148,85%,55%)\"/><rect x=\"198\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(146,85%,55%)\"/><rect x=\"201\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(143,85%,55%)\"/><rect x=\"204\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(140,85%,55%)\"/><rect x=\"207\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(138,85%,55%)\"/><rect x=\"210\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(135,85%,55%)\"/><rect x=\"213\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(132,85%,55%)\"/><rect x=\"216\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(130,85%,55%)\"/><rect x=\"219\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(127,85%,55%)\"/><rect x=\"222\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(124,85%,55%)\"/><rect x=\"225\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(122,85%,55%)\"/><rect x=\"228\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(119,85%,55%)\"/><rect x=\"231\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(116,85%,55%)\"/><rect x=\"234\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(113,85%,55%)\"/><rect x=\"237\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(111,85%,55%)\"/><rect x=\"240\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(108,85%,55%)\"/><rect x=\"243\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(105,85%,55%)\"/><rect x=\"246\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(103,85%,55%)\"/><rect x=\"249\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(100,85%,55%)\"/><rect x=\"252\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(97,85%,55%)\"/><rect x=\"255\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(94,85%,55%)\"/><rect x=\"258\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(92,85%,55%)\"/><rect x=\"261\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(89,85%,55%)\"/><rect x=\"264\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(86,85%,55%)\"/><rect x=\"267\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(84,85%,55%)\"/><rect x=\"270\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(81,85%,55%)\"/><rect x=\"273\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(78,85%,55%)\"/><rect x=\"276\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(76,85%,55%)\"/><rect x=\"279\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(73,85%,55%)\"/><rect x=\"282\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(70,85%,55%)\"/><rect x=\"285\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(68,85%,55%)\"/><rect x=\"288\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(65,85%,55%)\"/><rect x=\"291\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(62,85%,55%)\"/><rect x=\"294\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(59,85%,55%)\"/><rect x=\"297\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(57,85%,55%)\"/><rect x=\"300\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(54,85%,55%)\"/><rect x=\"303\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(51,85%,55%)\"/><rect x=\"306\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(49,85%,55%)\"/><rect x=\"309\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(46,85%,55%)\"/><rect x=\"312\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(43,85%,55%)\"/><rect x=\"315\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(40,85%,55%)\"/><rect x=\"318\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(38,85%,55%)\"/><rect x=\"321\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(35,85%,55%)\"/><rect x=\"324\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(32,85%,55%)\"/><rect x=\"327\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(30,85%,55%)\"/><rect x=\"330\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(27,85%,55%)\"/><rect x=\"333\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(24,85%,55%)\"/><rect x=\"336\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(22,85%,55%)\"/><rect x=\"339\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(19,85%,55%)\"/><rect x=\"342\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(16,85%,55%)\"/><rect x=\"345\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(14,85%,55%)\"/><rect x=\"348\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(11,85%,55%)\"/><rect x=\"351\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(8,85%,55%)\"/><rect x=\"354\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(5,85%,55%)\"/><rect x=\"357\" y=\"160\" width=\"3\" height=\"34\" fill=\"hsl(3,85%,55%)\"/><text x=\"56.0\" y=\"182.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">?</text><text x=\"210.0\" y=\"208.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">Hur ser spektrumet ut efter gasen?</text></svg></span><p>Hur ser spektrumet ut?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absorption: \\(E_{\\text{foton}}=E_{\\text{övre}}-E_{\\text{undre}}\\)</p><p>En kall gas har atomerna i grundtillståndet. De absorberar fotoner som precis räcker för ett hopp uppåt.</p></li><li><p class=\"facit-rubrik\">Resultatet är ett absorptionsspektrum</p><p>Alla andra våglängder går igenom. Därför syns ett kontinuerligt spektrum med mörka linjer, på samma ställen som natriums ljusa emissionslinjer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Man ser ett regnbågsspektrum med mörka linjer där natrium har sina spektrallinjer.</p></div>",
+    "familj": "Spektrallinjer och fotoner",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Ett regnbågsspektrum med mörka linjer på natriums våglängder.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Ett regnbågsspektrum med mörka linjer på natriums våglängder.",
+        "ratt": true,
+        "kommentar": "Natriumatomerna absorberar just de fotoner som passar deras nivåskillnader."
+      },
+      {
+        "txt": "Bara några ljusa linjer på natriums våglängder.",
+        "ratt": false,
+        "kommentar": "Det är natriums emissionsspektrum. Det ser man när gasen själv lyser, till exempel när den hettas upp."
+      },
+      {
+        "txt": "Ett regnbågsspektrum utan linjer.",
+        "ratt": false,
+        "kommentar": "Gasen absorberar vissa våglängder, så de saknas i spektrumet."
+      },
+      {
+        "txt": "Ett helt gult spektrum.",
+        "ratt": false,
+        "kommentar": "Gasen färgar inte ljuset gult. Den tar bara bort några få våglängder."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka fotoner kan atomerna i gasen ta upp?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.554",
+    "kap": 4,
+    "omr": "atomstruktur",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fotonenergin i en blå laser",
+    "t": "<p>En blå laser sänder ut ljus med våglängden 405 nm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 170\" role=\"img\" aria-label=\"En laser som sänder ut blått ljus med våglängden 405 nanometer.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"168\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"80\" width=\"120\" height=\"40\" rx=\"8\" fill=\"#dbe4ec\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"160.0\" y1=\"100.0\" x2=\"380.0\" y2=\"100.0\" stroke=\"#4b3bd6\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"270.0\" y=\"86.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#4b3bd6\" font-weight=\"bold\">λ = 405 nm</text><text x=\"100.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">blå laser</text></svg></span><p>Hur stor energi har en foton?</p>",
+    "kgInstruktion": "Svara i eV.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(\\lambda=405\\) nm \\(=4{,}05\\cdot10^{-7}\\) m. Sökt: fotonens energi i eV.</p></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^{8}}{4{,}05\\cdot10^{-7}}\\ \\text{J}\\]</div><div class=\"facit-matte\">\\[E\\approx4{,}90\\cdot10^{-19}\\ \\text{J}\\]</div></li><li><p class=\"facit-rubrik\">Till elektronvolt: \\(1\\ \\text{eV}=1{,}602\\cdot10^{-19}\\) J</p><div class=\"facit-matte\">\\[E=\\frac{4{,}90\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\ \\text{eV}\\approx3{,}1\\ \\text{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonen har energin ungefär 3,1 eV.</p></div>",
+    "familj": "Spektrallinjer och fotoner",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3.0617203803887114,
+    "tolerans": 0.01,
+    "svarEnhet": "eV",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först energin i joule och gör sedan om till elektronvolt.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.555",
+    "kap": 4,
+    "omr": "atomstruktur",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken strålning en foton på 10,2 eV är",
+    "t": "<p>När en väteatom faller från \\(n=2\\) till \\(n=1\\) sänds en foton med energin 10,2 eV ut.</p><p>Vilken sorts strålning är det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda=\\dfrac{hc}{E}\\)</p><div class=\"facit-matte\">\\[E=10{,}2\\cdot1{,}602\\cdot10^{-19}\\ \\text{J}\\approx1{,}63\\cdot10^{-18}\\ \\text{J}\\]</div><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^{8}}{1{,}63\\cdot10^{-18}}\\ \\text{m}\\]</div><div class=\"facit-matte\">\\[\\lambda\\approx1{,}2\\cdot10^{-7}\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med synligt ljus, 400–700 nm</p><p>120 nm är kortare än violett ljus, alltså ultraviolett strålning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är ultraviolett strålning.</p></div>",
+    "familj": "Spektrallinjer och fotoner",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Ultraviolett strålning",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Ultraviolett strålning",
+        "ratt": true,
+        "kommentar": "Våglängden blir ungefär 120 nm, kortare än synligt ljus."
+      },
+      {
+        "txt": "Violett synligt ljus",
+        "ratt": false,
+        "kommentar": "Synligt ljus har fotonenergier på ungefär 1,6–3,3 eV. 10,2 eV är mycket mer."
+      },
+      {
+        "txt": "Infraröd strålning",
+        "ratt": false,
+        "kommentar": "Infraröda fotoner har lägre energi än synligt ljus, inte högre."
+      },
+      {
+        "txt": "Röntgenstrålning",
+        "ratt": false,
+        "kommentar": "Röntgenfotoner har energier från omkring 100 eV och uppåt."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna ut våglängden och jämför med det synliga området.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.556",
+    "kap": 4,
+    "omr": "atomstruktur",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "atomen i ett lysrör faller i två steg",
+    "t": "<p>I ett lysrör exciteras en atom till en nivå 4,9 eV över grundtillståndet. Atomen faller tillbaka i två steg via en mellannivå. Den ena fotonen har energin 2,3 eV.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" role=\"img\" aria-label=\"Tre nivåer i en atom i ett lysrör: 0, en mellannivå och 4,9 elektronvolt. En pil uppåt och två pilar nedåt.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"205.0\" x2=\"60.0\" y2=\"20.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"16.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">E (eV)</text><line x1=\"90.0\" y1=\"200.0\" x2=\"300.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">0</text><text x=\"308.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\">grundtillstånd</text><line x1=\"90.0\" y1=\"119.6\" x2=\"300.0\" y2=\"119.6\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"124.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">?</text><text x=\"308.0\" y=\"124.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\">mellannivå</text><line x1=\"90.0\" y1=\"48.5\" x2=\"300.0\" y2=\"48.5\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"53.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">4,9</text><text x=\"308.0\" y=\"53.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\">exciterad</text><line x1=\"160.0\" y1=\"48.5\" x2=\"160.0\" y2=\"119.6\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M156.1 110.4 L160.0 119.6 L163.9 110.4\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.4\"/><line x1=\"160.0\" y1=\"119.6\" x2=\"160.0\" y2=\"200.0\" stroke=\"#2f7d4a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M156.1 190.8 L160.0 200.0 L163.9 190.8\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"2.4\"/><line x1=\"120.0\" y1=\"200.0\" x2=\"120.0\" y2=\"48.5\" stroke=\"#2f6fca\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M123.9 57.8 L120.0 48.5 L116.1 57.8\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/></svg></span><p>Hur stor energi har den andra fotonen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Hela fallet är 4,9 eV, det ena steget ger en foton på 2,3 eV. Sökt: den andra fotonens energi.</p></li><li><p class=\"facit-rubrik\">Energin bevaras: \\(E_1+E_2=4{,}9\\) eV</p><div class=\"facit-matte\">\\[E_2=4{,}9\\ \\text{eV}-2{,}3\\ \\text{eV}=2{,}6\\ \\text{eV}\\]</div><p>De två fotonerna tillsammans bär bort lika mycket energi som atomen fick.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra fotonen har energin 2,6 eV.</p></div>",
+    "familj": "Spektrallinjer och fotoner",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.6,
+    "tolerans": 0.001,
+    "svarEnhet": "eV",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket energi måste de två fotonerna bära bort tillsammans?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.557",
+    "kap": 4,
+    "omr": "atomstruktur",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fotonenergin i en neonskylt",
+    "t": "<p>En neonskylt lyser rött med våglängden 640 nm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 190\" role=\"img\" aria-label=\"En neonskylt som lyser rött med våglängden 640 nanometer.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"30\" width=\"340\" height=\"100\" rx=\"14\" fill=\"#2b2f36\"/><text x=\"210\" y=\"104\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"none\" stroke=\"#ff4d4d\" stroke-width=\"3\">ÖPPET</text><text x=\"210.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">neon: rött ljus, λ = 640 nm</text></svg></span><p>Hur stor energi i joule har en foton?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(\\lambda=640\\) nm \\(=6{,}40\\cdot10^{-7}\\) m. Sökt: fotonens energi \\(E\\).</p></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\ \\text{Js}\\cdot2{,}998\\cdot10^{8}\\ \\text{m/s}}{6{,}40\\cdot10^{-7}\\ \\text{m}}\\]</div><div class=\"facit-matte\">\\[E\\approx3{,}1\\cdot10^{-19}\\ \\text{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonen har energin ungefär \\(3{,}1\\cdot10^{-19}\\) J.</p></div>",
+    "familj": "Spektrallinjer och fotoner",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3.103866875e-19,
+    "tolerans": 2e-22,
+    "svarEnhet": "J",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket samband ger fotonens energi ur våglängden?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.558",
+    "kap": 4,
+    "omr": "atomstruktur",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en elektron som krockar med en väteatom",
+    "t": "<p>En elektron med rörelseenergin 11,0 eV krockar med en väteatom i grundtillståndet. Väteatomen exciteras till \\(n=2\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 215\" role=\"img\" aria-label=\"En elektron med rörelseenergin 11,0 elektronvolt på väg mot en väteatom i grundtillståndet, och väteatomens tre lägsta nivåer.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"60\" cy=\"70\" r=\"7\" fill=\"#2f6fca\"/><line x1=\"72.0\" y1=\"70.0\" x2=\"150.0\" y2=\"70.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M140.8 73.9 L150.0 70.0 L140.8 66.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"110.0\" y=\"56.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">11,0 eV</text><circle cx=\"210\" cy=\"70\" r=\"22\" fill=\"#f1f4f7\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"210.0\" y=\"75.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">H</text><text x=\"210.0\" y=\"116.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\">grundtillstånd</text><line x1=\"280.0\" y1=\"200.0\" x2=\"360.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"366.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#4a5b6a\">n = 1</text><text x=\"274.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">−13,6</text><line x1=\"280.0\" y1=\"80.0\" x2=\"360.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"366.0\" y=\"85.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#4a5b6a\">n = 2</text><text x=\"274.0\" y=\"85.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">−3,4</text><line x1=\"280.0\" y1=\"57.8\" x2=\"360.0\" y2=\"57.8\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"366.0\" y=\"62.8\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#4a5b6a\">n = 3</text><text x=\"274.0\" y=\"62.8\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\">−1,51</text></svg></span><p>Hur stor rörelseenergi har elektronen kvar efter krocken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Elektronens rörelseenergi 11,0 eV, \\(E_1=-13{,}6\\) eV, \\(E_2=-3{,}4\\) eV. Sökt: rörelseenergin efteråt.</p></li><li><p class=\"facit-rubrik\">Övergång mellan nivåer: \\(\\Delta E=E_{\\text{övre}}-E_{\\text{undre}}\\)</p><div class=\"facit-matte\">\\[\\Delta E=-3{,}4-(-13{,}6)=10{,}2\\ \\text{eV}\\]</div><p>Så mycket energi tar atomen från elektronen.</p></li><li><p class=\"facit-rubrik\">Energin bevaras: \\(E_{k,\\text{efter}}=E_{k,\\text{före}}-\\Delta E\\)</p><div class=\"facit-matte\">\\[E_{k,\\text{efter}}=11{,}0-10{,}2=0{,}8\\ \\text{eV}\\]</div><p>En elektron kan ge bort en del av sin energi. En foton måste däremot ha precis rätt energi för att absorberas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har rörelseenergin 0,8 eV kvar.</p></div>",
+    "familj": "Energinivåer i väteatomen",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.8,
+    "tolerans": 0.001,
+    "svarEnhet": "eV",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket energi behöver väteatomen för att komma upp till \\(n=2\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

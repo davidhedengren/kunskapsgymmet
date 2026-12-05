@@ -111841,5 +111841,407 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vad händer med koordinaterna när en punkt speglas i linjen \\(y=x\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.770",
+    "kap": 2,
+    "omr": "asinx_bcosx",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "pariserhjul: skillnaden mellan högsta och lägsta läget",
+    "t": "<p>En gondol i ett pariserhjul är på höjden</p><p>\\[h(x)=20+12\\sin x-5\\cos x\\ \\text{m},\\]</p><p>där \\(x\\) är hur många grader hjulet har vridits. Hur stor är skillnaden mellan gondolens högsta och lägsta höjd?</p>",
+    "kgInstruktion": "Svara i meter.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden: \\(R=\\sqrt{a^2+b^2}\\) för \\(a\\sin x+b\\cos x=R\\sin(x+v)\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{12^2+(-5)^2}=\\sqrt{144+25}\\]</div><div class=\"facit-matte\">\\[=\\sqrt{169}=13\\]</div><p>Alltså är \\(h(x)=20+13\\sin(x+v)\\) för någon vinkel \\(v\\).</p></li><li><p class=\"facit-rubrik\">Sinus varierar mellan −1 och 1</p><div class=\"facit-matte\">\\[h_{\\max}=20+13=33\\]</div><div class=\"facit-matte\">\\[h_{\\min}=20-13=7\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden är \\(2R\\)</p><div class=\"facit-matte\">\\[33-7=26\\]</div><p>Det är hjulets diameter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skillnaden är 26 m, vilket är hjulets diameter.</p></div>",
+    "familj": "Skriva om kombinationer av sinus och cosinus",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 26,
+    "tolerans": 1e-09,
+    "svarEnhet": "m",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv \\(12\\sin x-5\\cos x\\) som \\(R\\sin(x+v)\\). Du behöver bara \\(R\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.771",
+    "kap": 2,
+    "omr": "asinx_bcosx",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vattennivå: när är den högst, omskrivning given",
+    "t": "<p>Vattennivån i en hamn i förhållande till medelnivån är \\(h(x)=12\\sin x+5\\cos x\\) dm, där \\(x\\) är en vinkel i grader som växer med tiden. Det gäller att</p><p>\\[12\\sin x+5\\cos x=13\\sin(x+22{,}6^\\circ).\\]</p><p>För vilket \\(x\\) i intervallet \\(0^\\circ\\le x\\lt360^\\circ\\) är vattennivån som högst?</p>",
+    "kgInstruktion": "Svara i grader med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(13\\sin(x+22{,}6^\\circ)\\) är störst när sinus är 1</p><div class=\"facit-matte\">\\[\\sin(x+22{,}6^\\circ)=1\\]</div></li><li><p class=\"facit-rubrik\">Sinus är 1 för vinkeln \\(90^\\circ\\)</p><div class=\"facit-matte\">\\[x+22{,}6^\\circ=90^\\circ\\ \\Rightarrow\\ x=67{,}4^\\circ\\]</div><p>Nästa lösning, \\(x=67{,}4^\\circ+360^\\circ\\), ligger utanför intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattennivån är som högst för \\(x=67{,}4^\\circ\\), och då är den 13 dm över medelnivån.</p></div>",
+    "familj": "Skriva om kombinationer av sinus och cosinus",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": 67.4,
+    "tolerans": 0.05,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>För vilken vinkel är sinus som störst?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.772",
+    "kap": 2,
+    "omr": "asinx_bcosx",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "baklänges: från R sin(x + v) till a sin x + b cos x",
+    "t": "<p>Skriv \\(10\\sin(x+36{,}87^\\circ)\\) på formen \\(a\\sin x+b\\cos x\\).</p>",
+    "kgInstruktion": "Ange a och b med två decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsformeln: \\(\\sin(x+v)=\\sin x\\cos v+\\cos x\\sin v\\)</p><div class=\"facit-matte\">\\[10\\sin(x+36{,}87^\\circ)\\]</div><div class=\"facit-matte\">\\[=10\\cos36{,}87^\\circ\\cdot\\sin x+10\\sin36{,}87^\\circ\\cdot\\cos x\\]</div></li><li><p class=\"facit-rubrik\">Beräkna koefficienterna</p><div class=\"facit-matte\">\\[a=10\\cos36{,}87^\\circ\\approx8{,}00\\]</div><div class=\"facit-matte\">\\[b=10\\sin36{,}87^\\circ\\approx6{,}00\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med amplituden</p><div class=\"facit-matte\">\\[\\sqrt{8^2+6^2}=\\sqrt{100}=10\\ \\checkmark\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\sin(x+36{,}87^\\circ)\\approx8\\sin x+6\\cos x\\).</p></div>",
+    "familj": "Skriva om kombinationer av sinus och cosinus",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      8,
+      6
+    ],
+    "tolerans": [
+      0.01,
+      0.01
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Använd additionsformeln för \\(\\sin(x+v)\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.773",
+    "kap": 2,
+    "omr": "asinx_bcosx",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: pröva omskrivningar med x = 0",
+    "t": "<p>Moa har skrivit om \\(3\\sin x+4\\cos x\\) på fyra sätt. Vilken omskrivning stämmer? Sätt in \\(x=0^\\circ\\) i båda uttrycken och jämför.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värdet av \\(3\\sin x+4\\cos x\\) för \\(x=0^\\circ\\)</p><div class=\"facit-matte\">\\[3\\cdot0+4\\cdot1=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0^\\circ\\) i alternativen</p><div class=\"facit-matte\">\\[5\\sin53{,}1^\\circ\\approx4{,}00\\]</div><div class=\"facit-matte\">\\[5\\sin36{,}9^\\circ\\approx3{,}00\\]</div><div class=\"facit-matte\">\\[5\\sin(-53{,}1^\\circ)\\approx-4{,}00\\]</div><div class=\"facit-matte\">\\[7\\sin53{,}1^\\circ\\approx5{,}60\\]</div></li><li><p class=\"facit-rubrik\">Bara ett alternativ ger 4</p><p>Det är \\(5\\sin(x+53{,}1^\\circ)\\). Det stämmer också med \\(R=\\sqrt{3^2+4^2}=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\sin x+4\\cos x=5\\sin(x+53{,}1^\\circ)\\).</p></div>",
+    "familj": "Skriva om kombinationer av sinus och cosinus",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(5\\sin(x+53{,}1^\\circ)\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(5\\sin(x+53{,}1^\\circ)\\)",
+        "ratt": true,
+        "kommentar": "\\(5\\sin53{,}1^\\circ\\approx4{,}00\\), samma som \\(3\\sin0^\\circ+4\\cos0^\\circ=4\\)."
+      },
+      {
+        "txt": "\\(5\\sin(x+36{,}9^\\circ)\\)",
+        "ratt": false,
+        "kommentar": "\\(5\\sin36{,}9^\\circ\\approx3{,}00\\), men värdet ska vara 4. Vinkeln hör till \\(4\\sin x+3\\cos x\\)."
+      },
+      {
+        "txt": "\\(5\\sin(x-53{,}1^\\circ)\\)",
+        "ratt": false,
+        "kommentar": "\\(5\\sin(-53{,}1^\\circ)\\approx-4{,}00\\). Tecknet blir fel."
+      },
+      {
+        "txt": "\\(7\\sin(x+53{,}1^\\circ)\\)",
+        "ratt": false,
+        "kommentar": "\\(7\\sin53{,}1^\\circ\\approx5{,}60\\). Amplituden är \\(\\sqrt{3^2+4^2}=5\\), inte 3 + 4."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket värde har \\(3\\sin x+4\\cos x\\) när \\(x=0^\\circ\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.774",
+    "kap": 2,
+    "omr": "asinx_bcosx",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ekvation med given omskrivning",
+    "t": "<p>Det gäller att \\(\\sqrt3\\sin x+\\cos x=2\\sin(x+30^\\circ)\\). Lös ekvationen</p><p>\\[\\sqrt3\\sin x+\\cos x=1\\]</p><p>för \\(0^\\circ\\le x\\lt360^\\circ\\).</p>",
+    "kgInstruktion": "Skriv en lösning i varje fält.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt vänsterledet mot omskrivningen</p><div class=\"facit-matte\">\\[2\\sin(x+30^\\circ)=1\\ \\Rightarrow\\ \\sin(x+30^\\circ)=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Sinus är \\(\\frac12\\) för \\(30^\\circ\\) och \\(180^\\circ-30^\\circ=150^\\circ\\)</p><div class=\"facit-matte\">\\[x+30^\\circ=30^\\circ+n\\cdot360^\\circ\\]</div><div class=\"facit-matte\">\\[x=n\\cdot360^\\circ\\]</div><div class=\"facit-matte\">\\[x+30^\\circ=150^\\circ+n\\cdot360^\\circ\\]</div><div class=\"facit-matte\">\\[x=120^\\circ+n\\cdot360^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Välj lösningarna i intervallet</p><p>\\(x=0^\\circ\\) och \\(x=120^\\circ\\).</p><div class=\"facit-matte\">\\[\\sqrt3\\cdot\\frac{\\sqrt3}2+\\left(-\\frac12\\right)=\\frac32-\\frac12=1\\ \\checkmark\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0^\\circ\\) och \\(x=120^\\circ\\).</p></div>",
+    "familj": "Skriva om kombinationer av sinus och cosinus",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "grader",
+      "grader"
+    ],
+    "rättSvar": [
+      0,
+      120
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Ersätt vänsterledet med \\(2\\sin(x+30^\\circ)\\). Vilka vinklar har sinusvärdet \\(\\frac12\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.775",
+    "kap": 2,
+    "omr": "asinx_bcosx",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "amplitud och period för 3 sin 2x + 4 cos 2x",
+    "t": "<p>Bestäm amplitud och period för \\(f(x)=3\\sin2x+4\\cos2x\\), där \\(x\\) mäts i grader.</p>",
+    "kgInstruktion": "Ange perioden i grader.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden: \\(R=\\sqrt{a^2+b^2}\\) för \\(a\\sin x+b\\cos x=R\\sin(x+v)\\)</p><p>Formeln gäller också när vinkeln är \\(2x\\).</p><div class=\"facit-matte\">\\[R=\\sqrt{3^2+4^2}=5\\]</div><p>Alltså är \\(f(x)=5\\sin(2x+v)\\) för någon vinkel \\(v\\).</p></li><li><p class=\"facit-rubrik\">Perioden för \\(\\sin kx\\) är \\(\\dfrac{360^\\circ}{k}\\)</p><div class=\"facit-matte\">\\[\\frac{360^\\circ}{2}=180^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amplituden är 5 och perioden är \\(180^\\circ\\).</p></div>",
+    "familj": "Summor av svängningar i grafer",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "grader"
+    ],
+    "rättSvar": [
+      5,
+      180
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "amplitud",
+      "period"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Faktorn 2 i \\(2x\\) påverkar perioden men inte amplituden.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.776",
+    "kap": 2,
+    "omr": "asinx_bcosx",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "gunga: lägsta läget, med figur",
+    "t": "<p>En gunga svänger fram och tillbaka. Sitsens avstånd till marken är</p><p>\\[d(x)=1{,}2+0{,}3\\sin x-0{,}4\\cos x\\ \\text{m},\\]</p><p>där \\(x\\) är en vinkel i grader som växer med tiden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Grafen till d(x) för x från 0° till 360°. Kurvan svänger mellan ungefär 0,7 m och 1,7 m. Den är lägst strax efter x = 0° och högst strax efter x = 180°.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"123.1\" y1=\"22.0\" x2=\"123.1\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"123.1\" y=\"214.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">90°</text><line x1=\"202.2\" y1=\"22.0\" x2=\"202.2\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"202.2\" y=\"214.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">180°</text><line x1=\"281.3\" y1=\"22.0\" x2=\"281.3\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"281.3\" y=\"214.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">270°</text><line x1=\"360.4\" y1=\"22.0\" x2=\"360.4\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"360.4\" y=\"214.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">360°</text><line x1=\"44.0\" y1=\"152.5\" x2=\"378.0\" y2=\"152.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"156.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,5</text><line x1=\"44.0\" y1=\"109.0\" x2=\"378.0\" y2=\"109.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"113.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"65.5\" x2=\"378.0\" y2=\"65.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"69.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1,5</text><line x1=\"44.0\" y1=\"196.0\" x2=\"386.0\" y2=\"196.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"382.0\" y=\"188.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"44.0\" y1=\"200.0\" x2=\"44.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">d (m)</text><polyline points=\"44.0,126.4 44.9,125.9 45.9,125.4 46.8,124.9 47.7,124.4 48.6,123.9 49.6,123.3 50.5,122.8 51.4,122.2 52.4,121.6 53.3,121.0 54.2,120.4 55.1,119.8 56.1,119.2 57.0,118.6 57.9,118.0 58.8,117.3 59.8,116.7 60.7,116.0 61.6,115.3 62.6,114.7 63.5,114.0 64.4,113.3 65.3,112.6 66.3,111.9 67.2,111.2 68.1,110.5 69.0,109.7 70.0,109.0 70.9,108.3 71.8,107.5 72.8,106.8 73.7,106.0 74.6,105.3 75.5,104.5 76.5,103.7 77.4,103.0 78.3,102.2 79.3,101.4 80.2,100.6 81.1,99.8 82.0,99.0 83.0,98.3 83.9,97.5 84.8,96.7 85.8,95.9 86.7,95.1 87.6,94.3 88.5,93.5 89.5,92.7 90.4,91.9 91.3,91.1 92.2,90.3 93.2,89.5 94.1,88.7 95.0,87.9 96.0,87.1 96.9,86.3 97.8,85.5 98.7,84.7 99.7,83.9 100.6,83.1 101.5,82.3 102.4,81.5 103.4,80.8 104.3,80.0 105.2,79.2 106.2,78.5 107.1,77.7 108.0,76.9 108.9,76.2 109.9,75.4 110.8,74.7 111.7,74.0 112.7,73.2 113.6,72.5 114.5,71.8 115.4,71.1 116.4,70.4 117.3,69.7 118.2,69.0 119.2,68.3 120.1,67.6 121.0,67.0 121.9,66.3 122.9,65.7 123.8,65.0 124.7,64.4 125.6,63.8 126.6,63.2 127.5,62.6 128.4,62.0 129.4,61.4 130.3,60.8 131.2,60.3 132.1,59.7 133.1,59.2 134.0,58.6 134.9,58.1 135.9,57.6 136.8,57.1 137.7,56.6 138.6,56.2 139.6,55.7 140.5,55.3 141.4,54.8 142.3,54.4 143.3,54.0 144.2,53.6 145.1,53.2 146.1,52.8 147.0,52.5 147.9,52.1 148.8,51.8 149.8,51.5 150.7,51.2 151.6,50.9 152.6,50.6 153.5,50.4 154.4,50.1 155.3,49.9 156.3,49.7 157.2,49.5 158.1,49.3 159.0,49.1 160.0,48.9 160.9,48.8 161.8,48.6 162.8,48.5 163.7,48.4 164.6,48.3 165.5,48.3 166.5,48.2 167.4,48.1 168.3,48.1 169.2,48.1 170.2,48.1 171.1,48.1 172.0,48.1 173.0,48.2 173.9,48.2 174.8,48.3 175.7,48.4 176.7,48.5 177.6,48.6 178.5,48.8 179.5,48.9 180.4,49.1 181.3,49.2 182.2,49.4 183.2,49.6 184.1,49.8 185.0,50.1 185.9,50.3 186.9,50.6 187.8,50.8 188.7,51.1 189.7,51.4 190.6,51.8 191.5,52.1 192.4,52.4 193.4,52.8 194.3,53.1 195.2,53.5 196.2,53.9 197.1,54.3 198.0,54.7 198.9,55.2 199.9,55.6 200.8,56.1 201.7,56.5 202.7,57.0 203.6,57.5 204.5,58.0 205.4,58.5 206.4,59.1 207.3,59.6 208.2,60.2 209.1,60.7 210.1,61.3 211.0,61.9 211.9,62.5 212.9,63.1 213.8,63.7 214.7,64.3 215.6,64.9 216.6,65.5 217.5,66.2 218.4,66.8 219.3,67.5 220.3,68.2 221.2,68.9 222.1,69.5 223.1,70.2 224.0,70.9 224.9,71.7 225.8,72.4 226.8,73.1 227.7,73.8 228.6,74.6 229.6,75.3 230.5,76.0 231.4,76.8 232.3,77.5 233.3,78.3 234.2,79.1 235.1,79.8 236.0,80.6 237.0,81.4 237.9,82.2 238.8,83.0 239.8,83.7 240.7,84.5 241.6,85.3 242.5,86.1 243.5,86.9 244.4,87.7 245.3,88.5 246.3,89.3 247.2,90.1 248.1,90.9 249.0,91.7 250.0,92.5 250.9,93.3 251.8,94.1 252.8,94.9 253.7,95.7 254.6,96.5 255.5,97.3 256.5,98.1 257.4,98.9 258.3,99.7 259.2,100.5 260.2,101.2 261.1,102.0 262.0,102.8 263.0,103.6 263.9,104.3 264.8,105.1 265.7,105.9 266.7,106.6 267.6,107.4 268.5,108.1 269.5,108.9 270.4,109.6 271.3,110.3 272.2,111.0 273.2,111.7 274.1,112.5 275.0,113.2 275.9,113.8 276.9,114.5 277.8,115.2 278.7,115.9 279.7,116.5 280.6,117.2 281.5,117.8 282.4,118.5 283.4,119.1 284.3,119.7 285.2,120.3 286.1,120.9 287.1,121.5 288.0,122.1 288.9,122.6 289.9,123.2 290.8,123.7 291.7,124.3 292.6,124.8 293.6,125.3 294.5,125.8 295.4,126.3 296.4,126.8 297.3,127.2 298.2,127.7 299.1,128.1 300.1,128.6 301.0,129.0 301.9,129.4 302.9,129.8 303.8,130.2 304.7,130.5 305.6,130.9 306.6,131.2 307.5,131.5 308.4,131.8 309.3,132.1 310.3,132.4 311.2,132.7 312.1,133.0 313.1,133.2 314.0,133.4 314.9,133.6 315.8,133.8 316.8,134.0 317.7,134.2 318.6,134.3 319.6,134.5 320.5,134.6 321.4,134.7 322.3,134.8 323.3,134.9 324.2,135.0 325.1,135.0 326.0,135.1 327.0,135.1 327.9,135.1 328.8,135.1 329.8,135.1 330.7,135.0 331.6,135.0 332.5,134.9 333.5,134.8 334.4,134.8 335.3,134.6 336.2,134.5 337.2,134.4 338.1,134.2 339.0,134.1 340.0,133.9 340.9,133.7 341.8,133.5 342.7,133.3 343.7,133.0 344.6,132.8 345.5,132.5 346.5,132.2 347.4,131.9 348.3,131.6 349.2,131.3 350.2,131.0 351.1,130.6 352.0,130.2 352.9,129.9 353.9,129.5 354.8,129.1 355.7,128.7 356.7,128.2 357.6,127.8 358.5,127.4 359.4,126.9 360.4,126.4\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"263.7\" y=\"37.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">d(x)</text></svg></span><p>Bestäm exakt det minsta avståndet mellan sitsen och marken.</p>",
+    "kgInstruktion": "Svara i meter.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amplituden: \\(R=\\sqrt{a^2+b^2}\\) för \\(a\\sin x+b\\cos x=R\\sin(x+v)\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{0{,}3^2+(-0{,}4)^2}=\\sqrt{0{,}09+0{,}16}\\]</div><div class=\"facit-matte\">\\[=\\sqrt{0{,}25}=0{,}5\\]</div><p>Alltså är \\(d(x)=1{,}2+0{,}5\\sin(x+v)\\) för någon vinkel \\(v\\).</p></li><li><p class=\"facit-rubrik\">Minst när sinus är −1</p><div class=\"facit-matte\">\\[d_{\\min}=1{,}2-0{,}5=0{,}7\\]</div></li><li><p class=\"facit-rubrik\">Jämför med figuren</p><p>Kurvans lägsta punkter ligger strax under 0,75 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta avståndet är 0,7 m.</p></div>",
+    "familj": "Summor av svängningar i grafer",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.7,
+    "tolerans": 1e-09,
+    "svarEnhet": "m",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv \\(0{,}3\\sin x-0{,}4\\cos x\\) som \\(R\\sin(x+v)\\). Vilket är det minsta värdet av sinus?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.777",
+    "kap": 2,
+    "omr": "asinx_bcosx",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "växthus: största och minsta temperatur",
+    "t": "<p>Temperaturen i ett växthus är \\(T(x)=22+4\\sin(x+25^\\circ)\\) °C, där \\(x\\) är en vinkel i grader som växer med tiden under dygnet. Bestäm den högsta och den lägsta temperaturen.</p>",
+    "kgInstruktion": "Svara i °C.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus varierar mellan −1 och 1</p><div class=\"facit-matte\">\\[-1\\le\\sin(x+25^\\circ)\\le1\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 4 och lägg till 22</p><div class=\"facit-matte\">\\[T_{\\max}=22+4\\cdot1=26\\]</div><div class=\"facit-matte\">\\[T_{\\min}=22+4\\cdot(-1)=18\\]</div><p>Fasvinkeln \\(25^\\circ\\) påverkar bara när det är varmast, inte hur varmt det blir.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Högsta temperaturen är 26 °C och lägsta 18 °C.</p></div>",
+    "familj": "Summor av svängningar i grafer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      26,
+      18
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "högsta",
+      "lägsta"
+    ],
+    "svarEnhet": [
+      "°C",
+      "°C"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket är det största och det minsta värdet av sinus?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.778",
+    "kap": 2,
+    "omr": "asinx_bcosx",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fasvinkeln ur en graf, med figur",
+    "t": "<p>Figuren visar grafen till \\(y=2\\sin(x+v)\\), där \\(0^\\circ\\lt v\\lt90^\\circ\\). Grafen har sitt största värde i punkten \\((60^\\circ,\\,2)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Grafen till y = 2 sin(x + v) för x från 0° till 345°. Kurvan har sitt största värde 2 i den markerade punkten (60°, 2) och sitt minsta värde −2 vid x = 240°.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"141.8\" y1=\"22.0\" x2=\"141.8\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"141.8\" y=\"128.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">90°</text><line x1=\"215.1\" y1=\"22.0\" x2=\"215.1\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"215.1\" y=\"128.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">180°</text><line x1=\"288.4\" y1=\"22.0\" x2=\"288.4\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"288.4\" y=\"128.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">270°</text><line x1=\"361.7\" y1=\"22.0\" x2=\"361.7\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"361.7\" y=\"128.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">360°</text><line x1=\"44.0\" y1=\"176.3\" x2=\"378.0\" y2=\"176.3\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"62.4\" y=\"180.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2</text><line x1=\"44.0\" y1=\"143.5\" x2=\"378.0\" y2=\"143.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"62.4\" y=\"147.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−1</text><line x1=\"44.0\" y1=\"77.8\" x2=\"378.0\" y2=\"77.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"62.4\" y=\"81.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"45.0\" x2=\"378.0\" y2=\"45.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"62.4\" y=\"49.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"44.0\" y1=\"110.6\" x2=\"386.0\" y2=\"110.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"382.0\" y=\"102.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"68.4\" y1=\"200.0\" x2=\"68.4\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"76.4\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"44.0,110.6 44.9,109.3 45.9,108.0 46.8,106.7 47.7,105.4 48.6,104.1 49.6,102.8 50.5,101.5 51.4,100.2 52.4,99.0 53.3,97.7 54.2,96.4 55.1,95.1 56.1,93.9 57.0,92.6 57.9,91.4 58.8,90.1 59.8,88.9 60.7,87.6 61.6,86.4 62.6,85.2 63.5,84.0 64.4,82.8 65.3,81.7 66.3,80.5 67.2,79.3 68.1,78.2 69.0,77.1 70.0,76.0 70.9,74.9 71.8,73.8 72.8,72.7 73.7,71.6 74.6,70.6 75.5,69.6 76.5,68.6 77.4,67.6 78.3,66.6 79.3,65.6 80.2,64.7 81.1,63.8 82.0,62.9 83.0,62.0 83.9,61.1 84.8,60.3 85.8,59.4 86.7,58.6 87.6,57.8 88.5,57.1 89.5,56.3 90.4,55.6 91.3,54.9 92.2,54.2 93.2,53.6 94.1,52.9 95.0,52.3 96.0,51.7 96.9,51.2 97.8,50.6 98.7,50.1 99.7,49.6 100.6,49.2 101.5,48.7 102.4,48.3 103.4,47.9 104.3,47.5 105.2,47.2 106.2,46.8 107.1,46.6 108.0,46.3 108.9,46.0 109.9,45.8 110.8,45.6 111.7,45.5 112.7,45.3 113.6,45.2 114.5,45.1 115.4,45.0 116.4,45.0 117.3,45.0 118.2,45.0 119.2,45.0 120.1,45.1 121.0,45.2 121.9,45.3 122.9,45.4 123.8,45.6 124.7,45.8 125.6,46.0 126.6,46.3 127.5,46.5 128.4,46.8 129.4,47.2 130.3,47.5 131.2,47.9 132.1,48.3 133.1,48.7 134.0,49.1 134.9,49.6 135.9,50.1 136.8,50.6 137.7,51.1 138.6,51.7 139.6,52.3 140.5,52.9 141.4,53.5 142.3,54.2 143.3,54.9 144.2,55.6 145.1,56.3 146.1,57.0 147.0,57.8 147.9,58.6 148.8,59.4 149.8,60.2 150.7,61.1 151.6,61.9 152.6,62.8 153.5,63.7 154.4,64.6 155.3,65.6 156.3,66.5 157.2,67.5 158.1,68.5 159.0,69.5 160.0,70.5 160.9,71.6 161.8,72.6 162.8,73.7 163.7,74.8 164.6,75.9 165.5,77.0 166.5,78.1 167.4,79.3 168.3,80.4 169.2,81.6 170.2,82.8 171.1,84.0 172.0,85.2 173.0,86.4 173.9,87.6 174.8,88.8 175.7,90.0 176.7,91.3 177.6,92.5 178.5,93.8 179.5,95.1 180.4,96.3 181.3,97.6 182.2,98.9 183.2,100.2 184.1,101.5 185.0,102.8 185.9,104.1 186.9,105.4 187.8,106.7 188.7,108.0 189.7,109.3 190.6,110.6 191.5,111.9 192.4,113.2 193.4,114.5 194.3,115.8 195.2,117.1 196.2,118.4 197.1,119.7 198.0,121.0 198.9,122.3 199.9,123.5 200.8,124.8 201.7,126.1 202.7,127.4 203.6,128.6 204.5,129.9 205.4,131.1 206.4,132.3 207.3,133.6 208.2,134.8 209.1,136.0 210.1,137.2 211.0,138.4 211.9,139.6 212.9,140.7 213.8,141.9 214.7,143.0 215.6,144.2 216.6,145.3 217.5,146.4 218.4,147.5 219.3,148.5 220.3,149.6 221.2,150.6 222.1,151.7 223.1,152.7 224.0,153.7 224.9,154.6 225.8,155.6 226.8,156.5 227.7,157.5 228.6,158.4 229.6,159.3 230.5,160.1 231.4,161.0 232.3,161.8 233.3,162.6 234.2,163.4 235.1,164.2 236.0,164.9 237.0,165.6 237.9,166.3 238.8,167.0 239.8,167.7 240.7,168.3 241.6,168.9 242.5,169.5 243.5,170.1 244.4,170.6 245.3,171.1 246.3,171.6 247.2,172.1 248.1,172.6 249.0,173.0 250.0,173.4 250.9,173.7 251.8,174.1 252.8,174.4 253.7,174.7 254.6,175.0 255.5,175.2 256.5,175.5 257.4,175.7 258.3,175.8 259.2,176.0 260.2,176.1 261.1,176.2 262.0,176.2 263.0,176.3 263.9,176.3 264.8,176.3 265.7,176.3 266.7,176.2 267.6,176.1 268.5,176.0 269.5,175.8 270.4,175.7 271.3,175.5 272.2,175.3 273.2,175.0 274.1,174.8 275.0,174.5 275.9,174.1 276.9,173.8 277.8,173.4 278.7,173.0 279.7,172.6 280.6,172.2 281.5,171.7 282.4,171.2 283.4,170.7 284.3,170.2 285.2,169.6 286.1,169.0 287.1,168.4 288.0,167.8 288.9,167.1 289.9,166.4 290.8,165.7 291.7,165.0 292.6,164.3 293.6,163.5 294.5,162.7 295.4,161.9 296.4,161.1 297.3,160.3 298.2,159.4 299.1,158.5 300.1,157.6 301.0,156.7 301.9,155.7 302.9,154.8 303.8,153.8 304.7,152.8 305.6,151.8 306.6,150.8 307.5,149.7 308.4,148.7 309.3,147.6 310.3,146.5 311.2,145.4 312.1,144.3 313.1,143.2 314.0,142.1 314.9,140.9 315.8,139.7 316.8,138.6 317.7,137.4 318.6,136.2 319.6,135.0 320.5,133.8 321.4,132.5 322.3,131.3 323.3,130.1 324.2,128.8 325.1,127.5 326.0,126.3 327.0,125.0 327.9,123.7 328.8,122.5 329.8,121.2 330.7,119.9 331.6,118.6 332.5,117.3 333.5,116.0 334.4,114.7 335.3,113.4 336.2,112.1 337.2,110.8 338.1,109.5 339.0,108.2 340.0,106.9 340.9,105.6 341.8,104.3 342.7,103.0 343.7,101.7 344.6,100.4 345.5,99.1 346.5,97.8 347.4,96.5 348.3,95.3 349.2,94.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"117.3\" cy=\"45.0\" r=\"4.5\" fill=\"#c8372d\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"127.3\" y=\"47.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">(60°, 2)</text><text x=\"312.8\" y=\"58.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">y = 2 sin(x + v)</text></svg></span><p>Bestäm \\(v\\).</p>",
+    "kgInstruktion": "Svara i grader.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(2\\sin(x+v)\\) är störst när \\(x+v=90^\\circ\\)</p><div class=\"facit-matte\">\\[60^\\circ+v=90^\\circ\\ \\Rightarrow\\ v=30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[2\\sin(60^\\circ+30^\\circ)=2\\sin90^\\circ=2\\ \\checkmark\\]</div><p>Grafen är förskjuten \\(30^\\circ\\) åt vänster jämfört med \\(y=2\\sin x\\), som har sitt största värde vid \\(90^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=30^\\circ\\).</p></div>",
+    "familj": "Summor av svängningar i grafer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": 30,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>För vilken vinkel har sinus sitt största värde?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.779",
+    "kap": 2,
+    "omr": "asinx_bcosx",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "exakt värde av sin 15° + cos 15° med omskrivning",
+    "t": "<p>Det gäller att \\(\\sin x+\\cos x=\\sqrt2\\sin(x+45^\\circ)\\).</p><p>Använd omskrivningen och bestäm \\(\\sin15^\\circ+\\cos15^\\circ\\) exakt.</p>",
+    "kgInstruktion": "Svara exakt. Skriv sqrt för roten.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=15^\\circ\\) i omskrivningen</p><div class=\"facit-matte\">\\[\\sin15^\\circ+\\cos15^\\circ=\\sqrt2\\sin(15^\\circ+45^\\circ)\\]</div><div class=\"facit-matte\">\\[=\\sqrt2\\sin60^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Exakt värde: \\(\\sin60^\\circ=\\dfrac{\\sqrt3}2\\)</p><div class=\"facit-matte\">\\[\\sqrt2\\cdot\\frac{\\sqrt3}{2}=\\frac{\\sqrt6}{2}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med räknare</p><div class=\"facit-matte\">\\[\\sin15^\\circ+\\cos15^\\circ\\approx0{,}259+0{,}966\\]</div><div class=\"facit-matte\">\\[=1{,}225\\approx\\frac{\\sqrt6}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin15^\\circ+\\cos15^\\circ=\\dfrac{\\sqrt6}{2}\\).</p></div>",
+    "familj": "Skriva om kombinationer av sinus och cosinus",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "sqrt(6)/2",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken vinkel får du i sinus när \\(x=15^\\circ\\)? Den har ett exakt värde.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

@@ -131933,7 +131933,8 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "ledtrad": "<p>Skriv \\(d(t)\\) utan absolutbelopp på var sida om den tidpunkt då hissen är vid våningen.</p>",
-    "tillagd": "mängdträning 2026-12-04"
+    "tillagd": "mängdträning 2026-12-04",
+    "svarEnhet": ["m/s", "m/s"]
   },
   {
     "id": "3.1285",

@@ -72611,7 +72611,8 @@ window.BANK2 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "ledtrad": "<p>Räkna först tiden enligt jorden med \\(t=s/v\\).</p>",
-    "tillagd": "mängdträning 2026-12-04"
+    "tillagd": "mängdträning 2026-12-04",
+    "svarEnhet": ["år", "år"]
   },
   {
     "id": "6.371",

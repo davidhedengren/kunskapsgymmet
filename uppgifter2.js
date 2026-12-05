@@ -33,7 +33,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Hastigheten är alltid tangent till banan och pekar i den riktning vagnen rör sig för ögonblicket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pil A visar hastighetens riktning.</p></div></div>",
         "ledtrad": "<p>Hastigheten är alltid tangent till banan och pekar i den riktning vagnen rör sig för ögonblicket.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -41,9 +42,11 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid likformig cirkelrörelse ändras hastighetens riktning.</p></li><li><p>Accelerationen pekar därför in mot cirkelns mitt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pil B visar accelerationens riktning.</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Hastighet och acceleration är vinkelräta mot varandra.</p></li><li><p class=\"facit-not\">Därför ändras riktningen men inte farten.</p></li></ol></div></div>",
         "ledtrad": "<p>Hastigheten är alltid tangent till banan och pekar i den riktning vagnen rör sig för ögonblicket.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       }
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "1.2",
@@ -73,7 +76,8 @@ window.BANK2 = [
     "ledtrad": "<p>Centripetalaccelerationen är riktad in mot kurvans mitt. Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\).</p>",
     "svarVardesiffror": 2,
     "geogebra": false,
-    "miniräknare": true
+    "miniräknare": true,
+    "traningsniva": 1
   },
   {
     "id": "1.3",
@@ -129,7 +133,8 @@ window.BANK2 = [
         "poang": "1/0/0",
         "svarVardesiffror": 2,
         "miniräknare": true,
-        "geogebra": false
+        "geogebra": false,
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -140,12 +145,14 @@ window.BANK2 = [
         "poang": "1/0/0",
         "svarVardesiffror": 2,
         "miniräknare": true,
-        "geogebra": false
+        "geogebra": false,
+        "traningsniva": 1
       }
     ],
     "svarVardesiffror": [2, 2],
     "geogebra": false,
-    "miniräknare": true
+    "miniräknare": true,
+    "traningsniva": 1
   },
   {
     "id": "1.4",
@@ -208,7 +215,8 @@ window.BANK2 = [
         "poang": "1/0/0",
         "svarVardesiffror": 2,
         "miniräknare": true,
-        "geogebra": false
+        "geogebra": false,
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -220,12 +228,14 @@ window.BANK2 = [
         "poang": "1/0/0",
         "svarVardesiffror": 2,
         "miniräknare": true,
-        "geogebra": false
+        "geogebra": false,
+        "traningsniva": 1
       }
     ],
     "svarVardesiffror": [2, 2],
     "geogebra": false,
-    "miniräknare": true
+    "miniräknare": true,
+    "traningsniva": 1
   },
   {
     "id": "1.5",
@@ -259,7 +269,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Vid samma fart är centripetalaccelerationen omvänt proportionell mot radien.</p></li><li><div class=\"facit-matte\">\\[a_{\\mathrm c}=\\frac{v^2}{r}\\]</div></li><li><p>Den mindre radien ger därför den större accelerationen.</p></li></ol></div></div>",
         "ledtrad": "<p>Vid samma fart är centripetalaccelerationen omvänt proportionell mot radien.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -267,9 +278,11 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_A=\\frac{v^2}{r}\\]\\[a_B=\\frac{v^2}{2r}=\\frac12a_A\\]</div></li></ol></div></div>",
         "ledtrad": "<p>Vid samma fart är centripetalaccelerationen omvänt proportionell mot radien.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       }
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.6",
@@ -299,7 +312,8 @@ window.BANK2 = [
     "ledtrad": "<p>Lös ut radien ur sambandet för centripetalacceleration. Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\).</p>",
     "svarVardesiffror": 2,
     "geogebra": false,
-    "miniräknare": true
+    "miniräknare": true,
+    "traningsniva": 2
   },
   {
     "id": "1.7",
@@ -330,7 +344,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Den enda vågräta kraften på bilen är friktionskraften från vägbanan.</p></li><li><p class=\"facit-metod\">Den måste därför vara riktad in mot kurvans mitt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Friktionskraften ger bilen dess centripetalacceleration.</p></div></div>",
         "ledtrad": "<p>Den enda vågräta kraften på bilen är friktionskraften från vägbanan. Den måste därför vara riktad in mot kurvans mitt.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -338,12 +353,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nej.</p></li><li><p><em>Centripetalkraft</em> är ett namn på den resulterande kraft som pekar mot centrum, inte en egen kraftsort.</p></li><li><p>Här är det friktionen som ger den.</p></li><li><p>I andra fall kan det vara tyngdkraften eller snörkraften.</p></li><li><p class=\"facit-not\">När du ritar ut krafterna ritar du bara de verkliga krafterna.</p></li><li><p class=\"facit-not\">Man ska inte lägga till en extra centripetalkraft.</p></li></ol></div></div>",
         "ledtrad": "<p>Den enda vågräta kraften på bilen är friktionskraften från vägbanan. Den måste därför vara riktad in mot kurvans mitt.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Tillämpningar av cirkelrörelse"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.8",
@@ -405,7 +422,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[s=2\\pi r=2\\pi\\cdot0{,}32=2{,}01\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sträckan per varv är \\(2{,}0\\ \\mathrm m\\).</p></div></div>",
         "ledtrad": "<p>Börja med cirkelns omkrets. Den ger sträckan per varv och kan sedan användas för att bestämma periodtid och varvtal.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -413,7 +431,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=\\frac{s}{v}=\\frac{2{,}01}{6{,}4}=0{,}314\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett varv tar \\(0{,}31\\ \\mathrm s\\).</p></div></div>",
         "ledtrad": "<p>Börja med cirkelns omkrets. Den ger sträckan per varv och kan sedan användas för att bestämma periodtid och varvtal.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "c",
@@ -421,9 +440,11 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[n=\\frac{60}{T}=\\frac{60}{0{,}314}=191\\ \\text{ varv}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slipstenen snurrar ungefär \\(190\\) varv per minut.</p><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Frekvensen är</p><div class=\"facit-matte\">\\[f=1/T=3{,}2\\ \\mathrm{Hz}\\].</div></div></li></ol></div></div>",
         "ledtrad": "<p>Börja med cirkelns omkrets. Den ger sträckan per varv och kan sedan användas för att bestämma periodtid och varvtal.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       }
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.9",
@@ -449,7 +470,8 @@ window.BANK2 = [
     "ledtrad": "<p>Rita ut krafterna på bilen. I krönets högsta punkt ligger cirkelns mitt nedanför bilen. Välj därför riktningen nedåt som positiv.</p>",
     "familjTidigare": [
       "Tillämpningar av cirkelrörelse"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "1.10",
@@ -498,7 +520,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">I dalbotten ligger cirkelns mitt ovanför passageraren.</p></li><li><p class=\"facit-metod\">Välj uppåt som positiv riktning.</p></li><li><div class=\"facit-matte\">\\[N-mg=m\\frac{v^2}{r}\\]\\[N=mg+m\\frac{v^2}{r}\\]\\[N=65\\cdot9{,}82+65\\cdot\\frac{18^2}{24}=1516\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sätet trycker med ungefär \\(1{,}5\\ \\mathrm{kN}\\).</p></div></div>",
         "ledtrad": "<p>I dalbotten ligger cirkelns mitt ovanför passageraren. Välj uppåt som positiv riktning.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -506,12 +529,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Den upplevda tyngden jämförs med den vanliga normalkraften \\(mg\\).</p></li><li><div class=\"facit-matte\">\\[\\frac{N}{mg}=\\frac{1516}{65\\cdot9{,}82}=2{,}38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Passageraren känner sig ungefär \\(2{,}4\\) gånger så tung som vanligt.</p></div></div>",
         "ledtrad": "<p>I dalbotten ligger cirkelns mitt ovanför passageraren. Välj uppåt som positiv riktning.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Tillämpningar av cirkelrörelse"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "1.11",
@@ -536,7 +561,8 @@ window.BANK2 = [
     "ledtrad": "<p>Vid gränsen till glidning är friktionen som störst, och den ensam ger centripetalkraften.</p>",
     "familjTidigare": [
       "Tillämpningar av cirkelrörelse"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "1.12",
@@ -567,7 +593,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Snörkraftens lodräta komponent balanserar tyngdkraften.</p></li><li><p class=\"facit-metod\">Den vågräta komponenten ger centripetalkraften.</p></li><li><div class=\"facit-matte\">\\[S\\cos\\theta=mg,\\qquad S\\sin\\theta=m\\frac{v^2}{r}\\]\\[r=L\\sin\\theta,\\qquad v=\\frac{2\\pi r}{T}\\]\\[\\cos\\theta=\\frac{gT^2}{4\\pi^2L}=\\frac{9{,}82\\cdot1{,}85^2}{4\\pi^2\\cdot1{,}20}=0{,}709\\]\\[\\theta=44{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln är ungefär \\(45^\\circ\\).</p></div></div>",
         "ledtrad": "<p>Snörkraftens lodräta komponent balanserar tyngdkraften. Den vågräta komponenten ger centripetalkraften.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -575,12 +602,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[r=L\\sin\\theta=1{,}20\\sin44{,}8^\\circ=0{,}846\\ \\mathrm m\\]\\[v=\\frac{2\\pi r}{T}=\\frac{2\\pi\\cdot0{,}846}{1{,}85}=2{,}87\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lampans fart är \\(2{,}9\\ \\mathrm{m/s}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Lampans massa förkortas bort och behövs inte.</p></li></ol></div></div>",
         "ledtrad": "<p>Snörkraftens lodräta komponent balanserar tyngdkraften. Den vågräta komponenten ger centripetalkraften.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "1.13",
@@ -607,7 +636,8 @@ window.BANK2 = [
       "Centripetalacceleration och centripetalkraft"
     ],
     "familjNyckelFöreHierarki": "cirkel__centripetalkraft_och_centripetalacceleration",
-    "ledtrad": "<p>Banradien ska mätas från asteroidens centrum. Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\).</p>"
+    "ledtrad": "<p>Banradien ska mätas från asteroidens centrum. Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\).</p>",
+    "traningsniva": 3
   },
   {
     "id": "1.14",
@@ -637,7 +667,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">I gränsfallet är normalkraften noll i loopens högsta punkt.</p></li><li><p class=\"facit-metod\">Tyngdkraften ger då ensam centripetalkraften.</p></li><li><div class=\"facit-matte\">\\[mg=m\\frac{v^2}{r}\\]\\[v=\\sqrt{gr}=\\sqrt{9{,}82\\cdot5{,}0}=7{,}01\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten måste vara minst \\(7{,}0\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>I gränsfallet är normalkraften noll i loopens högsta punkt. Tyngdkraften ger då ensam centripetalkraften.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -645,12 +676,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I gränsfallet är normalkraften noll i loopens högsta punkt, så tyngdkraften ensam ger centripetalaccelerationen:</p><div class=\"facit-matte\">\\[mg=m\\frac{v_{\\mathrm{topp}}^2}{r}\\Rightarrow v_{\\mathrm{topp}}^2=gr\\]</div></li><li><p>Den mekaniska energin bevaras.</p></li><li><p>Toppen ligger \\(2r\\) över botten.</p></li><li><div class=\"facit-matte\">\\[mgh=mg(2r)+\\frac12mv_{\\mathrm{topp}}^2\\]\\[h=2r+\\frac{gr}{2g}=2{,}5r=2{,}5\\cdot5{,}0=12{,}5\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minsta starthöjd är \\(12{,}5\\ \\mathrm m\\), alltså ungefär \\(13\\ \\mathrm m\\).</p></div></div>",
         "ledtrad": "<p>I gränsfallet är normalkraften noll i loopens högsta punkt. Tyngdkraften ger då ensam centripetalkraften.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       }
     ],
     "familjTidigare": [
       "Tillämpningar av cirkelrörelse"
-    ]
+    ],
+    "traningsniva": 5
   },
   {
     "id": "1.15",
@@ -684,7 +717,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Vid golvet ska centripetalaccelerationen vara \\(0{,}90g\\).</p></li><li><div class=\"facit-berakning\"><p>Använd</p><div class=\"facit-matte\">\\[v=2\\pi R/T\\].</div></div></li><li><div class=\"facit-matte\">\\[a=\\frac{v^2}{R}=\\frac{4\\pi^2R}{T^2}\\]\\[T=2\\pi\\sqrt{\\frac{R}{a}}=2\\pi\\sqrt{\\frac{120}{0{,}90\\cdot9{,}82}}=23{,}2\\ \\mathrm s\\]\\[n=\\frac{60}{T}=\\frac{60}{23{,}2}=2{,}59\\ \\mathrm{varv/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ringen ska rotera med ungefär \\(2{,}6\\) varv per minut.</p></div></div>",
         "ledtrad": "<p>Vid golvet ska centripetalaccelerationen vara \\(0{,}90g\\). Använd \\(v=2\\pi R/T\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -692,9 +726,11 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Huvudet ligger på radien</p><div class=\"facit-matte\">\\[120-1{,}8=118{,}2\\ \\mathrm m\\].</div></div></li><li><p class=\"facit-metod\">Vid samma omloppstid är accelerationen proportionell mot radien.</p></li><li><div class=\"facit-matte\">\\[a_{\\mathrm{huvud}}=\\frac{4\\pi^2\\cdot118{,}2}{23{,}2^2}=8{,}71\\ \\mathrm{m/s^2}\\]\\[a_{\\mathrm{fötter}}=0{,}90\\cdot9{,}82=8{,}84\\ \\mathrm{m/s^2}\\]\\[\\frac{8{,}84-8{,}71}{8{,}84}\\cdot100=1{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid huvudet är accelerationen \\(8{,}7\\ \\mathrm{m/s^2}\\), cirka \\(1{,}5\\,\\%\\) lägre än vid fötterna.</p></div></div>",
         "ledtrad": "<p>Vid golvet ska centripetalaccelerationen vara \\(0{,}90g\\). Använd \\(v=2\\pi R/T\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       }
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "1.16",
@@ -743,7 +779,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Lodrätt är rörelsen ett fritt fall från vila.</p></li><li><p class=\"facit-metod\">Den vågräta farten påverkar inte falltiden.</p></li><li><div class=\"facit-matte\">\\[h=\\frac{gt^2}{2}\\quad\\Longrightarrow\\quad t=\\sqrt{\\frac{2h}{g}}\\]\\[t=\\sqrt{\\frac{2\\cdot1{,}6}{9{,}82}}=0{,}5709\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fallet tar ungefär \\(0{,}57\\ \\mathrm s\\).</p></div></div>",
         "ledtrad": "<p>Lodrätt är rörelsen ett fritt fall från vila. Den vågräta farten påverkar inte falltiden.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -751,12 +788,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Vågrätt är farten konstant.</p></li><li><div class=\"facit-matte\">\\[x=v_xt=4{,}2\\cdot0{,}5709=2{,}40\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kulan träffar golvet ungefär \\(2{,}4\\ \\mathrm m\\) från bordskanten.</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">De vågräta och lodräta rörelserna kan behandlas oberoende av varandra.</p></li></ol></div></div>",
         "ledtrad": "<p>Lodrätt är rörelsen ett fritt fall från vila. Den vågräta farten påverkar inte falltiden.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.17",
@@ -808,7 +847,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{0x}=v_0\\cos37^\\circ=21\\cos37^\\circ=16{,}77\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den vågräta komposanten är ungefär \\(17\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Dela upp starthastigheten i en vågrät och en lodrät komposant.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -816,12 +856,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{0y}=v_0\\sin37^\\circ=21\\sin37^\\circ=12{,}64\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lodräta komposanten är ungefär \\(13\\ \\mathrm{m/s}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Utan luftmotstånd är \\(v_x\\) konstant, medan \\(v_y\\) minskar med \\(g\\) varje sekund.</p></li></ol></div></div>",
         "ledtrad": "<p>Dela upp starthastigheten i en vågrät och en lodrät komposant.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "1.18",
@@ -847,7 +889,8 @@ window.BANK2 = [
     "ledtrad": "<p>I den högsta punkten är den lodräta hastigheten noll. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "1.19",
@@ -899,7 +942,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{0y}=v_0\\sin54^\\circ=17\\sin54^\\circ=13{,}75\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lodräta startkomposanten är ungefär \\(14\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>I högsta punkten är \\(v_y=0\\). Använd ett samband utan tid.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -907,12 +951,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>I högsta punkten är</p><div class=\"facit-matte\">\\[v_y=0\\].</div></div></li><li><p class=\"facit-metod\">Använd ett samband utan tid.</p></li><li><div class=\"facit-matte\">\\[v_y^2=v_{0y}^2-2gh\\]\\[h=\\frac{v_{0y}^2}{2g}=\\frac{13{,}75^2}{2\\cdot9{,}82}=9{,}63\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen når ungefär \\(9{,}6\\ \\mathrm m\\) över kastpunkten.</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Bara den lodräta komposanten bestämmer den största höjden.</p></li></ol></div></div>",
         "ledtrad": "<p>I högsta punkten är \\(v_y=0\\). Använd ett samband utan tid.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.20",
@@ -964,7 +1010,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>I högsta punkten är</p><div class=\"facit-matte\">\\[v_y=0\\].</div></div></li><li><div class=\"facit-matte\">\\[t_{\\mathrm{upp}}=\\frac{v_{0y}}{g}=\\frac{7{,}042}{9{,}82}=0{,}717\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen är som högst efter ungefär \\(0{,}72\\ \\mathrm s\\).</p></div></div>",
         "ledtrad": "<p>Börja med den lodräta startkomposanten. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -972,12 +1019,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När start och landning ligger på samma höjd är kastbanan tidsmässigt symmetrisk.</p></li><li><div class=\"facit-matte\">\\[T=2t_{\\mathrm{upp}}=2\\cdot0{,}717=1{,}43\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hela flygtiden är ungefär \\(1{,}4\\ \\mathrm s\\).</p></div></div>",
         "ledtrad": "<p>Börja med den lodräta startkomposanten. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.21",
@@ -1003,7 +1052,8 @@ window.BANK2 = [
     "ledtrad": "<p>Start och landning ligger på samma höjd, så kastviddsformeln kan användas direkt.</p>",
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.22",
@@ -1052,7 +1102,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Vågrätt är hastigheten konstant.</p></li><li><div class=\"facit-matte\">\\[x=v_0\\cos\\theta\\,t=22\\cos36^\\circ\\cdot1{,}4=24{,}9\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen har kommit ungefär \\(25\\ \\mathrm m\\) vågrätt.</p></div></div>",
         "ledtrad": "<p>Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\). Tiden kopplar ihop de två rörelserna.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -1060,12 +1111,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Lodrätt verkar tyngdaccelerationen.</p></li><li><div class=\"facit-matte\">\\[y=v_0\\sin\\theta\\,t-\\frac{gt^2}{2}\\]\\[y=22\\sin36^\\circ\\cdot1{,}4-\\frac{9{,}82\\cdot1{,}4^2}{2}=8{,}49\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen är ungefär \\(8{,}5\\ \\mathrm m\\) över kastpunkten.</p></div></div>",
         "ledtrad": "<p>Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\). Tiden kopplar ihop de två rörelserna.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.23",
@@ -1123,7 +1176,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Den vågräta komposanten är konstant, medan den lodräta ändras med tiden.</p></li><li><div class=\"facit-matte\">\\[v_x=v_0\\cos50^\\circ=12{,}86\\ \\mathrm{m/s}\\]\\[v_y=v_0\\sin50^\\circ-gt=20\\sin50^\\circ-9{,}82\\cdot2{,}1=-5{,}30\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v_x\\approx13\\ \\mathrm{m/s}\\) och \\(v_y\\approx-5{,}3\\ \\mathrm{m/s}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Minustecknet visar att bollen rör sig nedåt.</p></li></ol></div></div>",
         "ledtrad": "<p>Den vågräta komposanten är konstant, medan den lodräta ändras med tiden.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -1131,7 +1185,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm först hastighetskomposanterna efter \\(2{,}1\\ \\mathrm s\\).</p></li><li><div class=\"facit-matte\">\\[v_x=20\\cos50^\\circ=12{,}86\\ \\mathrm{m/s}\\]\\[v_y=20\\sin50^\\circ-9{,}82\\cdot2{,}1=-5{,}30\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[v=\\sqrt{v_x^2+v_y^2}=\\sqrt{12{,}86^2+(-5{,}30)^2}=13{,}91\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är ungefär \\(14\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Den vågräta komposanten är konstant, medan den lodräta ändras med tiden.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "c",
@@ -1139,12 +1194,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter \\(2{,}1\\ \\mathrm s\\) är hastighetskomposanterna</p></li><li><div class=\"facit-matte\">\\[v_x=20\\cos50^\\circ=12{,}86\\ \\mathrm{m/s},\\qquad v_y=20\\sin50^\\circ-9{,}82\\cdot2{,}1=-5{,}30\\ \\mathrm{m/s}\\]</div></li><li><p>Vinkeln under horisontalplanet blir</p></li><li><div class=\"facit-matte\">\\[\\alpha=\\arctan\\!\\left(\\frac{|v_y|}{v_x}\\right)=\\arctan\\!\\left(\\frac{5{,}30}{12{,}86}\\right)=22{,}4^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är riktad ungefär \\(22^\\circ\\) under vågrätt.</p></div></div>",
         "ledtrad": "<p>Den vågräta komposanten är konstant, medan den lodräta ändras med tiden.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "1.24",
@@ -1168,7 +1225,8 @@ window.BANK2 = [
     "ledtrad": "<p>Få bort tiden genom att kombinera den vågräta och den lodräta rörelsen.</p>",
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "1.25",
@@ -1217,7 +1275,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Välj marken som</p><div class=\"facit-matte\">\\[y=0\\].</div></div></li><li><p>Landningstiden fås ur den lodräta rörelsen.</p></li><li><div class=\"facit-matte\">\\[0=28+11{,}5t-\\frac{9{,}82t^2}{2}\\]\\[4{,}91t^2-11{,}5t-28=0\\]\\[t^2-2{,}342t-5{,}703=0\\]\\[t=1{,}171+\\sqrt{1{,}171^2+5{,}703}=3{,}831\\ \\mathrm s\\]\\[x=v_{0x}t=19{,}92\\cdot3{,}831=76{,}3\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linan landar ungefär \\(76\\ \\mathrm m\\) från klippans fot.</p></div></div>",
         "ledtrad": "<p>Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\). Tiden kopplar ihop de två rörelserna.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -1225,12 +1284,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_x=19{,}92\\ \\mathrm{m/s}\\]\\[v_y=11{,}5-9{,}82\\cdot3{,}831=-26{,}1\\ \\mathrm{m/s}\\]\\[v=\\sqrt{v_x^2+v_y^2}=32{,}9\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten vid marken är ungefär \\(33\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\). Tiden kopplar ihop de två rörelserna.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "1.26",
@@ -1254,7 +1315,8 @@ window.BANK2 = [
     "ledtrad": "<p>Beräkna först tiden till väggen med den konstanta vågräta hastigheten.</p>",
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "1.27",
@@ -1278,7 +1340,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bestäm hastighetskomposanterna var för sig ur mätpunkterna.</p>",
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "1.28",
@@ -1302,7 +1365,8 @@ window.BANK2 = [
     "ledtrad": "<p>Vid lika start- och sluthöjd gäller kastviddsformeln. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "1.29",
@@ -1332,7 +1396,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Flaket förflyttas \\(5{,}0T\\) under bollens flygtid.</p></li><li><div class=\"facit-matte\">\\[x_{\\mathrm{bak}}=7{,}0+5{,}0T,\\qquad x_{\\mathrm{fram}}=9{,}8+5{,}0T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter tiden \\(T\\) ligger flakets kanter vid uttrycken ovan.</p></div></div>",
         "ledtrad": "<p>Flaket förflyttas \\(5{,}0T\\) under bollens flygtid. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -1340,12 +1405,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För ett kast i \\(45^\\circ\\) som landar på samma höjd gäller</p></li><li><div class=\"facit-matte\">\\[T=\\frac{\\sqrt2\\,v_0}{g},\\qquad R=\\frac{v_0^2}{g}\\]</div></li><li><p>Bollen hamnar på flaket när \\(x_{\\mathrm{bak}}\\le R\\le x_{\\mathrm{fram}}\\).</p></li><li><div class=\"facit-matte\">\\[7{,}0+5{,}0T\\le R\\le9{,}8+5{,}0T\\]</div></li><li><p>Sätt in \\(T\\) och \\(R\\) och multiplicera med \\(g\\), ger de två gränsekvationerna</p></li><li><div class=\"facit-matte\">\\[v_0^2-5\\sqrt2\\,v_0-7{,}0g=0\\quad\\Longrightarrow\\quad v_0=12{,}5\\ \\mathrm{m/s}\\]\\[v_0^2-5\\sqrt2\\,v_0-9{,}8g=0\\quad\\Longrightarrow\\quad v_0=14{,}0\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utgångsfarten måste ligga i intervallet \\(12{,}5\\le v_0\\le14{,}0\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Flaket förflyttas \\(5{,}0T\\) under bollens flygtid. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 5
   },
   {
     "id": "1.30",
@@ -1375,7 +1442,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid hindret krävs \\(y(10)\\ge2{,}4\\ \\mathrm m\\).</p></li><li><div class=\"facit-matte\">\\[0{,}90+10\\tan27^\\circ-\\frac{9{,}82\\cdot10^2}{2v_0^2\\cos^227^\\circ}\\ge2{,}4\\]\\[6{,}00-\\frac{618{,}5}{v_0^2}\\ge2{,}4\\quad\\Longrightarrow\\quad v_0\\ge13{,}1\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hindret kräver minst \\(13{,}1\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Använd kastbanans höjd som funktion av den vågräta sträckan.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -1383,7 +1451,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För att nå landningszonen krävs \\(y(18)\\ge0\\).</p></li><li><div class=\"facit-matte\">\\[0{,}90+18\\tan27^\\circ-\\frac{9{,}82\\cdot18^2}{2v_0^2\\cos^227^\\circ}\\ge0\\]\\[10{,}07-\\frac{2004}{v_0^2}\\ge0\\quad\\Longrightarrow\\quad v_0\\ge14{,}1\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Landningszonen kräver minst \\(14{,}1\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Använd kastbanans höjd som funktion av den vågräta sträckan.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "c",
@@ -1391,12 +1460,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det större av de två minimikraven bestämmer.</p></li><li><div class=\"facit-matte\">\\[14{,}1\\ \\mathrm{m/s}\\cdot3{,}6=50{,}8\\ \\mathrm{km/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Landningskravet avgör. Föraren måste hålla minst \\(14{,}1\\ \\mathrm{m/s}\\), ungefär \\(51\\ \\mathrm{km/h}\\).</p></div></div>",
         "ledtrad": "<p>Använd kastbanans höjd som funktion av den vågräta sträckan.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 5
   },
   {
     "id": "1.31",
@@ -1458,7 +1529,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Frekvens är antal varv per sekund.</p></li><li><div class=\"facit-matte\">\\[f=\\frac{2400}{60}=40\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rotationsfrekvensen är \\(40\\ \\mathrm{Hz}\\).</p></div></div>",
         "ledtrad": "<p>Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\). Identifiera vilken verklig kraft eller kraftkomponent som ger denna nettokraft.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -1466,7 +1538,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\omega=2\\pi f=2\\pi\\cdot40=2{,}51\\cdot10^2\\ \\mathrm{rad/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkelhastigheten är \\(2{,}51\\cdot10^2\\ \\mathrm{rad/s}\\).</p></div></div>",
         "ledtrad": "<p>Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\). Identifiera vilken verklig kraft eller kraftkomponent som ger denna nettokraft.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "c",
@@ -1474,9 +1547,11 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\omega r=251{,}3\\cdot0{,}18=45{,}2\\ \\mathrm{m/s}\\]\\[a_{\\mathrm c}=\\omega^2r=251{,}3^2\\cdot0{,}18=1{,}14\\cdot10^4\\ \\mathrm{m/s^2}\\]\\[\\frac{a_{\\mathrm c}}{g}=\\frac{1{,}14\\cdot10^4}{9{,}82}=1{,}16\\cdot10^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är \\(45\\ \\mathrm{m/s}\\) och accelerationen \\(1{,}14\\cdot10^4\\ \\mathrm{m/s^2}\\), motsvarande cirka \\(1{,}16\\cdot10^3g\\).</p></div></div>",
         "ledtrad": "<p>Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\). Identifiera vilken verklig kraft eller kraftkomponent som ger denna nettokraft.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       }
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.32",
@@ -1538,7 +1613,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_A=\\omega r_A=1{,}57\\ \\mathrm{m/s}\\]\\[v_B=\\omega r_B=3{,}93\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farterna är \\(1{,}6\\ \\mathrm{m/s}\\) för A och \\(3{,}9\\ \\mathrm{m/s}\\) för B.</p></div></div>",
         "ledtrad": "<p>Båda personerna har samma omloppstid och därmed samma vinkelhastighet.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -1546,7 +1622,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_A=\\omega^2r_A=1{,}23\\ \\mathrm{m/s^2}\\]\\[a_B=\\omega^2r_B=3{,}08\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationerna är \\(1{,}2\\ \\mathrm{m/s^2}\\) för A och \\(3{,}1\\ \\mathrm{m/s^2}\\) för B.</p></div></div>",
         "ledtrad": "<p>Båda personerna har samma omloppstid och därmed samma vinkelhastighet.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 1
       },
       {
         "etikett": "c",
@@ -1554,9 +1631,11 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{r_B}{r_A}=\\frac{5{,}0}{2{,}0}=2{,}5\\]</div></li><li><p>Vid samma \\(\\omega\\) är både \\(v=\\omega r\\) och \\(a_{\\mathrm c}=\\omega^2r\\) proportionella mot radien.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B:s fart och acceleration är båda \\(2{,}5\\) gånger större än A:s.</p></div></div>",
         "ledtrad": "<p>Båda personerna har samma omloppstid och därmed samma vinkelhastighet.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       }
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.33",
@@ -1671,7 +1750,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Centripetalaccelerationen ändrar riktningen och den tangentiella accelerationen ändrar fartens storlek.</p></li><li><div class=\"facit-matte\">\\[a_{\\mathrm c}=\\frac{v^2}{r}=\\frac{16^2}{40}=6{,}4\\ \\mathrm{m/s^2}\\]\\[a_{\\mathrm t}=\\frac{\\Delta v}{\\Delta t}=1{,}8\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{\\mathrm c}=6{,}4\\ \\mathrm{m/s^2}\\) inåt och \\(a_{\\mathrm t}=1{,}8\\ \\mathrm{m/s^2}\\) framåt.</p></div></div>",
         "ledtrad": "<p>Centripetalaccelerationen ändrar riktningen och den tangentiella accelerationen ändrar fartens storlek.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -1689,9 +1769,11 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\tan\\alpha=\\frac{a_{\\mathrm t}}{a_{\\mathrm c}}=\\frac{1{,}8}{6{,}4}\\]\\[\\alpha=15{,}7^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen pekar \\(16^\\circ\\) framåt från riktningen rakt in mot mitten.</p></div></div>",
         "ledtrad": "<p>Centripetalaccelerationen ändrar riktningen och den tangentiella accelerationen ändrar fartens storlek.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "1.35",
@@ -1722,7 +1804,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Väggens normalkraft pekar in mot rotationsaxeln och ger centripetalaccelerationen.</p></li><li><p>Den statiska friktionen verkar uppåt och hindrar personen från att glida.</p></li><li><div class=\"facit-matte\">\\[N=m\\omega^2r,\\qquad F_{\\mathrm f}=mg\\]</div></li></ol></div></div>",
         "ledtrad": "<p>Vid gränsen till glidning är friktionen maximal. Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -1730,7 +1813,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Vid gränsen till glidning är friktionen maximal.</p></li><li><div class=\"facit-matte\">\\[\\mu N=mg\\]\\[\\mu m\\omega^2r=mg\\]\\[\\omega=\\sqrt{\\frac{g}{\\mu r}}=\\sqrt{\\frac{9{,}82}{0{,}40\\cdot3{,}2}}=2{,}77\\ \\mathrm{rad/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minsta vinkelhastighet är \\(2{,}77\\ \\mathrm{rad/s}\\).</p></div></div>",
         "ledtrad": "<p>Vid gränsen till glidning är friktionen maximal. Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 4
       },
       {
         "etikett": "c",
@@ -1738,12 +1822,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\frac{\\omega}{2\\pi}=0{,}441\\ \\mathrm{Hz}\\]\\[n=60f=26{,}5\\ \\mathrm{varv/min}\\]\\[N=\\frac{mg}{\\mu}=\\frac{62\\cdot9{,}82}{0{,}40}=1{,}52\\cdot10^3\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varvtalet är ungefär \\(26\\ \\mathrm{varv/min}\\) och normalkraften \\(1{,}52\\ \\mathrm{kN}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Massan förkortas bort ur villkoret för minsta vinkelhastighet.</p></li></ol></div></div>",
         "ledtrad": "<p>Vid gränsen till glidning är friktionen maximal. Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Tillämpningar av cirkelrörelse"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "1.36",
@@ -1773,7 +1859,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">I botten pekar riktningen mot centrum uppåt.</p></li><li><div class=\"facit-matte\">\\[N_b-mg=m\\frac{v_b^2}{r}\\]\\[N_b=m\\left(g+\\frac{v_b^2}{r}\\right)=250\\left(9{,}82+\\frac{11{,}2^2}{2{,}5}\\right)=1{,}50\\cdot10^4\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Normalkraften i botten är \\(1{,}50\\cdot10^4\\ \\mathrm N\\).</p></div></div>",
         "ledtrad": "<p>I botten pekar riktningen mot centrum uppåt. Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -1781,7 +1868,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Toppen ligger \\(2r\\) över botten.</p></li><li><p class=\"facit-metod\">Den mekaniska energin bevaras.</p></li><li><div class=\"facit-matte\">\\[\\frac{mv_b^2}{2}=\\frac{mv_t^2}{2}+mg(2r)\\]\\[v_t^2=v_b^2-4gr=27{,}24\\]\\[v_t=5{,}22\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten i toppen är \\(5{,}22\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>I botten pekar riktningen mot centrum uppåt. Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "c",
@@ -1789,7 +1877,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I toppen pekar både tyngdkraften och normalkraften mot centrum.</p></li><li><div class=\"facit-matte\">\\[mg+N_t=m\\frac{v_t^2}{r}\\]\\[N_t=m\\left(\\frac{v_t^2}{r}-g\\right)=250\\left(\\frac{27{,}24}{2{,}5}-9{,}82\\right)=269\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Normalkraften är \\(2{,}7\\cdot10^2\\ \\mathrm N\\). Den är positiv, så vagnen behåller kontakten.</p></div></div>",
         "ledtrad": "<p>I botten pekar riktningen mot centrum uppåt. Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       },
       {
         "etikett": "d",
@@ -1797,12 +1886,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">I gränsfallet är \\(N_t=0\\), vilket ger \\(v_t^2=gr\\).</p></li><li><div class=\"facit-matte\">\\[v_{b,\\min}^2=v_t^2+4gr=5gr\\]\\[v_{b,\\min}=\\sqrt{5gr}=\\sqrt{5\\cdot9{,}82\\cdot2{,}5}=11{,}1\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minsta bottenfart är \\(11{,}1\\ \\mathrm{m/s}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Den verkliga farten ligger bara cirka \\(0{,}1\\ \\mathrm{m/s}\\) över gränsen.</p></li></ol></div></div>",
         "ledtrad": "<p>I botten pekar riktningen mot centrum uppåt. Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       }
     ],
     "familjTidigare": [
       "Tillämpningar av cirkelrörelse"
-    ]
+    ],
+    "traningsniva": 5
   },
   {
     "id": "1.37",
@@ -1860,7 +1951,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Lodrätt faller paketet från vila.</p></li><li><div class=\"facit-matte\">\\[h=\\frac{gt^2}{2}\\quad\\Longrightarrow\\quad t=\\sqrt{\\frac{2h}{g}}=\\sqrt{\\frac{2\\cdot45}{9{,}82}}=3{,}027\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Falltiden är ungefär \\(3{,}03\\ \\mathrm s\\).</p></div></div>",
         "ledtrad": "<p>Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\). Tiden kopplar ihop de två rörelserna.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -1868,7 +1960,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_x=\\frac{x}{t}=\\frac{60}{3{,}027}=19{,}8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Drönarens vågräta fart är ungefär \\(19{,}8\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\). Tiden kopplar ihop de två rörelserna.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "c",
@@ -1876,12 +1969,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_y=-gt=-9{,}82\\cdot3{,}027=-29{,}7\\ \\mathrm{m/s}\\]\\[v=\\sqrt{v_x^2+v_y^2}=\\sqrt{19{,}8^2+29{,}7^2}=35{,}7\\ \\mathrm{m/s}\\]\\[\\alpha=\\arctan\\left(\\frac{|v_y|}{v_x}\\right)=56{,}3^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är \\(35{,}7\\ \\mathrm{m/s}\\), riktad cirka \\(56^\\circ\\) under vågrätt.</p></div></div>",
         "ledtrad": "<p>Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\). Tiden kopplar ihop de två rörelserna.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "1.38",
@@ -1939,7 +2034,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Den vågräta komposanten är konstant.</p></li><li><p class=\"facit-metod\">Vid lika start- och sluthöjd är stigtiden halva flygtiden.</p></li><li><div class=\"facit-matte\">\\[v_{0x}=\\frac{R}{T}=\\frac{32{,}0}{2{,}40}=13{,}33\\ \\mathrm{m/s}\\]\\[t_{\\mathrm{upp}}=\\frac{T}{2}=1{,}20\\ \\mathrm s\\]\\[v_{0y}=gt_{\\mathrm{upp}}=9{,}82\\cdot1{,}20=11{,}78\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v_{0x}=13{,}3\\ \\mathrm{m/s}\\) och \\(v_{0y}=11{,}8\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Den vågräta komposanten är konstant. Vid lika start- och sluthöjd är stigtiden halva flygtiden.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -1947,7 +2043,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_0=\\sqrt{v_{0x}^2+v_{0y}^2}=17{,}8\\ \\mathrm{m/s}\\]\\[\\theta=\\arctan\\left(\\frac{v_{0y}}{v_{0x}}\\right)=41{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utgångsfarten är \\(17{,}8\\ \\mathrm{m/s}\\) och vinkeln \\(41{,}5^\\circ\\).</p></div></div>",
         "ledtrad": "<p>Den vågräta komposanten är konstant. Vid lika start- och sluthöjd är stigtiden halva flygtiden.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "c",
@@ -1955,12 +2052,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[h=\\frac{v_{0y}^2}{2g}=\\frac{11{,}78^2}{2\\cdot9{,}82}=7{,}07\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största höjden är \\(7{,}07\\ \\mathrm m\\) över kastpunkten.</p></div></div>",
         "ledtrad": "<p>Den vågräta komposanten är konstant. Vid lika start- och sluthöjd är stigtiden halva flygtiden.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "1.39",
@@ -2018,7 +2117,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Få bort tiden ur de två rörelseekvationerna.</p></li><li><div class=\"facit-matte\">\\[t=\\frac{x}{v_0\\cos\\theta}\\]\\[y(x)=y_0+x\\tan\\theta-\\frac{gx^2}{2v_0^2\\cos^2\\theta}\\]\\[y(x)=1{,}10+x\\tan32^\\circ-\\frac{9{,}82x^2}{2\\cdot16{,}0^2\\cos^232^\\circ}\\]</div></li></ol></div></div>",
         "ledtrad": "<p>Vilken höjd ska y ha när x = 0? Beskriv därefter den vågräta och lodräta rörelsen med samma tid t.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -2026,7 +2126,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Beräkna höjden vid väggen, där</p><div class=\"facit-matte\">\\[x=18{,}0\\ \\mathrm m\\].</div></div></li><li><div class=\"facit-matte\">\\[y(18{,}0)=3{,}71\\ \\mathrm m\\]\\[3{,}40&lt;3{,}71&lt;4{,}00\\]</div></li><li><p>Strålen passerar alltså genom öppningen.</p></li></ol></div></div>",
         "ledtrad": "<p>Jämför strålens höjd över marken vid väggen med öppningens undre och övre kant.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       },
       {
         "etikett": "c",
@@ -2034,14 +2135,16 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Bestäm tiden och därefter den lodräta hastigheten.</p></li><li><div class=\"facit-matte\">\\[t=\\frac{18{,}0}{16{,}0\\cos32^\\circ}=1{,}326\\ \\mathrm s\\]\\[v_y=16{,}0\\sin32^\\circ-9{,}82\\cdot1{,}326=-4{,}55\\ \\mathrm{m/s}\\]</div></li></ol></div></div>",
         "ledtrad": "<p>Bestäm tiden till väggen med hjälp av den vågräta rörelsen. Bestäm sedan den lodräta hastigheten vid den tiden.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 3
   },
   {
     "id": "1.40",
@@ -2071,7 +2174,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Sätt \\(u=\\tan\\theta\\) och använd \\(1/\\cos^2\\theta=1+u^2\\).</p></li><li><div class=\"facit-matte\">\\[y=xu-\\frac{gx^2}{2v_0^2}(1+u^2)\\]\\[8=24u-\\frac{9{,}82\\cdot24^2}{2\\cdot20^2}(1+u^2)\\]\\[7{,}0704u^2-24u+15{,}0704=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ekvationen för \\(u=\\tan\\theta\\) är \\(7{,}0704u^2-24u+15{,}0704=0\\).</p></div></div>",
         "ledtrad": "<p>Sätt \\(u=\\tan\\theta\\) och använd \\(1/\\cos^2\\theta=1+u^2\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -2079,7 +2183,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[u_1=0{,}8317,\\qquad u_2=2{,}5627\\]\\[\\theta_1=\\arctan u_1=39{,}8^\\circ,\\qquad \\theta_2=\\arctan u_2=68{,}7^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De två kastvinklarna är \\(39{,}8^\\circ\\) och \\(68{,}7^\\circ\\).</p></div></div>",
         "ledtrad": "<p>Sätt \\(u=\\tan\\theta\\) och använd \\(1/\\cos^2\\theta=1+u^2\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       },
       {
         "etikett": "c",
@@ -2087,12 +2192,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[t=\\frac{x}{v_0\\cos\\theta}\\]\\[t_1=1{,}56\\ \\mathrm s,\\qquad t_2=3{,}30\\ \\mathrm s\\]\\[v_{y1}=-2{,}54\\ \\mathrm{m/s},\\qquad v_{y2}=-13{,}8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flygtiderna är \\(1{,}56\\ \\mathrm s\\) respektive \\(3{,}30\\ \\mathrm s\\), och bollen är på väg nedåt i båda fallen.</p></div></div>",
         "ledtrad": "<p>Sätt \\(u=\\tan\\theta\\) och använd \\(1/\\cos^2\\theta=1+u^2\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 5
   },
   {
     "id": "1.41",
@@ -2150,7 +2257,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Lodrätt är paketets rörelse ett fritt fall från vila.</p></li><li><div class=\"facit-matte\">\\[t=\\sqrt{\\frac{2h}{g}}=\\sqrt{\\frac{2\\cdot80{,}0}{9{,}82}}=4{,}04\\ \\mathrm s\\]</div></li></ol></div></div>",
         "ledtrad": "<p>Lodrätt är paketets rörelse ett fritt fall från vila. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -2158,7 +2266,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Fälltiden bestäms av den lodräta rörelsen, som är ett fritt fall från vila:</p><div class=\"facit-matte\">\\[t=\\sqrt{\\frac{2h}{g}}=\\sqrt{\\frac{2\\cdot80{,}0}{9{,}82}}=4{,}04\\ \\mathrm s\\]</div></li><li><p class=\"facit-metod\">Paketet behåller helikopterns vågräta fart.</p></li><li><p class=\"facit-metod\">Det närmar sig därför båten med den relativa farten</p></li><li><div class=\"facit-matte\">\\[v_{\\mathrm{rel}}=22{,}0-6{,}0=16{,}0\\ \\mathrm{m/s}\\]\\[\\Delta x=v_{\\mathrm{rel}}t=16{,}0\\cdot4{,}04=64{,}6\\ \\mathrm m\\]</div></li><li><p>För att hinna ikapp båten måste paketet alltså börja bakom den.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Helikoptern ska vara cirka \\(64{,}6\\ \\mathrm m\\) bakom båten (räknat vågrätt) när paketet släpps.</p></div>",
         "ledtrad": "<p>Lodrätt är paketets rörelse ett fritt fall från vila. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "c",
@@ -2166,12 +2275,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Fälltiden bestäms av den lodräta rörelsen, som är ett fritt fall från vila:</p><div class=\"facit-matte\">\\[t=\\sqrt{\\frac{2h}{g}}=\\sqrt{\\frac{2\\cdot80{,}0}{9{,}82}}=4{,}04\\ \\mathrm s\\]</div></li><li><p class=\"facit-metod\">Den vågräta farten är oförändrad och den lodräta ökar under fallet:</p><div class=\"facit-matte\">\\[v_x=22{,}0\\ \\mathrm{m/s},\\qquad v_y=-gt=-39{,}6\\ \\mathrm{m/s}\\]\\[v=\\sqrt{v_x^2+v_y^2}=45{,}3\\ \\mathrm{m/s}\\]</div></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Paketets fart precis före träffen är cirka \\(45{,}3\\ \\mathrm{m/s}\\).</p></div>",
         "ledtrad": "<p>Lodrätt är paketets rörelse ett fritt fall från vila. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "1.42",
@@ -2229,7 +2340,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Kastet börjar och slutar på samma höjd, så använd kastviddsformeln.</p></li><li><div class=\"facit-matte\">\\[R=\\frac{18^2\\sin(2\\theta)}{9{,}82}\\]</div></li><li><p>Gränsen \\(R=24\\ \\mathrm m\\) ger \\(\\theta=23{,}33^\\circ\\) eller \\(66{,}67^\\circ\\).</p></li><li><p>Gränsen \\(R=28\\ \\mathrm m\\) ger \\(\\theta=29{,}03^\\circ\\) eller \\(60{,}97^\\circ\\).</p></li><li><div class=\"facit-matte\">\\[23{,}33^\\circ\\le\\theta\\le29{,}03^\\circ\\quad\\text{eller}\\quad60{,}97^\\circ\\le\\theta\\le66{,}67^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Landningszonen tillåter de två vinkelintervallen ovan.</p></div></div>",
         "ledtrad": "<p>Kastet börjar och slutar på samma höjd, så använd kastviddsformeln.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -2237,7 +2349,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid hindret krävs \\(y(12)\\ge4{,}0\\ \\mathrm m\\).</p></li><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[u=\\tan\\theta\\].</div></div></li><li><div class=\"facit-matte\">\\[12u-\\frac{9{,}82\\cdot12^2}{2\\cdot18^2}(1+u^2)\\ge4\\]\\[2{,}1822u^2-12u+6{,}1822\\le0\\]</div></li><li><p>Gränsrötterna motsvarar \\(29{,}92^\\circ\\) och \\(78{,}52^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hindret klaras för \\(29{,}92^\\circ\\le\\theta\\le78{,}52^\\circ\\).</p></div></div>",
         "ledtrad": "<p>Kastet börjar och slutar på samma höjd, så använd kastviddsformeln.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       },
       {
         "etikett": "c",
@@ -2245,12 +2358,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Landningszonen \\(24\\text{–}28\\ \\mathrm m\\) ger</p></li><li><div class=\"facit-matte\">\\[23{,}33^\\circ\\le\\theta\\le29{,}03^\\circ\\quad\\text{eller}\\quad60{,}97^\\circ\\le\\theta\\le66{,}67^\\circ\\]</div></li><li><p>Villkoret att passera det \\(4{,}0\\ \\mathrm m\\) höga hindret vid \\(x=12{,}0\\ \\mathrm m\\) ger</p></li><li><div class=\"facit-matte\">\\[29{,}92^\\circ\\le\\theta\\le78{,}52^\\circ\\]</div></li><li><p>Skärningen mellan villkoren är därför</p></li><li><div class=\"facit-matte\">\\[60{,}97^\\circ\\le\\theta\\le66{,}67^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kastvinkeln måste ligga mellan ungefär \\(61{,}0^\\circ\\) och \\(66{,}7^\\circ\\).</p></div></div>",
         "ledtrad": "<p>Kastet börjar och slutar på samma höjd, så använd kastviddsformeln.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 5
   },
   {
     "id": "1.58",
@@ -2280,7 +2395,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{0x}=v_0\\cos\\theta=22\\cos32^\\circ=18{,}7\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[v_{0y}=v_0\\sin\\theta=22\\sin32^\\circ=11{,}7\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v_{0x}=18{,}7\\ \\mathrm{m/s}\\) och \\(v_{0y}=11{,}7\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Dela upp starthastigheten i en vågrät och en lodrät komposant.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -2288,7 +2404,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[t_{\\max}=\\frac{v_{0y}}{g}=\\frac{11{,}66}{9{,}82}=1{,}19\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tiden är \\(1{,}19\\ \\mathrm s\\).</p></div></div>",
         "ledtrad": "<p>Dela upp starthastigheten i en vågrät och en lodrät komposant.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       },
       {
         "etikett": "c",
@@ -2296,12 +2413,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\Delta y=\\frac{v_{0y}^2}{2g}=6{,}92\\ \\mathrm m\\]</div></li><li><div class=\"facit-matte\">\\[y_{\\max}=0{,}20+6{,}92=7{,}12\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Största höjden över marken är \\(7{,}12\\ \\mathrm m\\), cirka 7,1 m.</p></div></div>",
         "ledtrad": "<p>Dela upp starthastigheten i en vågrät och en lodrät komposant.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.59",
@@ -2350,7 +2469,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{0y}=25\\sin38^\\circ=15{,}39\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[T=\\frac{2v_{0y}}{g}=\\frac{2\\cdot15{,}39}{9{,}82}=3{,}13\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flygtiden är cirka \\(3{,}1\\ \\mathrm s\\).</p></div></div>",
         "ledtrad": "<p>Eftersom start- och landningshöjden är samma är flygtiden dubbla stigtiden.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -2358,12 +2478,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{0x}=25\\cos38^\\circ=19{,}70\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[R=v_{0x}T=19{,}70\\cdot3{,}13=61{,}7\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utsparken når cirka \\(62\\ \\mathrm m\\).</p></div></div>",
         "ledtrad": "<p>Eftersom start- och landningshöjden är samma är flygtiden dubbla stigtiden.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.60",
@@ -2393,7 +2515,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[t=\\frac{x}{v_x}=\\frac{8{,}0}{20}=0{,}40\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tiden till mållinjen är \\(0{,}40\\ \\mathrm s\\).</p></div></div>",
         "ledtrad": "<p>Den vågräta rörelsen bestämmer tiden till mållinjen. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -2401,12 +2524,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=y_0-\\frac{gt^2}{2}=1{,}0-\\frac{9{,}82(0{,}40)^2}{2}=0{,}214\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen passerar mållinjen på höjden \\(0{,}214\\ \\mathrm m\\), cirka 0,21 m.</p></div></div>",
         "ledtrad": "<p>Den vågräta rörelsen bestämmer tiden till mållinjen. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.61",
@@ -2460,7 +2585,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{0y}=9{,}0\\sin55^\\circ=7{,}37\\ \\mathrm{m/s},\\qquad v_{0x}=9{,}0\\cos55^\\circ=5{,}16\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[t_{\\max}=\\frac{v_{0y}}{g}=0{,}751\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Högsta punkten nås efter \\(0{,}751\\ \\mathrm s\\).</p></div></div>",
         "ledtrad": "<p>Dela upp hastigheten och använd den lodräta rörelsen fram till högsta punkten.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -2468,7 +2594,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{0y}=9{,}0\\sin55^\\circ=7{,}37\\ \\mathrm{m/s},\\qquad v_{0x}=9{,}0\\cos55^\\circ=5{,}16\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[y_{\\max}=1{,}0+\\frac{v_{0y}^2}{2g}=3{,}77\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största höjden är \\(3{,}77\\ \\mathrm m\\), cirka 3,8 m.</p></div></div>",
         "ledtrad": "<p>Dela upp hastigheten och använd den lodräta rörelsen fram till högsta punkten.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       },
       {
         "etikett": "c",
@@ -2476,12 +2603,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{0y}=9{,}0\\sin55^\\circ=7{,}37\\ \\mathrm{m/s},\\qquad v_{0x}=9{,}0\\cos55^\\circ=5{,}16\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[x_{\\max}=v_{0x}t_{\\max}=3{,}87\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den högsta punkten ligger \\(3{,}87\\ \\mathrm m\\) vågrätt från munstycket.</p></div></div>",
         "ledtrad": "<p>Dela upp hastigheten och använd den lodräta rörelsen fram till högsta punkten.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.62",
@@ -2511,7 +2640,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4{,}5=\\frac{gt^2}{2}\\Rightarrow t=\\sqrt{\\frac{2\\cdot4{,}5}{9{,}82}}=0{,}957\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flygtiden är \\(0{,}957\\ \\mathrm s\\).</p></div></div>",
         "ledtrad": "<p>Den lodräta rörelsen är fritt fall från vila. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -2519,7 +2649,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x=v_xt=14\\cdot0{,}957=13{,}4\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den vågräta sträckan är \\(13{,}4\\ \\mathrm m\\).</p></div></div>",
         "ledtrad": "<p>Den lodräta rörelsen är fritt fall från vila. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "c",
@@ -2527,12 +2658,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_y=9{,}82\\cdot0{,}957=9{,}40\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[v=\\sqrt{v_x^2+v_y^2}=\\sqrt{14^2+9{,}40^2}=16{,}9\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten precis före landning är \\(16{,}9\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Den lodräta rörelsen är fritt fall från vila. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "1.63",
@@ -2562,7 +2695,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{0y}=28\\sin65^\\circ=25{,}38\\ \\mathrm{m/s},\\qquad v_{0x}=28\\cos65^\\circ=11{,}83\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[t_{\\max}=\\frac{v_{0y}}{g}=2{,}58\\ \\mathrm s\\]</div></li><li><div class=\"facit-matte\">\\[h_{\\max}=\\frac{v_{0y}^2}{2g}=32{,}8\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Högsta punkten nås efter \\(2{,}58\\ \\mathrm s\\) på höjden \\(32{,}8\\ \\mathrm m\\).</p></div></div>",
         "ledtrad": "<p>Dela upp starthastigheten. Uppskjutning och landning sker på samma höjd, så banan är symmetrisk.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -2570,7 +2704,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=2t_{\\max}=5{,}17\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hela flygtiden är \\(5{,}17\\ \\mathrm s\\).</p></div></div>",
         "ledtrad": "<p>Dela upp starthastigheten. Uppskjutning och landning sker på samma höjd, så banan är symmetrisk.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       },
       {
         "etikett": "c",
@@ -2578,12 +2713,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[R=v_{0x}T=61{,}1\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Räckvidden är \\(61{,}1\\ \\mathrm m\\).</p></div></div>",
         "ledtrad": "<p>Dela upp starthastigheten. Uppskjutning och landning sker på samma höjd, så banan är symmetrisk.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.64",
@@ -2637,7 +2774,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[t_n=\\frac{1{,}37}{12}=0{,}1142\\ \\mathrm s\\]</div></li><li><div class=\"facit-matte\">\\[y_n=0{,}30-\\frac{9{,}82t_n^2}{2}=0{,}236\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid nätet är bollen \\(0{,}236\\ \\mathrm m\\) över bordet.</p></div></div>",
         "ledtrad": "<p>Till nätet bestäms tiden av den vågräta rörelsen. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -2645,7 +2783,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\text{marginal}=0{,}236-0{,}1525=0{,}0835\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Marginalen till nätet är \\(0{,}0835\\ \\mathrm m=8{,}35\\ \\mathrm{cm}\\).</p></div></div>",
         "ledtrad": "<p>Till nätet bestäms tiden av den vågräta rörelsen. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       },
       {
         "etikett": "c",
@@ -2653,12 +2792,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[t=\\sqrt{\\frac{2\\cdot0{,}30}{9{,}82}}=0{,}247\\ \\mathrm s,\\qquad x=12t=2{,}97\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen träffar bordet cirka \\(2{,}97\\ \\mathrm m\\) från roboten.</p></div></div>",
         "ledtrad": "<p>Till nätet bestäms tiden av den vågräta rörelsen. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.65",
@@ -2688,7 +2829,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=y_0+x\\tan\\theta-\\frac{gx^2}{2v_0^2\\cos^2\\theta}\\]</div></li><li><div class=\"facit-matte\">\\[v_0=\\sqrt{\\frac{gx^2}{2\\cos^2\\theta\\,(y_0+x\\tan\\theta-y)}}=14{,}44\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utgångsfarten måste vara cirka \\(14{,}4\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Få bort tiden ur kaströrelsen. För en given vinkel gäller Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -2696,7 +2838,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[t=\\frac{x}{v_0\\cos\\theta}=\\frac{18}{14{,}44\\cos40^\\circ}=1{,}63\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flygtiden till nickpunkten är \\(1{,}63\\ \\mathrm s\\).</p></div></div>",
         "ledtrad": "<p>Få bort tiden ur kaströrelsen. För en given vinkel gäller Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "c",
@@ -2704,12 +2847,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_y=v_0\\sin40^\\circ-gt=9{,}28-15{,}98=-6{,}70\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lodräta hastigheten är negativ, \\(v_y=-6{,}70\\ \\mathrm{m/s}\\), så bollen är på väg nedåt.</p></div></div>",
         "ledtrad": "<p>Få bort tiden ur kaströrelsen. För en given vinkel gäller Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "1.66",
@@ -2739,7 +2884,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{0x}=\\frac{x}{t}=\\frac{11{,}0}{0{,}48}=22{,}92\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[v_{0y}=\\frac{y-y_0+gt^2/2}{t}=\\frac{2{,}10-0{,}15+9{,}82(0{,}48)^2/2}{0{,}48}=6{,}42\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v_{0x}=22{,}9\\ \\mathrm{m/s}\\) och \\(v_{0y}=6{,}42\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Den givna tiden bestämmer båda hastighetskomposanterna. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -2747,7 +2893,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_0=\\sqrt{v_{0x}^2+v_{0y}^2}=23{,}8\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[\\theta=\\arctan\\!\\left(\\frac{v_{0y}}{v_{0x}}\\right)=15{,}6^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Starthastigheten är \\(23{,}8\\ \\mathrm{m/s}\\) i vinkeln \\(15{,}6^\\circ\\).</p></div></div>",
         "ledtrad": "<p>Den givna tiden bestämmer båda hastighetskomposanterna. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "c",
@@ -2755,12 +2902,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Bollen är framme efter 0,48 s, alltså 0,14 s innan målvaktens minimitid 0,62 s.</p></div></div>",
         "ledtrad": "<p>Den givna tiden bestämmer båda hastighetskomposanterna. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "1.67",
@@ -2790,7 +2939,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{0x}=22\\cos18^\\circ=20{,}92\\ \\mathrm{m/s},\\qquad v_{0y}=22\\sin18^\\circ=6{,}80\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[t_m=\\frac{9{,}15}{20{,}92}=0{,}437\\ \\mathrm s\\]</div></li><li><div class=\"facit-matte\">\\[y_m=0{,}20+6{,}80t_m-\\frac{9{,}82t_m^2}{2}=2{,}23\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen passerar muren på höjden \\(2{,}23\\ \\mathrm m\\), alltså 0,23 m över muren.</p></div></div>",
         "ledtrad": "<p>Använd \\(t=x/v_{0x}\\) vid muren och mållinjen. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -2798,7 +2948,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{0x}=22\\cos18^\\circ=20{,}92\\ \\mathrm{m/s},\\qquad v_{0y}=22\\sin18^\\circ=6{,}80\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[t_g=\\frac{23}{20{,}92}=1{,}099\\ \\mathrm s\\]</div></li><li><div class=\"facit-matte\">\\[y_g=0{,}20+6{,}80t_g-\\frac{9{,}82t_g^2}{2}=1{,}74\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid mållinjen är höjden \\(1{,}74\\ \\mathrm m\\).</p></div></div>",
         "ledtrad": "<p>Använd \\(t=x/v_{0x}\\) vid muren och mållinjen. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "c",
@@ -2806,12 +2957,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Ja. Höjden 1,74 m ligger mellan marken och ribban på 2,44 m.</p></div></div>",
         "ledtrad": "<p>Använd \\(t=x/v_{0x}\\) vid muren och mållinjen. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "1.68",
@@ -2841,7 +2994,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=-\\frac{g}{2v_0^2}x^2=-\\frac{9{,}82}{2\\cdot12^2}x^2=-0{,}03410x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kastbanan är \\(y=-0{,}03410x^2\\).</p></div></div>",
         "ledtrad": "<p>För ett vågrätt kast är \\(x=v_0t\\) och \\(y=-gt^2/2\\). Få bort tiden.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -2849,7 +3003,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-0{,}03410x^2=-1{,}5-0{,}25x\\]</div></li><li><div class=\"facit-matte\">\\[0{,}03410x^2-0{,}25x-1{,}5=0\\Rightarrow x=11{,}25\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cyklisten landar cirka \\(11{,}25\\ \\mathrm m\\) från kanten.</p></div></div>",
         "ledtrad": "<p>För ett vågrätt kast är \\(x=v_0t\\) och \\(y=-gt^2/2\\). Få bort tiden.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 4
       },
       {
         "etikett": "c",
@@ -2857,12 +3012,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[t=\\frac{x}{12}=0{,}937\\ \\mathrm s,\\qquad v_y=gt=9{,}20\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[v=\\sqrt{12^2+9{,}20^2}=15{,}1\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten vid landningen är cirka \\(15{,}1\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>För ett vågrätt kast är \\(x=v_0t\\) och \\(y=-gt^2/2\\). Få bort tiden.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 4
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "1.69",
@@ -2893,7 +3050,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=\\frac{2v_{0y}}{g},\\qquad h=\\frac{v_{0y}^2}{2g},\\qquad R=v_{0x}T\\]</div></li><li><div class=\"facit-matte\">\\[\\text{Månen: }T=6{,}98\\ \\mathrm s,\\quad h=9{,}88\\ \\mathrm m,\\quad R=39{,}5\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> På månen: \\(T=6{,}98\\ \\mathrm s\\), \\(h=9{,}88\\ \\mathrm m\\), \\(R=39{,}5\\ \\mathrm m\\).</p></div></div>",
         "ledtrad": "<p>Vid \\(45^\\circ\\) är \\(v_{0x}=v_{0y}=8/\\sqrt2=5{,}66\\ \\mathrm{m/s}\\). Använd samma starthastighet men olika \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -2901,7 +3059,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=\\frac{2v_{0y}}{g},\\qquad h=\\frac{v_{0y}^2}{2g},\\qquad R=v_{0x}T\\]</div></li><li><div class=\"facit-matte\">\\[\\text{Jorden: }T=1{,}15\\ \\mathrm s,\\quad h=1{,}63\\ \\mathrm m,\\quad R=6{,}52\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> På jorden: \\(T=1{,}15\\ \\mathrm s\\), \\(h=1{,}63\\ \\mathrm m\\), \\(R=6{,}52\\ \\mathrm m\\).</p></div></div>",
         "ledtrad": "<p>Vid \\(45^\\circ\\) är \\(v_{0x}=v_{0y}=8/\\sqrt2=5{,}66\\ \\mathrm{m/s}\\). Använd samma starthastighet men olika \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "c",
@@ -2909,12 +3068,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Alla tre storheter blir cirka 6,06 gånger större på månen eftersom de här är omvänt proportionella mot \\(g\\).</p></div></div>",
         "ledtrad": "<p>Vid \\(45^\\circ\\) är \\(v_{0x}=v_{0y}=8/\\sqrt2=5{,}66\\ \\mathrm{m/s}\\). Använd samma starthastighet men olika \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "1.70",
@@ -2944,7 +3105,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{0x}=18\\cos45^\\circ+5{,}0=17{,}73\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[v_{0y}=18\\sin45^\\circ=12{,}73\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[v_0=\\sqrt{17{,}73^2+12{,}73^2}=21{,}8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från marken är komponenterna \\(v_{0x}=17{,}73\\ \\mathrm{m/s}\\), \\(v_{0y}=12{,}73\\ \\mathrm{m/s}\\), vilket ger \\(v_0=21{,}8\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Addera målvaktens fart till bollens vågräta hastighet relativt målvakten. Den lodräta komposanten påverkas inte.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -2952,12 +3114,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=\\frac{2v_{0y}}{g}=2{,}59\\ \\mathrm s,\\qquad R=v_{0x}T=45{,}9\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flygtiden är \\(2{,}59\\ \\mathrm s\\) och kastlängden \\(45{,}9\\ \\mathrm m\\).</p></div></div>",
         "ledtrad": "<p>Addera målvaktens fart till bollens vågräta hastighet relativt målvakten. Den lodräta komposanten påverkas inte.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "1.71",
@@ -2987,7 +3151,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(x)=0{,}20+xu-\\frac{9{,}82x^2}{2\\cdot24^2}(1+u^2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med \\(u=\\tan\\theta\\) blir \\(y(x)=0{,}20+xu-\\frac{9{,}82x^2}{2\\cdot24^2}(1+u^2)\\).</p></div></div>",
         "ledtrad": "<p>Sätt \\(u=\\tan\\theta\\) och använd \\(1/\\cos^2\\theta=1+u^2\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -2995,7 +3160,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Muren klaras för vinklar mellan cirka \\(15{,}69^\\circ\\) och \\(85{,}44^\\circ\\).</p></div></div>",
         "ledtrad": "<p>Sätt \\(u=\\tan\\theta\\) och använd \\(1/\\cos^2\\theta=1+u^2\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       },
       {
         "etikett": "c",
@@ -3003,12 +3169,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(23)=0\\Rightarrow\\theta=11{,}02^\\circ\\ \\text{eller}\\ 78{,}48^\\circ\\]</div></li><li><div class=\"facit-matte\">\\[y(23)=2{,}44\\Rightarrow\\theta=17{,}36^\\circ\\ \\text{eller}\\ 78{,}20^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När även målhöjden tas med återstår \\(15{,}69^\\circ\\\\lt \\theta\\\\lt 17{,}36^\\circ\\) eller det mycket smala intervallet \\(78{,}20^\\circ\\\\lt \\theta\\\\lt 78{,}48^\\circ\\).</p></div></div>",
         "ledtrad": "<p>Sätt \\(u=\\tan\\theta\\) och använd \\(1/\\cos^2\\theta=1+u^2\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 5
   },
   {
     "id": "1.72",
@@ -3038,7 +3206,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_0\\sin20^\\circ\\,t=(25+7t)\\tan20^\\circ\\]</div></li><li><div class=\"facit-matte\">\\[0=0{,}20+(25+7t)\\tan20^\\circ-\\frac{gt^2}{2}\\Rightarrow t=1{,}66\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flygtiden blir cirka \\(1{,}66\\ \\mathrm s\\).</p></div></div>",
         "ledtrad": "<p>Efter tiden \\(t\\) har lagkamraten positionen \\(x=25+7t\\). Samtidigt gäller \\(x=v_0\\cos20^\\circ\\,t\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -3046,7 +3215,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_0=\\frac{25/t+7}{\\cos20^\\circ}=23{,}5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utgångsfarten blir cirka \\(23{,}5\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Efter tiden \\(t\\) har lagkamraten positionen \\(x=25+7t\\). Samtidigt gäller \\(x=v_0\\cos20^\\circ\\,t\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "c",
@@ -3054,12 +3224,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y_f=0{,}20+v_0\\sin20^\\circ\\,t_f-\\frac{gt_f^2}{2}=3{,}50\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja. Vid försvararen är bollen cirka \\(3{,}50\\ \\mathrm m\\) hög, ungefär 0,90 m över räckhöjden.</p></div></div>",
         "ledtrad": "<p>Efter tiden \\(t\\) har lagkamraten positionen \\(x=25+7t\\). Samtidigt gäller \\(x=v_0\\cos20^\\circ\\,t\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 5
   },
   {
     "id": "1.73",
@@ -3089,7 +3261,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{\\mathrm{plan}}=22\\cos18^\\circ=20{,}92\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten i markplanet är \\(20{,}92\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Dela först upp farten med höjdvinkeln och sedan markplansfarten med sidvinkeln.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -3097,7 +3270,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_x=20{,}92\\cos18^\\circ=19{,}90\\ \\mathrm{m/s},\\qquad v_z=20{,}92\\sin18^\\circ=6{,}47\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[t=\\frac{11{,}0}{19{,}90}=0{,}553\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Komponenterna blir \\(19{,}90\\ \\mathrm{m/s}\\) mot målet och \\(6{,}47\\ \\mathrm{m/s}\\) i sidled. Tiden till mållinjen är \\(0{,}553\\ \\mathrm s\\).</p></div></div>",
         "ledtrad": "<p>Dela först upp farten med höjdvinkeln och sedan markplansfarten med sidvinkeln.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "c",
@@ -3105,12 +3279,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=22\\sin18^\\circ\\,t-\\frac{gt^2}{2}=2{,}26\\ \\mathrm m\\]</div></li><li><div class=\"facit-matte\">\\[z=v_zt=3{,}57\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid mållinjen är bollen \\(2{,}26\\ \\mathrm m\\) hög och \\(3{,}57\\ \\mathrm m\\) från mitten. Den går i mål, cirka 0,08 m innanför stolpen.</p></div></div>",
         "ledtrad": "<p>Dela först upp farten med höjdvinkeln och sedan markplansfarten med sidvinkeln.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 4
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "1.74",
@@ -3140,7 +3316,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_x=32\\cos11^\\circ=31{,}41\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[t=\\frac{24}{31{,}41}=0{,}764\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tiden till mållinjen är \\(0{,}764\\ \\mathrm s\\).</p></div></div>",
         "ledtrad": "<p>Den vågräta komposanten bestämmer tiden till mållinjen. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -3148,12 +3325,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=1{,}0+32\\sin11^\\circ\\,t-\\frac{9{,}82t^2}{2}=2{,}80\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen passerar mållinjen på höjden \\(2{,}80\\ \\mathrm m\\).</p></div></div>",
         "ledtrad": "<p>Den vågräta komposanten bestämmer tiden till mållinjen. Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "1.75",
@@ -3183,7 +3362,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(9{,}15)=2{,}31\\ \\mathrm m,\\qquad y(20)=2{,}10\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frisparken går över muren och under ribban: 1–0 till United.</p></div></div>",
         "ledtrad": "<p>Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\). Tiden kopplar ihop de två rörelserna.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -3191,7 +3371,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[t=\\frac{8{,}0}{20}=0{,}40\\ \\mathrm s,\\qquad y=1{,}0-\\frac{9{,}82(0{,}40)^2}{2}=0{,}214\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Liverpools skott passerar över marken och under ribban: 1–1.</p></div></div>",
         "ledtrad": "<p>Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\). Tiden kopplar ihop de två rörelserna.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "c",
@@ -3199,7 +3380,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[t=\\frac{11}{22\\cos18^\\circ\\cos18^\\circ}=0{,}553\\ \\mathrm s\\]</div></li><li><div class=\"facit-matte\">\\[y=2{,}26\\ \\mathrm m,\\qquad z=11\\tan18^\\circ=3{,}57\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Straffen är under ribban och cirka 0,08 m innanför stolpen: mål.</p></div></div>",
         "ledtrad": "<p>Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\). Tiden kopplar ihop de två rörelserna.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       },
       {
         "etikett": "d",
@@ -3207,12 +3389,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Manchester United vinner med 2–1.</p></div></div>",
         "ledtrad": "<p>Dela rörelsen i två oberoende riktningar: horisontellt är hastigheten konstant, vertikalt gäller konstant acceleration \\(g\\). Tiden kopplar ihop de två rörelserna.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 5
   },
   {
     "id": "1.76",
@@ -3242,7 +3426,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_y=48\\sin14^\\circ=11{,}61\\ \\mathrm{m/s},\\qquad T=\\frac{2v_y}{g}=2{,}365\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flygtiden är \\(2{,}365\\ \\mathrm s\\), cirka 2,37 s.</p></div></div>",
         "ledtrad": "<p>Höjdvinkeln bestämmer flygtiden. Därefter delas markplansfarten upp med sidvinkeln.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -3250,7 +3435,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{\\mathrm{plan}}=48\\cos14^\\circ=46{,}58\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[v_x=46{,}58\\cos6^\\circ=46{,}32\\ \\mathrm{m/s},\\qquad v_z=46{,}58\\sin6^\\circ=4{,}87\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[x=v_xT=109{,}6\\ \\mathrm m,\\qquad z=v_zT=11{,}5\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen kommer cirka \\(109{,}6\\ \\mathrm m\\) längs banans mittlinje.</p></div></div>",
         "ledtrad": "<p>Höjdvinkeln bestämmer flygtiden. Därefter delas markplansfarten upp med sidvinkeln.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "c",
@@ -3258,12 +3444,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_x=46{,}58\\cos6^\\circ=46{,}32\\ \\mathrm{m/s},\\qquad v_z=46{,}58\\sin6^\\circ=4{,}87\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[x=v_xT=109{,}6\\ \\mathrm m,\\qquad z=v_zT=11{,}5\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen landar \\(11{,}5\\ \\mathrm m\\) från mittlinjen. Det är innanför 15 m-gränsen, så den stannar på den klippta delen.</p></div></div>",
         "ledtrad": "<p>Höjdvinkeln bestämmer flygtiden. Därefter delas markplansfarten upp med sidvinkeln.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "1.77",
@@ -3293,7 +3481,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_y=20\\sin25^\\circ=8{,}45\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lodräta komposanten är \\(8{,}45\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Höjdvinkeln delar upp farten i lodrät fart och fart i markplanet. Sidvinkeln delar sedan markplansfarten i två komponenter.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -3301,7 +3490,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{\\mathrm{plan}}=20\\cos25^\\circ=18{,}13\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten i markplanet är \\(18{,}13\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Höjdvinkeln delar upp farten i lodrät fart och fart i markplanet. Sidvinkeln delar sedan markplansfarten i två komponenter.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "c",
@@ -3309,12 +3499,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_x=18{,}13\\cos15^\\circ=17{,}5\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[v_z=18{,}13\\sin15^\\circ=4{,}69\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> I markplanet blir komponenterna \\(17{,}5\\ \\mathrm{m/s}\\) längs mittlinjen och \\(4{,}69\\ \\mathrm{m/s}\\) i sidled.</p></div></div>",
         "ledtrad": "<p>Höjdvinkeln delar upp farten i lodrät fart och fart i markplanet. Sidvinkeln delar sedan markplansfarten i två komponenter.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.78",
@@ -3344,7 +3536,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_{\\mathrm{plan}}=24\\cos12^\\circ=23{,}48\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[v_x=23{,}48\\cos9^\\circ=23{,}19\\ \\mathrm{m/s},\\qquad v_z=23{,}48\\sin9^\\circ=3{,}67\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[t=\\frac{11}{23{,}19}=0{,}474\\ \\mathrm s\\]</div></li><li><div class=\"facit-matte\">\\[y=24\\sin12^\\circ\\,t-\\frac{gt^2}{2}=1{,}26\\ \\mathrm m\\]</div></li><li><div class=\"facit-matte\">\\[z=v_zt=1{,}74\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen passerar mållinjen \\(1{,}74\\ \\mathrm m\\) från mitten och \\(1{,}26\\ \\mathrm m\\) över marken.</p></div></div>",
         "ledtrad": "<p>Dela markplansfarten med sidvinkeln och använd framåtkomposanten för tiden till målet.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -3352,12 +3545,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Punkten ligger inom målvaktens täckta område både i sidled och höjd. Målvakten räddar.</p></div></div>",
         "ledtrad": "<p>Dela markplansfarten med sidvinkeln och använd framåtkomposanten för tiden till målet.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Kastparabler: horisontellt och snett kast"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "1.79",
@@ -4464,7 +4659,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Använd Hookes lag och skriv förlängningen i meter. Identifiera om uppgiften handlar om kraft, förlängning eller energi.</p>"
+    "ledtrad": "<p>Använd Hookes lag och skriv förlängningen i meter. Identifiera om uppgiften handlar om kraft, förlängning eller energi.</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.2",
@@ -4492,7 +4688,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Lös ut fjäderkonstanten ur Hookes lag. Identifiera om uppgiften handlar om kraft, förlängning eller energi.</p>"
+    "ledtrad": "<p>Lös ut fjäderkonstanten ur Hookes lag. Identifiera om uppgiften handlar om kraft, förlängning eller energi.</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.3",
@@ -4520,7 +4717,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Massan är i jämvikt, så fjäderkraften balanserar tyngdkraften.</p>"
+    "ledtrad": "<p>Massan är i jämvikt, så fjäderkraften balanserar tyngdkraften.</p>",
+    "traningsniva": 2
   },
   {
     "id": "2.4",
@@ -4548,7 +4746,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Lasten hänger stilla, så fjäderkraft och tyngdkraft är lika stora.</p>"
+    "ledtrad": "<p>Lasten hänger stilla, så fjäderkraft och tyngdkraft är lika stora.</p>",
+    "traningsniva": 2
   },
   {
     "id": "2.5",
@@ -4576,7 +4775,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Den elastiska energin i en ideal fjäder är \\(kx^2/2\\). Identifiera om uppgiften handlar om kraft, förlängning eller energi.</p>"
+    "ledtrad": "<p>Den elastiska energin i en ideal fjäder är \\(kx^2/2\\). Identifiera om uppgiften handlar om kraft, förlängning eller energi.</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.6",
@@ -4603,7 +4803,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>I ett diagram med \\(F\\) på y-axeln och \\(x\\) på x-axeln är lutningen fjäderkonstanten.</p>"
+    "ledtrad": "<p>I ett diagram med \\(F\\) på y-axeln och \\(x\\) på x-axeln är lutningen fjäderkonstanten.</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.7",
@@ -4629,7 +4830,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Fjäderkraften är återförande och pekar motsatt förskjutningen.</p>"
+    "ledtrad": "<p>Fjäderkraften är återförande och pekar motsatt förskjutningen.</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.8",
@@ -4657,7 +4859,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Beräkna först förlängningen med Hookes lag. Identifiera om uppgiften handlar om kraft, förlängning eller energi.</p>"
+    "ledtrad": "<p>Beräkna först förlängningen med Hookes lag. Identifiera om uppgiften handlar om kraft, förlängning eller energi.</p>",
+    "traningsniva": 2
   },
   {
     "id": "2.9",
@@ -4683,7 +4886,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Parallellkopplade fjädrar får samma förlängning och deras krafter adderas.</p>"
+    "ledtrad": "<p>Parallellkopplade fjädrar får samma förlängning och deras krafter adderas.</p>",
+    "traningsniva": 3
   },
   {
     "id": "2.10",
@@ -4709,7 +4913,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Ta skillnaden mellan mätningarna; då försvinner den okända obelastade längden.</p>"
+    "ledtrad": "<p>Ta skillnaden mellan mätningarna; då försvinner den okända obelastade längden.</p>",
+    "traningsniva": 3
   },
   {
     "id": "2.11",
@@ -4736,7 +4941,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Rampen är friktionsfri, så fjäderenergin omvandlas till lägesenergi.</p>"
+    "ledtrad": "<p>Rampen är friktionsfri, så fjäderenergin omvandlas till lägesenergi.</p>",
+    "traningsniva": 3
   },
   {
     "id": "2.12",
@@ -4765,7 +4971,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Skalvärdet \\(4{,}0\\ \\mathrm{cm}\\) är nollpunkten. Förlängningen mäts från den.</p>"
+    "ledtrad": "<p>Skalvärdet \\(4{,}0\\ \\mathrm{cm}\\) är nollpunkten. Förlängningen mäts från den.</p>",
+    "traningsniva": 2
   },
   {
     "id": "2.13",
@@ -4793,7 +5000,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>I en seriekoppling verkar samma kraft i båda fjädrarna, och förlängningarna adderas.</p>"
+    "ledtrad": "<p>I en seriekoppling verkar samma kraft i båda fjädrarna, och förlängningarna adderas.</p>",
+    "traningsniva": 3
   },
   {
     "id": "2.14",
@@ -4819,7 +5027,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Pröva båda kopplingarna mot både förlängnings- och kraftkravet.</p>"
+    "ledtrad": "<p>Pröva båda kopplingarna mot både förlängnings- och kraftkravet.</p>",
+    "traningsniva": 5
   },
   {
     "id": "2.15",
@@ -4845,7 +5054,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Använd energin för att koppla ihop stoppsträckan, fjäderkonstanten och den största kraften.</p>"
+    "ledtrad": "<p>Använd energin för att koppla ihop stoppsträckan, fjäderkonstanten och den största kraften.</p>",
+    "traningsniva": 5
   },
   {
     "id": "2.16",
@@ -4870,7 +5080,8 @@ window.BANK2 = [
     "ledtrad": "<p>Periodtiden för en ideal fjäderoscillator bestäms av massan och fjäderkonstanten.</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.17",
@@ -4895,7 +5106,8 @@ window.BANK2 = [
     "ledtrad": "<p>Frekvensen är ett delat med periodtiden. Period och frekvens är varandras inverser: \\(f=1/T\\).</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.18",
@@ -4918,7 +5130,8 @@ window.BANK2 = [
     "ledtrad": "<p>Amplituden är det största avståndet från jämviktsläget \\(x=0\\).</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.19",
@@ -4943,7 +5156,8 @@ window.BANK2 = [
     "ledtrad": "<p>En hel period motsvarar fasändringen \\(2\\pi\\) radianer. Period och frekvens är varandras inverser: \\(f=1/T\\).</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.20",
@@ -4968,7 +5182,8 @@ window.BANK2 = [
     "ledtrad": "<p>Den största farten är \\(v_{\\max}=\\omega A\\). Skriv amplituden i meter.</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.21",
@@ -4993,7 +5208,8 @@ window.BANK2 = [
     "ledtrad": "<p>Accelerationens största belopp är \\(a_{\\max}=\\omega^2A\\). Period och frekvens är varandras inverser: \\(f=1/T\\).</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.22",
@@ -5016,7 +5232,8 @@ window.BANK2 = [
     "ledtrad": "<p>Vid harmonisk svängning gäller \\(a=-\\omega^2x\\), medan rörelseenergin är störst när fjäderenergin är minst.</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.23",
@@ -5039,7 +5256,8 @@ window.BANK2 = [
     "ledtrad": "<p>För samma fjäder är periodtiden proportionell mot kvadratroten ur massan.</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.24",
@@ -5064,7 +5282,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd först jämviktsläget för att bestämma fjäderkonstanten.</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.25",
@@ -5087,7 +5306,8 @@ window.BANK2 = [
     "ledtrad": "<p>Den mekaniska energin bevaras. I vändläget är all energi elastisk.</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.26",
@@ -5112,7 +5332,8 @@ window.BANK2 = [
     "ledtrad": "<p>Välj höger som positiv riktning. Fjäderkraften är återförande.</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.27",
@@ -5135,7 +5356,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd sambandet mellan maximal fart, vinkelfrekvens och amplitud.</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.28",
@@ -5158,7 +5380,8 @@ window.BANK2 = [
     "ledtrad": "<p>När svängningen startar i det högra vändläget kan läget skrivas med cosinus.</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "2.29",
@@ -5181,7 +5404,8 @@ window.BANK2 = [
     "ledtrad": "<p>Lös ut fjäderkonstanten ur periodformeln. Period och frekvens är varandras inverser: \\(f=1/T\\).</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
-    ]
+    ],
+    "traningsniva": 5
   },
   {
     "id": "2.30",
@@ -5204,7 +5428,8 @@ window.BANK2 = [
     "ledtrad": "<p>Fjäderkraften svänger symmetriskt kring jämviktsvärdet \\(mg\\).</p>",
     "familjTidigare": [
       "Amplitud, period och frekvens"
-    ]
+    ],
+    "traningsniva": 5
   },
   {
     "kap": 2,
@@ -9196,7 +9421,8 @@ window.BANK2 = [
     "ledtrad": "<p>För små utslag används periodformeln för en matematisk pendel.</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.32",
@@ -9222,7 +9448,8 @@ window.BANK2 = [
     "ledtrad": "<p>Lös ut pendellängden ur periodformeln. För små utslag hos en matematisk pendel gäller \\(T=2\\pi\\sqrt{l/g}\\).</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.33",
@@ -9248,7 +9475,8 @@ window.BANK2 = [
     "ledtrad": "<p>Periodtiden är den totala tiden delad med antalet hela svängningar.</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.34",
@@ -9274,7 +9502,8 @@ window.BANK2 = [
     "ledtrad": "<p>Frekvensen är ett delat med periodtiden. För små utslag hos en matematisk pendel gäller \\(T=2\\pi\\sqrt{l/g}\\).</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.35",
@@ -9298,7 +9527,8 @@ window.BANK2 = [
     "ledtrad": "<p>Periodformeln för små utslag innehåller inte lodets massa.</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.36",
@@ -9324,7 +9554,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd månens tyngdacceleration i pendelformeln. För små utslag hos en matematisk pendel gäller \\(T=2\\pi\\sqrt{l/g}\\).</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.37",
@@ -9348,7 +9579,8 @@ window.BANK2 = [
     "ledtrad": "<p>För samma tyngdacceleration är periodtiden proportionell mot kvadratroten ur längden.</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.38",
@@ -9372,7 +9604,8 @@ window.BANK2 = [
     "ledtrad": "<p>En matematisk pendels längd mäts från upphängningspunkten till lodets tyngdpunkt.</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.39",
@@ -9398,7 +9631,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bestäm först periodtiden ur den uppmätta tiden. För små utslag hos en matematisk pendel gäller \\(T=2\\pi\\sqrt{l/g}\\).</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.40",
@@ -9424,7 +9658,8 @@ window.BANK2 = [
     "ledtrad": "<p>Periodtiden är proportionell mot kvadratroten ur pendellängden.</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "2.41",
@@ -9451,7 +9686,8 @@ window.BANK2 = [
     "ledtrad": "<p>Beräkna först höjdskillnaden och använd sedan energiprincipen.</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.42",
@@ -9477,7 +9713,8 @@ window.BANK2 = [
     "ledtrad": "<p>Samma pendel har samma längd, så jämför periodformlerna genom en kvot.</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.43",
@@ -9506,7 +9743,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "2.44",
@@ -9530,7 +9768,8 @@ window.BANK2 = [
     "ledtrad": "<p>Räkna som om tyngdaccelerationen i hissen har ett annat värde.</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "2.45",
@@ -9556,7 +9795,8 @@ window.BANK2 = [
     "ledtrad": "<p>Pendeln ger tyngdaccelerationen vid ytan. Satellitens omloppstid kopplar sedan \\(g\\) till planetens radie.</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 5
   },
   {
     "id": "2.46",
@@ -9584,7 +9824,8 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\). För stående vågor avgör randvillkoren hur många halva eller fjärdedels våglängder som ryms.</p>"
+    "ledtrad": "<p>Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\). För stående vågor avgör randvillkoren hur många halva eller fjärdedels våglängder som ryms.</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.47",
@@ -9612,7 +9853,8 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>Lös ut våglängden ur \\(v=f\\lambda\\). Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\).</p>"
+    "ledtrad": "<p>Lös ut våglängden ur \\(v=f\\lambda\\). Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\).</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.48",
@@ -9640,7 +9882,8 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>Frekvensen är ett delat med periodtiden. Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\).</p>"
+    "ledtrad": "<p>Frekvensen är ett delat med periodtiden. Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\).</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.49",
@@ -9666,7 +9909,8 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\). För stående vågor avgör randvillkoren hur många halva eller fjärdedels våglängder som ryms.</p>"
+    "ledtrad": "<p>Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\). För stående vågor avgör randvillkoren hur många halva eller fjärdedels våglängder som ryms.</p>",
+    "traningsniva": 2
   },
   {
     "id": "2.50",
@@ -9693,7 +9937,8 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>Vid en fast ände måste linans ände hela tiden ha elongationen noll. Reflektionen får därför motsatt tecken.</p>"
+    "ledtrad": "<p>Vid en fast ände måste linans ände hela tiden ha elongationen noll. Reflektionen får därför motsatt tecken.</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.51",
@@ -9721,7 +9966,8 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>Bestäm först perioden. Eftersom punkten startar i jämviktsläget och rör sig uppåt används en sinusfunktion.</p>"
+    "ledtrad": "<p>Bestäm först perioden. Eftersom punkten startar i jämviktsläget och rör sig uppåt används en sinusfunktion.</p>",
+    "traningsniva": 4
   },
   {
     "id": "2.52",
@@ -9749,7 +9995,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.53",
@@ -9776,7 +10023,8 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>Frekvensen bestäms av källan och är oförändrad när vågen passerar gränsen.</p>"
+    "ledtrad": "<p>Frekvensen bestäms av källan och är oförändrad när vågen passerar gränsen.</p>",
+    "traningsniva": 3
   },
   {
     "id": "2.54",
@@ -9828,7 +10076,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>De närmaste kanterna rör sig mot varandra med den relativa farten</p><div class=\"facit-matte\">\\[20+20=40\\ \\mathrm{cm/s}\\].</div></div></li><li><div class=\"facit-matte\">\\[t=\\frac{45}{40}=1{,}125\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pulserna börjar överlappa efter cirka \\(1{,}13\\ \\mathrm s\\).</p></div></div>",
         "ledtrad": "<p>Hur snabbt minskar avståndet mellan de två närmaste kanterna när pulserna rör sig mot varandra?</p>",
         "niva": "C",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -9836,12 +10085,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid superposition adderas elongationerna med tecken.</p></li><li><div class=\"facit-matte\">\\[y=+4{,}0+(-2{,}5)=+1{,}5\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den resulterande elongationen är \\(+1{,}5\\ \\mathrm{cm}\\).</p></div></div>",
         "ledtrad": "<p>Superpositionsprincipen innebär att pulsarnas elongationer adderas algebraiskt där de överlappar.</p>",
         "niva": "C",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.55",
@@ -9868,7 +10119,8 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\). För stående vågor avgör randvillkoren hur många halva eller fjärdedels våglängder som ryms.</p>"
+    "ledtrad": "<p>Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\). För stående vågor avgör randvillkoren hur många halva eller fjärdedels våglängder som ryms.</p>",
+    "traningsniva": 3
   },
   {
     "id": "2.56",
@@ -9896,7 +10148,8 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>Den markerade sträckan innehåller två hela våglängder. Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\).</p>"
+    "ledtrad": "<p>Den markerade sträckan innehåller två hela våglängder. Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\).</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.57",
@@ -9922,7 +10175,8 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>För en högerriktad våg \\(y(x,t)=F(x-vt)\\) har punktens tvärhastighet motsatt tecken mot kurvans lutning.</p>"
+    "ledtrad": "<p>För en högerriktad våg \\(y(x,t)=F(x-vt)\\) har punktens tvärhastighet motsatt tecken mot kurvans lutning.</p>",
+    "traningsniva": 2
   },
   {
     "id": "2.58",
@@ -9978,7 +10232,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.60",
@@ -10005,7 +10260,8 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>Bestäm först frekvensen i område 1. Samma frekvens gäller i område 2.</p>"
+    "ledtrad": "<p>Bestäm först frekvensen i område 1. Samma frekvens gäller i område 2.</p>",
+    "traningsniva": 2
   },
   {
     "id": "2.61",
@@ -10031,7 +10287,8 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>Pulsen förflyttas en ruta varje sekund. Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\).</p>"
+    "ledtrad": "<p>Pulsen förflyttas en ruta varje sekund. Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\).</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.62",
@@ -10057,7 +10314,8 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>Den fasta änden kan inte röra sig, så elongationen där måste hela tiden vara noll. För att den inkommande och reflekterade pulsen ska uppfylla detta måste den reflekterade pulsen få motsatt tecken.</p>"
+    "ledtrad": "<p>Den fasta änden kan inte röra sig, så elongationen där måste hela tiden vara noll. För att den inkommande och reflekterade pulsen ska uppfylla detta måste den reflekterade pulsen få motsatt tecken.</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.63",
@@ -10081,7 +10339,8 @@ window.BANK2 = [
     "ledtrad": "<p>När pulserna ligger ovanpå varandra gäller superpositionsprincipen.</p>",
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.64",
@@ -10107,7 +10366,8 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>En hel våglängd motsvarar \\(360^\\circ=2\\pi\\) rad och en hel period \\(T\\). Vad motsvarar då en halv våglängd?</p>"
+    "ledtrad": "<p>En hel våglängd motsvarar \\(360^\\circ=2\\pi\\) rad och en hel period \\(T\\). Vad motsvarar då en halv våglängd?</p>",
+    "traningsniva": 2
   },
   {
     "id": "2.65",
@@ -10135,7 +10395,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.66",
@@ -10164,7 +10425,8 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>Våghastigheten fås av pulsens förflyttning mellan ögonblicksbilderna.</p>"
+    "ledtrad": "<p>Våghastigheten fås av pulsens förflyttning mellan ögonblicksbilderna.</p>",
+    "traningsniva": 2
   },
   {
     "id": "2.67",
@@ -10194,7 +10456,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.68",
@@ -10223,7 +10486,8 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>Använd brytningslagen och mät vinklarna mot normalen. Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\).</p>"
+    "ledtrad": "<p>Använd brytningslagen och mät vinklarna mot normalen. Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\).</p>",
+    "traningsniva": 3
   },
   {
     "id": "2.69",
@@ -10249,7 +10513,8 @@ window.BANK2 = [
       "Superposition och stående vågor"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 4
   },
   {
     "id": "2.70",
@@ -10280,7 +10545,8 @@ window.BANK2 = [
     "ledtrad": "<p>Samma stränglängd och resonansform innebär oförändrad våglängd. Därför är \\(f\\propto v\\), och för strängen gäller \\(v\\propto\\sqrt F\\).</p>",
     "omrTidigare": [
       "vagrorelser"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.71",
@@ -10311,7 +10577,8 @@ window.BANK2 = [
     "ledtrad": "<p>Lös ut våglängden ur \\(v=f\\lambda\\). Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\).</p>",
     "omrTidigare": [
       "ljudvagor"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.72",
@@ -10342,7 +10609,8 @@ window.BANK2 = [
     "ledtrad": "<p>Ekot innebär att ljudet färdas både till väggen och tillbaka.</p>",
     "omrTidigare": [
       "ljudvagor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.73",
@@ -10367,7 +10635,8 @@ window.BANK2 = [
     "ledtrad": "<p>I grundtonen för ett öppet rör ryms en halv våglängd i röret.</p>",
     "familjTidigare": [
       "Resonans i luftpelare"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.74",
@@ -10392,7 +10661,8 @@ window.BANK2 = [
     "ledtrad": "<p>I grundtonen för ett halvöppet rör ryms en fjärdedels våglängd.</p>",
     "familjTidigare": [
       "Resonans i luftpelare"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.75",
@@ -10417,7 +10687,8 @@ window.BANK2 = [
     "ledtrad": "<p>Ett öppet rör har resonanserna \\(f_n=nf_1\\). Första övertonen är \\(n=2\\).</p>",
     "familjTidigare": [
       "Resonans i luftpelare"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.76",
@@ -10442,7 +10713,8 @@ window.BANK2 = [
     "ledtrad": "<p>Skillnaden mellan två närliggande resonanslängder i ett halvöppet rör är en halv våglängd.</p>",
     "familjTidigare": [
       "Resonans i luftpelare"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.77",
@@ -10465,7 +10737,8 @@ window.BANK2 = [
     "ledtrad": "<p>Fem halva våglängder innebär att mönstret är fjärde övertonen.</p>",
     "familjTidigare": [
       "Resonans i luftpelare"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.78",
@@ -10521,7 +10794,8 @@ window.BANK2 = [
     "ledtrad": "<p>Pröva resonansserierna för öppet och halvöppet rör. Avgör först om röret är öppet i båda ändar eller slutet i ena.</p>",
     "familjTidigare": [
       "Resonans i luftpelare"
-    ]
+    ],
+    "traningsniva": 5
   },
   {
     "id": "2.80",
@@ -10544,7 +10818,8 @@ window.BANK2 = [
     "ledtrad": "<p>Grundtonen i ett öppet rör har \\(\\lambda=2L\\). Mätningen ger därför ljudhastigheten.</p>",
     "familjTidigare": [
       "Resonans i luftpelare"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "2.81",
@@ -10573,7 +10848,8 @@ window.BANK2 = [
       "Ljudvågors fart, grundton och övertoner"
     ],
     "familjNyckelFöreHierarki": "ljudvagor__ljudvagor_fart_grundton_och_overtoner",
-    "ledtrad": "<p>Tre noder i det öppna röret betyder att mönstret är andra övertonen.</p>"
+    "ledtrad": "<p>Tre noder i det öppna röret betyder att mönstret är andra övertonen.</p>",
+    "traningsniva": 2
   },
   {
     "id": "2.82",
@@ -10598,7 +10874,8 @@ window.BANK2 = [
     "ledtrad": "<p>I ett halvöppet rör följs grundtonen av första övertonen, andra övertonen och så vidare. Frekvenserna är</p>",
     "familjTidigare": [
       "Resonans i luftpelare"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.83",
@@ -10629,7 +10906,8 @@ window.BANK2 = [
     "ledtrad": "<p>Ekot färdas sträckan till väggen två gånger. Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\).</p>",
     "omrTidigare": [
       "ljudvagor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.84",
@@ -10652,7 +10930,8 @@ window.BANK2 = [
     "ledtrad": "<p>Avgör först om röret är öppet i båda ändar eller slutet i ena. Det bestämmer om längden motsvarar multiplar av \\(\\lambda/2\\) eller udda multiplar av \\(\\lambda/4\\).</p>",
     "familjTidigare": [
       "Resonans i luftpelare"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.85",
@@ -10733,7 +11012,8 @@ window.BANK2 = [
     "ledtrad": "<p>Grundtonen i ett halvöppet rör har \\(L=\\lambda/4\\). Avgör först om röret är öppet i båda ändar eller slutet i ena.</p>",
     "familjTidigare": [
       "Resonans i luftpelare"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.88",
@@ -10761,7 +11041,8 @@ window.BANK2 = [
       "Ljudvågors fart, grundton och övertoner"
     ],
     "familjNyckelFöreHierarki": "ljudvagor__ljudvagor_fart_grundton_och_overtoner",
-    "ledtrad": "<p>Avståndet mellan två intilliggande noder är en halv våglängd.</p>"
+    "ledtrad": "<p>Avståndet mellan två intilliggande noder är en halv våglängd.</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.89",
@@ -10786,7 +11067,8 @@ window.BANK2 = [
     "ledtrad": "<p>Ett halvöppet rör har frekvenserna \\(f_1,3f_1,5f_1,\\ldots\\). Första övertonen är därför \\(3f_1\\).</p>",
     "familjTidigare": [
       "Resonans i luftpelare"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.90",
@@ -10851,7 +11133,8 @@ window.BANK2 = [
       "Ljudvågors fart, grundton och övertoner"
     ],
     "familjNyckelFöreHierarki": "ljudvagor__ljudvagor_fart_grundton_och_overtoner",
-    "ledtrad": "<p>Pulveransamlingarna markerar noder. Avståndet mellan intilliggande noder är \\(\\lambda/2\\).</p>"
+    "ledtrad": "<p>Pulveransamlingarna markerar noder. Avståndet mellan intilliggande noder är \\(\\lambda/2\\).</p>",
+    "traningsniva": 3
   },
   {
     "id": "2.92",
@@ -10874,7 +11157,8 @@ window.BANK2 = [
     "ledtrad": "<p>Tre halva våglängder betyder att mönstret är andra övertonen.</p>",
     "familjTidigare": [
       "Resonans i luftpelare"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.93",
@@ -10897,7 +11181,8 @@ window.BANK2 = [
     "ledtrad": "<p>Skillnaden mellan på varandra följande resonanslängder i ett halvöppet rör är \\(\\lambda/2\\).</p>",
     "familjTidigare": [
       "Resonans i luftpelare"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.94",
@@ -10921,7 +11206,8 @@ window.BANK2 = [
     "ledtrad": "<p>Avgör först om röret är öppet i båda ändar eller slutet i ena. Det bestämmer om längden motsvarar multiplar av \\(\\lambda/2\\) eller udda multiplar av \\(\\lambda/4\\).</p>",
     "familjTidigare": [
       "Resonans i luftpelare"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.95",
@@ -10994,7 +11280,8 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "dB",
     "familjNyckelTidigare": "ljud_horsel__ljudniva_och_decibel",
-    "ledtrad": "<p>Ljudnivån jämför intensiteten med hörtröskelns referensintensitet \\(I_0\\).</p>"
+    "ledtrad": "<p>Ljudnivån jämför intensiteten med hörtröskelns referensintensitet \\(I_0\\).</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.97",
@@ -11017,7 +11304,8 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": null,
     "familjNyckelTidigare": "ljud_horsel__ljudniva_och_decibel",
-    "ledtrad": "<p>Ljudnivå är logaritmisk: \\(L=10\\log_{10}(I/I_0)\\). När flera oberoende källor verkar samtidigt adderar du intensiteterna – inte decibeltalen direkt.</p>"
+    "ledtrad": "<p>Ljudnivå är logaritmisk: \\(L=10\\log_{10}(I/I_0)\\). När flera oberoende källor verkar samtidigt adderar du intensiteterna – inte decibeltalen direkt.</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.98",
@@ -11038,7 +11326,8 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "ljud_horsel__ljudintensitet_och_horsel",
-    "ledtrad": "<p>Effekten fördelas jämnt över ytan av en sfär med radien \\(r\\).</p>"
+    "ledtrad": "<p>Effekten fördelas jämnt över ytan av en sfär med radien \\(r\\).</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.99",
@@ -11061,7 +11350,8 @@ window.BANK2 = [
     "familjNyckelTidigare": "ljud_horsel__ljudniva_och_decibel",
     "ledtrad": "<p>Maskinerna är oberoende, så deras intensiteter adderas. Två lika stora intensiteter ger \\(I_{\\text{tot}}=2I\\).</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "2.100",
@@ -11086,7 +11376,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Ljudintensitet och ljudnivå",
       "Infraljud, ultraljud och dopplereffekt"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.101",
@@ -11109,7 +11400,8 @@ window.BANK2 = [
     "familjNyckelTidigare": "ljud_horsel__ljudniva_och_decibel",
     "ledtrad": "<p>När ljudet sprids fritt åt alla håll avtar intensiteten som \\(1/r^2\\). När avståndet ökar används därför nivåminskningen \\(20\\log_{10}(r_2/r_1)\\).</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 3
   },
   {
     "id": "2.102",
@@ -11132,7 +11424,8 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "dB",
     "familjNyckelTidigare": "ljud_horsel__ljudniva_och_decibel",
-    "ledtrad": "<p>Man kan inte ta medelvärdet av decibelvärden direkt. Räkna om varje nivå till intensitet, väg samman efter hur länge nivån varar och räkna sedan tillbaka till decibel.</p>"
+    "ledtrad": "<p>Man kan inte ta medelvärdet av decibelvärden direkt. Räkna om varje nivå till intensitet, väg samman efter hur länge nivån varar och räkna sedan tillbaka till decibel.</p>",
+    "traningsniva": 4
   },
   {
     "id": "2.103",
@@ -11155,7 +11448,8 @@ window.BANK2 = [
     "familjNyckelTidigare": "ljud_horsel__ljudniva_och_decibel",
     "ledtrad": "<p>Lös först ut intensiteten ur decibeldefinitionen. Ljudnivå är logaritmisk: \\(L=10\\log_{10}(I/I_0)\\).</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 3
   },
   {
     "id": "2.104",
@@ -11178,7 +11472,8 @@ window.BANK2 = [
     "familjNyckelTidigare": "ljud_horsel__ljudniva_och_decibel",
     "ledtrad": "<p>Omvandla först 82 dB till intensitet. Hur påverkar sedan avståndet, de fyra maskinerna och skärmen denna intensitet? Omvandla till dB sist.</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 5
   },
   {
     "id": "2.105",
@@ -11201,7 +11496,8 @@ window.BANK2 = [
     "familjNyckelTidigare": "ljud_horsel__ljudniva_och_decibel",
     "ledtrad": "<p>Sätt den närmaste punktens avstånd till \\(r_1\\). Den andra ligger då på \\(r_2=r_1+5{,}0\\ \\mathrm m\\). Nivåskillnaden är \\(6{,}0\\ \\mathrm{dB}\\).</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 5
   },
   {
     "id": "2.106",
@@ -11230,7 +11526,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Infraljud och ultraljud"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.107",
@@ -11259,7 +11556,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Infraljud och ultraljud"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.108",
@@ -11286,7 +11584,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Infraljud, ultraljud och dopplereffekt"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.109",
@@ -11315,7 +11614,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Infraljud och ultraljud"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.110",
@@ -11343,7 +11643,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Infraljud, ultraljud och dopplereffekt"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.111",
@@ -11372,7 +11673,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Infraljud och ultraljud"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.112",
@@ -11403,7 +11705,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Infraljud, ultraljud och dopplereffekt"
     ],
-    "svarVardesiffror": 2
+    "svarVardesiffror": 2,
+    "traningsniva": 2
   },
   {
     "id": "2.113",
@@ -11430,7 +11733,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Infraljud, ultraljud och dopplereffekt"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.114",
@@ -11457,7 +11761,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Infraljud, ultraljud och dopplereffekt"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.115",
@@ -11488,7 +11793,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Infraljud, ultraljud och dopplereffekt"
     ],
-    "svarVardesiffror": 2
+    "svarVardesiffror": 2,
+    "traningsniva": 2
   },
   {
     "id": "2.116",
@@ -11638,7 +11944,8 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>Diffraktion blir tydlig när öppningens bredd är jämförbar med våglängden.</p>"
+    "ledtrad": "<p>Diffraktion blir tydlig när öppningens bredd är jämförbar med våglängden.</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.120",
@@ -11664,7 +11971,8 @@ window.BANK2 = [
       "Vågrörelsers fart, reflektion och brytning"
     ],
     "familjNyckelFöreHierarki": "vagrorelser__vagrorelser_fart_reflektion_och_brytning",
-    "ledtrad": "<p>Frekvensen anger hur ofta vågtoppar lämnar källan och måste vara densamma på båda sidor om gränsen.</p>"
+    "ledtrad": "<p>Frekvensen anger hur ofta vågtoppar lämnar källan och måste vara densamma på båda sidor om gränsen.</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.121",
@@ -11780,7 +12088,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.124",
@@ -11858,7 +12167,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "2.126",
@@ -12026,7 +12336,8 @@ window.BANK2 = [
     "ledtrad": "<p>Tre bukar betyder \\(n=3\\), alltså andra övertonen. Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\).</p>",
     "omrTidigare": [
       "ljudvagor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.132",
@@ -12057,7 +12368,8 @@ window.BANK2 = [
     "ledtrad": "<p>Fyra halva våglängder ryms på sträckan. Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\).</p>",
     "omrTidigare": [
       "ljudvagor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.133",
@@ -12112,7 +12424,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f_3=3f_1=3\\cdot340=1020\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tonen i den undre bilden har frekvensen \\(1020\\ \\mathrm{Hz}\\).</p></div></div>",
         "ledtrad": "<p>I en öppen pipa gäller \\(L=n\\lambda_n/2\\) och \\(f_n=nf_1\\). Den undre figuren har tre halva våglängder och visar därför den andra övertonen, \\(n=3\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -12120,9 +12433,11 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda_1=\\frac{v}{f_1}=\\frac{340}{340}=1{,}00\\ \\mathrm m\\]</div></li><li><div class=\"facit-matte\">\\[L=\\frac{\\lambda_1}{2}=0{,}50\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pipans längd är \\(0{,}50\\ \\mathrm m\\).</p></div></div>",
         "ledtrad": "<p>I en öppen pipa gäller \\(L=n\\lambda_n/2\\) och \\(f_n=nf_1\\). Den undre figuren har tre halva våglängder och visar därför den andra övertonen, \\(n=3\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       }
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.134",
@@ -12153,7 +12468,8 @@ window.BANK2 = [
     "ledtrad": "<p>Två bukar betyder andra harmoniska svängningen. För en sträng som är fixerad i båda ändar är då \\(L=\\lambda\\).</p>",
     "omrTidigare": [
       "ljudvagor"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.135",
@@ -12182,7 +12498,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågformeln: \\(f=v/\\lambda\\)</p><p>En öppen ände ger en buk i luftpartiklarnas rörelse, en stängd ände ger en nod. Avläs hur stor del av en våglängd som ryms i varje pipa.</p></li><li><p class=\"facit-rubrik\">Pipa A: \\(L=\\lambda_A/2\\)</p><p>A har en buk i varje ände och en nod i mitten: en halv våglängd ryms i 0,80 m.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\lambda_A&=2\\cdot0{,}80=1{,}60\\ \\mathrm m\\\\f_A&=340/1{,}60=212{,}5\\ \\mathrm{Hz}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pipa B: \\(L=3\\lambda_B/4\\)</p><p>Från noden längst ned till buken överst ryms tre fjärdedels våglängd i 0,60 m.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\lambda_B&=4\\cdot0{,}60/3=0{,}80\\ \\mathrm m\\\\f_B&=340/0{,}80=425\\ \\mathrm{Hz}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pipa C: \\(L=\\lambda_C/4\\)</p><p>C har en nod nedtill och en buk upptill: en fjärdedels våglängd ryms i 0,45 m.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\lambda_C&=4\\cdot0{,}45=1{,}80\\ \\mathrm m\\\\f_C&=340/1{,}80\\approx188{,}9\\ \\mathrm{Hz}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: cirka 213 Hz. B: 425 Hz. C: cirka 189 Hz.</p></div>",
         "ledtrad": "<p>Avgör först om röret är öppet i båda ändar eller slutet i ena. Det bestämmer om längden motsvarar multiplar av \\(\\lambda/2\\) eller udda multiplar av \\(\\lambda/4\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -12190,14 +12507,16 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna frekvenserna med \\(f=v/\\lambda\\)</p><p>Mönstren i figuren ger \\(\\lambda_A=2\\cdot0,80=1,60\\) m, \\(\\lambda_B=4\\cdot0,60/3=0,80\\) m och \\(\\lambda_C=4\\cdot0,45=1,80\\) m.</p><div class=\"facit-matte\">\\[\\begin{aligned}f_A&=212{,}5\\ \\mathrm{Hz}\\\\f_B&=425\\ \\mathrm{Hz}\\\\f_C&\\approx188{,}9\\ \\mathrm{Hz}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför skillnaderna: \\(\\Delta f=|f_i-f_j|\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}|f_A-f_C|&\\approx23{,}6\\ \\mathrm{Hz}\\\\|f_B-f_A|&=212{,}5\\ \\mathrm{Hz}\\\\|f_B-f_C|&\\approx236{,}1\\ \\mathrm{Hz}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A och C ligger närmast varandra, med cirka 24 Hz skillnad.</p></div>",
         "ledtrad": "<p>Avgör först om röret är öppet i båda ändar eller slutet i ena. Det bestämmer om längden motsvarar multiplar av \\(\\lambda/2\\) eller udda multiplar av \\(\\lambda/4\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Resonans i luftpelare"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 3
   },
   {
     "id": "2.136",
@@ -12225,7 +12544,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.137",
@@ -12253,7 +12573,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.138",
@@ -12281,7 +12602,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.139",
@@ -12309,7 +12631,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.140",
@@ -12338,7 +12661,8 @@ window.BANK2 = [
       "Ljudvågors fart, grundton och övertoner"
     ],
     "familjNyckelFöreHierarki": "ljudvagor__ljudvagor_fart_grundton_och_overtoner",
-    "ledtrad": "<p>En halvöppen pipa har nod vid den stängda änden och buk vid den öppna. Figuren rymmer \\(3/4\\) våglängd, vilket betyder att den visar första övertonen.</p>"
+    "ledtrad": "<p>En halvöppen pipa har nod vid den stängda änden och buk vid den öppna. Figuren rymmer \\(3/4\\) våglängd, vilket betyder att den visar första övertonen.</p>",
+    "traningsniva": 2
   },
   {
     "id": "2.141",
@@ -12361,7 +12685,8 @@ window.BANK2 = [
     "ledtrad": "<p>I ett öppet rör är båda ändarna förskjutningsbukar. De fyra markerade inre noderna visar att mönstret är tredje övertonen.</p>",
     "familjTidigare": [
       "Resonans i luftpelare"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.142",
@@ -12384,7 +12709,8 @@ window.BANK2 = [
     "ledtrad": "<p>Fem kvarts våglängder ryms i den halvöppna pipan. Det är resonansen \\(5f_1\\), alltså den andra övertonen.</p>",
     "familjTidigare": [
       "Resonans i luftpelare"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.143",
@@ -12408,7 +12734,8 @@ window.BANK2 = [
     "ledtrad": "<p>För samma längd har en öppen pipa grundvåglängden \\(2L\\), medan en halvöppen pipa har grundvåglängden \\(4L\\).</p>",
     "familjTidigare": [
       "Resonans i luftpelare"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.144",
@@ -13809,7 +14136,8 @@ window.BANK2 = [
       "Elektriskt fält, potential och kraft"
     ],
     "familjNyckelFöreHierarki": "elektriska_falt__elektriska_falt_potential_och_kraft",
-    "ledtrad": "<p>Kraften på en laddning i ett elektriskt fält är \\(F=qE\\). Kraftens storlek fås med laddningens belopp.</p>"
+    "ledtrad": "<p>Kraften på en laddning i ett elektriskt fält är \\(F=qE\\). Kraftens storlek fås med laddningens belopp.</p>",
+    "traningsniva": 1
   },
   {
     "id": "3.2",
@@ -13863,7 +14191,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla till SI-enheter</p><div class=\"facit-matte\">\\[U=2{,}4\\,\\text{kV}=2400\\,\\text{V},\\qquad d=3{,}0\\,\\text{cm}=0{,}030\\,\\text{m}.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm fältstyrkan</p><p>Fältet mellan plattorna är homogent:</p><div class=\"facit-matte\">\\[E=\\frac Ud=\\frac{2400}{0{,}030}=8{,}0\\cdot10^4\\,\\text{N/C}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}0\\cdot10^4\\,\\text{N/C}\\).</p></div>",
         "ledtrad": "<p>Mellan parallella plattor är fältet homogent och \\(E=U/d\\). Omvandla \\(2{,}4\\ \\mathrm{kV}\\) till volt och \\(3{,}0\\ \\mathrm{cm}\\) till meter.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -13871,9 +14200,11 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla till SI-enheter</p><div class=\"facit-matte\">\\[U=2{,}4\\,\\text{kV}=2400\\,\\text{V},\\qquad d=3{,}0\\,\\text{cm}=0{,}030\\,\\text{m}.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm fältstyrkan</p><p>Fältet mellan plattorna är homogent:</p><div class=\"facit-matte\">\\[E=\\frac Ud=\\frac{2400}{0{,}030}=8{,}0\\cdot10^4\\,\\text{N/C}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna kraften på protonen</p><p>Protonens laddning är positiv och har beloppet \\(e=1{,}602\\cdot10^{-19}\\,\\text{C}\\). Kraften verkar i fältets riktning:</p><div class=\"facit-matte\">\\[F=eE=1{,}602\\cdot10^{-19}\\cdot8{,}0\\cdot10^4=1{,}2816\\cdot10^{-14}\\,\\text{N}.\\]</div></li><li><p class=\"facit-rubrik\">Använd Newtons andra lag</p><div class=\"facit-matte\">\\[a=\\frac F{m_p}=\\frac{1{,}2816\\cdot10^{-14}}{1{,}67\\cdot10^{-27}}\\approx7{,}674\\cdot10^{12}\\,\\text{m/s}^2.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär \\(7{,}7\\cdot10^{12}\\,\\text{m/s}^2\\), i fältets riktning.</p></div>",
         "ledtrad": "<p>Mellan parallella plattor är fältet homogent och \\(E=U/d\\). Omvandla \\(2{,}4\\ \\mathrm{kV}\\) till volt och \\(3{,}0\\ \\mathrm{cm}\\) till meter.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       }
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.3",
@@ -13931,7 +14262,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[|q|E=mg\\Rightarrow |q|=\\frac{mg}{E}\\]</div></li><li><div class=\"facit-matte\">\\[|q|=\\frac{4{,}8\\cdot10^{-15}\\cdot9{,}82}{1{,}5\\cdot10^5}=3{,}14\\cdot10^{-19}\\ \\mathrm C\\]</div></li><li><div class=\"facit-matte\">\\[q=-3{,}14\\cdot10^{-19}\\ \\mathrm C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Droppen måste vara negativt laddad och har \\(q\\approx-3{,}14\\cdot10^{-19}\\ \\mathrm C\\).</p></div></div>",
         "ledtrad": "<p>Droppen svävar, så nettokraften är noll. Tyngdkraften är nedåt och den elektriska kraften måste vara uppåt. Eftersom fältet är riktat nedåt måste laddningen vara negativ.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -13939,9 +14271,11 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[n=\\frac{|q|}{e}=\\frac{3{,}14\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}=1{,}96\\approx2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det motsvarar ungefär 2 elementarladdningar.</p></div></div>",
         "ledtrad": "<p>Droppen svävar, så nettokraften är noll. Tyngdkraften är nedåt och den elektriska kraften måste vara uppåt. Eftersom fältet är riktat nedåt måste laddningen vara negativ.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 1
       }
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.4",
@@ -14120,7 +14454,8 @@ window.BANK2 = [
     "ledtrad": "<p>Ledaren är vinkelrät mot fältet, så \\(\\sin90^\\circ=1\\) i \\(F=BIl\\sin\\theta\\).</p>",
     "familjTidigare": [
       "Magnetfält kring strömledare"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.8",
@@ -14152,7 +14487,8 @@ window.BANK2 = [
         1.1772,
         1.1760000000000002
       ]
-    }
+    },
+    "traningsniva": 3
   },
   {
     "id": "3.9",
@@ -14178,7 +14514,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält kring strömledare"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.10",
@@ -14206,7 +14543,8 @@ window.BANK2 = [
     "ledtrad": "<p>När hastigheten är vinkelrät mot magnetfältet är kraftens storlek \\(F=|q|vB\\).</p>",
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.11",
@@ -14259,7 +14597,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[qvB=\\frac{mv^2}{r}\\Rightarrow r=\\frac{mv}{qB}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetkraften är hela tiden vinkelrät mot hastigheten och fungerar därför som centripetalkraft. Banan blir cirkulär.</p></div></div>",
         "ledtrad": "<p>Magnetkraften \\(F=qvB\\) är hela tiden vinkelrät mot hastigheten. Vad gör en sådan kraft med farten och med riktningen?</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -14267,12 +14606,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[qvB=\\frac{mv^2}{r}\\Rightarrow r=\\frac{mv}{qB}\\]</div></li><li><div class=\"facit-matte\">\\[r=\\frac{1{,}67\\cdot10^{-27}\\cdot3{,}0\\cdot10^6}{1{,}602\\cdot10^{-19}\\cdot0{,}20}=0{,}156\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Banradien är cirka \\(0{,}156\\ \\mathrm m\\), alltså 0,16 m.</p></div></div>",
         "ledtrad": "<p>Magnetkraften fungerar som centripetalkraft: \\(qvB=\\frac{mv^2}{r}\\). Lös ut \\(r\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.12",
@@ -14296,7 +14637,8 @@ window.BANK2 = [
     "ledtrad": "<p>Skriv kraften från varje fält separat: \\(F_E=qE\\) och \\(F_B=qvB\\). Om partikeln går rakt fram måste krafterna balansera; vid cirkelbana ger magnetkraften centripetalkraften.</p>",
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 5
   },
   {
     "id": "3.13",
@@ -14319,7 +14661,8 @@ window.BANK2 = [
     "ledtrad": "<p>Kompassnålen är en liten stavmagnet. Jordens magnetfält vrider den tills nålen ligger längs fältet.</p>",
     "familjTidigare": [
       "Jordens magnetfält och kompass"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.14",
@@ -14343,7 +14686,8 @@ window.BANK2 = [
     "ledtrad": "<p>Inklinationsvinkeln mäts nedåt från vågrätt läge. Den vågräta komposanten är därför närliggande katet och den lodräta motstående katet.</p>",
     "familjTidigare": [
       "Jordens magnetfält och kompass"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.15",
@@ -14368,7 +14712,8 @@ window.BANK2 = [
     "ledtrad": "<p>Fältet från en lång rak ledare är \\(B=\\mu_0I/(2\\pi r)\\). Se kompassnålen som en liten magnet som ställer in sig efter det resulterande magnetfältet.</p>",
     "familjTidigare": [
       "Jordens magnetfält och kompass"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.16",
@@ -14392,7 +14737,8 @@ window.BANK2 = [
     "ledtrad": "<p>Faradays induktionslag ger spänningens storlek. Börja med magnetflödet \\(\\Phi=BA\\cos\\theta\\).</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.17",
@@ -14445,7 +14791,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\varepsilon=Blv=0{,}75\\cdot0{,}40\\cdot6{,}0=1{,}8\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den inducerade spänningen är \\(1{,}8\\ \\mathrm V\\).</p></div></div>",
         "ledtrad": "<p>En stav som rör sig vinkelrätt mot både sin egen längd och magnetfältet får en inducerad spänning.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -14453,7 +14800,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Laddningarna påverkas av magnetkraften \\(q\\mathbf v\\times\\mathbf B\\). Positiva och negativa laddningar drivs åt motsatta håll tills ett elektriskt fält balanserar magnetkraften.</p></div></div>",
         "ledtrad": "<p>En stav som rör sig vinkelrätt mot både sin egen längd och magnetfältet får en inducerad spänning.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "omrTidigare": [
@@ -14461,7 +14809,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.18",
@@ -14492,7 +14841,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\varepsilon=Blv=0{,}60\\cdot0{,}20\\cdot1{,}5=0{,}180\\ \\mathrm V\\]</div></li><li><div class=\"facit-matte\">\\[I=\\frac{\\varepsilon}{R}=\\frac{0{,}180}{0{,}80}=0{,}225\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den inducerade strömmen är \\(0{,}225\\ \\mathrm A\\).</p></div></div>",
         "ledtrad": "<p>Börja med magnetflödet \\(\\Phi=BA\\cos\\theta\\). Den inducerade emk:n bestäms av hur snabbt flödet ändras: \\(|\\mathcal E|=N|\\Delta\\Phi/\\Delta t|\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -14500,7 +14850,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[F=BIl=0{,}60\\cdot0{,}225\\cdot0{,}20=0{,}0270\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den magnetiska bromskraften är \\(0{,}0270\\ \\mathrm N\\), riktad mot rörelsen.</p></div></div>",
         "ledtrad": "<p>Börja med magnetflödet \\(\\Phi=BA\\cos\\theta\\). Den inducerade emk:n bestäms av hur snabbt flödet ändras: \\(|\\mathcal E|=N|\\Delta\\Phi/\\Delta t|\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 3
       },
       {
         "etikett": "c",
@@ -14508,7 +14859,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[P_{\\mathrm{mek}}=Fv=0{,}0270\\cdot1{,}5=0{,}0405\\ \\mathrm W\\]</div></li><li><div class=\"facit-matte\">\\[P_{\\mathrm{el}}=I^2R=(0{,}225)^2\\cdot0{,}80=0{,}0405\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den mekaniska effekten och värmeeffekten blir båda \\(0{,}0405\\ \\mathrm W\\), vilket visar energibevarandet.</p></div></div>",
         "ledtrad": "<p>Börja med magnetflödet \\(\\Phi=BA\\cos\\theta\\). Den inducerade emk:n bestäms av hur snabbt flödet ändras: \\(|\\mathcal E|=N|\\Delta\\Phi/\\Delta t|\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       }
     ],
     "omrTidigare": [
@@ -14516,7 +14868,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "3.19",
@@ -14540,7 +14893,8 @@ window.BANK2 = [
     "ledtrad": "<p>Periodtiden är ett delat med frekvensen. Läs av toppvärdet och vinkelfrekvensen ur sinusuttrycket.</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.20",
@@ -14570,7 +14924,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[U_{\\max}=\\sqrt2\\,U_{\\mathrm{eff}}=\\sqrt2\\cdot230=325\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Toppvärdet är \\(325\\ \\mathrm V\\).</p></div></div>",
         "ledtrad": "<p>För en sinusformad spänning är toppvärdet \\(\\sqrt2\\) gånger effektivvärdet.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -14578,12 +14933,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[P=\\frac{U_{\\mathrm{eff}}^2}{R}=\\frac{230^2}{46}=1{,}15\\cdot10^3\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medeleffekten är \\(1{,}15\\ \\mathrm{kW}\\).</p></div></div>",
         "ledtrad": "<p>För en sinusformad spänning är toppvärdet \\(\\sqrt2\\) gånger effektivvärdet.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.21",
@@ -14640,7 +14997,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Här är</p><div class=\"facit-matte\">\\[\\omega=100\\pi\\,\\mathrm{rad/s}\\].</div></div></li><li><p>Eftersom \\(\\omega=2\\pi f\\) blir \\(f=50\\,\\mathrm{Hz}\\).</p></li></ol></div>",
         "ledtrad": "<p>Läs av toppvärdet och vinkelfrekvensen ur sinusuttrycket. Använd \\(U_{eff}=U_{max}/\\sqrt2\\) och \\(\\omega=2\\pi f\\).</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -14648,7 +15006,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[U_{\\mathrm{eff}}=U_{\\max}/\\sqrt2=170/\\sqrt2\\approx120{,}2\\,\\mathrm V\\].</div></li></ol></div>",
         "ledtrad": "<p>Läs av toppvärdet och vinkelfrekvensen ur sinusuttrycket. Använd \\(U_{eff}=U_{max}/\\sqrt2\\) och \\(\\omega=2\\pi f\\).</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "c",
@@ -14656,7 +15015,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Först \\(U_{\\mathrm{eff}}\\approx120{,}2\\,\\mathrm V\\).</p></li><li><div class=\"facit-berakning\"><p>Då</p><div class=\"facit-matte\">\\[I_{\\mathrm{eff}}=U_{\\mathrm{eff}}/R\\approx120{,}2/34=3{,}54\\,\\mathrm A\\].</div></div></li></ol></div>",
         "ledtrad": "<p>Läs av toppvärdet och vinkelfrekvensen ur sinusuttrycket. Använd \\(U_{eff}=U_{max}/\\sqrt2\\) och \\(\\omega=2\\pi f\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "d",
@@ -14664,13 +15024,15 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(P=U_{\\mathrm{eff}}^2/R\\approx425\\,\\mathrm W\\) och \\(t=180\\,\\mathrm s\\).</p></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[E=Pt\\approx7{,}65\\cdot10^4\\,\\mathrm J\\].</div></div></li></ol></div>",
         "ledtrad": "<p>Läs av toppvärdet och vinkelfrekvensen ur sinusuttrycket. Använd \\(U_{eff}=U_{max}/\\sqrt2\\) och \\(\\omega=2\\pi f\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "ledtrad": "<p>Jämför \\(u(t)=170\\sin(100\\pi t)\\) med \\(u(t)=U_{\\max}\\sin(\\omega t)\\).</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.22",
@@ -14694,7 +15056,8 @@ window.BANK2 = [
     "ledtrad": "<p>En ideal spoles induktiva reaktans är proportionell mot frekvensen.</p>",
     "familjTidigare": [
       "Spole, kondensator och resonans i växelström"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.23",
@@ -14864,7 +15227,8 @@ window.BANK2 = [
       "Elektriskt fält, potential och kraft"
     ],
     "familjNyckelFöreHierarki": "elektriska_falt__elektriska_falt_potential_och_kraft",
-    "ledtrad": "<p>Vid genomslag når fältstyrkan luftens gränsvärde. Använd \\(E=U/d\\).</p>"
+    "ledtrad": "<p>Vid genomslag når fältstyrkan luftens gränsvärde. Använd \\(E=U/d\\).</p>",
+    "traningsniva": 2
   },
   {
     "id": "3.26",
@@ -14893,7 +15257,8 @@ window.BANK2 = [
     "ledtrad": "<p>Den vågräta farten är konstant. Eftersom droppen är negativ och fältet pekar nedåt är den elektriska kraften och avböjningen uppåt.</p>",
     "omrTidigare": [
       "elektriska_falt"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "3.27",
@@ -14916,7 +15281,8 @@ window.BANK2 = [
     "ledtrad": "<p>Varje cirkulärt varv har omkretsen \\(\\pi d\\). Den sammanlagda trådlängden i fältet är därför</p>",
     "familjTidigare": [
       "Magnetfält i spole"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.28",
@@ -14941,7 +15307,8 @@ window.BANK2 = [
     "ledtrad": "<p>Magnetkraften fungerar som centripetalkraft: \\(qvB=\\frac{mv^2}{r}\\). Använd sedan \\(v=\\frac{2\\pi r}{T}\\) och se vad som händer med \\(v\\) och \\(r\\).</p>",
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 5
   },
   {
     "id": "3.29",
@@ -14966,7 +15333,8 @@ window.BANK2 = [
     "ledtrad": "<p>Ledningens fält är vinkelrätt mot Jordens vågräta fält. Kompassens vridning bestäms därför av hur stora de två fälten är i förhållande till varandra.</p>",
     "familjTidigare": [
       "Jordens magnetfält och kompass"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.30",
@@ -14991,7 +15359,8 @@ window.BANK2 = [
     "ledtrad": "<p>Permanentmagneten magnetiserar stålsträngen. När strängen svänger ändras magnetfältet och därmed magnetflödet genom spolen.</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.31",
@@ -15020,7 +15389,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "3.32",
@@ -15045,7 +15415,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd apparatens märkspänning och märkeffekt. Läs av toppvärdet och vinkelfrekvensen ur sinusuttrycket.</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.33",
@@ -15071,7 +15442,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält kring strömledare"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.34",
@@ -15097,7 +15469,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält i spole"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.35",
@@ -15123,7 +15496,8 @@ window.BANK2 = [
     "ledtrad": "<p>Utanför en stavmagnet går fältlinjerna från nordpol till sydpol. Fundera också på vad som händer med polerna om magneten delas i två delar.</p>",
     "omrTidigare": [
       "magnetism"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.36",
@@ -15146,7 +15520,8 @@ window.BANK2 = [
     "ledtrad": "<p>Kraften på en rak strömledare är \\(F=BIl\\sin\\theta\\), där \\(\\theta\\) är vinkeln mellan strömmen och fältet.</p>",
     "familjTidigare": [
       "Magnetfält kring strömledare"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.37",
@@ -15169,7 +15544,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd högerhandsregeln för kraften på en strömförande ledare: tummen i strömriktningen, fingrarna i magnetfältets riktning och handflatan i kraftens riktning.</p>",
     "familjTidigare": [
       "Magnetfält kring strömledare"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.38",
@@ -15196,7 +15572,8 @@ window.BANK2 = [
     "ledtrad": "<p>Skriv först jordens magnetfält i tesla och jämför fältstyrkorna genom att bilda en kvot. Järn påverkas starkt eftersom det kan magnetiseras i MR-kamerans fält.</p>",
     "omrTidigare": [
       "magnetism"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.39",
@@ -15223,7 +15600,8 @@ window.BANK2 = [
     "ledtrad": "<p>Mittpunkten ligger \\(r=0{,}060\\ \\mathrm m\\) från båda ledarna. Varje ledare skapar fältet</p>",
     "omrTidigare": [
       "magnetism"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.40",
@@ -15246,7 +15624,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Magnetfält och magnetisk kraft"
     ],
-    "ledtrad": "<p>Den del av staven som ligger mellan skenorna har längden \\(l=0{,}080\\ \\mathrm m\\). Beräkna först den magnetiska kraften med \\(F=BIl\\) och använd sedan \\(a=F/m\\).</p>"
+    "ledtrad": "<p>Den del av staven som ligger mellan skenorna har längden \\(l=0{,}080\\ \\mathrm m\\). Beräkna först den magnetiska kraften med \\(F=BIl\\) och använd sedan \\(a=F/m\\).</p>",
+    "traningsniva": 3
   },
   {
     "id": "3.41",
@@ -15269,7 +15648,8 @@ window.BANK2 = [
     "ledtrad": "<p>Kraftens storlek är \\(F=BIl\\sin\\theta\\). Den blir störst när ledaren är vinkelrät mot magnetfältet.</p>",
     "familjTidigare": [
       "Magnetfält kring strömledare"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.42",
@@ -15295,7 +15675,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält i spole"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.43",
@@ -15325,7 +15706,8 @@ window.BANK2 = [
     "ledtrad": "<p>Mellan likriktade strömmar är fältbidragen motriktade. Sätt avståndet från \\(6{,}0\\ \\mathrm A\\)-ledaren till \\(x\\).</p>",
     "omrTidigare": [
       "magnetism"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "3.44",
@@ -15352,7 +15734,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Magnetfält och magnetisk kraft"
     ],
-    "ledtrad": "<p>De korta sidorna är parallella med fältet och får ingen kraft. De långa sidorna är vinkelräta mot fältet och får lika stora men motriktade krafter.</p>"
+    "ledtrad": "<p>De korta sidorna är parallella med fältet och får ingen kraft. De långa sidorna är vinkelräta mot fältet och får lika stora men motriktade krafter.</p>",
+    "traningsniva": 5
   },
   {
     "id": "3.45",
@@ -15377,7 +15760,8 @@ window.BANK2 = [
     "ledtrad": "<p>Beräkna magnetkraften \\(F=qvB\\) och jämför den med tyngdkraften \\(mg\\).</p>",
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.46",
@@ -15401,7 +15785,8 @@ window.BANK2 = [
     "ledtrad": "<p>Magnetkraften \\(F=qvB\\) beror på laddningens storlek men inte på massan. Radien får du ur \\(qvB=\\frac{mv^2}{r}\\).</p>",
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.47",
@@ -15425,7 +15810,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd högerhandsregeln för en positiv laddning: hastighet, fält och kraft är vinkelräta mot varandra. En negativ laddning får kraften åt motsatt håll.</p>",
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.48",
@@ -15474,7 +15860,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Magnetkraften har storleken \\(F=|q|vB\\) och är hela tiden vinkelrät mot hastigheten.</p></li><li><p>Den ändrar därför riktningen men inte farten.</p></li></ol><p class=\"facit-svar\"><strong>Banan blir cirkulär.</strong></p></div>",
         "ledtrad": "<p>Vad händer när en kraft hela tiden är vinkelrät mot hastigheten?</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -15482,12 +15869,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Här är vinkeln mellan hastigheten och magnetfältet \\(0^\\circ\\).</p></li><li><div class=\"facit-berakning\"><p>Därför blir</p><div class=\"facit-matte\">\\[F=|q|vB\\sin0^\\circ=0\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Partikeln fortsätter rakt fram med oförändrad fart.</strong></p></div>",
         "ledtrad": "<p>Använd \\(F=|q|vB\\sin\\theta\\). Vad blir kraften när \\(\\theta=0^\\circ\\)?</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       }
     ],
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.49",
@@ -15511,7 +15900,8 @@ window.BANK2 = [
     "ledtrad": "<p>Magnetkraften fungerar som centripetalkraft, vilket ger \\(r=mv/(|q|B)\\).</p>",
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.50",
@@ -15535,7 +15925,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd den givna cyklotronperioden och beräkna därefter frekvensen.</p>",
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.51",
@@ -15559,7 +15950,8 @@ window.BANK2 = [
     "ledtrad": "<p>Båda jonerna har samma \\(v\\), \\(q\\) och \\(B\\), så radien är proportionell mot massan.</p>",
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.52",
@@ -15583,7 +15975,8 @@ window.BANK2 = [
     "ledtrad": "<p>Accelerationen ger \\(eU=\\frac{mv^2}{2}\\). I magnetfältet gäller \\(evB=\\frac{mv^2}{r}\\).</p>",
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.53",
@@ -15607,7 +16000,8 @@ window.BANK2 = [
     "ledtrad": "<p>Magnetkraften fungerar som centripetalkraft: \\(qvB=\\frac{mv^2}{r}\\). Lös ut \\(m\\) och jämför med kända partiklars massor.</p>",
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.54",
@@ -15635,7 +16029,8 @@ window.BANK2 = [
     "ledtrad": "<p>Ur \\(qvB=\\frac{mv^2}{r}\\) följer \\(p=mv=qBr\\). Åt vilket håll spåret böjer av visar laddningens tecken.</p>",
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.55",
@@ -15661,7 +16056,8 @@ window.BANK2 = [
     "ledtrad": "<p>Först fås farten ur \\(eU=mv^2/2\\). Det går också att kombinera energi- och radieformlerna direkt till \\(r=\\sqrt{2mU/e}/B\\).</p>",
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "3.56",
@@ -15685,7 +16081,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bara komposanten vinkelrätt mot fältet, \\(v\\sin25^\\circ\\), ger en magnetkraft och en cirkelrörelse. Komposanten längs fältet, \\(v\\cos25^\\circ\\), är konstant.</p>",
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "3.57",
@@ -15708,7 +16105,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd högerhandsregeln för kraften på en strömförande ledare: tummen i strömriktningen, fingrarna i magnetfältets riktning och handflatan i kraftens riktning.</p>",
     "familjTidigare": [
       "Magnetfält kring strömledare"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.58",
@@ -15731,7 +16129,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd högerhandsregeln för kraften på en strömförande ledare. Om strömmen vänds medan magnetfältet är oförändrat vänds också kraftens riktning.</p>",
     "familjTidigare": [
       "Magnetfält kring strömledare"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.59",
@@ -15754,7 +16153,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Magnetfält och magnetisk kraft"
     ],
-    "ledtrad": "<p>Använd högerhandsregeln för kraften på en strömförande ledare: tummen i strömriktningen, fingrarna i magnetfältets riktning och handflatan i kraftens riktning.</p>"
+    "ledtrad": "<p>Använd högerhandsregeln för kraften på en strömförande ledare: tummen i strömriktningen, fingrarna i magnetfältets riktning och handflatan i kraftens riktning.</p>",
+    "traningsniva": 1
   },
   {
     "id": "3.60",
@@ -15777,7 +16177,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Magnetfält och magnetisk kraft"
     ],
-    "ledtrad": "<p>Använd högerhandsregeln för kraften på en strömförande ledare: tummen i strömriktningen, fingrarna i magnetfältets riktning och handflatan i kraftens riktning.</p>"
+    "ledtrad": "<p>Använd högerhandsregeln för kraften på en strömförande ledare: tummen i strömriktningen, fingrarna i magnetfältets riktning och handflatan i kraftens riktning.</p>",
+    "traningsniva": 2
   },
   {
     "id": "3.61",
@@ -15801,7 +16202,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd högerhandsregeln för en positiv laddning: hastighet, fält och kraft är vinkelräta mot varandra.</p>",
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.62",
@@ -15825,7 +16227,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd högerhandsregeln för en positiv laddning: hastighet, fält och kraft är vinkelräta mot varandra. Elektronen är negativ, så kraften blir motsatt riktad.</p>",
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.63",
@@ -15851,7 +16254,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält i spole"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.64",
@@ -15877,7 +16281,8 @@ window.BANK2 = [
     "ledtrad": "<p>Varje ledare ligger i den andra ledarens cirkulära magnetfält. Högerhandsregeln ger en kraft på vardera ledaren riktad mot den andra.</p>",
     "omrTidigare": [
       "magnetism"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.65",
@@ -15903,7 +16308,8 @@ window.BANK2 = [
     "ledtrad": "<p>När den ena strömmen vänds vänds också den magnetiska kraften på båda ledarna.</p>",
     "omrTidigare": [
       "magnetism"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.66",
@@ -15929,7 +16335,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält kring strömledare"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.67",
@@ -15953,7 +16360,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd högerhandsregeln baklänges: magnetfältet är känt och kraftens riktning är känd. Bestäm vilken strömriktning som ger en kraft uppåt.</p>",
     "familjTidigare": [
       "Magnetfält kring strömledare"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.68",
@@ -15978,7 +16386,8 @@ window.BANK2 = [
     "ledtrad": "<p>Kraften på jonen pekar mot banans krökningscentrum. Använd högerhandsregeln för en positiv laddning: hastighet, fält och kraft är vinkelräta mot varandra.</p>",
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.69",
@@ -16001,7 +16410,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Magnetfält och magnetisk kraft"
     ],
-    "ledtrad": "<p>Sidorna parallella med fältet får ingen kraft. På de två tvärgående sidorna ger högerhandsregeln lika stora men motriktade krafter, den ena ut ur och den andra in i pappret.</p>"
+    "ledtrad": "<p>Sidorna parallella med fältet får ingen kraft. På de två tvärgående sidorna ger högerhandsregeln lika stora men motriktade krafter, den ena ut ur och den andra in i pappret.</p>",
+    "traningsniva": 3
   },
   {
     "id": "3.70",
@@ -16027,7 +16437,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält i spole"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.71",
@@ -16050,7 +16461,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Magnetfält och magnetisk kraft"
     ],
-    "ledtrad": "<p>Använd högerhandsregeln för att bestämma kraftens riktning. Om bara strömmen eller bara magnetfältet vänds, vänds kraften. Om båda vänds samtidigt blir kraftens riktning densamma som från början.</p>"
+    "ledtrad": "<p>Använd högerhandsregeln för att bestämma kraftens riktning. Om bara strömmen eller bara magnetfältet vänds, vänds kraften. Om båda vänds samtidigt blir kraftens riktning densamma som från början.</p>",
+    "traningsniva": 3
   },
   {
     "id": "3.72",
@@ -16079,7 +16491,8 @@ window.BANK2 = [
       "Elektriskt fält, potential och kraft"
     ],
     "familjNyckelFöreHierarki": "elektriska_falt__elektriska_falt_potential_och_kraft",
-    "ledtrad": "<p>Använd Coulombs lag och omvandla nanocoulomb till coulomb samt centimeter till meter.</p>"
+    "ledtrad": "<p>Använd Coulombs lag och omvandla nanocoulomb till coulomb samt centimeter till meter.</p>",
+    "traningsniva": 2
   },
   {
     "id": "3.73",
@@ -16105,7 +16518,8 @@ window.BANK2 = [
       "Elektriskt fält, potential och kraft"
     ],
     "familjNyckelFöreHierarki": "elektriska_falt__elektriska_falt_potential_och_kraft",
-    "ledtrad": "<p>Fältstyrkan kring en punktladdning är \\(E=k|Q|/r^2\\). Skilj på fält och kraft: \\(E=F/q\\) och \\(F=qE\\).</p>"
+    "ledtrad": "<p>Fältstyrkan kring en punktladdning är \\(E=k|Q|/r^2\\). Skilj på fält och kraft: \\(E=F/q\\) och \\(F=qE\\).</p>",
+    "traningsniva": 2
   },
   {
     "id": "3.74",
@@ -16134,7 +16548,8 @@ window.BANK2 = [
     "ledtrad": "<p>Det arbete som fältet utför är lika stort som minskningen av den elektriska lägesenergin. För en elektron som accelereras genom \\(350\\ \\mathrm V\\) är arbetets storlek \\(eU\\).</p>",
     "omrTidigare": [
       "elektriska_falt"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.75",
@@ -16159,7 +16574,8 @@ window.BANK2 = [
     "ledtrad": "<p>Börja med magnetflödet \\(\\Phi=BA\\cos\\theta\\). Den inducerade emk:n bestäms av hur snabbt flödet ändras: \\(|\\mathcal E|=N|\\Delta\\Phi/\\Delta t|\\).</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.76",
@@ -16183,7 +16599,8 @@ window.BANK2 = [
     "ledtrad": "<p>Börja med magnetflödet \\(\\Phi=BA\\cos\\theta\\). Den inducerade emk:n bestäms av hur snabbt flödet ändras: \\(|\\mathcal E|=N|\\Delta\\Phi/\\Delta t|\\).</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.77",
@@ -16207,7 +16624,8 @@ window.BANK2 = [
     "ledtrad": "<p>I en ideal transformator är spänningskvoten lika med varvtalskvoten.</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.78",
@@ -16232,7 +16650,8 @@ window.BANK2 = [
     "ledtrad": "<p>Vid given överförd effekt gäller \\(I=P/U\\), och ledningsförlusten är \\(P_{\\mathrm f}=RI^2\\).</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.79",
@@ -16260,7 +16679,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.80",
@@ -16289,7 +16709,8 @@ window.BANK2 = [
     "ledtrad": "<p>Energin som en laddning får av en spänning är \\(E_k=|q|U\\). En alfapartikel har laddningsbeloppet \\(2e\\).</p>",
     "omrTidigare": [
       "elektriska_falt"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.81",
@@ -16315,7 +16736,8 @@ window.BANK2 = [
       "Elektriskt fält, potential och kraft"
     ],
     "familjNyckelFöreHierarki": "elektriska_falt__elektriska_falt_potential_och_kraft",
-    "ledtrad": "<p>Det elektriska fältet pekar från den positiva plattan mot den negativa, alltså nedåt i figuren. En positiv laddning får en kraft åt samma håll som fältet, en negativ laddning åt motsatt håll.</p>"
+    "ledtrad": "<p>Det elektriska fältet pekar från den positiva plattan mot den negativa, alltså nedåt i figuren. En positiv laddning får en kraft åt samma håll som fältet, en negativ laddning åt motsatt håll.</p>",
+    "traningsniva": 2
   },
   {
     "id": "3.82",
@@ -16344,7 +16766,8 @@ window.BANK2 = [
     "ledtrad": "<p>Elektronens vågräta fart är konstant, medan fältet ger en konstant acceleration vinkelrätt mot rörelsen.</p>",
     "omrTidigare": [
       "elektriska_falt"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.83",
@@ -16374,7 +16797,8 @@ window.BANK2 = [
       "Elektriskt fält, potential och kraft"
     ],
     "familjNyckelFöreHierarki": "elektriska_falt__elektriska_falt_potential_och_kraft",
-    "ledtrad": "<p>Mittpunkten ligger \\(r=3{,}0\\ \\mathrm{cm}\\) från vardera laddningen. Bidragen har samma storlek.</p>"
+    "ledtrad": "<p>Mittpunkten ligger \\(r=3{,}0\\ \\mathrm{cm}\\) från vardera laddningen. Bidragen har samma storlek.</p>",
+    "traningsniva": 3
   },
   {
     "id": "3.84",
@@ -16404,7 +16828,8 @@ window.BANK2 = [
       "Elektriskt fält, potential och kraft"
     ],
     "familjNyckelFöreHierarki": "elektriska_falt__elektriska_falt_potential_och_kraft",
-    "ledtrad": "<p>Mellan två positiva laddningar är fältbidragen motriktade. Sätt avståndet från den mindre laddningen \\(Q_1\\) till nollpunkten till \\(x\\); avståndet till \\(Q_2\\) är då \\(0{,}20-x\\).</p>"
+    "ledtrad": "<p>Mellan två positiva laddningar är fältbidragen motriktade. Sätt avståndet från den mindre laddningen \\(Q_1\\) till nollpunkten till \\(x\\); avståndet till \\(Q_2\\) är då \\(0{,}20-x\\).</p>",
+    "traningsniva": 3
   },
   {
     "id": "3.85",
@@ -16434,7 +16859,8 @@ window.BANK2 = [
     "ledtrad": "<p>Fältet ger elektronen en konstant acceleration motriktad begynnelsehastigheten.</p>",
     "omrTidigare": [
       "elektriska_falt"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.86",
@@ -16458,7 +16884,8 @@ window.BANK2 = [
     "ledtrad": "<p>Magnetflödet genom ett varv är \\(\\Phi=BA\\cos\\theta\\), där \\(\\theta\\) är vinkeln mellan fältet och spolens normal.</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.87",
@@ -16483,7 +16910,8 @@ window.BANK2 = [
     "ledtrad": "<p>När aluminiumplattan rör sig genom fältgränserna ändras magnetflödet genom delar av metallen. Eftersom aluminium leder ström induceras slutna virvelströmmar.</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.88",
@@ -16511,7 +16939,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.89",
@@ -16538,7 +16967,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.90",
@@ -16594,7 +17024,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 5
   },
   {
     "id": "3.92",
@@ -16619,7 +17050,8 @@ window.BANK2 = [
     "ledtrad": "<p>Börja med magnetflödet \\(\\Phi=BA\\cos\\theta\\). Den inducerade emk:n bestäms av hur snabbt flödet ändras: \\(|\\mathcal E|=N|\\Delta\\Phi/\\Delta t|\\).</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.93",
@@ -16644,7 +17076,8 @@ window.BANK2 = [
     "ledtrad": "<p>Börja med magnetflödet \\(\\Phi=BA\\cos\\theta\\). Den inducerade emk:n bestäms av hur snabbt flödet ändras: \\(|\\mathcal E|=N|\\Delta\\Phi/\\Delta t|\\).</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.94",
@@ -16669,7 +17102,8 @@ window.BANK2 = [
     "ledtrad": "<p>Börja med magnetflödet \\(\\Phi=BA\\cos\\theta\\). Den inducerade emk:n bestäms av hur snabbt flödet ändras: \\(|\\mathcal E|=N|\\Delta\\Phi/\\Delta t|\\).</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.95",
@@ -16694,7 +17128,8 @@ window.BANK2 = [
     "ledtrad": "<p>Faradays lag beror på flödets ändringstakt, inte på flödets storlek.</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.96",
@@ -16719,7 +17154,8 @@ window.BANK2 = [
     "ledtrad": "<p>Börja med magnetflödet \\(\\Phi=BA\\cos\\theta\\). Den inducerade emk:n bestäms av hur snabbt flödet ändras: \\(|\\mathcal E|=N|\\Delta\\Phi/\\Delta t|\\).</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.97",
@@ -16743,7 +17179,8 @@ window.BANK2 = [
     "ledtrad": "<p>Strömmen i spole 1 och flödet genom spole 2 växer. Mätaren ger ett kort utslag.</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.98",
@@ -16768,7 +17205,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bestäm först vilken av magnetens poler som närmar sig ringen under magneten och vilken som avlägsnar sig från ringen ovanför. Båda ringarnas krafter ska bromsa fallet.</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "3.99",
@@ -16794,7 +17232,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält i spole"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.100",
@@ -16820,7 +17259,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bestäm först riktningen på magnetfältet från varje ledare med högerhandsregeln. Beräkna sedan de två fältstyrkorna och addera dem som vinkelräta bidrag.</p>",
     "omrTidigare": [
       "magnetism"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "3.101",
@@ -16850,7 +17290,8 @@ window.BANK2 = [
     "ledtrad": "<p>Mellan motriktade strömmar pekar fältbidragen åt samma håll. Nollpunkten måste därför ligga utanför ledarna, på sidan om den svagare strömmen.</p>",
     "omrTidigare": [
       "magnetism"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "3.102",
@@ -16876,7 +17317,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält i spole"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.123",
@@ -16904,7 +17346,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält kring strömledare"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.124",
@@ -16932,7 +17375,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält kring strömledare"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.125",
@@ -16960,7 +17404,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält kring strömledare"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.126",
@@ -16988,7 +17433,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält kring strömledare"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.127",
@@ -17016,7 +17462,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält i spole"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.128",
@@ -17044,7 +17491,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält i spole"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.129",
@@ -17072,7 +17520,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält i spole"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.145",
@@ -17100,7 +17549,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "traningsniva": 1
   },
   {
     "id": "3.146",
@@ -17129,7 +17579,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "traningsniva": 1
   },
   {
     "id": "3.147",
@@ -17157,7 +17608,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "traningsniva": 1
   },
   {
     "id": "3.148",
@@ -17185,7 +17637,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "traningsniva": 1
   },
   {
     "id": "3.149",
@@ -17213,7 +17666,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}]
+    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "traningsniva": 1
   },
   {
     "id": "3.150",
@@ -17241,7 +17695,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "traningsniva": 1
   },
   {
     "id": "3.151",
@@ -17269,7 +17724,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "traningsniva": 1
   },
   {
     "id": "3.152",
@@ -17297,7 +17753,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}]
+    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "traningsniva": 1
   },
   {
     "id": "3.153",
@@ -17325,7 +17782,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "traningsniva": 1
   },
   {
     "id": "3.154",
@@ -17353,7 +17811,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "traningsniva": 1
   },
   {
     "id": "3.155",
@@ -17381,7 +17840,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "traningsniva": 1
   },
   {
     "id": "3.156",
@@ -17409,7 +17869,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "traningsniva": 1
   },
   {
     "id": "3.157",
@@ -17437,7 +17898,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}]
+    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "traningsniva": 1
   },
   {
     "id": "3.158",
@@ -17466,7 +17928,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "traningsniva": 1
   },
   {
     "id": "3.159",
@@ -17494,7 +17957,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen ut ur pappret går fältet moturs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "traningsniva": 1
   },
   {
     "id": "3.160",
@@ -17522,7 +17986,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: magnetfält kring rak ledare"
     ],
-    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}]
+    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Det är motsatt riktning. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Fältet går runt ledaren, inte mot den eller bort från den. Med strömmen in i pappret går fältet medurs runt ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet går i cirklar runt ledaren i pappersplanet. Det pekar inte in i eller ut ur pappret."}],
+    "traningsniva": 1
   },
   {
     "id": "3.309",
@@ -18011,7 +18476,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}],
+    "traningsniva": 1
   },
   {
     "id": "3.162",
@@ -18036,7 +18502,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}],
+    "traningsniva": 1
   },
   {
     "id": "3.163",
@@ -18061,7 +18528,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}]
+    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}],
+    "traningsniva": 1
   },
   {
     "id": "3.164",
@@ -18086,7 +18554,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}],
+    "traningsniva": 1
   },
   {
     "id": "3.165",
@@ -18111,7 +18580,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}],
+    "traningsniva": 1
   },
   {
     "id": "3.166",
@@ -18136,7 +18606,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}],
+    "traningsniva": 1
   },
   {
     "id": "3.167",
@@ -18161,7 +18632,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}],
+    "traningsniva": 2
   },
   {
     "id": "3.168",
@@ -18187,7 +18659,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}],
+    "traningsniva": 2
   },
   {
     "id": "3.169",
@@ -18212,7 +18685,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "ut ur pappret", "ratt": true}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "ut ur pappret", "ratt": true}],
+    "traningsniva": 2
   },
   {
     "id": "3.170",
@@ -18237,7 +18711,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "ut ur pappret", "ratt": true}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "ut ur pappret", "ratt": true}],
+    "traningsniva": 2
   },
   {
     "id": "3.171",
@@ -18262,7 +18737,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "ut ur pappret", "ratt": true}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "ut ur pappret", "ratt": true}],
+    "traningsniva": 2
   },
   {
     "id": "3.172",
@@ -18287,7 +18763,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "ut ur pappret", "ratt": true}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "ut ur pappret", "ratt": true}],
+    "traningsniva": 2
   },
   {
     "kap": 3,
@@ -18608,7 +19085,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Moturs ström ger ett fält ut ur pappret i mitten."}, {"txt": "ut ur pappret", "ratt": true}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Moturs ström ger ett fält ut ur pappret i mitten."}, {"txt": "ut ur pappret", "ratt": true}],
+    "traningsniva": 1
   },
   {
     "id": "3.186",
@@ -18637,7 +19115,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": true}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Medurs ström ger ett fält in i pappret i mitten."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": true}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Medurs ström ger ett fält in i pappret i mitten."}],
+    "traningsniva": 1
   },
   {
     "id": "3.187",
@@ -18666,7 +19145,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Moturs ström ger ett fält ut ur pappret i mitten."}, {"txt": "ut ur pappret", "ratt": true}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Moturs ström ger ett fält ut ur pappret i mitten."}, {"txt": "ut ur pappret", "ratt": true}],
+    "traningsniva": 1
   },
   {
     "id": "3.188",
@@ -18695,7 +19175,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": true}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Medurs ström ger ett fält in i pappret i mitten."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": true}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Medurs ström ger ett fält in i pappret i mitten."}],
+    "traningsniva": 1
   },
   {
     "id": "3.189",
@@ -18725,7 +19206,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Moturs ström ger ett fält ut ur pappret i mitten."}, {"txt": "ut ur pappret", "ratt": true}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Moturs ström ger ett fält ut ur pappret i mitten."}, {"txt": "ut ur pappret", "ratt": true}],
+    "traningsniva": 1
   },
   {
     "id": "3.190",
@@ -18754,7 +19236,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": true}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Medurs ström ger ett fält in i pappret i mitten."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": true}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Medurs ström ger ett fält in i pappret i mitten."}],
+    "traningsniva": 1
   },
   {
     "id": "3.191",
@@ -18783,7 +19266,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Moturs ström ger ett fält ut ur pappret i mitten."}, {"txt": "ut ur pappret", "ratt": true}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Moturs ström ger ett fält ut ur pappret i mitten."}, {"txt": "ut ur pappret", "ratt": true}],
+    "traningsniva": 1
   },
   {
     "id": "3.192",
@@ -18812,7 +19296,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": true}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Medurs ström ger ett fält in i pappret i mitten."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "vänster", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "uppåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "nedåt", "ratt": false, "kommentar": "I mitten av slingan är fältet vinkelrätt mot slingans plan, alltså in i eller ut ur pappret."}, {"txt": "in i pappret", "ratt": true}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Medurs ström ger ett fält in i pappret i mitten."}],
+    "traningsniva": 1
   },
   {
     "id": "3.209",
@@ -18843,7 +19328,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.210",
@@ -18874,7 +19360,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.211",
@@ -18904,7 +19391,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.212",
@@ -18934,7 +19422,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.213",
@@ -18965,7 +19454,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.214",
@@ -18996,7 +19486,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.215",
@@ -19026,7 +19517,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.216",
@@ -19056,7 +19548,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.217",
@@ -19086,7 +19579,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.218",
@@ -19116,7 +19610,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.219",
@@ -19146,7 +19641,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.220",
@@ -19176,7 +19672,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.221",
@@ -19207,7 +19704,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.222",
@@ -19238,7 +19736,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.223",
@@ -19269,7 +19768,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.224",
@@ -19300,7 +19800,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.225",
@@ -19330,7 +19831,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.226",
@@ -19360,7 +19862,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.227",
@@ -19391,7 +19894,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.228",
@@ -19422,7 +19926,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Riktningsfrågor för spolar och strömslingor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.1",
@@ -19449,7 +19954,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd vågsambandet för elektromagnetiska vågor i vakuum. Koppla frekvens och våglängd med \\(v=f\\lambda\\).</p>",
     "familjTidigare": [
       "Elektromagnetiska vågor och spektrum"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.2",
@@ -19498,7 +20004,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla frekvensen</p><div class=\"facit-matte\">\\[f=24\\,\\text{GHz}=24\\cdot10^9\\,\\text{Hz}.\\]</div></li><li><p class=\"facit-rubrik\">Använd vågsambandet</p><p>Elektromagnetiska vågor färdas med ljusfarten:</p><div class=\"facit-matte\">\\[c=f\\lambda\\quad\\Rightarrow\\quad\\lambda=\\frac cf.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna och omvandla till centimeter</p><div class=\"facit-matte\">\\[\\lambda=\\frac{2{,}998\\cdot10^8}{24\\cdot10^9}\\approx0{,}01249\\,\\text{m}\\approx1{,}25\\,\\text{cm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär \\(1{,}25\\,\\text{cm}\\).</p></div>",
         "ledtrad": "<p>Koppla frekvens och våglängd med \\(v=f\\lambda\\). För elektromagnetiska vågor i vakuum är \\(v=c\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -19506,12 +20013,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla tiden</p><div class=\"facit-matte\">\\[t=80\\,\\mu\\text{s}=80\\cdot10^{-6}\\,\\text{s}.\\]</div></li><li><p class=\"facit-rubrik\">Ta hänsyn till tur och retur</p><p>Pulsen färdas från radarn till objektet och tillbaka. Den totala sträckan är därför dubbla avståndet till objektet:</p><div class=\"facit-matte\">\\[2d=ct\\quad\\Rightarrow\\quad d=\\frac{ct}{2}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna avståndet</p><div class=\"facit-matte\">\\[d=\\frac{2{,}998\\cdot10^8\\cdot80\\cdot10^{-6}}2=11992\\,\\text{m}\\approx12{,}0\\,\\text{km}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär \\(12{,}0\\,\\text{km}\\).</p></div>",
         "ledtrad": "<p>Koppla frekvens och våglängd med \\(v=f\\lambda\\). För elektromagnetiska vågor i vakuum är \\(v=c\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Elektromagnetiska vågor och spektrum"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.3",
@@ -19535,7 +20044,8 @@ window.BANK2 = [
     "ledtrad": "<p>Radiovågor färdas med ljusfarten. Använd sträcka = fart · tid för tiden och \\(c=f\\lambda\\) för våglängden.</p>",
     "familjTidigare": [
       "Elektromagnetiska vågor och spektrum"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.4",
@@ -19558,7 +20068,8 @@ window.BANK2 = [
     "ledtrad": "<p>Nära centralmaximum gäller sambandet som gäller för små vinklar vid dubbelspalt.</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.5",
@@ -19606,7 +20117,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[d=\\frac{1\\ \\mathrm{mm}}{600}=1{,}667\\cdot10^{-6}\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gitterkonstanten är \\(1{,}67\\ \\mu\\mathrm m\\).</p></div></div>",
         "ledtrad": "<p>Gitterkonstanten är avståndet mellan två linjer. Beräkna vägskillnaden.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -19614,12 +20126,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\theta_1=\\frac{532\\cdot10^{-9}}{1{,}667\\cdot10^{-6}}=0{,}3192\\]</div></li><li><div class=\"facit-matte\">\\[\\theta_1=18{,}6^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Första ordningens maximum ligger vid cirka \\(18{,}6^\\circ\\).</p></div></div>",
         "ledtrad": "<p>Gitterkonstanten är avståndet mellan två linjer. Beräkna vägskillnaden.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Dubbelspalt och gitter"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.6",
@@ -19642,7 +20156,8 @@ window.BANK2 = [
     "ledtrad": "<p>Två våglängder ligger i samma riktning när deras produkter \\(m\\lambda\\) är lika.</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
-    ]
+    ],
+    "traningsniva": 5
   },
   {
     "id": "4.7",
@@ -19670,7 +20185,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd Wiens lag för sambandet mellan temperatur och toppvåglängd, och Stefan–Boltzmanns lag när total utstrålad effekt eller luminositet efterfrågas.</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.8",
@@ -19695,7 +20211,8 @@ window.BANK2 = [
     "ledtrad": "<p>Wiens lag ger \\(\\lambda_{\\max}\\propto1/T\\). Använd Wiens lag för sambandet mellan temperatur och toppvåglängd, och Stefan–Boltzmanns lag när total utstrålad effekt eller luminositet efterfrågas.</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.9",
@@ -19721,7 +20238,8 @@ window.BANK2 = [
     "ledtrad": "<p>I strålningsjämvikt är den absorberade effekten per kvadratmeter lika med den utstrålade.</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "4.10",
@@ -19748,7 +20266,8 @@ window.BANK2 = [
     "ledtrad": "<p>Rita normalen i gränsytan och mät vinklarna mot normalen. Använd sedan \\(n_1\\sin\\theta_1=n_2\\sin\\theta_2\\).</p>",
     "familjTidigare": [
       "Snells lag och brytning"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.11",
@@ -19778,7 +20297,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[n_{\\mathrm g}\\sin\\theta_c=n_{\\mathrm l}\\sin90^\\circ\\]</div></li><li><div class=\"facit-matte\">\\[\\theta_c=\\arcsin\\left(\\frac{1{,}00}{1{,}52}\\right)=41{,}1^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvinkeln är \\(41{,}1^\\circ\\).</p></div></div>",
         "ledtrad": "<p>Vid gränsvinkeln är brytningsvinkeln i luften \\(90^\\circ\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -19786,12 +20306,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Eftersom \\(50^\\circ\\\\gt 41{,}1^\\circ\\) uppstår totalreflektion.</p></div></div>",
         "ledtrad": "<p>Vid gränsvinkeln är brytningsvinkeln i luften \\(90^\\circ\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Snells lag och brytning"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.12",
@@ -19819,7 +20341,8 @@ window.BANK2 = [
     "ledtrad": "<p>Fönstrets ytterkant motsvarar ljus som kommer längs horisonten, alltså med infallsvinkeln \\(90^\\circ\\) i luften.</p>",
     "familjTidigare": [
       "Snells lag och brytning"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "4.13",
@@ -19842,7 +20365,8 @@ window.BANK2 = [
     "ledtrad": "<p>En fotons energi är \\(E=hf=hc/\\lambda\\). Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\).</p>",
     "familjTidigare": [
       "Fotonenergi"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.14",
@@ -19890,7 +20414,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_\\gamma=\\frac{hc}{\\lambda}=\\frac{1240\\ \\mathrm{eV\\,nm}}{400\\ \\mathrm{nm}}=3{,}10\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonenergin är \\(3{,}10\\ \\mathrm{eV}\\).</p></div></div>",
         "ledtrad": "<p>Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\). Om en elektron frigörs kan resterande energi bli rörelseenergi.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -19898,12 +20423,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[K_{\\max}=E_\\gamma-W=3{,}10-2{,}20=0{,}90\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotoelektronernas största kinetiska energi är \\(0{,}90\\ \\mathrm{eV}\\).</p></div></div>",
         "ledtrad": "<p>Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\). Om en elektron frigörs kan resterande energi bli rörelseenergi.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Fotonenergi"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.15",
@@ -19951,7 +20478,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_\\gamma=\\frac{1240}{365}=3{,}40\\ \\mathrm{eV}\\]</div></li><li><div class=\"facit-matte\">\\[K_{\\max}=eU_s=1{,}35\\ \\mathrm{eV}\\]</div></li><li><div class=\"facit-matte\">\\[W=E_\\gamma-K_{\\max}=3{,}40-1{,}35=2{,}05\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utträdesarbetet är \\(2{,}05\\ \\mathrm{eV}\\).</p></div></div>",
         "ledtrad": "<p>Stoppotentialen anger de snabbaste elektronernas rörelseenergi direkt i elektronvolt.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -19959,12 +20487,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda_0=\\frac{1240\\ \\mathrm{eV\\,nm}}{2{,}05\\ \\mathrm{eV}}=605\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvåglängden är cirka \\(605\\ \\mathrm{nm}\\).</p></div></div>",
         "ledtrad": "<p>Stoppotentialen anger de snabbaste elektronernas rörelseenergi direkt i elektronvolt.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Fotonenergi"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.16",
@@ -19991,7 +20521,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.17",
@@ -20021,7 +20552,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[K=eU=1{,}602\\cdot10^{-19}\\cdot5{,}0\\cdot10^3=8{,}01\\cdot10^{-16}\\ \\mathrm J=5{,}0\\ \\mathrm{keV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kinetiska energin är \\(8{,}01\\cdot10^{-16}\\ \\mathrm J=5{,}0\\ \\mathrm{keV}\\).</p></div></div>",
         "ledtrad": "<p>Spänningens arbete blir elektronens rörelseenergi.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -20029,7 +20561,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2K}{m_e}}=\\sqrt{\\frac{2\\cdot8{,}01\\cdot10^{-16}}{9{,}11\\cdot10^{-31}}}=4{,}19\\cdot10^7\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten blir cirka \\(4{,}19\\cdot10^7\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Spänningens arbete blir elektronens rörelseenergi.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       }
     ],
     "omrTidigare": [
@@ -20037,7 +20570,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.18",
@@ -20096,7 +20630,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[K=eU=1{,}602\\cdot10^{-19}\\cdot2{,}0\\cdot10^6=3{,}204\\cdot10^{-13}\\ \\mathrm J\\]</div></li><li><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2K}{m_p}}=1{,}96\\cdot10^7\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protonernas fart är cirka \\(1{,}96\\cdot10^7\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Protonens rörelseenergi efter accelerationen är \\(eU\\). Sätt \\(eU=\\frac{m_pv^2}{2}\\) och lös ut \\(v\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -20104,7 +20639,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Accelerationsspänningen ger protonen rörelseenergin</p><div class=\"facit-matte\">\\[K=eU\\].</div></div></li><li><div class=\"facit-matte\">\\[K=1{,}602\\cdot10^{-19}\\cdot2{,}0\\cdot10^6=3{,}204\\cdot10^{-13}\\ \\mathrm J\\]\\[v=\\sqrt{\\frac{2K}{m_p}}=1{,}96\\cdot10^7\\ \\mathrm{m/s}\\]</div></li><li><p>Använd sedan de Broglies samband.</p></li><li><div class=\"facit-matte\">\\[\\lambda=\\frac{h}{m_pv}=\\frac{6{,}626\\cdot10^{-34}}{1{,}67\\cdot10^{-27}\\cdot1{,}96\\cdot10^7}=2{,}02\\cdot10^{-14}\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> de Broglie-våglängden är cirka \\(2{,}02\\cdot10^{-14}\\ \\mathrm m\\).</p></div></div>",
         "ledtrad": "<p>Bestäm först farten ur \\(eU=\\frac{m_pv^2}{2}\\). Använd sedan de Broglies samband \\(\\lambda=\\frac{h}{p}=\\frac{h}{m_pv}\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "c",
@@ -20112,7 +20648,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv atomstorleken i meter:</p><div class=\"facit-matte\">\\[0{,}10\\ \\mathrm{nm}=1{,}0\\cdot10^{-10}\\ \\mathrm m\\]</div></li><li><div class=\"facit-matte\">\\[\\frac{1{,}0\\cdot10^{-10}}{2{,}02\\cdot10^{-14}}\\approx5{,}0\\cdot10^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Atomstorleken är ungefär \\(5{,}0\\cdot10^3\\) gånger större. Protonens våglängd är alltså mycket mindre än en typisk atom.</p></div></div>",
         "ledtrad": "<p>Skriv atomstorleken i meter och dividera den med våglängden.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 1
       }
     ],
     "omrTidigare": [
@@ -20125,7 +20662,8 @@ window.BANK2 = [
       2,
       2,
       null
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.19",
@@ -20151,7 +20689,8 @@ window.BANK2 = [
     "ledtrad": "<p>Elektronen går till en lägre energinivå, så energiskillnaden avges som en foton.</p>",
     "familjTidigare": [
       "Bohrs atommodell"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.20",
@@ -20203,7 +20742,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_\\gamma=\\frac{hc}{\\lambda}=\\frac{1240\\ \\mathrm{eV\\,nm}}{656\\ \\mathrm{nm}}=1{,}89\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens energi är cirka \\(1{,}89\\ \\mathrm{eV}\\).</p></div></div>",
         "ledtrad": "<p>Spektrallinjens våglängd bestämmer fotonenergin. En foton avges eller absorberas när elektronen byter energinivå.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -20211,12 +20751,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_\\gamma=\\frac{hc}{\\lambda}=\\frac{1240\\ \\mathrm{eV\\,nm}}{656\\ \\mathrm{nm}}=1{,}89\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den energin är exakt energiskillnaden mellan de två nivåerna som deltar i övergången.</p></div></div>",
         "ledtrad": "<p>Spektrallinjens våglängd bestämmer fotonenergin. En foton avges eller absorberas när elektronen byter energinivå.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 1
       }
     ],
     "familjTidigare": [
       "Bohrs atommodell"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.21",
@@ -20240,7 +20782,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bestäm energin på nivå \\(n=4\\) och jämför med grundtillståndet.</p>",
     "familjTidigare": [
       "Bohrs atommodell"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.22",
@@ -20264,7 +20807,8 @@ window.BANK2 = [
     "ledtrad": "<p>Två närliggande bukar i en stående våg ligger en halv våglängd från varandra.</p>",
     "familjTidigare": [
       "Elektromagnetiska vågor och spektrum"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.23",
@@ -20287,7 +20831,8 @@ window.BANK2 = [
     "ledtrad": "<p>En ordning finns bara om gitterekvationen ger \\(|\\sin\\theta|\\leq1\\).</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.24",
@@ -20313,7 +20858,8 @@ window.BANK2 = [
     "ledtrad": "<p>Beräkna maximum med Wiens förskjutningslag för båda temperaturerna.</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.25",
@@ -20340,7 +20886,8 @@ window.BANK2 = [
     "ledtrad": "<p>Vid gränsvinkeln bryts ljuset längs gränsytan. Rita normalen i gränsytan och mät vinklarna mot normalen.</p>",
     "familjTidigare": [
       "Snells lag och brytning"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.26",
@@ -20363,7 +20910,8 @@ window.BANK2 = [
     "ledtrad": "<p>Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\). Om en elektron frigörs kan resterande energi bli rörelseenergi.</p>",
     "familjTidigare": [
       "Fotonenergi"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.27",
@@ -20391,7 +20939,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.28",
@@ -20415,7 +20964,8 @@ window.BANK2 = [
     "ledtrad": "<p>Jonisationsgränsen ligger vid \\(E=0\\). En foton avges eller absorberas när elektronen byter energinivå.</p>",
     "familjTidigare": [
       "Bohrs atommodell"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.29",
@@ -20438,7 +20988,8 @@ window.BANK2 = [
     "ledtrad": "<p>En fotons rörelsemängd är \\(p=h/\\lambda\\). Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\).</p>",
     "familjTidigare": [
       "Fotonenergi"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.30",
@@ -20466,7 +21017,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.31",
@@ -20524,7 +21076,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">När en elektron accelereras genom spänningen \\(U\\) får den energin \\(eU\\).</p></li><li><div class=\"facit-matte\">\\[E_k=eU=250\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(250\\ \\mathrm{eV}\\).</p></div></div>",
         "ledtrad": "<p>När en elektron accelereras genom spänningen \\(U\\) får den energin \\(eU\\).</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -20532,7 +21085,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_k=250\\cdot 1{,}602\\cdot10^{-19}\\ \\mathrm{J}=4{,}01\\cdot10^{-17}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}0\\cdot10^{-17}\\ \\mathrm{J}\\).</p></div></div>",
         "ledtrad": "<p>När en elektron accelereras genom spänningen \\(U\\) får den energin \\(eU\\).</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "c",
@@ -20540,7 +21094,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Sätt den elektriska energin lika med rörelseenergin.</p></li><li><div class=\"facit-matte\">\\[eU=\\frac12mv^2\\quad\\Rightarrow\\quad v=\\sqrt{\\frac{2eU}{m}}\\]</div></li><li><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot250}{9{,}11\\cdot10^{-31}}}\\approx9{,}38\\cdot10^6\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}4\\ \\mathrm{Mm/s}\\).</p></div></div>",
         "ledtrad": "<p>När en elektron accelereras genom spänningen \\(U\\) får den energin \\(eU\\).</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       }
     ],
     "omrTidigare": [
@@ -20548,7 +21103,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.32",
@@ -20578,7 +21134,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Använd högerhandsregeln för en positiv laddning.</p></li><li><p class=\"facit-metod\">När hastigheten pekar åt höger och magnetfältet in i papperet pekar kraften uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften är riktad uppåt i figurens plan.</p></div></div>",
         "ledtrad": "<p>Använd högerhandsregeln för en positiv laddning: hastighet, fält och kraft är vinkelräta mot varandra.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -20586,7 +21143,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Magnetkraften är alltid vinkelrät mot hastigheten och får därför protonen att svänga av i en cirkelbana.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Banan böjer av uppåt och fortsätter sedan i en cirkelbåge moturs.</p></div></div>",
         "ledtrad": "<p>Banan böjer av åt samma håll som den magnetiska kraften.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       }
     ],
     "omrTidigare": [
@@ -20594,7 +21152,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.33",
@@ -20623,7 +21182,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.34",
@@ -20652,7 +21212,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.35",
@@ -20704,7 +21265,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Magnetkraften fungerar som centripetalkraft.</p></li><li><div class=\"facit-matte\">\\[qvB=\\frac{mv^2}{r}\\quad\\Rightarrow\\quad v=\\frac{qBr}{m}\\]</div></li><li><div class=\"facit-matte\">\\[v=\\frac{1{,}602\\cdot10^{-19}\\cdot0{,}025\\cdot0{,}080}{1{,}67\\cdot10^{-27}}\\approx1{,}92\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}9\\cdot10^5\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Magnetkraften fungerar som centripetalkraft: \\(evB=\\frac{mv^2}{r}\\). Lös ut \\(v\\).</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -20712,7 +21274,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>En halvcirkel har båglängden</p><div class=\"facit-matte\">\\[s=\\pi r\\].</div></div></li><li><div class=\"facit-matte\">\\[t=\\frac{s}{v}=\\frac{\\pi r}{v}=\\frac{\\pi\\cdot0{,}080}{1{,}92\\cdot10^5}\\approx1{,}31\\cdot10^{-6}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protonen är i fältet i ungefär \\(1{,}3\\ \\mathrm{\\mu s}\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Samma resultat kan fås direkt med</p><div class=\"facit-matte\">\\[t=\\pi m/(qB)\\].</div></div></li><li><p class=\"facit-not\">Tiden beror då inte på radien.</p></li></ol></div></div>",
         "ledtrad": "<p>Protonen går en halvcirkel med konstant fart. Tiden är halva omkretsen delat med farten.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       }
     ],
     "omrTidigare": [
@@ -20720,7 +21283,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.36",
@@ -20772,7 +21336,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>de Broglie-våglängden är</p><div class=\"facit-matte\">\\[\\lambda=h/(mv)\\].</div></div></li><li><p class=\"facit-metod\">Vid samma fart ger mindre massa större våglängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har längst våglängd.</p></div></div>",
         "ledtrad": "<p>de Broglie-våglängden är \\(\\lambda=h/(mv)\\). Vid samma fart ger mindre massa större våglängd.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -20780,7 +21345,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\frac{h}{m_ev}=\\frac{6{,}626\\cdot10^{-34}}{9{,}11\\cdot10^{-31}\\cdot1{,}0\\cdot10^6}\\approx7{,}27\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lambda\\approx7{,}3\\cdot10^{-10}\\ \\mathrm{m}=0{,}73\\ \\mathrm{nm}\\).</p></div></div>",
         "ledtrad": "<p>de Broglie-våglängden är \\(\\lambda=h/(mv)\\). Vid samma fart ger mindre massa större våglängd.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       }
     ],
     "omrTidigare": [
@@ -20788,7 +21354,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.37",
@@ -20837,7 +21404,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>När strålen går rakt fram är krafterna lika stora:</p><div class=\"facit-matte\">\\[qE=qvB\\].</div></div></li><li><div class=\"facit-matte\">\\[v=\\frac{E}{B}=\\frac{18\\cdot10^3}{6{,}0\\cdot10^{-3}}=3{,}0\\cdot10^6\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är \\(3{,}0\\ \\mathrm{Mm/s}\\).</p></div></div>",
         "ledtrad": "<p>Skriv kraften från varje fält separat: \\(F_E=qE\\) och \\(F_B=qvB\\). Om partikeln går rakt fram måste krafterna balansera; vid cirkelbana ger magnetkraften centripetalkraften.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -20845,7 +21413,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>För ett homogent elektriskt fält gäller</p><div class=\"facit-matte\">\\[E=U/d\\].</div></div></li><li><div class=\"facit-matte\">\\[U=Ed=18\\cdot10^3\\cdot8{,}0\\cdot10^{-3}=144\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningen ska vara \\(144\\ \\mathrm{V}\\).</p></div></div>",
         "ledtrad": "<p>Skriv kraften från varje fält separat: \\(F_E=qE\\) och \\(F_B=qvB\\). Om partikeln går rakt fram måste krafterna balansera; vid cirkelbana ger magnetkraften centripetalkraften.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 1
       }
     ],
     "omrTidigare": [
@@ -20853,7 +21422,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.38",
@@ -20906,7 +21476,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">För en partikel som rör sig åt höger i ett magnetfält in i papperet skulle en positiv laddning påverkas uppåt.</p></li><li><p class=\"facit-metod\">Eftersom elektronen är negativ blir den magnetiska kraften i stället nedåt.</p></li><li><p>För att strålen ska gå rakt fram måste den elektriska kraften peka uppåt.</p></li><li><p>Elektriska kraften på en elektron är motsatt fältets riktning, så det elektriska fältet måste peka nedåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den övre plattan ska vara positiv och den nedre negativ.</p></div></div>",
         "ledtrad": "<p>Skriv kraften från varje fält separat: \\(F_E=qE\\) och \\(F_B=qvB\\). Om partikeln går rakt fram måste krafterna balansera; vid cirkelbana ger magnetkraften centripetalkraften.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -20914,7 +21485,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=vB=2{,}4\\cdot10^6\\cdot5{,}0\\cdot10^{-3}=1{,}2\\cdot10^4\\ \\mathrm{V/m}\\]</div></li><li><div class=\"facit-matte\">\\[U=Ed=1{,}2\\cdot10^4\\cdot0{,}012=144\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningen ska vara \\(144\\ \\mathrm{V}\\).</p></div></div>",
         "ledtrad": "<p>Skriv kraften från varje fält separat: \\(F_E=qE\\) och \\(F_B=qvB\\). Om partikeln går rakt fram måste krafterna balansera; vid cirkelbana ger magnetkraften centripetalkraften.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "omrTidigare": [
@@ -20922,7 +21494,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.39",
@@ -20971,7 +21544,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Den elektriska energin övergår till rörelseenergi.</p></li><li><div class=\"facit-matte\">\\[eU=\\frac12mv^2\\quad\\Rightarrow\\quad v=\\sqrt{\\frac{2eU}{m}}\\]</div></li><li><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot1800}{1{,}67\\cdot10^{-27}}}\\approx5{,}87\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}9\\cdot10^5\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Accelerationen ger \\(eU=\\frac{mv^2}{2}\\). Lös ut \\(v\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -20979,7 +21553,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm först protonens fart från accelerationsspänningen:</p><div class=\"facit-matte\">\\[eU=\\frac12m_pv^2\\Rightarrow v=\\sqrt{\\frac{2eU}{m_p}}=5{,}87\\cdot10^5\\ \\mathrm{m/s}\\]</div></li><li><p>I magnetfältet ger magnetkraften centripetalkraften.</p></li><li><div class=\"facit-matte\">\\[r=\\frac{m_pv}{eB}=\\frac{1{,}67\\cdot10^{-27}\\cdot5{,}87\\cdot10^5}{1{,}602\\cdot10^{-19}\\cdot0{,}22}=2{,}79\\cdot10^{-2}\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien är ungefär \\(2{,}8\\ \\mathrm{cm}\\).</p></div></div>",
         "ledtrad": "<p>I magnetfältet fungerar magnetkraften som centripetalkraft: \\(evB=\\frac{mv^2}{r}\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "omrTidigare": [
@@ -20987,7 +21562,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.40",
@@ -21018,7 +21594,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[m=\\frac{qB^2r^2}{2U}=\\frac{1{,}602\\cdot10^{-19}\\cdot0{,}20^2\\cdot0{,}191^2}{2\\cdot2500}\\approx4{,}68\\cdot10^{-26}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jonens massa är cirka \\(4{,}68\\cdot10^{-26}\\ \\mathrm{kg}\\).</p></div></div>",
         "ledtrad": "<p>Accelerationen ger \\(qU=\\frac{mv^2}{2}\\), och i magnetfältet gäller \\(qvB=\\frac{mv^2}{r}\\). Eliminera \\(v\\) och lös ut \\(m\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -21026,7 +21603,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För en enkeljoniserad jon som accelereras genom \\(U\\) och sedan böjs med radien \\(r\\) gäller</p></li><li><div class=\"facit-matte\">\\[m=\\frac{qB^2r^2}{2U}=\\frac{1{,}602\\cdot10^{-19}\\cdot0{,}20^2\\cdot0{,}191^2}{2\\cdot2500}=4{,}68\\cdot10^{-26}\\ \\mathrm{kg}\\]</div></li><li><div class=\"facit-berakning\"><p>Omvandla med</p><div class=\"facit-matte\">\\[1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\].</div></div></li><li><div class=\"facit-matte\">\\[m=\\frac{4{,}68\\cdot10^{-26}}{1{,}6605\\cdot10^{-27}}=28{,}2\\ \\mathrm u\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan är cirka \\(28{,}2\\ \\mathrm u\\).</p></div></div>",
         "ledtrad": "<p>Dividera massan med \\(1\\ \\mathrm u\\approx1{,}66\\cdot10^{-27}\\ \\mathrm{kg}\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "omrTidigare": [
@@ -21034,7 +21612,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "4.41",
@@ -21063,7 +21642,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "4.42",
@@ -21121,7 +21701,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vid given accelerationsspänning gäller</p><div class=\"facit-matte\">\\[\\lambda=h/\\sqrt{2mqU}\\].</div></div></li><li><p class=\"facit-metod\">Mindre massa ger större våglängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen får störst de Broglie-våglängd.</p></div></div>",
         "ledtrad": "<p>Vid given accelerationsspänning gäller \\(\\lambda=h/\\sqrt{2mqU}\\). Mindre massa ger större våglängd.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -21129,7 +21710,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda_e=\\frac{h}{\\sqrt{2m_e eU}}\\approx1{,}00\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li><li><div class=\"facit-matte\">\\[\\lambda_p=\\frac{h}{\\sqrt{2m_p eU}}\\approx2{,}34\\cdot10^{-12}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lambda_e\\approx0{,}100\\ \\mathrm{nm}\\) och \\(\\lambda_p\\approx2{,}34\\ \\mathrm{pm}\\).</p></div></div>",
         "ledtrad": "<p>Vid given accelerationsspänning gäller \\(\\lambda=h/\\sqrt{2mqU}\\). Mindre massa ger större våglängd.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "c",
@@ -21137,7 +21719,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{\\lambda_e}{\\lambda_p}\\approx42{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens våglängd är ungefär \\(43\\) gånger större.</p></div></div>",
         "ledtrad": "<p>Vid given accelerationsspänning gäller \\(\\lambda=h/\\sqrt{2mqU}\\). Mindre massa ger större våglängd.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       }
     ],
     "omrTidigare": [
@@ -21145,7 +21728,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.43",
@@ -21197,7 +21781,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Ur \\(qvB=mv^2/r\\) följer \\(q/m=v/(Br)\\).</p></li><li><div class=\"facit-matte\">\\[\\frac{q}{m}=\\frac{v}{Br}=\\frac{2{,}30\\cdot10^6}{0{,}50\\cdot0{,}048}\\approx9{,}58\\cdot10^7\\ \\mathrm{C/kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q/m\\approx9{,}6\\cdot10^7\\ \\mathrm{C/kg}\\).</p></div></div>",
         "ledtrad": "<p>Ur \\(qvB=\\frac{mv^2}{r}\\) följer \\(\\frac qm=\\frac{v}{Br}\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -21205,7 +21790,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För en proton är \\(q/m\\approx9{,}58\\cdot10^7\\ \\mathrm{C/kg}\\).</p></li><li><p>För en alfapartikel är kvoten ungefär hälften så stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Partikeln är därför rimligen en proton.</p></div></div>",
         "ledtrad": "<p>Beräkna \\(\\frac qm\\) för en proton och för en alfapartikel och jämför med ditt värde.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "omrTidigare": [
@@ -21213,7 +21799,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.44",
@@ -21242,7 +21829,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "4.45",
@@ -21269,7 +21857,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.46",
@@ -21299,7 +21888,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">I hastighetsfiltret går endast partiklar med \\(qE=qvB_1\\) rakt fram.</p></li><li><div class=\"facit-matte\">\\[v=\\frac{E}{B_1}=\\frac{24\\cdot10^3}{40\\cdot10^{-3}}=6{,}0\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}0\\cdot10^5\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Skriv kraften från varje fält separat: \\(F_E=qE\\) och \\(F_B=qvB\\). Om partikeln går rakt fram måste krafterna balansera; vid cirkelbana ger magnetkraften centripetalkraften.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -21307,7 +21897,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I analysmagneten gäller \\(r=mv/(qB_2)\\), alltså \\(m=qB_2r/v\\).</p></li><li><div class=\"facit-matte\">\\[m=\\frac{1{,}602\\cdot10^{-19}\\cdot0{,}20\\cdot0{,}120}{6{,}0\\cdot10^5}\\approx6{,}41\\cdot10^{-27}\\ \\mathrm{kg}\\]</div></li><li><div class=\"facit-matte\">\\[m=\\frac{6{,}41\\cdot10^{-27}}{1{,}6605\\cdot10^{-27}}\\approx3{,}86\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan är ungefär \\(6{,}4\\cdot10^{-27}\\ \\mathrm{kg}\\), alltså cirka \\(3{,}9\\ \\mathrm{u}\\).</p></div></div>",
         "ledtrad": "<p>Skriv kraften från varje fält separat: \\(F_E=qE\\) och \\(F_B=qvB\\). Om partikeln går rakt fram måste krafterna balansera; vid cirkelbana ger magnetkraften centripetalkraften.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "c",
@@ -21315,7 +21906,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En massa nära \\(4\\ \\mathrm{u}\\) stämmer bäst med heliumjonen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Partikeln är mest rimligen \\(\\mathrm{He}^+\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Hastighetsfiltret bestämmer först \\(v\\); analysmagneten separerar därefter partiklarna efter massa.</p></li></ol></div></div>",
         "ledtrad": "<p>Skriv kraften från varje fält separat: \\(F_E=qE\\) och \\(F_B=qvB\\). Om partikeln går rakt fram måste krafterna balansera; vid cirkelbana ger magnetkraften centripetalkraften.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       }
     ],
     "omrTidigare": [
@@ -21323,7 +21915,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "4.47",
@@ -21353,7 +21946,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[r_{16}=\\sqrt{\\frac{2\\cdot2000\\cdot16u}{e\\cdot0{,}30^2}}\\approx0{,}0859\\ \\mathrm{m}\\]</div></li><li><div class=\"facit-matte\">\\[r_{18}=\\sqrt{\\frac{2\\cdot2000\\cdot18u}{e\\cdot0{,}30^2}}\\approx0{,}0911\\ \\mathrm{m}\\]</div></li><li><div class=\"facit-matte\">\\[\\Delta x=2(r_{18}-r_{16})=2(0{,}0911-0{,}0859)\\approx0{,}0104\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet mellan träffpunkterna blir cirka \\(10{,}4\\ \\mathrm{mm}\\).</p></div></div>",
         "ledtrad": "<p>Accelerationen ger \\(qU=\\frac{mv^2}{2}\\), och i magnetfältet gäller \\(qvB=\\frac{mv^2}{r}\\). Jonerna går en halvcirkel, så träffpunkten ligger \\(2r\\) från ingången.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -21361,7 +21955,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Ja. 10,4 mm är större än detektorns upplösningsgräns 3,0 mm.</p></div></div>",
         "ledtrad": "<p>Jämför avståndet mellan träffpunkterna med det minsta avstånd som detektorn kan skilja på.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 3
       }
     ],
     "omrTidigare": [
@@ -21369,7 +21964,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "4.48",
@@ -21399,7 +21995,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\frac{E}{B_1}=\\frac{15\\cdot10^3}{5{,}0\\cdot10^{-3}}=3{,}0\\cdot10^6\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}0\\cdot10^6\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Skriv kraften från varje fält separat: \\(F_E=qE\\) och \\(F_B=qvB\\). Om partikeln går rakt fram måste krafterna balansera; vid cirkelbana ger magnetkraften centripetalkraften.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -21407,7 +22004,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Hastighetsfiltret släpper igenom partiklar med</p></li><li><div class=\"facit-matte\">\\[v=\\frac{E}{B_1}=\\frac{15\\cdot10^3}{5{,}0\\cdot10^{-3}}=3{,}0\\cdot10^6\\ \\mathrm{m/s}\\]</div></li><li><p>I analysmagneten gäller \\(qvB_2=mv^2/r\\), alltså</p></li><li><div class=\"facit-matte\">\\[m=\\frac{qB_2r}{v}=\\frac{1{,}602\\cdot10^{-19}\\cdot0{,}25\\cdot0{,}25}{3{,}0\\cdot10^6}=3{,}34\\cdot10^{-27}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan är ungefär \\(3{,}3\\cdot10^{-27}\\ \\mathrm{kg}\\), motsvarande \\(2{,}0\\ \\mathrm u\\).</p></div></div>",
         "ledtrad": "<p>Skriv kraften från varje fält separat: \\(F_E=qE\\) och \\(F_B=qvB\\). Om partikeln går rakt fram måste krafterna balansera; vid cirkelbana ger magnetkraften centripetalkraften.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "c",
@@ -21415,7 +22013,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En proton har massa cirka \\(1\\ \\mathrm u\\), en deuteron cirka \\(2\\ \\mathrm u\\), medan en alfapartikel har massa cirka \\(4\\ \\mathrm u\\) och dessutom laddningen \\(+2e\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En partikel med massan cirka \\(2{,}0\\ \\mathrm u\\) och laddningen \\(+e\\) är en <strong>deuteron</strong>.</p></div></div>",
         "ledtrad": "<p>Skriv kraften från varje fält separat: \\(F_E=qE\\) och \\(F_B=qvB\\). Om partikeln går rakt fram måste krafterna balansera; vid cirkelbana ger magnetkraften centripetalkraften.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 3
       }
     ],
     "omrTidigare": [
@@ -21423,7 +22022,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "4.49",
@@ -21453,7 +22053,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[t=\\frac{L}{v_x}=\\frac{0{,}060}{2{,}0\\cdot10^7}=3{,}0\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tiden mellan plattorna är \\(3{,}0\\ \\mathrm{ns}\\).</p></div></div>",
         "ledtrad": "<p>Elektronen går in mitt emellan plattorna, så den måste förskjutas \\(1{,}0\\ \\mathrm{cm}\\) uppåt under tiden mellan plattorna. Horisontellt är hastigheten konstant, medan den vertikala rörelsen är likformigt accelererad.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -21461,7 +22062,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=\\frac12at^2\\quad\\Rightarrow\\quad a=\\frac{2y}{t^2}=\\frac{2\\cdot0{,}010}{(3{,}0\\cdot10^{-9})^2}\\approx2{,}22\\cdot10^{15}\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den vertikala accelerationen behöver vara cirka \\(2{,}22\\cdot10^{15}\\ \\mathrm{m/s^2}\\).</p></div></div>",
         "ledtrad": "<p>Elektronen går in mitt emellan plattorna, så den måste förskjutas \\(1{,}0\\ \\mathrm{cm}\\) uppåt under tiden mellan plattorna. Horisontellt är hastigheten konstant, medan den vertikala rörelsen är likformigt accelererad.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 3
       },
       {
         "etikett": "c",
@@ -21469,7 +22071,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\frac{m_ea}{e}=\\frac{9{,}11\\cdot10^{-31}\\cdot2{,}22\\cdot10^{15}}{1{,}602\\cdot10^{-19}}\\approx1{,}26\\cdot10^4\\ \\mathrm{V/m}\\]</div></li><li><div class=\"facit-matte\">\\[U=Ed=1{,}26\\cdot10^4\\cdot0{,}020\\approx253\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den nödvändiga spänningen är cirka \\(253\\ \\mathrm V\\).</p></div></div>",
         "ledtrad": "<p>Elektronen går in mitt emellan plattorna, så den måste förskjutas \\(1{,}0\\ \\mathrm{cm}\\) uppåt under tiden mellan plattorna. Horisontellt är hastigheten konstant, medan den vertikala rörelsen är likformigt accelererad.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 3
       },
       {
         "etikett": "d",
@@ -21477,7 +22080,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_y=2{,}22\\cdot10^{15}\\cdot3{,}0\\cdot10^{-9}\\approx6{,}67\\cdot10^6\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-matte\">\\[\\tan\\theta=\\frac{v_y}{v_x}=\\frac{6{,}67\\cdot10^6}{2{,}0\\cdot10^7}=0{,}333\\quad\\Rightarrow\\quad \\theta\\approx18{,}4^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen lämnar plattorna i vinkeln cirka \\(18{,}4^\\circ\\) uppåt.</p></div></div>",
         "ledtrad": "<p>Elektronen går in mitt emellan plattorna, så den måste förskjutas \\(1{,}0\\ \\mathrm{cm}\\) uppåt under tiden mellan plattorna. Horisontellt är hastigheten konstant, medan den vertikala rörelsen är likformigt accelererad.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       }
     ],
     "omrTidigare": [
@@ -21485,7 +22089,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "kap": 3,
@@ -22105,7 +22710,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\frac{E}{B_1}=\\frac{12\\cdot10^3}{30\\cdot10^{-3}}=4{,}0\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}0\\cdot10^5\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>Skriv kraften från varje fält separat: \\(F_E=qE\\) och \\(F_B=qvB\\). Om partikeln går rakt fram måste krafterna balansera; vid cirkelbana ger magnetkraften centripetalkraften.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -22113,7 +22719,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>I analysmagneten gäller</p><div class=\"facit-matte\">\\[m=qB_2r/v\\].</div></div></li><li><div class=\"facit-matte\">\\[m=\\frac{2e\\cdot0{,}25\\cdot0{,}140}{4{,}0\\cdot10^5}\\approx2{,}80\\cdot10^{-26}\\ \\mathrm{kg}\\]</div></li><li><div class=\"facit-matte\">\\[m=\\frac{2{,}80\\cdot10^{-26}}{1{,}6605\\cdot10^{-27}}\\approx16{,}9\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan är ungefär \\(16{,}9\\ \\mathrm{u}\\), alltså cirka \\(17\\ \\mathrm{u}\\).</p></div></div>",
         "ledtrad": "<p>Skriv kraften från varje fält separat: \\(F_E=qE\\) och \\(F_B=qvB\\). Om partikeln går rakt fram måste krafterna balansera; vid cirkelbana ger magnetkraften centripetalkraften.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "c",
@@ -22121,7 +22728,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Av alternativen ligger syre närmast \\(16\\ \\mathrm{u}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jonen är mest rimligen \\(\\mathrm{O}^{2+}\\).</p></div></div>",
         "ledtrad": "<p>Skriv kraften från varje fält separat: \\(F_E=qE\\) och \\(F_B=qvB\\). Om partikeln går rakt fram måste krafterna balansera; vid cirkelbana ger magnetkraften centripetalkraften.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 3
       }
     ],
     "omrTidigare": [
@@ -22129,7 +22737,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "5.1",
@@ -24845,7 +25454,8 @@ window.BANK2 = [
       "Tidsdilatation och egentid"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.2",
@@ -24873,7 +25483,8 @@ window.BANK2 = [
       "Tidsdilatation och egentid"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.3",
@@ -24901,7 +25512,8 @@ window.BANK2 = [
       "Tidsdilatation och egentid"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.4",
@@ -24929,7 +25541,8 @@ window.BANK2 = [
       "Tidsdilatation och egentid"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.5",
@@ -24954,7 +25567,8 @@ window.BANK2 = [
     "svarEnhet": "h",
     "ledtrad": "<p>Sömnen sker på en och samma plats i astronautens referenssystem, så \\(6{,}0\\ \\mathrm h\\) är egentiden \\(\\Delta\\tau\\).</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.6",
@@ -24976,7 +25590,8 @@ window.BANK2 = [
     "självrättning": false,
     "ledtrad": "<p>Laboratoriets livslängd är dilaterad. Livslängden i partikelns vilosystem är egentiden.</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.7",
@@ -25003,7 +25618,8 @@ window.BANK2 = [
       "Tidsdilatation och egentid"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.8",
@@ -25026,7 +25642,8 @@ window.BANK2 = [
     "självrättning": false,
     "ledtrad": "<p>Pelles klocka mäter egentiden eftersom läsningen sker på samma plats i skeppet.</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.9",
@@ -25054,7 +25671,8 @@ window.BANK2 = [
       "Tidsdilatation och egentid"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 3
   },
   {
     "id": "6.10",
@@ -25078,7 +25696,8 @@ window.BANK2 = [
     "svarEnhet": "h",
     "ledtrad": "<p>Händelserna sker på samma plats på jorden, så jordens tidsintervall \\(\\Delta\\tau\\) är egentiden. Bestäm den först ur klingonernas mätning.</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 3
   },
   {
     "id": "6.11",
@@ -25103,7 +25722,8 @@ window.BANK2 = [
     "svarEnhet": "m",
     "ledtrad": "<p>Den längd du mäter är kontraherad. Skeppets vilolängd \\(L_0\\) är längden i skeppets eget system.</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.12",
@@ -25133,7 +25753,8 @@ window.BANK2 = [
       ]
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.13",
@@ -25157,7 +25778,8 @@ window.BANK2 = [
     "svarEnhet": "c",
     "ledtrad": "<p>Längdkontraktionen ger först Lorentzfaktorn. Egenlängden mäts i föremålets vilosystem.</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.14",
@@ -25181,7 +25803,8 @@ window.BANK2 = [
     "svarEnhet": "c",
     "ledtrad": "<p>Linjalens vilolängd är \\(1{,}00\\ \\mathrm m\\), medan den observerade längden är kontraherad.</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.15",
@@ -25207,7 +25830,8 @@ window.BANK2 = [
       "Längdkontraktion och egenlängd"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.16",
@@ -25235,7 +25859,8 @@ window.BANK2 = [
       "Längdkontraktion och egenlängd"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.17",
@@ -25262,7 +25887,8 @@ window.BANK2 = [
       "Längdkontraktion och egenlängd"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.18",
@@ -25284,7 +25910,8 @@ window.BANK2 = [
     "självrättning": false,
     "ledtrad": "<p>Avståndet mellan solen och Sirius är kontraherat i resenärens referenssystem.</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.19",
@@ -25308,7 +25935,8 @@ window.BANK2 = [
     "svarEnhet": "km",
     "ledtrad": "<p>Jorden mäter vilolängden mellan marken och skeppets aktuella position. Kaptenen mäter den kontraherade sträckan.</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.20",
@@ -25332,7 +25960,8 @@ window.BANK2 = [
     "svarEnhet": "c",
     "ledtrad": "<p>Avståndet \\(625\\ \\mathrm{km}\\) är vilolängden i jordens referenssystem, medan kaptenen mäter den kontraherade längden \\(267\\ \\mathrm{km}\\).</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.21",
@@ -25362,7 +25991,8 @@ window.BANK2 = [
       "Rumtid och referenssystem"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.22",
@@ -25390,7 +26020,8 @@ window.BANK2 = [
       "Rumtid och referenssystem"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.23",
@@ -25421,7 +26052,8 @@ window.BANK2 = [
       "Rumtid och referenssystem"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.24",
@@ -25449,7 +26081,8 @@ window.BANK2 = [
       "Rumtid och referenssystem"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.25",
@@ -25480,7 +26113,8 @@ window.BANK2 = [
       "Rumtid och referenssystem"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.26",
@@ -25511,7 +26145,8 @@ window.BANK2 = [
       "Rumtid och referenssystem"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.27",
@@ -25541,7 +26176,8 @@ window.BANK2 = [
       "Rumtid och referenssystem"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 3
   },
   {
     "id": "6.28",
@@ -25571,7 +26207,8 @@ window.BANK2 = [
       "Rumtid och referenssystem"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 3
   },
   {
     "id": "6.29",
@@ -25601,7 +26238,8 @@ window.BANK2 = [
       "Rumtid och referenssystem"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.30",
@@ -25663,7 +26301,8 @@ window.BANK2 = [
       "Massa–energi-ekvivalens"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.32",
@@ -25694,7 +26333,8 @@ window.BANK2 = [
       "Massa–energi-ekvivalens"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.33",
@@ -25723,7 +26363,8 @@ window.BANK2 = [
       "Massa–energi-ekvivalens"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.34",
@@ -25754,7 +26395,8 @@ window.BANK2 = [
       "Massa–energi-ekvivalens"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.35",
@@ -25785,7 +26427,8 @@ window.BANK2 = [
       "Massa–energi-ekvivalens"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.36",
@@ -25816,7 +26459,8 @@ window.BANK2 = [
       "Massa–energi-ekvivalens"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.37",
@@ -25847,7 +26491,8 @@ window.BANK2 = [
       "Massa–energi-ekvivalens"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.38",
@@ -25876,7 +26521,8 @@ window.BANK2 = [
       "Massa–energi-ekvivalens"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.39",
@@ -25905,7 +26551,8 @@ window.BANK2 = [
       "Massa–energi-ekvivalens"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 3
   },
   {
     "id": "6.40",
@@ -25936,7 +26583,8 @@ window.BANK2 = [
       "Massa–energi-ekvivalens"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 3
   },
   {
     "id": "6.41",
@@ -25965,7 +26613,8 @@ window.BANK2 = [
       "Relativistisk energi"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.42",
@@ -25993,7 +26642,8 @@ window.BANK2 = [
       "Relativistisk energi"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.43",
@@ -26021,7 +26671,8 @@ window.BANK2 = [
       "Relativistisk energi"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 3
   },
   {
     "id": "6.44",
@@ -26047,7 +26698,8 @@ window.BANK2 = [
       "Relativistisk energi"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 3
   },
   {
     "id": "6.45",
@@ -26075,7 +26727,8 @@ window.BANK2 = [
       "Relativistisk energi"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 4
   },
   {
     "id": "6.46",
@@ -26101,7 +26754,8 @@ window.BANK2 = [
       "Relativistisk energi"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 4
   },
   {
     "id": "6.47",
@@ -26128,7 +26782,8 @@ window.BANK2 = [
       "Relativistisk energi"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.48",
@@ -26156,7 +26811,8 @@ window.BANK2 = [
       "Relativistisk energi"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 3
   },
   {
     "id": "6.49",
@@ -26183,7 +26839,8 @@ window.BANK2 = [
       "Relativistisk energi"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.50",
@@ -26211,7 +26868,8 @@ window.BANK2 = [
       "Relativistisk energi"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 3
   },
   {
     "id": "6.51",
@@ -26241,7 +26899,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Färdtid från marken: \\(t=L/v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}t&=\\frac{15000}{0{,}995\\cdot2{,}998\\cdot10^8}\\\\&\\approx50{,}28\\ \\mathrm{\\mu s}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Klassisk överlevnadsandel: \\(f=2^{-t/T_{1/2}}\\)</p><p>Utan relativitet skulle 1,50 μs användas som halveringstid även från marken.</p><div class=\"facit-matte\">\\[f=2^{-50{,}28/1{,}50}\\approx8{,}1\\cdot10^{-11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Färdtiden är cirka 50,3 μs. Den klassiska andelen är cirka \\(8{,}1\\cdot10^{-11}\\).</p></div>",
         "ledtrad": "<p>Färdtiden i markens system fås ur sträcka delat med fart. Identifiera egentiden – den mäts i det system där de två händelserna sker på samma plats.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -26249,7 +26908,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Myonens egentid från markens beskrivning: \\(\\tau=t/\\gamma\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\gamma&=1/\\sqrt{1-0{,}995^2}\\approx10{,}01\\\\\\tau&=t\\sqrt{1-0{,}995^2}\\approx5{,}02\\ \\mathrm{\\mu s}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">I myonens system förkortas atmosfären: \\(L=L_0/\\gamma\\)</p><p>Myonen står stilla medan marken rör sig mot den. Tiden tills marken når myonen blir</p><div class=\"facit-matte\">\\[\\tau=\\frac{L_0/\\gamma}{v}=\\frac{L_0/v}{\\gamma}=\\frac t\\gamma\\]</div></li><li><p class=\"facit-rubrik\">Samma egentid ger samma sönderfall: \\(f=2^{-\\tau/T_{1/2}}\\)</p><div class=\"facit-matte\">\\[f=2^{-5{,}02/1{,}50}\\approx0{,}098\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 9,8 % når marken. Båda referenssystemen ger samma egentid och samma andel.</p></div>",
         "ledtrad": "<p>Färdtiden i markens system fås ur sträcka delat med fart. Identifiera egentiden – den mäts i det system där de två händelserna sker på samma plats.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       }
     ],
     "omrTidigare": [
@@ -26259,7 +26919,8 @@ window.BANK2 = [
       "Tidsdilatation och egentid"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 5
   },
   {
     "id": "6.52",
@@ -26289,7 +26950,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lorentzfaktorn vid 0,800c: \\(\\gamma=1/\\sqrt{1-v^2/c^2}\\)</p><div class=\"facit-matte\">\\[\\gamma=1/\\sqrt{1-0{,}800^2}=5/3\\]</div></li><li><p class=\"facit-rubrik\">I garaget kontraheras stången: \\(L=L_0/\\gamma\\)</p><div class=\"facit-matte\">\\[L=\\frac{12{,}0}{5/3}=7{,}20\\ \\mathrm m\\]</div><p>7,20 m är mindre än garagets 8,00 m: stången ryms.</p></li><li><p class=\"facit-rubrik\">I stångens system kontraheras garaget</p><div class=\"facit-matte\">\\[L=\\frac{8{,}00}{5/3}=4{,}80\\ \\mathrm m\\]</div><p>Stången är där 12,0 m lång och ryms inte i garaget.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Garagets system: stången är 7,20 m och ryms. Stångens system: garaget är 4,80 m och stången ryms inte.</p></div>",
         "ledtrad": "<p>Händelser som är samtidiga i ett system är det inte i ett annat. Med \\(\\Delta t=0\\) och \\(\\Delta x=8{,}00\\ \\mathrm m\\) i garagets system blir tidsskillnaden i stångens system</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -26297,14 +26959,16 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samtidighetstransformation: \\(\\Delta t'=\\gamma(\\Delta t-v\\Delta x/c^2)\\)</p><p>Välj positiv x-riktning som stångens rörelse. Låt skillnaden avse bortre portens stängning minus den bakres. I garaget är \\(\\Delta t=0\\) och \\(\\Delta x=8{,}00\\) m.</p></li><li><p class=\"facit-rubrik\">Sätt in portavståndet och farten</p><div class=\"facit-matte\">\\[\\begin{aligned}\\Delta t'&=-\\frac{(5/3)\\cdot0{,}800\\cdot8{,}00}{2{,}998\\cdot10^8}\\\\&\\approx-35{,}6\\ \\mathrm{ns}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet anger vilken port som stängs först</p><p>Den bortre porten stängs först i stångens system och öppnas igen innan den bakre stängs. Portarna är alltså inte stängda samtidigt där. Därför kan båda beskrivningarna stämma utan att stången krockar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stängningarna skiljer cirka 35,6 ns i stångens system; den bortre porten stängs först.</p></div>",
         "ledtrad": "<p>Händelser som är samtidiga i ett system är det inte i ett annat. Med \\(\\Delta t=0\\) och \\(\\Delta x=8{,}00\\ \\mathrm m\\) i garagets system blir tidsskillnaden i stångens system</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       }
     ],
     "familjTidigare": [
       "Längdkontraktion och egenlängd"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 5
   },
   {
     "id": "6.62",
@@ -26329,7 +26993,8 @@ window.BANK2 = [
     "svarEnhet": "m",
     "ledtrad": "<p>Egenlängden är den längd som mäts i skeppets vilosystem. I jordens system gäller \\(L=L_0/\\gamma\\).</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.63",
@@ -26354,7 +27019,8 @@ window.BANK2 = [
     "svarEnhet": "m",
     "ledtrad": "<p>Egenlängden är den längd som mäts i skeppets vilosystem. I jordens system gäller \\(L=L_0/\\gamma\\).</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.64",
@@ -26378,7 +27044,8 @@ window.BANK2 = [
     "svarEnhet": "c",
     "ledtrad": "<p>Egenlängden mäts i föremålets vilosystem. I ett system där föremålet rör sig är längden längs rörelseriktningen \\(L=L_0/\\gamma\\).</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "6.53",
@@ -26409,7 +27076,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totalenergin ger \\(\\gamma=E/E_0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\gamma&=50{,}0/0{,}511\\\\&\\approx97{,}85\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Farten: \\(v/c=\\sqrt{1-1/\\gamma^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}v/c&=\\sqrt{1-(0{,}511/50{,}0)^2}\\\\&\\approx0{,}999948\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\gamma\\approx97{,}9\\) och \\(v\\approx0{,}999948c\\).</p></div>",
         "ledtrad": "<p>Är 50,0 MeV total energi eller rörelseenergi? Vilken energikvot ger gamma?</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -26417,7 +27085,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längden i elektronens system: \\(L=L_0/\\gamma\\)</p><p>Under mätpassagen är farten konstant. I elektronens vilosystem är det därför den laboratoriefasta mätsträckan som rör sig.</p></li><li><p class=\"facit-rubrik\">Dividera 30,0 m med Lorentzfaktorn</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=30{,}0\\cdot0{,}511/50{,}0\\\\&=0{,}3066\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mätsträckan är cirka 0,307 m, alltså 30,7 cm, i elektronens vilosystem.</p></div>",
         "ledtrad": "<p>Vilket referenssystem är mätsträckan i vila i?</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "c",
@@ -26425,14 +27094,16 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laboratorietid: \\(t=L_0/v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}t&=30{,}0/(0{,}999948c)\\\\&\\approx100{,}1\\ \\mathrm{ns}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Elektronens egentid: \\(\\tau=t/\\gamma\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\tau&\\approx100{,}1/97{,}85\\\\&\\approx1{,}02\\ \\mathrm{ns}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll från elektronens system: \\(\\tau=L/v\\)</p><p>Den kortare mätsträckan är 0,3066 m. Divideras den med samma relativa fart blir tiden åter cirka 1,02 ns. Använd inte laboratoriets 30 m tillsammans med elektronens egentid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Passagen tar cirka 100,1 ns i laboratoriet och 1,02 ns på elektronens klocka.</p></div>",
         "ledtrad": "<p>Beräkna passagetiden i laboratoriet med dess längd. Hur hänger den ihop med elektronens egentid?</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       }
     ],
     "familjTidigare": [
       "Relativistisk energi"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 5
   },
   {
     "id": "6.54",
@@ -26463,7 +27134,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utstrålad energi per sekund ger massförlust: \\(\\dot m=P/c^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\dot m&=\\frac{3{,}828\\cdot10^{26}}{(2{,}998\\cdot10^8)^2}\\\\&\\approx4{,}26\\cdot10^9\\ \\mathrm{kg/s}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(4{,}26\\cdot10^9\\) kg motsvarar den utstrålade energin varje sekund.</p></div>",
         "ledtrad": "<p>Effekt är energi per sekund. Hur stor massa motsvarar energin som lämnar solen varje sekund?</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -26471,7 +27143,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara 0,71 % blir energi: \\(\\dot m_H=\\dot m/0{,}0071\\)</p><p>Den förbrukade vätemassan är större än massförlusten, eftersom det mesta av vätets massa finns kvar i heliumet.</p></li><li><p class=\"facit-rubrik\">Beräkna väteförbrukningen från solens effekt</p><div class=\"facit-matte\">\\[\\begin{aligned}\\dot m&=P/c^2\\\\&\\approx4{,}26\\cdot10^9\\ \\mathrm{kg/s}\\\\\\dot m_H&=\\dot m/0{,}0071\\\\&\\approx6{,}00\\cdot10^{11}\\ \\mathrm{kg/s}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(6{,}0\\cdot10^{11}\\) kg väte förbrukas varje sekund.</p></div>",
         "ledtrad": "<p>Massförlusten är bara 0,71 % av mängden väte som förbrukas.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 3
       },
       {
         "etikett": "c",
@@ -26479,7 +27152,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillgänglig bränslemassa: \\(m_H=0{,}10M_{sol}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}m_H&=0{,}10\\cdot1{,}989\\cdot10^{30}\\\\&=1{,}989\\cdot10^{29}\\ \\mathrm{kg}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Total tid i modellen: \\(t=m_H/\\dot m_H\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}t&\\approx\\frac{1{,}989\\cdot10^{29}}{6{,}00\\cdot10^{11}}\\\\&\\approx3{,}32\\cdot10^{17}\\ \\mathrm s\\\\&\\approx10{,}5\\ \\text{miljarder år}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför modellens total med solens ålder</p><p>10,5−4,6≈5,9 miljarder år återstår om samma förbrukning antas under hela livstiden. Det är en förenklad modell med konstant effekt, inte en exakt prognos över solens utveckling.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellens totala bränsletid är cirka 10,5 miljarder år, varav cirka 5,9 miljarder återstår efter 4,6 miljarder år.</p></div>",
         "ledtrad": "<p>Hur mycket bränsle finns i modellen, och hur mycket används varje sekund?</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       }
     ],
     "omrTidigare": [
@@ -26489,7 +27163,8 @@ window.BANK2 = [
       "Massa–energi-ekvivalens"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 4
   },
   {
     "id": "1.80",
@@ -26520,7 +27195,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">I gränsfallet räcker tyngdkraften ensam som centripetalkraft.</p></li><li><p class=\"facit-metod\">Vattnet trycker då inte mot hinkens botten, alltså är normalkraften noll.</p></li><li><div class=\"facit-matte\">\\[mg=\\frac{mv^2}{r}\\quad\\Longrightarrow\\quad v=\\sqrt{gr}\\]\\[v=\\sqrt{9{,}82\\cdot0{,}90}=2{,}97\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten måste vara minst \\(2{,}97\\ \\mathrm{m/s}\\). Massan spelar ingen roll.</p></div></div>",
         "ledtrad": "<p>I gränsfallet räcker tyngdkraften ensam som centripetalkraft. Vattnet trycker då inte mot hinkens botten, alltså är normalkraften noll.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -26528,12 +27204,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">I lägsta punkten pekar centripetalaccelerationen uppåt, mot cirkelns mitt.</p></li><li><p class=\"facit-metod\">Handens kraft uppåt minus tyngdkraften nedåt ger centripetalkraften.</p></li><li><div class=\"facit-matte\">\\[F-mg=\\frac{mv^2}{r}\\quad\\Longrightarrow\\quad F=m\\left(g+\\frac{v^2}{r}\\right)\\]\\[F=1{,}8\\left(9{,}82+\\frac{4{,}0^2}{0{,}90}\\right)=1{,}8\\cdot27{,}60=49{,}7\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Handen måste dra med kraften \\(49{,}7\\ \\mathrm N\\), nästan tre gånger tyngdkraften \\(mg=17{,}7\\ \\mathrm N\\).</p></div></div>",
         "ledtrad": "<p>I gränsfallet räcker tyngdkraften ensam som centripetalkraft. Vattnet trycker då inte mot hinkens botten, alltså är normalkraften noll.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Tillämpningar av cirkelrörelse"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "2.172",
@@ -26563,7 +27241,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensitet på 4,0 m: \\(I=P/(4\\pi r^2)\\)</p><p>Effekten 0,80 W sprids jämnt över en klotyta. Intensiteten är effekten per kvadratmeter:</p><div class=\"facit-matte\">\\[\\begin{aligned}I&=\\frac{0{,}80}{4\\pi\\cdot4{,}0^2}\\\\&\\approx3{,}979\\cdot10^{-3}\\ \\mathrm{W/m^2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ljudnivå: \\(L=10\\lg(I/I_0)\\)</p><p>lg är tiologaritmen. Jämför intensiteten med hörtröskeln \\(I_0=10^{-12}\\) W/m².</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=10\\lg\\left(\\frac{3{,}979\\cdot10^{-3}}{10^{-12}}\\right)\\\\&\\approx96{,}0\\ \\mathrm{dB}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudnivån är cirka 96 dB.</p></div>",
         "ledtrad": "<p>Effekten fördelas jämnt över en klotyta. Ljudnivå är logaritmisk: \\(L=10\\log_{10}(I/I_0)\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -26571,11 +27250,13 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">70 dB till intensitet: \\(L=10\\lg(I/I_0)\\)</p><p>Dela med 10 och använd tiopotensen för att få bort lg. Hörtröskeln är \\(I_0=10^{-12}\\) W/m².</p><div class=\"facit-matte\">\\[\\begin{aligned}7&=\\lg(I/I_0)\\\\I/I_0&=10^7\\\\I&=10^{-12}\\cdot10^7\\\\&=10^{-5}\\ \\mathrm{W/m^2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut avståndet ur \\(I=P/(4\\pi r^2)\\)</p><p>Multiplicera med r², dividera med I och dra kvadratroten. Använd den givna ljudeffekten 0,80 W.</p><div class=\"facit-matte\">\\[\\begin{aligned}r&=\\sqrt{\\frac{P}{4\\pi I}}\\\\&=\\sqrt{\\frac{0{,}80}{4\\pi\\cdot10^{-5}}}\\\\&\\approx79{,}8\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudnivån är 70 dB på cirka 80 m avstånd.</p></div>",
         "ledtrad": "<p>Effekten fördelas jämnt över en klotyta. Ljudnivå är logaritmisk: \\(L=10\\log_{10}(I/I_0)\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 3
   },
   {
     "id": "2.194",
@@ -26598,7 +27279,8 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "W/m²",
     "familjNyckelTidigare": "ljud_horsel__ljudintensitet_och_horsel",
-    "ledtrad": "<p>Använd \\(\\beta=10\\log_{10}(I/I_0)\\) och lös ut \\(I\\). Ljudnivå är logaritmisk: \\(L=10\\log_{10}(I/I_0)\\).</p>"
+    "ledtrad": "<p>Använd \\(\\beta=10\\log_{10}(I/I_0)\\) och lös ut \\(I\\). Ljudnivå är logaritmisk: \\(L=10\\log_{10}(I/I_0)\\).</p>",
+    "traningsniva": 2
   },
   {
     "id": "2.195",
@@ -26621,7 +27303,8 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "W/m²",
     "familjNyckelTidigare": "ljud_horsel__ljudintensitet_och_horsel",
-    "ledtrad": "<p>Använd \\(\\beta=10\\log_{10}(I/I_0)\\) och lös ut \\(I\\). Ljudnivå är logaritmisk: \\(L=10\\log_{10}(I/I_0)\\).</p>"
+    "ledtrad": "<p>Använd \\(\\beta=10\\log_{10}(I/I_0)\\) och lös ut \\(I\\). Ljudnivå är logaritmisk: \\(L=10\\log_{10}(I/I_0)\\).</p>",
+    "traningsniva": 2
   },
   {
     "id": "2.196",
@@ -26645,7 +27328,8 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": null,
     "familjNyckelTidigare": "ljud_horsel__ljudniva_och_decibel",
-    "ledtrad": "<p>En skillnad \\(\\Delta\\beta\\) motsvarar intensitetsförhållandet \\(I_2/I_1=10^{\\Delta\\beta/10}\\).</p>"
+    "ledtrad": "<p>En skillnad \\(\\Delta\\beta\\) motsvarar intensitetsförhållandet \\(I_2/I_1=10^{\\Delta\\beta/10}\\).</p>",
+    "traningsniva": 2
   },
   {
     "id": "2.197",
@@ -26669,7 +27353,8 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": null,
     "familjNyckelTidigare": "ljud_horsel__ljudniva_och_decibel",
-    "ledtrad": "<p>En skillnad \\(\\Delta\\beta\\) motsvarar intensitetsförhållandet \\(I_2/I_1=10^{\\Delta\\beta/10}\\).</p>"
+    "ledtrad": "<p>En skillnad \\(\\Delta\\beta\\) motsvarar intensitetsförhållandet \\(I_2/I_1=10^{\\Delta\\beta/10}\\).</p>",
+    "traningsniva": 2
   },
   {
     "id": "2.173",
@@ -26700,7 +27385,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Ett varv ger tre pulser eftersom rotorn har tre blad.</p></li><li><div class=\"facit-matte\">\\[f_{\\mathrm{varv}}=\\frac{12}{60}=0{,}20\\ \\mathrm{Hz}\\]\\[f=3\\cdot0{,}20=0{,}60\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är \\(0{,}60\\ \\mathrm{Hz}\\).</p></div></div>",
         "ledtrad": "<p>Ett varv ger tre pulser eftersom rotorn har tre blad. Koppla frekvens och våglängd med \\(v=f\\lambda\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -26708,7 +27394,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\frac{v}{f}=\\frac{340}{0{,}60}=567\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är cirka \\(570\\ \\mathrm m\\).</p></div></div>",
         "ledtrad": "<p>Ett varv ger tre pulser eftersom rotorn har tre blad. Koppla frekvens och våglängd med \\(v=f\\lambda\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "c",
@@ -26716,7 +27403,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Frekvensen 0,60 Hz ligger långt under hörselområdets nedre gräns på ungefär 20 Hz.</p></li><li><p>Ljudet är infraljud, som örat inte uppfattar som en ton.</p></li><li><p>Tryckvariationerna kan ändå kännas i kroppen och få föremål att vibrera.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudet är infraljud och ligger under hörselområdet.</p></div></div>",
         "ledtrad": "<p>Ett varv ger tre pulser eftersom rotorn har tre blad. Koppla frekvens och våglängd med \\(v=f\\lambda\\).</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       }
     ],
     "omrTidigare": [
@@ -26724,7 +27412,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Infraljud, ultraljud och dopplereffekt"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.103",
@@ -26755,7 +27444,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Flödet genom spolen går från maximalt till noll när planet vrids parallellt med fältet.</p></li><li><div class=\"facit-matte\">\\[A=0{,}15^2=0{,}0225\\ \\mathrm{m^2}\\]\\[\\Delta\\Phi=BA-0=0{,}25\\cdot0{,}0225=5{,}63\\cdot10^{-3}\\ \\mathrm{Wb}\\]\\[\\varepsilon=N\\frac{\\Delta\\Phi}{\\Delta t}=40\\cdot\\frac{5{,}63\\cdot10^{-3}}{0{,}050}=4{,}5\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelspänningen är \\(4{,}5\\ \\mathrm V\\).</p></div></div>",
         "ledtrad": "<p>Flödet genom spolen går från maximalt till noll när planet vrids parallellt med fältet.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -26763,12 +27453,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[I=\\frac{\\varepsilon}{R}=\\frac{4{,}5}{2{,}0}=2{,}25\\ \\mathrm A\\]</div></li><li><p>Flödet genom spolen minskar.</p></li><li><p>Enligt Lenz lag motverkar den inducerade strömmen förändringen, alltså försöker den upprätthålla flödet.</p></li><li><p>Strömmen går därför åt det håll som ger ett eget magnetfält inuti spolen åt samma håll som det yttre fältet, det vill säga medurs sett i fältets riktning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelströmmen är \\(2{,}3\\ \\mathrm A\\) och den går medurs sett i fältets riktning.</p></div></div>",
         "ledtrad": "<p>Flödet genom spolen går från maximalt till noll när planet vrids parallellt med fältet.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.104",
@@ -26854,7 +27546,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Fotonens energi går dels till att lösgöra elektronen, dels till dess rörelseenergi.</p></li><li><div class=\"facit-matte\">\\[E=\\frac{hc}{\\lambda}=\\frac{1240}{400}=3{,}10\\ \\mathrm{eV}\\]\\[W=E-E_k=3{,}10-0{,}80=2{,}30\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utträdesarbetet är \\(2{,}30\\ \\mathrm{eV}\\).</p></div></div>",
         "ledtrad": "<p>Fotonens energi går dels till att lösgöra elektronen, dels till dess rörelseenergi.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -26862,7 +27555,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Vid gränsvåglängden räcker fotonenergin precis till utträdesarbetet.</p></li><li><div class=\"facit-matte\">\\[\\lambda_0=\\frac{hc}{W}=\\frac{1240}{2{,}30}=539\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvåglängden är \\(539\\ \\mathrm{nm}\\).</p></div></div>",
         "ledtrad": "<p>Fotonens energi går dels till att lösgöra elektronen, dels till dess rörelseenergi.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "c",
@@ -26870,12 +27564,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\frac{1240}{600}=2{,}07\\ \\mathrm{eV}&lt;2{,}30\\ \\mathrm{eV}\\]</div></li><li><p>Varje foton har för lite energi för att lösgöra en elektron.</p></li><li><p>Att öka intensiteten ger fler fotoner men inte mer energi per foton, så inga elektroner sänds ut alls.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Inga elektroner sänds ut, hur stark belysningen än är.</p></div></div>",
         "ledtrad": "<p>Fotonens energi går dels till att lösgöra elektronen, dels till dess rörelseenergi.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Fotonenergi"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "5.44",
@@ -26972,7 +27668,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Satellitens fart är \\(v=3870\\) m/s</p><p>Ett dygn är 86400 s. Här räknas bara hastighetseffekten; gravitationen och markklockans rörelse har uttryckligen uteslutits.</p></li><li><p class=\"facit-rubrik\">Tidsförlust vid liten fart: \\(\\delta t\\approx t\\,v^2/(2c^2)\\)</p><p>Satellitens egentid är \\(\\tau=t/\\gamma\\). När gamma är nära 1 blir \\(t-\\tau\\approx t(\\gamma-1)\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}\\delta t&\\approx86400\\cdot\\frac{3870^2}{2(2{,}998\\cdot10^8)^2}\\\\&\\approx7{,}20\\cdot10^{-6}\\ \\mathrm s\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Satellitklockan visar cirka 7,2 μs mindre tid per dygn i denna modell.</p></div>",
         "ledtrad": "<p>Använd approximationen för gamma. Ett dygn är 86400 s; sök skillnaden mellan markens tid och satellitens egentid.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -26980,11 +27677,13 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tidsfel ger signalavståndsfel: \\(\\delta s=c\\,\\delta t\\)</p><p>Radiosignalen rör sig med ljusfarten. Ett fel på 7,2 μs i gångtiden tolkas därför som ett fel i signalavståndet.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\delta s&=2{,}998\\cdot10^8\\cdot7{,}2\\cdot10^{-6}\\\\&\\approx2{,}16\\cdot10^3\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skilj signalavstånd från mottagarens position</p><p>Beräkningen gäller ett enskilt signalavstånd. Den ger inte ensam en exakt positionsavvikelse för en GPS-mottagare, som använder flera satelliter och en klockkorrigering.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det beräknade signalavståndet kan bli cirka 2,2 km fel för den givna tidsavvikelsen.</p></div>",
         "ledtrad": "<p>Hur långt färdas en radiosignal på den givna tidsskillnaden? Använd ljusfarten.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 3
   },
   {
     "id": "6.59",
@@ -27009,7 +27708,8 @@ window.BANK2 = [
     "svarEnhet": "år",
     "ledtrad": "<p>Tiden ombord är egentiden \\(\\Delta\\tau\\). I jordens system gäller \\(\\Delta t=\\gamma\\Delta\\tau\\).</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.60",
@@ -27034,7 +27734,8 @@ window.BANK2 = [
     "svarEnhet": "år",
     "ledtrad": "<p>Tiden ombord är egentiden \\(\\Delta\\tau\\). I jordens system gäller \\(\\Delta t=\\gamma\\Delta\\tau\\).</p>",
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.61",
@@ -27061,7 +27762,8 @@ window.BANK2 = [
       "Tidsdilatation och egentid"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 2
   },
   {
     "id": "4.52",
@@ -27084,7 +27786,8 @@ window.BANK2 = [
     "ledtrad": "<p>En foton avges eller absorberas när elektronen byter energinivå. Använd \\(|\\Delta E|=hf=hc/\\lambda\\) och håll reda på om övergången går uppåt eller nedåt.</p>",
     "familjTidigare": [
       "Bohrs atommodell"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.53",
@@ -27110,7 +27813,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd sambandet mellan våghastighet, frekvens och våglängd.</p>",
     "familjTidigare": [
       "Elektromagnetiska vågor och spektrum"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.61",
@@ -27136,7 +27840,8 @@ window.BANK2 = [
     "ledtrad": "<p>Koppla frekvens och våglängd med \\(v=f\\lambda\\). För elektromagnetiska vågor i vakuum är \\(v=c\\).</p>",
     "familjTidigare": [
       "Elektromagnetiska vågor och spektrum"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.62",
@@ -27162,7 +27867,8 @@ window.BANK2 = [
     "ledtrad": "<p>Koppla frekvens och våglängd med \\(v=f\\lambda\\). För elektromagnetiska vågor i vakuum är \\(v=c\\).</p>",
     "familjTidigare": [
       "Elektromagnetiska vågor och spektrum"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.63",
@@ -27188,7 +27894,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd \\(f=c/\\lambda\\) och omvandla nm till meter. Koppla frekvens och våglängd med \\(v=f\\lambda\\).</p>",
     "familjTidigare": [
       "Elektromagnetiska vågor och spektrum"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.54",
@@ -27213,7 +27920,8 @@ window.BANK2 = [
     "ledtrad": "<p>Stefan–Boltzmanns lag ger utstrålad effekt per ytenhet. Använd Wiens lag för sambandet mellan temperatur och toppvåglängd, och Stefan–Boltzmanns lag när total utstrålad effekt eller luminositet efterfrågas.</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.55",
@@ -27240,7 +27948,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd brytningslagen med vattnet som medium 1 och luften som medium 2.</p>",
     "familjTidigare": [
       "Snells lag och brytning"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.56",
@@ -27270,7 +27979,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Gitterkonstanten är bredden på en millimeter delad med antalet linjer.</p></li><li><div class=\"facit-matte\">\\[d=\\frac{1{,}00\\cdot10^{-3}}{300}=3{,}33\\cdot10^{-6}\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gitterkonstanten är \\(3{,}33\\cdot10^{-6}\\ \\mathrm m\\), alltså cirka \\(3{,}3\\ \\mathrm{\\mu m}\\).</p></div></div>",
         "ledtrad": "<p>Gitterkonstanten är bredden på en millimeter delad med antalet linjer.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -27278,12 +27988,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fler linjer per millimeter ger mindre \\(d\\).</p></li><li><p>Eftersom \\(\\sin\\theta=n\\lambda/d\\) blir vinkeln större när \\(d\\) minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ordningarna hamnar längre från varandra.</p></div></div>",
         "ledtrad": "<p>Gitterkonstanten är bredden på en millimeter delad med antalet linjer.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Dubbelspalt och gitter"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.64",
@@ -27308,7 +28020,8 @@ window.BANK2 = [
     "ledtrad": "<p>Gitterkonstanten är \\(d=1/N\\). För vinkelrätt infall gäller \\(d\\sin\\theta=m\\lambda\\).</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.65",
@@ -27333,7 +28046,8 @@ window.BANK2 = [
     "ledtrad": "<p>Gitterkonstanten är \\(d=1/N\\). För vinkelrätt infall gäller \\(d\\sin\\theta=m\\lambda\\).</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.66",
@@ -27358,7 +28072,8 @@ window.BANK2 = [
     "ledtrad": "<p>Gitterkonstanten är \\(d=1/N\\). För vinkelrätt infall gäller \\(d\\sin\\theta=m\\lambda\\).</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.67",
@@ -27383,7 +28098,8 @@ window.BANK2 = [
     "ledtrad": "<p>För små vinklar nära centralmaximum gäller \\(\\Delta y=\\lambda L/d\\).</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "5.45",
@@ -27643,7 +28359,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bilen lättar när normalkraften blir noll. Då är tyngdkraften ensam centripetalkraft.</p>",
     "familjTidigare": [
       "Tillämpningar av cirkelrörelse"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.82",
@@ -27667,7 +28384,8 @@ window.BANK2 = [
     "ledtrad": "<p>Snöret är hypotenusan i en rätvinklig triangel. Radien är motstående katet till vinkeln och höjden är närliggande katet.</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.83",
@@ -27694,7 +28412,8 @@ window.BANK2 = [
     "ledtrad": "<p>När friktion inte behövs ger kraftkomposanterna sambandet \\(\\tan\\theta=v^2/(rg)\\).</p>",
     "familjTidigare": [
       "Tillämpningar av cirkelrörelse"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "1.84",
@@ -27724,7 +28443,8 @@ window.BANK2 = [
     ],
     "miniräknare": true,
     "geogebra": false,
-    "svarVardesiffror": 3
+    "svarVardesiffror": 3,
+    "traningsniva": 2
   },
   {
     "id": "1.85",
@@ -27750,7 +28470,8 @@ window.BANK2 = [
     "ledtrad": "<p>Lös ut farten ur \\(\\tan\\theta=v^2/(rg)\\). Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\).</p>",
     "familjTidigare": [
       "Tillämpningar av cirkelrörelse"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "1.86",
@@ -27777,7 +28498,8 @@ window.BANK2 = [
       "Centripetalacceleration och centripetalkraft"
     ],
     "familjNyckelFöreHierarki": "cirkel__centripetalkraft_och_centripetalacceleration",
-    "ledtrad": "<p>Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\). Identifiera vilken verklig kraft eller kraftkomponent som ger denna nettokraft.</p>"
+    "ledtrad": "<p>Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\). Identifiera vilken verklig kraft eller kraftkomponent som ger denna nettokraft.</p>",
+    "traningsniva": 1
   },
   {
     "id": "1.87",
@@ -27804,7 +28526,8 @@ window.BANK2 = [
       "Centripetalacceleration och centripetalkraft"
     ],
     "familjNyckelFöreHierarki": "cirkel__centripetalkraft_och_centripetalacceleration",
-    "ledtrad": "<p>Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\). Identifiera vilken verklig kraft eller kraftkomponent som ger denna nettokraft.</p>"
+    "ledtrad": "<p>Vid cirkelrörelse pekar accelerationen mot centrum och har beloppet \\(a_c=v^2/r=\\omega^2r\\). Identifiera vilken verklig kraft eller kraftkomponent som ger denna nettokraft.</p>",
+    "traningsniva": 1
   },
   {
     "id": "1.88",
@@ -27831,7 +28554,8 @@ window.BANK2 = [
       "Centripetalacceleration och centripetalkraft"
     ],
     "familjNyckelFöreHierarki": "cirkel__centripetalkraft_och_centripetalacceleration",
-    "ledtrad": "<p>På ett varv färdas kapseln sträckan \\(2\\pi r\\). Farten är sträcka delat med periodtid.</p>"
+    "ledtrad": "<p>På ett varv färdas kapseln sträckan \\(2\\pi r\\). Farten är sträcka delat med periodtid.</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.174",
@@ -27866,7 +28590,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Parallella fjädrar dras ut lika mycket och krafterna adderas.</p></li><li><div class=\"facit-matte\">\\[k=k_1+k_2=150+250=400\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(400\\ \\mathrm{N/m}\\).</p></div></div>",
         "ledtrad": "<p>Parallella fjädrar dras ut lika mycket och krafterna adderas.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 1
       },
       {
         "etikett": "b",
@@ -27874,9 +28599,11 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">I serie bär båda fjädrarna samma kraft och förlängningarna adderas.</p></li><li><div class=\"facit-matte\">\\[\\frac1k=\\frac1{150}+\\frac1{250}\\]\\[k=93{,}8\\ \\mathrm{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(93{,}8\\ \\mathrm{N/m}\\).</p></div></div>",
         "ledtrad": "<p>Parallella fjädrar dras ut lika mycket och krafterna adderas.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "traningsniva": 2
       }
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.180",
@@ -27904,7 +28631,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Den elastiska energin är \\(E=\\tfrac12kx^2\\). Sträckningen måste anges i meter.</p>"
+    "ledtrad": "<p>Den elastiska energin är \\(E=\\tfrac12kx^2\\). Sträckningen måste anges i meter.</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.181",
@@ -27932,7 +28660,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Den elastiska energin är \\(E=\\tfrac12kx^2\\). Sträckningen måste anges i meter.</p>"
+    "ledtrad": "<p>Den elastiska energin är \\(E=\\tfrac12kx^2\\). Sträckningen måste anges i meter.</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.182",
@@ -27960,7 +28689,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Lös ut \\(x\\) ur \\(E=\\tfrac12kx^2\\). Identifiera om uppgiften handlar om kraft, förlängning eller energi.</p>"
+    "ledtrad": "<p>Lös ut \\(x\\) ur \\(E=\\tfrac12kx^2\\). Identifiera om uppgiften handlar om kraft, förlängning eller energi.</p>",
+    "traningsniva": 2
   },
   {
     "id": "2.183",
@@ -27989,7 +28719,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>För seriekoppling gäller \\(1/k=1/k_1+1/k_2\\); för parallellkoppling gäller \\(k=k_1+k_2\\).</p>"
+    "ledtrad": "<p>För seriekoppling gäller \\(1/k=1/k_1+1/k_2\\); för parallellkoppling gäller \\(k=k_1+k_2\\).</p>",
+    "traningsniva": 2
   },
   {
     "id": "2.184",
@@ -28018,7 +28749,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>För seriekoppling gäller \\(1/k=1/k_1+1/k_2\\); för parallellkoppling gäller \\(k=k_1+k_2\\).</p>"
+    "ledtrad": "<p>För seriekoppling gäller \\(1/k=1/k_1+1/k_2\\); för parallellkoppling gäller \\(k=k_1+k_2\\).</p>",
+    "traningsniva": 1
   },
   {
     "id": "2.185",
@@ -28046,7 +28778,8 @@ window.BANK2 = [
       "Hookes lag, fjäderenergi och kopplingar"
     ],
     "familjNyckelFöreHierarki": "fjadrar__fjadrar_hookes_lag_energi_och_kopplingar",
-    "ledtrad": "<p>Beräkna först seriekopplingens effektiva fjäderkonstant och använd sedan \\(mg=kx\\).</p>"
+    "ledtrad": "<p>Beräkna först seriekopplingens effektiva fjäderkonstant och använd sedan \\(mg=kx\\).</p>",
+    "traningsniva": 3
   },
   {
     "kap": 2,
@@ -30003,7 +30736,8 @@ window.BANK2 = [
     "ledtrad": "<p>All lägesenergi omvandlas till rörelseenergi. För små utslag hos en matematisk pendel gäller \\(T=2\\pi\\sqrt{l/g}\\).</p>",
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.105",
@@ -30314,7 +31048,8 @@ window.BANK2 = [
     "ledtrad": "<p>För en sinusformad växelspänning är effektivvärdet toppvärdet delat med roten ur två.</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.135",
@@ -30340,7 +31075,8 @@ window.BANK2 = [
     "ledtrad": "<p>För en sinusformad spänning gäller \\(U_\\mathrm{eff}=U_{\\max}/\\sqrt2\\).</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.136",
@@ -30366,7 +31102,8 @@ window.BANK2 = [
     "ledtrad": "<p>För en sinusformad spänning gäller \\(U_\\mathrm{eff}=U_{\\max}/\\sqrt2\\).</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.137",
@@ -30392,7 +31129,8 @@ window.BANK2 = [
     "ledtrad": "<p>Jämför med \\(u=U_{\\max}\\sin(\\omega t)\\). Här är \\(\\omega=120\\pi\\), och \\(f=\\omega/(2\\pi)\\).</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.138",
@@ -30418,7 +31156,8 @@ window.BANK2 = [
     "ledtrad": "<p>Jämför med \\(u=U_{\\max}\\sin(\\omega t)\\). Här är \\(\\omega=200\\pi\\), och \\(f=\\omega/(2\\pi)\\).</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.139",
@@ -30444,7 +31183,8 @@ window.BANK2 = [
     "ledtrad": "<p>För en ren resistor kan effektivvärdet användas direkt: \\(P=U_\\mathrm{eff}^2/R\\).</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.107",
@@ -30472,7 +31212,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.130",
@@ -30498,7 +31239,8 @@ window.BANK2 = [
     "ledtrad": "<p>Faradays lag ger \\(|\\varepsilon|=N|\\Delta\\Phi|/\\Delta t\\).</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.131",
@@ -30524,7 +31266,8 @@ window.BANK2 = [
     "ledtrad": "<p>Faradays lag ger \\(|\\varepsilon|=N|\\Delta\\Phi|/\\Delta t\\).</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.132",
@@ -30550,7 +31293,8 @@ window.BANK2 = [
     "ledtrad": "<p>Faradays lag ger \\(|\\varepsilon|=N|\\Delta\\Phi|/\\Delta t\\).</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.133",
@@ -30579,7 +31323,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.134",
@@ -30608,7 +31353,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.193",
@@ -30635,7 +31381,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bestäm först om magnetflödet genom slingan ökar eller minskar. Den inducerade strömmen skapar ett magnetfält som motverkar just den förändringen.</p>",
     "familjTidigare": [
       "Riktningsfrågor: inducerad ström enligt Lenz lag"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.194",
@@ -30662,7 +31409,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bestäm först om magnetflödet genom slingan ökar eller minskar. Den inducerade strömmen skapar ett magnetfält som motverkar just den förändringen.</p>",
     "familjTidigare": [
       "Riktningsfrågor: inducerad ström enligt Lenz lag"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.195",
@@ -30689,7 +31437,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bestäm först om magnetflödet genom slingan ökar eller minskar. Den inducerade strömmen skapar ett magnetfält som motverkar just den förändringen.</p>",
     "familjTidigare": [
       "Riktningsfrågor: inducerad ström enligt Lenz lag"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.196",
@@ -30715,7 +31464,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bestäm först om magnetflödet genom slingan ökar eller minskar. Den inducerade strömmen skapar ett magnetfält som motverkar just den förändringen.</p>",
     "familjTidigare": [
       "Riktningsfrågor: inducerad ström enligt Lenz lag"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.197",
@@ -31024,7 +31774,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bestäm först om magnetflödet genom slingan ökar eller minskar. Den inducerade strömmen skapar ett magnetfält som motverkar just den förändringen.</p>",
     "familjTidigare": [
       "Riktningsfrågor: inducerad ström enligt Lenz lag"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.204",
@@ -31051,7 +31802,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bestäm först om magnetflödet genom slingan ökar eller minskar. Den inducerade strömmen skapar ett magnetfält som motverkar just den förändringen.</p>",
     "familjTidigare": [
       "Riktningsfrågor: inducerad ström enligt Lenz lag"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.205",
@@ -31077,7 +31829,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bestäm först om magnetflödet genom slingan ökar eller minskar. Den inducerade strömmen skapar ett magnetfält som motverkar just den förändringen.</p>",
     "familjTidigare": [
       "Riktningsfrågor: inducerad ström enligt Lenz lag"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.206",
@@ -31104,7 +31857,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bestäm först om magnetflödet genom slingan ökar eller minskar. Den inducerade strömmen skapar ett magnetfält som motverkar just den förändringen.</p>",
     "familjTidigare": [
       "Riktningsfrågor: inducerad ström enligt Lenz lag"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.207",
@@ -31131,7 +31885,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bestäm först om magnetflödet genom slingan ökar eller minskar. Den inducerade strömmen skapar ett magnetfält som motverkar just den förändringen.</p>",
     "familjTidigare": [
       "Riktningsfrågor: inducerad ström enligt Lenz lag"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.208",
@@ -31158,7 +31913,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bestäm först om magnetflödet genom slingan ökar eller minskar. Den inducerade strömmen skapar ett magnetfält som motverkar just den förändringen.</p>",
     "familjTidigare": [
       "Riktningsfrågor: inducerad ström enligt Lenz lag"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.108",
@@ -31236,7 +31992,8 @@ window.BANK2 = [
     "ledtrad": "<p>Dela upp fältet som en vektor. Inklinationen mäts från horisontalplanet.</p>",
     "familjTidigare": [
       "Jordens magnetfält och kompass"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.229",
@@ -31262,7 +32019,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Jordens magnetfält och kompass"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältlinjerna går ut från nordpolen. Till vänster om N pekar fältet därför åt vänster."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."}, {"txt": "nedåt", "ratt": false, "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet ligger i pappersplanet här."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet ligger i pappersplanet här."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Fältlinjerna går ut från nordpolen. Till vänster om N pekar fältet därför åt vänster."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."}, {"txt": "nedåt", "ratt": false, "kommentar": "P ligger på magnetens axel, så fältet pekar längs axeln."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Fältet ligger i pappersplanet här."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet ligger i pappersplanet här."}],
+    "traningsniva": 1
   },
   {
     "id": "3.230",
@@ -31678,7 +32436,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Lös ut laddningen ur uttrycket för fältet kring en punktladdning.</p></li><li><div class=\"facit-matte\">\\[E=\\frac{kQ}{r^2}\\quad\\Longrightarrow\\quad Q=\\frac{Er^2}{k}\\]\\[Q=\\frac{4{,}5\\cdot10^4\\cdot0{,}080^2}{8{,}99\\cdot10^9}=3{,}2\\cdot10^{-8}\\ \\mathrm C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Laddningen är \\(32\\ \\mathrm{nC}\\).</p></div></div>",
         "ledtrad": "<p>Lös ut laddningen ur uttrycket för fältet kring en punktladdning.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -31686,9 +32445,11 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{kQ}{E}}=\\sqrt{\\frac{8{,}99\\cdot10^9\\cdot3{,}2\\cdot10^{-8}}{1{,}0\\cdot10^4}}=0{,}17\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fältstyrkan är nere i \\(1{,}0\\cdot10^4\\ \\mathrm{N/C}\\) på \\(17\\ \\mathrm{cm}\\) avstånd.</p></div></div>",
         "ledtrad": "<p>Lös ut laddningen ur uttrycket för fältet kring en punktladdning.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       }
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "kap": 3,
@@ -32107,7 +32868,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[X_L=2\\pi fL=2\\pi\\cdot50\\cdot0{,}15=47{,}1\\ \\mathrm\\Omega\\]\\[I=\\frac{U}{X_L}=\\frac{230}{47{,}1}=4{,}88\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktansen är \\(47{,}1\\ \\mathrm\\Omega\\) och strömmen \\(4{,}9\\ \\mathrm A\\).</p></div></div>",
         "ledtrad": "<p>Jämför reaktanserna \\(X_L=\\omega L\\) och \\(X_C=1/(\\omega C)\\). Vid resonans är de lika stora.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -32115,12 +32877,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Reaktansen är proportionell mot frekvensen, så den fördubblas till \\(94{,}2\\ \\mathrm\\Omega\\).</p></li><li><p>Eftersom spänningen är oförändrad halveras strömmen.</p></li><li><div class=\"facit-matte\">\\[I=\\frac{230}{94{,}2}=2{,}44\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen halveras till \\(2{,}4\\ \\mathrm A\\).</p></div></div>",
         "ledtrad": "<p>Jämför reaktanserna \\(X_L=\\omega L\\) och \\(X_C=1/(\\omega C)\\). Vid resonans är de lika stora.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       }
     ],
     "familjTidigare": [
       "Spole, kondensator och resonans i växelström"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.140",
@@ -32146,7 +32910,8 @@ window.BANK2 = [
     "ledtrad": "<p>Jämför reaktanserna \\(X_L=\\omega L\\) och \\(X_C=1/(\\omega C)\\). Vid resonans är de lika stora.</p>",
     "familjTidigare": [
       "Spole, kondensator och resonans i växelström"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.141",
@@ -32172,7 +32937,8 @@ window.BANK2 = [
     "ledtrad": "<p>Jämför reaktanserna \\(X_L=\\omega L\\) och \\(X_C=1/(\\omega C)\\). Vid resonans är de lika stora.</p>",
     "familjTidigare": [
       "Spole, kondensator och resonans i växelström"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.142",
@@ -32282,7 +33048,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Styrning och analys av partikelstrålar"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "5.49",
@@ -32591,7 +33358,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Matematisk och konisk pendel"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "kap": 1,
@@ -33777,7 +34545,8 @@ window.BANK2 = [
     "ledtrad": "<p>Partikeln går rakt fram när den elektriska och den magnetiska kraften tar ut varandra.</p>",
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.114",
@@ -33808,7 +34577,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=vB=2{,}5\\cdot10^5\\cdot0{,}080=2{,}0\\cdot10^4\\ \\mathrm{V/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fältstyrkan ska vara \\(2{,}0\\cdot10^4\\ \\mathrm{V/m}\\).</p></div></div>",
         "ledtrad": "<p>Skriv kraften från varje fält separat: \\(F_E=qE\\) och \\(F_B=qvB\\). Om partikeln går rakt fram måste krafterna balansera; vid cirkelbana ger magnetkraften centripetalkraften.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -33816,7 +34586,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[U=Ed=2{,}0\\cdot10^4\\cdot1{,}2\\cdot10^{-2}=240\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningen är \\(240\\ \\mathrm V\\).</p></div></div>",
         "ledtrad": "<p>Skriv kraften från varje fält separat: \\(F_E=qE\\) och \\(F_B=qvB\\). Om partikeln går rakt fram måste krafterna balansera; vid cirkelbana ger magnetkraften centripetalkraften.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 2
       },
       {
         "etikett": "c",
@@ -33824,12 +34595,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den elektriska kraften \\(qE\\) är oberoende av farten, medan den magnetiska kraften \\(qvB\\) växer med farten.</p></li><li><p>För en snabbare jon blir därför den magnetiska kraften störst, och jonen böjs av åt det håll den magnetiska kraften verkar.</p></li><li><p>Den träffar en platta eller stoppas av spalten i stället för att gå rakt igenom.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Snabbare joner böjs av av den magnetiska kraften och släpps inte igenom.</p></div></div>",
         "ledtrad": "<p>Skriv kraften från varje fält separat: \\(F_E=qE\\) och \\(F_B=qvB\\). Om partikeln går rakt fram måste krafterna balansera; vid cirkelbana ger magnetkraften centripetalkraften.</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "traningsniva": 3
       }
     ],
     "familjTidigare": [
       "Laddade partiklar i elektriska och magnetiska fält"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "3.173",
@@ -33854,7 +34627,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}],
+    "traningsniva": 1
   },
   {
     "id": "3.174",
@@ -33879,7 +34653,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}]
+    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}],
+    "traningsniva": 1
   },
   {
     "id": "3.175",
@@ -33904,7 +34679,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}],
+    "traningsniva": 1
   },
   {
     "id": "3.176",
@@ -33929,7 +34705,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}]
+    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}],
+    "traningsniva": 1
   },
   {
     "id": "3.177",
@@ -33954,7 +34731,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}],
+    "traningsniva": 2
   },
   {
     "id": "3.178",
@@ -33979,7 +34757,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}],
+    "traningsniva": 2
   },
   {
     "id": "3.179",
@@ -34004,7 +34783,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}],
+    "traningsniva": 2
   },
   {
     "id": "3.180",
@@ -34029,7 +34809,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}],
+    "traningsniva": 2
   },
   {
     "id": "3.181",
@@ -34054,7 +34835,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}],
+    "traningsniva": 3
   },
   {
     "id": "3.182",
@@ -34079,7 +34861,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}],
+    "traningsniva": 3
   },
   {
     "id": "3.183",
@@ -34104,7 +34887,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "ut ur pappret", "ratt": true}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "ut ur pappret", "ratt": true}],
+    "traningsniva": 3
   },
   {
     "id": "3.184",
@@ -34129,7 +34913,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Riktningsfrågor: kraft på laddad partikel"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."}, {"txt": "ut ur pappret", "ratt": true}]
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot rörelseriktningen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Det är riktningen för en positiv laddning. För en negativ laddning blir kraften motsatt."}, {"txt": "ut ur pappret", "ratt": true}],
+    "traningsniva": 3
   },
   {
     "kap": 3,
@@ -35176,7 +35961,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Fotonens energi är skillnaden mellan nivåerna, och våglängden fås ur</p><div class=\"facit-matte\">\\[\\lambda=hc/E\\].</div></div></li><li><div class=\"facit-matte\">\\[E_2=-3{,}400,\\quad E_3=-1{,}511,\\quad E_4=-0{,}850,\\quad E_5=-0{,}544\\ \\mathrm{eV}\\]\\[3\\to2:\\ \\Delta E=1{,}889\\ \\mathrm{eV}\\ \\Longrightarrow\\ \\lambda=\\frac{1240}{1{,}889}=656\\ \\mathrm{nm}\\]\\[4\\to2:\\ \\Delta E=2{,}550\\ \\mathrm{eV}\\ \\Longrightarrow\\ \\lambda=486\\ \\mathrm{nm}\\]\\[5\\to2:\\ \\Delta E=2{,}856\\ \\mathrm{eV}\\ \\Longrightarrow\\ \\lambda=434\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängderna är \\(656\\), \\(486\\) och \\(434\\ \\mathrm{nm}\\). Alla tre ligger inom det synliga området: rött, blågrönt respektive violett.</p></div></div>",
         "ledtrad": "<p>Fotonens energi är skillnaden mellan nivåerna, och våglängden fås ur \\(\\lambda=hc/E\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -35184,12 +35970,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Seriegränsen svarar mot det största möjliga energisprånget ned till \\(n=2\\), alltså från en elektron som är precis fri.</p></li><li><div class=\"facit-matte\">\\[\\Delta E_{\\max}=0-(-3{,}400)=3{,}400\\ \\mathrm{eV}\\]\\[\\lambda_{\\min}=\\frac{1240}{3{,}400}=365\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Seriegränsen ligger vid \\(365\\ \\mathrm{nm}\\), i ultraviolett. Den svarar mot övergången \\(n=\\infty\\to2\\), alltså när en fri elektron fångas in direkt till nivå 2.</p></div></div>",
         "ledtrad": "<p>Fotonens energi är skillnaden mellan nivåerna, och våglängden fås ur \\(\\lambda=hc/E\\).</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       }
     ],
     "familjTidigare": [
       "Bohrs atommodell"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "4.59",
@@ -35221,7 +36009,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{290\\cdot10^{-9}}=9{,}99\\cdot10^{3}\\ \\mathrm K\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Yttemperaturen är cirka \\(9990\\ \\mathrm K\\).</p></div></div>",
         "ledtrad": "<p>Luminositeten beror på ytan och på utstrålad effekt per ytenhet. Jämför med solen så faller konstanterna bort.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -35229,7 +36018,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Luminositeten beror på ytan och på utstrålad effekt per ytenhet.</p></li><li><p class=\"facit-metod\">Jämför med solen så faller konstanterna bort.</p></li><li><div class=\"facit-matte\">\\[\\frac{L}{L_{\\odot}}=\\left(\\frac{R}{R_{\\odot}}\\right)^2\\left(\\frac{T}{T_{\\odot}}\\right)^4\\]\\[\\frac{L}{L_{\\odot}}=2{,}4^2\\cdot\\left(\\frac{9990}{5772}\\right)^4=5{,}76\\cdot8{,}98=52\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan lyser ungefär \\(52\\) gånger starkare än solen.</p></div></div>",
         "ledtrad": "<p>Luminositeten beror på ytan och på utstrålad effekt per ytenhet. Jämför med solen så faller konstanterna bort.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "c",
@@ -35237,12 +36027,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nej.</p></li><li><p>Att maximum ligger i ultraviolett betyder bara att fördelningen är förskjuten mot korta våglängder.</p></li><li><p>Den totala utstrålade effekten är ändå 52 gånger solens, och en betydande del av den hamnar i det synliga området.</p></li><li><p>Stjärnan lyser alltså starkt, och eftersom den blå änden dominerar ser den blåvit ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Stjärnan har hög luminositet och en blåvit färg, men hur stark den ser ut från jorden beror också på avståndet och eventuell absorption. Läget för maximum säger något om färgen, inte om den totala ljusstyrkan.</p></div></div>",
         "ledtrad": "<p>Luminositeten beror på ytan och på utstrålad effekt per ytenhet. Jämför med solen så faller konstanterna bort.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       }
     ],
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "4.68",
@@ -35269,7 +36061,8 @@ window.BANK2 = [
     "ledtrad": "<p>Wiens förskjutningslag är \\(\\lambda_{\\max} T=2{,}90\\cdot10^{-3}\\,\\mathrm{m\\,K}\\).</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.69",
@@ -35296,7 +36089,8 @@ window.BANK2 = [
     "ledtrad": "<p>Wiens förskjutningslag är \\(\\lambda_{\\max} T=2{,}90\\cdot10^{-3}\\,\\mathrm{m\\,K}\\).</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.70",
@@ -35323,7 +36117,8 @@ window.BANK2 = [
     "ledtrad": "<p>Stefan–Boltzmanns lag per ytenhet är \\(P/A=\\sigma T^4\\). Använd Wiens lag för sambandet mellan temperatur och toppvåglängd, och Stefan–Boltzmanns lag när total utstrålad effekt eller luminositet efterfrågas.</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.71",
@@ -35351,7 +36146,8 @@ window.BANK2 = [
     "ledtrad": "<p>Vid samma radie är arean lika och Stefan–Boltzmann ger \\(P\\propto T^4\\).</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.60",
@@ -35381,7 +36177,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sambandet är</p><div class=\"facit-matte\">\\[eU=hc/\\lambda-W\\].</div></div></li><li><p class=\"facit-metod\">Med två mätningar kan \\(W\\) elimineras genom subtraktion.</p></li><li><div class=\"facit-matte\">\\[eU_1=\\frac{hc}{\\lambda_1}-W,\\qquad eU_2=\\frac{hc}{\\lambda_2}-W\\]\\[U_1-U_2=\\frac{hc}{e}\\left(\\frac1{\\lambda_1}-\\frac1{\\lambda_2}\\right)\\]\\[1{,}20-0{,}58=0{,}62\\ \\mathrm V\\]\\[\\frac1{400}-\\frac1{500}=5{,}0\\cdot10^{-4}\\ \\mathrm{nm^{-1}}\\]\\[hc=\\frac{0{,}62}{5{,}0\\cdot10^{-4}}=1240\\ \\mathrm{eV\\cdot nm}\\]\\[h=\\frac{1240\\cdot1{,}602\\cdot10^{-19}\\cdot10^{-9}}{2{,}998\\cdot10^8}=6{,}63\\cdot10^{-34}\\ \\mathrm{J\\cdot s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(hc=1240\\ \\mathrm{eV\\cdot nm}\\), vilket ger \\(h=6{,}63\\cdot10^{-34}\\ \\mathrm{J\\cdot s}\\).</p></div></div>",
         "ledtrad": "<p>Sambandet är \\(eU=hc/\\lambda-W\\). Med två mätningar kan \\(W\\) elimineras genom subtraktion.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       },
       {
         "etikett": "b",
@@ -35389,7 +36186,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[W=\\frac{hc}{\\lambda_1}-eU_1=\\frac{1240}{400}-1{,}20=3{,}10-1{,}20=1{,}90\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utträdesarbetet är \\(1{,}90\\ \\mathrm{eV}\\).</p></div></div>",
         "ledtrad": "<p>Sambandet är \\(eU=hc/\\lambda-W\\). Med två mätningar kan \\(W\\) elimineras genom subtraktion.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "c",
@@ -35397,12 +36195,14 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En enda mätning ger en ekvation med två okända, \\(h\\) och \\(W\\), och kan därför inte lösas.</p></li><li><p>Med två våglängder får man två ekvationer.</p></li><li><p>Subtraktionen tar bort \\(W\\), som är samma för båda mätningarna eftersom metallen är densamma, och kvar blir bara \\(h\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Två okända kräver två ekvationer. Utträdesarbetet elimineras genom att mätningarna görs på samma metall.</p></div></div>",
         "ledtrad": "<p>Sambandet är \\(eU=hc/\\lambda-W\\). Med två mätningar kan \\(W\\) elimineras genom subtraktion.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       }
     ],
     "familjTidigare": [
       "Fotonenergi"
-    ]
+    ],
+    "traningsniva": 5
   },
   {
     "id": "4.72",
@@ -35427,7 +36227,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd \\(E=hc/\\lambda\\) och omvandla joule till eV. Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\).</p>",
     "familjTidigare": [
       "Fotonenergi"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.73",
@@ -35452,7 +36253,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd \\(E=hc/\\lambda\\) och omvandla joule till eV. Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\).</p>",
     "familjTidigare": [
       "Fotonenergi"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.74",
@@ -35477,7 +36279,8 @@ window.BANK2 = [
     "ledtrad": "<p>Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\). Om en elektron frigörs kan resterande energi bli rörelseenergi.</p>",
     "familjTidigare": [
       "Fotonenergi"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.75",
@@ -35502,7 +36305,8 @@ window.BANK2 = [
     "ledtrad": "<p>Omvandla först eV till joule och använd sedan \\(\\lambda=hc/E\\).</p>",
     "familjTidigare": [
       "Fotonenergi"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "5.52",
@@ -37038,7 +37842,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">I grundtonen ryms en halv våglängd på strängen.</p></li><li><div class=\"facit-matte\">\\[\\lambda=2L=2\\cdot0{,}650=1{,}300\\ \\mathrm m\\]\\[v=f\\lambda=330\\cdot1{,}300=429\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våghastigheten är \\(429\\ \\mathrm{m/s}\\).</p></div></div>",
         "ledtrad": "<p>I grundtonen ryms en halv våglängd på strängen. Markera noder och bukar.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 2
       },
       {
         "etikett": "b",
@@ -37046,7 +37851,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Våghastigheten är densamma, eftersom spänning och sträng inte ändras.</p></li><li><p class=\"facit-metod\">Det är den svängande längden som ändras.</p></li><li><div class=\"facit-matte\">\\[L\\'=\\frac{v}{2f}=\\frac{429}{2\\cdot440}=0{,}4875\\ \\mathrm m\\]\\[d=0{,}650-0{,}4875=0{,}1625\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fingret sätts \\(16{,}3\\ \\mathrm{cm}\\) från sadeln, så att \\(48{,}8\\ \\mathrm{cm}\\) blir kvar att svänga.</p></div></div>",
         "ledtrad": "<p>I grundtonen ryms en halv våglängd på strängen. Markera noder och bukar.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "c",
@@ -37054,7 +37860,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\sqrt{\\frac F\\mu}\\quad\\Longrightarrow\\quad F=\\mu v^2\\]\\[F=0{,}40\\cdot10^{-3}\\cdot429^2=74\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strängen är spänd med kraften \\(74\\ \\mathrm N\\).</p></div></div>",
         "ledtrad": "<p>I grundtonen ryms en halv våglängd på strängen. Markera noder och bukar.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 3
       }
     ],
     "omrTidigare": [
@@ -37062,7 +37869,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "2.186",
@@ -37089,7 +37897,8 @@ window.BANK2 = [
     "ledtrad": "<p>Enligt superpositionsprincipen adderas utslagen algebraiskt.</p>",
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.187",
@@ -37116,7 +37925,8 @@ window.BANK2 = [
     "ledtrad": "<p>Enligt superpositionsprincipen adderas utslagen algebraiskt.</p>",
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.188",
@@ -37143,7 +37953,8 @@ window.BANK2 = [
     "ledtrad": "<p>Enligt superpositionsprincipen adderas utslagen algebraiskt.</p>",
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "2.302",
@@ -37841,7 +38652,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.190",
@@ -37871,7 +38683,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.191",
@@ -37901,7 +38714,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.192",
@@ -37930,7 +38744,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "kap": 2,
@@ -39740,7 +40555,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Superposition och stående vågor"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "2.179",
@@ -40944,7 +41760,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergin ger \\(\\gamma=1+K/E_0\\)</p><p>6,5 TeV är 6,5·10⁶ MeV. Viloenergin är 938 MeV och måste läggas till för att få totalenergin.</p></li><li><p class=\"facit-rubrik\">Sätt in båda energierna i samma enhet</p><div class=\"facit-matte\">\\[\\begin{aligned}\\gamma&=1+6{,}5\\cdot10^6/938\\\\&\\approx6931\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\gamma\\approx6{,}93\\cdot10^3\\).</p></div>",
         "ledtrad": "<p>Omvandla rörelseenergin till samma enhet som viloenergin innan du löser ut gamma.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "b",
@@ -40952,7 +41769,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fartkvoten ges av \\(\\beta=\\sqrt{1-1/\\gamma^2}\\)</p><p>Gamma är cirka 6931. Fartkvoten ligger så nära 1 att det är tydligare att söka skillnaden c−v.</p></li><li><p class=\"facit-rubrik\">Undvik subtraktion av nästan lika tal: \\(1-\\beta=\\frac{1/\\gamma^2}{1+\\beta}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}1-\\beta&\\approx\\frac1{2\\gamma^2}\\\\&\\approx1{,}04\\cdot10^{-8}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i m/s: \\(c-v=c(1-\\beta)\\)</p><p>Tiopotenserna 10⁸ och 10⁻⁸ tar ut varandra i produkten.</p><div class=\"facit-matte\">\\[\\begin{aligned}c-v&\\approx2{,}998\\cdot1{,}04\\\\&\\approx3{,}1\\ \\mathrm{m/s}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protonerna färdas cirka 3,1 m/s långsammare än ljuset.</p></div>",
         "ledtrad": "<p>När gamma är mycket stor kan det vara lättare att räkna ut c−v än att avrunda v/c till 1.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "c",
@@ -40960,14 +41778,16 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laboratoriets varvtid: \\(t=\\ell/v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}t&\\approx27000/c\\\\&\\approx90{,}1\\ \\mathrm{\\mu s}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Egentid vid konstant fartbelopp: \\(\\tau=t/\\gamma\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\tau&\\approx90{,}1\\cdot10^{-6}/6931\\\\&\\approx13{,}0\\ \\mathrm{ns}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ringrörelsen har inget gemensamt inertialsystem för hela varvet</p><p>Protonen byter riktning hela tiden. Vi summerar dess egentid längs banan; eftersom fartbeloppet är konstant blir det t/gamma. Ringen ska inte behandlas som en enda rak stav som längdkontraheras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett varv tar cirka 90 μs i laboratoriet och 13 ns på protonens klocka.</p></div>",
         "ledtrad": "<p>Använd ringens omkrets och laboratoriets fart först. Hur får du sedan egentiden?</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 5
       }
     ],
     "familjTidigare": [
       "Relativistisk energi"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 5
   },
   {
     "id": "6.66",
@@ -40995,7 +41815,8 @@ window.BANK2 = [
       "Relativistisk energi"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 3
   },
   {
     "id": "6.57",
@@ -41025,7 +41846,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jordens tur och retur: \\(t=2L_0/v\\)</p><div class=\"facit-matte\">\\[t=2\\cdot8{,}0/0{,}80=20\\ \\mathrm{år}\\]</div></li><li><p class=\"facit-rubrik\">Resenärens egentid: \\(\\tau=t\\sqrt{1-v^2/c^2}\\)</p><div class=\"facit-matte\">\\[\\tau=20\\sqrt{1-0{,}80^2}=12\\ \\mathrm{år}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till startåldern 25 år</p><div class=\"facit-matte\">\\[\\begin{aligned}25+20&=45\\\\25+12&=37\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tvillingen på jorden är 45 år och resenären 37 år.</p></div>",
         "ledtrad": "<p>I den resandes system är det sträckan som är kontraherad. Börja med att ange vilket referenssystem varje mätning görs i.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -41033,7 +41855,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På varje reseetapp kontraheras sträckan: \\(L=L_0\\sqrt{1-v^2/c^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=8{,}0\\sqrt{1-0{,}80^2}\\\\&=4{,}8\\ \\mathrm{ljusår}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tiden i de två skeppssystemen: \\(\\tau=2L/v\\)</p><div class=\"facit-matte\">\\[\\tau=2\\cdot4{,}8/0{,}80=12\\ \\mathrm{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resenären får även med kontraherade avstånd totalt 12 år.</p></div>",
         "ledtrad": "<p>I den resandes system är det sträckan som är kontraherad. Börja med att ange vilket referenssystem varje mätning görs i.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "c",
@@ -41041,7 +41864,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vändningen byter den resandes inertialsystem</p><p>Den resande använder ett system på utfärden och ett annat på hemfärden. Jordtvillingen kan beskriva hela förloppet i ett och samma inertialsystem. Man kan därför inte tillämpa en enda ömsesidig tidsdilatation symmetriskt på hela resan.</p></li><li><p class=\"facit-rubrik\">Jämför klockorna vid återseendet</p><p>Beräkningen i a visar 20 förflutna år på jorden och 12 ombord. Båda tvillingarna kan jämföra sina klockor på samma plats när de återförenas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den resande byter referenssystem vid vändningen; situationen för hela resan är inte symmetrisk.</p></div>",
         "ledtrad": "<p>I den resandes system är det sträckan som är kontraherad. Börja med att ange vilket referenssystem varje mätning görs i.</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       }
     ],
     "omrTidigare": [
@@ -41051,7 +41875,8 @@ window.BANK2 = [
       "Rumtid och referenssystem"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 4
   },
   {
     "id": "6.58",
@@ -41082,7 +41907,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Paret kräver två viloenergier: \\(E_{min}=2m_ec^2\\)</p><p>Vi försummar kärnans lilla rekylenergi enligt uppgiften.</p><div class=\"facit-matte\">\\[\\begin{aligned}E_{min}&=2\\cdot0{,}511\\\\&=1{,}022\\ \\mathrm{MeV}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens våglängd: \\(\\lambda=hc/E\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\lambda&=\\frac{1240\\ \\mathrm{eV\\,nm}}{1{,}022\\cdot10^6\\ \\mathrm{eV}}\\\\&\\approx0{,}00121\\ \\mathrm{nm}=1{,}21\\ \\mathrm{pm}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst cirka 1,022 MeV krävs i modellen, vilket motsvarar våglängden 1,21 pm.</p></div>",
         "ledtrad": "<p>Hur mycket viloenergi kräver två partiklar?</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 3
       },
       {
         "etikett": "b",
@@ -41090,7 +41916,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin fördelas mellan vilo- och rörelseenergi: \\(K_{tot}=E_\\gamma-2E_0\\)</p><p>Båda partiklarnas viloenergi måste dras bort. Kärnans rekylenergi försummas.</p></li><li><p class=\"facit-rubrik\">Dra bort 1,022 MeV från fotonens energi</p><div class=\"facit-matte\">\\[\\begin{aligned}K_{tot}&=2{,}50-1{,}022\\\\&=1{,}478\\ \\mathrm{MeV}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen och positronen delar på cirka 1,48 MeV rörelseenergi.</p></div>",
         "ledtrad": "<p>Vilken del av fotonens energi återstår när båda partiklarnas viloenergier har dragits bort?</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       },
       {
         "etikett": "c",
@@ -41098,7 +41925,8 @@ window.BANK2 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonen har \\(E=pc\\), men paret har positiv vilomassa</p><p>För en ensam foton är \\(E^2-p^2c^2=0\\). För ett elektron–positronpar är motsvarande uttryck positivt. Energi och rörelsemängd kan därför inte båda bevaras om endast fotonen och paret deltar.</p></li><li><p class=\"facit-rubrik\">Atomkärnan kan ta upp rekyl</p><p>Kärnan ger möjlighet att bevara både energi och rörelsemängd. Dess stora massa gör att rekylenergin kan vara liten, vilket motiverar approximationen i a och b. Detta utesluter inte andra parbildningsprocesser, exempelvis med två fotoner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den tunga atomkärnan tar upp rekyl så att både energi och rörelsemängd kan bevaras.</p></div>",
         "ledtrad": "<p>Kan både energi och rörelsemängd bevaras om bara en foton och det nybildade paret deltar?</p>",
         "niva": "A",
-        "poang": "0/0/1"
+        "poang": "0/0/1",
+        "traningsniva": 4
       }
     ],
     "omrTidigare": [
@@ -41108,7 +41936,8 @@ window.BANK2 = [
       "Massa–energi-ekvivalens"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 4
   },
   {
     "id": "6.65",
@@ -41139,7 +41968,8 @@ window.BANK2 = [
       "Massa–energi-ekvivalens"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.67",
@@ -41170,7 +42000,8 @@ window.BANK2 = [
       "Massa–energi-ekvivalens"
     ],
     "miniräknare": true,
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "4.301",
@@ -41196,7 +42027,8 @@ window.BANK2 = [
     "ledtrad": "<p>Snells lag ger \\(n_1\\sin i=n_2\\sin r\\). Rita normalen i gränsytan och mät vinklarna mot normalen.</p>",
     "familjTidigare": [
       "Snells lag och brytning"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.302",
@@ -41221,7 +42053,8 @@ window.BANK2 = [
     "ledtrad": "<p>Rita normalen i gränsytan och mät vinklarna mot normalen. Använd sedan \\(n_1\\sin\\theta_1=n_2\\sin\\theta_2\\).</p>",
     "familjTidigare": [
       "Snells lag och brytning"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.303",
@@ -41247,7 +42080,8 @@ window.BANK2 = [
     "ledtrad": "<p>Vid gränsvinkeln är brytningsvinkeln 90°. Rita normalen i gränsytan och mät vinklarna mot normalen.</p>",
     "familjTidigare": [
       "Snells lag och brytning"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.304",
@@ -41271,7 +42105,8 @@ window.BANK2 = [
     "ledtrad": "<p>Rita normalen i gränsytan och mät vinklarna mot normalen. Använd sedan \\(n_1\\sin\\theta_1=n_2\\sin\\theta_2\\).</p>",
     "familjTidigare": [
       "Snells lag och brytning"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
   "id": "4.305",
@@ -41344,7 +42179,8 @@ window.BANK2 = [
     "ledtrad": "<p>Rita normalen i gränsytan och mät vinklarna mot normalen. Använd sedan \\(n_1\\sin\\theta_1=n_2\\sin\\theta_2\\).</p>",
     "familjTidigare": [
       "Snells lag och brytning"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.307",
@@ -41367,7 +42203,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Snells lag och brytning"
     ],
-    "alternativ": [{"txt": "Totalreflektion sker.", "ratt": true}, {"txt": "Strålen går rakt fram.", "ratt": false, "kommentar": "Strålen går bara rakt fram när den träffar ytan vinkelrätt."}, {"txt": "Strålen bryts mot normalen.", "ratt": false, "kommentar": "Vid en vinkel större än gränsvinkeln går ingen stråle ut i luften alls."}, {"txt": "Ljuset stannar i gränsytan.", "ratt": false, "kommentar": "Ljuset stannar inte. Det reflekteras tillbaka in i glaset."}]
+    "alternativ": [{"txt": "Totalreflektion sker.", "ratt": true}, {"txt": "Strålen går rakt fram.", "ratt": false, "kommentar": "Strålen går bara rakt fram när den träffar ytan vinkelrätt."}, {"txt": "Strålen bryts mot normalen.", "ratt": false, "kommentar": "Vid en vinkel större än gränsvinkeln går ingen stråle ut i luften alls."}, {"txt": "Ljuset stannar i gränsytan.", "ratt": false, "kommentar": "Ljuset stannar inte. Det reflekteras tillbaka in i glaset."}],
+    "traningsniva": 1
   },
   {
     "id": "4.308",
@@ -41391,7 +42228,8 @@ window.BANK2 = [
     "ledtrad": "<p>En foton avges eller absorberas när elektronen byter energinivå. Använd \\(|\\Delta E|=hf=hc/\\lambda\\) och håll reda på om övergången går uppåt eller nedåt.</p>",
     "familjTidigare": [
       "Bohrs atommodell"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.309",
@@ -41415,7 +42253,8 @@ window.BANK2 = [
     "ledtrad": "<p>En foton avges eller absorberas när elektronen byter energinivå. Använd \\(|\\Delta E|=hf=hc/\\lambda\\) och håll reda på om övergången går uppåt eller nedåt.</p>",
     "familjTidigare": [
       "Bohrs atommodell"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.310",
@@ -41440,7 +42279,8 @@ window.BANK2 = [
     "ledtrad": "<p>En foton avges eller absorberas när elektronen byter energinivå. Använd \\(|\\Delta E|=hf=hc/\\lambda\\) och håll reda på om övergången går uppåt eller nedåt.</p>",
     "familjTidigare": [
       "Bohrs atommodell"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.311",
@@ -41464,7 +42304,8 @@ window.BANK2 = [
     "ledtrad": "<p>En foton avges eller absorberas när elektronen byter energinivå. Använd \\(|\\Delta E|=hf=hc/\\lambda\\) och håll reda på om övergången går uppåt eller nedåt.</p>",
     "familjTidigare": [
       "Bohrs atommodell"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.312",
@@ -41487,7 +42328,8 @@ window.BANK2 = [
     "ledtrad": "<p>Fysikalisk idé: I Bohrs modell är energin negativ för en bunden elektron. Ju större \\(n\\) är, desto närmare 0 ligger nivån.</p>",
     "familjTidigare": [
       "Bohrs atommodell"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.313",
@@ -41510,7 +42352,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Bohrs atommodell"
     ],
-    "alternativ": [{"txt": "\\(n=3\\to2\\)", "ratt": false, "kommentar": "Övergångar till n = 1 ger störst energi, eftersom de lägsta nivåerna ligger längst ifrån varandra."}, {"txt": "\\(n=4\\to3\\)", "ratt": false, "kommentar": "Övergångar till n = 1 ger störst energi, eftersom de lägsta nivåerna ligger längst ifrån varandra."}, {"txt": "\\(n=2\\to1\\)", "ratt": true}, {"txt": "\\(n=5\\to4\\)", "ratt": false, "kommentar": "Övergångar till n = 1 ger störst energi, eftersom de lägsta nivåerna ligger längst ifrån varandra."}]
+    "alternativ": [{"txt": "\\(n=3\\to2\\)", "ratt": false, "kommentar": "Övergångar till n = 1 ger störst energi, eftersom de lägsta nivåerna ligger längst ifrån varandra."}, {"txt": "\\(n=4\\to3\\)", "ratt": false, "kommentar": "Övergångar till n = 1 ger störst energi, eftersom de lägsta nivåerna ligger längst ifrån varandra."}, {"txt": "\\(n=2\\to1\\)", "ratt": true}, {"txt": "\\(n=5\\to4\\)", "ratt": false, "kommentar": "Övergångar till n = 1 ger störst energi, eftersom de lägsta nivåerna ligger längst ifrån varandra."}],
+    "traningsniva": 1
   },
   {
     "id": "4.314",
@@ -41535,7 +42378,8 @@ window.BANK2 = [
     "ledtrad": "<p>Koppla frekvens och våglängd med \\(v=f\\lambda\\). För elektromagnetiska vågor i vakuum är \\(v=c\\).</p>",
     "familjTidigare": [
       "Elektromagnetiska vågor och spektrum"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.315",
@@ -41560,7 +42404,8 @@ window.BANK2 = [
     "ledtrad": "<p>I vakuum gäller c = fλ. Lös ut frekvensen och omvandla våglängden till meter innan du sätter in värdena.</p>",
     "familjTidigare": [
       "Elektromagnetiska vågor och spektrum"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.316",
@@ -41583,7 +42428,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Elektromagnetiska vågor och spektrum"
     ],
-    "alternativ": [{"txt": "mikrovåg – radio – synligt – infrarött – ultraviolett", "ratt": false, "kommentar": "Radiovågor har lägst frekvens, och infrarött ligger före synligt ljus."}, {"txt": "ultraviolett – synligt – infrarött – mikrovåg – radio", "ratt": false, "kommentar": "Ordningen är omvänd, från högst till lägst frekvens."}, {"txt": "radio – infrarött – mikrovåg – synligt – ultraviolett", "ratt": false, "kommentar": "Mikrovågor har lägre frekvens än infrarött."}, {"txt": "radio – mikrovåg – infrarött – synligt – ultraviolett", "ratt": true}]
+    "alternativ": [{"txt": "mikrovåg – radio – synligt – infrarött – ultraviolett", "ratt": false, "kommentar": "Radiovågor har lägst frekvens, och infrarött ligger före synligt ljus."}, {"txt": "ultraviolett – synligt – infrarött – mikrovåg – radio", "ratt": false, "kommentar": "Ordningen är omvänd, från högst till lägst frekvens."}, {"txt": "radio – infrarött – mikrovåg – synligt – ultraviolett", "ratt": false, "kommentar": "Mikrovågor har lägre frekvens än infrarött."}, {"txt": "radio – mikrovåg – infrarött – synligt – ultraviolett", "ratt": true}],
+    "traningsniva": 1
   },
   {
   "id": "4.317",
@@ -41656,7 +42502,8 @@ window.BANK2 = [
     "ledtrad": "<p>Beräkna vägskillnaden. För källor i fas ger heltalsmultiplar av \\(\\lambda\\) maximum och halvtalsmultiplar minimum; för gitter kan du använda \\(d\\sin\\theta=m\\lambda\\).</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.319",
@@ -41681,7 +42528,8 @@ window.BANK2 = [
     "ledtrad": "<p>Beräkna vägskillnaden. För källor i fas ger heltalsmultiplar av \\(\\lambda\\) maximum och halvtalsmultiplar minimum; för gitter kan du använda \\(d\\sin\\theta=m\\lambda\\).</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.320",
@@ -41705,7 +42553,8 @@ window.BANK2 = [
     "ledtrad": "<p>Beräkna vägskillnaden. För källor i fas ger heltalsmultiplar av \\(\\lambda\\) maximum och halvtalsmultiplar minimum; för gitter kan du använda \\(d\\sin\\theta=m\\lambda\\).</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.321",
@@ -41731,7 +42580,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd Wiens lag för sambandet mellan temperatur och toppvåglängd, och Stefan–Boltzmanns lag när total utstrålad effekt eller luminositet efterfrågas.</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.322",
@@ -41756,7 +42606,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd Wiens lag för sambandet mellan temperatur och toppvåglängd, och Stefan–Boltzmanns lag när total utstrålad effekt eller luminositet efterfrågas.</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.323",
@@ -41781,7 +42632,8 @@ window.BANK2 = [
     "ledtrad": "<p>Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\). Om en elektron frigörs kan resterande energi bli rörelseenergi.</p>",
     "familjTidigare": [
       "Fotonenergi"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.301",
@@ -41809,7 +42661,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält i spole"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.302",
@@ -41835,7 +42688,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Magnetfält i spole"
     ],
-    "alternativ": [{"txt": "Halveras", "ratt": false, "kommentar": "Fler varv ökar fältet, och det tar ut halveringen av strömmen."}, {"txt": "Fördubblas", "ratt": false, "kommentar": "Strömmen halveras samtidigt som antalet varv fördubblas."}, {"txt": "Oförändrat", "ratt": true}, {"txt": "Fyrdubblas", "ratt": false, "kommentar": "Fältet är proportionellt mot antalet varv gånger strömmen: 2 · 0,5 = 1."}]
+    "alternativ": [{"txt": "Halveras", "ratt": false, "kommentar": "Fler varv ökar fältet, och det tar ut halveringen av strömmen."}, {"txt": "Fördubblas", "ratt": false, "kommentar": "Strömmen halveras samtidigt som antalet varv fördubblas."}, {"txt": "Oförändrat", "ratt": true}, {"txt": "Fyrdubblas", "ratt": false, "kommentar": "Fältet är proportionellt mot antalet varv gånger strömmen: 2 · 0,5 = 1."}],
+    "traningsniva": 2
   },
   {
     "id": "3.303",
@@ -41927,7 +42781,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Infraljud, ultraljud och dopplereffekt"
     ],
-    "alternativ": [{"txt": "Infraljud", "ratt": true}, {"txt": "Hörbart ljud", "ratt": false, "kommentar": "Människan hör ungefär 20–20 000 Hz, så 15 Hz är för lågt."}, {"txt": "Ultraljud", "ratt": false, "kommentar": "Ultraljud har frekvenser över 20 000 Hz."}, {"txt": "Elektromagnetisk strålning", "ratt": false, "kommentar": "Ljud är mekaniska vågor, inte elektromagnetisk strålning."}]
+    "alternativ": [{"txt": "Infraljud", "ratt": true}, {"txt": "Hörbart ljud", "ratt": false, "kommentar": "Människan hör ungefär 20–20 000 Hz, så 15 Hz är för lågt."}, {"txt": "Ultraljud", "ratt": false, "kommentar": "Ultraljud har frekvenser över 20 000 Hz."}, {"txt": "Elektromagnetisk strålning", "ratt": false, "kommentar": "Ljud är mekaniska vågor, inte elektromagnetisk strålning."}],
+    "traningsniva": 1
   },
   {
     "kap": 2,
@@ -43563,7 +44418,8 @@ window.BANK2 = [
     "familjTidigare": [
       "Rumtid och referenssystem"
     ],
-    "geogebra": false
+    "geogebra": false,
+    "traningsniva": 1
   },
   {
     "id": "6.302",
@@ -44221,7 +45077,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält i spole"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "3.305",
@@ -44251,7 +45108,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Magnetfält i spole"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.310",
@@ -45086,7 +45944,8 @@ window.BANK2 = [
     "ledtrad": "<p>Läs av toppvärdet och vinkelfrekvensen ur sinusuttrycket. Använd \\(U_{eff}=U_{max}/\\sqrt2\\) och \\(\\omega=2\\pi f\\).</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "3.307",
@@ -45113,7 +45972,8 @@ window.BANK2 = [
     "ledtrad": "<p>För en ren resistor kan Ohms lag användas direkt med effektivvärden.</p>",
     "familjTidigare": [
       "Sinusformad växelström och effektivvärde"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
   "id": "5.323",
@@ -45893,7 +46753,8 @@ window.BANK2 = [
     "ledtrad": "<p>Sätt in huvudkvanttalet i uttrycket för energinivåerna. En foton avges eller absorberas när elektronen byter energinivå.</p>",
     "familjTidigare": [
       "Bohrs atommodell"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.325",
@@ -45917,7 +46778,8 @@ window.BANK2 = [
     "ledtrad": "<p>Sätt in huvudkvanttalet i uttrycket för energinivåerna. En foton avges eller absorberas när elektronen byter energinivå.</p>",
     "familjTidigare": [
       "Bohrs atommodell"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.326",
@@ -45941,7 +46803,8 @@ window.BANK2 = [
     "ledtrad": "<p>Skillnaden mellan energinivåerna blir fotonens energi. Använd sedan \\(E=hc/\\lambda\\).</p>",
     "familjTidigare": [
       "Bohrs atommodell"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.327",
@@ -45965,7 +46828,8 @@ window.BANK2 = [
     "ledtrad": "<p>Skillnaden mellan energinivåerna blir fotonens energi. Använd sedan \\(E=hc/\\lambda\\).</p>",
     "familjTidigare": [
       "Bohrs atommodell"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.328",
@@ -45989,7 +46853,8 @@ window.BANK2 = [
     "ledtrad": "<p>Radien växer med kvadraten på huvudkvanttalet. En foton avges eller absorberas när elektronen byter energinivå.</p>",
     "familjTidigare": [
       "Bohrs atommodell"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "kap": 4,
@@ -46401,7 +47266,8 @@ window.BANK2 = [
     "ledtrad": "<p>Markera en hel våglängd och avgör om randvillkoren ger en halv eller en fjärdedels våg. Vid interferens börjar du med vägskillnaden.</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.330",
@@ -46425,7 +47291,8 @@ window.BANK2 = [
     "ledtrad": "<p>Markera en hel våglängd och avgör om randvillkoren ger en halv eller en fjärdedels våg. Vid interferens börjar du med vägskillnaden.</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.331",
@@ -46449,7 +47316,8 @@ window.BANK2 = [
     "ledtrad": "<p>Markera en hel våglängd och avgör om randvillkoren ger en halv eller en fjärdedels våg. Vid interferens börjar du med vägskillnaden.</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.332",
@@ -46473,7 +47341,8 @@ window.BANK2 = [
     "ledtrad": "<p>Gitterkonstanten är avståndet mellan två linjer. För första ordningen gäller \\(d\\sin\\theta=\\lambda\\).</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.333",
@@ -46497,7 +47366,8 @@ window.BANK2 = [
     "ledtrad": "<p>Gitterkonstanten är avståndet mellan två linjer. För första ordningen gäller \\(d\\sin\\theta=\\lambda\\).</p>",
     "familjTidigare": [
       "Dubbelspalt och gitter"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "kap": 4,
@@ -47840,7 +48710,8 @@ window.BANK2 = [
     "ledtrad": "<p>Alla elektromagnetiska vågor färdas med ljusets hastighet i vakuum, så \\(c=f\\lambda\\).</p>",
     "familjTidigare": [
       "Elektromagnetiska vågor och spektrum"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.335",
@@ -47864,7 +48735,8 @@ window.BANK2 = [
     "ledtrad": "<p>Alla elektromagnetiska vågor färdas med ljusets hastighet i vakuum, så \\(c=f\\lambda\\).</p>",
     "familjTidigare": [
       "Elektromagnetiska vågor och spektrum"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.336",
@@ -47888,7 +48760,8 @@ window.BANK2 = [
     "ledtrad": "<p>Alla elektromagnetiska vågor färdas med ljusets hastighet i vakuum, så \\(c=f\\lambda\\).</p>",
     "familjTidigare": [
       "Elektromagnetiska vågor och spektrum"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.337",
@@ -47912,7 +48785,8 @@ window.BANK2 = [
     "ledtrad": "<p>I vakuum gäller c = fλ. Lös ut frekvensen och omvandla våglängden till meter innan du sätter in värdena.</p>",
     "familjTidigare": [
       "Elektromagnetiska vågor och spektrum"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.338",
@@ -47936,7 +48810,8 @@ window.BANK2 = [
     "ledtrad": "<p>I vakuum gäller c = fλ. Lös ut frekvensen och omvandla våglängden till meter innan du sätter in värdena.</p>",
     "familjTidigare": [
       "Elektromagnetiska vågor och spektrum"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "5.327",
@@ -48085,7 +48960,8 @@ window.BANK2 = [
     "ledtrad": "<p>Skriv vilka energiformer som finns i början och slutet. Finns arbete, friktion eller verkningsgrad som måste tas med?</p>",
     "familjTidigare": [
       "Fotonenergi"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.340",
@@ -48110,7 +48986,8 @@ window.BANK2 = [
     "ledtrad": "<p>Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\). Om en elektron frigörs kan resterande energi bli rörelseenergi.</p>",
     "familjTidigare": [
       "Fotonenergi"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.341",
@@ -48134,7 +49011,8 @@ window.BANK2 = [
     "ledtrad": "<p>Skriv vilka energiformer som finns i början och slutet. Finns arbete, friktion eller verkningsgrad som måste tas med?</p>",
     "familjTidigare": [
       "Fotonenergi"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.342",
@@ -48158,7 +49036,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bestäm först energin per foton. Antalet fotoner per sekund fås sedan av \\(N=P/E_f\\).</p>",
     "familjTidigare": [
       "Fotonenergi"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "4.343",
@@ -48182,7 +49061,8 @@ window.BANK2 = [
     "ledtrad": "<p>Bestäm först energin per foton. Antalet fotoner per sekund fås sedan av \\(N=P/E_f\\).</p>",
     "familjTidigare": [
       "Fotonenergi"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "5.332",
@@ -48333,7 +49213,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd Snells lag \\(n_1\\sin\\theta_1=n_2\\sin\\theta_2\\). Rita normalen i gränsytan och mät vinklarna mot normalen.</p>",
     "familjTidigare": [
       "Snells lag och brytning"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.345",
@@ -48357,7 +49238,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd Snells lag \\(n_1\\sin\\theta_1=n_2\\sin\\theta_2\\). Rita normalen i gränsytan och mät vinklarna mot normalen.</p>",
     "familjTidigare": [
       "Snells lag och brytning"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.346",
@@ -48381,7 +49263,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd Snells lag \\(n_1\\sin\\theta_1=n_2\\sin\\theta_2\\). Rita normalen i gränsytan och mät vinklarna mot normalen.</p>",
     "familjTidigare": [
       "Snells lag och brytning"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.347",
@@ -48405,7 +49288,8 @@ window.BANK2 = [
     "ledtrad": "<p>Vid gränsvinkeln är brytningsvinkeln 90°. Snells lag ger därför \\(n\\sin\\theta_c=1\\).</p>",
     "familjTidigare": [
       "Snells lag och brytning"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.348",
@@ -48429,7 +49313,8 @@ window.BANK2 = [
     "ledtrad": "<p>Vid gränsvinkeln är brytningsvinkeln 90°. Snells lag ger därför \\(n\\sin\\theta_c=1\\).</p>",
     "familjTidigare": [
       "Snells lag och brytning"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.349",
@@ -48454,7 +49339,8 @@ window.BANK2 = [
     "ledtrad": "<p>Lös ut \\(\\lambda_{max}\\) ur Wiens lag. Använd Wiens lag för sambandet mellan temperatur och toppvåglängd, och Stefan–Boltzmanns lag när total utstrålad effekt eller luminositet efterfrågas.</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.350",
@@ -48479,7 +49365,8 @@ window.BANK2 = [
     "ledtrad": "<p>Lös ut \\(\\lambda_{max}\\) ur Wiens lag. Använd Wiens lag för sambandet mellan temperatur och toppvåglängd, och Stefan–Boltzmanns lag när total utstrålad effekt eller luminositet efterfrågas.</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.351",
@@ -48504,7 +49391,8 @@ window.BANK2 = [
     "ledtrad": "<p>Lös ut \\(\\lambda_{max}\\) ur Wiens lag. Använd Wiens lag för sambandet mellan temperatur och toppvåglängd, och Stefan–Boltzmanns lag när total utstrålad effekt eller luminositet efterfrågas.</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.352",
@@ -48529,7 +49417,8 @@ window.BANK2 = [
     "ledtrad": "<p>Sätt temperaturen i kelvin direkt i Stefan–Boltzmanns lag.</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "4.353",
@@ -48554,7 +49443,8 @@ window.BANK2 = [
     "ledtrad": "<p>Sätt temperaturen i kelvin direkt i Stefan–Boltzmanns lag.</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "GY25-FY2-TR-01",
@@ -48579,7 +49469,8 @@ window.BANK2 = [
     "svarEnhet": "V",
     "familjTidigare": [
       "Generatorer och transformatorer"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "GY25-FY2-TR-02",
@@ -48603,7 +49494,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd effektbevarande och koppla sedan strömmen till \\(I^2R\\)-förlusterna.</p>",
     "familjTidigare": [
       "Generatorer och transformatorer"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "GY25-FY2-TR-03",
@@ -48630,7 +49522,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Generatorer och transformatorer"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "kap": 3,
@@ -49306,7 +50199,8 @@ window.BANK2 = [
     "ledtrad": "<p>Använd \\(E_{k,max}=hf-W\\) och avgör vilken term som förändras.</p>",
     "familjTidigare": [
       "Fotoelektrisk effekt och våg–partikeldualism"
-    ]
+    ],
+    "traningsniva": 1
   },
   {
     "id": "GY25-FY2-FOTO-02",
@@ -49330,7 +50224,8 @@ window.BANK2 = [
     "ledtrad": "<p>Subtrahera först utträdesarbetet. Använd sedan \\(eU_s=E_{k,max}\\).</p>",
     "familjTidigare": [
       "Fotoelektrisk effekt och våg–partikeldualism"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "GY25-FY2-FOTO-03",
@@ -49354,7 +50249,8 @@ window.BANK2 = [
     "ledtrad": "<p>Skilj på antalet fotoner per sekund och energin hos varje enskild foton.</p>",
     "familjTidigare": [
       "Fotoelektrisk effekt och våg–partikeldualism"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "id": "GY25-FY2-FOTO-04",
@@ -49381,7 +50277,8 @@ window.BANK2 = [
     ],
     "familjTidigare": [
       "Fotoelektrisk effekt och våg–partikeldualism"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "kap": 4,
@@ -49718,7 +50615,8 @@ window.BANK2 = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Använd energiprincipen för ett system vars medeltemperatur är konstant.</p>"
+    "ledtrad": "<p>Använd energiprincipen för ett system vars medeltemperatur är konstant.</p>",
+    "traningsniva": 1
   },
   {
     "id": "GY25-FY2-STR-02",
@@ -49739,7 +50637,8 @@ window.BANK2 = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Effekten är proportionell mot temperaturens fjärde potens. Ta därför fjärderoten av effektkvoten.</p>"
+    "ledtrad": "<p>Effekten är proportionell mot temperaturens fjärde potens. Ta därför fjärderoten av effektkvoten.</p>",
+    "traningsniva": 3
   },
   {
     "id": "GY25-FY2-STR-03",
@@ -49760,7 +50659,8 @@ window.BANK2 = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Beskriv först obalansen mellan absorberad och utstrålad effekt. Koppla sedan temperaturen till utstrålningen.</p>"
+    "ledtrad": "<p>Beskriv först obalansen mellan absorberad och utstrålad effekt. Koppla sedan temperaturen till utstrålningen.</p>",
+    "traningsniva": 4
   },
   {
     "kap": 4,
@@ -50894,7 +51794,8 @@ window.BANK2 = [
     "ledtrad": "<p>Jämför både hur strålningen bär information och hur olika material absorberar den.</p>",
     "familjTidigare": [
       "Fysik i kommunikations- och medicinteknik"
-    ]
+    ],
+    "traningsniva": 2
   },
   {
     "id": "4.354",
@@ -51288,7 +52189,8 @@ window.BANK2 = [
     "ledtrad": "<p>Rita normalen lokalt i böjen och fundera på vad som händer med infallsvinkeln.</p>",
     "familjTidigare": [
       "Fysik i kommunikations- och medicinteknik"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "kap": 4,
@@ -53461,7 +54363,8 @@ window.BANK2 = [
     "ledtrad": "<p>Identifiera oberoende, beroende och kontrollerade variabler. Lägg sedan till upprepningar och objektiv fartmätning.</p>",
     "familjTidigare": [
       "Experiment, felberäkning och modellprövning"
-    ]
+    ],
+    "traningsniva": 3
   },
   {
     "id": "GY25-FY2-EXP-02",
@@ -53485,7 +54388,8 @@ window.BANK2 = [
     "ledtrad": "<p>Jämför \\(\\Delta L/L\\) med \\(2\\Delta T/T\\), eftersom perioden är upphöjd till två.</p>",
     "familjTidigare": [
       "Experiment, felberäkning och modellprövning"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "kap": 2,
@@ -54330,7 +55234,8 @@ window.BANK2 = [
     "ledtrad": "<p>Skriv om fotoelektriska ekvationen på formen \\(y=kx+m\\).</p>",
     "familjTidigare": [
       "Experiment, felberäkning och modellprövning"
-    ]
+    ],
+    "traningsniva": 4
   },
   {
     "kap": 4,

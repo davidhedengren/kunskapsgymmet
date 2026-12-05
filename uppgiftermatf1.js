@@ -58540,5 +58540,270 @@ window.BANKMATF1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Derivera \\(F(x)\\) med produktregeln och jämför med \\(xe^x\\).</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.678",
+    "kap": 4,
+    "omr": "riktningsfalt_euler",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vågrätt riktningsstreck i en markerad punkt",
+    "t": "<p>Figuren visar riktningsfältet till differentialekvationen \\(y'=y-2x\\) och fyra punkter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 330\" role=\"img\" aria-label=\"Riktningsfältet till y' = y − 2x med fyra markerade punkter A = (1, 2), B = (2, 1), C = (0, 1) och D = (2, 3).\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"168.9\" y1=\"22.0\" x2=\"168.9\" y2=\"296.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"168.9\" y=\"275.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"242.5\" y1=\"22.0\" x2=\"242.5\" y2=\"296.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"242.5\" y=\"275.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"315.9\" y1=\"22.0\" x2=\"315.9\" y2=\"296.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"315.9\" y=\"275.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"44.0\" y1=\"202.8\" x2=\"338.0\" y2=\"202.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"89.4\" y=\"206.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"148.0\" x2=\"338.0\" y2=\"148.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"89.4\" y=\"152.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"44.0\" y1=\"93.2\" x2=\"338.0\" y2=\"93.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"89.4\" y=\"97.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3</text><line x1=\"44.0\" y1=\"38.4\" x2=\"338.0\" y2=\"38.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"89.4\" y=\"42.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"44.0\" y1=\"257.6\" x2=\"346.0\" y2=\"257.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"342.0\" y=\"249.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"95.4\" y1=\"300.0\" x2=\"95.4\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"103.4\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><line x1=\"52.6\" y1=\"287.3\" x2=\"64.8\" y2=\"282.8\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"53.5\" y1=\"261.5\" x2=\"63.9\" y2=\"253.8\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"54.4\" y1=\"235.1\" x2=\"63.0\" y2=\"225.4\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"55.1\" y1=\"208.2\" x2=\"62.3\" y2=\"197.4\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"55.6\" y1=\"181.2\" x2=\"61.8\" y2=\"169.7\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"154.0\" x2=\"61.4\" y2=\"142.1\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"56.4\" y1=\"126.7\" x2=\"61.0\" y2=\"114.6\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"56.6\" y1=\"99.4\" x2=\"60.8\" y2=\"87.1\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"56.8\" y1=\"72.1\" x2=\"60.6\" y2=\"59.6\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"57.0\" y1=\"44.7\" x2=\"60.4\" y2=\"32.2\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"89.4\" y1=\"282.8\" x2=\"101.5\" y2=\"287.3\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"88.9\" y1=\"257.6\" x2=\"101.9\" y2=\"257.6\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"89.4\" y1=\"232.5\" x2=\"101.5\" y2=\"228.0\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"90.2\" y1=\"206.7\" x2=\"100.7\" y2=\"199.0\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"91.1\" y1=\"180.3\" x2=\"99.8\" y2=\"170.6\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"91.8\" y1=\"153.4\" x2=\"99.1\" y2=\"142.6\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"92.4\" y1=\"126.4\" x2=\"98.5\" y2=\"114.9\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"92.8\" y1=\"99.2\" x2=\"98.1\" y2=\"87.3\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"93.1\" y1=\"71.9\" x2=\"97.8\" y2=\"59.8\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"93.4\" y1=\"44.6\" x2=\"97.5\" y2=\"32.3\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"127.9\" y1=\"280.2\" x2=\"136.5\" y2=\"289.9\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"127.0\" y1=\"253.8\" x2=\"137.4\" y2=\"261.5\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"126.1\" y1=\"228.0\" x2=\"138.3\" y2=\"232.5\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"125.7\" y1=\"202.8\" x2=\"138.7\" y2=\"202.8\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"126.1\" y1=\"177.7\" x2=\"138.3\" y2=\"173.2\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"127.0\" y1=\"151.9\" x2=\"137.4\" y2=\"144.2\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"127.9\" y1=\"125.5\" x2=\"136.5\" y2=\"115.8\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"128.6\" y1=\"98.6\" x2=\"135.8\" y2=\"87.8\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"129.1\" y1=\"71.6\" x2=\"135.3\" y2=\"60.1\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"129.5\" y1=\"44.4\" x2=\"134.9\" y2=\"32.5\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"165.9\" y1=\"279.3\" x2=\"172.0\" y2=\"290.8\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"165.3\" y1=\"252.2\" x2=\"172.6\" y2=\"263.0\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"164.6\" y1=\"225.4\" x2=\"173.3\" y2=\"235.1\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"163.7\" y1=\"199.0\" x2=\"174.2\" y2=\"206.7\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"162.9\" y1=\"173.2\" x2=\"175.0\" y2=\"177.7\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"162.4\" y1=\"148.0\" x2=\"175.4\" y2=\"148.0\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"162.9\" y1=\"122.9\" x2=\"175.0\" y2=\"118.4\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"163.7\" y1=\"97.1\" x2=\"174.2\" y2=\"89.4\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"164.6\" y1=\"70.7\" x2=\"173.3\" y2=\"61.0\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"165.3\" y1=\"43.8\" x2=\"172.6\" y2=\"33.0\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"203.4\" y1=\"279.0\" x2=\"208.0\" y2=\"291.1\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"203.0\" y1=\"251.7\" x2=\"208.4\" y2=\"263.6\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"202.6\" y1=\"224.5\" x2=\"208.8\" y2=\"236.0\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"202.1\" y1=\"197.4\" x2=\"209.3\" y2=\"208.2\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"201.4\" y1=\"170.6\" x2=\"210.0\" y2=\"180.3\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"200.5\" y1=\"144.2\" x2=\"210.9\" y2=\"151.9\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"199.6\" y1=\"118.4\" x2=\"211.8\" y2=\"122.9\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"199.2\" y1=\"93.2\" x2=\"212.2\" y2=\"93.2\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"199.6\" y1=\"68.1\" x2=\"211.8\" y2=\"63.6\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"200.5\" y1=\"42.3\" x2=\"210.9\" y2=\"34.6\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"240.6\" y1=\"278.8\" x2=\"244.3\" y2=\"291.3\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"240.4\" y1=\"251.5\" x2=\"244.5\" y2=\"263.8\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"240.1\" y1=\"224.2\" x2=\"244.8\" y2=\"236.3\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"239.8\" y1=\"196.9\" x2=\"245.1\" y2=\"208.8\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"239.4\" y1=\"169.7\" x2=\"245.5\" y2=\"181.2\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"238.8\" y1=\"142.6\" x2=\"246.1\" y2=\"153.4\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"238.1\" y1=\"115.8\" x2=\"246.8\" y2=\"125.5\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"237.2\" y1=\"89.4\" x2=\"247.7\" y2=\"97.1\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"236.4\" y1=\"63.6\" x2=\"248.5\" y2=\"68.1\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"236.0\" y1=\"38.4\" x2=\"249.0\" y2=\"38.4\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"277.7\" y1=\"278.7\" x2=\"280.7\" y2=\"291.4\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"277.5\" y1=\"251.4\" x2=\"280.9\" y2=\"263.9\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"277.3\" y1=\"224.0\" x2=\"281.1\" y2=\"236.5\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"277.1\" y1=\"196.7\" x2=\"281.3\" y2=\"209.0\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"276.9\" y1=\"169.4\" x2=\"281.5\" y2=\"181.5\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"276.5\" y1=\"142.1\" x2=\"281.9\" y2=\"154.0\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"276.1\" y1=\"114.9\" x2=\"282.3\" y2=\"126.4\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"275.6\" y1=\"87.8\" x2=\"282.8\" y2=\"98.6\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"274.9\" y1=\"61.0\" x2=\"283.5\" y2=\"70.7\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"274.0\" y1=\"34.6\" x2=\"284.4\" y2=\"42.3\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"314.6\" y1=\"278.7\" x2=\"317.3\" y2=\"291.4\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"314.5\" y1=\"251.3\" x2=\"317.4\" y2=\"264.0\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"314.4\" y1=\"223.9\" x2=\"317.5\" y2=\"236.6\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"314.3\" y1=\"196.6\" x2=\"317.6\" y2=\"209.1\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"314.1\" y1=\"169.2\" x2=\"317.8\" y2=\"181.7\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"313.9\" y1=\"141.9\" x2=\"318.0\" y2=\"154.2\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"313.6\" y1=\"114.6\" x2=\"318.3\" y2=\"126.7\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"313.3\" y1=\"87.3\" x2=\"318.6\" y2=\"99.2\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"312.9\" y1=\"60.1\" x2=\"319.0\" y2=\"71.6\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"312.3\" y1=\"33.0\" x2=\"319.6\" y2=\"43.8\" stroke=\"#6f8499\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"168.9\" cy=\"148.0\" r=\"5\" fill=\"#c8372d\"/><text x=\"177.9\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">A</text><circle cx=\"242.5\" cy=\"202.8\" r=\"5\" fill=\"#c8372d\"/><text x=\"251.5\" y=\"194.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">B</text><circle cx=\"95.4\" cy=\"202.8\" r=\"5\" fill=\"#c8372d\"/><text x=\"104.4\" y=\"194.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">C</text><circle cx=\"242.5\" cy=\"93.2\" r=\"5\" fill=\"#c8372d\"/><text x=\"251.5\" y=\"85.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">D</text></svg></span><p>I vilken av punkterna har en lösningskurva lutningen 0?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i en punkt: sätt in punktens koordinater i \\(y'\\)</p><p>Lutningen 0 betyder att \\(y'=0\\), alltså ett vågrätt streck.</p></li><li><p class=\"facit-rubrik\">Pröva punkterna i \\(y'=y-2x\\)</p><div class=\"facit-matte\">\\[A=(1,2):\\ y'=2-2=0\\]</div><div class=\"facit-matte\">\\[B=(2,1):\\ y'=1-4=-3\\]</div><div class=\"facit-matte\">\\[C=(0,1):\\ y'=1-0=1\\]</div><div class=\"facit-matte\">\\[D=(2,3):\\ y'=3-4=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten A.</p></div>",
+    "familj": "Tolka riktningsfält och lösningskurvor",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "A",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "A",
+        "ratt": true,
+        "kommentar": "\\(y'=2-2\\cdot1=0\\)"
+      },
+      {
+        "txt": "B",
+        "ratt": false,
+        "kommentar": "\\(y'=1-2\\cdot2=-3\\). Lösningskurvan sjunker brant där."
+      },
+      {
+        "txt": "C",
+        "ratt": false,
+        "kommentar": "\\(y'=1-2\\cdot0=1\\). Lösningskurvan stiger där."
+      },
+      {
+        "txt": "D",
+        "ratt": false,
+        "kommentar": "\\(y'=3-2\\cdot2=-1\\). Lösningskurvan sjunker där."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Sätt in punkternas koordinater i \\(y'=y-2x\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.679",
+    "kap": 4,
+    "omr": "riktningsfalt_euler",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kaffets avsvalningshastighet",
+    "t": "<p>Temperaturen \\(T\\) (°C) hos en kopp kaffe i ett rum ändras enligt</p><p>\\[T'=-0{,}1(T-20),\\]</p><p>där tiden mäts i minuter.</p><p>Hur snabbt ändras temperaturen när kaffet är 80 °C?</p>",
+    "kgInstruktion": "Svara i °C/min. En temperatur som sjunker har negativ ändringstakt.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i en punkt: sätt in punktens koordinater i \\(y'\\)</p><div class=\"facit-matte\">\\[T'=-0{,}1\\cdot(80-20)=-0{,}1\\cdot60=-6\\]</div></li><li><p class=\"facit-rubrik\">Tolka tecknet</p><p>Temperaturen sjunker med 6 °C per minut just då. Ju närmare rummets 20 °C, desto långsammare svalnar kaffet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen ändras med \\(-6\\) °C/min (den sjunker 6 °C per minut).</p></div>",
+    "familj": "Tolka riktningsfält och lösningskurvor",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": -6,
+    "tolerans": 1e-09,
+    "svarEnhet": "°C/min",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Sätt in \\(T=80\\) i högerledet.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.680",
+    "kap": 4,
+    "omr": "riktningsfalt_euler",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ett Eulersteg för en befolkning",
+    "t": "<p>En befolkning \\(P\\) växer enligt \\(P'=0{,}02P\\), där \\(t\\) mäts i år. Vid \\(t=0\\) är \\(P=500\\).</p><p>Använd ett Eulersteg med steglängden 1 år för att uppskatta befolkningen efter ett år.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot y'(x_n,y_n)\\)</p><p>Lutningen i startpunkten:</p><div class=\"facit-matte\">\\[P'(0)=0{,}02\\cdot500=10\\ \\text{per år}\\]</div></li><li><p class=\"facit-rubrik\">Ta ett steg på 1 år</p><div class=\"facit-matte\">\\[P(1)\\approx500+1\\cdot10=510\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Befolkningen är ungefär 510 efter ett år.</p></div>",
+    "familj": "Eulers metod",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 510,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket ökar befolkningen per år just vid \\(t=0\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.681",
+    "kap": 4,
+    "omr": "riktningsfalt_euler",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "två Eulersteg för vattnet i en tank",
+    "t": "<p>Vattenvolymen \\(V\\) (liter) i en tank ändras enligt \\(V'=20-0{,}1V\\), där \\(t\\) mäts i minuter. Vid \\(t=0\\) är \\(V=100\\).</p><p>Använd Eulers metod med steglängden 2 minuter för att uppskatta volymen efter 4 minuter.</p>",
+    "kgInstruktion": "Svara i liter.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot y'(x_n,y_n)\\)</p><p>Två steg om 2 minuter tar oss från \\(t=0\\) till \\(t=4\\).</p></li><li><p class=\"facit-rubrik\">Första steget, från \\(t=0\\)</p><div class=\"facit-matte\">\\[V'=20-0{,}1\\cdot100=10\\]</div><div class=\"facit-matte\">\\[V(2)\\approx100+2\\cdot10=120\\]</div></li><li><p class=\"facit-rubrik\">Andra steget, från \\(t=2\\)</p><div class=\"facit-matte\">\\[V'=20-0{,}1\\cdot120=8\\]</div><div class=\"facit-matte\">\\[V(4)\\approx120+2\\cdot8=136\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen är ungefär 136 liter efter 4 minuter.</p></div>",
+    "familj": "Eulers metod",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 136,
+    "tolerans": 1e-09,
+    "svarEnhet": "liter",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna ny lutning i början av varje steg.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.682",
+    "kap": 4,
+    "omr": "riktningsfalt_euler",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "antal steg från x = 1 till x = 3",
+    "t": "<p>Med Eulers metod ska man gå från \\(x=1\\) till \\(x=3\\) med steglängden \\(h=0{,}25\\).</p><p>Hur många steg behövs?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal steg: \\(n=\\dfrac{x_{\\text{slut}}-x_{\\text{start}}}{h}\\)</p><div class=\"facit-matte\">\\[n=\\frac{3-1}{0{,}25}=\\frac{2}{0{,}25}=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det behövs 8 steg.</p></div>",
+    "familj": "Eulers metod",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 8,
+    "tolerans": 0,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många gånger får 0,25 plats i intervallets längd?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.683",
+    "kap": 4,
+    "omr": "riktningsfalt_euler",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "för litet eller för stort värde för en konvex kurva",
+    "t": "<p>Figuren visar lösningskurvan till \\(y'=y\\) med \\(y(0)=1\\) och ett Eulersteg med steglängden 1.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" role=\"img\" aria-label=\"Lösningskurvan till y' = y genom (0, 1) och ett Eulersteg med steglängden 1 längs tangenten i startpunkten.\" style=\"width:100%;max-width:380px\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"126.6\" y1=\"22.0\" x2=\"126.6\" y2=\"226.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"126.6\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">0,5</text><line x1=\"209.3\" y1=\"22.0\" x2=\"209.3\" y2=\"226.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"209.3\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"291.9\" y1=\"22.0\" x2=\"291.9\" y2=\"226.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"291.9\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1,5</text><line x1=\"44.0\" y1=\"166.0\" x2=\"358.0\" y2=\"166.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"106.0\" x2=\"358.0\" y2=\"106.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"44.0\" y1=\"46.0\" x2=\"358.0\" y2=\"46.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3</text><line x1=\"44.0\" y1=\"226.0\" x2=\"366.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"362.0\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"44.0\" y1=\"230.0\" x2=\"44.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"44.0,166.0 44.9,165.7 45.7,165.4 46.6,165.0 47.5,164.7 48.4,164.4 49.2,164.1 50.1,163.7 51.0,163.4 51.9,163.1 52.7,162.7 53.6,162.4 54.5,162.1 55.3,161.7 56.2,161.4 57.1,161.1 58.0,160.7 58.8,160.4 59.7,160.0 60.6,159.7 61.4,159.3 62.3,159.0 63.2,158.6 64.1,158.3 64.9,157.9 65.8,157.5 66.7,157.2 67.5,156.8 68.4,156.4 69.3,156.1 70.2,155.7 71.0,155.3 71.9,155.0 72.8,154.6 73.7,154.2 74.5,153.8 75.4,153.4 76.3,153.1 77.1,152.7 78.0,152.3 78.9,151.9 79.8,151.5 80.6,151.1 81.5,150.7 82.4,150.3 83.2,149.9 84.1,149.5 85.0,149.1 85.9,148.7 86.7,148.3 87.6,147.9 88.5,147.5 89.4,147.1 90.2,146.6 91.1,146.2 92.0,145.8 92.8,145.4 93.7,144.9 94.6,144.5 95.5,144.1 96.3,143.6 97.2,143.2 98.1,142.8 98.9,142.3 99.8,141.9 100.7,141.4 101.6,141.0 102.4,140.5 103.3,140.1 104.2,139.6 105.1,139.2 105.9,138.7 106.8,138.3 107.7,137.8 108.5,137.3 109.4,136.9 110.3,136.4 111.2,135.9 112.0,135.4 112.9,135.0 113.8,134.5 114.7,134.0 115.5,133.5 116.4,133.0 117.3,132.5 118.1,132.0 119.0,131.5 119.9,131.0 120.8,130.5 121.6,130.0 122.5,129.5 123.4,129.0 124.2,128.5 125.1,128.0 126.0,127.5 126.9,126.9 127.7,126.4 128.6,125.9 129.5,125.4 130.3,124.8 131.2,124.3 132.1,123.8 133.0,123.2 133.8,122.7 134.7,122.1 135.6,121.6 136.5,121.0 137.3,120.5 138.2,119.9 139.1,119.3 139.9,118.8 140.8,118.2 141.7,117.6 142.6,117.1 143.4,116.5 144.3,115.9 145.2,115.3 146.0,114.7 146.9,114.2 147.8,113.6 148.7,113.0 149.5,112.4 150.4,111.8 151.3,111.2 152.2,110.6 153.0,109.9 153.9,109.3 154.8,108.7 155.6,108.1 156.5,107.5 157.4,106.8 158.3,106.2 159.1,105.6 160.0,104.9 160.9,104.3 161.8,103.7 162.6,103.0 163.5,102.4 164.4,101.7 165.2,101.0 166.1,100.4 167.0,99.7 167.9,99.1 168.7,98.4 169.6,97.7 170.5,97.0 171.3,96.3 172.2,95.7 173.1,95.0 174.0,94.3 174.8,93.6 175.7,92.9 176.6,92.2 177.5,91.5 178.3,90.8 179.2,90.0 180.1,89.3 180.9,88.6 181.8,87.9 182.7,87.1 183.6,86.4 184.4,85.7 185.3,84.9 186.2,84.2 187.0,83.4 187.9,82.7 188.8,81.9 189.7,81.1 190.5,80.4 191.4,79.6 192.3,78.8 193.2,78.1 194.0,77.3 194.9,76.5 195.8,75.7 196.6,74.9 197.5,74.1 198.4,73.3 199.3,72.5 200.1,71.7 201.0,70.9 201.9,70.0 202.7,69.2 203.6,68.4 204.5,67.5 205.4,66.7 206.2,65.9 207.1,65.0 208.0,64.2 208.8,63.3 209.7,62.4 210.6,61.6 211.5,60.7 212.3,59.8 213.2,59.0 214.1,58.1 215.0,57.2 215.8,56.3 216.7,55.4 217.6,54.5 218.4,53.6 219.3,52.7 220.2,51.8 221.1,50.8 221.9,49.9 222.8,49.0 223.7,48.0 224.5,47.1 225.4,46.2 226.3,45.2 227.2,44.2 228.0,43.3 228.9,42.3 229.8,41.3 230.7,40.4 231.5,39.4 232.4,38.4 233.3,37.4 234.1,36.4 235.0,35.4 235.9,34.4 236.8,33.4 237.6,32.4 238.5,31.3 239.4,30.3 240.2,29.3 241.1,28.2 242.0,27.2\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"44.0\" y1=\"166.0\" x2=\"209.3\" y2=\"106.0\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"44.0\" cy=\"166.0\" r=\"4.5\" fill=\"#172b3a\"/><circle cx=\"209.3\" cy=\"106.0\" r=\"4.5\" fill=\"#c8372d\"/><text x=\"217.3\" y=\"124.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">Eulers punkt</text><text x=\"234.1\" y=\"58.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">lösningskurvan</text></svg></span><p>Blir Eulers uppskattning av \\(y(1)\\) för liten eller för stor?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot y'(x_n,y_n)\\)</p><div class=\"facit-matte\">\\[y(1)\\approx1+1\\cdot y'(0)=1+1\\cdot1=2\\]</div></li><li><p class=\"facit-rubrik\">Jämför med lösningskurvan</p><p>Lösningen är \\(y=e^x\\), så \\(y(1)=e\\approx2{,}72\\). Eulers värde 2 är för litet.</p></li><li><p class=\"facit-rubrik\">Varför</p><p>Kurvan är konvex: lutningen \\(y'=y\\) växer när \\(y\\) växer. Ett steg längs tangenten följer startlutningen och hamnar under kurvan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> För liten. Euler ger 2, men \\(y(1)=e\\approx2{,}72\\).</p></div>",
+    "familj": "Eulers metod",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "För liten, eftersom kurvan böjer uppåt och tangenten hamnar under den.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "För liten, eftersom kurvan böjer uppåt och tangenten hamnar under den.",
+        "ratt": true,
+        "kommentar": "Kurvan blir brantare och brantare, men Eulersteget använder lutningen i början av steget."
+      },
+      {
+        "txt": "För stor, eftersom tangenten alltid hamnar ovanför kurvan.",
+        "ratt": false,
+        "kommentar": "Det gäller när kurvan böjer nedåt (är konkav)."
+      },
+      {
+        "txt": "Exakt rätt, eftersom lutningen är rätt i startpunkten.",
+        "ratt": false,
+        "kommentar": "Lutningen stämmer bara i startpunkten. Sedan ändras den."
+      },
+      {
+        "txt": "Det går inte att avgöra utan att lösa ekvationen.",
+        "ratt": false,
+        "kommentar": "Kurvans form räcker: den är konvex, så tangenten ligger under."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Ligger den streckade tangenten över eller under kurvan?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.684",
+    "kap": 4,
+    "omr": "riktningsfalt_euler",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "felet i en elevs Eulersteg",
+    "t": "<p>För differentialekvationen \\(y'=x+y\\) gäller \\(y(1)=3\\). Sara tar ett Eulersteg med \\(h=0{,}2\\) och skriver</p><p>\\[y(1{,}2)\\approx3+0{,}2\\cdot(1{,}2+3)=3{,}84.\\]</p><p>Vad ska det rätta värdet vara?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot y'(x_n,y_n)\\)</p><p>Lutningen ska tas i startpunkten \\((1,\\ 3)\\), inte vid \\(x=1{,}2\\).</p><div class=\"facit-matte\">\\[y'(1)=1+3=4\\]</div></li><li><p class=\"facit-rubrik\">Rätt steg</p><div class=\"facit-matte\">\\[y(1{,}2)\\approx3+0{,}2\\cdot4=3{,}8\\]</div></li><li><p class=\"facit-rubrik\">Saras fel</p><p>Hon har använt \\(x=1{,}2\\) i lutningen, alltså slutet av steget.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det rätta värdet är 3,8.</p></div>",
+    "familj": "Eulers metod",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3.8,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>I vilken punkt ska lutningen räknas ut?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.685",
+    "kap": 4,
+    "omr": "riktningsfalt_euler",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "gränshastigheten för ett fallande föremål",
+    "t": "<p>Ett föremål faller med luftmotstånd. Farten \\(v\\) (m/s) ändras enligt</p><p>\\[v'=10-0{,}2v.\\]</p><p>Föremålet startar med farten 0. Vilken fart närmar sig föremålet efter lång tid?</p>",
+    "kgInstruktion": "Svara i m/s.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten slutar ändras när \\(v'=0\\)</p><div class=\"facit-matte\">\\[10-0{,}2v=0\\ \\Rightarrow\\ v=\\frac{10}{0{,}2}=50\\]</div></li><li><p class=\"facit-rubrik\">Tolka riktningsfältet</p><p>När \\(v&lt;50\\) är \\(v'&gt;0\\), så farten ökar mot 50 m/s. Riktningsstrecken är vågräta längs linjen \\(v=50\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten närmar sig 50 m/s.</p></div>",
+    "familj": "Tolka riktningsfält och lösningskurvor",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 50,
+    "tolerans": 1e-09,
+    "svarEnhet": "m/s",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad gäller för \\(v'\\) när farten inte längre ändras?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

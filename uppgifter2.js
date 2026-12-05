@@ -71526,5 +71526,273 @@ window.BANK2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Bestäm först farten för bladet vid kanten.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.366",
+    "kap": 6,
+    "omr": "tidsdilatation",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "laserpulser från en sond",
+    "t": "<p>En rymdsond rör sig bort från jorden med farten \\(0{,}50c\\). Enligt sondens egen klocka skickar den ut en laserpuls var 4,0 ns.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 150\" role=\"img\" aria-label=\"En rymdsond som rör sig med farten 0,50c och skickar ut korta laserpulser bakåt.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"148\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M60 60 L194 60 L210 75.0 L194 90 L60 90 Z\" fill=\"#dbe9f7\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"129.0\" y=\"80.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">sond</text><line x1=\"222.0\" y1=\"75.0\" x2=\"272.0\" y2=\"75.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M262.8 78.9 L272.0 75.0 L262.8 71.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"247.0\" y=\"62.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">0,50c</text><line x1=\"44.0\" y1=\"75.0\" x2=\"32.0\" y2=\"75.0\" stroke=\"#c8372d\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"18.0\" y1=\"75.0\" x2=\"6.0\" y2=\"75.0\" stroke=\"#c8372d\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\">en laserpuls var 4,0 ns enligt sondens klocka</text></svg></span><p>Hur lång tid går det mellan pulserna enligt klockor på jorden? (Bortse från ljusets gångtid till jorden.)</p>",
+    "kgInstruktion": "Svara i ns.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Egentid \\(\\Delta t_0=4{,}0\\) ns (mätt i sonden, där pulserna skickas ut), \\(v=0{,}50c\\). Sökt: \\(\\Delta t\\) enligt jorden.</p></li><li><p class=\"facit-rubrik\">Tidsdilatation: \\(\\Delta t=\\dfrac{\\Delta t_0}{\\sqrt{1-\\dfrac{v^2}{c^2}}}\\)</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{4{,}0\\ \\text{ns}}{\\sqrt{1-0{,}50^2}}=\\frac{4{,}0\\ \\text{ns}}{0{,}866}\\approx4{,}6\\ \\text{ns}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det går ungefär 4,6 ns mellan pulserna enligt jorden.</p></div>",
+    "familj": "Tidsdilatation och egentid",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4.618802153517007,
+    "tolerans": 0.05,
+    "svarEnhet": "ns",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken klocka är i vila i förhållande till pulserna?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.367",
+    "kap": 6,
+    "omr": "tidsdilatation",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken tid jorden kan mäta",
+    "t": "<p>En astronaut i ett rymdskepp som rör sig snabbt förbi jorden mäter att hon kokar ägg i 10 minuter. Från jorden mäts hur länge äggkokningen pågår.</p><p>Vilket värde kan man få från jorden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Egentiden \\(\\Delta t_0\\) mäts av den som är i vila i förhållande till händelsen</p><p>Äggen kokar i skeppet, så astronautens 10 minuter är egentiden.</p></li><li><p class=\"facit-rubrik\">Tidsdilatation: \\(\\Delta t=\\dfrac{\\Delta t_0}{\\sqrt{1-\\dfrac{v^2}{c^2}}}\\)</p><p>Eftersom \\(\\sqrt{1-v^2/c^2}&lt;1\\) blir \\(\\Delta t&gt;\\Delta t_0\\). Från jorden mäts mer än 10 minuter, till exempel 12 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från jorden kan man mäta 12 minuter.</p></div>",
+    "familj": "Tolka tidsdilatation i grafer och situationer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "12 minuter",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "12 minuter",
+        "ratt": true,
+        "kommentar": "Astronauten mäter egentiden. Alla andra mäter en längre tid."
+      },
+      {
+        "txt": "8 minuter",
+        "ratt": false,
+        "kommentar": "Egentiden är den kortaste tiden. Från jorden mäts aldrig en kortare tid."
+      },
+      {
+        "txt": "10 minuter, eftersom det är samma ägg",
+        "ratt": false,
+        "kommentar": "Det gäller bara om skeppet står still i förhållande till jorden."
+      },
+      {
+        "txt": "Det beror på om skeppet rör sig mot eller från jorden",
+        "ratt": false,
+        "kommentar": "Tidsdilatationen beror bara på farten, inte på riktningen."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vem mäter egentiden, och är den längst eller kortast?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.368",
+    "kap": 6,
+    "omr": "tidsdilatation",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "myoner i en lagringsring",
+    "t": "<p>I ett experiment cirkulerar myoner i en lagringsring med gammafaktorn \\(\\gamma=29{,}3\\). En myon i vila har medellivslängden 2,2 µs.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"En lagringsring där myoner cirkulerar med gammafaktorn 29,3.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"210\" cy=\"100\" r=\"70\" fill=\"none\" stroke=\"#9aa9b6\" stroke-width=\"12\"/><circle cx=\"280\" cy=\"100\" r=\"6\" fill=\"#c8372d\"/><line x1=\"280.0\" y1=\"100.0\" x2=\"280.0\" y2=\"58.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M283.9 67.2 L280.0 58.0 L276.1 67.2\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><text x=\"292.0\" y=\"66.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">myon</text><text x=\"210.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">γ = 29,3</text></svg></span><p>Hur lång är myonernas medellivslängd mätt i laboratoriet?</p>",
+    "kgInstruktion": "Svara i µs.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(\\Delta t_0=2{,}2\\) µs (myonens egen klocka), \\(\\gamma=29{,}3\\). Sökt: \\(\\Delta t\\) i laboratoriet.</p></li><li><p class=\"facit-rubrik\">Tidsdilatation med gammafaktorn: \\(\\Delta t=\\gamma\\,\\Delta t_0\\)</p><div class=\"facit-matte\">\\[\\Delta t=29{,}3\\cdot2{,}2\\ \\mu\\text{s}\\approx64\\ \\mu\\text{s}\\]</div><p>Myonerna lever nästan 30 gånger längre i laboratoriet än i vila.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medellivslängden är ungefär 64 µs i laboratoriet.</p></div>",
+    "familj": "Tidsdilatation och egentid",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 64.46000000000001,
+    "tolerans": 0.7,
+    "svarEnhet": "µs",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Gammafaktorn är kvoten mellan de två tiderna.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.369",
+    "kap": 6,
+    "omr": "tidsdilatation",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "farten ur en film som tar längre tid",
+    "t": "<p>En astronaut tittar på en film som är 60 minuter lång. Enligt klockor på jorden tar filmen 90 minuter.</p><p>Vilken fart har rymdskeppet i förhållande till jorden?</p>",
+    "kgInstruktion": "Svara som andel av c, till exempel 0,50c.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(\\Delta t_0=60\\) min (ombord), \\(\\Delta t=90\\) min (jorden). Sökt: \\(v\\) som andel av \\(c\\).</p></li><li><p class=\"facit-rubrik\">Tidsdilatation: \\(\\Delta t=\\dfrac{\\Delta t_0}{\\sqrt{1-\\dfrac{v^2}{c^2}}}\\), lös ut roten</p><div class=\"facit-matte\">\\[\\sqrt{1-\\frac{v^2}{c^2}}=\\frac{\\Delta t_0}{\\Delta t}=\\frac{60}{90}=0{,}667\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och lös ut \\(v\\)</p><div class=\"facit-matte\">\\[\\frac{v^2}{c^2}=1-0{,}667^2=0{,}556\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{0{,}556}\\,c\\approx0{,}75c\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skeppets fart är ungefär \\(0{,}75c\\).</p></div>",
+    "familj": "Gammafaktorn",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.7453559924999299,
+    "tolerans": 0.008,
+    "svarEnhet": "c",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Kvoten mellan tiderna ger roten \\(\\sqrt{1-v^2/c^2}\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.370",
+    "kap": 6,
+    "omr": "tidsdilatation",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en resa till närmaste stjärnan",
+    "t": "<p>Ett rymdskepp reser från jorden till en stjärna som ligger 4,2 ljusår bort enligt jorden. Farten är \\(0{,}90c\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 175\" role=\"img\" aria-label=\"Ett rymdskepp på väg från jorden till en stjärna 4,2 ljusår bort med farten 0,90c.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"50\" cy=\"80\" r=\"18\" fill=\"#cfe3f6\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"50.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">jorden</text><circle cx=\"370\" cy=\"80\" r=\"12\" fill=\"#ffe08a\" stroke=\"#c99a00\" stroke-width=\"2\"/><text x=\"370.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">stjärnan</text><line x1=\"68.0\" y1=\"150.0\" x2=\"358.0\" y2=\"150.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"68.0\" y1=\"144.0\" x2=\"68.0\" y2=\"156.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"358.0\" y1=\"144.0\" x2=\"358.0\" y2=\"156.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"213.0\" y=\"142.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">4,2 ljusår</text><path d=\"M120 68 L184 68 L200 80.0 L184 92 L120 92 Z\" fill=\"#dbe9f7\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><line x1=\"206.0\" y1=\"80.0\" x2=\"250.0\" y2=\"80.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M240.8 83.9 L250.0 80.0 L240.8 76.1\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><text x=\"228.0\" y=\"66.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">0,90c</text></svg></span><p>Hur lång tid tar resan</p><p>a) enligt klockor på jorden</p><p>b) enligt besättningens klockor?</p>",
+    "kgInstruktion": "Svara i år.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Avstånd \\(4{,}2\\) ljusår enligt jorden, \\(v=0{,}90c\\). Sökt: tiden enligt jorden och ombord.</p></li><li><p class=\"facit-rubrik\">Tid på jorden: \\(t=\\dfrac{s}{v}\\)</p><p>Ljuset går ett ljusår på ett år, så med farten \\(0{,}90c\\) tar varje ljusår \\(\\frac1{0{,}90}\\) år.</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{4{,}2\\ \\text{ljusår}}{0{,}90c}=4{,}67\\ \\text{år}\\approx4{,}7\\ \\text{år}\\]</div></li><li><p class=\"facit-rubrik\">Tidsdilatation: \\(\\Delta t=\\dfrac{\\Delta t_0}{\\sqrt{1-\\dfrac{v^2}{c^2}}}\\), lös ut \\(\\Delta t_0\\)</p><p>Besättningen är med vid både avfärd och ankomst och mäter egentiden.</p><div class=\"facit-matte\">\\[\\Delta t_0=\\Delta t\\sqrt{1-0{,}90^2}\\]</div><div class=\"facit-matte\">\\[=4{,}67\\ \\text{år}\\cdot0{,}436\\approx2{,}0\\ \\text{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) Ungefär 4,7 år enligt jorden. b) Ungefär 2,0 år enligt besättningen.</p></div>",
+    "familj": "Tolka tidsdilatation i grafer och situationer",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      4.666666666666667,
+      2.034152840318981
+    ],
+    "tolerans": [
+      0.05,
+      0.04
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "jorden",
+      "ombord"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först tiden enligt jorden med \\(t=s/v\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.371",
+    "kap": 6,
+    "omr": "tidsdilatation",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "hur långt pioner hinner i en stråle",
+    "t": "<p>Pioner bildas i ett strålrör och rör sig med farten \\(0{,}95c\\). En pion i vila har medellivslängden 26 ns.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 175\" role=\"img\" aria-label=\"En pion som bildas i ett strålrör och rör sig med farten 0,95c tills den sönderfaller.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"60\" width=\"360\" height=\"40\" rx=\"20\" fill=\"#f2f4f7\" stroke=\"#9aa9b6\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"80\" r=\"7\" fill=\"#c8372d\"/><line x1=\"70.0\" y1=\"80.0\" x2=\"130.0\" y2=\"80.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M120.8 83.9 L130.0 80.0 L120.8 76.1\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><text x=\"100.0\" y=\"52.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">0,95c</text><text x=\"60.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">pionen bildas</text><line x1=\"60.0\" y1=\"148.0\" x2=\"360.0\" y2=\"148.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"142.0\" x2=\"60.0\" y2=\"154.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"360.0\" y1=\"142.0\" x2=\"360.0\" y2=\"154.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">sträcka innan den sönderfaller?</text></svg></span><p>Hur lång sträcka hinner en pion i genomsnitt färdas i röret innan den sönderfaller?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(\\Delta t_0=26\\) ns, \\(v=0{,}95c\\). Sökt: sträckan \\(s\\) mätt i laboratoriet.</p></li><li><p class=\"facit-rubrik\">Tidsdilatation: \\(\\Delta t=\\dfrac{\\Delta t_0}{\\sqrt{1-\\dfrac{v^2}{c^2}}}\\)</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{26\\ \\text{ns}}{\\sqrt{1-0{,}95^2}}=\\frac{26\\ \\text{ns}}{0{,}312}=83\\ \\text{ns}\\]</div></li><li><p class=\"facit-rubrik\">Sträcka: \\(s=v\\,\\Delta t\\)</p><div class=\"facit-matte\">\\[s=0{,}95\\cdot3{,}00\\cdot10^8\\ \\text{m/s}\\cdot83\\cdot10^{-9}\\ \\text{s}\\]</div><div class=\"facit-matte\">\\[s\\approx24\\ \\text{m}\\]</div><p>Utan tidsdilatation skulle pionen bara hinna 7,4 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pionen hinner ungefär 24 m.</p></div>",
+    "familj": "Tidsdilatation och egentid",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 23.715171732317966,
+    "tolerans": 0.4,
+    "svarEnhet": "m",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först livslängden mätt i laboratoriet.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.372",
+    "kap": 6,
+    "omr": "tidsdilatation",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "astronautens puls sedd från jorden",
+    "t": "<p>En astronaut har pulsen 60 slag per minut enligt sin egen klocka. Rymdskeppet rör sig med farten \\(0{,}80c\\) i förhållande till jorden.</p><p>Vilken puls har astronauten enligt klockor på jorden?</p>",
+    "kgInstruktion": "Svara i slag per minut.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>60 slag på \\(\\Delta t_0=1\\) min ombord, \\(v=0{,}80c\\). Sökt: antal slag per minut enligt jorden.</p></li><li><p class=\"facit-rubrik\">Tidsdilatation: \\(\\Delta t=\\dfrac{\\Delta t_0}{\\sqrt{1-\\dfrac{v^2}{c^2}}}\\)</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{1\\ \\text{min}}{\\sqrt{1-0{,}80^2}}=\\frac{1\\ \\text{min}}{0{,}60}=1{,}67\\ \\text{min}\\]</div><p>De 60 slagen tar 1,67 minuter enligt jorden.</p></li><li><p class=\"facit-rubrik\">Puls: antal slag delat med tiden</p><div class=\"facit-matte\">\\[\\frac{60\\ \\text{slag}}{1{,}67\\ \\text{min}}=36\\ \\text{slag/min}\\]</div><p>Allt i skeppet går långsammare sett från jorden, även hjärtat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pulsen är 36 slag per minut enligt jorden.</p></div>",
+    "familj": "Tolka tidsdilatation i grafer och situationer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 36,
+    "tolerans": 0.4,
+    "svarEnhet": "slag/min",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur lång tid tar 60 hjärtslag enligt jorden?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.373",
+    "kap": 6,
+    "omr": "tidsdilatation",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en timme ombord vid 0,10c",
+    "t": "<p>Ett rymdskepp rör sig med farten \\(0{,}10c\\) i förhållande till jorden. Ombord går det 1,0 timme.</p><p>Hur många sekunder längre än en timme går det enligt klockor på jorden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(\\Delta t_0=1{,}0\\) h \\(=3600\\) s, \\(v=0{,}10c\\). Sökt: \\(\\Delta t-\\Delta t_0\\).</p></li><li><p class=\"facit-rubrik\">Tidsdilatation: \\(\\Delta t=\\dfrac{\\Delta t_0}{\\sqrt{1-\\dfrac{v^2}{c^2}}}\\)</p><div class=\"facit-matte\">\\[\\Delta t=\\frac{3600\\ \\text{s}}{\\sqrt{1-0{,}10^2}}=\\frac{3600\\ \\text{s}}{0{,}99499}=3618\\ \\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[\\Delta t-\\Delta t_0=3618-3600\\approx18\\ \\text{s}\\]</div><p>Även vid en tiondel av ljusfarten är effekten liten, ungefär en halv procent.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det går ungefär 18 s längre enligt jorden.</p></div>",
+    "familj": "Gammafaktorn",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 18.13613493316355,
+    "tolerans": 0.2,
+    "svarEnhet": "s",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna med många decimaler i roten. Skillnaden är liten.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

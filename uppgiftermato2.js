@@ -111102,5 +111102,287 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Skriv \\(i^{-1}\\) som ett bråk och förläng med \\(i\\).</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.697",
+    "kap": 5,
+    "omr": "eulers_formel",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "läs av r och v i figuren",
+    "t": "<p>Figuren visar talet \\(z\\) i det komplexa talplanet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 308\" role=\"img\" aria-label=\"Talet z i det komplexa talplanet. Sträckan från origo till z har längden 2, och vinkeln från den positiva reella axeln till sträckan är 3π/4, markerad med en båge. Streckad cirkel med radien 2.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"306\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"40.0\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"169.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−3</text><line x1=\"82.3\" y1=\"24.0\" x2=\"82.3\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"82.3\" y=\"169.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−2</text><line x1=\"124.7\" y1=\"24.0\" x2=\"124.7\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"124.7\" y=\"169.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"209.3\" y1=\"24.0\" x2=\"209.3\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"209.3\" y=\"169.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"251.7\" y1=\"24.0\" x2=\"251.7\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"251.7\" y=\"169.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"294.0\" y1=\"24.0\" x2=\"294.0\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"294.0\" y=\"169.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"40.0\" y1=\"278.0\" x2=\"294.0\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"282.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−3i</text><line x1=\"40.0\" y1=\"235.7\" x2=\"294.0\" y2=\"235.7\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"239.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2i</text><line x1=\"40.0\" y1=\"193.3\" x2=\"294.0\" y2=\"193.3\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"197.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−i</text><line x1=\"40.0\" y1=\"108.7\" x2=\"294.0\" y2=\"108.7\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"112.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">i</text><line x1=\"40.0\" y1=\"66.3\" x2=\"294.0\" y2=\"66.3\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"70.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2i</text><line x1=\"40.0\" y1=\"24.0\" x2=\"294.0\" y2=\"24.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3i</text><line x1=\"40.0\" y1=\"151.0\" x2=\"302.0\" y2=\"151.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"298.0\" y=\"143.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"167.0\" y1=\"282.0\" x2=\"167.0\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"175.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><polyline points=\"251.7,151.0 251.6,146.6 251.2,142.1 250.6,137.8 249.8,133.4 248.8,129.1 247.5,124.8 246.0,120.7 244.3,116.6 242.4,112.6 240.3,108.7 238.0,104.9 235.5,101.2 232.8,97.7 229.9,94.3 226.9,91.1 223.7,88.1 220.3,85.2 216.8,82.5 213.1,80.0 209.3,77.7 205.4,75.6 201.4,73.7 197.3,72.0 193.2,70.5 188.9,69.2 184.6,68.2 180.2,67.4 175.9,66.8 171.4,66.4 167.0,66.3 162.6,66.4 158.1,66.8 153.8,67.4 149.4,68.2 145.1,69.2 140.8,70.5 136.7,72.0 132.6,73.7 128.6,75.6 124.7,77.7 120.9,80.0 117.2,82.5 113.7,85.2 110.3,88.1 107.1,91.1 104.1,94.3 101.2,97.7 98.5,101.2 96.0,104.9 93.7,108.7 91.6,112.6 89.7,116.6 88.0,120.7 86.5,124.8 85.2,129.1 84.2,133.4 83.4,137.8 82.8,142.1 82.4,146.6 82.3,151.0 82.4,155.4 82.8,159.9 83.4,164.2 84.2,168.6 85.2,172.9 86.5,177.2 88.0,181.3 89.7,185.4 91.6,189.4 93.7,193.3 96.0,197.1 98.5,200.8 101.2,204.3 104.1,207.7 107.1,210.9 110.3,213.9 113.7,216.8 117.2,219.5 120.9,222.0 124.7,224.3 128.6,226.4 132.6,228.3 136.7,230.0 140.8,231.5 145.1,232.8 149.4,233.8 153.8,234.6 158.1,235.2 162.6,235.6 167.0,235.7 171.4,235.6 175.9,235.2 180.2,234.6 184.6,233.8 188.9,232.8 193.2,231.5 197.3,230.0 201.4,228.3 205.4,226.4 209.3,224.3 213.1,222.0 216.8,219.5 220.3,216.8 223.7,213.9 226.9,210.9 229.9,207.7 232.8,204.3 235.5,200.8 238.0,197.1 240.3,193.3 242.4,189.4 244.3,185.4 246.0,181.3 247.5,177.2 248.8,172.9 249.8,168.6 250.6,164.2 251.2,159.9 251.6,155.4 251.7,151.0\" fill=\"none\" stroke=\"#9fb6d3\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><line x1=\"167.0\" y1=\"151.0\" x2=\"107.1\" y2=\"91.1\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><polyline points=\"192.4,151.0 192.4,149.5 192.2,148.0 192.0,146.5 191.7,145.1 191.3,143.6 190.8,142.2 190.3,140.8 189.6,139.5 188.9,138.2 188.1,136.9 187.3,135.7 186.3,134.5 185.3,133.4 184.2,132.3 183.1,131.4 181.9,130.5 180.7,129.6 179.4,128.8 178.1,128.1 176.7,127.5 175.3,127.0 173.9,126.6 172.4,126.2 171.0,125.9 169.5,125.7 168.0,125.6 166.5,125.6 165.0,125.7 163.5,125.8 162.0,126.1 160.6,126.4 159.2,126.8 157.7,127.3 156.4,127.9 155.0,128.6 153.7,129.3 152.5,130.2 151.3,131.1 150.1,132.0 149.0,133.0\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"193.2\" y=\"120.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">3π/4</text><text x=\"143.7\" y=\"100.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">2</text><circle cx=\"107.1\" cy=\"91.1\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"97.1\" y=\"83.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">z</text></svg></span><p>Skriv \\(z\\) på formen \\(re^{iv}\\).</p>",
+    "kgInstruktion": "Skriv pi för π.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponentiell form: \\(z=re^{iv}\\), där \\(r=|z|\\) och \\(v=\\arg z\\)</p><p>\\(r\\) är avståndet från origo och \\(v\\) är vinkeln från den positiva reella axeln, moturs.</p></li><li><p class=\"facit-rubrik\">Läs av i figuren</p><div class=\"facit-matte\">\\[r=2,\\qquad v=\\frac{3\\pi}{4}\\]</div></li><li><p class=\"facit-rubrik\">Skriv talet</p><div class=\"facit-matte\">\\[z=2e^{i3\\pi/4}\\]</div><p>Kontroll: \\(z\\) ligger i andra kvadranten, där \\(\\frac\\pi2&lt;v&lt;\\pi\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=2e^{i3\\pi/4}\\).</p></div>",
+    "familj": "Exponentiell form i talplanet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "uttryck"
+    ],
+    "rättSvar": [
+      2,
+      "3*pi/4"
+    ],
+    "tolerans": [
+      1e-09,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "r",
+      "v"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad betyder \\(r\\) och \\(v\\) i figuren?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.698",
+    "kap": 5,
+    "omr": "eulers_formel",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "division i exponentiell form",
+    "t": "<p>Beräkna \\(\\dfrac{6e^{i5\\pi/6}}{2e^{i\\pi/3}}\\) och skriv svaret på formen \\(a+bi\\).</p>",
+    "kgInstruktion": "Skriv i för den imaginära enheten.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division i exponentiell form: \\(\\dfrac{r_1e^{iv_1}}{r_2e^{iv_2}}=\\dfrac{r_1}{r_2}e^{i(v_1-v_2)}\\)</p><div class=\"facit-matte\">\\[\\frac62=3,\\qquad \\frac{5\\pi}6-\\frac\\pi3=\\frac{5\\pi}6-\\frac{2\\pi}6=\\frac\\pi2\\]</div><div class=\"facit-matte\">\\[\\frac{6e^{i5\\pi/6}}{2e^{i\\pi/3}}=3e^{i\\pi/2}\\]</div></li><li><p class=\"facit-rubrik\">Eulers formel: \\(e^{iv}=\\cos v+i\\sin v\\)</p><div class=\"facit-matte\">\\[3e^{i\\pi/2}=3\\left(\\cos\\frac\\pi2+i\\sin\\frac\\pi2\\right)\\]</div><div class=\"facit-matte\">\\[=3(0+i)=3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten är \\(3i\\).</p></div>",
+    "familj": "Eulers formel",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "3*i",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Dela absolutbeloppen och subtrahera argumenten.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.699",
+    "kap": 5,
+    "omr": "eulers_formel",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "robotarm som vrids",
+    "t": "<p>En robotarm är 4 dm lång och fäst i origo. Spetsen ligger i punkten \\(4\\) på den reella axeln. Armen vrids vinkeln \\(\\frac\\pi3\\) moturs, vilket motsvarar multiplikation med \\(e^{i\\pi/3}\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 288\" role=\"img\" aria-label=\"Robotarmen ligger längs den positiva reella axeln från origo till 4. En streckad arm visar läget efter att armen vridits vinkeln π/3 moturs kring origo.\" style=\"width:100%;max-width:300px\"><rect x=\"1\" y=\"1\" width=\"298\" height=\"286\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"40.0\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"237.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"118.0\" y1=\"24.0\" x2=\"118.0\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"118.0\" y=\"237.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"157.0\" y1=\"24.0\" x2=\"157.0\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"157.0\" y=\"237.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"196.0\" y1=\"24.0\" x2=\"196.0\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"196.0\" y=\"237.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"235.0\" y1=\"24.0\" x2=\"235.0\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"235.0\" y=\"237.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"274.0\" y1=\"24.0\" x2=\"274.0\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"274.0\" y=\"237.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"40.0\" y1=\"258.0\" x2=\"274.0\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"73.0\" y=\"262.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−i</text><line x1=\"40.0\" y1=\"180.0\" x2=\"274.0\" y2=\"180.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"73.0\" y=\"184.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">i</text><line x1=\"40.0\" y1=\"141.0\" x2=\"274.0\" y2=\"141.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"73.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2i</text><line x1=\"40.0\" y1=\"102.0\" x2=\"274.0\" y2=\"102.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"73.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3i</text><line x1=\"40.0\" y1=\"63.0\" x2=\"274.0\" y2=\"63.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"73.0\" y=\"67.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4i</text><line x1=\"40.0\" y1=\"24.0\" x2=\"274.0\" y2=\"24.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"73.0\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">5i</text><line x1=\"40.0\" y1=\"219.0\" x2=\"282.0\" y2=\"219.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"278.0\" y=\"211.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"79.0\" y1=\"262.0\" x2=\"79.0\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"87.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><line x1=\"79.0\" y1=\"219.0\" x2=\"235.0\" y2=\"219.0\" stroke=\"#2f6fca\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"79.0\" y1=\"219.0\" x2=\"157.0\" y2=\"83.9\" stroke=\"#2f6fca\" stroke-width=\"3\" stroke-dasharray=\"7 5\"/><polyline points=\"129.7,219.0 129.7,217.2 129.6,215.5 129.4,213.7 129.2,211.9 128.9,210.2 128.6,208.5 128.2,206.7 127.7,205.0 127.2,203.3 126.6,201.7 126.0,200.0 125.3,198.4 124.6,196.8 123.8,195.2 122.9,193.7 122.0,192.1 121.0,190.6 120.0,189.2 119.0,187.8 117.8,186.4 116.7,185.1 115.5,183.8 114.2,182.5 112.9,181.3 111.6,180.2 110.2,179.0 108.8,178.0 107.4,177.0 105.9,176.0 104.4,175.1\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"135.6\" y=\"197.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">π/3</text><circle cx=\"235.0\" cy=\"219.0\" r=\"4.5\" fill=\"#172b3a\"/><text x=\"235.0\" y=\"207.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">före</text><circle cx=\"157.0\" cy=\"83.9\" r=\"4.5\" fill=\"#172b3a\"/><text x=\"167.0\" y=\"83.9\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">efter</text></svg></span><p>Var hamnar spetsen? Skriv svaret på formen \\(a+bi\\).</p>",
+    "kgInstruktion": "Svara exakt på formen a + bi. Skriv sqrt(3) för √3.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vridning moturs med vinkeln \\(v\\): multiplicera med \\(e^{iv}\\)</p><div class=\"facit-matte\">\\[z=4\\cdot e^{i\\pi/3}\\]</div></li><li><p class=\"facit-rubrik\">Eulers formel: \\(e^{iv}=\\cos v+i\\sin v\\)</p><div class=\"facit-matte\">\\[e^{i\\pi/3}=\\cos\\frac\\pi3+i\\sin\\frac\\pi3=\\frac12+\\frac{\\sqrt3}2\\,i\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 4</p><div class=\"facit-matte\">\\[z=4\\left(\\frac12+\\frac{\\sqrt3}2\\,i\\right)=2+2\\sqrt3\\,i\\]</div><p>Kontroll: \\(|z|=\\sqrt{2^2+(2\\sqrt3)^2}=\\sqrt{16}=4\\). Armen har samma längd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spetsen hamnar i \\(2+2\\sqrt3\\,i\\).</p></div>",
+    "familj": "Exponentiell form i talplanet",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "2+2*sqrt(3)*i",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Beräkna \\(4e^{i\\pi/3}\\) med Eulers formel.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.700",
+    "kap": 5,
+    "omr": "eulers_formel",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "argument utanför ett varv",
+    "t": "<p>Talet \\(e^{i13\\pi/6}\\) kan också skrivas \\(e^{iv}\\) med \\(0\\le v&lt;2\\pi\\).</p><p>Bestäm \\(v\\).</p>",
+    "kgInstruktion": "Skriv pi för π.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett helt varv ändrar inte talet: \\(e^{i(v+2\\pi)}=e^{iv}\\)</p><p>Dra bort hela varv, \\(2\\pi=\\frac{12\\pi}6\\).</p></li><li><p class=\"facit-rubrik\">Dra bort ett varv</p><div class=\"facit-matte\">\\[\\frac{13\\pi}6-\\frac{12\\pi}6=\\frac\\pi6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(\\frac\\pi6\\) ligger i intervallet \\(0\\le v&lt;2\\pi\\), så \\(v=\\frac\\pi6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=\\frac\\pi6\\).</p></div>",
+    "familj": "Eulers formel",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "pi/6",
+    "tolerans": null,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många hela varv ryms i \\(\\frac{13\\pi}6\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.701",
+    "kap": 5,
+    "omr": "eulers_formel",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilket tal som ligger på enhetscirkeln",
+    "t": "<p>Vilket av talen ligger på enhetscirkeln i det komplexa talplanet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetscirkeln: alla tal med \\(|z|=1\\)</p><p>Talet \\(re^{iv}\\) har absolutbeloppet \\(r\\).</p></li><li><p class=\"facit-rubrik\">Eulers formel: \\(e^{iv}=\\cos v+i\\sin v\\)</p><div class=\"facit-matte\">\\[|e^{iv}|=\\sqrt{\\cos^2v+\\sin^2v}=1\\]</div><p>Det gäller för alla reella \\(v\\), så \\(e^{5i}\\) ligger på enhetscirkeln.</p></li><li><p class=\"facit-rubrik\">Jämför med de andra</p><div class=\"facit-matte\">\\[|1+i|=\\sqrt2,\\qquad |2e^{i\\pi/4}|=2\\]</div><div class=\"facit-matte\">\\[\\left|\\tfrac12+\\tfrac12\\,i\\right|=\\tfrac{1}{\\sqrt2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^{5i}\\) ligger på enhetscirkeln.</p></div>",
+    "familj": "Exponentiell form i talplanet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(e^{5i}\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(e^{5i}\\)",
+        "ratt": true,
+        "kommentar": "\\(|e^{iv}|=1\\) för alla reella \\(v\\), även när \\(v=5\\) radianer."
+      },
+      {
+        "txt": "\\(1+i\\)",
+        "ratt": false,
+        "kommentar": "\\(|1+i|=\\sqrt{1^2+1^2}=\\sqrt2\\), som är större än 1."
+      },
+      {
+        "txt": "\\(2e^{i\\pi/4}\\)",
+        "ratt": false,
+        "kommentar": "Absolutbeloppet är 2, så talet ligger på cirkeln med radien 2."
+      },
+      {
+        "txt": "\\(\\frac12+\\frac12\\,i\\)",
+        "ratt": false,
+        "kommentar": "Absolutbeloppet är \\(\\sqrt{\\frac14+\\frac14}=\\frac{1}{\\sqrt2}\\), som är mindre än 1."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket absolutbelopp har talen på enhetscirkeln?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.702",
+    "kap": 5,
+    "omr": "eulers_formel",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "summa av två tal i exponentiell form",
+    "t": "<p>Beräkna \\(e^{i\\pi/2}+e^{i\\pi}\\) och skriv svaret på formen \\(a+bi\\).</p>",
+    "kgInstruktion": "Skriv i för den imaginära enheten.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers formel: \\(e^{iv}=\\cos v+i\\sin v\\)</p><div class=\"facit-matte\">\\[e^{i\\pi/2}=\\cos\\frac\\pi2+i\\sin\\frac\\pi2=i\\]</div><div class=\"facit-matte\">\\[e^{i\\pi}=\\cos\\pi+i\\sin\\pi=-1\\]</div></li><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar för sig</p><div class=\"facit-matte\">\\[i+(-1)=-1+i\\]</div><p>Vid addition går det inte att lägga ihop argumenten. Det gäller bara vid multiplikation.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^{i\\pi/2}+e^{i\\pi}=-1+i\\).</p></div>",
+    "familj": "Eulers formel",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "-1+i",
+    "tolerans": null,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv om varje term till formen \\(a+bi\\) först.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.703",
+    "kap": 5,
+    "omr": "eulers_formel",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "minsta n så att z^n = −1",
+    "t": "<p>Talet är \\(z=e^{i\\pi/4}\\).</p><p>Vilket är det minsta positiva heltalet \\(n\\) som ger \\(z^n=-1\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potens i exponentiell form: \\((e^{iv})^n=e^{inv}\\)</p><div class=\"facit-matte\">\\[z^n=e^{in\\pi/4}\\]</div></li><li><p class=\"facit-rubrik\">Talet \\(-1\\) har argumentet \\(\\pi\\)</p><div class=\"facit-matte\">\\[-1=e^{i\\pi}\\]</div><div class=\"facit-matte\">\\[\\frac{n\\pi}4=\\pi\\ \\Rightarrow\\ n=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[z^4=e^{i\\pi}=\\cos\\pi+i\\sin\\pi=-1\\]</div><p>För \\(n=1, 2, 3\\) är argumentet \\(\\frac\\pi4, \\frac\\pi2, \\frac{3\\pi}4\\), och inget av dem ger \\(-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=4\\).</p></div>",
+    "familj": "Eulers formel",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket argument har talet \\(-1\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.704",
+    "kap": 5,
+    "omr": "eulers_formel",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "minutvisaren på en klocka",
+    "t": "<p>En klocka ritas i det komplexa talplanet med medelpunkten i origo. Minutvisaren är 10 cm lång, och spetsens läge \\(t\\) minuter efter hel timme är</p><p>\\[z(t)=10e^{i\\left(\\frac\\pi2-\\frac{\\pi t}{30}\\right)}.\\]</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 308\" role=\"img\" aria-label=\"En urtavla med medelpunkt i origo och radien 10 cm, med siffrorna 1–12. Siffran 12 ligger vid den positiva imaginära axeln och 3 vid den positiva reella axeln. Minutvisaren, ritad i rött, pekar rakt upp mot 12 vid t = 0.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"306\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"114.1\" y1=\"24.0\" x2=\"114.1\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"114.1\" y=\"169.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−5</text><line x1=\"219.9\" y1=\"24.0\" x2=\"219.9\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"219.9\" y=\"169.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"40.0\" y1=\"203.9\" x2=\"294.0\" y2=\"203.9\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"207.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−5i</text><line x1=\"40.0\" y1=\"98.1\" x2=\"294.0\" y2=\"98.1\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"102.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">5i</text><line x1=\"40.0\" y1=\"151.0\" x2=\"302.0\" y2=\"151.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"298.0\" y=\"143.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"167.0\" y1=\"282.0\" x2=\"167.0\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"175.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><circle cx=\"167.0\" cy=\"151.0\" r=\"105.8\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"167.0\" y1=\"53.6\" x2=\"167.0\" y2=\"45.2\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"178.6\" y=\"71.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">12</text><line x1=\"215.7\" y1=\"66.7\" x2=\"219.9\" y2=\"59.3\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"209.3\" y=\"82.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">1</text><line x1=\"251.3\" y1=\"102.3\" x2=\"258.7\" y2=\"98.1\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"240.3\" y=\"113.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">2</text><line x1=\"264.4\" y1=\"151.0\" x2=\"272.8\" y2=\"151.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"251.7\" y=\"144.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">3</text><line x1=\"251.3\" y1=\"199.7\" x2=\"258.7\" y2=\"203.9\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"240.3\" y=\"198.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">4</text><line x1=\"215.7\" y1=\"235.3\" x2=\"219.9\" y2=\"242.7\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"209.3\" y=\"229.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">5</text><line x1=\"167.0\" y1=\"248.4\" x2=\"167.0\" y2=\"256.8\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"178.6\" y=\"240.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">6</text><line x1=\"118.3\" y1=\"235.3\" x2=\"114.1\" y2=\"242.7\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"124.7\" y=\"229.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">7</text><line x1=\"82.7\" y1=\"199.7\" x2=\"75.3\" y2=\"203.9\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"93.7\" y=\"198.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">8</text><line x1=\"69.6\" y1=\"151.0\" x2=\"61.2\" y2=\"151.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"82.3\" y=\"144.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">9</text><line x1=\"82.7\" y1=\"102.3\" x2=\"75.3\" y2=\"98.1\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"93.7\" y=\"113.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">10</text><line x1=\"118.3\" y1=\"66.7\" x2=\"114.1\" y2=\"59.3\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"124.7\" y=\"82.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">11</text><line x1=\"167.0\" y1=\"151.0\" x2=\"167.0\" y2=\"45.2\" stroke=\"#c8372d\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"159.6\" y=\"35.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">t = 0</text></svg></span><p>Var är spetsen efter 20 minuter? Skriv svaret på formen \\(a+bi\\).</p>",
+    "kgInstruktion": "Svara exakt på formen a + bi. Skriv sqrt(3) för √3.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=20\\) i argumentet</p><div class=\"facit-matte\">\\[\\frac\\pi2-\\frac{20\\pi}{30}=\\frac{3\\pi}6-\\frac{4\\pi}6=-\\frac\\pi6\\]</div></li><li><p class=\"facit-rubrik\">Eulers formel: \\(e^{iv}=\\cos v+i\\sin v\\)</p><div class=\"facit-matte\">\\[z(20)=10\\left(\\cos\\left(-\\tfrac\\pi6\\right)+i\\sin\\left(-\\tfrac\\pi6\\right)\\right)\\]</div><div class=\"facit-matte\">\\[=10\\left(\\frac{\\sqrt3}2-\\frac12\\,i\\right)=5\\sqrt3-5i\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med klockan</p><p>Efter 20 minuter pekar visaren på 4, alltså \\(30^\\circ\\) under den positiva reella axeln. Realdelen är positiv och imaginärdelen negativ.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spetsen är i \\(5\\sqrt3-5i\\).</p></div>",
+    "familj": "Exponentiell form i talplanet",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "5*sqrt(3)-5*i",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först ut argumentet för \\(t=20\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

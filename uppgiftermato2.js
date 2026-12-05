@@ -110319,5 +110319,310 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vad blir kvoten när du delar \\(x^3+1\\) med \\(x-1\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.752",
+    "kap": 2,
+    "omr": "derivatan_sin_cos",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "punkten där derivatan är negativ",
+    "t": "<p>Figuren visar grafen till \\(y=\\sin x\\) och fyra punkter A–D.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" role=\"img\" aria-label=\"Grafen till y = sin x från 0 till 2π med fyra punkter: A vid π/4, B vid π/2, C vid 3π/4 och D vid 7π/4.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"123.5\" y1=\"22.0\" x2=\"123.5\" y2=\"186.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"123.5\" y=\"124.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">π/2</text><line x1=\"203.0\" y1=\"22.0\" x2=\"203.0\" y2=\"186.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"203.0\" y=\"124.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">π</text><line x1=\"282.5\" y1=\"22.0\" x2=\"282.5\" y2=\"186.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"282.5\" y=\"124.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3π/2</text><line x1=\"362.0\" y1=\"22.0\" x2=\"362.0\" y2=\"186.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"362.0\" y=\"124.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2π</text><line x1=\"44.0\" y1=\"163.4\" x2=\"378.0\" y2=\"163.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"167.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−1</text><line x1=\"44.0\" y1=\"50.3\" x2=\"378.0\" y2=\"50.3\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"54.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"106.8\" x2=\"386.0\" y2=\"106.8\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"382.0\" y=\"98.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"44.0\" y1=\"190.0\" x2=\"44.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"44.0,106.8 44.9,105.8 45.9,104.8 46.8,103.7 47.7,102.7 48.6,101.7 49.6,100.6 50.5,99.6 51.4,98.6 52.4,97.5 53.3,96.5 54.2,95.5 55.1,94.5 56.1,93.5 57.0,92.5 57.9,91.5 58.8,90.5 59.8,89.5 60.7,88.5 61.6,87.5 62.6,86.6 63.5,85.6 64.4,84.6 65.3,83.7 66.3,82.7 67.2,81.8 68.1,80.9 69.0,80.0 70.0,79.1 70.9,78.2 71.8,77.3 72.8,76.4 73.7,75.5 74.6,74.7 75.5,73.8 76.5,73.0 77.4,72.2 78.3,71.3 79.3,70.5 80.2,69.8 81.1,69.0 82.0,68.2 83.0,67.5 83.9,66.7 84.8,66.0 85.8,65.3 86.7,64.6 87.6,63.9 88.5,63.2 89.5,62.6 90.4,61.9 91.3,61.3 92.2,60.7 93.2,60.1 94.1,59.5 95.0,59.0 96.0,58.4 96.9,57.9 97.8,57.4 98.7,56.9 99.7,56.4 100.6,56.0 101.5,55.5 102.4,55.1 103.4,54.7 104.3,54.3 105.2,53.9 106.2,53.6 107.1,53.2 108.0,52.9 108.9,52.6 109.9,52.3 110.8,52.0 111.7,51.8 112.7,51.6 113.6,51.4 114.5,51.2 115.4,51.0 116.4,50.8 117.3,50.7 118.2,50.6 119.2,50.5 120.1,50.4 121.0,50.3 121.9,50.3 122.9,50.3 123.8,50.3 124.7,50.3 125.6,50.3 126.6,50.4 127.5,50.5 128.4,50.5 129.4,50.7 130.3,50.8 131.2,50.9 132.1,51.1 133.1,51.3 134.0,51.5 134.9,51.7 135.9,52.0 136.8,52.2 137.7,52.5 138.6,52.8 139.6,53.1 140.5,53.4 141.4,53.8 142.3,54.2 143.3,54.5 144.2,54.9 145.1,55.4 146.1,55.8 147.0,56.3 147.9,56.7 148.8,57.2 149.8,57.7 150.7,58.3 151.6,58.8 152.6,59.3 153.5,59.9 154.4,60.5 155.3,61.1 156.3,61.7 157.2,62.4 158.1,63.0 159.0,63.7 160.0,64.3 160.9,65.0 161.8,65.7 162.8,66.5 163.7,67.2 164.6,67.9 165.5,68.7 166.5,69.5 167.4,70.3 168.3,71.1 169.2,71.9 170.2,72.7 171.1,73.5 172.0,74.4 173.0,75.2 173.9,76.1 174.8,77.0 175.7,77.8 176.7,78.7 177.6,79.6 178.5,80.5 179.5,81.5 180.4,82.4 181.3,83.3 182.2,84.3 183.2,85.2 184.1,86.2 185.0,87.2 185.9,88.2 186.9,89.1 187.8,90.1 188.7,91.1 189.7,92.1 190.6,93.1 191.5,94.1 192.4,95.1 193.4,96.2 194.3,97.2 195.2,98.2 196.2,99.2 197.1,100.2 198.0,101.3 198.9,102.3 199.9,103.3 200.8,104.4 201.7,105.4 202.7,106.5 203.6,107.5 204.5,108.5 205.4,109.6 206.4,110.6 207.3,111.6 208.2,112.7 209.1,113.7 210.1,114.7 211.0,115.7 211.9,116.8 212.9,117.8 213.8,118.8 214.7,119.8 215.6,120.8 216.6,121.8 217.5,122.8 218.4,123.8 219.3,124.8 220.3,125.8 221.2,126.8 222.1,127.7 223.1,128.7 224.0,129.6 224.9,130.6 225.8,131.5 226.8,132.4 227.7,133.4 228.6,134.3 229.6,135.2 230.5,136.1 231.4,137.0 232.3,137.8 233.3,138.7 234.2,139.5 235.1,140.4 236.0,141.2 237.0,142.0 237.9,142.8 238.8,143.6 239.8,144.4 240.7,145.2 241.6,145.9 242.5,146.7 243.5,147.4 244.4,148.1 245.3,148.8 246.3,149.5 247.2,150.2 248.1,150.8 249.0,151.5 250.0,152.1 250.9,152.7 251.8,153.3 252.8,153.9 253.7,154.5 254.6,155.0 255.5,155.6 256.5,156.1 257.4,156.6 258.3,157.1 259.2,157.5 260.2,158.0 261.1,158.4 262.0,158.8 263.0,159.2 263.9,159.6 264.8,160.0 265.7,160.3 266.7,160.6 267.6,161.0 268.5,161.2 269.5,161.5 270.4,161.8 271.3,162.0 272.2,162.2 273.2,162.4 274.1,162.6 275.0,162.8 275.9,162.9 276.9,163.0 277.8,163.1 278.7,163.2 279.7,163.3 280.6,163.3 281.5,163.4 282.4,163.4 283.4,163.4 284.3,163.3 285.2,163.3 286.2,163.2 287.1,163.1 288.0,163.0 288.9,162.9 289.9,162.8 290.8,162.6 291.7,162.4 292.6,162.2 293.6,162.0 294.5,161.8 295.4,161.5 296.4,161.3 297.3,161.0 298.2,160.7 299.1,160.3 300.1,160.0 301.0,159.6 301.9,159.3 302.8,158.9 303.8,158.4 304.7,158.0 305.6,157.6 306.6,157.1 307.5,156.6 308.4,156.1 309.3,155.6 310.3,155.1 311.2,154.5 312.1,153.9 313.1,153.4 314.0,152.8 314.9,152.2 315.8,151.5 316.8,150.9 317.7,150.2 318.6,149.6 319.6,148.9 320.5,148.2 321.4,147.5 322.3,146.7 323.3,146.0 324.2,145.2 325.1,144.5 326.0,143.7 327.0,142.9 327.9,142.1 328.8,141.3 329.8,140.4 330.7,139.6 331.6,138.8 332.5,137.9 333.5,137.0 334.4,136.1 335.3,135.2 336.3,134.3 337.2,133.4 338.1,132.5 339.0,131.6 340.0,130.7 340.9,129.7 341.8,128.8 342.7,127.8 343.7,126.8 344.6,125.9 345.5,124.9 346.5,123.9 347.4,122.9 348.3,121.9 349.2,120.9 350.2,119.9 351.1,118.9 352.0,117.9 352.9,116.9 353.9,115.8 354.8,114.8 355.7,113.8 356.7,112.7 357.6,111.7 358.5,110.7 359.4,109.6 360.4,108.6 361.3,107.6 362.2,106.5\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"83.7\" cy=\"66.8\" r=\"5\" fill=\"#c8372d\"/><text x=\"83.7\" y=\"56.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">A</text><circle cx=\"123.5\" cy=\"50.3\" r=\"5\" fill=\"#c8372d\"/><text x=\"123.5\" y=\"40.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">B</text><circle cx=\"163.2\" cy=\"66.8\" r=\"5\" fill=\"#c8372d\"/><text x=\"167.2\" y=\"56.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">C</text><circle cx=\"322.2\" cy=\"146.8\" r=\"5\" fill=\"#c8372d\"/><text x=\"322.2\" y=\"168.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">D</text><text x=\"327.4\" y=\"64.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">y = sin x</text></svg></span><p>I vilken av punkterna är derivatan negativ?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av sinus: \\(D\\,\\sin x=\\cos x\\)</p><p>Derivatan är negativ där grafen lutar nedåt, alltså där \\(\\cos x&lt;0\\).</p></li><li><p class=\"facit-rubrik\">Avläs grafen</p><p>Mellan maxpunkten \\(x=\\frac\\pi2\\) och minpunkten \\(x=\\frac{3\\pi}2\\) lutar grafen nedåt. Bara C ligger där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten C.</p></div>",
+    "familj": "Derivering av trigonometriska funktioner",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "C",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "C",
+        "ratt": true,
+        "kommentar": "Grafen lutar nedåt där, och \\(\\cos\\frac{3\\pi}4&lt;0\\)."
+      },
+      {
+        "txt": "A",
+        "ratt": false,
+        "kommentar": "Grafen lutar uppåt i A, och \\(\\cos\\frac\\pi4&gt;0\\)."
+      },
+      {
+        "txt": "B",
+        "ratt": false,
+        "kommentar": "B är en maxpunkt. Där är derivatan 0, inte negativ."
+      },
+      {
+        "txt": "D",
+        "ratt": false,
+        "kommentar": "Grafen är på väg uppåt mot \\(2\\pi\\) i D, och \\(\\cos\\frac{7\\pi}4&gt;0\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Var lutar grafen nedåt?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.753",
+    "kap": 2,
+    "omr": "derivatan_sin_cos",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "f′(π/2) för 3 cos x",
+    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=3\\cos x\\).</p><p>Bestäm \\(f'\\!\\left(\\dfrac\\pi2\\right)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av cosinus: \\(D\\,\\cos x=-\\sin x\\)</p><div class=\"facit-matte\">\\[f'(x)=-3\\sin x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=\\dfrac\\pi2\\)</p><div class=\"facit-matte\">\\[f'\\!\\left(\\frac\\pi2\\right)=-3\\sin\\frac\\pi2=-3\\cdot1=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'\\!\\left(\\dfrac\\pi2\\right)=-3\\).</p></div>",
+    "familj": "Derivering av trigonometriska funktioner",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": -3,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Derivera först. Vad är \\(\\sin\\frac\\pi2\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.754",
+    "kap": 2,
+    "omr": "derivatan_sin_cos",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken funktion som har en given derivata",
+    "t": "<p>Vilken av funktionerna har derivatan \\(f'(x)=\\cos x-\\sin x\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av sinus: \\(D\\,\\sin x=\\cos x\\) och Derivatan av cosinus: \\(D\\,\\cos x=-\\sin x\\)</p><p>Derivera varje alternativ och jämför.</p></li><li><p class=\"facit-rubrik\">Derivera \\(\\sin x+\\cos x\\)</p><div class=\"facit-matte\">\\[D(\\sin x+\\cos x)=\\cos x+(-\\sin x)\\]</div><div class=\"facit-matte\">\\[=\\cos x-\\sin x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=\\sin x+\\cos x\\).</p></div>",
+    "familj": "Derivering av trigonometriska funktioner",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(f(x)=\\sin x+\\cos x\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(f(x)=\\sin x+\\cos x\\)",
+        "ratt": true,
+        "kommentar": "Derivatan blir \\(\\cos x-\\sin x\\)."
+      },
+      {
+        "txt": "\\(f(x)=\\sin x-\\cos x\\)",
+        "ratt": false,
+        "kommentar": "Derivatan blir \\(\\cos x+\\sin x\\)."
+      },
+      {
+        "txt": "\\(f(x)=-\\sin x+\\cos x\\)",
+        "ratt": false,
+        "kommentar": "Derivatan blir \\(-\\cos x-\\sin x\\)."
+      },
+      {
+        "txt": "\\(f(x)=\\cos x-\\sin x\\)",
+        "ratt": false,
+        "kommentar": "Det är derivatan själv. Dess derivata är \\(-\\sin x-\\cos x\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Derivera alternativen. Tänk på tecknet när du deriverar \\(\\cos x\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.755",
+    "kap": 2,
+    "omr": "derivatan_sin_cos",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "hur snabbt tidvattnet stiger",
+    "t": "<p>Vattennivån i en hamn varierar med tidvattnet. Nivån över medelvattenståndet är</p><p>\\[h(t)=1{,}2\\sin(0{,}5t)\\]</p><p>meter, där \\(t\\) är tiden i timmar efter midnatt.</p><p>Hur snabbt stiger vattnet vid midnatt?</p>",
+    "kgInstruktion": "Svara i m/h.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inre derivata: \\(D\\,\\sin kx=k\\cos kx\\) och \\(D\\,\\cos kx=-k\\sin kx\\)</p><div class=\"facit-matte\">\\[h'(t)=1{,}2\\cdot0{,}5\\cos(0{,}5t)=0{,}6\\cos(0{,}5t)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[h'(0)=0{,}6\\cos0=0{,}6\\]</div><p>Vid midnatt stiger vattnet med 0,6 m per timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattnet stiger med 0,6 m/h vid midnatt.</p></div>",
+    "familj": "Derivering av trigonometriska funktioner",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.6,
+    "tolerans": 1e-09,
+    "svarEnhet": "m/h",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Förändringshastigheten är derivatan. Glöm inte den inre derivatan 0,5.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.756",
+    "kap": 2,
+    "omr": "derivatan_sin_cos",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tangenten till sin x i x = π",
+    "t": "<p>Figuren visar grafen till \\(y=\\sin x\\) och tangenten i punkten \\((\\pi,\\ 0)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Grafen till y = sin x och tangenten i punkten (π, 0), ritad i rött.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"123.5\" y1=\"22.0\" x2=\"123.5\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"123.5\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">π/2</text><line x1=\"203.0\" y1=\"22.0\" x2=\"203.0\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"203.0\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">π</text><line x1=\"282.5\" y1=\"22.0\" x2=\"282.5\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"282.5\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3π/2</text><line x1=\"362.0\" y1=\"22.0\" x2=\"362.0\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"362.0\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2π</text><line x1=\"44.0\" y1=\"163.4\" x2=\"378.0\" y2=\"163.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"167.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−1</text><line x1=\"44.0\" y1=\"54.6\" x2=\"378.0\" y2=\"54.6\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"58.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"109.0\" x2=\"386.0\" y2=\"109.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"382.0\" y=\"101.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"44.0\" y1=\"200.0\" x2=\"44.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"44.0,109.0 44.9,108.0 45.9,107.0 46.8,106.0 47.7,105.0 48.6,104.0 49.6,103.0 50.5,102.0 51.4,101.1 52.4,100.1 53.3,99.1 54.2,98.1 55.1,97.1 56.1,96.2 57.0,95.2 57.9,94.2 58.8,93.3 59.8,92.3 60.7,91.4 61.6,90.4 62.6,89.5 63.5,88.6 64.4,87.7 65.3,86.7 66.3,85.8 67.2,84.9 68.1,84.1 69.0,83.2 70.0,82.3 70.9,81.4 71.8,80.6 72.8,79.7 73.7,78.9 74.6,78.1 75.5,77.3 76.5,76.5 77.4,75.7 78.3,74.9 79.3,74.1 80.2,73.4 81.1,72.6 82.0,71.9 83.0,71.1 83.9,70.4 84.8,69.7 85.8,69.1 86.7,68.4 87.6,67.7 88.5,67.1 89.5,66.5 90.4,65.8 91.3,65.2 92.2,64.7 93.2,64.1 94.1,63.5 95.0,63.0 96.0,62.5 96.9,62.0 97.8,61.5 98.7,61.0 99.7,60.5 100.6,60.1 101.5,59.7 102.4,59.3 103.4,58.9 104.3,58.5 105.2,58.1 106.2,57.8 107.1,57.5 108.0,57.1 108.9,56.9 109.9,56.6 110.8,56.3 111.7,56.1 112.7,55.9 113.6,55.7 114.5,55.5 115.4,55.3 116.4,55.2 117.3,55.0 118.2,54.9 119.2,54.8 120.1,54.7 121.0,54.7 121.9,54.7 122.9,54.6 123.8,54.6 124.7,54.6 125.6,54.7 126.6,54.7 127.5,54.8 128.4,54.9 129.4,55.0 130.3,55.1 131.2,55.3 132.1,55.4 133.1,55.6 134.0,55.8 134.9,56.0 135.9,56.2 136.8,56.5 137.7,56.8 138.6,57.0 139.6,57.3 140.5,57.7 141.4,58.0 142.3,58.4 143.3,58.7 144.2,59.1 145.1,59.5 146.1,59.9 147.0,60.4 147.9,60.8 148.8,61.3 149.8,61.8 150.7,62.3 151.6,62.8 152.6,63.3 153.5,63.9 154.4,64.5 155.3,65.0 156.3,65.6 157.2,66.2 158.1,66.9 159.0,67.5 160.0,68.2 160.9,68.8 161.8,69.5 162.8,70.2 163.7,70.9 164.6,71.6 165.5,72.3 166.5,73.1 167.4,73.8 168.3,74.6 169.2,75.4 170.2,76.2 171.1,77.0 172.0,77.8 173.0,78.6 173.9,79.4 174.8,80.3 175.7,81.1 176.7,82.0 177.6,82.9 178.5,83.7 179.5,84.6 180.4,85.5 181.3,86.4 182.2,87.3 183.2,88.2 184.1,89.2 185.0,90.1 185.9,91.0 186.9,92.0 187.8,92.9 188.7,93.9 189.7,94.9 190.6,95.8 191.5,96.8 192.4,97.8 193.4,98.7 194.3,99.7 195.2,100.7 196.2,101.7 197.1,102.7 198.0,103.7 198.9,104.7 199.9,105.7 200.8,106.6 201.7,107.6 202.7,108.6 203.6,109.6 204.5,110.6 205.4,111.6 206.4,112.6 207.3,113.6 208.2,114.6 209.1,115.6 210.1,116.6 211.0,117.6 211.9,118.6 212.9,119.5 213.8,120.5 214.7,121.5 215.6,122.5 216.6,123.4 217.5,124.4 218.4,125.3 219.3,126.3 220.3,127.2 221.2,128.2 222.1,129.1 223.1,130.0 224.0,130.9 224.9,131.8 225.8,132.7 226.8,133.6 227.7,134.5 228.6,135.4 229.6,136.3 230.5,137.1 231.4,138.0 232.3,138.8 233.3,139.6 234.2,140.4 235.1,141.3 236.0,142.1 237.0,142.8 237.9,143.6 238.8,144.4 239.8,145.1 240.7,145.9 241.6,146.6 242.5,147.3 243.5,148.0 244.4,148.7 245.3,149.4 246.3,150.0 247.2,150.7 248.1,151.3 249.0,151.9 250.0,152.5 250.9,153.1 251.8,153.7 252.8,154.3 253.7,154.8 254.6,155.3 255.5,155.8 256.5,156.3 257.4,156.8 258.3,157.3 259.2,157.7 260.2,158.2 261.1,158.6 262.0,159.0 263.0,159.4 263.9,159.7 264.8,160.1 265.7,160.4 266.7,160.7 267.6,161.0 268.5,161.3 269.5,161.6 270.4,161.8 271.3,162.1 272.2,162.3 273.2,162.5 274.1,162.6 275.0,162.8 275.9,162.9 276.9,163.0 277.8,163.1 278.7,163.2 279.7,163.3 280.6,163.3 281.5,163.4 282.4,163.4 283.4,163.4 284.3,163.3 285.2,163.3 286.2,163.2 287.1,163.2 288.0,163.1 288.9,162.9 289.9,162.8 290.8,162.6 291.7,162.5 292.6,162.3 293.6,162.1 294.5,161.8 295.4,161.6 296.4,161.3 297.3,161.1 298.2,160.8 299.1,160.5 300.1,160.1 301.0,159.8 301.9,159.4 302.8,159.0 303.8,158.6 304.7,158.2 305.6,157.8 306.6,157.3 307.5,156.9 308.4,156.4 309.3,155.9 310.3,155.4 311.2,154.8 312.1,154.3 313.1,153.7 314.0,153.2 314.9,152.6 315.8,152.0 316.8,151.4 317.7,150.7 318.6,150.1 319.6,149.4 320.5,148.8 321.4,148.1 322.3,147.4 323.3,146.7 324.2,145.9 325.1,145.2 326.0,144.4 327.0,143.7 327.9,142.9 328.8,142.1 329.8,141.3 330.7,140.5 331.6,139.7 332.5,138.9 333.5,138.0 334.4,137.2 335.3,136.3 336.3,135.5 337.2,134.6 338.1,133.7 339.0,132.8 340.0,131.9 340.9,131.0 341.8,130.1 342.7,129.2 343.7,128.2 344.6,127.3 345.5,126.4 346.5,125.4 347.4,124.5 348.3,123.5 349.2,122.5 350.2,121.6 351.1,120.6 352.0,119.6 352.9,118.6 353.9,117.7 354.8,116.7 355.7,115.7 356.7,114.7 357.6,113.7 358.5,112.7 359.4,111.7 360.4,110.7 361.3,109.7 362.2,108.7\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"122.9,22.9 123.8,23.9 124.7,24.9 125.6,25.9 126.6,26.9 127.5,27.9 128.4,28.9 129.4,29.9 130.3,30.9 131.2,31.9 132.1,32.9 133.1,33.9 134.0,34.9 134.9,35.9 135.9,36.9 136.8,37.9 137.7,38.9 138.6,39.9 139.6,40.9 140.5,41.9 141.4,42.8 142.3,43.8 143.3,44.8 144.2,45.8 145.1,46.8 146.1,47.8 147.0,48.8 147.9,49.8 148.8,50.8 149.8,51.8 150.7,52.8 151.6,53.8 152.6,54.8 153.5,55.8 154.4,56.8 155.3,57.8 156.3,58.8 157.2,59.8 158.1,60.8 159.0,61.8 160.0,62.8 160.9,63.8 161.8,64.8 162.8,65.8 163.7,66.8 164.6,67.8 165.5,68.8 166.5,69.8 167.4,70.8 168.3,71.8 169.2,72.8 170.2,73.8 171.1,74.7 172.0,75.7 173.0,76.7 173.9,77.7 174.8,78.7 175.7,79.7 176.7,80.7 177.6,81.7 178.5,82.7 179.5,83.7 180.4,84.7 181.3,85.7 182.2,86.7 183.2,87.7 184.1,88.7 185.0,89.7 185.9,90.7 186.9,91.7 187.8,92.7 188.7,93.7 189.7,94.7 190.6,95.7 191.5,96.7 192.4,97.7 193.4,98.7 194.3,99.7 195.2,100.7 196.2,101.7 197.1,102.7 198.0,103.7 198.9,104.7 199.9,105.7 200.8,106.6 201.7,107.6 202.7,108.6 203.6,109.6 204.5,110.6 205.4,111.6 206.4,112.6 207.3,113.6 208.2,114.6 209.1,115.6 210.1,116.6 211.0,117.6 211.9,118.6 212.9,119.6 213.8,120.6 214.7,121.6 215.6,122.6 216.6,123.6 217.5,124.6 218.4,125.6 219.3,126.6 220.3,127.6 221.2,128.6 222.1,129.6 223.1,130.6 224.0,131.6 224.9,132.6 225.8,133.6 226.8,134.6 227.7,135.6 228.6,136.6 229.6,137.6 230.5,138.5 231.4,139.5 232.3,140.5 233.3,141.5 234.2,142.5 235.1,143.5 236.0,144.5 237.0,145.5 237.9,146.5 238.8,147.5 239.8,148.5 240.7,149.5 241.6,150.5 242.5,151.5 243.5,152.5 244.4,153.5 245.3,154.5 246.3,155.5 247.2,156.5 248.1,157.5 249.0,158.5 250.0,159.5 250.9,160.5 251.8,161.5 252.8,162.5 253.7,163.5 254.6,164.5 255.5,165.5 256.5,166.5 257.4,167.5 258.3,168.5 259.2,169.5 260.2,170.4 261.1,171.4 262.0,172.4 263.0,173.4 263.9,174.4 264.8,175.4 265.7,176.4 266.7,177.4 267.6,178.4 268.5,179.4 269.5,180.4 270.4,181.4 271.3,182.4 272.2,183.4 273.2,184.4 274.1,185.4 275.0,186.4 275.9,187.4 276.9,188.4 277.8,189.4 278.7,190.4 279.7,191.4 280.6,192.4 281.5,193.4 282.4,194.4 283.4,195.4\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"203.0\" cy=\"109.0\" r=\"5\" fill=\"#c8372d\"/><text x=\"211.0\" y=\"99.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">(π, 0)</text><text x=\"297.0\" y=\"46.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">y = sin x</text></svg></span><p>Bestäm tangentens ekvation.</p>",
+    "kgInstruktion": "Skriv ekvationen som y = kx + m. Skriv pi för π.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av sinus: \\(D\\,\\sin x=\\cos x\\)</p><p>Tangentens lutning är derivatan i \\(x=\\pi\\).</p><div class=\"facit-matte\">\\[k=\\cos\\pi=-1\\]</div></li><li><p class=\"facit-rubrik\">Enpunktsformen: \\(y-y_1=k(x-x_1)\\)</p><div class=\"facit-matte\">\\[y-0=-1\\cdot(x-\\pi)\\]</div><div class=\"facit-matte\">\\[y=-x+\\pi\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens ekvation är \\(y=-x+\\pi\\).</p></div>",
+    "familj": "Derivering av trigonometriska funktioner",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "y=-x+pi",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna ut lutningen med derivatan i \\(x=\\pi\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.757",
+    "kap": 2,
+    "omr": "derivatan_sin_cos",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "f′(π/6) med inre derivata",
+    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\sin3x+\\cos2x\\).</p><p>Bestäm \\(f'\\!\\left(\\dfrac\\pi6\\right)\\) exakt.</p>",
+    "kgInstruktion": "Svara exakt. Skriv sqrt(3) för √3.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inre derivata: \\(D\\,\\sin kx=k\\cos kx\\) och \\(D\\,\\cos kx=-k\\sin kx\\)</p><div class=\"facit-matte\">\\[f'(x)=3\\cos3x-2\\sin2x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=\\dfrac\\pi6\\)</p><div class=\"facit-matte\">\\[f'\\!\\left(\\frac\\pi6\\right)=3\\cos\\frac\\pi2-2\\sin\\frac\\pi3\\]</div></li><li><p class=\"facit-rubrik\">Exakta värden</p><div class=\"facit-matte\">\\[=3\\cdot0-2\\cdot\\frac{\\sqrt3}{2}=-\\sqrt3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'\\!\\left(\\dfrac\\pi6\\right)=-\\sqrt3\\).</p></div>",
+    "familj": "Derivering av trigonometriska funktioner",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "-sqrt(3)",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Derivera varje term med sin inre derivata. Vad blir \\(3\\cdot\\frac\\pi6\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.758",
+    "kap": 2,
+    "omr": "derivatan_sin_cos",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "var x + 2 cos x har derivatan noll",
+    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x+2\\cos x\\).</p><p>För vilka \\(x\\) i intervallet \\(0\\le x\\le\\pi\\) är \\(f'(x)=0\\)?</p>",
+    "kgInstruktion": "Svara exakt i radianer. Skriv pi för π och en lösning i varje fält.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av cosinus: \\(D\\,\\cos x=-\\sin x\\)</p><div class=\"facit-matte\">\\[f'(x)=1-2\\sin x\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[1-2\\sin x=0\\ \\Rightarrow\\ \\sin x=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Båda lösningarna i intervallet</p><p>Enhetscirkeln ger en lösning i första och en i andra kvadranten.</p><div class=\"facit-matte\">\\[x=\\frac\\pi6\\quad\\text{eller}\\quad x=\\pi-\\frac\\pi6=\\frac{5\\pi}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\dfrac\\pi6\\) och \\(x=\\dfrac{5\\pi}6\\).</p></div>",
+    "familj": "Derivering av trigonometriska funktioner",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "uttryck",
+      "uttryck"
+    ],
+    "rättSvar": [
+      "pi/6",
+      "5*pi/6"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Derivera och lös ekvationen \\(f'(x)=0\\). Det finns två lösningar.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.759",
+    "kap": 2,
+    "omr": "derivatan_sin_cos",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "hur snabbt en gondol i ett pariserhjul stiger",
+    "t": "<p>En gondol i ett pariserhjul befinner sig på höjden</p><p>\\[h(t)=20-18\\cos(0{,}2t)\\]</p><p>meter över marken, där \\(t\\) är tiden i sekunder.</p><p>Hur snabbt stiger gondolen när \\(t=5\\) s?</p>",
+    "kgInstruktion": "Svara i m/s med två decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inre derivata: \\(D\\,\\sin kx=k\\cos kx\\) och \\(D\\,\\cos kx=-k\\sin kx\\)</p><div class=\"facit-matte\">\\[h'(t)=-18\\cdot(-0{,}2\\sin(0{,}2t))\\]</div><div class=\"facit-matte\">\\[=3{,}6\\sin(0{,}2t)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=5\\) (räknaren i radianer)</p><div class=\"facit-matte\">\\[h'(5)=3{,}6\\sin1\\approx3{,}6\\cdot0{,}841\\approx3{,}03\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gondolen stiger med ungefär 3,03 m/s.</p></div>",
+    "familj": "Derivering av trigonometriska funktioner",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3.0292955453084276,
+    "tolerans": 0.006,
+    "svarEnhet": "m/s",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Derivera höjden. Ställ räknaren i radianer.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

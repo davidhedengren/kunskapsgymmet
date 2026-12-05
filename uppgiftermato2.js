@@ -110624,5 +110624,483 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Derivera höjden. Ställ räknaren i radianer.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.686",
+    "kap": 5,
+    "omr": "imaginara_tal",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilket tal som är irrationellt",
+    "t": "<p>Vilket av talen är irrationellt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett rationellt tal kan skrivas \\(\\frac ab\\), där \\(a\\) och \\(b\\) är heltal och \\(b\\neq0\\)</p><p>Ett irrationellt tal är ett reellt tal som inte kan skrivas så.</p></li><li><p class=\"facit-rubrik\">Skriv om de tre rationella talen som bråk</p><div class=\"facit-matte\">\\[\\sqrt{0{,}36}=0{,}6=\\frac35\\]</div><div class=\"facit-matte\">\\[1{,}333\\ldots=\\frac43\\]</div><p>\\(-\\frac{22}{7}\\) är redan ett bråk.</p></li><li><p class=\"facit-rubrik\">\\(\\sqrt{20}\\) går inte att skriva som bråk</p><div class=\"facit-matte\">\\[\\sqrt{20}=\\sqrt{4\\cdot5}=2\\sqrt5\\]</div><p>Talet 5 är ingen kvadrat, så \\(\\sqrt5\\) och därmed \\(2\\sqrt5\\) är irrationella.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sqrt{20}\\) är irrationellt.</p></div>",
+    "familj": "Talmängder, realdel och imaginärdel",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(\\sqrt{20}\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(\\sqrt{20}\\)",
+        "ratt": true,
+        "kommentar": "Talet 20 är ingen kvadrat, så \\(\\sqrt{20}\\) kan inte skrivas som ett bråk."
+      },
+      {
+        "txt": "\\(\\sqrt{0{,}36}\\)",
+        "ratt": false,
+        "kommentar": "\\(\\sqrt{0{,}36}=0{,}6=\\frac35\\), som är ett bråk."
+      },
+      {
+        "txt": "\\(-\\dfrac{22}{7}\\)",
+        "ratt": false,
+        "kommentar": "Talet liknar \\(-\\pi\\), men det är ett bråk mellan två heltal och alltså rationellt."
+      },
+      {
+        "txt": "\\(1{,}333\\ldots\\) där 3:an upprepas",
+        "ratt": false,
+        "kommentar": "Ett periodiskt decimaltal är rationellt: \\(1{,}333\\ldots=\\frac43\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka av talen kan skrivas som ett bråk mellan två heltal?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.687",
+    "kap": 5,
+    "omr": "imaginara_tal",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "minsta talmängd för −4, med figur",
+    "t": "<p>Figuren visar hur talmängderna ligger inuti varandra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 232\" role=\"img\" aria-label=\"Fem rektanglar inuti varandra. Ytterst C, komplexa tal, med exemplen i och 2 + 3i. Inuti den R, reella tal, med exemplen roten ur 2 och pi. Inuti den Q, rationella tal, med exemplen en halv och 0,75. Inuti den Z, heltal, med exemplen −1 och −7. Innerst N, naturliga tal, med exemplen 0, 1, 2, 3.\" style=\"width:100%;max-width:340px\"><rect x=\"1\" y=\"1\" width=\"338\" height=\"230\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"12\" y=\"12\" width=\"316\" height=\"208\" rx=\"12\" fill=\"#f6f8fb\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><text x=\"22.0\" y=\"31.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">C</text><text x=\"38.0\" y=\"31.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">komplexa tal</text><text x=\"318.0\" y=\"31.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c8372d\">i,  2 + 3i</text><rect x=\"28\" y=\"40\" width=\"284\" height=\"170\" rx=\"12\" fill=\"#eef4fc\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><text x=\"38.0\" y=\"59.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">R</text><text x=\"54.0\" y=\"59.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">reella tal</text><text x=\"302.0\" y=\"59.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c8372d\">√2,  π</text><rect x=\"44\" y=\"68\" width=\"252\" height=\"132\" rx=\"12\" fill=\"#e3edf9\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><text x=\"54.0\" y=\"87.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">Q</text><text x=\"70.0\" y=\"87.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">rationella tal</text><text x=\"286.0\" y=\"87.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c8372d\">½,  0,75</text><rect x=\"60\" y=\"96\" width=\"220\" height=\"94\" rx=\"12\" fill=\"#d6e5f6\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">Z</text><text x=\"86.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">heltal</text><text x=\"270.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c8372d\">−1,  −7</text><rect x=\"76\" y=\"124\" width=\"188\" height=\"56\" rx=\"12\" fill=\"#c7dbf2\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><text x=\"86.0\" y=\"143.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">N</text><text x=\"102.0\" y=\"143.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">naturliga tal</text><text x=\"170.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\">0,  1,  2,  3, …</text></svg></span><p>Vilken är den minsta talmängden som talet \\(-4\\) tillhör?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talmängderna ligger i varandra: N ⊂ Z ⊂ Q ⊂ R ⊂ C</p><p>Varje mängd innehåller alla tal i mängderna innanför.</p></li><li><p class=\"facit-rubrik\">Börja innerst och gå utåt</p><p>\\(-4\\) är negativt och hör därför inte till de naturliga talen \\(0, 1, 2, \\ldots\\)</p><p>\\(-4\\) är ett heltal, så det hör till Z och därmed också till Q, R och C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Heltalen, Z.</p></div>",
+    "familj": "Talmängder, realdel och imaginärdel",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Heltalen, Z",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Heltalen, Z",
+        "ratt": true,
+        "kommentar": "\\(-4\\) är ett heltal men inte ett naturligt tal."
+      },
+      {
+        "txt": "De naturliga talen, N",
+        "ratt": false,
+        "kommentar": "De naturliga talen är \\(0, 1, 2, \\ldots\\) och innehåller inga negativa tal."
+      },
+      {
+        "txt": "De rationella talen, Q",
+        "ratt": false,
+        "kommentar": "\\(-4\\) tillhör Q, men Z ligger inuti Q och är en mindre mängd som också innehåller \\(-4\\)."
+      },
+      {
+        "txt": "De komplexa talen, C",
+        "ratt": false,
+        "kommentar": "Alla reella tal tillhör C, men C är den största mängden i figuren."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hör \\(-4\\) till de naturliga talen? Om inte, gå ett steg utåt i figuren.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.688",
+    "kap": 5,
+    "omr": "imaginara_tal",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "skriv z ur realdel och imaginärdel",
+    "t": "<p>Ett komplext tal \\(z\\) har realdelen \\(-2\\) och imaginärdelen \\(5\\).</p><p>Skriv \\(z\\) på formen \\(a+bi\\).</p>",
+    "kgInstruktion": "Skriv i för den imaginära enheten.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett komplext tal skrivs \\(z=a+bi\\), där \\(a=\\operatorname{Re} z\\) och \\(b=\\operatorname{Im} z\\)</p><div class=\"facit-matte\">\\[a=-2,\\quad b=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in realdelen och imaginärdelen</p><div class=\"facit-matte\">\\[z=-2+5i\\]</div><p>Imaginärdelen är det reella talet 5 framför \\(i\\), inte \\(5i\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=-2+5i\\).</p></div>",
+    "familj": "Talmängder, realdel och imaginärdel",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "-2+5*i",
+    "tolerans": null,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Realdelen står ensam och imaginärdelen står framför \\(i\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.689",
+    "kap": 5,
+    "omr": "imaginara_tal",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "x² + 36 = 0",
+    "t": "<p>Lös ekvationen \\(x^2+36=0\\).</p>",
+    "kgInstruktion": "Skriv i för den imaginära enheten. Skriv en lösning i varje fält.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta 36 till högerledet</p><div class=\"facit-matte\">\\[x^2=-36\\]</div></li><li><p class=\"facit-rubrik\">Roten ur ett negativt tal: \\(\\sqrt{-a}=i\\sqrt a\\) när \\(a&gt;0\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{-36}=\\pm6i\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[(6i)^2=36i^2=-36\\]</div><div class=\"facit-matte\">\\[(-6i)^2=36i^2=-36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6i\\) eller \\(x=-6i\\).</p></div>",
+    "familj": "Talmängder, realdel och imaginärdel",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "uttryck",
+      "uttryck"
+    ],
+    "rättSvar": [
+      "6*i",
+      "-6*i"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka tal blir \\(-36\\) när de kvadreras?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.690",
+    "kap": 5,
+    "omr": "imaginara_tal",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilket tal som är reellt",
+    "t": "<p>Vilket av talen är reellt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett komplext tal är reellt när imaginärdelen är 0</p><p>Räkna om varje tal till formen \\(a+bi\\).</p></li><li><p class=\"facit-rubrik\">Den imaginära enheten: \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[(2i)^2=2^2\\cdot i^2=4\\cdot(-1)=-4\\]</div><div class=\"facit-matte\">\\[i^3=i^2\\cdot i=-i\\]</div></li><li><p class=\"facit-rubrik\">Jämför imaginärdelarna</p><p>\\(-4=-4+0i\\) har imaginärdelen 0. Talen \\(-i\\), \\(1+i\\) och \\(\\sqrt{-1}=i\\) har imaginärdelar skilda från 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2i)^2=-4\\) är reellt.</p></div>",
+    "familj": "Talmängder, realdel och imaginärdel",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\((2i)^2\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\((2i)^2\\)",
+        "ratt": true,
+        "kommentar": "\\((2i)^2=4i^2=-4\\), som är ett reellt tal."
+      },
+      {
+        "txt": "\\(i^3\\)",
+        "ratt": false,
+        "kommentar": "\\(i^3=i^2\\cdot i=-i\\), som är rent imaginärt."
+      },
+      {
+        "txt": "\\(1+i\\)",
+        "ratt": false,
+        "kommentar": "Imaginärdelen är 1, inte 0."
+      },
+      {
+        "txt": "\\(\\sqrt{-1}\\)",
+        "ratt": false,
+        "kommentar": "\\(\\sqrt{-1}=i\\), som inte är reellt."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna ut varje tal med \\(i^2=-1\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.691",
+    "kap": 5,
+    "omr": "imaginara_tal",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "a så att talet ligger på den imaginära axeln",
+    "t": "<p>Talet \\(z=(a-3)+4i\\), där \\(a\\) är ett reellt tal, ligger på den imaginära axeln i det komplexa talplanet.</p><p>Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På den imaginära axeln är realdelen 0: \\(\\operatorname{Re} z=0\\)</p><div class=\"facit-matte\">\\[a-3=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[z=(3-3)+4i=4i\\]</div><p>Talet \\(4i\\) ligger på den imaginära axeln, fyra steg ovanför origo.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\).</p></div>",
+    "familj": "Talmängder, realdel och imaginärdel",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken realdel har alla tal på den imaginära axeln?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.692",
+    "kap": 5,
+    "omr": "imaginara_tal",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "två lika komplexa tal",
+    "t": "<p>De komplexa talen \\(2x+6i\\) och \\(8+3yi\\) är lika. Talen \\(x\\) och \\(y\\) är reella.</p><p>Bestäm \\(x\\) och \\(y\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två komplexa tal är lika när realdelarna är lika och imaginärdelarna är lika</p><div class=\"facit-matte\">\\[\\text{Realdelar:}\\quad 2x=8\\]</div><div class=\"facit-matte\">\\[\\text{Imaginärdelar:}\\quad 6=3y\\]</div></li><li><p class=\"facit-rubrik\">Lös de två ekvationerna</p><div class=\"facit-matte\">\\[x=4,\\quad y=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[2\\cdot4+6i=8+6i\\]</div><div class=\"facit-matte\">\\[8+3\\cdot2\\,i=8+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\) och \\(y=2\\).</p></div>",
+    "familj": "Talmängder, realdel och imaginärdel",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      4,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x",
+      "y"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Jämför realdelarna för sig och imaginärdelarna för sig.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.693",
+    "kap": 5,
+    "omr": "imaginara_tal",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "är alla reella tal komplexa?",
+    "t": "<p>Ella säger: ”Alla reella tal är också komplexa tal.”</p><p>Har Ella rätt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett komplext tal skrivs \\(z=a+bi\\), där \\(a=\\operatorname{Re} z\\) och \\(b=\\operatorname{Im} z\\)</p><p>Både \\(a\\) och \\(b\\) får vara vilka reella tal som helst, också 0.</p></li><li><p class=\"facit-rubrik\">Sätt \\(b=0\\)</p><div class=\"facit-matte\">\\[a+0i=a\\]</div><p>Varje reellt tal \\(a\\) är alltså ett komplext tal med imaginärdelen 0. I talplanet ligger de reella talen på den reella axeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, Ella har rätt. Ett reellt tal \\(a\\) är det komplexa talet \\(a+0i\\).</p></div>",
+    "familj": "Talmängder, realdel och imaginärdel",
+    "formaga": [
+      "resonemang",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Ja. Ett reellt tal \\(a\\) kan skrivas \\(a+0i\\), ett komplext tal med imaginärdelen 0.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Ja. Ett reellt tal \\(a\\) kan skrivas \\(a+0i\\), ett komplext tal med imaginärdelen 0.",
+        "ratt": true,
+        "kommentar": "De reella talen är de komplexa tal som ligger på den reella axeln."
+      },
+      {
+        "txt": "Nej. Ett komplext tal måste innehålla \\(i\\).",
+        "ratt": false,
+        "kommentar": "Imaginärdelen får vara 0. Till exempel är \\(5=5+0i\\)."
+      },
+      {
+        "txt": "Ja, men bara de positiva reella talen.",
+        "ratt": false,
+        "kommentar": "Även \\(-3=-3+0i\\) är ett komplext tal."
+      },
+      {
+        "txt": "Nej. De komplexa talen är bara tal som \\(i\\), \\(2i\\) och \\(-7i\\).",
+        "ratt": false,
+        "kommentar": "Tal som bara har imaginärdel kallas rent imaginära. De är en del av de komplexa talen, men inte alla."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Kan imaginärdelen i \\(a+bi\\) vara 0?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.694",
+    "kap": 5,
+    "omr": "imaginara_tal",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "potens av en produkt med i",
+    "t": "<p>Förenkla \\((-3i)^3\\).</p>",
+    "kgInstruktion": "Skriv i för den imaginära enheten.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potens av en produkt: \\((ab)^n=a^nb^n\\)</p><div class=\"facit-matte\">\\[(-3i)^3=(-3)^3\\cdot i^3=-27\\,i^3\\]</div></li><li><p class=\"facit-rubrik\">Tredje potensen av \\(i\\): \\(i^3=i^2\\cdot i=-i\\)</p><div class=\"facit-matte\">\\[-27\\,i^3=-27\\cdot(-i)=27i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-3i)^3=27i\\).</p></div>",
+    "familj": "Imaginära tal och potenser av i",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "27*i",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Upphöj \\(-3\\) och \\(i\\) var för sig.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.695",
+    "kap": 5,
+    "omr": "imaginara_tal",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "i^15 som punkt i talplanet",
+    "t": "<p>Vilken punkt i figuren motsvarar talet \\(i^{15}\\)?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 288\" role=\"img\" aria-label=\"Fem punkter i det komplexa talplanet: A = 1, B = i, C = −1, D = −i och E = 1 + i.\" style=\"width:100%;max-width:300px\"><rect x=\"1\" y=\"1\" width=\"298\" height=\"286\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"40.0\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"159.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−2</text><line x1=\"98.5\" y1=\"24.0\" x2=\"98.5\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"98.5\" y=\"159.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"215.5\" y1=\"24.0\" x2=\"215.5\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"215.5\" y=\"159.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"274.0\" y1=\"24.0\" x2=\"274.0\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"274.0\" y=\"159.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"40.0\" y1=\"258.0\" x2=\"274.0\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"151.0\" y=\"262.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2i</text><line x1=\"40.0\" y1=\"199.5\" x2=\"274.0\" y2=\"199.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"151.0\" y=\"203.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−i</text><line x1=\"40.0\" y1=\"82.5\" x2=\"274.0\" y2=\"82.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"151.0\" y=\"86.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">i</text><line x1=\"40.0\" y1=\"24.0\" x2=\"274.0\" y2=\"24.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"151.0\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2i</text><line x1=\"40.0\" y1=\"141.0\" x2=\"282.0\" y2=\"141.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"278.0\" y=\"133.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"157.0\" y1=\"262.0\" x2=\"157.0\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><circle cx=\"215.5\" cy=\"141.0\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"223.5\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">A</text><circle cx=\"157.0\" cy=\"82.5\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"166.0\" y=\"74.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">B</text><circle cx=\"98.5\" cy=\"141.0\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"90.5\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">C</text><circle cx=\"157.0\" cy=\"199.5\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"166.0\" y=\"217.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">D</text><circle cx=\"215.5\" cy=\"82.5\" r=\"4.5\" fill=\"#c8372d\"/><text x=\"223.5\" y=\"74.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">E</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenserna av \\(i\\) upprepas med perioden 4: \\(i^4=1\\)</p><div class=\"facit-matte\">\\[15=4\\cdot3+3\\]</div><div class=\"facit-matte\">\\[i^{15}=(i^4)^3\\cdot i^3=1\\cdot i^3\\]</div></li><li><p class=\"facit-rubrik\">Tredje potensen av \\(i\\) är \\(-i\\): \\(i^3=i^2\\cdot i=-i\\)</p><p>Talet \\(-i\\) ligger på den imaginära axeln, en enhet under origo. Det är punkten D.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten D, eftersom \\(i^{15}=-i\\).</p></div>",
+    "familj": "Imaginära tal och potenser av i",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Punkten D",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Punkten D",
+        "ratt": true,
+        "kommentar": "\\(i^{15}=i^3=-i\\), som ligger en enhet under origo."
+      },
+      {
+        "txt": "Punkten B",
+        "ratt": false,
+        "kommentar": "B är \\(i=i^1\\). Exponenten 15 ger resten 3 vid division med 4, inte 1."
+      },
+      {
+        "txt": "Punkten C",
+        "ratt": false,
+        "kommentar": "C är \\(-1=i^2\\). Exponenten 15 ger resten 3 vid division med 4, inte 2."
+      },
+      {
+        "txt": "Punkten A",
+        "ratt": false,
+        "kommentar": "A är \\(1\\), som man får när exponenten är delbar med 4."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken rest får 15 vid division med 4?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.696",
+    "kap": 5,
+    "omr": "imaginara_tal",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "i upphöjt till −1",
+    "t": "<p>Förenkla \\(i^{-1}\\).</p>",
+    "kgInstruktion": "Skriv i för den imaginära enheten.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ exponent: \\(a^{-1}=\\frac1a\\)</p><div class=\"facit-matte\">\\[i^{-1}=\\frac1i\\]</div></li><li><p class=\"facit-rubrik\">Förläng med \\(i\\) så att nämnaren blir \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[\\frac1i=\\frac{i}{i\\cdot i}=\\frac{i}{i^2}=\\frac{i}{-1}=-i\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(i\\cdot i^{-1}\\) ska bli 1</p><div class=\"facit-matte\">\\[i\\cdot(-i)=-i^2=-(-1)=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(i^{-1}=-i\\).</p></div>",
+    "familj": "Imaginära tal och potenser av i",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "-i",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv \\(i^{-1}\\) som ett bråk och förläng med \\(i\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

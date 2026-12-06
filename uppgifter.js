@@ -209803,6 +209803,402 @@ window.BANK = [
     "tolerans": null,
     "manuellKomplettering": true
   },
+  {
+    "id": "4.1357",
+    "kap": 4,
+    "omr": "normalkraft",
+    "niva": "E",
+    "typ": "i vilken situation verkar en normalkraft",
+    "poang": "(1/0/0)",
+    "t": "<p>Figuren visar fyra situationer: A en bok på ett bord, B en boll som flyger genom luften, C en lampa som hänger i en sladd och D en ballong som svävar i ett snöre.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 200\" width=\"620\" height=\"200\" role=\"img\" aria-label=\"Fyra rutor. A: en bok ligger på ett bord. B: en boll i luften. C: en lampa hänger i en sladd från taket. D: en ballong i ett snöre som är fäst i marken.\" style=\"max-width:100%;height:auto\"><title>Fyra rutor. A: en bok ligger på ett bord. B: en boll i luften. C: en lampa hänger i en sladd från taket. D: en ballong i ett snöre som är fäst i marken.</title><rect y=\"0\" width=\"620\" height=\"200\" fill=\"#fff\"/><rect x=\"6\" y=\"6\" width=\"146\" height=\"160\" rx=\"8\" fill=\"none\" stroke=\"#dce4ed\" stroke-width=\"2\"/><rect x=\"158\" y=\"6\" width=\"146\" height=\"160\" rx=\"8\" fill=\"none\" stroke=\"#dce4ed\" stroke-width=\"2\"/><rect x=\"310\" y=\"6\" width=\"146\" height=\"160\" rx=\"8\" fill=\"none\" stroke=\"#dce4ed\" stroke-width=\"2\"/><rect x=\"462\" y=\"6\" width=\"146\" height=\"160\" rx=\"8\" fill=\"none\" stroke=\"#dce4ed\" stroke-width=\"2\"/><rect x=\"20\" y=\"120\" width=\"118\" height=\"10\" fill=\"#c98b4f\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"28\" y=\"130\" width=\"10\" height=\"30\" fill=\"#c98b4f\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"120\" y=\"130\" width=\"10\" height=\"30\" fill=\"#c98b4f\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"54\" y=\"104\" width=\"50\" height=\"16\" rx=\"2\" fill=\"#2e6fb0\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"230.0\" cy=\"70.0\" r=\"16\" fill=\"#f0a04b\" stroke=\"#203746\" stroke-width=\"2\"/><path d=\"M 176 140 Q 196 80 212 76\" fill=\"none\" stroke=\"#526777\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"164.0\" y1=\"150.0\" x2=\"296.0\" y2=\"150.0\" stroke=\"#526777\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"316.0\" y1=\"12.0\" x2=\"450.0\" y2=\"12.0\" stroke=\"#203746\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"382.0\" y1=\"12.0\" x2=\"382.0\" y2=\"88.0\" stroke=\"#203746\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M 360 112 L 368 88 L 396 88 L 404 112 Z\" fill=\"#f5d76e\" stroke=\"#203746\" stroke-width=\"2\"/><ellipse cx=\"534\" cy=\"58\" rx=\"24\" ry=\"30\" fill=\"#e74c3c\" stroke=\"#203746\" stroke-width=\"2\"/><path d=\"M 534 88 Q 528 112 538 134 Q 546 150 540 160\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"468.0\" y1=\"160.0\" x2=\"600.0\" y2=\"160.0\" stroke=\"#526777\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"70.4\" y=\"175.0\" width=\"17.3\" height=\"21\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"79.0\" y=\"190.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"normal\">A</text><rect x=\"222.4\" y=\"175.0\" width=\"17.3\" height=\"21\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"231.0\" y=\"190.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"normal\">B</text><rect x=\"374.4\" y=\"175.0\" width=\"17.3\" height=\"21\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"383.0\" y=\"190.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"normal\">C</text><rect x=\"526.4\" y=\"175.0\" width=\"17.3\" height=\"21\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"535.0\" y=\"190.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"normal\">D</text></svg></span><p>I vilken av situationerna verkar en normalkraft på föremålet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalkraft kräver en yta som trycker</p><p>En normalkraft verkar där ett föremål ligger an mot en yta. Kraften är vinkelrät mot ytan.</p></li><li><p class=\"facit-rubrik\">Gå igenom situationerna</p><p>Bara boken ligger på en yta. Bollen rör inget, lampan och ballongen påverkas av sladdens och snörets kraft, som inte är normalkrafter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, boken på bordet.</p></div>",
+    "familj": "Normalkraft vid vila",
+    "familjNyckel": "normalkraft__normalkraft_vid_vila",
+    "formaga": [
+      "begrepp"
+    ],
+    "ledtrad": "<p>Vilket föremål ligger an mot en yta?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "visaAlternativ": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "alternativ": [
+      {
+        "txt": "A, boken på bordet",
+        "ratt": true,
+        "kommentar": "Rätt. Bordsytan trycker boken uppåt."
+      },
+      {
+        "txt": "B, bollen i luften",
+        "ratt": false,
+        "kommentar": "Bollen har ingen kontakt med någon yta, så ingen normalkraft verkar på den."
+      },
+      {
+        "txt": "C, lampan i sladden",
+        "ratt": false,
+        "kommentar": "Sladden drar lampan uppåt. Det är en spännkraft, inte en normalkraft från en yta."
+      },
+      {
+        "txt": "D, ballongen i snöret",
+        "ratt": false,
+        "kommentar": "På ballongen verkar lyftkraft från luften och snörets kraft, men ingen yta trycker på den."
+      }
+    ],
+    "rättSvar": null,
+    "tolerans": null
+  },
+  {
+    "id": "4.1358",
+    "kap": 4,
+    "omr": "normalkraft",
+    "niva": "E",
+    "typ": "glas på en bricka som bärs uppför en trappa",
+    "poang": "(1/0/0)",
+    "t": "<p>Ett glas med massan 0,35 kg står på en bricka. Alva bär brickan uppför en trappa med konstant fart.</p><p>Hur stor normalkraft verkar på glaset från brickan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\)</p><div class=\"facit-matte\">\\[F_g=0{,}35\\cdot9{,}82\\ \\mathrm N\\approx 3{,}44\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Newtons första lag: \\(\\vec F_{\\text{res}}=\\vec 0\\): \\(N=F_g\\)</p><p>Farten är konstant, så kraftsumman på glaset är noll. Normalkraften är lika stor som tyngdkraften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,4 N.</p></div>",
+    "familj": "Normalkraft vid vila",
+    "familjNyckel": "normalkraft__normalkraft_vid_vila",
+    "formaga": [
+      "procedur"
+    ],
+    "ledtrad": "<p>Glaset rör sig, men farten ändras inte. Vad gäller då för krafterna?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3.437,
+    "tolerans": 0.03437,
+    "svarVardesiffror": 2,
+    "svarEnhet": "N"
+  },
+  {
+    "id": "4.1359",
+    "kap": 4,
+    "omr": "normalkraft",
+    "niva": "E",
+    "typ": "när accelerationen i en hiss är riktad uppåt",
+    "poang": "(1/0/0)",
+    "t": "<p>Elsa står på en våg som visar kraft i newton under en hissresa. Grafen visar vågens utslag.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"270\" viewBox=\"0 0 460 270\" role=\"img\" aria-label=\"Graf över vågens utslag mot tiden: 500 N mellan 0 och 2 s, 400 N mellan 2 och 4 s, 500 N mellan 4 och 10 s, 600 N mellan 10 och 12 s och 500 N mellan 12 och 14 s.\"><title>Graf över vågens utslag mot tiden: 500 N mellan 0 och 2 s, 400 N mellan 2 och 4 s, 500 N mellan 4 och 10 s, 600 N mellan 10 och 12 s och 500 N mellan 12 och 14 s.</title><rect x=\"1\" y=\"1\" width=\"458\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"40\" x2=\"60.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"108.6\" y1=\"40\" x2=\"108.6\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"108.6\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"157.1\" y1=\"40\" x2=\"157.1\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"157.1\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"205.7\" y1=\"40\" x2=\"205.7\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"205.7\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><line x1=\"254.3\" y1=\"40\" x2=\"254.3\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"254.3\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">8</text><line x1=\"302.9\" y1=\"40\" x2=\"302.9\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"302.9\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">10</text><line x1=\"351.4\" y1=\"40\" x2=\"351.4\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"351.4\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">12</text><line x1=\"400.0\" y1=\"40\" x2=\"400.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"400.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">14</text><line x1=\"60\" y1=\"220.0\" x2=\"400\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"224.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"60\" y1=\"197.5\" x2=\"400\" y2=\"197.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"201.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">100</text><line x1=\"60\" y1=\"175.0\" x2=\"400\" y2=\"175.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"179.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">200</text><line x1=\"60\" y1=\"152.5\" x2=\"400\" y2=\"152.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"156.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">300</text><line x1=\"60\" y1=\"130.0\" x2=\"400\" y2=\"130.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"134.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">400</text><line x1=\"60\" y1=\"107.5\" x2=\"400\" y2=\"107.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"111.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">500</text><line x1=\"60\" y1=\"85.0\" x2=\"400\" y2=\"85.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"89.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">600</text><line x1=\"60\" y1=\"62.5\" x2=\"400\" y2=\"62.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"66.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">700</text><line x1=\"60\" y1=\"40.0\" x2=\"400\" y2=\"40.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">800</text><line x1=\"60\" y1=\"220.0\" x2=\"408\" y2=\"220.0\" stroke=\"#34495e\" stroke-width=\"1.8\"/><line x1=\"60\" y1=\"220\" x2=\"60\" y2=\"32\" stroke=\"#34495e\" stroke-width=\"1.8\"/><text font-size=\"14\" x=\"60.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">N (N)</text><text font-size=\"14\" x=\"414.0\" y=\"225.0\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#5b6773\" font-weight=\"bold\">t (s)</text><line x1=\"108.6\" y1=\"107.5\" x2=\"108.6\" y2=\"130.0\" stroke=\"#216d87\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><line x1=\"157.1\" y1=\"130.0\" x2=\"157.1\" y2=\"107.5\" stroke=\"#216d87\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><line x1=\"302.9\" y1=\"107.5\" x2=\"302.9\" y2=\"85.0\" stroke=\"#216d87\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><line x1=\"351.4\" y1=\"85.0\" x2=\"351.4\" y2=\"107.5\" stroke=\"#216d87\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><polyline points=\"60.0,107.5 108.6,107.5\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"108.6,130.0 157.1,130.0\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"157.1,107.5 302.9,107.5\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"302.9,85.0 351.4,85.0\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"351.4,107.5 400.0,107.5\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><p>Under vilket tidsintervall är hissens acceleration riktad uppåt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\): \\(N-F_g=ma\\)</p><p>Accelerationen är riktad uppåt när normalkraften är större än tyngdkraften.</p></li><li><p class=\"facit-rubrik\">Läs av grafen</p><p>Utslaget 500 N gäller när hissen står still eller har konstant fart, så tyngdkraften är 500 N. Bara mellan 10 s och 12 s är utslaget större, 600 N.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mellan 10 s och 12 s.</p></div>",
+    "familj": "Normalkraft i hiss",
+    "familjNyckel": "normalkraft__normalkraft_i_hiss",
+    "formaga": [
+      "begrepp"
+    ],
+    "ledtrad": "<p>Vilket utslag visar vågen när hissen står still?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "visaAlternativ": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "alternativ": [
+      {
+        "txt": "Mellan 10 s och 12 s",
+        "ratt": true,
+        "kommentar": "Rätt. Där är normalkraften större än tyngdkraften."
+      },
+      {
+        "txt": "Mellan 2 s och 4 s",
+        "ratt": false,
+        "kommentar": "Där är utslaget mindre än 500 N, så accelerationen är riktad nedåt."
+      },
+      {
+        "txt": "Mellan 4 s och 10 s",
+        "ratt": false,
+        "kommentar": "Där är utslaget lika med tyngdkraften. Hissen har konstant fart."
+      },
+      {
+        "txt": "Mellan 0 s och 2 s",
+        "ratt": false,
+        "kommentar": "Utslaget är 500 N, lika med tyngdkraften. Accelerationen är noll."
+      }
+    ],
+    "rättSvar": null,
+    "tolerans": null
+  },
+  {
+    "id": "4.1360",
+    "kap": 4,
+    "omr": "normalkraft",
+    "niva": "E",
+    "typ": "massa och acceleration ur en graf över vågens utslag",
+    "poang": "(1/0/0)",
+    "t": "<p>Liam står på en våg som visar kraft i newton under en hissresa. Grafen visar vågens utslag. Hissen står still i början.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"270\" viewBox=\"0 0 460 270\" role=\"img\" aria-label=\"Graf över vågens utslag mot tiden: 600 N mellan 0 och 2 s, 700 N mellan 2 och 4 s, 600 N mellan 4 och 10 s, 500 N mellan 10 och 12 s och 600 N mellan 12 och 14 s.\"><title>Graf över vågens utslag mot tiden: 600 N mellan 0 och 2 s, 700 N mellan 2 och 4 s, 600 N mellan 4 och 10 s, 500 N mellan 10 och 12 s och 600 N mellan 12 och 14 s.</title><rect x=\"1\" y=\"1\" width=\"458\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"40\" x2=\"60.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"108.6\" y1=\"40\" x2=\"108.6\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"108.6\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"157.1\" y1=\"40\" x2=\"157.1\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"157.1\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"205.7\" y1=\"40\" x2=\"205.7\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"205.7\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><line x1=\"254.3\" y1=\"40\" x2=\"254.3\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"254.3\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">8</text><line x1=\"302.9\" y1=\"40\" x2=\"302.9\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"302.9\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">10</text><line x1=\"351.4\" y1=\"40\" x2=\"351.4\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"351.4\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">12</text><line x1=\"400.0\" y1=\"40\" x2=\"400.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"400.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">14</text><line x1=\"60\" y1=\"220.0\" x2=\"400\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"224.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"60\" y1=\"197.5\" x2=\"400\" y2=\"197.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"201.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">100</text><line x1=\"60\" y1=\"175.0\" x2=\"400\" y2=\"175.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"179.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">200</text><line x1=\"60\" y1=\"152.5\" x2=\"400\" y2=\"152.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"156.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">300</text><line x1=\"60\" y1=\"130.0\" x2=\"400\" y2=\"130.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"134.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">400</text><line x1=\"60\" y1=\"107.5\" x2=\"400\" y2=\"107.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"111.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">500</text><line x1=\"60\" y1=\"85.0\" x2=\"400\" y2=\"85.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"89.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">600</text><line x1=\"60\" y1=\"62.5\" x2=\"400\" y2=\"62.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"66.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">700</text><line x1=\"60\" y1=\"40.0\" x2=\"400\" y2=\"40.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">800</text><line x1=\"60\" y1=\"220.0\" x2=\"408\" y2=\"220.0\" stroke=\"#34495e\" stroke-width=\"1.8\"/><line x1=\"60\" y1=\"220\" x2=\"60\" y2=\"32\" stroke=\"#34495e\" stroke-width=\"1.8\"/><text font-size=\"14\" x=\"60.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">N (N)</text><text font-size=\"14\" x=\"414.0\" y=\"225.0\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#5b6773\" font-weight=\"bold\">t (s)</text><line x1=\"108.6\" y1=\"85.0\" x2=\"108.6\" y2=\"62.5\" stroke=\"#216d87\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><line x1=\"157.1\" y1=\"62.5\" x2=\"157.1\" y2=\"85.0\" stroke=\"#216d87\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><line x1=\"302.9\" y1=\"85.0\" x2=\"302.9\" y2=\"107.5\" stroke=\"#216d87\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><line x1=\"351.4\" y1=\"107.5\" x2=\"351.4\" y2=\"85.0\" stroke=\"#216d87\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><polyline points=\"60.0,85.0 108.6,85.0\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"108.6,62.5 157.1,62.5\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"157.1,85.0 302.9,85.0\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"302.9,107.5 351.4,107.5\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"351.4,85.0 400.0,85.0\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><p>a) Vilken massa har Liam?</p><p>b) Hur stor är hissens acceleration mellan 2 s och 4 s?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}N_0=600\\ \\mathrm N\\ \\text{när hissen står still}\\\\N=700\\ \\mathrm N\\ \\text{mellan 2 och 4 s}\\\\\\text{Sökt: massan }m\\ \\text{och accelerationen }a\\\\\\text{Uppåt räknas positivt.}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Newtons första lag: \\(\\vec F_{\\text{res}}=\\vec 0\\) i början: \\(N_0=F_g=mg\\)</p><div class=\"facit-matte\">\\[m=\\frac{600}{9{,}82}\\ \\mathrm{kg}\\approx 61\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\): \\(N-F_g=ma\\)</p><div class=\"facit-matte\">\\[a=\\frac{700-600}{61{,}1}\\ \\mathrm{m/s^2}\\approx 1{,}6\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 61 kg. b) 1,6 m/s² uppåt.</p></div>",
+    "familj": "Normalkraft i hiss",
+    "familjNyckel": "normalkraft__normalkraft_i_hiss",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "ledtrad": "<p>Använd utslaget när hissen står still för att få tyngdkraften.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      61.099796334,
+      1.63666666667
+    ],
+    "tolerans": [
+      0.6109979633401222,
+      0.016366666666666668
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "kg",
+      "m/s²"
+    ],
+    "svarVardesiffror": [
+      2,
+      2
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a) Massan",
+      "b) Accelerationen"
+    ]
+  },
+  {
+    "id": "4.1361",
+    "kap": 4,
+    "omr": "normalkraft",
+    "niva": "E",
+    "typ": "krafter mellan tre staplade böcker",
+    "poang": "(1/0/0)",
+    "t": "<p>Tre böcker ligger staplade på ett bord. Figuren visar böckernas massor.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 60 360 170\" width=\"360\" height=\"170\" role=\"img\" aria-label=\"Tre böcker staplade på ett bord. Underst 1,2 kg, i mitten 0,90 kg och överst 0,60 kg.\" style=\"max-width:100%;height:auto\"><title>Tre böcker staplade på ett bord. Underst 1,2 kg, i mitten 0,90 kg och överst 0,60 kg.</title><rect y=\"60\" width=\"360\" height=\"170\" fill=\"#fff\"/><rect x=\"40\" y=\"160\" width=\"280\" height=\"14\" fill=\"#c98b4f\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"60\" y=\"174\" width=\"14\" height=\"56\" fill=\"#c98b4f\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"286\" y=\"174\" width=\"14\" height=\"56\" fill=\"#c98b4f\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"95.0\" y=\"126\" width=\"170\" height=\"34\" rx=\"2\" fill=\"#2e6fb0\" stroke=\"#203746\" stroke-width=\"2\"/><text x=\"180.0\" y=\"148.0\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">1,2 kg</text><rect x=\"105.0\" y=\"98\" width=\"150\" height=\"28\" rx=\"2\" fill=\"#c0392b\" stroke=\"#203746\" stroke-width=\"2\"/><text x=\"180.0\" y=\"117.0\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">0,90 kg</text><rect x=\"117.0\" y=\"74\" width=\"126\" height=\"24\" rx=\"2\" fill=\"#27ae60\" stroke=\"#203746\" stroke-width=\"2\"/><text x=\"180.0\" y=\"91.0\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">0,60 kg</text></svg></span><p>a) Hur stor normalkraft verkar på den översta boken?</p><p>b) Hur stor kraft trycker den mellersta boken på den understa med?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}m_{\\text{över}}=0{,}60\\ \\mathrm{kg},\\quad m_{\\text{mitt}}=0{,}90\\ \\mathrm{kg}\\\\\\text{Sökt: krafterna mellan böckerna}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Newtons första lag: \\(\\vec F_{\\text{res}}=\\vec 0\\) för den översta boken: \\(N=m_{\\text{över}}\\,g\\)</p><div class=\"facit-matte\">\\[N=0{,}60\\cdot9{,}82\\ \\mathrm N\\approx 5{,}9\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Newtons första lag: \\(\\vec F_{\\text{res}}=\\vec 0\\) för de två översta böckerna: \\(N=(m_{\\text{över}}+m_{\\text{mitt}})\\,g\\)</p><div class=\"facit-matte\">\\[N=1{,}50\\cdot9{,}82\\ \\mathrm N\\approx 14{,}7\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Newtons tredje lag: \\(\\vec F_{A\\text{ på }B}=-\\vec F_{B\\text{ på }A}\\)</p><p>Den understa boken trycker de två övre uppåt med 14,7 N. Den mellersta trycker därför den understa nedåt med lika stor kraft.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 5,9 N. b) 15 N.</p></div>",
+    "familj": "Normalkraft vid vila",
+    "familjNyckel": "normalkraft__normalkraft_vid_vila",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "ledtrad": "<p>I b) bär den understa boken både den mellersta och den översta.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5.892,
+      14.73
+    ],
+    "tolerans": [
+      0.05892000000000001,
+      0.14730000000000001
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "N",
+      "N"
+    ],
+    "svarVardesiffror": [
+      2,
+      2
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a) Översta boken",
+      "b) Mellersta på understa"
+    ]
+  },
+  {
+    "id": "4.1362",
+    "kap": 4,
+    "omr": "normalkraft",
+    "niva": "E",
+    "typ": "låda som delvis lyfts av en vikt över en trissa",
+    "poang": "(1/0/0)",
+    "t": "<p>En låda med massan 20 kg står på golvet. Ett rep går från lådan upp över en trissa i taket och ned till en vikt med massan 8,0 kg som hänger fritt. Allt står stilla.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"En låda på golvet. Ett rep går lodrätt upp från lådan över en trissa i taket och ned till en hängande vikt.\" style=\"max-width:100%;height:auto\"><title>En låda på golvet. Ett rep går lodrätt upp från lådan över en trissa i taket och ned till en hängande vikt.</title><rect y=\"0\" width=\"380\" height=\"300\" fill=\"#fff\"/><rect x=\"0\" y=\"0\" width=\"380\" height=\"24\" fill=\"#dfe6ec\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"0\" y=\"270\" width=\"380\" height=\"30\" fill=\"#f3f7fa\"/><line x1=\"0\" y1=\"270\" x2=\"380\" y2=\"270\" stroke=\"#526777\" stroke-width=\"2\"/><line x1=\"210.0\" y1=\"24.0\" x2=\"210.0\" y2=\"40.0\" stroke=\"#203746\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"80.0\" r=\"40\" fill=\"#c7d3dc\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"210.0\" cy=\"80.0\" r=\"5\" fill=\"#203746\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"170.0\" y1=\"80.0\" x2=\"170.0\" y2=\"190.0\" stroke=\"#7a5230\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"80.0\" x2=\"250.0\" y2=\"170.0\" stroke=\"#7a5230\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"190\" width=\"120\" height=\"80\" rx=\"3\" fill=\"#d8b98a\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"144.2\" y=\"226.0\" width=\"51.5\" height=\"20\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"170.0\" y=\"240.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"normal\">20 kg</text><rect x=\"232\" y=\"170\" width=\"36\" height=\"46\" rx=\"3\" fill=\"#7f8c8d\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"272.0\" y=\"185.0\" width=\"56.7\" height=\"19\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"276.0\" y=\"198.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">8,0 kg</text></svg></span><p>Hur stor är normalkraften från golvet på lådan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}m_{\\text{låda}}=20\\ \\mathrm{kg},\\quad m_{\\text{vikt}}=8{,}0\\ \\mathrm{kg}\\\\\\text{Allt står stilla.}\\\\\\text{Sökt: normalkraften }N\\ \\text{på lådan}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Newtons första lag: \\(\\vec F_{\\text{res}}=\\vec 0\\) för vikten: \\(S=m_{\\text{vikt}}\\,g\\)</p><div class=\"facit-matte\">\\[S=8{,}0\\cdot9{,}82\\ \\mathrm N\\approx 78{,}6\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Newtons första lag: \\(\\vec F_{\\text{res}}=\\vec 0\\) för lådan: \\(N+S=F_g\\)</p><div class=\"facit-matte\">\\[N=20\\cdot9{,}82-78{,}6\\ \\mathrm N\\approx 118\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 N.</p></div>",
+    "familj": "Normalkraft vid vila",
+    "familjNyckel": "normalkraft__normalkraft_vid_vila",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "ledtrad": "<p>Hur stor är kraften i repet när vikten hänger stilla?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 117.84,
+    "tolerans": 1.1784,
+    "svarVardesiffror": 2,
+    "svarEnhet": "N"
+  },
+  {
+    "id": "4.1363",
+    "kap": 4,
+    "omr": "normalkraft",
+    "niva": "E",
+    "typ": "magnet på en våg som lyfts av en annan magnet",
+    "poang": "(1/0/0)",
+    "t": "<p>En magnet ligger på en hushållsvåg, och vågen visar 180 g. Du håller en annan magnet ovanför utan att röra den undre. Då visar vågen 120 g.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 40 360 190\" width=\"360\" height=\"190\" role=\"img\" aria-label=\"En magnet ligger på en våg som visar 120 g. En hand håller en annan magnet en bit ovanför.\" style=\"max-width:100%;height:auto\"><title>En magnet ligger på en våg som visar 120 g. En hand håller en annan magnet en bit ovanför.</title><rect y=\"40\" width=\"360\" height=\"190\" fill=\"#fff\"/><rect x=\"0\" y=\"210\" width=\"360\" height=\"20\" fill=\"#f3f7fa\"/><line x1=\"0\" y1=\"210\" x2=\"360\" y2=\"210\" stroke=\"#526777\" stroke-width=\"2\"/><rect x=\"110\" y=\"176\" width=\"140\" height=\"34\" rx=\"6\" fill=\"#e9eef3\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"150\" y=\"194\" width=\"60\" height=\"14\" rx=\"2\" fill=\"#203746\"/><text x=\"180.0\" y=\"206.0\" fill=\"#7CFC9A\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\">120 g</text><rect x=\"150\" y=\"150\" width=\"60\" height=\"26\" fill=\"#7f8c8d\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"150\" y=\"60\" width=\"60\" height=\"26\" fill=\"#7f8c8d\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"210.0\" y1=\"72.0\" x2=\"266.0\" y2=\"60.0\" stroke=\"#f1c9a5\" stroke-width=\"9\" stroke-linecap=\"round\"/><ellipse cx=\"214.0\" cy=\"72.0\" rx=\"12\" ry=\"9\" fill=\"#f1c9a5\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"31.6\" y=\"65.0\" width=\"56.7\" height=\"19\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"60.0\" y=\"78.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\">magnet</text><rect x=\"31.6\" y=\"155.0\" width=\"56.7\" height=\"19\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"60.0\" y=\"168.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\">magnet</text></svg></span><p>Hur stor kraft drar den övre magneten den undre magneten med?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}\\text{Vågen visar }180\\ \\mathrm g\\ \\text{utan och }120\\ \\mathrm g\\ \\text{med den övre magneten}\\\\\\text{Sökt: den magnetiska kraften }F\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Vågen visar normalkraften omräknad till gram</p><p>Vågen delar normalkraften med \\(g\\). Utslaget minskar med 60 g, så normalkraften minskar med kraften som motsvarar 0,060 kg.</p></li><li><p class=\"facit-rubrik\">Newtons första lag: \\(\\vec F_{\\text{res}}=\\vec 0\\): \\(N+F=F_g\\)</p><div class=\"facit-matte\">\\[F=F_g-N=0{,}060\\cdot9{,}82\\ \\mathrm N\\approx 0{,}59\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,59 N.</p></div>",
+    "familj": "Normalkraft vid vila",
+    "familjNyckel": "normalkraft__normalkraft_vid_vila",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "ledtrad": "<p>Vad betyder det att vågen visar 60 g mindre?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.5892,
+    "tolerans": 0.005892,
+    "svarVardesiffror": 2,
+    "svarEnhet": "N"
+  },
+  {
+    "id": "4.1364",
+    "kap": 4,
+    "omr": "normalkraft",
+    "niva": "E",
+    "typ": "låda som trycks mot en ramp",
+    "poang": "(1/0/0)",
+    "t": "<p>En låda med massan 5,0 kg står stilla på en ramp som lutar 30°. Du trycker lådan rakt in mot rampen med kraften 20 N.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 20 440 275\" width=\"440\" height=\"275\" role=\"img\" aria-label=\"En låda på en ramp som lutar 30 grader. En hand trycker lådan vinkelrätt in mot rampen med 20 N.\" style=\"max-width:100%;height:auto\"><title>En låda på en ramp som lutar 30 grader. En hand trycker lådan vinkelrätt in mot rampen med 20 N.</title><rect y=\"20\" width=\"440\" height=\"275\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"280.0\" x2=\"150.0\" y2=\"280.0\" stroke=\"#526777\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"5.4,295.0 14.0,295.0 438.4,50.0 438.4,295.0 5.4,295.0\" fill=\"#f3f7fa\" stroke=\"#526777\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"187.2,195.0 265.2,150.0 235.2,98.0 157.2,143.0\" fill=\"#d8b98a\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"151.2\" y1=\"42.6\" x2=\"190.2\" y2=\"110.1\" stroke=\"#f1c9a5\" stroke-width=\"10\" stroke-linecap=\"round\"/><ellipse cx=\"192.2\" cy=\"113.6\" rx=\"11\" ry=\"9\" fill=\"#f1c9a5\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"196.5\" y1=\"51.1\" x2=\"218.0\" y2=\"88.3\" stroke=\"#a8590b\" stroke-width=\"3\"/><polygon points=\"223.5,97.8 222.3,84.7 212.7,90.2\" fill=\"#a8590b\"/><rect x=\"217.2\" y=\"30.1\" width=\"42.8\" height=\"20\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"238.6\" y=\"44.1\" fill=\"#a8590b\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"normal\">20 N</text><rect x=\"184.8\" y=\"137.0\" width=\"56.7\" height=\"19\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"213.2\" y=\"150.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\">5,0 kg</text><path d=\"M 100.6 245.0 A 70 70 0 0 1 110.0 280\" fill=\"none\" stroke=\"#526777\" stroke-width=\"1.5\"/><rect x=\"109.8\" y=\"259.0\" width=\"32.4\" height=\"19\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"126.0\" y=\"272.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\">30°</text></svg></span><p>Hur stor är normalkraften från rampen på lådan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}m=5{,}0\\ \\mathrm{kg},\\quad\\alpha=30^\\circ\\\\F=20\\ \\mathrm N\\ \\text{vinkelrätt mot rampen}\\\\\\text{Sökt: normalkraften }N\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Tyngdkraftens komposant vinkelrätt mot rampen: \\(F_{g\\perp}=mg\\cos\\alpha\\)</p><div class=\"facit-matte\">\\[F_{g\\perp}=5{,}0\\cdot9{,}82\\cdot\\cos30^\\circ\\ \\mathrm N\\approx 42{,}5\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Newtons första lag: \\(\\vec F_{\\text{res}}=\\vec 0\\) vinkelrätt mot rampen: \\(N=F_{g\\perp}+F\\)</p><div class=\"facit-matte\">\\[N=42{,}5+20\\ \\mathrm N\\approx 63\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63 N.</p></div>",
+    "familj": "Normalkraft vid vila",
+    "familjNyckel": "normalkraft__normalkraft_vid_vila",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "ledtrad": "<p>Två krafter trycker lådan mot rampen. Vilka?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 62.5218473258,
+    "tolerans": 0.625218,
+    "svarVardesiffror": 2,
+    "svarEnhet": "N"
+  },
+  {
+    "id": "4.1365",
+    "kap": 4,
+    "omr": "normalkraft",
+    "niva": "C",
+    "typ": "låda på en ramp som hålls med en horisontell kraft",
+    "poang": "(0/1/0)",
+    "t": "<p>En låda med massan 10 kg står stilla på en ramp som lutar 20°. Du trycker på lådan med en horisontell kraft på 50 N, som figuren visar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 80 460 215\" width=\"460\" height=\"215\" role=\"img\" aria-label=\"En låda på en ramp som lutar 20 grader. En hand trycker lådan vågrätt in mot rampen med 50 N.\" style=\"max-width:100%;height:auto\"><title>En låda på en ramp som lutar 20 grader. En hand trycker lådan vågrätt in mot rampen med 50 N.</title><rect y=\"80\" width=\"460\" height=\"215\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"280.0\" x2=\"170.0\" y2=\"280.0\" stroke=\"#526777\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"2.4,293.7 460.0,127.1 460.0,295.0 2.4,295.0\" fill=\"#f3f7fa\" stroke=\"#526777\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"199.7,221.9 293.7,187.7 271.8,127.5 177.9,161.7\" fill=\"#d8b98a\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"68.8\" y1=\"191.8\" x2=\"174.8\" y2=\"191.8\" stroke=\"#f1c9a5\" stroke-width=\"10\" stroke-linecap=\"round\"/><ellipse cx=\"178.8\" cy=\"191.8\" rx=\"11\" ry=\"9\" fill=\"#f1c9a5\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"78.8\" y1=\"165.8\" x2=\"137.8\" y2=\"165.8\" stroke=\"#a8590b\" stroke-width=\"3\"/><polygon points=\"148.8,165.8 136.8,160.3 136.8,171.3\" fill=\"#a8590b\"/><rect x=\"92.4\" y=\"139.8\" width=\"42.8\" height=\"20\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"113.8\" y=\"153.8\" fill=\"#a8590b\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"normal\">50 N</text><rect x=\"212.9\" y=\"165.4\" width=\"48.6\" height=\"19\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"237.2\" y=\"178.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\">10 kg</text><path d=\"M 115.2 252.6 A 80 80 0 0 1 120.0 280\" fill=\"none\" stroke=\"#526777\" stroke-width=\"1.5\"/><rect x=\"123.8\" y=\"261.0\" width=\"32.4\" height=\"19\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"140.0\" y=\"274.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\">20°</text></svg></span><p>Hur stor är normalkraften från rampen på lådan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}m=10\\ \\mathrm{kg},\\quad\\alpha=20^\\circ\\\\F=50\\ \\mathrm N\\ \\text{horisontellt}\\\\\\text{Sökt: normalkraften }N\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Tyngdkraftens komposant vinkelrätt mot rampen: \\(F_{g\\perp}=mg\\cos\\alpha\\)</p><div class=\"facit-matte\">\\[F_{g\\perp}=10\\cdot9{,}82\\cdot\\cos20^\\circ\\ \\mathrm N\\approx 92{,}3\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Den horisontella kraftens komposant mot rampen: \\(F_\\perp=F\\sin\\alpha\\)</p><p>Den horisontella kraften bildar vinkeln 20° med rampen. Komposanten in mot rampen blir därför</p><div class=\"facit-matte\">\\[F_\\perp=50\\cdot\\sin20^\\circ\\ \\mathrm N\\approx 17{,}1\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Newtons första lag: \\(\\vec F_{\\text{res}}=\\vec 0\\) vinkelrätt mot rampen: \\(N=F_{g\\perp}+F_\\perp\\)</p><div class=\"facit-matte\">\\[N=92{,}3+17{,}1\\ \\mathrm N\\approx 109\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 110 N.</p></div>",
+    "familj": "Normalkraft vid vila",
+    "familjNyckel": "normalkraft__normalkraft_vid_vila",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "ledtrad": "<p>Dela upp både tyngdkraften och den horisontella kraften i komposanter vinkelrätt mot rampen.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 109.378822527,
+    "tolerans": 1.09379,
+    "svarVardesiffror": 2,
+    "svarEnhet": "N"
+  },
+  {
+    "id": "4.1366",
+    "kap": 4,
+    "omr": "normalkraft",
+    "niva": "C",
+    "typ": "person som drar i ett rep fäst i en låda",
+    "poang": "(0/1/0)",
+    "t": "<p>Lina har massan 55 kg och står på en våg som visar kraft i newton. Hon drar rakt nedåt i ett rep med kraften 120 N. Repet går över en trissa i taket och är fäst i en låda med massan 20 kg som står kvar på golvet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 320\" width=\"400\" height=\"320\" role=\"img\" aria-label=\"Lina står på en våg och drar nedåt i ett rep. Repet går upp över en trissa i taket och ned till en låda på golvet.\" style=\"max-width:100%;height:auto\"><title>Lina står på en våg och drar nedåt i ett rep. Repet går upp över en trissa i taket och ned till en låda på golvet.</title><rect y=\"0\" width=\"400\" height=\"320\" fill=\"#fff\"/><rect x=\"0\" y=\"0\" width=\"400\" height=\"24\" fill=\"#dfe6ec\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"0\" y=\"300\" width=\"400\" height=\"20\" fill=\"#f3f7fa\"/><line x1=\"0\" y1=\"300\" x2=\"400\" y2=\"300\" stroke=\"#526777\" stroke-width=\"2\"/><line x1=\"200.0\" y1=\"24.0\" x2=\"200.0\" y2=\"48.0\" stroke=\"#203746\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"200.0\" cy=\"62.0\" r=\"22\" fill=\"#c7d3dc\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"200.0\" cy=\"62.0\" r=\"4\" fill=\"#203746\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"222.0\" y1=\"62.0\" x2=\"222.0\" y2=\"220.0\" stroke=\"#7a5230\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"172\" y=\"220\" width=\"100\" height=\"80\" rx=\"3\" fill=\"#d8b98a\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"196.2\" y=\"254.0\" width=\"51.5\" height=\"20\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"222.0\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"normal\">20 kg</text><line x1=\"178.0\" y1=\"62.0\" x2=\"178.0\" y2=\"120.0\" stroke=\"#7a5230\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"266\" width=\"140\" height=\"34\" rx=\"6\" fill=\"#e9eef3\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"100\" y=\"284\" width=\"60\" height=\"14\" rx=\"2\" fill=\"#203746\"/><text x=\"130.0\" y=\"296.0\" fill=\"#7CFC9A\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\"></text><line x1=\"122.0\" y1=\"266.0\" x2=\"126.0\" y2=\"210.0\" stroke=\"#34495e\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"138.0\" y1=\"266.0\" x2=\"134.0\" y2=\"210.0\" stroke=\"#34495e\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"115\" y=\"146.0\" width=\"30\" height=\"68.0\" rx=\"9\" fill=\"#5b9bd5\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"132.0\" r=\"13\" fill=\"#f1c9a5\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"140.0\" y1=\"156.0\" x2=\"174.0\" y2=\"130.0\" stroke=\"#f1c9a5\" stroke-width=\"6\" stroke-linecap=\"round\"/><ellipse cx=\"178.0\" cy=\"126.0\" rx=\"8\" ry=\"7\" fill=\"#f1c9a5\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"48.6\" y=\"106.0\" width=\"42.8\" height=\"20\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"70.0\" y=\"120.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"normal\">Lina</text></svg></span><p>a) Vad visar vågen?</p><p>b) Hur stor är normalkraften från golvet på lådan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}m_{\\text{Lina}}=55\\ \\mathrm{kg},\\quad m_{\\text{låda}}=20\\ \\mathrm{kg}\\\\S=120\\ \\mathrm N\\ \\text{i repet}\\\\\\text{Sökt: vågens utslag och normalkraften på lådan}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Newtons tredje lag: \\(\\vec F_{A\\text{ på }B}=-\\vec F_{B\\text{ på }A}\\)</p><p>Lina drar repet nedåt med 120 N, så repet drar Lina uppåt med 120 N. Repet drar också lådan uppåt med 120 N.</p></li><li><p class=\"facit-rubrik\">Newtons första lag: \\(\\vec F_{\\text{res}}=\\vec 0\\) för Lina: \\(N+S=F_g\\)</p><div class=\"facit-matte\">\\[N=55\\cdot9{,}82-120\\ \\mathrm N\\approx 420\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Newtons första lag: \\(\\vec F_{\\text{res}}=\\vec 0\\) för lådan: \\(N_{\\text{låda}}+S=F_{g,\\text{låda}}\\)</p><div class=\"facit-matte\">\\[N_{\\text{låda}}=20\\cdot9{,}82-120\\ \\mathrm N\\approx 76\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 420 N. b) 76 N.</p></div>",
+    "familj": "Normalkraft vid vila",
+    "familjNyckel": "normalkraft__normalkraft_vid_vila",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "ledtrad": "<p>Repet drar uppåt både i Lina och i lådan.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      420.1,
+      76.4
+    ],
+    "tolerans": [
+      4.2010000000000005,
+      0.7640000000000001
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "N",
+      "N"
+    ],
+    "svarVardesiffror": [
+      2,
+      2
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a) Vågen",
+      "b) Lådan"
+    ]
+  },
 {
   "id": "4.819",
   "kap": 4,
@@ -227266,6 +227662,395 @@ window.BANK = [
     "rättSvar": null,
     "tolerans": null,
     "manuellKomplettering": true
+  },
+  {
+    "id": "4.1347",
+    "kap": 4,
+    "omr": "newton3",
+    "niva": "E",
+    "typ": "två dynamometrar som är hakade i varandra",
+    "poang": "(1/0/0)",
+    "t": "<p>Ellen och Omar drar i var sin dynamometer. Dynamometrarna är hakade i varandra, och allt står stilla.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 30 440 84\" width=\"440\" height=\"84\" role=\"img\" aria-label=\"Två liggande dynamometrar hakade i varandra. Ellen håller i den vänstra och Omar i den högra.\" style=\"max-width:100%;height:auto\"><title>Två liggande dynamometrar hakade i varandra. Ellen håller i den vänstra och Omar i den högra.</title><rect y=\"30\" width=\"440\" height=\"84\" fill=\"#fff\"/><line x1=\"0.0\" y1=\"56.0\" x2=\"26.0\" y2=\"56.0\" stroke=\"#f1c9a5\" stroke-width=\"12\" stroke-linecap=\"round\"/><ellipse cx=\"34.0\" cy=\"56.0\" rx=\"14\" ry=\"11\" fill=\"#f1c9a5\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"46.0\" y1=\"56.0\" x2=\"60.0\" y2=\"56.0\" stroke=\"#203746\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"41\" width=\"134\" height=\"30\" rx=\"7\" fill=\"#e9eef3\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"76.0\" y1=\"41.0\" x2=\"76.0\" y2=\"49.0\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"93.0\" y1=\"41.0\" x2=\"93.0\" y2=\"49.0\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"41.0\" x2=\"110.0\" y2=\"49.0\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"127.0\" y1=\"41.0\" x2=\"127.0\" y2=\"49.0\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"144.0\" y1=\"41.0\" x2=\"144.0\" y2=\"49.0\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"161.0\" y1=\"41.0\" x2=\"161.0\" y2=\"49.0\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"178.0\" y1=\"41.0\" x2=\"178.0\" y2=\"49.0\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"124.0\" y=\"50\" width=\"6\" height=\"12\" fill=\"#c0392b\"/><line x1=\"194.0\" y1=\"56.0\" x2=\"214.0\" y2=\"56.0\" stroke=\"#203746\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"211.0\" cy=\"56.0\" r=\"6\" fill=\"none\" stroke=\"#203746\" stroke-width=\"2.5\"/><circle cx=\"222.0\" cy=\"56.0\" r=\"6\" fill=\"none\" stroke=\"#203746\" stroke-width=\"2.5\"/><line x1=\"220.0\" y1=\"56.0\" x2=\"234.0\" y2=\"56.0\" stroke=\"#203746\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"234\" y=\"41\" width=\"140\" height=\"30\" rx=\"7\" fill=\"#e9eef3\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"250.0\" y1=\"41.0\" x2=\"250.0\" y2=\"49.0\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"268.0\" y1=\"41.0\" x2=\"268.0\" y2=\"49.0\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"286.0\" y1=\"41.0\" x2=\"286.0\" y2=\"49.0\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"304.0\" y1=\"41.0\" x2=\"304.0\" y2=\"49.0\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"322.0\" y1=\"41.0\" x2=\"322.0\" y2=\"49.0\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"41.0\" x2=\"340.0\" y2=\"49.0\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"358.0\" y1=\"41.0\" x2=\"358.0\" y2=\"49.0\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"301.0\" y=\"50\" width=\"6\" height=\"12\" fill=\"#c0392b\"/><line x1=\"374.0\" y1=\"56.0\" x2=\"394.0\" y2=\"56.0\" stroke=\"#203746\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><ellipse cx=\"406.0\" cy=\"56.0\" rx=\"14\" ry=\"11\" fill=\"#f1c9a5\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"414.0\" y1=\"56.0\" x2=\"440.0\" y2=\"56.0\" stroke=\"#f1c9a5\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"14.2\" y=\"86.0\" width=\"51.5\" height=\"20\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"40.0\" y=\"100.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"normal\">Ellen</text><rect x=\"378.6\" y=\"86.0\" width=\"42.8\" height=\"20\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"400.0\" y=\"100.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"normal\">Omar</text></svg></span><p>Ellens dynamometer visar 12 N. Vad visar Omars dynamometer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons tredje lag: \\(\\vec F_{A\\text{ på }B}=-\\vec F_{B\\text{ på }A}\\)</p><p>Ellens dynamometer drar i Omars med lika stor kraft som Omars drar i Ellens, alltså 12 N.</p></li><li><p class=\"facit-rubrik\">Vad en dynamometer visar</p><p>En dynamometer visar hur hårt den dras i kroken. Omars dynamometer dras med 12 N av Ellens.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 N.</p></div>",
+    "familj": "Kraft och motkraft",
+    "familjNyckel": "newton3__kraft_och_motkraft",
+    "formaga": [
+      "begrepp"
+    ],
+    "ledtrad": "<p>Dynamometrarna drar i varandra. Vad säger tredje lagen om de två krafterna?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": 0.12,
+    "svarVardesiffror": 2,
+    "svarEnhet": "N"
+  },
+  {
+    "id": "4.1348",
+    "kap": 4,
+    "omr": "newton3",
+    "niva": "E",
+    "typ": "vad som driver en roddbåt framåt",
+    "poang": "(1/0/0)",
+    "t": "<p>Leo ror en båt framåt. Årorna trycker vattnet bakåt.</p><p>Vilken kraft driver båten framåt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons tredje lag: \\(\\vec F_{A\\text{ på }B}=-\\vec F_{B\\text{ på }A}\\)</p><p>Årorna trycker vattnet bakåt. Då trycker vattnet årorna framåt med lika stor kraft.</p></li><li><p class=\"facit-rubrik\">Kraften förs vidare till båten</p><p>Leo håller i årorna, som sitter fast i båten. Vattnets kraft på årorna är därför den kraft som driver båten framåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattnets kraft på årorna, framåt.</p></div>",
+    "familj": "Tredje lagen och rörelse",
+    "familjNyckel": "newton3__tredje_lagen_och_rorelse",
+    "formaga": [
+      "begrepp"
+    ],
+    "ledtrad": "<p>Årorna påverkar vattnet. Hur påverkar vattnet årorna?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "visaAlternativ": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "alternativ": [
+      {
+        "txt": "Vattnets kraft på årorna, framåt",
+        "ratt": true,
+        "kommentar": "Rätt. Den är motkraften till årornas kraft på vattnet."
+      },
+      {
+        "txt": "Årornas kraft på vattnet, bakåt",
+        "ratt": false,
+        "kommentar": "Den kraften verkar på vattnet, inte på båten. Den kan inte driva båten."
+      },
+      {
+        "txt": "Leos kraft på årorna",
+        "ratt": false,
+        "kommentar": "Leo och båten hör ihop. Krafter inom samma föremål kan inte flytta det framåt."
+      },
+      {
+        "txt": "Tyngdkraften på båten",
+        "ratt": false,
+        "kommentar": "Tyngdkraften är riktad nedåt och kan inte driva båten framåt."
+      }
+    ],
+    "rättSvar": null,
+    "tolerans": null
+  },
+  {
+    "id": "4.1349",
+    "kap": 4,
+    "omr": "newton3",
+    "niva": "E",
+    "typ": "helikopter som står still i luften",
+    "poang": "(1/0/0)",
+    "t": "<p>En helikopter med massan 1 600 kg står still i luften. Rotorn trycker luften nedåt, och luften trycker rotorn uppåt.</p><p>Hur stor kraft trycker rotorn luften nedåt med?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}m=1600\\ \\mathrm{kg}\\\\\\text{Helikoptern står still.}\\\\\\text{Sökt: rotorns kraft på luften}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\)</p><div class=\"facit-matte\">\\[F_g=1600\\cdot9{,}82\\ \\mathrm N\\approx 15\\,700\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Newtons första lag: \\(\\vec F_{\\text{res}}=\\vec 0\\): \\(F_{\\text{luft}}=F_g\\)</p><p>Helikoptern står still, så luftens kraft uppåt på rotorn är lika stor som tyngdkraften.</p></li><li><p class=\"facit-rubrik\">Newtons tredje lag: \\(\\vec F_{A\\text{ på }B}=-\\vec F_{B\\text{ på }A}\\)</p><p>Rotorn trycker luften nedåt med lika stor kraft.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}6\\cdot10^4\\) N.</p></div>",
+    "familj": "Kraft och motkraft",
+    "familjNyckel": "newton3__kraft_och_motkraft",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "ledtrad": "<p>Hur stor måste kraften uppåt på helikoptern vara? Vad säger tredje lagen sedan?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 15712,
+    "tolerans": 157.12,
+    "svarVardesiffror": 2,
+    "svarEnhet": "N"
+  },
+  {
+    "id": "4.1350",
+    "kap": 4,
+    "omr": "newton3",
+    "niva": "E",
+    "typ": "största accelerationen under en stöt mellan två vagnar",
+    "poang": "(1/0/0)",
+    "t": "<p>Två vagnar stöter ihop på ett spår. Grafen visar hur stor kraft vagn A påverkar vagn B med under stöten. Vagn B har massan 0,60 kg och vagn A massan 0,50 kg.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"270\" viewBox=\"0 0 460 270\" role=\"img\" aria-label=\"Graf över kraften mot tiden: kraften är 0 fram till 10 ms, ökar till 12 N vid 30 ms och minskar till 0 vid 50 ms.\"><title>Graf över kraften mot tiden: kraften är 0 fram till 10 ms, ökar till 12 N vid 30 ms och minskar till 0 vid 50 ms.</title><rect x=\"1\" y=\"1\" width=\"458\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"40\" x2=\"60.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"116.7\" y1=\"40\" x2=\"116.7\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"116.7\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">10</text><line x1=\"173.3\" y1=\"40\" x2=\"173.3\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"173.3\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">20</text><line x1=\"230.0\" y1=\"40\" x2=\"230.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"230.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">30</text><line x1=\"286.7\" y1=\"40\" x2=\"286.7\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"286.7\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">40</text><line x1=\"343.3\" y1=\"40\" x2=\"343.3\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"343.3\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">50</text><line x1=\"400.0\" y1=\"40\" x2=\"400.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"400.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">60</text><line x1=\"60\" y1=\"220.0\" x2=\"400\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"224.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"60\" y1=\"194.3\" x2=\"400\" y2=\"194.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"198.3\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">2</text><line x1=\"60\" y1=\"168.6\" x2=\"400\" y2=\"168.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"172.6\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">4</text><line x1=\"60\" y1=\"142.9\" x2=\"400\" y2=\"142.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"146.9\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">6</text><line x1=\"60\" y1=\"117.1\" x2=\"400\" y2=\"117.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"121.1\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">8</text><line x1=\"60\" y1=\"91.4\" x2=\"400\" y2=\"91.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"95.4\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">10</text><line x1=\"60\" y1=\"65.7\" x2=\"400\" y2=\"65.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"69.7\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">12</text><line x1=\"60\" y1=\"40.0\" x2=\"400\" y2=\"40.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">14</text><line x1=\"60\" y1=\"220.0\" x2=\"408\" y2=\"220.0\" stroke=\"#34495e\" stroke-width=\"1.8\"/><line x1=\"60\" y1=\"220\" x2=\"60\" y2=\"32\" stroke=\"#34495e\" stroke-width=\"1.8\"/><text font-size=\"14\" x=\"60.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">F (N)</text><text font-size=\"14\" x=\"414.0\" y=\"225.0\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#5b6773\" font-weight=\"bold\">t (ms)</text><polyline points=\"60.0,220.0 116.7,220.0 230.0,65.7 343.3,220.0 400.0,220.0\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><p>Hur stor är vagn A:s största acceleration under stöten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}F_{\\max}=12\\ \\mathrm N\\ \\text{(avläst)}\\\\m_A=0{,}50\\ \\mathrm{kg}\\\\\\text{Sökt: }a_{A,\\max}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Newtons tredje lag: \\(\\vec F_{A\\text{ på }B}=-\\vec F_{B\\text{ på }A}\\)</p><p>Grafen visar kraften på B. B påverkar A med lika stor kraft åt motsatt håll, alltså högst 12 N.</p></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\): \\(a=\\dfrac{F}{m}\\)</p><div class=\"facit-matte\">\\[a_{A,\\max}=\\frac{12}{0{,}50}\\ \\mathrm{m/s^2}=24\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 m/s².</p></div>",
+    "familj": "Tredje lagen och rörelse",
+    "familjNyckel": "newton3__tredje_lagen_och_rorelse",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "ledtrad": "<p>Grafen gäller kraften på B. Hur stor är då den största kraften på A?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 24,
+    "tolerans": 0.24,
+    "svarVardesiffror": 2,
+    "svarEnhet": "m/s²"
+  },
+  {
+    "id": "4.1351",
+    "kap": 4,
+    "omr": "newton3",
+    "niva": "E",
+    "typ": "båt som drar en annan båt med ett rep",
+    "poang": "(1/0/0)",
+    "t": "<p>Hanna sitter i båt A och drar i ett rep som är fäst i båt B. Båtarna ligger stilla från början. Hanna drar med kraften 75 N. Båt A har tillsammans med Hanna massan 150 kg, och båt B har massan 250 kg. Bortse från vattnets motstånd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 150\" width=\"460\" height=\"150\" role=\"img\" aria-label=\"Två båtar på vattnet. Hanna sitter i den vänstra båten A och drar i ett rep som är fäst i den högra båten B.\" style=\"max-width:100%;height:auto\"><title>Två båtar på vattnet. Hanna sitter i den vänstra båten A och drar i ett rep som är fäst i den högra båten B.</title><rect y=\"0\" width=\"460\" height=\"150\" fill=\"#fff\"/><rect x=\"0\" y=\"100\" width=\"460\" height=\"50\" fill=\"#d6ebf5\"/><line x1=\"0.0\" y1=\"100.0\" x2=\"460.0\" y2=\"100.0\" stroke=\"#5d9ab8\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"30.0,80.0 160.0,80.0 138.0,106.0 52.0,106.0\" fill=\"#e3c79a\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"70\" y=\"46\" width=\"22\" height=\"36\" rx=\"7\" fill=\"#5b9bd5\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"81.0\" cy=\"34.0\" r=\"11\" fill=\"#f1c9a5\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"90.0\" y1=\"58.0\" x2=\"118.0\" y2=\"64.0\" stroke=\"#f1c9a5\" stroke-width=\"6\" stroke-linecap=\"round\"/><polygon points=\"280.0,80.0 430.0,80.0 408.0,106.0 302.0,106.0\" fill=\"#b9d3a8\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"122.0\" y1=\"64.0\" x2=\"290.0\" y2=\"70.0\" stroke=\"#7a5230\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"286\" y=\"64\" width=\"10\" height=\"16\" fill=\"#7a5230\"/><rect x=\"86.4\" y=\"123.0\" width=\"17.3\" height=\"21\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"95.0\" y=\"138.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"normal\">A</text><rect x=\"346.4\" y=\"123.0\" width=\"17.3\" height=\"21\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"355.0\" y=\"138.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"normal\">B</text></svg></span><p>Hur stor acceleration får båt A och hur stor får båt B?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}F=75\\ \\mathrm N\\\\m_A=150\\ \\mathrm{kg},\\quad m_B=250\\ \\mathrm{kg}\\\\\\text{Sökt: }a_A\\ \\text{och}\\ a_B\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Newtons tredje lag: \\(\\vec F_{A\\text{ på }B}=-\\vec F_{B\\text{ på }A}\\)</p><p>Repet drar båt B mot A med 75 N och drar Hanna och båt A mot B med 75 N.</p></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för varje båt</p><div class=\"facit-matte\">\\[\\begin{aligned}&a_A=\\frac{75}{150}\\ \\mathrm{m/s^2}=0{,}50\\ \\mathrm{m/s^2}\\\\&a_B=\\frac{75}{250}\\ \\mathrm{m/s^2}=0{,}30\\ \\mathrm{m/s^2}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båt A får 0,50 m/s² och båt B 0,30 m/s², mot varandra.</p></div>",
+    "familj": "Tredje lagen och rörelse",
+    "familjNyckel": "newton3__tredje_lagen_och_rorelse",
+    "formaga": [
+      "procedur"
+    ],
+    "ledtrad": "<p>Båda båtarna påverkas av lika stor kraft. Vilken har minst massa?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0.5,
+      0.3
+    ],
+    "tolerans": [
+      0.005,
+      0.003
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "m/s²",
+      "m/s²"
+    ],
+    "svarVardesiffror": [
+      2,
+      2
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "Båt A",
+      "Båt B"
+    ]
+  },
+  {
+    "id": "4.1352",
+    "kap": 4,
+    "omr": "newton3",
+    "niva": "E",
+    "typ": "kraftpar när en kopp står på ett bord",
+    "poang": "(1/0/0)",
+    "t": "<p>En kopp står på ett bord. I figuren är koppen ritad en bit ovanför bordet så att krafterna syns. Pilarna 1–4 är tyngdkraften på koppen, normalkraften på koppen, koppens kraft på bordet och tyngdkraften på bordet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 52 420 278\" width=\"420\" height=\"278\" role=\"img\" aria-label=\"En kopp ritad ovanför ett bord. Pil 1 nedåt från koppens mitt, pil 2 uppåt från koppens botten, pil 3 nedåt från bordsskivan under koppen och pil 4 nedåt från bordets mitt.\" style=\"max-width:100%;height:auto\"><title>En kopp ritad ovanför ett bord. Pil 1 nedåt från koppens mitt, pil 2 uppåt från koppens botten, pil 3 nedåt från bordsskivan under koppen och pil 4 nedåt från bordets mitt.</title><rect y=\"52\" width=\"420\" height=\"278\" fill=\"#fff\"/><path d=\"M 170 70 L 176 140 L 234 140 L 240 70 Z\" fill=\"#f3e3c3\" stroke=\"#203746\" stroke-width=\"2\"/><path d=\"M 240 84 q 22 4 0 34\" fill=\"none\" stroke=\"#203746\" stroke-width=\"3\"/><rect x=\"80\" y=\"190\" width=\"260\" height=\"16\" fill=\"#c98b4f\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"96\" y=\"206\" width=\"14\" height=\"110\" fill=\"#c98b4f\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"310\" y=\"206\" width=\"14\" height=\"110\" fill=\"#c98b4f\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"316.0\" x2=\"360.0\" y2=\"316.0\" stroke=\"#526777\" stroke-width=\"2\" stroke-linecap=\"round\"/><g data-force-origin=\"205,105\" data-force-vector=\"0,60\"><line x1=\"205.0\" y1=\"105.0\" x2=\"205.0\" y2=\"154.0\" stroke=\"#b13b19\" stroke-width=\"3.2\"/><polygon points=\"205.0,165.0 210.5,153.0 199.5,153.0\" fill=\"#b13b19\"/><circle cx=\"205.0\" cy=\"105.0\" r=\"3\" fill=\"#b13b19\"/></g><g data-force-origin=\"190,140\" data-force-vector=\"0,-60\"><line x1=\"190.0\" y1=\"140.0\" x2=\"190.0\" y2=\"91.0\" stroke=\"#22764a\" stroke-width=\"3.2\"/><polygon points=\"190.0,80.0 184.5,92.0 195.5,92.0\" fill=\"#22764a\"/><circle cx=\"190.0\" cy=\"140.0\" r=\"3\" fill=\"#22764a\"/></g><g data-force-origin=\"205,190\" data-force-vector=\"0,60\"><line x1=\"205.0\" y1=\"190.0\" x2=\"205.0\" y2=\"239.0\" stroke=\"#a8590b\" stroke-width=\"3.2\"/><polygon points=\"205.0,250.0 210.5,238.0 199.5,238.0\" fill=\"#a8590b\"/><circle cx=\"205.0\" cy=\"190.0\" r=\"3\" fill=\"#a8590b\"/></g><g data-force-origin=\"260,230\" data-force-vector=\"0,70\"><line x1=\"260.0\" y1=\"230.0\" x2=\"260.0\" y2=\"289.0\" stroke=\"#7a4a9e\" stroke-width=\"3.2\"/><polygon points=\"260.0,300.0 265.5,288.0 254.5,288.0\" fill=\"#7a4a9e\"/><circle cx=\"260.0\" cy=\"230.0\" r=\"3\" fill=\"#7a4a9e\"/></g><rect x=\"212.0\" y=\"152.0\" width=\"17.9\" height=\"22\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"216.0\" y=\"168.0\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"start\" font-weight=\"bold\">1</text><rect x=\"166.1\" y=\"72.0\" width=\"17.9\" height=\"22\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"180.0\" y=\"88.0\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"end\" font-weight=\"bold\">2</text><rect x=\"212.0\" y=\"236.0\" width=\"17.9\" height=\"22\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"216.0\" y=\"252.0\" fill=\"#a8590b\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"start\" font-weight=\"bold\">3</text><rect x=\"268.0\" y=\"280.0\" width=\"17.9\" height=\"22\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"272.0\" y=\"296.0\" fill=\"#7a4a9e\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"start\" font-weight=\"bold\">4</text></svg></span><p>Vilka två pilar är ett kraftpar enligt Newtons tredje lag?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons tredje lag: \\(\\vec F_{A\\text{ på }B}=-\\vec F_{B\\text{ på }A}\\)</p><p>Ett kraftpar är två krafter mellan samma två föremål, en på vartdera föremålet.</p></li><li><p class=\"facit-rubrik\">Leta efter två föremål som påverkar varandra</p><p>Bordet trycker koppen uppåt (pil 2), och koppen trycker bordet nedåt (pil 3). Det är kraftparet.</p></li><li><p class=\"facit-rubrik\">Varför inte pil 1 och 2?</p><p>Pil 1 och 2 verkar båda på koppen. De är lika stora för att koppen står stilla, inte på grund av tredje lagen. Motkraften till pil 1 är koppens dragning i jorden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pil 2 och pil 3.</p></div>",
+    "familj": "Kraft och motkraft",
+    "familjNyckel": "newton3__kraft_och_motkraft",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "ledtrad": "<p>Ett kraftpar verkar på två olika föremål. Vilka pilar hör ihop så?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "visaAlternativ": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "alternativ": [
+      {
+        "txt": "Pil 2 och pil 3",
+        "ratt": true,
+        "kommentar": "Rätt. Bordet trycker på koppen och koppen trycker på bordet."
+      },
+      {
+        "txt": "Pil 1 och pil 2",
+        "ratt": false,
+        "kommentar": "Båda verkar på koppen. De tar ut varandra för att koppen står stilla, men de är inget kraftpar."
+      },
+      {
+        "txt": "Pil 1 och pil 3",
+        "ratt": false,
+        "kommentar": "Pil 1 kommer från jorden och pil 3 från koppen. Det är olika växelverkningar."
+      },
+      {
+        "txt": "Pil 3 och pil 4",
+        "ratt": false,
+        "kommentar": "Båda verkar på bordet, så de kan inte vara ett kraftpar."
+      }
+    ],
+    "rättSvar": null,
+    "tolerans": null
+  },
+  {
+    "id": "4.1353",
+    "kap": 4,
+    "omr": "newton3",
+    "niva": "E",
+    "typ": "fotboll som krossar en fönsterruta",
+    "poang": "(1/0/0)",
+    "t": "<p>En fotboll träffar en fönsterruta som går sönder. Bollen studsar tillbaka utan att skadas.</p><p>Vilket påstående om krafterna mellan bollen och rutan stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons tredje lag: \\(\\vec F_{A\\text{ på }B}=-\\vec F_{B\\text{ på }A}\\)</p><p>Bollen och rutan påverkar varandra med lika stora och motriktade krafter under hela stöten.</p></li><li><p class=\"facit-rubrik\">Varför går bara rutan sönder?</p><p>Glaset tål mycket mindre kraft än bollen innan det går sönder. Lika stora krafter kan ge helt olika följder för två föremål.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Krafterna är lika stora. Rutan går sönder för att den tål mindre.</p></div>",
+    "familj": "Kraft och motkraft",
+    "familjNyckel": "newton3__kraft_och_motkraft",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "ledtrad": "<p>Tredje lagen gäller oavsett vad föremålen är gjorda av.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "visaAlternativ": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "alternativ": [
+      {
+        "txt": "Krafterna är lika stora, men rutan tål mindre",
+        "ratt": true,
+        "kommentar": "Rätt. Tredje lagen ger lika stora krafter, och glas går sönder lättare än en boll."
+      },
+      {
+        "txt": "Bollens kraft på rutan är större",
+        "ratt": false,
+        "kommentar": "Bollen och rutan påverkar varandra med lika stora krafter. Att rutan går sönder beror på materialet."
+      },
+      {
+        "txt": "Rutans kraft på bollen är större, eftersom bollen studsar tillbaka",
+        "ratt": false,
+        "kommentar": "Bollen studsar på grund av rutans kraft, men den kraften är lika stor som bollens kraft på rutan."
+      },
+      {
+        "txt": "Rutan påverkar inte bollen alls eftersom den går sönder",
+        "ratt": false,
+        "kommentar": "Rutan bromsar och vänder bollen. Den påverkar alltså bollen med en kraft."
+      }
+    ],
+    "rättSvar": null,
+    "tolerans": null
+  },
+  {
+    "id": "4.1354",
+    "kap": 4,
+    "omr": "newton3",
+    "niva": "C",
+    "typ": "kraft i dragkroken mellan bil och husvagn",
+    "poang": "(0/1/0)",
+    "t": "<p>En bil drar en husvagn med massan 1 100 kg och ökar farten med 0,80 m/s². Luftmotstånd och rullmotstånd bromsar husvagnen med sammanlagt 600 N.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 140\" width=\"480\" height=\"140\" role=\"img\" aria-label=\"En bil drar en husvagn åt höger. En pil visar att de ökar farten.\" style=\"max-width:100%;height:auto\"><title>En bil drar en husvagn åt höger. En pil visar att de ökar farten.</title><rect y=\"0\" width=\"480\" height=\"140\" fill=\"#fff\"/><rect x=\"0\" y=\"112\" width=\"480\" height=\"28\" fill=\"#f3f7fa\"/><line x1=\"0\" y1=\"112\" x2=\"480\" y2=\"112\" stroke=\"#526777\" stroke-width=\"2\"/><path d=\"M 20 100 L 20 66 L 60 62 L 82 40 L 150 40 L 172 64 L 196 68 L 196 100 Z\" fill=\"#7fb3d5\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"52.0\" cy=\"100.0\" r=\"12\" fill=\"#3d4a56\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"164.0\" cy=\"100.0\" r=\"12\" fill=\"#3d4a56\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"196.0\" y1=\"92.0\" x2=\"230.0\" y2=\"92.0\" stroke=\"#203746\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"230\" y=\"34\" width=\"210\" height=\"64\" rx=\"10\" fill=\"#f4f1ea\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"262\" y=\"50\" width=\"44\" height=\"24\" rx=\"3\" fill=\"#cfe3ef\" stroke=\"#203746\" stroke-width=\"1.5\"/><circle cx=\"350.0\" cy=\"100.0\" r=\"12\" fill=\"#3d4a56\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"22.0\" x2=\"99.0\" y2=\"22.0\" stroke=\"#526777\" stroke-width=\"2.5\"/><polygon points=\"110.0,22.0 98.0,16.5 98.0,27.5\" fill=\"#526777\"/><rect x=\"101.3\" y=\"14.0\" width=\"97.3\" height=\"19\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"150.0\" y=\"27.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\">ökar farten</text></svg></span><p>Hur stor kraft drar husvagnen i bilen med?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}m=1100\\ \\mathrm{kg},\\quad a=0{,}80\\ \\mathrm{m/s^2}\\\\F_{\\text{motstånd}}=600\\ \\mathrm N\\\\\\text{Sökt: husvagnens kraft på bilen}\\\\\\text{Färdriktningen räknas positiv.}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för husvagnen: \\(F-F_{\\text{motstånd}}=ma\\)</p><div class=\"facit-matte\">\\[F=1100\\cdot0{,}80+600\\ \\mathrm N=1480\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Newtons tredje lag: \\(\\vec F_{A\\text{ på }B}=-\\vec F_{B\\text{ på }A}\\)</p><p>Bilen drar husvagnen framåt med 1480 N, så husvagnen drar bilen bakåt med lika stor kraft.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 500 N bakåt.</p></div>",
+    "familj": "Tredje lagen och rörelse",
+    "familjNyckel": "newton3__tredje_lagen_och_rorelse",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "ledtrad": "<p>Frilägg husvagnen. Kraften från bilen ska både övervinna motståndet och ge accelerationen.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1480,
+    "tolerans": 14.8,
+    "svarVardesiffror": 2,
+    "svarEnhet": "N"
+  },
+  {
+    "id": "4.1355",
+    "kap": 4,
+    "omr": "newton3",
+    "niva": "C",
+    "typ": "våg när någon trycker uppåt mot taket",
+    "poang": "(0/1/0)",
+    "t": "<p>Hugo har massan 70 kg och står på en våg som visar kraft i newton. Han trycker med händerna rakt uppåt mot ett lågt tak med kraften 150 N.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 270\" width=\"300\" height=\"270\" role=\"img\" aria-label=\"Hugo står på en våg under ett lågt tak och trycker med båda händerna uppåt mot taket.\" style=\"max-width:100%;height:auto\"><title>Hugo står på en våg under ett lågt tak och trycker med båda händerna uppåt mot taket.</title><rect y=\"0\" width=\"300\" height=\"270\" fill=\"#fff\"/><rect x=\"0\" y=\"0\" width=\"300\" height=\"34\" fill=\"#dfe6ec\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"0\" y=\"250\" width=\"300\" height=\"20\" fill=\"#f3f7fa\"/><line x1=\"0\" y1=\"250\" x2=\"300\" y2=\"250\" stroke=\"#526777\" stroke-width=\"2\"/><rect x=\"100\" y=\"236\" width=\"100\" height=\"14\" rx=\"3\" fill=\"#e9eef3\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"142.0\" y1=\"236.0\" x2=\"146.0\" y2=\"175.5\" stroke=\"#34495e\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"158.0\" y1=\"236.0\" x2=\"154.0\" y2=\"175.5\" stroke=\"#34495e\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"135\" y=\"106.4\" width=\"30\" height=\"73.4\" rx=\"9\" fill=\"#5b9bd5\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"150.0\" cy=\"91.3\" r=\"13\" fill=\"#f1c9a5\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"138.0\" y1=\"115.0\" x2=\"129.0\" y2=\"48.0\" stroke=\"#f1c9a5\" stroke-width=\"6\" stroke-linecap=\"round\"/><ellipse cx=\"129.0\" cy=\"42.0\" rx=\"9\" ry=\"7\" fill=\"#f1c9a5\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"162.0\" y1=\"115.0\" x2=\"171.0\" y2=\"48.0\" stroke=\"#f1c9a5\" stroke-width=\"6\" stroke-linecap=\"round\"/><ellipse cx=\"171.0\" cy=\"42.0\" rx=\"9\" ry=\"7\" fill=\"#f1c9a5\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"232.0\" y=\"219.0\" width=\"32.4\" height=\"19\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"236.0\" y=\"232.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"normal\">våg</text></svg></span><p>Vad visar vågen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}m=70\\ \\mathrm{kg},\\quad F_{\\text{händer}}=150\\ \\mathrm N\\ \\text{uppåt på taket}\\\\\\text{Sökt: vågens utslag }N\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Newtons tredje lag: \\(\\vec F_{A\\text{ på }B}=-\\vec F_{B\\text{ på }A}\\)</p><p>Hugo trycker taket uppåt med 150 N. Då trycker taket Hugo nedåt med 150 N.</p></li><li><p class=\"facit-rubrik\">Newtons första lag: \\(\\vec F_{\\text{res}}=\\vec 0\\): \\(N=F_g+F_{\\text{tak}}\\)</p><div class=\"facit-matte\">\\[N=70\\cdot9{,}82+150\\ \\mathrm N\\approx 837\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Vågen visar normalkraften</p><p>Vågen trycker Hugo uppåt lika mycket som han trycker på vågen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 840 N.</p></div>",
+    "familj": "Kraft och motkraft",
+    "familjNyckel": "newton3__kraft_och_motkraft",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "ledtrad": "<p>Hugo trycker på taket. Åt vilket håll trycker taket på Hugo?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 837.4,
+    "tolerans": 8.374,
+    "svarVardesiffror": 2,
+    "svarEnhet": "N"
+  },
+  {
+    "id": "4.1356",
+    "kap": 4,
+    "omr": "newton3",
+    "niva": "E",
+    "typ": "kraft mellan två magneter som drar i varandra",
+    "poang": "(1/0/0)",
+    "t": "<p>Två magneter A och B ligger på ett bord och drar i varandra. Pilen visar kraften från A på B.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 150\" width=\"440\" height=\"150\" role=\"img\" aria-label=\"Två magneter på ett bord, A till vänster och B till höger. En pil vid B pekar åt vänster mot A och är märkt 0,6 N.\" style=\"max-width:100%;height:auto\"><title>Två magneter på ett bord, A till vänster och B till höger. En pil vid B pekar åt vänster mot A och är märkt 0,6 N.</title><rect y=\"0\" width=\"440\" height=\"150\" fill=\"#fff\"/><rect x=\"0\" y=\"110\" width=\"440\" height=\"40\" fill=\"#f3f7fa\"/><line x1=\"0\" y1=\"110\" x2=\"440\" y2=\"110\" stroke=\"#526777\" stroke-width=\"2\"/><rect x=\"60\" y=\"80\" width=\"40\" height=\"30\" fill=\"#c0392b\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"100\" y=\"80\" width=\"40\" height=\"30\" fill=\"#2e6fb0\" stroke=\"#203746\" stroke-width=\"2\"/><text x=\"80.0\" y=\"101.0\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">N</text><text x=\"120.0\" y=\"101.0\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">S</text><rect x=\"260\" y=\"80\" width=\"40\" height=\"30\" fill=\"#c0392b\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"300\" y=\"80\" width=\"40\" height=\"30\" fill=\"#2e6fb0\" stroke=\"#203746\" stroke-width=\"2\"/><text x=\"280.0\" y=\"101.0\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">N</text><text x=\"320.0\" y=\"101.0\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">S</text><rect x=\"91.4\" y=\"125.0\" width=\"17.3\" height=\"21\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"100.0\" y=\"140.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"normal\">A</text><rect x=\"291.4\" y=\"125.0\" width=\"17.3\" height=\"21\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"300.0\" y=\"140.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"normal\">B</text><line x1=\"260.0\" y1=\"60.0\" x2=\"211.0\" y2=\"60.0\" stroke=\"#a8590b\" stroke-width=\"3\"/><polygon points=\"200.0,60.0 212.0,65.5 212.0,54.5\" fill=\"#a8590b\"/><rect x=\"204.2\" y=\"26.0\" width=\"51.5\" height=\"20\" fill=\"#fff\" opacity=\"0.92\"/><text x=\"230.0\" y=\"40.0\" fill=\"#a8590b\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"normal\">0,6 N</text></svg></span><p>Hur stor är kraften från B på A och åt vilket håll verkar den?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons tredje lag: \\(\\vec F_{A\\text{ på }B}=-\\vec F_{B\\text{ på }A}\\)</p><p>B påverkar A med en lika stor kraft som A påverkar B, men åt motsatt håll.</p></li><li><p class=\"facit-rubrik\">Riktningen</p><p>Kraften på B pekar åt vänster, mot A. Då pekar kraften på A åt höger, mot B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,6 N åt höger.</p></div>",
+    "familj": "Kraft och motkraft",
+    "familjNyckel": "newton3__kraft_och_motkraft",
+    "formaga": [
+      "begrepp"
+    ],
+    "ledtrad": "<p>Kraften på A är motkraften till kraften på B.</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "visaAlternativ": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "alternativ": [
+      {
+        "txt": "0,6 N åt höger",
+        "ratt": true,
+        "kommentar": "Rätt. Lika stor kraft åt motsatt håll, alltså mot B."
+      },
+      {
+        "txt": "0,6 N åt vänster",
+        "ratt": false,
+        "kommentar": "Det är riktningen på kraften på B. Motkraften har motsatt riktning."
+      },
+      {
+        "txt": "1,2 N åt höger",
+        "ratt": false,
+        "kommentar": "Kraft och motkraft är lika stora. Man ska inte addera dem."
+      },
+      {
+        "txt": "Ingen kraft, eftersom bara B rör sig",
+        "ratt": false,
+        "kommentar": "A och B påverkar varandra alltid lika mycket, oavsett vilken av dem som rör sig."
+      }
+    ],
+    "rättSvar": null,
+    "tolerans": null
   },
 {
   "id": "8.649",

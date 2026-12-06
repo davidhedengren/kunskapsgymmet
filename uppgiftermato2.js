@@ -112573,5 +112573,477 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Behöver du veta tecknet på \\(\\sin x\\) för att bestämma \\(\\sin^2x\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.705",
+    "kap": 5,
+    "omr": "polynomekv_hogre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "nollproduktmetoden med en komplex faktor",
+    "t": "<p>Lös ekvationen \\((x-3)(x^2+9)=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden: om \\(A\\cdot B=0\\) är \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[x-3=0\\quad\\text{eller}\\quad x^2+9=0\\]</div></li><li><p class=\"facit-rubrik\">Den första faktorn ger den reella roten</p><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Den andra faktorn: \\(x^2=-9\\) och \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{-9}=\\pm3i\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av \\(x=3i\\)</p><div class=\"facit-matte\">\\[(3i)^2+9=9i^2+9=-9+9=0\\ \\checkmark\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\), \\(x=3i\\) och \\(x=-3i\\).</p></div>",
+    "familj": "Polynomekvationer och komplexa rötter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "uttryck",
+      "uttryck",
+      "uttryck"
+    ],
+    "rättSvar": [
+      "3",
+      "3*i",
+      "-3*i"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>När är en produkt lika med noll? Vilka tal har kvadraten \\(-9\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.706",
+    "kap": 5,
+    "omr": "polynomekv_hogre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "graf som visar den enda reella roten, figur",
+    "t": "<p>Figuren visar grafen till \\(p(x)=x^3-x^2+4x-4\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" role=\"img\" aria-label=\"Grafen till p(x) = x³ − x² + 4x − 4. Den är växande och skär x-axeln bara i punkten x = 1, som är markerad.\" style=\"width:100%;max-width:380px\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"88.9\" y1=\"22.0\" x2=\"88.9\" y2=\"206.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"88.9\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"238.4\" y1=\"22.0\" x2=\"238.4\" y2=\"206.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"238.4\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"313.1\" y1=\"22.0\" x2=\"313.1\" y2=\"206.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"313.1\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"44.0\" y1=\"190.7\" x2=\"358.0\" y2=\"190.7\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"157.6\" y=\"194.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−10</text><line x1=\"44.0\" y1=\"75.7\" x2=\"358.0\" y2=\"75.7\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"157.6\" y=\"79.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">5</text><line x1=\"44.0\" y1=\"37.3\" x2=\"358.0\" y2=\"37.3\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"157.6\" y=\"41.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">10</text><line x1=\"44.0\" y1=\"114.0\" x2=\"366.0\" y2=\"114.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"362.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"163.6\" y1=\"210.0\" x2=\"163.6\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"171.6\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"74.5,205.1 75.4,204.1 76.3,203.2 77.1,202.3 78.0,201.3 78.9,200.4 79.8,199.5 80.6,198.6 81.5,197.8 82.4,196.9 83.2,196.0 84.1,195.2 85.0,194.3 85.9,193.5 86.7,192.6 87.6,191.8 88.5,191.0 89.4,190.2 90.2,189.4 91.1,188.6 92.0,187.8 92.8,187.1 93.7,186.3 94.6,185.6 95.5,184.8 96.3,184.1 97.2,183.3 98.1,182.6 99.0,181.9 99.8,181.2 100.7,180.5 101.6,179.8 102.4,179.1 103.3,178.4 104.2,177.7 105.1,177.1 105.9,176.4 106.8,175.8 107.7,175.1 108.5,174.5 109.4,173.9 110.3,173.2 111.2,172.6 112.0,172.0 112.9,171.4 113.8,170.8 114.6,170.2 115.5,169.6 116.4,169.0 117.3,168.5 118.1,167.9 119.0,167.3 119.9,166.8 120.8,166.2 121.6,165.7 122.5,165.1 123.4,164.6 124.2,164.1 125.1,163.5 126.0,163.0 126.9,162.5 127.7,162.0 128.6,161.5 129.5,161.0 130.4,160.5 131.2,160.0 132.1,159.5 133.0,159.1 133.8,158.6 134.7,158.1 135.6,157.6 136.5,157.2 137.3,156.7 138.2,156.3 139.1,155.8 139.9,155.4 140.8,155.0 141.7,154.5 142.6,154.1 143.4,153.7 144.3,153.2 145.2,152.8 146.1,152.4 146.9,152.0 147.8,151.6 148.7,151.2 149.5,150.8 150.4,150.4 151.3,150.0 152.2,149.6 153.0,149.2 153.9,148.8 154.8,148.4 155.6,148.0 156.5,147.7 157.4,147.3 158.3,146.9 159.1,146.5 160.0,146.2 160.9,145.8 161.8,145.4 162.6,145.1 163.5,144.7 164.4,144.4 165.2,144.0 166.1,143.7 167.0,143.3 167.9,143.0 168.7,142.6 169.6,142.3 170.5,141.9 171.3,141.6 172.2,141.2 173.1,140.9 174.0,140.6 174.8,140.2 175.7,139.9 176.6,139.5 177.4,139.2 178.3,138.9 179.2,138.5 180.1,138.2 180.9,137.9 181.8,137.5 182.7,137.2 183.6,136.9 184.4,136.6 185.3,136.2 186.2,135.9 187.0,135.6 187.9,135.2 188.8,134.9 189.7,134.6 190.5,134.3 191.4,133.9 192.3,133.6 193.2,133.3 194.0,132.9 194.9,132.6 195.8,132.3 196.6,132.0 197.5,131.6 198.4,131.3 199.3,131.0 200.1,130.6 201.0,130.3 201.9,130.0 202.7,129.6 203.6,129.3 204.5,128.9 205.4,128.6 206.2,128.3 207.1,127.9 208.0,127.6 208.8,127.2 209.7,126.9 210.6,126.5 211.5,126.2 212.3,125.8 213.2,125.5 214.1,125.1 215.0,124.7 215.8,124.4 216.7,124.0 217.6,123.6 218.4,123.3 219.3,122.9 220.2,122.5 221.1,122.2 221.9,121.8 222.8,121.4 223.7,121.0 224.5,120.6 225.4,120.2 226.3,119.8 227.2,119.4 228.0,119.0 228.9,118.6 229.8,118.2 230.7,117.8 231.5,117.4 232.4,117.0 233.3,116.6 234.1,116.1 235.0,115.7 235.9,115.3 236.8,114.8 237.6,114.4 238.5,113.9 239.4,113.5 240.2,113.0 241.1,112.6 242.0,112.1 242.9,111.6 243.7,111.2 244.6,110.7 245.5,110.2 246.4,109.7 247.2,109.2 248.1,108.7 249.0,108.2 249.8,107.7 250.7,107.2 251.6,106.7 252.5,106.2 253.3,105.7 254.2,105.1 255.1,104.6 255.9,104.0 256.8,103.5 257.7,102.9 258.6,102.4 259.4,101.8 260.3,101.2 261.2,100.7 262.1,100.1 262.9,99.5 263.8,98.9 264.7,98.3 265.5,97.7 266.4,97.1 267.3,96.4 268.2,95.8 269.0,95.2 269.9,94.5 270.8,93.9 271.6,93.2 272.5,92.6 273.4,91.9 274.3,91.2 275.1,90.5 276.0,89.8 276.9,89.1 277.8,88.4 278.6,87.7 279.5,87.0 280.4,86.3 281.2,85.5 282.1,84.8 283.0,84.0 283.9,83.3 284.7,82.5 285.6,81.7 286.5,81.0 287.3,80.2 288.2,79.4 289.1,78.5 290.0,77.7 290.8,76.9 291.7,76.1 292.6,75.2 293.5,74.4 294.3,73.5 295.2,72.6 296.1,71.8 296.9,70.9 297.8,70.0 298.7,69.1 299.6,68.2 300.4,67.2 301.3,66.3 302.2,65.4 303.1,64.4 303.9,63.4 304.8,62.5 305.7,61.5 306.5,60.5 307.4,59.5 308.3,58.5 309.2,57.5 310.0,56.4 310.9,55.4 311.8,54.3 312.6,53.3 313.5,52.2 314.4,51.1 315.3,50.0 316.1,48.9 317.0,47.8 317.9,46.7 318.7,45.5 319.6,44.4 320.5,43.2 321.4,42.1 322.2,40.9 323.1,39.7 324.0,38.5 324.9,37.3 325.7,36.1 326.6,34.8 327.5,33.6 328.3,32.3 329.2,31.0 330.1,29.8 331.0,28.5 331.8,27.2 332.7,25.8 333.6,24.5 334.4,23.2\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"238.4\" cy=\"114.0\" r=\"4.5\" fill=\"#c8372d\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"305.7\" y=\"56.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">y = p(x)</text></svg></span><p>Lös ekvationen \\(p(x)=0\\) fullständigt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av den reella roten i grafen</p><p>Grafen skär \\(x\\)-axeln bara i \\(x=1\\).</p><div class=\"facit-matte\">\\[p(1)=1-1+4-4=0\\ \\checkmark\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera genom att gruppera termerna</p><div class=\"facit-matte\">\\[x^3-x^2+4x-4=x^2(x-1)+4(x-1)\\]</div><div class=\"facit-matte\">\\[=(x-1)(x^2+4)\\]</div><p>Faktorn \\((x-1)\\) hör till roten \\(x=1\\).</p></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: om \\(A\\cdot B=0\\) är \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[x^2+4=0\\ \\Rightarrow\\ x^2=-4\\ \\Rightarrow\\ x=\\pm2i\\]</div><p>De här två rötterna syns inte i grafen eftersom de inte är reella.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\), \\(x=2i\\) och \\(x=-2i\\).</p></div>",
+    "familj": "Rötter ur grafer och faktorer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "uttryck",
+      "uttryck",
+      "uttryck"
+    ],
+    "rättSvar": [
+      "1",
+      "2*i",
+      "-2*i"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>En rot kan du läsa av. Vilken faktor hör till den? Försök gruppera termerna två och två.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.707",
+    "kap": 5,
+    "omr": "polynomekv_hogre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "låda med given volym: de två andra lösningarna",
+    "t": "<p>Lisa bygger en låda med kvadratisk botten. Bottnens sida är \\(x\\) dm och höjden är 2 dm kortare än sidan. Lådan ska rymma 32 dm³, och hon får ekvationen</p><p>\\[x^3-2x^2-32=0.\\]</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 205\" role=\"img\" aria-label=\"En låda med kvadratisk botten. Bottnens sidor är x decimeter och höjden är x − 2 decimeter.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"203\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M70 90 L110.0 60.0 L240.0 60.0 L200 90 Z\" fill=\"#dfe9f6\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M200 90 L240.0 60.0 L240.0 140.0 L200 170 Z\" fill=\"#d3e0f1\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"70\" y=\"90\" width=\"130\" height=\"80\" fill=\"#eef4fc\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"135.0\" y=\"192.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">x</text><text x=\"232.0\" y=\"169.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">x</text><text x=\"60.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">x − 2</text><line x1=\"66.0\" y1=\"170.0\" x2=\"66.0\" y2=\"90.0\" stroke=\"#2f6fca\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></svg></span><p>Visa att \\(x=4\\) är en lösning och bestäm ekvationens två andra lösningar.</p>",
+    "kgInstruktion": "Skriv sqrt(7) för √7.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen: volym = bottenarea · höjd</p><div class=\"facit-matte\">\\[x\\cdot x\\cdot(x-2)=32\\ \\Rightarrow\\ x^3-2x^2-32=0\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[4^3-2\\cdot4^2-32=64-32-32=0\\ \\checkmark\\]</div></li><li><p class=\"facit-rubrik\">Dividera med faktorn \\((x-4)\\)</p><p>Polynomdivision ger</p><div class=\"facit-matte\">\\[\\frac{x^3-2x^2-32}{x-4}=x^2+2x+8\\]</div><div class=\"facit-matte\">\\[(x-4)(x^2+2x+8)=x^3-2x^2-32\\ \\checkmark\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\) med \\(p=2,\\ q=8\\)</p><div class=\"facit-matte\">\\[x=-1\\pm\\sqrt{1-8}=-1\\pm\\sqrt{-7}\\]</div><div class=\"facit-matte\">\\[x=-1\\pm i\\sqrt7\\]</div></li><li><p class=\"facit-rubrik\">Tolka</p><p>Lådans sida är 4 dm. De två andra lösningarna är inte reella och kan inte vara mått.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1+i\\sqrt7\\) och \\(x=-1-i\\sqrt7\\). Lådans sida är 4 dm.</p></div>",
+    "familj": "Polynomekvationer och komplexa rötter",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "uttryck",
+      "uttryck"
+    ],
+    "rättSvar": [
+      "-1+i*sqrt(7)",
+      "-1-i*sqrt(7)"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Om \\(x=4\\) är en lösning är \\((x-4)\\) en faktor. Dividera och lös andragradsekvationen som blir kvar.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.708",
+    "kap": 5,
+    "omr": "polynomekv_hogre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "antal reella rötter hos ett femtegradspolynom",
+    "t": "<p>Ett femtegradspolynom med reella koefficienter har rötterna \\(2i\\) och \\(1-i\\). Hur många reella rötter har polynomet, räknat med multiplicitet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett femtegradspolynom har fem rötter</p><p>Rötterna räknas med multiplicitet, och komplexa rötter räknas med.</p></li><li><p class=\"facit-rubrik\">Reella koefficienter: icke-reella rötter kommer i konjugatpar \\(a\\pm bi\\)</p><p>Därför är också \\(-2i\\) och \\(1+i\\) rötter.</p><div class=\"facit-matte\">\\[2i,\\ -2i,\\ 1-i,\\ 1+i\\]</div></li><li><p class=\"facit-rubrik\">Räkna de rötter som är kvar</p><div class=\"facit-matte\">\\[5-4=1\\]</div><p>Den sista roten måste vara reell. Annars skulle också dess konjugat vara en rot, och då blir rötterna sex.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Polynomet har 1 reell rot.</p></div>",
+    "familj": "Polynomekvationer och komplexa rötter",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka fler rötter måste finnas när koefficienterna är reella? Hur många rötter har ett femtegradspolynom?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.709",
+    "kap": 5,
+    "omr": "polynomekv_hogre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "substitution t = z²: reella och imaginära rötter",
+    "t": "<p>Lös ekvationen \\(z^4+3z^2-4=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(t=z^2\\)</p><div class=\"facit-matte\">\\[t^2+3t-4=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(t=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\) med \\(p=3,\\ q=-4\\)</p><div class=\"facit-matte\">\\[t=-\\frac32\\pm\\sqrt{\\frac94+4}=-\\frac32\\pm\\frac52\\]</div><div class=\"facit-matte\">\\[t=1\\quad\\text{eller}\\quad t=-4\\]</div></li><li><p class=\"facit-rubrik\">Gå tillbaka till \\(z\\)</p><div class=\"facit-matte\">\\[z^2=1\\ \\Rightarrow\\ z=\\pm1\\]</div><div class=\"facit-matte\">\\[z^2=-4\\ \\Rightarrow\\ z=\\pm2i\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av \\(z=2i\\)</p><div class=\"facit-matte\">\\[(2i)^4+3(2i)^2-4=16-12-4=0\\ \\checkmark\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=\\pm1\\) och \\(z=\\pm2i\\).</p></div>",
+    "familj": "Polynomekvationer och komplexa rötter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "uttryck",
+      "uttryck",
+      "uttryck",
+      "uttryck"
+    ],
+    "rättSvar": [
+      "1",
+      "-1",
+      "2*i",
+      "-2*i"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "z",
+      "z",
+      "z",
+      "z"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Ekvationen innehåller bara \\(z^4\\) och \\(z^2\\). Vad händer om du kallar \\(z^2\\) för \\(t\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.710",
+    "kap": 5,
+    "omr": "polynomekv_hogre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: vilket polynom har nollställena 1, i och −i",
+    "t": "<p>Vilket polynom har nollställena \\(1\\), \\(i\\) och \\(-i\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorsatsen: roten \\(a\\) ger faktorn \\((x-a)\\)</p><div class=\"facit-matte\">\\[(x-1)(x-i)(x+i)\\]</div></li><li><p class=\"facit-rubrik\">Konjugaten ger en reell andragradsfaktor</p><div class=\"facit-matte\">\\[(x-i)(x+i)=x^2-i^2=x^2+1\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ut</p><div class=\"facit-matte\">\\[(x-1)(x^2+1)=x^3+x-x^2-1\\]</div><div class=\"facit-matte\">\\[=x^3-x^2+x-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^3-x^2+x-1\\).</p></div>",
+    "familj": "Polynomekvationer och komplexa rötter",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(x^3-x^2+x-1\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(x^3-x^2+x-1\\)",
+        "ratt": true,
+        "kommentar": "Det är \\((x-1)(x^2+1)\\). Faktorn \\(x^2+1\\) ger \\(\\pm i\\)."
+      },
+      {
+        "txt": "\\(x^3+x^2+x+1\\)",
+        "ratt": false,
+        "kommentar": "Det är \\((x+1)(x^2+1)\\), så den reella roten är \\(-1\\), inte \\(1\\)."
+      },
+      {
+        "txt": "\\(x^3-1\\)",
+        "ratt": false,
+        "kommentar": "\\(1\\) är en rot, men \\(i^3-1=-i-1\\ne0\\)."
+      },
+      {
+        "txt": "\\(x^3-x^2-x+1\\)",
+        "ratt": false,
+        "kommentar": "Det är \\((x-1)^2(x+1)\\), med rötterna \\(1\\), \\(1\\) och \\(-1\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka faktorer hör till nollställena? Vad blir \\((x-i)(x+i)\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.711",
+    "kap": 5,
+    "omr": "polynomekv_hogre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "reella och icke-reella rötter ur en graf, figur",
+    "t": "<p>Figuren visar grafen till ett fjärdegradspolynom \\(p(x)\\) med reella koefficienter. Båda nollställena i figuren är enkla.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" role=\"img\" aria-label=\"Grafen till ett fjärdegradspolynom. Den skär x-axeln i x = −1 och x = 2 och har ett minsta värde strax under −1 mellan dem.\" style=\"width:100%;max-width:380px\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"102.9\" y1=\"22.0\" x2=\"102.9\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"102.9\" y=\"161.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"233.7\" y1=\"22.0\" x2=\"233.7\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"233.7\" y=\"161.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"299.1\" y1=\"22.0\" x2=\"299.1\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"299.1\" y=\"161.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"44.0\" y1=\"178.6\" x2=\"358.0\" y2=\"178.6\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"162.3\" y=\"182.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2</text><line x1=\"44.0\" y1=\"109.0\" x2=\"358.0\" y2=\"109.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"162.3\" y=\"113.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"44.0\" y1=\"74.2\" x2=\"358.0\" y2=\"74.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"162.3\" y=\"78.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"44.0\" y1=\"39.4\" x2=\"358.0\" y2=\"39.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"162.3\" y=\"43.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6</text><line x1=\"44.0\" y1=\"143.8\" x2=\"366.0\" y2=\"143.8\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"362.0\" y=\"135.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"168.3\" y1=\"200.0\" x2=\"168.3\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"176.3\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"48.4,22.6 49.2,26.3 50.1,29.9 51.0,33.4 51.8,36.9 52.7,40.3 53.6,43.6 54.5,46.8 55.3,50.0 56.2,53.1 57.1,56.1 58.0,59.1 58.8,62.0 59.7,64.9 60.6,67.7 61.4,70.4 62.3,73.0 63.2,75.6 64.1,78.2 64.9,80.6 65.8,83.1 66.7,85.4 67.5,87.7 68.4,90.0 69.3,92.2 70.2,94.3 71.0,96.4 71.9,98.4 72.8,100.4 73.7,102.4 74.5,104.3 75.4,106.1 76.3,107.9 77.1,109.6 78.0,111.3 78.9,113.0 79.8,114.6 80.6,116.2 81.5,117.7 82.4,119.2 83.2,120.6 84.1,122.0 85.0,123.4 85.9,124.7 86.7,126.0 87.6,127.3 88.5,128.5 89.4,129.6 90.2,130.8 91.1,131.9 92.0,133.0 92.8,134.0 93.7,135.0 94.6,136.0 95.5,136.9 96.3,137.8 97.2,138.7 98.1,139.6 98.9,140.4 99.8,141.2 100.7,142.0 101.6,142.7 102.4,143.4 103.3,144.1 104.2,144.8 105.1,145.5 105.9,146.1 106.8,146.7 107.7,147.3 108.5,147.8 109.4,148.4 110.3,148.9 111.2,149.4 112.0,149.9 112.9,150.3 113.8,150.8 114.7,151.2 115.5,151.6 116.4,152.0 117.3,152.4 118.1,152.7 119.0,153.1 119.9,153.4 120.8,153.7 121.6,154.0 122.5,154.3 123.4,154.6 124.2,154.8 125.1,155.1 126.0,155.3 126.9,155.6 127.7,155.8 128.6,156.0 129.5,156.2 130.4,156.4 131.2,156.6 132.1,156.8 133.0,156.9 133.8,157.1 134.7,157.2 135.6,157.4 136.5,157.5 137.3,157.7 138.2,157.8 139.1,157.9 139.9,158.0 140.8,158.2 141.7,158.3 142.6,158.4 143.4,158.5 144.3,158.6 145.2,158.7 146.1,158.8 146.9,158.9 147.8,159.0 148.7,159.1 149.5,159.2 150.4,159.2 151.3,159.3 152.2,159.4 153.0,159.5 153.9,159.6 154.8,159.7 155.6,159.8 156.5,159.9 157.4,159.9 158.3,160.0 159.1,160.1 160.0,160.2 160.9,160.3 161.8,160.4 162.6,160.5 163.5,160.6 164.4,160.7 165.2,160.8 166.1,160.9 167.0,161.0 167.9,161.1 168.7,161.3 169.6,161.4 170.5,161.5 171.3,161.6 172.2,161.8 173.1,161.9 174.0,162.0 174.8,162.2 175.7,162.3 176.6,162.5 177.5,162.6 178.3,162.8 179.2,162.9 180.1,163.1 180.9,163.3 181.8,163.4 182.7,163.6 183.6,163.8 184.4,164.0 185.3,164.2 186.2,164.4 187.0,164.6 187.9,164.8 188.8,165.0 189.7,165.2 190.5,165.4 191.4,165.6 192.3,165.8 193.2,166.1 194.0,166.3 194.9,166.5 195.8,166.8 196.6,167.0 197.5,167.3 198.4,167.5 199.3,167.8 200.1,168.0 201.0,168.3 201.9,168.5 202.7,168.8 203.6,169.1 204.5,169.3 205.4,169.6 206.2,169.9 207.1,170.2 208.0,170.4 208.8,170.7 209.7,171.0 210.6,171.3 211.5,171.6 212.3,171.9 213.2,172.2 214.1,172.4 215.0,172.7 215.8,173.0 216.7,173.3 217.6,173.6 218.4,173.9 219.3,174.2 220.2,174.5 221.1,174.8 221.9,175.0 222.8,175.3 223.7,175.6 224.5,175.9 225.4,176.2 226.3,176.4 227.2,176.7 228.0,177.0 228.9,177.2 229.8,177.5 230.7,177.8 231.5,178.0 232.4,178.2 233.3,178.5 234.1,178.7 235.0,178.9 235.9,179.2 236.8,179.4 237.6,179.6 238.5,179.8 239.4,180.0 240.2,180.1 241.1,180.3 242.0,180.5 242.9,180.6 243.7,180.8 244.6,180.9 245.5,181.0 246.4,181.1 247.2,181.2 248.1,181.3 249.0,181.4 249.8,181.4 250.7,181.4 251.6,181.5 252.5,181.5 253.3,181.5 254.2,181.5 255.1,181.4 255.9,181.4 256.8,181.3 257.7,181.2 258.6,181.1 259.4,181.0 260.3,180.8 261.2,180.6 262.1,180.4 262.9,180.2 263.8,180.0 264.7,179.7 265.5,179.5 266.4,179.1 267.3,178.8 268.2,178.5 269.0,178.1 269.9,177.7 270.8,177.2 271.6,176.8 272.5,176.3 273.4,175.7 274.3,175.2 275.1,174.6 276.0,174.0 276.9,173.4 277.8,172.7 278.6,172.0 279.5,171.2 280.4,170.4 281.2,169.6 282.1,168.8 283.0,167.9 283.9,166.9 284.7,166.0 285.6,165.0 286.5,163.9 287.4,162.8 288.2,161.7 289.1,160.5 290.0,159.3 290.8,158.1 291.7,156.8 292.6,155.4 293.5,154.0 294.3,152.6 295.2,151.1 296.1,149.6 296.9,148.0 297.8,146.4 298.7,144.7 299.6,142.9 300.4,141.1 301.3,139.3 302.2,137.4 303.1,135.4 303.9,133.4 304.8,131.3 305.7,129.2 306.5,127.0 307.4,124.8 308.3,122.5 309.2,120.1 310.0,117.7 310.9,115.2 311.8,112.6 312.6,110.0 313.5,107.3 314.4,104.5 315.3,101.7 316.1,98.8 317.0,95.8 317.9,92.7 318.8,89.6 319.6,86.4 320.5,83.2 321.4,79.8 322.2,76.4 323.1,72.9 324.0,69.3 324.9,65.7 325.7,61.9 326.6,58.1 327.5,54.2 328.3,50.2 329.2,46.2 330.1,42.0 331.0,37.8 331.8,33.4 332.7,29.0 333.6,24.5\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"102.9\" cy=\"143.8\" r=\"4.5\" fill=\"#c8372d\" stroke=\"#c8372d\" stroke-width=\"2\"/><circle cx=\"299.1\" cy=\"143.8\" r=\"4.5\" fill=\"#c8372d\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"318.7\" y=\"56.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">y = p(x)</text></svg></span><p>Hur många reella och hur många icke-reella rötter har ekvationen \\(p(x)=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett fjärdegradspolynom har fyra rötter</p><p>Rötterna räknas med multiplicitet.</p></li><li><p class=\"facit-rubrik\">Reella rötter syns där grafen skär \\(x\\)-axeln</p><p>Grafen skär axeln i \\(x=-1\\) och \\(x=2\\). Det ger två reella rötter.</p></li><li><p class=\"facit-rubrik\">Resten är icke-reella</p><div class=\"facit-matte\">\\[4-2=2\\]</div><p>De två bildar ett konjugatpar, eftersom koefficienterna är reella.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 reella och 2 icke-reella rötter.</p></div>",
+    "familj": "Rötter ur grafer och faktorer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      2,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "reella",
+      "icke-reella"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många rötter har en fjärdegradsekvation? Vilka av dem syns i grafen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.712",
+    "kap": 5,
+    "omr": "polynomekv_hogre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "sparande: räntan ur en tredjegradsekvation med GeoGebra",
+    "t": "<p>Mira sätter in 10 000 kr på ett sparkonto i början av varje år under fyra år. Direkt efter den fjärde insättningen finns 42 000 kr på kontot. Med förändringsfaktorn \\(x\\) gäller</p><p>\\[10\\,000(x^3+x^2+x+1)=42\\,000.\\]</p><p>Hur hög är räntan? Använd GeoGebra.</p>",
+    "kgInstruktion": "Avrunda till en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förstå ekvationen</p><p>Den första insättningen har vuxit i tre år, den andra i två och den tredje i ett år.</p><p>Dela båda leden med 10 000.</p><div class=\"facit-matte\">\\[x^3+x^2+x+1=4{,}2\\]</div></li><li><p class=\"facit-rubrik\">Lös i GeoGebra</p><p>Skriv <code>Lös(x^3+x^2+x+1=4.2)</code> eller rita \\(y=x^3+x^2+x+1\\) och \\(y=4{,}2\\) och använd Skärning.</p><div class=\"facit-matte\">\\[x\\approx1{,}0326\\]</div><p>Ekvationen har bara en reell lösning. De två andra är icke-reella.</p></li><li><p class=\"facit-rubrik\">Förändringsfaktorn ger räntan</p><div class=\"facit-matte\">\\[1{,}0326-1=0{,}0326\\approx3{,}3\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Räntan är ungefär 3,3 %.</p></div>",
+    "familj": "Rötter ur grafer och faktorer",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3.3,
+    "tolerans": 0.05,
+    "svarEnhet": "%",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur får du räntan ur förändringsfaktorn \\(x\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.713",
+    "kap": 5,
+    "omr": "polynomekv_hogre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bryt ut z: tredjegradsekvation utan konstantterm",
+    "t": "<p>Lös ekvationen \\(z^3-2z^2+2z=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(z\\), som finns i alla termer</p><div class=\"facit-matte\">\\[z(z^2-2z+2)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: om \\(A\\cdot B=0\\) är \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[z=0\\quad\\text{eller}\\quad z^2-2z+2=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(z=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\) med \\(p=-2,\\ q=2\\)</p><div class=\"facit-matte\">\\[z=1\\pm\\sqrt{1-2}=1\\pm\\sqrt{-1}\\]</div><div class=\"facit-matte\">\\[z=1\\pm i\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av \\(z=1+i\\)</p><div class=\"facit-matte\">\\[(1+i)^2=2i\\]</div><div class=\"facit-matte\">\\[z^2-2z+2=2i-2-2i+2=0\\ \\checkmark\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=0\\), \\(z=1+i\\) och \\(z=1-i\\).</p></div>",
+    "familj": "Polynomekvationer och komplexa rötter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "uttryck",
+      "uttryck",
+      "uttryck"
+    ],
+    "rättSvar": [
+      "0",
+      "1+i",
+      "1-i"
+    ],
+    "tolerans": [
+      null,
+      null,
+      null
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "z",
+      "z",
+      "z"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Alla termer innehåller \\(z\\). Vad kan du bryta ut?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.714",
+    "kap": 5,
+    "omr": "polynomekv_hogre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "faktorsatsen: är x − 2 en faktor?",
+    "t": "<p>Är \\(x-2\\) en faktor i \\(p(x)=x^3-3x^2+4x-12\\)? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorsatsen: \\(x-a\\) är en faktor om och endast om \\(p(a)=0\\)</p><div class=\"facit-matte\">\\[p(2)=2^3-3\\cdot2^2+4\\cdot2-12\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut</p><div class=\"facit-matte\">\\[p(2)=8-12+8-12=-8\\ne0\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>\\(x-2\\) är inte en faktor. Däremot är \\(p(3)=27-27+12-12=0\\), så \\(x-3\\) är en faktor: \\(p(x)=(x-3)(x^2+4)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, \\(x-2\\) är inte en faktor eftersom \\(p(2)=-8\\ne0\\).</p></div>",
+    "familj": "Rötter ur grafer och faktorer",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Nej, eftersom \\(p(2)=-8\\ne0\\).",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Nej, eftersom \\(p(2)=-8\\ne0\\).",
+        "ratt": true,
+        "kommentar": "Enligt faktorsatsen är \\(x-2\\) en faktor bara om \\(p(2)=0\\)."
+      },
+      {
+        "txt": "Ja, eftersom 2 delar konstanttermen \\(-12\\).",
+        "ratt": false,
+        "kommentar": "Det gäller för alla heltalsrötter, men det räcker inte. Man måste kontrollera att \\(p(2)=0\\)."
+      },
+      {
+        "txt": "Ja, eftersom \\(p(2)=0\\).",
+        "ratt": false,
+        "kommentar": "Räkna igen: \\(8-12+8-12=-8\\)."
+      },
+      {
+        "txt": "Nej, ett tredjegradspolynom kan inte ha en faktor av formen \\(x-a\\).",
+        "ratt": false,
+        "kommentar": "Ett tredjegradspolynom med reella koefficienter har alltid minst en reell rot och därmed en sådan faktor."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad ska \\(p(2)\\) vara om \\(x-2\\) är en faktor?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

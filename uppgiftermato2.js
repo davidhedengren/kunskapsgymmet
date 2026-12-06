@@ -112229,5 +112229,349 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vilken vinkel får du i sinus när \\(x=15^\\circ\\)? Den har ett exakt värde.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.726",
+    "kap": 1,
+    "omr": "trig_identiteter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: vilket uttryck är lika med cos²x",
+    "t": "<p>Vilket uttryck är lika med \\(\\cos^2x\\) för alla \\(x\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><p>Sambandet gäller för alla vinklar \\(x\\).</p></li><li><p class=\"facit-rubrik\">Flytta \\(\\sin^2x\\) till högerledet</p><div class=\"facit-matte\">\\[\\cos^2x=1-\\sin^2x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=30^\\circ\\)</p><div class=\"facit-matte\">\\[1-\\sin^230^\\circ=1-\\left(\\tfrac12\\right)^2=\\tfrac34\\]</div><div class=\"facit-matte\">\\[\\cos^230^\\circ=\\left(\\tfrac{\\sqrt3}2\\right)^2=\\tfrac34\\ \\checkmark\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos^2x=1-\\sin^2x\\).</p></div>",
+    "familj": "Trigonometriska ettan och identiteter",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(1-\\sin^2x\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(1-\\sin^2x\\)",
+        "ratt": true,
+        "kommentar": "Ur \\(\\sin^2x+\\cos^2x=1\\) får man \\(\\cos^2x=1-\\sin^2x\\)."
+      },
+      {
+        "txt": "\\(\\sin^2x-1\\)",
+        "ratt": false,
+        "kommentar": "Tecknen är omvända. För \\(x=0^\\circ\\) blir uttrycket \\(-1\\), men \\(\\cos^20^\\circ=1\\)."
+      },
+      {
+        "txt": "\\(1-\\sin x\\)",
+        "ratt": false,
+        "kommentar": "Sinus är inte kvadrerad. För \\(x=30^\\circ\\) blir det 0,5, men \\(\\cos^230^\\circ=0{,}75\\)."
+      },
+      {
+        "txt": "\\((1-\\sin x)^2\\)",
+        "ratt": false,
+        "kommentar": "Det är inte samma sak som \\(1-\\sin^2x\\). För \\(x=30^\\circ\\) blir det 0,25, men \\(\\cos^230^\\circ=0{,}75\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket samband gäller alltid mellan \\(\\sin^2x\\) och \\(\\cos^2x\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.727",
+    "kap": 1,
+    "omr": "trig_identiteter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "pröva ett påstående: sin v = 0,5 och cos v = 0,8",
+    "t": "<p>Ella påstår att det finns en vinkel \\(v\\) där \\(\\sin v=0{,}5\\) och \\(\\cos v=0{,}8\\). Kan det stämma? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><p>Om Ella har rätt måste \\(0{,}5^2+0{,}8^2\\) bli 1.</p></li><li><p class=\"facit-rubrik\">Räkna ut summan av kvadraterna</p><div class=\"facit-matte\">\\[0{,}5^2+0{,}8^2=0{,}25+0{,}64=0{,}89\\]</div></li><li><p class=\"facit-rubrik\">Summan är inte 1</p><p>Därför finns ingen sådan vinkel. Med \\(\\sin v=0{,}5\\) måste \\(\\cos v=\\pm\\sqrt{0{,}75}\\approx\\pm0{,}87\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, det kan inte stämma eftersom \\(0{,}5^2+0{,}8^2=0{,}89\\ne1\\).</p></div>",
+    "familj": "Trigonometriska ettan och identiteter",
+    "formaga": [
+      "resonemang",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Nej, \\(\\sin^2v+\\cos^2v\\) blir inte 1.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Nej, \\(\\sin^2v+\\cos^2v\\) blir inte 1.",
+        "ratt": true,
+        "kommentar": "\\(0{,}5^2+0{,}8^2=0{,}25+0{,}64=0{,}89\\), men summan ska vara 1 för alla vinklar."
+      },
+      {
+        "txt": "Ja, båda värdena ligger mellan −1 och 1.",
+        "ratt": false,
+        "kommentar": "Det är nödvändigt men räcker inte. Värdena måste också uppfylla trigonometriska ettan."
+      },
+      {
+        "txt": "Ja, om \\(v\\) är en spetsig vinkel.",
+        "ratt": false,
+        "kommentar": "Trigonometriska ettan gäller för alla vinklar, även spetsiga, och här blir summan 0,89."
+      },
+      {
+        "txt": "Nej, sinus och cosinus kan aldrig vara positiva samtidigt.",
+        "ratt": false,
+        "kommentar": "I första kvadranten är både sinus och cosinus positiva."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad blir \\(\\sin^2v+\\cos^2v\\) med Ellas värden?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.728",
+    "kap": 1,
+    "omr": "trig_identiteter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "skärningspunkter mellan y = sin²x och y = cos²x, graf",
+    "t": "<p>Figuren visar graferna till \\(y=\\sin^2x\\) och \\(y=\\cos^2x\\). De skär varandra i två punkter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" role=\"img\" aria-label=\"Graferna till y = sin²x och y = cos²x för x från 0° till 180°. Båda kurvorna går mellan 0 och 1. De skär varandra i två punkter, vid x = 45° och x = 135°.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"123.1\" y1=\"22.0\" x2=\"123.1\" y2=\"186.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"123.1\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">45°</text><line x1=\"202.2\" y1=\"22.0\" x2=\"202.2\" y2=\"186.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"202.2\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">90°</text><line x1=\"281.3\" y1=\"22.0\" x2=\"281.3\" y2=\"186.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"281.3\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">135°</text><line x1=\"360.4\" y1=\"22.0\" x2=\"360.4\" y2=\"186.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"360.4\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">180°</text><line x1=\"44.0\" y1=\"49.3\" x2=\"378.0\" y2=\"49.3\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"53.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"186.0\" x2=\"386.0\" y2=\"186.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"382.0\" y=\"178.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"44.0\" y1=\"190.0\" x2=\"44.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"44.0,186.0 44.9,186.0 45.9,186.0 46.8,185.9 47.7,185.8 48.6,185.7 49.6,185.6 50.5,185.4 51.4,185.3 52.4,185.1 53.3,184.8 54.2,184.6 55.1,184.3 56.1,184.0 57.0,183.7 57.9,183.4 58.8,183.1 59.8,182.7 60.7,182.3 61.6,181.9 62.6,181.4 63.5,180.9 64.4,180.5 65.3,180.0 66.3,179.4 67.2,178.9 68.1,178.3 69.0,177.7 70.0,177.1 70.9,176.5 71.8,175.8 72.8,175.2 73.7,174.5 74.6,173.8 75.5,173.0 76.5,172.3 77.4,171.5 78.3,170.7 79.3,169.9 80.2,169.1 81.1,168.3 82.0,167.4 83.0,166.5 83.9,165.7 84.8,164.8 85.8,163.8 86.7,162.9 87.6,161.9 88.5,161.0 89.5,160.0 90.4,159.0 91.3,158.0 92.2,157.0 93.2,155.9 94.1,154.9 95.0,153.8 96.0,152.7 96.9,151.7 97.8,150.6 98.7,149.5 99.7,148.3 100.6,147.2 101.5,146.1 102.4,144.9 103.4,143.8 104.3,142.6 105.2,141.4 106.2,140.2 107.1,139.0 108.0,137.8 108.9,136.6 109.9,135.4 110.8,134.2 111.7,133.0 112.7,131.7 113.6,130.5 114.5,129.3 115.4,128.0 116.4,126.8 117.3,125.5 118.2,124.3 119.2,123.0 120.1,121.8 121.0,120.5 121.9,119.3 122.9,118.0 123.8,116.7 124.7,115.5 125.6,114.2 126.6,113.0 127.5,111.7 128.4,110.5 129.4,109.2 130.3,108.0 131.2,106.7 132.1,105.5 133.1,104.2 134.0,103.0 134.9,101.8 135.9,100.6 136.8,99.3 137.7,98.1 138.6,96.9 139.6,95.7 140.5,94.5 141.4,93.4 142.3,92.2 143.3,91.0 144.2,89.9 145.1,88.7 146.1,87.6 147.0,86.5 147.9,85.4 148.8,84.2 149.8,83.2 150.7,82.1 151.6,81.0 152.6,80.0 153.5,78.9 154.4,77.9 155.3,76.9 156.3,75.9 157.2,74.9 158.1,73.9 159.0,72.9 160.0,72.0 160.9,71.1 161.8,70.2 162.8,69.3 163.7,68.4 164.6,67.5 165.5,66.7 166.5,65.8 167.4,65.0 168.3,64.2 169.2,63.5 170.2,62.7 171.1,62.0 172.0,61.2 173.0,60.5 173.9,59.9 174.8,59.2 175.7,58.6 176.7,57.9 177.6,57.3 178.5,56.8 179.5,56.2 180.4,55.7 181.3,55.1 182.2,54.6 183.2,54.2 184.1,53.7 185.0,53.3 185.9,52.9 186.9,52.5 187.8,52.1 188.7,51.8 189.7,51.4 190.6,51.1 191.5,50.9 192.4,50.6 193.4,50.4 194.3,50.2 195.2,50.0 196.2,49.8 197.1,49.7 198.0,49.6 198.9,49.5 199.9,49.4 200.8,49.4 201.7,49.3 202.7,49.3 203.6,49.4 204.5,49.4 205.4,49.5 206.4,49.6 207.3,49.7 208.2,49.8 209.1,50.0 210.1,50.2 211.0,50.4 211.9,50.6 212.9,50.9 213.8,51.1 214.7,51.4 215.6,51.7 216.6,52.1 217.5,52.5 218.4,52.8 219.3,53.3 220.3,53.7 221.2,54.1 222.1,54.6 223.1,55.1 224.0,55.6 224.9,56.2 225.8,56.7 226.8,57.3 227.7,57.9 228.6,58.5 229.6,59.2 230.5,59.8 231.4,60.5 232.3,61.2 233.3,61.9 234.2,62.7 235.1,63.4 236.0,64.2 237.0,65.0 237.9,65.8 238.8,66.6 239.8,67.5 240.7,68.3 241.6,69.2 242.5,70.1 243.5,71.0 244.4,71.9 245.3,72.9 246.3,73.8 247.2,74.8 248.1,75.8 249.0,76.8 250.0,77.8 250.9,78.9 251.8,79.9 252.8,81.0 253.7,82.0 254.6,83.1 255.5,84.2 256.5,85.3 257.4,86.4 258.3,87.5 259.2,88.7 260.2,89.8 261.1,91.0 262.0,92.1 263.0,93.3 263.9,94.5 264.8,95.7 265.7,96.9 266.7,98.1 267.6,99.3 268.5,100.5 269.5,101.7 270.4,102.9 271.3,104.2 272.2,105.4 273.2,106.6 274.1,107.9 275.0,109.1 275.9,110.4 276.9,111.6 277.8,112.9 278.7,114.2 279.7,115.4 280.6,116.7 281.5,117.9 282.4,119.2 283.4,120.4 284.3,121.7 285.2,123.0 286.1,124.2 287.1,125.5 288.0,126.7 288.9,128.0 289.9,129.2 290.8,130.4 291.7,131.7 292.6,132.9 293.6,134.1 294.5,135.4 295.4,136.6 296.4,137.8 297.3,139.0 298.2,140.2 299.1,141.3 300.1,142.5 301.0,143.7 301.9,144.9 302.9,146.0 303.8,147.1 304.7,148.3 305.6,149.4 306.6,150.5 307.5,151.6 308.4,152.7 309.3,153.8 310.3,154.8 311.2,155.9 312.1,156.9 313.1,157.9 314.0,158.9 314.9,159.9 315.8,160.9 316.8,161.9 317.7,162.8 318.6,163.8 319.6,164.7 320.5,165.6 321.4,166.5 322.3,167.4 323.3,168.2 324.2,169.1 325.1,169.9 326.0,170.7 327.0,171.5 327.9,172.2 328.8,173.0 329.8,173.7 330.7,174.4 331.6,175.1 332.5,175.8 333.5,176.4 334.4,177.1 335.3,177.7 336.2,178.3 337.2,178.9 338.1,179.4 339.0,179.9 340.0,180.4 340.9,180.9 341.8,181.4 342.7,181.8 343.7,182.3 344.6,182.7 345.5,183.0 346.5,183.4 347.4,183.7 348.3,184.0 349.2,184.3 350.2,184.6 351.1,184.8 352.0,185.1 352.9,185.2 353.9,185.4 354.8,185.6 355.7,185.7 356.7,185.8 357.6,185.9 358.5,186.0 359.4,186.0 360.4,186.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"44.0,49.3 44.9,49.3 45.9,49.4 46.8,49.4 47.7,49.5 48.6,49.6 49.6,49.8 50.5,49.9 51.4,50.1 52.4,50.3 53.3,50.5 54.2,50.7 55.1,51.0 56.1,51.3 57.0,51.6 57.9,51.9 58.8,52.3 59.8,52.7 60.7,53.1 61.6,53.5 62.6,53.9 63.5,54.4 64.4,54.9 65.3,55.4 66.3,55.9 67.2,56.5 68.1,57.0 69.0,57.6 70.0,58.2 70.9,58.9 71.8,59.5 72.8,60.2 73.7,60.9 74.6,61.6 75.5,62.3 76.5,63.1 77.4,63.8 78.3,64.6 79.3,65.4 80.2,66.2 81.1,67.1 82.0,67.9 83.0,68.8 83.9,69.7 84.8,70.6 85.8,71.5 86.7,72.4 87.6,73.4 88.5,74.4 89.5,75.3 90.4,76.3 91.3,77.3 92.2,78.4 93.2,79.4 94.1,80.4 95.0,81.5 96.0,82.6 96.9,83.7 97.8,84.8 98.7,85.9 99.7,87.0 100.6,88.1 101.5,89.3 102.4,90.4 103.4,91.6 104.3,92.7 105.2,93.9 106.2,95.1 107.1,96.3 108.0,97.5 108.9,98.7 109.9,99.9 110.8,101.1 111.7,102.4 112.7,103.6 113.6,104.8 114.5,106.1 115.4,107.3 116.4,108.6 117.3,109.8 118.2,111.1 119.2,112.3 120.1,113.6 121.0,114.8 121.9,116.1 122.9,117.3 123.8,118.6 124.7,119.9 125.6,121.1 126.6,122.4 127.5,123.6 128.4,124.9 129.4,126.1 130.3,127.4 131.2,128.6 132.1,129.9 133.1,131.1 134.0,132.3 134.9,133.6 135.9,134.8 136.8,136.0 137.7,137.2 138.6,138.4 139.6,139.6 140.5,140.8 141.4,142.0 142.3,143.1 143.3,144.3 144.2,145.5 145.1,146.6 146.1,147.7 147.0,148.9 147.9,150.0 148.8,151.1 149.8,152.2 150.7,153.3 151.6,154.3 152.6,155.4 153.5,156.4 154.4,157.5 155.3,158.5 156.3,159.5 157.2,160.5 158.1,161.4 159.0,162.4 160.0,163.3 160.9,164.3 161.8,165.2 162.8,166.1 163.7,167.0 164.6,167.8 165.5,168.7 166.5,169.5 167.4,170.3 168.3,171.1 169.2,171.9 170.2,172.6 171.1,173.4 172.0,174.1 173.0,174.8 173.9,175.5 174.8,176.1 175.7,176.8 176.7,177.4 177.6,178.0 178.5,178.6 179.5,179.1 180.4,179.7 181.3,180.2 182.2,180.7 183.2,181.2 184.1,181.6 185.0,182.1 185.9,182.5 186.9,182.9 187.8,183.2 188.7,183.6 189.7,183.9 190.6,184.2 191.5,184.5 192.4,184.7 193.4,185.0 194.3,185.2 195.2,185.3 196.2,185.5 197.1,185.6 198.0,185.8 198.9,185.9 199.9,185.9 200.8,186.0 201.7,186.0 202.7,186.0 203.6,186.0 204.5,185.9 205.4,185.9 206.4,185.8 207.3,185.7 208.2,185.5 209.1,185.4 210.1,185.2 211.0,185.0 211.9,184.7 212.9,184.5 213.8,184.2 214.7,183.9 215.6,183.6 216.6,183.2 217.5,182.9 218.4,182.5 219.3,182.1 220.3,181.6 221.2,181.2 222.1,180.7 223.1,180.2 224.0,179.7 224.9,179.2 225.8,178.6 226.8,178.0 227.7,177.4 228.6,176.8 229.6,176.2 230.5,175.5 231.4,174.8 232.3,174.1 233.3,173.4 234.2,172.7 235.1,171.9 236.0,171.1 237.0,170.4 237.9,169.5 238.8,168.7 239.8,167.9 240.7,167.0 241.6,166.1 242.5,165.2 243.5,164.3 244.4,163.4 245.3,162.4 246.3,161.5 247.2,160.5 248.1,159.5 249.0,158.5 250.0,157.5 250.9,156.5 251.8,155.4 252.8,154.4 253.7,153.3 254.6,152.2 255.5,151.1 256.5,150.0 257.4,148.9 258.3,147.8 259.2,146.7 260.2,145.5 261.1,144.4 262.0,143.2 263.0,142.0 263.9,140.9 264.8,139.7 265.7,138.5 266.7,137.3 267.6,136.1 268.5,134.8 269.5,133.6 270.4,132.4 271.3,131.2 272.2,129.9 273.2,128.7 274.1,127.4 275.0,126.2 275.9,124.9 276.9,123.7 277.8,122.4 278.7,121.2 279.7,119.9 280.6,118.7 281.5,117.4 282.4,116.1 283.4,114.9 284.3,113.6 285.2,112.4 286.1,111.1 287.1,109.9 288.0,108.6 288.9,107.4 289.9,106.1 290.8,104.9 291.7,103.7 292.6,102.4 293.6,101.2 294.5,100.0 295.4,98.8 296.4,97.6 297.3,96.4 298.2,95.2 299.1,94.0 300.1,92.8 301.0,91.6 301.9,90.5 302.9,89.3 303.8,88.2 304.7,87.1 305.6,85.9 306.6,84.8 307.5,83.7 308.4,82.6 309.3,81.6 310.3,80.5 311.2,79.5 312.1,78.4 313.1,77.4 314.0,76.4 314.9,75.4 315.8,74.4 316.8,73.4 317.7,72.5 318.6,71.6 319.6,70.6 320.5,69.7 321.4,68.8 322.3,68.0 323.3,67.1 324.2,66.3 325.1,65.4 326.0,64.6 327.0,63.9 327.9,63.1 328.8,62.3 329.8,61.6 330.7,60.9 331.6,60.2 332.5,59.5 333.5,58.9 334.4,58.3 335.3,57.6 336.2,57.1 337.2,56.5 338.1,55.9 339.0,55.4 340.0,54.9 340.9,54.4 341.8,53.9 342.7,53.5 343.7,53.1 344.6,52.7 345.5,52.3 346.5,51.9 347.4,51.6 348.3,51.3 349.2,51.0 350.2,50.7 351.1,50.5 352.0,50.3 352.9,50.1 353.9,49.9 354.8,49.8 355.7,49.6 356.7,49.5 357.6,49.4 358.5,49.4 359.4,49.3 360.4,49.3\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"123.1\" cy=\"117.7\" r=\"4.5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><circle cx=\"281.3\" cy=\"117.7\" r=\"4.5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"202.2\" y=\"35.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">y = sin²x</text><text x=\"371.0\" y=\"35.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">y = cos²x</text></svg></span><p>Bestäm skärningspunkternas \\(y\\)-koordinat exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en skärningspunkt är \\(y\\)-värdena lika</p><div class=\"facit-matte\">\\[\\sin^2x=\\cos^2x\\]</div></li><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><p>Två lika stora tal har summan 1.</p><div class=\"facit-matte\">\\[\\sin^2x+\\sin^2x=1\\ \\Rightarrow\\ 2\\sin^2x=1\\]</div><div class=\"facit-matte\">\\[\\sin^2x=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Jämför med figuren</p><p>Skärningspunkterna ligger mitt emellan 0 och 1, vid \\(x=45^\\circ\\) och \\(x=135^\\circ\\). Där är \\(\\sin^245^\\circ=\\left(\\tfrac{\\sqrt2}2\\right)^2=\\tfrac12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skärningspunkterna har \\(y=\\frac12\\).</p></div>",
+    "familj": "Trigonometriska ettan och identiteter",
+    "formaga": [
+      "resonemang",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "1/2",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad blir \\(\\sin^2x+\\cos^2x\\) när de två termerna är lika stora?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.729",
+    "kap": 1,
+    "omr": "trig_identiteter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "stege mot vägg: höjden när cos v är given, figur",
+    "t": "<p>En 2,5 m lång stege står lutad mot en vägg. Vinkeln \\(v\\) mellan stegen och marken uppfyller \\(\\cos v=\\frac{7}{25}\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" role=\"img\" aria-label=\"En stege som är 2,5 meter lång står lutad mot en vägg. Vinkeln v mellan stegen och marken är markerad. Höjden h där stegen når väggen är okänd.\" style=\"width:100%;max-width:340px\"><rect x=\"1\" y=\"1\" width=\"338\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"199.0\" y=\"18\" width=\"30\" height=\"178.0\" fill=\"#e7ecf2\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><line x1=\"50.0\" y1=\"196.0\" x2=\"310.0\" y2=\"196.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"196.0\" x2=\"199.0\" y2=\"28.0\" stroke=\"#2f6fca\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M188.0 196.0 L188.0 185.0 L199.0 185.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><path d=\"M176.0 196.0 A26 26 0 0 0 157.3 171.0\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"183.6\" y=\"175.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\">v</text><text x=\"145.5\" y=\"108.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\">2,5 m</text><line x1=\"249.0\" y1=\"196.0\" x2=\"249.0\" y2=\"28.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"243.0\" y1=\"28.0\" x2=\"255.0\" y2=\"28.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"243.0\" y1=\"196.0\" x2=\"255.0\" y2=\"196.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"261.0\" y=\"117.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">h</text></svg></span><p>Hur högt upp på väggen når stegen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Stegen är hypotenusa, 2,5 m. Höjden \\(h\\) är kateten mittemot \\(v\\), så \\(h=2{,}5\\sin v\\).</p></li><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\) ger \\(\\sin v\\)</p><div class=\"facit-matte\">\\[\\sin^2v=1-\\left(\\frac7{25}\\right)^2=1-\\frac{49}{625}=\\frac{576}{625}\\]</div><div class=\"facit-matte\">\\[\\sin v=\\frac{24}{25}\\]</div><p>\\(\\sin v\\) är positiv eftersom \\(v\\) är en spetsig vinkel.</p></li><li><p class=\"facit-rubrik\">Höjden: \\(h=2{,}5\\sin v\\)</p><div class=\"facit-matte\">\\[h=2{,}5\\cdot\\frac{24}{25}=2{,}4\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med Pythagoras sats</p><p>Stegens fot står \\(2{,}5\\cdot\\frac7{25}=0{,}7\\) m från väggen.</p><div class=\"facit-matte\">\\[\\sqrt{2{,}5^2-0{,}7^2}=\\sqrt{5{,}76}=2{,}4\\ \\checkmark\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stegen når 2,4 m upp på väggen.</p></div>",
+    "familj": "Trigonometriska ettan och identiteter",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.4,
+    "tolerans": 1e-09,
+    "svarEnhet": "m",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Höjden är \\(2{,}5\\sin v\\). Hur får du \\(\\sin v\\) när du vet \\(\\cos v\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.730",
+    "kap": 1,
+    "omr": "trig_identiteter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "punkt på enhetscirkeln i andra kvadranten, figur",
+    "t": "<p>Punkten P ligger på enhetscirkeln i andra kvadranten och har \\(y\\)-koordinaten 0,28.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"Enhetscirkeln med linjen y = 0,28. Punkten P ligger på cirkeln och linjen i andra kvadranten. Vinkeln v går från positiva x-axeln till sträckan från origo till P.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"90.0\" y1=\"125.0\" x2=\"330.0\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"237.0\" x2=\"210.0\" y2=\"13.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"125\" r=\"92\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"332.0\" y=\"119.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><text x=\"218.0\" y=\"21.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><text x=\"306.0\" y=\"141.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">1</text><text x=\"204.0\" y=\"29.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">1</text><line x1=\"30.0\" y1=\"99.2\" x2=\"340.0\" y2=\"99.2\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"30.0\" y=\"93.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">y = 0,28</text><line x1=\"210.0\" y1=\"125.0\" x2=\"121.7\" y2=\"99.2\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M234.0 125.0 A24 24 0 0 0 187.0 118.3\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><text x=\"216.5\" y=\"84.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">v</text><circle cx=\"121.7\" cy=\"99.2\" r=\"5\" fill=\"#c8372d\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"113.7\" y=\"89.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">P</text></svg></span><p>Bestäm \\(\\cos v\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På enhetscirkeln är P = \\((\\cos v,\\ \\sin v)\\)</p><p>Alltså är \\(\\sin v=0{,}28\\), och \\(\\cos v\\) är P:s \\(x\\)-koordinat.</p></li><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><div class=\"facit-matte\">\\[\\cos^2v=1-0{,}28^2=1-0{,}0784=0{,}9216\\]</div><div class=\"facit-matte\">\\[\\cos v=\\pm\\sqrt{0{,}9216}=\\pm0{,}96\\]</div></li><li><p class=\"facit-rubrik\">Välj tecken efter kvadranten</p><p>P ligger till vänster om \\(y\\)-axeln, så \\(x\\)-koordinaten är negativ.</p><div class=\"facit-matte\">\\[\\cos v=-0{,}96\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos v=-0{,}96\\).</p></div>",
+    "familj": "Trigonometriska ettan och identiteter",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": -0.96,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken koordinat för P är \\(\\cos v\\)? Är den positiv eller negativ?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.731",
+    "kap": 1,
+    "omr": "trig_identiteter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "konjugatregeln: (1 − cos x)(1 + cos x)",
+    "t": "<p>Förenkla \\((1-\\cos x)(1+\\cos x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a-b)(a+b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[(1-\\cos x)(1+\\cos x)=1^2-\\cos^2x\\]</div><div class=\"facit-matte\">\\[=1-\\cos^2x\\]</div></li><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><div class=\"facit-matte\">\\[1-\\cos^2x=\\sin^2x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=60^\\circ\\)</p><div class=\"facit-matte\">\\[(1-0{,}5)(1+0{,}5)=0{,}75\\]</div><div class=\"facit-matte\">\\[\\sin^260^\\circ=\\left(\\tfrac{\\sqrt3}2\\right)^2=0{,}75\\ \\checkmark\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((1-\\cos x)(1+\\cos x)=\\sin^2x\\).</p></div>",
+    "familj": "Trigonometriska ettan och identiteter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "sin(x)^2",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Multiplicera ihop parenteserna. Vilken räkneregel passar? Vad är \\(1-\\cos^2x\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.732",
+    "kap": 1,
+    "omr": "trig_identiteter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tan x · cos x",
+    "t": "<p>Förenkla \\(\\tan x\\cdot\\cos x\\), där \\(\\cos x\\ne0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens: \\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\)</p><p>Skriv tangens med sinus och cosinus.</p></li><li><p class=\"facit-rubrik\">Förkorta med \\(\\cos x\\)</p><div class=\"facit-matte\">\\[\\tan x\\cdot\\cos x=\\frac{\\sin x}{\\cos x}\\cdot\\cos x=\\sin x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=45^\\circ\\)</p><div class=\"facit-matte\">\\[\\tan45^\\circ\\cdot\\cos45^\\circ=1\\cdot\\tfrac{\\sqrt2}2=\\sin45^\\circ\\ \\checkmark\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tan x\\cdot\\cos x=\\sin x\\).</p></div>",
+    "familj": "Trigonometriska ettan och identiteter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "sin(x)",
+    "tolerans": null,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv \\(\\tan x\\) som en kvot av sinus och cosinus.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.733",
+    "kap": 1,
+    "omr": "trig_identiteter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "summan av två kvadrater: (sin x + cos x)² + (sin x − cos x)²",
+    "t": "<p>Förenkla \\((\\sin x+\\cos x)^2+(\\sin x-\\cos x)^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsreglerna: \\((a\\pm b)^2=a^2\\pm2ab+b^2\\)</p><div class=\"facit-matte\">\\[(\\sin x+\\cos x)^2\\]</div><div class=\"facit-matte\">\\[=\\sin^2x+2\\sin x\\cos x+\\cos^2x\\]</div><div class=\"facit-matte\">\\[(\\sin x-\\cos x)^2\\]</div><div class=\"facit-matte\">\\[=\\sin^2x-2\\sin x\\cos x+\\cos^2x\\]</div></li><li><p class=\"facit-rubrik\">Addera: termerna \\(\\pm2\\sin x\\cos x\\) tar ut varandra</p><div class=\"facit-matte\">\\[2\\sin^2x+2\\cos^2x=2(\\sin^2x+\\cos^2x)\\]</div></li><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><div class=\"facit-matte\">\\[2\\cdot1=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=0^\\circ\\)</p><div class=\"facit-matte\">\\[(0+1)^2+(0-1)^2=1+1=2\\ \\checkmark\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket är lika med 2 för alla \\(x\\).</p></div>",
+    "familj": "Trigonometriska ettan och identiteter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Utveckla båda kvadraterna. Vilka termer tar ut varandra?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.734",
+    "kap": 1,
+    "omr": "trig_identiteter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flaggstångens skugga ur solhöjdens sinusvärde, figur",
+    "t": "<p>En flaggstång är 6 m hög. Solstrålarna bildar vinkeln \\(v\\) med marken, där \\(\\sin v=0{,}8\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 225\" role=\"img\" aria-label=\"En flaggstång som är 6 meter hög och dess skugga på marken. En solstråle går från solen förbi stångens topp till skuggans ände och bildar vinkeln v med marken.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"223\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"196.0\" x2=\"330.0\" y2=\"196.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"196.0\" x2=\"130.0\" y2=\"64.0\" stroke=\"#172b3a\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"105.2\" cy=\"31.0\" r=\"12\" fill=\"#f6c343\" stroke=\"#d99a00\" stroke-width=\"1.5\"/><line x1=\"117.6\" y1=\"47.5\" x2=\"229.0\" y2=\"196.0\" stroke=\"#d99a00\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><line x1=\"130.0\" y1=\"196.0\" x2=\"229.0\" y2=\"196.0\" stroke=\"#8a96a3\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M211.0 172.0 A30 30 0 0 0 199.0 196.0\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"187.9\" y=\"180.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\">v</text><text x=\"122.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">6 m</text><text x=\"179.5\" y=\"216.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">skugga</text></svg></span><p>Hur lång är stångens skugga?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Stången (6 m) är kateten mittemot \\(v\\), och skuggan \\(s\\) är kateten intill \\(v\\).</p><div class=\"facit-matte\">\\[\\tan v=\\frac{6}{s}\\ \\Rightarrow\\ s=\\frac{6}{\\tan v}\\]</div></li><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\) ger \\(\\cos v\\)</p><div class=\"facit-matte\">\\[\\cos^2v=1-0{,}8^2=0{,}36\\]</div><div class=\"facit-matte\">\\[\\cos v=0{,}6\\]</div><p>\\(\\cos v\\) är positiv eftersom \\(v\\) är spetsig.</p></li><li><p class=\"facit-rubrik\">Tangens: \\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac{0{,}8}{0{,}6}=\\frac43\\]</div></li><li><p class=\"facit-rubrik\">Skuggans längd</p><div class=\"facit-matte\">\\[s=\\frac{6}{4/3}=6\\cdot\\frac34=4{,}5\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skuggan är 4,5 m lång.</p></div>",
+    "familj": "Trigonometriska ettan och identiteter",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4.5,
+    "tolerans": 1e-09,
+    "svarEnhet": "m",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skuggan och stången är kateter i en rätvinklig triangel. Vilka av \\(\\sin v\\), \\(\\cos v\\) och \\(\\tan v\\) behöver du?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.735",
+    "kap": 1,
+    "omr": "trig_identiteter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "sin²x när cos x = −0,4 och kvadranten är okänd",
+    "t": "<p>Noah vet att \\(\\cos x=-0{,}4\\), men inte i vilken kvadrant \\(x\\) ligger. Kan han ändå bestämma \\(\\sin^2x\\)? Bestäm i så fall värdet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><div class=\"facit-matte\">\\[\\sin^2x=1-\\cos^2x=1-(-0{,}4)^2\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut</p><div class=\"facit-matte\">\\[1-0{,}16=0{,}84\\]</div></li><li><p class=\"facit-rubrik\">Kvadranten spelar ingen roll</p><p>\\(\\sin x\\) kan vara \\(\\sqrt{0{,}84}\\) eller \\(-\\sqrt{0{,}84}\\) beroende på kvadranten, men kvadraten blir 0,84 i båda fallen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja. \\(\\sin^2x=0{,}84\\) oavsett kvadrant.</p></div>",
+    "familj": "Trigonometriska ettan och identiteter",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.84,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Behöver du veta tecknet på \\(\\sin x\\) för att bestämma \\(\\sin^2x\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

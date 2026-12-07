@@ -261445,5 +261445,394 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vilken av partiklarna i atomen är sammansatt, och av hur många kvarkar?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.785",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "styrstavarna i en kokvattenreaktor",
+    "t": "<p>Figuren visar en kokvattenreaktor.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\" role=\"img\" aria-label=\"En kokvattenreaktor. I reaktortanken står bränslestavar (A) och underifrån går styrstavar (B) in. Ånga leds till en turbin (C) som driver en generator (D), och vattnet går tillbaka till tanken.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"283\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"40\" width=\"130\" height=\"180\" rx=\"14\" fill=\"#eef4fc\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"95.0\" y=\"62.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">reaktortank</text><rect x=\"50\" y=\"110\" width=\"10\" height=\"70\" fill=\"#d9822b\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"75\" y=\"110\" width=\"10\" height=\"70\" fill=\"#d9822b\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"100\" y=\"110\" width=\"10\" height=\"70\" fill=\"#d9822b\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"125\" y=\"110\" width=\"10\" height=\"70\" fill=\"#d9822b\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"64\" y=\"150\" width=\"6\" height=\"90\" fill=\"#5d6874\"/><rect x=\"89\" y=\"150\" width=\"6\" height=\"90\" fill=\"#5d6874\"/><rect x=\"114\" y=\"150\" width=\"6\" height=\"90\" fill=\"#5d6874\"/><line x1=\"95.0\" y1=\"40.0\" x2=\"95.0\" y2=\"20.0\" stroke=\"#172b3a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"20.0\" x2=\"250.0\" y2=\"20.0\" stroke=\"#172b3a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"20.0\" x2=\"250.0\" y2=\"70.0\" stroke=\"#172b3a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"175.0\" y1=\"20.0\" x2=\"207.0\" y2=\"20.0\" stroke=\"#4a5b6a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M215.0 20.0 L207.0 24.0 L207.0 16.0 Z\" fill=\"#4a5b6a\"/><text x=\"175.0\" y=\"12.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">ånga</text><path d=\"M230 70 L270 70 L290 130 L210 130 Z\" fill=\"#d6dbe0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"290.0\" y1=\"100.0\" x2=\"340.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"370\" cy=\"100\" r=\"28\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><text x=\"370.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">G</text><line x1=\"250.0\" y1=\"130.0\" x2=\"250.0\" y2=\"190.0\" stroke=\"#172b3a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"190.0\" x2=\"160.0\" y2=\"190.0\" stroke=\"#172b3a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"190.0\" x2=\"183.0\" y2=\"190.0\" stroke=\"#4a5b6a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M175.0 190.0 L183.0 186.0 L183.0 194.0 Z\" fill=\"#4a5b6a\"/><text x=\"205.0\" y=\"210.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">vatten</text><line x1=\"80.0\" y1=\"145.0\" x2=\"20.0\" y2=\"262.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"262\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"20.0\" y=\"267.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"117.0\" y1=\"225.0\" x2=\"150.0\" y2=\"262.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"262\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"150.0\" y=\"267.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><line x1=\"270.0\" y1=\"100.0\" x2=\"300.0\" y2=\"160.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"300\" cy=\"160\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"300.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><line x1=\"390.0\" y1=\"120.0\" x2=\"395.0\" y2=\"160.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"395\" cy=\"160\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"395.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text></svg></span><p>Vilken del i figuren används för att bromsa eller stoppa kedjereaktionen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjereaktionen hålls igång av neutroner</p><p>Varje klyvning ger nya neutroner som kan klyva fler urankärnor.</p></li><li><p class=\"facit-rubrik\">Styrstavarna fångar neutroner</p><p>Styrstavarna (B) innehåller ämnen som absorberar neutroner, till exempel bor. Förs de längre in blir det färre klyvningar, och förs de in helt stannar kedjereaktionen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Del B, styrstavarna, bromsar eller stoppar kedjereaktionen.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Del B",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Del A",
+        "ratt": false,
+        "kommentar": "A är bränslestavarna. Där finns uranet som klyvs."
+      },
+      {
+        "txt": "Del C",
+        "ratt": false,
+        "kommentar": "C är turbinen. Den drivs av ångan och påverkar inte kedjereaktionen."
+      },
+      {
+        "txt": "Del B",
+        "ratt": true,
+        "kommentar": "B är styrstavarna. De fångar in neutroner."
+      },
+      {
+        "txt": "Del D",
+        "ratt": false,
+        "kommentar": "D är generatorn. Den omvandlar turbinens rörelse till el."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad är det som håller igång en kedjereaktion? Vilken del kan ta bort det?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.786",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en av tre neutroner klyver nästa kärna",
+    "t": "<p>Figuren visar en kedjereaktion i en reaktor. Varje klyvning ger tre neutroner. En neutron lämnar reaktorn, en fångas av en styrstav och en klyver nästa urankärna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"En kedjereaktion i tre steg. Varje klyvning ger tre neutroner. En neutron lämnar reaktorn, en fångas av en styrstav och en klyver nästa urankärna.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"10\" y=\"40\" width=\"370\" height=\"170\" rx=\"10\" fill=\"none\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\"/><text x=\"375.0\" y=\"230.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#4a5b6a\">reaktorns kant</text><circle cx=\"50\" cy=\"115\" r=\"13\" fill=\"#d9822b\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"56.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#4a5b6a\">klyvning</text><line x1=\"63.0\" y1=\"112.0\" x2=\"147.0\" y2=\"112.0\" stroke=\"#2f6fca\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M155.0 112.0 L147.0 116.0 L147.0 108.0 Z\" fill=\"#2f6fca\"/><line x1=\"56.0\" y1=\"103.0\" x2=\"83.4\" y2=\"23.6\" stroke=\"#2f6fca\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M86.0 16.0 L87.2 24.9 L79.6 22.3 Z\" fill=\"#2f6fca\"/><rect x=\"90\" y=\"164\" width=\"40\" height=\"10\" fill=\"#5d6874\"/><line x1=\"56.0\" y1=\"127.0\" x2=\"90.0\" y2=\"156.7\" stroke=\"#2f6fca\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M96.0 162.0 L87.3 159.7 L92.6 153.7 Z\" fill=\"#2f6fca\"/><circle cx=\"170\" cy=\"115\" r=\"13\" fill=\"#d9822b\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"176.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#4a5b6a\">klyvning</text><line x1=\"183.0\" y1=\"112.0\" x2=\"267.0\" y2=\"112.0\" stroke=\"#2f6fca\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M275.0 112.0 L267.0 116.0 L267.0 108.0 Z\" fill=\"#2f6fca\"/><line x1=\"176.0\" y1=\"103.0\" x2=\"203.4\" y2=\"23.6\" stroke=\"#2f6fca\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M206.0 16.0 L207.2 24.9 L199.6 22.3 Z\" fill=\"#2f6fca\"/><rect x=\"210\" y=\"164\" width=\"40\" height=\"10\" fill=\"#5d6874\"/><line x1=\"176.0\" y1=\"127.0\" x2=\"210.0\" y2=\"156.7\" stroke=\"#2f6fca\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M216.0 162.0 L207.3 159.7 L212.6 153.7 Z\" fill=\"#2f6fca\"/><circle cx=\"290\" cy=\"115\" r=\"13\" fill=\"#d9822b\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"296.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#4a5b6a\">klyvning</text><line x1=\"303.0\" y1=\"112.0\" x2=\"342.0\" y2=\"112.0\" stroke=\"#2f6fca\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M350.0 112.0 L342.0 116.0 L342.0 108.0 Z\" fill=\"#2f6fca\"/><line x1=\"296.0\" y1=\"103.0\" x2=\"323.4\" y2=\"23.6\" stroke=\"#2f6fca\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M326.0 16.0 L327.2 24.9 L319.6 22.3 Z\" fill=\"#2f6fca\"/><rect x=\"330\" y=\"164\" width=\"40\" height=\"10\" fill=\"#5d6874\"/><line x1=\"296.0\" y1=\"127.0\" x2=\"330.0\" y2=\"156.7\" stroke=\"#2f6fca\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M336.0 162.0 L327.3 159.7 L332.6 153.7 Z\" fill=\"#2f6fca\"/><text x=\"14.0\" y=\"230.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">neutron</text><line x1=\"64.0\" y1=\"226.0\" x2=\"83.0\" y2=\"226.0\" stroke=\"#2f6fca\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M90.0 226.0 L83.0 229.5 L83.0 222.5 Z\" fill=\"#2f6fca\"/><text x=\"362.0\" y=\"117.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">…</text><text x=\"110.0\" y=\"192.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">styrstav</text><text x=\"230.0\" y=\"192.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">styrstav</text><text x=\"350.0\" y=\"192.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">styrstav</text><text x=\"412.0\" y=\"16.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#4a5b6a\">neutroner ut</text><text x=\"412.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#4a5b6a\">ur reaktorn</text></svg></span><p>Hur ändras reaktorns effekt med tiden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna klyvningarna i varje steg</p><p>Varje klyvning leder till exakt en ny klyvning. Antalet klyvningar per steg är 1, 1, 1, …</p></li><li><p class=\"facit-rubrik\">Effekten följer antalet klyvningar per sekund</p><p>Varje klyvning frigör ungefär lika mycket energi. När antalet klyvningar per sekund är konstant är effekten också konstant. Så körs en reaktor normalt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Effekten är konstant, eftersom varje klyvning ger precis en ny klyvning.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Effekten är konstant, eftersom varje klyvning ger precis en ny klyvning",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Effekten ökar snabbt, eftersom varje klyvning ger tre neutroner",
+        "ratt": false,
+        "kommentar": "Bara en av de tre neutronerna ger en ny klyvning."
+      },
+      {
+        "txt": "Effekten minskar, eftersom två neutroner går förlorade",
+        "ratt": false,
+        "kommentar": "En neutron räcker för att ersätta klyvningen som gav den."
+      },
+      {
+        "txt": "Effekten blir noll direkt",
+        "ratt": false,
+        "kommentar": "Det sker hela tiden en ny klyvning, så reaktionen fortsätter."
+      },
+      {
+        "txt": "Effekten är konstant, eftersom varje klyvning ger precis en ny klyvning",
+        "ratt": true,
+        "kommentar": "Antalet klyvningar per sekund ändras inte."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många nya klyvningar ger varje klyvning?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.787",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "energin per klyvning ur bindningsenergikurvan",
+    "t": "<p>Diagrammet visar bindningsenergin per nukleon för atomkärnor med olika masstal.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 310\" role=\"img\" aria-label=\"Bindningsenergin per nukleon som funktion av masstalet. Uran-235 har 7,6 MeV per nukleon och en kärna med masstalet 118 har 8,5 MeV per nukleon.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"112.8\" y1=\"40.0\" x2=\"112.8\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"112.8\" y=\"278.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">50</text><line x1=\"183.6\" y1=\"40.0\" x2=\"183.6\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"183.6\" y=\"278.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">100</text><line x1=\"254.4\" y1=\"40.0\" x2=\"254.4\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"254.4\" y=\"278.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">150</text><line x1=\"325.2\" y1=\"40.0\" x2=\"325.2\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"325.2\" y=\"278.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">200</text><line x1=\"396.0\" y1=\"40.0\" x2=\"396.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"396.0\" y=\"278.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">250</text><line x1=\"42.0\" y1=\"216.0\" x2=\"396.0\" y2=\"216.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"220.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"42.0\" y1=\"172.0\" x2=\"396.0\" y2=\"172.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"42.0\" y1=\"128.0\" x2=\"396.0\" y2=\"128.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6</text><line x1=\"42.0\" y1=\"84.0\" x2=\"396.0\" y2=\"84.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"88.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">8</text><line x1=\"42.0\" y1=\"40.0\" x2=\"396.0\" y2=\"40.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">10</text><line x1=\"42.0\" y1=\"260.0\" x2=\"404.0\" y2=\"260.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"400.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"42.0\" y1=\"264.0\" x2=\"42.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"42.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"59.7,102.9 60.7,100.6 61.7,98.5 62.6,96.5 63.6,94.7 64.6,93.1 65.6,91.5 66.6,90.1 67.6,88.7 68.5,87.4 69.5,86.3 70.5,85.2 71.5,84.1 72.5,83.2 73.5,82.2 74.5,81.4 75.4,80.6 76.4,79.8 77.4,79.1 78.4,78.4 79.4,77.8 80.3,77.2 81.3,76.6 82.3,76.0 83.3,75.5 84.3,75.0 85.3,74.6 86.2,74.1 87.2,73.7 88.2,73.3 89.2,72.9 90.2,72.6 91.2,72.2 92.2,71.9 93.1,71.6 94.1,71.3 95.1,71.0 96.1,70.8 97.1,70.5 98.1,70.3 99.0,70.1 100.0,69.9 101.0,69.7 102.0,69.5 103.0,69.3 103.9,69.1 104.9,69.0 105.9,68.8 106.9,68.7 107.9,68.6 108.9,68.4 109.8,68.3 110.8,68.2 111.8,68.1 112.8,68.0 113.8,67.9 114.8,67.9 115.8,67.8 116.7,67.7 117.7,67.7 118.7,67.6 119.7,67.5 120.7,67.5 121.7,67.4 122.6,67.4 123.6,67.4 124.6,67.3 125.6,67.3 126.6,67.3 127.5,67.3 128.5,67.3 129.5,67.3 130.5,67.3 131.5,67.3 132.5,67.3 133.4,67.3 134.4,67.3 135.4,67.3 136.4,67.3 137.4,67.3 138.4,67.3 139.4,67.4 140.3,67.4 141.3,67.4 142.3,67.4 143.3,67.5 144.3,67.5 145.2,67.6 146.2,67.6 147.2,67.6 148.2,67.7 149.2,67.7 150.2,67.8 151.1,67.8 152.1,67.9 153.1,67.9 154.1,68.0 155.1,68.0 156.1,68.1 157.1,68.2 158.0,68.2 159.0,68.3 160.0,68.4 161.0,68.4 162.0,68.5 162.9,68.6 163.9,68.6 164.9,68.7 165.9,68.8 166.9,68.8 167.9,68.9 168.8,69.0 169.8,69.1 170.8,69.2 171.8,69.2 172.8,69.3 173.8,69.4 174.8,69.5 175.7,69.6 176.7,69.7 177.7,69.7 178.7,69.8 179.7,69.9 180.7,70.0 181.6,70.1 182.6,70.2 183.6,70.3 184.6,70.4 185.6,70.5 186.6,70.6 187.5,70.6 188.5,70.7 189.5,70.8 190.5,70.9 191.5,71.0 192.4,71.1 193.4,71.2 194.4,71.3 195.4,71.4 196.4,71.5 197.4,71.6 198.4,71.7 199.3,71.8 200.3,71.9 201.3,72.0 202.3,72.1 203.3,72.2 204.2,72.3 205.2,72.4 206.2,72.6 207.2,72.7 208.2,72.8 209.2,72.9 210.2,73.0 211.1,73.1 212.1,73.2 213.1,73.3 214.1,73.4 215.1,73.5 216.1,73.6 217.0,73.7 218.0,73.8 219.0,74.0 220.0,74.1 221.0,74.2 221.9,74.3 222.9,74.4 223.9,74.5 224.9,74.6 225.9,74.7 226.9,74.8 227.8,75.0 228.8,75.1 229.8,75.2 230.8,75.3 231.8,75.4 232.8,75.5 233.8,75.6 234.7,75.7 235.7,75.9 236.7,76.0 237.7,76.1 238.7,76.2 239.7,76.3 240.6,76.4 241.6,76.5 242.6,76.7 243.6,76.8 244.6,76.9 245.5,77.0 246.5,77.1 247.5,77.2 248.5,77.4 249.5,77.5 250.5,77.6 251.4,77.7 252.4,77.8 253.4,77.9 254.4,78.0 255.4,78.2 256.4,78.3 257.4,78.4 258.3,78.5 259.3,78.6 260.3,78.8 261.3,78.9 262.3,79.0 263.2,79.1 264.2,79.2 265.2,79.3 266.2,79.5 267.2,79.6 268.2,79.7 269.1,79.8 270.1,79.9 271.1,80.0 272.1,80.2 273.1,80.3 274.1,80.4 275.1,80.5 276.0,80.6 277.0,80.7 278.0,80.9 279.0,81.0 280.0,81.1 281.0,81.2 281.9,81.3 282.9,81.5 283.9,81.6 284.9,81.7 285.9,81.8 286.9,81.9 287.8,82.0 288.8,82.2 289.8,82.3 290.8,82.4 291.8,82.5 292.8,82.6 293.7,82.8 294.7,82.9 295.7,83.0 296.7,83.1 297.7,83.2 298.6,83.3 299.6,83.5 300.6,83.6 301.6,83.7 302.6,83.8 303.6,83.9 304.5,84.1 305.5,84.2 306.5,84.3 307.5,84.4 308.5,84.5 309.5,84.6 310.5,84.8 311.4,84.9 312.4,85.0 313.4,85.1 314.4,85.2 315.4,85.3 316.4,85.5 317.3,85.6 318.3,85.7 319.3,85.8 320.3,85.9 321.3,86.0 322.2,86.2 323.2,86.3 324.2,86.4 325.2,86.5 326.2,86.6 327.2,86.7 328.1,86.9 329.1,87.0 330.1,87.1 331.1,87.2 332.1,87.3 333.1,87.4 334.1,87.6 335.0,87.7 336.0,87.8 337.0,87.9 338.0,88.0 339.0,88.1 339.9,88.3 340.9,88.4 341.9,88.5 342.9,88.6 343.9,88.7 344.9,88.8 345.9,89.0 346.8,89.1 347.8,89.2 348.8,89.3 349.8,89.4 350.8,89.5 351.8,89.6 352.7,89.8 353.7,89.9 354.7,90.0 355.7,90.1 356.7,90.2 357.6,90.3 358.6,90.5 359.6,90.6 360.6,90.7 361.6,90.8 362.6,90.9 363.6,91.0 364.5,91.1 365.5,91.3 366.5,91.4 367.5,91.5 368.5,91.6 369.4,91.7 370.4,91.8 371.4,91.9 372.4,92.1 373.4,92.2 374.4,92.3 375.4,92.4 376.3,92.5 377.3,92.6 378.3,92.7 379.3,92.8 380.3,93.0 381.2,93.1 382.2,93.2 383.2,93.3 384.2,93.4 385.2,93.5 386.2,93.6 387.1,93.7 388.1,93.9 389.1,94.0 390.1,94.1 391.1,94.2 392.1,94.3 393.0,94.4 394.0,94.5 395.0,94.6 396.0,94.8\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><rect x=\"252.8\" y=\"108.8\" width=\"128\" height=\"19\" fill=\"#fff\"/><circle cx=\"374.8\" cy=\"92.8\" r=\"5\" fill=\"#c8372d\"/><text x=\"380.8\" y=\"122.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">uran-235: 7,6 MeV</text><rect x=\"145.1\" y=\"93.0\" width=\"128\" height=\"19\" fill=\"#fff\"/><circle cx=\"209.1\" cy=\"73.0\" r=\"5\" fill=\"#c8372d\"/><text x=\"209.1\" y=\"107.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">A = 118: 8,5 MeV</text><text x=\"396.0\" y=\"298.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">masstal A</text><text x=\"50.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">bindningsenergi per nukleon (MeV)</text></svg></span><p>En urankärna med 235 nukleoner klyvs i två lika stora delar. Uppskatta hur mycket energi som frigörs.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Bindningsenergi per nukleon: 7,6 MeV i uran-235 och 8,5 MeV i kärnor med masstalet 118. Sökt: frigjord energi \\(E\\).</p></li><li><p class=\"facit-rubrik\">Ökningen av bindningsenergin per nukleon</p><p>Delarna har masstalet ungefär 118, och där är nukleonerna hårdare bundna.</p><div class=\"facit-matte\">\\[8{,}5\\ \\text{MeV}-7{,}6\\ \\text{MeV}=0{,}9\\ \\text{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Frigjord energi: \\(E=A\\cdot\\Delta\\varepsilon\\), där \\(\\Delta\\varepsilon\\) är ökningen per nukleon</p><p>Alla 235 nukleoner blir 0,9 MeV hårdare bundna.</p><div class=\"facit-matte\">\\[E=235\\cdot0{,}9\\ \\text{MeV}\\approx 210\\ \\text{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det frigörs ungefär 210 MeV.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 211.5,
+    "tolerans": 1e-06,
+    "svarEnhet": "MeV",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket ökar bindningsenergin för varje nukleon när kärnan klyvs?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.788",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "uran jämfört med stenkol",
+    "t": "<p>Ett gram uran-235 ger \\(8{,}2\\cdot10^{10}\\) J när alla kärnor klyvs. När ett kilogram stenkol eldas frigörs 29 MJ.</p><p>Hur stor massa stenkol ger lika mycket energi som ett gram uran-235?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Uran: \\(E=8{,}2\\cdot10^{10}\\) J per gram. Stenkol: 29 MJ \\(=29\\cdot10^{6}\\) J per kilogram. Sökt: massan stenkol \\(m\\).</p></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\dfrac{E}{\\text{energi per kg}}\\)</p><div class=\"facit-matte\">\\[m=\\dfrac{8{,}2\\cdot10^{10}\\ \\text{J}}{29\\cdot10^{6}\\ \\text{J/kg}}\\approx 2{,}8\\cdot10^{3}\\ \\text{kg}\\]</div></li><li><p class=\"facit-rubrik\">Jämförelse</p><p>Ett gram uran ersätter nästan tre ton stenkol.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det behövs ungefär \\(2{,}8\\cdot10^{3}\\) kg stenkol.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2827.5862068965516,
+    "tolerans": 1e-06,
+    "svarEnhet": "kg",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många gånger får 29 MJ plats i uranets energi?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.789",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "grundämnet bredvid cesium-137",
+    "t": "<p>En urankärna klyvs enligt</p>\\[{}^{235}_{92}\\mathrm U+{}^{1}_{0}\\mathrm n\\rightarrow{}^{137}_{55}\\mathrm{Cs}+X+2\\,{}^{1}_{0}\\mathrm n\\]<p>Vilket grundämne är \\(X\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Atomnumret bevaras: summan av de nedre talen är lika i båda leden</p><p>Neutronerna har atomnumret 0.</p><div class=\"facit-matte\">\\[92+0=55+Z+2\\cdot0\\]</div><div class=\"facit-matte\">\\[Z=92-55=37\\]</div></li><li><p class=\"facit-rubrik\">Läs i periodiska systemet</p><p>Atomnummer 37 är rubidium. Masstalet blir \\(236-137-2=97\\), alltså rubidium-97.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> X är rubidium (Rb).</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Rubidium (Rb)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Strontium (Sr)",
+        "ratt": false,
+        "kommentar": "Strontium har atomnumret 38. Det ger fel laddning i reaktionen."
+      },
+      {
+        "txt": "Rubidium (Rb)",
+        "ratt": true,
+        "kommentar": "Atomnumret blir 92 − 55 = 37, och det är rubidium."
+      },
+      {
+        "txt": "Barium (Ba)",
+        "ratt": false,
+        "kommentar": "Barium har atomnumret 56. Det är ett vanligt fragment i andra klyvningar, men här blir atomnumret ett annat."
+      },
+      {
+        "txt": "Krypton (Kr)",
+        "ratt": false,
+        "kommentar": "Krypton har atomnumret 36. Räkna om laddningen."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Summan av de nedre talen, atomnumren, är lika i båda leden. Vilket atomnummer får X?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.790",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ett dygns el räcker till villor",
+    "t": "<p>En reaktor i ett kärnkraftverk ger 1 100 MW el. En villa använder 20 000 kWh el på ett år.</p><p>Hur många villor kan få sin el för ett helt år från det reaktorn ger på ett dygn?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(P=1\\,100\\) MW \\(=1{,}1\\cdot10^{6}\\) kW, \\(t=24\\) h. En villa: 20 000 kWh per år. Sökt: antal villor.</p></li><li><p class=\"facit-rubrik\">Elenergi: \\(E=P\\cdot t\\)</p><p>Räkna i kWh, eftersom villans förbrukning står i kWh.</p><div class=\"facit-matte\">\\[E=1{,}1\\cdot10^{6}\\ \\text{kW}\\cdot24\\ \\text{h}=2{,}64\\cdot10^{7}\\ \\text{kWh}\\]</div></li><li><p class=\"facit-rubrik\">Dela med en villas årsförbrukning</p><div class=\"facit-matte\">\\[\\dfrac{2{,}64\\cdot10^{7}\\ \\text{kWh}}{20\\,000\\ \\text{kWh}}=1\\,320\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det räcker till 1 320 villor, ungefär 1 300.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1320.0,
+    "tolerans": 1e-06,
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna ut dygnets energi i kWh.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.791",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "verkningsgraden ur energiflödet",
+    "t": "<p>Figuren visar energiflödet i ett kärnkraftverk.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 245\" role=\"img\" aria-label=\"Energiflödet i ett kärnkraftverk. Reaktorn ger 2 900 MW. Av det blir 1 000 MW el, och resten går som värme till havet.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"243\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"70\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#eef4fc\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><text x=\"75.0\" y=\"102.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">reaktor</text><text x=\"75.0\" y=\"126.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">2 900 MW</text><path d=\"M130 85 L300 60 L300 42 L360 70 L300 98 L300 82 L130 100 Z\" fill=\"#2f6fca\"/><text x=\"330.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">el: 1 000 MW</text><path d=\"M130 105 L290 150 L290 130 L360 170 L290 205 L290 185 L130 145 Z\" fill=\"#9fb6cc\"/><text x=\"300.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">värme till havet</text></svg></span><p>Hur stor är verkningsgraden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Tillförd effekt från reaktorn: 2 900 MW. Nyttig effekt: 1 000 MW el. Sökt: verkningsgraden \\(\\eta\\).</p></li><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\dfrac{P_{\\text{nyttig}}}{P_{\\text{tillförd}}}\\)</p><div class=\"facit-matte\">\\[\\eta=\\dfrac{1\\,000\\ \\text{MW}}{2\\,900\\ \\text{MW}}\\approx0{,}34=34\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Resten går till havet</p><p>Ungefär två tredjedelar, 1 900 MW, värmer kylvattnet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Verkningsgraden är 34 %.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 34.48275862068966,
+    "tolerans": 1e-06,
+    "svarEnhet": "%",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken del av pilen är nyttig energi?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.792",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "massminskningen vid en klyvning",
+    "t": "<p>Vid en klyvning av uran-235 frigörs 200 MeV. Hur mycket minskar massan, räknat i u?</p>",
+    "kgInstruktion": "1 u motsvarar 931,5 MeV.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(E=200\\) MeV. Sökt: massminskningen \\(\\Delta m\\) i u.</p></li><li><p class=\"facit-rubrik\">Energin motsvarar en massa: 1 u ger 931,5 MeV</p><p>Värdet finns i formelsamlingen.</p><div class=\"facit-matte\">\\[\\Delta m=\\dfrac{200\\ \\text{MeV}}{931{,}5\\ \\text{MeV/u}}\\approx0{,}21\\ \\text{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan minskar med ungefär 0,21 u.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.21470884407199617,
+    "tolerans": 1e-06,
+    "svarEnhet": "u",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många MeV motsvarar 1 u?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.793",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "det som minskar när energin frigörs",
+    "t": "<p>När en urankärna klyvs frigörs energi. Vad är mindre efter klyvningen än före?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som bevaras</p><p>Antalet nukleoner, antalet protoner och laddningen är lika före och efter.</p></li><li><p class=\"facit-rubrik\">Massan minskar: \\(E=\\Delta m\\cdot c^2\\)</p><p>Fragmenten och neutronerna har tillsammans lite mindre massa än urankärnan och neutronen. Den saknade massan har blivit energi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan är mindre efter klyvningen.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Massan",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Antalet nukleoner",
+        "ratt": false,
+        "kommentar": "Protoner och neutroner räknas likadant före och efter. Masstalen stämmer i båda leden."
+      },
+      {
+        "txt": "Laddningen",
+        "ratt": false,
+        "kommentar": "Laddningen bevaras alltid."
+      },
+      {
+        "txt": "Massan",
+        "ratt": true,
+        "kommentar": "Produkterna väger lite mindre. Massminskningen motsvarar den frigjorda energin."
+      },
+      {
+        "txt": "Antalet protoner",
+        "ratt": false,
+        "kommentar": "Atomnumren stämmer i båda leden, så antalet protoner är detsamma."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken storhet hänger ihop med energin genom \\(E=mc^2\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.794",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "varför klyvningsprodukterna strålar",
+    "t": "<p>Det använda bränslet från en kärnreaktor är starkt radioaktivt, eftersom det innehåller klyvningsprodukter som cesium-137 och strontium-90. Varför är klyvningsprodukterna radioaktiva?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför neutronöverskottet</p><p>Uran-235 har 143 neutroner och 92 protoner, ungefär 1,55 neutroner per proton. Stabila kärnor kring masstalet 100–140 har färre neutroner per proton.</p></li><li><p class=\"facit-rubrik\">Fragmenten får för många neutroner</p><p>Fragmenten får ungefär samma blandning som uran och har därför för många neutroner. De sönderfaller med betaminus, där en neutron blir en proton, tills de blir stabila.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De har för många neutroner och sönderfaller med betastrålning.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "De har för många neutroner och sönderfaller med betastrålning",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "De har för många protoner och sönderfaller med alfastrålning",
+        "ratt": false,
+        "kommentar": "Problemet är inte protonerna. De lätta fragmenten sönderfaller sällan med alfa."
+      },
+      {
+        "txt": "De har för många neutroner och sönderfaller med betastrålning",
+        "ratt": true,
+        "kommentar": "Urankärnan har fler neutroner per proton än vad lättare stabila kärnor har."
+      },
+      {
+        "txt": "De har fått för lite energi vid klyvningen",
+        "ratt": false,
+        "kommentar": "Det är kärnornas sammansättning, inte energin, som gör dem instabila."
+      },
+      {
+        "txt": "De har för få elektroner",
+        "ratt": false,
+        "kommentar": "Radioaktivitet handlar om atomkärnan, inte om elektronerna."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Jämför antalet neutroner per proton i uran och i lättare stabila kärnor.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

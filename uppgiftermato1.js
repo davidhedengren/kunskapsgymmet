@@ -136351,5 +136351,2003 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Rektangelns bredd är x. Höjden är y-värdet på linjen där: 6 − 2x.</p>",
     "tillagd": "max och min 2026-12-07"
+  },
+  {
+    "id": "3.1348",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Funktionen \\(g\\) har derivatan \\(g'(x)=2x+6\\).</p><p>Gör en teckentabell för \\(g'(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(g'(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x+6=0\\\\&2x=-6\\\\&x=-3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(g'(x)=2x+6\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&g'(-4)=-2\\lt 0\\quad\\Rightarrow\\quad-\\\\&g'(-2)=2\\gt 0\\quad\\Rightarrow\\quad+\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell för derivatan</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-3\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(g'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)\\) är positiv för \\(x\\gt -3\\) och negativ för \\(x\\lt -3\\), och noll i \\(x=-3\\).</p></div>",
+    "familj": "Teckenstudium",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = −3; g′(x): − 0 +",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Lös 2x + 6 = 0. Pröva sedan ett x-värde till vänster och ett till höger om nollstället.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "-3"
+      ],
+      "xFyll": false,
+      "xVarde": [
+        -3.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "g'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "−",
+            "0",
+            "+"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1349",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Derivatan till funktionen \\(f\\) är \\(f'(x)=x(x+5)\\).</p><p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är noll där en faktor är noll: \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=0\\quad\\text{eller}\\quad x+5=0\\\\&x=0\\quad\\text{eller}\\quad x=-5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(f'(x)=x(x+5)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f'(-6)=6\\gt 0\\quad\\Rightarrow\\quad+\\\\&f'(-4)=-4\\lt 0\\quad\\Rightarrow\\quad-\\\\&f'(1)=6\\gt 0\\quad\\Rightarrow\\quad+\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-5\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(0\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en maximipunkt där \\(x=-5\\) och en minimipunkt där \\(x=0\\).</p></div>",
+    "familj": "Bestämma extrempunkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = −5, 0; f′(x): + 0 − 0 +; f(x): ↗ max ↘ min ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>En produkt är noll när någon av faktorerna är noll. Skriv nollställena i storleksordning i tabellen.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "-5",
+        "0"
+      ],
+      "xFyll": false,
+      "xVarde": [
+        -5.0,
+        0.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "−",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "max",
+            "↘",
+            "min",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1350",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Funktionen \\(h\\) har derivatan \\(h'(x)=4-x\\).</p><p>Gör en teckentabell för \\(h'(x)\\) och \\(h(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(h'(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4-x=0\\\\&x=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(h'(x)=4-x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&h'(3)=1\\gt 0\\quad\\Rightarrow\\quad+\\\\&h'(5)=-1\\lt 0\\quad\\Rightarrow\\quad-\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(h'(x)\\) betyder att \\(h\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(4\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(h'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(h(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(h\\) har en maximipunkt där \\(x=4\\).</p></div>",
+    "familj": "Bestämma extrempunkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = 4; h′(x): + 0 −; h(x): ↗ max ↘",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Är derivatan positiv eller negativ när x = 0? Och när x = 5?</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "4"
+      ],
+      "xFyll": false,
+      "xVarde": [
+        4.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "h'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "−"
+          ]
+        },
+        {
+          "etikett": "h(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "max",
+            "↘"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1351",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Funktionen \\(f\\) är växande när \\(x\\le 2\\) och avtagande när \\(x\\ge 2\\).</p><p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Växande funktion betyder \\(f^{\\prime}(x)\\gt 0\\), avtagande betyder \\(f^{\\prime}(x)\\lt 0\\)</p><p>Till vänster om 2 är derivatan positiv och till höger negativ. I \\(x=2\\) vänder grafen, så där är \\(f^{\\prime}(2)=0\\).</p></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(2\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en maximipunkt där \\(x=2\\).</p></div>",
+    "familj": "Växande och avtagande",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = 2; f′(x): + 0 −; f(x): ↗ max ↘",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>När funktionen växer lutar tangenterna uppåt. Vad säger det om derivatans tecken?</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "2"
+      ],
+      "xFyll": false,
+      "xVarde": [
+        2.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "−"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "max",
+            "↘"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1352",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Funktionen \\(f\\) är avtagande när \\(x\\le -1\\) och växande när \\(x\\ge -1\\).</p><p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avtagande funktion betyder \\(f^{\\prime}(x)\\lt 0\\), växande betyder \\(f^{\\prime}(x)\\gt 0\\)</p><p>Till vänster om \\(-1\\) är derivatan negativ och till höger positiv. I \\(x=-1\\) är \\(f^{\\prime}(-1)=0\\).</p></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-1\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en minimipunkt där \\(x=-1\\).</p></div>",
+    "familj": "Växande och avtagande",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = −1; f′(x): − 0 +; f(x): ↘ min ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Grafen går först nedåt och sedan uppåt. Vilket tecken har derivatan på var sida, och vad finns i vändpunkten?</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "-1"
+      ],
+      "xFyll": false,
+      "xVarde": [
+        -1.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "−",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↘",
+            "min",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1353",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Derivatan till funktionen \\(f\\) är \\(f'(x)=(x-3)^2\\). Derivatans rad i teckentabellen är ifylld.</p><p>Fyll i raden för \\(f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans tecken: \\((x-3)^2\\) är en kvadrat</p><p>En kvadrat är aldrig negativ, så \\(f^{\\prime}(x)\\gt 0\\) på båda sidor om \\(x=3\\) och \\(f^{\\prime}(3)=0\\).</p></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(3\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">terrass</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en terrasspunkt där \\(x=3\\).</p></div>",
+    "familj": "Terrasspunkter",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = 3; f(x): ↗ terrass ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivatan är positiv på båda sidor om x = 3. Vänder grafen där?</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "3"
+      ],
+      "xFyll": false,
+      "xVarde": [
+        3.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "+"
+          ],
+          "given": true
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "terrass",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1354",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till funktionen \\(f\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"380\" height=\"270\" role=\"img\" aria-label=\"Grafen till f, en parabel med högsta punkten i (1, 3)\" style=\"max-width:100%;height:auto\"><title>Grafen till f, en parabel med högsta punkten i (1, 3)</title><rect width=\"380\" height=\"270\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"230.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"98.7\" y1=\"230.0\" x2=\"98.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"151.3\" y1=\"230.0\" x2=\"151.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"230.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"256.7\" y1=\"230.0\" x2=\"256.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"309.3\" y1=\"230.0\" x2=\"309.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"230.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"230.0\" x2=\"362.0\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"199.7\" x2=\"362.0\" y2=\"199.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"169.4\" x2=\"362.0\" y2=\"169.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.1\" x2=\"362.0\" y2=\"139.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"108.9\" x2=\"362.0\" y2=\"108.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"78.6\" x2=\"362.0\" y2=\"78.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"48.3\" x2=\"362.0\" y2=\"48.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.1\" x2=\"363.0\" y2=\"139.1\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,139.1 363.0,143.2 363.0,135.1\" fill=\"#203746\"/><line x1=\"151.3\" y1=\"230.0\" x2=\"151.3\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"151.3,8.0 155.4,17.0 147.3,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"135.1\" x2=\"46.0\" y2=\"143.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"157.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"98.7\" y1=\"135.1\" x2=\"98.7\" y2=\"143.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"98.7\" y=\"157.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"151.3\" y1=\"135.1\" x2=\"151.3\" y2=\"143.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"204.0\" y1=\"135.1\" x2=\"204.0\" y2=\"143.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"204.0\" y=\"157.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"256.7\" y1=\"135.1\" x2=\"256.7\" y2=\"143.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"256.7\" y=\"157.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"309.3\" y1=\"135.1\" x2=\"309.3\" y2=\"143.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"309.3\" y=\"157.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"362.0\" y1=\"135.1\" x2=\"362.0\" y2=\"143.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"157.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"147.3\" y1=\"230.0\" x2=\"155.3\" y2=\"230.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"234.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"147.3\" y1=\"199.7\" x2=\"155.3\" y2=\"199.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"204.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"147.3\" y1=\"169.4\" x2=\"155.3\" y2=\"169.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"173.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"147.3\" y1=\"139.1\" x2=\"155.3\" y2=\"139.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"108.9\" x2=\"155.3\" y2=\"108.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"113.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"147.3\" y1=\"78.6\" x2=\"155.3\" y2=\"78.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"83.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"147.3\" y1=\"48.3\" x2=\"155.3\" y2=\"48.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"52.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"147.3\" y1=\"18.0\" x2=\"155.3\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"370.0\" y=\"130.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"160.3\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"76.3,226.4 77.6,222.7 78.9,219.1 80.2,215.5 81.6,212.0 82.9,208.5 84.2,205.0 85.5,201.6 86.8,198.2 88.1,194.9 89.4,191.6 90.8,188.3 92.1,185.0 93.4,181.8 94.7,178.7 96.0,175.6 97.3,172.5 98.7,169.4 100.0,166.4 101.3,163.4 102.6,160.5 103.9,157.6 105.2,154.8 106.6,151.9 107.9,149.2 109.2,146.4 110.5,143.7 111.8,141.0 113.1,138.4 114.5,135.8 115.8,133.3 117.1,130.7 118.4,128.3 119.7,125.8 121.1,123.4 122.4,121.0 123.7,118.7 125.0,116.4 126.3,114.2 127.6,112.0 128.9,109.8 130.3,107.6 131.6,105.5 132.9,103.5 134.2,101.5 135.5,99.5 136.9,97.5 138.2,95.6 139.5,93.7 140.8,91.9 142.1,90.1 143.4,88.3 144.8,86.6 146.1,84.9 147.4,83.3 148.7,81.7 150.0,80.1 151.3,78.6 152.6,77.1 154.0,75.6 155.3,74.2 156.6,72.8 157.9,71.5 159.2,70.2 160.6,68.9 161.9,67.7 163.2,66.5 164.5,65.3 165.8,64.2 167.1,63.1 168.4,62.1 169.8,61.1 171.1,60.1 172.4,59.2 173.7,58.3 175.0,57.4 176.4,56.6 177.7,55.9 179.0,55.1 180.3,54.4 181.6,53.8 182.9,53.1 184.2,52.5 185.6,52.0 186.9,51.5 188.2,51.0 189.5,50.6 190.8,50.2 192.1,49.8 193.5,49.5 194.8,49.2 196.1,49.0 197.4,48.8 198.7,48.6 200.0,48.5 201.4,48.4 202.7,48.3 204.0,48.3 205.3,48.3 206.6,48.4 208.0,48.5 209.3,48.6 210.6,48.8 211.9,49.0 213.2,49.2 214.5,49.5 215.8,49.8 217.2,50.2 218.5,50.6 219.8,51.0 221.1,51.5 222.4,52.0 223.8,52.5 225.1,53.1 226.4,53.8 227.7,54.4 229.0,55.1 230.3,55.9 231.7,56.6 233.0,57.4 234.3,58.3 235.6,59.2 236.9,60.1 238.2,61.1 239.5,62.1 240.9,63.1 242.2,64.2 243.5,65.3 244.8,66.5 246.1,67.7 247.5,68.9 248.8,70.2 250.1,71.5 251.4,72.8 252.7,74.2 254.0,75.6 255.3,77.1 256.7,78.6 258.0,80.1 259.3,81.7 260.6,83.3 261.9,84.9 263.2,86.6 264.6,88.3 265.9,90.1 267.2,91.9 268.5,93.7 269.8,95.6 271.1,97.5 272.5,99.5 273.8,101.5 275.1,103.5 276.4,105.5 277.7,107.6 279.0,109.8 280.4,112.0 281.7,114.2 283.0,116.4 284.3,118.7 285.6,121.0 287.0,123.4 288.3,125.8 289.6,128.3 290.9,130.7 292.2,133.3 293.5,135.8 294.9,138.4 296.2,141.0 297.5,143.7 298.8,146.4 300.1,149.2 301.4,151.9 302.8,154.8 304.1,157.6 305.4,160.5 306.7,163.4 308.0,166.4 309.3,169.4 310.7,172.5 312.0,175.6 313.3,178.7 314.6,181.8 315.9,185.0 317.2,188.3 318.5,191.6 319.9,194.9 321.2,198.2 322.5,201.6 323.8,205.0 325.1,208.5 326.5,212.0 327.8,215.5 329.1,219.1 330.4,222.7 331.7,226.4\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"314.6\" y=\"36.2\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text></svg></span><p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av vändpunkten i grafen</p><p>Grafen har sin högsta punkt där \\(x=1\\). Där är tangenten horisontell, så \\(f^{\\prime}(1)=0\\).</p></li><li><p class=\"facit-rubrik\">Stigande graf: \\(f^{\\prime}(x)\\gt 0\\), sjunkande graf: \\(f^{\\prime}(x)\\lt 0\\)</p><p>Grafen stiger till vänster om \\(x=1\\) och sjunker till höger.</p></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(1\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en maximipunkt där \\(x=1\\).</p></div>",
+    "familj": "Funktionens graf och derivatans graf",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = 1; f′(x): + 0 −; f(x): ↗ max ↘",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Var vänder grafen? Grafen stiger fram till vändpunkten. Vad betyder det för derivatans tecken där?</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "1"
+      ],
+      "xFyll": false,
+      "xVarde": [
+        1.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "−"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "max",
+            "↘"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1355",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till en funktion \\(f\\) med en topp och en dal.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"380\" height=\"270\" role=\"img\" aria-label=\"Grafen till f med en topp där x är −1 och en dal där x är 2\" style=\"max-width:100%;height:auto\"><title>Grafen till f med en topp där x är −1 och en dal där x är 2</title><rect width=\"380\" height=\"270\" fill=\"#fff\"/><line x1=\"72.3\" y1=\"230.0\" x2=\"72.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"125.0\" y1=\"230.0\" x2=\"125.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"177.7\" y1=\"230.0\" x2=\"177.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"230.3\" y1=\"230.0\" x2=\"230.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"283.0\" y1=\"230.0\" x2=\"283.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"335.7\" y1=\"230.0\" x2=\"335.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"230.0\" x2=\"362.0\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"194.7\" x2=\"362.0\" y2=\"194.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"159.3\" x2=\"362.0\" y2=\"159.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"124.0\" x2=\"362.0\" y2=\"124.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"88.7\" x2=\"362.0\" y2=\"88.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"53.3\" x2=\"362.0\" y2=\"53.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"124.0\" x2=\"363.0\" y2=\"124.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,124.0 363.0,128.1 363.0,120.0\" fill=\"#203746\"/><line x1=\"177.7\" y1=\"230.0\" x2=\"177.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"177.7,8.0 181.7,17.0 173.6,17.0\" fill=\"#203746\"/><line x1=\"72.3\" y1=\"120.0\" x2=\"72.3\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"72.3\" y=\"142.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"125.0\" y1=\"120.0\" x2=\"125.0\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"125.0\" y=\"142.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"177.7\" y1=\"120.0\" x2=\"177.7\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"230.3\" y1=\"120.0\" x2=\"230.3\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"230.3\" y=\"142.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"283.0\" y1=\"120.0\" x2=\"283.0\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"283.0\" y=\"142.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"335.7\" y1=\"120.0\" x2=\"335.7\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"335.7\" y=\"142.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"173.7\" y1=\"230.0\" x2=\"181.7\" y2=\"230.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"169.7\" y=\"234.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"173.7\" y1=\"194.7\" x2=\"181.7\" y2=\"194.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"169.7\" y=\"199.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"173.7\" y1=\"159.3\" x2=\"181.7\" y2=\"159.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"169.7\" y=\"163.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"173.7\" y1=\"124.0\" x2=\"181.7\" y2=\"124.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"173.7\" y1=\"88.7\" x2=\"181.7\" y2=\"88.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"169.7\" y=\"93.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"173.7\" y1=\"53.3\" x2=\"181.7\" y2=\"53.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"169.7\" y=\"57.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"173.7\" y1=\"18.0\" x2=\"181.7\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"169.7\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"370.0\" y=\"115.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"186.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,206.4 47.3,200.5 48.6,194.8 50.0,189.1 51.3,183.6 52.6,178.3 53.9,173.0 55.2,167.9 56.5,162.9 57.9,158.0 59.2,153.3 60.5,148.6 61.8,144.1 63.1,139.7 64.4,135.4 65.8,131.3 67.1,127.3 68.4,123.3 69.7,119.5 71.0,115.8 72.3,112.2 73.6,108.7 75.0,105.4 76.3,102.1 77.6,99.0 78.9,95.9 80.2,93.0 81.6,90.1 82.9,87.4 84.2,84.8 85.5,82.2 86.8,79.8 88.1,77.5 89.4,75.2 90.8,73.1 92.1,71.0 93.4,69.1 94.7,67.2 96.0,65.4 97.3,63.8 98.7,62.2 100.0,60.7 101.3,59.3 102.6,57.9 103.9,56.7 105.2,55.5 106.6,54.4 107.9,53.4 109.2,52.5 110.5,51.7 111.8,50.9 113.1,50.3 114.5,49.7 115.8,49.1 117.1,48.7 118.4,48.3 119.7,48.0 121.1,47.7 122.4,47.6 123.7,47.5 125.0,47.4 126.3,47.5 127.6,47.6 128.9,47.7 130.3,48.0 131.6,48.2 132.9,48.6 134.2,49.0 135.5,49.5 136.9,50.0 138.2,50.6 139.5,51.2 140.8,51.9 142.1,52.6 143.4,53.4 144.8,54.3 146.1,55.2 147.4,56.1 148.7,57.1 150.0,58.1 151.3,59.2 152.6,60.3 154.0,61.5 155.3,62.7 156.6,64.0 157.9,65.3 159.2,66.6 160.6,68.0 161.9,69.4 163.2,70.8 164.5,72.3 165.8,73.8 167.1,75.3 168.4,76.9 169.8,78.5 171.1,80.1 172.4,81.8 173.7,83.5 175.0,85.2 176.4,86.9 177.7,88.7 179.0,90.4 180.3,92.2 181.6,94.1 182.9,95.9 184.2,97.8 185.6,99.6 186.9,101.5 188.2,103.4 189.5,105.3 190.8,107.3 192.1,109.2 193.5,111.1 194.8,113.1 196.1,115.1 197.4,117.0 198.7,119.0 200.0,121.0 201.4,123.0 202.7,125.0 204.0,126.9 205.3,128.9 206.6,130.9 208.0,132.9 209.3,134.9 210.6,136.9 211.9,138.8 213.2,140.8 214.5,142.8 215.8,144.7 217.2,146.6 218.5,148.6 219.8,150.5 221.1,152.4 222.4,154.3 223.8,156.1 225.1,158.0 226.4,159.8 227.7,161.6 229.0,163.4 230.3,165.2 231.7,167.0 233.0,168.7 234.3,170.4 235.6,172.1 236.9,173.8 238.2,175.4 239.5,177.0 240.9,178.6 242.2,180.1 243.5,181.6 244.8,183.1 246.1,184.5 247.5,185.9 248.8,187.3 250.1,188.6 251.4,189.9 252.7,191.2 254.0,192.4 255.3,193.5 256.7,194.7 258.0,195.7 259.3,196.8 260.6,197.8 261.9,198.7 263.2,199.6 264.6,200.5 265.9,201.3 267.2,202.0 268.5,202.7 269.8,203.3 271.1,203.9 272.5,204.4 273.8,204.9 275.1,205.3 276.4,205.6 277.7,205.9 279.0,206.2 280.4,206.3 281.7,206.4 283.0,206.4 284.3,206.4 285.6,206.3 287.0,206.1 288.3,205.9 289.6,205.6 290.9,205.2 292.2,204.8 293.5,204.2 294.9,203.6 296.2,202.9 297.5,202.2 298.8,201.4 300.1,200.4 301.4,199.4 302.8,198.4 304.1,197.2 305.4,196.0 306.7,194.6 308.0,193.2 309.3,191.7 310.7,190.1 312.0,188.5 313.3,186.7 314.6,184.8 315.9,182.9 317.2,180.8 318.5,178.7 319.9,176.4 321.2,174.1 322.5,171.7 323.8,169.1 325.1,166.5 326.5,163.8 327.8,160.9 329.1,158.0 330.4,154.9 331.7,151.8 333.0,148.5 334.3,145.1 335.7,141.7 337.0,138.1 338.3,134.4 339.6,130.6 340.9,126.6 342.2,122.6 343.6,118.4 344.9,114.2 346.2,109.8 347.5,105.3 348.8,100.6 350.2,95.9 351.5,91.0 352.8,86.0 354.1,80.9 355.4,75.6 356.7,70.2 358.0,64.7 359.4,59.1 360.7,53.3 362.0,47.4\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"246.1\" y=\"32.1\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text></svg></span><p>Gör en teckentabell som visar var \\(f\\) växer och avtar och var grafen har sina extrempunkter.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av topp och dal i grafen</p><p>Toppen ligger där \\(x=-1\\) och dalen där \\(x=2\\). Där är tangenten horisontell, så derivatan är noll.</p></li><li><p class=\"facit-rubrik\">Stigande graf: \\(f^{\\prime}(x)\\gt 0\\), sjunkande graf: \\(f^{\\prime}(x)\\lt 0\\)</p><p>Grafen stiger till vänster om \\(-1\\), sjunker mellan \\(-1\\) och 2 och stiger till höger om 2.</p></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-1\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(2\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en maximipunkt där \\(x=-1\\) och en minimipunkt där \\(x=2\\).</p></div>",
+    "familj": "Funktionens graf och derivatans graf",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = −1, 2; f′(x): + 0 − 0 +; f(x): ↗ max ↘ min ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Följ grafen från vänster till höger. Där den stiger är derivatan positiv och där den sjunker är den negativ.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "-1",
+        "2"
+      ],
+      "xFyll": false,
+      "xVarde": [
+        -1.0,
+        2.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "−",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "max",
+            "↘",
+            "min",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1356",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\) när \\(f(x)=x^2-6x+1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=2x-6\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x-6=0\\\\&x=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(f'(x)=2x-6\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f'(2)=-2\\lt 0\\quad\\Rightarrow\\quad-\\\\&f'(4)=2\\gt 0\\quad\\Rightarrow\\quad+\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(3\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en minimipunkt där \\(x=3\\).</p></div>",
+    "familj": "Bestämma extrempunkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = 3; f′(x): − 0 +; f(x): ↘ min ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera och lös f′(x) = 0. Det x-värdet skriver du själv i tabellen.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "3"
+      ],
+      "xFyll": true,
+      "xVarde": [
+        3.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "−",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↘",
+            "min",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1357",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\) när \\(f(x)=5+4x-x^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=4-2x\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4-2x=0\\\\&x=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(f'(x)=4-2x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f'(1)=2\\gt 0\\quad\\Rightarrow\\quad+\\\\&f'(3)=-2\\lt 0\\quad\\Rightarrow\\quad-\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(2\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en maximipunkt där \\(x=2\\).</p></div>",
+    "familj": "Bestämma extrempunkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = 2; f′(x): + 0 −; f(x): ↗ max ↘",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Konstanten 5 försvinner när du deriverar. Lös sedan f′(x) = 0 och skriv x-värdet i tabellen.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "2"
+      ],
+      "xFyll": true,
+      "xVarde": [
+        2.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "−"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "max",
+            "↘"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1358",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\) när \\(f(x)=x^3-12x+1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=3x^2-12\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2=12\\\\&x^2=4\\\\&x=\\pm2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(f'(x)=3x^2-12\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f'(-3)=15\\gt 0\\quad\\Rightarrow\\quad+\\\\&f'(-1)=-9\\lt 0\\quad\\Rightarrow\\quad-\\\\&f'(3)=15\\gt 0\\quad\\Rightarrow\\quad+\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-2\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(2\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en maximipunkt där \\(x=-2\\) och en minimipunkt där \\(x=2\\).</p></div>",
+    "familj": "Bestämma extrempunkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = −2, 2; f′(x): + 0 − 0 +; f(x): ↗ max ↘ min ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lös 3x² − 12 = 0. Ekvationen har två lösningar.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "-2",
+        "2"
+      ],
+      "xFyll": false,
+      "xVarde": [
+        -2.0,
+        2.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "−",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "max",
+            "↘",
+            "min",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1359",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\) när \\(f(x)=x^3+6x^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=3x^2+12x\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(3x\\) och lös \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x(x+4)=0\\\\&x=0\\quad\\text{eller}\\quad x=-4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(f'(x)=3x(x+4)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f'(-5)=15\\gt 0\\quad\\Rightarrow\\quad+\\\\&f'(-3)=-9\\lt 0\\quad\\Rightarrow\\quad-\\\\&f'(1)=15\\gt 0\\quad\\Rightarrow\\quad+\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-4\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(0\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en maximipunkt där \\(x=-4\\) och en minimipunkt där \\(x=0\\).</p></div>",
+    "familj": "Teckenstudium",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = −4, 0; f′(x): + 0 − 0 +; f(x): ↗ max ↘ min ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut 3x ur derivatan. Då ser du direkt var den är noll.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "-4",
+        "0"
+      ],
+      "xFyll": false,
+      "xVarde": [
+        -4.0,
+        0.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "−",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "max",
+            "↘",
+            "min",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1360",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\) när \\(f(x)=x^3+3x^2+3x-1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=3x^2+6x+3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 3 och använd kvadreringsregeln: \\(x^2+2x+1=(x+1)^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3(x+1)^2=0\\\\&x=-1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(f'(x)=3(x+1)^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f'(-2)=3\\gt 0\\quad\\Rightarrow\\quad+\\\\&f'(0)=3\\gt 0\\quad\\Rightarrow\\quad+\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-1\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">terrass</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en terrasspunkt där \\(x=-1\\).</p></div>",
+    "familj": "Terrasspunkter",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = −1; f′(x): + 0 +; f(x): ↗ terrass ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut 3 ur derivatan. Känner du igen det som står kvar i parentesen?</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "-1"
+      ],
+      "xFyll": false,
+      "xVarde": [
+        -1.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "terrass",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1361",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\) när \\(f(x)=2x^3+3x^2-12x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=6x^2+6x-12\\]</div></li><li><p class=\"facit-rubrik\">Dela med 6 och lös med pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+x-2=0\\\\&x=-0{,}5\\pm\\sqrt{0{,}25+2}=-0{,}5\\pm1{,}5\\\\&x_1=-2,\\quad x_2=1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(f'(x)=6x^2+6x-12\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f'(-3)=24\\gt 0\\quad\\Rightarrow\\quad+\\\\&f'(-1)=-12\\lt 0\\quad\\Rightarrow\\quad-\\\\&f'(2)=24\\gt 0\\quad\\Rightarrow\\quad+\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-2\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(1\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en maximipunkt där \\(x=-2\\) och en minimipunkt där \\(x=1\\).</p></div>",
+    "familj": "Bestämma extrempunkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = −2, 1; f′(x): + 0 − 0 +; f(x): ↗ max ↘ min ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela derivatan med 6 innan du använder pq-formeln.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "-2",
+        "1"
+      ],
+      "xFyll": false,
+      "xVarde": [
+        -2.0,
+        1.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "−",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "max",
+            "↘",
+            "min",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1362",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Gör en teckentabell för \\(g'(x)\\) och \\(g(x)\\) när \\(g(x)=-2x^3+3x^2+12x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[g'(x)=-6x^2+6x+12\\]</div></li><li><p class=\"facit-rubrik\">Dela med −6 och lös med pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-x-2=0\\\\&x=0{,}5\\pm\\sqrt{0{,}25+2}=0{,}5\\pm1{,}5\\\\&x_1=-1,\\quad x_2=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(g'(x)=-6x^2+6x+12\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&g'(-2)=-24\\lt 0\\quad\\Rightarrow\\quad-\\\\&g'(0)=12\\gt 0\\quad\\Rightarrow\\quad+\\\\&g'(3)=-24\\lt 0\\quad\\Rightarrow\\quad-\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(g'(x)\\) betyder att \\(g\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-1\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(2\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(g'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(g(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(g\\) har en minimipunkt där \\(x=-1\\) och en maximipunkt där \\(x=2\\).</p></div>",
+    "familj": "Bestämma extrempunkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = −1, 2; g′(x): − 0 + 0 −; g(x): ↘ min ↗ max ↘",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela derivatan med −6 så att x²-termen får koefficienten 1. Tänk på tecknet när du prövar x-värden.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "-1",
+        "2"
+      ],
+      "xFyll": false,
+      "xVarde": [
+        -1.0,
+        2.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "g'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "−",
+            "0",
+            "+",
+            "0",
+            "−"
+          ]
+        },
+        {
+          "etikett": "g(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↘",
+            "min",
+            "↗",
+            "max",
+            "↘"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1363",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Derivatan till en funktion är \\(f'(x)=x^2-x-6\\).</p><p>Gör en teckentabell för \\(f'(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\) med pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-x-6=0\\\\&x=0{,}5\\pm\\sqrt{0{,}25+6}=0{,}5\\pm2{,}5\\\\&x_1=-2,\\quad x_2=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(f'(x)=x^2-x-6\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f'(-3)=6\\gt 0\\quad\\Rightarrow\\quad+\\\\&f'(-1)=-4\\lt 0\\quad\\Rightarrow\\quad-\\\\&f'(4)=6\\gt 0\\quad\\Rightarrow\\quad+\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell för derivatan</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-2\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(3\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)\\) är positiv för \\(x\\lt -2\\) och \\(x\\gt 3\\) och negativ för \\(-2\\lt x\\lt 3\\), och noll i \\(x=-2\\) och \\(x=3\\).</p></div>",
+    "familj": "Teckenstudium",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = −2, 3; f′(x): + 0 − 0 +",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lös f′(x) = 0 och skriv nollställena i storleksordning. Pröva sedan ett x-värde i varje intervall.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "-2",
+        "3"
+      ],
+      "xFyll": true,
+      "xVarde": [
+        -2.0,
+        3.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "−",
+            "0",
+            "+"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1364",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Derivatan till en funktion är \\(g'(x)=9-x^2\\).</p><p>Gör en teckentabell för \\(g'(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(g'(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&9-x^2=0\\\\&x^2=9\\\\&x=\\pm3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(g'(x)=9-x^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&g'(-4)=-7\\lt 0\\quad\\Rightarrow\\quad-\\\\&g'(-2)=5\\gt 0\\quad\\Rightarrow\\quad+\\\\&g'(4)=-7\\lt 0\\quad\\Rightarrow\\quad-\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell för derivatan</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-3\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(3\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(g'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)\\) är positiv för \\(-3\\lt x\\lt 3\\) och negativ för \\(x\\lt -3\\) och \\(x\\gt 3\\), och noll i \\(x=-3\\) och \\(x=3\\).</p></div>",
+    "familj": "Teckenstudium",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = −3, 3; g′(x): − 0 + 0 −",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Glöm inte den negativa lösningen till x² = 9. Pröva sedan x = 0 i derivatan.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "-3",
+        "3"
+      ],
+      "xFyll": true,
+      "xVarde": [
+        -3.0,
+        3.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "g'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "−",
+            "0",
+            "+",
+            "0",
+            "−"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1365",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till derivatan \\(y=f'(x)\\) för en funktion \\(f\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"380\" height=\"260\" role=\"img\" aria-label=\"Grafen till derivatan, en parabel som nuddar x-axeln där x är 1\" style=\"max-width:100%;height:auto\"><title>Grafen till derivatan, en parabel som nuddar x-axeln där x är 1</title><rect width=\"380\" height=\"260\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"98.7\" y1=\"220.0\" x2=\"98.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"151.3\" y1=\"220.0\" x2=\"151.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"220.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"256.7\" y1=\"220.0\" x2=\"256.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"309.3\" y1=\"220.0\" x2=\"309.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"220.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"362.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"186.3\" x2=\"362.0\" y2=\"186.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"152.7\" x2=\"362.0\" y2=\"152.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"119.0\" x2=\"362.0\" y2=\"119.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"85.3\" x2=\"362.0\" y2=\"85.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"51.7\" x2=\"362.0\" y2=\"51.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"186.3\" x2=\"363.0\" y2=\"186.3\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,186.3 363.0,190.4 363.0,182.3\" fill=\"#203746\"/><line x1=\"151.3\" y1=\"220.0\" x2=\"151.3\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"151.3,8.0 155.4,17.0 147.3,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"182.3\" x2=\"46.0\" y2=\"190.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"204.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"98.7\" y1=\"182.3\" x2=\"98.7\" y2=\"190.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"98.7\" y=\"204.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"151.3\" y1=\"182.3\" x2=\"151.3\" y2=\"190.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"204.0\" y1=\"182.3\" x2=\"204.0\" y2=\"190.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"204.0\" y=\"204.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"256.7\" y1=\"182.3\" x2=\"256.7\" y2=\"190.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"256.7\" y=\"204.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"309.3\" y1=\"182.3\" x2=\"309.3\" y2=\"190.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"309.3\" y=\"204.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"362.0\" y1=\"182.3\" x2=\"362.0\" y2=\"190.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"204.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"147.3\" y1=\"220.0\" x2=\"155.3\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"224.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"147.3\" y1=\"186.3\" x2=\"155.3\" y2=\"186.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"152.7\" x2=\"155.3\" y2=\"152.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"157.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"147.3\" y1=\"119.0\" x2=\"155.3\" y2=\"119.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"123.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"147.3\" y1=\"85.3\" x2=\"155.3\" y2=\"85.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"89.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"147.3\" y1=\"51.7\" x2=\"155.3\" y2=\"51.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"56.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"147.3\" y1=\"18.0\" x2=\"155.3\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"370.0\" y=\"177.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"160.3\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,34.8 47.3,37.3 48.6,39.8 49.9,42.3 51.3,44.8 52.6,47.2 53.9,49.6 55.2,52.0 56.5,54.4 57.9,56.7 59.2,59.0 60.5,61.3 61.8,63.6 63.1,65.9 64.4,68.1 65.8,70.3 67.1,72.5 68.4,74.7 69.7,76.9 71.0,79.0 72.3,81.1 73.6,83.2 75.0,85.3 76.3,87.3 77.6,89.4 78.9,91.4 80.2,93.4 81.6,95.3 82.9,97.3 84.2,99.2 85.5,101.1 86.8,103.0 88.1,104.9 89.4,106.7 90.8,108.5 92.1,110.3 93.4,112.1 94.7,113.9 96.0,115.6 97.3,117.3 98.7,119.0 100.0,120.7 101.3,122.3 102.6,124.0 103.9,125.6 105.2,127.2 106.6,128.7 107.9,130.3 109.2,131.8 110.5,133.3 111.8,134.8 113.1,136.2 114.5,137.7 115.8,139.1 117.1,140.5 118.4,141.9 119.7,143.2 121.1,144.6 122.4,145.9 123.7,147.2 125.0,148.5 126.3,149.7 127.6,150.9 128.9,152.2 130.3,153.3 131.6,154.5 132.9,155.7 134.2,156.8 135.5,157.9 136.9,159.0 138.2,160.0 139.5,161.1 140.8,162.1 142.1,163.1 143.4,164.1 144.8,165.0 146.1,166.0 147.4,166.9 148.7,167.8 150.0,168.6 151.3,169.5 152.6,170.3 154.0,171.1 155.3,171.9 156.6,172.7 157.9,173.4 159.2,174.2 160.6,174.9 161.9,175.6 163.2,176.2 164.5,176.9 165.8,177.5 167.1,178.1 168.4,178.7 169.8,179.2 171.1,179.8 172.4,180.3 173.7,180.8 175.0,181.2 176.4,181.7 177.7,182.1 179.0,182.5 180.3,182.9 181.6,183.3 182.9,183.6 184.2,184.0 185.6,184.3 186.9,184.6 188.2,184.8 189.5,185.1 190.8,185.3 192.1,185.5 193.5,185.7 194.8,185.8 196.1,186.0 197.4,186.1 198.7,186.2 200.0,186.2 201.4,186.3 202.7,186.3 204.0,186.3 205.3,186.3 206.6,186.3 208.0,186.2 209.3,186.2 210.6,186.1 211.9,186.0 213.2,185.8 214.5,185.7 215.8,185.5 217.2,185.3 218.5,185.1 219.8,184.8 221.1,184.6 222.4,184.3 223.8,184.0 225.1,183.6 226.4,183.3 227.7,182.9 229.0,182.5 230.3,182.1 231.7,181.7 233.0,181.2 234.3,180.8 235.6,180.3 236.9,179.8 238.2,179.2 239.5,178.7 240.9,178.1 242.2,177.5 243.5,176.9 244.8,176.2 246.1,175.6 247.5,174.9 248.8,174.2 250.1,173.4 251.4,172.7 252.7,171.9 254.0,171.1 255.3,170.3 256.7,169.5 258.0,168.6 259.3,167.8 260.6,166.9 261.9,166.0 263.2,165.0 264.6,164.1 265.9,163.1 267.2,162.1 268.5,161.1 269.8,160.0 271.1,159.0 272.5,157.9 273.8,156.8 275.1,155.7 276.4,154.5 277.7,153.3 279.0,152.2 280.4,150.9 281.7,149.7 283.0,148.5 284.3,147.2 285.6,145.9 287.0,144.6 288.3,143.2 289.6,141.9 290.9,140.5 292.2,139.1 293.5,137.7 294.9,136.2 296.2,134.8 297.5,133.3 298.8,131.8 300.1,130.3 301.4,128.7 302.8,127.2 304.1,125.6 305.4,124.0 306.7,122.3 308.0,120.7 309.3,119.0 310.7,117.3 312.0,115.6 313.3,113.9 314.6,112.1 315.9,110.3 317.2,108.5 318.5,106.7 319.9,104.9 321.2,103.0 322.5,101.1 323.8,99.2 325.1,97.3 326.5,95.3 327.8,93.4 329.1,91.4 330.4,89.4 331.7,87.3 333.0,85.3 334.3,83.2 335.7,81.1 337.0,79.0 338.3,76.9 339.6,74.7 340.9,72.5 342.2,70.3 343.6,68.1 344.9,65.9 346.2,63.6 347.5,61.3 348.8,59.0 350.2,56.7 351.5,54.4 352.8,52.0 354.1,49.6 355.4,47.2 356.7,44.8 358.0,42.3 359.4,39.8 360.7,37.3 362.0,34.8\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"314.6\" y=\"41.6\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f′(x)</text></svg></span><p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans nollställe är där grafen når x-axeln: \\(f'(x)=0\\)</p><p>Grafen nuddar x-axeln där \\(x=1\\) men går inte under den.</p></li><li><p class=\"facit-rubrik\">Över x-axeln är \\(f'(x)\\gt 0\\)</p><p>Grafen ligger ovanför x-axeln på båda sidor om \\(x=1\\).</p></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(1\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">terrass</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en terrasspunkt där \\(x=1\\).</p></div>",
+    "familj": "Funktionens graf och derivatans graf",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = 1; f′(x): + 0 +; f(x): ↗ terrass ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Grafen nuddar x-axeln men korsar den inte. Byter derivatan tecken i den punkten?</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "1"
+      ],
+      "xFyll": false,
+      "xVarde": [
+        1.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "terrass",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1366",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Grafen till funktionen \\(f\\) syns i figuren.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"380\" height=\"270\" role=\"img\" aria-label=\"Grafen till f med en topp där x är −2 och en dal där x är 1\" style=\"max-width:100%;height:auto\"><title>Grafen till f med en topp där x är −2 och en dal där x är 1</title><rect width=\"380\" height=\"270\" fill=\"#fff\"/><line x1=\"72.3\" y1=\"230.0\" x2=\"72.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"125.0\" y1=\"230.0\" x2=\"125.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"177.7\" y1=\"230.0\" x2=\"177.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"230.3\" y1=\"230.0\" x2=\"230.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"283.0\" y1=\"230.0\" x2=\"283.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"335.7\" y1=\"230.0\" x2=\"335.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"230.0\" x2=\"362.0\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"194.7\" x2=\"362.0\" y2=\"194.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"159.3\" x2=\"362.0\" y2=\"159.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"124.0\" x2=\"362.0\" y2=\"124.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"88.7\" x2=\"362.0\" y2=\"88.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"53.3\" x2=\"362.0\" y2=\"53.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"124.0\" x2=\"363.0\" y2=\"124.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,124.0 363.0,128.1 363.0,120.0\" fill=\"#203746\"/><line x1=\"230.3\" y1=\"230.0\" x2=\"230.3\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"230.3,8.0 234.4,17.0 226.3,17.0\" fill=\"#203746\"/><line x1=\"72.3\" y1=\"120.0\" x2=\"72.3\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"72.3\" y=\"142.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"125.0\" y1=\"120.0\" x2=\"125.0\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"125.0\" y=\"142.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"177.7\" y1=\"120.0\" x2=\"177.7\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"177.7\" y=\"142.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"230.3\" y1=\"120.0\" x2=\"230.3\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"283.0\" y1=\"120.0\" x2=\"283.0\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"283.0\" y=\"142.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"335.7\" y1=\"120.0\" x2=\"335.7\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"335.7\" y=\"142.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"226.3\" y1=\"230.0\" x2=\"234.3\" y2=\"230.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"222.3\" y=\"234.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"226.3\" y1=\"194.7\" x2=\"234.3\" y2=\"194.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"222.3\" y=\"199.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"226.3\" y1=\"159.3\" x2=\"234.3\" y2=\"159.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"222.3\" y=\"163.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"226.3\" y1=\"124.0\" x2=\"234.3\" y2=\"124.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"226.3\" y1=\"88.7\" x2=\"234.3\" y2=\"88.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"222.3\" y=\"93.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"226.3\" y1=\"53.3\" x2=\"234.3\" y2=\"53.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"222.3\" y=\"57.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"226.3\" y1=\"18.0\" x2=\"234.3\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"222.3\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"370.0\" y=\"115.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"239.3\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,200.6 47.3,194.7 48.6,188.9 50.0,183.3 51.3,177.8 52.6,172.4 53.9,167.1 55.2,162.0 56.5,157.0 57.9,152.1 59.2,147.4 60.5,142.7 61.8,138.2 63.1,133.8 64.4,129.6 65.8,125.4 67.1,121.4 68.4,117.4 69.7,113.6 71.0,109.9 72.3,106.3 73.6,102.9 75.0,99.5 76.3,96.2 77.6,93.1 78.9,90.0 80.2,87.1 81.5,84.2 82.9,81.5 84.2,78.9 85.5,76.3 86.8,73.9 88.1,71.6 89.5,69.3 90.8,67.2 92.1,65.1 93.4,63.2 94.7,61.3 96.0,59.5 97.3,57.9 98.7,56.3 100.0,54.8 101.3,53.4 102.6,52.0 103.9,50.8 105.2,49.6 106.6,48.6 107.9,47.6 109.2,46.6 110.5,45.8 111.8,45.1 113.1,44.4 114.5,43.8 115.8,43.2 117.1,42.8 118.4,42.4 119.7,42.1 121.0,41.9 122.4,41.7 123.7,41.6 125.0,41.6 126.3,41.6 127.6,41.7 128.9,41.8 130.3,42.1 131.6,42.4 132.9,42.7 134.2,43.1 135.5,43.6 136.9,44.1 138.2,44.7 139.5,45.3 140.8,46.0 142.1,46.7 143.4,47.5 144.8,48.4 146.1,49.3 147.4,50.2 148.7,51.2 150.0,52.3 151.3,53.3 152.6,54.5 154.0,55.6 155.3,56.8 156.6,58.1 157.9,59.4 159.2,60.7 160.6,62.1 161.9,63.5 163.2,64.9 164.5,66.4 165.8,67.9 167.1,69.4 168.4,71.0 169.8,72.6 171.1,74.2 172.4,75.9 173.7,77.6 175.0,79.3 176.4,81.0 177.7,82.8 179.0,84.6 180.3,86.4 181.6,88.2 182.9,90.0 184.2,91.9 185.6,93.7 186.9,95.6 188.2,97.5 189.5,99.4 190.8,101.4 192.1,103.3 193.5,105.2 194.8,107.2 196.1,109.2 197.4,111.1 198.7,113.1 200.0,115.1 201.4,117.1 202.7,119.1 204.0,121.1 205.3,123.0 206.6,125.0 208.0,127.0 209.3,129.0 210.6,131.0 211.9,132.9 213.2,134.9 214.5,136.9 215.8,138.8 217.2,140.7 218.5,142.7 219.8,144.6 221.1,146.5 222.4,148.4 223.8,150.2 225.1,152.1 226.4,153.9 227.7,155.8 229.0,157.6 230.3,159.3 231.7,161.1 233.0,162.8 234.3,164.5 235.6,166.2 236.9,167.9 238.2,169.5 239.5,171.1 240.9,172.7 242.2,174.2 243.5,175.7 244.8,177.2 246.1,178.6 247.5,180.0 248.8,181.4 250.1,182.7 251.4,184.0 252.7,185.3 254.0,186.5 255.3,187.7 256.7,188.8 258.0,189.9 259.3,190.9 260.6,191.9 261.9,192.8 263.2,193.7 264.6,194.6 265.9,195.4 267.2,196.1 268.5,196.8 269.8,197.4 271.1,198.0 272.5,198.5 273.8,199.0 275.1,199.4 276.4,199.8 277.7,200.0 279.0,200.3 280.4,200.4 281.7,200.5 283.0,200.6 284.3,200.5 285.6,200.4 287.0,200.3 288.3,200.0 289.6,199.7 290.9,199.3 292.2,198.9 293.5,198.3 294.9,197.7 296.2,197.1 297.5,196.3 298.8,195.5 300.1,194.6 301.4,193.6 302.8,192.5 304.1,191.3 305.4,190.1 306.7,188.7 308.0,187.3 309.3,185.8 310.7,184.2 312.0,182.6 313.3,180.8 314.6,178.9 315.9,177.0 317.2,174.9 318.5,172.8 319.9,170.5 321.2,168.2 322.5,165.8 323.8,163.2 325.1,160.6 326.5,157.9 327.8,155.0 329.1,152.1 330.4,149.0 331.7,145.9 333.0,142.6 334.3,139.3 335.7,135.8 337.0,132.2 338.3,128.5 339.6,124.7 340.9,120.7 342.2,116.7 343.6,112.6 344.9,108.3 346.2,103.9 347.5,99.4 348.8,94.7 350.2,90.0 351.5,85.1 352.8,80.1 354.1,75.0 355.4,69.7 356.7,64.4 358.0,58.9 359.4,53.2 360.7,47.5 362.0,41.6\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"277.7\" y=\"32.1\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text></svg></span><p>Läs av extrempunkterna och gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av topp och dal i grafen</p><p>Toppen ligger där \\(x=-2\\) och dalen där \\(x=1\\). Där är derivatan noll.</p></li><li><p class=\"facit-rubrik\">Stigande graf: \\(f^{\\prime}(x)\\gt 0\\), sjunkande graf: \\(f^{\\prime}(x)\\lt 0\\)</p><p>Grafen stiger till vänster om \\(-2\\), sjunker mellan \\(-2\\) och 1 och stiger till höger om 1.</p></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-2\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(1\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en maximipunkt där \\(x=-2\\) och en minimipunkt där \\(x=1\\).</p></div>",
+    "familj": "Funktionens graf och derivatans graf",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = −2, 1; f′(x): + 0 − 0 +; f(x): ↗ max ↘ min ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Börja med att läsa av x-värdena för topp och dal. Det är dem du skriver i tabellens översta rad.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "-2",
+        "1"
+      ],
+      "xFyll": true,
+      "xVarde": [
+        -2.0,
+        1.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "−",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "max",
+            "↘",
+            "min",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1367",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Grafen visar derivatan \\(f'\\) till en funktion \\(f\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"380\" height=\"260\" role=\"img\" aria-label=\"Grafen till derivatan, en parabel som skär x-axeln där x är −1 och 3\" style=\"max-width:100%;height:auto\"><title>Grafen till derivatan, en parabel som skär x-axeln där x är −1 och 3</title><rect width=\"380\" height=\"260\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"98.7\" y1=\"220.0\" x2=\"98.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"151.3\" y1=\"220.0\" x2=\"151.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"220.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"256.7\" y1=\"220.0\" x2=\"256.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"309.3\" y1=\"220.0\" x2=\"309.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"220.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"362.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"186.3\" x2=\"362.0\" y2=\"186.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"152.7\" x2=\"362.0\" y2=\"152.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"119.0\" x2=\"362.0\" y2=\"119.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"85.3\" x2=\"362.0\" y2=\"85.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"51.7\" x2=\"362.0\" y2=\"51.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"119.0\" x2=\"363.0\" y2=\"119.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,119.0 363.0,123.0 363.0,115.0\" fill=\"#203746\"/><line x1=\"151.3\" y1=\"220.0\" x2=\"151.3\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"151.3,8.0 155.4,17.0 147.3,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"115.0\" x2=\"46.0\" y2=\"123.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"137.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"98.7\" y1=\"115.0\" x2=\"98.7\" y2=\"123.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"98.7\" y=\"137.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"151.3\" y1=\"115.0\" x2=\"151.3\" y2=\"123.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"204.0\" y1=\"115.0\" x2=\"204.0\" y2=\"123.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"204.0\" y=\"137.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"256.7\" y1=\"115.0\" x2=\"256.7\" y2=\"123.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"256.7\" y=\"137.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"309.3\" y1=\"115.0\" x2=\"309.3\" y2=\"123.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"309.3\" y=\"137.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"362.0\" y1=\"115.0\" x2=\"362.0\" y2=\"123.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"137.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"147.3\" y1=\"220.0\" x2=\"155.3\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"224.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"147.3\" y1=\"186.3\" x2=\"155.3\" y2=\"186.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"190.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"147.3\" y1=\"152.7\" x2=\"155.3\" y2=\"152.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"157.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"147.3\" y1=\"119.0\" x2=\"155.3\" y2=\"119.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"85.3\" x2=\"155.3\" y2=\"85.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"89.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"147.3\" y1=\"51.7\" x2=\"155.3\" y2=\"51.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"56.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"147.3\" y1=\"18.0\" x2=\"155.3\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"370.0\" y=\"110.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"160.3\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,203.2 47.3,200.7 48.6,198.2 49.9,195.7 51.3,193.2 52.6,190.8 53.9,188.4 55.2,186.0 56.5,183.6 57.9,181.3 59.2,179.0 60.5,176.7 61.8,174.4 63.1,172.1 64.4,169.9 65.8,167.7 67.1,165.5 68.4,163.3 69.7,161.1 71.0,159.0 72.3,156.9 73.6,154.8 75.0,152.7 76.3,150.7 77.6,148.6 78.9,146.6 80.2,144.6 81.6,142.7 82.9,140.7 84.2,138.8 85.5,136.9 86.8,135.0 88.1,133.1 89.4,131.3 90.8,129.5 92.1,127.7 93.4,125.9 94.7,124.1 96.0,122.4 97.3,120.7 98.7,119.0 100.0,117.3 101.3,115.7 102.6,114.0 103.9,112.4 105.2,110.8 106.6,109.3 107.9,107.7 109.2,106.2 110.5,104.7 111.8,103.2 113.1,101.8 114.5,100.3 115.8,98.9 117.1,97.5 118.4,96.1 119.7,94.8 121.1,93.4 122.4,92.1 123.7,90.8 125.0,89.5 126.3,88.3 127.6,87.1 128.9,85.8 130.3,84.7 131.6,83.5 132.9,82.3 134.2,81.2 135.5,80.1 136.9,79.0 138.2,78.0 139.5,76.9 140.8,75.9 142.1,74.9 143.4,73.9 144.8,73.0 146.1,72.0 147.4,71.1 148.7,70.2 150.0,69.4 151.3,68.5 152.6,67.7 154.0,66.9 155.3,66.1 156.6,65.3 157.9,64.6 159.2,63.8 160.6,63.1 161.9,62.4 163.2,61.8 164.5,61.1 165.8,60.5 167.1,59.9 168.4,59.3 169.8,58.8 171.1,58.2 172.4,57.7 173.7,57.2 175.0,56.8 176.4,56.3 177.7,55.9 179.0,55.5 180.3,55.1 181.6,54.7 182.9,54.4 184.2,54.0 185.6,53.7 186.9,53.4 188.2,53.2 189.5,52.9 190.8,52.7 192.1,52.5 193.5,52.3 194.8,52.2 196.1,52.0 197.4,51.9 198.7,51.8 200.0,51.8 201.4,51.7 202.7,51.7 204.0,51.7 205.3,51.7 206.6,51.7 208.0,51.8 209.3,51.8 210.6,51.9 211.9,52.0 213.2,52.2 214.5,52.3 215.8,52.5 217.2,52.7 218.5,52.9 219.8,53.2 221.1,53.4 222.4,53.7 223.8,54.0 225.1,54.4 226.4,54.7 227.7,55.1 229.0,55.5 230.3,55.9 231.7,56.3 233.0,56.8 234.3,57.2 235.6,57.7 236.9,58.2 238.2,58.8 239.5,59.3 240.9,59.9 242.2,60.5 243.5,61.1 244.8,61.8 246.1,62.4 247.5,63.1 248.8,63.8 250.1,64.6 251.4,65.3 252.7,66.1 254.0,66.9 255.3,67.7 256.7,68.5 258.0,69.4 259.3,70.2 260.6,71.1 261.9,72.0 263.2,73.0 264.6,73.9 265.9,74.9 267.2,75.9 268.5,76.9 269.8,78.0 271.1,79.0 272.5,80.1 273.8,81.2 275.1,82.3 276.4,83.5 277.7,84.7 279.0,85.8 280.4,87.1 281.7,88.3 283.0,89.5 284.3,90.8 285.6,92.1 287.0,93.4 288.3,94.8 289.6,96.1 290.9,97.5 292.2,98.9 293.5,100.3 294.9,101.8 296.2,103.2 297.5,104.7 298.8,106.2 300.1,107.7 301.4,109.3 302.8,110.8 304.1,112.4 305.4,114.0 306.7,115.7 308.0,117.3 309.3,119.0 310.7,120.7 312.0,122.4 313.3,124.1 314.6,125.9 315.9,127.7 317.2,129.5 318.5,131.3 319.9,133.1 321.2,135.0 322.5,136.9 323.8,138.8 325.1,140.7 326.5,142.7 327.8,144.6 329.1,146.6 330.4,148.6 331.7,150.7 333.0,152.7 334.3,154.8 335.7,156.9 337.0,159.0 338.3,161.1 339.6,163.3 340.9,165.5 342.2,167.7 343.6,169.9 344.9,172.1 346.2,174.4 347.5,176.7 348.8,179.0 350.2,181.3 351.5,183.6 352.8,186.0 354.1,188.4 355.4,190.8 356.7,193.2 358.0,195.7 359.4,198.2 360.7,200.7 362.0,203.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"314.6\" y=\"41.6\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f′(x)</text></svg></span><p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans nollställen är där grafen skär x-axeln: \\(f'(x)=0\\)</p><p>Grafen skär x-axeln där \\(x=-1\\) och \\(x=3\\).</p></li><li><p class=\"facit-rubrik\">Över x-axeln är \\(f'(x)\\gt 0\\), under är \\(f'(x)\\lt 0\\)</p><p>Grafen ligger under x-axeln utanför nollställena och över mellan dem.</p></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-1\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(3\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en minimipunkt där \\(x=-1\\) och en maximipunkt där \\(x=3\\).</p></div>",
+    "familj": "Funktionens graf och derivatans graf",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = −1, 3; f′(x): − 0 + 0 −; f(x): ↘ min ↗ max ↘",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Det är derivatans graf. Läs av var den skär x-axeln och om den ligger över eller under axeln i varje intervall.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "-1",
+        "3"
+      ],
+      "xFyll": true,
+      "xVarde": [
+        -1.0,
+        3.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "−",
+            "0",
+            "+",
+            "0",
+            "−"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↘",
+            "min",
+            "↗",
+            "max",
+            "↘"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1368",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\) när \\(f(x)=e^x-2x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera: \\(D(e^x)=e^x\\)</p><div class=\"facit-matte\">\\[f'(x)=e^x-2\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\) med naturliga logaritmen</p><div class=\"facit-matte\">\\[\\begin{aligned}&e^x-2=0\\\\&e^x=2\\\\&x=\\ln2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(f'(x)=e^x-2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f'(0)=-1\\lt 0\\quad\\Rightarrow\\quad-\\\\&f'(1)\\approx 0{,}72\\gt 0\\quad\\Rightarrow\\quad+\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(\\ln2\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en minimipunkt där \\(x=\\ln2\\).</p></div>",
+    "familj": "Bestämma extrempunkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = ln 2; f′(x): − 0 +; f(x): ↘ min ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lös eˣ = 2 med naturliga logaritmen. Pröva sedan x = 0 och x = 1 i derivatan.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "\\ln2"
+      ],
+      "xFyll": false,
+      "xVarde": [
+        0.6931471805599453
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "−",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↘",
+            "min",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1369",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\) när \\(f(x)=3x-e^x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera: \\(D(e^x)=e^x\\)</p><div class=\"facit-matte\">\\[f'(x)=3-e^x\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\) med naturliga logaritmen</p><div class=\"facit-matte\">\\[\\begin{aligned}&3-e^x=0\\\\&e^x=3\\\\&x=\\ln3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(f'(x)=3-e^x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f'(0)=2\\gt 0\\quad\\Rightarrow\\quad+\\\\&f'(2)\\approx -4{,}39\\lt 0\\quad\\Rightarrow\\quad-\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(\\ln3\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en maximipunkt där \\(x=\\ln3\\).</p></div>",
+    "familj": "Bestämma extrempunkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = ln 3; f′(x): + 0 −; f(x): ↗ max ↘",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lös 3 − eˣ = 0. Eftersom e¹ ≈ 2,7 och e² ≈ 7,4 ligger ln 3 mellan 1 och 2. Pröva x = 0 och x = 2.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "\\ln3"
+      ],
+      "xFyll": false,
+      "xVarde": [
+        1.0986122886681098
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "−"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "max",
+            "↘"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1370",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\) när \\(f(x)=x^3-3x^2-9x+4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=3x^2-6x-9\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3 och lös med pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-2x-3=0\\\\&x=1\\pm\\sqrt{1+3}=1\\pm2\\\\&x_1=-1,\\quad x_2=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(f'(x)=3x^2-6x-9\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f'(-2)=15\\gt 0\\quad\\Rightarrow\\quad+\\\\&f'(0)=-9\\lt 0\\quad\\Rightarrow\\quad-\\\\&f'(4)=15\\gt 0\\quad\\Rightarrow\\quad+\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-1\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(3\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en maximipunkt där \\(x=-1\\) och en minimipunkt där \\(x=3\\).</p></div>",
+    "familj": "Bestämma extrempunkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = −1, 3; f′(x): + 0 − 0 +; f(x): ↗ max ↘ min ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela derivatan med 3 innan du löser f′(x) = 0.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "-1",
+        "3"
+      ],
+      "xFyll": true,
+      "xVarde": [
+        -1.0,
+        3.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "−",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "max",
+            "↘",
+            "min",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1371",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\) när \\(f(x)=x^4-4x^3+4x^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^3-12x^2+8x\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(4x\\) och lös andragradsekvationen med pq-formeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&4x(x^2-3x+2)=0\\\\&x=0\\quad\\text{eller}\\quad x=1{,}5\\pm\\sqrt{2{,}25-2}=1{,}5\\pm0{,}5\\\\&x=0,\\quad x=1,\\quad x=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(f'(x)=4x(x^2-3x+2)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f'(-1)=-24\\lt 0\\quad\\Rightarrow\\quad-\\\\&f'(0{,}5)=1{,}5\\gt 0\\quad\\Rightarrow\\quad+\\\\&f'(1{,}5)=-1{,}5\\lt 0\\quad\\Rightarrow\\quad-\\\\&f'(3)=24\\gt 0\\quad\\Rightarrow\\quad+\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(0\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(1\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(2\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en minimipunkt där \\(x=0\\), en maximipunkt där \\(x=1\\) och en minimipunkt där \\(x=2\\).</p></div>",
+    "familj": "Bestämma extrempunkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = 0, 1, 2; f′(x): − 0 + 0 − 0 +; f(x): ↘ min ↗ max ↘ min ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut 4x. Andragradsuttrycket som blir kvar ger två nollställen till, så tabellen får tre x-värden.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "0",
+        "1",
+        "2"
+      ],
+      "xFyll": true,
+      "xVarde": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "−",
+            "0",
+            "+",
+            "0",
+            "−",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↘",
+            "min",
+            "↗",
+            "max",
+            "↘",
+            "min",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1372",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\) när \\(f(x)=x^3-x^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=3x^2-2x\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\) och lös \\(f'(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x(3x-2)=0\\\\&x=0\\quad\\text{eller}\\quad 3x-2=0\\\\&x=0\\quad\\text{eller}\\quad x=\\frac{2}{3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(f'(x)=x(3x-2)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f'(-1)=5\\gt 0\\quad\\Rightarrow\\quad+\\\\&f'(0{,}5)=-0{,}25\\lt 0\\quad\\Rightarrow\\quad-\\\\&f'(1)=1\\gt 0\\quad\\Rightarrow\\quad+\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(0\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(\\frac{2}{3}\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en maximipunkt där \\(x=0\\) och en minimipunkt där \\(x=\\frac{2}{3}\\).</p></div>",
+    "familj": "Teckenstudium",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = 0, 2/3; f′(x): + 0 − 0 +; f(x): ↗ max ↘ min ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut x. Det andra nollstället är ett bråk, och du kan skriva det som 2/3 i tabellen.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "0",
+        "\\frac{2}{3}"
+      ],
+      "xFyll": true,
+      "xVarde": [
+        0.0,
+        0.6666666666666666
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "−",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "max",
+            "↘",
+            "min",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1373",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\) när \\(f(x)=2x^3+x^2-4x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=6x^2+2x-4\\]</div></li><li><p class=\"facit-rubrik\">Dela med 6 och lös med pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+\\frac{1}{3}x-\\frac{2}{3}=0\\\\&x=-\\frac{1}{6}\\pm\\sqrt{\\frac{1}{36}+\\frac{24}{36}}=-\\frac{1}{6}\\pm\\frac{5}{6}\\\\&x_1=-1,\\quad x_2=\\frac{4}{6}=\\frac{2}{3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(f'(x)=6x^2+2x-4\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f'(-2)=16\\gt 0\\quad\\Rightarrow\\quad+\\\\&f'(0)=-4\\lt 0\\quad\\Rightarrow\\quad-\\\\&f'(1)=4\\gt 0\\quad\\Rightarrow\\quad+\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-1\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(\\frac{2}{3}\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en maximipunkt där \\(x=-1\\) och en minimipunkt där \\(x=\\frac{2}{3}\\).</p></div>",
+    "familj": "Bestämma extrempunkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = −1, 2/3; f′(x): + 0 − 0 +; f(x): ↗ max ↘ min ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela derivatan med 6. Räkna med bråk i pq-formeln, så blir rötterna exakta.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "-1",
+        "\\frac{2}{3}"
+      ],
+      "xFyll": true,
+      "xVarde": [
+        -1.0,
+        0.6666666666666666
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "−",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "max",
+            "↘",
+            "min",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1374",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\) när \\(f(x)=3x^5-5x^3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=15x^4-15x^2\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(15x^2\\) och lös \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&15x^2(x^2-1)=0\\\\&x=0\\quad\\text{eller}\\quad x^2=1\\\\&x=0,\\quad x=\\pm1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(f'(x)=15x^2(x^2-1)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f'(-2)=180\\gt 0\\quad\\Rightarrow\\quad+\\\\&f'(-0{,}5)=-\\frac{45}{16}\\lt 0\\quad\\Rightarrow\\quad-\\\\&f'(0{,}5)=-\\frac{45}{16}\\lt 0\\quad\\Rightarrow\\quad-\\\\&f'(2)=180\\gt 0\\quad\\Rightarrow\\quad+\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-1\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(0\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(1\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">terrass</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en maximipunkt där \\(x=-1\\), en terrasspunkt där \\(x=0\\) och en minimipunkt där \\(x=1\\).</p></div>",
+    "familj": "Terrasspunkter",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = −1, 0, 1; f′(x): + 0 − 0 − 0 +; f(x): ↗ max ↘ terrass ↘ min ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut 15x². Faktorn x² är aldrig negativ. Vad betyder det för tecknet på var sida om x = 0?</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "-1",
+        "0",
+        "1"
+      ],
+      "xFyll": true,
+      "xVarde": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "−",
+            "0",
+            "−",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "max",
+            "↘",
+            "terrass",
+            "↘",
+            "min",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1375",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\) när \\(f(x)=-x^4+4x^3-4x^2+1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=-4x^3+12x^2-8x\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(-4x\\) och lös andragradsekvationen med pq-formeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&-4x(x^2-3x+2)=0\\\\&x=0\\quad\\text{eller}\\quad x=1{,}5\\pm0{,}5\\\\&x=0,\\quad x=1,\\quad x=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(f'(x)=-4x(x^2-3x+2)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f'(-1)=24\\gt 0\\quad\\Rightarrow\\quad+\\\\&f'(0{,}5)=-1{,}5\\lt 0\\quad\\Rightarrow\\quad-\\\\&f'(1{,}5)=1{,}5\\gt 0\\quad\\Rightarrow\\quad+\\\\&f'(3)=-24\\lt 0\\quad\\Rightarrow\\quad-\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(0\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(1\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(2\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en maximipunkt där \\(x=0\\), en minimipunkt där \\(x=1\\) och en maximipunkt där \\(x=2\\).</p></div>",
+    "familj": "Bestämma extrempunkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = 0, 1, 2; f′(x): + 0 − 0 + 0 −; f(x): ↗ max ↘ min ↗ max ↘",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut −4x så att parentesen får x² med koefficienten 1. Var noga med minustecknet när du prövar x-värden.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "0",
+        "1",
+        "2"
+      ],
+      "xFyll": true,
+      "xVarde": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "−",
+            "0",
+            "+",
+            "0",
+            "−"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "max",
+            "↘",
+            "min",
+            "↗",
+            "max",
+            "↘"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1376",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\) när \\(f(x)=\\frac{x^3}{3}-x^2-3x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=x^2-2x-3\\]</div></li><li><p class=\"facit-rubrik\">Lös med pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=1\\pm\\sqrt{1+3}=1\\pm2\\\\&x_1=-1,\\quad x_2=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(f'(x)=x^2-2x-3\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f'(-2)=5\\gt 0\\quad\\Rightarrow\\quad+\\\\&f'(0)=-3\\lt 0\\quad\\Rightarrow\\quad-\\\\&f'(4)=5\\gt 0\\quad\\Rightarrow\\quad+\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-1\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(3\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en maximipunkt där \\(x=-1\\) och en minimipunkt där \\(x=3\\).</p></div>",
+    "familj": "Bestämma extrempunkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = −1, 3; f′(x): + 0 − 0 +; f(x): ↗ max ↘ min ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivatan av x³/3 är x². Lös sedan f′(x) = 0 med pq-formeln.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "-1",
+        "3"
+      ],
+      "xFyll": true,
+      "xVarde": [
+        -1.0,
+        3.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "+",
+            "0",
+            "−",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↗",
+            "max",
+            "↘",
+            "min",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1377",
+    "kap": 3,
+    "omr": "extrempunkter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\) när \\(f(x)=e^{2x}-4x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera: \\(D(e^{kx})=ke^{kx}\\)</p><div class=\"facit-matte\">\\[f'(x)=2e^{2x}-4\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(f'(x)=0\\) med naturliga logaritmen</p><div class=\"facit-matte\">\\[\\begin{aligned}&2e^{2x}=4\\\\&e^{2x}=2\\\\&2x=\\ln2\\\\&x=\\frac{\\ln2}{2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ett x-värde i varje intervall i \\(f'(x)=2e^{2x}-4\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f'(0)=-2\\lt 0\\quad\\Rightarrow\\quad-\\\\&f'(1)\\approx 10{,}78\\gt 0\\quad\\Rightarrow\\quad+\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(\\frac{\\ln2}{2}\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en minimipunkt där \\(x=\\frac{\\ln2}{2}\\).</p></div>",
+    "familj": "Bestämma extrempunkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = ln 2/2; f′(x): − 0 +; f(x): ↘ min ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lös 2e²ˣ = 4 genom att först dela med 2 och sedan ta ln av båda leden. Pröva x = 0 och x = 1.</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "\\frac{\\ln2}{2}"
+      ],
+      "xFyll": false,
+      "xVarde": [
+        0.34657359027997264
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "−",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↘",
+            "min",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1378",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Figuren visar grafen till \\(y=f'(x)\\). Derivatan har tre nollställen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"380\" height=\"270\" role=\"img\" aria-label=\"Grafen till derivatan, en tredjegradskurva som skär x-axeln där x är −2, 0 och 2\" style=\"max-width:100%;height:auto\"><title>Grafen till derivatan, en tredjegradskurva som skär x-axeln där x är −2, 0 och 2</title><rect width=\"380\" height=\"270\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"230.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"98.7\" y1=\"230.0\" x2=\"98.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"151.3\" y1=\"230.0\" x2=\"151.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"230.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"256.7\" y1=\"230.0\" x2=\"256.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"309.3\" y1=\"230.0\" x2=\"309.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"230.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"230.0\" x2=\"362.0\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"177.0\" x2=\"362.0\" y2=\"177.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"124.0\" x2=\"362.0\" y2=\"124.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"71.0\" x2=\"362.0\" y2=\"71.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"124.0\" x2=\"363.0\" y2=\"124.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,124.0 363.0,128.1 363.0,120.0\" fill=\"#203746\"/><line x1=\"204.0\" y1=\"230.0\" x2=\"204.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"204.0,8.0 208.1,17.0 199.9,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"120.0\" x2=\"46.0\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"142.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"98.7\" y1=\"120.0\" x2=\"98.7\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"98.7\" y=\"142.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"151.3\" y1=\"120.0\" x2=\"151.3\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"151.3\" y=\"142.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"204.0\" y1=\"120.0\" x2=\"204.0\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"256.7\" y1=\"120.0\" x2=\"256.7\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"256.7\" y=\"142.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"309.3\" y1=\"120.0\" x2=\"309.3\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"309.3\" y=\"142.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"362.0\" y1=\"120.0\" x2=\"362.0\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"142.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"200.0\" y1=\"230.0\" x2=\"208.0\" y2=\"230.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"196.0\" y=\"234.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"200.0\" y1=\"177.0\" x2=\"208.0\" y2=\"177.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"196.0\" y=\"181.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"200.0\" y1=\"124.0\" x2=\"208.0\" y2=\"124.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"200.0\" y1=\"71.0\" x2=\"208.0\" y2=\"71.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"196.0\" y=\"75.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"200.0\" y1=\"18.0\" x2=\"208.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"196.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"370.0\" y=\"115.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"213.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"65.8,224.5 67.1,219.1 68.4,213.8 69.7,208.6 71.0,203.5 72.3,198.5 73.6,193.7 75.0,189.0 76.3,184.4 77.6,180.0 78.9,175.6 80.2,171.4 81.5,167.3 82.9,163.3 84.2,159.4 85.5,155.7 86.8,152.0 88.1,148.5 89.5,145.1 90.8,141.7 92.1,138.5 93.4,135.4 94.7,132.4 96.0,129.5 97.3,126.7 98.7,124.0 100.0,121.4 101.3,118.9 102.6,116.5 103.9,114.2 105.2,112.0 106.6,109.8 107.9,107.8 109.2,105.9 110.5,104.0 111.8,102.3 113.1,100.6 114.5,99.0 115.8,97.5 117.1,96.1 118.4,94.7 119.7,93.5 121.1,92.3 122.4,91.2 123.7,90.2 125.0,89.2 126.3,88.3 127.6,87.5 128.9,86.8 130.3,86.2 131.6,85.6 132.9,85.0 134.2,84.6 135.5,84.2 136.9,83.9 138.2,83.6 139.5,83.4 140.8,83.3 142.1,83.2 143.4,83.2 144.8,83.2 146.1,83.3 147.4,83.5 148.7,83.7 150.0,83.9 151.3,84.2 152.6,84.6 154.0,85.0 155.3,85.5 156.6,86.0 157.9,86.5 159.2,87.1 160.6,87.7 161.9,88.4 163.2,89.1 164.5,89.8 165.8,90.6 167.1,91.4 168.4,92.3 169.8,93.2 171.1,94.1 172.4,95.1 173.7,96.0 175.0,97.1 176.4,98.1 177.7,99.2 179.0,100.2 180.3,101.4 181.6,102.5 182.9,103.6 184.2,104.8 185.6,106.0 186.9,107.2 188.2,108.5 189.5,109.7 190.8,111.0 192.1,112.2 193.5,113.5 194.8,114.8 196.1,116.1 197.4,117.4 198.7,118.7 200.0,120.0 201.4,121.4 202.7,122.7 204.0,124.0 205.3,125.3 206.6,126.6 208.0,128.0 209.3,129.3 210.6,130.6 211.9,131.9 213.2,133.2 214.5,134.5 215.8,135.8 217.2,137.0 218.5,138.3 219.8,139.5 221.1,140.8 222.4,142.0 223.8,143.2 225.1,144.4 226.4,145.5 227.7,146.6 229.0,147.8 230.3,148.8 231.7,149.9 233.0,150.9 234.3,152.0 235.6,152.9 236.9,153.9 238.2,154.8 239.5,155.7 240.9,156.6 242.2,157.4 243.5,158.2 244.8,158.9 246.1,159.6 247.5,160.3 248.8,160.9 250.1,161.5 251.4,162.0 252.7,162.5 254.0,163.0 255.3,163.4 256.7,163.8 258.0,164.1 259.3,164.3 260.6,164.5 261.9,164.7 263.2,164.8 264.6,164.8 265.9,164.8 267.2,164.7 268.5,164.6 269.8,164.4 271.1,164.1 272.5,163.8 273.8,163.4 275.1,163.0 276.4,162.4 277.7,161.8 279.0,161.2 280.4,160.5 281.7,159.7 283.0,158.8 284.3,157.8 285.6,156.8 287.0,155.7 288.3,154.5 289.6,153.3 290.9,151.9 292.2,150.5 293.5,149.0 294.9,147.4 296.2,145.7 297.5,144.0 298.8,142.1 300.1,140.2 301.4,138.2 302.8,136.0 304.1,133.8 305.4,131.5 306.7,129.1 308.0,126.6 309.3,124.0 310.7,121.3 312.0,118.5 313.3,115.6 314.6,112.6 315.9,109.5 317.2,106.3 318.5,102.9 319.9,99.5 321.2,96.0 322.5,92.3 323.8,88.6 325.1,84.7 326.5,80.7 327.8,76.6 329.1,72.4 330.4,68.0 331.7,63.6 333.0,59.0 334.3,54.3 335.7,49.5 337.0,44.5 338.3,39.4 339.6,34.2 340.9,28.9 342.2,23.5\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"98.7\" y=\"36.6\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f′(x)</text></svg></span><p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans nollställen är där grafen skär x-axeln: \\(f'(x)=0\\)</p><p>Grafen skär x-axeln där \\(x=-2\\), \\(x=0\\) och \\(x=2\\).</p></li><li><p class=\"facit-rubrik\">Över x-axeln är \\(f'(x)\\gt 0\\), under är \\(f'(x)\\lt 0\\)</p><p>Grafen ligger under, över, under och över x-axeln i de fyra intervallen.</p></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-2\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(0\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(2\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en minimipunkt där \\(x=-2\\), en maximipunkt där \\(x=0\\) och en minimipunkt där \\(x=2\\).</p></div>",
+    "familj": "Funktionens graf och derivatans graf",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = −2, 0, 2; f′(x): − 0 + 0 − 0 +; f(x): ↘ min ↗ max ↘ min ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Tänk på att det är derivatans graf. Där den skär x-axeln har f en vändpunkt, men vilken sort?</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "-2",
+        "0",
+        "2"
+      ],
+      "xFyll": true,
+      "xVarde": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "−",
+            "0",
+            "+",
+            "0",
+            "−",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↘",
+            "min",
+            "↗",
+            "max",
+            "↘",
+            "min",
+            "↗"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.1379",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Figuren visar grafen till \\(y=f'(x)\\). Använd grafen för att avgöra var \\(f\\) växer och var den avtar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"380\" height=\"260\" role=\"img\" aria-label=\"Grafen till derivatan, som nuddar x-axeln i origo och skär den där x är 3\" style=\"max-width:100%;height:auto\"><title>Grafen till derivatan, som nuddar x-axeln i origo och skär den där x är 3</title><rect width=\"380\" height=\"260\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"98.7\" y1=\"220.0\" x2=\"98.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"151.3\" y1=\"220.0\" x2=\"151.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"220.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"256.7\" y1=\"220.0\" x2=\"256.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"309.3\" y1=\"220.0\" x2=\"309.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"220.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"197.6\" x2=\"362.0\" y2=\"197.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"152.7\" x2=\"362.0\" y2=\"152.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"107.8\" x2=\"362.0\" y2=\"107.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"62.9\" x2=\"362.0\" y2=\"62.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"107.8\" x2=\"363.0\" y2=\"107.8\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,107.8 363.0,111.8 363.0,103.7\" fill=\"#203746\"/><line x1=\"151.3\" y1=\"220.0\" x2=\"151.3\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"151.3,8.0 155.4,17.0 147.3,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"103.8\" x2=\"46.0\" y2=\"111.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"125.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"98.7\" y1=\"103.8\" x2=\"98.7\" y2=\"111.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"98.7\" y=\"125.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"151.3\" y1=\"103.8\" x2=\"151.3\" y2=\"111.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"204.0\" y1=\"103.8\" x2=\"204.0\" y2=\"111.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"204.0\" y=\"125.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"256.7\" y1=\"103.8\" x2=\"256.7\" y2=\"111.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"256.7\" y=\"125.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"309.3\" y1=\"103.8\" x2=\"309.3\" y2=\"111.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"309.3\" y=\"125.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"362.0\" y1=\"103.8\" x2=\"362.0\" y2=\"111.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"125.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"147.3\" y1=\"197.6\" x2=\"155.3\" y2=\"197.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"202.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"147.3\" y1=\"152.7\" x2=\"155.3\" y2=\"152.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"157.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"147.3\" y1=\"107.8\" x2=\"155.3\" y2=\"107.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"62.9\" x2=\"155.3\" y2=\"62.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"67.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"147.3\" y1=\"18.0\" x2=\"155.3\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"370.0\" y=\"98.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"160.3\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,220.0 47.3,216.7 48.6,213.4 49.9,210.2 51.3,207.0 52.6,203.9 53.9,200.9 55.2,197.9 56.5,195.0 57.9,192.2 59.2,189.4 60.5,186.7 61.8,184.0 63.1,181.4 64.4,178.8 65.8,176.3 67.1,173.9 68.4,171.5 69.7,169.1 71.0,166.8 72.3,164.6 73.6,162.4 75.0,160.3 76.3,158.2 77.6,156.2 78.9,154.2 80.2,152.3 81.6,150.4 82.9,148.6 84.2,146.8 85.5,145.0 86.8,143.4 88.1,141.7 89.4,140.1 90.8,138.6 92.1,137.1 93.4,135.6 94.7,134.2 96.0,132.8 97.3,131.5 98.7,130.2 100.0,129.0 101.3,127.8 102.6,126.6 103.9,125.5 105.2,124.4 106.6,123.4 107.9,122.4 109.2,121.4 110.5,120.5 111.8,119.6 113.1,118.8 114.5,118.0 115.8,117.2 117.1,116.4 118.4,115.7 119.7,115.0 121.1,114.4 122.4,113.8 123.7,113.2 125.0,112.7 126.3,112.2 127.6,111.7 128.9,111.2 130.3,110.8 131.6,110.4 132.9,110.1 134.2,109.7 135.5,109.4 136.9,109.2 138.2,108.9 139.5,108.7 140.8,108.5 142.1,108.3 143.4,108.2 144.8,108.1 146.1,108.0 147.4,107.9 148.7,107.8 150.0,107.8 151.3,107.8 152.6,107.8 154.0,107.8 155.3,107.9 156.6,107.9 157.9,108.0 159.2,108.1 160.6,108.3 161.9,108.4 163.2,108.6 164.5,108.7 165.8,108.9 167.1,109.1 168.4,109.4 169.8,109.6 171.1,109.8 172.4,110.1 173.7,110.4 175.0,110.7 176.4,111.0 177.7,111.3 179.0,111.6 180.3,111.9 181.6,112.3 182.9,112.6 184.2,113.0 185.6,113.3 186.9,113.7 188.2,114.1 189.5,114.5 190.8,114.9 192.1,115.3 193.5,115.7 194.8,116.1 196.1,116.5 197.4,116.9 198.7,117.3 200.0,117.7 201.4,118.2 202.7,118.6 204.0,119.0 205.3,119.4 206.6,119.8 208.0,120.3 209.3,120.7 210.6,121.1 211.9,121.5 213.2,121.9 214.5,122.3 215.8,122.7 217.2,123.1 218.5,123.5 219.8,123.9 221.1,124.3 222.4,124.7 223.8,125.0 225.1,125.4 226.4,125.7 227.7,126.1 229.0,126.4 230.3,126.7 231.7,127.0 233.0,127.3 234.3,127.6 235.6,127.9 236.9,128.2 238.2,128.4 239.5,128.6 240.9,128.9 242.2,129.1 243.5,129.3 244.8,129.4 246.1,129.6 247.5,129.7 248.8,129.9 250.1,130.0 251.4,130.1 252.7,130.1 254.0,130.2 255.3,130.2 256.7,130.2 258.0,130.2 259.3,130.2 260.6,130.1 261.9,130.0 263.2,129.9 264.6,129.8 265.9,129.7 267.2,129.5 268.5,129.3 269.8,129.1 271.1,128.8 272.5,128.6 273.8,128.3 275.1,127.9 276.4,127.6 277.7,127.2 279.0,126.8 280.4,126.3 281.7,125.8 283.0,125.3 284.3,124.8 285.6,124.2 287.0,123.6 288.3,123.0 289.6,122.3 290.9,121.6 292.2,120.8 293.5,120.0 294.9,119.2 296.2,118.4 297.5,117.5 298.8,116.6 300.1,115.6 301.4,114.6 302.8,113.6 304.1,112.5 305.4,111.4 306.7,110.2 308.0,109.0 309.3,107.8 310.7,106.5 312.0,105.2 313.3,103.8 314.6,102.4 315.9,100.9 317.2,99.4 318.5,97.9 319.9,96.3 321.2,94.6 322.5,93.0 323.8,91.2 325.1,89.4 326.5,87.6 327.8,85.7 329.1,83.8 330.4,81.8 331.7,79.8 333.0,77.7 334.3,75.6 335.7,73.4 337.0,71.2 338.3,68.9 339.6,66.5 340.9,64.1 342.2,61.7 343.6,59.2 344.9,56.6 346.2,54.0 347.5,51.3 348.8,48.6 350.2,45.8 351.5,43.0 352.8,40.1 354.1,37.1 355.4,34.1 356.7,31.0 358.0,27.8 359.4,24.6 360.7,21.3 362.0,18.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"314.6\" y=\"33.7\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f′(x)</text></svg></span><p>Gör en teckentabell för \\(f'(x)\\) och \\(f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans nollställen är där grafen når x-axeln: \\(f'(x)=0\\)</p><p>Grafen nuddar x-axeln i \\(x=0\\) och skär den i \\(x=3\\).</p></li><li><p class=\"facit-rubrik\">Över x-axeln är \\(f'(x)\\gt 0\\), under är \\(f'(x)\\lt 0\\)</p><p>Grafen ligger under x-axeln på båda sidor om 0 och över x-axeln till höger om 3.</p></li><li><p class=\"facit-rubrik\">Plus i \\(f'(x)\\) betyder att \\(f\\) växer (↗), minus att den avtar (↘)</p><p>Byte från + till − ger maximipunkt, byte från − till + ger minimipunkt och samma tecken på båda sidor ger terrasspunkt.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(0\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(3\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f'(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">+</td></tr><tr><th scope=\"row\" style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</th><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">terrass</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen till \\(f\\) har en terrasspunkt där \\(x=0\\) och en minimipunkt där \\(x=3\\).</p></div>",
+    "familj": "Funktionens graf och derivatans graf",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "teckentabell",
+    "rättSvar": "x = 0, 3; f′(x): − 0 − 0 +; f(x): ↘ terrass ↘ min ↗",
+    "tolerans": null,
+    "svarFormat": "text",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>I origo nuddar grafen bara x-axeln. Byter derivatan tecken där?</p>",
+    "tillagd": "teckentabell 2 2026-12-07",
+    "teckentabell": {
+      "x": [
+        "0",
+        "3"
+      ],
+      "xFyll": true,
+      "xVarde": [
+        0.0,
+        3.0
+      ],
+      "variabel": "x",
+      "rader": [
+        {
+          "etikett": "f'(x)",
+          "typ": "tecken",
+          "ratt": [
+            "−",
+            "0",
+            "−",
+            "0",
+            "+"
+          ]
+        },
+        {
+          "etikett": "f(x)",
+          "typ": "forlopp",
+          "ratt": [
+            "↘",
+            "terrass",
+            "↘",
+            "min",
+            "↗"
+          ]
+        }
+      ]
+    }
   }
 ];

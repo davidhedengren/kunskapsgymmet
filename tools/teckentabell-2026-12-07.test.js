@@ -9,7 +9,7 @@ for (const name of ['ENHETSBASER', 'ENHETSORD']) { const a = html.indexOf('const
 for (const n of ['raknTolka', 'normalizeDecimalComma', 'explicitMultiplikation', 'isPureNumberExpression', 'numericValue', 'tillNerdamer',
   'normalizeMathInput', 'latexToPlain', 'utanEnhet', 'stadaSvar', 'enhetMedOrd', 'skrivetMattal', 'arEnhetsord', 'delaEnhet', 'talAv']) ta(n);
 let i = html.indexOf('const TECKEN_VAL='); vm.runInContext(html.slice(i, html.indexOf('\n', i)), c);
-for (const n of ['arTecken', 'teckenNorm', 'teckenVal', 'teckenRatta']) ta(n);
+for (const n of ['arTecken', 'teckenNorm', 'teckenVal', 'teckenXTal', 'teckenRatta']) ta(n);
 
 const kort = (xFyll) => ({
   id: 't1', svarstyp: 'teckentabell',
@@ -90,4 +90,13 @@ test('max och min: rätt godtas, fel nekas', () => {
     ['3.1331', '4', 0], ['3.1333', '0', 0], ['3.1334', '9', 1], ['3.1335', '0', 0], ['3.1336', '3', 0], ['3.1336', '-4', 1],
     ['3.1338', '20', 0], ['3.1339', '6', 0], ['3.1340', '160', 0], ['3.1341', '2', 0], ['3.1343', '450', 0], ['3.1344', '6', 0],
     ['3.1345', '3', 0], ['3.1347', '1,5', 0]]) assert.equal(grade(Q(id), v, i), false, id + ' ' + v);
+});
+
+test('x-värden: heltal, decimaltal och bråk godtas, men ”1/3” läses inte som 1', () => {
+  for (const [s, v] of [['1/3', 1 / 3], ['-4/3', -4 / 3], ['−2', -2], ['0,5', 0.5], ['x=3', 3], ['(2/3)', 2 / 3], [' 7 ', 7]]) assert.ok(Math.abs(c.teckenXTal(s) - v) < 1e-12, s);
+  for (const s of ['1/3x', 'ln2', '', 'tre', '1/']) assert.ok(Number.isNaN(c.teckenXTal(s)), s);
+  const t = { teckentabell: { x: ['\frac{1}{3}'], xFyll: true, xVarde: [1 / 3], rader: [{ etikett: "f'(x)", typ: 'tecken', ratt: ['+', '0', '−'] }] } };
+  const sv = { x0: '1/3', '0-0': '+', '0-1': '0', '0-2': '−' };
+  assert.equal(JSON.stringify(c.teckenRatta(t, sv).delar), '[true,true]');
+  assert.equal(JSON.stringify(c.teckenRatta({ teckentabell: { ...t.teckentabell, xVarde: [1] } }, sv).delar), '[false,true]');
 });

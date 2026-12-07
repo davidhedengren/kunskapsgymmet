@@ -4248,7 +4248,7 @@ async function synkaProfil(){
   }
 }
 
-const BANK_VERSION="2026-12-07-mangd-ma4-forskjutna-kurvor";
+const BANK_VERSION="2026-12-07-teckentabell-2";
 
 const PASS_KEY="kunskapsgymmet-pagaende-pass";
 const PASS_LIVSTID=12*3600*1000;
@@ -15418,7 +15418,8 @@ function renderTeckenTask(t){
     `<i class="${i<state.sessionDone?'done':(i===state.sessionDone?'now':'')}"></i>`).join("");
   const T=t.teckentabell;
   const fyll=T.rader.filter(r=>!r.given);
-  const instr=(T.xFyll?"Skriv x-värdena i storleksordning. ":"")+"Tryck på en ruta för att byta värde."
+  const brak=T.xFyll && (T.xVarde||[]).some(v=>!Number.isInteger(Number(v)));
+  const instr=(T.xFyll?`Skriv ${T.variabel||"x"}-värdena i storleksordning${brak?" (bråk som 1/3)":""}. `:"")+"Tryck på en ruta för att byta värde."
     +(fyll.some(r=>r.typ!=="forlopp")?" Derivatans rad: + eller − mellan x-värdena och 0, + eller − under dem.":"")
     +(fyll.some(r=>r.typ==="forlopp")?" Funktionens rad: ↗ eller ↘ mellan x-värdena och max, min eller terrass under dem.":"");
   app.innerHTML=`
@@ -15455,12 +15456,20 @@ function renderTeckenTask(t){
   if(state.solutionShown) showSolution();
 }
 /* Rättar tabellen. Returnerar en lista med en sanningsvärde per del (x-raden först om eleven fyller i den). */
+/* x-värde i teckentabellen: heltal, decimaltal eller bråk a/b (”1/3”, ”−4/3”). Inget annat godtas, så att
+   ”1/3” inte läses som 1 (talAv läser bara talet i början). */
+function teckenXTal(s){
+  const x=String(s??"").trim().toLowerCase().replace(/[−–—]/g,"-").replace(/\s+/g,"").replace(/^x=/,"").replace(/(\d),(\d)/g,"$1.$2");
+  const b=x.match(/^([+-]?)\(?(\d*\.?\d+)\/(\d*\.?\d+)\)?$/);
+  if(b) return (b[1]==="-"?-1:1)*Number(b[2])/Number(b[3]);
+  return /^[+-]?\d*\.?\d+$/.test(x)?Number(x):NaN;
+}
 function teckenRatta(t,sv){
   const T=t.teckentabell, n=T.x.length, delar=[], celler={};
   if(T.xFyll){
     let ok=true;
     for(let i=0;i<n;i++){
-      const v=talAv(sv["x"+i]), r=Number(T.xVarde[i]);
+      const v=teckenXTal(sv["x"+i]), r=Number(T.xVarde[i]);
       const c=Number.isFinite(v) && Math.abs(v-r)<=1e-6*Math.max(1,Math.abs(r));
       celler["x"+i]=c; ok=ok&&c;
     }

@@ -1148,6 +1148,22 @@ html[data-theme="dark"] .kursstampel{color:#EB8076;border-color:#EB8076;backgrou
 .alt .alttxt{flex:1;min-width:0}
 .alt .kommentar{display:block;margin-top:8px;font-size:13px;line-height:1.5;color:var(--ink2)}
 .alt[disabled]{cursor:default}
+/* Teckentabell som svar (2026-12-07): eleven trycker fram tecken och förlopp, och skriver ibland x-värdena själv. */
+.ttwrap{overflow-x:auto;margin:4px 0 2px}
+table.tteck{border-collapse:collapse;min-width:100%;font-family:var(--read);font-size:14.5px}
+table.tteck th,table.tteck td{border:1px solid var(--hair2);padding:4px 3px;text-align:center;min-width:38px}
+table.tteck th{background:var(--surface2);font-weight:600;white-space:nowrap;padding:4px 8px}
+.tcell{width:100%;min-width:36px;min-height:38px;border:1px dashed var(--hair2);border-radius:9px;background:var(--surface);
+  color:var(--ink);font-size:16px;font-weight:700;cursor:pointer;font-family:var(--read)}
+.tcell.fylld{border-style:solid;border-color:var(--acc);background:var(--accSoft)}
+.tcell.ratt,.txin.ratt{border-color:var(--good);background:var(--goodSoft);border-style:solid}
+.tcell.fel,.txin.fel{border-color:var(--bad);background:var(--badSoft);border-style:solid}
+.tcell .facitval{display:block;font-size:11px;font-weight:600;color:var(--good)}
+.tcell[disabled]{cursor:default}
+.txin{width:100%;min-width:44px;max-width:80px;min-height:36px;border:1px solid var(--hair2);border-radius:9px;text-align:center;
+  font-size:15px;background:var(--surface);color:var(--ink)}
+.tfast{font-weight:700}
+@media (max-width:440px){table.tteck{font-size:13px}table.tteck th,table.tteck td{min-width:30px;padding:3px 1px}table.tteck th{padding:3px 4px}.tcell{min-width:28px;min-height:36px;padding:0 2px}.txin{min-width:32px}}
 .altfot{margin-top:2px;font-size:12.5px;color:var(--ink3)}
 
 .chead{padding:21px 2px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:18px}
@@ -4232,7 +4248,7 @@ async function synkaProfil(){
   }
 }
 
-const BANK_VERSION="2026-12-07-mangd-ma4-kvotregeln";
+const BANK_VERSION="2026-12-07-teckentabell";
 
 const PASS_KEY="kunskapsgymmet-pagaende-pass";
 const PASS_LIVSTID=12*3600*1000;
@@ -4295,7 +4311,7 @@ function aterupptaPass(d){
   state.answered=false; state.solutionShown=false; state.noXp=false;
   state.partResults=[]; state.partIndex=0; state.samladKomplettering=false;
   state.hintUsed=false; state.hintVisible=false;
-  state.altValda=new Set(); state.altMiss=null;
+  state.altValda=new Set(); state.altMiss=null;state.teckenSvar=null;
   state.altOrdning=null; state.altOrdningId=null;
   const tasks=availableTasks(),lookup=new Map(tasks.map(x=>[x.id,x]));
   const records=Array.isArray(d.passHistorik)&&d.passHistorik.length
@@ -4325,7 +4341,7 @@ const state={
   openChapters:null, partResults:[], partIndex:0, samladKomplettering:false, noXp:false,
   toppSort:"dag", toppVy:"elever", minKlass:undefined,
   lastIds:[], solutionShown:false, answered:false, ggForslag:null,
-  altValda:null, altMiss:null, altOrdning:null, altOrdningId:null,
+  altValda:null, altMiss:null, altOrdning:null, altOrdningId:null, teckenSvar:null, teckenId:null,
   kalla:null
 };
 
@@ -10040,7 +10056,7 @@ function passVisa(index){
   state.answered=false;state.solutionShown=false;state.noXp=true;
   state.partResults=[];state.partIndex=0;state.aktivRuta=0;state.samladKomplettering=false;
   state.hintUsed=false;state.hintVisible=false;state.ggForslag=null;
-  state.altValda=new Set();state.altMiss=null;state.altOrdning=null;state.altOrdningId=null;
+  state.altValda=new Set();state.altMiss=null;state.teckenSvar=null;state.altOrdning=null;state.altOrdningId=null;
   renderTraining();
 }
 function passBakat(){
@@ -10203,7 +10219,7 @@ function adminBladVisa(t){
   state.answered=false;state.solutionShown=false;state.noXp=false;state.passReview=false;
   state.partResults=[];state.partIndex=0;state.aktivRuta=0;state.samladKomplettering=false;
   state.hintUsed=false;state.hintVisible=false;state.ggForslag=null;
-  state.altValda=new Set();state.altMiss=null;state.altOrdning=null;state.altOrdningId=null;
+  state.altValda=new Set();state.altMiss=null;state.teckenSvar=null;state.altOrdning=null;state.altOrdningId=null;
   tchatStang();stangKalla();
   renderTraining();
   window.scrollTo(0,0);
@@ -10746,7 +10762,7 @@ function visaUppgift(t){
   state.samladKomplettering=false;
   state.partResults=[];state.partIndex=0;state.noXp=false;state.aktivRuta=0;
   state.hintUsed=false;state.hintVisible=false;
-  state.altValda=new Set();state.altMiss=null;
+  state.altValda=new Set();state.altMiss=null;state.teckenSvar=null;
   state.altOrdning=null;state.altOrdningId=null;
   stangKalla();
   state.lastIds.push(t.id);
@@ -10919,6 +10935,7 @@ function expectedAnswersForTask(t){
   /* Alternativuppgifter rättas av sin egen motor (kollaAlt), inte av
      textjämförelsen. auto:true gör att "Visa lösning" nollar XP som vanligt. */
   if(arAlt(t)) return {answers:[],source:"alternativ",auto:true,delAuto:[true]};
+  if(arTecken(t)) return {answers:[],source:"teckentabell",auto:true,delAuto:[true]};
 
   if(t.självrättning===false){
     return {answers:[],source:"metadata",auto:false,delAuto:[]};
@@ -15022,6 +15039,7 @@ function renderTraining(){
   const t=state.currentTask;
   if(!t) return renderDashboard();
   if(arAlt(t)) return renderAltTask(t);
+  if(arTecken(t)) return renderTeckenTask(t);
   const family=Array.isArray(t.familj)?t.familj.join(" · "):t.familj;
   const layout=answerLayout(t);
   const expectedInfo=layout.info;
@@ -15350,6 +15368,154 @@ function vaxlaAlt(i){
     : "Markera det eller de alternativ du bedömer som riktiga.";
 }
 
+/* ---------------- Teckentabell som svar (användarbeslut 2026-12-07) ----------------
+   Kortet har svarstyp "teckentabell" och fältet teckentabell:
+     { x:["-1","3"] (visas som LaTeX), xFyll:true|false, xVarde:[-1,3] (rättas när xFyll),
+       rader:[{etikett:"f'(x)", typ:"tecken"|"forlopp", ratt:[...2n+1 värden], given:false}] }
+   Intervallrutor: tecken + eller −, förlopp ↗ eller ↘. Rutor under x-värdena: 0, + eller −
+   respektive max, min eller terrass. Varje rad (och x-raden) ger en del av poängen. */
+const TECKEN_VAL={tecken:{intervall:["+","−"],punkt:["0","+","−"]},forlopp:{intervall:["↗","↘"],punkt:["max","min","terrass"]}};
+function arTecken(t){
+  return String(t?.svarstyp||"").toLowerCase()==="teckentabell" && Array.isArray(t?.teckentabell?.rader) && Array.isArray(t.teckentabell.x);
+}
+function teckenNorm(v){ return String(v??"").trim().replace(/[-–]/g,"−").toLowerCase(); }
+function teckenState(t){
+  if(state.teckenId!==t.id || !state.teckenSvar){ state.teckenId=t.id; state.teckenSvar={}; }
+  return state.teckenSvar;
+}
+function teckenVal(rad,c){ const v=TECKEN_VAL[rad.typ]||TECKEN_VAL.tecken; return c%2 ? v.punkt : v.intervall; }
+function teckenTabellHTML(t,las){
+  const T=t.teckentabell, n=T.x.length, sv=teckenState(t), varn=T.variabel||"x";
+  const xcells=T.x.map((x,i)=>T.xFyll
+    ? `<td colspan="1"><input class="txin" id="tx-${i}" inputmode="decimal" autocomplete="off" aria-label="x-värde ${i+1}" value="${esc(sv["x"+i]||"")}" oninput="state.teckenSvar['x${i}']=this.value"${las?" disabled":""}></td>`
+    : `<td class="tfast">\\(${x}\\)</td>`);
+  let rad0=`<tr><th scope="row">\\(${varn}\\)</th>`;
+  for(let i=0;i<n;i++) rad0+=`<td></td>${xcells[i]}`;
+  rad0+=`<td></td></tr>`;
+  const rader=T.rader.map((r,ri)=>{
+    let h=`<tr><th scope="row">\\(${r.etikett}\\)</th>`;
+    for(let c=0;c<2*n+1;c++){
+      if(r.given) h+=`<td class="tfast">${esc(r.ratt[c])}</td>`;
+      else{
+        const v=sv[ri+"-"+c]||"";
+        h+=`<td><button type="button" class="tcell${v?" fylld":""}" id="tc-${ri}-${c}" onclick="vaxlaTecken(${ri},${c})" aria-label="Ruta ${c+1} i raden ${esc(r.etikett)}"${las?" disabled":""}>${esc(v)||"?"}</button></td>`;
+      }
+    }
+    return h+"</tr>";
+  }).join("");
+  return `<div class="ttwrap"><table class="tteck"><tbody>${rad0}${rader}</tbody></table></div>`;
+}
+function vaxlaTecken(ri,c){
+  if(state.answered) return;
+  const t=state.currentTask, r=t.teckentabell.rader[ri], val=teckenVal(r,c), sv=teckenState(t), k=ri+"-"+c;
+  const i=val.indexOf(sv[k]);
+  sv[k]=val[(i+1)%val.length];
+  const el=document.getElementById("tc-"+k);
+  if(el){ el.textContent=sv[k]; el.classList.add("fylld"); }
+}
+function renderTeckenTask(t){
+  const dots=Array.from({length:state.sessionTarget},(_,i)=>
+    `<i class="${i<state.sessionDone?'done':(i===state.sessionDone?'now':'')}"></i>`).join("");
+  const T=t.teckentabell;
+  const fyll=T.rader.filter(r=>!r.given);
+  const instr=(T.xFyll?"Skriv x-värdena i storleksordning. ":"")+"Tryck på en ruta för att byta värde."
+    +(fyll.some(r=>r.typ!=="forlopp")?" Derivatans rad: + eller − mellan x-värdena och 0, + eller − under dem.":"")
+    +(fyll.some(r=>r.typ==="forlopp")?" Funktionens rad: ↗ eller ↘ mellan x-värdena och max, min eller terrass under dem.":"");
+  app.innerHTML=`
+    <div class="tshell view">
+      <div class="ttop">
+        <button class="crumb" onclick="backToDashboard()"><span aria-hidden="true">←</span> Avsluta</button>
+        <div class="train-status">${xpMeterHtml()}<span id="kg-online-plats">${kgOnlineKnapp()}</span></div>
+        <span class="tag" style="background:transparent;border-color:var(--hair)">${esc(sessionLabel())}</span>
+        <div class="dots" title="${state.sessionDone} av ${state.sessionTarget}">${dots}</div>
+        <button class="iconbtn" onclick="toggleTheme()" title="Byt färgläge">${themeIcon()}</button>
+      </div>
+      ${passNavigationHtml()}${adminBladHtml()}
+      <article class="task">
+        <div class="tmeta">${levelChip(t)}${toolIcons(t)}${felFlaggaHtml(t)}</div>
+        <div class="tbody">${t.t||""}</div>
+        <div class="azone" id="answer-zone">
+          <div class="notice"><b aria-hidden="true">✎</b><span>Gör beräkningarna med papper och penna och fyll sedan i teckentabellen.</span></div>
+          <h3>Ditt svar</h3>
+          <div class="altfot" id="teckenfot">${instr}</div>
+          <div id="teckentabell">${teckenTabellHTML(t,false)}</div>
+          <div id="ledtrad-holder">${state.hintVisible?ledtradRuta(t):""}</div>
+          <div class="aacts">
+            <button class="btn primary" id="teckenknapp" onclick="kollaTecken()">Kontrollera</button>
+            ${t.ledtrad&&!state.hintVisible?`<button class="btn" id="ledtradknapp" onclick="visaLedtrad()">Visa ledtråd</button>`:""}
+            <button class="btn" onclick="showSolution()">Visa svar</button>
+            <span class="hm-grupp">${hjalpKnappar(t)}</span>
+          </div>
+          <div id="answer-result" role="status" aria-live="polite"></div>
+          <div id="solution-holder"></div>
+        </div>
+      </article>
+    </div>`;
+  afterRender();
+  if(state.solutionShown) showSolution();
+}
+/* Rättar tabellen. Returnerar en lista med en sanningsvärde per del (x-raden först om eleven fyller i den). */
+function teckenRatta(t,sv){
+  const T=t.teckentabell, n=T.x.length, delar=[], celler={};
+  if(T.xFyll){
+    let ok=true;
+    for(let i=0;i<n;i++){
+      const v=talAv(sv["x"+i]), r=Number(T.xVarde[i]);
+      const c=Number.isFinite(v) && Math.abs(v-r)<=1e-6*Math.max(1,Math.abs(r));
+      celler["x"+i]=c; ok=ok&&c;
+    }
+    delar.push(ok);
+  }
+  T.rader.forEach((r,ri)=>{
+    if(r.given) return;
+    let ok=true;
+    for(let c=0;c<2*n+1;c++){
+      const rc=teckenNorm(sv[ri+"-"+c])===teckenNorm(r.ratt[c]);
+      celler[ri+"-"+c]=rc; ok=ok&&rc;
+    }
+    delar.push(ok);
+  });
+  return {delar,celler};
+}
+function kollaTecken(){
+  if(state.answered) return;
+  const t=state.currentTask, T=t.teckentabell, n=T.x.length, sv=teckenState(t);
+  const saknas=(T.xFyll && T.x.some((_,i)=>!String(sv["x"+i]||"").trim()))
+    || T.rader.some((r,ri)=>!r.given && Array.from({length:2*n+1},(_,c)=>sv[ri+"-"+c]).some(v=>!v));
+  if(saknas){ toast("Fyll i alla rutor i tabellen."); return; }
+  const {delar,celler}=teckenRatta(t,sv);
+  teckenVisaFacit(t,celler);
+  document.getElementById("teckenknapp")?.remove();
+  const fot=document.getElementById("teckenfot");
+  const fel=Object.values(celler).filter(v=>!v).length;
+  if(fot) fot.textContent=fel ? `${fel} ${fel===1?"ruta":"rutor"} blev fel. Rätt värde står under den felaktiga.` : "Hela tabellen är rätt.";
+  finishAttempt(delar);
+  renderMath(document.getElementById("answer-zone"));
+}
+/* Låser tabellen och visar rätt värde. Utan elevsvar (Visa svar) fylls facit i direkt. */
+function teckenVisaFacit(t,celler){
+  const T=t.teckentabell, n=T.x.length;
+  if(T.xFyll) for(let i=0;i<n;i++){
+    const el=document.getElementById("tx-"+i);
+    if(!el) continue;
+    el.disabled=true;
+    if(celler){ el.classList.add(celler["x"+i]?"ratt":"fel"); if(!celler["x"+i]) el.title="Rätt: "+T.xVarde[i]; }
+    else el.value=String(T.xVarde[i]).replace(".",",").replace("-","−");
+    if(celler && !celler["x"+i]){ const s=document.createElement("div"); s.className="facitval"; s.style.cssText="font-size:11px;color:var(--good);font-weight:600"; s.textContent=String(T.xVarde[i]).replace(".",",").replace("-","−"); el.after(s); }
+  }
+  T.rader.forEach((r,ri)=>{
+    if(r.given) return;
+    for(let c=0;c<2*n+1;c++){
+      const el=document.getElementById(`tc-${ri}-${c}`);
+      if(!el) continue;
+      el.disabled=true;
+      if(celler){
+        el.classList.add(celler[ri+"-"+c]?"ratt":"fel");
+        if(!celler[ri+"-"+c]) el.innerHTML=`${esc(state.teckenSvar?.[ri+"-"+c]||"")}<span class="facitval">${esc(r.ratt[c])}</span>`;
+      }else{ el.textContent=r.ratt[c]; el.classList.add("ratt"); }
+    }
+  });
+}
 function renderAltTask(t){
   const lista=altLista(t);
   state.altValda ||= new Set();
@@ -16182,6 +16348,7 @@ function showSolution(){
     });
     document.getElementById("altknapp")?.remove();
   }
+  if(arTecken(t) && !state.answered){ teckenVisaFacit(t,null); document.getElementById("teckenknapp")?.remove(); const fot=document.getElementById("teckenfot"); if(fot) fot.textContent="Tabellen är ifylld med rätt värden."; }
   const holder=document.getElementById("solution-holder");
   if(holder){
     holder.innerHTML=`<div class="sol"><div class="lbl">Lösning</div><div style="margin-top:10px">${t.s||"Facit saknas."}</div></div>

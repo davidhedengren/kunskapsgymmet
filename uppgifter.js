@@ -259843,5 +259843,391 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Läs av en punkt på linjen. Hur hänger resistans, längd och area ihop?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.886",
+    "kap": 8,
+    "omr": "falt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fältstyrkan när plattavståndet halveras",
+    "t": "<p>Mellan två parallella plattor är fältstyrkan 4000 V/m. Plattorna flyttas så att avståndet mellan dem blir hälften så stort, och spänningen mellan dem är densamma.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 205\" role=\"img\" aria-label=\"Två par parallella plattor med samma spänning. Till vänster är avståndet d och fältstyrkan 4000 volt per meter. Till höger är avståndet d genom 2 och fältstyrkan okänd.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"203\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"50\" y=\"46\" width=\"130\" height=\"8\" fill=\"#c8372d\" opacity=\"0.85\"/><text x=\"40.0\" y=\"56.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">+</text><rect x=\"50\" y=\"146\" width=\"130\" height=\"8\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"40.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"63.0\" y1=\"60.0\" x2=\"63.0\" y2=\"132.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M63.0 140.0 L59.0 132.0 L67.0 132.0 Z\" fill=\"#172b3a\"/><line x1=\"89.0\" y1=\"60.0\" x2=\"89.0\" y2=\"132.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M89.0 140.0 L85.0 132.0 L93.0 132.0 Z\" fill=\"#172b3a\"/><line x1=\"115.0\" y1=\"60.0\" x2=\"115.0\" y2=\"132.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M115.0 140.0 L111.0 132.0 L119.0 132.0 Z\" fill=\"#172b3a\"/><line x1=\"141.0\" y1=\"60.0\" x2=\"141.0\" y2=\"132.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M141.0 140.0 L137.0 132.0 L145.0 132.0 Z\" fill=\"#172b3a\"/><line x1=\"167.0\" y1=\"60.0\" x2=\"167.0\" y2=\"132.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M167.0 140.0 L163.0 132.0 L171.0 132.0 Z\" fill=\"#172b3a\"/><text x=\"115.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">d</text><text x=\"115.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">4000 V/m</text><rect x=\"270\" y=\"71\" width=\"130\" height=\"8\" fill=\"#c8372d\" opacity=\"0.85\"/><text x=\"260.0\" y=\"81.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">+</text><rect x=\"270\" y=\"121\" width=\"130\" height=\"8\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"260.0\" y=\"131.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"283.0\" y1=\"85.0\" x2=\"283.0\" y2=\"107.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M283.0 115.0 L279.0 107.0 L287.0 107.0 Z\" fill=\"#172b3a\"/><line x1=\"309.0\" y1=\"85.0\" x2=\"309.0\" y2=\"107.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M309.0 115.0 L305.0 107.0 L313.0 107.0 Z\" fill=\"#172b3a\"/><line x1=\"335.0\" y1=\"85.0\" x2=\"335.0\" y2=\"107.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M335.0 115.0 L331.0 107.0 L339.0 107.0 Z\" fill=\"#172b3a\"/><line x1=\"361.0\" y1=\"85.0\" x2=\"361.0\" y2=\"107.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M361.0 115.0 L357.0 107.0 L365.0 107.0 Z\" fill=\"#172b3a\"/><line x1=\"387.0\" y1=\"85.0\" x2=\"387.0\" y2=\"107.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M387.0 115.0 L383.0 107.0 L391.0 107.0 Z\" fill=\"#172b3a\"/><text x=\"335.0\" y=\"155.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">d/2</text><text x=\"335.0\" y=\"55.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">?</text><line x1=\"205.0\" y1=\"100.0\" x2=\"236.0\" y2=\"100.0\" stroke=\"#4a5b6a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M245.0 100.0 L236.0 104.5 L236.0 95.5 Z\" fill=\"#4a5b6a\"/><text x=\"225.0\" y=\"190.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">samma spänning</text></svg></span><p>Hur stor blir fältstyrkan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(E_1=4000\\) V/m vid avståndet \\(d\\). Nytt avstånd \\(d/2\\), samma spänning \\(U\\). Sökt: den nya fältstyrkan \\(E_2\\).</p></li><li><p class=\"facit-rubrik\">Homogent fält mellan plattor: \\(E=\\dfrac{U}{d}\\)</p><p>Med samma spänning är fältstyrkan omvänt proportionell mot avståndet. Halva avståndet ger dubbla fältstyrkan.</p><div class=\"facit-matte\">\\[E_2=\\dfrac{U}{d/2}=2\\cdot\\dfrac{U}{d}\\]</div><div class=\"facit-matte\">\\[E_2=2\\cdot4000\\ \\text{V/m}=8000\\ \\text{V/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fältstyrkan blir 8000 V/m.</p></div>",
+    "familj": "Homogent fält mellan plattor (E = U/d)",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 8000,
+    "tolerans": 1e-06,
+    "svarEnhet": "V/m",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Spänningen är densamma. Vad händer med kvoten U/d när d blir hälften så stort?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.887",
+    "kap": 8,
+    "omr": "falt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kraften när laddningen fördubblas",
+    "t": "<p>En liten laddad kula i ett elektriskt fält påverkas av kraften 3,0 mN. Kulan byts mot en kula med dubbelt så stor laddning, och fältet är detsamma.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 210\" role=\"img\" aria-label=\"Ett homogent elektriskt fält åt höger. En laddning q påverkas av kraften 3,0 millinewton. En laddning 2q i samma fält påverkas av en okänd kraft.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"40.0\" x2=\"402.0\" y2=\"40.0\" stroke=\"#7d8b97\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M410.0 40.0 L402.0 44.0 L402.0 36.0 Z\" fill=\"#7d8b97\"/><line x1=\"30.0\" y1=\"90.0\" x2=\"402.0\" y2=\"90.0\" stroke=\"#7d8b97\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M410.0 90.0 L402.0 94.0 L402.0 86.0 Z\" fill=\"#7d8b97\"/><line x1=\"30.0\" y1=\"140.0\" x2=\"402.0\" y2=\"140.0\" stroke=\"#7d8b97\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M410.0 140.0 L402.0 144.0 L402.0 136.0 Z\" fill=\"#7d8b97\"/><line x1=\"30.0\" y1=\"190.0\" x2=\"402.0\" y2=\"190.0\" stroke=\"#7d8b97\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M410.0 190.0 L402.0 194.0 L402.0 186.0 Z\" fill=\"#7d8b97\"/><text x=\"400.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">E</text><rect x=\"96\" y=\"104\" width=\"68\" height=\"22\" fill=\"#fff\"/><circle cx=\"130\" cy=\"115\" r=\"14\" fill=\"#c8372d\"/><text x=\"130.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">q</text><line x1=\"146.0\" y1=\"115.0\" x2=\"191.0\" y2=\"115.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M200.0 115.0 L191.0 119.5 L191.0 110.5 Z\" fill=\"#172b3a\"/><text x=\"130.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">3,0 mN</text><rect x=\"266\" y=\"104\" width=\"68\" height=\"22\" fill=\"#fff\"/><circle cx=\"300\" cy=\"115\" r=\"16\" fill=\"#c8372d\"/><text x=\"300.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">2q</text><line x1=\"318.0\" y1=\"115.0\" x2=\"363.0\" y2=\"115.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M372.0 115.0 L363.0 119.5 L363.0 110.5 Z\" fill=\"#172b3a\"/><text x=\"300.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">?</text></svg></span><p>Hur stor kraft påverkas den nya kulan av?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(F_1=3{,}0\\) mN för laddningen \\(q\\). Ny laddning \\(2q\\) i samma fält. Sökt: den nya kraften \\(F_2\\).</p></li><li><p class=\"facit-rubrik\">Fältstyrka: \\(E=\\dfrac{F}{Q}\\) ger \\(F=QE\\)</p><p>Fältstyrkan \\(E\\) är densamma, så kraften är proportionell mot laddningen.</p><div class=\"facit-matte\">\\[F_2=2q\\cdot E=2\\cdot3{,}0\\ \\text{mN}=6{,}0\\ \\text{mN}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den nya kulan påverkas av kraften 6,0 mN.</p></div>",
+    "familj": "Fältstyrka och kraft (E = F/q)",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 6.0,
+    "tolerans": 1e-06,
+    "svarEnhet": "mN",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Fältet är detsamma. Hur beror kraften på laddningen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.888",
+    "kap": 8,
+    "omr": "falt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "var fältet är starkast enligt fältlinjerna",
+    "t": "<p>Figuren visar fältlinjerna runt en positiv laddning. Punkterna A, B och C ligger på olika avstånd från laddningen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Fältlinjer som går rakt ut från en positiv laddning. Punkterna A, B och C ligger på samma fältlinje på olika avstånd från laddningen, A närmast och C längst bort.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"218.0\" y1=\"140.0\" x2=\"317.0\" y2=\"140.0\" stroke=\"#7d8b97\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M325.0 140.0 L317.0 144.0 L317.0 136.0 Z\" fill=\"#7d8b97\"/><line x1=\"212.7\" y1=\"152.7\" x2=\"282.7\" y2=\"222.7\" stroke=\"#7d8b97\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M288.4 228.4 L279.9 225.6 L285.6 219.9 Z\" fill=\"#7d8b97\"/><line x1=\"200.0\" y1=\"158.0\" x2=\"200.0\" y2=\"257.0\" stroke=\"#7d8b97\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M200.0 265.0 L196.0 257.0 L204.0 257.0 Z\" fill=\"#7d8b97\"/><line x1=\"187.3\" y1=\"152.7\" x2=\"117.3\" y2=\"222.7\" stroke=\"#7d8b97\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M111.6 228.4 L114.4 219.9 L120.1 225.6 Z\" fill=\"#7d8b97\"/><line x1=\"182.0\" y1=\"140.0\" x2=\"83.0\" y2=\"140.0\" stroke=\"#7d8b97\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M75.0 140.0 L83.0 136.0 L83.0 144.0 Z\" fill=\"#7d8b97\"/><line x1=\"187.3\" y1=\"127.3\" x2=\"117.3\" y2=\"57.3\" stroke=\"#7d8b97\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M111.6 51.6 L120.1 54.4 L114.4 60.1 Z\" fill=\"#7d8b97\"/><line x1=\"200.0\" y1=\"122.0\" x2=\"200.0\" y2=\"23.0\" stroke=\"#7d8b97\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M200.0 15.0 L204.0 23.0 L196.0 23.0 Z\" fill=\"#7d8b97\"/><line x1=\"212.7\" y1=\"127.3\" x2=\"282.7\" y2=\"57.3\" stroke=\"#7d8b97\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M288.4 51.6 L285.6 60.1 L279.9 54.4 Z\" fill=\"#7d8b97\"/><circle cx=\"200\" cy=\"140\" r=\"15\" fill=\"#c8372d\"/><text x=\"200.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">+</text><circle cx=\"242\" cy=\"140\" r=\"4\" fill=\"#172b3a\"/><text x=\"242.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><circle cx=\"272\" cy=\"140\" r=\"4\" fill=\"#172b3a\"/><text x=\"272.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><circle cx=\"302\" cy=\"140\" r=\"4\" fill=\"#172b3a\"/><text x=\"302.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text></svg></span><p>I vilken punkt är det elektriska fältet starkast?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tätare fältlinjer betyder starkare fält</p><p>Fältlinjerna sprids ut ju längre från laddningen man kommer. Närmast laddningen ligger de tätast.</p></li><li><p class=\"facit-rubrik\">Punktladdningens fält: \\(E=k\\cdot\\dfrac{Q}{r^2}\\)</p><p>Fältstyrkan minskar när avståndet \\(r\\) ökar. A har minst avstånd och därför starkast fält.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fältet är starkast i punkten A.</p></div>",
+    "familj": "Punktladdningens fält",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "I punkten A",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "I punkten C",
+        "ratt": false,
+        "kommentar": "C ligger längst bort, där fältlinjerna är glesast. Där är fältet svagast."
+      },
+      {
+        "txt": "I punkten A",
+        "ratt": true,
+        "kommentar": "A ligger närmast laddningen, där fältlinjerna ligger tätast."
+      },
+      {
+        "txt": "Fältet är lika starkt i alla tre punkterna",
+        "ratt": false,
+        "kommentar": "Fältlinjerna sprider ut sig. Ju längre bort, desto svagare fält."
+      },
+      {
+        "txt": "I punkten B",
+        "ratt": false,
+        "kommentar": "B ligger mellan A och C. Fältlinjerna är tätare vid A."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Var ligger fältlinjerna tätast?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.889",
+    "kap": 8,
+    "omr": "falt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken kula som är positivt laddad",
+    "t": "<p>Figuren visar fältlinjerna mellan två laddade kulor A och B. Pilarna visar fältets riktning.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 260\" role=\"img\" aria-label=\"Fältlinjer mellan två laddade kulor A och B. Fältlinjerna börjar vid A och slutar vid B.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"126.0\" y1=\"130.0\" x2=\"306.0\" y2=\"130.0\" stroke=\"#7d8b97\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M314.0 130.0 L306.0 134.0 L306.0 126.0 Z\" fill=\"#7d8b97\"/><path d=\"M122 122 Q220.0 68.0 318 122\" fill=\"none\" stroke=\"#7d8b97\" stroke-width=\"1.6\"/><line x1=\"210.0\" y1=\"95.0\" x2=\"218.0\" y2=\"95.0\" stroke=\"#7d8b97\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M226.0 95.0 L218.0 99.0 L218.0 91.0 Z\" fill=\"#7d8b97\"/><path d=\"M122 138 Q220.0 192.0 318 138\" fill=\"none\" stroke=\"#7d8b97\" stroke-width=\"1.6\"/><line x1=\"210.0\" y1=\"165.0\" x2=\"218.0\" y2=\"165.0\" stroke=\"#7d8b97\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M226.0 165.0 L218.0 169.0 L218.0 161.0 Z\" fill=\"#7d8b97\"/><path d=\"M122 122 Q220.0 6.0 318 122\" fill=\"none\" stroke=\"#7d8b97\" stroke-width=\"1.6\"/><line x1=\"210.0\" y1=\"64.0\" x2=\"218.0\" y2=\"64.0\" stroke=\"#7d8b97\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M226.0 64.0 L218.0 68.0 L218.0 60.0 Z\" fill=\"#7d8b97\"/><path d=\"M122 138 Q220.0 254.0 318 138\" fill=\"none\" stroke=\"#7d8b97\" stroke-width=\"1.6\"/><line x1=\"210.0\" y1=\"196.0\" x2=\"218.0\" y2=\"196.0\" stroke=\"#7d8b97\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M226.0 196.0 L218.0 200.0 L218.0 192.0 Z\" fill=\"#7d8b97\"/><circle cx=\"110\" cy=\"130\" r=\"16\" fill=\"#4a5b6a\"/><text x=\"110.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">A</text><circle cx=\"330\" cy=\"130\" r=\"16\" fill=\"#4a5b6a\"/><text x=\"330.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">B</text></svg></span><p>Vilken av kulorna är positivt laddad?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet pekar bort från positiv och mot negativ laddning</p><p>Ett elektriskt fält har samma riktning som kraften på en positiv laddning.</p></li><li><p class=\"facit-rubrik\">Läs av pilarna</p><p>Pilarna går från A till B. Fältlinjerna börjar alltså vid A, som är positiv, och slutar vid B, som är negativ.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kula A är positivt laddad.</p></div>",
+    "familj": "Punktladdningens fält",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Kula A",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Kula B",
+        "ratt": false,
+        "kommentar": "Fältlinjerna slutar vid B. Där finns en negativ laddning."
+      },
+      {
+        "txt": "Båda kulorna",
+        "ratt": false,
+        "kommentar": "Om båda vore positiva skulle fältlinjerna gå ut från båda och inte gå från den ena till den andra."
+      },
+      {
+        "txt": "Kula A",
+        "ratt": true,
+        "kommentar": "Fältlinjerna börjar vid A och pekar bort från den. Fältet pekar bort från en positiv laddning."
+      },
+      {
+        "txt": "Det går inte att avgöra utan att veta laddningarnas storlek",
+        "ratt": false,
+        "kommentar": "Fältets riktning räcker för att avgöra tecknet."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Pekar fältet bort från eller mot en positiv laddning?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.890",
+    "kap": 8,
+    "omr": "falt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fältet på dubbla avståndet från en laddning",
+    "t": "<p>På avståndet 10 cm från en liten laddad kula är fältstyrkan 1200 N/C.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 215\" role=\"img\" aria-label=\"En positiv punktladdning. Fältstyrkan är 1200 newton per coulomb 10 centimeter från laddningen. Fältstyrkan 20 centimeter från laddningen är okänd.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"60\" cy=\"100\" r=\"15\" fill=\"#c8372d\"/><text x=\"60.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">+</text><line x1=\"76.0\" y1=\"100.0\" x2=\"380.0\" y2=\"100.0\" stroke=\"#c9d3dc\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"190\" cy=\"100\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"340\" cy=\"100\" r=\"4\" fill=\"#172b3a\"/><text x=\"190.0\" y=\"82.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">1200 N/C</text><text x=\"340.0\" y=\"82.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">?</text><line x1=\"70.0\" y1=\"140.0\" x2=\"179.0\" y2=\"140.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M186.0 140.0 L179.0 143.5 L179.0 136.5 Z\" fill=\"#4a5b6a\"/><text x=\"128.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">10 cm</text><line x1=\"70.0\" y1=\"180.0\" x2=\"329.0\" y2=\"180.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M336.0 180.0 L329.0 183.5 L329.0 176.5 Z\" fill=\"#4a5b6a\"/><text x=\"205.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">20 cm</text></svg></span><p>Hur stor är fältstyrkan 20 cm från kulan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(E_1=1200\\) N/C vid \\(r_1=10\\) cm. Sökt: \\(E_2\\) vid \\(r_2=20\\) cm.</p></li><li><p class=\"facit-rubrik\">Punktladdningens fält: \\(E=k\\cdot\\dfrac{Q}{r^2}\\)</p><p>Fältstyrkan är omvänt proportionell mot kvadraten på avståndet. Dubbla avståndet ger \\(2^2=4\\) gånger svagare fält.</p><div class=\"facit-matte\">\\[E_2=\\dfrac{1200\\ \\text{N/C}}{4}=300\\ \\text{N/C}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fältstyrkan är 300 N/C.</p></div>",
+    "familj": "Punktladdningens fält",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 300,
+    "tolerans": 1e-06,
+    "svarEnhet": "N/C",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många gånger större är avståndet? Hur beror fältstyrkan på avståndet?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.891",
+    "kap": 8,
+    "omr": "falt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "elektronen mellan två plattor",
+    "t": "<p>En elektron befinner sig mitt mellan två horisontella plattor. Den övre plattan är positiv och den undre negativ.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" role=\"img\" aria-label=\"Två horisontella plattor, den övre positiv och den undre negativ. Fältet pekar nedåt. En elektron befinner sig mitt mellan plattorna.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"80\" y=\"46\" width=\"260\" height=\"8\" fill=\"#c8372d\" opacity=\"0.85\"/><text x=\"70.0\" y=\"56.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">+</text><rect x=\"80\" y=\"186\" width=\"260\" height=\"8\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"70.0\" y=\"196.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"101.7\" y1=\"60.0\" x2=\"101.7\" y2=\"172.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M101.7 180.0 L97.7 172.0 L105.7 172.0 Z\" fill=\"#172b3a\"/><line x1=\"145.0\" y1=\"60.0\" x2=\"145.0\" y2=\"172.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M145.0 180.0 L141.0 172.0 L149.0 172.0 Z\" fill=\"#172b3a\"/><line x1=\"188.3\" y1=\"60.0\" x2=\"188.3\" y2=\"172.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M188.3 180.0 L184.3 172.0 L192.3 172.0 Z\" fill=\"#172b3a\"/><line x1=\"231.7\" y1=\"60.0\" x2=\"231.7\" y2=\"172.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M231.7 180.0 L227.7 172.0 L235.7 172.0 Z\" fill=\"#172b3a\"/><line x1=\"275.0\" y1=\"60.0\" x2=\"275.0\" y2=\"172.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M275.0 180.0 L271.0 172.0 L279.0 172.0 Z\" fill=\"#172b3a\"/><line x1=\"318.3\" y1=\"60.0\" x2=\"318.3\" y2=\"172.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M318.3 180.0 L314.3 172.0 L322.3 172.0 Z\" fill=\"#172b3a\"/><rect x=\"190\" y=\"106\" width=\"40\" height=\"28\" fill=\"#fff\"/><circle cx=\"210\" cy=\"120\" r=\"14\" fill=\"#2f6fca\"/><text x=\"210.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">e⁻</text><text x=\"360.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">E</text></svg></span><p>Åt vilket håll påverkas elektronen av den elektriska kraften?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältets riktning mellan plattorna</p><p>Fältet pekar från den positiva plattan mot den negativa, alltså nedåt.</p></li><li><p class=\"facit-rubrik\">Kraften på en negativ laddning: \\(\\vec F=Q\\vec E\\) med \\(Q\\lt 0\\)</p><p>Kraften blir motsatt fältet, alltså uppåt mot den positiva plattan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen påverkas uppåt, mot den positiva plattan.</p></div>",
+    "familj": "Laddade partiklar i elektriska fält",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Uppåt, mot den positiva plattan",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Nedåt, i fältets riktning",
+        "ratt": false,
+        "kommentar": "Kraften på en negativ laddning är motsatt fältets riktning."
+      },
+      {
+        "txt": "Kraften är noll mitt mellan plattorna",
+        "ratt": false,
+        "kommentar": "Fältet är lika starkt överallt mellan plattorna, även i mitten."
+      },
+      {
+        "txt": "Åt sidan, längs plattorna",
+        "ratt": false,
+        "kommentar": "Fältet går från plattan + till plattan −. Kraften verkar längs fältlinjerna."
+      },
+      {
+        "txt": "Uppåt, mot den positiva plattan",
+        "ratt": true,
+        "kommentar": "Elektronen är negativ och dras mot den positiva plattan, motsatt fältets riktning."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Åt vilket håll pekar fältet? Vad gäller för kraften på en negativ laddning?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.892",
+    "kap": 8,
+    "omr": "falt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kraften på en proton och en elektron i samma fält",
+    "t": "<p>En proton och en elektron befinner sig i samma homogena elektriska fält.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 185\" role=\"img\" aria-label=\"Ett homogent elektriskt fält åt höger med en proton och en elektron i fältet.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"183\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"40.0\" x2=\"402.0\" y2=\"40.0\" stroke=\"#7d8b97\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M410.0 40.0 L402.0 44.0 L402.0 36.0 Z\" fill=\"#7d8b97\"/><line x1=\"30.0\" y1=\"100.0\" x2=\"402.0\" y2=\"100.0\" stroke=\"#7d8b97\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M410.0 100.0 L402.0 104.0 L402.0 96.0 Z\" fill=\"#7d8b97\"/><line x1=\"30.0\" y1=\"160.0\" x2=\"402.0\" y2=\"160.0\" stroke=\"#7d8b97\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M410.0 160.0 L402.0 164.0 L402.0 156.0 Z\" fill=\"#7d8b97\"/><text x=\"400.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">E</text><rect x=\"100\" y=\"86\" width=\"40\" height=\"28\" fill=\"#fff\"/><circle cx=\"120\" cy=\"100\" r=\"15\" fill=\"#c8372d\"/><text x=\"120.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">p⁺</text><rect x=\"280\" y=\"86\" width=\"40\" height=\"28\" fill=\"#fff\"/><circle cx=\"300\" cy=\"100\" r=\"15\" fill=\"#2f6fca\"/><text x=\"300.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">e⁻</text></svg></span><p>Hur stor är den elektriska kraften på elektronen jämfört med kraften på protonen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältstyrka: \\(E=\\dfrac{F}{Q}\\) ger \\(F=QE\\)</p><p>Kraften beror bara på laddningen och fältstyrkan.</p></li><li><p class=\"facit-rubrik\">Jämför laddningarna</p><p>Protonen har laddningen \\(+e\\) och elektronen \\(-e\\). Krafterna blir därför lika stora men motsatt riktade: protonen påverkas åt höger, i fältets riktning, och elektronen åt vänster.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften på elektronen är lika stor som kraften på protonen men motsatt riktad.</p></div>",
+    "familj": "Fältstyrka och kraft (E = F/q)",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Lika stor men motsatt riktad",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Mycket mindre, eftersom elektronen har mycket mindre massa",
+        "ratt": false,
+        "kommentar": "Den elektriska kraften beror på laddningen, inte på massan."
+      },
+      {
+        "txt": "Lika stor men motsatt riktad",
+        "ratt": true,
+        "kommentar": "Protonen och elektronen har lika stor laddning med olika tecken. Med \\(F=QE\\) blir krafterna lika stora och motsatt riktade."
+      },
+      {
+        "txt": "Lika stor och lika riktad",
+        "ratt": false,
+        "kommentar": "Laddningarna har olika tecken, så krafterna är motsatt riktade."
+      },
+      {
+        "txt": "Mycket större, eftersom elektronen är lättare",
+        "ratt": false,
+        "kommentar": "Massan påverkar accelerationen, inte den elektriska kraften."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka laddningar har protonen och elektronen? Vad beror den elektriska kraften på?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.893",
+    "kap": 8,
+    "omr": "falt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "rätt fältbild mellan två plattor",
+    "t": "<p>Två parallella plattor är laddade, den övre positivt och den undre negativt. Figurerna A–D visar fyra förslag på hur fältet mellan plattorna ser ut.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Fyra figurer A till D med en positiv övre platta och en negativ undre platta. I A pekar fältpilarna uppåt, i B rakt nedåt, i C nedåt men mot mitten av den undre plattan och i D åt höger, längs plattorna.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"28\" y=\"46\" width=\"72\" height=\"8\" fill=\"#c8372d\" opacity=\"0.85\"/><text x=\"18.0\" y=\"56.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">+</text><rect x=\"28\" y=\"136\" width=\"72\" height=\"8\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"18.0\" y=\"146.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"64.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"40.0\" y1=\"130.0\" x2=\"40.0\" y2=\"67.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M40.0 60.0 L43.5 67.0 L36.5 67.0 Z\" fill=\"#172b3a\"/><line x1=\"64.0\" y1=\"130.0\" x2=\"64.0\" y2=\"67.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M64.0 60.0 L67.5 67.0 L60.5 67.0 Z\" fill=\"#172b3a\"/><line x1=\"88.0\" y1=\"130.0\" x2=\"88.0\" y2=\"67.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M88.0 60.0 L91.5 67.0 L84.5 67.0 Z\" fill=\"#172b3a\"/><rect x=\"133\" y=\"46\" width=\"72\" height=\"8\" fill=\"#c8372d\" opacity=\"0.85\"/><text x=\"123.0\" y=\"56.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">+</text><rect x=\"133\" y=\"136\" width=\"72\" height=\"8\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"123.0\" y=\"146.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"169.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><line x1=\"145.0\" y1=\"60.0\" x2=\"145.0\" y2=\"123.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M145.0 130.0 L141.5 123.0 L148.5 123.0 Z\" fill=\"#172b3a\"/><line x1=\"169.0\" y1=\"60.0\" x2=\"169.0\" y2=\"123.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M169.0 130.0 L165.5 123.0 L172.5 123.0 Z\" fill=\"#172b3a\"/><line x1=\"193.0\" y1=\"60.0\" x2=\"193.0\" y2=\"123.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M193.0 130.0 L189.5 123.0 L196.5 123.0 Z\" fill=\"#172b3a\"/><rect x=\"238\" y=\"46\" width=\"72\" height=\"8\" fill=\"#c8372d\" opacity=\"0.85\"/><text x=\"228.0\" y=\"56.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">+</text><rect x=\"238\" y=\"136\" width=\"72\" height=\"8\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"228.0\" y=\"146.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"274.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><line x1=\"250.0\" y1=\"60.0\" x2=\"268.4\" y2=\"123.3\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M270.4 130.0 L265.1 124.3 L271.8 122.3 Z\" fill=\"#172b3a\"/><line x1=\"274.0\" y1=\"60.0\" x2=\"274.0\" y2=\"123.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M274.0 130.0 L270.5 123.0 L277.5 123.0 Z\" fill=\"#172b3a\"/><line x1=\"298.0\" y1=\"60.0\" x2=\"279.6\" y2=\"123.3\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M277.6 130.0 L276.2 122.3 L282.9 124.3 Z\" fill=\"#172b3a\"/><rect x=\"343\" y=\"46\" width=\"72\" height=\"8\" fill=\"#c8372d\" opacity=\"0.85\"/><text x=\"333.0\" y=\"56.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">+</text><rect x=\"343\" y=\"136\" width=\"72\" height=\"8\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"333.0\" y=\"146.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"379.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text><line x1=\"349.0\" y1=\"72.0\" x2=\"402.0\" y2=\"72.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M409.0 72.0 L402.0 75.5 L402.0 68.5 Z\" fill=\"#172b3a\"/><line x1=\"349.0\" y1=\"95.0\" x2=\"402.0\" y2=\"95.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M409.0 95.0 L402.0 98.5 L402.0 91.5 Z\" fill=\"#172b3a\"/><line x1=\"349.0\" y1=\"118.0\" x2=\"402.0\" y2=\"118.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M409.0 118.0 L402.0 121.5 L402.0 114.5 Z\" fill=\"#172b3a\"/></svg></span><p>Vilken figur visar fältet rätt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältets riktning</p><p>Fältet pekar från den positiva plattan mot den negativa, alltså nedåt.</p></li><li><p class=\"facit-rubrik\">Fältet mellan plattorna är homogent</p><p>Fältstyrkan är lika stor överallt mellan plattorna, så fältlinjerna är raka, parallella och lika täta. Det stämmer bara i figur B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Figur B visar fältet rätt.</p></div>",
+    "familj": "Homogent fält mellan plattor (E = U/d)",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Figur B",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Figur A",
+        "ratt": false,
+        "kommentar": "Pilarna pekar mot den positiva plattan. Fältet pekar bort från plus och mot minus."
+      },
+      {
+        "txt": "Figur C",
+        "ratt": false,
+        "kommentar": "Mellan plattorna är fältet homogent, med parallella och lika täta fältlinjer."
+      },
+      {
+        "txt": "Figur D",
+        "ratt": false,
+        "kommentar": "Fältet går från den ena plattan till den andra, inte längs plattorna."
+      },
+      {
+        "txt": "Figur B",
+        "ratt": true,
+        "kommentar": "Fältlinjerna går rakt från den positiva plattan till den negativa och ligger lika tätt."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Var börjar och slutar fältlinjerna? Hur ser ett homogent fält ut?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.894",
+    "kap": 8,
+    "omr": "falt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fältstyrkan vid ett dammkorn",
+    "t": "<p>I en luftrenare har ett dammkorn fått laddningen \\(2{,}0\\cdot10^{-9}\\) C. Det elektriska fältet ger dammkornet en kraft på \\(6{,}0\\cdot10^{-6}\\) N.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 210\" role=\"img\" aria-label=\"Ett dammkorn i ett homogent elektriskt fält åt höger. Den elektriska kraften på dammkornet är riktad åt höger.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"40.0\" x2=\"402.0\" y2=\"40.0\" stroke=\"#7d8b97\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M410.0 40.0 L402.0 44.0 L402.0 36.0 Z\" fill=\"#7d8b97\"/><line x1=\"30.0\" y1=\"90.0\" x2=\"402.0\" y2=\"90.0\" stroke=\"#7d8b97\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M410.0 90.0 L402.0 94.0 L402.0 86.0 Z\" fill=\"#7d8b97\"/><line x1=\"30.0\" y1=\"140.0\" x2=\"402.0\" y2=\"140.0\" stroke=\"#7d8b97\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M410.0 140.0 L402.0 144.0 L402.0 136.0 Z\" fill=\"#7d8b97\"/><line x1=\"30.0\" y1=\"190.0\" x2=\"402.0\" y2=\"190.0\" stroke=\"#7d8b97\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M410.0 190.0 L402.0 194.0 L402.0 186.0 Z\" fill=\"#7d8b97\"/><text x=\"400.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">E</text><rect x=\"170\" y=\"100\" width=\"40\" height=\"30\" fill=\"#fff\"/><circle cx=\"190\" cy=\"115\" r=\"8\" fill=\"#a07b4f\"/><line x1=\"200.0\" y1=\"115.0\" x2=\"261.0\" y2=\"115.0\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M270.0 115.0 L261.0 119.5 L261.0 110.5 Z\" fill=\"#c8372d\"/><text x=\"236.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">F</text><text x=\"190.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">dammkorn</text></svg></span><p>Hur stor är fältstyrkan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(Q=2{,}0\\cdot10^{-9}\\) C, \\(F=6{,}0\\cdot10^{-6}\\) N. Sökt: fältstyrkan \\(E\\).</p></li><li><p class=\"facit-rubrik\">Fältstyrka: \\(E=\\dfrac{F}{Q}\\)</p><div class=\"facit-matte\">\\[E=\\dfrac{6{,}0\\cdot10^{-6}\\ \\text{N}}{2{,}0\\cdot10^{-9}\\ \\text{C}}=3{,}0\\cdot10^{3}\\ \\text{N/C}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fältstyrkan är 3000 N/C.</p></div>",
+    "familj": "Fältstyrka och kraft (E = F/q)",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3000,
+    "tolerans": 1e-06,
+    "svarEnhet": "N/C",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Fältstyrkan är kraften per laddning.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.895",
+    "kap": 8,
+    "omr": "falt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fältet under ett åskmoln",
+    "t": "<p>Under ett åskmoln är spänningen mellan molnets underkant och marken 50 MV. Molnets underkant ligger 1,0 km över marken. Fältet mellan molnet och marken kan räknas som homogent.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 245\" role=\"img\" aria-label=\"Ett åskmoln vars underkant ligger 1,0 kilometer över marken. Spänningen mellan molnets underkant och marken är 50 megavolt.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"243\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M90 70 C 70 70, 60 45, 90 40 C 95 15, 140 15, 150 35 C 165 15, 215 20, 215 45 C 245 40, 255 70, 230 75 Z\" fill=\"#c9d3dc\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><rect x=\"40\" y=\"200\" width=\"340\" height=\"14\" fill=\"#9cbf8a\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"380.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"120.0\" x2=\"300.0\" y2=\"83.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M300.0 76.0 L303.5 83.0 L296.5 83.0 Z\" fill=\"#4a5b6a\"/><line x1=\"300.0\" y1=\"150.0\" x2=\"300.0\" y2=\"189.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M300.0 196.0 L296.5 189.0 L303.5 189.0 Z\" fill=\"#4a5b6a\"/><text x=\"310.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">1,0 km</text><line x1=\"230.0\" y1=\"76.0\" x2=\"310.0\" y2=\"76.0\" stroke=\"#c9d3dc\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"160.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">U = 50 MV</text><text x=\"210.0\" y=\"232.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">mark</text></svg></span><p>Hur stor är fältstyrkan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(U=50\\ \\text{MV}=50\\cdot10^{6}\\) V, \\(d=1{,}0\\ \\text{km}=1000\\) m. Sökt: fältstyrkan \\(E\\).</p></li><li><p class=\"facit-rubrik\">Homogent fält: \\(E=\\dfrac{U}{d}\\)</p><div class=\"facit-matte\">\\[E=\\dfrac{50\\cdot10^{6}\\ \\text{V}}{1000\\ \\text{m}}=5{,}0\\cdot10^{4}\\ \\text{V/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fältstyrkan är \\(5{,}0\\cdot10^{4}\\) V/m.</p></div>",
+    "familj": "Homogent fält mellan plattor (E = U/d)",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 50000.0,
+    "tolerans": 1e-06,
+    "svarEnhet": "V/m",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv spänningen i volt och avståndet i meter.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

@@ -259495,5 +259495,351 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vad händer med kretsens sammanlagda resistans? Använd sedan Ohms lag, först för hela kretsen och sedan för R₁.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.876",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "resistansen ur en I–U-graf",
+    "t": "<p>Grafen visar hur strömmen genom en resistor beror på spänningen över den.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 270\" role=\"img\" aria-label=\"Strömmen genom en resistor som funktion av spänningen. Grafen är en rät linje genom origo som går genom 12 volt och 0,40 ampere.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"116.4\" y1=\"26.0\" x2=\"116.4\" y2=\"234.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"116.4\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"184.8\" y1=\"26.0\" x2=\"184.8\" y2=\"234.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"184.8\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"253.2\" y1=\"26.0\" x2=\"253.2\" y2=\"234.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"253.2\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">9</text><line x1=\"321.6\" y1=\"26.0\" x2=\"321.6\" y2=\"234.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"321.6\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">12</text><line x1=\"48.0\" y1=\"192.4\" x2=\"390.0\" y2=\"192.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"196.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,1</text><line x1=\"48.0\" y1=\"150.8\" x2=\"390.0\" y2=\"150.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"154.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,2</text><line x1=\"48.0\" y1=\"109.2\" x2=\"390.0\" y2=\"109.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"113.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,3</text><line x1=\"48.0\" y1=\"67.6\" x2=\"390.0\" y2=\"67.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"71.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,4</text><line x1=\"48.0\" y1=\"234.0\" x2=\"398.0\" y2=\"234.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"226.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">U (V)</text><line x1=\"48.0\" y1=\"238.0\" x2=\"48.0\" y2=\"18.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">I (A)</text><polyline points=\"48.0,234.0 49.0,233.4 49.9,232.8 50.9,232.3 51.8,231.7 52.8,231.1 53.7,230.5 54.6,230.0 55.6,229.4 56.5,228.8 57.5,228.2 58.5,227.6 59.4,227.1 60.4,226.5 61.3,225.9 62.2,225.3 63.2,224.8 64.2,224.2 65.1,223.6 66.0,223.0 67.0,222.4 68.0,221.9 68.9,221.3 69.8,220.7 70.8,220.1 71.8,219.6 72.7,219.0 73.7,218.4 74.6,217.8 75.5,217.2 76.5,216.7 77.5,216.1 78.4,215.5 79.3,214.9 80.3,214.4 81.2,213.8 82.2,213.2 83.2,212.6 84.1,212.0 85.1,211.5 86.0,210.9 86.9,210.3 87.9,209.7 88.8,209.2 89.8,208.6 90.8,208.0 91.7,207.4 92.7,206.8 93.6,206.3 94.5,205.7 95.5,205.1 96.4,204.5 97.4,204.0 98.3,203.4 99.3,202.8 100.2,202.2 101.2,201.6 102.2,201.1 103.1,200.5 104.0,199.9 105.0,199.3 105.9,198.8 106.9,198.2 107.8,197.6 108.8,197.0 109.8,196.4 110.7,195.9 111.6,195.3 112.6,194.7 113.6,194.1 114.5,193.6 115.5,193.0 116.4,192.4 117.3,191.8 118.3,191.2 119.2,190.7 120.2,190.1 121.2,189.5 122.1,188.9 123.0,188.4 124.0,187.8 125.0,187.2 125.9,186.6 126.9,186.0 127.8,185.5 128.8,184.9 129.7,184.3 130.7,183.7 131.6,183.2 132.6,182.6 133.5,182.0 134.4,181.4 135.4,180.8 136.4,180.3 137.3,179.7 138.2,179.1 139.2,178.5 140.2,178.0 141.1,177.4 142.1,176.8 143.0,176.2 143.9,175.6 144.9,175.1 145.9,174.5 146.8,173.9 147.8,173.3 148.7,172.8 149.7,172.2 150.6,171.6 151.6,171.0 152.5,170.4 153.4,169.9 154.4,169.3 155.3,168.7 156.3,168.1 157.2,167.6 158.2,167.0 159.2,166.4 160.1,165.8 161.1,165.2 162.0,164.7 162.9,164.1 163.9,163.5 164.9,162.9 165.8,162.4 166.8,161.8 167.7,161.2 168.7,160.6 169.6,160.0 170.6,159.5 171.5,158.9 172.4,158.3 173.4,157.7 174.4,157.2 175.3,156.6 176.2,156.0 177.2,155.4 178.2,154.8 179.1,154.3 180.1,153.7 181.0,153.1 181.9,152.5 182.9,152.0 183.8,151.4 184.8,150.8 185.8,150.2 186.7,149.6 187.7,149.1 188.6,148.5 189.5,147.9 190.5,147.3 191.5,146.8 192.4,146.2 193.3,145.6 194.3,145.0 195.2,144.4 196.2,143.9 197.2,143.3 198.1,142.7 199.0,142.1 200.0,141.6 200.9,141.0 201.9,140.4 202.8,139.8 203.8,139.2 204.8,138.7 205.7,138.1 206.6,137.5 207.6,136.9 208.6,136.4 209.5,135.8 210.4,135.2 211.4,134.6 212.3,134.0 213.3,133.5 214.2,132.9 215.2,132.3 216.1,131.7 217.1,131.2 218.0,130.6 219.0,130.0 219.9,129.4 220.9,128.8 221.8,128.3 222.8,127.7 223.7,127.1 224.7,126.5 225.7,126.0 226.6,125.4 227.6,124.8 228.5,124.2 229.4,123.6 230.4,123.1 231.3,122.5 232.3,121.9 233.2,121.3 234.2,120.8 235.2,120.2 236.1,119.6 237.0,119.0 238.0,118.4 239.0,117.9 239.9,117.3 240.8,116.7 241.8,116.1 242.8,115.6 243.7,115.0 244.6,114.4 245.6,113.8 246.6,113.2 247.5,112.7 248.4,112.1 249.4,111.5 250.3,110.9 251.3,110.4 252.2,109.8 253.2,109.2 254.1,108.6 255.1,108.0 256.0,107.5 257.0,106.9 258.0,106.3 258.9,105.7 259.8,105.2 260.8,104.6 261.8,104.0 262.7,103.4 263.7,102.8 264.6,102.3 265.5,101.7 266.5,101.1 267.5,100.5 268.4,100.0 269.4,99.4 270.3,98.8 271.2,98.2 272.2,97.6 273.1,97.1 274.1,96.5 275.1,95.9 276.0,95.3 276.9,94.8 277.9,94.2 278.9,93.6 279.8,93.0 280.8,92.4 281.7,91.9 282.6,91.3 283.6,90.7 284.5,90.1 285.5,89.6 286.5,89.0 287.4,88.4 288.4,87.8 289.3,87.2 290.2,86.7 291.2,86.1 292.1,85.5 293.1,84.9 294.1,84.4 295.0,83.8 295.9,83.2 296.9,82.6 297.9,82.0 298.8,81.5 299.8,80.9 300.7,80.3 301.6,79.7 302.6,79.2 303.6,78.6 304.5,78.0 305.4,77.4 306.4,76.8 307.3,76.3 308.3,75.7 309.2,75.1 310.2,74.5 311.1,74.0 312.1,73.4 313.1,72.8 314.0,72.2 314.9,71.6 315.9,71.1 316.8,70.5 317.8,69.9 318.8,69.3 319.7,68.8 320.7,68.2 321.6,67.6 322.5,67.0 323.5,66.4 324.4,65.9 325.4,65.3 326.4,64.7 327.3,64.1 328.2,63.6 329.2,63.0 330.1,62.4 331.1,61.8 332.1,61.2 333.0,60.7 333.9,60.1 334.9,59.5 335.9,58.9 336.8,58.4 337.8,57.8 338.7,57.2 339.6,56.6 340.6,56.0 341.5,55.5 342.5,54.9 343.4,54.3 344.4,53.7 345.3,53.2 346.3,52.6 347.2,52.0 348.2,51.4 349.2,50.8 350.1,50.3 351.1,49.7 352.0,49.1 353.0,48.5 353.9,48.0 354.9,47.4 355.8,46.8 356.8,46.2 357.7,45.6 358.6,45.1 359.6,44.5 360.6,43.9 361.5,43.3 362.4,42.8 363.4,42.2 364.4,41.6 365.3,41.0 366.2,40.4 367.2,39.9 368.1,39.3 369.1,38.7 370.1,38.1 371.0,37.6 372.0,37.0 372.9,36.4 373.8,35.8 374.8,35.2 375.8,34.7 376.7,34.1 377.7,33.5 378.6,32.9 379.6,32.4 380.5,31.8 381.4,31.2 382.4,30.6 383.4,30.0 384.3,29.5 385.2,28.9 386.2,28.3 387.2,27.7 388.1,27.2 389.1,26.6 390.0,26.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"321.6\" y1=\"234.0\" x2=\"321.6\" y2=\"67.6\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"48.0\" y1=\"67.6\" x2=\"321.6\" y2=\"67.6\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/></svg></span><p>Hur stor resistans har resistorn?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>En punkt på linjen: \\(U=12\\) V och \\(I=0{,}40\\) A. Sökt: resistansen \\(R\\).</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(R=\\dfrac{U}{I}\\)</p><p>Linjen går genom origo, så kvoten \\(U/I\\) är densamma i alla punkter. Välj en punkt som är lätt att läsa av.</p><div class=\"facit-matte\">\\[R=\\dfrac{12\\ \\text{V}}{0{,}40\\ \\text{A}}=30\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resistorn har resistansen 30 Ω.</p></div>",
+    "familj": "Ohms lag",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 30,
+    "tolerans": 1e-06,
+    "svarEnhet": "Ω",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Välj en punkt på linjen där både spänning och ström går att läsa av exakt.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.877",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "strömmen i en bakrutevärme",
+    "t": "<p>Värmetråden i en bils bakruta har resistansen 1,5 Ω och är kopplad till bilens batteri på 12 V.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 215\" role=\"img\" aria-label=\"En bils bakruta med en slingrande värmetråd på 1,5 ohm som är kopplad till bilens batteri på 12 volt.\" style=\"width:100%;max-width:460px\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M150 40 L370 40 L395 170 L125 170 Z\" fill=\"#eaf2fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><polyline points=\"170,60 350,60 350,82 166,82 166,104 358,104 358,126 158,126 158,148 366,148\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><line x1=\"42.0\" y1=\"104.0\" x2=\"78.0\" y2=\"104.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"51.0\" y1=\"116.0\" x2=\"69.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"82.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"36.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">12 V</text><line x1=\"60.0\" y1=\"104.0\" x2=\"60.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"60.0\" x2=\"170.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"366.0\" y1=\"148.0\" x2=\"366.0\" y2=\"195.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"366.0\" y1=\"195.0\" x2=\"60.0\" y2=\"195.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"195.0\" x2=\"60.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"260.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">bakruta</text><text x=\"404.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">1,5 Ω</text></svg></span><p>Hur stor ström går genom värmetråden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(R=1{,}5\\ \\Omega\\), \\(U=12\\) V. Sökt: strömmen \\(I\\).</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><div class=\"facit-matte\">\\[I=\\dfrac{12\\ \\text{V}}{1{,}5\\ \\Omega}=8{,}0\\ \\text{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen genom värmetråden är 8,0 A.</p></div>",
+    "familj": "Ohms lag",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 8.0,
+    "tolerans": 1e-06,
+    "svarEnhet": "A",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Du vet spänningen och resistansen. Skriv om Ohms lag så att strömmen står ensam.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.878",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ett saknat värde i en mättabell",
+    "t": "<p>Spänningen över en resistor ändras, och strömmen mäts för varje spänning.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" role=\"img\" aria-label=\"En resistor R kopplad till en spänningskälla med ställbar spänning. En amperemeter i serie och en voltmeter över resistorn.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"62.0\" y1=\"124.0\" x2=\"98.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"71.0\" y1=\"136.0\" x2=\"89.0\" y2=\"136.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"102.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"102.0\" y=\"152.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"56.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">U</text><line x1=\"80.0\" y1=\"124.0\" x2=\"80.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"60.0\" x2=\"180.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"180.0\" y=\"53.0\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"220.0\" y1=\"60.0\" x2=\"330.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"60.0\" x2=\"330.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"330\" cy=\"130\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"330.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"330.0\" y1=\"144.0\" x2=\"330.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"200.0\" x2=\"80.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"200.0\" x2=\"80.0\" y2=\"136.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"60.0\" x2=\"170.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"110.0\" x2=\"186.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"110\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"200.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">V</text><line x1=\"214.0\" y1=\"110.0\" x2=\"230.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"110.0\" x2=\"230.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">R</text></svg></span><table class=\"data\" style=\"width:100%;max-width:360px;text-align:center\"><tr><th>\\(U\\) (V)</th><td>2,0</td><td>4,0</td><td>6,0</td></tr><tr><th>\\(I\\) (A)</th><td>0,050</td><td>0,10</td><td>?</td></tr></table><p>Resistorns resistans är densamma vid alla mätningar. Hur stor är strömmen vid 6,0 V?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(U=2{,}0\\) V ger \\(I=0{,}050\\) A och \\(U=4{,}0\\) V ger \\(I=0{,}10\\) A. Sökt: strömmen vid 6,0 V.</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(R=\\dfrac{U}{I}\\)</p><div class=\"facit-matte\">\\[R=\\dfrac{2{,}0\\ \\text{V}}{0{,}050\\ \\text{A}}=40\\ \\Omega\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\) vid 6,0 V</p><div class=\"facit-matte\">\\[I=\\dfrac{6{,}0\\ \\text{V}}{40\\ \\Omega}=0{,}15\\ \\text{A}\\]</div><p>Kontroll: spänningen 6,0 V är tre gånger 2,0 V, så strömmen blir tre gånger 0,050 A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen vid 6,0 V är 0,15 A.</p></div>",
+    "familj": "Ohms lag",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.15,
+    "tolerans": 1e-06,
+    "svarEnhet": "A",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur ändras strömmen när spänningen fördubblas från 2,0 V till 4,0 V?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.879",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "spänningen över en ficklampas glödtråd",
+    "t": "<p>När en ficklampa lyser har glödtråden resistansen 10 Ω, och strömmen är 0,30 A.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 215\" role=\"img\" aria-label=\"En ficklampa med ett batteri och en lampa. Glödtrådens resistans är 10 ohm och strömmen 0,30 ampere.\" style=\"width:100%;max-width:460px\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"62.0\" y1=\"124.0\" x2=\"98.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"71.0\" y1=\"136.0\" x2=\"89.0\" y2=\"136.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"102.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"102.0\" y=\"152.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"80.0\" y1=\"124.0\" x2=\"80.0\" y2=\"70.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"70.0\" x2=\"238.0\" y2=\"70.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"250\" cy=\"70\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"241.6\" y1=\"61.6\" x2=\"258.4\" y2=\"78.4\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"241.6\" y1=\"78.4\" x2=\"258.4\" y2=\"61.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"262.0\" y1=\"70.0\" x2=\"350.0\" y2=\"70.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"70.0\" x2=\"350.0\" y2=\"190.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"190.0\" x2=\"80.0\" y2=\"190.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"190.0\" x2=\"80.0\" y2=\"136.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"48.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">glödtråd 10 Ω</text><text x=\"370.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">I = 0,30 A</text><text x=\"56.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">U = ?</text></svg></span><p>Hur stor spänning ligger över glödtråden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(R=10\\ \\Omega\\), \\(I=0{,}30\\) A. Sökt: spänningen \\(U\\).</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><div class=\"facit-matte\">\\[U=10\\ \\Omega\\cdot0{,}30\\ \\text{A}=3{,}0\\ \\text{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningen över glödtråden är 3,0 V.</p></div>",
+    "familj": "Ohms lag",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3.0,
+    "tolerans": 1e-06,
+    "svarEnhet": "V",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Du vet resistansen och strömmen. Vilken form av Ohms lag ger spänningen direkt?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.880",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en bit av en kabelrulle",
+    "t": "<p>På en kabelrulle finns 50 m kabel, och den har resistansen 0,80 Ω. En bit på 20 m klipps av.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 160\" role=\"img\" aria-label=\"Två bitar av samma kabel. Den långa biten är 50 meter och har resistansen 0,80 ohm. Den korta biten är 20 meter, och dess resistans är okänd.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"158\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"50\" width=\"320.0\" height=\"10\" rx=\"5\" fill=\"#f0a35e\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"200.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">50 m: 0,80 Ω</text><rect x=\"40\" y=\"120\" width=\"128.0\" height=\"10\" rx=\"5\" fill=\"#f0a35e\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"104.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">20 m: R = ?</text></svg></span><p>Hur stor resistans har den avklippta biten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>50 m kabel har \\(R=0{,}80\\ \\Omega\\). Sökt: resistansen för 20 m av samma kabel.</p></li><li><p class=\"facit-rubrik\">Resistansen är proportionell mot längden: \\(R=\\dfrac{\\rho l}{A}\\)</p><p>Materialet och arean är desamma, så bara längden ändras. Resistansen per meter är</p><div class=\"facit-matte\">\\[\\dfrac{0{,}80\\ \\Omega}{50\\ \\text{m}}=0{,}016\\ \\Omega/\\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Resistansen för 20 m</p><div class=\"facit-matte\">\\[R=20\\ \\text{m}\\cdot0{,}016\\ \\Omega/\\text{m}=0{,}32\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den avklippta biten har resistansen 0,32 Ω.</p></div>",
+    "familj": "Resistivitet och ledarresistans",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.32,
+    "tolerans": 1e-06,
+    "svarEnhet": "Ω",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Kabeln är likadan hela vägen. Hur stor resistans har en meter av den?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.881",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken av fyra trådar som har minst resistans",
+    "t": "<p>Figuren visar fyra trådar av samma metall. De långa trådarna är dubbelt så långa som de korta, och de tjocka har större tvärsnittsarea än de tunna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 190\" role=\"img\" aria-label=\"Fyra trådar av samma metall. A är lång och tunn, B är kort och tjock, C är lång och tjock och D är kort och tunn. De långa trådarna är dubbelt så långa som de korta.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><text x=\"40.0\" y=\"45.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><rect x=\"64\" y=\"38.0\" width=\"300\" height=\"4\" fill=\"#c98a3d\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"85.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><rect x=\"64\" y=\"74.0\" width=\"150\" height=\"12\" fill=\"#c98a3d\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><rect x=\"64\" y=\"114.0\" width=\"300\" height=\"12\" fill=\"#c98a3d\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text><rect x=\"64\" y=\"158.0\" width=\"150\" height=\"4\" fill=\"#c98a3d\" stroke=\"#172b3a\" stroke-width=\"1.2\"/></svg></span><p>Vilken tråd har minst resistans?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\)</p><p>Samma metall betyder samma \\(\\rho\\). Resistansen blir liten när längden \\(l\\) är liten och arean \\(A\\) är stor.</p></li><li><p class=\"facit-rubrik\">Jämför trådarna</p><p>B är kort (litet \\(l\\)) och tjock (stort \\(A\\)). Ingen annan tråd är både kortare och tjockare, så B har minst resistans. A är lång och tunn och har störst resistans.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tråd B, den korta och tjocka, har minst resistans.</p></div>",
+    "familj": "Resistivitet och ledarresistans",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Tråd B",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Tråd A",
+        "ratt": false,
+        "kommentar": "A är både lång och tunn. Den har störst resistans av de fyra."
+      },
+      {
+        "txt": "Tråd C",
+        "ratt": false,
+        "kommentar": "C är tjock, men den är dubbelt så lång som B och har därför större resistans än B."
+      },
+      {
+        "txt": "Tråd D",
+        "ratt": false,
+        "kommentar": "D är kort, men den är tunn. B är lika kort och har större area."
+      },
+      {
+        "txt": "Tråd B",
+        "ratt": true,
+        "kommentar": "B är kort och tjock. Kort längd och stor area ger båda liten resistans."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur påverkar längden resistansen? Hur påverkar tjockleken?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.882",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "resistansen i en hörlurssladd",
+    "t": "<p>Sladden till ett par hörlurar är 1,2 m lång. Varje ledare i sladden är av koppar och har tvärsnittsarean 0,050 mm².</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 220\" role=\"img\" aria-label=\"Hörlurar med en 1,2 meter lång sladd. Varje ledare i sladden är av koppar och har tvärsnittsarean 0,050 kvadratmillimeter.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M60 120 C 60 40, 200 40, 200 120\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"5\"/><rect x=\"44\" y=\"110\" width=\"32\" height=\"46\" rx=\"10\" fill=\"#4a5b6a\"/><rect x=\"184\" y=\"110\" width=\"32\" height=\"46\" rx=\"10\" fill=\"#4a5b6a\"/><path d=\"M200 156 C 210 200, 300 190, 330 130 L 395 130\" fill=\"none\" stroke=\"#c98a3d\" stroke-width=\"3\"/><rect x=\"395\" y=\"122\" width=\"22\" height=\"16\" rx=\"3\" fill=\"#172b3a\"/><text x=\"300.0\" y=\"112.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">1,2 m</text><text x=\"300.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">koppar, 0,050 mm²</text></svg></span><p>Hur stor resistans har en av ledarna?</p>",
+    "kgInstruktion": "Kopparns resistivitet är 1,7·10⁻⁸ Ωm.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(l=1{,}2\\) m, \\(A=0{,}050\\ \\text{mm}^2=0{,}050\\cdot10^{-6}\\ \\text{m}^2\\), koppar: \\(\\rho=1{,}7\\cdot10^{-8}\\ \\Omega\\text{m}\\). Sökt: resistansen \\(R\\) för en ledare.</p></li><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\)</p><div class=\"facit-matte\">\\[R=\\dfrac{1{,}7\\cdot10^{-8}\\ \\Omega\\text{m}\\cdot1{,}2\\ \\text{m}}{0{,}050\\cdot10^{-6}\\ \\text{m}^2}\\]</div><div class=\"facit-matte\">\\[R\\approx0{,}41\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En ledare har resistansen 0,41 Ω.</p></div>",
+    "familj": "Resistivitet och ledarresistans",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.40800000000000003,
+    "tolerans": 0.005,
+    "svarEnhet": "Ω",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Slå upp kopparns resistivitet. Glöm inte att skriva arean i kvadratmeter.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.883",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken metall en tråd är gjord av",
+    "t": "<p>En metalltråd är 2,0 m lång och har tvärsnittsarean 0,20 mm². Resistansmätaren visar 0,56 Ω.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"En 2,0 meter lång metalltråd med tvärsnittsarean 0,20 kvadratmillimeter mellan två klämmor. En resistansmätare visar 0,56 ohm.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"60\" y=\"60\" width=\"24\" height=\"40\" fill=\"#4a5b6a\"/><rect x=\"336\" y=\"60\" width=\"24\" height=\"40\" fill=\"#4a5b6a\"/><line x1=\"84.0\" y1=\"80.0\" x2=\"336.0\" y2=\"80.0\" stroke=\"#9aa4ad\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"66.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">2,0 m</text><text x=\"210.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">0,20 mm²</text><line x1=\"72.0\" y1=\"100.0\" x2=\"72.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"72.0\" y1=\"160.0\" x2=\"190.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"190\" y=\"142\" width=\"60\" height=\"36\" rx=\"6\" fill=\"#c9d8c2\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"220.0\" y=\"166.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">0,56 Ω</text><line x1=\"250.0\" y1=\"160.0\" x2=\"348.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"348.0\" y1=\"160.0\" x2=\"348.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg></span><p>Vilken metall är tråden troligen gjord av?</p>",
+    "kgInstruktion": "Resistiviteten är 1,7·10⁻⁸ Ωm för koppar, 2,7·10⁻⁸ Ωm för aluminium, 5,6·10⁻⁸ Ωm för volfram och 1,0·10⁻⁷ Ωm för järn.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(l=2{,}0\\) m, \\(A=0{,}20\\ \\text{mm}^2=0{,}20\\cdot10^{-6}\\ \\text{m}^2\\), \\(R=0{,}56\\ \\Omega\\). Sökt: resistiviteten \\(\\rho\\).</p></li><li><p class=\"facit-rubrik\">Lös ut \\(\\rho\\) ur \\(R=\\dfrac{\\rho l}{A}\\): \\(\\rho=\\dfrac{RA}{l}\\)</p><div class=\"facit-matte\">\\[\\rho=\\dfrac{0{,}56\\ \\Omega\\cdot0{,}20\\cdot10^{-6}\\ \\text{m}^2}{2{,}0\\ \\text{m}}\\]</div><div class=\"facit-matte\">\\[\\rho=5{,}6\\cdot10^{-8}\\ \\Omega\\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med tabellen</p><p>Volfram har resistiviteten 5,6·10⁻⁸ Ωm. Koppar och aluminium har mindre och järn större resistivitet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tråden är troligen av volfram.</p></div>",
+    "familj": "Resistivitet och ledarresistans",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Volfram",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Koppar",
+        "ratt": false,
+        "kommentar": "Koppar har resistiviteten 1,7·10⁻⁸ Ωm. Tråden har ungefär tre gånger så stor resistivitet."
+      },
+      {
+        "txt": "Aluminium",
+        "ratt": false,
+        "kommentar": "Aluminium har resistiviteten 2,7·10⁻⁸ Ωm, ungefär hälften av trådens."
+      },
+      {
+        "txt": "Volfram",
+        "ratt": true,
+        "kommentar": "Trådens resistivitet blir 5,6·10⁻⁸ Ωm, och det stämmer med volfram."
+      },
+      {
+        "txt": "Järn",
+        "ratt": false,
+        "kommentar": "Järn har resistiviteten 1,0·10⁻⁷ Ωm, nästan dubbelt så stor som trådens."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna ut trådens resistivitet och jämför med tabellen i formelsamlingen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.884",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken av två komponenter som har störst resistans",
+    "t": "<p>Grafen visar strömmen som funktion av spänningen för två komponenter A och B.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 270\" role=\"img\" aria-label=\"Strömmen som funktion av spänningen för två komponenter A och B. Båda graferna är räta linjer genom origo. Vid 10 volt är strömmen 0,50 ampere genom A och 0,20 ampere genom B.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"110.2\" y1=\"26.0\" x2=\"110.2\" y2=\"234.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"110.2\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"172.4\" y1=\"26.0\" x2=\"172.4\" y2=\"234.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"172.4\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"234.5\" y1=\"26.0\" x2=\"234.5\" y2=\"234.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"234.5\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"296.7\" y1=\"26.0\" x2=\"296.7\" y2=\"234.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"296.7\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">8</text><line x1=\"48.0\" y1=\"199.3\" x2=\"390.0\" y2=\"199.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"203.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,1</text><line x1=\"48.0\" y1=\"164.7\" x2=\"390.0\" y2=\"164.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"168.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,2</text><line x1=\"48.0\" y1=\"130.0\" x2=\"390.0\" y2=\"130.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"134.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,3</text><line x1=\"48.0\" y1=\"95.3\" x2=\"390.0\" y2=\"95.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"99.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,4</text><line x1=\"48.0\" y1=\"60.7\" x2=\"390.0\" y2=\"60.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"64.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,5</text><line x1=\"48.0\" y1=\"234.0\" x2=\"398.0\" y2=\"234.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"226.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">U (V)</text><line x1=\"48.0\" y1=\"238.0\" x2=\"48.0\" y2=\"18.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">I (A)</text><polyline points=\"48.0,234.0 49.0,233.5 49.9,232.9 50.9,232.4 51.8,231.9 52.8,231.4 53.7,230.8 54.6,230.3 55.6,229.8 56.5,229.2 57.5,228.7 58.5,228.2 59.4,227.6 60.4,227.1 61.3,226.6 62.2,226.1 63.2,225.5 64.2,225.0 65.1,224.5 66.0,223.9 67.0,223.4 68.0,222.9 68.9,222.3 69.8,221.8 70.8,221.3 71.8,220.8 72.7,220.2 73.7,219.7 74.6,219.2 75.5,218.6 76.5,218.1 77.5,217.6 78.4,217.1 79.3,216.5 80.3,216.0 81.2,215.5 82.2,214.9 83.2,214.4 84.1,213.9 85.1,213.3 86.0,212.8 86.9,212.3 87.9,211.8 88.8,211.2 89.8,210.7 90.8,210.2 91.7,209.6 92.7,209.1 93.6,208.6 94.5,208.0 95.5,207.5 96.4,207.0 97.4,206.5 98.3,205.9 99.3,205.4 100.2,204.9 101.2,204.3 102.2,203.8 103.1,203.3 104.0,202.8 105.0,202.2 106.0,201.7 106.9,201.2 107.9,200.6 108.8,200.1 109.8,199.6 110.7,199.0 111.6,198.5 112.6,198.0 113.6,197.5 114.5,196.9 115.5,196.4 116.4,195.9 117.3,195.3 118.3,194.8 119.2,194.3 120.2,193.7 121.2,193.2 122.1,192.7 123.0,192.2 124.0,191.6 125.0,191.1 125.9,190.6 126.8,190.0 127.8,189.5 128.8,189.0 129.7,188.5 130.7,187.9 131.6,187.4 132.6,186.9 133.5,186.3 134.4,185.8 135.4,185.3 136.4,184.7 137.3,184.2 138.2,183.7 139.2,183.2 140.1,182.6 141.1,182.1 142.0,181.6 143.0,181.0 143.9,180.5 144.9,180.0 145.8,179.4 146.8,178.9 147.8,178.4 148.7,177.9 149.7,177.3 150.6,176.8 151.6,176.3 152.5,175.7 153.4,175.2 154.4,174.7 155.3,174.2 156.3,173.6 157.2,173.1 158.2,172.6 159.2,172.0 160.1,171.5 161.1,171.0 162.0,170.4 162.9,169.9 163.9,169.4 164.9,168.9 165.8,168.3 166.8,167.8 167.7,167.3 168.7,166.7 169.6,166.2 170.6,165.7 171.5,165.1 172.5,164.6 173.4,164.1 174.4,163.6 175.3,163.0 176.2,162.5 177.2,162.0 178.2,161.4 179.1,160.9 180.0,160.4 181.0,159.9 181.9,159.3 182.9,158.8 183.8,158.3 184.8,157.7 185.7,157.2 186.7,156.7 187.6,156.1 188.6,155.6 189.6,155.1 190.5,154.6 191.5,154.0 192.4,153.5 193.3,153.0 194.3,152.4 195.2,151.9 196.2,151.4 197.2,150.8 198.1,150.3 199.0,149.8 200.0,149.3 200.9,148.7 201.9,148.2 202.8,147.7 203.8,147.1 204.8,146.6 205.7,146.1 206.7,145.6 207.6,145.0 208.6,144.5 209.5,144.0 210.4,143.4 211.4,142.9 212.3,142.4 213.3,141.8 214.2,141.3 215.2,140.8 216.1,140.3 217.1,139.7 218.0,139.2 219.0,138.7 219.9,138.1 220.9,137.6 221.8,137.1 222.8,136.5 223.7,136.0 224.7,135.5 225.6,135.0 226.6,134.4 227.6,133.9 228.5,133.4 229.4,132.8 230.4,132.3 231.3,131.8 232.3,131.3 233.2,130.7 234.2,130.2 235.2,129.7 236.1,129.1 237.1,128.6 238.0,128.1 239.0,127.5 239.9,127.0 240.8,126.5 241.8,126.0 242.8,125.4 243.7,124.9 244.7,124.4 245.6,123.8 246.6,123.3 247.5,122.8 248.5,122.2 249.4,121.7 250.3,121.2 251.3,120.7 252.2,120.1 253.2,119.6 254.1,119.1 255.1,118.5 256.0,118.0 257.0,117.5 258.0,117.0 258.9,116.4 259.9,115.9 260.8,115.4 261.8,114.8 262.7,114.3 263.6,113.8 264.6,113.2 265.5,112.7 266.5,112.2 267.5,111.7 268.4,111.1 269.4,110.6 270.3,110.1 271.2,109.5 272.2,109.0 273.1,108.5 274.1,107.9 275.0,107.4 276.0,106.9 276.9,106.4 277.9,105.8 278.8,105.3 279.8,104.8 280.8,104.2 281.7,103.7 282.6,103.2 283.6,102.7 284.5,102.1 285.5,101.6 286.4,101.1 287.4,100.5 288.4,100.0 289.3,99.5 290.2,98.9 291.2,98.4 292.1,97.9 293.1,97.4 294.1,96.8 295.0,96.3 295.9,95.8 296.9,95.2 297.9,94.7 298.8,94.2 299.8,93.6 300.7,93.1 301.6,92.6 302.6,92.1 303.6,91.5 304.5,91.0 305.4,90.5 306.4,89.9 307.3,89.4 308.3,88.9 309.2,88.4 310.2,87.8 311.1,87.3 312.1,86.8 313.1,86.2 314.0,85.7 314.9,85.2 315.9,84.6 316.8,84.1 317.8,83.6 318.8,83.1 319.7,82.5 320.6,82.0 321.6,81.5 322.6,80.9 323.5,80.4 324.5,79.9 325.4,79.3 326.4,78.8 327.3,78.3 328.3,77.8 329.2,77.2 330.1,76.7 331.1,76.2 332.1,75.6 333.0,75.1 333.9,74.6 334.9,74.1 335.9,73.5 336.8,73.0 337.8,72.5 338.7,71.9 339.7,71.4 340.6,70.9 341.5,70.3 342.5,69.8 343.4,69.3 344.4,68.8 345.3,68.2 346.3,67.7 347.2,67.2 348.2,66.6 349.2,66.1 350.1,65.6 351.1,65.0 352.0,64.5 353.0,64.0 353.9,63.5 354.8,62.9 355.8,62.4 356.8,61.9 357.7,61.3 358.6,60.8 359.6,60.3 360.6,59.8 361.5,59.2 362.4,58.7 363.4,58.2 364.4,57.6 365.3,57.1 366.2,56.6 367.2,56.0 368.1,55.5 369.1,55.0 370.0,54.5 371.0,53.9 371.9,53.4 372.9,52.9 373.9,52.3 374.8,51.8 375.8,51.3 376.7,50.7 377.7,50.2 378.6,49.7 379.6,49.2 380.5,48.6 381.4,48.1 382.4,47.6 383.4,47.0 384.3,46.5 385.2,46.0 386.2,45.5 387.2,44.9 388.1,44.4 389.1,43.9 390.0,43.3\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"48.0,234.0 49.0,233.8 49.9,233.6 50.9,233.4 51.8,233.2 52.8,232.9 53.7,232.7 54.6,232.5 55.6,232.3 56.5,232.1 57.5,231.9 58.5,231.7 59.4,231.5 60.4,231.2 61.3,231.0 62.2,230.8 63.2,230.6 64.2,230.4 65.1,230.2 66.0,230.0 67.0,229.8 68.0,229.6 68.9,229.3 69.8,229.1 70.8,228.9 71.8,228.7 72.7,228.5 73.7,228.3 74.6,228.1 75.5,227.9 76.5,227.6 77.5,227.4 78.4,227.2 79.3,227.0 80.3,226.8 81.2,226.6 82.2,226.4 83.2,226.2 84.1,225.9 85.1,225.7 86.0,225.5 86.9,225.3 87.9,225.1 88.8,224.9 89.8,224.7 90.8,224.5 91.7,224.3 92.7,224.0 93.6,223.8 94.5,223.6 95.5,223.4 96.4,223.2 97.4,223.0 98.3,222.8 99.3,222.6 100.2,222.3 101.2,222.1 102.2,221.9 103.1,221.7 104.0,221.5 105.0,221.3 106.0,221.1 106.9,220.9 107.9,220.7 108.8,220.4 109.8,220.2 110.7,220.0 111.6,219.8 112.6,219.6 113.6,219.4 114.5,219.2 115.5,219.0 116.4,218.7 117.3,218.5 118.3,218.3 119.2,218.1 120.2,217.9 121.2,217.7 122.1,217.5 123.0,217.3 124.0,217.1 125.0,216.8 125.9,216.6 126.8,216.4 127.8,216.2 128.8,216.0 129.7,215.8 130.7,215.6 131.6,215.4 132.6,215.1 133.5,214.9 134.4,214.7 135.4,214.5 136.4,214.3 137.3,214.1 138.2,213.9 139.2,213.7 140.1,213.5 141.1,213.2 142.0,213.0 143.0,212.8 143.9,212.6 144.9,212.4 145.8,212.2 146.8,212.0 147.8,211.8 148.7,211.5 149.7,211.3 150.6,211.1 151.6,210.9 152.5,210.7 153.4,210.5 154.4,210.3 155.3,210.1 156.3,209.8 157.2,209.6 158.2,209.4 159.2,209.2 160.1,209.0 161.1,208.8 162.0,208.6 162.9,208.4 163.9,208.2 164.9,207.9 165.8,207.7 166.8,207.5 167.7,207.3 168.7,207.1 169.6,206.9 170.6,206.7 171.5,206.5 172.5,206.2 173.4,206.0 174.4,205.8 175.3,205.6 176.2,205.4 177.2,205.2 178.2,205.0 179.1,204.8 180.0,204.6 181.0,204.3 181.9,204.1 182.9,203.9 183.8,203.7 184.8,203.5 185.7,203.3 186.7,203.1 187.6,202.9 188.6,202.6 189.6,202.4 190.5,202.2 191.5,202.0 192.4,201.8 193.3,201.6 194.3,201.4 195.2,201.2 196.2,201.0 197.2,200.7 198.1,200.5 199.0,200.3 200.0,200.1 200.9,199.9 201.9,199.7 202.8,199.5 203.8,199.3 204.8,199.0 205.7,198.8 206.7,198.6 207.6,198.4 208.6,198.2 209.5,198.0 210.4,197.8 211.4,197.6 212.3,197.3 213.3,197.1 214.2,196.9 215.2,196.7 216.1,196.5 217.1,196.3 218.0,196.1 219.0,195.9 219.9,195.7 220.9,195.4 221.8,195.2 222.8,195.0 223.7,194.8 224.7,194.6 225.6,194.4 226.6,194.2 227.6,194.0 228.5,193.7 229.4,193.5 230.4,193.3 231.3,193.1 232.3,192.9 233.2,192.7 234.2,192.5 235.2,192.3 236.1,192.1 237.1,191.8 238.0,191.6 239.0,191.4 239.9,191.2 240.8,191.0 241.8,190.8 242.8,190.6 243.7,190.4 244.7,190.1 245.6,189.9 246.6,189.7 247.5,189.5 248.5,189.3 249.4,189.1 250.3,188.9 251.3,188.7 252.2,188.5 253.2,188.2 254.1,188.0 255.1,187.8 256.0,187.6 257.0,187.4 258.0,187.2 258.9,187.0 259.9,186.8 260.8,186.5 261.8,186.3 262.7,186.1 263.6,185.9 264.6,185.7 265.5,185.5 266.5,185.3 267.5,185.1 268.4,184.9 269.4,184.6 270.3,184.4 271.2,184.2 272.2,184.0 273.1,183.8 274.1,183.6 275.0,183.4 276.0,183.2 276.9,182.9 277.9,182.7 278.8,182.5 279.8,182.3 280.8,182.1 281.7,181.9 282.6,181.7 283.6,181.5 284.5,181.2 285.5,181.0 286.4,180.8 287.4,180.6 288.4,180.4 289.3,180.2 290.2,180.0 291.2,179.8 292.1,179.6 293.1,179.3 294.1,179.1 295.0,178.9 295.9,178.7 296.9,178.5 297.9,178.3 298.8,178.1 299.8,177.9 300.7,177.6 301.6,177.4 302.6,177.2 303.6,177.0 304.5,176.8 305.4,176.6 306.4,176.4 307.3,176.2 308.3,176.0 309.2,175.7 310.2,175.5 311.1,175.3 312.1,175.1 313.1,174.9 314.0,174.7 314.9,174.5 315.9,174.3 316.8,174.0 317.8,173.8 318.8,173.6 319.7,173.4 320.6,173.2 321.6,173.0 322.6,172.8 323.5,172.6 324.5,172.4 325.4,172.1 326.4,171.9 327.3,171.7 328.3,171.5 329.2,171.3 330.1,171.1 331.1,170.9 332.1,170.7 333.0,170.4 333.9,170.2 334.9,170.0 335.9,169.8 336.8,169.6 337.8,169.4 338.7,169.2 339.7,169.0 340.6,168.7 341.5,168.5 342.5,168.3 343.4,168.1 344.4,167.9 345.3,167.7 346.3,167.5 347.2,167.3 348.2,167.1 349.2,166.8 350.1,166.6 351.1,166.4 352.0,166.2 353.0,166.0 353.9,165.8 354.8,165.6 355.8,165.4 356.8,165.1 357.7,164.9 358.6,164.7 359.6,164.5 360.6,164.3 361.5,164.1 362.4,163.9 363.4,163.7 364.4,163.5 365.3,163.2 366.2,163.0 367.2,162.8 368.1,162.6 369.1,162.4 370.0,162.2 371.0,162.0 371.9,161.8 372.9,161.5 373.9,161.3 374.8,161.1 375.8,160.9 376.7,160.7 377.7,160.5 378.6,160.3 379.6,160.1 380.5,159.9 381.4,159.6 382.4,159.4 383.4,159.2 384.3,159.0 385.2,158.8 386.2,158.6 387.2,158.4 388.1,158.2 389.1,157.9 390.0,157.7\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"396.0\" y=\"48.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">A</text><text x=\"396.0\" y=\"162.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f7d4a\" font-weight=\"bold\">B</text><line x1=\"358.9\" y1=\"230.0\" x2=\"358.9\" y2=\"238.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"358.9\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">10</text></svg></span><p>Vilken av komponenterna har störst resistans?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vid samma spänning</p><p>Vid \\(U=10\\) V är strömmen 0,50 A genom A och 0,20 A genom B.</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(R=\\dfrac{U}{I}\\)</p><div class=\"facit-matte\">\\[R_A=\\dfrac{10\\ \\text{V}}{0{,}50\\ \\text{A}}=20\\ \\Omega\\]</div><div class=\"facit-matte\">\\[R_B=\\dfrac{10\\ \\text{V}}{0{,}20\\ \\text{A}}=50\\ \\Omega\\]</div><p>När strömmen står på y-axeln har den flackaste linjen störst resistans.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B har störst resistans.</p></div>",
+    "familj": "Ohms lag",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "B, eftersom den ger minst ström vid samma spänning",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "A, eftersom linjen är brantast",
+        "ratt": false,
+        "kommentar": "Den branta linjen betyder att A släpper igenom mest ström vid en viss spänning. Då är resistansen liten."
+      },
+      {
+        "txt": "B, eftersom den ger minst ström vid samma spänning",
+        "ratt": true,
+        "kommentar": "Vid 10 V går 0,20 A genom B men 0,50 A genom A. Mindre ström vid samma spänning betyder större resistans."
+      },
+      {
+        "txt": "De har samma resistans, eftersom båda linjerna går genom origo",
+        "ratt": false,
+        "kommentar": "Att linjerna går genom origo betyder bara att resistanserna är konstanta, inte att de är lika."
+      },
+      {
+        "txt": "Det går inte att avgöra utan att veta spänningen",
+        "ratt": false,
+        "kommentar": "Grafen visar strömmen vid alla spänningar. Jämför vid samma spänning."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Välj en spänning och jämför strömmarna. Vad betyder liten ström för resistansen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.885",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "resistiviteten ur en graf över resistans mot längd",
+    "t": "<p>En tråd har tvärsnittsarean 0,10 mm². Resistansen mäts för olika längder av tråden, och resultatet visas i grafen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 270\" role=\"img\" aria-label=\"Resistansen hos en tråd som funktion av trådens längd. Grafen är en rät linje genom origo som går genom 2,0 meter och 10 ohm.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"113.8\" y1=\"26.0\" x2=\"113.8\" y2=\"234.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"113.8\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">0,5</text><line x1=\"179.5\" y1=\"26.0\" x2=\"179.5\" y2=\"234.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"179.5\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1,0</text><line x1=\"245.3\" y1=\"26.0\" x2=\"245.3\" y2=\"234.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"245.3\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1,5</text><line x1=\"311.1\" y1=\"26.0\" x2=\"311.1\" y2=\"234.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"311.1\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2,0</text><line x1=\"48.0\" y1=\"202.0\" x2=\"390.0\" y2=\"202.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"206.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"48.0\" y1=\"170.0\" x2=\"390.0\" y2=\"170.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"174.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"48.0\" y1=\"138.0\" x2=\"390.0\" y2=\"138.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"142.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6</text><line x1=\"48.0\" y1=\"106.0\" x2=\"390.0\" y2=\"106.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">8</text><line x1=\"48.0\" y1=\"74.0\" x2=\"390.0\" y2=\"74.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">10</text><line x1=\"48.0\" y1=\"42.0\" x2=\"390.0\" y2=\"42.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"46.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">12</text><line x1=\"48.0\" y1=\"234.0\" x2=\"398.0\" y2=\"234.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"226.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">l (m)</text><line x1=\"48.0\" y1=\"238.0\" x2=\"48.0\" y2=\"18.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">R (Ω)</text><polyline points=\"48.0,234.0 49.0,233.4 49.9,232.8 50.9,232.3 51.8,231.7 52.8,231.1 53.7,230.5 54.6,230.0 55.6,229.4 56.5,228.8 57.5,228.2 58.5,227.6 59.4,227.1 60.4,226.5 61.3,225.9 62.2,225.3 63.2,224.8 64.2,224.2 65.1,223.6 66.0,223.0 67.0,222.4 68.0,221.9 68.9,221.3 69.8,220.7 70.8,220.1 71.8,219.6 72.7,219.0 73.7,218.4 74.6,217.8 75.5,217.2 76.5,216.7 77.5,216.1 78.4,215.5 79.3,214.9 80.3,214.4 81.2,213.8 82.2,213.2 83.2,212.6 84.1,212.0 85.1,211.5 86.0,210.9 87.0,210.3 87.9,209.7 88.8,209.2 89.8,208.6 90.8,208.0 91.7,207.4 92.6,206.8 93.6,206.3 94.6,205.7 95.5,205.1 96.4,204.5 97.4,204.0 98.3,203.4 99.3,202.8 100.2,202.2 101.2,201.6 102.2,201.1 103.1,200.5 104.0,199.9 105.0,199.3 105.9,198.8 106.9,198.2 107.8,197.6 108.8,197.0 109.8,196.4 110.7,195.9 111.7,195.3 112.6,194.7 113.6,194.1 114.5,193.6 115.5,193.0 116.4,192.4 117.3,191.8 118.3,191.2 119.2,190.7 120.2,190.1 121.1,189.5 122.1,188.9 123.0,188.4 124.0,187.8 124.9,187.2 125.9,186.6 126.8,186.0 127.8,185.5 128.8,184.9 129.7,184.3 130.7,183.7 131.6,183.2 132.6,182.6 133.5,182.0 134.4,181.4 135.4,180.8 136.4,180.3 137.3,179.7 138.2,179.1 139.2,178.5 140.1,178.0 141.1,177.4 142.1,176.8 143.0,176.2 144.0,175.6 144.9,175.1 145.8,174.5 146.8,173.9 147.8,173.3 148.7,172.8 149.7,172.2 150.6,171.6 151.6,171.0 152.5,170.4 153.4,169.9 154.4,169.3 155.3,168.7 156.3,168.1 157.2,167.6 158.2,167.0 159.1,166.4 160.1,165.8 161.1,165.2 162.0,164.7 162.9,164.1 163.9,163.5 164.9,162.9 165.8,162.4 166.8,161.8 167.7,161.2 168.6,160.6 169.6,160.0 170.6,159.5 171.5,158.9 172.4,158.3 173.4,157.7 174.4,157.2 175.3,156.6 176.2,156.0 177.2,155.4 178.2,154.8 179.1,154.3 180.1,153.7 181.0,153.1 181.9,152.5 182.9,152.0 183.8,151.4 184.8,150.8 185.8,150.2 186.7,149.6 187.6,149.1 188.6,148.5 189.6,147.9 190.5,147.3 191.5,146.8 192.4,146.2 193.3,145.6 194.3,145.0 195.2,144.4 196.2,143.9 197.2,143.3 198.1,142.7 199.1,142.1 200.0,141.6 201.0,141.0 201.9,140.4 202.8,139.8 203.8,139.2 204.8,138.7 205.7,138.1 206.7,137.5 207.6,136.9 208.6,136.4 209.5,135.8 210.5,135.2 211.4,134.6 212.3,134.0 213.3,133.5 214.2,132.9 215.2,132.3 216.1,131.7 217.1,131.2 218.1,130.6 219.0,130.0 219.9,129.4 220.9,128.8 221.8,128.3 222.8,127.7 223.7,127.1 224.7,126.5 225.6,126.0 226.6,125.4 227.6,124.8 228.5,124.2 229.4,123.6 230.4,123.1 231.3,122.5 232.3,121.9 233.3,121.3 234.2,120.8 235.2,120.2 236.1,119.6 237.0,119.0 238.0,118.4 239.0,117.9 239.9,117.3 240.9,116.7 241.8,116.1 242.8,115.6 243.7,115.0 244.7,114.4 245.6,113.8 246.5,113.2 247.5,112.7 248.4,112.1 249.4,111.5 250.4,110.9 251.3,110.4 252.2,109.8 253.2,109.2 254.1,108.6 255.1,108.0 256.0,107.5 257.0,106.9 258.0,106.3 258.9,105.7 259.9,105.2 260.8,104.6 261.8,104.0 262.7,103.4 263.6,102.8 264.6,102.3 265.5,101.7 266.5,101.1 267.5,100.5 268.4,100.0 269.4,99.4 270.3,98.8 271.2,98.2 272.2,97.6 273.2,97.1 274.1,96.5 275.0,95.9 276.0,95.3 276.9,94.8 277.9,94.2 278.9,93.6 279.8,93.0 280.8,92.4 281.7,91.9 282.6,91.3 283.6,90.7 284.5,90.1 285.5,89.6 286.4,89.0 287.4,88.4 288.4,87.8 289.3,87.2 290.2,86.7 291.2,86.1 292.1,85.5 293.1,84.9 294.1,84.4 295.0,83.8 295.9,83.2 296.9,82.6 297.9,82.0 298.8,81.5 299.8,80.9 300.7,80.3 301.6,79.7 302.6,79.2 303.5,78.6 304.5,78.0 305.4,77.4 306.4,76.8 307.4,76.3 308.3,75.7 309.2,75.1 310.2,74.5 311.2,74.0 312.1,73.4 313.1,72.8 314.0,72.2 314.9,71.6 315.9,71.1 316.9,70.5 317.8,69.9 318.7,69.3 319.7,68.8 320.7,68.2 321.6,67.6 322.5,67.0 323.5,66.4 324.4,65.9 325.4,65.3 326.4,64.7 327.3,64.1 328.2,63.6 329.2,63.0 330.1,62.4 331.1,61.8 332.1,61.2 333.0,60.7 333.9,60.1 334.9,59.5 335.9,58.9 336.8,58.4 337.8,57.8 338.7,57.2 339.7,56.6 340.6,56.0 341.5,55.5 342.5,54.9 343.4,54.3 344.4,53.7 345.4,53.2 346.3,52.6 347.2,52.0 348.2,51.4 349.1,50.8 350.1,50.3 351.1,49.7 352.0,49.1 352.9,48.5 353.9,48.0 354.9,47.4 355.8,46.8 356.8,46.2 357.7,45.6 358.6,45.1 359.6,44.5 360.5,43.9 361.5,43.3 362.5,42.8 363.4,42.2 364.4,41.6 365.3,41.0 366.2,40.4 367.2,39.9 368.2,39.3 369.1,38.7 370.1,38.1 371.0,37.6 371.9,37.0 372.9,36.4 373.8,35.8 374.8,35.2 375.8,34.7 376.7,34.1 377.7,33.5 378.6,32.9 379.6,32.4 380.5,31.8 381.4,31.2 382.4,30.6 383.4,30.0 384.3,29.5 385.2,28.9 386.2,28.3 387.2,27.7 388.1,27.2 389.0,26.6 390.0,26.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"311.1\" y1=\"234.0\" x2=\"311.1\" y2=\"74.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"48.0\" y1=\"74.0\" x2=\"311.1\" y2=\"74.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/></svg></span><p>Bestäm materialets resistivitet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(A=0{,}10\\ \\text{mm}^2=0{,}10\\cdot10^{-6}\\ \\text{m}^2\\). En punkt på linjen: \\(l=2{,}0\\) m och \\(R=10\\ \\Omega\\). Sökt: \\(\\rho\\).</p></li><li><p class=\"facit-rubrik\">Lös ut \\(\\rho\\) ur \\(R=\\dfrac{\\rho l}{A}\\): \\(\\rho=\\dfrac{RA}{l}\\)</p><p>Linjen går genom origo, så \\(R/l\\) är densamma i alla punkter.</p><div class=\"facit-matte\">\\[\\rho=\\dfrac{10\\ \\Omega\\cdot0{,}10\\cdot10^{-6}\\ \\text{m}^2}{2{,}0\\ \\text{m}}\\]</div><div class=\"facit-matte\">\\[\\rho=5{,}0\\cdot10^{-7}\\ \\Omega\\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resistiviteten är 5,0·10⁻⁷ Ωm.</p></div>",
+    "familj": "Resistivitet och ledarresistans",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 5e-07,
+    "tolerans": 1e-12,
+    "svarEnhet": "Ωm",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Läs av en punkt på linjen. Hur hänger resistans, längd och area ihop?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

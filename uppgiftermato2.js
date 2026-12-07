@@ -118134,5 +118134,398 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Läs av skärningspunkterna i figuren. Kontrollera genom att sätta in värdena.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.766",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "antal lösningar på tre varv",
+    "t": "<p>Figuren visar \\(y=\\sin x\\) och linjen \\({y=0{,}5}\\) för \\({0^\\circ\\le x&lt;1080^\\circ}\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 220\" role=\"img\" aria-label=\"Grafen till y = sin x för x från 0° till 1080°, alltså tre varv, och den streckade linjen y = 0,5.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"166.4\" x2=\"418.0\" y2=\"166.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"170.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−1</text><line x1=\"40.0\" y1=\"48.5\" x2=\"418.0\" y2=\"48.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"52.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"40.0\" y1=\"107.5\" x2=\"426.0\" y2=\"107.5\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"422.0\" y=\"99.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"40.0\" y1=\"194.0\" x2=\"40.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><line x1=\"40.0\" y1=\"78.0\" x2=\"418.0\" y2=\"78.0\" stroke=\"#c8372d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><polyline points=\"40.0,107.5 41.0,104.2 42.1,101.0 43.1,97.8 44.2,94.7 45.2,91.5 46.3,88.4 47.4,85.4 48.4,82.5 49.5,79.6 50.5,76.8 51.5,74.1 52.6,71.5 53.7,69.0 54.7,66.6 55.8,64.3 56.8,62.2 57.9,60.2 58.9,58.3 60.0,56.6 61.0,55.1 62.0,53.7 63.1,52.4 64.2,51.3 65.2,50.4 66.2,49.7 67.3,49.2 68.3,48.8 69.4,48.6 70.4,48.5 71.5,48.7 72.5,49.0 73.6,49.5 74.7,50.2 75.7,51.0 76.8,52.0 77.8,53.2 78.8,54.6 79.9,56.1 81.0,57.7 82.0,59.5 83.1,61.5 84.1,63.6 85.2,65.8 86.2,68.1 87.2,70.6 88.3,73.1 89.3,75.8 90.4,78.6 91.4,81.5 92.5,84.4 93.5,87.4 94.6,90.5 95.7,93.6 96.7,96.7 97.8,99.9 98.8,103.1 99.8,106.4 100.9,109.6 102.0,112.8 103.0,116.0 104.0,119.2 105.1,122.3 106.1,125.4 107.2,128.5 108.2,131.5 109.3,134.4 110.3,137.2 111.4,140.0 112.5,142.6 113.5,145.1 114.5,147.6 115.6,149.9 116.7,152.1 117.7,154.1 118.8,156.0 119.8,157.8 120.9,159.4 121.9,160.8 123.0,162.1 124.0,163.2 125.0,164.2 126.1,165.0 127.1,165.6 128.2,166.1 129.2,166.3 130.3,166.4 131.3,166.3 132.4,166.1 133.4,165.6 134.5,165.0 135.6,164.2 136.6,163.3 137.7,162.2 138.7,160.9 139.8,159.4 140.8,157.8 141.8,156.1 142.9,154.2 143.9,152.1 145.0,150.0 146.1,147.7 147.1,145.2 148.1,142.7 149.2,140.1 150.2,137.3 151.3,134.5 152.3,131.6 153.4,128.6 154.5,125.6 155.5,122.5 156.6,119.3 157.6,116.1 158.6,112.9 159.7,109.7 160.8,106.5 161.8,103.2 162.9,100.0 163.9,96.8 164.9,93.7 166.0,90.6 167.0,87.5 168.1,84.5 169.2,81.6 170.2,78.7 171.2,75.9 172.3,73.2 173.4,70.7 174.4,68.2 175.4,65.9 176.5,63.6 177.5,61.5 178.6,59.6 179.7,57.8 180.7,56.1 181.8,54.6 182.8,53.3 183.8,52.1 184.9,51.1 186.0,50.2 187.0,49.5 188.1,49.0 189.1,48.7 190.1,48.5 191.2,48.6 192.2,48.8 193.3,49.1 194.3,49.7 195.4,50.4 196.5,51.3 197.5,52.4 198.6,53.6 199.6,55.0 200.7,56.6 201.7,58.3 202.8,60.1 203.8,62.1 204.8,64.2 205.9,66.5 206.9,68.9 208.0,71.4 209.0,74.0 210.1,76.7 211.2,79.5 212.2,82.4 213.2,85.3 214.3,88.3 215.3,91.4 216.4,94.5 217.4,97.7 218.5,100.9 219.5,104.1 220.6,107.4 221.7,110.6 222.7,113.8 223.8,117.0 224.8,120.2 225.9,123.3 226.9,126.4 227.9,129.4 229.0,132.4 230.0,135.3 231.1,138.1 232.1,140.8 233.2,143.4 234.3,145.9 235.3,148.3 236.3,150.6 237.4,152.7 238.5,154.7 239.5,156.6 240.6,158.3 241.6,159.8 242.7,161.2 243.7,162.5 244.8,163.6 245.8,164.5 246.8,165.2 247.9,165.8 249.0,166.2 250.0,166.4 251.1,166.4 252.1,166.3 253.2,166.0 254.2,165.5 255.2,164.8 256.3,164.0 257.4,163.0 258.4,161.8 259.5,160.4 260.5,158.9 261.6,157.3 262.6,155.5 263.6,153.6 264.7,151.5 265.8,149.3 266.8,146.9 267.9,144.5 268.9,141.9 269.9,139.2 271.0,136.5 272.1,133.6 273.1,130.7 274.1,127.7 275.2,124.6 276.2,121.5 277.3,118.3 278.4,115.1 279.4,111.9 280.4,108.7 281.5,105.5 282.6,102.3 283.6,99.0 284.6,95.9 285.7,92.7 286.8,89.6 287.8,86.6 288.9,83.6 289.9,80.7 290.9,77.8 292.0,75.1 293.0,72.4 294.1,69.9 295.1,67.5 296.2,65.1 297.2,63.0 298.3,60.9 299.4,59.0 300.4,57.2 301.4,55.6 302.5,54.2 303.6,52.9 304.6,51.7 305.7,50.8 306.7,50.0 307.8,49.3 308.8,48.9 309.9,48.6 310.9,48.5 311.9,48.6 313.0,48.9 314.1,49.3 315.1,49.9 316.2,50.7 317.2,51.6 318.2,52.7 319.3,54.0 320.4,55.5 321.4,57.1 322.4,58.8 323.5,60.7 324.6,62.7 325.6,64.9 326.6,67.2 327.7,69.6 328.8,72.2 329.8,74.8 330.8,77.5 331.9,80.4 332.9,83.3 334.0,86.2 335.1,89.3 336.1,92.4 337.1,95.5 338.2,98.7 339.2,101.9 340.3,105.1 341.3,108.4 342.4,111.6 343.4,114.8 344.5,118.0 345.6,121.2 346.6,124.3 347.6,127.3 348.7,130.3 349.8,133.3 350.8,136.2 351.8,138.9 352.9,141.6 354.0,144.2 355.0,146.7 356.1,149.0 357.1,151.2 358.1,153.3 359.2,155.3 360.2,157.1 361.3,158.8 362.3,160.3 363.4,161.6 364.4,162.8 365.5,163.9 366.6,164.7 367.6,165.4 368.6,165.9 369.7,166.2 370.8,166.4 371.8,166.4 372.9,166.2 373.9,165.8 374.9,165.3 376.0,164.6 377.1,163.7 378.1,162.6 379.2,161.4 380.2,160.0 381.2,158.5 382.3,156.8 383.4,154.9 384.4,152.9 385.4,150.8 386.5,148.5 387.5,146.2 388.6,143.7 389.7,141.1 390.7,138.4 391.8,135.6 392.8,132.7 393.9,129.7 394.9,126.7 395.9,123.6 397.0,120.5 398.1,117.3 399.1,114.1 400.2,110.9 401.2,107.7\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"160.4\" y1=\"103.5\" x2=\"160.4\" y2=\"111.5\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"160.4\" y=\"208.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">360°</text><line x1=\"280.8\" y1=\"103.5\" x2=\"280.8\" y2=\"111.5\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"280.8\" y=\"208.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">720°</text><line x1=\"401.3\" y1=\"103.5\" x2=\"401.3\" y2=\"111.5\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"401.3\" y=\"208.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1080°</text><text x=\"394.6\" y=\"70.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">y = 0,5</text></svg></span><p>Hur många lösningar har ekvationen \\(\\sin x=0{,}5\\) i intervallet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lösningar på ett varv: \\(\\sin x=0{,}5\\) i första och andra kvadranten</p><div class=\"facit-matte\">\\[x=30^\\circ\\quad\\text{och}\\quad x=150^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Sinus har perioden \\(360^\\circ\\)</p><p>Varje varv ger två nya lösningar.</p><div class=\"facit-matte\">\\[x=30^\\circ,\\ 150^\\circ,\\ 390^\\circ,\\ 510^\\circ,\\ 750^\\circ,\\ 870^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Räkna</p><div class=\"facit-matte\">\\[3\\cdot2=6\\]</div><p>Det stämmer med de sex skärningspunkterna i figuren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ekvationen har 6 lösningar i intervallet.</p></div>",
+    "familj": "Parameterproblem med antal trigonometriska lösningar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 6,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många gånger skär linjen kurvan på ett varv?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.767",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: varför sin x = 1,2 saknar lösning",
+    "t": "<p>Kim försöker lösa \\(\\sin x=1{,}2\\) men hittar ingen lösning. Varför finns det ingen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin x\\) är y-koordinaten på enhetscirkeln: \\(-1\\le\\sin x\\le1\\)</p><p>Ingen punkt på enhetscirkeln har y-koordinaten 1,2.</p></li><li><p class=\"facit-rubrik\">Jämför med grafen</p><p>Kurvan \\(y=\\sin x\\) ligger mellan \\(y=-1\\) och \\(y=1\\), så linjen \\(y=1{,}2\\) skär den aldrig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns ingen lösning, eftersom \\(\\sin x\\) aldrig är större än 1.</p></div>",
+    "familj": "Parameterproblem med antal trigonometriska lösningar",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(\\sin x\\) är aldrig större än 1.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(\\sin x\\) är aldrig större än 1.",
+        "ratt": true,
+        "kommentar": "Sinus är y-koordinaten på enhetscirkeln och ligger mellan −1 och 1."
+      },
+      {
+        "txt": "Det finns en lösning, men den är större än \\(360^\\circ\\).",
+        "ratt": false,
+        "kommentar": "Sinus upprepar samma värden varje varv, så inget varv ger 1,2."
+      },
+      {
+        "txt": "Ekvationen saknar lösning eftersom 1,2 inte är ett heltal.",
+        "ratt": false,
+        "kommentar": "\\(\\sin x=0{,}5\\) har lösningar, trots att 0,5 inte är ett heltal."
+      },
+      {
+        "txt": "Det finns en lösning, men bara i radianer.",
+        "ratt": false,
+        "kommentar": "Värdet på \\(\\sin x\\) beror inte på vilken vinkelenhet man använder."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka värden kan \\(\\sin x\\) ha?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.768",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: hur många lösningar tan x = a har",
+    "t": "<p>Hur många lösningar har ekvationen \\(\\tan x=a\\) i intervallet \\({0^\\circ\\le x&lt;360^\\circ}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\): \\(\\tan(x+180^\\circ)=\\tan x\\)</p><p>Mellan två asymptoter antar \\(\\tan x\\) varje värde exakt en gång.</p></li><li><p class=\"facit-rubrik\">Räkna halva varv</p><p>\\(0^\\circ\\le x&lt;360^\\circ\\) består av två perioder, så varje \\(a\\) ger två lösningar.</p></li><li><p class=\"facit-rubrik\">Exempel</p><div class=\"facit-matte\">\\[\\tan x=1:\\ x=45^\\circ\\ \\text{och}\\ 225^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ekvationen har två lösningar för alla \\(a\\).</p></div>",
+    "familj": "Parameterproblem med antal trigonometriska lösningar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Två lösningar, för alla värden på \\(a\\).",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Två lösningar, för alla värden på \\(a\\).",
+        "ratt": true,
+        "kommentar": "Tangens antar alla värden en gång på varje halvt varv, och intervallet är två halva varv."
+      },
+      {
+        "txt": "Två lösningar om \\(-1\\le a\\le1\\), annars ingen.",
+        "ratt": false,
+        "kommentar": "Så är det för sinus och cosinus. \\(\\tan x\\) kan vara hur stort som helst."
+      },
+      {
+        "txt": "En lösning, för alla värden på \\(a\\).",
+        "ratt": false,
+        "kommentar": "Tangens har perioden \\(180^\\circ\\), så lösningen kommer igen ett halvt varv senare."
+      },
+      {
+        "txt": "Fyra lösningar, för alla värden på \\(a\\).",
+        "ratt": false,
+        "kommentar": "Det blir två halva varv, och en lösning på varje."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka värden kan \\(\\tan x\\) ha? Vilken period har tangens?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.769",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "för vilka k har 4cos x + k = 0 lösningar",
+    "t": "<p>Ekvationen \\(4\\cos x+k=0\\) har lösningar för vissa värden på konstanten \\(k\\).</p><p>Bestäm det minsta och det största värdet på \\(k\\) som ger lösningar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(\\cos x\\)</p><div class=\"facit-matte\">\\[\\cos x=-\\frac k4\\]</div></li><li><p class=\"facit-rubrik\">Villkor: \\(-1\\le\\cos x\\le1\\)</p><div class=\"facit-matte\">\\[-1\\le-\\frac k4\\le1\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(-4\\) och vänd olikheterna</p><div class=\"facit-matte\">\\[4\\ge k\\ge-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är \\(k=-4\\) och det största \\(k=4\\).</p></div>",
+    "familj": "Parameterproblem med antal trigonometriska lösningar",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      -4,
+      4
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "minsta k",
+      "största k"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Lös ut \\(\\cos x\\). Vilka värden kan \\(\\cos x\\) ha?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.770",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "exakt en lösning på ett halvt varv",
+    "t": "<p>Figuren visar \\(y=\\sin x\\) för \\({0^\\circ\\le x&lt;180^\\circ}\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" role=\"img\" aria-label=\"Grafen till y = sin x för x från 0° upp till 180°. Punkten i origo är med och är ifylld. Punkten vid 180° är inte med och är ofylld.\" style=\"width:100%;max-width:380px\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"44.0\" y1=\"96.4\" x2=\"358.0\" y2=\"96.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"100.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,5</text><line x1=\"44.0\" y1=\"49.9\" x2=\"358.0\" y2=\"49.9\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"53.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"142.8\" x2=\"366.0\" y2=\"142.8\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"362.0\" y=\"134.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"44.0\" y1=\"184.0\" x2=\"44.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"44.0,142.8 44.9,141.9 45.7,141.0 46.6,140.1 47.5,139.1 48.4,138.2 49.2,137.3 50.1,136.4 51.0,135.4 51.9,134.5 52.7,133.6 53.6,132.7 54.5,131.8 55.3,130.8 56.2,129.9 57.1,129.0 58.0,128.1 58.8,127.2 59.7,126.3 60.6,125.4 61.4,124.5 62.3,123.6 63.2,122.7 64.1,121.8 64.9,120.9 65.8,120.0 66.7,119.1 67.5,118.2 68.4,117.3 69.3,116.4 70.2,115.5 71.0,114.6 71.9,113.8 72.8,112.9 73.7,112.0 74.5,111.1 75.4,110.3 76.3,109.4 77.1,108.6 78.0,107.7 78.9,106.8 79.8,106.0 80.6,105.1 81.5,104.3 82.4,103.5 83.2,102.6 84.1,101.8 85.0,101.0 85.9,100.1 86.7,99.3 87.6,98.5 88.5,97.7 89.4,96.9 90.2,96.1 91.1,95.3 92.0,94.5 92.8,93.7 93.7,92.9 94.6,92.2 95.5,91.4 96.3,90.6 97.2,89.9 98.1,89.1 98.9,88.4 99.8,87.6 100.7,86.9 101.6,86.1 102.4,85.4 103.3,84.7 104.2,84.0 105.1,83.3 105.9,82.5 106.8,81.8 107.7,81.2 108.5,80.5 109.4,79.8 110.3,79.1 111.2,78.4 112.0,77.8 112.9,77.1 113.8,76.5 114.7,75.8 115.5,75.2 116.4,74.6 117.3,73.9 118.1,73.3 119.0,72.7 119.9,72.1 120.8,71.5 121.6,70.9 122.5,70.3 123.4,69.8 124.2,69.2 125.1,68.6 126.0,68.1 126.9,67.5 127.7,67.0 128.6,66.5 129.5,65.9 130.4,65.4 131.2,64.9 132.1,64.4 133.0,63.9 133.8,63.4 134.7,63.0 135.6,62.5 136.5,62.0 137.3,61.6 138.2,61.1 139.1,60.7 139.9,60.3 140.8,59.9 141.7,59.4 142.6,59.0 143.4,58.6 144.3,58.3 145.2,57.9 146.1,57.5 146.9,57.1 147.8,56.8 148.7,56.4 149.5,56.1 150.4,55.8 151.3,55.5 152.2,55.2 153.0,54.9 153.9,54.6 154.8,54.3 155.6,54.0 156.5,53.7 157.4,53.5 158.3,53.2 159.1,53.0 160.0,52.7 160.9,52.5 161.8,52.3 162.6,52.1 163.5,51.9 164.4,51.7 165.2,51.5 166.1,51.4 167.0,51.2 167.9,51.1 168.7,50.9 169.6,50.8 170.5,50.7 171.3,50.5 172.2,50.4 173.1,50.3 174.0,50.3 174.8,50.2 175.7,50.1 176.6,50.1 177.4,50.0 178.3,50.0 179.2,49.9 180.1,49.9 180.9,49.9 181.8,49.9 182.7,49.9 183.6,49.9 184.4,49.9 185.3,50.0 186.2,50.0 187.0,50.0 187.9,50.1 188.8,50.2 189.7,50.2 190.5,50.3 191.4,50.4 192.3,50.5 193.2,50.7 194.0,50.8 194.9,50.9 195.8,51.0 196.6,51.2 197.5,51.4 198.4,51.5 199.3,51.7 200.1,51.9 201.0,52.1 201.9,52.3 202.7,52.5 203.6,52.7 204.5,53.0 205.4,53.2 206.2,53.4 207.1,53.7 208.0,54.0 208.8,54.2 209.7,54.5 210.6,54.8 211.5,55.1 212.3,55.4 213.2,55.8 214.1,56.1 215.0,56.4 215.8,56.8 216.7,57.1 217.6,57.5 218.4,57.8 219.3,58.2 220.2,58.6 221.1,59.0 221.9,59.4 222.8,59.8 223.7,60.2 224.5,60.7 225.4,61.1 226.3,61.5 227.2,62.0 228.0,62.5 228.9,62.9 229.8,63.4 230.7,63.9 231.5,64.4 232.4,64.9 233.3,65.4 234.1,65.9 235.0,66.4 235.9,66.9 236.8,67.5 237.6,68.0 238.5,68.6 239.4,69.1 240.2,69.7 241.1,70.3 242.0,70.9 242.9,71.5 243.7,72.0 244.6,72.7 245.5,73.3 246.4,73.9 247.2,74.5 248.1,75.1 249.0,75.8 249.8,76.4 250.7,77.1 251.6,77.7 252.5,78.4 253.3,79.0 254.2,79.7 255.1,80.4 256.0,81.1 256.8,81.8 257.7,82.5 258.6,83.2 259.4,83.9 260.3,84.6 261.2,85.3 262.1,86.1 262.9,86.8 263.8,87.5 264.7,88.3 265.5,89.0 266.4,89.8 267.3,90.6 268.2,91.3 269.0,92.1 269.9,92.9 270.8,93.6 271.6,94.4 272.5,95.2 273.4,96.0 274.3,96.8 275.1,97.6 276.0,98.4 276.9,99.2 277.8,100.1 278.6,100.9 279.5,101.7 280.4,102.5 281.2,103.4 282.1,104.2 283.0,105.1 283.9,105.9 284.7,106.8 285.6,107.6 286.5,108.5 287.4,109.3 288.2,110.2 289.1,111.1 290.0,111.9 290.8,112.8 291.7,113.7 292.6,114.6 293.5,115.4 294.3,116.3 295.2,117.2 296.1,118.1 296.9,119.0 297.8,119.9 298.7,120.8 299.6,121.7 300.4,122.6 301.3,123.5 302.2,124.4 303.1,125.3 303.9,126.2 304.8,127.1 305.7,128.0 306.5,128.9 307.4,129.8 308.3,130.8 309.2,131.7 310.0,132.6 310.9,133.5 311.8,134.4 312.6,135.4 313.5,136.3 314.4,137.2 315.3,138.1 316.1,139.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"181.9\" y1=\"138.8\" x2=\"181.9\" y2=\"146.8\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"181.9\" y=\"198.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">90°</text><line x1=\"319.7\" y1=\"138.8\" x2=\"319.7\" y2=\"146.8\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"319.7\" y=\"198.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">180°</text><circle cx=\"44.0\" cy=\"142.8\" r=\"5\" fill=\"#2f6fca\"/><circle cx=\"319.7\" cy=\"142.8\" r=\"5\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"2\"/></svg></span><p>För vilka värden på \\(a\\) har ekvationen \\(\\sin x=a\\) exakt en lösning i intervallet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tänk dig en vågrät linje \\(y=a\\)</p><p>Antalet lösningar är antalet gånger linjen skär kurvan.</p></li><li><p class=\"facit-rubrik\">Toppen: \\(a=1\\)</p><p>Linjen nuddar kurvan bara i \\(x=90^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Ändpunkterna: \\(a=0\\)</p><p>Linjen går genom origo, som är med. Punkten vid \\(180^\\circ\\) är inte med, så det blir bara lösningen \\(x=0^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Övriga värden</p><p>\\(0&lt;a&lt;1\\) ger två lösningar, och \\(a&lt;0\\) eller \\(a&gt;1\\) ger ingen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ekvationen har exakt en lösning när \\(a=0\\) och när \\(a=1\\).</p></div>",
+    "familj": "Parameterproblem med antal trigonometriska lösningar",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      0,
+      1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "a",
+      "a"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Dra vågräta linjer i figuren. Var skär de kurvan bara en gång? Titta noga på ändpunkterna.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.771",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "arean av ett trädgårdsland",
+    "t": "<p>Ett trädgårdsland har formen av en triangel. Två av sidorna är 5 m och 8 m, och vinkeln mellan dem är \\(30^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Ett trädgårdsland format som en triangel. Två sidor är 5 m och 8 m, och vinkeln mellan dem är 30°.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40,170 280,170 169.9,95.0\" fill=\"#eaf6ec\" stroke=\"#2f7d4a\" stroke-width=\"2.4\"/><path d=\"M80.0 170.0 A40 40 0 0 0 74.6 150.0\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"99.9\" y=\"159.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\">30°</text><text x=\"160.0\" y=\"190.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">8 m</text><text x=\"94.6\" y=\"119.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">5 m</text></svg></span><p>Hur stor är arean?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin v}{2}\\)</p><p>Den gäller när två sidor och vinkeln mellan dem är kända.</p></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[T=\\frac{5\\cdot8\\cdot\\sin30^\\circ}{2}=\\frac{40\\cdot0{,}5}{2}=10\\ \\text{m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 10 m².</p></div>",
+    "familj": "Tillämpningar med trigonometriska formler",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 10,
+    "tolerans": 1e-09,
+    "svarEnhet": "m²",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken formel ger arean när du vet två sidor och vinkeln mellan dem?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.772",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "cos 2v i en 3-4-5-triangel",
+    "t": "<p>Figuren visar en rätvinklig triangel med sidorna 3, 4 och 5.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 210\" role=\"img\" aria-label=\"En rätvinklig triangel med kateterna 4 och 3 och hypotenusan 5. Vinkeln v sitter mellan kateten 4 och hypotenusan, mitt emot kateten 3.\" style=\"width:100%;max-width:290px\"><rect x=\"1\" y=\"1\" width=\"288\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"50,180 210,180 210,60\" fill=\"#eef4fc\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><path d=\"M199.0 180.0 L199.0 169.0 L210.0 169.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><path d=\"M86.0 180.0 A36 36 0 0 0 78.8 158.4\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"101.2\" y=\"167.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\">v</text><text x=\"130.0\" y=\"200.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">4</text><text x=\"222.2\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">3</text><text x=\"120.1\" y=\"111.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">5</text></svg></span><p>Bestäm \\(\\cos2v\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus och cosinus i triangeln</p><div class=\"facit-matte\">\\[\\sin v=\\frac35=0{,}6,\\qquad \\cos v=\\frac45=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">Dubbla vinkeln för cosinus: \\(\\cos2v=\\cos^2v-\\sin^2v\\)</p><div class=\"facit-matte\">\\[\\cos2v=0{,}8^2-0{,}6^2=0{,}64-0{,}36=0{,}28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos2v=0{,}28\\).</p></div>",
+    "familj": "Tillämpningar med trigonometriska formler",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.28,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Läs av \\(\\sin v\\) och \\(\\cos v\\) i triangeln. Vilken formel finns för \\(\\cos2v\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.773",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "solpanelens vinkel",
+    "t": "<p>En solpanel ger effekten \\(P=300\\cos v\\) watt. Vinkeln \\(v\\) ligger mellan solstrålarna och linjen som står vinkelrätt mot panelen, och den är mellan \\(0^\\circ\\) och \\(90^\\circ\\).</p><p>För vilken vinkel ger panelen 150 W?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(P=150\\)</p><div class=\"facit-matte\">\\[300\\cos v=150\\ \\Rightarrow\\ \\cos v=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Exakt värde: \\(\\cos60^\\circ=0{,}5\\)</p><div class=\"facit-matte\">\\[v=60^\\circ\\]</div><p>Det är den enda lösningen mellan \\(0^\\circ\\) och \\(90^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Vid \\(v=0^\\circ\\) träffar solen panelen rakt framifrån och ger 300 W. Vid \\(60^\\circ\\) ger den hälften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Panelen ger 150 W när \\(v=60^\\circ\\).</p></div>",
+    "familj": "Tillämpningar med trigonometriska formler",
+    "formaga": [
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": 60,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket värde ska \\(\\cos v\\) ha?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.774",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "avståndet mellan visarnas spetsar",
+    "t": "<p>På en klocka är timvisaren 3&nbsp;cm och minutvisaren 5&nbsp;cm. Avståndet \\(d\\) mellan visarnas spetsar ges av cosinussatsen,</p><p>\\[d^2=3^2+5^2-2\\cdot3\\cdot5\\cos v,\\]</p><p>där \\(v\\) är vinkeln mellan visarna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 260\" role=\"img\" aria-label=\"En klocka som visar klockan fyra. Timvisaren är 3 cm och pekar på 4, och minutvisaren är 5 cm och pekar på 12. Vinkeln mellan visarna är v, och en streckad röd linje d går mellan visarnas spetsar.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"160\" cy=\"130\" r=\"112\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><line x1=\"160.0\" y1=\"26.0\" x2=\"160.0\" y2=\"18.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"212.0\" y1=\"39.9\" x2=\"216.0\" y2=\"33.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"250.1\" y1=\"78.0\" x2=\"257.0\" y2=\"74.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"264.0\" y1=\"130.0\" x2=\"272.0\" y2=\"130.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"250.1\" y1=\"182.0\" x2=\"257.0\" y2=\"186.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"212.0\" y1=\"220.1\" x2=\"216.0\" y2=\"227.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"234.0\" x2=\"160.0\" y2=\"242.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"220.1\" x2=\"104.0\" y2=\"227.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"69.9\" y1=\"182.0\" x2=\"63.0\" y2=\"186.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"130.0\" x2=\"48.0\" y2=\"130.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"69.9\" y1=\"78.0\" x2=\"63.0\" y2=\"74.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"39.9\" x2=\"104.0\" y2=\"33.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"130.0\" x2=\"212.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"130.0\" x2=\"160.0\" y2=\"30.0\" stroke=\"#2f6fca\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"212.0\" y1=\"160.0\" x2=\"160.0\" y2=\"30.0\" stroke=\"#c8372d\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><path d=\"M175.6 139.0 A18 18 0 0 0 160.0 112.0\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"185.1\" y=\"120.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\">v</text><circle cx=\"160\" cy=\"130\" r=\"5\" fill=\"#172b3a\"/><text x=\"204.0\" y=\"182.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">3 cm</text><text x=\"150.0\" y=\"60.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#2f6fca\">5 cm</text><text x=\"200.0\" y=\"89.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">d</text></svg></span><p>Hur stor är vinkeln \\(v\\) när \\(d=7\\)&nbsp;cm, om \\({0^\\circ\\le v\\le180^\\circ}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(d^2=a^2+b^2-2ab\\cos v\\)</p><div class=\"facit-matte\">\\[49=9+25-30\\cos v\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos v\\)</p><div class=\"facit-matte\">\\[30\\cos v=34-49=-15\\]</div><div class=\"facit-matte\">\\[\\cos v=-0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln mellan \\(0^\\circ\\) och \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[v=120^\\circ\\]</div><p>Cosinus är negativ, så vinkeln är trubbig. Klockan 4 är vinkeln \\(120^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln är \\(120^\\circ\\).</p></div>",
+    "familj": "Tillämpningar med trigonometriska formler",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": 120,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Sätt in \\(d=7\\) och lös ut \\(\\cos v\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.775",
+    "kap": 1,
+    "omr": "trig_problemlosning_1",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "sin v och cos v ur en lutning",
+    "t": "<p>En ramp har lutningen \\(\\tan v=0{,}75\\), där \\(v\\) är den spetsiga vinkeln mot marken.</p><p>Bestäm \\(\\sin v\\) och \\(\\cos v\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens i en rätvinklig triangel: \\(\\tan v=\\dfrac{\\text{motstående}}{\\text{närliggande}}\\)</p><p>\\(0{,}75=\\frac34\\). Rita en triangel med kateterna 3 (höjd) och 4 (längs marken).</p></li><li><p class=\"facit-rubrik\">Pythagoras sats ger hypotenusan</p><div class=\"facit-matte\">\\[c=\\sqrt{3^2+4^2}=5\\]</div></li><li><p class=\"facit-rubrik\">Läs av sinus och cosinus</p><div class=\"facit-matte\">\\[\\sin v=\\frac35=0{,}6,\\qquad \\cos v=\\frac45=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med trigonometriska ettan: \\(\\sin^2v+\\cos^2v=1\\)</p><div class=\"facit-matte\">\\[0{,}36+0{,}64=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin v=0{,}6\\) och \\(\\cos v=0{,}8\\).</p></div>",
+    "familj": "Tillämpningar med trigonometriska formler",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      0.6,
+      0.8
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "sin v",
+      "cos v"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv 0,75 som ett bråk och rita en rätvinklig triangel.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

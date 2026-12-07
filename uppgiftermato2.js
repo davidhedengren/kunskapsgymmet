@@ -113895,5 +113895,433 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vad händer med \\(0{,}9^n\\) när \\(n\\) växer?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.736",
+    "kap": 1,
+    "omr": "dubbla_vinkeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: vilket uttryck är lika med cos 2x",
+    "t": "<p>Vilket uttryck är lika med \\(\\cos2x\\) för alla \\(x\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln för cosinus: \\(\\cos2x=\\cos^2x-\\sin^2x\\)</p><p>Formeln har en variant för varje uttryck som ska stå kvar.</p></li><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\), alltså \\(\\cos^2x=1-\\sin^2x\\)</p><div class=\"facit-matte\">\\[\\cos2x=(1-\\sin^2x)-\\sin^2x=1-2\\sin^2x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=90^\\circ\\)</p><div class=\"facit-matte\">\\[\\cos180^\\circ=-1\\]</div><div class=\"facit-matte\">\\[1-2\\sin^290^\\circ=1-2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos2x=1-2\\sin^2x\\).</p></div>",
+    "familj": "Visa och förenkla med formler för dubbla vinkeln",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(1-2\\sin^2x\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(1-2\\sin^2x\\)",
+        "ratt": true,
+        "kommentar": "Byt \\(\\cos^2x\\) mot \\(1-\\sin^2x\\) i \\(\\cos^2x-\\sin^2x\\)."
+      },
+      {
+        "txt": "\\(2\\cos x\\)",
+        "ratt": false,
+        "kommentar": "\\(\\cos2x\\) är cosinus för den dubbla vinkeln, inte två gånger \\(\\cos x\\). För \\(x=0\\) är \\(\\cos0=1\\) men \\(2\\cos0=2\\)."
+      },
+      {
+        "txt": "\\(1-2\\cos^2x\\)",
+        "ratt": false,
+        "kommentar": "Tecknet blir fel. \\(\\cos2x=2\\cos^2x-1\\), som är \\(-(1-2\\cos^2x)\\)."
+      },
+      {
+        "txt": "\\(\\cos^2x+\\sin^2x\\)",
+        "ratt": false,
+        "kommentar": "Det är trigonometriska ettan, som alltid är 1. Formeln för dubbla vinkeln har ett minustecken."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Utgå från \\(\\cos2x=\\cos^2x-\\sin^2x\\). Vad kan \\(\\cos^2x\\) bytas mot?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.737",
+    "kap": 1,
+    "omr": "dubbla_vinkeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "motexempel till sin 2x = 2 sin x",
+    "t": "<p>Tim påstår att \\(\\sin2x=2\\sin x\\) för alla \\(x\\).</p><p>Vilket värde på \\(x\\) visar att påståendet är fel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett motexempel är ett \\(x\\) där leden blir olika</p><p>Ett enda sådant värde räcker för att visa att likheten inte gäller för alla \\(x\\).</p></li><li><p class=\"facit-rubrik\">Pröva \\(x=90^\\circ\\)</p><div class=\"facit-matte\">\\[\\text{VL}=\\sin180^\\circ=0\\]</div><div class=\"facit-matte\">\\[\\text{HL}=2\\sin90^\\circ=2\\cdot1=2\\]</div></li><li><p class=\"facit-rubrik\">De andra värdena</p><p>För \\(x=0^\\circ\\), \\(180^\\circ\\) och \\(360^\\circ\\) blir båda leden 0, så de visar inte felet.</p></li><li><p class=\"facit-rubrik\">Dubbla vinkeln för sinus: \\(\\sin2x=2\\sin x\\cos x\\)</p><p>Det rätta sambandet har faktorn \\(\\cos x\\), som Tim har glömt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=90^\\circ\\) ger \\(\\sin180^\\circ=0\\) men \\(2\\sin90^\\circ=2\\).</p></div>",
+    "familj": "Visa och förenkla med formler för dubbla vinkeln",
+    "formaga": [
+      "resonemang",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(x=90^\\circ\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(x=0^\\circ\\)",
+        "ratt": false,
+        "kommentar": "Båda leden blir 0: \\(\\sin0^\\circ=0\\) och \\(2\\sin0^\\circ=0\\). Det visar inget fel."
+      },
+      {
+        "txt": "\\(x=90^\\circ\\)",
+        "ratt": true,
+        "kommentar": "\\(\\sin180^\\circ=0\\) men \\(2\\sin90^\\circ=2\\). Leden är olika."
+      },
+      {
+        "txt": "\\(x=180^\\circ\\)",
+        "ratt": false,
+        "kommentar": "Båda leden blir 0: \\(\\sin360^\\circ=0\\) och \\(2\\sin180^\\circ=0\\)."
+      },
+      {
+        "txt": "\\(x=360^\\circ\\)",
+        "ratt": false,
+        "kommentar": "Båda leden blir 0: \\(\\sin720^\\circ=0\\) och \\(2\\sin360^\\circ=0\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna ut båda leden för varje värde.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.738",
+    "kap": 1,
+    "omr": "dubbla_vinkeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kvoten sin 80° / sin 40°",
+    "t": "<p>Vilket uttryck är lika med \\(\\dfrac{\\sin80^\\circ}{\\sin40^\\circ}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se \\(80^\\circ\\) som den dubbla vinkeln till \\(40^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin80^\\circ=\\sin(2\\cdot40^\\circ)\\]</div></li><li><p class=\"facit-rubrik\">Dubbla vinkeln för sinus: \\(\\sin2x=2\\sin x\\cos x\\)</p><div class=\"facit-matte\">\\[\\sin80^\\circ=2\\sin40^\\circ\\cos40^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(\\sin40^\\circ\\)</p><div class=\"facit-matte\">\\[\\frac{2\\sin40^\\circ\\cos40^\\circ}{\\sin40^\\circ}=2\\cos40^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{\\sin80^\\circ}{\\sin40^\\circ}=2\\cos40^\\circ\\).</p></div>",
+    "familj": "Visa och förenkla med formler för dubbla vinkeln",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(2\\cos40^\\circ\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(2\\cos40^\\circ\\)",
+        "ratt": true,
+        "kommentar": "\\(\\sin80^\\circ=2\\sin40^\\circ\\cos40^\\circ\\), och \\(\\sin40^\\circ\\) förkortas bort."
+      },
+      {
+        "txt": "\\(2\\)",
+        "ratt": false,
+        "kommentar": "Vinklarna står inne i sinusfunktionen och kan inte förkortas. Kvoten är ungefär 1,53."
+      },
+      {
+        "txt": "\\(\\sin2^\\circ\\)",
+        "ratt": false,
+        "kommentar": "\\(\\dfrac{\\sin80^\\circ}{\\sin40^\\circ}\\) är inte \\(\\sin\\dfrac{80^\\circ}{40^\\circ}\\)."
+      },
+      {
+        "txt": "\\(\\cos40^\\circ\\)",
+        "ratt": false,
+        "kommentar": "Faktorn 2 i \\(2\\sin40^\\circ\\cos40^\\circ\\) blir kvar efter förkortningen."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur hänger \\(80^\\circ\\) och \\(40^\\circ\\) ihop?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.739",
+    "kap": 1,
+    "omr": "dubbla_vinkeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vinkeln i en romb",
+    "t": "<p>Romben ABCD har diagonalerna 8 cm och 6 cm. Vinkeln vid A är \\(2v\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Romben ABCD med diagonalerna AC = 8 cm, vågrät, och BD = 6 cm, lodrät. Diagonalerna är streckade och skär varandra i mitten. Vinkeln vid A är markerad med en båge och betecknas 2v.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"52,128 156,50 260,128 156,206\" fill=\"#eef4fc\" stroke=\"#2f6fca\" stroke-width=\"2.6\"/><line x1=\"52.0\" y1=\"128.0\" x2=\"260.0\" y2=\"128.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"156.0\" y1=\"50.0\" x2=\"156.0\" y2=\"206.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><path d=\"M76.0 146.0 A30 30 0 0 0 76.0 110.0\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"96.0\" y=\"119.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">2v</text><text x=\"42.0\" y=\"133.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">A</text><text x=\"156.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><text x=\"270.0\" y=\"133.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">C</text><text x=\"156.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text><text x=\"208.0\" y=\"146.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">8 cm</text><text x=\"164.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">6 cm</text></svg></span><p>Bestäm \\(\\cos2v\\).</p>",
+    "kgInstruktion": "Svara exakt, till exempel som ett bråk.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalerna i en romb halverar varandra och skär varandra under rät vinkel</p><p>Diagonalen AC delar vinkeln vid A i två vinklar \\(v\\). Halva diagonalerna är 4 cm och 3 cm.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(c^2=a^2+b^2\\) ger sidan AB</p><div class=\"facit-matte\">\\[AB=\\sqrt{4^2+3^2}=\\sqrt{25}=5\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Cosinus och sinus för \\(v\\) i den rätvinkliga triangeln</p><div class=\"facit-matte\">\\[\\cos v=\\frac45,\\qquad \\sin v=\\frac35\\]</div></li><li><p class=\"facit-rubrik\">Dubbla vinkeln för cosinus: \\(\\cos2x=\\cos^2x-\\sin^2x\\)</p><div class=\"facit-matte\">\\[\\cos2v=\\left(\\frac45\\right)^2-\\left(\\frac35\\right)^2=\\frac{16}{25}-\\frac{9}{25}=\\frac{7}{25}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos2v=\\frac{7}{25}\\).</p></div>",
+    "familj": "Använda formler för dubbla vinkeln",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "7/25",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Diagonalen AC delar vinkeln vid A mitt itu. Vilken rätvinklig triangel får du?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.740",
+    "kap": 1,
+    "omr": "dubbla_vinkeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "punkt med dubbla vinkeln på enhetscirkeln",
+    "t": "<p>Punkten P ligger på enhetscirkeln, och vinkeln från den positiva x-axeln till OP är \\(v\\). Punkten Q ligger också på enhetscirkeln och har vinkeln \\(2v\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"Enhetscirkeln. Punkten P = (0,6; 0,8) ligger på cirkeln, och vinkeln från positiva x-axeln till sträckan OP är v. Punkten Q ligger på cirkeln i andra kvadranten, och vinkeln från positiva x-axeln till den streckade sträckan OQ är 2v.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"90.0\" y1=\"125.0\" x2=\"330.0\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"237.0\" x2=\"210.0\" y2=\"13.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"125\" r=\"92\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"332.0\" y=\"119.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><text x=\"218.0\" y=\"21.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><text x=\"306.0\" y=\"141.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">1</text><line x1=\"210.0\" y1=\"125.0\" x2=\"265.2\" y2=\"51.4\" stroke=\"#2f6fca\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M234.0 125.0 A24 24 0 0 0 224.4 105.8\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><text x=\"251.1\" y=\"109.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">v</text><line x1=\"210.0\" y1=\"125.0\" x2=\"184.2\" y2=\"36.7\" stroke=\"#c8372d\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><path d=\"M266.0 125.0 A56 56 0 0 0 194.3 71.2\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><text x=\"225.8\" y=\"55.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">2v</text><circle cx=\"265.2\" cy=\"51.4\" r=\"5\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"273.2\" y=\"43.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">P (0,6; 0,8)</text><circle cx=\"184.2\" cy=\"36.7\" r=\"5\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"176.2\" y=\"28.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">Q</text></svg></span><p>Bestäm koordinaterna för Q.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En punkt på enhetscirkeln med vinkeln \\(u\\) har koordinaterna \\((\\cos u,\\ \\sin u)\\)</p><div class=\"facit-matte\">\\[P:\\ \\cos v=0{,}6,\\quad \\sin v=0{,}8\\]</div><div class=\"facit-matte\">\\[Q=(\\cos2v,\\ \\sin2v)\\]</div></li><li><p class=\"facit-rubrik\">Dubbla vinkeln för cosinus: \\(\\cos2x=\\cos^2x-\\sin^2x\\)</p><div class=\"facit-matte\">\\[\\cos2v=0{,}6^2-0{,}8^2=0{,}36-0{,}64=-0{,}28\\]</div></li><li><p class=\"facit-rubrik\">Dubbla vinkeln för sinus: \\(\\sin2x=2\\sin x\\cos x\\)</p><div class=\"facit-matte\">\\[\\sin2v=2\\cdot0{,}8\\cdot0{,}6=0{,}96\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: Q ska ligga på enhetscirkeln</p><div class=\"facit-matte\">\\[(-0{,}28)^2+0{,}96^2=0{,}0784+0{,}9216=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Q har koordinaterna \\((-0{,}28;\\ 0{,}96)\\).</p></div>",
+    "familj": "Använda formler för dubbla vinkeln",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      -0.28,
+      0.96
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x",
+      "y"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka koordinater har en punkt på enhetscirkeln med vinkeln \\(2v\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.741",
+    "kap": 1,
+    "omr": "dubbla_vinkeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "det längsta kastet",
+    "t": "<p>Ebba kastar en boll med samma fart men med olika utkastvinkel \\(v\\), där \\(0^\\circ&lt;v&lt;90^\\circ\\). Kastlängden är</p><p>\\[L(v)=20\\sin v\\cos v\\]</p><p>meter. Vilken utkastvinkel ger det längsta kastet, och hur långt blir det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln för sinus: \\(\\sin2x=2\\sin x\\cos x\\)</p><p>Skriv \\(20\\sin v\\cos v\\) som \\(10\\cdot2\\sin v\\cos v\\).</p><div class=\"facit-matte\">\\[L(v)=10\\sin2v\\]</div></li><li><p class=\"facit-rubrik\">Sinus är som störst 1, när vinkeln är \\(90^\\circ\\)</p><div class=\"facit-matte\">\\[2v=90^\\circ\\ \\Rightarrow\\ v=45^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Den längsta kastlängden</p><div class=\"facit-matte\">\\[L(45^\\circ)=10\\sin90^\\circ=10\\cdot1=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utkastvinkeln \\(45^\\circ\\) ger det längsta kastet, 10 m.</p></div>",
+    "familj": "Använda formler för dubbla vinkeln",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "grader",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      45,
+      10
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "v",
+      "L"
+    ],
+    "svarEnhet": [
+      null,
+      "m"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv \\(L(v)\\) med \\(\\sin2v\\). När är sinus som störst?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.742",
+    "kap": 1,
+    "omr": "dubbla_vinkeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "arean av ett tält",
+    "t": "<p>Framsidan av ett tält är en likbent triangel. De lutande sidorna är 2 m och toppvinkeln är \\(2v\\). Höjden är \\(2\\cos v\\) meter och bredden längs marken är \\(4\\sin v\\) meter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" role=\"img\" aria-label=\"Tältets framsida, en likbent triangel med de lutande sidorna 2 m. En streckad höjd går från toppen rakt ner till marken och delar toppvinkeln i två vinklar v.\" style=\"width:100%;max-width:340px\"><rect x=\"1\" y=\"1\" width=\"338\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"148.9\" x2=\"310.0\" y2=\"148.9\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"170,26 84.0,148.9 256.0,148.9\" fill=\"#f3efe4\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><line x1=\"170.0\" y1=\"26.0\" x2=\"170.0\" y2=\"148.9\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><path d=\"M181.0 148.9 L181.0 137.9 L170.0 137.9\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><path d=\"M152.8 50.6 A30 30 0 0 0 170.0 56.0\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"155.6\" y=\"76.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\">v</text><path d=\"M170.0 62.0 A36 36 0 0 0 190.6 55.5\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"186.2\" y=\"82.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\">v</text><text x=\"108.4\" y=\"79.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">2 m</text><text x=\"231.6\" y=\"79.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">2 m</text></svg></span><p>Hur stor är framsidans area när \\(v=15^\\circ\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\dfrac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[A=\\frac{4\\sin v\\cdot2\\cos v}{2}=4\\sin v\\cos v\\]</div></li><li><p class=\"facit-rubrik\">Dubbla vinkeln för sinus: \\(\\sin2x=2\\sin x\\cos x\\)</p><div class=\"facit-matte\">\\[A=2\\cdot2\\sin v\\cos v=2\\sin2v\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(v=15^\\circ\\), så att \\(2v=30^\\circ\\)</p><div class=\"facit-matte\">\\[A=2\\sin30^\\circ=2\\cdot\\frac12=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 1 m².</p></div>",
+    "familj": "Använda formler för dubbla vinkeln",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarEnhet": "m²",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv arean med \\(\\sin2v\\). Vilket exakt värde har \\(\\sin30^\\circ\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.743",
+    "kap": 1,
+    "omr": "dubbla_vinkeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken graf är 1 − 2sin²x",
+    "t": "<p>Figuren visar tre grafer.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"Tre grafer för x från 0° till 360°. Graf A (blå) har perioden 360° och går mellan −1 och 1. Graf B (grön) har perioden 180° och går mellan 0 och 1. Graf C (röd) har perioden 180° och går mellan −1 och 1, med minimipunkter vid 90° och 270°.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"130.1\" y1=\"22.0\" x2=\"130.1\" y2=\"220.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"130.1\" y=\"137.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"216.2\" y1=\"22.0\" x2=\"216.2\" y2=\"220.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"216.2\" y=\"137.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"302.3\" y1=\"22.0\" x2=\"302.3\" y2=\"220.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"302.3\" y=\"137.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"388.4\" y1=\"22.0\" x2=\"388.4\" y2=\"220.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"388.4\" y=\"137.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"44.0\" y1=\"193.8\" x2=\"398.0\" y2=\"193.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"197.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−1</text><line x1=\"44.0\" y1=\"44.4\" x2=\"398.0\" y2=\"44.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"48.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"119.1\" x2=\"406.0\" y2=\"119.1\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"402.0\" y=\"111.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"44.0\" y1=\"224.0\" x2=\"44.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"44.0,44.4 45.0,44.4 46.0,44.5 47.0,44.5 47.9,44.6 48.9,44.7 49.9,44.8 50.9,45.0 51.9,45.2 52.9,45.4 53.8,45.6 54.8,45.9 55.8,46.1 56.8,46.4 57.8,46.8 58.8,47.1 59.7,47.5 60.7,47.9 61.7,48.3 62.7,48.7 63.7,49.2 64.7,49.7 65.6,50.2 66.6,50.7 67.6,51.2 68.6,51.8 69.6,52.4 70.5,53.0 71.5,53.6 72.5,54.3 73.5,55.0 74.5,55.7 75.5,56.4 76.4,57.1 77.4,57.9 78.4,58.7 79.4,59.5 80.4,60.3 81.4,61.1 82.3,62.0 83.3,62.8 84.3,63.7 85.3,64.6 86.3,65.6 87.3,66.5 88.2,67.5 89.2,68.4 90.2,69.4 91.2,70.4 92.2,71.5 93.2,72.5 94.2,73.6 95.1,74.6 96.1,75.7 97.1,76.8 98.1,77.9 99.1,79.0 100.0,80.2 101.0,81.3 102.0,82.5 103.0,83.7 104.0,84.9 105.0,86.1 105.9,87.3 106.9,88.5 107.9,89.7 108.9,90.9 109.9,92.2 110.9,93.4 111.9,94.7 112.8,96.0 113.8,97.3 114.8,98.5 115.8,99.8 116.8,101.1 117.8,102.4 118.7,103.7 119.7,105.1 120.7,106.4 121.7,107.7 122.7,109.0 123.7,110.4 124.6,111.7 125.6,113.0 126.6,114.4 127.6,115.7 128.6,117.0 129.6,118.4 130.5,119.7 131.5,121.1 132.5,122.4 133.5,123.7 134.5,125.1 135.4,126.4 136.4,127.7 137.4,129.1 138.4,130.4 139.4,131.7 140.4,133.0 141.4,134.3 142.3,135.7 143.3,137.0 144.3,138.3 145.3,139.6 146.3,140.8 147.2,142.1 148.2,143.4 149.2,144.7 150.2,145.9 151.2,147.2 152.2,148.4 153.2,149.6 154.1,150.8 155.1,152.0 156.1,153.2 157.1,154.4 158.1,155.6 159.1,156.8 160.0,157.9 161.0,159.1 162.0,160.2 163.0,161.3 164.0,162.4 164.9,163.5 165.9,164.6 166.9,165.6 167.9,166.7 168.9,167.7 169.9,168.7 170.8,169.7 171.8,170.7 172.8,171.6 173.8,172.6 174.8,173.5 175.8,174.4 176.8,175.3 177.7,176.2 178.7,177.0 179.7,177.9 180.7,178.7 181.7,179.5 182.7,180.3 183.6,181.0 184.6,181.8 185.6,182.5 186.6,183.2 187.6,183.9 188.6,184.5 189.5,185.2 190.5,185.8 191.5,186.4 192.5,187.0 193.5,187.5 194.4,188.0 195.4,188.5 196.4,189.0 197.4,189.5 198.4,189.9 199.4,190.3 200.3,190.7 201.3,191.1 202.3,191.5 203.3,191.8 204.3,192.1 205.3,192.4 206.2,192.6 207.2,192.8 208.2,193.1 209.2,193.2 210.2,193.4 211.2,193.5 212.2,193.6 213.1,193.7 214.1,193.8 215.1,193.8 216.1,193.8 217.1,193.8 218.0,193.8 219.0,193.8 220.0,193.7 221.0,193.6 222.0,193.4 223.0,193.3 223.9,193.1 224.9,192.9 225.9,192.7 226.9,192.4 227.9,192.2 228.9,191.9 229.8,191.6 230.8,191.2 231.8,190.8 232.8,190.5 233.8,190.0 234.8,189.6 235.8,189.2 236.7,188.7 237.7,188.2 238.7,187.7 239.7,187.1 240.7,186.5 241.7,186.0 242.6,185.3 243.6,184.7 244.6,184.1 245.6,183.4 246.6,182.7 247.5,182.0 248.5,181.2 249.5,180.5 250.5,179.7 251.5,178.9 252.5,178.1 253.4,177.3 254.4,176.4 255.4,175.5 256.4,174.7 257.4,173.8 258.4,172.8 259.4,171.9 260.3,170.9 261.3,170.0 262.3,169.0 263.3,168.0 264.3,166.9 265.2,165.9 266.2,164.8 267.2,163.8 268.2,162.7 269.2,161.6 270.2,160.5 271.1,159.4 272.1,158.2 273.1,157.1 274.1,155.9 275.1,154.8 276.1,153.6 277.1,152.4 278.0,151.2 279.0,150.0 280.0,148.7 281.0,147.5 282.0,146.2 283.0,145.0 283.9,143.7 284.9,142.5 285.9,141.2 286.9,139.9 287.9,138.6 288.9,137.3 289.8,136.0 290.8,134.7 291.8,133.4 292.8,132.1 293.8,130.7 294.8,129.4 295.7,128.1 296.7,126.8 297.7,125.4 298.7,124.1 299.7,122.8 300.6,121.4 301.6,120.1 302.6,118.7 303.6,117.4 304.6,116.1 305.6,114.7 306.6,113.4 307.5,112.0 308.5,110.7 309.5,109.4 310.5,108.1 311.5,106.7 312.4,105.4 313.4,104.1 314.4,102.8 315.4,101.5 316.4,100.2 317.4,98.9 318.4,97.6 319.3,96.3 320.3,95.0 321.3,93.8 322.3,92.5 323.3,91.3 324.2,90.0 325.2,88.8 326.2,87.6 327.2,86.4 328.2,85.2 329.2,84.0 330.1,82.8 331.1,81.6 332.1,80.5 333.1,79.4 334.1,78.2 335.1,77.1 336.1,76.0 337.0,74.9 338.0,73.8 339.0,72.8 340.0,71.7 341.0,70.7 341.9,69.7 342.9,68.7 343.9,67.7 344.9,66.8 345.9,65.8 346.9,64.9 347.8,64.0 348.8,63.1 349.8,62.2 350.8,61.3 351.8,60.5 352.8,59.7 353.8,58.9 354.7,58.1 355.7,57.3 356.7,56.6 357.7,55.9 358.7,55.2 359.7,54.5 360.6,53.8 361.6,53.2 362.6,52.6 363.6,52.0 364.6,51.4 365.6,50.8 366.5,50.3 367.5,49.8 368.5,49.3 369.5,48.8 370.5,48.4 371.4,48.0 372.4,47.6 373.4,47.2 374.4,46.8 375.4,46.5 376.4,46.2 377.4,45.9 378.3,45.7 379.3,45.4 380.3,45.2 381.3,45.0 382.3,44.9 383.2,44.7 384.2,44.6 385.2,44.5 386.2,44.5 387.2,44.4 388.2,44.4 389.1,44.4 390.1,44.5 391.1,44.5 392.1,44.6 393.1,44.7 394.1,44.8 395.1,45.0 396.0,45.1 397.0,45.3 398.0,45.6\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"44.0,44.4 45.0,44.4 46.0,44.5 47.0,44.6 47.9,44.8 48.9,45.0 49.9,45.3 50.9,45.6 51.9,45.9 52.9,46.3 53.8,46.8 54.8,47.3 55.8,47.8 56.8,48.4 57.8,49.0 58.8,49.7 59.7,50.4 60.7,51.2 61.7,51.9 62.7,52.8 63.7,53.6 64.7,54.5 65.6,55.5 66.6,56.4 67.6,57.4 68.6,58.5 69.6,59.5 70.5,60.6 71.5,61.7 72.5,62.9 73.5,64.0 74.5,65.2 75.5,66.4 76.4,67.7 77.4,68.9 78.4,70.2 79.4,71.5 80.4,72.8 81.4,74.1 82.3,75.4 83.3,76.7 84.3,78.0 85.3,79.4 86.3,80.7 87.3,82.1 88.2,83.4 89.2,84.7 90.2,86.1 91.2,87.4 92.2,88.7 93.2,90.0 94.2,91.3 95.1,92.6 96.1,93.9 97.1,95.2 98.1,96.4 99.1,97.6 100.0,98.8 101.0,100.0 102.0,101.2 103.0,102.3 104.0,103.4 105.0,104.5 105.9,105.5 106.9,106.6 107.9,107.5 108.9,108.5 109.9,109.4 110.9,110.3 111.9,111.1 112.8,112.0 113.8,112.7 114.8,113.5 115.8,114.1 116.8,114.8 117.8,115.4 118.7,116.0 119.7,116.5 120.7,117.0 121.7,117.4 122.7,117.8 123.7,118.1 124.6,118.4 125.6,118.6 126.6,118.8 127.6,119.0 128.6,119.1 129.6,119.1 130.5,119.1 131.5,119.1 132.5,119.0 133.5,118.8 134.5,118.7 135.4,118.4 136.4,118.1 137.4,117.8 138.4,117.4 139.4,117.0 140.4,116.5 141.4,116.0 142.3,115.5 143.3,114.9 144.3,114.2 145.3,113.6 146.3,112.8 147.2,112.1 148.2,111.3 149.2,110.4 150.2,109.5 151.2,108.6 152.2,107.7 153.2,106.7 154.1,105.7 155.1,104.6 156.1,103.6 157.1,102.5 158.1,101.3 159.1,100.2 160.0,99.0 161.0,97.8 162.0,96.6 163.0,95.3 164.0,94.1 164.9,92.8 165.9,91.5 166.9,90.2 167.9,88.9 168.9,87.6 169.9,86.3 170.8,84.9 171.8,83.6 172.8,82.2 173.8,80.9 174.8,79.6 175.8,78.2 176.8,76.9 177.7,75.6 178.7,74.3 179.7,72.9 180.7,71.7 181.7,70.4 182.7,69.1 183.6,67.8 184.6,66.6 185.6,65.4 186.6,64.2 187.6,63.0 188.6,61.9 189.5,60.8 190.5,59.7 191.5,58.6 192.5,57.6 193.5,56.6 194.4,55.6 195.4,54.6 196.4,53.7 197.4,52.9 198.4,52.0 199.4,51.3 200.3,50.5 201.3,49.8 202.3,49.1 203.3,48.5 204.3,47.9 205.3,47.4 206.2,46.9 207.2,46.4 208.2,46.0 209.2,45.6 210.2,45.3 211.2,45.0 212.2,44.8 213.1,44.7 214.1,44.5 215.1,44.4 216.1,44.4 217.1,44.4 218.0,44.5 219.0,44.6 220.0,44.8 221.0,45.0 222.0,45.2 223.0,45.5 223.9,45.9 224.9,46.3 225.9,46.7 226.9,47.2 227.9,47.7 228.9,48.3 229.8,48.9 230.8,49.6 231.8,50.3 232.8,51.0 233.8,51.8 234.8,52.6 235.8,53.5 236.7,54.4 237.7,55.3 238.7,56.3 239.7,57.3 240.7,58.3 241.7,59.4 242.6,60.5 243.6,61.6 244.6,62.7 245.6,63.9 246.6,65.1 247.5,66.3 248.5,67.5 249.5,68.8 250.5,70.0 251.5,71.3 252.5,72.6 253.4,73.9 254.4,75.2 255.4,76.5 256.4,77.9 257.4,79.2 258.4,80.5 259.4,81.9 260.3,83.2 261.3,84.6 262.3,85.9 263.3,87.2 264.3,88.5 265.2,89.9 266.2,91.2 267.2,92.5 268.2,93.7 269.2,95.0 270.2,96.2 271.1,97.5 272.1,98.7 273.1,99.9 274.1,101.0 275.1,102.2 276.1,103.3 277.1,104.3 278.0,105.4 279.0,106.4 280.0,107.4 281.0,108.4 282.0,109.3 283.0,110.2 283.9,111.0 284.9,111.8 285.9,112.6 286.9,113.4 287.9,114.1 288.9,114.7 289.8,115.3 290.8,115.9 291.8,116.4 292.8,116.9 293.8,117.3 294.8,117.7 295.7,118.1 296.7,118.4 297.7,118.6 298.7,118.8 299.7,119.0 300.6,119.1 301.6,119.1 302.6,119.1 303.6,119.1 304.6,119.0 305.6,118.9 306.6,118.7 307.5,118.5 308.5,118.2 309.5,117.9 310.5,117.5 311.5,117.1 312.4,116.6 313.4,116.1 314.4,115.6 315.4,115.0 316.4,114.3 317.4,113.6 318.4,112.9 319.3,112.2 320.3,111.4 321.3,110.5 322.3,109.7 323.3,108.7 324.2,107.8 325.2,106.8 326.2,105.8 327.2,104.8 328.2,103.7 329.2,102.6 330.1,101.5 331.1,100.3 332.1,99.2 333.1,98.0 334.1,96.7 335.1,95.5 336.1,94.2 337.0,93.0 338.0,91.7 339.0,90.4 340.0,89.1 341.0,87.8 341.9,86.4 342.9,85.1 343.9,83.8 344.9,82.4 345.9,81.1 346.9,79.7 347.8,78.4 348.8,77.1 349.8,75.8 350.8,74.4 351.8,73.1 352.8,71.8 353.8,70.5 354.7,69.3 355.7,68.0 356.7,66.8 357.7,65.6 358.7,64.4 359.7,63.2 360.6,62.0 361.6,60.9 362.6,59.8 363.6,58.7 364.6,57.7 365.6,56.7 366.5,55.7 367.5,54.8 368.5,53.9 369.5,53.0 370.5,52.2 371.4,51.4 372.4,50.6 373.4,49.9 374.4,49.2 375.4,48.6 376.4,48.0 377.4,47.4 378.3,46.9 379.3,46.5 380.3,46.0 381.3,45.7 382.3,45.4 383.2,45.1 384.2,44.9 385.2,44.7 386.2,44.5 387.2,44.5 388.2,44.4 389.1,44.4 390.1,44.5 391.1,44.6 392.1,44.7 393.1,45.0 394.1,45.2 395.1,45.5 396.0,45.8 397.0,46.2 398.0,46.7\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"44.0,44.4 45.0,44.5 46.0,44.6 47.0,44.8 47.9,45.2 48.9,45.6 49.9,46.1 50.9,46.8 51.9,47.5 52.9,48.3 53.8,49.2 54.8,50.2 55.8,51.2 56.8,52.4 57.8,53.6 58.8,55.0 59.7,56.4 60.7,57.9 61.7,59.5 62.7,61.1 63.7,62.8 64.7,64.6 65.6,66.5 66.6,68.4 67.6,70.4 68.6,72.5 69.6,74.6 70.5,76.8 71.5,79.0 72.5,81.3 73.5,83.7 74.5,86.1 75.5,88.5 76.4,90.9 77.4,93.4 78.4,96.0 79.4,98.5 80.4,101.1 81.4,103.7 82.3,106.4 83.3,109.0 84.3,111.7 85.3,114.4 86.3,117.0 87.3,119.7 88.2,122.4 89.2,125.1 90.2,127.7 91.2,130.4 92.2,133.0 93.2,135.7 94.2,138.3 95.1,140.8 96.1,143.4 97.1,145.9 98.1,148.4 99.1,150.8 100.0,153.2 101.0,155.6 102.0,157.9 103.0,160.2 104.0,162.4 105.0,164.6 105.9,166.7 106.9,168.7 107.9,170.7 108.9,172.6 109.9,174.4 110.9,176.2 111.9,177.9 112.8,179.5 113.8,181.0 114.8,182.5 115.8,183.9 116.8,185.2 117.8,186.4 118.7,187.5 119.7,188.5 120.7,189.5 121.7,190.3 122.7,191.1 123.7,191.8 124.6,192.4 125.6,192.8 126.6,193.2 127.6,193.5 128.6,193.7 129.6,193.8 130.5,193.8 131.5,193.8 132.5,193.6 133.5,193.3 134.5,192.9 135.4,192.4 136.4,191.9 137.4,191.2 138.4,190.5 139.4,189.6 140.4,188.7 141.4,187.7 142.3,186.5 143.3,185.3 144.3,184.1 145.3,182.7 146.3,181.2 147.2,179.7 148.2,178.1 149.2,176.4 150.2,174.7 151.2,172.8 152.2,170.9 153.2,169.0 154.1,166.9 155.1,164.8 156.1,162.7 157.1,160.5 158.1,158.2 159.1,155.9 160.0,153.6 161.0,151.2 162.0,148.7 163.0,146.2 164.0,143.7 164.9,141.2 165.9,138.6 166.9,136.0 167.9,133.4 168.9,130.7 169.9,128.1 170.8,125.4 171.8,122.8 172.8,120.1 173.8,117.4 174.8,114.7 175.8,112.0 176.8,109.4 177.7,106.7 178.7,104.1 179.7,101.5 180.7,98.9 181.7,96.3 182.7,93.8 183.6,91.3 184.6,88.8 185.6,86.4 186.6,84.0 187.6,81.6 188.6,79.4 189.5,77.1 190.5,74.9 191.5,72.8 192.5,70.7 193.5,68.7 194.4,66.8 195.4,64.9 196.4,63.1 197.4,61.3 198.4,59.7 199.4,58.1 200.3,56.6 201.3,55.2 202.3,53.8 203.3,52.6 204.3,51.4 205.3,50.3 206.2,49.3 207.2,48.4 208.2,47.6 209.2,46.8 210.2,46.2 211.2,45.7 212.2,45.2 213.1,44.9 214.1,44.6 215.1,44.5 216.1,44.4 217.1,44.5 218.0,44.6 219.0,44.8 220.0,45.1 221.0,45.6 222.0,46.1 223.0,46.7 223.9,47.4 224.9,48.2 225.9,49.0 226.9,50.0 227.9,51.1 228.9,52.2 229.8,53.5 230.8,54.8 231.8,56.2 232.8,57.7 233.8,59.2 234.8,60.9 235.8,62.6 236.7,64.4 237.7,66.2 238.7,68.2 239.7,70.2 240.7,72.2 241.7,74.3 242.6,76.5 243.6,78.7 244.6,81.0 245.6,83.4 246.6,85.7 247.5,88.1 248.5,90.6 249.5,93.1 250.5,95.6 251.5,98.2 252.5,100.8 253.4,103.4 254.4,106.0 255.4,108.7 256.4,111.3 257.4,114.0 258.4,116.7 259.4,119.3 260.3,122.0 261.3,124.7 262.3,127.4 263.3,130.0 264.3,132.7 265.2,135.3 266.2,137.9 267.2,140.5 268.2,143.0 269.2,145.6 270.2,148.1 271.1,150.5 272.1,152.9 273.1,155.3 274.1,157.6 275.1,159.9 276.1,162.1 277.1,164.3 278.0,166.4 279.0,168.4 280.0,170.4 281.0,172.3 282.0,174.2 283.0,175.9 283.9,177.7 284.9,179.3 285.9,180.8 286.9,182.3 287.9,183.7 288.9,185.0 289.8,186.2 290.8,187.4 291.8,188.4 292.8,189.4 293.8,190.2 294.8,191.0 295.7,191.7 296.7,192.3 297.7,192.8 298.7,193.2 299.7,193.5 300.6,193.7 301.6,193.8 302.6,193.8 303.6,193.8 304.6,193.6 305.6,193.3 306.6,193.0 307.5,192.5 308.5,192.0 309.5,191.3 310.5,190.6 311.5,189.7 312.4,188.8 313.4,187.8 314.4,186.7 315.4,185.5 316.4,184.2 317.4,182.9 318.4,181.4 319.3,179.9 320.3,178.3 321.3,176.6 322.3,174.9 323.3,173.1 324.2,171.2 325.2,169.2 326.2,167.2 327.2,165.1 328.2,163.0 329.2,160.8 330.1,158.5 331.1,156.2 332.1,153.9 333.1,151.5 334.1,149.1 335.1,146.6 336.1,144.1 337.0,141.5 338.0,139.0 339.0,136.4 340.0,133.7 341.0,131.1 341.9,128.5 342.9,125.8 343.9,123.1 344.9,120.4 345.9,117.8 346.9,115.1 347.8,112.4 348.8,109.7 349.8,107.1 350.8,104.4 351.8,101.8 352.8,99.2 353.8,96.7 354.7,94.1 355.7,91.6 356.7,89.1 357.7,86.7 358.7,84.3 359.7,82.0 360.6,79.7 361.6,77.4 362.6,75.2 363.6,73.1 364.6,71.0 365.6,69.0 366.5,67.0 367.5,65.1 368.5,63.3 369.5,61.6 370.5,59.9 371.4,58.3 372.4,56.8 373.4,55.3 374.4,54.0 375.4,52.7 376.4,51.5 377.4,50.4 378.3,49.4 379.3,48.5 380.3,47.7 381.3,46.9 382.3,46.3 383.2,45.7 384.2,45.3 385.2,44.9 386.2,44.7 387.2,44.5 388.2,44.4 389.1,44.4 390.1,44.6 391.1,44.8 392.1,45.1 393.1,45.5 394.1,46.0 395.1,46.6 396.0,47.3 397.0,48.0 398.0,48.9\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"130.1\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">90°</text><text x=\"216.2\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">180°</text><text x=\"302.3\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">270°</text><text x=\"388.4\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">360°</text><text x=\"249.7\" y=\"213.8\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">A</text><text x=\"266.0\" y=\"77.8\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2f7d4a\" font-weight=\"bold\">B</text><text x=\"112.9\" y=\"210.8\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">C</text></svg></span><p>Vilken av dem är grafen till \\(y=1-2\\sin^2x\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln för cosinus: \\(\\cos2x=1-2\\sin^2x\\)</p><div class=\"facit-matte\">\\[y=1-2\\sin^2x=\\cos2x\\]</div></li><li><p class=\"facit-rubrik\">Egenskaper för \\(y=\\cos2x\\)</p><p>Perioden är \\(\\dfrac{360^\\circ}{2}=180^\\circ\\), och värdena går mellan \\(-1\\) och 1.</p></li><li><p class=\"facit-rubrik\">Kontroll i en punkt</p><div class=\"facit-matte\">\\[x=90^\\circ:\\quad 1-2\\sin^290^\\circ=1-2=-1\\]</div><p>Bara graf C har värdet \\(-1\\) vid \\(x=90^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graf C är grafen till \\(y=1-2\\sin^2x\\).</p></div>",
+    "familj": "Visa och förenkla med formler för dubbla vinkeln",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Graf C",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Graf A",
+        "ratt": false,
+        "kommentar": "Graf A har perioden \\(360^\\circ\\) och är \\(y=\\cos x\\). Vid \\(x=90^\\circ\\) är den 0, men \\(1-2\\sin^290^\\circ=-1\\)."
+      },
+      {
+        "txt": "Graf B",
+        "ratt": false,
+        "kommentar": "Graf B är aldrig negativ, men \\(1-2\\sin^2x=-1\\) när \\(x=90^\\circ\\)."
+      },
+      {
+        "txt": "Graf C",
+        "ratt": true,
+        "kommentar": "\\(1-2\\sin^2x=\\cos2x\\), som har perioden \\(180^\\circ\\) och går mellan \\(-1\\) och 1."
+      },
+      {
+        "txt": "Ingen av dem",
+        "ratt": false,
+        "kommentar": "Uttrycket är lika med \\(\\cos2x\\), och den grafen finns i figuren."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket värde har \\(1-2\\sin^2x\\) när \\(x=90^\\circ\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.744",
+    "kap": 1,
+    "omr": "dubbla_vinkeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "sin 2x när sin x cos x är känd",
+    "t": "<p>För en vinkel \\(x\\) gäller \\(\\sin x\\cos x=0{,}2\\).</p><p>Bestäm \\(\\sin2x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln för sinus: \\(\\sin2x=2\\sin x\\cos x\\)</p><p>Produkten \\(\\sin x\\cos x\\) finns redan i formeln.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(\\sin x\\cos x=0{,}2\\)</p><div class=\"facit-matte\">\\[\\sin2x=2\\cdot0{,}2=0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin2x=0{,}4\\).</p></div>",
+    "familj": "Använda formler för dubbla vinkeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.4,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad står i högerledet i formeln för \\(\\sin2x\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.745",
+    "kap": 1,
+    "omr": "dubbla_vinkeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kvadraten av sin x + cos x",
+    "t": "<p>Förenkla \\((\\sin x+\\cos x)^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(\\sin x+\\cos x)^2\\]</div><div class=\"facit-matte\">\\[=\\sin^2x+2\\sin x\\cos x+\\cos^2x\\]</div></li><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><div class=\"facit-matte\">\\[=1+2\\sin x\\cos x\\]</div></li><li><p class=\"facit-rubrik\">Dubbla vinkeln för sinus: \\(\\sin2x=2\\sin x\\cos x\\)</p><div class=\"facit-matte\">\\[=1+\\sin2x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=45^\\circ\\)</p><div class=\"facit-matte\">\\[\\left(\\tfrac{\\sqrt2}2+\\tfrac{\\sqrt2}2\\right)^2=\\left(\\sqrt2\\right)^2=2\\]</div><div class=\"facit-matte\">\\[1+\\sin90^\\circ=1+1=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((\\sin x+\\cos x)^2=1+\\sin2x\\).</p></div>",
+    "familj": "Visa och förenkla med formler för dubbla vinkeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "1+sin(2x)",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Utveckla kvadraten. Vilka termer kan slås ihop?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

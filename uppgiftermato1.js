@@ -20072,7 +20072,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En modell är \\(M(t)=1200\\cdot3^t\\). Vid vilken tidpunkt är tillväxthastigheten 5000 enheter per tidsenhet?</p>",
+    "t": "<p>En mängd beskrivs av \\(M(t)=1200\\cdot3^t\\). När ökar mängden med 5000 enheter per tidsenhet?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tillväxthastigheten är derivatan av modellen.</p></li><li><p>För \\(a^t\\) gäller \\(\\frac{d}{dt}a^t=a^t\\ln a\\), så</p><p>\\[M'(t)=1200\\cdot3^t\\ln3.\\]</p></li><li><p>Sätt tillväxthastigheten lika med 5000:</p><p>\\[1200\\cdot3^t\\ln3=5000\\Rightarrow3^t=\\frac{5000}{1200\\ln3}.\\]</p></li><li><p>Logaritmera:</p><p>\\[t=\\frac{\\ln\\!\\left(5000/(1200\\ln3)\\right)}{\\ln3}\\approx1{,}21.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> tillväxthastigheten är 5000 efter cirka \\(1{,}21\\) tidsenheter.</p></div>",
     "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
@@ -22843,7 +22843,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En population modelleras av \\(P(t)=1200\\cdot1{,}18^t\\).</p><p>Vid vilken tidpunkt är tillväxthastigheten 300 individer per tidsenhet?</p>",
+    "t": "<p>En population beskrivs av \\(P(t)=1200\\cdot1{,}18^t\\).</p><p>När ökar populationen med 300 individer per tidsenhet?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(1{,}18^t\\)</p><div class=\"facit-matte\">\\[P'(t)=1200\\cdot1{,}18^t\\ln1{,}18\\]</div></li><li><p class=\"facit-rubrik\">Sätt lika med 300 och få potensen ensam</p><div class=\"facit-matte\">\\[1{,}18^t=\\frac{300}{1200\\ln1{,}18}\\approx1{,}510\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{\\ln1{,}510}{\\ln1{,}18}\\approx2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> efter cirka 2,5 tidsenheter</p></div>",
     "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
@@ -23566,7 +23566,7 @@ window.BANKMATO1 = [
     ],
     "niva": "A",
     "poang": "0/1/3",
-    "t": "<p>En bakterieodling innehåller 1800 bakterier kl. 08.00. Sex timmar senare finns 7200 bakterier. Antalet modelleras exponentiellt.</p><p>Vid vilken tidpunkt ökar odlingen med 1000 bakterier per timme?</p>",
+    "t": "<p>En bakterieodling innehåller 1800 bakterier kl. 08.00. Sex timmar senare finns 7200 bakterier. Antalet ökar exponentiellt.</p><p>Vid vilken tidpunkt ökar odlingen med 1000 bakterier per timme?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modell från kl. 08.00</p><div class=\"facit-matte\">\\[N(t)=1800e^{kt}\\]</div><div class=\"facit-matte\">\\[e^{6k}=\\frac{7200}{1800}=4\\quad\\Rightarrow\\quad k=\\frac{\\ln4}{6}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan: \\(N'(t)=k\\,N(t)\\)</p><div class=\"facit-matte\">\\[k\\cdot1800e^{kt}=1000\\quad\\Rightarrow\\quad e^{kt}=\\frac{10}{3\\ln4}\\approx2{,}404\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera och räkna om till klockslag</p><div class=\"facit-matte\">\\[t=\\frac{\\ln2{,}404}{k}\\approx3{,}80\\ \\text{h}\\approx3\\ \\text{h}\\ 48\\ \\text{min}\\]</div><p>08.00 + 3 h 48 min = 11.48.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ungefär kl. 11.48</p></div>",
     "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
@@ -28898,7 +28898,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Under den första timmen säljs 80 biljetter till en föreställning. Arrangören räknar med att det sammanlagda antalet sålda biljetter därefter fördubblas varje timme. Salongen har 500 platser och varje plats kan bara säljas en gång.</p><p>a) Hur många biljetter är sålda efter tre timmar enligt modellen?</p><p>b) Undersök vid vilken hel timme modellen först ger ett omöjligt antal sålda biljetter. Förklara varför.</p>",
+    "t": "<p>Under den första timmen säljs 80 biljetter till en föreställning. Arrangören räknar med att det totala antalet sålda biljetter sedan fördubblas varje timme. Salongen har 500 platser och varje plats kan bara säljas en gång.</p><p>a) Hur många biljetter är sålda efter tre timmar enligt modellen?</p><p>b) Undersök vid vilken hel timme modellen först ger ett omöjligt antal sålda biljetter. Förklara varför.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellen efter tre timmar</p><p>Efter två timmar ger modellen 160 biljetter och efter tre timmar 320.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 320 biljetter.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med salongens 500 platser</p><p>Modellen ger i tur och ordning 80, 160, 320 och 640 biljetter efter en, två, tre och fyra timmar. Först det fjärde värdet överskrider antalet platser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter fyra timmar. Det skulle krävas 640 platser.</p></div></div></div></div>",
     "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
@@ -28927,11 +28927,11 @@ window.BANKMATO1 = [
     ],
     "svarsstruktur": "ordnad",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Under den första timmen säljs 80 biljetter till en föreställning. Arrangören räknar med att det sammanlagda antalet sålda biljetter därefter fördubblas varje timme. Salongen har 500 platser och varje plats kan bara säljas en gång.</p>",
+    "spelIntro": "<p>Under den första timmen säljs 80 biljetter till en föreställning. Arrangören räknar med att det totala antalet sålda biljetter sedan fördubblas varje timme. Salongen har 500 platser och varje plats kan bara säljas en gång.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Under den första timmen säljs 80 biljetter till en föreställning. Arrangören räknar med att det sammanlagda antalet sålda biljetter därefter fördubblas varje timme. Salongen har 500 platser och varje plats kan bara säljas en gång.</p><p>Hur många biljetter är sålda efter tre timmar enligt modellen?</p>",
+        "t": "<p>Under den första timmen säljs 80 biljetter till en föreställning. Arrangören räknar med att det totala antalet sålda biljetter sedan fördubblas varje timme. Salongen har 500 platser och varje plats kan bara säljas en gång.</p><p>Hur många biljetter är sålda efter tre timmar enligt modellen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellen efter tre timmar</p><p>Efter två timmar ger modellen 160 biljetter och efter tre timmar 320.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 320 biljetter.</p></div>",
         "ledtrad": "<p>Den första fördubblingen sker mellan slutet av den första och slutet av den andra timmen.</p>",
         "svarEnhet": "biljetter",
@@ -28943,7 +28943,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Under den första timmen säljs 80 biljetter till en föreställning. Arrangören räknar med att det sammanlagda antalet sålda biljetter därefter fördubblas varje timme. Salongen har 500 platser och varje plats kan bara säljas en gång.</p><p>Vid vilken hel timme ger modellen först ett omöjligt antal sålda biljetter? Välj den förklaring som stämmer.</p>",
+        "t": "<p>Under den första timmen säljs 80 biljetter till en föreställning. Arrangören räknar med att det totala antalet sålda biljetter sedan fördubblas varje timme. Salongen har 500 platser och varje plats kan bara säljas en gång.</p><p>Vid vilken hel timme ger modellen först ett omöjligt antal sålda biljetter? Välj den förklaring som stämmer.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med salongens 500 platser</p><p>Modellen ger i tur och ordning 80, 160, 320 och 640 biljetter efter en, två, tre och fyra timmar. Först det fjärde värdet överskrider antalet platser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter fyra timmar. Det skulle krävas 640 platser.</p></div>",
         "ledtrad": "<p>Jämför varje timmes värde med antalet platser.</p>",
         "miniräknare": false,
@@ -30232,7 +30232,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Massan polonium-210 i ett preparat beskrivs av</p><p>\\[m(t)=2000e^{-0{,}005t}\\]</p><p>där \\(m\\) mäts i µg och \\(t\\) i dygn. Bestäm förändringshastigheten vid \\(t=1000\\) dygn.</p>",
+    "t": "<p>Massan av polonium-210 i ett preparat beskrivs av</p><p>\\[m(t)=2000e^{-0{,}005t}\\]</p><p>där \\(m\\) mäts i µg och \\(t\\) i dygn. Bestäm förändringshastigheten vid \\(t=1000\\) dygn.</p>",
     "kgInstruktion": "Svara exakt.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(Ce^{kx}\\) är \\(Cke^{kx}\\)</p><div class=\"facit-matte\">\\[m'(t)=2\\,000\\cdot(-0{,}005)e^{-0{,}005t}=-10e^{-0{,}005t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=1\\,000\\)</p><div class=\"facit-matte\">\\[m'(1\\,000)=-10e^{-5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-10e^{-5}\\) µg/dygn</p></div>",
     "familj": "Derivata i exponentialmodeller",
@@ -30537,7 +30537,7 @@ window.BANKMATO1 = [
     ],
     "niva": "A",
     "poang": "0/1/1",
-    "t": "<p>En kopp kaffe står i ett rum där temperaturen är 20 °C. Under de första minuterna modelleras kaffets temperatur av</p><p>\\[T(t)=95e^{-0{,}039t}.\\]</p><p>Här är \\(T\\) temperaturen i °C och \\(t\\) tiden i minuter. Modellen stämmer väl i början. Utvärdera hur väl den stämmer över längre tid.</p>",
+    "t": "<p>En kopp kaffe står i ett rum där temperaturen är 20 °C. Under de första minuterna modelleras kaffets temperatur av</p><p>\\[T(t)=95e^{-0{,}039t}.\\]</p><p>Här är \\(T\\) temperaturen i °C och \\(t\\) tiden i minuter. Modellen stämmer bra i början. Hur väl stämmer den efter lång tid?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Modellen går mot 0 °C när \\(t\\to\\infty\\), eftersom exponentialfaktorn går mot 0.</p></li><li><p>I verkligheten bör kaffets temperatur närma sig rumstemperaturen 20 °C, inte 0 °C.</p></li></ol><p class=\"facit-svar\"><strong>Modellen är därför rimlig kortsiktigt men inte långsiktigt.</strong></p></div>",
     "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
@@ -54223,7 +54223,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Antalet individer i en population modelleras av \\(N(t)=1000e^{0{,}1t}\\), där \\(t\\) är tiden i år.</p><p>Hur snabbt ökar antalet efter 5 år? Svara i individer per år med en decimal.</p>",
+    "t": "<p>Antalet individer i en population modelleras av \\(N(t)=1000e^{0{,}1t}\\), där \\(t\\) är tiden i år.</p><p>Hur snabbt ökar antalet efter 5 år?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(Ce^{kt}\\) är \\(kCe^{kt}\\)</p><div class=\"facit-matte\">\\[N'(t)=1000\\cdot0{,}1e^{0{,}1t}=100e^{0{,}1t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=5\\)</p><div class=\"facit-matte\">\\[N'(5)=100e^{0{,}5}\\approx164{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 164,9 individer per år</p></div>",
     "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
@@ -54243,7 +54243,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "derivata_tillampningar"
-    ]
+    ],
+    "kgInstruktion": "Svara i individer per år med en decimal."
   },
   {
     "id": "3.701",
@@ -68228,7 +68229,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Pojkars längd modelleras av \\(f(x)=78e^{0{,}07x}\\), där \\(f(x)\\) är längden i cm och \\(x\\) åldern i år.</p><p>Bestäm hur snabbt pojkar växer enligt modellen då de är exakt 6 år.</p>",
+    "t": "<p>Pojkars längd modelleras av \\(f(x)=78e^{0{,}07x}\\), där \\(f(x)\\) är längden i cm och \\(x\\) åldern i år.</p><p>Hur snabbt växer en pojke enligt modellen när han är 6 år?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(Ce^{kt}\\) är \\(kCe^{kt}\\)</p><div class=\"facit-matte\">\\[f'(x)=78\\cdot0{,}07e^{0{,}07x}=5{,}46e^{0{,}07x}\\]</div></li><li><p class=\"facit-rubrik\">Vid 6 år</p><div class=\"facit-matte\">\\[f'(6)=5{,}46e^{0{,}42}\\approx8{,}3\\ \\text{cm/år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,3 cm/år</p></div>",
     "familj": "Derivata i exponentialmodeller",
     "geogebra": false,
@@ -73420,7 +73421,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Antalet bakterier modelleras med \\(N(t)=200e^{0{,}08t}\\), där \\(t\\) mäts i timmar. Bestäm den momentana tillväxthastigheten vid \\(t=0\\).</p>",
+    "t": "<p>Antalet bakterier beskrivs av \\(N(t)=200e^{0{,}08t}\\), där \\(t\\) mäts i timmar. Hur snabbt ökar antalet i början?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(Ce^{kt}\\) är \\(kCe^{kt}\\)</p><div class=\"facit-matte\">\\[N'(t)=200\\cdot0{,}08e^{0{,}08t}=16e^{0{,}08t}\\]</div></li><li><p class=\"facit-rubrik\">Vid start</p><div class=\"facit-matte\">\\[N'(0)=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 bakterier per timme</p></div>",
     "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
@@ -78236,7 +78237,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Antalet gram av ett ämne beskrivs av \\(N(t)=500e^{-0{,}2t}\\), där \\(t\\) mäts i timmar. Bestäm \\(N'(0)\\).</p>",
+    "t": "<p>Massan av ett ämne är \\(N(t)=500e^{-0{,}2t}\\) gram, där \\(t\\) mäts i timmar. Bestäm \\(N'(0)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(Ce^{kt}\\) är \\(kCe^{kt}\\) med negativt k</p><div class=\"facit-matte\">\\[N'(t)=500\\cdot(-0{,}2)e^{-0{,}2t}=-100e^{-0{,}2t}\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(t=0\\)</p><div class=\"facit-matte\">\\[N'(0)=-100\\]</div><p>Mängden minskar med 100 g per timme i början.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-100\\) g/h</p></div>",
     "familj": "Derivata i exponentialmodeller",
     "geogebra": false,
@@ -78270,7 +78271,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett sönderfall beskrivs av \\(N(t)=120e^{-0{,}05t}\\). Vid en viss tidpunkt är \\(N(t)=60\\). Hur stor är förändringshastigheten \\(N'(t)\\) just då?</p>",
+    "t": "<p>Mängden av ett radioaktivt ämne beskrivs av \\(N(t)=120e^{-0{,}05t}\\). Vid en viss tidpunkt är \\(N(t)=60\\). Hur stor är förändringshastigheten \\(N'(t)\\) just då?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan uttryckt i N</p><div class=\"facit-matte\">\\[N'(t)=-0{,}05\\cdot120e^{-0{,}05t}=-0{,}05\\,N(t)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(N(t)=60\\)</p><div class=\"facit-matte\">\\[N'(t)=-0{,}05\\cdot60=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3\\) per tidsenhet</p></div>",
     "familj": "Derivata i exponentialmodeller",
     "geogebra": false,
@@ -92484,7 +92485,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Te svalnar i ett rum där temperaturen är 20 °C. Under de första minuterna beskrivs teets temperatur av \\(T(t)=80\\cdot0{,}95^t\\), där \\(t\\) är tiden i minuter. Varför passar modellen dåligt om koppen får stå i rummet i flera timmar? Välj ett alternativ.</p>",
+    "t": "<p>Te svalnar i ett rum där temperaturen är 20 °C. Under de första minuterna beskrivs teets temperatur av \\(T(t)=80\\cdot0{,}95^t\\), där \\(t\\) är tiden i minuter. Varför passar modellen dåligt om koppen får stå i rummet i flera timmar?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellens temperatur efter lång tid</p><p>Potensen \\(0{,}95^t\\) närmar sig noll. I rummet väntas teet i stället närma sig rumstemperaturen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellen ger till slut en temperatur under 20 °C.</p></div>",
     "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
@@ -97022,7 +97023,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Ett tryckeri beskriver kostnaden för en specialbeställning med \\(K(x)=800e^{0{,}006x}\\) kr, där \\(x\\) är antalet tryckta exemplar och \\(0\\le x\\le300\\). I modellen behandlas \\(x\\) som en kontinuerlig variabel. Marginalkostnaden \\(K^{\\prime}(x)\\) anger hur snabbt kostnaden förändras per ytterligare exemplar.</p><p>a) Beräkna totalkostnaden för 100 exemplar.</p><p>b) Beräkna genomsnittskostnaden per exemplar vid en beställning på 100 exemplar.</p><p>c) Beräkna marginalkostnaden vid 100 exemplar.</p>",
+    "t": "<p>Ett tryckeri beskriver kostnaden för en specialbeställning med \\(K(x)=800e^{0{,}006x}\\) kr, där \\(x\\) är antalet tryckta exemplar och \\(0\\le x\\le300\\). Marginalkostnaden \\(K^{\\prime}(x)\\) anger hur snabbt kostnaden förändras per ytterligare exemplar.</p><p>a) Beräkna totalkostnaden för 100 exemplar.</p><p>b) Beräkna genomsnittskostnaden per exemplar vid en beställning på 100 exemplar.</p><p>c) Beräkna marginalkostnaden vid 100 exemplar.</p>",
     "kgInstruktion": "Svara i kr/exemplar. Avrunda till hela kronor. Avrunda till två decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=100\\)</p><div class=\"facit-matte\">\\[K(100)=800e^{0{,}6}\\approx1458\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1458 kr</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnitt = totalkostnad delat med antal</p><div class=\"facit-matte\">\\[\\frac{K(100)}{100}=8e^{0{,}6}\\approx14{,}58\\ \\text{kr/exemplar}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14,58 kr/exemplar</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Marginalkostnad = derivatan</p><div class=\"facit-matte\">\\[K'(x)=800\\cdot0{,}006e^{0{,}006x}=4{,}8e^{0{,}006x}\\]</div></li><li><p class=\"facit-rubrik\">Vid 100 exemplar</p><div class=\"facit-matte\">\\[K'(100)=4{,}8e^{0{,}6}\\approx8{,}75\\]</div><p>Det är kostnaden för ett exemplar till, inte genomsnittet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,75 kr/exemplar</p></div></div>",
     "familj": "Exponentialmodeller med e och ln",
@@ -97059,9 +97060,10 @@ window.BANKMATO1 = [
       "numeriskt"
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
-        "t": "<p>Ett tryckeri beskriver kostnaden för en specialbeställning med \\(K(x)=800e^{0{,}006x}\\) kr, där \\(x\\) är antalet tryckta exemplar och \\(0\\le x\\le300\\). I modellen behandlas \\(x\\) som en kontinuerlig variabel. Marginalkostnaden \\(K^{\\prime}(x)\\) anger hur snabbt kostnaden förändras per ytterligare exemplar.</p><p>Beräkna totalkostnaden för 100 exemplar.</p>",
+        "t": "<p>Ett tryckeri beskriver kostnaden för en specialbeställning med \\(K(x)=800e^{0{,}006x}\\) kr, där \\(x\\) är antalet tryckta exemplar och \\(0\\le x\\le300\\). Marginalkostnaden \\(K^{\\prime}(x)\\) anger hur snabbt kostnaden förändras per ytterligare exemplar.</p><p>Beräkna totalkostnaden för 100 exemplar.</p>",
         "kgInstruktion": "Avrunda till hela kronor.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=100\\)</p><div class=\"facit-matte\">\\[K(100)=800e^{0{,}6}\\approx1458\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1458 kr</p></div>",
         "ledtrad": "<p>Sätt in x = 100.</p>",
@@ -97072,7 +97074,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Ett tryckeri beskriver kostnaden för en specialbeställning med \\(K(x)=800e^{0{,}006x}\\) kr, där \\(x\\) är antalet tryckta exemplar och \\(0\\le x\\le300\\). I modellen behandlas \\(x\\) som en kontinuerlig variabel. Marginalkostnaden \\(K^{\\prime}(x)\\) anger hur snabbt kostnaden förändras per ytterligare exemplar.</p><p>Beräkna genomsnittskostnaden per exemplar vid en beställning på 100 exemplar.</p>",
+        "t": "<p>Ett tryckeri beskriver kostnaden för en specialbeställning med \\(K(x)=800e^{0{,}006x}\\) kr, där \\(x\\) är antalet tryckta exemplar och \\(0\\le x\\le300\\). Marginalkostnaden \\(K^{\\prime}(x)\\) anger hur snabbt kostnaden förändras per ytterligare exemplar.</p><p>Beräkna genomsnittskostnaden per exemplar vid en beställning på 100 exemplar.</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnitt = totalkostnad delat med antal</p><div class=\"facit-matte\">\\[\\frac{K(100)}{100}=8e^{0{,}6}\\approx14{,}58\\ \\text{kr/exemplar}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14,58 kr/exemplar</p></div>",
         "ledtrad": "<p>Fördela totalkostnaden på de 100 exemplaren.</p>",
@@ -97083,7 +97085,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Ett tryckeri beskriver kostnaden för en specialbeställning med \\(K(x)=800e^{0{,}006x}\\) kr, där \\(x\\) är antalet tryckta exemplar och \\(0\\le x\\le300\\). I modellen behandlas \\(x\\) som en kontinuerlig variabel. Marginalkostnaden \\(K^{\\prime}(x)\\) anger hur snabbt kostnaden förändras per ytterligare exemplar.</p><p>Beräkna marginalkostnaden vid 100 exemplar.</p>",
+        "t": "<p>Ett tryckeri beskriver kostnaden för en specialbeställning med \\(K(x)=800e^{0{,}006x}\\) kr, där \\(x\\) är antalet tryckta exemplar och \\(0\\le x\\le300\\). Marginalkostnaden \\(K^{\\prime}(x)\\) anger hur snabbt kostnaden förändras per ytterligare exemplar.</p><p>Beräkna marginalkostnaden vid 100 exemplar.</p>",
         "kgInstruktion": "Svara i kr/exemplar. Avrunda till två decimaler.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Marginalkostnad = derivatan</p><div class=\"facit-matte\">\\[K'(x)=800\\cdot0{,}006e^{0{,}006x}=4{,}8e^{0{,}006x}\\]</div></li><li><p class=\"facit-rubrik\">Vid 100 exemplar</p><div class=\"facit-matte\">\\[K'(100)=4{,}8e^{0{,}6}\\approx8{,}75\\]</div><p>Det är kostnaden för ett exemplar till, inte genomsnittet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,75 kr/exemplar</p></div>",
         "ledtrad": "<p>Derivera K och sätt sedan in x = 100.</p>",
@@ -97091,7 +97093,8 @@ window.BANKMATO1 = [
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1
-      }],
+      }
+    ],
     "ledtrad": "<p>a) Sätt in x = 100.</p><p>b) Fördela totalkostnaden på de 100 exemplaren.</p><p>c) Derivera K och sätt sedan in x = 100.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -97207,7 +97210,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "4/0/0",
-    "t": "<p>Antalet jästceller i en odling beskrivs av \\(N(t)=2e^{0{,}4t}\\) miljoner, där \\(t\\ge0\\) är tid i timmar. Under den period som undersöks finns tillräckligt med näring.</p><p>a) Siri löser ekvationen \\(2e^{0{,}4t}=20\\). Vilken fråga om odlingen besvarar eleven?</p><p>b) En annan elev löser \\(0{,}8e^{0{,}4t}=20\\). Vilken fråga om odlingen besvarar den eleven?</p><p>c) Vilken av de två händelserna inträffar först? Beräkna båda tidpunkterna med två decimaler i timmar och motivera.</p>",
+    "t": "<p>Antalet jästceller i en odling beskrivs av \\(N(t)=2e^{0{,}4t}\\) miljoner, där \\(t\\ge0\\) är tid i timmar. Under den period som undersöks finns tillräckligt med näring.</p><p>a) Siri löser ekvationen \\(2e^{0{,}4t}=20\\). Vilken fråga om odlingen besvarar Siri?</p><p>b) En annan elev löser \\(0{,}8e^{0{,}4t}=20\\). Vilken fråga om odlingen besvarar den eleven?</p><p>c) Vilken av de två händelserna inträffar först? Beräkna båda tidpunkterna med två decimaler i timmar och motivera.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänsterledet är \\(N(t)\\), antalet celler i miljoner</p><p>Eleven söker när antalet celler är 20 miljoner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> när odlingen innehåller 20 miljoner celler</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänsterledet är derivatan \\(N'(t)\\)</p><div class=\"facit-matte\">\\[N'(t)=2\\cdot0{,}4e^{0{,}4t}=0{,}8e^{0{,}4t}\\]</div><p>Eleven söker när antalet ökar med 20 miljoner celler per timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> när antalet ökar med 20 miljoner per timme</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet når 20 miljoner</p><div class=\"facit-matte\">\\[2e^{0{,}4t}=20\\quad\\Rightarrow\\quad t=\\frac{\\ln10}{0{,}4}\\approx5{,}76\\ \\text{h}\\]</div></li><li><p class=\"facit-rubrik\">Hastigheten når 20 miljoner/h</p><div class=\"facit-matte\">\\[0{,}8e^{0{,}4t}=20\\quad\\Rightarrow\\quad t=\\frac{\\ln25}{0{,}4}\\approx8{,}05\\ \\text{h}\\]</div></li><li><p class=\"facit-rubrik\">Jämför tiderna</p><p>20 miljoner celler nås först.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,76 h respektive 8,05 h</p></div></div>",
     "familj": "Derivata i exponentialmodeller",
     "geogebra": false,
@@ -97258,7 +97261,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Antalet jästceller i en odling beskrivs av \\(N(t)=2e^{0{,}4t}\\) miljoner, där \\(t\\ge0\\) är tid i timmar. Under den period som undersöks finns tillräckligt med näring.</p><p>Siri löser ekvationen \\(2e^{0{,}4t}=20\\). Vilken fråga om odlingen besvarar eleven?</p>",
+        "t": "<p>Antalet jästceller i en odling beskrivs av \\(N(t)=2e^{0{,}4t}\\) miljoner, där \\(t\\ge0\\) är tid i timmar. Under den period som undersöks finns tillräckligt med näring.</p><p>Siri löser ekvationen \\(2e^{0{,}4t}=20\\). Vilken fråga om odlingen besvarar Siri?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänsterledet är \\(N(t)\\), antalet celler i miljoner</p><p>Eleven söker när antalet celler är 20 miljoner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> när odlingen innehåller 20 miljoner celler</p></div>",
         "ledtrad": "<p>Läs vad N(t) mäter och vilken enhet det har.</p>",
         "niva": "E",
@@ -97286,7 +97289,10 @@ window.BANKMATO1 = [
         "traningsniva": 2,
         "arbetsinsats": 1,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["20 miljoner celler", "Ökning med 20 miljoner celler/h"]
+        "svarEtiketter": [
+          "20 miljoner celler",
+          "Ökning med 20 miljoner celler/h"
+        ]
       }
     ],
     "ledtrad": "<p>a) Läs vad N(t) mäter och vilken enhet det har.</p><p>b) Jämför vänsterledet med derivatan av N.</p><p>c) Lös båda ekvationerna och jämför tiderna.</p>",
@@ -98286,7 +98292,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/7/0",
-    "t": "<p>När ett filter startas beskrivs föroreningshalten av \\(C(t)=90e^{-0{,}08t}\\) mg/l, där \\(t\\ge0\\) mäts i minuter. Vattnet får släppas vidare först när halten är högst 30 mg/l och minskningens storlek samtidigt är högst 2 mg/(l·min).</p><p>a) När blir halten för första gången högst 30 mg/l?</p><p>b) Vilken är den tidigaste tidpunkt då båda kraven är uppfyllda?</p><p>c) En operatör vill dessutom kräva att minskningens storlek är minst 3 mg/(l·min). Kan detta krav vara uppfyllt samtidigt som halten är högst 30 mg/l? Motivera.</p>",
+    "t": "<p>När ett filter startas beskrivs föroreningshalten av \\(C(t)=90e^{-0{,}08t}\\) mg/l, där \\(t\\ge0\\) mäts i minuter. Vattnet får släppas vidare först när halten är högst 30 mg/l och minskningens storlek samtidigt är högst 2 mg/(l·min).</p><p>a) När blir halten för första gången högst 30 mg/l?</p><p>b) Vilken är den tidigaste tidpunkt då båda kraven är uppfyllda?</p><p>c) En operatör vill också kräva att minskningens storlek är minst 3 mg/(l·min). Kan detta krav vara uppfyllt samtidigt som halten är högst 30 mg/l? Motivera.</p>",
     "kgInstruktion": "Svara i minuter. Avrunda till två decimaler. Avrunda till två decimaler i minuter och förklara vilket krav som avgör.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halten högst 30</p><div class=\"facit-matte\">\\[90e^{-0{,}08t}\\le30\\quad\\Rightarrow\\quad t\\ge\\frac{\\ln3}{0{,}08}\\approx13{,}73\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13,73 min</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen: \\(-C'(t)=0{,}08C(t)\\)</p><div class=\"facit-matte\">\\[0{,}08C\\le2\\quad\\Rightarrow\\quad C\\le25\\ \\text{mg/l}\\]</div><p>Det kravet är strängare än 30 mg/l.</p></li><li><p class=\"facit-rubrik\">När blir halten 25?</p><div class=\"facit-matte\">\\[t=\\frac{\\ln(90/25)}{0{,}08}\\approx16{,}01\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16,01 min</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med \\(C\\le30\\) blir minskningen högst 2,4</p><div class=\"facit-matte\">\\[-C'=0{,}08C\\le2{,}4\\lt3\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Kraven kan inte gälla samtidigt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p></div></div>",
     "familj": "Exponentialmodeller med e och ln",
@@ -98324,7 +98330,8 @@ window.BANKMATO1 = [
       null
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "t": "<p>När ett filter startas beskrivs föroreningshalten av \\(C(t)=90e^{-0{,}08t}\\) mg/l, där \\(t\\ge0\\) mäts i minuter. Vattnet får släppas vidare först när halten är högst 30 mg/l och minskningens storlek samtidigt är högst 2 mg/(l·min).</p><p>När blir halten för första gången högst 30 mg/l?</p>",
         "kgInstruktion": "Svara i minuter. Avrunda till två decimaler.",
@@ -98348,14 +98355,15 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>När ett filter startas beskrivs föroreningshalten av \\(C(t)=90e^{-0{,}08t}\\) mg/l, där \\(t\\ge0\\) mäts i minuter. Vattnet får släppas vidare först när halten är högst 30 mg/l och minskningens storlek samtidigt är högst 2 mg/(l·min).</p><p>En operatör vill dessutom kräva att minskningens storlek är minst 3 mg/(l·min). Kan detta krav vara uppfyllt samtidigt som halten är högst 30 mg/l? Motivera.</p>",
+        "t": "<p>När ett filter startas beskrivs föroreningshalten av \\(C(t)=90e^{-0{,}08t}\\) mg/l, där \\(t\\ge0\\) mäts i minuter. Vattnet får släppas vidare först när halten är högst 30 mg/l och minskningens storlek samtidigt är högst 2 mg/(l·min).</p><p>En operatör vill också kräva att minskningens storlek är minst 3 mg/(l·min). Kan detta krav vara uppfyllt samtidigt som halten är högst 30 mg/l? Motivera.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med \\(C\\le30\\) blir minskningen högst 2,4</p><div class=\"facit-matte\">\\[-C'=0{,}08C\\le2{,}4\\lt3\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Kraven kan inte gälla samtidigt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p></div>",
         "ledtrad": "<p>Använd sambandet mellan halten och derivatans storlek.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3,
         "arbetsinsats": 2
-      }],
+      }
+    ],
     "ledtrad": "<p>a) Lös först ekvationen som ger gränsen och avgör åt vilket håll olikheten gäller.</p><p>b) Skriv även kravet på minskningshastigheten som ett krav på halten.</p><p>c) Använd sambandet mellan halten och derivatans storlek.</p>",
     "traningsniva": 3,
     "arbetsinsats": 3,
@@ -98476,7 +98484,7 @@ window.BANKMATO1 = [
     ],
     "niva": "A",
     "poang": "0/0/5",
-    "t": "<p>Två filter provas på olika vattenprover. Föroreningshalterna modelleras av \\(C_A(t)=120e^{-0{,}10t}\\) och \\(C_B(t)=90e^{-0{,}06t}\\) mg/l, där \\(t\\ge0\\) mäts i minuter. Med att ett filter minskar halten snabbare menas att dess minskning i mg/(l·min) är större.</p><p>a) Bestäm alla tidpunkter då prov A har lägre föroreningshalt än prov B, samtidigt som filter A minskar halten snabbare än filter B. Ange intervallets gränser med två decimaler och motivera vilka ändpunkter som ingår.</p><p>b) Förklara varför jämförelsen av enbart de procentuella minskningarna inte räcker för att avgöra vilket filter som minskar halten snabbast i mg/(l·min).</p>",
+    "t": "<p>Två filter provas på olika vattenprover. Föroreningshalterna modelleras av \\(C_A(t)=120e^{-0{,}10t}\\) och \\(C_B(t)=90e^{-0{,}06t}\\) mg/l, där \\(t\\ge0\\) mäts i minuter. Ett filter minskar halten snabbare än det andra om halten minskar med fler mg/(l·min).</p><p>a) Bestäm alla tidpunkter då prov A har lägre föroreningshalt än prov B, samtidigt som filter A minskar halten snabbare än filter B. Ange intervallets gränser med två decimaler och motivera vilka ändpunkter som ingår.</p><p>b) Förklara varför jämförelsen av enbart de procentuella minskningarna inte räcker för att avgöra vilket filter som minskar halten snabbast i mg/(l·min).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägre halt i A</p><div class=\"facit-matte\">\\[120e^{-0{,}10t}\\lt90e^{-0{,}06t}\\quad\\Rightarrow\\quad t\\gt\\frac{\\ln(4/3)}{0{,}04}\\approx7{,}19\\]</div></li><li><p class=\"facit-rubrik\">Snabbare minskning i A</p><div class=\"facit-matte\">\\[12e^{-0{,}10t}\\gt5{,}4e^{-0{,}06t}\\quad\\Rightarrow\\quad t\\lt\\frac{\\ln(12/5{,}4)}{0{,}04}\\approx19{,}96\\]</div></li><li><p class=\"facit-rubrik\">Båda kraven, utan ändpunkter</p><div class=\"facit-matte\">\\[7{,}19\\lt t\\lt19{,}96\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}19\\lt t\\lt19{,}96\\) min</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskning i mg/(l·min) = relativ hastighet · halt</p><div class=\"facit-matte\">\\[-C_A'=0{,}10C_A,\\qquad -C_B'=0{,}06C_B\\]</div></li><li><p class=\"facit-rubrik\">Halten spelar också roll</p><p>A har större procentuell minskning, men när halten i A blir låg blir minskningen i mg/(l·min) mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta minskningen beror också på halten.</p></div></div>",
     "familj": "Exponentialmodeller med e och ln",
     "geogebra": false,
@@ -98521,7 +98529,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Två filter provas på olika vattenprover. Föroreningshalterna modelleras av \\(C_A(t)=120e^{-0{,}10t}\\) och \\(C_B(t)=90e^{-0{,}06t}\\) mg/l, där \\(t\\ge0\\) mäts i minuter. Med att ett filter minskar halten snabbare menas att dess minskning i mg/(l·min) är större.</p><p>Bestäm tidsintervallet då A både har lägre halt och minskar halten snabbare än B. Ange först den nedre och sedan den övre gränsen, med två decimaler i minuter. Motivera om gränstidpunkterna ingår.</p>",
+        "t": "<p>Två filter provas på olika vattenprover. Föroreningshalterna modelleras av \\(C_A(t)=120e^{-0{,}10t}\\) och \\(C_B(t)=90e^{-0{,}06t}\\) mg/l, där \\(t\\ge0\\) mäts i minuter. Ett filter minskar halten snabbare än det andra om halten minskar med fler mg/(l·min).</p><p>Bestäm tidsintervallet då A både har lägre halt och minskar halten snabbare än B. Ange först den nedre och sedan den övre gränsen, med två decimaler i minuter. Motivera om gränstidpunkterna ingår.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägre halt i A</p><div class=\"facit-matte\">\\[120e^{-0{,}10t}\\lt90e^{-0{,}06t}\\quad\\Rightarrow\\quad t\\gt\\frac{\\ln(4/3)}{0{,}04}\\approx7{,}19\\]</div></li><li><p class=\"facit-rubrik\">Snabbare minskning i A</p><div class=\"facit-matte\">\\[12e^{-0{,}10t}\\gt5{,}4e^{-0{,}06t}\\quad\\Rightarrow\\quad t\\lt\\frac{\\ln(12/5{,}4)}{0{,}04}\\approx19{,}96\\]</div></li><li><p class=\"facit-rubrik\">Båda kraven, utan ändpunkter</p><div class=\"facit-matte\">\\[7{,}19\\lt t\\lt19{,}96\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}19\\lt t\\lt19{,}96\\) min</p></div>",
         "ledtrad": "<p>Skriv ett villkor för halterna och ett annat för minskningshastigheternas storlek.</p>",
         "niva": "A",
@@ -98529,11 +98537,14 @@ window.BANKMATO1 = [
         "traningsniva": 5,
         "arbetsinsats": 3,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Nedre gräns", "Övre gräns"]
+        "svarEtiketter": [
+          "Nedre gräns",
+          "Övre gräns"
+        ]
       },
       {
         "etikett": "b",
-        "t": "<p>Två filter provas på olika vattenprover. Föroreningshalterna modelleras av \\(C_A(t)=120e^{-0{,}10t}\\) och \\(C_B(t)=90e^{-0{,}06t}\\) mg/l, där \\(t\\ge0\\) mäts i minuter. Med att ett filter minskar halten snabbare menas att dess minskning i mg/(l·min) är större.</p><p>Förklara varför jämförelsen av enbart de procentuella minskningarna inte räcker för att avgöra vilket filter som minskar halten snabbast i mg/(l·min).</p>",
+        "t": "<p>Två filter provas på olika vattenprover. Föroreningshalterna modelleras av \\(C_A(t)=120e^{-0{,}10t}\\) och \\(C_B(t)=90e^{-0{,}06t}\\) mg/l, där \\(t\\ge0\\) mäts i minuter. Ett filter minskar halten snabbare än det andra om halten minskar med fler mg/(l·min).</p><p>Förklara varför jämförelsen av enbart de procentuella minskningarna inte räcker för att avgöra vilket filter som minskar halten snabbast i mg/(l·min).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskning i mg/(l·min) = relativ hastighet · halt</p><div class=\"facit-matte\">\\[-C_A'=0{,}10C_A,\\qquad -C_B'=0{,}06C_B\\]</div></li><li><p class=\"facit-rubrik\">Halten spelar också roll</p><p>A har större procentuell minskning, men när halten i A blir låg blir minskningen i mg/(l·min) mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta minskningen beror också på halten.</p></div>",
         "ledtrad": "<p>Vad multipliceras den relativa förändringshastigheten med?</p>",
         "niva": "A",
@@ -152284,5 +152295,1107 @@ window.BANKMATO1 = [
     "ledtrad": "<p>Bestäm b med sinussatsen och använd sedan areasatsen. Vad är sin 120°?</p>",
     "tillagd": "ma3 sinussatsen 2026-12-08",
     "kgInstruktion": "Svara exakt."
+  },
+  {
+    "id": "2.1378",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Antalet bakterier i en odling beskrivs av \\(N(t)=300e^{0{,}12t}\\), där \\(t\\) är tiden i timmar.</p><p>Hur många bakterier finns det efter 5 timmar?</p>",
+    "kgInstruktion": "Svara i hela bakterier.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=5\\) i \\(N(t)=300e^{0{,}12t}\\)</p><div class=\"facit-matte\">\\[N(5)=300e^{0{,}12\\cdot5}=300e^{0{,}6}\\]</div></li><li><p class=\"facit-rubrik\">Räknaren: \\(e^{0{,}6}\\approx1{,}822\\)</p><div class=\"facit-matte\">\\[N(5)\\approx546{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns cirka 547 bakterier.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 547,
+    "tolerans": 0.5,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in t = 5 i modellen.</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1379",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Fyra modeller beskriver hur en mängd förändras med tiden.</p><p>Vilken mängd ökar med flest procent per tidsenhet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I \\(Ce^{kt}\\) avgör \\(k\\) hur snabbt mängden ändras i procent</p><p>Startvärdet C påverkar inte den procentuella ökningen.</p></li><li><p class=\"facit-rubrik\">Störst \\(k\\) ger störst procentuell ökning</p><div class=\"facit-matte\">\\[k=0{,}3\\ \\text{är störst}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N(t)=50e^{0{,}3t}\\)</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(N(t)=50e^{0{,}3t}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(N(t)=200e^{0{,}1t}\\)",
+        "ratt": false,
+        "kommentar": "Startvärdet 200 är störst, men k = 0,1 är mindre än 0,3."
+      },
+      {
+        "txt": "\\(N(t)=400e^{-0{,}2t}\\)",
+        "ratt": false,
+        "kommentar": "Negativt k betyder att mängden minskar."
+      },
+      {
+        "txt": "\\(N(t)=50e^{0{,}3t}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(N(t)=100e^{0{,}05t}\\)",
+        "ratt": false,
+        "kommentar": "k = 0,05 är det minsta positiva k-värdet."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket tal i modellen bestämmer förändringen i procent?</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1380",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Massan av en isbit som smälter beskrivs av \\(m(t)=80e^{-0{,}05t}\\), där \\(m\\) är massan i gram och \\(t\\) tiden i minuter.</p><p>Hur stor är massan efter 10 minuter?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=10\\)</p><div class=\"facit-matte\">\\[m(10)=80e^{-0{,}05\\cdot10}=80e^{-0{,}5}\\]</div></li><li><p class=\"facit-rubrik\">Räknaren: \\(e^{-0{,}5}\\approx0{,}607\\)</p><div class=\"facit-matte\">\\[m(10)\\approx48{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan är \\(48{,}5\\) g.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 48.5,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "g",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Exponenten blir −0,05 · 10.</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1381",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Antalet invånare i en kommun beskrivs av \\(P(t)=24\\,000e^{0{,}04t}\\), där \\(t\\) är tiden i år.</p><p>Med hur många procent ökar antalet invånare varje år?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn per år är \\(e^{0{,}04}\\)</p><div class=\"facit-matte\">\\[P(t)=24\\,000\\cdot\\big(e^{0{,}04}\\big)^t\\]</div></li><li><p class=\"facit-rubrik\">Räknaren: \\(e^{0{,}04}\\approx1{,}0408\\)</p><p>Faktorn 1,0408 betyder en ökning med 4,08 % per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet ökar med \\(4{,}1\\) % per år.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.1,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv om modellen på formen C · aᵗ. Vad är a?</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1382",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En kopp te ställs i ett rum. Teets temperatur beskrivs av \\(T(t)=20+60e^{-0{,}1t}\\), där \\(T\\) mäts i °C och \\(t\\) i minuter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\" role=\"img\" aria-label=\"Grafen till T(t) = 20 + 60e^(−0,1t) för t mellan 0 och 40. Kurvan börjar i 80 och planar ut mot 20\" style=\"max-width:100%;height:auto\"><title>Grafen till T(t) = 20 + 60e^(−0,1t) för t mellan 0 och 40. Kurvan börjar i 80 och planar ut mot 20</title><rect width=\"360\" height=\"280\" fill=\"#fff\"/><line x1=\"120.0\" y1=\"240.0\" x2=\"120.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"240.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.0\" y1=\"240.0\" x2=\"268.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"240.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"190.7\" x2=\"342.0\" y2=\"190.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"141.3\" x2=\"342.0\" y2=\"141.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"92.0\" x2=\"342.0\" y2=\"92.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"42.7\" x2=\"342.0\" y2=\"42.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"343.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,240.0 343.0,244.1 343.0,235.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"120.0\" y1=\"236.0\" x2=\"120.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"236.0\" x2=\"194.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"268.0\" y1=\"236.0\" x2=\"268.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"236.0\" x2=\"342.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"190.7\" x2=\"50.0\" y2=\"190.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"141.3\" x2=\"50.0\" y2=\"141.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"92.0\" x2=\"50.0\" y2=\"92.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"42.7\" x2=\"50.0\" y2=\"42.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"231.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">t</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">T</text><line x1=\"46.0\" y1=\"190.7\" x2=\"342.0\" y2=\"190.7\" stroke=\"#526777\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polyline points=\"46.0,42.7 47.2,45.1 48.5,47.5 49.7,49.9 50.9,52.2 52.2,54.5 53.4,56.8 54.6,59.0 55.9,61.1 57.1,63.3 58.3,65.4 59.6,67.5 60.8,69.5 62.0,71.5 63.3,73.5 64.5,75.4 65.7,77.3 67.0,79.2 68.2,81.0 69.4,82.8 70.7,84.6 71.9,86.4 73.1,88.1 74.4,89.8 75.6,91.5 76.8,93.1 78.1,94.7 79.3,96.3 80.5,97.9 81.8,99.4 83.0,100.9 84.2,102.4 85.5,103.8 86.7,105.3 87.9,106.7 89.2,108.1 90.4,109.4 91.6,110.8 92.9,112.1 94.1,113.4 95.3,114.7 96.6,115.9 97.8,117.2 99.0,118.4 100.3,119.6 101.5,120.8 102.7,121.9 104.0,123.0 105.2,124.2 106.4,125.3 107.7,126.3 108.9,127.4 110.1,128.5 111.4,129.5 112.6,130.5 113.8,131.5 115.1,132.5 116.3,133.4 117.5,134.4 118.8,135.3 120.0,136.2 121.2,137.1 122.5,138.0 123.7,138.9 124.9,139.7 126.2,140.6 127.4,141.4 128.6,142.2 129.9,143.0 131.1,143.8 132.3,144.6 133.6,145.3 134.8,146.1 136.0,146.8 137.3,147.6 138.5,148.3 139.7,149.0 141.0,149.7 142.2,150.3 143.4,151.0 144.7,151.7 145.9,152.3 147.1,152.9 148.4,153.6 149.6,154.2 150.8,154.8 152.1,155.4 153.3,156.0 154.5,156.5 155.8,157.1 157.0,157.6 158.2,158.2 159.5,158.7 160.7,159.3 161.9,159.8 163.2,160.3 164.4,160.8 165.6,161.3 166.9,161.8 168.1,162.2 169.3,162.7 170.6,163.2 171.8,163.6 173.0,164.1 174.3,164.5 175.5,164.9 176.7,165.4 178.0,165.8 179.2,166.2 180.4,166.6 181.7,167.0 182.9,167.4 184.1,167.8 185.4,168.2 186.6,168.5 187.8,168.9 189.1,169.3 190.3,169.6 191.5,170.0 192.8,170.3 194.0,170.6 195.2,171.0 196.5,171.3 197.7,171.6 198.9,171.9 200.2,172.2 201.4,172.5 202.6,172.8 203.9,173.1 205.1,173.4 206.3,173.7 207.6,174.0 208.8,174.3 210.0,174.5 211.3,174.8 212.5,175.1 213.7,175.3 215.0,175.6 216.2,175.8 217.4,176.1 218.7,176.3 219.9,176.6 221.1,176.8 222.4,177.0 223.6,177.2 224.8,177.5 226.1,177.7 227.3,177.9 228.5,178.1 229.8,178.3 231.0,178.5 232.2,178.7 233.5,178.9 234.7,179.1 235.9,179.3 237.2,179.5 238.4,179.7 239.6,179.9 240.9,180.0 242.1,180.2 243.3,180.4 244.6,180.6 245.8,180.7 247.0,180.9 248.3,181.0 249.5,181.2 250.7,181.4 252.0,181.5 253.2,181.7 254.4,181.8 255.7,182.0 256.9,182.1 258.1,182.2 259.4,182.4 260.6,182.5 261.8,182.7 263.1,182.8 264.3,182.9 265.5,183.0 266.8,183.2 268.0,183.3 269.2,183.4 270.5,183.5 271.7,183.7 272.9,183.8 274.2,183.9 275.4,184.0 276.6,184.1 277.9,184.2 279.1,184.3 280.3,184.4 281.6,184.5 282.8,184.6 284.0,184.7 285.3,184.8 286.5,184.9 287.7,185.0 289.0,185.1 290.2,185.2 291.4,185.3 292.7,185.4 293.9,185.5 295.1,185.6 296.4,185.6 297.6,185.7 298.8,185.8 300.1,185.9 301.3,186.0 302.5,186.0 303.8,186.1 305.0,186.2 306.2,186.3 307.5,186.3 308.7,186.4 309.9,186.5 311.2,186.6 312.4,186.6 313.6,186.7 314.9,186.8 316.1,186.8 317.3,186.9 318.6,186.9 319.8,187.0 321.0,187.1 322.3,187.1 323.5,187.2 324.7,187.2 326.0,187.3 327.2,187.4 328.4,187.4 329.7,187.5 330.9,187.5 332.1,187.6 333.4,187.6 334.6,187.7 335.8,187.7 337.1,187.8 338.3,187.8 339.5,187.9 340.8,187.9 342.0,188.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"120.0\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><text x=\"194.0\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><text x=\"268.0\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><text x=\"342.0\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><text x=\"38.0\" y=\"195.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><text x=\"38.0\" y=\"145.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><text x=\"38.0\" y=\"96.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60</text><text x=\"38.0\" y=\"47.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">80</text></svg></span><p>Vilken temperatur närmar sig teet efter lång tid?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När \\(t\\) blir stort går \\(e^{-0{,}1t}\\) mot 0</p><div class=\"facit-matte\">\\[T(t)\\to20+60\\cdot0=20\\]</div></li><li><p class=\"facit-rubrik\">Grafen planar ut mot den streckade linjen</p><p>Teet får till slut rummets temperatur, 20 °C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 °C</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "20 °C",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "80 °C",
+        "ratt": false,
+        "kommentar": "Det är temperaturen vid t = 0, när teet hälls upp."
+      },
+      {
+        "txt": "60 °C",
+        "ratt": false,
+        "kommentar": "Talet 60 är skillnaden mellan teets och rummets temperatur från början."
+      },
+      {
+        "txt": "20 °C",
+        "ratt": true
+      },
+      {
+        "txt": "0 °C",
+        "ratt": false,
+        "kommentar": "Exponentialtermen går mot 0, men talet 20 finns kvar."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad händer med e^(−0,1t) när t blir mycket stort?</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1383",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Värdet på en bil beskrivs av \\(V(t)=180\\,000e^{-0{,}15t}\\), där \\(V\\) är värdet i kronor och \\(t\\) tiden i år efter köpet. Det gäller att \\(V(3)\\approx115\\,000\\).</p><p>Vad betyder \\(V(3)\\approx115\\,000\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(V(3)\\) är värdet när \\(t=3\\)</p><p>t är tiden i år efter köpet, och V är värdet i kronor.</p></li><li><p class=\"facit-rubrik\">Räkna efter: \\(180\\,000e^{-0{,}45}\\approx114\\,800\\)</p><p>Bilen är värd cirka 115 000 kr tre år efter köpet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 3 år är bilen värd cirka 115 000 kr.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Efter 3 år är bilen värd cirka 115 000 kr.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Bilen tappar 115 000 kr på 3 år.",
+        "ratt": false,
+        "kommentar": "V(3) är värdet efter 3 år, inte hur mycket värdet har minskat."
+      },
+      {
+        "txt": "Bilen tappar 115 000 kr per år.",
+        "ratt": false,
+        "kommentar": "Hur snabbt värdet ändras ges av derivatan, inte av V(3)."
+      },
+      {
+        "txt": "Efter 3 år är bilen värd cirka 115 000 kr.",
+        "ratt": true
+      },
+      {
+        "txt": "Efter 115 000 år är bilen värd 3 kr.",
+        "ratt": false,
+        "kommentar": "Talet 3 är tiden i år och 115 000 är värdet."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad står t för, och vad står V(t) för?</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1384",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett lands befolkning beskrivs av \\(P(t)=2{,}4e^{0{,}012t}\\), där \\(P\\) är antalet miljoner invånare och \\(t\\) tiden i år från 2025.</p><p>Hur många miljoner invånare har landet år 2035 enligt modellen?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">År 2035 är \\(t=10\\)</p><div class=\"facit-matte\">\\[P(10)=2{,}4e^{0{,}012\\cdot10}=2{,}4e^{0{,}12}\\]</div></li><li><p class=\"facit-rubrik\">Räknaren: \\(e^{0{,}12}\\approx1{,}1275\\)</p><div class=\"facit-matte\">\\[P(10)\\approx2{,}71\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Landet har cirka \\(2{,}7\\) miljoner invånare.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2.7,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur många år efter 2025 är 2035?</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1385",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Temperaturen hos en kopp kaffe beskrivs av \\(T(t)=22+68e^{-0{,}08t}\\), där \\(T\\) mäts i °C och \\(t\\) i minuter.</p><p>Vilken temperatur har kaffet när det hälls upp?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kaffet hälls upp vid \\(t=0\\), och \\(e^0=1\\)</p><div class=\"facit-matte\">\\[T(0)=22+68\\cdot e^{0}=22+68\\cdot1\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop rummets temperatur och skillnaden från början</p><div class=\"facit-matte\">\\[T(0)=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kaffet är 90 °C.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 90,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°C",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket värde har t när kaffet hälls upp?</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1386",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Koncentrationen av ett läkemedel i blodet beskrivs av \\(C(t)=8e^{-0{,}3t}\\), där \\(C\\) mäts i mg/l och \\(t\\) är tiden i timmar efter att tabletten tagits.</p><p>Hur hög är koncentrationen två timmar efter att tabletten tagits?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=2\\)</p><div class=\"facit-matte\">\\[C(2)=8e^{-0{,}3\\cdot2}=8e^{-0{,}6}\\]</div></li><li><p class=\"facit-rubrik\">Räknaren: \\(e^{-0{,}6}\\approx0{,}549\\)</p><div class=\"facit-matte\">\\[C(2)\\approx4{,}39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koncentrationen är \\(4{,}4\\) mg/l.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.4,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "mg/l",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in t = 2 i modellen.</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1387",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lufttrycket \\(p\\) kPa på höjden \\(h\\) km över havet beskrivs av \\(p(h)=101e^{-0{,}12h}\\).</p><p>Hur högt är lufttrycket på toppen av ett 3 km högt berg?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(h=3\\)</p><div class=\"facit-matte\">\\[p(3)=101e^{-0{,}12\\cdot3}=101e^{-0{,}36}\\]</div></li><li><p class=\"facit-rubrik\">Räknaren: \\(e^{-0{,}36}\\approx0{,}698\\)</p><div class=\"facit-matte\">\\[p(3)\\approx70{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lufttrycket är \\(70{,}5\\) kPa.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 70.5,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kPa",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Höjden mäts i km. Vilket värde ska h ha?</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1388",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En mängd minskar med 5 % per år. Från början är mängden 100 g.</p><p>Vilken modell beskriver mängden efter \\(t\\) år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskning med 5 % ger förändringsfaktorn 0,95</p><div class=\"facit-matte\">\\[1-0{,}05=0{,}95\\]</div></li><li><p class=\"facit-rubrik\">Exponentialmodell: \\(M(t)=C\\cdot a^t\\)</p><div class=\"facit-matte\">\\[M(t)=100\\cdot0{,}95^t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(M(t)=100\\cdot0{,}95^t\\)</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(M(t)=100\\cdot0{,}95^t\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(M(t)=100e^{-5t}\\)",
+        "ratt": false,
+        "kommentar": "Med k = −5 minskar mängden med över 99 % per år."
+      },
+      {
+        "txt": "\\(M(t)=100\\cdot1{,}05^t\\)",
+        "ratt": false,
+        "kommentar": "Faktorn 1,05 betyder en ökning med 5 %."
+      },
+      {
+        "txt": "\\(M(t)=100\\cdot0{,}95^t\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(M(t)=100-5t\\)",
+        "ratt": false,
+        "kommentar": "Det är en linjär modell där mängden minskar med 5 g per år, inte med 5 %."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken förändringsfaktor hör till en minskning med 5 %?</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1389",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Mängden av ett ämne beskrivs av \\(M(t)=M_0e^{-0{,}07t}\\), där \\(M_0\\) är mängden från början och \\(t\\) tiden i timmar.</p><p>Hur många procent av ämnet finns kvar efter 10 timmar?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som finns kvar är \\(\\frac{M(10)}{M_0}\\)</p><div class=\"facit-matte\">\\[\\frac{M_0e^{-0{,}07\\cdot10}}{M_0}=e^{-0{,}7}\\]</div></li><li><p class=\"facit-rubrik\">Räknaren: \\(e^{-0{,}7}\\approx0{,}4966\\)</p><p>Det är 49,66 % av den ursprungliga mängden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns \\(49{,}7\\) % kvar.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 49.7,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Du behöver inte veta M₀. Dela M(10) med M₀.</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1390",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Massan av ett radioaktivt ämne beskrivs av \\(M(t)=50e^{-0{,}1t}\\), där \\(M\\) mäts i gram och \\(t\\) i timmar.</p><p>Efter hur lång tid återstår 25 g?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationen och dela med 50</p><div class=\"facit-matte\">\\[50e^{-0{,}1t}=25\\quad\\Rightarrow\\quad e^{-0{,}1t}=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden: \\(e^{x}=a\\iff x=\\ln a\\)</p><div class=\"facit-matte\">\\[-0{,}1t=\\ln0{,}5\\quad\\Rightarrow\\quad t=\\frac{\\ln0{,}5}{-0{,}1}\\approx6{,}93\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter \\(6{,}9\\) timmar återstår 25 g.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.9,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "h",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela båda leden med 50 innan du logaritmerar.</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1391",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Antalet bakterier i en odling beskrivs av \\(N(t)=500e^{0{,}3t}\\), där \\(t\\) är tiden i timmar.</p><p>Hur snabbt ökar antalet bakterier efter 2 timmar?</p>",
+    "kgInstruktion": "Svara i hela bakterier per timme.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D\\big(Ce^{kt}\\big)=kCe^{kt}\\)</p><div class=\"facit-matte\">\\[N'(t)=0{,}3\\cdot500e^{0{,}3t}=150e^{0{,}3t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=2\\)</p><div class=\"facit-matte\">\\[N'(2)=150e^{0{,}6}\\approx273\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet ökar med cirka 273 bakterier per timme.</p></div>",
+    "familj": "Derivata i exponentialmodeller",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 273,
+    "tolerans": 0.5,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur snabbt något ändras ges av derivatan.</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1392",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Antalet celler i en odling fördubblas på 5 timmar. Antalet beskrivs av \\(N(t)=Ce^{kt}\\), där \\(t\\) är tiden i timmar.</p><p>Bestäm \\(k\\).</p>",
+    "kgInstruktion": "Svara med tre decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter 5 timmar är antalet \\(2C\\)</p><div class=\"facit-matte\">\\[Ce^{5k}=2C\\quad\\Rightarrow\\quad e^{5k}=2\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden: \\(e^{x}=a\\iff x=\\ln a\\)</p><div class=\"facit-matte\">\\[5k=\\ln2\\quad\\Rightarrow\\quad k=\\frac{\\ln2}{5}\\approx0{,}139\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}139\\)</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.139,
+    "tolerans": 0.0005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Du behöver inte veta C. Vad är N(5) uttryckt i C?</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1393",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Två föreningar har medlemsantalen \\(A(t)=2000e^{0{,}05t}\\) och \\(B(t)=1500e^{0{,}08t}\\), där \\(t\\) är tiden i år.</p><p>Efter hur lång tid har föreningarna lika många medlemmar?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(A(t)=B(t)\\) och samla potenserna</p><div class=\"facit-matte\">\\[\\frac{2000}{1500}=\\frac{e^{0{,}08t}}{e^{0{,}05t}}=e^{0{,}03t}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden: \\(e^{x}=a\\iff x=\\ln a\\)</p><div class=\"facit-matte\">\\[0{,}03t=\\ln\\frac43\\quad\\Rightarrow\\quad t\\approx9{,}59\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter \\(9{,}6\\) år.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9.6,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "år",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela båda leden med 1500 och med e^(0,05t).</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1394",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett belopp på ett sparkonto ökar med 3 % per år. Beloppet ska skrivas \\(K(t)=K_0e^{kt}\\), där \\(t\\) är tiden i år.</p><p>Bestäm \\(k\\).</p>",
+    "kgInstruktion": "Svara med fyra decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökning med 3 % per år ger faktorn 1,03</p><div class=\"facit-matte\">\\[e^{k}=1{,}03\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden: \\(e^{x}=a\\iff x=\\ln a\\)</p><div class=\"facit-matte\">\\[k=\\ln1{,}03\\approx0{,}0296\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}0296\\)</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.0296,
+    "tolerans": 5e-05,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Faktorn per år ska vara densamma i båda skrivsätten: eᵏ = ?</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1395",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Antalet jästceller beskrivs av \\(N(t)=100e^{0{,}5t}\\) miljoner, där \\(t\\) är tiden i timmar.</p><p>Hur stor är den genomsnittliga ökningen per timme under de två första timmarna?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringshastighet: \\(\\frac{\\Delta N}{\\Delta t}=\\frac{N(2)-N(0)}{2-0}\\)</p><div class=\"facit-matte\">\\[N(2)=100e^{1}\\approx271{,}8\\qquad N(0)=100\\]</div></li><li><p class=\"facit-rubrik\">Dela ökningen med tiden</p><div class=\"facit-matte\">\\[\\frac{271{,}8-100}{2}\\approx85{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet ökar i genomsnitt med 85,9 miljoner per timme.</p></div>",
+    "familj": "Derivata i exponentialmodeller",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 85.9,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Genomsnittlig ökning är ändringskvoten, inte derivatan.</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1396",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Temperaturen hos en kastrull med soppa beskrivs av \\(T(t)=20+70e^{-0{,}1t}\\), där \\(T\\) mäts i °C och \\(t\\) i minuter.</p><p>Efter hur lång tid är soppan 40 °C?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra bort 20 och dela med 70</p><div class=\"facit-matte\">\\[20+70e^{-0{,}1t}=40\\quad\\Rightarrow\\quad e^{-0{,}1t}=\\frac{20}{70}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden: \\(e^{x}=a\\iff x=\\ln a\\)</p><div class=\"facit-matte\">\\[-0{,}1t=\\ln\\frac27\\quad\\Rightarrow\\quad t\\approx12{,}53\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter \\(12{,}5\\) minuter.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12.5,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "min",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Få exponentialtermen ensam på ena sidan innan du logaritmerar.</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1397",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Värdet på en båt beskrivs av \\(V(t)=250\\,000e^{-0{,}2t}\\), där \\(V\\) är värdet i kronor och \\(t\\) tiden i år efter köpet.</p><p>Hur snabbt minskar värdet tre år efter köpet?</p>",
+    "kgInstruktion": "Svara i hela kronor per år.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D\\big(Ce^{kt}\\big)=kCe^{kt}\\)</p><div class=\"facit-matte\">\\[V'(t)=-0{,}2\\cdot250\\,000e^{-0{,}2t}=-50\\,000e^{-0{,}2t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=3\\)</p><div class=\"facit-matte\">\\[V'(3)=-50\\,000e^{-0{,}6}\\approx-27\\,441\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet minskar med cirka 27 441 kr per år.</p></div>",
+    "familj": "Derivata i exponentialmodeller",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 27441,
+    "tolerans": 0.5,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivatan är negativ. Hur snabbt värdet minskar är derivatans belopp.</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1398",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ljuset i en sjö blir svagare ju djupare man kommer. Ljusstyrkan på djupet \\(x\\) m är \\(I(x)=I_0e^{-0{,}3x}\\), där \\(I_0\\) är ljusstyrkan vid ytan.</p><p>På vilket djup är ljusstyrkan 10 % av den vid ytan?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">10 % av ytans ljus är \\(0{,}1I_0\\)</p><div class=\"facit-matte\">\\[I_0e^{-0{,}3x}=0{,}1I_0\\quad\\Rightarrow\\quad e^{-0{,}3x}=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden: \\(e^{x}=a\\iff x=\\ln a\\)</p><div class=\"facit-matte\">\\[-0{,}3x=\\ln0{,}1\\quad\\Rightarrow\\quad x\\approx7{,}68\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> På djupet \\(7{,}7\\) m.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7.7,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv 10 % av I₀ som 0,1 · I₀. Då försvinner I₀.</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1399",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Antalet bakterier beskrivs av \\(N(t)=500e^{0{,}3t}\\), där \\(t\\) är tiden i timmar.</p><p>Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D\\big(Ce^{kt}\\big)=kCe^{kt}\\)</p><div class=\"facit-matte\">\\[N'(t)=0{,}3\\cdot500e^{0{,}3t}=0{,}3\\cdot N(t)\\]</div></li><li><p class=\"facit-rubrik\">Ökningen per timme i procent ges av \\(e^{0{,}3}\\approx1{,}35\\)</p><p>Antalet ökar med cirka 35 % per timme, inte 30 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ökningstakten är hela tiden 30 % av antalet.</p></div>",
+    "familj": "Derivata i exponentialmodeller",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Ökningstakten är hela tiden 30 % av antalet.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Antalet ökar med 30 % varje timme.",
+        "ratt": false,
+        "kommentar": "Förändringsfaktorn per timme är e^0,3 ≈ 1,35. Det är en ökning med cirka 35 %."
+      },
+      {
+        "txt": "Antalet ökar med 150 bakterier varje timme.",
+        "ratt": false,
+        "kommentar": "150 är ökningstakten vid t = 0. Den växer sedan med antalet."
+      },
+      {
+        "txt": "Ökningstakten är hela tiden 30 % av antalet.",
+        "ratt": true
+      },
+      {
+        "txt": "Antalet fördubblas varje timme.",
+        "ratt": false,
+        "kommentar": "Då skulle faktorn per timme vara 2, men e^0,3 ≈ 1,35."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera och jämför N′(t) med N(t).</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1400",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Energianvändningen i ett hus beskrivs av \\(E(t)=5000\\cdot0{,}92^t\\) kWh, där \\(t\\) är tiden i år. Modellen ska skrivas \\(E(t)=5000e^{kt}\\).</p><p>Bestäm \\(k\\).</p>",
+    "kgInstruktion": "Svara med fyra decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn per år ska vara densamma</p><div class=\"facit-matte\">\\[e^{k}=0{,}92\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden: \\(e^{x}=a\\iff x=\\ln a\\)</p><div class=\"facit-matte\">\\[k=\\ln0{,}92\\approx-0{,}0834\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx-0{,}0834\\)</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -0.0834,
+    "tolerans": 5e-05,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken faktor per år ger 0,92ᵗ? Sätt eᵏ lika med den.</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1401",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Tabellen visar antalet besökare på ett museum.</p><table class=\"data\" style=\"width:100%;max-width:280px\"><thead><tr><th scope=\"col\">År</th><th scope=\"col\">Antal besökare</th></tr></thead><tbody><tr><td style=\"white-space:nowrap;text-align:right\">2017</td><td style=\"white-space:nowrap;text-align:right\">4 200</td></tr><tr><td style=\"white-space:nowrap;text-align:right\">2022</td><td style=\"white-space:nowrap;text-align:right\">5 600</td></tr></tbody></table><p>Antalet antas öka exponentiellt enligt \\(N(t)=4200e^{kt}\\), där \\(t\\) är antalet år efter 2017.</p><p>Hur många besökare har museet år 2030 enligt modellen?</p>",
+    "kgInstruktion": "Svara i hela tiotal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(k\\) ur värdet år 2022, då \\(t=5\\)</p><div class=\"facit-matte\">\\[4200e^{5k}=5600\\quad\\Rightarrow\\quad k=\\frac{\\ln(5600/4200)}{5}\\approx0{,}05754\\]</div></li><li><p class=\"facit-rubrik\">År 2030 är \\(t=13\\)</p><div class=\"facit-matte\">\\[N(13)=4200e^{0{,}05754\\cdot13}\\approx8870\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Museet har cirka 8 870 besökare år 2030.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8870,
+    "tolerans": 10,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först k med hjälp av år 2022.</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1402",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Antalet medlemmar i en förening beskrivs av \\(N(t)=1000e^{0{,}1t}\\), där \\(t\\) är tiden i år. Kim gör en enklare prognos: hon antar att antalet ökar lika mycket varje år som det gör vid \\(t=0\\).</p><p>Hur många fler medlemmar ger exponentialmodellen än Kims prognos efter 5 år?</p>",
+    "kgInstruktion": "Svara i hela medlemmar.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningstakten vid start: \\(N'(t)=100e^{0{,}1t}\\)</p><div class=\"facit-matte\">\\[N'(0)=100\\quad\\Rightarrow\\quad\\text{Kim: }1000+100\\cdot5=1500\\]</div></li><li><p class=\"facit-rubrik\">Exponentialmodellen efter 5 år</p><div class=\"facit-matte\">\\[N(5)=1000e^{0{,}5}\\approx1648{,}7\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mellan modellerna</p><div class=\"facit-matte\">\\[1648{,}7-1500\\approx149\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Exponentialmodellen ger 149 fler medlemmar.</p></div>",
+    "familj": "Derivata i exponentialmodeller",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 149,
+    "tolerans": 0.5,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kims prognos är en rät linje med lutningen N′(0).</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1403",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En tekopp ställs i ett rum som håller 20 °C. Temperaturen beskrivs av \\(T(t)=20+75e^{-kt}\\), där \\(t\\) är tiden i minuter. Efter 10 minuter är teet 60 °C.</p><p>Efter hur lång tid är teet 30 °C?</p>",
+    "kgInstruktion": "Svara i hela minuter.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(k\\) ur \\(T(10)=60\\)</p><div class=\"facit-matte\">\\[75e^{-10k}=40\\quad\\Rightarrow\\quad k=\\frac{\\ln(75/40)}{10}\\approx0{,}0629\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(T(t)=30\\)</p><div class=\"facit-matte\">\\[75e^{-kt}=10\\quad\\Rightarrow\\quad t=\\frac{\\ln7{,}5}{k}\\approx32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Teet är 30 °C efter cirka 32 minuter.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 32,
+    "tolerans": 0.5,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "min",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm k först. Dra bort rummets temperatur innan du logaritmerar.</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1404",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Halveringstiden för ett ämne i kroppen är 8 timmar.</p><p>Med hur många procent minskar mängden varje timme?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn per timme \\(a\\) uppfyller \\(a^8=0{,}5\\)</p><div class=\"facit-matte\">\\[a=0{,}5^{1/8}\\approx0{,}9170\\]</div></li><li><p class=\"facit-rubrik\">Minskningen är \\(1-a\\)</p><div class=\"facit-matte\">\\[1-0{,}9170=0{,}0830=8{,}3\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mängden minskar med \\(8{,}3\\) % per timme.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8.3,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken faktor per timme ger hälften efter 8 timmar?</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1405",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Två bakteriestammar växer enligt \\(A(t)=500e^{0{,}3t}\\) och \\(B(t)=2000e^{0{,}1t}\\), där \\(t\\) är tiden i timmar.</p><p>Från vilken tidpunkt ökar stam A snabbare än stam B?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D\\big(Ce^{kt}\\big)=kCe^{kt}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&A'(t)=150e^{0{,}3t}\\\\&B'(t)=200e^{0{,}1t}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(A'(t)=B'(t)\\) och logaritmera</p><div class=\"facit-matte\">\\[e^{0{,}2t}=\\frac{200}{150}\\quad\\Rightarrow\\quad t=\\frac{\\ln(4/3)}{0{,}2}\\approx1{,}44\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från \\(t\\approx1{,}4\\) timmar.</p></div>",
+    "familj": "Derivata i exponentialmodeller",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.4,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "h",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Det är ökningstakterna som ska jämföras, inte antalen.</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1406",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En patient tar 200 mg av ett läkemedel var åttonde timme. Mängden av en dos minskar enligt \\(M(t)=200e^{-0{,}1t}\\), där \\(t\\) är tiden i timmar efter dosen.</p><p>Hur mycket läkemedel finns i kroppen direkt efter den tredje dosen?</p>",
+    "kgInstruktion": "Svara i hela milligram.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första dosen har funnits i 16 timmar och den andra i 8 timmar</p><div class=\"facit-matte\">\\[\\begin{aligned}&M(16)=200e^{-1{,}6}\\approx40{,}4\\text{ mg}\\\\&M(8)=200e^{-0{,}8}\\approx89{,}9\\text{ mg}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop med den nya dosen: \\(200+M(8)+M(16)\\)</p><div class=\"facit-matte\">\\[200+89{,}9+40{,}4\\approx330\\text{ mg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns cirka 330 mg i kroppen.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 330,
+    "tolerans": 0.5,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "mg",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Hur länge har varje tidigare dos funnits i kroppen?</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1407",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En mängd växer exponentiellt och fördubblas på 6 timmar.</p><p>Hur lång tid tar det för mängden att tredubblas?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fördubblingen ger \\(k\\) i \\(N(t)=Ce^{kt}\\)</p><div class=\"facit-matte\">\\[e^{6k}=2\\quad\\Rightarrow\\quad k=\\frac{\\ln2}{6}\\]</div></li><li><p class=\"facit-rubrik\">Tredubbling: \\(e^{kt}=3\\)</p><div class=\"facit-matte\">\\[t=\\frac{\\ln3}{k}=\\frac{6\\ln3}{\\ln2}\\approx9{,}51\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mängden tredubblas på \\(9{,}5\\) timmar.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9.5,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "h",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bestäm k ur fördubblingstiden. Lös sedan e^(kt) = 3.</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1408",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En population växer med 6 % per år och beskrivs av \\(P(t)=Ce^{kt}\\), där \\(t\\) är tiden i år. Vid \\(t=0\\) ökar populationen med 900 individer per år.</p><p>Bestäm \\(C\\).</p>",
+    "kgInstruktion": "Svara i hela hundratal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökning med 6 % per år</p><div class=\"facit-matte\">\\[e^{k}=1{,}06\\quad\\Rightarrow\\quad k=\\ln1{,}06\\approx0{,}05827\\]</div></li><li><p class=\"facit-rubrik\">Ökningstakten vid start: \\(P'(0)=kC\\)</p><div class=\"facit-matte\">\\[kC=900\\quad\\Rightarrow\\quad C=\\frac{900}{0{,}05827}\\approx15\\,400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C\\approx15\\,400\\) individer</p></div>",
+    "familj": "Derivata i exponentialmodeller",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 15400,
+    "tolerans": 50,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bestäm k ur procentökningen. Vad är P′(0) uttryckt i C och k?</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "2.1409",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Halveringstiden för kol-14 är 5730 år. I ett trästycke från en utgrävning finns 70 % kvar av den kol-14 som fanns när trädet levde.</p><p>Hur gammalt är trästycket?</p>",
+    "kgInstruktion": "Svara i hela tiotal år.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(k\\) i \\(M(t)=M_0e^{-kt}\\) ur halveringstiden</p><div class=\"facit-matte\">\\[e^{-5730k}=0{,}5\\quad\\Rightarrow\\quad k=\\frac{\\ln2}{5730}\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(e^{-kt}=0{,}7\\)</p><div class=\"facit-matte\">\\[t=\\frac{\\ln(1/0{,}7)}{k}=\\frac{5730\\ln(1/0{,}7)}{\\ln2}\\approx2950\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Trästycket är cirka 2 950 år gammalt.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2950,
+    "tolerans": 5,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "år",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bestäm k ur halveringstiden. Vilken andel finns kvar?</p>",
+    "tillagd": "ma3 exp_tillampningar 2026-12-08"
   }
 ];

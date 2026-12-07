@@ -34648,12 +34648,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "samma tal i Celsius och Fahrenheit",
     "t": "<p>Sambandet mellan temperatur i Fahrenheit och Celsius är \\(F=1{,}8C+32\\). Vid vilken temperatur visar båda skalorna samma tal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma tal på båda skalorna betyder \\(F=C\\)</p><div class=\"facit-matte\">\\[C=1{,}8C+32\\]</div></li><li><p class=\"facit-rubrik\">Samla C-termerna</p><div class=\"facit-matte\">\\[-0{,}8C=32\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(-0{,}8\\)</p><div class=\"facit-matte\">\\[C=-40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-40\\) grader</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma tal på båda skalorna betyder \\(F=C\\)</p><div class=\"facit-matte\">\\[C=1{,}8C+32\\]</div></li><li><p class=\"facit-rubrik\">Samla C-termerna</p><div class=\"facit-matte\">\\[-0{,}8C=32\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med \\(-0{,}8\\)</p><div class=\"facit-matte\">\\[C=\\frac{32}{-0{,}8}=-40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-40\\) grader</p></div>",
     "familj": "Växla mellan text, graf och formel",
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,

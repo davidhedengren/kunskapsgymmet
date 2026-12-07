@@ -11487,7 +11487,7 @@ window.BANKMATF1 = [
     "typ": "bestäm rest",
     "poang": "2/0/0",
     "t": "<p>Bestäm resten när 347 divideras med 12.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Byt varje tal mot dess rest modulo det givna talet.</p></li><li><p>Addition och multiplikation kan sedan göras med de mindre resterna, eftersom kongruensen bevaras av dessa operationer.</p></li><li><p>\\[347=12\\cdot28+11.\\]</p></li><li><p>Resten är därför <strong>11</strong>, vilket också kan skrivas \\(347\\equiv11\\pmod{12}\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största multipeln av 12 som är högst 347</p><div class=\"facit-matte\">\\[\\begin{aligned}&12\\cdot28=336\\\\&12\\cdot29=348\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Division med rest: \\(347=12\\cdot28+r\\), där \\(0\\le r\\lt 12\\)</p><div class=\"facit-matte\">\\[r=347-336=11\\]</div></li><li><p class=\"facit-rubrik\">Skrivet som kongruens</p><div class=\"facit-matte\">\\[347\\equiv11\\pmod{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11\\)</p></div>",
     "id": "2.195",
     "miniräknare": false,
     "geogebra": false,
@@ -11501,7 +11501,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela med modulen och se vad som blir kvar. Resten ska ligga mellan 0 och modulen minus 1.</p>",
+    "ledtrad": "<p>Hur många hela tolvor ryms i 347? Resten är det som blir kvar.</p>",
     "traningsniva": 1
   },
   {
@@ -35435,9 +35435,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "träffsäker skytt",
     "poang": "2/2/0",
-    "t": "<p>En bågskytt träffar mitten av tavlan med sannolikheten 80 % per pil, oberoende av de andra pilarna. Hon skjuter 7 pilar.</p><ol type=\"a\"><li>Hur stor är sannolikheten att hon träffar mitten med alla pilarna?</li><li>Hur stor är sannolikheten att hon träffar mitten minst en gång?</li><li>Hur stor är sannolikheten att hon träffar mitten minst 5 gånger?</li></ol>",
+    "t": "<p>En bågskytt träffar mitten av tavlan med sannolikheten 80 % per pil, oberoende av de andra pilarna. Hon skjuter 7 pilar.</p><ol type=\"a\"><li>Hur stor är sannolikheten att hon träffar mitten med alla pilarna?</li><li>Hur stor är sannolikheten att hon missar mitten minst en gång?</li><li>Hur stor är sannolikheten att hon träffar mitten minst 5 gånger?</li></ol>",
     "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Alla sju oberoende pilar ska träffa mitten.</p><div class=\"facit-matte\">\\[0{,}8^7\\approx0{,}210\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{16384}{78125}\\approx0{,}21\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Komplementet till minst en träff är sju missar. Varje miss har sannolikheten 0,2.</p><div class=\"facit-matte\">\\[1-0{,}2^7\\approx0{,}99999\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{78124}{78125}\\approx0{,}9999872\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Minst fem betyder exakt fem, sex eller sju träffar. Räkna varje fall binomialt och addera.</p><div class=\"facit-matte\">\\[P(5)+P(6)+P(7)=\\binom75 0{,}8^5 0{,}2^2+\\binom76 0{,}8^6 0{,}2+0{,}8^7\\approx0{,}852\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{13312}{15625}\\approx0{,}852\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Alla sju oberoende pilar ska träffa mitten.</p><div class=\"facit-matte\">\\[0{,}8^7\\approx0{,}210\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{16384}{78125}\\approx0{,}21\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{minst en miss})=1-P(\\text{ingen miss})\\)</p><p>Ingen miss betyder att alla sju pilarna träffar mitten.</p></li><li><p class=\"facit-rubrik\">Sju oberoende träffar har sannolikheten \\(0{,}8^7\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1-0{,}8^7=1-\\frac{16384}{78125}\\\\&=\\frac{61741}{78125}\\approx0{,}790\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{61741}{78125}\\approx0{,}790\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Minst fem betyder exakt fem, sex eller sju träffar. Räkna varje fall binomialt och addera.</p><div class=\"facit-matte\">\\[P(5)+P(6)+P(7)=\\binom75 0{,}8^5 0{,}2^2+\\binom76 0{,}8^6 0{,}2+0{,}8^7\\approx0{,}852\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{13312}{15625}\\approx0{,}852\\)</p></div></div></div></div>",
     "id": "1.717",
     "miniräknare": true,
     "geogebra": false,
@@ -35445,7 +35445,7 @@ window.BANKMATF1 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       "16384/78125",
-      "78124/78125",
+      "61741/78125",
       "13312/15625"
     ],
     "tolerans": [
@@ -35484,11 +35484,11 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Hur stor är sannolikheten att hon träffar mitten minst en gång?",
-        "t": "<p>En bågskytt träffar mitten av tavlan med sannolikheten 80 % per pil, oberoende av de andra pilarna. Hon skjuter 7 pilar.</p><p>Hur stor är sannolikheten att hon träffar mitten minst en gång?</p>",
+        "fraga": "Hur stor är sannolikheten att hon missar mitten minst en gång?",
+        "t": "<p>En bågskytt träffar mitten av tavlan med sannolikheten 80 % per pil, oberoende av de andra pilarna. Hon skjuter 7 pilar.</p><p>Hur stor är sannolikheten att hon missar mitten minst en gång?</p>",
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Komplementet till minst en träff är sju missar. Varje miss har sannolikheten 0,2.</p><div class=\"facit-matte\">\\[1-0{,}2^7\\approx0{,}99999\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{78124}{78125}\\approx0{,}9999872\\)</p></div>",
-        "ledtrad": "<p>Använd komplementet: P(minst en) = 1 − P(ingen). Varje pil missar med sannolikheten 0,2.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{minst en miss})=1-P(\\text{ingen miss})\\)</p><p>Ingen miss betyder att alla sju pilarna träffar mitten.</p></li><li><p class=\"facit-rubrik\">Sju oberoende träffar har sannolikheten \\(0{,}8^7\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1-0{,}8^7=1-\\frac{16384}{78125}\\\\&=\\frac{61741}{78125}\\approx0{,}790\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{61741}{78125}\\approx0{,}790\\)</p></div>",
+        "ledtrad": "<p>Vad är motsatsen till att missa minst en gång? Räkna ut den sannolikheten först.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2

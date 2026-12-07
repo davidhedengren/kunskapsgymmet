@@ -116336,5 +116336,333 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vänsterledet är en av formlerna för \\(\\cos2x\\).</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.554",
+    "kap": 3,
+    "omr": "forandringshastigheter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bensin per timme",
+    "t": "<p>Emir kör bil i 90 km/h. Bilen drar 0,06 liter bensin per kilometer.</p><p>Hur snabbt minskar mängden bensin i tanken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringstakterna</p><p>Bensinen per sträcka är \\(\\frac{dV}{ds}=0{,}06\\) l/km och sträckan per tid är \\(\\frac{ds}{dt}=90\\) km/h.</p></li><li><p class=\"facit-rubrik\">Kedjeregeln för förändringshastigheter: \\(\\frac{dy}{dt}=\\frac{dy}{dx}\\cdot\\frac{dx}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=0{,}06\\ \\text{l/km}\\cdot90\\ \\text{km/h}=5{,}4\\ \\text{l/h}\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Kilometrarna tar ut varandra. Tanken töms med 5,4 liter i timmen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bensinen minskar med 5,4 liter per timme.</p></div>",
+    "familj": "Samband mellan förändringshastigheter",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 5.4,
+    "tolerans": 1e-09,
+    "svarEnhet": "l/h",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många kilometer kör Emir på en timme?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.555",
+    "kap": 3,
+    "omr": "forandringshastigheter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "trycket när en dykare sjunker",
+    "t": "<p>Tabellen visar trycket \\(p\\) på olika djup \\(d\\) i havet.</p><table class=\"data\" style=\"width:100%;max-width:260px;text-align:center\"><thead><tr><th scope=\"col\">Djup \\(d\\) (m)</th><th scope=\"col\">Tryck \\(p\\) (kPa)</th></tr></thead><tbody><tr><td>0</td><td>101</td></tr><tr><td>5</td><td>151</td></tr><tr><td>10</td><td>201</td></tr><tr><td>15</td><td>251</td></tr><tr><td>20</td><td>301</td></tr></tbody></table><p>Eva sjunker med 0,4 m/s. Hur snabbt ökar trycket runt henne?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hur trycket beror på djupet</p><p>Tabellen visar att trycket ökar med 50 kPa för varje 5 m, alltså linjärt.</p><div class=\"facit-matte\">\\[\\frac{dp}{dd}=\\frac{50\\ \\text{kPa}}{5\\ \\text{m}}=10\\ \\text{kPa/m}\\]</div></li><li><p class=\"facit-rubrik\">Kedjeregeln för förändringshastigheter: \\(\\frac{dy}{dt}=\\frac{dy}{dx}\\cdot\\frac{dx}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dp}{dt}=\\frac{dp}{dd}\\cdot\\frac{dd}{dt}=10\\cdot0{,}4=4\\ \\text{kPa/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Trycket ökar med 4 kPa/s.</p></div>",
+    "familj": "Samband mellan förändringshastigheter",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarEnhet": "kPa/s",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket ökar trycket för varje meter?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.556",
+    "kap": 3,
+    "omr": "forandringshastigheter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "rullgardin som dras ner",
+    "t": "<p>Lova drar ner en rullgardin som är 1,2 m bred. Nederkanten rör sig nedåt med 0,15 m/s.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 280\" role=\"img\" aria-label=\"Ett fönster med en rullgardin som dras ner. Rullgardinen är 1,2 m bred, och nederkanten rör sig nedåt med 0,15 m/s.\" style=\"width:100%;max-width:340px\"><rect x=\"1\" y=\"1\" width=\"338\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"60\" y=\"40\" width=\"180\" height=\"150\" fill=\"#f4f7fb\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><rect x=\"60\" y=\"40\" width=\"180\" height=\"80\" fill=\"#d9e7f8\" stroke=\"#2f6fca\" stroke-width=\"2\"/><rect x=\"52\" y=\"28\" width=\"196\" height=\"12\" rx=\"6\" fill=\"#2f6fca\"/><line x1=\"60.0\" y1=\"120.0\" x2=\"240.0\" y2=\"120.0\" stroke=\"#2f6fca\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"90.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\">rullgardin</text><text x=\"150.0\" y=\"212.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">fönster</text><line x1=\"262.0\" y1=\"100.0\" x2=\"262.0\" y2=\"150.0\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M258.1 140.8 L262.0 150.0 L265.9 140.8\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.4\"/><text x=\"270.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">0,15 m/s</text><line x1=\"60.0\" y1=\"246.0\" x2=\"240.0\" y2=\"246.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"239.0\" x2=\"60.0\" y2=\"253.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"239.0\" x2=\"240.0\" y2=\"253.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">1,2 m</text></svg></span><p>Hur snabbt ökar den del av fönstret som täcks av rullgardinen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täckt area: \\(A=bh\\)</p><p>Bredden \\(b=1{,}2\\) m är konstant och höjden \\(h\\) ökar.</p><div class=\"facit-matte\">\\[A=1{,}2h\\]</div></li><li><p class=\"facit-rubrik\">Kedjeregeln för förändringshastigheter: \\(\\frac{dy}{dt}=\\frac{dy}{dx}\\cdot\\frac{dx}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac{dA}{dh}\\cdot\\frac{dh}{dt}=1{,}2\\cdot0{,}15=0{,}18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den täckta arean ökar med 0,18 m²/s.</p></div>",
+    "familj": "Samband mellan förändringshastigheter",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.18,
+    "tolerans": 1e-09,
+    "svarEnhet": "m²/s",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv arean som täcks med hjälp av höjden \\(h\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.557",
+    "kap": 3,
+    "omr": "forandringshastigheter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "sand i en hink ur en graf",
+    "t": "<p>Sand rinner ner i en hink med 0,3 liter per sekund. Grafen visar hinkens massa som funktion av sandens volym.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" role=\"img\" aria-label=\"Grafen visar hinkens massa m kg som funktion av sandens volym V liter. Det är en rät linje från (0; 0,5) till (5; 8,5).\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"112.1\" y1=\"22.0\" x2=\"112.1\" y2=\"216.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"112.1\" y=\"234.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"158.2\" y1=\"22.0\" x2=\"158.2\" y2=\"216.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"158.2\" y=\"234.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"204.3\" y1=\"22.0\" x2=\"204.3\" y2=\"216.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"204.3\" y=\"234.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"250.4\" y1=\"22.0\" x2=\"250.4\" y2=\"216.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"250.4\" y=\"234.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"296.5\" y1=\"22.0\" x2=\"296.5\" y2=\"216.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"296.5\" y=\"234.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"66.0\" y1=\"174.7\" x2=\"338.0\" y2=\"174.7\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"178.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"66.0\" y1=\"133.4\" x2=\"338.0\" y2=\"133.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"137.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"66.0\" y1=\"92.2\" x2=\"338.0\" y2=\"92.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"96.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6</text><line x1=\"66.0\" y1=\"50.9\" x2=\"338.0\" y2=\"50.9\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"54.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">8</text><line x1=\"66.0\" y1=\"216.0\" x2=\"346.0\" y2=\"216.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"342.0\" y=\"208.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">V (l)</text><line x1=\"66.0\" y1=\"220.0\" x2=\"66.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"74.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"66.0,205.7 66.8,205.1 67.5,204.6 68.3,204.1 69.0,203.5 69.8,203.0 70.5,202.4 71.3,201.9 72.0,201.4 72.8,200.8 73.6,200.3 74.3,199.7 75.1,199.2 75.8,198.6 76.6,198.1 77.3,197.6 78.1,197.0 78.8,196.5 79.6,195.9 80.4,195.4 81.1,194.9 81.9,194.3 82.6,193.8 83.4,193.2 84.1,192.7 84.9,192.2 85.6,191.6 86.4,191.1 87.2,190.5 87.9,190.0 88.7,189.4 89.4,188.9 90.2,188.4 90.9,187.8 91.7,187.3 92.4,186.7 93.2,186.2 94.0,185.7 94.7,185.1 95.5,184.6 96.2,184.0 97.0,183.5 97.7,183.0 98.5,182.4 99.2,181.9 100.0,181.3 100.8,180.8 101.5,180.2 102.3,179.7 103.0,179.2 103.8,178.6 104.5,178.1 105.3,177.5 106.0,177.0 106.8,176.5 107.6,175.9 108.3,175.4 109.1,174.8 109.8,174.3 110.6,173.8 111.3,173.2 112.1,172.7 112.8,172.1 113.6,171.6 114.4,171.0 115.1,170.5 115.9,170.0 116.6,169.4 117.4,168.9 118.1,168.3 118.9,167.8 119.6,167.3 120.4,166.7 121.2,166.2 121.9,165.6 122.7,165.1 123.4,164.6 124.2,164.0 124.9,163.5 125.7,162.9 126.4,162.4 127.2,161.8 128.0,161.3 128.7,160.8 129.5,160.2 130.2,159.7 131.0,159.1 131.7,158.6 132.5,158.1 133.2,157.5 134.0,157.0 134.8,156.4 135.5,155.9 136.3,155.4 137.0,154.8 137.8,154.3 138.5,153.7 139.3,153.2 140.0,152.6 140.8,152.1 141.6,151.6 142.3,151.0 143.1,150.5 143.8,149.9 144.6,149.4 145.3,148.9 146.1,148.3 146.8,147.8 147.6,147.2 148.4,146.7 149.1,146.2 149.9,145.6 150.6,145.1 151.4,144.5 152.1,144.0 152.9,143.4 153.6,142.9 154.4,142.4 155.2,141.8 155.9,141.3 156.7,140.7 157.4,140.2 158.2,139.7 158.9,139.1 159.7,138.6 160.4,138.0 161.2,137.5 162.0,137.0 162.7,136.4 163.5,135.9 164.2,135.3 165.0,134.8 165.7,134.2 166.5,133.7 167.2,133.2 168.0,132.6 168.8,132.1 169.5,131.5 170.3,131.0 171.0,130.5 171.8,129.9 172.5,129.4 173.3,128.8 174.0,128.3 174.8,127.8 175.6,127.2 176.3,126.7 177.1,126.1 177.8,125.6 178.6,125.0 179.3,124.5 180.1,124.0 180.8,123.4 181.6,122.9 182.4,122.3 183.1,121.8 183.9,121.3 184.6,120.7 185.4,120.2 186.1,119.6 186.9,119.1 187.6,118.6 188.4,118.0 189.2,117.5 189.9,116.9 190.7,116.4 191.4,115.8 192.2,115.3 192.9,114.8 193.7,114.2 194.4,113.7 195.2,113.1 196.0,112.6 196.7,112.1 197.5,111.5 198.2,111.0 199.0,110.4 199.7,109.9 200.5,109.4 201.2,108.8 202.0,108.3 202.8,107.7 203.5,107.2 204.3,106.6 205.0,106.1 205.8,105.6 206.5,105.0 207.3,104.5 208.0,103.9 208.8,103.4 209.6,102.9 210.3,102.3 211.1,101.8 211.8,101.2 212.6,100.7 213.3,100.2 214.1,99.6 214.8,99.1 215.6,98.5 216.4,98.0 217.1,97.4 217.9,96.9 218.6,96.4 219.4,95.8 220.1,95.3 220.9,94.7 221.6,94.2 222.4,93.7 223.2,93.1 223.9,92.6 224.7,92.0 225.4,91.5 226.2,91.0 226.9,90.4 227.7,89.9 228.4,89.3 229.2,88.8 230.0,88.2 230.7,87.7 231.5,87.2 232.2,86.6 233.0,86.1 233.7,85.5 234.5,85.0 235.2,84.5 236.0,83.9 236.8,83.4 237.5,82.8 238.3,82.3 239.0,81.8 239.8,81.2 240.5,80.7 241.3,80.1 242.0,79.6 242.8,79.0 243.6,78.5 244.3,78.0 245.1,77.4 245.8,76.9 246.6,76.3 247.3,75.8 248.1,75.3 248.8,74.7 249.6,74.2 250.4,73.6 251.1,73.1 251.9,72.6 252.6,72.0 253.4,71.5 254.1,70.9 254.9,70.4 255.6,69.8 256.4,69.3 257.2,68.8 257.9,68.2 258.7,67.7 259.4,67.1 260.2,66.6 260.9,66.1 261.7,65.5 262.4,65.0 263.2,64.4 264.0,63.9 264.7,63.3 265.5,62.8 266.2,62.3 267.0,61.7 267.7,61.2 268.5,60.6 269.2,60.1 270.0,59.6 270.8,59.0 271.5,58.5 272.3,57.9 273.0,57.4 273.8,56.9 274.5,56.3 275.3,55.8 276.0,55.2 276.8,54.7 277.6,54.1 278.3,53.6 279.1,53.1 279.8,52.5 280.6,52.0 281.3,51.4 282.1,50.9 282.8,50.4 283.6,49.8 284.4,49.3 285.1,48.7 285.9,48.2 286.6,47.7 287.4,47.1 288.1,46.6 288.9,46.0 289.6,45.5 290.4,44.9 291.2,44.4 291.9,43.9 292.7,43.3 293.4,42.8 294.2,42.2 294.9,41.7 295.7,41.2 296.4,40.6\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"66.0\" cy=\"205.7\" r=\"4.5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><circle cx=\"296.5\" cy=\"40.6\" r=\"4.5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"302.5\" y=\"31.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">(5; 8,5)</text><text x=\"58.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">m (kg)</text><text x=\"58.0\" y=\"209.7\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">(0; 0,5)</text></svg></span><p>Hur snabbt ökar hinkens massa?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafens lutning är \\(\\frac{dm}{dV}\\)</p><div class=\"facit-matte\">\\[\\frac{dm}{dV}=\\frac{8{,}5-0{,}5}{5-0}=1{,}6\\ \\text{kg/l}\\]</div></li><li><p class=\"facit-rubrik\">Kedjeregeln för förändringshastigheter: \\(\\frac{dy}{dt}=\\frac{dy}{dx}\\cdot\\frac{dx}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dm}{dt}=\\frac{dm}{dV}\\cdot\\frac{dV}{dt}=1{,}6\\cdot0{,}3=0{,}48\\ \\text{kg/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hinkens massa ökar med 0,48 kg/s.</p></div>",
+    "familj": "Samband mellan förändringshastigheter",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.48,
+    "tolerans": 1e-09,
+    "svarEnhet": "kg/s",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad betyder grafens lutning?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.558",
+    "kap": 3,
+    "omr": "forandringshastigheter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: hur förändringstakter kombineras",
+    "t": "<p>Olivia fyller en vas med vatten. Hon vet hur snabbt vattennivån \\(h\\) stiger, \\(\\frac{dh}{dt}\\), och hur mycket volymen ökar per centimeter nivå, \\(\\frac{dV}{dh}\\).</p><p>Hur får hon fram hur snabbt volymen ökar, \\(\\frac{dV}{dt}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln för förändringshastigheter: \\(\\frac{dy}{dt}=\\frac{dy}{dx}\\cdot\\frac{dx}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=\\frac{dV}{dh}\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med enheter</p><div class=\"facit-matte\">\\[\\frac{\\text{cm}^3}{\\text{cm}}\\cdot\\frac{\\text{cm}}{\\text{s}}=\\frac{\\text{cm}^3}{\\text{s}}\\]</div><p>Centimetrarna tar ut varandra, och kvar blir volym per tid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hon multiplicerar: \\(\\frac{dV}{dt}=\\frac{dV}{dh}\\cdot\\frac{dh}{dt}\\).</p></div>",
+    "familj": "Samband mellan förändringshastigheter",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(\\dfrac{dV}{dt}=\\dfrac{dV}{dh}\\cdot\\dfrac{dh}{dt}\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(\\dfrac{dV}{dt}=\\dfrac{dV}{dh}\\cdot\\dfrac{dh}{dt}\\)",
+        "ratt": true,
+        "kommentar": "Kedjeregeln: \\(dh\\) tar ut varandra."
+      },
+      {
+        "txt": "\\(\\dfrac{dV}{dt}=\\dfrac{dV}{dh}+\\dfrac{dh}{dt}\\)",
+        "ratt": false,
+        "kommentar": "Takterna har olika enheter (cm³/cm och cm/s) och kan inte adderas."
+      },
+      {
+        "txt": "\\(\\dfrac{dV}{dt}=\\dfrac{dV}{dh}\\Big/\\dfrac{dh}{dt}\\)",
+        "ratt": false,
+        "kommentar": "Då blir enheten cm³·s/cm², inte cm³/s."
+      },
+      {
+        "txt": "\\(\\dfrac{dV}{dt}=\\dfrac{dh}{dt}\\Big/\\dfrac{dV}{dh}\\)",
+        "ratt": false,
+        "kommentar": "Då blir enheten cm²/(cm³·s), inte cm³/s."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken enhet ska \\(\\frac{dV}{dt}\\) ha?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.559",
+    "kap": 3,
+    "omr": "forandringshastigheter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "perioden när kranens lina förlängs",
+    "t": "<p>En last hänger i en kran och svänger fram och tillbaka. Perioden är ungefär \\(T=2\\sqrt L\\) sekunder, där \\(L\\) är linans längd i meter. Kranföraren sänker lasten så att linan blir 0,6 m längre per minut.</p><p>Hur snabbt ökar perioden när linan är 4 m lång?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en rot: \\(D(\\sqrt L)=\\frac{1}{2\\sqrt L}\\)</p><div class=\"facit-matte\">\\[\\frac{dT}{dL}=2\\cdot\\frac{1}{2\\sqrt L}=\\frac{1}{\\sqrt L}\\]</div></li><li><p class=\"facit-rubrik\">Värdet när \\(L=4\\)</p><div class=\"facit-matte\">\\[\\frac{dT}{dL}=\\frac1{\\sqrt4}=0{,}5\\ \\text{s/m}\\]</div></li><li><p class=\"facit-rubrik\">Kedjeregeln för förändringshastigheter: \\(\\frac{dy}{dt}=\\frac{dy}{dx}\\cdot\\frac{dx}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dT}{dt}=0{,}5\\cdot0{,}6=0{,}3\\ \\text{s/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden ökar med 0,3 s per minut.</p></div>",
+    "familj": "Samband mellan förändringshastigheter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.3,
+    "tolerans": 1e-09,
+    "svarEnhet": "s/min",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Derivera \\(T\\) med avseende på \\(L\\) först.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.560",
+    "kap": 3,
+    "omr": "forandringshastigheter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "lufttrycket utanför ett flygplan",
+    "t": "<p>Lufttrycket på höjden \\(h\\) meter är ungefär</p><p>\\[p=101e^{-0{,}00012h}\\ \\text{kPa}.\\]</p><p>Ett flygplan stiger med 8 m/s. Hur snabbt minskar lufttrycket utanför planet när det är på 3000 m höjd?</p>",
+    "kgInstruktion": "Avrunda till två värdesiffror.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kh}\\): \\(D(e^{kh})=ke^{kh}\\)</p><div class=\"facit-matte\">\\[\\frac{dp}{dh}=101\\cdot(-0{,}00012)e^{-0{,}00012h}\\]</div></li><li><p class=\"facit-rubrik\">Värdet på 3000 m</p><div class=\"facit-matte\">\\[\\frac{dp}{dh}=-0{,}01212e^{-0{,}36}\\approx-0{,}008456\\ \\text{kPa/m}\\]</div></li><li><p class=\"facit-rubrik\">Kedjeregeln för förändringshastigheter: \\(\\frac{dy}{dt}=\\frac{dy}{dx}\\cdot\\frac{dx}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dp}{dt}=-0{,}008456\\cdot8\\approx-0{,}068\\ \\text{kPa/s}\\]</div><p>Minustecknet betyder att trycket minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lufttrycket minskar med ungefär 0,068 kPa/s.</p></div>",
+    "familj": "Samband mellan förändringshastigheter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.0676,
+    "tolerans": 0.0005,
+    "svarEnhet": "kPa/s",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket ändras trycket per meter på 3000 m höjd?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.561",
+    "kap": 3,
+    "omr": "forandringshastigheter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fönster på en skärm med produktregeln",
+    "t": "<p>Hamid ändrar storlek på ett rektangulärt fönster på datorskärmen. Just nu är fönstret 8 cm brett och 5 cm högt. Bredden ökar med 0,5 cm/s och höjden minskar med 0,2 cm/s.</p><p>Hur snabbt ändras fönstrets area just nu?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean \\(A=bh\\), där både \\(b\\) och \\(h\\) ändras</p><p>Givet: \\(b=8\\), \\(h=5\\), \\(\\frac{db}{dt}=0{,}5\\) och \\(\\frac{dh}{dt}=-0{,}2\\).</p></li><li><p class=\"facit-rubrik\">Produktregeln: \\(\\frac{dA}{dt}=\\frac{db}{dt}\\cdot h+b\\cdot\\frac{dh}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=0{,}5\\cdot5+8\\cdot(-0{,}2)\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut</p><div class=\"facit-matte\">\\[=2{,}5-1{,}6=0{,}9\\]</div><p>Det är positivt, så arean ökar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med 0,9 cm²/s.</p></div>",
+    "familj": "Samband mellan förändringshastigheter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.9,
+    "tolerans": 1e-09,
+    "svarEnhet": "cm²/s",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Både bredden och höjden ändras. Vilken deriveringsregel gäller för en produkt?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.562",
+    "kap": 3,
+    "omr": "forandringshastigheter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "gondol i ett pariserhjul",
+    "t": "<p>Ett pariserhjul har radien 18 m, och centrum är 20 m över marken. Vinkeln \\(v\\) räknas från lägsta punkten, och gondolens höjd över marken är \\(h=20-18\\cos v\\) meter. Hjulet snurrar så att \\(v\\) ökar med 0,1 rad/s.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 225\" role=\"img\" aria-label=\"Ett pariserhjul med radien 18 m. Vinkeln v mäts från den streckade linjen till lägsta punkten och till gondolen. Gondolens höjd över marken är h.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"223\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"150\" cy=\"110\" r=\"80\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><line x1=\"150.0\" y1=\"110.0\" x2=\"150.0\" y2=\"190.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"150.0\" y1=\"110.0\" x2=\"211.3\" y2=\"161.4\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M150 138 A28 28 0 0 0 171.4 128.0\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"1.8\"/><text x=\"169.4\" y=\"156.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">v</text><circle cx=\"150\" cy=\"110\" r=\"3.5\" fill=\"#172b3a\"/><rect x=\"202.3\" y=\"152.4\" width=\"18\" height=\"18\" rx=\"3\" fill=\"#c8372d\"/><line x1=\"231.3\" y1=\"161.4\" x2=\"231.3\" y2=\"212.0\" stroke=\"#c8372d\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"237.3\" y=\"191.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">h</text><line x1=\"20.0\" y1=\"212.0\" x2=\"300.0\" y2=\"212.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"195.1\" y=\"123.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">18 m</text><text x=\"158.0\" y=\"102.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#172b3a\">centrum</text></svg></span><p>Hur snabbt stiger gondolen när \\(v=\\frac{\\pi}{6}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(\\cos v\\): \\(D(\\cos v)=-\\sin v\\)</p><div class=\"facit-matte\">\\[\\frac{dh}{dv}=-18\\cdot(-\\sin v)=18\\sin v\\]</div></li><li><p class=\"facit-rubrik\">Värdet när \\(v=\\frac{\\pi}{6}\\)</p><div class=\"facit-matte\">\\[\\frac{dh}{dv}=18\\sin\\frac{\\pi}{6}=18\\cdot0{,}5=9\\ \\text{m/rad}\\]</div></li><li><p class=\"facit-rubrik\">Kedjeregeln för förändringshastigheter: \\(\\frac{dy}{dt}=\\frac{dy}{dx}\\cdot\\frac{dx}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dh}{dt}=9\\cdot0{,}1=0{,}9\\ \\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gondolen stiger med 0,9 m/s.</p></div>",
+    "familj": "Samband mellan förändringshastigheter",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.9,
+    "tolerans": 1e-09,
+    "svarEnhet": "m/s",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Derivera \\(h\\) med avseende på \\(v\\) först.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.563",
+    "kap": 3,
+    "omr": "forandringshastigheter",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "rörelseenergin för en cyklist",
+    "t": "<p>Ida och hennes cykel har tillsammans rörelseenergin \\(E=40v^2\\) joule, där \\(v\\) är farten i m/s. När hon cyklar i 6 m/s ökar farten med 0,5 m/s varje sekund.</p><p>Hur snabbt ökar rörelseenergin då?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en potens: \\(D(v^n)=nv^{n-1}\\)</p><div class=\"facit-matte\">\\[\\frac{dE}{dv}=80v=80\\cdot6=480\\ \\text{J per m/s}\\]</div></li><li><p class=\"facit-rubrik\">Kedjeregeln för förändringshastigheter: \\(\\frac{dy}{dt}=\\frac{dy}{dx}\\cdot\\frac{dx}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dE}{dt}=480\\cdot0{,}5=240\\ \\text{J/s}\\]</div></li><li><p class=\"facit-rubrik\">Joule per sekund är watt</p><div class=\"facit-matte\">\\[240\\ \\text{J/s}=240\\ \\text{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelseenergin ökar med 240 W (240 J/s).</p></div>",
+    "familj": "Samband mellan förändringshastigheter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 240,
+    "tolerans": 1e-09,
+    "svarEnhet": "W",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Derivera \\(E\\) med avseende på \\(v\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

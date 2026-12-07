@@ -116664,5 +116664,351 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Derivera \\(E\\) med avseende på \\(v\\).</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.810",
+    "kap": 3,
+    "omr": "kvotregeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kvotregeln ur en tabell",
+    "t": "<p>Funktionerna \\(u\\) och \\(v\\) har värdena i tabellen.</p><table class=\"data\" style=\"width:100%;max-width:240px;text-align:center\"><tbody><tr><th scope=\"row\">\\(u(2)\\)</th><td>6</td></tr><tr><th scope=\"row\">\\(u'(2)\\)</th><td>4</td></tr><tr><th scope=\"row\">\\(v(2)\\)</th><td>3</td></tr><tr><th scope=\"row\">\\(v'(2)\\)</th><td>1</td></tr></tbody></table><p>Bestäm derivatan av \\(f(x)=\\dfrac{u(x)}{v(x)}\\) då \\(x=2\\).</p>",
+    "kgInstruktion": "Svara exakt, till exempel som ett bråk.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln: \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(2)=\\frac{u'(2)\\,v(2)-u(2)\\,v'(2)}{v(2)^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena ur tabellen</p><div class=\"facit-matte\">\\[f'(2)=\\frac{4\\cdot3-6\\cdot1}{3^2}=\\frac{6}{9}=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(2)=\\frac23\\).</p></div>",
+    "familj": "Derivering med kvotregeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "2/3",
+    "tolerans": null,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka fyra värden behövs i kvotregeln?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.811",
+    "kap": 3,
+    "omr": "kvotregeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: fel i Saras kvotregel",
+    "t": "<p>Sara skriver kvotregeln så här:</p><p>\\[\\left(\\frac uv\\right)'=\\frac{u'v+uv'}{v^2}.\\]</p><p>Vad är fel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln: \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><p>Kvotregeln har minus i täljaren, och ordningen spelar roll: först \\(u'v\\), sedan minus \\(uv'\\).</p></li><li><p class=\"facit-rubrik\">Pröva med \\(f(x)=\\frac1x\\), där \\(u=1\\) och \\(v=x\\)</p><div class=\"facit-matte\">\\[\\text{Rätt: }\\frac{0\\cdot x-1\\cdot1}{x^2}=-\\frac1{x^2}\\]</div><div class=\"facit-matte\">\\[\\text{Saras: }\\frac{0\\cdot x+1\\cdot1}{x^2}=\\frac1{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>\\(\\frac1x\\) är avtagande för \\(x&gt;0\\), så derivatan måste vara negativ. Saras plustecken är fel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det ska vara minus i täljaren: \\(\\frac{u'v-uv'}{v^2}\\).</p></div>",
+    "familj": "Derivering med kvotregeln",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Det ska vara minus i täljaren.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Det ska vara minus i täljaren.",
+        "ratt": true,
+        "kommentar": "Rätt är \\(\\frac{u'v-uv'}{v^2}\\). Hennes täljare är den från produktregeln."
+      },
+      {
+        "txt": "Nämnaren ska vara \\(v\\), inte \\(v^2\\).",
+        "ratt": false,
+        "kommentar": "Nämnaren är \\(v^2\\). Med \\(u=1\\), \\(v=x\\) ger det \\(-\\frac1{x^2}\\), som stämmer."
+      },
+      {
+        "txt": "Det ska vara \\(\\frac{u'}{v'}\\).",
+        "ratt": false,
+        "kommentar": "Man får inte derivera täljare och nämnare var för sig."
+      },
+      {
+        "txt": "Inget, formeln är rätt.",
+        "ratt": false,
+        "kommentar": "För \\(\\frac1x\\) ger hennes formel \\(+\\frac1{x^2}\\), men \\(\\frac1x\\) är avtagande."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Pröva formeln på \\(\\frac1x\\), vars derivata du känner.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.812",
+    "kap": 3,
+    "omr": "kvotregeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "lutningen i origo för 4x/(x²+1)",
+    "t": "<p>Figuren visar grafen till \\(f(x)=\\dfrac{4x}{x^2+1}\\). Den är brantast i origo.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" role=\"img\" aria-label=\"Grafen till f(x) = 4x/(x² + 1). Den går genom origo, har ett maximum 2 vid x = 1 och ett minimum −2 vid x = −1, och närmar sig x-axeln långt ut åt båda hållen.\" style=\"width:100%;max-width:380px\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"88.9\" y1=\"22.0\" x2=\"88.9\" y2=\"206.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"88.9\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−3</text><line x1=\"163.6\" y1=\"22.0\" x2=\"163.6\" y2=\"206.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"163.6\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"238.4\" y1=\"22.0\" x2=\"238.4\" y2=\"206.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"238.4\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"313.1\" y1=\"22.0\" x2=\"313.1\" y2=\"206.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"313.1\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"44.0\" y1=\"184.8\" x2=\"358.0\" y2=\"184.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"195.0\" y=\"188.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2</text><line x1=\"44.0\" y1=\"43.2\" x2=\"358.0\" y2=\"43.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"195.0\" y=\"47.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"44.0\" y1=\"114.0\" x2=\"366.0\" y2=\"114.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"362.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"201.0\" y1=\"210.0\" x2=\"201.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"209.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"44.0,145.9 44.9,146.1 45.7,146.2 46.6,146.4 47.5,146.5 48.4,146.7 49.2,146.9 50.1,147.0 51.0,147.2 51.8,147.4 52.7,147.5 53.6,147.7 54.5,147.9 55.3,148.1 56.2,148.3 57.1,148.4 58.0,148.6 58.8,148.8 59.7,149.0 60.6,149.2 61.4,149.4 62.3,149.6 63.2,149.8 64.1,150.0 64.9,150.2 65.8,150.4 66.7,150.6 67.5,150.8 68.4,151.0 69.3,151.2 70.2,151.4 71.0,151.6 71.9,151.8 72.8,152.0 73.7,152.3 74.5,152.5 75.4,152.7 76.3,152.9 77.1,153.2 78.0,153.4 78.9,153.6 79.8,153.9 80.6,154.1 81.5,154.3 82.4,154.6 83.2,154.8 84.1,155.1 85.0,155.3 85.9,155.6 86.7,155.8 87.6,156.1 88.5,156.3 89.4,156.6 90.2,156.9 91.1,157.2 92.0,157.4 92.8,157.7 93.7,158.0 94.6,158.3 95.5,158.5 96.3,158.8 97.2,159.1 98.1,159.4 99.0,159.7 99.8,160.0 100.7,160.3 101.6,160.6 102.4,160.9 103.3,161.2 104.2,161.6 105.1,161.9 105.9,162.2 106.8,162.5 107.7,162.9 108.5,163.2 109.4,163.5 110.3,163.9 111.2,164.2 112.0,164.5 112.9,164.9 113.8,165.2 114.6,165.6 115.5,166.0 116.4,166.3 117.3,166.7 118.1,167.1 119.0,167.4 119.9,167.8 120.8,168.2 121.6,168.6 122.5,168.9 123.4,169.3 124.2,169.7 125.1,170.1 126.0,170.5 126.9,170.9 127.7,171.3 128.6,171.7 129.5,172.1 130.4,172.5 131.2,172.9 132.1,173.3 133.0,173.7 133.8,174.1 134.7,174.6 135.6,175.0 136.5,175.4 137.3,175.8 138.2,176.2 139.1,176.6 139.9,177.0 140.8,177.4 141.7,177.8 142.6,178.2 143.4,178.6 144.3,179.0 145.2,179.4 146.1,179.8 146.9,180.2 147.8,180.6 148.7,180.9 149.5,181.3 150.4,181.6 151.3,182.0 152.2,182.3 153.0,182.6 153.9,182.9 154.8,183.2 155.6,183.5 156.5,183.7 157.4,183.9 158.3,184.1 159.1,184.3 160.0,184.5 160.9,184.6 161.8,184.7 162.6,184.7 163.5,184.8 164.4,184.8 165.2,184.7 166.1,184.6 167.0,184.5 167.9,184.3 168.7,184.0 169.6,183.7 170.5,183.3 171.3,182.9 172.2,182.4 173.1,181.9 174.0,181.2 174.8,180.5 175.7,179.7 176.6,178.8 177.4,177.8 178.3,176.8 179.2,175.6 180.1,174.3 180.9,173.0 181.8,171.5 182.7,169.9 183.6,168.2 184.4,166.4 185.3,164.5 186.2,162.5 187.0,160.4 187.9,158.1 188.8,155.8 189.7,153.3 190.5,150.7 191.4,148.1 192.3,145.3 193.2,142.5 194.0,139.5 194.9,136.5 195.8,133.4 196.6,130.3 197.5,127.1 198.4,123.9 199.3,120.6 200.1,117.3 201.0,114.0 201.9,110.7 202.7,107.4 203.6,104.1 204.5,100.9 205.4,97.7 206.2,94.6 207.1,91.5 208.0,88.5 208.8,85.5 209.7,82.7 210.6,79.9 211.5,77.3 212.3,74.7 213.2,72.2 214.1,69.9 215.0,67.6 215.8,65.5 216.7,63.5 217.6,61.6 218.4,59.8 219.3,58.1 220.2,56.5 221.1,55.0 221.9,53.7 222.8,52.4 223.7,51.2 224.5,50.2 225.4,49.2 226.3,48.3 227.2,47.5 228.0,46.8 228.9,46.1 229.8,45.6 230.7,45.1 231.5,44.7 232.4,44.3 233.3,44.0 234.1,43.7 235.0,43.5 235.9,43.4 236.8,43.3 237.6,43.2 238.5,43.2 239.4,43.3 240.2,43.3 241.1,43.4 242.0,43.5 242.9,43.7 243.7,43.9 244.6,44.1 245.5,44.3 246.4,44.5 247.2,44.8 248.1,45.1 249.0,45.4 249.8,45.7 250.7,46.0 251.6,46.4 252.5,46.7 253.3,47.1 254.2,47.4 255.1,47.8 255.9,48.2 256.8,48.6 257.7,49.0 258.6,49.4 259.4,49.8 260.3,50.2 261.2,50.6 262.1,51.0 262.9,51.4 263.8,51.8 264.7,52.2 265.5,52.6 266.4,53.0 267.3,53.4 268.2,53.9 269.0,54.3 269.9,54.7 270.8,55.1 271.6,55.5 272.5,55.9 273.4,56.3 274.3,56.7 275.1,57.1 276.0,57.5 276.9,57.9 277.8,58.3 278.6,58.7 279.5,59.1 280.4,59.4 281.2,59.8 282.1,60.2 283.0,60.6 283.9,60.9 284.7,61.3 285.6,61.7 286.5,62.0 287.3,62.4 288.2,62.8 289.1,63.1 290.0,63.5 290.8,63.8 291.7,64.1 292.6,64.5 293.5,64.8 294.3,65.1 295.2,65.5 296.1,65.8 296.9,66.1 297.8,66.4 298.7,66.8 299.6,67.1 300.4,67.4 301.3,67.7 302.2,68.0 303.1,68.3 303.9,68.6 304.8,68.9 305.7,69.2 306.5,69.5 307.4,69.7 308.3,70.0 309.2,70.3 310.0,70.6 310.9,70.8 311.8,71.1 312.6,71.4 313.5,71.7 314.4,71.9 315.3,72.2 316.1,72.4 317.0,72.7 317.9,72.9 318.7,73.2 319.6,73.4 320.5,73.7 321.4,73.9 322.2,74.1 323.1,74.4 324.0,74.6 324.9,74.8 325.7,75.1 326.6,75.3 327.5,75.5 328.3,75.7 329.2,76.0 330.1,76.2 331.0,76.4 331.8,76.6 332.7,76.8 333.6,77.0 334.4,77.2 335.3,77.4 336.2,77.6 337.1,77.8 337.9,78.0 338.8,78.2 339.7,78.4 340.6,78.6 341.4,78.8 342.3,79.0 343.2,79.2 344.0,79.4 344.9,79.6 345.8,79.7 346.7,79.9 347.5,80.1 348.4,80.3 349.3,80.5 350.1,80.6 351.0,80.8 351.9,81.0 352.8,81.1 353.6,81.3 354.5,81.5 355.4,81.6 356.3,81.8 357.1,81.9 358.0,82.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"201.0\" cy=\"114.0\" r=\"4.5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"275.8\" y=\"81.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">y = f(x)</text></svg></span><p>Hur stor är lutningen i origo?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln: \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><p>Med \\(u=4x\\) och \\(v=x^2+1\\) är \\(u'=4\\) och \\(v'=2x\\).</p><div class=\"facit-matte\">\\[f'(x)=\\frac{4(x^2+1)-4x\\cdot2x}{(x^2+1)^2}=\\frac{4-4x^2}{(x^2+1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f'(0)=\\frac{4-0}{1^2}=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i figuren</p><p>Grafen stiger brant genom origo och är nästan rak där, med lutningen ungefär 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen i origo är 4.</p></div>",
+    "familj": "Derivering med kvotregeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Lutningen är \\(f'(0)\\). Vad är \\(u\\) och \\(v\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.813",
+    "kap": 3,
+    "omr": "kvotregeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "belysningen under en lampa",
+    "t": "<p>En lampa hänger över ett bord. Belysningen på bordet \\(x\\) meter från punkten rakt under lampan är</p><p>\\[E(x)=\\frac{200}{x^2+4}\\ \\text{lux}.\\]</p><p>Bestäm \\(E'(2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln: \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\) med en konstant täljare</p><p>Med \\(u=200\\) och \\(v=x^2+4\\) är \\(u'=0\\) och \\(v'=2x\\).</p><div class=\"facit-matte\">\\[E'(x)=\\frac{0\\cdot(x^2+4)-200\\cdot2x}{(x^2+4)^2}\\]</div><div class=\"facit-matte\">\\[E'(x)=-\\frac{400x}{(x^2+4)^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[E'(2)=-\\frac{800}{8^2}=-12{,}5\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Två meter från punkten under lampan minskar belysningen med ungefär 12,5 lux per meter man går bort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(E'(2)=-12{,}5\\). Belysningen minskar med 12,5 lux per meter.</p></div>",
+    "familj": "Derivering med kvotregeln",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": -12.5,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Täljaren är konstant. Vad blir \\(u'\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.814",
+    "kap": 3,
+    "omr": "kvotregeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "läkemedel i blodet",
+    "t": "<p>Koncentrationen av ett läkemedel i blodet är</p><p>\\[C(t)=\\frac{20t}{t^2+4}\\ \\text{mg/l},\\]</p><p>där \\(t\\) är tiden i timmar efter att Sanna tog tabletten. Bestäm \\(C'(1)\\) och förklara vad värdet betyder.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln: \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><p>Med \\(u=20t\\) och \\(v=t^2+4\\) är \\(u'=20\\) och \\(v'=2t\\).</p><div class=\"facit-matte\">\\[C'(t)=\\frac{20(t^2+4)-20t\\cdot2t}{(t^2+4)^2}=\\frac{80-20t^2}{(t^2+4)^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=1\\)</p><div class=\"facit-matte\">\\[C'(1)=\\frac{80-20}{5^2}=\\frac{60}{25}=2{,}4\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>En timme efter tabletten ökar koncentrationen med 2,4 mg/l per timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C'(1)=2{,}4\\). Koncentrationen ökar då med 2,4 mg/l per timme.</p></div>",
+    "familj": "Derivering med kvotregeln",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.4,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Derivera med \\(u=20t\\) och \\(v=t^2+4\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.815",
+    "kap": 3,
+    "omr": "kvotregeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bildavståndet för en lins",
+    "t": "<p>Lisa flyttar ett ljus framför en lins. När ljuset står \\(a\\) cm från linsen hamnar bilden \\(b\\) cm bakom linsen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 180\" role=\"img\" aria-label=\"Ett ljus står a cm till vänster om en lins. Bilden av ljuset, upp och ned, hamnar b cm till höger om linsen.\" style=\"width:100%;max-width:380px\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"178\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"82.0\" x2=\"360.0\" y2=\"82.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><ellipse cx=\"190\" cy=\"82\" rx=\"9\" ry=\"56\" fill=\"#dbeafe\" stroke=\"#2f6fca\" stroke-width=\"2\"/><rect x=\"65\" y=\"44\" width=\"10\" height=\"38\" fill=\"#fde68a\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><path d=\"M70 28 C77 36 75 42 70 42 C65 42 63 36 70 28 Z\" fill=\"#f97316\"/><line x1=\"300.0\" y1=\"82.0\" x2=\"300.0\" y2=\"126.0\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M296.1 116.8 L300.0 126.0 L303.9 116.8\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.4\"/><text x=\"70.0\" y=\"18.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">ljus</text><text x=\"190.0\" y=\"18.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">lins</text><text x=\"308.0\" y=\"144.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\">bild</text><line x1=\"70.0\" y1=\"160.0\" x2=\"190.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"154.0\" x2=\"70.0\" y2=\"166.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"154.0\" x2=\"190.0\" y2=\"166.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"152.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\"><tspan font-style=\"italic\">a</tspan> cm</text><line x1=\"190.0\" y1=\"160.0\" x2=\"300.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"154.0\" x2=\"190.0\" y2=\"166.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"154.0\" x2=\"300.0\" y2=\"166.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"245.0\" y=\"152.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\"><tspan font-style=\"italic\">b</tspan> cm</text></svg></span><p>Bildavståndet är</p><p>\\[b(a)=\\frac{10a}{a-10},\\qquad a&gt;10.\\]</p><p>Bestäm \\(b'(20)\\) och förklara vad värdet betyder.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln: \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><p>Med \\(u=10a\\) och \\(v=a-10\\) är \\(u'=10\\) och \\(v'=1\\).</p><div class=\"facit-matte\">\\[b'(a)=\\frac{10(a-10)-10a\\cdot1}{(a-10)^2}=-\\frac{100}{(a-10)^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(a=20\\)</p><div class=\"facit-matte\">\\[b'(20)=-\\frac{100}{10^2}=-1\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>När ljuset står 20 cm från linsen och flyttas en centimeter längre bort, flyttar sig bilden ungefär en centimeter närmare linsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b'(20)=-1\\). Bilden flyttar sig lika mycket som ljuset men åt andra hållet.</p></div>",
+    "familj": "Derivering med kvotregeln",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": -1,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad är \\(u'\\) och \\(v'\\) när \\(u=10a\\) och \\(v=a-10\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.816",
+    "kap": 3,
+    "omr": "kvotregeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "största effekten i en krets",
+    "t": "<p>Ett batteri driver en lampa med resistansen \\(R\\) ohm. Effekten i lampan är</p><p>\\[P(R)=\\frac{144R}{(R+2)^2}\\ \\text{W}.\\]</p><p>För vilket \\(R\\) är \\(P'(R)=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln: \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><p>Med \\(u=144R\\) och \\(v=(R+2)^2\\) är \\(u'=144\\) och \\(v'=2(R+2)\\).</p><div class=\"facit-matte\">\\[P'(R)=\\frac{144(R+2)^2-144R\\cdot2(R+2)}{(R+2)^4}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(R+2\\)</p><div class=\"facit-matte\">\\[P'(R)=\\frac{144(R+2)-288R}{(R+2)^3}\\]</div><div class=\"facit-matte\">\\[P'(R)=\\frac{144(2-R)}{(R+2)^3}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan är noll när täljaren är noll</p><div class=\"facit-matte\">\\[2-R=0\\ \\Rightarrow\\ R=2\\]</div><p>För \\(R&lt;2\\) är \\(P'&gt;0\\) och för \\(R&gt;2\\) är \\(P'&lt;0\\), så effekten är störst när \\(R=2\\) Ω.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P'(R)=0\\) när \\(R=2\\) Ω. Då ger batteriet störst effekt i lampan.</p></div>",
+    "familj": "Derivering med kvotregeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarEnhet": "Ω",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Bryt ut \\(R+2\\) i täljaren innan du sätter den lika med noll.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.817",
+    "kap": 3,
+    "omr": "kvotregeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tangent till (x + 3)/(x − 1)",
+    "t": "<p>Figuren visar grafen till \\(y=\\dfrac{x+3}{x-1}\\) och tangenten i punkten \\((3,\\ 3)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 280\" role=\"img\" aria-label=\"Grafen till y = (x + 3)/(x − 1) med två grenar på var sin sida om x = 1, och en röd rät linje som tangerar den högra grenen i punkten (3, 3).\" style=\"width:100%;max-width:340px\"><rect x=\"1\" y=\"1\" width=\"338\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"150.6\" y1=\"22.0\" x2=\"150.6\" y2=\"246.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"150.6\" y=\"198.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"181.0\" y1=\"22.0\" x2=\"181.0\" y2=\"246.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"181.0\" y=\"198.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"241.9\" y1=\"22.0\" x2=\"241.9\" y2=\"246.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"241.9\" y=\"198.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"302.8\" y1=\"22.0\" x2=\"302.8\" y2=\"246.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"302.8\" y=\"198.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">7</text><line x1=\"44.0\" y1=\"124.7\" x2=\"318.0\" y2=\"124.7\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"83.7\" y=\"128.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3</text><line x1=\"44.0\" y1=\"68.7\" x2=\"318.0\" y2=\"68.7\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"83.7\" y=\"72.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6</text><line x1=\"44.0\" y1=\"180.7\" x2=\"326.0\" y2=\"180.7\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"322.0\" y=\"172.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"89.7\" y1=\"250.0\" x2=\"89.7\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"97.7\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"44.0,191.9 44.8,192.2 45.5,192.5 46.3,192.8 47.0,193.1 47.8,193.4 48.6,193.8 49.3,194.1 50.1,194.5 50.9,194.8 51.6,195.2 52.4,195.6 53.1,195.9 53.9,196.3 54.7,196.7 55.4,197.1 56.2,197.6 56.9,198.0 57.7,198.4 58.5,198.9 59.2,199.3 60.0,199.8 60.7,200.3 61.5,200.8 62.3,201.3 63.0,201.8 63.8,202.4 64.6,202.9 65.3,203.5 66.1,204.1 66.8,204.7 67.6,205.3 68.4,205.9 69.1,206.6 69.9,207.3 70.6,207.9 71.4,208.7 72.2,209.4 72.9,210.2 73.7,211.0 74.4,211.8 75.2,212.6 76.0,213.5 76.7,214.4 77.5,215.3 78.2,216.3 79.0,217.3 79.8,218.4 80.5,219.4 81.3,220.6 82.1,221.7 82.8,223.0 83.6,224.2 84.3,225.5 85.1,226.9 85.9,228.4 86.6,229.9 87.4,231.5 88.1,233.1 88.9,234.8 89.7,236.7 90.4,238.6 91.2,240.6 91.9,242.7 92.7,245.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"136.9,26.2 137.6,32.1 138.4,37.6 139.1,42.5 139.9,47.1 140.7,51.4 141.4,55.3 142.2,59.0 142.9,62.4 143.7,65.7 144.5,68.7 145.2,71.5 146.0,74.2 146.8,76.7 147.5,79.0 148.3,81.3 149.0,83.4 149.8,85.4 150.6,87.3 151.3,89.2 152.1,90.9 152.8,92.5 153.6,94.1 154.4,95.6 155.1,97.1 155.9,98.5 156.6,99.8 157.4,101.0 158.2,102.3 158.9,103.4 159.7,104.6 160.5,105.6 161.2,106.7 162.0,107.7 162.7,108.7 163.5,109.6 164.3,110.5 165.0,111.4 165.8,112.2 166.5,113.0 167.3,113.8 168.1,114.6 168.8,115.3 169.6,116.1 170.3,116.7 171.1,117.4 171.9,118.1 172.6,118.7 173.4,119.3 174.2,119.9 174.9,120.5 175.7,121.1 176.4,121.6 177.2,122.2 178.0,122.7 178.7,123.2 179.5,123.7 180.2,124.2 181.0,124.7 181.8,125.1 182.5,125.6 183.3,126.0 184.0,126.4 184.8,126.9 185.6,127.3 186.3,127.7 187.1,128.1 187.8,128.4 188.6,128.8 189.4,129.2 190.1,129.5 190.9,129.9 191.7,130.2 192.4,130.6 193.2,130.9 193.9,131.2 194.7,131.5 195.5,131.8 196.2,132.1 197.0,132.4 197.7,132.7 198.5,133.0 199.3,133.3 200.0,133.6 200.8,133.8 201.5,134.1 202.3,134.3 203.1,134.6 203.8,134.8 204.6,135.1 205.4,135.3 206.1,135.6 206.9,135.8 207.6,136.0 208.4,136.3 209.2,136.5 209.9,136.7 210.7,136.9 211.4,137.1 212.2,137.3 213.0,137.5 213.7,137.7 214.5,137.9 215.2,138.1 216.0,138.3 216.8,138.5 217.5,138.7 218.3,138.8 219.1,139.0 219.8,139.2 220.6,139.4 221.3,139.5 222.1,139.7 222.9,139.9 223.6,140.0 224.4,140.2 225.1,140.4 225.9,140.5 226.7,140.7 227.4,140.8 228.2,141.0 229.0,141.1 229.7,141.3 230.5,141.4 231.2,141.5 232.0,141.7 232.8,141.8 233.5,142.0 234.3,142.1 235.0,142.2 235.8,142.4 236.6,142.5 237.3,142.6 238.1,142.7 238.8,142.9 239.6,143.0 240.4,143.1 241.1,143.2 241.9,143.3 242.7,143.4 243.4,143.6 244.2,143.7 244.9,143.8 245.7,143.9 246.5,144.0 247.2,144.1 248.0,144.2 248.7,144.3 249.5,144.4 250.3,144.5 251.0,144.6 251.8,144.7 252.5,144.8 253.3,144.9 254.1,145.0 254.8,145.1 255.6,145.2 256.3,145.3 257.1,145.4 257.9,145.5 258.6,145.6 259.4,145.7 260.2,145.8 260.9,145.9 261.7,145.9 262.4,146.0 263.2,146.1 264.0,146.2 264.7,146.3 265.5,146.4 266.2,146.4 267.0,146.5 267.8,146.6 268.5,146.7 269.3,146.8 270.0,146.8 270.8,146.9 271.6,147.0 272.3,147.1 273.1,147.1 273.9,147.2 274.6,147.3 275.4,147.4 276.1,147.4 276.9,147.5 277.7,147.6 278.4,147.6 279.2,147.7 279.9,147.8 280.7,147.8 281.5,147.9 282.2,148.0 283.0,148.0 283.8,148.1 284.5,148.2 285.3,148.2 286.0,148.3 286.8,148.4 287.6,148.4 288.3,148.5 289.1,148.5 289.8,148.6 290.6,148.7 291.4,148.7 292.1,148.8 292.9,148.8 293.6,148.9 294.4,149.0 295.2,149.0 295.9,149.1 296.7,149.1 297.4,149.2 298.2,149.2 299.0,149.3 299.7,149.3 300.5,149.4 301.3,149.5 302.0,149.5 302.8,149.6 303.5,149.6 304.3,149.7 305.1,149.7 305.8,149.8 306.6,149.8 307.3,149.9 308.1,149.9 308.9,150.0 309.6,150.0 310.4,150.1 311.2,150.1 311.9,150.1 312.7,150.2 313.4,150.2 314.2,150.3 315.0,150.3 315.7,150.4 316.5,150.4 317.2,150.5 318.0,150.5\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"114.8,84.1 115.5,84.5 116.3,85.0 117.1,85.5 117.8,85.9 118.6,86.4 119.4,86.9 120.1,87.3 120.9,87.8 121.6,88.3 122.4,88.7 123.2,89.2 123.9,89.7 124.7,90.1 125.4,90.6 126.2,91.1 127.0,91.5 127.7,92.0 128.5,92.5 129.2,92.9 130.0,93.4 130.8,93.9 131.5,94.3 132.3,94.8 133.0,95.3 133.8,95.7 134.6,96.2 135.3,96.7 136.1,97.1 136.9,97.6 137.6,98.1 138.4,98.5 139.1,99.0 139.9,99.5 140.7,99.9 141.4,100.4 142.2,100.9 142.9,101.3 143.7,101.8 144.5,102.3 145.2,102.7 146.0,103.2 146.8,103.7 147.5,104.1 148.3,104.6 149.0,105.1 149.8,105.5 150.6,106.0 151.3,106.5 152.1,106.9 152.8,107.4 153.6,107.9 154.4,108.3 155.1,108.8 155.9,109.3 156.6,109.7 157.4,110.2 158.2,110.7 158.9,111.1 159.7,111.6 160.5,112.1 161.2,112.5 162.0,113.0 162.7,113.5 163.5,113.9 164.3,114.4 165.0,114.9 165.8,115.3 166.5,115.8 167.3,116.3 168.1,116.7 168.8,117.2 169.6,117.7 170.3,118.1 171.1,118.6 171.9,119.1 172.6,119.5 173.4,120.0 174.2,120.5 174.9,120.9 175.7,121.4 176.4,121.9 177.2,122.3 178.0,122.8 178.7,123.3 179.5,123.7 180.2,124.2 181.0,124.7 181.8,125.1 182.5,125.6 183.3,126.1 184.0,126.5 184.8,127.0 185.6,127.5 186.3,127.9 187.1,128.4 187.8,128.9 188.6,129.3 189.4,129.8 190.1,130.3 190.9,130.7 191.7,131.2 192.4,131.7 193.2,132.1 193.9,132.6 194.7,133.1 195.5,133.5 196.2,134.0 197.0,134.5 197.7,134.9 198.5,135.4 199.3,135.9 200.0,136.3 200.8,136.8 201.5,137.3 202.3,137.7 203.1,138.2 203.8,138.7 204.6,139.1 205.4,139.6 206.1,140.1 206.9,140.5 207.6,141.0 208.4,141.5 209.2,141.9 209.9,142.4 210.7,142.9 211.4,143.3 212.2,143.8 213.0,144.3 213.7,144.7 214.5,145.2 215.2,145.7 216.0,146.1 216.8,146.6 217.5,147.1 218.3,147.5 219.1,148.0 219.8,148.5 220.6,148.9 221.3,149.4 222.1,149.9 222.9,150.3 223.6,150.8 224.4,151.3 225.1,151.7 225.9,152.2 226.7,152.7 227.4,153.1 228.2,153.6 229.0,154.1 229.7,154.5 230.5,155.0 231.2,155.5 232.0,155.9 232.8,156.4 233.5,156.9 234.3,157.3 235.0,157.8 235.8,158.3 236.6,158.7 237.3,159.2 238.1,159.7 238.8,160.1 239.6,160.6 240.4,161.1 241.1,161.5 241.9,162.0 242.7,162.5 243.4,162.9 244.2,163.4 244.9,163.9 245.7,164.3 246.5,164.8 247.2,165.3 248.0,165.7 248.7,166.2 249.5,166.7 250.3,167.1 251.0,167.6 251.8,168.1 252.5,168.5 253.3,169.0 254.1,169.5 254.8,169.9 255.6,170.4 256.3,170.9 257.1,171.3 257.9,171.8 258.6,172.3 259.4,172.7 260.2,173.2 260.9,173.7 261.7,174.1 262.4,174.6 263.2,175.1 264.0,175.5 264.7,176.0 265.5,176.5 266.2,176.9 267.0,177.4 267.8,177.9 268.5,178.3 269.3,178.8 270.0,179.3 270.8,179.7 271.6,180.2 272.3,180.7 273.1,181.1 273.9,181.6 274.6,182.1 275.4,182.5 276.1,183.0 276.9,183.5 277.7,183.9 278.4,184.4 279.2,184.9 279.9,185.3 280.7,185.8 281.5,186.3 282.2,186.7 283.0,187.2 283.8,187.7 284.5,188.1 285.3,188.6 286.0,189.1 286.8,189.5 287.6,190.0 288.3,190.5 289.1,190.9 289.8,191.4 290.6,191.9\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"181.0\" cy=\"124.7\" r=\"4.5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"191.0\" y=\"114.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">(3, 3)</text></svg></span><p>Bestäm tangentens ekvation.</p>",
+    "kgInstruktion": "Skriv ekvationen som y = kx + m.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln: \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><p>Med \\(u=x+3\\) och \\(v=x-1\\) är \\(u'=v'=1\\).</p><div class=\"facit-matte\">\\[y'=\\frac{1\\cdot(x-1)-(x+3)\\cdot1}{(x-1)^2}=-\\frac{4}{(x-1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Tangentens lutning i \\(x=3\\)</p><div class=\"facit-matte\">\\[k=-\\frac{4}{2^2}=-1\\]</div></li><li><p class=\"facit-rubrik\">Enpunktsformen: \\(y-y_1=k(x-x_1)\\)</p><div class=\"facit-matte\">\\[y-3=-1\\cdot(x-3)\\]</div><div class=\"facit-matte\">\\[y=-x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens ekvation är \\(y=-x+6\\).</p></div>",
+    "familj": "Derivering med kvotregeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "y=-x+6",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna ut derivatan i \\(x=3\\) med kvotregeln.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.818",
+    "kap": 3,
+    "omr": "kvotregeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fiskbestånd i en sjö",
+    "t": "<p>Fiskar planteras in i en sjö. Antalet fiskar efter \\(t\\) år är ungefär</p><p>\\[N(t)=\\frac{600t}{t+2}.\\]</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" role=\"img\" aria-label=\"Grafen till N(t) = 600t/(t + 2) för t från 0 till 22 år. Kurvan stiger snabbt i början och närmar sig sedan den streckade linjen N = 600.\" style=\"width:100%;max-width:380px\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"118.5\" y1=\"22.0\" x2=\"118.5\" y2=\"206.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"118.5\" y=\"224.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"185.0\" y1=\"22.0\" x2=\"185.0\" y2=\"206.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"185.0\" y=\"224.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">10</text><line x1=\"251.6\" y1=\"22.0\" x2=\"251.6\" y2=\"206.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"251.6\" y=\"224.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">15</text><line x1=\"318.1\" y1=\"22.0\" x2=\"318.1\" y2=\"206.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"318.1\" y=\"224.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">20</text><line x1=\"52.0\" y1=\"153.4\" x2=\"358.0\" y2=\"153.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"157.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">200</text><line x1=\"52.0\" y1=\"100.9\" x2=\"358.0\" y2=\"100.9\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"104.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">400</text><line x1=\"52.0\" y1=\"48.3\" x2=\"358.0\" y2=\"48.3\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"52.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"52.0\" y1=\"206.0\" x2=\"366.0\" y2=\"206.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"362.0\" y=\"198.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">t (år)</text><line x1=\"52.0\" y1=\"210.0\" x2=\"52.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">N</text><line x1=\"52.0\" y1=\"48.3\" x2=\"358.0\" y2=\"48.3\" stroke=\"#c8372d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><polyline points=\"52.0,206.0 52.9,201.1 53.7,196.5 54.5,192.2 55.4,188.1 56.2,184.3 57.1,180.6 58.0,177.2 58.8,173.9 59.6,170.8 60.5,167.8 61.4,165.0 62.2,162.3 63.0,159.7 63.9,157.3 64.8,154.9 65.6,152.7 66.5,150.5 67.3,148.4 68.2,146.4 69.0,144.5 69.8,142.7 70.7,140.9 71.6,139.2 72.4,137.6 73.2,136.0 74.1,134.4 75.0,133.0 75.8,131.5 76.7,130.2 77.5,128.8 78.3,127.5 79.2,126.3 80.0,125.1 80.9,123.9 81.8,122.7 82.6,121.6 83.5,120.6 84.3,119.5 85.2,118.5 86.0,117.5 86.8,116.6 87.7,115.6 88.6,114.7 89.4,113.8 90.2,113.0 91.1,112.2 92.0,111.3 92.8,110.5 93.7,109.8 94.5,109.0 95.3,108.3 96.2,107.6 97.1,106.8 97.9,106.2 98.8,105.5 99.6,104.8 100.4,104.2 101.3,103.6 102.2,103.0 103.0,102.4 103.8,101.8 104.7,101.2 105.6,100.6 106.4,100.1 107.2,99.6 108.1,99.0 109.0,98.5 109.8,98.0 110.7,97.5 111.5,97.0 112.4,96.5 113.2,96.1 114.0,95.6 114.9,95.2 115.8,94.7 116.6,94.3 117.5,93.9 118.3,93.5 119.2,93.0 120.0,92.6 120.9,92.2 121.7,91.9 122.5,91.5 123.4,91.1 124.2,90.7 125.1,90.4 126.0,90.0 126.8,89.7 127.6,89.3 128.5,89.0 129.3,88.7 130.2,88.3 131.1,88.0 131.9,87.7 132.8,87.4 133.6,87.1 134.4,86.8 135.3,86.5 136.2,86.2 137.0,85.9 137.8,85.6 138.7,85.3 139.6,85.0 140.4,84.8 141.2,84.5 142.1,84.2 142.9,84.0 143.8,83.7 144.6,83.5 145.5,83.2 146.4,83.0 147.2,82.7 148.1,82.5 148.9,82.3 149.8,82.0 150.6,81.8 151.4,81.6 152.3,81.4 153.1,81.1 154.0,80.9 154.8,80.7 155.7,80.5 156.6,80.3 157.4,80.1 158.2,79.9 159.1,79.7 159.9,79.5 160.8,79.3 161.7,79.1 162.5,78.9 163.3,78.7 164.2,78.5 165.0,78.3 165.9,78.2 166.8,78.0 167.6,77.8 168.5,77.6 169.3,77.4 170.2,77.3 171.0,77.1 171.8,76.9 172.7,76.8 173.6,76.6 174.4,76.4 175.2,76.3 176.1,76.1 177.0,76.0 177.8,75.8 178.6,75.7 179.5,75.5 180.3,75.4 181.2,75.2 182.0,75.1 182.9,74.9 183.8,74.8 184.6,74.6 185.4,74.5 186.3,74.4 187.2,74.2 188.0,74.1 188.8,74.0 189.7,73.8 190.6,73.7 191.4,73.6 192.2,73.4 193.1,73.3 194.0,73.2 194.8,73.1 195.7,72.9 196.5,72.8 197.4,72.7 198.2,72.6 199.0,72.5 199.9,72.3 200.8,72.2 201.6,72.1 202.5,72.0 203.3,71.9 204.2,71.8 205.0,71.7 205.8,71.5 206.7,71.4 207.5,71.3 208.4,71.2 209.3,71.1 210.1,71.0 211.0,70.9 211.8,70.8 212.7,70.7 213.5,70.6 214.3,70.5 215.2,70.4 216.0,70.3 216.9,70.2 217.8,70.1 218.6,70.0 219.4,69.9 220.3,69.8 221.2,69.7 222.0,69.6 222.8,69.5 223.7,69.4 224.6,69.4 225.4,69.3 226.2,69.2 227.1,69.1 227.9,69.0 228.8,68.9 229.7,68.8 230.5,68.7 231.3,68.7 232.2,68.6 233.1,68.5 233.9,68.4 234.8,68.3 235.6,68.2 236.4,68.2 237.3,68.1 238.2,68.0 239.0,67.9 239.8,67.9 240.7,67.8 241.6,67.7 242.4,67.6 243.2,67.5 244.1,67.5 244.9,67.4 245.8,67.3 246.7,67.3 247.5,67.2 248.3,67.1 249.2,67.0 250.1,67.0 250.9,66.9 251.8,66.8 252.6,66.8 253.4,66.7 254.3,66.6 255.2,66.6 256.0,66.5 256.9,66.4 257.7,66.4 258.6,66.3 259.4,66.2 260.2,66.2 261.1,66.1 261.9,66.0 262.8,66.0 263.6,65.9 264.5,65.8 265.4,65.8 266.2,65.7 267.0,65.7 267.9,65.6 268.8,65.5 269.6,65.5 270.5,65.4 271.3,65.4 272.1,65.3 273.0,65.2 273.9,65.2 274.7,65.1 275.5,65.1 276.4,65.0 277.2,64.9 278.1,64.9 279.0,64.8 279.8,64.8 280.6,64.7 281.5,64.7 282.4,64.6 283.2,64.6 284.0,64.5 284.9,64.5 285.8,64.4 286.6,64.4 287.5,64.3 288.3,64.2 289.1,64.2 290.0,64.1 290.9,64.1 291.7,64.0 292.5,64.0 293.4,63.9 294.2,63.9 295.1,63.8 296.0,63.8 296.8,63.7 297.6,63.7 298.5,63.7 299.3,63.6 300.2,63.6 301.1,63.5 301.9,63.5 302.8,63.4 303.6,63.4 304.5,63.3 305.3,63.3 306.1,63.2 307.0,63.2 307.8,63.1 308.7,63.1 309.6,63.1 310.4,63.0 311.2,63.0 312.1,62.9 312.9,62.9 313.8,62.8 314.7,62.8 315.5,62.8 316.3,62.7 317.2,62.7 318.1,62.6 318.9,62.6 319.8,62.5 320.6,62.5 321.4,62.5 322.3,62.4 323.2,62.4 324.0,62.3 324.8,62.3 325.7,62.3 326.6,62.2 327.4,62.2 328.2,62.1 329.1,62.1 329.9,62.1 330.8,62.0 331.7,62.0 332.5,62.0 333.3,61.9 334.2,61.9 335.0,61.8 335.9,61.8 336.8,61.8 337.6,61.7 338.4,61.7 339.3,61.7 340.2,61.6 341.0,61.6 341.8,61.5 342.7,61.5 343.6,61.5 344.4,61.4\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"218.3\" y=\"40.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">N = 600</text><text x=\"238.3\" y=\"90.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">N(t)</text></svg></span><p>Hur snabbt växer beståndet efter två år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln: \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><p>Med \\(u=600t\\) och \\(v=t+2\\) är \\(u'=600\\) och \\(v'=1\\).</p><div class=\"facit-matte\">\\[N'(t)=\\frac{600(t+2)-600t}{(t+2)^2}=\\frac{1200}{(t+2)^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=2\\)</p><div class=\"facit-matte\">\\[N'(2)=\\frac{1200}{4^2}=75\\]</div></li><li><p class=\"facit-rubrik\">Jämför med grafen</p><p>Derivatan blir mindre när \\(t\\) växer. Grafen planar ut mot 600 fiskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter två år växer beståndet med 75 fiskar per år.</p></div>",
+    "familj": "Derivering med kvotregeln",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 75,
+    "tolerans": 1e-09,
+    "svarEnhet": "fiskar/år",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Tillväxthastigheten är \\(N'(2)\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.819",
+    "kap": 3,
+    "omr": "kvotregeln",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: är x/(x + 3) växande",
+    "t": "<p>Är funktionen \\(f(x)=\\dfrac{x}{x+3}\\) växande för alla \\({x&gt;-3}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln: \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{1\\cdot(x+3)-x\\cdot1}{(x+3)^2}=\\frac{3}{(x+3)^2}\\]</div></li><li><p class=\"facit-rubrik\">Derivatans tecken</p><p>Täljaren är 3 och nämnaren är en kvadrat, som är positiv för \\(x\\ne-3\\). Alltså är \\(f'(x)&gt;0\\).</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>En funktion med positiv derivata är växande, så \\(f\\) är växande för alla \\({x&gt;-3}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, \\(f'(x)=\\frac{3}{(x+3)^2}&gt;0\\), så \\(f\\) är växande.</p></div>",
+    "familj": "Derivering med kvotregeln",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Ja, eftersom \\(f'(x)=\\dfrac{3}{(x+3)^2}&gt;0\\).",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Ja, eftersom \\(f'(x)=\\dfrac{3}{(x+3)^2}&gt;0\\).",
+        "ratt": true,
+        "kommentar": "Täljaren 3 och kvadraten i nämnaren är positiva."
+      },
+      {
+        "txt": "Nej, eftersom \\(f'(x)=\\dfrac{-3}{(x+3)^2}&lt;0\\).",
+        "ratt": false,
+        "kommentar": "Teckenfel: \\(1\\cdot(x+3)-x\\cdot1=3\\), inte \\(-3\\)."
+      },
+      {
+        "txt": "Bara för \\(x&gt;0\\), eftersom \\(f(x)\\) är negativ för \\(x&lt;0\\).",
+        "ratt": false,
+        "kommentar": "Att funktionen är negativ säger inget om att den växer. Det avgörs av derivatans tecken."
+      },
+      {
+        "txt": "Det går inte att avgöra utan en graf.",
+        "ratt": false,
+        "kommentar": "Derivatans tecken avgör."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Bestäm derivatans tecken.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

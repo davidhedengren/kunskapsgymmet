@@ -749,7 +749,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla polynomuttrycket:</p><p>\\[(2x^2-3x+4)+(x^2+5x-7)-(x^2-2x+1).\\]</p>",
+    "t": "<p>Förenkla så långt som möjligt.</p><p>\\[(2x^2-3x+4)+(x^2+5x-7)-(x^2-2x+1).\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort parenteserna – minus framför den sista byter alla dess tecken</p><div class=\"facit-matte\">\\[2x^2-3x+4+x^2+5x-7-x^2+2x-1\\]</div></li><li><p class=\"facit-rubrik\">Samla termer av samma grad</p><div class=\"facit-matte\">\\[(2+1-1)x^2+(-3+5+2)x+(4-7-1)\\]</div></li><li><p class=\"facit-rubrik\">Räkna ihop koefficienterna</p><div class=\"facit-matte\">\\[2x^2+4x-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2+4x-4\\)</p></div>",
     "familj": "Förenkla, utveckla och räkna med potenser",
     "geogebra": false,
@@ -4402,7 +4402,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla uttrycket:</p><p>\\[(3x^2-2x+5)+(x^2+7x-4).\\]</p>",
+    "t": "<p>Förenkla</p><p>\\[(3x^2-2x+5)+(x^2+7x-4).\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Plus framför parentesen – tecknen ändras inte</p><div class=\"facit-matte\">\\[3x^2-2x+5+x^2+7x-4\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(x^2\\)-termer, x-termer och konstanter</p><div class=\"facit-matte\">\\[(3+1)x^2+(-2+7)x+(5-4)=4x^2+5x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x^2+5x+1\\)</p></div>",
     "familj": "Förenkla, utveckla och räkna med potenser",
     "geogebra": false,
@@ -4519,7 +4519,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla uttrycket:</p><p>\\[2(x^2-3x+1)-(x^2+x-5).\\]</p>",
+    "t": "<p>Förenkla så långt som möjligt.</p><p>\\[2(x^2-3x+1)-(x^2+x-5).\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 i första parentesen</p><div class=\"facit-matte\">\\[2(x^2-3x+1)=2x^2-6x+2\\]</div></li><li><p class=\"facit-rubrik\">Minus framför andra parentesen byter tecken på alla termer</p><div class=\"facit-matte\">\\[-(x^2+x-5)=-x^2-x+5\\]</div></li><li><p class=\"facit-rubrik\">Samla termer av samma grad</p><div class=\"facit-matte\">\\[(2-1)x^2+(-6-1)x+(2+5)=x^2-7x+7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-7x+7\\)</p></div>",
     "familj": "Förenkla, utveckla och räkna med potenser",
     "geogebra": false,
@@ -4636,7 +4636,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Utveckla och förenkla:</p><p>\\[(x-4)(x+3).\\]</p>",
+    "t": "<p>Utveckla och förenkla</p><p>\\[(x-4)(x+3).\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term i första parentesen gånger varje term i andra</p><div class=\"facit-matte\">\\[(x-4)(x+3)=x\\cdot x+x\\cdot3-4\\cdot x-4\\cdot3\\]</div></li><li><p class=\"facit-rubrik\">Fyra produkter: x·x, x·3, −4·x och −4·3</p><div class=\"facit-matte\">\\[=x^2+3x-4x-12\\]</div></li><li><p class=\"facit-rubrik\">Slå ihop x-termerna</p><div class=\"facit-matte\">\\[3x-4x=-x\\quad\\Rightarrow\\quad x^2-x-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-x-12\\)</p></div>",
     "familj": "Förenkla, utveckla och räkna med potenser",
     "geogebra": false,
@@ -4753,7 +4753,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Utveckla och förenkla:</p><p>\\[(2x+1)(x-5).\\]</p>",
+    "t": "<p>Multiplicera ut parenteserna och förenkla.</p><p>\\[(2x+1)(x-5).\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra produkter: varje term gånger varje term</p><div class=\"facit-matte\">\\[(2x+1)(x-5)=2x\\cdot x-2x\\cdot5+1\\cdot x-1\\cdot5\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut de fyra produkterna</p><div class=\"facit-matte\">\\[=2x^2-10x+x-5\\]</div></li><li><p class=\"facit-rubrik\">Slå ihop \\(-10x\\) och \\(x\\)</p><div class=\"facit-matte\">\\[-10x+x=-9x\\quad\\Rightarrow\\quad 2x^2-9x-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2-9x-5\\)</p></div>",
     "familj": "Förenkla, utveckla och räkna med potenser",
     "geogebra": false,
@@ -12917,7 +12917,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Förenkla så långt som möjligt:</p><p>\\[16+(x^3+4)(x^3-4).\\]</p>",
+    "t": "<p>Förenkla så långt som möjligt.</p><p>\\[16+(x^3+4)(x^3-4).\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\) med \\(a=x^3\\), \\(b=4\\)</p><div class=\"facit-matte\">\\[(x^3+4)(x^3-4)=(x^3)^2-4^2=x^6-16\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 16</p><div class=\"facit-matte\">\\[16+x^6-16=x^6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^6\\)</p></div>",
     "familj": "Förenkla, utveckla och räkna med potenser",
     "geogebra": false,
@@ -67815,7 +67815,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla uttrycket:</p><p>\\[\\frac{5x^3-x^6}{x^3}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "t": "<p>Förenkla</p><p>\\[\\frac{5x^3-x^6}{x^3}.\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Originalets nämnare får inte vara noll</p><div class=\"facit-matte\">\\[x^3=0\\quad\\Leftrightarrow\\quad x=0\\]</div></li><li><p class=\"facit-rubrik\">Dela varje term i täljaren med \\(x^3\\)</p><div class=\"facit-matte\">\\[\\frac{5x^3}{x^3}-\\frac{x^6}{x^3}=5-x^{6-3}=5-x^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-x^3\\), med \\(x\\ne0\\)</p></div>",
     "familj": "Förenkla, utveckla och räkna med potenser",
     "geogebra": false,
@@ -68426,7 +68426,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Förenkla så långt som möjligt:</p><p>\\[x(x^8+2)+2x^9-2x.\\]</p>",
+    "t": "<p>Förenkla så långt som möjligt.</p><p>\\[x(x^8+2)+2x^9-2x.\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in x: \\(x\\cdot x^8=x^9\\)</p><div class=\"facit-matte\">\\[x(x^8+2)=x^9+2x\\]</div></li><li><p class=\"facit-rubrik\">Skriv ut hela uttrycket</p><div class=\"facit-matte\">\\[x^9+2x+2x^9-2x\\]</div></li><li><p class=\"facit-rubrik\">\\(2x\\) och \\(-2x\\) tar ut varandra, \\(x^9\\)-termerna läggs ihop</p><div class=\"facit-matte\">\\[x^9+2x^9=3x^9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x^9\\)</p></div>",
     "familj": "Förenkla, utveckla och räkna med potenser",
     "geogebra": false,
@@ -68803,7 +68803,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Förenkla så långt som möjligt:</p><p>\\[\\frac{(x+3)^{10}}{(x+3)^5}.\\]</p>",
+    "t": "<p>Förenkla så långt som möjligt.</p><p>\\[\\frac{(x+3)^{10}}{(x+3)^5}.\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen: \\(\\dfrac{a^m}{a^n}=a^{m-n}\\) med \\(a=x+3\\)</p><div class=\"facit-matte\">\\[\\frac{(x+3)^{10}}{(x+3)^5}=(x+3)^{10-5}=(x+3)^5\\]</div></li><li><p class=\"facit-rubrik\">Villkor</p><p>Nämnaren får inte vara noll, så \\(x\\ne-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x+3)^5\\)</p></div>",
     "familj": "Förenkla, utveckla och räkna med potenser",
     "geogebra": false,
@@ -92960,7 +92960,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Förenkla \\(4x+2x-2\\). Vilken koefficient får \\(x\\) i det förenklade uttrycket?</p>",
+    "t": "<p>Uttrycket \\(4x+2x-2\\) skrivs så enkelt som möjligt. Vilket tal står då framför \\(x\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop x-termerna</p><div class=\"facit-matte\">\\[4x+2x=6x\\]</div></li><li><p class=\"facit-rubrik\">Uttrycket blir \\(6x-2\\)</p><p>Koefficienten framför x är 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
     "familj": "Förenkla, utveckla och räkna med potenser",
     "geogebra": false,
@@ -92994,7 +92994,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla \\(3(x+2)-2x\\). Vilken koefficient får \\(x\\) i det förenklade uttrycket?</p>",
+    "t": "<p>Multiplicera in och förenkla \\(3(x+2)-2x\\). Vilken koefficient har \\(x\\)-termen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 i parentesen</p><div class=\"facit-matte\">\\[3(x+2)=3x+6\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(2x\\)</p><div class=\"facit-matte\">\\[3x+6-2x=x+6\\]</div></li><li><p class=\"facit-rubrik\">En ensam x har koefficienten 1</p><div class=\"facit-matte\">\\[x=1\\cdot x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
     "familj": "Förenkla, utveckla och räkna med potenser",
     "geogebra": false,
@@ -103472,7 +103472,7 @@ window.BANKMATO1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "polynomvärde för negativt x",
-  "t": "<p>Polynomet \\(p\\) ges av \\(p(x)=2x^3-x^2+4\\). Beräkna \\(p(-2)\\).</p>",
+  "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=2x^3-x^2+4\\). Beräkna \\(p(-2)\\).</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(-2\\) med parentes</p><div class=\"facit-matte\">\\[p(-2)=2\\cdot(-2)^3-(-2)^2+4\\]</div></li><li><p class=\"facit-rubrik\">Potenserna först: \\((-2)^3=-8\\) och \\((-2)^2=4\\)</p><div class=\"facit-matte\">\\[=2\\cdot(-8)-4+4=-16-4+4=-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-16\\)</p></div>",
   "familj": "Polynom i figurer och begrepp",
   "formaga": [
@@ -145771,5 +145771,1026 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Förenkla sekantens lutning. Du får en andragradsekvation i h.</p>",
     "tillagd": "ma3 tangent_sekant 2026-12-07"
+  },
+  {
+    "id": "1.1240",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=4x^3-2x+7\\).</p><p>Vilket gradtal har polynomet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gradtalet är den högsta exponenten: \\(4x^3\\)</p><p>Termen med högst exponent är 4x³. Exponenten är 3.</p></li><li><p class=\"facit-rubrik\">Övriga termer har lägre grad</p><p>−2x har graden 1 och 7 har graden 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Polynomet har gradtalet 3.</p></div>",
+    "familj": "Polynom i figurer och begrepp",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Leta efter den term där x har störst exponent.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1241",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=5x^2-3x-8\\).</p><p>Vilken är polynomets konstantterm?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstanttermen saknar x</p><p>Termerna är \\(5x^2\\), \\(-3x\\) och \\(-8\\). Bara \\(-8\\) saknar x.</p></li><li><p class=\"facit-rubrik\">Konstanttermen är \\(p(0)\\)</p><div class=\"facit-matte\">\\[p(0)=5\\cdot0^2-3\\cdot0-8=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Konstanttermen är −8.</p></div>",
+    "familj": "Polynom i figurer och begrepp",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken term innehåller inget x? Tänk på tecknet framför.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1242",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket av uttrycken är inte ett polynom?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett polynom har bara termer av typen \\(ax^n\\) där \\(n=0,1,2,\\ldots\\)</p><p>Exponenterna ska vara icke-negativa heltal.</p></li><li><p class=\"facit-rubrik\">\\(\\frac{2}{x}=2x^{-1}\\) har en negativ exponent</p><p>Därför är 2/x + 1 inte ett polynom. Konstanten 7 är ett polynom av grad 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{x}+1\\)</p></div>",
+    "familj": "Polynom i figurer och begrepp",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(\\frac{2}{x}+1\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(x^2+1\\)",
+        "ratt": false,
+        "kommentar": "Båda termerna har exponenter 2 och 0, så det är ett polynom."
+      },
+      {
+        "txt": "\\(\\frac{2}{x}+1\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(3x-\\sqrt2\\)",
+        "ratt": false,
+        "kommentar": "\\(\\sqrt2\\) är bara en konstant. Uttrycket är ett polynom av grad 1."
+      },
+      {
+        "txt": "\\(7\\)",
+        "ratt": false,
+        "kommentar": "En konstant är ett polynom av grad 0."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kan alla termer skrivas som ett tal gånger x upphöjt till ett heltal som är 0 eller större?</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1243",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=x^2-4x+1\\).</p><p>Beräkna \\(p(3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt x med 3: \\(p(3)=3^2-4\\cdot3+1\\)</p><div class=\"facit-matte\">\\[p(3)=9-12+1=-2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av räkneordningen</p><p>Potensen och multiplikationen räknas före additionen och subtraktionen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(3)=-2\\)</p></div>",
+    "familj": "Polynom i figurer och begrepp",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in 3 överallt där det står x.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1244",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla \\((3x^2+2x)-(x^2-5x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecknet framför parentesen byter tecken: \\(-(x^2-5x)=-x^2+5x\\)</p><div class=\"facit-matte\">\\[3x^2+2x-x^2+5x\\]</div></li><li><p class=\"facit-rubrik\">Samla termer av samma slag: \\(3x^2-x^2=2x^2\\) och \\(2x+5x=7x\\)</p><div class=\"facit-matte\">\\[2x^2+7x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2+7x\\)</p></div>",
+    "familj": "Förenkla, utveckla och räkna med potenser",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2x^2+7x",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad händer med tecknen när du tar bort en parentes med minus framför?</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1245",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En rektangel har sidorna \\(x\\) cm och \\(x+5\\) cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"360\" height=\"230\" role=\"img\" aria-label=\"Rektangel med bredden x + 5 och höjden x\" style=\"max-width:100%;height:auto\"><title>Rektangel med bredden x + 5 och höjden x</title><rect width=\"360\" height=\"230\" fill=\"#fff\"/><polygon points=\"70.0,30.0 310.0,30.0 310.0,140.0 70.0,140.0\" fill=\"#e8f1fa\" stroke=\"#203746\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><text x=\"190.0\" y=\"164.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x + 5</text><text x=\"60.0\" y=\"90.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text></svg></span><p>Skriv rektangelns area i cm² som ett polynom utan parenteser.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean är bredd gånger höjd: \\(A=x(x+5)\\)</p><p>Multiplicera x med båda termerna i parentesen.</p></li><li><p class=\"facit-rubrik\">Multiplicera in: \\(x\\cdot x+x\\cdot5\\)</p><div class=\"facit-matte\">\\[A=x^2+5x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+5x\\)</p></div>",
+    "familj": "Polynom i figurer och begrepp",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x^2+5x",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Arean är bredd gånger höjd. Multiplicera in x i parentesen.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1246",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Multiplicera in och förenkla \\(3x(2x-4)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(3x\\) med varje term: \\(3x\\cdot2x-3x\\cdot4\\)</p><div class=\"facit-matte\">\\[6x^2-12x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med x = 1</p><p>\\(3\\cdot1\\cdot(2-4)=-6\\) och \\(6-12=-6\\). Det stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x^2-12x\\)</p></div>",
+    "familj": "Förenkla, utveckla och räkna med potenser",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "6x^2-12x",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera 3x med båda termerna i parentesen.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1247",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En taxiresa kostar \\(K(x)=45+12x\\) kronor, där \\(x\\) är antalet kilometer.</p><p>Hur mycket kostar en resa på 10 km?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=10\\): \\(K(10)=45+12\\cdot10\\)</p><div class=\"facit-matte\">\\[K(10)=45+120=165\\]</div></li><li><p class=\"facit-rubrik\">Startavgift och kilometerpris</p><p>45 kr är startavgiften och 12 kr är priset per kilometer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resan kostar 165 kr.</p></div>",
+    "familj": "Polynom i figurer och begrepp",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 165,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Ersätt x med 10 i uttrycket.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1248",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Utveckla \\((x+5)(x+2)\\).</p><p>Vilken koefficient får \\(x\\)-termen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term med varje term: \\((x+5)(x+2)=x^2+2x+5x+10\\)</p><div class=\"facit-matte\">\\[x^2+7x+10\\]</div></li><li><p class=\"facit-rubrik\">x-termen är 7x</p><p>Talet framför x är koefficienten, här 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koefficienten är 7.</p></div>",
+    "familj": "Förenkla, utveckla och räkna med potenser",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera ut parenteserna och samla x-termerna.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1249",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket gradtal har polynomet \\((x^2+1)(x^3-2)\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högsta termen i produkten: \\(x^2\\cdot x^3=x^5\\)</p><p>Den högsta potensen fås när de högsta termerna i parenteserna multipliceras.</p></li><li><p class=\"facit-rubrik\">Hela produkten som kontroll</p><div class=\"facit-matte\">\\[(x^2+1)(x^3-2)=x^5-2x^2+x^3-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gradtalet är 5.</p></div>",
+    "familj": "Polynom i figurer och begrepp",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken blir den högsta potensen när parenteserna multipliceras?</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1250",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Utveckla \\((x+6)^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(x+6)^2=x^2+2\\cdot x\\cdot6+6^2\\]</div></li><li><p class=\"facit-rubrik\">Dubbla produkten \\(2\\cdot x\\cdot6=12x\\) och kvadraten \\(6^2=36\\)</p><div class=\"facit-matte\">\\[x^2+12x+36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+12x+36\\)</p></div>",
+    "familj": "Förenkla, utveckla och räkna med potenser",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x^2+12x+36",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Använd kvadreringsregeln. Glöm inte dubbla produkten.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1251",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Utveckla \\((2x-3)(2x+3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[(2x-3)(2x+3)=(2x)^2-3^2\\]</div></li><li><p class=\"facit-rubrik\">\\((2x)^2=4x^2\\)</p><div class=\"facit-matte\">\\[4x^2-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x^2-9\\)</p></div>",
+    "familj": "Förenkla, utveckla och räkna med potenser",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "4x^2-9",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Parenteserna har samma termer men olika tecken. Vilken regel passar?</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1252",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla \\(x(x+2)-(x-1)(x+1)\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in och använd Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[x^2+2x-(x^2-1)\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet byter tecken på båda termerna: \\(x^2+2x-x^2+1\\)</p><div class=\"facit-matte\">\\[2x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x+1\\)</p></div>",
+    "familj": "Förenkla, utveckla och räkna med potenser",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2x+1",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Använd konjugatregeln på den andra produkten och sätt den inom parentes innan du subtraherar.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1253",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En kvadrat med sidan \\(x+3\\) har ett kvadratiskt hål med sidan 3 i ett hörn.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 250\" width=\"320\" height=\"250\" role=\"img\" aria-label=\"Kvadrat med sidan x + 3 och ett kvadratiskt hål med sidan 3 i övre högra hörnet\" style=\"max-width:100%;height:auto\"><title>Kvadrat med sidan x + 3 och ett kvadratiskt hål med sidan 3 i övre högra hörnet</title><rect width=\"320\" height=\"250\" fill=\"#fff\"/><polygon points=\"70.0,30.0 240.0,30.0 240.0,200.0 70.0,200.0\" fill=\"#e8f1fa\" stroke=\"#203746\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"180.0,30.0 240.0,30.0 240.0,90.0 180.0,90.0\" fill=\"#ffffff\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"210.0\" y=\"65.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"155.0\" y=\"224.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x + 3</text><text x=\"60.0\" y=\"120.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x + 3</text></svg></span><p>Skriv arean av den färgade delen som ett polynom utan parenteser.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela kvadraten minus hålet: \\(A=(x+3)^2-3^2\\)</p><p>Hålet är en kvadrat med arean 9.</p></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&A=x^2+6x+9-9\\\\&A=x^2+6x\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+6x\\)</p></div>",
+    "familj": "Polynom i figurer och begrepp",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x^2+6x",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut hela kvadratens area och dra bort hålet.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1254",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=x^3+ax-4\\), där \\(a\\) är en konstant. Man vet att \\(p(2)=6\\).</p><p>Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\): \\(p(2)=2^3+2a-4\\)</p><div class=\"facit-matte\">\\[p(2)=4+2a\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(4+2a=6\\)</p><div class=\"facit-matte\">\\[2a=2\\quad\\Rightarrow\\quad a=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1\\)</p></div>",
+    "familj": "Polynom i figurer och begrepp",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in x = 2 i polynomet och sätt resultatet lika med 6.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1255",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En låda har formen av ett rätblock med kanterna \\(x\\), \\(x+1\\) och \\(x+2\\) dm.</p><p>Skriv lådans volym i dm³ som ett polynom utan parenteser.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymen är längd · bredd · höjd: \\(V=x(x+1)(x+2)\\)</p><p>Multiplicera två parenteser först.</p></li><li><p class=\"facit-rubrik\">\\((x+1)(x+2)=x^2+3x+2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&V=x(x^2+3x+2)\\\\&V=x^3+3x^2+2x\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^3+3x^2+2x\\)</p></div>",
+    "familj": "Polynom i figurer och begrepp",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x^3+3x^2+2x",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera ihop de två parenteserna först och multiplicera sedan med x.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1256",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lina skriver \\((x+4)^2=x^2+16\\).</p><p>Vilket fel har Lina gjort?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(x+4)^2=x^2+2\\cdot x\\cdot4+4^2=x^2+8x+16\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=1\\)</p><p>\\((1+4)^2=25\\) men \\(1^2+16=17\\). Linas svar stämmer inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hon har glömt termen 8x.</p></div>",
+    "familj": "Förenkla, utveckla och räkna med potenser",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Hon har glömt termen 8x.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Hon skulle ha skrivit x² + 4².",
+        "ratt": false,
+        "kommentar": "Det är samma sak som x² + 16 och lika fel."
+      },
+      {
+        "txt": "Hon har glömt termen 8x.",
+        "ratt": true
+      },
+      {
+        "txt": "Hon har räknat rätt.",
+        "ratt": false,
+        "kommentar": "Med x = 1 blir vänsterledet 25 och högerledet 17."
+      },
+      {
+        "txt": "Hon skulle ha skrivit x² − 16.",
+        "ratt": false,
+        "kommentar": "Det är konjugatregeln, som gäller (x + 4)(x − 4)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Jämför med kvadreringsregeln. Hur många termer ska det bli?</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1257",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=2x^2-3x\\).</p><p>Bestäm \\(p(x+1)\\) och förenkla.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt x med \\(x+1\\): \\(p(x+1)=2(x+1)^2-3(x+1)\\)</p><p>Varje x byts mot hela parentesen.</p></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2(x^2+2x+1)-3x-3\\\\&2x^2+4x+2-3x-3=2x^2+x-1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2+x-1\\)</p></div>",
+    "familj": "Förenkla, utveckla och räkna med potenser",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2x^2+x-1",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Byt ut varje x mot (x + 1). Glöm inte parenteserna.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1258",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En rektangel har sidorna \\(2x+1\\) och \\(x-3\\), där \\(x\\gt3\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"360\" height=\"230\" role=\"img\" aria-label=\"Rektangel med bredden 2x + 1 och höjden x − 3\" style=\"max-width:100%;height:auto\"><title>Rektangel med bredden 2x + 1 och höjden x − 3</title><rect width=\"360\" height=\"230\" fill=\"#fff\"/><polygon points=\"70.0,30.0 320.0,30.0 320.0,130.0 70.0,130.0\" fill=\"#e8f1fa\" stroke=\"#203746\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><text x=\"195.0\" y=\"154.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2x + 1</text><text x=\"60.0\" y=\"85.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x − 3</text></svg></span><p>Skriv rektangelns omkrets som ett förenklat polynom.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen är två bredder och två höjder: \\(O=2(2x+1)+2(x-3)\\)</p><p>Alla fyra sidor räknas med.</p></li><li><p class=\"facit-rubrik\">Multiplicera in och samla termerna</p><div class=\"facit-matte\">\\[\\begin{aligned}&O=4x+2+2x-6\\\\&O=6x-4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x-4\\)</p></div>",
+    "familj": "Polynom i figurer och begrepp",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "6x-4",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Omkretsen är summan av alla fyra sidor.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1259",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Produkten \\((x^2+2x-1)(x+3)\\) ska utvecklas.</p><p>Vilken koefficient får \\(x^2\\)-termen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^2\\)-termerna: \\(x^2\\cdot3\\) och \\(2x\\cdot x\\)</p><p>Bara de produkter där exponenterna tillsammans blir 2 behövs.</p></li><li><p class=\"facit-rubrik\">Lägg ihop de två x²-termerna</p><div class=\"facit-matte\">\\[3x^2+2x^2=5x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koefficienten är 5.</p></div>",
+    "familj": "Förenkla, utveckla och räkna med potenser",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Du behöver inte utveckla allt. Vilka par av termer ger x²?</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1260",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=(2x-1)^3\\).</p><p>Bestäm polynomets gradtal och koefficienten framför \\(x^3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högsta termen: \\((2x)^3=8x^3\\)</p><p>Den högsta termen kommer från 2x · 2x · 2x.</p></li><li><p class=\"facit-rubrik\">Den högsta termen ger både gradtal och koefficient</p><p>Gradtalet är 3 och koefficienten framför x³ är 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gradtalet är 3 och koefficienten är 8.</p></div>",
+    "familj": "Polynom i figurer och begrepp",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      8
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": [
+      true,
+      true
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Du behöver inte utveckla allt. Vilken term får högst exponent?</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "Gradtal",
+      "Koefficient framför x³"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1261",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Utveckla och förenkla \\((x+5)^2-x(x+10)\\).</p><p>Vilket tal blir kvar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(x+5)^2=x^2+10x+25\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(x(x+10)=x^2+10x\\)</p><div class=\"facit-matte\">\\[x^2+10x+25-x^2-10x=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det blir 25 kvar, oavsett vad x är.</p></div>",
+    "familj": "Förenkla, utveckla och räkna med potenser",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 25,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Utveckla båda delarna. Vad händer med x-termerna?</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1262",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett företags vinst är \\(V(x)=-2x^2+40x-50\\) tusen kronor när företaget säljer \\(x\\) hundra produkter.</p><p>Hur stor är vinsten när företaget säljer 500 produkter?</p>",
+    "kgInstruktion": "Svara i tusen kronor.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">500 produkter betyder \\(x=5\\)</p><p>x räknas i hundratal.</p></li><li><p class=\"facit-rubrik\">Sätt in: \\(V(5)=-2\\cdot5^2+40\\cdot5-50\\)</p><div class=\"facit-matte\">\\[V(5)=-50+200-50=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinsten är 100 000 kr.</p></div>",
+    "familj": "Polynom i figurer och begrepp",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 100,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "tusen kronor",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vad blir x när företaget säljer 500 produkter? x räknas i hundratal.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1263",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Bestäm talet \\(a\\) så att \\((x+a)(x-2)=x^2+3x-10\\) för alla \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla vänsterledet: \\((x+a)(x-2)=x^2+(a-2)x-2a\\)</p><p>Jämför koefficienterna med högerledet.</p></li><li><p class=\"facit-rubrik\">Konstanttermen: \\(-2a=-10\\)</p><div class=\"facit-matte\">\\[a=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av x-termen: \\(a-2=3\\)</p><p>Med a = 5 stämmer båda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\)</p></div>",
+    "familj": "Förenkla, utveckla och räkna med potenser",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Utveckla vänsterledet och jämför termerna med högerledet.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1264",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Ett kvadratiskt land har sidan \\(x\\) m. Varje sida görs 3 m längre.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 260\" width=\"330\" height=\"260\" role=\"img\" aria-label=\"Kvadrat med sidan x + 3. Det gamla landet, en vit kvadrat med sidan x, ligger i övre högra hörnet. Ökningen är färgad.\" style=\"max-width:100%;height:auto\"><title>Kvadrat med sidan x + 3. Det gamla landet, en vit kvadrat med sidan x, ligger i övre högra hörnet. Ökningen är färgad.</title><rect width=\"330\" height=\"260\" fill=\"#fff\"/><polygon points=\"70.0,30.0 250.0,30.0 250.0,210.0 70.0,210.0\" fill=\"#eaf5ec\" stroke=\"#203746\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"120.0,30.0 250.0,30.0 250.0,160.0 120.0,160.0\" fill=\"#ffffff\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"185.0\" y=\"100.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">gamla landet</text><text x=\"160.0\" y=\"234.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x + 3</text><text x=\"60.0\" y=\"125.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x + 3</text></svg></span><p>Hur mycket ökar arean? Skriv ökningen som ett förenklat polynom.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ny area minus gammal area: \\((x+3)^2-x^2\\)</p><p>Ökningen är skillnaden mellan areorna.</p></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+6x+9-x^2\\\\&6x+9\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med \\(6x+9\\) m².</p></div>",
+    "familj": "Polynom i figurer och begrepp",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "6x+9",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv den nya arean och dra bort den gamla.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1265",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Tre heltal som följer på varandra är \\(n-1\\), \\(n\\) och \\(n+1\\).</p><p>Förenkla \\((n-1)n(n+1)-n^3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[(n-1)(n+1)=n^2-1\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med n och subtrahera \\(n^3\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&n(n^2-1)-n^3=n^3-n-n^3\\\\&=-n\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-n\\)</p></div>",
+    "familj": "Förenkla, utveckla och räkna med potenser",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "-n",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera ihop (n − 1) och (n + 1) först. Vilken regel passar?</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1266",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=x^2-3x\\).</p><p>Förenkla \\(p(x+2)-p(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(x+2)=(x+2)^2-3(x+2)\\\\&=x^2+4x+4-3x-6=x^2+x-2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(p(x)=x^2-3x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+x-2-(x^2-3x)\\\\&=4x-2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x-2\\)</p></div>",
+    "familj": "Förenkla, utveckla och räkna med potenser",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "4x-2",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm p(x + 2) först. Sätt p(x) inom parentes när du subtraherar.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1267",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=x^3+bx^2+cx\\). Man vet att \\(p(1)=0\\) och \\(p(2)=0\\).</p><p>Bestäm \\(b\\) och \\(c\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två ekvationer: \\(p(1)=1+b+c=0\\) och \\(p(2)=8+4b+2c=0\\)</p><p>Dela den andra ekvationen med 2: 4 + 2b + c = 0.</p></li><li><p class=\"facit-rubrik\">Subtrahera den första ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&(4+2b+c)-(1+b+c)=0\\\\&3+b=0\\quad\\Rightarrow\\quad b=-3\\\\&c=-1-b=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med faktorform</p><p>\\(p(x)=x^3-3x^2+2x=x(x-1)(x-2)\\). Nollställena 1 och 2 stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=-3\\) och \\(c=2\\).</p></div>",
+    "familj": "Polynom i figurer och begrepp",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -3,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": [
+      true,
+      true
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in x = 1 och x = 2. Du får ett ekvationssystem.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "b",
+      "c"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1268",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Bestäm det positiva talet \\(k\\) så att \\((x+k)^2-(x-k)^2=24x\\) för alla \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) och \\((a-b)^2=a^2-2ab+b^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x+k)^2=x^2+2kx+k^2\\\\&(x-k)^2=x^2-2kx+k^2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Termerna x² och k² tar ut varandra</p><div class=\"facit-matte\">\\[(x+k)^2-(x-k)^2=4kx\\]</div></li><li><p class=\"facit-rubrik\">Jämför: \\(4k=24\\)</p><div class=\"facit-matte\">\\[k=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=6\\)</p></div>",
+    "familj": "Förenkla, utveckla och räkna med potenser",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Utveckla båda kvadraterna. Vad blir kvar när du subtraherar?</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1269",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Från en kvadratisk plåt med sidan 30 cm klipps lika stora kvadrater med sidan \\(x\\) cm bort i hörnen. Kanterna viks upp till en låda utan lock.</p><p>Skriv lådans volym som ett polynom utan parenteser.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lådans mått: botten \\((30-2x)\\) gånger \\((30-2x)\\), höjd \\(x\\)</p><div class=\"facit-matte\">\\[V=x(30-2x)^2\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\)</p><div class=\"facit-matte\">\\[(30-2x)^2=900-120x+4x^2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term med höjden x</p><div class=\"facit-matte\">\\[V=4x^3-120x^2+900x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V=4x^3-120x^2+900x\\)</p></div>",
+    "familj": "Polynom i figurer och begrepp",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "4x^3-120x^2+900x",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Hur lång blir bottnens sida när två hörnbitar klipps bort? Höjden är x.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1270",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=x^2+bx+c\\). Man vet att \\(p(1)=4\\) och \\(p(-1)=8\\).</p><p>Bestäm \\(p(3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två ekvationer: \\(1+b+c=4\\) och \\(1-b+c=8\\)</p><p>Addera ekvationerna: 2 + 2c = 12, så c = 5.</p></li><li><p class=\"facit-rubrik\">Sätt in c = 5 i den första ekvationen</p><div class=\"facit-matte\">\\[1+b+5=4\\quad\\Rightarrow\\quad b=-2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(p(3)\\) med \\(p(x)=x^2-2x+5\\)</p><div class=\"facit-matte\">\\[p(3)=9-6+5=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(3)=8\\)</p></div>",
+    "familj": "Polynom i figurer och begrepp",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Sätt in x = 1 och x = −1. Addera ekvationerna så försvinner b.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1271",
+    "kap": 1,
+    "omr": "algebra_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En rektangel har sidorna \\(2x+1\\) och \\(x+3\\). Ur den klipps en kvadrat med sidan \\(x+1\\) bort.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\" role=\"img\" aria-label=\"Rektangel 2x + 1 gånger x + 3 med en kvadrat med sidan x + 1 bortklippt i övre högra hörnet\" style=\"max-width:100%;height:auto\"><title>Rektangel 2x + 1 gånger x + 3 med en kvadrat med sidan x + 1 bortklippt i övre högra hörnet</title><rect width=\"360\" height=\"220\" fill=\"#fff\"/><polygon points=\"70.0,30.0 320.0,30.0 320.0,170.0 70.0,170.0\" fill=\"#e8f1fa\" stroke=\"#203746\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><polygon points=\"225.0,30.0 320.0,30.0 320.0,125.0 225.0,125.0\" fill=\"#ffffff\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"272.5\" y=\"82.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x + 1</text><text x=\"195.0\" y=\"194.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2x + 1</text><text x=\"60.0\" y=\"105.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x + 3</text></svg></span><p>Den kvarvarande arean är 26. Bestäm \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvarvarande area</p><div class=\"facit-matte\">\\[\\begin{aligned}&A=(2x+1)(x+3)-(x+1)^2\\\\&=2x^2+7x+3-(x^2+2x+1)=x^2+5x+2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln för \\(x^2+5x-24=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+5x+2=26\\\\&x=-2{,}5\\pm\\sqrt{6{,}25+24}=-2{,}5\\pm5{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bara \\(x=3\\) ger positiva sidor</p><p>\\(x=-8\\) ger negativa sidor och förkastas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "familj": "Polynom i figurer och begrepp",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv den kvarvarande arean som ett polynom och sätt det lika med 26.</p>",
+    "tillagd": "ma3 algebra_polynom 2026-12-07"
   }
 ];

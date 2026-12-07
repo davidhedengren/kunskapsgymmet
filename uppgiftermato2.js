@@ -117010,5 +117010,414 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Bestäm derivatans tecken.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.820",
+    "kap": 2,
+    "omr": "tan_kurvan",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "perioden ur en tabell",
+    "t": "<p>Tabellen visar \\(\\tan x\\) för några vinklar.</p><table class=\"data\" style=\"width:100%;max-width:240px;text-align:center\"><thead><tr><th scope=\"col\">\\(x\\)</th><th scope=\"col\">\\(\\tan x\\)</th></tr></thead><tbody><tr><td>\\(20^\\circ\\)</td><td>\\(0{,}364\\)</td></tr><tr><td>\\(40^\\circ\\)</td><td>\\(0{,}839\\)</td></tr><tr><td>\\(70^\\circ\\)</td><td>\\(2{,}747\\)</td></tr></tbody></table><p>Bestäm \\(\\tan220^\\circ\\) med hjälp av tabellen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\): \\(\\tan(x+180^\\circ)=\\tan x\\)</p><p>Grafen upprepar sig efter ett halvt varv, så vinklar som skiljer sig med \\(180^\\circ\\) har samma tangens.</p></li><li><p class=\"facit-rubrik\">Skriv \\(220^\\circ\\) som en vinkel i tabellen plus \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[220^\\circ=40^\\circ+180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Läs av i tabellen</p><div class=\"facit-matte\">\\[\\tan220^\\circ=\\tan40^\\circ\\approx0{,}839\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tan220^\\circ\\approx0{,}839\\).</p></div>",
+    "familj": "Period och asymptoter för tangensfunktioner",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.839,
+    "tolerans": 0.0005,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många grader skiljer mellan \\(220^\\circ\\) och någon vinkel i tabellen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.821",
+    "kap": 2,
+    "omr": "tan_kurvan",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: varför tan 90° saknas",
+    "t": "<p>Funktionen \\(y=\\tan x\\) har en asymptot vid \\(x=90^\\circ\\), eftersom \\(\\tan90^\\circ\\) inte är definierat.</p><p>Varför är \\(\\tan90^\\circ\\) inte definierat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens: \\(\\tan v=\\dfrac{\\sin v}{\\cos v}\\)</p><p>Tangens är en kvot med \\(\\cos v\\) i nämnaren.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(v=90^\\circ\\)</p><div class=\"facit-matte\">\\[\\tan90^\\circ=\\frac{\\sin90^\\circ}{\\cos90^\\circ}=\\frac{1}{0}\\]</div></li><li><p class=\"facit-rubrik\">Division med noll</p><p>Kvoten finns inte. Nära \\(90^\\circ\\) är nämnaren mycket liten, så \\(\\tan x\\) blir mycket stort eller mycket negativt. Därför har grafen en asymptot där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det beror på att \\(\\cos90^\\circ=0\\), och man kan inte dela med noll.</p></div>",
+    "familj": "Period och asymptoter för tangensfunktioner",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(\\cos90^\\circ=0\\), och man kan inte dela med noll.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(\\cos90^\\circ=0\\), och man kan inte dela med noll.",
+        "ratt": true,
+        "kommentar": "Tangens är \\(\\dfrac{\\sin v}{\\cos v}\\), och nämnaren är noll vid \\(90^\\circ\\)."
+      },
+      {
+        "txt": "\\(\\sin90^\\circ=0\\), och man kan inte dela med noll.",
+        "ratt": false,
+        "kommentar": "\\(\\sin90^\\circ=1\\). Det är \\(\\cos90^\\circ\\) som är noll."
+      },
+      {
+        "txt": "Tangens har perioden \\(90^\\circ\\).",
+        "ratt": false,
+        "kommentar": "Perioden är \\(180^\\circ\\). Perioden säger inte heller var asymptoterna ligger."
+      },
+      {
+        "txt": "\\(\\sin90^\\circ\\) och \\(\\cos90^\\circ\\) är lika stora.",
+        "ratt": false,
+        "kommentar": "\\(\\sin90^\\circ=1\\) och \\(\\cos90^\\circ=0\\). De är lika stora vid \\(45^\\circ\\), där \\(\\tan45^\\circ=1\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv \\(\\tan v\\) med \\(\\sin v\\) och \\(\\cos v\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.822",
+    "kap": 2,
+    "omr": "tan_kurvan",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "solens vinkel ur en skugga",
+    "t": "<p>En flaggstång är 6 m hög och kastar en 8 m lång skugga på marken.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" role=\"img\" aria-label=\"En flaggstång som är 6 m hög står på marken. Skuggan på marken är 8 m lång. En streckad solstråle går från skuggans spets till stångens topp och bildar vinkeln v med marken.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"170.0\" x2=\"340.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"178.0\" y1=\"170.0\" x2=\"178.0\" y2=\"74.0\" stroke=\"#7c5a3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M178 76 L204 85 L178 94 Z\" fill=\"#c8372d\"/><line x1=\"50.0\" y1=\"170.0\" x2=\"178.0\" y2=\"170.0\" stroke=\"#475569\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"170.0\" x2=\"250.0\" y2=\"20.0\" stroke=\"#d97706\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><circle cx=\"250\" cy=\"20\" r=\"13\" fill=\"#fbbf24\"/><path d=\"M92.0 170.0 A42 42 0 0 0 83.6 144.8\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"105.0\" y=\"156.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\">v</text><text x=\"190.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">6 m</text><text x=\"114.0\" y=\"194.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">8 m</text></svg></span><p>Hur stor är vinkeln \\(v\\) mellan solstrålarna och marken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens i en rätvinklig triangel: \\(\\tan v=\\dfrac{\\text{motstående katet}}{\\text{närliggande katet}}\\)</p><p>Stången är kateten mitt emot \\(v\\), och skuggan är kateten intill \\(v\\).</p><div class=\"facit-matte\">\\[\\tan v=\\frac{6}{8}=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln med \\(\\tan^{-1}\\) på räknaren</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}75\\approx36{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln är ungefär \\(36{,}9^\\circ\\).</p></div>",
+    "familj": "Tolka och använda tangenskurvan",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": 36.9,
+    "tolerans": 0.05,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka två sidor i triangeln känner du, sett från vinkeln \\(v\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.823",
+    "kap": 2,
+    "omr": "tan_kurvan",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tangens som höjden på linjen x = 1",
+    "t": "<p>Figuren visar enhetscirkeln och linjen \\(x=1\\). En stråle från origo med vinkeln \\(v=35^\\circ\\) mot x-axeln fortsätter förbi cirkeln och träffar linjen i punkten T.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"Enhetscirkeln och linjen x = 1 som tangerar cirkeln i punkten (1, 0). En röd stråle från origo med vinkeln v mot x-axeln går genom cirkeln och fortsätter till punkten T på linjen x = 1.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"90.0\" y1=\"125.0\" x2=\"330.0\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"237.0\" x2=\"210.0\" y2=\"13.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"125\" r=\"92\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"332.0\" y=\"119.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><text x=\"218.0\" y=\"21.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><text x=\"306.0\" y=\"141.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">1</text><text x=\"204.0\" y=\"29.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">1</text><line x1=\"302.0\" y1=\"185.0\" x2=\"302.0\" y2=\"15.0\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"308.0\" y=\"33.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">x = 1</text><line x1=\"210.0\" y1=\"125.0\" x2=\"302.0\" y2=\"60.6\" stroke=\"#c8372d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"285.4\" cy=\"72.2\" r=\"4.5\" fill=\"#2f6fca\"/><circle cx=\"302.0\" cy=\"60.6\" r=\"5\" fill=\"#c8372d\"/><text x=\"311.0\" y=\"56.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">T</text><path d=\"M240.0 125.0 A30 30 0 0 0 234.6 107.8\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"252.0\" y=\"116.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\">v</text></svg></span><p>Vilken y-koordinat har T?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålens lutning är \\(\\dfrac{\\sin v}{\\cos v}=\\tan v\\)</p><p>Strålen går genom origo och punkten \\((\\cos v,\\ \\sin v)\\) på cirkeln. Lutningen är</p><div class=\"facit-matte\">\\[k=\\frac{\\sin v-0}{\\cos v-0}=\\tan v\\]</div></li><li><p class=\"facit-rubrik\">På linjen \\(x=1\\) är \\(y=k\\cdot1\\)</p><p>Strålen är \\(y=kx\\), så punkten T har y-koordinaten \\(\\tan v\\).</p><div class=\"facit-matte\">\\[y=\\tan35^\\circ\\approx0{,}70\\]</div></li><li><p class=\"facit-rubrik\">Därför heter funktionen tangens</p><p>Linjen \\(x=1\\) tangerar enhetscirkeln, och tangens för vinkeln är höjden där strålen träffar tangenten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> T har y-koordinaten \\(\\tan35^\\circ\\approx0{,}70\\).</p></div>",
+    "familj": "Tolka och använda tangenskurvan",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.7,
+    "tolerans": 0.005,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Strålen går genom origo. Vilken lutning har den?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.824",
+    "kap": 2,
+    "omr": "tan_kurvan",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "asymptoter i radianer",
+    "t": "<p>Var har \\(y=\\tan x\\) asymptoter i intervallet \\(0\\le x\\le2\\pi\\), där \\(x\\) är i radianer?</p>",
+    "kgInstruktion": "Svara exakt i radianer. Skriv pi för π och en asymptot i varje fält.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens: \\(\\tan v=\\dfrac{\\sin v}{\\cos v}\\)</p><p>Asymptoterna ligger där \\(\\cos x=0\\), eftersom \\(\\tan x\\) inte är definierat där.</p></li><li><p class=\"facit-rubrik\">\\(\\cos x=0\\) rakt upp och rakt ner på enhetscirkeln</p><div class=\"facit-matte\">\\[x=\\frac{\\pi}{2}\\ (90^\\circ)\\quad\\text{och}\\quad x=\\frac{3\\pi}{2}\\ (270^\\circ)\\]</div></li><li><p class=\"facit-rubrik\">Avståndet mellan asymptoterna är perioden \\(\\pi\\)</p><div class=\"facit-matte\">\\[\\frac{3\\pi}{2}-\\frac{\\pi}{2}=\\pi\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Asymptoterna är \\(x=\\dfrac\\pi2\\) och \\(x=\\dfrac{3\\pi}2\\).</p></div>",
+    "familj": "Period och asymptoter för tangensfunktioner",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "uttryck",
+      "uttryck"
+    ],
+    "rättSvar": [
+      "pi/2",
+      "3*pi/2"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Var är \\(\\cos x=0\\)? Hur många radianer är \\(90^\\circ\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.825",
+    "kap": 2,
+    "omr": "tan_kurvan",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tan x = 3 på två varv",
+    "t": "<p>Ekvationen \\(\\tan x=3\\) har lösningen \\(x\\approx71{,}6^\\circ\\). Figuren visar \\(y=\\tan x\\) och linjen \\(y=3\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 250\" role=\"img\" aria-label=\"Grafen till y = tan x för x från 0° till 740°, med streckade asymptoter vid 90°, 270°, 450° och 630°, och linjen y = 3. Linjen skär varje gren av kurvan en gång.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"61.6\" x2=\"418.0\" y2=\"61.6\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"65.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3</text><line x1=\"40.0\" y1=\"180.4\" x2=\"418.0\" y2=\"180.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"184.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−3</text><line x1=\"40.0\" y1=\"121.0\" x2=\"426.0\" y2=\"121.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"422.0\" y=\"113.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"40.0\" y1=\"224.0\" x2=\"40.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><line x1=\"40.0\" y1=\"61.6\" x2=\"418.0\" y2=\"61.6\" stroke=\"#c8372d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><polyline points=\"40.0,121.0 41.0,120.3 42.1,119.6 43.1,118.9 44.2,118.1 45.2,117.4 46.3,116.7 47.4,115.9 48.4,115.2 49.5,114.4 50.5,113.6 51.5,112.8 52.6,111.9 53.6,111.0 54.7,110.1 55.8,109.2 56.8,108.2 57.8,107.2 58.9,106.1 60.0,104.9 61.0,103.7 62.0,102.4 63.1,101.0 64.2,99.6 65.2,98.0 66.2,96.2 67.3,94.3 68.3,92.2 69.4,89.9 70.5,87.2 71.5,84.3 72.5,80.9 73.6,77.0 74.7,72.4 75.7,66.9 76.8,60.3 77.8,51.9 78.8,41.3 79.9,27.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"92.5,208.3 93.5,195.8 94.6,186.2 95.7,178.7 96.7,172.6 97.8,167.5 98.8,163.2 99.8,159.6 100.9,156.4 102.0,153.6 103.0,151.1 104.0,148.9 105.1,146.9 106.1,145.0 107.2,143.3 108.2,141.8 109.3,140.3 110.4,139.0 111.4,137.7 112.5,136.6 113.5,135.4 114.6,134.4 115.6,133.4 116.6,132.4 117.7,131.5 118.8,130.6 119.8,129.7 120.8,128.9 121.9,128.1 123.0,127.3 124.0,126.5 125.0,125.8 126.1,125.0 127.2,124.3 128.2,123.5 129.2,122.8 130.3,122.1 131.3,121.4 132.4,120.7 133.4,120.0 134.5,119.3 135.6,118.5 136.6,117.8 137.6,117.1 138.7,116.3 139.8,115.6 140.8,114.8 141.8,114.0 142.9,113.2 143.9,112.4 145.0,111.5 146.1,110.6 147.1,109.7 148.1,108.8 149.2,107.8 150.2,106.7 151.3,105.6 152.3,104.4 153.4,103.2 154.4,101.8 155.5,100.4 156.6,98.9 157.6,97.2 158.6,95.4 159.7,93.4 160.8,91.2 161.8,88.8 162.9,86.0 163.9,82.9 164.9,79.3 166.0,75.1 167.1,70.2 168.1,64.2 169.2,56.9 170.2,47.7 171.3,35.6\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"183.8,217.4 184.9,202.4 186.0,191.3 187.0,182.8 188.1,175.9 189.1,170.3 190.2,165.6 191.2,161.6 192.2,158.2 193.3,155.1 194.4,152.5 195.4,150.1 196.4,148.0 197.5,146.0 198.6,144.3 199.6,142.7 200.7,141.1 201.7,139.8 202.8,138.4 203.8,137.2 204.8,136.1 205.9,135.0 206.9,133.9 208.0,132.9 209.1,132.0 210.1,131.1 211.2,130.2 212.2,129.4 213.2,128.5 214.3,127.7 215.3,126.9 216.4,126.2 217.5,125.4 218.5,124.7 219.5,124.0 220.6,123.2 221.6,122.5 222.7,121.8 223.8,121.1 224.8,120.4 225.8,119.7 226.9,119.0 228.0,118.2 229.0,117.5 230.0,116.8 231.1,116.0 232.1,115.3 233.2,114.5 234.2,113.7 235.3,112.9 236.4,112.0 237.4,111.2 238.5,110.2 239.5,109.3 240.6,108.3 241.6,107.3 242.7,106.2 243.7,105.1 244.8,103.9 245.8,102.6 246.9,101.2 247.9,99.8 249.0,98.2 250.0,96.5 251.1,94.6 252.1,92.5 253.2,90.2 254.2,87.6 255.3,84.7 256.3,81.4 257.4,77.6 258.4,73.1 259.4,67.7 260.5,61.2 261.6,53.2 262.6,42.9 263.6,29.2\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"276.2,210.3 277.3,197.3 278.4,187.4 279.4,179.6 280.4,173.3 281.5,168.2 282.5,163.8 283.6,160.0 284.6,156.8 285.7,154.0 286.8,151.4 287.8,149.2 288.9,147.1 289.9,145.3 290.9,143.6 292.0,142.0 293.1,140.5 294.1,139.2 295.1,137.9 296.2,136.7 297.2,135.6 298.3,134.5 299.4,133.5 300.4,132.5 301.4,131.6 302.5,130.7 303.6,129.8 304.6,129.0 305.6,128.2 306.7,127.4 307.8,126.6 308.8,125.9 309.9,125.1 310.9,124.4 311.9,123.6 313.0,122.9 314.1,122.2 315.1,121.5 316.1,120.8 317.2,120.1 318.2,119.4 319.3,118.6 320.4,117.9 321.4,117.2 322.4,116.4 323.5,115.7 324.6,114.9 325.6,114.1 326.6,113.3 327.7,112.5 328.8,111.6 329.8,110.8 330.9,109.8 331.9,108.9 332.9,107.9 334.0,106.8 335.1,105.7 336.1,104.6 337.1,103.3 338.2,102.0 339.2,100.6 340.3,99.1 341.4,97.4 342.4,95.7 343.4,93.7 344.5,91.5 345.5,89.1 346.6,86.4 347.7,83.3 348.7,79.8 349.8,75.7 350.8,70.9 351.8,65.1 352.9,58.0 353.9,49.1 355.0,37.5\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"367.6,219.8 368.7,204.2 369.7,192.7 370.8,183.8 371.8,176.7 372.8,171.0 373.9,166.2 374.9,162.1 376.0,158.6 377.1,155.5 378.1,152.8 379.2,150.4 380.2,148.3 381.2,146.3 382.3,144.5 383.4,142.9 384.4,141.3 385.5,139.9 386.5,138.6 387.6,137.4 388.6,136.2 389.7,135.1 390.7,134.1 391.7,133.1 392.8,132.1 393.8,131.2 394.9,130.3 396.0,129.5 397.0,128.6 398.1,127.8 399.1,127.1 400.1,126.3 401.2,125.5 402.2,124.8 403.3,124.1 404.4,123.3\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"86.0\" y1=\"22.0\" x2=\"86.0\" y2=\"220.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"177.9\" y1=\"22.0\" x2=\"177.9\" y2=\"220.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"269.9\" y1=\"22.0\" x2=\"269.9\" y2=\"220.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"361.8\" y1=\"22.0\" x2=\"361.8\" y2=\"220.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"131.9\" y1=\"117.0\" x2=\"131.9\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"131.9\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">180°</text><line x1=\"223.9\" y1=\"117.0\" x2=\"223.9\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"223.9\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">360°</text><line x1=\"315.8\" y1=\"117.0\" x2=\"315.8\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"315.8\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">540°</text><line x1=\"407.8\" y1=\"117.0\" x2=\"407.8\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"407.8\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">720°</text><text x=\"131.9\" y=\"53.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">y = 3</text></svg></span><p>Bestäm alla lösningar till \\(\\tan x=3\\) för \\({0^\\circ\\le x&lt;720^\\circ}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\): \\(\\tan(x+180^\\circ)=\\tan x\\)</p><p>Lösningarna ligger ett halvt varv från varandra, en på varje gren av kurvan.</p><div class=\"facit-matte\">\\[x\\approx71{,}6^\\circ+n\\cdot180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Välj \\(n=0,\\ 1,\\ 2,\\ 3\\)</p><div class=\"facit-matte\">\\[x\\approx71{,}6^\\circ,\\ 251{,}6^\\circ,\\ 431{,}6^\\circ,\\ 611{,}6^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i figuren</p><p>Linjen \\(y=3\\) skär fyra grenar i intervallet. Nästa lösning, \\(791{,}6^\\circ\\), ligger utanför intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningarna är ungefär \\(71{,}6^\\circ\\), \\(251{,}6^\\circ\\), \\(431{,}6^\\circ\\) och \\(611{,}6^\\circ\\).</p></div>",
+    "familj": "Period och asymptoter för tangensfunktioner",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "grader",
+      "grader",
+      "grader",
+      "grader"
+    ],
+    "rättSvar": [
+      71.6,
+      251.6,
+      431.6,
+      611.6
+    ],
+    "tolerans": [
+      0.05,
+      0.05,
+      0.05,
+      0.05
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x",
+      "x"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många skärningspunkter ser du? Hur långt är det mellan två grenar?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.826",
+    "kap": 2,
+    "omr": "tan_kurvan",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: fyrens ljusfläck",
+    "t": "<p>En fyr står 200 m från en rak strandvall. När ljusstrålen bildar vinkeln \\(v\\) med linjen rakt mot strandvallen, hamnar ljusfläcken \\(s=200\\tan v\\) meter från punkten mitt framför fyren. Figuren visar \\(s\\) som funktion av \\(v\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 250\" role=\"img\" aria-label=\"Grafen till s = 200 tan v för v från 0° upp mot 90°. Kurvan börjar i origo och stiger allt brantare mot den streckade linjen v = 90°.\" style=\"width:100%;max-width:380px\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"163.4\" x2=\"358.0\" y2=\"163.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"167.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">400</text><line x1=\"52.0\" y1=\"106.9\" x2=\"358.0\" y2=\"106.9\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"110.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">800</text><line x1=\"52.0\" y1=\"50.3\" x2=\"358.0\" y2=\"50.3\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"54.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1200</text><line x1=\"52.0\" y1=\"220.0\" x2=\"366.0\" y2=\"220.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"362.0\" y=\"212.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">v</text><line x1=\"52.0\" y1=\"224.0\" x2=\"52.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">s (m)</text><polyline points=\"52.0,220.0 52.9,219.9 53.7,219.7 54.5,219.6 55.4,219.5 56.2,219.3 57.1,219.2 58.0,219.0 58.8,218.9 59.6,218.8 60.5,218.6 61.4,218.5 62.2,218.4 63.0,218.2 63.9,218.1 64.8,217.9 65.6,217.8 66.5,217.7 67.3,217.5 68.2,217.4 69.0,217.2 69.8,217.1 70.7,217.0 71.6,216.8 72.4,216.7 73.2,216.6 74.1,216.4 75.0,216.3 75.8,216.1 76.7,216.0 77.5,215.9 78.3,215.7 79.2,215.6 80.0,215.4 80.9,215.3 81.8,215.2 82.6,215.0 83.5,214.9 84.3,214.7 85.2,214.6 86.0,214.4 86.8,214.3 87.7,214.2 88.6,214.0 89.4,213.9 90.2,213.7 91.1,213.6 92.0,213.4 92.8,213.3 93.7,213.2 94.5,213.0 95.3,212.9 96.2,212.7 97.1,212.6 97.9,212.4 98.8,212.3 99.6,212.1 100.4,212.0 101.3,211.8 102.2,211.7 103.0,211.5 103.8,211.4 104.7,211.2 105.5,211.1 106.4,210.9 107.2,210.8 108.1,210.6 109.0,210.5 109.8,210.3 110.7,210.2 111.5,210.0 112.3,209.9 113.2,209.7 114.0,209.5 114.9,209.4 115.8,209.2 116.6,209.1 117.5,208.9 118.3,208.8 119.2,208.6 120.0,208.4 120.9,208.3 121.7,208.1 122.5,208.0 123.4,207.8 124.2,207.6 125.1,207.5 126.0,207.3 126.8,207.1 127.6,207.0 128.5,206.8 129.3,206.6 130.2,206.5 131.1,206.3 131.9,206.1 132.8,206.0 133.6,205.8 134.4,205.6 135.3,205.4 136.2,205.3 137.0,205.1 137.8,204.9 138.7,204.7 139.6,204.6 140.4,204.4 141.2,204.2 142.1,204.0 142.9,203.9 143.8,203.7 144.7,203.5 145.5,203.3 146.4,203.1 147.2,202.9 148.1,202.7 148.9,202.6 149.8,202.4 150.6,202.2 151.4,202.0 152.3,201.8 153.1,201.6 154.0,201.4 154.9,201.2 155.7,201.0 156.5,200.8 157.4,200.6 158.2,200.4 159.1,200.2 159.9,200.0 160.8,199.8 161.7,199.6 162.5,199.4 163.3,199.2 164.2,198.9 165.0,198.7 165.9,198.5 166.8,198.3 167.6,198.1 168.5,197.9 169.3,197.6 170.2,197.4 171.0,197.2 171.8,197.0 172.7,196.7 173.6,196.5 174.4,196.3 175.2,196.0 176.1,195.8 177.0,195.6 177.8,195.3 178.6,195.1 179.5,194.8 180.3,194.6 181.2,194.3 182.0,194.1 182.9,193.8 183.8,193.6 184.6,193.3 185.4,193.1 186.3,192.8 187.2,192.5 188.0,192.3 188.8,192.0 189.7,191.7 190.6,191.4 191.4,191.2 192.2,190.9 193.1,190.6 193.9,190.3 194.8,190.0 195.7,189.7 196.5,189.4 197.3,189.1 198.2,188.8 199.1,188.5 199.9,188.2 200.8,187.9 201.6,187.6 202.4,187.3 203.3,186.9 204.2,186.6 205.0,186.3 205.8,186.0 206.7,185.6 207.5,185.3 208.4,184.9 209.2,184.6 210.1,184.2 210.9,183.9 211.8,183.5 212.7,183.1 213.5,182.8 214.3,182.4 215.2,182.0 216.0,181.6 216.9,181.2 217.8,180.8 218.6,180.4 219.4,180.0 220.3,179.6 221.2,179.2 222.0,178.8 222.8,178.3 223.7,177.9 224.6,177.4 225.4,177.0 226.2,176.5 227.1,176.1 227.9,175.6 228.8,175.1 229.7,174.6 230.5,174.1 231.3,173.6 232.2,173.1 233.1,172.6 233.9,172.1 234.8,171.6 235.6,171.0 236.4,170.5 237.3,169.9 238.2,169.3 239.0,168.7 239.8,168.1 240.7,167.5 241.6,166.9 242.4,166.3 243.2,165.7 244.1,165.0 244.9,164.4 245.8,163.7 246.7,163.0 247.5,162.3 248.4,161.6 249.2,160.8 250.1,160.1 250.9,159.3 251.7,158.6 252.6,157.8 253.4,157.0 254.3,156.1 255.2,155.3 256.0,154.4 256.9,153.5 257.7,152.6 258.6,151.7 259.4,150.8 260.2,149.8 261.1,148.8 261.9,147.8 262.8,146.7 263.7,145.7 264.5,144.6 265.4,143.4 266.2,142.3 267.0,141.1 267.9,139.9 268.8,138.6 269.6,137.3 270.5,136.0 271.3,134.6 272.1,133.2 273.0,131.8 273.9,130.3 274.7,128.7 275.6,127.2 276.4,125.5 277.2,123.8 278.1,122.1 279.0,120.3 279.8,118.4 280.6,116.4 281.5,114.4 282.4,112.4 283.2,110.2 284.0,107.9 284.9,105.6 285.8,103.2 286.6,100.7 287.4,98.0 288.3,95.3 289.1,92.4 290.0,89.4 290.9,86.3 291.7,83.0 292.5,79.6 293.4,76.0 294.2,72.2 295.1,68.2 296.0,64.0 296.8,59.6 297.6,54.9 298.5,50.0 299.3,44.7 300.2,39.1 301.1,33.2 301.9,26.9\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"327.4\" y1=\"22.0\" x2=\"327.4\" y2=\"220.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"324.3\" y=\"149.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#475569\" font-weight=\"bold\">v = 90°</text><line x1=\"143.8\" y1=\"216.0\" x2=\"143.8\" y2=\"224.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"143.8\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">30°</text><line x1=\"235.6\" y1=\"216.0\" x2=\"235.6\" y2=\"224.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"235.6\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">60°</text><line x1=\"327.4\" y1=\"216.0\" x2=\"327.4\" y2=\"224.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"327.4\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">90°</text></svg></span><p>Vad händer med ljusfläcken när \\(v\\) närmar sig \\(90^\\circ\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Asymptoten: \\(\\tan v\\) saknas när \\(\\cos v=0\\), alltså vid \\(v=90^\\circ\\)</p><p>Nära \\(90^\\circ\\) blir \\(\\tan v\\) hur stort som helst, så kurvan går mot den streckade linjen utan att nå den.</p></li><li><p class=\"facit-rubrik\">Några värden</p><div class=\"facit-matte\">\\[s(45^\\circ)=200\\tan45^\\circ=200\\ \\text{m}\\]</div><div class=\"facit-matte\">\\[s(80^\\circ)=200\\tan80^\\circ\\approx1134\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Vid \\(v=90^\\circ\\) är strålen parallell med strandvallen och träffar den aldrig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljusfläcken hamnar allt längre bort, utan gräns. Vid \\(90^\\circ\\) träffar strålen inte strandvallen.</p></div>",
+    "familj": "Tolka och använda tangenskurvan",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den hamnar allt längre bort längs strandvallen, utan någon gräns.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Den hamnar allt längre bort längs strandvallen, utan någon gräns.",
+        "ratt": true,
+        "kommentar": "Grafen har en asymptot vid \\(v=90^\\circ\\). Då är strålen parallell med strandvallen och träffar den inte."
+      },
+      {
+        "txt": "Den stannar 200 m från punkten mitt framför fyren.",
+        "ratt": false,
+        "kommentar": "\\(s=200\\) m när \\(v=45^\\circ\\). Sedan växer \\(s\\) vidare."
+      },
+      {
+        "txt": "Den vänder och går tillbaka mot punkten mitt framför fyren.",
+        "ratt": false,
+        "kommentar": "\\(\\tan v\\) växer hela tiden mellan \\(0^\\circ\\) och \\(90^\\circ\\). Det är sinus som vänder vid \\(90^\\circ\\)."
+      },
+      {
+        "txt": "Den hamnar \\(200\\cdot90=18\\,000\\) m bort.",
+        "ratt": false,
+        "kommentar": "Vinkeln multipliceras inte med 200. Det är \\(\\tan v\\) som gör det."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med grafen nära den streckade linjen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.827",
+    "kap": 2,
+    "omr": "tan_kurvan",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "nollstället till tan x + 2",
+    "t": "<p>Figuren visar grafen till \\(y=\\tan x+2\\) för \\({-90^\\circ&lt;x&lt;90^\\circ}\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" role=\"img\" aria-label=\"Grafen till y = tan x + 2 mellan de streckade asymptoterna x = −90° och x = 90°. Kurvan skär y-axeln i y = 2 och x-axeln en gång till vänster om y-axeln.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"44.0\" y1=\"197.2\" x2=\"338.0\" y2=\"197.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"185.0\" y=\"201.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2</text><line x1=\"44.0\" y1=\"65.8\" x2=\"338.0\" y2=\"65.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"185.0\" y=\"69.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"44.0\" y1=\"153.4\" x2=\"346.0\" y2=\"153.4\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"342.0\" y=\"145.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"191.0\" y1=\"234.0\" x2=\"191.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"199.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"74.2,227.1 75.0,221.1 75.9,215.6 76.7,210.7 77.5,206.1 78.3,202.0 79.1,198.1 79.9,194.6 80.8,191.3 81.6,188.2 82.4,185.4 83.2,182.7 84.0,180.2 84.8,177.9 85.6,175.7 86.5,173.6 87.3,171.6 88.1,169.7 88.9,168.0 89.7,166.3 90.6,164.7 91.4,163.2 92.2,161.7 93.0,160.3 93.8,159.0 94.6,157.7 95.4,156.5 96.3,155.4 97.1,154.2 97.9,153.2 98.7,152.1 99.5,151.1 100.3,150.2 101.2,149.3 102.0,148.4 102.8,147.5 103.6,146.7 104.4,145.9 105.2,145.1 106.1,144.3 106.9,143.6 107.7,142.9 108.5,142.2 109.3,141.5 110.2,140.8 111.0,140.2 111.8,139.6 112.6,139.0 113.4,138.4 114.2,137.8 115.0,137.3 115.9,136.7 116.7,136.2 117.5,135.7 118.3,135.2 119.1,134.7 119.9,134.2 120.8,133.7 121.6,133.2 122.4,132.8 123.2,132.3 124.0,131.9 124.9,131.5 125.7,131.1 126.5,130.6 127.3,130.2 128.1,129.8 128.9,129.4 129.8,129.1 130.6,128.7 131.4,128.3 132.2,128.0 133.0,127.6 133.8,127.2 134.7,126.9 135.5,126.5 136.3,126.2 137.1,125.9 137.9,125.6 138.7,125.2 139.6,124.9 140.4,124.6 141.2,124.3 142.0,124.0 142.8,123.7 143.6,123.4 144.4,123.1 145.3,122.8 146.1,122.5 146.9,122.2 147.7,121.9 148.5,121.7 149.3,121.4 150.2,121.1 151.0,120.8 151.8,120.6 152.6,120.3 153.4,120.0 154.2,119.8 155.1,119.5 155.9,119.3 156.7,119.0 157.5,118.8 158.3,118.5 159.2,118.3 160.0,118.0 160.8,117.8 161.6,117.5 162.4,117.3 163.2,117.1 164.1,116.8 164.9,116.6 165.7,116.4 166.5,116.1 167.3,115.9 168.1,115.7 168.9,115.4 169.8,115.2 170.6,115.0 171.4,114.8 172.2,114.5 173.0,114.3 173.8,114.1 174.7,113.9 175.5,113.7 176.3,113.4 177.1,113.2 177.9,113.0 178.8,112.8 179.6,112.6 180.4,112.4 181.2,112.1 182.0,111.9 182.8,111.7 183.7,111.5 184.5,111.3 185.3,111.1 186.1,110.9 186.9,110.6 187.7,110.4 188.5,110.2 189.4,110.0 190.2,109.8 191.0,109.6 191.8,109.4 192.6,109.2 193.4,108.9 194.3,108.7 195.1,108.5 195.9,108.3 196.7,108.1 197.5,107.9 198.3,107.7 199.2,107.4 200.0,107.2 200.8,107.0 201.6,106.8 202.4,106.6 203.2,106.4 204.1,106.2 204.9,105.9 205.7,105.7 206.5,105.5 207.3,105.3 208.2,105.1 209.0,104.8 209.8,104.6 210.6,104.4 211.4,104.2 212.2,103.9 213.0,103.7 213.9,103.5 214.7,103.3 215.5,103.0 216.3,102.8 217.1,102.6 217.9,102.3 218.8,102.1 219.6,101.8 220.4,101.6 221.2,101.4 222.0,101.1 222.9,100.9 223.7,100.6 224.5,100.4 225.3,100.1 226.1,99.9 226.9,99.6 227.8,99.4 228.6,99.1 229.4,98.8 230.2,98.6 231.0,98.3 231.8,98.0 232.7,97.8 233.5,97.5 234.3,97.2 235.1,96.9 235.9,96.7 236.7,96.4 237.6,96.1 238.4,95.8 239.2,95.5 240.0,95.2 240.8,94.9 241.6,94.6 242.5,94.2 243.3,93.9 244.1,93.6 244.9,93.3 245.7,92.9 246.5,92.6 247.4,92.3 248.2,91.9 249.0,91.6 249.8,91.2 250.6,90.8 251.4,90.5 252.2,90.1 253.1,89.7 253.9,89.3 254.7,88.9 255.5,88.5 256.3,88.1 257.1,87.7 258.0,87.3 258.8,86.8 259.6,86.4 260.4,85.9 261.2,85.5 262.1,85.0 262.9,84.5 263.7,84.0 264.5,83.5 265.3,83.0 266.1,82.4 266.9,81.9 267.8,81.3 268.6,80.8 269.4,80.2 270.2,79.6 271.0,78.9 271.9,78.3 272.7,77.7 273.5,77.0 274.3,76.3 275.1,75.6 275.9,74.8 276.8,74.1 277.6,73.3 278.4,72.5 279.2,71.7 280.0,70.8 280.8,69.9 281.6,69.0 282.5,68.0 283.3,67.0 284.1,66.0 284.9,64.9 285.7,63.8 286.5,62.6 287.4,61.4 288.2,60.1 289.0,58.8 289.8,57.4 290.6,56.0 291.4,54.5 292.3,52.9 293.1,51.2 293.9,49.4 294.7,47.6 295.5,45.6 296.4,43.5 297.2,41.3 298.0,38.9 298.8,36.4 299.6,33.8 300.4,30.9 301.2,27.9 302.1,24.6\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"58.7\" y1=\"22.0\" x2=\"58.7\" y2=\"230.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"323.3\" y1=\"22.0\" x2=\"323.3\" y2=\"230.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"58.7\" y1=\"149.4\" x2=\"58.7\" y2=\"157.4\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"58.7\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−90°</text><line x1=\"124.9\" y1=\"149.4\" x2=\"124.9\" y2=\"157.4\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"124.9\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−45°</text><line x1=\"257.1\" y1=\"149.4\" x2=\"257.1\" y2=\"157.4\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"257.1\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">45°</text><line x1=\"323.3\" y1=\"149.4\" x2=\"323.3\" y2=\"157.4\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"323.3\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">90°</text><text x=\"70.5\" y=\"41.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">y = tan x + 2</text></svg></span><p>I vilken punkt skär grafen x-axeln? Bestäm x-koordinaten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På x-axeln är \\(y=0\\)</p><div class=\"facit-matte\">\\[\\tan x+2=0\\ \\Leftrightarrow\\ \\tan x=-2\\]</div></li><li><p class=\"facit-rubrik\">Lösningen mellan asymptoterna med \\(\\tan^{-1}\\)</p><div class=\"facit-matte\">\\[x=\\tan^{-1}(-2)\\approx-63{,}4^\\circ\\]</div><p>Mellan \\(-90^\\circ\\) och \\(90^\\circ\\) finns bara den här lösningen, eftersom kurvan hela tiden stiger där.</p></li><li><p class=\"facit-rubrik\">Kontroll i figuren</p><p>Skärningen ligger till vänster om y-axeln, ungefär två tredjedelar av vägen mot \\(-90^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen skär x-axeln vid \\(x\\approx-63{,}4^\\circ\\).</p></div>",
+    "familj": "Tolka och använda tangenskurvan",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": -63.4,
+    "tolerans": 0.05,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Sätt \\(y=0\\). Vilket värde ska \\(\\tan x\\) ha?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.828",
+    "kap": 2,
+    "omr": "tan_kurvan",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "perioden för tan 2x i radianer",
+    "t": "<p>Bestäm perioden för \\(y=\\tan2x\\), där \\(x\\) är i radianer.</p>",
+    "kgInstruktion": "Svara exakt. Skriv pi för π.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(y=\\tan bx\\): \\(T=\\dfrac{\\pi}{b}\\)</p><p>\\(y=\\tan x\\) har perioden \\(\\pi\\) radianer, alltså \\(180^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(b=2\\)</p><div class=\"facit-matte\">\\[T=\\frac{\\pi}{2}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>När \\(x\\) ökar med \\(\\frac\\pi2\\) ökar \\(2x\\) med \\(\\pi\\), som är en hel period för tangens.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(\\dfrac\\pi2\\).</p></div>",
+    "familj": "Period och asymptoter för tangensfunktioner",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "pi/2",
+    "tolerans": null,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken period har \\(\\tan x\\) i radianer? Hur påverkar faktorn 2?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.829",
+    "kap": 2,
+    "omr": "tan_kurvan",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: vilken formel har grafen",
+    "t": "<p>Figuren visar en tangenskurva med asymptoter vid \\(x=-180^\\circ\\) och \\(x=180^\\circ\\). Den går genom punkten \\((90^\\circ,\\ 1)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"En tangenskurva med streckade asymptoter vid x = −180° och x = 180°. Den går genom origo och genom punkten (90°, 1), och den skär x-axeln också vid −360° och 360°.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"44.0\" y1=\"170.5\" x2=\"398.0\" y2=\"170.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"174.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2</text><line x1=\"44.0\" y1=\"96.2\" x2=\"398.0\" y2=\"96.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"100.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"71.5\" x2=\"398.0\" y2=\"71.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"75.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"44.0\" y1=\"121.0\" x2=\"406.0\" y2=\"121.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"402.0\" y=\"113.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"221.0\" y1=\"224.0\" x2=\"221.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"229.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"53.8,120.8 54.8,120.3 55.8,119.8 56.8,119.4 57.8,118.9 58.8,118.5 59.7,118.0 60.7,117.5 61.7,117.1 62.7,116.6 63.7,116.1 64.6,115.7 65.6,115.2 66.6,114.7 67.6,114.2 68.6,113.7 69.6,113.2 70.5,112.7 71.5,112.2 72.5,111.7 73.5,111.2 74.5,110.6 75.5,110.1 76.5,109.5 77.4,109.0 78.4,108.4 79.4,107.8 80.4,107.2 81.4,106.6 82.3,106.0 83.3,105.4 84.3,104.8 85.3,104.1 86.3,103.4 87.3,102.7 88.2,102.0 89.2,101.3 90.2,100.5 91.2,99.7 92.2,98.9 93.2,98.1 94.2,97.2 95.1,96.3 96.1,95.4 97.1,94.5 98.1,93.5 99.1,92.4 100.0,91.3 101.0,90.2 102.0,89.0 103.0,87.8 104.0,86.4 105.0,85.1 105.9,83.6 106.9,82.1 107.9,80.4 108.9,78.7 109.9,76.9 110.9,74.9 111.8,72.8 112.8,70.5 113.8,68.1 114.8,65.4 115.8,62.5 116.8,59.4 117.8,56.0 118.7,52.2 119.7,48.0 120.7,43.3 121.7,38.0 122.7,32.1 123.7,25.3\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"151.2,213.0 152.2,206.7 153.2,201.1 154.1,196.2 155.1,191.8 156.1,187.8 157.1,184.2 158.1,180.9 159.1,177.9 160.0,175.2 161.0,172.6 162.0,170.3 163.0,168.1 164.0,166.1 164.9,164.2 165.9,162.4 166.9,160.7 167.9,159.1 168.9,157.6 169.9,156.2 170.8,154.9 171.8,153.6 172.8,152.4 173.8,151.2 174.8,150.1 175.8,149.0 176.8,148.0 177.7,147.0 178.7,146.1 179.7,145.2 180.7,144.3 181.7,143.5 182.7,142.6 183.6,141.8 184.6,141.1 185.6,140.3 186.6,139.6 187.6,138.9 188.6,138.2 189.5,137.6 190.5,136.9 191.5,136.3 192.5,135.6 193.5,135.0 194.4,134.4 195.4,133.9 196.4,133.3 197.4,132.7 198.4,132.2 199.4,131.6 200.4,131.1 201.3,130.6 202.3,130.0 203.3,129.5 204.3,129.0 205.3,128.5 206.2,128.0 207.2,127.5 208.2,127.0 209.2,126.6 210.2,126.1 211.2,125.6 212.2,125.1 213.1,124.7 214.1,124.2 215.1,123.7 216.1,123.3 217.1,122.8 218.1,122.4 219.0,121.9 220.0,121.5 221.0,121.0 222.0,120.5 223.0,120.1 223.9,119.6 224.9,119.2 225.9,118.7 226.9,118.3 227.9,117.8 228.9,117.3 229.8,116.9 230.8,116.4 231.8,115.9 232.8,115.4 233.8,115.0 234.8,114.5 235.8,114.0 236.7,113.5 237.7,113.0 238.7,112.5 239.7,112.0 240.7,111.4 241.7,110.9 242.6,110.4 243.6,109.8 244.6,109.3 245.6,108.7 246.6,108.1 247.5,107.6 248.5,107.0 249.5,106.4 250.5,105.7 251.5,105.1 252.5,104.4 253.4,103.8 254.4,103.1 255.4,102.4 256.4,101.7 257.4,100.9 258.4,100.2 259.4,99.4 260.3,98.5 261.3,97.7 262.3,96.8 263.3,95.9 264.3,95.0 265.2,94.0 266.2,93.0 267.2,91.9 268.2,90.8 269.2,89.6 270.2,88.4 271.1,87.1 272.1,85.8 273.1,84.4 274.1,82.9 275.1,81.3 276.1,79.6 277.1,77.8 278.0,75.9 279.0,73.9 280.0,71.7 281.0,69.4 282.0,66.8 283.0,64.1 283.9,61.1 284.9,57.8 285.9,54.2 286.9,50.2 287.9,45.8 288.9,40.9 289.8,35.3 290.8,29.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"318.4,216.7 319.3,209.9 320.3,204.0 321.3,198.7 322.3,194.0 323.3,189.8 324.2,186.0 325.2,182.6 326.2,179.5 327.2,176.6 328.2,173.9 329.2,171.5 330.1,169.2 331.1,167.1 332.1,165.1 333.1,163.3 334.1,161.6 335.1,159.9 336.1,158.4 337.0,156.9 338.0,155.6 339.0,154.2 340.0,153.0 341.0,151.8 341.9,150.7 342.9,149.6 343.9,148.5 344.9,147.5 345.9,146.6 346.9,145.7 347.9,144.8 348.8,143.9 349.8,143.1 350.8,142.3 351.8,141.5 352.8,140.7 353.8,140.0 354.7,139.3 355.7,138.6 356.7,137.9 357.7,137.2 358.7,136.6 359.6,136.0 360.6,135.4 361.6,134.8 362.6,134.2 363.6,133.6 364.6,133.0 365.6,132.5 366.5,131.9 367.5,131.4 368.5,130.8 369.5,130.3 370.5,129.8 371.4,129.3 372.4,128.8 373.4,128.3 374.4,127.8 375.4,127.3 376.4,126.8 377.4,126.3 378.3,125.9 379.3,125.4 380.3,124.9 381.3,124.5 382.3,124.0 383.2,123.5 384.2,123.1 385.2,122.6 386.2,122.2 387.2,121.7 388.2,121.2\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"262.9\" cy=\"96.2\" r=\"4.5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"137.2\" y1=\"22.0\" x2=\"137.2\" y2=\"220.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"304.8\" y1=\"22.0\" x2=\"304.8\" y2=\"220.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"53.3\" y1=\"117.0\" x2=\"53.3\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"53.3\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−360°</text><line x1=\"137.2\" y1=\"117.0\" x2=\"137.2\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"137.2\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−180°</text><line x1=\"262.9\" y1=\"117.0\" x2=\"262.9\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"262.9\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">90°</text><line x1=\"304.8\" y1=\"117.0\" x2=\"304.8\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"304.8\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">180°</text><line x1=\"388.7\" y1=\"117.0\" x2=\"388.7\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"388.7\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">360°</text></svg></span><p>Vilken funktion visar figuren?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är avståndet mellan två asymptoter</p><div class=\"facit-matte\">\\[T=180^\\circ-(-180^\\circ)=360^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Perioden för \\(y=\\tan bx\\): \\(T=\\dfrac{180^\\circ}{b}\\)</p><div class=\"facit-matte\">\\[\\frac{180^\\circ}{b}=360^\\circ\\ \\Rightarrow\\ b=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med punkten \\((90^\\circ,\\ 1)\\)</p><div class=\"facit-matte\">\\[\\tan\\frac{90^\\circ}{2}=\\tan45^\\circ=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Figuren visar \\(y=\\tan\\dfrac x2\\).</p></div>",
+    "familj": "Period och asymptoter för tangensfunktioner",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(y=\\tan\\dfrac x2\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=\\tan\\dfrac x2\\)",
+        "ratt": true,
+        "kommentar": "Perioden är \\(360^\\circ\\), och \\(\\tan\\dfrac{90^\\circ}{2}=\\tan45^\\circ=1\\)."
+      },
+      {
+        "txt": "\\(y=\\tan x\\)",
+        "ratt": false,
+        "kommentar": "\\(\\tan x\\) har asymptoter vid \\(\\pm90^\\circ\\), inte vid \\(\\pm180^\\circ\\)."
+      },
+      {
+        "txt": "\\(y=\\tan2x\\)",
+        "ratt": false,
+        "kommentar": "\\(\\tan2x\\) har perioden \\(90^\\circ\\) och en asymptot vid \\(45^\\circ\\)."
+      },
+      {
+        "txt": "\\(y=2\\tan x\\)",
+        "ratt": false,
+        "kommentar": "Faktorn 2 framför sträcker kurvan på höjden men ändrar inte asymptoterna vid \\(\\pm90^\\circ\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur lång är perioden i figuren? Vilken period har \\(\\tan x\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

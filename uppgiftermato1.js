@@ -140256,5 +140256,955 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Tänk på en graf med ett hörn och en graf med ett hopp.</p>",
     "tillagd": "ma3 deriverbarhet 2026-12-07"
+  },
+  {
+    "id": "3.1405",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^4\\). Bestäm \\(f^{\\prime\\prime}(1)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera två gånger med \\(\\frac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(x)=4x^3\\\\&f^{\\prime\\prime}(x)=12x^2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(1)=12\\cdot1^2=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(1)=12\\)</p></div>",
+    "familj": "Andraderivatan och funktionens graf",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera först en gång och sedan en gång till. Sätt in x = 1 sist.</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1406",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Funktionen \\(f(x)=5x^2-3x+2\\) är given. Bestäm \\(f^{\\prime\\prime}(7)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första derivatan med \\(\\frac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=10x-3\\]</div></li><li><p class=\"facit-rubrik\">Andraderivatan: derivatan av \\(10x-3\\)</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(x)=10\\]</div></li><li><p class=\"facit-rubrik\">\\(f^{\\prime\\prime}(x)\\) är 10 för alla \\(x\\)</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(7)=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(7)=10\\)</p></div>",
+    "familj": "Andraderivatan och funktionens graf",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera två gånger. Beror andraderivatan på x?</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1407",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-6x\\).</p><p>Bestäm \\(f^{\\prime\\prime}(-1)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera två gånger med \\(\\frac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(x)=3x^2-6\\\\&f^{\\prime\\prime}(x)=6x\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=-1\\)</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(-1)=6\\cdot(-1)=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(-1)=-6\\)</p></div>",
+    "familj": "Andraderivatan och funktionens graf",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Konstanten −6 i f′(x) försvinner när du deriverar igen.</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1408",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För en funktion gäller att \\(f^{\\prime}(x)=x^3-x\\). Bestäm \\(f^{\\prime\\prime}(2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andraderivatan är derivatan av \\(f^{\\prime}(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(x)=3x^2-1\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(2)=3\\cdot4-1=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(2)=11\\)</p></div>",
+    "familj": "Andraderivatan och funktionens graf",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 11,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Här är f′(x) redan given. Derivera den en gång.</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1409",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En bil startar och kör sträckan \\(s(t)=2t^3+t\\) meter på \\(t\\) sekunder. Accelerationen är \\(a(t)=s^{\\prime\\prime}(t)\\).</p><p>Bestäm accelerationen när \\(t=0{,}5\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är \\(v(t)=s^{\\prime}(t)\\)</p><div class=\"facit-matte\">\\[v(t)=6t^2+1\\]</div></li><li><p class=\"facit-rubrik\">Accelerationen är \\(a(t)=v^{\\prime}(t)=s^{\\prime\\prime}(t)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&a(t)=12t\\\\&a(0{,}5)=12\\cdot0{,}5=6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\) m/s²</p></div>",
+    "familj": "Andraderivatan och funktionens graf",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s²",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera sträckan två gånger. Den första derivatan är hastigheten.</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1410",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till en andragradsfunktion \\(f\\). Punkten \\(P\\) ligger på grafen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\" role=\"img\" aria-label=\"En parabel som öppnar sig nedåt med toppen i (2, 4) och punkten P till höger om toppen\" style=\"max-width:100%;height:auto\"><title>En parabel som öppnar sig nedåt med toppen i (2, 4) och punkten P till höger om toppen</title><rect width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"105.2\" y1=\"220.0\" x2=\"105.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"164.4\" y1=\"220.0\" x2=\"164.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"223.6\" y1=\"220.0\" x2=\"223.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"282.8\" y1=\"220.0\" x2=\"282.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"342.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.6\" x2=\"342.0\" y2=\"179.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.2\" x2=\"342.0\" y2=\"139.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.8\" x2=\"342.0\" y2=\"98.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"58.4\" x2=\"342.0\" y2=\"58.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"343.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,220.0 343.0,224.1 343.0,215.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"216.0\" x2=\"46.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"105.2\" y1=\"216.0\" x2=\"105.2\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"105.2\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"164.4\" y1=\"216.0\" x2=\"164.4\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"164.4\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"223.6\" y1=\"216.0\" x2=\"223.6\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"223.6\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"282.8\" y1=\"216.0\" x2=\"282.8\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"282.8\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"42.0\" y1=\"220.0\" x2=\"50.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"179.6\" x2=\"50.0\" y2=\"179.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"184.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"42.0\" y1=\"139.2\" x2=\"50.0\" y2=\"139.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"143.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"42.0\" y1=\"98.8\" x2=\"50.0\" y2=\"98.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"103.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"42.0\" y1=\"58.4\" x2=\"50.0\" y2=\"58.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"62.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"350.0\" y=\"211.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,139.2 47.1,137.7 48.3,136.1 49.4,134.6 50.5,133.1 51.7,131.6 52.8,130.2 53.9,128.7 55.1,127.3 56.2,125.9 57.3,124.5 58.5,123.1 59.6,121.7 60.8,120.3 61.9,119.0 63.0,117.6 64.2,116.3 65.3,115.0 66.4,113.7 67.6,112.5 68.7,111.2 69.8,110.0 71.0,108.7 72.1,107.5 73.2,106.3 74.4,105.1 75.5,104.0 76.6,102.8 77.8,101.7 78.9,100.5 80.0,99.4 81.2,98.3 82.3,97.2 83.4,96.2 84.6,95.1 85.7,94.1 86.8,93.1 88.0,92.1 89.1,91.1 90.3,90.1 91.4,89.1 92.5,88.2 93.7,87.2 94.8,86.3 95.9,85.4 97.1,84.5 98.2,83.7 99.3,82.8 100.5,82.0 101.6,81.1 102.7,80.3 103.9,79.5 105.0,78.7 106.1,78.0 107.3,77.2 108.4,76.5 109.5,75.7 110.7,75.0 111.8,74.3 112.9,73.7 114.1,73.0 115.2,72.3 116.3,71.7 117.5,71.1 118.6,70.5 119.8,69.9 120.9,69.3 122.0,68.8 123.2,68.2 124.3,67.7 125.4,67.2 126.6,66.7 127.7,66.2 128.8,65.7 130.0,65.2 131.1,64.8 132.2,64.4 133.4,63.9 134.5,63.6 135.6,63.2 136.8,62.8 137.9,62.4 139.0,62.1 140.2,61.8 141.3,61.5 142.4,61.2 143.6,60.9 144.7,60.6 145.9,60.4 147.0,60.1 148.1,59.9 149.3,59.7 150.4,59.5 151.5,59.4 152.7,59.2 153.8,59.0 154.9,58.9 156.1,58.8 157.2,58.7 158.3,58.6 159.5,58.5 160.6,58.5 161.7,58.4 162.9,58.4 164.0,58.4 165.1,58.4 166.3,58.4 167.4,58.5 168.5,58.5 169.7,58.6 170.8,58.6 171.9,58.7 173.1,58.8 174.2,59.0 175.4,59.1 176.5,59.2 177.6,59.4 178.8,59.6 179.9,59.8 181.0,60.0 182.2,60.2 183.3,60.5 184.4,60.7 185.6,61.0 186.7,61.3 187.8,61.6 189.0,61.9 190.1,62.2 191.2,62.6 192.4,62.9 193.5,63.3 194.6,63.7 195.8,64.1 196.9,64.5 198.0,64.9 199.2,65.4 200.3,65.8 201.4,66.3 202.6,66.8 203.7,67.3 204.9,67.8 206.0,68.4 207.1,68.9 208.3,69.5 209.4,70.1 210.5,70.7 211.7,71.3 212.8,71.9 213.9,72.5 215.1,73.2 216.2,73.9 217.3,74.6 218.5,75.3 219.6,76.0 220.7,76.7 221.9,77.4 223.0,78.2 224.1,79.0 225.3,79.8 226.4,80.6 227.5,81.4 228.7,82.2 229.8,83.1 231.0,83.9 232.1,84.8 233.2,85.7 234.4,86.6 235.5,87.5 236.6,88.5 237.8,89.4 238.9,90.4 240.0,91.4 241.2,92.4 242.3,93.4 243.4,94.4 244.6,95.4 245.7,96.5 246.8,97.6 248.0,98.7 249.1,99.8 250.2,100.9 251.4,102.0 252.5,103.1 253.6,104.3 254.8,105.5 255.9,106.7 257.0,107.9 258.2,109.1 259.3,110.3 260.5,111.6 261.6,112.8 262.7,114.1 263.9,115.4 265.0,116.7 266.1,118.0 267.3,119.4 268.4,120.7 269.5,122.1 270.7,123.5 271.8,124.9 272.9,126.3 274.1,127.7 275.2,129.2 276.3,130.6 277.5,132.1 278.6,133.6 279.7,135.1 280.9,136.6 282.0,138.1 283.1,139.7 284.3,141.2 285.4,142.8 286.5,144.4 287.7,146.0 288.8,147.6 290.0,149.3 291.1,150.9 292.2,152.6 293.4,154.3 294.5,155.9 295.6,157.7 296.8,159.4 297.9,161.1 299.0,162.9 300.2,164.6 301.3,166.4 302.4,168.2 303.6,170.0 304.7,171.9 305.8,173.7 307.0,175.6 308.1,177.4 309.2,179.3 310.4,181.2 311.5,183.1 312.6,185.1 313.8,187.0 314.9,189.0 316.1,191.0 317.2,192.9 318.3,195.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"253.2\" cy=\"103.8\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"261.2\" y=\"95.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text></svg></span><p>Vilket tecken har \\(f^{\\prime\\prime}(x)\\) i \\(P\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen \\(f^{\\prime}(x)\\) minskar hela tiden</p><p>Grafen lutar uppåt till vänster om toppen och allt brantare nedåt till höger.</p></li><li><p class=\"facit-rubrik\">När \\(f^{\\prime}(x)\\) minskar är \\(f^{\\prime\\prime}(x)\\lt 0\\)</p><p>Grafen böjer nedåt överallt, också i P.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(x)\\lt 0\\)</p></div>",
+    "familj": "Andraderivatans tecken och grafens form",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(f^{\\prime\\prime}(x)\\lt 0\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(f^{\\prime\\prime}(x)\\lt 0\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(f^{\\prime\\prime}(x)\\gt 0\\)",
+        "ratt": false,
+        "kommentar": "Grafen böjer nedåt, så lutningen minskar. Då är andraderivatan negativ."
+      },
+      {
+        "txt": "\\(f^{\\prime\\prime}(x)=0\\)",
+        "ratt": false,
+        "kommentar": "Andraderivatan är 0 bara om grafen är en rät linje. Parabeln böjer nedåt."
+      },
+      {
+        "txt": "Det beror på om P ligger till höger eller vänster om toppen.",
+        "ratt": false,
+        "kommentar": "Parabeln böjer nedåt överallt, så tecknet är detsamma på båda sidor."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Följ lutningen från vänster till höger. Ökar eller minskar den?</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1411",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till derivatan \\(f^{\\prime}\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\" role=\"img\" aria-label=\"Grafen till derivatan är en rät linje genom (0, 3) och (2, 0)\" style=\"max-width:100%;height:auto\"><title>Grafen till derivatan är en rät linje genom (0, 3) och (2, 0)</title><rect width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"113.3\" y1=\"220.0\" x2=\"113.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"180.5\" y1=\"220.0\" x2=\"180.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"247.8\" y1=\"220.0\" x2=\"247.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"315.1\" y1=\"220.0\" x2=\"315.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"342.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"191.1\" x2=\"342.0\" y2=\"191.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"162.3\" x2=\"342.0\" y2=\"162.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"133.4\" x2=\"342.0\" y2=\"133.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"104.6\" x2=\"342.0\" y2=\"104.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"75.7\" x2=\"342.0\" y2=\"75.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"46.9\" x2=\"342.0\" y2=\"46.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"133.4\" x2=\"343.0\" y2=\"133.4\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,133.4 343.0,137.5 343.0,129.4\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"129.4\" x2=\"46.0\" y2=\"137.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"113.3\" y1=\"129.4\" x2=\"113.3\" y2=\"137.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"113.3\" y=\"151.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"180.5\" y1=\"129.4\" x2=\"180.5\" y2=\"137.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"180.5\" y=\"151.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"247.8\" y1=\"129.4\" x2=\"247.8\" y2=\"137.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"247.8\" y=\"151.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"315.1\" y1=\"129.4\" x2=\"315.1\" y2=\"137.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"315.1\" y=\"151.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"42.0\" y1=\"220.0\" x2=\"50.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"224.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"42.0\" y1=\"191.1\" x2=\"50.0\" y2=\"191.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"195.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"42.0\" y1=\"162.3\" x2=\"50.0\" y2=\"162.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"166.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"42.0\" y1=\"133.4\" x2=\"50.0\" y2=\"133.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"104.6\" x2=\"50.0\" y2=\"104.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"109.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"42.0\" y1=\"75.7\" x2=\"50.0\" y2=\"75.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"80.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"42.0\" y1=\"46.9\" x2=\"50.0\" y2=\"46.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"51.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"350.0\" y=\"124.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,46.9 47.2,47.7 48.5,48.4 49.7,49.2 50.9,50.0 52.2,50.8 53.4,51.6 54.6,52.4 55.9,53.2 57.1,54.0 58.3,54.8 59.6,55.6 60.8,56.4 62.0,57.2 63.3,58.0 64.5,58.8 65.7,59.6 67.0,60.3 68.2,61.1 69.4,61.9 70.7,62.7 71.9,63.5 73.1,64.3 74.4,65.1 75.6,65.9 76.8,66.7 78.1,67.5 79.3,68.3 80.5,69.1 81.8,69.9 83.0,70.7 84.2,71.5 85.5,72.3 86.7,73.0 87.9,73.8 89.2,74.6 90.4,75.4 91.6,76.2 92.9,77.0 94.1,77.8 95.3,78.6 96.6,79.4 97.8,80.2 99.0,81.0 100.3,81.8 101.5,82.6 102.7,83.4 104.0,84.2 105.2,84.9 106.4,85.7 107.7,86.5 108.9,87.3 110.1,88.1 111.4,88.9 112.6,89.7 113.8,90.5 115.1,91.3 116.3,92.1 117.5,92.9 118.8,93.7 120.0,94.5 121.2,95.3 122.5,96.1 123.7,96.9 124.9,97.6 126.2,98.4 127.4,99.2 128.6,100.0 129.9,100.8 131.1,101.6 132.3,102.4 133.6,103.2 134.8,104.0 136.0,104.8 137.3,105.6 138.5,106.4 139.7,107.2 141.0,108.0 142.2,108.8 143.4,109.5 144.7,110.3 145.9,111.1 147.1,111.9 148.4,112.7 149.6,113.5 150.8,114.3 152.1,115.1 153.3,115.9 154.5,116.7 155.8,117.5 157.0,118.3 158.2,119.1 159.5,119.9 160.7,120.7 161.9,121.5 163.2,122.2 164.4,123.0 165.6,123.8 166.9,124.6 168.1,125.4 169.3,126.2 170.6,127.0 171.8,127.8 173.0,128.6 174.3,129.4 175.5,130.2 176.7,131.0 178.0,131.8 179.2,132.6 180.4,133.4 181.7,134.2 182.9,134.9 184.1,135.7 185.4,136.5 186.6,137.3 187.8,138.1 189.1,138.9 190.3,139.7 191.5,140.5 192.8,141.3 194.0,142.1 195.2,142.9 196.5,143.7 197.7,144.5 198.9,145.3 200.2,146.1 201.4,146.8 202.6,147.6 203.9,148.4 205.1,149.2 206.3,150.0 207.6,150.8 208.8,151.6 210.0,152.4 211.3,153.2 212.5,154.0 213.7,154.8 215.0,155.6 216.2,156.4 217.4,157.2 218.7,158.0 219.9,158.8 221.1,159.5 222.4,160.3 223.6,161.1 224.8,161.9 226.1,162.7 227.3,163.5 228.5,164.3 229.8,165.1 231.0,165.9 232.2,166.7 233.5,167.5 234.7,168.3 235.9,169.1 237.2,169.9 238.4,170.7 239.6,171.4 240.9,172.2 242.1,173.0 243.3,173.8 244.6,174.6 245.8,175.4 247.0,176.2 248.3,177.0 249.5,177.8 250.7,178.6 252.0,179.4 253.2,180.2 254.4,181.0 255.7,181.8 256.9,182.6 258.1,183.4 259.4,184.1 260.6,184.9 261.8,185.7 263.1,186.5 264.3,187.3 265.5,188.1 266.8,188.9 268.0,189.7 269.2,190.5 270.5,191.3 271.7,192.1 272.9,192.9 274.2,193.7 275.4,194.5 276.6,195.3 277.9,196.0 279.1,196.8 280.3,197.6 281.6,198.4 282.8,199.2 284.0,200.0 285.3,200.8 286.5,201.6 287.7,202.4 289.0,203.2 290.2,204.0 291.4,204.8 292.7,205.6 293.9,206.4 295.1,207.2 296.4,208.0 297.6,208.7 298.8,209.5 300.1,210.3 301.3,211.1 302.5,211.9 303.8,212.7 305.0,213.5 306.2,214.3 307.5,215.1 308.7,215.9 309.9,216.7 311.2,217.5 312.4,218.3 313.6,219.1 314.9,219.9\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"247.8\" y=\"87.3\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f′(x)</text><circle cx=\"46.0\" cy=\"46.9\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"180.5\" cy=\"133.4\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg></span><p>Bestäm \\(f^{\\prime\\prime}(3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f^{\\prime\\prime}(x)\\) är lutningen hos grafen till \\(f^{\\prime}\\): \\(k=\\frac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{0-3}{2-0}=-1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Linjen har samma lutning överallt</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(3)=-1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(3)=-1{,}5\\)</p></div>",
+    "familj": "Andraderivatan och funktionens graf",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -1.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Andraderivatan är derivatan av f′. Vilken lutning har linjen?</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1412",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För en funktion gäller att \\(f^{\\prime\\prime}(x)=6x-12\\).</p><p>För vilket \\(x\\) är \\(f^{\\prime\\prime}(x)=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(6x-12=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6x=12\\\\&x=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka</p><p>Till vänster om \\(x=2\\) är \\(f^{\\prime\\prime}(x)\\lt 0\\) och grafen böjer nedåt. Till höger böjer den uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
+    "familj": "Andraderivatans tecken och grafens form",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt uttrycket lika med 0 och lös ekvationen.</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1413",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Derivatan \\(f^{\\prime}\\) är en linjär funktion. Tabellen visar några av dess värden.</p><table class=\"data\" style=\"width:100%;max-width:360px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\">0</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(f^{\\prime}(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">1</td><td style=\"text-align:center;white-space:nowrap\">3</td><td style=\"text-align:center;white-space:nowrap\">5</td><td style=\"text-align:center;white-space:nowrap\">7</td></tr></tbody></table><p>Bestäm \\(f^{\\prime\\prime}(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f^{\\prime\\prime}(x)\\) är lutningen hos \\(f^{\\prime}\\): \\(k=\\frac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{3-1}{1-0}=2\\]</div></li><li><p class=\"facit-rubrik\">Linjär \\(f^{\\prime}\\) har samma lutning överallt</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(x)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(x)=2\\)</p></div>",
+    "familj": "Andraderivatans tecken och grafens form",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur mycket ökar f′(x) när x ökar med 1?</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1414",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För en funktion gäller att \\(f^{\\prime\\prime}(x)\\gt 0\\) för alla \\(x\\). Vad betyder det för grafen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f^{\\prime\\prime}(x)\\) är derivatan av \\(f^{\\prime}(x)\\)</p><p>\\(f^{\\prime\\prime}(x)\\gt 0\\) betyder att lutningen \\(f^{\\prime}(x)\\) ökar.</p></li><li><p class=\"facit-rubrik\">En lutning som ökar hela tiden</p><p>Grafen böjer uppåt, som \\(y=x^2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen ökar hela tiden, och grafen böjer uppåt.</p></div>",
+    "familj": "Andraderivatans tecken och grafens form",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Lutningen ökar hela tiden, och grafen böjer uppåt.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Lutningen ökar hela tiden, och grafen böjer uppåt.",
+        "ratt": true
+      },
+      {
+        "txt": "Funktionen är växande överallt.",
+        "ratt": false,
+        "kommentar": "Det är lutningen som ökar. \\(y=x^2\\) har \\(f^{\\prime\\prime}(x)=2\\) men är avtagande när \\(x\\lt 0\\)."
+      },
+      {
+        "txt": "Funktionsvärdena är positiva.",
+        "ratt": false,
+        "kommentar": "Andraderivatan säger något om lutningen, inte om \\(f(x)\\) är positivt."
+      },
+      {
+        "txt": "Grafen är en rät linje.",
+        "ratt": false,
+        "kommentar": "En rät linje har \\(f^{\\prime\\prime}(x)=0\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Andraderivatan är derivatan av lutningen. Vad händer med lutningen om dess derivata är positiv?</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1415",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=7x-3\\). Bestäm \\(f^{\\prime\\prime}(5)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(7x-3\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=7\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av en konstant är 0</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(x)=0\\]</div></li><li><p class=\"facit-rubrik\">Tolka</p><p>En rät linje har samma lutning överallt, så lutningen ändras inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(5)=0\\)</p></div>",
+    "familj": "Andraderivatan och funktionens graf",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad blir derivatan av en konstant?</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1416",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(f^{\\prime\\prime}(x)\\) om \\(f(x)=x^3+4x^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första derivatan med \\(\\frac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2+8x\\]</div></li><li><p class=\"facit-rubrik\">Derivera en gång till</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(x)=6x+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(x)=6x+8\\)</p></div>",
+    "familj": "Andraderivatan och funktionens graf",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "6x+8",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera en term i taget, två gånger.</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1417",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Funktionen \\(f(x)=x^3-12x+1\\) har två extrempunkter.</p><p>Bestäm funktionens lokala maximivärde.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Extrempunkter där \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2-12=0\\\\&x^2=4\\\\&x=\\pm2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Andraderivatan \\(f^{\\prime\\prime}(x)=6x\\) avgör karaktären</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime\\prime}(-2)=-12\\lt 0\\quad\\text{maximipunkt}\\\\&f^{\\prime\\prime}(2)=12\\gt 0\\quad\\text{minimipunkt}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Maximivärdet är \\(f(-2)\\)</p><div class=\"facit-matte\">\\[f(-2)=-8+24+1=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximivärdet är \\(17\\).</p></div>",
+    "familj": "Andraderivatan och funktionens graf",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 17,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hitta först extrempunkterna. Andraderivatans tecken visar vilken som är maximipunkt.</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1418",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-x^4+2x^2\\). Grafen har en extrempunkt i origo.</p><p>Avgör med andraderivatan vilken sorts punkt \\((0,\\ 0)\\) är.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera två gånger med \\(\\frac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(x)=-4x^3+4x\\\\&f^{\\prime\\prime}(x)=-12x^2+4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(f^{\\prime}(0)=0\\) och \\(f^{\\prime\\prime}(0)=4\\gt 0\\)</p><p>Grafen böjer uppåt i origo, så punkten är en minimipunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimipunkt</p></div>",
+    "familj": "Andraderivatan och funktionens graf",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Minimipunkt",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Minimipunkt",
+        "ratt": true
+      },
+      {
+        "txt": "Maximipunkt",
+        "ratt": false,
+        "kommentar": "\\(f^{\\prime\\prime}(0)=4\\gt 0\\), och då böjer grafen uppåt. Maximipunkterna ligger där \\(x=\\pm1\\)."
+      },
+      {
+        "txt": "Terrasspunkt",
+        "ratt": false,
+        "kommentar": "\\(f^{\\prime\\prime}(0)\\) är inte 0 utan 4, så grafen har en minimipunkt där."
+      },
+      {
+        "txt": "Det går inte att avgöra",
+        "ratt": false,
+        "kommentar": "Eftersom \\(f^{\\prime\\prime}(0)\\ne0\\) avgör tecknet saken."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut f″(0). Vad betyder ett positivt värde?</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1419",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x^3+6x^2\\).</p><p>För vilket \\(x\\) byter grafen från att böja nedåt till att böja uppåt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera två gånger med \\(\\frac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(x)=6x^2+12x\\\\&f^{\\prime\\prime}(x)=12x+12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Grafen byter böjning där \\(f^{\\prime\\prime}(x)\\) byter tecken</p><div class=\"facit-matte\">\\[\\begin{aligned}&12x+12=0\\\\&x=-1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av tecknen</p><p>\\(f^{\\prime\\prime}(-2)=-12\\lt 0\\) och \\(f^{\\prime\\prime}(0)=12\\gt 0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\)</p></div>",
+    "familj": "Andraderivatans tecken och grafens form",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Grafen böjer nedåt där f″(x) < 0 och uppåt där f″(x) > 0.</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1420",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till derivatan \\(f^{\\prime}\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\" role=\"img\" aria-label=\"Grafen till derivatan är en parabel som öppnar sig nedåt med toppen i (2, 2)\" style=\"max-width:100%;height:auto\"><title>Grafen till derivatan är en parabel som öppnar sig nedåt med toppen i (2, 2)</title><rect width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"110.3\" y1=\"220.0\" x2=\"110.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"174.7\" y1=\"220.0\" x2=\"174.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"239.0\" y1=\"220.0\" x2=\"239.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"303.4\" y1=\"220.0\" x2=\"303.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"342.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.6\" x2=\"342.0\" y2=\"179.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.2\" x2=\"342.0\" y2=\"139.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.8\" x2=\"342.0\" y2=\"98.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"58.4\" x2=\"342.0\" y2=\"58.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.2\" x2=\"343.0\" y2=\"139.2\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,139.2 343.0,143.2 343.0,135.1\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"135.2\" x2=\"46.0\" y2=\"143.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"110.3\" y1=\"135.2\" x2=\"110.3\" y2=\"143.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"110.3\" y=\"157.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"174.7\" y1=\"135.2\" x2=\"174.7\" y2=\"143.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"174.7\" y=\"157.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"239.0\" y1=\"135.2\" x2=\"239.0\" y2=\"143.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"239.0\" y=\"157.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"303.4\" y1=\"135.2\" x2=\"303.4\" y2=\"143.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"303.4\" y=\"157.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"42.0\" y1=\"220.0\" x2=\"50.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"224.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"42.0\" y1=\"179.6\" x2=\"50.0\" y2=\"179.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"184.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"42.0\" y1=\"139.2\" x2=\"50.0\" y2=\"139.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"98.8\" x2=\"50.0\" y2=\"98.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"103.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"42.0\" y1=\"58.4\" x2=\"50.0\" y2=\"58.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"62.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"350.0\" y=\"130.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,139.2 47.2,137.7 48.5,136.1 49.7,134.6 50.9,133.1 52.2,131.6 53.4,130.2 54.6,128.7 55.9,127.3 57.1,125.9 58.3,124.5 59.6,123.1 60.8,121.7 62.0,120.3 63.3,119.0 64.5,117.6 65.7,116.3 67.0,115.0 68.2,113.7 69.4,112.5 70.7,111.2 71.9,110.0 73.1,108.7 74.4,107.5 75.6,106.3 76.8,105.1 78.1,104.0 79.3,102.8 80.5,101.7 81.8,100.5 83.0,99.4 84.2,98.3 85.5,97.2 86.7,96.2 87.9,95.1 89.2,94.1 90.4,93.1 91.6,92.1 92.9,91.1 94.1,90.1 95.3,89.1 96.6,88.2 97.8,87.2 99.0,86.3 100.3,85.4 101.5,84.5 102.7,83.7 104.0,82.8 105.2,82.0 106.4,81.1 107.7,80.3 108.9,79.5 110.1,78.7 111.4,78.0 112.6,77.2 113.8,76.5 115.1,75.7 116.3,75.0 117.5,74.3 118.8,73.7 120.0,73.0 121.2,72.3 122.5,71.7 123.7,71.1 124.9,70.5 126.2,69.9 127.4,69.3 128.6,68.8 129.9,68.2 131.1,67.7 132.3,67.2 133.6,66.7 134.8,66.2 136.0,65.7 137.3,65.2 138.5,64.8 139.7,64.4 141.0,63.9 142.2,63.6 143.4,63.2 144.7,62.8 145.9,62.4 147.1,62.1 148.4,61.8 149.6,61.5 150.8,61.2 152.1,60.9 153.3,60.6 154.5,60.4 155.8,60.1 157.0,59.9 158.2,59.7 159.5,59.5 160.7,59.4 161.9,59.2 163.2,59.0 164.4,58.9 165.6,58.8 166.9,58.7 168.1,58.6 169.3,58.5 170.6,58.5 171.8,58.4 173.0,58.4 174.3,58.4 175.5,58.4 176.7,58.4 178.0,58.5 179.2,58.5 180.4,58.6 181.7,58.6 182.9,58.7 184.1,58.8 185.4,59.0 186.6,59.1 187.8,59.2 189.1,59.4 190.3,59.6 191.5,59.8 192.8,60.0 194.0,60.2 195.2,60.5 196.5,60.7 197.7,61.0 198.9,61.3 200.2,61.6 201.4,61.9 202.6,62.2 203.9,62.6 205.1,62.9 206.3,63.3 207.6,63.7 208.8,64.1 210.0,64.5 211.3,64.9 212.5,65.4 213.7,65.8 215.0,66.3 216.2,66.8 217.4,67.3 218.7,67.8 219.9,68.4 221.1,68.9 222.4,69.5 223.6,70.1 224.8,70.7 226.1,71.3 227.3,71.9 228.5,72.5 229.8,73.2 231.0,73.9 232.2,74.6 233.5,75.3 234.7,76.0 235.9,76.7 237.2,77.4 238.4,78.2 239.6,79.0 240.9,79.8 242.1,80.6 243.3,81.4 244.6,82.2 245.8,83.1 247.0,83.9 248.3,84.8 249.5,85.7 250.7,86.6 252.0,87.5 253.2,88.5 254.4,89.4 255.7,90.4 256.9,91.4 258.1,92.4 259.4,93.4 260.6,94.4 261.8,95.4 263.1,96.5 264.3,97.6 265.5,98.7 266.8,99.8 268.0,100.9 269.2,102.0 270.5,103.1 271.7,104.3 272.9,105.5 274.2,106.7 275.4,107.9 276.6,109.1 277.9,110.3 279.1,111.6 280.3,112.8 281.6,114.1 282.8,115.4 284.0,116.7 285.3,118.0 286.5,119.4 287.7,120.7 289.0,122.1 290.2,123.5 291.4,124.9 292.7,126.3 293.9,127.7 295.1,129.2 296.4,130.6 297.6,132.1 298.8,133.6 300.1,135.1 301.3,136.6 302.5,138.1 303.8,139.7 305.0,141.2 306.2,142.8 307.5,144.4 308.7,146.0 309.9,147.6 311.2,149.3 312.4,150.9 313.6,152.6 314.9,154.3 316.1,155.9 317.3,157.7 318.6,159.4 319.8,161.1 321.0,162.9 322.3,164.6 323.5,166.4 324.7,168.2 326.0,170.0 327.2,171.9 328.4,173.7 329.7,175.6 330.9,177.4 332.1,179.3 333.4,181.2 334.6,183.1 335.8,185.1 337.1,187.0 338.3,189.0 339.5,191.0 340.8,192.9 342.0,195.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"264.8\" y=\"42.2\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f′(x)</text></svg></span><p>För vilka \\(x\\) är \\(f^{\\prime\\prime}(x)\\lt 0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f^{\\prime\\prime}(x)\\) är lutningen hos grafen till \\(f^{\\prime}\\)</p><p>Grafen till f′ stiger fram till toppen och sjunker sedan.</p></li><li><p class=\"facit-rubrik\">Grafen till \\(f^{\\prime}\\) sjunker när \\(x\\gt 2\\)</p><p>Där är \\(f^{\\prime\\prime}(x)\\lt 0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\gt 2\\)</p></div>",
+    "familj": "Andraderivatans tecken och grafens form",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(x\\gt 2\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(x\\gt 2\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x\\lt 2\\)",
+        "ratt": false,
+        "kommentar": "Där stiger grafen till \\(f^{\\prime}\\), så \\(f^{\\prime\\prime}(x)\\gt 0\\)."
+      },
+      {
+        "txt": "\\(0\\lt x\\lt 4\\)",
+        "ratt": false,
+        "kommentar": "Där är \\(f^{\\prime}(x)\\gt 0\\). Frågan gäller lutningen hos grafen, inte dess värden."
+      },
+      {
+        "txt": "\\(x\\gt 4\\)",
+        "ratt": false,
+        "kommentar": "Där är \\(f^{\\prime}(x)\\lt 0\\). Andraderivatan är lutningen hos grafen till \\(f^{\\prime}\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Andraderivatan är lutningen hos f′. Var lutar grafen i figuren nedåt?</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1421",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=ax^3\\) och \\(f^{\\prime\\prime}(1)=12\\).</p><p>Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera två gånger med \\(\\frac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(x)=3ax^2\\\\&f^{\\prime\\prime}(x)=6ax\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(f^{\\prime\\prime}(1)=12\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6a=12\\\\&a=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\)</p></div>",
+    "familj": "Andraderivatan och funktionens graf",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera två gånger och behandla a som en konstant.</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1422",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=4\\sqrt{x}\\). Bestäm \\(f^{\\prime\\prime}(4)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv som potens: \\(4\\sqrt{x}=4x^{1/2}\\), och derivera med \\(\\frac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(x)=2x^{-1/2}\\\\&f^{\\prime\\prime}(x)=-x^{-3/2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\): \\(4^{3/2}=8\\)</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(4)=-\\frac{1}{8}=-0{,}125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(4)=-0{,}125\\)</p></div>",
+    "familj": "Andraderivatan och funktionens graf",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -0.125,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv roten som en potens med exponenten 1/2 innan du deriverar.</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1423",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm \\(f^{\\prime\\prime}(2)\\) om \\(f(x)=\\dfrac{1}{x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv som potens: \\(\\frac1x=x^{-1}\\), och derivera med \\(\\frac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(x)=-x^{-2}\\\\&f^{\\prime\\prime}(x)=2x^{-3}=\\frac{2}{x^3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(2)=\\frac{2}{8}=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(2)=0{,}25\\)</p></div>",
+    "familj": "Andraderivatan och funktionens graf",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.25,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv 1/x som x upphöjt till −1.</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1424",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En raket stiger så att höjden är \\(h(t)=0{,}2t^3+2t^2\\) meter efter \\(t\\) sekunder.</p><p>Bestäm raketens acceleration \\(h^{\\prime\\prime}(t)\\) efter 5 s.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten \\(h^{\\prime}(t)\\) med \\(\\frac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[h^{\\prime}(t)=0{,}6t^2+4t\\]</div></li><li><p class=\"facit-rubrik\">Accelerationen \\(h^{\\prime\\prime}(t)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&h^{\\prime\\prime}(t)=1{,}2t+4\\\\&h^{\\prime\\prime}(5)=6+4=10\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\) m/s²</p></div>",
+    "familj": "Andraderivatan och funktionens graf",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s²",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera höjden två gånger och sätt in t = 5.</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1425",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till \\(f(x)=x^3-3x\\) med extrempunkterna \\(A\\) och \\(B\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\" role=\"img\" aria-label=\"Grafen till f(x) = x³ − 3x med maximipunkten A i (−1, 2) och minimipunkten B i (1, −2)\" style=\"max-width:100%;height:auto\"><title>Grafen till f(x) = x³ − 3x med maximipunkten A i (−1, 2) och minimipunkten B i (1, −2)</title><rect width=\"360\" height=\"280\" fill=\"#fff\"/><line x1=\"70.7\" y1=\"240.0\" x2=\"70.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"132.3\" y1=\"240.0\" x2=\"132.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"240.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"255.7\" y1=\"240.0\" x2=\"255.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"317.3\" y1=\"240.0\" x2=\"317.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"342.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"203.0\" x2=\"342.0\" y2=\"203.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"166.0\" x2=\"342.0\" y2=\"166.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"129.0\" x2=\"342.0\" y2=\"129.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"92.0\" x2=\"342.0\" y2=\"92.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"55.0\" x2=\"342.0\" y2=\"55.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"129.0\" x2=\"343.0\" y2=\"129.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,129.0 343.0,133.1 343.0,125.0\" fill=\"#203746\"/><line x1=\"194.0\" y1=\"240.0\" x2=\"194.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"194.0,8.0 198.1,17.0 189.9,17.0\" fill=\"#203746\"/><line x1=\"70.7\" y1=\"125.0\" x2=\"70.7\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"70.7\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"132.3\" y1=\"125.0\" x2=\"132.3\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"132.3\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"194.0\" y1=\"125.0\" x2=\"194.0\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"255.7\" y1=\"125.0\" x2=\"255.7\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"255.7\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"317.3\" y1=\"125.0\" x2=\"317.3\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"317.3\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"190.0\" y1=\"240.0\" x2=\"198.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"186.0\" y=\"244.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"190.0\" y1=\"203.0\" x2=\"198.0\" y2=\"203.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"186.0\" y=\"207.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"190.0\" y1=\"166.0\" x2=\"198.0\" y2=\"166.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"186.0\" y=\"170.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"190.0\" y1=\"129.0\" x2=\"198.0\" y2=\"129.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"92.0\" x2=\"198.0\" y2=\"92.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"186.0\" y=\"96.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"190.0\" y1=\"55.0\" x2=\"198.0\" y2=\"55.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"186.0\" y=\"59.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"190.0\" y1=\"18.0\" x2=\"198.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"186.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"350.0\" y=\"120.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"203.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"64.5,238.6 65.7,231.1 67.0,223.8 68.2,216.7 69.4,209.7 70.7,203.0 71.9,196.4 73.1,190.0 74.4,183.8 75.6,177.8 76.8,171.9 78.1,166.2 79.3,160.6 80.5,155.3 81.8,150.0 83.0,145.0 84.2,140.1 85.5,135.4 86.7,130.8 87.9,126.4 89.2,122.1 90.4,118.0 91.6,114.0 92.9,110.2 94.1,106.5 95.3,103.0 96.6,99.6 97.8,96.3 99.0,93.2 100.3,90.2 101.5,87.4 102.7,84.7 104.0,82.1 105.2,79.6 106.4,77.3 107.7,75.1 108.9,73.1 110.1,71.1 111.4,69.3 112.6,67.6 113.8,66.0 115.1,64.5 116.3,63.2 117.5,61.9 118.8,60.8 120.0,59.7 121.2,58.8 122.5,58.0 123.7,57.3 124.9,56.7 126.2,56.1 127.4,55.7 128.6,55.4 129.9,55.2 131.1,55.0 132.3,55.0 133.6,55.0 134.8,55.2 136.0,55.4 137.3,55.7 138.5,56.1 139.7,56.5 141.0,57.1 142.2,57.7 143.4,58.4 144.7,59.1 145.9,60.0 147.1,60.9 148.4,61.9 149.6,62.9 150.8,64.0 152.1,65.2 153.3,66.4 154.5,67.7 155.8,69.0 157.0,70.4 158.2,71.8 159.5,73.3 160.7,74.9 161.9,76.5 163.2,78.1 164.4,79.8 165.6,81.5 166.9,83.3 168.1,85.1 169.3,87.0 170.6,88.9 171.8,90.8 173.0,92.7 174.3,94.7 175.5,96.7 176.7,98.7 178.0,100.8 179.2,102.9 180.4,105.0 181.7,107.1 182.9,109.2 184.1,111.4 185.4,113.6 186.6,115.7 187.8,117.9 189.1,120.1 190.3,122.3 191.5,124.6 192.8,126.8 194.0,129.0 195.2,131.2 196.5,133.4 197.7,135.7 198.9,137.9 200.2,140.1 201.4,142.3 202.6,144.4 203.9,146.6 205.1,148.8 206.3,150.9 207.6,153.0 208.8,155.1 210.0,157.2 211.3,159.3 212.5,161.3 213.7,163.3 215.0,165.3 216.2,167.2 217.4,169.1 218.7,171.0 219.9,172.9 221.1,174.7 222.4,176.5 223.6,178.2 224.8,179.9 226.1,181.5 227.3,183.1 228.5,184.7 229.8,186.2 231.0,187.6 232.2,189.0 233.5,190.3 234.7,191.6 235.9,192.8 237.2,194.0 238.4,195.1 239.6,196.1 240.9,197.1 242.1,198.0 243.3,198.9 244.6,199.6 245.8,200.3 247.0,200.9 248.3,201.5 249.5,201.9 250.7,202.3 252.0,202.6 253.2,202.8 254.4,203.0 255.7,203.0 256.9,203.0 258.1,202.8 259.4,202.6 260.6,202.3 261.8,201.9 263.1,201.3 264.3,200.7 265.5,200.0 266.8,199.2 268.0,198.3 269.2,197.2 270.5,196.1 271.7,194.8 272.9,193.5 274.2,192.0 275.4,190.4 276.6,188.7 277.9,186.9 279.1,184.9 280.3,182.9 281.6,180.7 282.8,178.4 284.0,175.9 285.3,173.3 286.5,170.6 287.7,167.8 289.0,164.8 290.2,161.7 291.4,158.4 292.7,155.0 293.9,151.5 295.1,147.8 296.4,144.0 297.6,140.0 298.8,135.9 300.1,131.6 301.3,127.2 302.5,122.6 303.8,117.9 305.0,113.0 306.2,108.0 307.5,102.7 308.7,97.4 309.9,91.8 311.2,86.1 312.4,80.2 313.6,74.2 314.9,68.0 316.1,61.6 317.3,55.0 318.6,48.3 319.8,41.3 321.0,34.2 322.3,26.9 323.5,19.4\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"132.3\" cy=\"55.0\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"126.3\" y=\"43.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"255.7\" cy=\"203.0\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"251.7\" y=\"225.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text></svg></span><p>Bestäm \\(f^{\\prime\\prime}(x)\\) i maximipunkten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Maximipunkten \\(A\\) har \\(x=-1\\)</p><p>Kontroll: \\(f^{\\prime}(x)=3x^2-3=0\\) ger \\(x=\\pm1\\).</p></li><li><p class=\"facit-rubrik\">\\(f^{\\prime\\prime}(x)=6x\\)</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(-1)=-6\\]</div></li><li><p class=\"facit-rubrik\">Tolka</p><p>\\(f^{\\prime\\prime}(-1)\\lt 0\\) stämmer med att grafen böjer nedåt i en maximipunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(-1)=-6\\)</p></div>",
+    "familj": "Andraderivatan och funktionens graf",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken av punkterna är maximipunkten? Läs av dess x-koordinat.</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1426",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För en funktion gäller att \\(f^{\\prime}(1)=0\\), \\(f^{\\prime}(5)=0\\) och \\(f^{\\prime\\prime}(x)=2x-6\\).</p><p>För vilket av \\(x\\)-värdena har grafen en maximipunkt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tecknet på \\(f^{\\prime\\prime}\\) i de två punkterna</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime\\prime}(1)=2-6=-4\\lt 0\\\\&f^{\\prime\\prime}(5)=10-6=4\\gt 0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(f^{\\prime\\prime}\\lt 0\\) ger maximipunkt</p><p>Grafen har en maximipunkt där \\(x=1\\) och en minimipunkt där \\(x=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\)</p></div>",
+    "familj": "Andraderivatans tecken och grafens form",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in båda x-värdena i f″(x). Vilket tecken hör till en maximipunkt?</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1427",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För andragradsfunktionen \\(f\\) gäller att \\(f^{\\prime\\prime}(x)=-4\\) för alla \\(x\\). Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f^{\\prime\\prime}(x)\\lt 0\\) överallt</p><p>Grafen böjer nedåt överallt, så parabeln öppnar sig nedåt.</p></li><li><p class=\"facit-rubrik\">En parabel som öppnar sig nedåt</p><p>Den har en högsta punkt, \\(f(x)=ax^2+bx+c\\) med \\(a=-2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen har en maximipunkt.</p></div>",
+    "familj": "Andraderivatans tecken och grafens form",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Grafen har en maximipunkt.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Grafen har en maximipunkt.",
+        "ratt": true
+      },
+      {
+        "txt": "Grafen har en minimipunkt.",
+        "ratt": false,
+        "kommentar": "Negativ andraderivata betyder att grafen böjer nedåt. Då har parabeln en topp."
+      },
+      {
+        "txt": "Grafen saknar extrempunkt.",
+        "ratt": false,
+        "kommentar": "Varje andragradsfunktion har en extrempunkt."
+      },
+      {
+        "txt": "Funktionen är avtagande överallt.",
+        "ratt": false,
+        "kommentar": "Det är lutningen som minskar. Till vänster om toppen är funktionen växande."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vad säger tecknet på f″ om hur grafen böjer? Hur ser en sådan parabel ut?</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1428",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Försäljningen av en ny app är \\(S(t)=-t^3+12t^2+10t\\) tusen kronor efter \\(t\\) månader, där \\(0\\le t\\le8\\).</p><p>Efter hur många månader ökar försäljningen snabbast?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningstakten är \\(S^{\\prime}(t)\\)</p><div class=\"facit-matte\">\\[S^{\\prime}(t)=-3t^2+24t+10\\]</div></li><li><p class=\"facit-rubrik\">\\(S^{\\prime}(t)\\) är störst där \\(S^{\\prime\\prime}(t)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&S^{\\prime\\prime}(t)=-6t+24=0\\\\&t=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(S^{\\prime\\prime}\\) byter tecken från + till − där \\(t=4\\)</p><p>Då är \\(S^{\\prime}\\) som störst. Kontroll: \\(S^{\\prime}(4)=58\\), \\(S^{\\prime}(3)=55\\), \\(S^{\\prime}(5)=55\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 4 månader.</p></div>",
+    "familj": "Andraderivatans tecken och grafens form",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ökningstakten är S′(t). När är den som störst?</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1429",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Grafen till \\(f(x)=x^3+ax^2\\) byter från att böja nedåt till att böja uppåt där \\(x=2\\).</p><p>Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera två gånger med \\(\\frac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(x)=3x^2+2ax\\\\&f^{\\prime\\prime}(x)=6x+2a\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(f^{\\prime\\prime}(2)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&12+2a=0\\\\&a=-6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(f^{\\prime\\prime}(x)=6x-12\\) är negativ när \\(x\\lt 2\\) och positiv när \\(x\\gt 2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-6\\)</p></div>",
+    "familj": "Andraderivatans tecken och grafens form",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Där grafen byter böjning är f″(x) = 0.</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1430",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^4-4x^3\\). Både \\(f^{\\prime}(0)=0\\) och \\(f^{\\prime\\prime}(0)=0\\).</p><p>Vilken sorts punkt är \\((0,\\ 0)\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f^{\\prime\\prime}(0)=0\\) avgör inget</p><p>Undersök i stället tecknet på derivatan runt x = 0.</p></li><li><p class=\"facit-rubrik\">Faktorisera \\(f^{\\prime}(x)=4x^3-12x^2=4x^2(x-3)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(-1)=4\\cdot1\\cdot(-4)=-16\\lt 0\\\\&f^{\\prime}(1)=4\\cdot1\\cdot(-2)=-8\\lt 0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan byter inte tecken</p><p>Funktionen är avtagande på båda sidor, så (0, 0) är en terrasspunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Terrasspunkt</p></div>",
+    "familj": "Andraderivatans tecken och grafens form",
+    "formaga": [
+      "resonemang",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Terrasspunkt",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Terrasspunkt",
+        "ratt": true
+      },
+      {
+        "txt": "Maximipunkt",
+        "ratt": false,
+        "kommentar": "Derivatan är negativ på båda sidor, så funktionen avtar hela tiden runt \\(x=0\\)."
+      },
+      {
+        "txt": "Minimipunkt",
+        "ratt": false,
+        "kommentar": "Minimipunkten ligger där \\(x=3\\). Runt \\(x=0\\) är derivatan negativ på båda sidor."
+      },
+      {
+        "txt": "Det går inte att avgöra",
+        "ratt": false,
+        "kommentar": "Andraderivatan räcker inte, men tecknet på \\(f^{\\prime}\\) avgör saken."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>När f″ = 0 måste du titta på tecknet hos f′ på båda sidor.</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1431",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Funktionen \\(f(x)=x^3-3x^2+k\\) har det lokala minimivärdet 1.</p><p>Bestäm \\(k\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Extrempunkter där \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2-6x=3x(x-2)=0\\\\&x=0\\quad\\text{eller}\\quad x=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(f^{\\prime\\prime}(x)=6x-6\\) visar vilken som är minimipunkt</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime\\prime}(0)=-6\\lt 0\\quad\\text{max}\\\\&f^{\\prime\\prime}(2)=6\\gt 0\\quad\\text{min}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Minimivärdet \\(f(2)=1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&8-12+k=1\\\\&k=5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=5\\)</p></div>",
+    "familj": "Andraderivatan och funktionens graf",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hitta minimipunkten med andraderivatan. Sätt sedan funktionsvärdet där lika med 1.</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "3.1432",
+    "kap": 3,
+    "omr": "andraderivatan",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Bestäm \\(a\\) så att funktionen \\(f(x)=x^3-ax\\) har en minimipunkt där \\(x=2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkor för extrempunkt: \\(f^{\\prime}(2)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(x)=3x^2-a\\\\&12-a=0\\\\&a=12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(f^{\\prime\\prime}(x)=6x\\)</p><p>\\(f^{\\prime\\prime}(2)=12\\gt 0\\), så det är en minimipunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=12\\)</p></div>",
+    "familj": "Andraderivatan och funktionens graf",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>En extrempunkt har f′(x) = 0. Kontrollera sedan med andraderivatan att det är en minimipunkt.</p>",
+    "tillagd": "ma3 andraderivatan 2026-12-07"
   }
 ];

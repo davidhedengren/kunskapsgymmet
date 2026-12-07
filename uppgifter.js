@@ -260657,5 +260657,392 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Hur många gånger mindre är avståndet? Hur beror kraften i Coulombs lag på avståndet?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.765",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "rökdetektorns alfakälla",
+    "t": "<p>En vanlig rökdetektor innehåller en liten alfakälla.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 185\" role=\"img\" aria-label=\"En rökdetektor i taket. Inuti detektorns plasthölje sitter en liten alfakälla.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"183\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"20\" width=\"380\" height=\"14\" fill=\"#d9dee4\"/><line x1=\"20.0\" y1=\"34.0\" x2=\"400.0\" y2=\"34.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"390.0\" y=\"56.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">tak</text><path d=\"M120 34 L300 34 L285 88 Q210 108 135 88 Z\" fill=\"#f3f5f7\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><rect x=\"185\" y=\"52\" width=\"50\" height=\"26\" rx=\"4\" fill=\"#fff\" stroke=\"#4a5b6a\" stroke-width=\"1.4\"/><circle cx=\"198\" cy=\"65\" r=\"5\" fill=\"#c8372d\"/><line x1=\"205.0\" y1=\"65.0\" x2=\"220.0\" y2=\"65.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M226.0 65.0 L220.0 68.0 L220.0 62.0 Z\" fill=\"#c8372d\"/><line x1=\"198.0\" y1=\"72.0\" x2=\"150.0\" y2=\"150.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"166.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">alfakälla</text><line x1=\"250.0\" y1=\"80.0\" x2=\"300.0\" y2=\"140.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"300.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">rökdetektor</text></svg></span><p>Varför är det ofarligt att ha rökdetektorn i taket?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfastrålningens räckvidd</p><p>Alfapartiklar joniserar mycket och förlorar därför sin energi snabbt. De stoppas av ett papper, av huden eller av några centimeter luft.</p></li><li><p class=\"facit-rubrik\">Höljet och luften räcker som skydd</p><p>Strålningen stannar inuti detektorn. Det är bara om alfakällan kommer in i kroppen som den blir farlig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfastrålningen stoppas av detektorns hölje och av några centimeter luft.</p></div>",
+    "familj": "Joniserande strålning och genomträngning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Alfastrålningen stoppas av detektorns hölje och av några centimeter luft",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Alfastrålning är inte joniserande",
+        "ratt": false,
+        "kommentar": "Alfastrålning är tvärtom mycket joniserande. Den når bara inte ut."
+      },
+      {
+        "txt": "Alfastrålningen stoppas av detektorns hölje och av några centimeter luft",
+        "ratt": true,
+        "kommentar": "Alfapartiklarna har mycket kort räckvidd."
+      },
+      {
+        "txt": "Alfastrålningen går rakt igenom kroppen utan att påverka den",
+        "ratt": false,
+        "kommentar": "Alfastrålning har kortast räckvidd av alla strålslag. Den stoppas redan av ett papper."
+      },
+      {
+        "txt": "Källan sänder bara ut strålning när det brinner",
+        "ratt": false,
+        "kommentar": "En radioaktiv källa sönderfaller hela tiden, oberoende av rök."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur långt når alfastrålning i luft?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.766",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "betakällan som mäter papperets tjocklek",
+    "t": "<p>I en pappersmaskin mäts papperets tjocklek med en strålkälla ovanför papperet och en detektor under. Blir papperet tjockare registrerar detektorn färre pulser.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" role=\"img\" aria-label=\"Ett pappersark som rör sig mellan två valsar. Ovanför papperet sitter en strålkälla och under papperet en detektor.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"60\" cy=\"120\" r=\"22\" fill=\"#c9d3dc\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><circle cx=\"360\" cy=\"120\" r=\"22\" fill=\"#c9d3dc\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><rect x=\"60\" y=\"116\" width=\"300\" height=\"8\" fill=\"#f6efe0\" stroke=\"#b8a27a\" stroke-width=\"1\"/><text x=\"130.0\" y=\"108.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">papper</text><rect x=\"190\" y=\"30\" width=\"40\" height=\"26\" rx=\"4\" fill=\"#172b3a\"/><text x=\"240.0\" y=\"48.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">strålkälla</text><line x1=\"210.0\" y1=\"58.0\" x2=\"210.0\" y2=\"104.0\" stroke=\"#c8372d\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M210.0 112.0 L206.0 104.0 L214.0 104.0 Z\" fill=\"#c8372d\"/><line x1=\"210.0\" y1=\"128.0\" x2=\"210.0\" y2=\"172.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M210.0 180.0 L206.0 172.0 L214.0 172.0 Z\" fill=\"#c8372d\"/><rect x=\"185\" y=\"184\" width=\"50\" height=\"22\" rx=\"4\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"245.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">detektor</text><line x1=\"380.0\" y1=\"160.0\" x2=\"395.0\" y2=\"160.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M402.0 160.0 L395.0 163.5 L395.0 156.5 Z\" fill=\"#4a5b6a\"/><text x=\"395.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#4a5b6a\">papperet rör sig</text></svg></span><p>Vilket strålslag passar bäst för mätningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mätningen kräver att en del av strålningen stoppas</p><p>Antalet pulser ska ändras när tjockleken ändras. Strålningen får varken stoppas helt eller gå rakt igenom.</p></li><li><p class=\"facit-rubrik\">Jämför strålslagens räckvidd</p><p>Alfa stoppas helt av ett papper och gamma påverkas nästan inte. Beta har en räckvidd på några millimeter i papper, så antalet pulser beror tydligt på tjockleken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Betastrålning passar bäst.</p></div>",
+    "familj": "Joniserande strålning och genomträngning",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Betastrålning",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Alfastrålning",
+        "ratt": false,
+        "kommentar": "Alfastrålningen stoppas helt av papperet. Detektorn skulle inte märka någon skillnad mellan tunt och tjockt papper."
+      },
+      {
+        "txt": "Gammastrålning",
+        "ratt": false,
+        "kommentar": "Gammastrålningen går nästan opåverkad genom papper. Skillnaden mellan tunt och tjockt papper blir för liten att mäta."
+      },
+      {
+        "txt": "Betastrålning",
+        "ratt": true,
+        "kommentar": "En del av betastrålningen stoppas av papperet. Hur stor del beror på tjockleken."
+      },
+      {
+        "txt": "Alla tre fungerar lika bra",
+        "ratt": false,
+        "kommentar": "Strålslagen har mycket olika räckvidd i papper."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med alfa-, beta- och gammastrålning i ett papper?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.767",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "strålslaget ur en mätserie",
+    "t": "<p>Mira undersöker en strålkälla. Hon sätter olika material mellan källan och en detektor och mäter antalet pulser per minut. Bakgrundsstrålningen är försumbar.</p><table class=\"data\"><tr><th>Mellan källan och detektorn</th><th>Pulser per minut</th></tr><tr><td>ingenting</td><td>520</td></tr><tr><td>ett papper</td><td>515</td></tr><tr><td>3 mm aluminium</td><td>510</td></tr><tr><td>2,0 cm bly</td><td>260</td></tr></table><p>Vilket strålslag sänder källan ut?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Papper och aluminium</p><p>Antalet pulser är nästan detsamma med papper (515) och med aluminium (510) som utan (520). Strålningen innehåller varken alfa, som stoppas av papper, eller beta, som stoppas av aluminium.</p></li><li><p class=\"facit-rubrik\">Bly</p><p>Med 2,0 cm bly sjunker antalet till 260, ungefär hälften. Det är typiskt för gammastrålning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Källan sänder ut gammastrålning.</p></div>",
+    "familj": "Joniserande strålning och genomträngning",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Gammastrålning",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Alfastrålning",
+        "ratt": false,
+        "kommentar": "Alfastrålning stoppas av papper. Då hade antalet pulser sjunkit kraftigt med papperet."
+      },
+      {
+        "txt": "Betastrålning",
+        "ratt": false,
+        "kommentar": "Betastrålning stoppas av några millimeter aluminium. Antalet pulser är nästan detsamma med aluminiet."
+      },
+      {
+        "txt": "Alfa- och betastrålning",
+        "ratt": false,
+        "kommentar": "Varken papperet eller aluminiet minskar antalet pulser märkbart."
+      },
+      {
+        "txt": "Gammastrålning",
+        "ratt": true,
+        "kommentar": "Strålningen passerar papper och aluminium nästan oförändrad men dämpas av bly."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket material minskar antalet pulser tydligt? Vilket strålslag klarar sig igenom papper och aluminium?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.768",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "pilarna genom papper, aluminium och bly",
+    "t": "<p>Figuren visar hur tre strålslag tar sig igenom papper, aluminium och bly.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 225\" role=\"img\" aria-label=\"Tre pilar från en strålkälla. Pil 1 stoppas av papper, pil 2 passerar papperet men stoppas av aluminium och pil 3 passerar papper och aluminium och försvagas i bly.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"223\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"40\" cy=\"110\" r=\"14\" fill=\"#172b3a\"/><text x=\"40.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">källa</text><rect x=\"130\" y=\"30\" width=\"5\" height=\"160\" fill=\"#f6efe0\" stroke=\"#b8a27a\"/><text x=\"132.0\" y=\"210.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">papper</text><rect x=\"210\" y=\"30\" width=\"16\" height=\"160\" fill=\"#d6dbe0\" stroke=\"#4a5b6a\"/><text x=\"218.0\" y=\"210.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">aluminium</text><rect x=\"300\" y=\"30\" width=\"44\" height=\"160\" fill=\"#8b949e\" stroke=\"#172b3a\"/><text x=\"322.0\" y=\"210.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">bly</text><line x1=\"52.0\" y1=\"101.0\" x2=\"120.1\" y2=\"64.3\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M128.0 60.0 L122.2 68.2 L117.9 60.3 Z\" fill=\"#c8372d\"/><text x=\"92.0\" y=\"66.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">1</text><line x1=\"55.0\" y1=\"110.0\" x2=\"199.0\" y2=\"110.0\" stroke=\"#2f6fca\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M208.0 110.0 L199.0 114.5 L199.0 105.5 Z\" fill=\"#2f6fca\"/><text x=\"120.0\" y=\"102.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">2</text><line x1=\"52.0\" y1=\"115.0\" x2=\"289.2\" y2=\"168.0\" stroke=\"#2f7d4a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M298.0 170.0 L288.2 172.4 L290.2 163.6 Z\" fill=\"#2f7d4a\"/><line x1=\"346.0\" y1=\"181.0\" x2=\"393.2\" y2=\"191.5\" stroke=\"#2f7d4a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><path d=\"M400.0 193.0 L392.4 194.9 L393.9 188.1 Z\" fill=\"#2f7d4a\"/><text x=\"110.0\" y=\"148.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f7d4a\" font-weight=\"bold\">3</text></svg></span><p>Vilken pil visar betastrålning?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålslagens räckvidd</p><p>Alfa stoppas av papper, beta av några millimeter aluminium och gamma dämpas av tjockt bly.</p></li><li><p class=\"facit-rubrik\">Jämför med pilarna</p><p>Pil 2 passerar papperet och stoppas av aluminiet. Den visar betastrålning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pil 2 visar betastrålning.</p></div>",
+    "familj": "Joniserande strålning och genomträngning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Pil 2",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Pil 1",
+        "ratt": false,
+        "kommentar": "Pil 1 stoppas redan av papperet. Det är alfastrålning."
+      },
+      {
+        "txt": "Pil 2",
+        "ratt": true,
+        "kommentar": "Pil 2 går igenom papperet men stoppas av aluminiet."
+      },
+      {
+        "txt": "Pil 3",
+        "ratt": false,
+        "kommentar": "Pil 3 går igenom aluminium och försvagas först i bly. Det är gammastrålning."
+      },
+      {
+        "txt": "Ingen av pilarna",
+        "ratt": false,
+        "kommentar": "De tre pilarna är alfa-, beta- och gammastrålning."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket strålslag stoppas av aluminium men inte av papper?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.769",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "strålning som inte är joniserande",
+    "t": "<p>Joniserande strålning kan slå loss elektroner från atomer. Vilken av strålningarna nedan är inte joniserande?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Joniserande strålning har hög energi</p><p>För att slå loss en elektron från en atom krävs en viss energi. Alfa, beta, gamma och röntgen har så hög energi.</p></li><li><p class=\"facit-rubrik\">Synligt ljus har låg fotonenergi</p><p>Fotonerna i synligt ljus har för låg energi. De kan värma eller påverka ögats näthinna, men de joniserar inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Synligt ljus är inte joniserande.</p></div>",
+    "familj": "Joniserande strålning och genomträngning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Synligt ljus",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Röntgenstrålning",
+        "ratt": false,
+        "kommentar": "Röntgenfotonerna har tillräckligt hög energi för att jonisera."
+      },
+      {
+        "txt": "Gammastrålning",
+        "ratt": false,
+        "kommentar": "Gammafotonerna har mycket hög energi och är joniserande."
+      },
+      {
+        "txt": "Betastrålning",
+        "ratt": false,
+        "kommentar": "Snabba elektroner joniserar atomer längs sin väg."
+      },
+      {
+        "txt": "Synligt ljus",
+        "ratt": true,
+        "kommentar": "Fotonerna i synligt ljus har för låg energi för att slå loss elektroner ur atomer i kroppen."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken av strålningarna har lägst energi per partikel eller foton?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.770",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "halveringstjockleken ur en graf",
+    "t": "<p>Grafen visar hur stor andel av en gammastrålning som passerar en stålskiva, beroende på skivans tjocklek.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" role=\"img\" aria-label=\"Andelen gammastrålning som passerar en stålskiva som funktion av tjockleken. Kurvan börjar vid 100 procent och avtar.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"103.2\" y1=\"40.0\" x2=\"103.2\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"103.2\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"158.3\" y1=\"40.0\" x2=\"158.3\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"158.3\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"213.5\" y1=\"40.0\" x2=\"213.5\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"213.5\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"268.6\" y1=\"40.0\" x2=\"268.6\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"268.6\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"323.8\" y1=\"40.0\" x2=\"323.8\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"323.8\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"379.0\" y1=\"40.0\" x2=\"379.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"379.0\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"75.6\" y1=\"40.0\" x2=\"75.6\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"75.6\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"130.7\" y1=\"40.0\" x2=\"130.7\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"130.7\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"185.9\" y1=\"40.0\" x2=\"185.9\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"185.9\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"241.1\" y1=\"40.0\" x2=\"241.1\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"241.1\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"296.2\" y1=\"40.0\" x2=\"296.2\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"296.2\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"351.4\" y1=\"40.0\" x2=\"351.4\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"351.4\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"48.0\" y1=\"200.0\" x2=\"390.0\" y2=\"200.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">25</text><line x1=\"48.0\" y1=\"150.0\" x2=\"390.0\" y2=\"150.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"154.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">50</text><line x1=\"48.0\" y1=\"100.0\" x2=\"390.0\" y2=\"100.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">75</text><line x1=\"48.0\" y1=\"50.0\" x2=\"390.0\" y2=\"50.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"54.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">100</text><line x1=\"48.0\" y1=\"250.0\" x2=\"398.0\" y2=\"250.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"48.0\" y1=\"254.0\" x2=\"48.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"42.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"48.0,50.0 49.0,51.6 49.9,53.2 50.9,54.7 51.8,56.3 52.8,57.8 53.7,59.3 54.6,60.8 55.6,62.3 56.5,63.8 57.5,65.3 58.5,66.8 59.4,68.2 60.4,69.7 61.3,71.1 62.2,72.5 63.2,73.9 64.2,75.3 65.1,76.7 66.0,78.1 67.0,79.4 68.0,80.8 68.9,82.1 69.8,83.5 70.8,84.8 71.8,86.1 72.7,87.4 73.7,88.7 74.6,90.0 75.5,91.2 76.5,92.5 77.5,93.7 78.4,95.0 79.3,96.2 80.3,97.4 81.2,98.6 82.2,99.8 83.2,101.0 84.1,102.2 85.1,103.4 86.0,104.5 86.9,105.7 87.9,106.8 88.8,108.0 89.8,109.1 90.8,110.2 91.7,111.3 92.7,112.4 93.6,113.5 94.5,114.6 95.5,115.7 96.4,116.7 97.4,117.8 98.3,118.8 99.3,119.9 100.2,120.9 101.2,121.9 102.2,122.9 103.1,123.9 104.0,124.9 105.0,125.9 105.9,126.9 106.9,127.9 107.8,128.9 108.8,129.8 109.8,130.8 110.7,131.7 111.7,132.7 112.6,133.6 113.6,134.5 114.5,135.4 115.5,136.3 116.4,137.2 117.3,138.1 118.3,139.0 119.2,139.9 120.2,140.8 121.2,141.6 122.1,142.5 123.0,143.3 124.0,144.2 125.0,145.0 125.9,145.9 126.9,146.7 127.8,147.5 128.8,148.3 129.7,149.1 130.6,149.9 131.6,150.7 132.6,151.5 133.5,152.3 134.4,153.1 135.4,153.8 136.4,154.6 137.3,155.3 138.2,156.1 139.2,156.8 140.1,157.6 141.1,158.3 142.1,159.0 143.0,159.8 143.9,160.5 144.9,161.2 145.8,161.9 146.8,162.6 147.8,163.3 148.7,164.0 149.6,164.6 150.6,165.3 151.6,166.0 152.5,166.7 153.4,167.3 154.4,168.0 155.3,168.6 156.3,169.3 157.2,169.9 158.2,170.5 159.2,171.2 160.1,171.8 161.1,172.4 162.0,173.0 162.9,173.6 163.9,174.3 164.8,174.9 165.8,175.4 166.8,176.0 167.7,176.6 168.6,177.2 169.6,177.8 170.6,178.4 171.5,178.9 172.4,179.5 173.4,180.0 174.4,180.6 175.3,181.2 176.2,181.7 177.2,182.2 178.2,182.8 179.1,183.3 180.1,183.8 181.0,184.4 182.0,184.9 182.9,185.4 183.8,185.9 184.8,186.4 185.8,186.9 186.7,187.4 187.7,187.9 188.6,188.4 189.6,188.9 190.5,189.4 191.5,189.9 192.4,190.3 193.4,190.8 194.3,191.3 195.2,191.7 196.2,192.2 197.1,192.7 198.1,193.1 199.1,193.6 200.0,194.0 200.9,194.5 201.9,194.9 202.8,195.3 203.8,195.8 204.8,196.2 205.7,196.6 206.7,197.1 207.6,197.5 208.5,197.9 209.5,198.3 210.5,198.7 211.4,199.1 212.3,199.5 213.3,199.9 214.2,200.3 215.2,200.7 216.2,201.1 217.1,201.5 218.1,201.9 219.0,202.3 219.9,202.6 220.9,203.0 221.8,203.4 222.8,203.8 223.7,204.1 224.7,204.5 225.7,204.8 226.6,205.2 227.6,205.6 228.5,205.9 229.4,206.3 230.4,206.6 231.4,207.0 232.3,207.3 233.2,207.6 234.2,208.0 235.2,208.3 236.1,208.6 237.0,209.0 238.0,209.3 239.0,209.6 239.9,209.9 240.8,210.2 241.8,210.6 242.8,210.9 243.7,211.2 244.7,211.5 245.6,211.8 246.5,212.1 247.5,212.4 248.5,212.7 249.4,213.0 250.4,213.3 251.3,213.6 252.2,213.9 253.2,214.2 254.1,214.4 255.1,214.7 256.0,215.0 257.0,215.3 258.0,215.5 258.9,215.8 259.9,216.1 260.8,216.4 261.8,216.6 262.7,216.9 263.6,217.2 264.6,217.4 265.5,217.7 266.5,217.9 267.5,218.2 268.4,218.4 269.4,218.7 270.3,218.9 271.2,219.2 272.2,219.4 273.1,219.7 274.1,219.9 275.0,220.1 276.0,220.4 277.0,220.6 277.9,220.9 278.9,221.1 279.8,221.3 280.8,221.5 281.7,221.8 282.7,222.0 283.6,222.2 284.5,222.4 285.5,222.6 286.4,222.9 287.4,223.1 288.4,223.3 289.3,223.5 290.2,223.7 291.2,223.9 292.1,224.1 293.1,224.3 294.1,224.5 295.0,224.7 295.9,224.9 296.9,225.1 297.9,225.3 298.8,225.5 299.8,225.7 300.7,225.9 301.6,226.1 302.6,226.3 303.5,226.5 304.5,226.7 305.4,226.9 306.4,227.0 307.4,227.2 308.3,227.4 309.2,227.6 310.2,227.8 311.2,227.9 312.1,228.1 313.0,228.3 314.0,228.5 314.9,228.6 315.9,228.8 316.9,229.0 317.8,229.1 318.8,229.3 319.7,229.5 320.6,229.6 321.6,229.8 322.5,229.9 323.5,230.1 324.4,230.3 325.4,230.4 326.4,230.6 327.3,230.7 328.2,230.9 329.2,231.0 330.1,231.2 331.1,231.3 332.1,231.5 333.0,231.6 333.9,231.8 334.9,231.9 335.9,232.1 336.8,232.2 337.8,232.3 338.7,232.5 339.7,232.6 340.6,232.8 341.5,232.9 342.5,233.0 343.4,233.2 344.4,233.3 345.4,233.4 346.3,233.6 347.2,233.7 348.2,233.8 349.1,234.0 350.1,234.1 351.1,234.2 352.0,234.3 352.9,234.5 353.9,234.6 354.9,234.7 355.8,234.8 356.8,234.9 357.7,235.1 358.6,235.2 359.6,235.3 360.6,235.4 361.5,235.5 362.5,235.6 363.4,235.8 364.3,235.9 365.3,236.0 366.2,236.1 367.2,236.2 368.1,236.3 369.1,236.4 370.1,236.5 371.0,236.6 372.0,236.7 372.9,236.8 373.8,237.0 374.8,237.1 375.8,237.2 376.7,237.3 377.6,237.4 378.6,237.5 379.6,237.6 380.5,237.7 381.5,237.8 382.4,237.9 383.3,238.0 384.3,238.0 385.2,238.1 386.2,238.2 387.2,238.3 388.1,238.4 389.1,238.5 390.0,238.6\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"390.0\" y=\"288.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">d (cm)</text><text x=\"56.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">andel (%)</text></svg></span><p>Hur stor är halveringstjockleken i stål för strålningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Grafen visar andelen som passerar som funktion av tjockleken \\(d\\). Sökt: halveringstjockleken \\(d_{1/2}\\).</p></li><li><p class=\"facit-rubrik\">Halveringstjocklek: andelen som passerar är 50 %</p><p>Läs av vid vilken tjocklek kurvan har sjunkit till 50 %.</p><div class=\"facit-matte\">\\[d_{1/2}=1{,}5\\ \\text{cm}\\]</div><p>Kontroll: vid 3,0 cm har andelen halverats en gång till, till 25 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Halveringstjockleken är 1,5 cm.</p></div>",
+    "familj": "Skärmning och halveringstjocklek",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.5,
+    "tolerans": 1e-06,
+    "svarEnhet": "cm",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vid vilken tjocklek passerar hälften av strålningen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.771",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "pulser bakom en tjockare betongvägg",
+    "t": "<p>En detektor mäter strålningen från en gammakälla bakom betongväggar av olika tjocklek. Grafen visar resultatet. Bakgrundsstrålningen är försumbar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" role=\"img\" aria-label=\"Antal pulser per minut bakom en betongvägg som funktion av väggens tjocklek. Kurvan börjar vid 800 pulser per minut och avtar.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"132.5\" y1=\"40.0\" x2=\"132.5\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"132.5\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"213.0\" y1=\"40.0\" x2=\"213.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"213.0\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"293.4\" y1=\"40.0\" x2=\"293.4\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"293.4\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"373.9\" y1=\"40.0\" x2=\"373.9\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"373.9\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">8</text><line x1=\"92.2\" y1=\"40.0\" x2=\"92.2\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"92.2\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"172.7\" y1=\"40.0\" x2=\"172.7\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"172.7\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"253.2\" y1=\"40.0\" x2=\"253.2\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"253.2\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"333.7\" y1=\"40.0\" x2=\"333.7\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"333.7\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"52.0\" y1=\"200.6\" x2=\"390.0\" y2=\"200.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"204.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">200</text><line x1=\"52.0\" y1=\"151.2\" x2=\"390.0\" y2=\"151.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"155.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">400</text><line x1=\"52.0\" y1=\"101.8\" x2=\"390.0\" y2=\"101.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"105.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">600</text><line x1=\"52.0\" y1=\"52.4\" x2=\"390.0\" y2=\"52.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"56.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">800</text><line x1=\"52.0\" y1=\"250.0\" x2=\"398.0\" y2=\"250.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"52.0\" y1=\"254.0\" x2=\"52.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"42.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"52.0,52.4 52.9,53.2 53.9,53.9 54.8,54.7 55.8,55.5 56.7,56.3 57.6,57.1 58.6,57.9 59.5,58.6 60.5,59.4 61.4,60.2 62.3,61.0 63.3,61.7 64.2,62.5 65.1,63.2 66.1,64.0 67.0,64.7 68.0,65.5 68.9,66.2 69.8,67.0 70.8,67.7 71.7,68.4 72.7,69.2 73.6,69.9 74.5,70.6 75.5,71.4 76.4,72.1 77.3,72.8 78.3,73.5 79.2,74.2 80.2,74.9 81.1,75.6 82.0,76.3 83.0,77.0 83.9,77.7 84.9,78.4 85.8,79.1 86.7,79.8 87.7,80.5 88.6,81.2 89.6,81.9 90.5,82.5 91.4,83.2 92.4,83.9 93.3,84.6 94.2,85.2 95.2,85.9 96.1,86.6 97.1,87.2 98.0,87.9 98.9,88.5 99.9,89.2 100.8,89.8 101.8,90.5 102.7,91.1 103.6,91.8 104.6,92.4 105.5,93.0 106.5,93.7 107.4,94.3 108.3,94.9 109.3,95.6 110.2,96.2 111.2,96.8 112.1,97.4 113.0,98.0 114.0,98.6 114.9,99.3 115.8,99.9 116.8,100.5 117.7,101.1 118.7,101.7 119.6,102.3 120.5,102.9 121.5,103.5 122.4,104.1 123.4,104.6 124.3,105.2 125.2,105.8 126.2,106.4 127.1,107.0 128.1,107.6 129.0,108.1 129.9,108.7 130.9,109.3 131.8,109.8 132.7,110.4 133.7,111.0 134.6,111.5 135.6,112.1 136.5,112.6 137.4,113.2 138.4,113.7 139.3,114.3 140.3,114.8 141.2,115.4 142.1,115.9 143.1,116.5 144.0,117.0 144.9,117.6 145.9,118.1 146.8,118.6 147.8,119.1 148.7,119.7 149.6,120.2 150.6,120.7 151.5,121.2 152.5,121.8 153.4,122.3 154.3,122.8 155.3,123.3 156.2,123.8 157.2,124.3 158.1,124.8 159.0,125.3 160.0,125.8 160.9,126.4 161.9,126.8 162.8,127.3 163.7,127.8 164.7,128.3 165.6,128.8 166.5,129.3 167.5,129.8 168.4,130.3 169.4,130.8 170.3,131.3 171.2,131.7 172.2,132.2 173.1,132.7 174.1,133.2 175.0,133.6 175.9,134.1 176.9,134.6 177.8,135.0 178.8,135.5 179.7,136.0 180.6,136.4 181.6,136.9 182.5,137.3 183.4,137.8 184.4,138.2 185.3,138.7 186.3,139.1 187.2,139.6 188.1,140.0 189.1,140.5 190.0,140.9 191.0,141.4 191.9,141.8 192.8,142.2 193.8,142.7 194.7,143.1 195.7,143.5 196.6,144.0 197.5,144.4 198.5,144.8 199.4,145.2 200.3,145.7 201.3,146.1 202.2,146.5 203.2,146.9 204.1,147.3 205.0,147.8 206.0,148.2 206.9,148.6 207.9,149.0 208.8,149.4 209.7,149.8 210.7,150.2 211.6,150.6 212.5,151.0 213.5,151.4 214.4,151.8 215.4,152.2 216.3,152.6 217.2,153.0 218.2,153.4 219.1,153.8 220.1,154.2 221.0,154.5 221.9,154.9 222.9,155.3 223.8,155.7 224.8,156.1 225.7,156.5 226.6,156.8 227.6,157.2 228.5,157.6 229.5,158.0 230.4,158.3 231.3,158.7 232.3,159.1 233.2,159.4 234.1,159.8 235.1,160.2 236.0,160.5 237.0,160.9 237.9,161.2 238.8,161.6 239.8,162.0 240.7,162.3 241.7,162.7 242.6,163.0 243.5,163.4 244.5,163.7 245.4,164.1 246.3,164.4 247.3,164.8 248.2,165.1 249.2,165.4 250.1,165.8 251.0,166.1 252.0,166.5 252.9,166.8 253.9,167.1 254.8,167.5 255.7,167.8 256.7,168.1 257.6,168.5 258.6,168.8 259.5,169.1 260.4,169.5 261.4,169.8 262.3,170.1 263.2,170.4 264.2,170.7 265.1,171.1 266.1,171.4 267.0,171.7 267.9,172.0 268.9,172.3 269.8,172.6 270.8,173.0 271.7,173.3 272.6,173.6 273.6,173.9 274.5,174.2 275.5,174.5 276.4,174.8 277.3,175.1 278.3,175.4 279.2,175.7 280.1,176.0 281.1,176.3 282.0,176.6 283.0,176.9 283.9,177.2 284.8,177.5 285.8,177.8 286.7,178.1 287.7,178.4 288.6,178.7 289.5,178.9 290.5,179.2 291.4,179.5 292.4,179.8 293.3,180.1 294.2,180.4 295.2,180.6 296.1,180.9 297.0,181.2 298.0,181.5 298.9,181.8 299.9,182.0 300.8,182.3 301.7,182.6 302.7,182.9 303.6,183.1 304.6,183.4 305.5,183.7 306.4,183.9 307.4,184.2 308.3,184.5 309.3,184.7 310.2,185.0 311.1,185.3 312.1,185.5 313.0,185.8 313.9,186.0 314.9,186.3 315.8,186.5 316.8,186.8 317.7,187.1 318.6,187.3 319.6,187.6 320.5,187.8 321.5,188.1 322.4,188.3 323.3,188.6 324.3,188.8 325.2,189.1 326.2,189.3 327.1,189.6 328.0,189.8 329.0,190.0 329.9,190.3 330.9,190.5 331.8,190.8 332.7,191.0 333.7,191.2 334.6,191.5 335.5,191.7 336.5,191.9 337.4,192.2 338.4,192.4 339.3,192.6 340.2,192.9 341.2,193.1 342.1,193.3 343.1,193.6 344.0,193.8 344.9,194.0 345.9,194.2 346.8,194.5 347.7,194.7 348.7,194.9 349.6,195.1 350.6,195.4 351.5,195.6 352.4,195.8 353.4,196.0 354.3,196.2 355.3,196.5 356.2,196.7 357.1,196.9 358.1,197.1 359.0,197.3 360.0,197.5 360.9,197.7 361.8,198.0 362.8,198.2 363.7,198.4 364.7,198.6 365.6,198.8 366.5,199.0 367.5,199.2 368.4,199.4 369.3,199.6 370.3,199.8 371.2,200.0 372.2,200.2 373.1,200.4 374.0,200.6 375.0,200.8 375.9,201.0 376.9,201.2 377.8,201.4 378.7,201.6 379.7,201.8 380.6,202.0 381.5,202.2 382.5,202.4 383.4,202.6 384.4,202.8 385.3,203.0 386.2,203.1 387.2,203.3 388.1,203.5 389.1,203.7 390.0,203.9\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"390.0\" y=\"288.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">d (cm)</text><text x=\"60.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">pulser/min</text></svg></span><p>Hur många pulser per minut registreras bakom en 12 cm tjock betongvägg?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Utan vägg: 800 pulser per minut. Sökt: antalet pulser per minut bakom 12 cm betong.</p></li><li><p class=\"facit-rubrik\">Halveringstjockleken ur grafen</p><p>Kurvan når 400 pulser per minut, hälften av 800, vid 4 cm.</p><div class=\"facit-matte\">\\[d_{1/2}=4\\ \\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Andel som passerar: \\(\\left(\\tfrac{1}{2}\\right)^{n}\\), där \\(n=\\dfrac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\dfrac{12\\ \\text{cm}}{4\\ \\text{cm}}=3\\]</div><div class=\"facit-matte\">\\[800\\cdot\\left(\\tfrac{1}{2}\\right)^{3}=\\dfrac{800}{8}=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bakom 12 cm betong registreras 100 pulser per minut.</p></div>",
+    "familj": "Skärmning och halveringstjocklek",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 100,
+    "tolerans": 1e-06,
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Läs först av halveringstjockleken. Hur många halveringstjocklekar är 12 cm?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.772",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tre blyplattor i ett stapeldiagram",
+    "t": "<p>Joel sätter blyplattor, en i taget, mellan en gammakälla och en detektor. Diagrammet visar antalet pulser per minut med noll, en och två plattor.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 270\" role=\"img\" aria-label=\"Stapeldiagram över pulser per minut med noll, en, två och tre blyplattor. Värdena är 640, 320, 160 och okänt.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"220.0\" x2=\"400.0\" y2=\"220.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"220.0\" x2=\"60.0\" y2=\"20.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"164.0\" x2=\"400.0\" y2=\"164.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#4a5b6a\">200</text><line x1=\"60.0\" y1=\"108.0\" x2=\"400.0\" y2=\"108.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"112.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#4a5b6a\">400</text><line x1=\"60.0\" y1=\"52.0\" x2=\"400.0\" y2=\"52.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"56.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#4a5b6a\">600</text><rect x=\"85\" y=\"40.8\" width=\"46\" height=\"179.2\" fill=\"#2f6fca\"/><text x=\"108.0\" y=\"58.8\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">640</text><text x=\"108.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">0</text><rect x=\"167\" y=\"130.4\" width=\"46\" height=\"89.6\" fill=\"#2f6fca\"/><text x=\"190.0\" y=\"148.4\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">320</text><text x=\"190.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">1</text><rect x=\"249\" y=\"175.2\" width=\"46\" height=\"44.8\" fill=\"#2f6fca\"/><text x=\"272.0\" y=\"193.2\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">160</text><text x=\"272.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">2</text><rect x=\"331\" y=\"180\" width=\"46\" height=\"40\" fill=\"none\" stroke=\"#4a5b6a\" stroke-dasharray=\"5 4\"/><text x=\"354.0\" y=\"206.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">?</text><text x=\"354.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">3</text><text x=\"230.0\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">antal blyplattor</text><text x=\"64.0\" y=\"14.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">pulser/min</text></svg></span><p>Hur många pulser per minut registreras med tre plattor?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>0 plattor: 640, 1 platta: 320, 2 plattor: 160 pulser per minut. Sökt: antalet med 3 plattor.</p></li><li><p class=\"facit-rubrik\">Varje platta halverar strålningen</p><p>Från 640 till 320 och från 320 till 160 halveras antalet. Varje platta är en halveringstjocklek.</p><div class=\"facit-matte\">\\[\\dfrac{160}{2}=80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med tre plattor registreras 80 pulser per minut.</p></div>",
+    "familj": "Skärmning och halveringstjocklek",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 80,
+    "tolerans": 1e-06,
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur ändras antalet pulser för varje ny platta?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.773",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vatten i stället för bly",
+    "t": "<p>Tabellen visar halveringstjockleken för en viss gammastrålning i tre material.</p><table class=\"data\"><tr><th>Material</th><th>Halveringstjocklek</th></tr><tr><td>bly</td><td>1,2 cm</td></tr><tr><td>betong</td><td>6,0 cm</td></tr><tr><td>vatten</td><td>11 cm</td></tr></table><p>Hur tjockt vattenlager skyddar lika bra som 4,8 cm bly?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(d_{1/2}=1{,}2\\) cm i bly och \\(d_{1/2}=11\\) cm i vatten. Blyet är 4,8 cm. Sökt: vattenlagrets tjocklek.</p></li><li><p class=\"facit-rubrik\">Antal halveringstjocklekar i blyet: \\(n=\\dfrac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\dfrac{4{,}8\\ \\text{cm}}{1{,}2\\ \\text{cm}}=4\\]</div></li><li><p class=\"facit-rubrik\">Samma skydd kräver lika många halveringstjocklekar vatten</p><div class=\"facit-matte\">\\[d=4\\cdot11\\ \\text{cm}=44\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det behövs 44 cm vatten.</p></div>",
+    "familj": "Skärmning och halveringstjocklek",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 44,
+    "tolerans": 1e-06,
+    "svarEnhet": "cm",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många halveringstjocklekar är 4,8 cm bly?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.774",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tandläkarens blyförkläde",
+    "t": "<p>Hos tandläkaren får patienten ett blyförkläde när tänderna röntgas. Förklädet innehåller ett 0,50 mm tjockt blyskikt och släpper igenom 25 % av röntgenstrålningen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 190\" role=\"img\" aria-label=\"Röntgenstrålning träffar ett blyförkläde som är 0,50 millimeter tjockt. 100 procent kommer in och 25 procent passerar.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"90.0\" x2=\"136.0\" y2=\"90.0\" stroke=\"#c8372d\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M150.0 90.0 L136.0 97.0 L136.0 83.0 Z\" fill=\"#c8372d\"/><text x=\"80.0\" y=\"74.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">100 %</text><rect x=\"160\" y=\"30\" width=\"22\" height=\"120\" rx=\"4\" fill=\"#5d6874\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"171.0\" y=\"172.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">blyförkläde, 0,50 mm</text><line x1=\"192.0\" y1=\"90.0\" x2=\"311.0\" y2=\"90.0\" stroke=\"#c8372d\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M320.0 90.0 L311.0 94.5 L311.0 85.5 Z\" fill=\"#c8372d\"/><text x=\"260.0\" y=\"74.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">25 %</text><text x=\"390.0\" y=\"95.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">patient</text></svg></span><p>Hur stor är halveringstjockleken i bly för röntgenstrålningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Blyskiktet är 0,50 mm, och 25 % passerar. Sökt: halveringstjockleken \\(d_{1/2}\\).</p></li><li><p class=\"facit-rubrik\">25 % är två halveringar</p><div class=\"facit-matte\">\\[100\\ \\% \\to 50\\ \\% \\to 25\\ \\%\\]</div><p>Blyskiktet är alltså två halveringstjocklekar tjockt.</p></li><li><p class=\"facit-rubrik\">Halveringstjocklek: \\(d_{1/2}=\\dfrac{d}{n}\\)</p><div class=\"facit-matte\">\\[d_{1/2}=\\dfrac{0{,}50\\ \\text{mm}}{2}=0{,}25\\ \\text{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Halveringstjockleken är 0,25 mm.</p></div>",
+    "familj": "Skärmning och halveringstjocklek",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.25,
+    "tolerans": 1e-06,
+    "svarEnhet": "mm",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många gånger halveras strålningen när 25 % passerar?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

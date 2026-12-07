@@ -64,3 +64,30 @@ test('banken: alla teckentabellkort är hela och konsekventa', () => {
     assert.ok(c.teckenRatta(q, sv).delar.every(Boolean), q.id);
   }
 });
+
+/* Max och min 2026-12-07 (Uppgiftslabbet agent/MAXMIN_2026-12-07.md): 3.1324–3.1347 rättas som vanliga tal- och
+   koordinatsvar. Koordinater och största/minsta värde är ordnade svar. */
+test('max och min: rätt godtas, fel nekas', () => {
+  const ladda2 = (fil, namn) => { const b = { window: {} }; vm.runInNewContext(fs.readFileSync(fil, 'utf8'), b); return b.window[namn]; };
+  for (const n of ['rotListor', 'rotVarde', 'helTalvarde', 'normaliseraGrundpotens', 'rotListaRatt', 'formatRatt', 'enhetsJamforelse',
+    'rentNumerisktSvar', 'hogerled', 'naraNog', 'numerisktSvar', 'friAvrundningRatt', 'metadataForDel', 'expandGameTask', 'faltVarde',
+    'faltFlagga', 'svarsPlan', 'arLatexSvar', 'latexElevsvar', 'delSvarRatt', 'delSvarRattBas', 'fysikVardesiffror',
+    'fysikVardesiffrorRatt', 'formelTokens', 'formelLatex']) { if (!c[n]) ta(n); }
+  if (!c.FORMEL_FN) { const a = html.indexOf('const FORMEL_FN='); vm.runInContext(html.slice(a, html.indexOf(';', a) + 1), c); }
+  if (!c.MATTEFUNKTIONER) { const a = html.indexOf('const MATTEFUNKTIONER='); vm.runInContext(html.slice(a, html.indexOf(';', a) + 1), c); }
+  const MA3 = ladda2('uppgiftermato1.js', 'BANKMATO1');
+  const Q = (id) => MA3.find((x) => x.id === id && x.tillagd === 'max och min 2026-12-07');
+  const grade = (t, v, i = 0) => {
+    const many = Array.isArray(t.rättSvar), f = (x) => (many && Array.isArray(x) ? x[i] : x);
+    return c.delSvarRatt(v, many ? t.rättSvar[i] : t.rättSvar, f(t.svarEnhet), f(t.tolerans), t, i, f(t.svarFormat));
+  };
+  for (const [id, v, i] of [['3.1324', '-1', 0], ['3.1324', '3', 1], ['3.1329', '1,5', 0], ['3.1329', '-1,6875', 1], ['3.1329', '-27/16', 1],
+    ['3.1330', '8', 0], ['3.1330', '-1', 1], ['3.1331', '68', 0], ['3.1332', '-5', 0], ['3.1335', '-4', 0], ['3.1335', '5', 1],
+    ['3.1337', '20', 0], ['3.1337', '20 varor', 0], ['3.1338', '2 s', 0], ['3.1339', '22', 0], ['3.1339', '22 °C', 0], ['3.1340', '9800', 0],
+    ['3.1340', '9 800 kr', 0], ['3.1341', '32', 0], ['3.1342', '5 cm', 0], ['3.1343', '15', 0], ['3.1344', '2', 0], ['3.1345', '18 W', 0],
+    ['3.1346', '75 kr', 0], ['3.1347', '4,5', 0]]) assert.equal(grade(Q(id), v, i), true, id + ' ' + v);
+  for (const [id, v, i] of [['3.1324', '1', 0], ['3.1324', '-1', 1], ['3.1329', '0', 0], ['3.1330', '5', 0], ['3.1330', '2', 1],
+    ['3.1331', '4', 0], ['3.1333', '0', 0], ['3.1334', '9', 1], ['3.1335', '0', 0], ['3.1336', '3', 0], ['3.1336', '-4', 1],
+    ['3.1338', '20', 0], ['3.1339', '6', 0], ['3.1340', '160', 0], ['3.1341', '2', 0], ['3.1343', '450', 0], ['3.1344', '6', 0],
+    ['3.1345', '3', 0], ['3.1347', '1,5', 0]]) assert.equal(grade(Q(id), v, i), false, id + ' ' + v);
+});

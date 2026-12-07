@@ -1380,6 +1380,11 @@ html[data-theme="dark"] .kursstampel{color:#EB8076;border-color:#EB8076;backgrou
 }
 .deltaggar{display:flex;gap:5px;flex-wrap:wrap}
 .nivaval{margin-top:10px}
+.nivaknapp.last{opacity:.5;cursor:not-allowed;gap:4px}
+.nivaknapp .lasikon{flex:none}
+.nivaknapp.vald{border-color:var(--acc);background:var(--accSoft);color:var(--ink)}
+.valrad{display:flex;flex-direction:column;gap:7px}
+.valnivaer{display:flex;flex-wrap:wrap;gap:5px;padding:0 4px 2px}
 .area.stack .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
 .area-ring{position:relative;width:42px;height:42px;flex:none;display:grid;place-items:center;transition:transform .42s var(--lyft,var(--ease))}
 .area-ring .ring{width:42px;height:42px}
@@ -4253,7 +4258,7 @@ function sparaPagaendePass(){
       uppdragsDag:state.uppdragsDag||null,
       passTyp:state.passTyp, omr:state.focusOmr, namn:state.focusNamn,
       mixChapter:state.mixChapter,
-      area:state.focusArea, family:state.focusFamily, niva:state.focusNiva||null,
+      area:state.focusArea, family:state.focusFamily, niva:state.focusNiva||null, nivaOmr:state.focusNivaOmr||null,
       felKo:state.felKo||null, lastIds:(state.lastIds||[]).slice(-60)
     }));
   }catch(_){}
@@ -4284,7 +4289,7 @@ function aterupptaPass(d){
   state.mixChapter=d.mixChapter==null?null:String(d.mixChapter);
   state.focusOmr=d.omr||null; state.focusNamn=d.namn||null;
   state.focusArea=d.area||null; state.focusFamily=d.family||null;
-  state.focusNiva=d.niva||null;
+  state.focusNiva=d.niva||null; state.focusNivaOmr=d.nivaOmr||null;
   state.felKo=d.felKo||null;
   state.lastIds=d.lastIds||[];
   state.answered=false; state.solutionShown=false; state.noXp=false;
@@ -4315,7 +4320,7 @@ const state={
   currentTask:null, sessionDone:0, sessionTarget:8, sessionXp:0, sessionCorrect:0, lastArea:null,
   passHistory:[],passIndex:-1,passReview:false,passLive:null,passCourse:null,adminBlad:null,adminBladNiva:null,
   aktivRuta:0,
-  focusOmr:null, focusNamn:null, focusNiva:null, mixChapter:null, senasteUrsprung:[],
+  focusOmr:null, focusNamn:null, focusNiva:null, focusNivaOmr:null, mixChapter:null, senasteUrsprung:[],
   flervalKap:null, flervalValda:null, flervalTyp:null, flervalKort:null,
   openChapters:null, partResults:[], partIndex:0, samladKomplettering:false, noXp:false,
   toppSort:"dag", toppVy:"elever", minKlass:undefined,
@@ -4764,7 +4769,7 @@ const navStack=[];
 function navDesc(view){
   return {view,larLage:larLage(),course:view==="larare"?null:state.course,track:state.track,
           area:state.focusArea,omr:state.focusOmr,namn:state.focusNamn,
-          family:state.focusFamily,niva:state.focusNiva,pass:state.passTyp,mixChapter:state.mixChapter};
+          family:state.focusFamily,niva:state.focusNiva,nivaOmr:state.focusNivaOmr||null,pass:state.passTyp,mixChapter:state.mixChapter};
 }
 function navRecord(view,replace){
   stangKunskap();
@@ -4818,6 +4823,7 @@ async function navRestore(st){
   state.focusNamn=st.namn||null;
   state.focusFamily=st.family||null;
   state.focusNiva=st.niva||null;
+  state.focusNivaOmr=st.nivaOmr||null;
   state.passTyp=st.pass||null;
   state.mixChapter=st.mixChapter==null?null:String(st.mixChapter);
   applyAccent();
@@ -8998,7 +9004,7 @@ function showAreaPicker(record){
         <h1>Punktträna</h1>
         <p>${state.course==="hist"
           ?"Träna ett område isolerat för att lära verktygen, eller använd Blanda i kapitlet när du vill avgöra själv vilket historiskt verktyg som behövs."
-          :"Klicka ett delmoment för att träna det ensamt, eller siktet för att blanda flera. Under Välj nivå kan du träna på en nivå du redan har låst upp."}</p>
+          :"Klicka ett delmoment för att träna det ensamt, eller siktet för att blanda flera. Under Välj nivå kan du träna på en nivå du redan har låst upp. Låsta nivåer öppnas när du klarar dem i vanlig träning."}</p>
       </div>
     </div>
     ${kapitel.map(kap=>{
@@ -9027,13 +9033,12 @@ function showAreaPicker(record){
                 </div>
               </div>`:""}
               ${(()=>{
-                /* Nivåval (2026-12-07): visas när eleven har låst upp mer än nivå 1 i kortet. */
-                const nv=state.course==="hist" ? [] : kortetsValbaraNivaer(k);
+                /* Nivåval (2026-12-07): alla nivåer i kortet, de som inte är upplåsta syns som låsta. */
+                const nv=state.course==="hist" ? [] : kortetsNivaLista(k);
                 return nv.length>1 ? `<div class="delmoment nivaval">
                   <span class="dellbl">Välj nivå</span>
                   <div class="deltaggar" role="group" aria-label="Träna ${esc(k.name)} på en nivå du har låst upp">
-                    ${nv.map(L=>`<button class="tag nivaknapp" style="cursor:pointer"
-                      onclick="startCardLevel('${esc(k.key)}','${L}')" aria-label="Träna nivå ${L}">Nivå ${L}</button>`).join("")}
+                    ${nivaknapparHTML(nv,L=>`startCardLevel('${esc(k.key)}','${L}')`)}
                   </div>
                 </div>` : "";
               })()}
@@ -9733,11 +9738,26 @@ function noteraNivaUpplast(area,lage,niva,ratt,cp=ensureCourseProfile()){
 }
 /* Nivåerna eleven kan välja i ett kort: de som finns i kortets områden, upp till den högsta upplåsta. */
 function kortetsValbaraNivaer(kort,cp=ensureCourseProfile()){
+  return kortetsNivaLista(kort,cp).filter(x=>x.upplast).map(x=>x.L);
+}
+/* Alla nivåer som finns i kortets områden, med upplåst eller låst. Låsta nivåer visas men går inte att
+   välja, så att eleven ser att valet finns (användaren 2026-12-07: ”jag hittar inte nivåerna i appen”).
+   Lärarkonton kan välja alla nivåer, så att de kan prova och visa uppgifterna. */
+function kortetsNivaLista(kort,cp=ensureCourseProfile()){
   const omr=new Set(kort.omr), finns=new Set();
   availableTasks().forEach(t=>{ if(omr.has(t.omr)) finns.add(levelOf(t)); });
-  const upp=Math.max(1,...kort.omr.map(o=>nivaUpplastOmrade(o,cp)));
-  return NIVAER.filter(L=>finns.has(L) && Number(L)<=upp);
+  const larare=typeof larProfil!=="undefined" && (!!larProfil || !!arGruppLarare);
+  const upp=larare ? 5 : Math.max(1,...kort.omr.map(o=>nivaUpplastOmrade(o,cp)));
+  return NIVAER.filter(L=>finns.has(L)).map(L=>({L,upplast:Number(L)<=upp}));
 }
+/* Nivåknappar för ett kort. vid: onclick för en upplåst nivå. */
+function nivaknapparHTML(lista,vid){
+  return lista.map(({L,upplast})=>upplast
+    ? `<button class="tag nivaknapp" style="cursor:pointer" data-niva="${L}" onclick="${vid(L)}" aria-label="Träna nivå ${L}">Nivå ${L}</button>`
+    : `<button class="tag nivaknapp last" disabled data-niva="${L}" title="Nivå ${L} låses upp när du klarar den i vanlig träning"
+        aria-label="Nivå ${L}, inte upplåst än">${LAS_IKON}Nivå ${L}</button>`).join("");
+}
+const LAS_IKON=`<svg class="lasikon" viewBox="0 0 16 16" width="11" height="11" aria-hidden="true"><rect x="3" y="7" width="10" height="7.5" rx="1.6" fill="currentColor"/><path d="M5.2 7V5.2a2.8 2.8 0 0 1 5.6 0V7" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>`;
 
 function tranarKommentar(t,fore,efter,ggForslag){
   if(!fore || !efter || state.noXp) return;
@@ -9749,7 +9769,7 @@ function tranarKommentar(t,fore,efter,ggForslag){
   if(ny) sett.push(ny);
   let text=null;
   /* I ett pass på en nivå som eleven själv valt byter motorn inte nivå, så tränaren lovar inget sådant. */
-  const egenNiva=!!state.focusNiva;
+  const egenNiva=!!(state.focusNiva || state.focusNivaOmr?.[t.omr]);
   if(efter.kampar && efter.kampar!==fore.kampar && !ggForslag && !egenNiva)
     text=`Vi tar ett par lite enklare uppgifter i ${namn} och bygger upp igen.`;
   else if(fore.kampar && !efter.kampar && !egenNiva)
@@ -9887,6 +9907,13 @@ function chooseTask(){
     const pa=pool.filter(t=>vill.includes(levelOf(t)));
     if(pa.length) pool=pa;
   }
+  /* Träna flera med valda nivåer per område (2026-12-07). Nivåmotorn väljer fortfarande bland de valda
+     nivåerna efter hur det går; områden utan val har alla nivåer kvar. */
+  if(state.focusNivaOmr){
+    const m=state.focusNivaOmr;
+    const pa=pool.filter(t=>{ const L=m[t.omr||"ovrigt"]; return !L || L.includes(levelOf(t)); });
+    if(pa.length) pool=pa;
+  }
 
   const cp=ensureCourseProfile();
   const sedda=lasSedda();
@@ -9964,7 +9991,7 @@ function beginSession(typ){
   rensaPagaendePass();
   state.sessionDone=0;state.lastIds=[];state.sessionXp=0;state.sessionCorrect=0;
   state.passAvslutat=false;state.passBonus=0;
-  state.focusNiva=null;
+  state.focusNiva=null; state.focusNivaOmr=null;
   state.formFel=0;state.formFelNiva=null;
 
   state.sessionTarget=(PASS[state.passTyp]||{}).antal || profile.goal || 8;
@@ -10295,6 +10322,7 @@ function ritaFlerval({lbl,rubrik,text,rutor,tomText}){
 }
 
 function oppnaFlerval(kap){
+  state.flervalNivaer={};
   state.flervalTyp="omraden";
   state.flervalKap=String(kap);
   state.flervalKort=null;
@@ -10303,14 +10331,23 @@ function oppnaFlerval(kap){
   ritaFlerval({
     lbl:chapterName(kap),
     rubrik:"Träna flera områden",
-    text:"Markera de områden du vill blanda i passet.",
+    text:state.course==="hist" ? "Markera de områden du vill blanda i passet."
+      : "Markera de områden du vill blanda i passet. Under varje markerat område kan du välja nivåer, annars anpassas nivån efter dig.",
     rutor:kort.map(k=>{
       const st=cardStatus(k);
-      return `<button class="valruta ${st.tone}" data-kort="${esc(k.key)}" onclick="vaxlaVal(this)">
+      /* Nivåval per område (användarbeslut 2026-12-07: ”välja andragradsfunktioner nivå 3-4-5,
+         kvadratkomplettering nivå 1-2”). Inget val = anpassad nivå. */
+      const nv=state.course==="hist" ? [] : kortetsNivaLista(k);
+      const nivaer=nv.length>1 ? `<div class="valnivaer" hidden role="group" aria-label="Nivåer i ${esc(k.name)}">
+          <button class="tag nivaknapp anpassad vald" style="cursor:pointer" data-niva="" aria-pressed="true"
+            onclick="vaxlaFlervalNiva(this)">Anpassad</button>
+          ${nivaknapparHTML(nv,()=>"vaxlaFlervalNiva(this)")}
+        </div>` : "";
+      return `<div class="valrad"><button class="valruta ${st.tone}" data-kort="${esc(k.key)}" onclick="vaxlaVal(this)">
         <span class="kryss" aria-hidden="true"></span>
         <span class="valnamn">${esc(k.name)}</span>
         <span class="valstate">${st.label}</span>
-      </button>`;
+      </button>${nivaer}</div>`;
     }).join("")
   });
 }
@@ -10348,12 +10385,34 @@ function vaxlaVal(btn){
   const key=btn.dataset.kort;
   if(state.flervalValda.has(key)){ state.flervalValda.delete(key); btn.classList.remove("vald"); }
   else { state.flervalValda.add(key); btn.classList.add("vald"); }
+  visaValNivaer(btn);
+  uppdateraFlervalKnapp();
+}
+/* Nivåraden under ett område i Träna flera syns när området är markerat. */
+function visaValNivaer(btn){
+  const rad=btn.closest(".valrad")?.querySelector(".valnivaer");
+  if(rad) rad.hidden=!btn.classList.contains("vald");
+}
+/* Flera nivåer kan väljas per område. Anpassad tar bort valen; inga val betyder anpassad. */
+function vaxlaFlervalNiva(chip){
+  const rad=chip.closest(".valrad"), key=rad?.querySelector(".valruta")?.dataset.kort;
+  if(!key) return;
+  const valda=(state.flervalNivaer ||= {})[key] ||= new Set();
+  const L=chip.dataset.niva;
+  if(!L) valda.clear();
+  else if(valda.has(L)) valda.delete(L);
+  else valda.add(L);
+  rad.querySelectorAll(".valnivaer .nivaknapp").forEach(b=>{
+    const pa=b.dataset.niva ? valda.has(b.dataset.niva) : !valda.size;
+    b.classList.toggle("vald",pa); b.setAttribute("aria-pressed",String(pa));
+  });
   uppdateraFlervalKnapp();
 }
 function valjAllaOmraden(alla){
   document.querySelectorAll("#flervalsruta .valruta").forEach(b=>{
     b.classList.toggle("vald",alla);
     if(alla) state.flervalValda.add(b.dataset.kort); else state.flervalValda.delete(b.dataset.kort);
+    visaValNivaer(b);
   });
   uppdateraFlervalKnapp();
 }
@@ -10376,12 +10435,20 @@ function startaFlerval(){
   if(!kort.length) return;
   const namn=kort.map(k=>k.name);
   const omr=[...new Set(kort.flatMap(k=>k.omr))];
+  /* Valda nivåer per område: {omr: ["3","4","5"]}. Områden utan val tränas med anpassad nivå. */
+  let nivaOmr=null;
+  for(const k of kort){
+    const L=NIVAER.filter(x=>state.flervalNivaer?.[k.key]?.has(x));
+    if(L.length) for(const o of k.omr) (nivaOmr ||= {})[o]=L;
+  }
+  const ettNiva=kort.length===1 && nivaOmr ? ` · nivå ${nivaSpann(nivaOmr[kort[0].omr[0]])}` : "";
   stangFlerval();
   state.focusArea=null;
   state.focusOmr=omr;
-  state.focusNamn = valda.length===1 ? namn[0] : namn.length+" områden";
+  state.focusNamn = valda.length===1 ? namn[0]+ettNiva : namn.length+" områden";
   state.focusFamily=null;
   beginSession();
+  state.focusNivaOmr=nivaOmr;
   navRecord("training");
   nextTask();
 }
@@ -10444,7 +10511,7 @@ function startCardLevel(key,nivaer){
   state.focusNiva=L; state.sessionTarget=6;
   navRecord("training"); nextTask();
 }
-function continueSession(){ const niva=state.focusNiva,mixChapter=state.mixChapter;state.uppdragValForPass=state.uppdragsDag||null; beginSession(state.prov?"prov":undefined); state.focusNiva=niva;state.mixChapter=mixChapter; navRecord("training",true); nextTask(); }
+function continueSession(){ const niva=state.focusNiva,nivaOmr=state.focusNivaOmr,mixChapter=state.mixChapter;state.uppdragValForPass=state.uppdragsDag||null; beginSession(state.prov?"prov":undefined); state.focusNiva=niva;state.focusNivaOmr=nivaOmr;state.mixChapter=mixChapter; navRecord("training",true); nextTask(); }
 /* Deluppgiftskedja (2026-10-24): när träningen väljer ett delkort (t.ex. 3.466b) visas hela
    uppgiften i följd, a) → b) → c), i stället för att samma inledning upprepas på separata kort
    långt ifrån varandra. Varje del är fortfarande ett eget delkort som registreras för sig, så nivåer,
@@ -10531,13 +10598,14 @@ function kedjaStarta(t){
      Svårare delar kan fortfarande hoppas över; de får inte försvinna utan förklaring (3.51). */
   const vald=delar.findIndex(d=>d.task.id===t.id);
   let start=0;
-  if(vald>0 && !state.focusNiva){
+  const egnaNivaer=state.focusNiva || state.focusNivaOmr?.[t.omr];
+  if(vald>0 && !egnaNivaer){
     const st=formagaLas(t.omr);
     while(start<vald && formForvantad(st,FORM_B[levelOf(delar[start].task)])>KEDJA_UNDER) start++;
   }else if(vald>0){
     /* Pass på vald nivå (2026-12-07): delar under den lägsta valda nivån hoppas över, så att den som
        valt nivå 5 börjar på nivå 5. Delkorten är självbärande med egna mellanresultat. */
-    const golv=Math.min(...[].concat(state.focusNiva).map(Number));
+    const golv=Math.min(...[].concat(egnaNivaer).map(Number));
     while(start<vald && levelNumber(delar[start].task)<golv) start++;
   }
   const hoppade=delar.slice(0,start).map((d,i)=>({etikett:d.etikett,fraga:i?d.kort:d.hel,under:true}));

@@ -261044,5 +261044,406 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Hur många gånger halveras strålningen när 25 % passerar?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.775",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "protonens antipartikel",
+    "t": "<p>Varje partikel har en antipartikel. Vilken partikel är antipartikel till protonen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En antipartikel har samma massa men motsatt laddning</p><p>Partikel och antipartikel är lika tunga. Laddningen har motsatt tecken.</p></li><li><p class=\"facit-rubrik\">Protonens antipartikel</p><p>Protonen har laddningen +e. Antipartikeln är antiprotonen, med samma massa och laddningen −e.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antiprotonen är protonens antipartikel.</p></div>",
+    "familj": "Elementarpartiklar och kvarkar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Antiprotonen",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Elektronen",
+        "ratt": false,
+        "kommentar": "Elektronen har motsatt laddning men mycket mindre massa. Den är inte protonens antipartikel."
+      },
+      {
+        "txt": "Antiprotonen",
+        "ratt": true,
+        "kommentar": "Antiprotonen har samma massa som protonen men motsatt laddning, −e."
+      },
+      {
+        "txt": "Neutronen",
+        "ratt": false,
+        "kommentar": "Neutronen är oladdad och har en egen antipartikel, antineutronen."
+      },
+      {
+        "txt": "Positronen",
+        "ratt": false,
+        "kommentar": "Positronen är elektronens antipartikel."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad har en partikel och dess antipartikel gemensamt, och vad skiljer dem åt?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.776",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "när en elektron möter en positron",
+    "t": "<p>En elektron och en positron rör sig mot varandra och möts.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 145\" role=\"img\" aria-label=\"En elektron från vänster och en positron från höger rör sig mot varandra. Vad som bildas när de möts är markerat med ett frågetecken.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"143\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"70\" cy=\"80\" r=\"16\" fill=\"#2f6fca\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"84.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">e⁻</text><line x1=\"90.0\" y1=\"80.0\" x2=\"151.0\" y2=\"80.0\" stroke=\"#2f6fca\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M160.0 80.0 L151.0 84.5 L151.0 75.5 Z\" fill=\"#2f6fca\"/><circle cx=\"350\" cy=\"80\" r=\"16\" fill=\"#c8372d\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"350.0\" y=\"84.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">e⁺</text><line x1=\"330.0\" y1=\"80.0\" x2=\"269.0\" y2=\"80.0\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M260.0 80.0 L269.0 75.5 L269.0 84.5 Z\" fill=\"#c8372d\"/><text x=\"210.0\" y=\"88.0\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">?</text><text x=\"70.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">elektron</text><text x=\"350.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">positron</text></svg></span><p>Vad händer när de möts?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positronen är elektronens antipartikel</p><p>När en partikel möter sin antipartikel förintar de varandra. Det kallas annihilation.</p></li><li><p class=\"facit-rubrik\">Massan blir strålning</p><p>Massan omvandlas till energi, oftast två gammafotoner som går åt motsatta håll. Laddningen bevaras: \\(-e+e=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De förintar varandra och bildar fotoner.</p></div>",
+    "familj": "Elementarpartiklar och kvarkar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "De förintar varandra och bildar fotoner",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "De studsar mot varandra som två bollar",
+        "ratt": false,
+        "kommentar": "Partikel och antipartikel förintar varandra när de möts."
+      },
+      {
+        "txt": "De bildar en neutron",
+        "ratt": false,
+        "kommentar": "En neutron består av kvarkar. Den kan inte bildas av en elektron och en positron."
+      },
+      {
+        "txt": "De förintar varandra och bildar fotoner",
+        "ratt": true,
+        "kommentar": "Massan omvandlas till energi i form av gammafotoner."
+      },
+      {
+        "txt": "De bildar en väteatom",
+        "ratt": false,
+        "kommentar": "En väteatom består av en proton och en elektron, inte av en positron och en elektron."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer när en partikel möter sin antipartikel?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.777",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en lepton utan laddning",
+    "t": "<p>Vilken av partiklarna är en lepton utan elektrisk laddning?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilka partiklar är leptoner?</p><p>Leptonerna är elektronen, myonen, tauonen och deras neutriner, samt deras antipartiklar. De består inte av kvarkar.</p></li><li><p class=\"facit-rubrik\">Vilken lepton är oladdad?</p><p>Elektronen och myonen har laddningen −e och positronen +e. Neutrinerna är oladdade.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Neutrinon är en oladdad lepton.</p></div>",
+    "familj": "Elementarpartiklar och kvarkar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Neutrinon",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Positronen",
+        "ratt": false,
+        "kommentar": "Positronen är en lepton men har laddningen +e."
+      },
+      {
+        "txt": "Neutronen",
+        "ratt": false,
+        "kommentar": "Neutronen är oladdad men består av kvarkar. Den är ingen lepton."
+      },
+      {
+        "txt": "Myonen",
+        "ratt": false,
+        "kommentar": "Myonen är en lepton men har laddningen −e, precis som elektronen."
+      },
+      {
+        "txt": "Neutrinon",
+        "ratt": true,
+        "kommentar": "Neutrinon är en lepton och är oladdad."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka av partiklarna är leptoner? Vilken av dem har ingen laddning?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.778",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fotonens grupp i standardmodellen",
+    "t": "<p>Standardmodellen delar in elementarpartiklarna i kvarkar, leptoner och kraftförmedlande partiklar. Till vilken grupp hör fotonen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krafter förmedlas av partiklar</p><p>I standardmodellen förmedlas varje kraft av egna partiklar: gluoner för den starka kraften, W- och Z-partiklar för den svaga.</p></li><li><p class=\"facit-rubrik\">Fotonen förmedlar den elektromagnetiska kraften</p><p>Därför hör fotonen till de kraftförmedlande partiklarna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonen hör till de kraftförmedlande partiklarna.</p></div>",
+    "familj": "Elementarpartiklar och kvarkar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Kraftförmedlande partiklar",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Kraftförmedlande partiklar",
+        "ratt": true,
+        "kommentar": "Fotonen förmedlar den elektromagnetiska kraften."
+      },
+      {
+        "txt": "Kvarkar",
+        "ratt": false,
+        "kommentar": "Kvarkarna bygger upp protoner och neutroner. Fotonen är ingen kvark."
+      },
+      {
+        "txt": "Leptoner",
+        "ratt": false,
+        "kommentar": "Leptonerna är elektronen, myonen, tauonen och neutrinerna. Fotonen hör inte dit."
+      },
+      {
+        "txt": "Fotonen är ingen partikel",
+        "ratt": false,
+        "kommentar": "Ljus består av fotoner, och fotonen är en elementarpartikel i standardmodellen."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken kraft har med ljus och fotoner att göra?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.779",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "uppkvarkar i en heliumkärna",
+    "t": "<p>En heliumkärna består av två protoner och två neutroner.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"En heliumkärna med två protoner och två neutroner.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"190\" cy=\"70\" r=\"22\" fill=\"#c8372d\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"74.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">p</text><circle cx=\"232\" cy=\"70\" r=\"22\" fill=\"#7d8b97\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"232.0\" y=\"74.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">n</text><circle cx=\"190\" cy=\"112\" r=\"22\" fill=\"#7d8b97\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"116.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">n</text><circle cx=\"232\" cy=\"112\" r=\"22\" fill=\"#c8372d\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"232.0\" y=\"116.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">p</text><circle cx=\"40\" cy=\"175\" r=\"9\" fill=\"#c8372d\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">proton</text><circle cx=\"170\" cy=\"175\" r=\"9\" fill=\"#7d8b97\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"186.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">neutron</text></svg></span><p>Hur många uppkvarkar finns det i kärnan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>2 protoner och 2 neutroner. Sökt: antalet uppkvarkar.</p></li><li><p class=\"facit-rubrik\">Kvarkarna i protonen och neutronen</p><p>En proton består av två uppkvarkar och en nedkvark (uud). En neutron består av en uppkvark och två nedkvarkar (udd).</p></li><li><p class=\"facit-rubrik\">Räkna uppkvarkarna</p><div class=\"facit-matte\">\\[2\\cdot2+2\\cdot1=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns 6 uppkvarkar i heliumkärnan.</p></div>",
+    "familj": "Elementarpartiklar och kvarkar",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 6,
+    "tolerans": 0,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många uppkvarkar finns det i en proton och i en neutron?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.780",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken kombination som kan vara en meson",
+    "t": "<p>En meson består av en kvark och en antikvark. Vilken av kombinationerna kan vara en meson?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mesoner och baryoner</p><p>En baryon består av tre kvarkar. En meson består av en kvark och en antikvark.</p></li><li><p class=\"facit-rubrik\">Pröva alternativen</p><p>Bara u och anti-d är en kvark tillsammans med en antikvark. Den mesonen kallas positiv pion.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> u och anti-d kan vara en meson.</p></div>",
+    "familj": "Elementarpartiklar och kvarkar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "u och anti-d",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "u, u, d",
+        "ratt": false,
+        "kommentar": "Tre kvarkar bildar en baryon, här en proton."
+      },
+      {
+        "txt": "u och anti-d",
+        "ratt": true,
+        "kommentar": "En kvark och en antikvark. Det är en positiv pion."
+      },
+      {
+        "txt": "u och d",
+        "ratt": false,
+        "kommentar": "Två kvarkar utan antikvark är inte en meson."
+      },
+      {
+        "txt": "elektron och positron",
+        "ratt": false,
+        "kommentar": "Elektronen och positronen är leptoner, inte kvarkar."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket alternativ har exakt en kvark och en antikvark?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.781",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "antalet leptoner bland sex partiklar",
+    "t": "<p>Figuren visar sex partiklar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 165\" role=\"img\" aria-label=\"Sex kort med partiklarna elektron, uppkvark, myon, foton, neutrino och proton.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"163\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"20\" width=\"115\" height=\"50\" rx=\"8\" fill=\"#eef4fc\" stroke=\"#2f6fca\" stroke-width=\"1.4\"/><text x=\"77.5\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">elektron</text><rect x=\"150\" y=\"20\" width=\"115\" height=\"50\" rx=\"8\" fill=\"#eef4fc\" stroke=\"#2f6fca\" stroke-width=\"1.4\"/><text x=\"207.5\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">uppkvark</text><rect x=\"280\" y=\"20\" width=\"115\" height=\"50\" rx=\"8\" fill=\"#eef4fc\" stroke=\"#2f6fca\" stroke-width=\"1.4\"/><text x=\"337.5\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">myon</text><rect x=\"20\" y=\"90\" width=\"115\" height=\"50\" rx=\"8\" fill=\"#eef4fc\" stroke=\"#2f6fca\" stroke-width=\"1.4\"/><text x=\"77.5\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">foton</text><rect x=\"150\" y=\"90\" width=\"115\" height=\"50\" rx=\"8\" fill=\"#eef4fc\" stroke=\"#2f6fca\" stroke-width=\"1.4\"/><text x=\"207.5\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">neutrino</text><rect x=\"280\" y=\"90\" width=\"115\" height=\"50\" rx=\"8\" fill=\"#eef4fc\" stroke=\"#2f6fca\" stroke-width=\"1.4\"/><text x=\"337.5\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">proton</text></svg></span><p>Hur många av partiklarna är leptoner?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Leptonerna är elementarpartiklar utan kvarkar</p><p>Leptonerna är elektronen, myonen, tauonen och deras neutriner.</p></li><li><p class=\"facit-rubrik\">Gå igenom korten</p><p>Elektronen, myonen och neutrinon är leptoner. Uppkvarken är en kvark, fotonen en kraftförmedlande partikel och protonen är sammansatt av kvarkar.</p><div class=\"facit-matte\">\\[3\\ \\text{leptoner}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är 3 leptoner: elektronen, myonen och neutrinon.</p></div>",
+    "familj": "Elementarpartiklar och kvarkar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 0,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka partiklar räknas som leptoner? Vilka är kvarkar, kraftförmedlare eller sammansatta?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.782",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kvarkarna i en baryon med laddningen −e",
+    "t": "<p>En baryon består av tre kvarkar, och alla är uppkvarkar eller nedkvarkar. Baryonen har laddningen −e. Vilka kvarkar består den av?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvarkarnas laddningar</p><p>Uppkvarken har laddningen \\(+\\tfrac{2}{3}e\\) och nedkvarken \\(-\\tfrac{1}{3}e\\).</p></li><li><p class=\"facit-rubrik\">Pröva kombinationerna</p><div class=\"facit-matte\">\\[\\text{ddd}:\\ 3\\cdot\\left(-\\tfrac{1}{3}e\\right)=-e\\]</div><p>uud ger \\(+e\\), udd ger \\(0\\) och uuu ger \\(+2e\\). Bara ddd ger \\(-e\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Baryonen består av tre nedkvarkar, ddd.</p></div>",
+    "familj": "Kvarkarnas laddning",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "ddd",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "uud",
+        "ratt": false,
+        "kommentar": "uud är protonen, med laddningen +e."
+      },
+      {
+        "txt": "udd",
+        "ratt": false,
+        "kommentar": "udd är neutronen, som är oladdad."
+      },
+      {
+        "txt": "ddd",
+        "ratt": true,
+        "kommentar": "Tre nedkvarkar ger laddningen −e."
+      },
+      {
+        "txt": "uuu",
+        "ratt": false,
+        "kommentar": "Tre uppkvarkar ger laddningen +2e."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Slå upp kvarkarnas laddningar. Vilken kombination av tre kvarkar ger −e?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.783",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "laddningen hos en negativ pion",
+    "t": "<p>En negativ pion består av en nedkvark och en anti-uppkvark. Vilken laddning har pionen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Kvarkarna d och anti-u. Sökt: pionens laddning.</p></li><li><p class=\"facit-rubrik\">Antikvarken har motsatt laddning</p><p>Uppkvarken har laddningen \\(+\\tfrac{2}{3}e\\), så anti-uppkvarken har \\(-\\tfrac{2}{3}e\\). Nedkvarken har \\(-\\tfrac{1}{3}e\\).</p></li><li><p class=\"facit-rubrik\">Lägg ihop laddningarna</p><div class=\"facit-matte\">\\[-\\tfrac{1}{3}e-\\tfrac{2}{3}e=-e\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pionen har laddningen −1 e, lika stor som elektronens.</p></div>",
+    "familj": "Kvarkarnas laddning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": -1,
+    "tolerans": 0,
+    "svarEnhet": "e",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket tecken har en antikvarks laddning jämfört med kvarkens?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.784",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kvarkar och leptoner i en väteatom",
+    "t": "<p>En vanlig väteatom består av en proton och en elektron.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 215\" role=\"img\" aria-label=\"En förenklad väteatom med en proton i mitten och en elektron runt den.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"210\" cy=\"100\" r=\"70\" fill=\"none\" stroke=\"#7d8b97\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"210\" cy=\"100\" r=\"18\" fill=\"#c8372d\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"210.0\" y=\"105.3\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">+</text><circle cx=\"280\" cy=\"100\" r=\"8\" fill=\"#2f6fca\" stroke=\"#fff\" stroke-width=\"1.5\"/><line x1=\"210.0\" y1=\"120.0\" x2=\"150.0\" y2=\"185.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">proton</text><line x1=\"284.0\" y1=\"107.0\" x2=\"320.0\" y2=\"160.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"330.0\" y=\"175.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">elektron</text></svg></span><p>Hur många kvarkar och leptoner finns det tillsammans i atomen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Protonen är sammansatt</p><p>Protonen består av tre kvarkar, två uppkvarkar och en nedkvark.</p></li><li><p class=\"facit-rubrik\">Elektronen är en lepton</p><p>Elektronen är en elementarpartikel och hör till leptonerna.</p><div class=\"facit-matte\">\\[3+1=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns 4 kvarkar och leptoner, tre kvarkar och en elektron.</p></div>",
+    "familj": "Elementarpartiklar och kvarkar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 0,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken av partiklarna i atomen är sammansatt, och av hur många kvarkar?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

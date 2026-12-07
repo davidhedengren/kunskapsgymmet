@@ -132949,5 +132949,648 @@ window.BANKMATO1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vad är derivatan i en punkt för något på grafen?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.627",
+    "kap": 4,
+    "omr": "sinussatsen_tva_fall",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken vinkel har samma sinusvärde som \\(25^\\circ\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma sinus: \\(\\sin v=\\sin(180^\\circ-v)\\)</p><p>Sinusvärdet är y-koordinaten i enhetscirkeln. Vinklarna 25° och 180° − 25° ger punkter på samma höjd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"Enhetscirkeln med vinklarna 25 grader och 155 grader på samma höjd\" style=\"max-width:100%;height:auto\"><title>Enhetscirkeln med vinklarna 25 grader och 155 grader på samma höjd</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"320.0\" y2=\"150.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"170.0\" y1=\"20.0\" x2=\"170.0\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><circle cx=\"170\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><line x1=\"50.0\" y1=\"103.5\" x2=\"290.0\" y2=\"103.5\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><line x1=\"170.0\" y1=\"150.0\" x2=\"269.7\" y2=\"103.5\" stroke=\"#b25c17\" stroke-width=\"2.2\"/><polyline points=\"196.0,150.0 196.0,149.6 196.0,149.2 196.0,148.9 196.0,148.5 195.9,148.1 195.9,147.7 195.9,147.4 195.8,147.0 195.8,146.6 195.7,146.2 195.7,145.9 195.6,145.5 195.5,145.1 195.5,144.7 195.4,144.4 195.3,144.0 195.2,143.6 195.1,143.3 195.0,142.9 194.9,142.5 194.8,142.2 194.7,141.8 194.6,141.5 194.4,141.1 194.3,140.8 194.2,140.4 194.0,140.1 193.9,139.7 193.7,139.4 193.6,139.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.6\"/><circle cx=\"269.7\" cy=\"103.5\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"222.9\" y=\"144.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25°</text><line x1=\"170.0\" y1=\"150.0\" x2=\"70.3\" y2=\"103.5\" stroke=\"#22764a\" stroke-width=\"2.2\"/><polyline points=\"208.0,150.0 207.8,146.6 207.4,143.2 206.6,139.8 205.6,136.6 204.2,133.4 202.6,130.4 200.7,127.6 198.5,124.9 196.2,122.4 193.6,120.2 190.8,118.2 187.8,116.4 184.7,115.0 181.5,113.8 178.2,112.9 174.9,112.3 171.4,112.0 168.0,112.1 164.6,112.4 161.2,113.0 157.9,114.0 154.7,115.2 151.7,116.7 148.8,118.5 146.0,120.5 143.4,122.8 141.1,125.3 139.0,128.0 137.1,130.9 135.6,133.9\" fill=\"none\" stroke=\"#22764a\" stroke-width=\"1.6\"/><circle cx=\"70.3\" cy=\"103.5\" r=\"5\" fill=\"#22764a\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"183.4\" y=\"94.5\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">155°</text><text x=\"326.0\" y=\"155.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">x</text><text x=\"178.0\" y=\"22.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><text x=\"286.0\" y=\"168.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">1</text></svg></span><div class=\"facit-matte\">\\[180^\\circ-25^\\circ=155^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(155^\\circ\\)</p></div>",
+    "familj": "Sinussatsen med två fall",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(155^\\circ\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(155^\\circ\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(65^\\circ\\)",
+        "ratt": false,
+        "kommentar": "65° = 90° − 25°. Då är det cosinus för 25° som är lika med sinus för 65°, inte sinus för 25°."
+      },
+      {
+        "txt": "\\(335^\\circ\\)",
+        "ratt": false,
+        "kommentar": "sin 335° är negativt, eftersom vinkeln slutar under x-axeln i enhetscirkeln."
+      },
+      {
+        "txt": "\\(115^\\circ\\)",
+        "ratt": false,
+        "kommentar": "115° = 90° + 25° har samma sinus som 65°, och sin 65° är större än sin 25°."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sinus är y-koordinaten i enhetscirkeln. Vilken annan vinkel mellan 0° och 180° ger samma höjd?</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "4.628",
+    "kap": 4,
+    "omr": "sinussatsen_tva_fall",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm alla vinklar \\(v\\) mellan \\(0^\\circ\\) och \\(180^\\circ\\) där \\(\\sin v=\\dfrac{\\sqrt3}{2}\\).</p>",
+    "kgInstruktion": "Svara i grader. Skriv en vinkel i varje svarsfält. Ordningen spelar ingen roll.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\sin60^\\circ=\\dfrac{\\sqrt3}{2}\\)</p><p>Den spetsiga vinkeln är 60°.</p></li><li><p class=\"facit-rubrik\">Den trubbiga vinkeln med samma sinus: \\(180^\\circ-v\\)</p><div class=\"facit-matte\">\\[180^\\circ-60^\\circ=120^\\circ\\]</div><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"Enhetscirkeln med vinklarna 60 grader och 120 grader på samma höjd\" style=\"max-width:100%;height:auto\"><title>Enhetscirkeln med vinklarna 60 grader och 120 grader på samma höjd</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"320.0\" y2=\"150.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"170.0\" y1=\"20.0\" x2=\"170.0\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><circle cx=\"170\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><line x1=\"50.0\" y1=\"54.7\" x2=\"290.0\" y2=\"54.7\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><line x1=\"170.0\" y1=\"150.0\" x2=\"225.0\" y2=\"54.7\" stroke=\"#b25c17\" stroke-width=\"2.2\"/><polyline points=\"196.0,150.0 196.0,149.1 195.9,148.2 195.9,147.3 195.7,146.4 195.6,145.5 195.4,144.6 195.2,143.7 195.0,142.8 194.7,142.0 194.4,141.1 194.1,140.3 193.8,139.4 193.4,138.6 193.0,137.8 192.5,137.0 192.0,136.2 191.6,135.5 191.0,134.7 190.5,134.0 189.9,133.3 189.3,132.6 188.7,131.9 188.1,131.3 187.4,130.7 186.7,130.1 186.0,129.5 185.3,129.0 184.5,128.4 183.8,128.0 183.0,127.5\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.6\"/><circle cx=\"225.0\" cy=\"54.7\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"217.6\" y=\"131.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60°</text><line x1=\"170.0\" y1=\"150.0\" x2=\"115.0\" y2=\"54.7\" stroke=\"#22764a\" stroke-width=\"2.2\"/><polyline points=\"208.0,150.0 207.9,147.3 207.6,144.7 207.2,142.1 206.5,139.5 205.7,137.0 204.7,134.5 203.6,132.2 202.2,129.9 200.7,127.7 199.1,125.6 197.3,123.6 195.4,121.8 193.4,120.1 191.2,118.5 189.0,117.1 186.7,115.8 184.2,114.8 181.7,113.9 179.2,113.1 176.6,112.6 174.0,112.2 171.3,112.0 168.7,112.0 166.0,112.2 163.4,112.6 160.8,113.1 158.3,113.9 155.8,114.8 153.3,115.8 151.0,117.1\" fill=\"none\" stroke=\"#22764a\" stroke-width=\"1.6\"/><circle cx=\"115.0\" cy=\"54.7\" r=\"5\" fill=\"#22764a\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"201.0\" y=\"101.3\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">120°</text><text x=\"326.0\" y=\"155.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">x</text><text x=\"178.0\" y=\"22.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><text x=\"286.0\" y=\"168.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">1</text></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=60^\\circ\\) eller \\(v=120^\\circ\\)</p></div>",
+    "familj": "Sinussatsen med två fall",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      60,
+      120
+    ],
+    "svarFormat": [
+      "grader",
+      "grader"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "v",
+      "v"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken spetsig vinkel har sinusvärdet \\(\\frac{\\sqrt3}{2}\\)? Det finns en trubbig vinkel till med samma sinus.</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "4.629",
+    "kap": 4,
+    "omr": "sinussatsen_tva_fall",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vinkeln \\(A\\) är \\(30^\\circ\\) och sidan \\(AC\\) är 10 cm. Kring \\(C\\) är en cirkel med radien 5 cm ritad.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"420\" height=\"250\" role=\"img\" aria-label=\"Vinkeln A är 30 grader, AC är 10 cm och en cirkel med radien 5 cm är ritad kring C\" style=\"max-width:100%;height:auto\"><title>Vinkeln A är 30 grader, AC är 10 cm och en cirkel med radien 5 cm är ritad kring C</title><rect width=\"420\" height=\"250\" fill=\"#fff\"/><line x1=\"30.0\" y1=\"210.0\" x2=\"406.0\" y2=\"210.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"210.0\" x2=\"229.2\" y2=\"95.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"64.0,210.0 64.0,209.4 64.0,208.8 64.0,208.2 63.9,207.6 63.9,207.0 63.8,206.4 63.7,205.9 63.7,205.3 63.6,204.7 63.5,204.1 63.4,203.5 63.3,202.9 63.1,202.4 63.0,201.8 62.8,201.2 62.7,200.6 62.5,200.1 62.3,199.5 62.1,198.9 61.9,198.4 61.7,197.8 61.5,197.3 61.3,196.7 61.1,196.2 60.8,195.6 60.6,195.1 60.3,194.6 60.0,194.0 59.7,193.5 59.4,193.0\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"82.4\" y=\"204.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30°</text><polyline points=\"115.9,115.0 117.0,120.2 118.3,125.4 119.8,130.5 121.6,135.6 123.6,140.5 125.8,145.4 128.3,150.2 131.0,154.8 133.8,159.3 136.9,163.7 140.2,167.9 143.7,172.0 147.4,175.8 151.2,179.6 155.3,183.1 159.4,186.4 163.8,189.6 168.2,192.5 172.8,195.3 177.6,197.8 182.4,200.1 187.3,202.1 192.4,204.0 197.5,205.5 202.7,206.9 207.9,208.0 213.2,208.9 218.5,209.5 223.8,209.9 229.2,210.0 234.5,209.9 239.9,209.5 245.2,208.9 250.5,208.0 255.7,206.9 260.9,205.5 266.0,204.0 271.0,202.1 276.0,200.1 280.8,197.8 285.5,195.3 290.1,192.5 294.6,189.6 298.9,186.4 303.1,183.1 307.1,179.6 311.0,175.8 314.6,172.0 318.1,167.9 321.4,163.7 324.5,159.3 327.4,154.8 330.1,150.2 332.5,145.4 334.8,140.5 336.8,135.6 338.6,130.5 340.1,125.4 341.4,120.2 342.4,115.0\" fill=\"none\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><line x1=\"229.2\" y1=\"95.0\" x2=\"310.5\" y2=\"176.3\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"295.8\" y=\"133.7\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5 cm</text><text x=\"121.6\" y=\"142.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10 cm</text><circle cx=\"30.0\" cy=\"210.0\" r=\"4.5\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"229.2\" cy=\"95.0\" r=\"4.5\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"26.0\" y=\"232.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"229.2\" y=\"83.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text></svg></span><p>Hur många olika trianglar \\(ABC\\) finns med \\(A=30^\\circ\\), \\(AC=10\\) cm och \\(BC=5\\) cm?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet från \\(C\\) till strålen är höjden: \\(h=AC\\cdot\\sin A\\)</p><div class=\"facit-matte\">\\[h=10\\cdot\\sin30^\\circ=10\\cdot0{,}5=5\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Radien är lika med avståndet till strålen</p><p>Cirkeln med radien 5 cm nuddar strålen i en enda punkt. Där ligger B, och triangeln blir rätvinklig vid B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En triangel.</p></div>",
+    "familj": "Antal möjliga trianglar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur långt är det från C rakt ned till strålen? Jämför med cirkelns radie.</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "4.630",
+    "kap": 4,
+    "omr": "sinussatsen_tva_fall",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I triangeln \\(ABC\\) är \\(A=70^\\circ\\), \\(a=12\\) cm och \\(b=10\\) cm. Sidan \\(a\\) står mitt emot vinkeln \\(A\\), och sidan \\(b\\) mitt emot vinkeln \\(B\\).</p><p>Vilka värden kan vinkeln \\(B\\) ha?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\dfrac{\\sin B}{b}=\\dfrac{\\sin A}{a}\\)</p><div class=\"facit-matte\">\\[\\sin B=\\frac{10\\cdot\\sin70^\\circ}{12}\\approx0{,}783\\]</div></li><li><p class=\"facit-rubrik\">Två vinklar har detta sinusvärde</p><div class=\"facit-matte\">\\[\\begin{aligned}&B\\approx51{,}5^\\circ\\\\&B\\approx180^\\circ-51{,}5^\\circ=128{,}5^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pröva vinkelsumman i triangeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&70^\\circ+51{,}5^\\circ=121{,}5^\\circ\\lt 180^\\circ\\\\&70^\\circ+128{,}5^\\circ=198{,}5^\\circ\\gt 180^\\circ\\end{aligned}\\]</div><p>Den trubbiga vinkeln ryms inte. Det stämmer med att a är längre än b: den största vinkeln står mot den längsta sidan, så B måste vara mindre än A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bara \\(B\\approx51{,}5^\\circ\\)</p></div>",
+    "familj": "Sinussatsen med två fall",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Bara \\(B\\approx51{,}5^\\circ\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Bara \\(B\\approx51{,}5^\\circ\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(B\\approx51{,}5^\\circ\\) eller \\(B\\approx128{,}5^\\circ\\)",
+        "ratt": false,
+        "kommentar": "Med B ≈ 128,5° blir A + B ≈ 198,5°, mer än 180°. Den trubbiga vinkeln ryms inte i triangeln."
+      },
+      {
+        "txt": "Bara \\(B\\approx128{,}5^\\circ\\)",
+        "ratt": false,
+        "kommentar": "70° + 128,5° är mer än 180°, så den vinkeln är omöjlig."
+      },
+      {
+        "txt": "Ingen vinkel, triangeln finns inte",
+        "ratt": false,
+        "kommentar": "sin B ≈ 0,783 är mindre än 1, och den spetsiga vinkeln ger 70° + 51,5° < 180°. Triangeln finns."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sinussatsen ger två vinklar med samma sinusvärde. Pröva om båda ryms i triangeln tillsammans med 70°.</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "4.631",
+    "kap": 4,
+    "omr": "sinussatsen_tva_fall",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I figuren är \\(A=38^\\circ\\), \\(AC=12\\) cm och \\(CB_1=CB_2=9\\) cm. Det finns två trianglar, \\(AB_1C\\) och \\(AB_2C\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"420\" height=\"250\" role=\"img\" aria-label=\"Vinkeln A är 38 grader, AC är 12 cm och sidorna CB1 och CB2 är båda 9 cm\" style=\"max-width:100%;height:auto\"><title>Vinkeln A är 38 grader, AC är 12 cm och sidorna CB1 och CB2 är båda 9 cm</title><rect width=\"420\" height=\"250\" fill=\"#fff\"/><line x1=\"30.0\" y1=\"210.0\" x2=\"406.0\" y2=\"210.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"210.0\" x2=\"228.6\" y2=\"54.9\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"228.6\" y1=\"54.9\" x2=\"120.6\" y2=\"210.0\" stroke=\"#b13b19\" stroke-width=\"2.4\"/><line x1=\"228.6\" y1=\"54.9\" x2=\"336.5\" y2=\"210.0\" stroke=\"#0b6fa4\" stroke-width=\"2.4\"/><polyline points=\"64.0,210.0 64.0,209.2 64.0,208.5 63.9,207.7 63.9,207.0 63.8,206.2 63.7,205.5 63.6,204.8 63.5,204.0 63.3,203.3 63.2,202.5 63.0,201.8 62.8,201.1 62.6,200.4 62.4,199.6 62.1,198.9 61.9,198.2 61.6,197.5 61.3,196.8 61.0,196.1 60.7,195.5 60.4,194.8 60.1,194.1 59.7,193.4 59.3,192.8 58.9,192.2 58.5,191.5 58.1,190.9 57.7,190.3 57.2,189.7 56.8,189.1\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"81.5\" y=\"201.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">38°</text><text x=\"115.3\" y=\"128.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12 cm</text><text x=\"152.6\" y=\"154.4\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9 cm</text><text x=\"306.5\" y=\"132.4\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9 cm</text><polyline points=\"133.2,191.9 131.9,191.1 130.5,190.3 129.0,189.7 127.5,189.1 126.0,188.7 124.4,188.3 122.8,188.1 121.2,188.0 119.6,188.0 118.0,188.2 116.5,188.4 114.9,188.8 113.4,189.2 111.9,189.8 110.5,190.5 109.1,191.3 107.7,192.2 106.5,193.2 105.3,194.2 104.2,195.4 103.2,196.6 102.3,197.9 101.4,199.3 100.7,200.7 100.1,202.2 99.6,203.7 99.2,205.2 98.9,206.8 98.7,208.4 98.6,210.0\" fill=\"none\" stroke=\"#b13b19\" stroke-width=\"1.6\"/><text x=\"124.6\" y=\"182.0\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">?</text><circle cx=\"120.6\" cy=\"210.0\" r=\"4.5\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"120.6\" y=\"232.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B<tspan font-size=\"11\" dy=\"4\">1</tspan></text><circle cx=\"336.5\" cy=\"210.0\" r=\"4.5\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"336.5\" y=\"232.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B<tspan font-size=\"11\" dy=\"4\">2</tspan></text><circle cx=\"30.0\" cy=\"210.0\" r=\"4.5\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"228.6\" cy=\"54.9\" r=\"4.5\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"26.0\" y=\"232.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"228.6\" y=\"42.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text></svg></span><p>Bestäm vinkeln \\(AB_1C\\).</p>",
+    "kgInstruktion": "Svara i grader.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen i triangeln \\(AB_1C\\): \\(\\dfrac{\\sin B}{AC}=\\dfrac{\\sin A}{BC}\\)</p><div class=\"facit-matte\">\\[\\sin B=\\frac{12\\cdot\\sin38^\\circ}{9}\\approx0{,}8209\\]</div></li><li><p class=\"facit-rubrik\">Räknaren ger den spetsiga vinkeln</p><div class=\"facit-matte\">\\[B\\approx55{,}2^\\circ\\]</div><p>Det är vinkeln vid \\(B_2\\), som är spetsig i figuren.</p></li><li><p class=\"facit-rubrik\">Vinkeln vid \\(B_1\\) är trubbig: \\(180^\\circ-v\\) har samma sinus</p><div class=\"facit-matte\">\\[180^\\circ-55{,}2^\\circ=124{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\angle AB_1C\\approx124{,}8^\\circ\\)</p></div>",
+    "familj": "Sinussatsen med två fall",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 124.8,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sinussatsen ger två vinklar med samma sinusvärde. Vilken av dem passar vid B₁ i figuren?</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "4.632",
+    "kap": 4,
+    "omr": "sinussatsen_tva_fall",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Emma ritar ett triangelformat segel \\(ABC\\) i ett ritprogram. Vinkeln \\(A\\) ska vara \\(62^\\circ\\), sidan \\(AC\\) ska vara 10 dm och sidan \\(BC\\) ska vara 9 dm.</p><p>Hur många olika segel kan hon rita?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden från \\(C\\) mot strålen genom \\(A\\) och \\(B\\): \\(h=AC\\cdot\\sin A\\)</p><div class=\"facit-matte\">\\[h=10\\cdot\\sin62^\\circ\\approx8{,}83\\text{ dm}\\]</div></li><li><p class=\"facit-rubrik\">Jämför \\(BC\\) med höjden och med \\(AC\\)</p><div class=\"facit-matte\">\\[h\\lt BC\\lt AC:\\quad8{,}83\\lt 9\\lt 10\\]</div><p>Sidan BC är längre än höjden men kortare än AC. Då når den strålen från A i två punkter, en på var sida om höjdens fotpunkt.</p></li><li><p class=\"facit-rubrik\">Kontroll med sinussatsen</p><div class=\"facit-matte\">\\[\\sin B=\\frac{10\\cdot\\sin62^\\circ}{9}\\approx0{,}981\\]</div><div class=\"facit-matte\">\\[\\begin{aligned}&B\\approx78{,}8^\\circ\\quad\\text{eller}\\quad B\\approx101{,}2^\\circ\\\\&62^\\circ+101{,}2^\\circ=163{,}2^\\circ\\lt 180^\\circ\\end{aligned}\\]</div><p>Båda vinklarna ryms i en triangel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Två olika segel.</p></div>",
+    "familj": "Antal möjliga trianglar",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Jämför sidan BC med höjden från C, h = AC · sin A, och med sidan AC.</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "4.633",
+    "kap": 4,
+    "omr": "sinussatsen_tva_fall",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Ett fartyg går rakt fram längs en kurs från hamnen \\(A\\). En radarstation \\(C\\) ligger 15 km från \\(A\\), och kursen bildar vinkeln \\(30^\\circ\\) med sträckan \\(AC\\). Radarn når 12,5 km.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 250\" width=\"430\" height=\"250\" role=\"img\" aria-label=\"Fartygets kurs från A, radarstationen C 15 km från A och radarns räckvidd 12,5 km\" style=\"max-width:100%;height:auto\"><title>Fartygets kurs från A, radarstationen C 15 km från A och radarns räckvidd 12,5 km</title><rect width=\"430\" height=\"250\" fill=\"#fff\"/><line x1=\"24.0\" y1=\"220.0\" x2=\"418.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"36.8,160.3 38.4,165.8 40.2,171.3 42.1,176.6 44.2,182.0 46.5,187.2 48.9,192.4 51.5,197.5 54.3,202.5 57.3,207.4 60.4,212.2 63.6,216.9 67.0,221.5 70.6,226.0 74.3,230.4 78.1,234.6 82.1,238.7 86.2,242.7 90.5,246.6 94.8,250.3 99.3,253.8 103.9,257.2 108.6,260.5 113.5,263.6 118.4,266.6 123.4,269.3 128.5,272.0 133.6,274.4 138.9,276.7 144.2,278.8 149.6,280.7 155.1,282.5 160.6,284.0 166.1,285.4 171.7,286.6 177.4,287.7 183.0,288.5 188.7,289.2 194.4,289.6 200.1,289.9 205.9,290.0 211.6,289.9 217.3,289.6 223.0,289.2 228.7,288.5 234.4,287.7 240.0,286.6 245.6,285.4 251.2,284.0 256.7,282.5 262.1,280.7 267.5,278.8 272.8,276.7 278.1,274.4 283.3,272.0 288.4,269.3 293.4,266.6 298.3,263.6 303.1,260.5 307.8,257.2 312.4,253.8 316.9,250.3 321.3,246.6 325.5,242.7 329.6,238.7 333.6,234.6 337.4,230.4 341.1,226.0 344.7,221.5 348.1,216.9 351.4,212.2 354.5,207.4 357.4,202.5 360.2,197.5 362.8,192.4 365.3,187.2 367.5,182.0 369.6,176.6 371.6,171.3 373.3,165.8 374.9,160.3\" fill=\"none\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><line x1=\"24.0\" y1=\"220.0\" x2=\"205.9\" y2=\"115.0\" stroke=\"#203746\" stroke-width=\"2\"/><polyline points=\"64.0,220.0 64.0,219.3 64.0,218.6 63.9,217.9 63.9,217.2 63.8,216.5 63.8,215.8 63.7,215.1 63.6,214.4 63.5,213.7 63.4,213.1 63.3,212.4 63.1,211.7 63.0,211.0 62.8,210.3 62.6,209.6 62.5,209.0 62.3,208.3 62.0,207.6 61.8,207.0 61.6,206.3 61.3,205.7 61.1,205.0 60.8,204.4 60.5,203.7 60.3,203.1 60.0,202.5 59.6,201.8 59.3,201.2 59.0,200.6 58.6,200.0\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"80.0\" y=\"208.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30°</text><line x1=\"205.9\" y1=\"115.0\" x2=\"293.4\" y2=\"266.6\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"285.6\" y=\"182.8\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12,5 km</text><text x=\"104.9\" y=\"155.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15 km</text><circle cx=\"24.0\" cy=\"220.0\" r=\"4.5\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"205.9\" cy=\"115.0\" r=\"5\" fill=\"#b13b19\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"24.0\" y=\"242.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"205.9\" y=\"103.0\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><text x=\"405.0\" y=\"210.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">kurs</text></svg></span><p>Hur lång sträcka av kursen ligger inom radarns räckvidd?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fartyget går in i och ut ur räckvidden där avståndet till \\(C\\) är 12,5 km</p><p>Det ger två trianglar \\(ABC\\) med \\(A=30^\\circ\\), \\(b=AC=15\\) km och \\(a=BC=12{,}5\\) km.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 250\" width=\"430\" height=\"250\" role=\"img\" aria-label=\"Kursen är inom räckvidd mellan punkterna B1 och B2\" style=\"max-width:100%;height:auto\"><title>Kursen är inom räckvidd mellan punkterna B1 och B2</title><rect width=\"430\" height=\"250\" fill=\"#fff\"/><line x1=\"24.0\" y1=\"220.0\" x2=\"418.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"36.8,160.3 38.4,165.8 40.2,171.3 42.1,176.6 44.2,182.0 46.5,187.2 48.9,192.4 51.5,197.5 54.3,202.5 57.3,207.4 60.4,212.2 63.6,216.9 67.0,221.5 70.6,226.0 74.3,230.4 78.1,234.6 82.1,238.7 86.2,242.7 90.5,246.6 94.8,250.3 99.3,253.8 103.9,257.2 108.6,260.5 113.5,263.6 118.4,266.6 123.4,269.3 128.5,272.0 133.6,274.4 138.9,276.7 144.2,278.8 149.6,280.7 155.1,282.5 160.6,284.0 166.1,285.4 171.7,286.6 177.4,287.7 183.0,288.5 188.7,289.2 194.4,289.6 200.1,289.9 205.9,290.0 211.6,289.9 217.3,289.6 223.0,289.2 228.7,288.5 234.4,287.7 240.0,286.6 245.6,285.4 251.2,284.0 256.7,282.5 262.1,280.7 267.5,278.8 272.8,276.7 278.1,274.4 283.3,272.0 288.4,269.3 293.4,266.6 298.3,263.6 303.1,260.5 307.8,257.2 312.4,253.8 316.9,250.3 321.3,246.6 325.5,242.7 329.6,238.7 333.6,234.6 337.4,230.4 341.1,226.0 344.7,221.5 348.1,216.9 351.4,212.2 354.5,207.4 357.4,202.5 360.2,197.5 362.8,192.4 365.3,187.2 367.5,182.0 369.6,176.6 371.6,171.3 373.3,165.8 374.9,160.3\" fill=\"none\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><line x1=\"24.0\" y1=\"220.0\" x2=\"205.9\" y2=\"115.0\" stroke=\"#203746\" stroke-width=\"2\"/><polyline points=\"64.0,220.0 64.0,219.3 64.0,218.6 63.9,217.9 63.9,217.2 63.8,216.5 63.8,215.8 63.7,215.1 63.6,214.4 63.5,213.7 63.4,213.1 63.3,212.4 63.1,211.7 63.0,211.0 62.8,210.3 62.6,209.6 62.5,209.0 62.3,208.3 62.0,207.6 61.8,207.0 61.6,206.3 61.3,205.7 61.1,205.0 60.8,204.4 60.5,203.7 60.3,203.1 60.0,202.5 59.6,201.8 59.3,201.2 59.0,200.6 58.6,200.0\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"104.9\" y=\"155.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15 km</text><circle cx=\"24.0\" cy=\"220.0\" r=\"4.5\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"205.9\" cy=\"115.0\" r=\"5\" fill=\"#b13b19\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"24.0\" y=\"242.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"205.9\" y=\"103.0\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><line x1=\"65.9\" y1=\"220.0\" x2=\"345.9\" y2=\"220.0\" stroke=\"#b25c17\" stroke-width=\"5\"/><circle cx=\"65.9\" cy=\"220.0\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"345.9\" cy=\"220.0\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><line x1=\"205.9\" y1=\"115.0\" x2=\"65.9\" y2=\"220.0\" stroke=\"#0b6fa4\" stroke-width=\"1.8\"/><line x1=\"205.9\" y1=\"115.0\" x2=\"345.9\" y2=\"220.0\" stroke=\"#0b6fa4\" stroke-width=\"1.8\"/><text x=\"65.9\" y=\"242.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B<tspan font-size=\"11\" dy=\"4\">1</tspan></text><text x=\"345.9\" y=\"242.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B<tspan font-size=\"11\" dy=\"4\">2</tspan></text></svg></span></li><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\dfrac{\\sin B}{b}=\\dfrac{\\sin A}{a}\\)</p><div class=\"facit-matte\">\\[\\sin B=\\frac{15\\cdot\\sin30^\\circ}{12{,}5}=0{,}6\\]</div><div class=\"facit-matte\">\\[\\begin{aligned}&B\\approx36{,}9^\\circ\\quad\\text{eller}\\quad B\\approx143{,}1^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln \\(C\\) och sidan \\(c=AB\\) i båda fallen: \\(c=\\dfrac{a\\cdot\\sin C}{\\sin A}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&C=180^\\circ-30^\\circ-36{,}9^\\circ=113{,}1^\\circ:\\quad c=\\frac{12{,}5\\cdot\\sin113{,}1^\\circ}{\\sin30^\\circ}\\approx22{,}99\\text{ km}\\\\&C=180^\\circ-30^\\circ-143{,}1^\\circ=6{,}9^\\circ:\\quad c=\\frac{12{,}5\\cdot\\sin6{,}9^\\circ}{\\sin30^\\circ}\\approx2{,}99\\text{ km}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan mellan \\(B_1\\) och \\(B_2\\)</p><div class=\"facit-matte\">\\[22{,}99-2{,}99=20{,}0\\text{ km}\\]</div><p>Kontroll med höjden från \\(C\\): \\(h=15\\cdot\\sin30^\\circ=7{,}5\\) km. Pythagoras sats ger halva sträckan \\(\\sqrt{12{,}5^2-7{,}5^2}=10\\) km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sträckan är 20 km.</p></div>",
+    "familj": "Sinussatsen med två fall",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "km",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Där fartyget går in i och ut ur räckvidden är avståndet till C precis 12,5 km. Det ger två trianglar ABC.</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "4.634",
+    "kap": 4,
+    "omr": "sinussatsen_tva_fall",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>I triangeln \\(ABC\\) är \\(A=30^\\circ\\), \\(AC=12\\) cm och \\(BC=7\\) cm. Vinkeln \\(B\\) är trubbig.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"420\" height=\"250\" role=\"img\" aria-label=\"Triangeln ABC med vinkeln A 30 grader, AC 12 cm och BC 7 cm där vinkeln B är trubbig\" style=\"max-width:100%;height:auto\"><title>Triangeln ABC med vinkeln A 30 grader, AC 12 cm och BC 7 cm där vinkeln B är trubbig</title><rect width=\"420\" height=\"250\" fill=\"#fff\"/><line x1=\"30.0\" y1=\"210.0\" x2=\"406.0\" y2=\"210.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"210.0\" x2=\"196.3\" y2=\"114.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"196.3\" y1=\"114.0\" x2=\"138.6\" y2=\"210.0\" stroke=\"#b13b19\" stroke-width=\"2.4\"/><polyline points=\"64.0,210.0 64.0,209.4 64.0,208.8 64.0,208.2 63.9,207.6 63.9,207.0 63.8,206.4 63.7,205.9 63.7,205.3 63.6,204.7 63.5,204.1 63.4,203.5 63.3,202.9 63.1,202.4 63.0,201.8 62.8,201.2 62.7,200.6 62.5,200.1 62.3,199.5 62.1,198.9 61.9,198.4 61.7,197.8 61.5,197.3 61.3,196.7 61.1,196.2 60.8,195.6 60.6,195.1 60.3,194.6 60.0,194.0 59.7,193.5 59.4,193.0\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"82.4\" y=\"204.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30°</text><text x=\"101.1\" y=\"150.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12 cm</text><circle cx=\"138.6\" cy=\"210.0\" r=\"4.5\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"138.6\" y=\"232.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"30.0\" cy=\"210.0\" r=\"4.5\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"196.3\" cy=\"114.0\" r=\"4.5\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"26.0\" y=\"232.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"196.3\" y=\"102.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><text x=\"189.4\" y=\"172.0\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7 cm</text></svg></span><p>Bestäm sidan \\(AB\\).</p>",
+    "kgInstruktion": "Avrunda till en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\dfrac{\\sin B}{AC}=\\dfrac{\\sin A}{BC}\\)</p><div class=\"facit-matte\">\\[\\sin B=\\frac{12\\cdot\\sin30^\\circ}{7}=\\frac67\\approx0{,}8571\\]</div></li><li><p class=\"facit-rubrik\">Välj den trubbiga vinkeln: \\(180^\\circ-v\\) har samma sinus</p><div class=\"facit-matte\">\\[\\begin{aligned}&B\\approx180^\\circ-59{,}0^\\circ=121{,}0^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Vinkelsumman ger vinkeln C</p><div class=\"facit-matte\">\\[C\\approx180^\\circ-30^\\circ-121{,}0^\\circ=29{,}0^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Sinussatsen igen: \\(\\dfrac{AB}{\\sin C}=\\dfrac{BC}{\\sin A}\\)</p><div class=\"facit-matte\">\\[AB=\\frac{7\\cdot\\sin29{,}0^\\circ}{\\sin30^\\circ}\\approx6{,}79\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(AB\\approx6{,}8\\) cm</p></div>",
+    "familj": "Sinussatsen med två fall",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.8,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sinussatsen ger två värden på B. Välj det trubbiga, bestäm C med vinkelsumman och använd sinussatsen igen.</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1308",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken av modellerna beskriver en mängd som minskar när tiden \\(t\\) ökar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I \\(N(t)=C\\cdot e^{kt}\\) avgör tecknet på \\(k\\) om modellen växer eller avtar</p><p>Om \\(k\\gt 0\\) växer \\(e^{kt}\\), och om \\(k\\lt 0\\) avtar \\(e^{kt}\\).</p></li><li><p class=\"facit-rubrik\">Bara \\(50e^{-0{,}2t}\\) har negativ exponent</p><div class=\"facit-matte\">\\[50e^{-0{,}2t}=\\frac{50}{e^{0{,}2t}}\\]</div><p>Nämnaren växer när \\(t\\) ökar, så hela uttrycket minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N(t)=50e^{-0{,}2t}\\)</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(N(t)=50e^{-0{,}2t}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(N(t)=50e^{-0{,}2t}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(N(t)=50e^{0{,}2t}\\)",
+        "ratt": false,
+        "kommentar": "Exponenten 0,2t är positiv, så mängden växer när t ökar."
+      },
+      {
+        "txt": "\\(N(t)=0{,}5e^{0{,}2t}\\)",
+        "ratt": false,
+        "kommentar": "Ett litet startvärde betyder inte att mängden minskar. Exponenten är positiv, så mängden växer."
+      },
+      {
+        "txt": "\\(N(t)=50\\cdot1{,}2^t\\)",
+        "ratt": false,
+        "kommentar": "Faktorn 1,2 är större än 1, så mängden ökar med 20 % per tidsenhet."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Titta på tecknet framför exponenten och på förändringsfaktorn.</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1309",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Värdet på en elcykel beskrivs av \\(V(t)=12\\,000e^{-0{,}25t}\\) kr, där \\(t\\) är tiden i år efter köpet.</p><p>Vad är elcykeln värd efter tre år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre år efter köpet: sätt in \\(t=3\\)</p><div class=\"facit-matte\">\\[V(3)=12\\,000e^{-0{,}25\\cdot3}=12\\,000e^{-0{,}75}\\]</div></li><li><p class=\"facit-rubrik\">Räkna med räknaren</p><div class=\"facit-matte\">\\[12\\,000\\cdot e^{-0{,}75}\\approx12\\,000\\cdot0{,}4724\\approx5\\,668\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(3)\\approx5\\,668\\) kr</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5668,
+    "tolerans": 1,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Tre år betyder att t = 3. Sätt in det i modellen.</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1310",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Antalet bakterier i en odling beskrivs av \\(N(t)\\), där \\(t\\) är tiden i timmar. Det gäller att \\(N\\,'(4)=36\\).</p><p>Vad betyder det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan \\(N\\,'(t)\\) är hur snabbt antalet ändras</p><p>Enheten blir bakterier per timme, eftersom antalet delas med tiden.</p></li><li><p class=\"facit-rubrik\">Tolka \\(N\\,'(4)=36\\)</p><p>Vid tidpunkten \\(t=4\\) timmar ökar antalet med 36 bakterier per timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 4 timmar ökar antalet med 36 bakterier per timme.</p></div>",
+    "familj": "Derivata i exponentialmodeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Efter 4 timmar ökar antalet med 36 bakterier per timme.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Efter 4 timmar ökar antalet med 36 bakterier per timme.",
+        "ratt": true
+      },
+      {
+        "txt": "Efter 4 timmar finns det 36 bakterier.",
+        "ratt": false,
+        "kommentar": "Antalet bakterier är N(4). Derivatan N′(4) är hur snabbt antalet ändras."
+      },
+      {
+        "txt": "Under de 4 första timmarna ökar antalet med 36 bakterier.",
+        "ratt": false,
+        "kommentar": "Det är en ökning under ett intervall. N′(4) gäller vid själva tidpunkten t = 4."
+      },
+      {
+        "txt": "Efter 36 timmar ökar antalet med 4 bakterier per timme.",
+        "ratt": false,
+        "kommentar": "4 är tiden och 36 är derivatans värde, inte tvärtom."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad är skillnaden mellan \\(N(4)\\) och \\(N\\,'(4)\\)? Tänk på enheten för derivatan.</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1311",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till \\(f(x)=4e^{kx}\\) och tangenten i punkten \\((0,\\,4)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 320\" width=\"400\" height=\"320\" role=\"img\" aria-label=\"Grafen till f(x) = 4e upphöjt till kx och tangenten genom (0, 4), (2, 8) och (−2, 0)\" style=\"max-width:100%;height:auto\"><title>Grafen till f(x) = 4e upphöjt till kx och tangenten genom (0, 4), (2, 8) och (−2, 0)</title><rect width=\"400\" height=\"320\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"102.0\" y1=\"280.0\" x2=\"102.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"158.0\" y1=\"280.0\" x2=\"158.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"214.0\" y1=\"280.0\" x2=\"214.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"270.0\" y1=\"280.0\" x2=\"270.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"326.0\" y1=\"280.0\" x2=\"326.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"382.0\" y1=\"280.0\" x2=\"382.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"382.0\" y2=\"280.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"242.6\" x2=\"382.0\" y2=\"242.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"205.1\" x2=\"382.0\" y2=\"205.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"167.7\" x2=\"382.0\" y2=\"167.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"130.3\" x2=\"382.0\" y2=\"130.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"92.9\" x2=\"382.0\" y2=\"92.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"55.4\" x2=\"382.0\" y2=\"55.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"382.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"383.0\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"392.0,280.0 383.0,284.1 383.0,275.9\" fill=\"#203746\"/><line x1=\"214.0\" y1=\"280.0\" x2=\"214.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"214.0,8.0 218.1,17.0 209.9,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"276.0\" x2=\"46.0\" y2=\"284.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"298.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"102.0\" y1=\"276.0\" x2=\"102.0\" y2=\"284.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"102.0\" y=\"298.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"158.0\" y1=\"276.0\" x2=\"158.0\" y2=\"284.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"158.0\" y=\"298.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"214.0\" y1=\"276.0\" x2=\"214.0\" y2=\"284.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"270.0\" y1=\"276.0\" x2=\"270.0\" y2=\"284.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"270.0\" y=\"298.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"326.0\" y1=\"276.0\" x2=\"326.0\" y2=\"284.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"326.0\" y=\"298.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"382.0\" y1=\"276.0\" x2=\"382.0\" y2=\"284.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"382.0\" y=\"298.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"210.0\" y1=\"280.0\" x2=\"218.0\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"210.0\" y1=\"242.6\" x2=\"218.0\" y2=\"242.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"206.0\" y=\"247.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"210.0\" y1=\"205.1\" x2=\"218.0\" y2=\"205.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"206.0\" y=\"209.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"210.0\" y1=\"167.7\" x2=\"218.0\" y2=\"167.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"206.0\" y=\"172.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"210.0\" y1=\"130.3\" x2=\"218.0\" y2=\"130.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"206.0\" y=\"134.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"210.0\" y1=\"92.9\" x2=\"218.0\" y2=\"92.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"206.0\" y=\"97.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"210.0\" y1=\"55.4\" x2=\"218.0\" y2=\"55.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"206.0\" y=\"59.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><line x1=\"210.0\" y1=\"18.0\" x2=\"218.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"206.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">14</text><text x=\"390.0\" y=\"271.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"223.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,263.3 47.4,263.1 48.8,262.9 50.2,262.7 51.6,262.4 53.0,262.2 54.4,262.0 55.8,261.8 57.2,261.5 58.6,261.3 60.0,261.1 61.4,260.8 62.8,260.6 64.2,260.3 65.6,260.1 67.0,259.9 68.4,259.6 69.8,259.3 71.2,259.1 72.6,258.8 74.0,258.6 75.4,258.3 76.8,258.0 78.2,257.7 79.6,257.5 81.0,257.2 82.4,256.9 83.8,256.6 85.2,256.3 86.6,256.0 88.0,255.7 89.4,255.4 90.8,255.1 92.2,254.8 93.6,254.5 95.0,254.1 96.4,253.8 97.8,253.5 99.2,253.1 100.6,252.8 102.0,252.5 103.4,252.1 104.8,251.8 106.2,251.4 107.6,251.0 109.0,250.7 110.4,250.3 111.8,249.9 113.2,249.6 114.6,249.2 116.0,248.8 117.4,248.4 118.8,248.0 120.2,247.6 121.6,247.2 123.0,246.8 124.4,246.4 125.8,245.9 127.2,245.5 128.6,245.1 130.0,244.6 131.4,244.2 132.8,243.7 134.2,243.3 135.6,242.8 137.0,242.4 138.4,241.9 139.8,241.4 141.2,240.9 142.6,240.4 144.0,239.9 145.4,239.4 146.8,238.9 148.2,238.4 149.6,237.9 151.0,237.3 152.4,236.8 153.8,236.3 155.2,235.7 156.6,235.2 158.0,234.6 159.4,234.0 160.8,233.4 162.2,232.9 163.6,232.3 165.0,231.7 166.4,231.1 167.8,230.4 169.2,229.8 170.6,229.2 172.0,228.6 173.4,227.9 174.8,227.2 176.2,226.6 177.6,225.9 179.0,225.2 180.4,224.5 181.8,223.8 183.2,223.1 184.6,222.4 186.0,221.7 187.4,221.0 188.8,220.2 190.2,219.5 191.6,218.7 193.0,217.9 194.4,217.2 195.8,216.4 197.2,215.6 198.6,214.8 200.0,213.9 201.4,213.1 202.8,212.3 204.2,211.4 205.6,210.6 207.0,209.7 208.4,208.8 209.8,207.9 211.2,207.0 212.6,206.1 214.0,205.1 215.4,204.2 216.8,203.2 218.2,202.3 219.6,201.3 221.0,200.3 222.4,199.3 223.8,198.3 225.2,197.3 226.6,196.2 228.0,195.2 229.4,194.1 230.8,193.0 232.2,191.9 233.6,190.8 235.0,189.7 236.4,188.6 237.8,187.4 239.2,186.3 240.6,185.1 242.0,183.9 243.4,182.7 244.8,181.4 246.2,180.2 247.6,179.0 249.0,177.7 250.4,176.4 251.8,175.1 253.2,173.8 254.6,172.4 256.0,171.1 257.4,169.7 258.8,168.3 260.2,166.9 261.6,165.5 263.0,164.1 264.4,162.6 265.8,161.1 267.2,159.6 268.6,158.1 270.0,156.6 271.4,155.0 272.8,153.5 274.2,151.9 275.6,150.3 277.0,148.6 278.4,147.0 279.8,145.3 281.2,143.6 282.6,141.9 284.0,140.1 285.4,138.4 286.8,136.6 288.2,134.8 289.6,133.0 291.0,131.1 292.4,129.3 293.8,127.4 295.2,125.4 296.6,123.5 298.0,121.5 299.4,119.5 300.8,117.5 302.2,115.5 303.6,113.4 305.0,111.3 306.4,109.2 307.8,107.0 309.2,104.9 310.6,102.7 312.0,100.4 313.4,98.2 314.8,95.9 316.2,93.6 317.6,91.2 319.0,88.8 320.4,86.4 321.8,84.0 323.2,81.5 324.6,79.0 326.0,76.5 327.4,74.0 328.8,71.4 330.2,68.7 331.6,66.1 333.0,63.4 334.4,60.7 335.8,57.9 337.2,55.1 338.6,52.3 340.0,49.4 341.4,46.5 342.8,43.6 344.2,40.6 345.6,37.6 347.0,34.6 348.4,31.5 349.8,28.3 351.2,25.2 352.6,22.0 354.0,18.7\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"102.0,280.0 103.2,279.2 104.3,278.4 105.5,277.7 106.7,276.9 107.8,276.1 109.0,275.3 110.2,274.5 111.3,273.8 112.5,273.0 113.7,272.2 114.8,271.4 116.0,270.6 117.2,269.9 118.3,269.1 119.5,268.3 120.7,267.5 121.8,266.7 123.0,266.0 124.2,265.2 125.3,264.4 126.5,263.6 127.7,262.8 128.8,262.1 130.0,261.3 131.2,260.5 132.3,259.7 133.5,258.9 134.7,258.2 135.8,257.4 137.0,256.6 138.2,255.8 139.3,255.0 140.5,254.3 141.7,253.5 142.8,252.7 144.0,251.9 145.2,251.1 146.3,250.4 147.5,249.6 148.7,248.8 149.8,248.0 151.0,247.2 152.2,246.5 153.3,245.7 154.5,244.9 155.7,244.1 156.8,243.4 158.0,242.6 159.2,241.8 160.3,241.0 161.5,240.2 162.7,239.5 163.8,238.7 165.0,237.9 166.2,237.1 167.3,236.3 168.5,235.6 169.7,234.8 170.8,234.0 172.0,233.2 173.2,232.4 174.3,231.7 175.5,230.9 176.7,230.1 177.8,229.3 179.0,228.5 180.2,227.8 181.3,227.0 182.5,226.2 183.7,225.4 184.8,224.6 186.0,223.9 187.2,223.1 188.3,222.3 189.5,221.5 190.7,220.7 191.8,220.0 193.0,219.2 194.2,218.4 195.3,217.6 196.5,216.8 197.7,216.1 198.8,215.3 200.0,214.5 201.2,213.7 202.3,212.9 203.5,212.2 204.7,211.4 205.8,210.6 207.0,209.8 208.2,209.0 209.3,208.3 210.5,207.5 211.7,206.7 212.8,205.9 214.0,205.1 215.2,204.4 216.3,203.6 217.5,202.8 218.7,202.0 219.8,201.2 221.0,200.5 222.2,199.7 223.3,198.9 224.5,198.1 225.7,197.3 226.8,196.6 228.0,195.8 229.2,195.0 230.3,194.2 231.5,193.4 232.7,192.7 233.8,191.9 235.0,191.1 236.2,190.3 237.3,189.5 238.5,188.8 239.7,188.0 240.8,187.2 242.0,186.4 243.2,185.6 244.3,184.9 245.5,184.1 246.7,183.3 247.8,182.5 249.0,181.8 250.2,181.0 251.3,180.2 252.5,179.4 253.7,178.6 254.8,177.9 256.0,177.1 257.2,176.3 258.3,175.5 259.5,174.7 260.7,174.0 261.8,173.2 263.0,172.4 264.2,171.6 265.3,170.8 266.5,170.1 267.7,169.3 268.8,168.5 270.0,167.7 271.2,166.9 272.3,166.2 273.5,165.4 274.7,164.6 275.8,163.8 277.0,163.0 278.2,162.3 279.3,161.5 280.5,160.7 281.7,159.9 282.8,159.1 284.0,158.4 285.2,157.6 286.3,156.8 287.5,156.0 288.7,155.2 289.8,154.5 291.0,153.7 292.2,152.9 293.3,152.1 294.5,151.3 295.7,150.6 296.8,149.8 298.0,149.0 299.2,148.2 300.3,147.4 301.5,146.7 302.7,145.9 303.8,145.1 305.0,144.3 306.2,143.5 307.3,142.8 308.5,142.0 309.7,141.2 310.8,140.4 312.0,139.6 313.2,138.9 314.3,138.1 315.5,137.3 316.7,136.5 317.8,135.7 319.0,135.0 320.2,134.2 321.3,133.4 322.5,132.6 323.7,131.8 324.8,131.1 326.0,130.3 327.2,129.5 328.3,128.7 329.5,127.9 330.7,127.2 331.8,126.4 333.0,125.6 334.2,124.8 335.3,124.0 336.5,123.3 337.7,122.5 338.8,121.7 340.0,120.9 341.2,120.1 342.3,119.4 343.5,118.6 344.7,117.8 345.8,117.0 347.0,116.2 348.2,115.5 349.3,114.7 350.5,113.9 351.7,113.1 352.8,112.4 354.0,111.6 355.2,110.8 356.3,110.0 357.5,109.2 358.7,108.5 359.8,107.7 361.0,106.9 362.2,106.1 363.3,105.3 364.5,104.6 365.7,103.8 366.8,103.0 368.0,102.2 369.2,101.4 370.3,100.7 371.5,99.9 372.7,99.1 373.8,98.3 375.0,97.5 376.2,96.8 377.3,96.0 378.5,95.2 379.7,94.4 380.8,93.6 382.0,92.9\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"214.0\" cy=\"205.1\" r=\"5\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"224.0\" y=\"225.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(0, 4)</text><text x=\"270.0\" y=\"49.8\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 4eᵏˣ</text><text x=\"345.6\" y=\"143.4\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">tangent</text></svg></span><p>Bestäm \\(k\\).</p>",
+    "kgInstruktion": "Svara exakt.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning ur två punkter på den, till exempel \\((0,\\,4)\\) och \\((2,\\,8)\\)</p><div class=\"facit-matte\">\\[\\frac{8-4}{2-0}=2\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[f\\,'(x)=4k\\,e^{kx}\\quad\\Rightarrow\\quad f\\,'(0)=4k\\]</div></li><li><p class=\"facit-rubrik\">Tangentens lutning är \\(f\\,'(0)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4k=2\\\\&k=0{,}5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}5\\)</p></div>",
+    "familj": "Derivata i exponentialmodeller",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Läs av tangentens lutning med två punkter på den. Lutningen är lika med \\(f\\,'(0)\\).</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1312",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Aktiviteten i ett radioaktivt prov beskrivs av \\(A(t)=90e^{-0{,}04t}\\) MBq, där \\(t\\) är tiden i timmar.</p><p>Efter hur lång tid är aktiviteten 40 MBq?</p>",
+    "kgInstruktion": "Avrunda till en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(A(t)=40\\) och dela med 90</p><div class=\"facit-matte\">\\[\\begin{aligned}&90e^{-0{,}04t}=40\\\\&e^{-0{,}04t}=\\frac{40}{90}=\\frac49\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ta \\(\\ln\\) av båda leden: \\(\\ln e^{x}=x\\)</p><div class=\"facit-matte\">\\[-0{,}04t=\\ln\\frac49\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{\\ln(4/9)}{-0{,}04}\\approx20{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter \\(20{,}3\\) timmar.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 20.3,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "h",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela båda leden med 90 först. Ta sedan ln av båda leden.</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1313",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Tabellen visar antalet celler i en odling. Antalet ökar med lika många procent varje timme.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\">Tid (h)</th><th scope=\"col\">0</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th></tr></thead><tbody><tr><td style=\"white-space:nowrap;text-align:right\">Antal celler</td><td style=\"white-space:nowrap;text-align:right\">500</td><td style=\"white-space:nowrap;text-align:right\">550</td><td style=\"white-space:nowrap;text-align:right\">605</td><td style=\"white-space:nowrap;text-align:right\">665,5</td></tr></tbody></table><p>Modellen kan skrivas \\(N(t)=500e^{kt}\\), där \\(t\\) är tiden i timmar. Bestäm \\(k\\).</p>",
+    "kgInstruktion": "Avrunda till tre decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn per timme</p><div class=\"facit-matte\">\\[\\frac{550}{500}=\\frac{605}{550}=1{,}1\\]</div></li><li><p class=\"facit-rubrik\">Skriv om: \\(500e^{kt}=500\\cdot\\left(e^{k}\\right)^t\\)</p><p>Jämför med \\(500\\cdot1{,}1^t\\): faktorn per timme är \\(e^k\\).</p></li><li><p class=\"facit-rubrik\">\\(e^k=1{,}1\\) ger \\(k=\\ln1{,}1\\)</p><div class=\"facit-matte\">\\[k=\\ln1{,}1\\approx0{,}0953\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}095\\)</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.095,
+    "tolerans": 0.0005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Med vilken faktor ökar antalet varje timme? Den faktorn är \\(e^k\\).</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1314",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Antalet användare av en app beskrivs av \\(N(t)=800e^{0{,}15t}\\), där \\(t\\) är tiden i månader.</p><p>Med hur många procent ökar antalet varje månad?</p>",
+    "kgInstruktion": "Avrunda till en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om med potenslagen: \\(e^{0{,}15t}=\\left(e^{0{,}15}\\right)^t\\)</p><div class=\"facit-matte\">\\[N(t)=800\\cdot\\left(e^{0{,}15}\\right)^t\\]</div></li><li><p class=\"facit-rubrik\">Förändringsfaktorn per månad</p><div class=\"facit-matte\">\\[e^{0{,}15}\\approx1{,}162\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 1,162 betyder en ökning med 16,2 %</p><p>Ökningen är inte 15 %. Talet 0,15 i exponenten är inte en procentsats.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16{,}2\\ \\%\\)</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 16.2,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv \\(e^{0{,}15t}\\) som \\((e^{0{,}15})^t\\). Vilken förändringsfaktor per månad blir det?</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1315",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Antalet bakterier i en odling beskrivs av \\(N(t)=200e^{0{,}1t}\\), där \\(t\\) är tiden i timmar.</p><p>Vid vilken tidpunkt ökar antalet med 50 bakterier per timme?</p>",
+    "kgInstruktion": "Avrunda till en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen per timme är derivatan: \\(\\dfrac{d}{dt}e^{kt}=ke^{kt}\\)</p><div class=\"facit-matte\">\\[N\\,'(t)=200\\cdot0{,}1\\,e^{0{,}1t}=20e^{0{,}1t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(N\\,'(t)=50\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&20e^{0{,}1t}=50\\\\&e^{0{,}1t}=2{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ta \\(\\ln\\) av båda leden</p><div class=\"facit-matte\">\\[0{,}1t=\\ln2{,}5\\quad\\Rightarrow\\quad t=\\frac{\\ln2{,}5}{0{,}1}\\approx9{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter \\(9{,}2\\) timmar.</p></div>",
+    "familj": "Derivata i exponentialmodeller",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9.2,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "h",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ökningen per timme är \\(N\\,'(t)\\). Derivera och sätt derivatan lika med 50.</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1316",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Lena sätter in 10 000 kr på ett konto. Efter 5 år finns det 12 000 kr på kontot. Beloppet antas följa \\(K(t)=10\\,000e^{kt}\\), där \\(t\\) är tiden i år.</p><p>Hur lång tid tar det innan beloppet har fördubblats?</p>",
+    "kgInstruktion": "Avrunda till en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(k\\) med \\(K(5)=12\\,000\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&10\\,000e^{5k}=12\\,000\\\\&e^{5k}=1{,}2\\\\&5k=\\ln1{,}2\\\\&k=\\frac{\\ln1{,}2}{5}\\approx0{,}03646\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Fördubbling: \\(K(t)=20\\,000\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&e^{kt}=2\\\\&t=\\frac{\\ln2}{k}\\approx\\frac{0{,}6931}{0{,}03646}\\approx19{,}0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Rimlighet</p><p>Efter 5 år har beloppet ökat med 20 %. Det tar knappt fyra sådana perioder att fördubbla det, eftersom 1,2⁴ ≈ 2,07. Fyra perioder är 20 år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter \\(19{,}0\\) år.</p></div>",
+    "familj": "Exponentialmodeller med e och ln",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 19.0,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "år",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Använd K(5) = 12 000 för att bestämma k. Sätt sedan K(t) = 20 000.</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1317",
+    "kap": 2,
+    "omr": "exp_tillampningar",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Massan av ett ämne som löses upp minskar enligt modellen \\(m(t)=C\\cdot e^{kt}\\), där \\(m\\) är massan i gram och \\(t\\) är tiden i minuter. Grafen går genom punkterna \\((0,\\,80)\\) och \\((5,\\,20)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"400\" height=\"300\" role=\"img\" aria-label=\"Grafen till m(t) genom punkterna (0, 80) och (5, 20)\" style=\"max-width:100%;height:auto\"><title>Grafen till m(t) genom punkterna (0, 80) och (5, 20)</title><rect width=\"400\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"74.0\" y1=\"260.0\" x2=\"74.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"102.0\" y1=\"260.0\" x2=\"102.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"130.0\" y1=\"260.0\" x2=\"130.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"158.0\" y1=\"260.0\" x2=\"158.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"186.0\" y1=\"260.0\" x2=\"186.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"214.0\" y1=\"260.0\" x2=\"214.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"242.0\" y1=\"260.0\" x2=\"242.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"270.0\" y1=\"260.0\" x2=\"270.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"298.0\" y1=\"260.0\" x2=\"298.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"326.0\" y1=\"260.0\" x2=\"326.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"354.0\" y1=\"260.0\" x2=\"354.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"382.0\" y1=\"260.0\" x2=\"382.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"382.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"233.1\" x2=\"382.0\" y2=\"233.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"206.2\" x2=\"382.0\" y2=\"206.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"382.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"152.4\" x2=\"382.0\" y2=\"152.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"125.6\" x2=\"382.0\" y2=\"125.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.7\" x2=\"382.0\" y2=\"98.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"71.8\" x2=\"382.0\" y2=\"71.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"44.9\" x2=\"382.0\" y2=\"44.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"382.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"383.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"392.0,260.0 383.0,264.1 383.0,255.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"256.0\" x2=\"46.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"74.0\" y1=\"256.0\" x2=\"74.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"74.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"102.0\" y1=\"256.0\" x2=\"102.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"102.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"130.0\" y1=\"256.0\" x2=\"130.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"130.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"158.0\" y1=\"256.0\" x2=\"158.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"158.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"186.0\" y1=\"256.0\" x2=\"186.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"186.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"214.0\" y1=\"256.0\" x2=\"214.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"214.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"242.0\" y1=\"256.0\" x2=\"242.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"242.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><line x1=\"270.0\" y1=\"256.0\" x2=\"270.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"270.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"298.0\" y1=\"256.0\" x2=\"298.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"298.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9</text><line x1=\"326.0\" y1=\"256.0\" x2=\"326.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"326.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"354.0\" y1=\"256.0\" x2=\"354.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"354.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">11</text><line x1=\"382.0\" y1=\"256.0\" x2=\"382.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"382.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><line x1=\"42.0\" y1=\"260.0\" x2=\"50.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"233.1\" x2=\"50.0\" y2=\"233.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"237.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"42.0\" y1=\"206.2\" x2=\"50.0\" y2=\"206.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"210.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"42.0\" y1=\"179.3\" x2=\"50.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"42.0\" y1=\"152.4\" x2=\"50.0\" y2=\"152.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"156.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><line x1=\"42.0\" y1=\"125.6\" x2=\"50.0\" y2=\"125.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"130.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">50</text><line x1=\"42.0\" y1=\"98.7\" x2=\"50.0\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"103.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60</text><line x1=\"42.0\" y1=\"71.8\" x2=\"50.0\" y2=\"71.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"76.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">70</text><line x1=\"42.0\" y1=\"44.9\" x2=\"50.0\" y2=\"44.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"49.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">80</text><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">90</text><text x=\"390.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">t</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">m</text><polyline points=\"46.0,44.9 47.4,47.9 48.8,50.8 50.2,53.7 51.6,56.5 53.0,59.3 54.4,62.1 55.8,64.8 57.2,67.5 58.6,70.1 60.0,72.7 61.4,75.3 62.8,77.9 64.2,80.4 65.6,82.8 67.0,85.3 68.4,87.7 69.8,90.1 71.2,92.4 72.6,94.7 74.0,97.0 75.4,99.2 76.8,101.4 78.2,103.6 79.6,105.8 81.0,107.9 82.4,110.0 83.8,112.1 85.2,114.1 86.6,116.1 88.0,118.1 89.4,120.0 90.8,122.0 92.2,123.9 93.6,125.7 95.0,127.6 96.4,129.4 97.8,131.2 99.2,133.0 100.6,134.7 102.0,136.5 103.4,138.2 104.8,139.8 106.2,141.5 107.6,143.1 109.0,144.7 110.4,146.3 111.8,147.9 113.2,149.4 114.6,150.9 116.0,152.4 117.4,153.9 118.8,155.4 120.2,156.8 121.6,158.2 123.0,159.6 124.4,161.0 125.8,162.4 127.2,163.7 128.6,165.1 130.0,166.4 131.4,167.7 132.8,168.9 134.2,170.2 135.6,171.4 137.0,172.6 138.4,173.8 139.8,175.0 141.2,176.2 142.6,177.4 144.0,178.5 145.4,179.6 146.8,180.7 148.2,181.8 149.6,182.9 151.0,183.9 152.4,185.0 153.8,186.0 155.2,187.0 156.6,188.0 158.0,189.0 159.4,190.0 160.8,191.0 162.2,191.9 163.6,192.9 165.0,193.8 166.4,194.7 167.8,195.6 169.2,196.5 170.6,197.4 172.0,198.2 173.4,199.1 174.8,199.9 176.2,200.7 177.6,201.6 179.0,202.4 180.4,203.2 181.8,203.9 183.2,204.7 184.6,205.5 186.0,206.2 187.4,207.0 188.8,207.7 190.2,208.4 191.6,209.1 193.0,209.8 194.4,210.5 195.8,211.2 197.2,211.9 198.6,212.5 200.0,213.2 201.4,213.8 202.8,214.5 204.2,215.1 205.6,215.7 207.0,216.3 208.4,216.9 209.8,217.5 211.2,218.1 212.6,218.7 214.0,219.2 215.4,219.8 216.8,220.4 218.2,220.9 219.6,221.4 221.0,222.0 222.4,222.5 223.8,223.0 225.2,223.5 226.6,224.0 228.0,224.5 229.4,225.0 230.8,225.5 232.2,226.0 233.6,226.4 235.0,226.9 236.4,227.4 237.8,227.8 239.2,228.2 240.6,228.7 242.0,229.1 243.4,229.5 244.8,230.0 246.2,230.4 247.6,230.8 249.0,231.2 250.4,231.6 251.8,232.0 253.2,232.4 254.6,232.7 256.0,233.1 257.4,233.5 258.8,233.8 260.2,234.2 261.6,234.6 263.0,234.9 264.4,235.3 265.8,235.6 267.2,235.9 268.6,236.3 270.0,236.6 271.4,236.9 272.8,237.2 274.2,237.5 275.6,237.9 277.0,238.2 278.4,238.5 279.8,238.8 281.2,239.0 282.6,239.3 284.0,239.6 285.4,239.9 286.8,240.2 288.2,240.5 289.6,240.7 291.0,241.0 292.4,241.2 293.8,241.5 295.2,241.8 296.6,242.0 298.0,242.3 299.4,242.5 300.8,242.7 302.2,243.0 303.6,243.2 305.0,243.4 306.4,243.7 307.8,243.9 309.2,244.1 310.6,244.3 312.0,244.6 313.4,244.8 314.8,245.0 316.2,245.2 317.6,245.4 319.0,245.6 320.4,245.8 321.8,246.0 323.2,246.2 324.6,246.4 326.0,246.6 327.4,246.7 328.8,246.9 330.2,247.1 331.6,247.3 333.0,247.5 334.4,247.6 335.8,247.8 337.2,248.0 338.6,248.1 340.0,248.3 341.4,248.5 342.8,248.6 344.2,248.8 345.6,248.9 347.0,249.1 348.4,249.2 349.8,249.4 351.2,249.5 352.6,249.7 354.0,249.8 355.4,250.0 356.8,250.1 358.2,250.2 359.6,250.4 361.0,250.5 362.4,250.6 363.8,250.8 365.2,250.9 366.6,251.0 368.0,251.1 369.4,251.3 370.8,251.4 372.2,251.5 373.6,251.6 375.0,251.7 376.4,251.8 377.8,252.0 379.2,252.1 380.6,252.2 382.0,252.3\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"46.0\" cy=\"44.9\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"60.0\" y=\"36.9\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(0, 80)</text><circle cx=\"186.0\" cy=\"206.2\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"194.0\" y=\"196.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(5, 20)</text></svg></span><p>Vid vilken tidpunkt minskar massan med 4 gram per minut?</p>",
+    "kgInstruktion": "Avrunda till en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet: \\(m(0)=C=80\\)</p><p>Modellen är \\(m(t)=80e^{kt}\\).</p></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) med punkten \\((5,\\,20)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&80e^{5k}=20\\\\&e^{5k}=0{,}25\\\\&k=\\frac{\\ln0{,}25}{5}\\approx-0{,}2773\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Minskningen per minut är derivatan: \\(m\\,'(t)=80k\\,e^{kt}\\)</p><p>Att massan minskar med 4 gram per minut betyder att \\(m\\,'(t)=-4\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&80\\cdot(-0{,}2773)\\,e^{kt}=-4\\\\&e^{kt}=\\frac{-4}{80\\cdot(-0{,}2773)}\\approx0{,}1803\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ta \\(\\ln\\) av båda leden</p><div class=\"facit-matte\">\\[t=\\frac{\\ln0{,}1803}{-0{,}2773}\\approx6{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter \\(6{,}2\\) minuter.</p></div>",
+    "familj": "Derivata i exponentialmodeller",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.2,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "min",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först C och k med punkterna. Minskningen per minut är derivatan, med minustecken.</p>",
+    "tillagd": "påfyllnad 2026-12-07"
   }
 ];

@@ -56513,5 +56513,431 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "femte värdet"
     ],
     "kgInstruktion": "Skriv det tredje och det femte värdet, räknat från det minsta."
+  },
+  {
+    "id": "2.1237",
+    "kap": 2,
+    "omr": "exponentialekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(10^x=0{,}01\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,01 som en tiopotens</p><div class=\"facit-matte\">\\[0{,}01=\\frac{1}{100}=\\frac{1}{10^2}=10^{-2}\\]</div></li><li><p class=\"facit-rubrik\">Samma bas i båda leden: \\(10^x=10^{-2}\\) ger samma exponent</p><div class=\"facit-matte\">\\[x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div>",
+    "familj": "Lösa exponentialekvationer algebraiskt",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv 0,01 som en potens med basen 10. Hur många nollor har 100?</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1238",
+    "kap": 2,
+    "omr": "exponentialekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(5^{x-1}=125\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 125 som en potens av 5</p><div class=\"facit-matte\">\\[125=5\\cdot5\\cdot5=5^3\\]</div></li><li><p class=\"facit-rubrik\">Samma bas: \\(5^{x-1}=5^3\\) ger samma exponent</p><div class=\"facit-matte\">\\[\\begin{aligned}&x-1=3\\\\&x=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[5^{4-1}=5^3=125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+    "familj": "Lösa exponentialekvationer algebraiskt",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv 125 som en potens med basen 5. Vad måste exponenten x − 1 då vara?</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1239",
+    "kap": 2,
+    "omr": "exponentialekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till \\(f(x)=40\\cdot0{,}5^x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"400\" height=\"300\" role=\"img\" aria-label=\"Grafen till f(x) = 40 · 0,5 upphöjt till x för x mellan 0 och 5\" style=\"max-width:100%;height:auto\"><title>Grafen till f(x) = 40 · 0,5 upphöjt till x för x mellan 0 och 5</title><rect width=\"400\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"113.2\" y1=\"260.0\" x2=\"113.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"180.4\" y1=\"260.0\" x2=\"180.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"247.6\" y1=\"260.0\" x2=\"247.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"314.8\" y1=\"260.0\" x2=\"314.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"382.0\" y1=\"260.0\" x2=\"382.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"382.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"233.1\" x2=\"382.0\" y2=\"233.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"206.2\" x2=\"382.0\" y2=\"206.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"382.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"152.4\" x2=\"382.0\" y2=\"152.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"125.6\" x2=\"382.0\" y2=\"125.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.7\" x2=\"382.0\" y2=\"98.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"71.8\" x2=\"382.0\" y2=\"71.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"44.9\" x2=\"382.0\" y2=\"44.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"383.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"392.0,260.0 383.0,264.1 383.0,255.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"256.0\" x2=\"46.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"113.2\" y1=\"256.0\" x2=\"113.2\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"113.2\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"180.4\" y1=\"256.0\" x2=\"180.4\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"180.4\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"247.6\" y1=\"256.0\" x2=\"247.6\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"247.6\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"314.8\" y1=\"256.0\" x2=\"314.8\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"314.8\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"382.0\" y1=\"256.0\" x2=\"382.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"382.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"42.0\" y1=\"260.0\" x2=\"50.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"233.1\" x2=\"50.0\" y2=\"233.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"237.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"42.0\" y1=\"206.2\" x2=\"50.0\" y2=\"206.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"210.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"42.0\" y1=\"179.3\" x2=\"50.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><line x1=\"42.0\" y1=\"152.4\" x2=\"50.0\" y2=\"152.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"156.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"42.0\" y1=\"125.6\" x2=\"50.0\" y2=\"125.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"130.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25</text><line x1=\"42.0\" y1=\"98.7\" x2=\"50.0\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"103.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"42.0\" y1=\"71.8\" x2=\"50.0\" y2=\"71.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"76.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">35</text><line x1=\"42.0\" y1=\"44.9\" x2=\"50.0\" y2=\"44.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"49.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><text x=\"390.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,44.9 47.4,48.0 48.8,51.0 50.2,54.0 51.6,57.0 53.0,59.9 54.4,62.7 55.8,65.6 57.2,68.4 58.6,71.1 60.0,73.8 61.4,76.5 62.8,79.1 64.2,81.7 65.6,84.3 67.0,86.8 68.4,89.3 69.8,91.7 71.2,94.1 72.6,96.5 74.0,98.8 75.4,101.2 76.8,103.4 78.2,105.7 79.6,107.9 81.0,110.1 82.4,112.2 83.8,114.3 85.2,116.4 86.6,118.5 88.0,120.5 89.4,122.5 90.8,124.5 92.2,126.4 93.6,128.3 95.0,130.2 96.4,132.1 97.8,133.9 99.2,135.7 100.6,137.5 102.0,139.3 103.4,141.0 104.8,142.7 106.2,144.4 107.6,146.0 109.0,147.7 110.4,149.3 111.8,150.9 113.2,152.4 114.6,154.0 116.0,155.5 117.4,157.0 118.8,158.5 120.2,159.9 121.6,161.4 123.0,162.8 124.4,164.2 125.8,165.6 127.2,166.9 128.6,168.2 130.0,169.6 131.4,170.9 132.8,172.1 134.2,173.4 135.6,174.6 137.0,175.9 138.4,177.1 139.8,178.3 141.2,179.4 142.6,180.6 144.0,181.7 145.4,182.8 146.8,183.9 148.2,185.0 149.6,186.1 151.0,187.2 152.4,188.2 153.8,189.2 155.2,190.3 156.6,191.3 158.0,192.2 159.4,193.2 160.8,194.2 162.2,195.1 163.6,196.0 165.0,197.0 166.4,197.9 167.8,198.8 169.2,199.6 170.6,200.5 172.0,201.4 173.4,202.2 174.8,203.0 176.2,203.8 177.6,204.6 179.0,205.4 180.4,206.2 181.8,207.0 183.2,207.8 184.6,208.5 186.0,209.2 187.4,210.0 188.8,210.7 190.2,211.4 191.6,212.1 193.0,212.8 194.4,213.5 195.8,214.1 197.2,214.8 198.6,215.4 200.0,216.1 201.4,216.7 202.8,217.3 204.2,217.9 205.6,218.5 207.0,219.1 208.4,219.7 209.8,220.3 211.2,220.9 212.6,221.4 214.0,222.0 215.4,222.5 216.8,223.1 218.2,223.6 219.6,224.1 221.0,224.6 222.4,225.1 223.8,225.6 225.2,226.1 226.6,226.6 228.0,227.1 229.4,227.6 230.8,228.0 232.2,228.5 233.6,228.9 235.0,229.4 236.4,229.8 237.8,230.3 239.2,230.7 240.6,231.1 242.0,231.5 243.4,231.9 244.8,232.3 246.2,232.7 247.6,233.1 249.0,233.5 250.4,233.9 251.8,234.3 253.2,234.6 254.6,235.0 256.0,235.3 257.4,235.7 258.8,236.0 260.2,236.4 261.6,236.7 263.0,237.1 264.4,237.4 265.8,237.7 267.2,238.0 268.6,238.3 270.0,238.7 271.4,239.0 272.8,239.3 274.2,239.6 275.6,239.9 277.0,240.1 278.4,240.4 279.8,240.7 281.2,241.0 282.6,241.3 284.0,241.5 285.4,241.8 286.8,242.1 288.2,242.3 289.6,242.6 291.0,242.8 292.4,243.1 293.8,243.3 295.2,243.5 296.6,243.8 298.0,244.0 299.4,244.2 300.8,244.5 302.2,244.7 303.6,244.9 305.0,245.1 306.4,245.3 307.8,245.5 309.2,245.8 310.6,246.0 312.0,246.2 313.4,246.4 314.8,246.6 316.2,246.7 317.6,246.9 319.0,247.1 320.4,247.3 321.8,247.5 323.2,247.7 324.6,247.8 326.0,248.0 327.4,248.2 328.8,248.4 330.2,248.5 331.6,248.7 333.0,248.9 334.4,249.0 335.8,249.2 337.2,249.3 338.6,249.5 340.0,249.6 341.4,249.8 342.8,249.9 344.2,250.1 345.6,250.2 347.0,250.4 348.4,250.5 349.8,250.6 351.2,250.8 352.6,250.9 354.0,251.0 355.4,251.2 356.8,251.3 358.2,251.4 359.6,251.5 361.0,251.7 362.4,251.8 363.8,251.9 365.2,252.0 366.6,252.1 368.0,252.2 369.4,252.3 370.8,252.5 372.2,252.6 373.6,252.7 375.0,252.8 376.4,252.9 377.8,253.0 379.2,253.1 380.6,253.2 382.0,253.3\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"66.4\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 40 · 0,5ˣ</text></svg></span><p>Lös ekvationen \\(40\\cdot0{,}5^x=10\\) med hjälp av grafen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen frågar efter det \\(x\\) där grafen har höjden 10</p><p>Rita linjen y = 10 och leta upp skärningspunkten med grafen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"400\" height=\"300\" role=\"img\" aria-label=\"Grafen till f(x) = 40 · 0,5 upphöjt till x för x mellan 0 och 5 och linjen y = 10\" style=\"max-width:100%;height:auto\"><title>Grafen till f(x) = 40 · 0,5 upphöjt till x för x mellan 0 och 5 och linjen y = 10</title><rect width=\"400\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"113.2\" y1=\"260.0\" x2=\"113.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"180.4\" y1=\"260.0\" x2=\"180.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"247.6\" y1=\"260.0\" x2=\"247.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"314.8\" y1=\"260.0\" x2=\"314.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"382.0\" y1=\"260.0\" x2=\"382.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"382.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"233.1\" x2=\"382.0\" y2=\"233.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"206.2\" x2=\"382.0\" y2=\"206.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"382.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"152.4\" x2=\"382.0\" y2=\"152.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"125.6\" x2=\"382.0\" y2=\"125.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.7\" x2=\"382.0\" y2=\"98.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"71.8\" x2=\"382.0\" y2=\"71.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"44.9\" x2=\"382.0\" y2=\"44.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"383.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"392.0,260.0 383.0,264.1 383.0,255.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"256.0\" x2=\"46.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"113.2\" y1=\"256.0\" x2=\"113.2\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"113.2\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"180.4\" y1=\"256.0\" x2=\"180.4\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"180.4\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"247.6\" y1=\"256.0\" x2=\"247.6\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"247.6\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"314.8\" y1=\"256.0\" x2=\"314.8\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"314.8\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"382.0\" y1=\"256.0\" x2=\"382.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"382.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"42.0\" y1=\"260.0\" x2=\"50.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"233.1\" x2=\"50.0\" y2=\"233.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"237.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"42.0\" y1=\"206.2\" x2=\"50.0\" y2=\"206.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"210.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"42.0\" y1=\"179.3\" x2=\"50.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><line x1=\"42.0\" y1=\"152.4\" x2=\"50.0\" y2=\"152.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"156.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"42.0\" y1=\"125.6\" x2=\"50.0\" y2=\"125.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"130.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25</text><line x1=\"42.0\" y1=\"98.7\" x2=\"50.0\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"103.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"42.0\" y1=\"71.8\" x2=\"50.0\" y2=\"71.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"76.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">35</text><line x1=\"42.0\" y1=\"44.9\" x2=\"50.0\" y2=\"44.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"49.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><text x=\"390.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"46.0\" y1=\"206.2\" x2=\"382.0\" y2=\"206.2\" stroke=\"#b13b19\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><line x1=\"180.4\" y1=\"260.0\" x2=\"180.4\" y2=\"206.2\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"4 4\"/><circle cx=\"180.4\" cy=\"206.2\" r=\"5\" fill=\"#b13b19\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"190.4\" y=\"196.2\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(2, 10)</text><polyline points=\"46.0,44.9 47.4,48.0 48.8,51.0 50.2,54.0 51.6,57.0 53.0,59.9 54.4,62.7 55.8,65.6 57.2,68.4 58.6,71.1 60.0,73.8 61.4,76.5 62.8,79.1 64.2,81.7 65.6,84.3 67.0,86.8 68.4,89.3 69.8,91.7 71.2,94.1 72.6,96.5 74.0,98.8 75.4,101.2 76.8,103.4 78.2,105.7 79.6,107.9 81.0,110.1 82.4,112.2 83.8,114.3 85.2,116.4 86.6,118.5 88.0,120.5 89.4,122.5 90.8,124.5 92.2,126.4 93.6,128.3 95.0,130.2 96.4,132.1 97.8,133.9 99.2,135.7 100.6,137.5 102.0,139.3 103.4,141.0 104.8,142.7 106.2,144.4 107.6,146.0 109.0,147.7 110.4,149.3 111.8,150.9 113.2,152.4 114.6,154.0 116.0,155.5 117.4,157.0 118.8,158.5 120.2,159.9 121.6,161.4 123.0,162.8 124.4,164.2 125.8,165.6 127.2,166.9 128.6,168.2 130.0,169.6 131.4,170.9 132.8,172.1 134.2,173.4 135.6,174.6 137.0,175.9 138.4,177.1 139.8,178.3 141.2,179.4 142.6,180.6 144.0,181.7 145.4,182.8 146.8,183.9 148.2,185.0 149.6,186.1 151.0,187.2 152.4,188.2 153.8,189.2 155.2,190.3 156.6,191.3 158.0,192.2 159.4,193.2 160.8,194.2 162.2,195.1 163.6,196.0 165.0,197.0 166.4,197.9 167.8,198.8 169.2,199.6 170.6,200.5 172.0,201.4 173.4,202.2 174.8,203.0 176.2,203.8 177.6,204.6 179.0,205.4 180.4,206.2 181.8,207.0 183.2,207.8 184.6,208.5 186.0,209.2 187.4,210.0 188.8,210.7 190.2,211.4 191.6,212.1 193.0,212.8 194.4,213.5 195.8,214.1 197.2,214.8 198.6,215.4 200.0,216.1 201.4,216.7 202.8,217.3 204.2,217.9 205.6,218.5 207.0,219.1 208.4,219.7 209.8,220.3 211.2,220.9 212.6,221.4 214.0,222.0 215.4,222.5 216.8,223.1 218.2,223.6 219.6,224.1 221.0,224.6 222.4,225.1 223.8,225.6 225.2,226.1 226.6,226.6 228.0,227.1 229.4,227.6 230.8,228.0 232.2,228.5 233.6,228.9 235.0,229.4 236.4,229.8 237.8,230.3 239.2,230.7 240.6,231.1 242.0,231.5 243.4,231.9 244.8,232.3 246.2,232.7 247.6,233.1 249.0,233.5 250.4,233.9 251.8,234.3 253.2,234.6 254.6,235.0 256.0,235.3 257.4,235.7 258.8,236.0 260.2,236.4 261.6,236.7 263.0,237.1 264.4,237.4 265.8,237.7 267.2,238.0 268.6,238.3 270.0,238.7 271.4,239.0 272.8,239.3 274.2,239.6 275.6,239.9 277.0,240.1 278.4,240.4 279.8,240.7 281.2,241.0 282.6,241.3 284.0,241.5 285.4,241.8 286.8,242.1 288.2,242.3 289.6,242.6 291.0,242.8 292.4,243.1 293.8,243.3 295.2,243.5 296.6,243.8 298.0,244.0 299.4,244.2 300.8,244.5 302.2,244.7 303.6,244.9 305.0,245.1 306.4,245.3 307.8,245.5 309.2,245.8 310.6,246.0 312.0,246.2 313.4,246.4 314.8,246.6 316.2,246.7 317.6,246.9 319.0,247.1 320.4,247.3 321.8,247.5 323.2,247.7 324.6,247.8 326.0,248.0 327.4,248.2 328.8,248.4 330.2,248.5 331.6,248.7 333.0,248.9 334.4,249.0 335.8,249.2 337.2,249.3 338.6,249.5 340.0,249.6 341.4,249.8 342.8,249.9 344.2,250.1 345.6,250.2 347.0,250.4 348.4,250.5 349.8,250.6 351.2,250.8 352.6,250.9 354.0,251.0 355.4,251.2 356.8,251.3 358.2,251.4 359.6,251.5 361.0,251.7 362.4,251.8 363.8,251.9 365.2,252.0 366.6,252.1 368.0,252.2 369.4,252.3 370.8,252.5 372.2,252.6 373.6,252.7 375.0,252.8 376.4,252.9 377.8,253.0 379.2,253.1 380.6,253.2 382.0,253.3\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"66.4\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 40 · 0,5ˣ</text></svg></span></li><li><p class=\"facit-rubrik\">Läs av x-koordinaten för skärningspunkten</p><div class=\"facit-matte\">\\[x=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[40\\cdot0{,}5^2=40\\cdot0{,}25=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
+    "familj": "Lösa exponentialekvationer digitalt eller grafiskt",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Leta upp höjden 10 på y-axeln. Vid vilket x har grafen den höjden?</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1240",
+    "kap": 2,
+    "omr": "exponentialekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(7^x=1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla tal utom 0 blir 1 med exponenten 0: \\(a^0=1\\)</p><div class=\"facit-matte\">\\[7^0=1\\quad\\Rightarrow\\quad x=0\\]</div></li><li><p class=\"facit-rubrik\">Det finns ingen annan lösning</p><p>För positiva \\(x\\) är \\(7^x\\) större än 1, och för negativa \\(x\\) är \\(7^x\\) mindre än 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\)</p></div>",
+    "familj": "Lösa exponentialekvationer algebraiskt",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken exponent ger alltid värdet 1, oavsett bas?</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1241",
+    "kap": 2,
+    "omr": "exponentialekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett sparkapital på 2 000 kr ökar med 3 % per år. Lisa vill veta efter hur många år kapitalet har vuxit till 3 000 kr.</p><p>Vilken ekvation ska hon lösa?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn vid en ökning med 3 %</p><div class=\"facit-matte\">\\[1+0{,}03=1{,}03\\]</div></li><li><p class=\"facit-rubrik\">Exponentialmodell: \\(y=C\\cdot a^x\\)</p><p>Startvärdet \\(C\\) är 2 000 kr, och kapitalet multipliceras med \\(a=1{,}03\\) varje år. Efter \\(x\\) år ska kapitalet vara 3 000 kr.</p><div class=\"facit-matte\">\\[2000\\cdot1{,}03^x=3000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2000\\cdot1{,}03^x=3000\\)</p></div>",
+    "familj": "Tillämpade exponentialekvationer",
+    "formaga": [
+      "modellering",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(2000\\cdot1{,}03^x=3000\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(2000\\cdot1{,}03^x=3000\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(2000\\cdot0{,}03^x=3000\\)",
+        "ratt": false,
+        "kommentar": "0,03 är bara ökningen. Förändringsfaktorn är 1 + 0,03 = 1,03."
+      },
+      {
+        "txt": "\\(2000\\cdot1{,}3^x=3000\\)",
+        "ratt": false,
+        "kommentar": "Faktorn 1,3 betyder en ökning med 30 % per år, inte 3 %."
+      },
+      {
+        "txt": "\\(2000+1{,}03x=3000\\)",
+        "ratt": false,
+        "kommentar": "Här läggs ett lika stort belopp till varje år. Vid en ökning med 3 % per år multipliceras kapitalet med 1,03 varje år."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Med vilket tal multipliceras kapitalet varje år när det ökar med 3 %?</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1242",
+    "kap": 2,
+    "omr": "exponentialekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(4^x=2^{x+3}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 4 som en potens av 2 och använd \\((a^m)^n=a^{mn}\\)</p><div class=\"facit-matte\">\\[4^x=\\left(2^2\\right)^x=2^{2x}\\]</div></li><li><p class=\"facit-rubrik\">Samma bas: \\(2^{2x}=2^{x+3}\\) ger samma exponent</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x=x+3\\\\&x=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[4^3=64\\quad\\text{och}\\quad2^{3+3}=2^6=64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "familj": "Lösa exponentialekvationer algebraiskt",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv vänsterledet med basen 2. Vad blir \\((2^2)^x\\)?</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1243",
+    "kap": 2,
+    "omr": "exponentialekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(9^x=3\\).</p>",
+    "kgInstruktion": "Svara exakt.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3 är kvadratroten ur 9, och \\(\\sqrt{a}=a^{1/2}\\)</p><div class=\"facit-matte\">\\[3=\\sqrt9=9^{1/2}\\]</div></li><li><p class=\"facit-rubrik\">Samma bas: \\(9^x=9^{1/2}\\) ger samma exponent</p><div class=\"facit-matte\">\\[x=\\frac12=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[9^{0{,}5}=\\sqrt9=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\tfrac12=0{,}5\\)</p></div>",
+    "familj": "Lösa exponentialekvationer algebraiskt",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken potens av 9 är 3? Tänk på vad roten ur 9 är.</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1244",
+    "kap": 2,
+    "omr": "exponentialekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Tabellen visar hur ett sparkapital växer. Räntan är lika många procent varje år.</p><table class=\"data\" style=\"width:100%;max-width:420px\"><thead><tr><th scope=\"col\">År</th><th scope=\"col\">0</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th></tr></thead><tbody><tr><td style=\"white-space:nowrap;text-align:right\">Kapital (kr)</td><td style=\"white-space:nowrap;text-align:right\">5 000</td><td style=\"white-space:nowrap;text-align:right\">5 250</td><td style=\"white-space:nowrap;text-align:right\">5 512,50</td><td style=\"white-space:nowrap;text-align:right\">5 788,13</td></tr></tbody></table><p>Efter hur många hela år har kapitalet för första gången vuxit till mer än 8 000 kr?</p>",
+    "kgInstruktion": "Svara med ett heltal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn: dela ett år med året före</p><div class=\"facit-matte\">\\[\\frac{5250}{5000}=1{,}05\\]</div></li><li><p class=\"facit-rubrik\">Modell \\(K(x)=5000\\cdot1{,}05^x\\) och ekvation för 8 000 kr</p><div class=\"facit-matte\">\\[5000\\cdot1{,}05^x=8000\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen i GeoGebra</p><p>Skriv till exempel <code>NLös(5000*1.05^x=8000)</code>. Det ger \\(x\\approx9{,}63\\).</p></li><li><p class=\"facit-rubrik\">Räntan läggs till vid varje årsskifte: pröva hela år</p><div class=\"facit-matte\">\\[\\begin{aligned}&K(9)=5000\\cdot1{,}05^9\\approx7\\,757\\text{ kr}\\\\&K(10)=5000\\cdot1{,}05^{10}\\approx8\\,144\\text{ kr}\\end{aligned}\\]</div><p>Efter 9 år är kapitalet fortfarande under 8 000 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 10 år.</p></div>",
+    "familj": "Tillämpade exponentialekvationer",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "år",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först med vilken faktor kapitalet ökar varje år. Ställ sedan upp en ekvation.</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1245",
+    "kap": 2,
+    "omr": "exponentialekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett solfilter släpper igenom 70 % av ljuset som träffar det. Flera likadana filter läggs på varandra.</p><p>Hur många filter behövs för att högst 20 % av ljuset ska komma igenom?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje filter multiplicerar ljuset med 0,70: efter \\(n\\) filter återstår \\(0{,}7^n\\)</p><div class=\"facit-matte\">\\[\\text{andel efter }n\\text{ filter}=0{,}7^n\\]</div></li><li><p class=\"facit-rubrik\">Ekvation för gränsen 20 % = 0,2</p><div class=\"facit-matte\">\\[0{,}7^n=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen i GeoGebra</p><p><code>NLös(0.7^n=0.2)</code> ger \\(n\\approx4{,}51\\).</p></li><li><p class=\"facit-rubrik\">Antalet filter är ett heltal: pröva 4 och 5</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}7^4\\approx0{,}240=24{,}0\\ \\%\\\\&0{,}7^5\\approx0{,}168=16{,}8\\ \\%\\end{aligned}\\]</div><p>Med 4 filter kommer för mycket ljus igenom. Med 5 filter är det under 20 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 filter.</p></div>",
+    "familj": "Tillämpade exponentialekvationer",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur stor andel av ljuset kommer igenom två filter? Skriv en ekvation för n filter.</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1246",
+    "kap": 2,
+    "omr": "exponentialekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett papper är 0,1 mm tjockt. Varje gång papperet viks på mitten blir det dubbelt så tjockt.</p><p>Hur många gånger skulle man behöva vika papperet för att det ska bli tjockare än 1 m?</p>",
+    "kgInstruktion": "Svara med ett heltal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna i samma enhet</p><div class=\"facit-matte\">\\[1\\text{ m}=1\\,000\\text{ mm}\\]</div></li><li><p class=\"facit-rubrik\">Tjockleken efter \\(n\\) vikningar: \\(0{,}1\\cdot2^n\\) mm</p><div class=\"facit-matte\">\\[0{,}1\\cdot2^n=1000\\quad\\Rightarrow\\quad2^n=10\\,000\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen i GeoGebra</p><p><code>NLös(2^n=10000)</code> ger \\(n\\approx13{,}29\\).</p></li><li><p class=\"facit-rubrik\">Antalet vikningar är ett heltal: pröva 13 och 14</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}1\\cdot2^{13}=819{,}2\\text{ mm}\\\\&0{,}1\\cdot2^{14}=1\\,638{,}4\\text{ mm}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 gånger.</p></div>",
+    "familj": "Tillämpade exponentialekvationer",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 14,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna i millimeter. Hur tjockt är papperet efter n vikningar?</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1247",
+    "kap": 2,
+    "omr": "exponentialekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Mängden av ett läkemedel i kroppen halveras var sjätte timme. En patient får en dos på 400 mg.</p><p>Hur lång tid tar det innan 30 mg återstår?</p>",
+    "kgInstruktion": "Avrunda till en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn per timme: sex timmar ger faktorn 0,5</p><div class=\"facit-matte\">\\[a^6=0{,}5\\quad\\Rightarrow\\quad a=0{,}5^{1/6}\\approx0{,}8909\\]</div></li><li><p class=\"facit-rubrik\">Modell \\(M(t)=400\\cdot a^t\\) och ekvation för 30 mg</p><div class=\"facit-matte\">\\[400\\cdot0{,}8909^t=30\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen i GeoGebra</p><p><code>NLös(400*0.5^(t/6)=30)</code> ger \\(t\\approx22{,}4\\). Med exakt \\(a=0{,}5^{1/6}\\) blir \\(0{,}8909^t\\) samma sak som \\(0{,}5^{t/6}\\).</p></li><li><p class=\"facit-rubrik\">Rimlighet: räkna halveringar</p><p>Efter 18 timmar (tre halveringar) återstår 50 mg och efter 24 timmar 25 mg. 30 mg ligger mellan, närmare 24 timmar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter \\(22{,}4\\) timmar.</p></div>",
+    "familj": "Tillämpade exponentialekvationer",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 22.4,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "h",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först förändringsfaktorn per timme: vilket tal ger 0,5 när det multipliceras med sig självt sex gånger?</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1248",
+    "kap": 2,
+    "omr": "exponentialekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Lös ekvationen \\(2\\cdot3^x=3\\cdot2^x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla potenserna med \\(x\\) i ena ledet: dela båda leden med \\(2\\cdot2^x\\)</p><div class=\"facit-matte\">\\[\\frac{3^x}{2^x}=\\frac32\\]</div></li><li><p class=\"facit-rubrik\">Potenslagen \\(\\dfrac{a^x}{b^x}=\\left(\\dfrac ab\\right)^x\\)</p><div class=\"facit-matte\">\\[\\left(\\frac32\\right)^x=\\left(\\frac32\\right)^1\\]</div></li><li><p class=\"facit-rubrik\">Samma bas ger samma exponent</p><div class=\"facit-matte\">\\[x=1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[2\\cdot3^1=6\\quad\\text{och}\\quad3\\cdot2^1=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\)</p></div>",
+    "familj": "Lösa exponentialekvationer algebraiskt",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Samla alla potenser med x i ena ledet och talen utan x i det andra.</p>",
+    "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "2.1249",
+    "kap": 2,
+    "omr": "exponentialekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Figuren visar grafen till en exponentialfunktion \\(f(x)=C\\cdot a^x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 320\" width=\"380\" height=\"320\" role=\"img\" aria-label=\"Grafen till en exponentialfunktion genom punkterna (0, 3) och (2, 12)\" style=\"max-width:100%;height:auto\"><title>Grafen till en exponentialfunktion genom punkterna (0, 3) och (2, 12)</title><rect width=\"380\" height=\"320\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"136.3\" y1=\"280.0\" x2=\"136.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"226.6\" y1=\"280.0\" x2=\"226.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"316.9\" y1=\"280.0\" x2=\"316.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"362.0\" y2=\"280.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"256.2\" x2=\"362.0\" y2=\"256.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"232.4\" x2=\"362.0\" y2=\"232.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"208.5\" x2=\"362.0\" y2=\"208.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"184.7\" x2=\"362.0\" y2=\"184.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"160.9\" x2=\"362.0\" y2=\"160.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"137.1\" x2=\"362.0\" y2=\"137.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"113.3\" x2=\"362.0\" y2=\"113.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"89.5\" x2=\"362.0\" y2=\"89.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"65.6\" x2=\"362.0\" y2=\"65.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"41.8\" x2=\"362.0\" y2=\"41.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"363.0\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,280.0 363.0,284.1 363.0,275.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"276.0\" x2=\"46.0\" y2=\"284.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"136.3\" y1=\"276.0\" x2=\"136.3\" y2=\"284.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"136.3\" y=\"298.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"226.6\" y1=\"276.0\" x2=\"226.6\" y2=\"284.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"226.6\" y=\"298.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"316.9\" y1=\"276.0\" x2=\"316.9\" y2=\"284.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"316.9\" y=\"298.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"42.0\" y1=\"280.0\" x2=\"50.0\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"256.2\" x2=\"50.0\" y2=\"256.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"260.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"42.0\" y1=\"232.4\" x2=\"50.0\" y2=\"232.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"236.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"42.0\" y1=\"208.5\" x2=\"50.0\" y2=\"208.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"213.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9</text><line x1=\"42.0\" y1=\"184.7\" x2=\"50.0\" y2=\"184.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"189.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><line x1=\"42.0\" y1=\"160.9\" x2=\"50.0\" y2=\"160.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"165.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><line x1=\"42.0\" y1=\"137.1\" x2=\"50.0\" y2=\"137.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"141.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">18</text><line x1=\"42.0\" y1=\"113.3\" x2=\"50.0\" y2=\"113.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"117.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">21</text><line x1=\"42.0\" y1=\"89.5\" x2=\"50.0\" y2=\"89.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"94.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">24</text><line x1=\"42.0\" y1=\"65.6\" x2=\"50.0\" y2=\"65.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"70.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">27</text><line x1=\"42.0\" y1=\"41.8\" x2=\"50.0\" y2=\"41.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"46.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><text x=\"370.0\" y=\"271.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,256.2 47.3,255.9 48.6,255.7 50.0,255.4 51.3,255.2 52.6,254.9 53.9,254.7 55.2,254.4 56.5,254.2 57.9,253.9 59.2,253.6 60.5,253.4 61.8,253.1 63.1,252.8 64.4,252.6 65.8,252.3 67.1,252.0 68.4,251.7 69.7,251.4 71.0,251.1 72.3,250.8 73.7,250.5 75.0,250.2 76.3,249.9 77.6,249.6 78.9,249.3 80.2,249.0 81.6,248.7 82.9,248.4 84.2,248.1 85.5,247.7 86.8,247.4 88.1,247.1 89.5,246.8 90.8,246.4 92.1,246.1 93.4,245.7 94.7,245.4 96.0,245.0 97.3,244.7 98.7,244.3 100.0,244.0 101.3,243.6 102.6,243.2 103.9,242.8 105.2,242.5 106.6,242.1 107.9,241.7 109.2,241.3 110.5,240.9 111.8,240.5 113.1,240.1 114.5,239.7 115.8,239.3 117.1,238.9 118.4,238.5 119.7,238.0 121.1,237.6 122.4,237.2 123.7,236.8 125.0,236.3 126.3,235.9 127.6,235.4 128.9,235.0 130.3,234.5 131.6,234.1 132.9,233.6 134.2,233.1 135.5,232.6 136.9,232.2 138.2,231.7 139.5,231.2 140.8,230.7 142.1,230.2 143.4,229.7 144.8,229.2 146.1,228.6 147.4,228.1 148.7,227.6 150.0,227.1 151.3,226.5 152.6,226.0 154.0,225.4 155.3,224.9 156.6,224.3 157.9,223.8 159.2,223.2 160.6,222.6 161.9,222.0 163.2,221.4 164.5,220.8 165.8,220.2 167.1,219.6 168.4,219.0 169.8,218.4 171.1,217.8 172.4,217.1 173.7,216.5 175.0,215.9 176.4,215.2 177.7,214.5 179.0,213.9 180.3,213.2 181.6,212.5 182.9,211.8 184.2,211.2 185.6,210.5 186.9,209.8 188.2,209.0 189.5,208.3 190.8,207.6 192.1,206.9 193.5,206.1 194.8,205.4 196.1,204.6 197.4,203.8 198.7,203.1 200.0,202.3 201.4,201.5 202.7,200.7 204.0,199.9 205.3,199.1 206.6,198.2 207.9,197.4 209.3,196.6 210.6,195.7 211.9,194.9 213.2,194.0 214.5,193.1 215.8,192.3 217.2,191.4 218.5,190.5 219.8,189.6 221.1,188.6 222.4,187.7 223.8,186.8 225.1,185.8 226.4,184.9 227.7,183.9 229.0,182.9 230.3,181.9 231.7,180.9 233.0,179.9 234.3,178.9 235.6,177.9 236.9,176.9 238.2,175.8 239.5,174.7 240.9,173.7 242.2,172.6 243.5,171.5 244.8,170.4 246.1,169.3 247.5,168.2 248.8,167.0 250.1,165.9 251.4,164.7 252.7,163.5 254.0,162.4 255.3,161.2 256.7,160.0 258.0,158.7 259.3,157.5 260.6,156.3 261.9,155.0 263.2,153.7 264.6,152.5 265.9,151.2 267.2,149.9 268.5,148.5 269.8,147.2 271.1,145.8 272.5,144.5 273.8,143.1 275.1,141.7 276.4,140.3 277.7,138.9 279.0,137.5 280.4,136.0 281.7,134.5 283.0,133.1 284.3,131.6 285.6,130.1 287.0,128.5 288.3,127.0 289.6,125.5 290.9,123.9 292.2,122.3 293.5,120.7 294.9,119.1 296.2,117.4 297.5,115.8 298.8,114.1 300.1,112.4 301.4,110.7 302.8,109.0 304.1,107.3 305.4,105.5 306.7,103.7 308.0,102.0 309.3,100.1 310.7,98.3 312.0,96.5 313.3,94.6 314.6,92.7 315.9,90.8 317.2,88.9 318.5,87.0 319.9,85.0 321.2,83.0 322.5,81.0 323.8,79.0 325.1,77.0 326.5,74.9 327.8,72.8 329.1,70.7 330.4,68.6 331.7,66.4 333.0,64.3 334.3,62.1 335.7,59.9 337.0,57.6 338.3,55.4 339.6,53.1 340.9,50.8 342.2,48.4 343.6,46.1 344.9,43.7 346.2,41.3 347.5,38.9 348.8,36.4 350.2,34.0 351.5,31.5 352.8,28.9 354.1,26.4 355.4,23.8 356.7,21.2 358.0,18.6\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"46.0\" cy=\"256.2\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"248.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(0, 3)</text><circle cx=\"226.6\" cy=\"184.7\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"236.6\" y=\"190.7\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(2, 12)</text><text x=\"244.6\" y=\"81.5\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text></svg></span><p>Lös ekvationen \\(f(x)=96\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet \\(C\\) är funktionens värde där \\(x=0\\)</p><div class=\"facit-matte\">\\[f(0)=C\\cdot a^0=C=3\\]</div></li><li><p class=\"facit-rubrik\">Förändringsfaktorn \\(a\\) ur punkten \\((2,\\,12)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3\\cdot a^2=12\\\\&a^2=4\\\\&a=2\\quad(a\\gt 0)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(3\\cdot2^x=96\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2^x=32=2^5\\\\&x=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[f(5)=3\\cdot2^5=96\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+    "familj": "Lösa exponentialekvationer algebraiskt",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Läs av C där grafen skär y-axeln. Använd sedan punkten (2, 12) för att bestämma a.</p>",
+    "tillagd": "påfyllnad 2026-12-07"
   }
 ];

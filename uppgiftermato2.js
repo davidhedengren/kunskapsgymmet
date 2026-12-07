@@ -114701,5 +114701,395 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vad är derivatan av \\(\\cos x\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.725",
+    "kap": 5,
+    "omr": "komplexa_vektorer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "multiplikation med −1 i talplanet",
+    "t": "<p>Vad händer med en punkt i det komplexa talplanet när talet multipliceras med \\(-1\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ett allmänt tal med \\(-1\\)</p><div class=\"facit-matte\">\\[-1\\cdot(a+bi)=-a-bi\\]</div></li><li><p class=\"facit-rubrik\">Tolka i talplanet</p><p>Punkten \\((a,\\ b)\\) hamnar i \\((-a,\\ -b)\\), lika långt från origo men på motsatt sida.</p><p>Det är en vridning \\(180^\\circ\\) kring origo. Till exempel blir \\(2+3i\\) talet \\(-2-3i\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Multiplikation med \\(-1\\) vrider punkten \\(180^\\circ\\) kring origo.</p></div>",
+    "familj": "Komplexa tal som punkter och vektorer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Punkten vrids \\(180^\\circ\\) kring origo.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Punkten vrids \\(180^\\circ\\) kring origo.",
+        "ratt": true,
+        "kommentar": "\\(-(a+bi)=-a-bi\\). Både realdelen och imaginärdelen byter tecken, och pilen pekar åt motsatt håll."
+      },
+      {
+        "txt": "Punkten speglas i den reella axeln.",
+        "ratt": false,
+        "kommentar": "Spegling i den reella axeln ger \\(a-bi\\). Där byter bara imaginärdelen tecken."
+      },
+      {
+        "txt": "Punkten speglas i den imaginära axeln.",
+        "ratt": false,
+        "kommentar": "Spegling i den imaginära axeln ger \\(-a+bi\\). Där byter bara realdelen tecken."
+      },
+      {
+        "txt": "Punkten flyttas ett steg åt vänster.",
+        "ratt": false,
+        "kommentar": "Ett steg åt vänster är att addera \\(-1\\), inte att multiplicera med \\(-1\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med realdelen och imaginärdelen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.726",
+    "kap": 5,
+    "omr": "komplexa_vektorer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vridning 90° medurs",
+    "t": "<p>Figuren visar talet \\(z=3+i\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 288\" role=\"img\" aria-label=\"Det komplexa talplanet med rutnät. En blå pil går från origo till talet z = 3 + i.\" style=\"width:100%;max-width:300px\"><rect x=\"1\" y=\"1\" width=\"298\" height=\"286\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"40.0\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"142.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−2</text><line x1=\"73.4\" y1=\"24.0\" x2=\"73.4\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"73.4\" y=\"142.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"140.3\" y1=\"24.0\" x2=\"140.3\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"140.3\" y=\"142.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"173.7\" y1=\"24.0\" x2=\"173.7\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"173.7\" y=\"142.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"207.1\" y1=\"24.0\" x2=\"207.1\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"207.1\" y=\"142.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"240.6\" y1=\"24.0\" x2=\"240.6\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"240.6\" y=\"142.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"274.0\" y1=\"24.0\" x2=\"274.0\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"274.0\" y=\"142.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"40.0\" y1=\"258.0\" x2=\"274.0\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"100.9\" y=\"262.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−4i</text><line x1=\"40.0\" y1=\"224.6\" x2=\"274.0\" y2=\"224.6\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"100.9\" y=\"228.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−3i</text><line x1=\"40.0\" y1=\"191.1\" x2=\"274.0\" y2=\"191.1\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"100.9\" y=\"195.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2i</text><line x1=\"40.0\" y1=\"157.7\" x2=\"274.0\" y2=\"157.7\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"100.9\" y=\"161.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−i</text><line x1=\"40.0\" y1=\"90.9\" x2=\"274.0\" y2=\"90.9\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"100.9\" y=\"94.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">i</text><line x1=\"40.0\" y1=\"57.4\" x2=\"274.0\" y2=\"57.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"100.9\" y=\"61.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2i</text><line x1=\"40.0\" y1=\"24.0\" x2=\"274.0\" y2=\"24.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"100.9\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3i</text><line x1=\"40.0\" y1=\"124.3\" x2=\"282.0\" y2=\"124.3\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"278.0\" y=\"116.3\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"106.9\" y1=\"262.0\" x2=\"106.9\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"114.9\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><line x1=\"106.9\" y1=\"124.3\" x2=\"207.1\" y2=\"90.9\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M199.6 97.5 L207.1 90.9 L197.2 90.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\"/><circle cx=\"207.1\" cy=\"90.9\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"215.1\" y=\"82.9\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">z</text></svg></span><p>Pilen till \\(z\\) vrids \\(90^\\circ\\) medurs kring origo. Vilket tal pekar den på då?</p>",
+    "kgInstruktion": "Skriv svaret på formen a + bi.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vridning \\(90^\\circ\\) moturs är multiplikation med \\(i\\), och medurs är multiplikation med \\(-i\\)</p><div class=\"facit-matte\">\\[w=-i\\cdot z=-i(3+i)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[-i(3+i)=-3i-i^2=-3i+1=1-3i\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(z\\) ligger i första kvadranten, och efter en kvarts varv medurs hamnar pilen i fjärde kvadranten. Längden är densamma: \\(|1-3i|=\\sqrt{10}=|3+i|\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pilen pekar på \\(1-3i\\).</p></div>",
+    "familj": "Räkna med komplexa tal som vektorer",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "1-3i",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket tal multiplicerar man med för att vrida \\(90^\\circ\\) moturs? Och medurs?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.727",
+    "kap": 5,
+    "omr": "komplexa_vektorer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "segelbåt i ström",
+    "t": "<p>Lova seglar från hamnen, som ligger i origo, till en ö som ligger i \\(5+2i\\) (enhet: km). Under turen flyttar strömmen båten \\(2-i\\).</p><p>Vilken förflyttning måste båten göra själv för att komma till ön?</p>",
+    "kgInstruktion": "Skriv svaret på formen a + bi.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addition av vektorer: \\((a+bi)+(c+di)=(a+c)+(b+d)i\\)</p><p>Båtens egen förflyttning \\(z\\) och strömmens förflyttning läggs efter varandra och ska sluta i ön.</p><div class=\"facit-matte\">\\[z+(2-i)=5+2i\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(z\\)</p><div class=\"facit-matte\">\\[z=(5+2i)-(2-i)=3+3i\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[(3+3i)+(2-i)=5+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båten måste själv förflytta sig \\(3+3i\\) km.</p></div>",
+    "familj": "Räkna med komplexa tal som vektorer",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "3+3i",
+    "tolerans": null,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Båtens förflyttning plus strömmens förflyttning ska ge ön.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.728",
+    "kap": 5,
+    "omr": "komplexa_vektorer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "samma avstånd till origo som 3 + 4i",
+    "t": "<p>Vilka av talen ligger lika långt från origo som \\(3+4i\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolutbelopp: \\(|a+bi|=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[|3+4i|=\\sqrt{3^2+4^2}=\\sqrt{25}=5\\]</div></li><li><p class=\"facit-rubrik\">Beräkna absolutbeloppet för varje alternativ</p><div class=\"facit-matte\">\\[|5i|=5,\\qquad |-4+3i|=\\sqrt{16+9}=5\\]</div><div class=\"facit-matte\">\\[|1+7i|=\\sqrt{50},\\qquad |3+3i|=\\sqrt{18}\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>\\(5i\\) och \\(-4+3i\\) ligger på cirkeln med radien 5 kring origo, precis som \\(3+4i\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5i\\) och \\(-4+3i\\).</p></div>",
+    "familj": "Komplexa tal som punkter och vektorer",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(5i\\)",
+        "ratt": true,
+        "kommentar": "\\(|5i|=5\\), samma som \\(|3+4i|=5\\)."
+      },
+      {
+        "txt": "\\(-4+3i\\)",
+        "ratt": true,
+        "kommentar": "\\(|-4+3i|=\\sqrt{16+9}=5\\)."
+      },
+      {
+        "txt": "\\(1+7i\\)",
+        "ratt": false,
+        "kommentar": "\\(|1+7i|=\\sqrt{1+49}=\\sqrt{50}\\approx7{,}1\\). Summan \\(1+7=3+4\\) säger inget om avståndet."
+      },
+      {
+        "txt": "\\(3+3i\\)",
+        "ratt": false,
+        "kommentar": "\\(|3+3i|=\\sqrt{18}\\approx4{,}2\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Avståndet till origo är absolutbeloppet.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.729",
+    "kap": 5,
+    "omr": "komplexa_vektorer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "skillnaden z − w i en figur",
+    "t": "<p>Figuren visar talen \\(z\\) och \\(w\\) som pilar i det komplexa talplanet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 266\" role=\"img\" aria-label=\"Det komplexa talplanet med rutnät. En blå pil går från origo till z = 4 + i och en röd pil från origo till w = 1 + 3i.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"264\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"40.0\" y2=\"236.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"211.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"124.7\" y1=\"24.0\" x2=\"124.7\" y2=\"236.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"124.7\" y=\"211.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"167.0\" y1=\"24.0\" x2=\"167.0\" y2=\"236.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"167.0\" y=\"211.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"209.3\" y1=\"24.0\" x2=\"209.3\" y2=\"236.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"209.3\" y=\"211.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"251.7\" y1=\"24.0\" x2=\"251.7\" y2=\"236.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"251.7\" y=\"211.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"294.0\" y1=\"24.0\" x2=\"294.0\" y2=\"236.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"294.0\" y=\"211.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"40.0\" y1=\"236.0\" x2=\"294.0\" y2=\"236.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"76.3\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−i</text><line x1=\"40.0\" y1=\"151.2\" x2=\"294.0\" y2=\"151.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"76.3\" y=\"155.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">i</text><line x1=\"40.0\" y1=\"108.8\" x2=\"294.0\" y2=\"108.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"76.3\" y=\"112.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2i</text><line x1=\"40.0\" y1=\"66.4\" x2=\"294.0\" y2=\"66.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"76.3\" y=\"70.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3i</text><line x1=\"40.0\" y1=\"24.0\" x2=\"294.0\" y2=\"24.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"76.3\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4i</text><line x1=\"40.0\" y1=\"193.6\" x2=\"302.0\" y2=\"193.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"298.0\" y=\"185.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"82.3\" y1=\"240.0\" x2=\"82.3\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"90.3\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><line x1=\"82.3\" y1=\"193.6\" x2=\"251.7\" y2=\"151.2\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M243.7 157.2 L251.7 151.2 L241.8 149.7\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\"/><line x1=\"82.3\" y1=\"193.6\" x2=\"124.7\" y2=\"66.4\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M125.5 76.4 L124.7 66.4 L118.1 73.9\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.6\"/><circle cx=\"251.7\" cy=\"151.2\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"259.7\" y=\"143.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">z</text><circle cx=\"124.7\" cy=\"66.4\" r=\"4.5\" fill=\"#c8372d\"/><text x=\"132.7\" y=\"58.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">w</text></svg></span><p>Bestäm \\(z-w\\).</p>",
+    "kgInstruktion": "Skriv svaret på formen a + bi.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av talen i figuren</p><div class=\"facit-matte\">\\[z=4+i,\\qquad w=1+3i\\]</div></li><li><p class=\"facit-rubrik\">Subtraktion av vektorer: \\((a+bi)-(c+di)=(a-c)+(b-d)i\\)</p><div class=\"facit-matte\">\\[z-w=(4-1)+(1-3)i=3-2i\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>\\(z-w\\) är pilen från spetsen av \\(w\\) till spetsen av \\(z\\): 3 steg åt höger och 2 steg nedåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z-w=3-2i\\).</p></div>",
+    "familj": "Räkna med komplexa tal som vektorer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "3-2i",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Läs av \\(z\\) och \\(w\\). Subtrahera realdelarna för sig och imaginärdelarna för sig.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.730",
+    "kap": 5,
+    "omr": "komplexa_vektorer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "halvvägs till z",
+    "t": "<p>Talet är \\(z=2+4i\\).</p><p>Vilket tal ligger mitt på sträckan från origo till \\(z\\)?</p>",
+    "kgInstruktion": "Skriv svaret på formen a + bi.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva vektorn: multiplicera med \\(\\frac12\\)</p><p>En pil som är hälften så lång och pekar åt samma håll är \\(\\frac12z\\).</p></li><li><p class=\"facit-rubrik\">Beräkna</p><div class=\"facit-matte\">\\[\\frac12(2+4i)=1+2i\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[|1+2i|=\\sqrt5,\\qquad |2+4i|=\\sqrt{20}=2\\sqrt5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mittpunkten är \\(1+2i\\).</p></div>",
+    "familj": "Räkna med komplexa tal som vektorer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "1+2i",
+    "tolerans": null,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad blir pilen om den görs hälften så lång?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.731",
+    "kap": 5,
+    "omr": "komplexa_vektorer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fjärde hörnet i en kvadrat",
+    "t": "<p>En kvadrat har ett hörn i origo och två hörn i \\(z=3+i\\) och \\(iz\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 255\" role=\"img\" aria-label=\"Det komplexa talplanet med rutnät. Två sidor av en kvadrat är ritade: från origo till z = 3 + i och från origo till iz = −1 + 3i. Det fjärde hörnet är inte utritat.\" style=\"width:100%;max-width:300px\"><rect x=\"1\" y=\"1\" width=\"298\" height=\"253\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"40.0\" y2=\"225.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"209.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−3</text><line x1=\"73.4\" y1=\"24.0\" x2=\"73.4\" y2=\"225.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"73.4\" y=\"209.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−2</text><line x1=\"106.9\" y1=\"24.0\" x2=\"106.9\" y2=\"225.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"106.9\" y=\"209.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"173.7\" y1=\"24.0\" x2=\"173.7\" y2=\"225.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"173.7\" y=\"209.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"207.1\" y1=\"24.0\" x2=\"207.1\" y2=\"225.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"207.1\" y=\"209.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"240.6\" y1=\"24.0\" x2=\"240.6\" y2=\"225.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"240.6\" y=\"209.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"274.0\" y1=\"24.0\" x2=\"274.0\" y2=\"225.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"274.0\" y=\"209.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"40.0\" y1=\"225.0\" x2=\"274.0\" y2=\"225.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"134.3\" y=\"229.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−i</text><line x1=\"40.0\" y1=\"91.0\" x2=\"274.0\" y2=\"91.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"134.3\" y=\"95.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3i</text><line x1=\"40.0\" y1=\"57.5\" x2=\"274.0\" y2=\"57.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"134.3\" y=\"61.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4i</text><line x1=\"40.0\" y1=\"24.0\" x2=\"274.0\" y2=\"24.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"134.3\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">5i</text><line x1=\"40.0\" y1=\"191.5\" x2=\"282.0\" y2=\"191.5\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"278.0\" y=\"183.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"140.3\" y1=\"229.0\" x2=\"140.3\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"148.3\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><line x1=\"140.3\" y1=\"191.5\" x2=\"240.6\" y2=\"158.0\" stroke=\"#2f6fca\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"140.3\" y1=\"191.5\" x2=\"106.9\" y2=\"91.0\" stroke=\"#2f6fca\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"140.3\" cy=\"191.5\" r=\"4.5\" fill=\"#172b3a\"/><text x=\"140.3\" y=\"191.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\"></text><circle cx=\"240.6\" cy=\"158.0\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"248.6\" y=\"172.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">z</text><circle cx=\"106.9\" cy=\"91.0\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"98.9\" y=\"85.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">iz</text></svg></span><p>Bestäm det fjärde hörnet.</p>",
+    "kgInstruktion": "Skriv svaret på formen a + bi.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(iz\\), som är \\(z\\) vridet \\(90^\\circ\\) moturs</p><div class=\"facit-matte\">\\[iz=i(3+i)=3i+i^2=-1+3i\\]</div></li><li><p class=\"facit-rubrik\">Addition av vektorer: \\((a+bi)+(c+di)=(a+c)+(b+d)i\\)</p><p>Det fjärde hörnet nås genom att gå längs \\(z\\) och sedan längs \\(iz\\).</p><div class=\"facit-matte\">\\[z+iz=(3+i)+(-1+3i)=2+4i\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Sidorna \\(z\\) och \\(iz\\) är lika långa, \\(\\sqrt{10}\\), och vinkelräta, så figuren är en kvadrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det fjärde hörnet är \\(2+4i\\).</p></div>",
+    "familj": "Räkna med komplexa tal som vektorer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "2+4i",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Lägg pilarna till \\(z\\) och \\(iz\\) efter varandra.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.732",
+    "kap": 5,
+    "omr": "komplexa_vektorer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "spelpjäsens drag i en tabell",
+    "t": "<p>En spelpjäs står i \\(1+i\\) i det komplexa talplanet. Tabellen visar hur den flyttas i tre drag.</p><table class=\"data\" style=\"width:100%;max-width:260px;text-align:center\"><thead><tr><th scope=\"col\">Drag</th><th scope=\"col\">Förflyttning</th></tr></thead><tbody><tr><td>1</td><td>\\(3+2i\\)</td></tr><tr><td>2</td><td>\\(-1+4i\\)</td></tr><tr><td>3</td><td>\\(-2-3i\\)</td></tr></tbody></table><p>Var står pjäsen efter de tre dragen?</p>",
+    "kgInstruktion": "Skriv svaret på formen a + bi.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addition av vektorer: \\((a+bi)+(c+di)=(a+c)+(b+d)i\\)</p><p>Förflyttningarna läggs till startpunkten, en i taget eller alla på en gång.</p></li><li><p class=\"facit-rubrik\">Summera dragen</p><div class=\"facit-matte\">\\[(3+2i)+(-1+4i)+(-2-3i)\\]</div><div class=\"facit-matte\">\\[=(3-1-2)+(2+4-3)i=0+3i=3i\\]</div></li><li><p class=\"facit-rubrik\">Lägg till startpunkten</p><div class=\"facit-matte\">\\[(1+i)+3i=1+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pjäsen står i \\(1+4i\\).</p></div>",
+    "familj": "Räkna med komplexa tal som vektorer",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "1+4i",
+    "tolerans": null,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Addera alla realdelar för sig och alla imaginärdelar för sig.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.733",
+    "kap": 5,
+    "omr": "komplexa_vektorer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "realdel 3 och absolutbelopp 5",
+    "t": "<p>Talet \\(z\\) har realdelen 3 och ligger på avståndet 5 från origo.</p><p>Vilka tal kan \\(z\\) vara?</p>",
+    "kgInstruktion": "Skriv svaret på formen a + bi.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(z=3+bi\\)</p><p>Realdelen är 3, och imaginärdelen \\(b\\) söks.</p></li><li><p class=\"facit-rubrik\">Absolutbelopp: \\(|a+bi|=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[\\sqrt{3^2+b^2}=5\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och lös ut \\(b\\)</p><div class=\"facit-matte\">\\[9+b^2=25\\]</div><div class=\"facit-matte\">\\[b^2=16\\ \\Rightarrow\\ b=\\pm4\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Den lodräta linjen \\(\\text{Re}\\,z=3\\) skär cirkeln med radien 5 i två punkter, en ovanför och en under den reella axeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=3+4i\\) eller \\(z=3-4i\\).</p></div>",
+    "familj": "Komplexa tal som punkter och vektorer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "uttryck",
+      "uttryck"
+    ],
+    "rättSvar": [
+      "3+4i",
+      "3-4i"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "z",
+      "z"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv \\(z=3+bi\\) och ställ upp absolutbeloppet.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.734",
+    "kap": 5,
+    "omr": "komplexa_vektorer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "pekar åt samma håll som 2 + i",
+    "t": "<p>Vilket tal har en pil som pekar åt samma håll som pilen till \\(2+i\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma riktning: ett positivt reellt tal gånger \\(2+i\\)</p><div class=\"facit-matte\">\\[t(2+i)=2t+ti,\\qquad t&gt;0\\]</div><p>Imaginärdelen ska alltså vara hälften av realdelen, och båda ska vara positiva.</p></li><li><p class=\"facit-rubrik\">Pröva alternativen</p><div class=\"facit-matte\">\\[4+2i=2(2+i)\\]</div><p>För \\(-2-i\\) är \\(t=-1\\), och för \\(1+2i\\) och \\(2+2i\\) finns inget \\(t\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+2i\\) pekar åt samma håll som \\(2+i\\).</p></div>",
+    "familj": "Komplexa tal som punkter och vektorer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(4+2i\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(4+2i\\)",
+        "ratt": true,
+        "kommentar": "\\(4+2i=2(2+i)\\). Pilen är dubbelt så lång och pekar åt samma håll."
+      },
+      {
+        "txt": "\\(-2-i\\)",
+        "ratt": false,
+        "kommentar": "\\(-2-i=-(2+i)\\). Pilen pekar åt motsatt håll."
+      },
+      {
+        "txt": "\\(1+2i\\)",
+        "ratt": false,
+        "kommentar": "Realdel och imaginärdel har bytt plats, så pilen lutar brantare."
+      },
+      {
+        "txt": "\\(2+2i\\)",
+        "ratt": false,
+        "kommentar": "\\(2+2i\\) är inte ett positivt tal gånger \\(2+i\\). Pilen lutar brantare."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka tal får man när \\(2+i\\) multipliceras med ett positivt tal?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

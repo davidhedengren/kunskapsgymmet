@@ -76539,7 +76539,6 @@ window.BANKMATO1 = [
     "kap": 3,
     "omr": "deriverbarhet",
     "kurs": [
-      "1b",
       "1c"
     ],
     "niva": "A",
@@ -99796,7 +99795,6 @@ window.BANKMATO1 = [
   "kap": 3,
   "omr": "deriverbarhet",
   "kurs": [
-    "1b",
     "1c"
   ],
   "niva": "E",
@@ -99927,7 +99925,6 @@ window.BANKMATO1 = [
   "kap": 3,
   "omr": "deriverbarhet",
   "kurs": [
-    "1b",
     "1c"
   ],
   "niva": "E",
@@ -110460,7 +110457,6 @@ window.BANKMATO1 = [
     "kap": 3,
     "omr": "deriverbarhet",
     "kurs": [
-      "1b",
       "1c"
     ],
     "familj": "Deriverbarhet i grafer, tabeller och tillämpningar",
@@ -110489,7 +110485,6 @@ window.BANKMATO1 = [
     "kap": 3,
     "omr": "deriverbarhet",
     "kurs": [
-      "1b",
       "1c"
     ],
     "familj": "Deriverbarhet i grafer, tabeller och tillämpningar",
@@ -110639,7 +110634,6 @@ window.BANKMATO1 = [
     "kap": 3,
     "omr": "deriverbarhet",
     "kurs": [
-      "1b",
       "1c"
     ],
     "familj": "Deriverbarhet i grafer, tabeller och tillämpningar",
@@ -120520,7 +120514,6 @@ window.BANKMATO1 = [
   "kap": 3,
   "omr": "deriverbarhet",
   "kurs": [
-    "1b",
     "1c"
   ],
   "niva": "C",
@@ -131782,7 +131775,6 @@ window.BANKMATO1 = [
     "kap": 3,
     "omr": "deriverbarhet",
     "kurs": [
-      "1b",
       "1c"
     ],
     "niva": "E",
@@ -138390,7 +138382,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(f(x)=4^x\\) uppfyller \\(f^{\\prime}(x)\\approx1{,}39\\cdot f(x)\\).</p><p>Hur stor är lutningen för tangenten till grafen där \\(x=0\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är \\(f^{\\prime}(0)\\approx1{,}39\\cdot f(0)\\)</p><div class=\"facit-matte\">\\[f(0)=4^0=1\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[f^{\\prime}(0)\\approx1{,}39\\cdot1=1{,}39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(1{,}39\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är \\(f^{\\prime}(0)\\approx1{,}39\\cdot f(0)\\)</p><div class=\"facit-matte\">\\[f(0)=4^0=1\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera 1,39 med \\(f(0)=1\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(0)\\approx1{,}39\\cdot1=1{,}39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(1{,}39\\).</p></div>",
     "familj": "Derivatan är proportionell mot funktionsvärdet",
     "formaga": [
       "procedur"

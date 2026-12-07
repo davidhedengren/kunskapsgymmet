@@ -115091,5 +115091,389 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vilka tal får man när \\(2+i\\) multipliceras med ett positivt tal?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.746",
+    "kap": 1,
+    "omr": "additionsformler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: vilket uttryck är sin(x + y)",
+    "t": "<p>Vilket uttryck är lika med \\(\\sin(x+y)\\) för alla \\(x\\) och \\(y\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsformeln för sinus: \\(\\sin(u+v)=\\sin u\\cos v+\\cos u\\sin v\\)</p><p>Med \\(u=x\\) och \\(v=y\\) blir \\(\\sin(x+y)=\\sin x\\cos y+\\cos x\\sin y\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=y=45^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin90^\\circ=1\\]</div><div class=\"facit-matte\">\\[\\sin45^\\circ\\cos45^\\circ+\\cos45^\\circ\\sin45^\\circ=\\tfrac12+\\tfrac12=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin(x+y)=\\sin x\\cos y+\\cos x\\sin y\\).</p></div>",
+    "familj": "Visa och förenkla med additionsformler",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(\\sin x\\cos y+\\cos x\\sin y\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(\\sin x\\cos y+\\cos x\\sin y\\)",
+        "ratt": true,
+        "kommentar": "Det är additionsformeln för sinus."
+      },
+      {
+        "txt": "\\(\\sin x+\\sin y\\)",
+        "ratt": false,
+        "kommentar": "Sinus kan inte delas upp så. För \\(x=y=90^\\circ\\) är \\(\\sin180^\\circ=0\\), men \\(\\sin90^\\circ+\\sin90^\\circ=2\\)."
+      },
+      {
+        "txt": "\\(\\cos x\\cos y+\\sin x\\sin y\\)",
+        "ratt": false,
+        "kommentar": "Det är \\(\\cos(x-y)\\)."
+      },
+      {
+        "txt": "\\(\\sin x\\cos y-\\cos x\\sin y\\)",
+        "ratt": false,
+        "kommentar": "Det är \\(\\sin(x-y)\\). För summan ska det vara plus."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Pröva gärna med \\(x=y=90^\\circ\\) för att utesluta alternativ.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.747",
+    "kap": 1,
+    "omr": "additionsformler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "sin(u + v) ur två trianglar",
+    "t": "<p>Figuren visar två rätvinkliga trianglar med vinklarna \\(u\\) och \\(v\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 200\" role=\"img\" aria-label=\"Två rätvinkliga trianglar. Den vänstra har vinkeln u, närliggande katet 4, motstående katet 3 och hypotenusan 5. Den högra har vinkeln v, närliggande katet 15, motstående katet 8 och hypotenusan 17.\" style=\"width:100%;max-width:350px\"><rect x=\"1\" y=\"1\" width=\"348\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"24,170 128,170 128.0,92.0\" fill=\"#eef4fc\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><path d=\"M117.0 170.0 L117.0 159.0 L128.0 159.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><path d=\"M50.0 170.0 A26 26 0 0 0 44.8 154.4\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"61.9\" y=\"162.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\">u</text><text x=\"76.0\" y=\"188.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">4</text><text x=\"138.2\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">3</text><text x=\"67.3\" y=\"124.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">5</text><polygon points=\"188,170 323,170 323.0,98.0\" fill=\"#eef4fc\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><path d=\"M312.0 170.0 L312.0 159.0 L323.0 159.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><path d=\"M214.0 170.0 A26 26 0 0 0 210.9 157.8\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"240.4\" y=\"161.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\">v</text><text x=\"255.5\" y=\"188.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">15</text><text x=\"333.2\" y=\"139.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">8</text><text x=\"247.7\" y=\"124.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">17</text></svg></span><p>Bestäm \\(\\sin(u+v)\\).</p>",
+    "kgInstruktion": "Svara exakt, till exempel som ett bråk.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av sinus och cosinus i trianglarna</p><p>Sinus är motstående katet genom hypotenusan, och cosinus är närliggande katet genom hypotenusan.</p><div class=\"facit-matte\">\\[\\sin u=\\frac35,\\quad \\cos u=\\frac45\\]</div><div class=\"facit-matte\">\\[\\sin v=\\frac{8}{17},\\quad \\cos v=\\frac{15}{17}\\]</div></li><li><p class=\"facit-rubrik\">Additionsformeln för sinus: \\(\\sin(u+v)=\\sin u\\cos v+\\cos u\\sin v\\)</p><div class=\"facit-matte\">\\[\\sin(u+v)=\\frac35\\cdot\\frac{15}{17}+\\frac45\\cdot\\frac{8}{17}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera och addera</p><div class=\"facit-matte\">\\[=\\frac{45}{85}+\\frac{32}{85}=\\frac{77}{85}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin(u+v)=\\frac{77}{85}\\).</p></div>",
+    "familj": "Använda additionsformler för sinus och cosinus",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "77/85",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Bestäm först \\(\\sin\\) och \\(\\cos\\) för båda vinklarna.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.748",
+    "kap": 1,
+    "omr": "additionsformler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "robotarm som vrids 45°",
+    "t": "<p>En robotarm är 10 dm lång och fäst i origo. Armen pekar först mot punkten \\((8,\\ 6)\\). Sedan vrids den \\(45^\\circ\\) moturs.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 288\" role=\"img\" aria-label=\"Robotarmen går från origo till punkten (8, 6), en sträcka på 10 dm. Vinkeln mellan armen och den positiva x-axeln är v. En streckad arm visar läget efter att armen vridits 45° moturs.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"286\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"157.2\" y1=\"24.0\" x2=\"157.2\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"157.2\" y=\"256.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"196.3\" y1=\"24.0\" x2=\"196.3\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"196.3\" y=\"256.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"235.4\" y1=\"24.0\" x2=\"235.4\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"235.4\" y=\"256.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">8</text><line x1=\"274.5\" y1=\"24.0\" x2=\"274.5\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"274.5\" y=\"256.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">10</text><line x1=\"40.0\" y1=\"199.5\" x2=\"294.0\" y2=\"199.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"73.1\" y=\"203.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"40.0\" y1=\"160.5\" x2=\"294.0\" y2=\"160.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"73.1\" y=\"164.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"40.0\" y1=\"121.5\" x2=\"294.0\" y2=\"121.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"73.1\" y=\"125.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6</text><line x1=\"40.0\" y1=\"82.5\" x2=\"294.0\" y2=\"82.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"73.1\" y=\"86.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">8</text><line x1=\"40.0\" y1=\"43.5\" x2=\"294.0\" y2=\"43.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"73.1\" y=\"47.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">10</text><line x1=\"40.0\" y1=\"238.5\" x2=\"302.0\" y2=\"238.5\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"298.0\" y=\"230.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"79.1\" y1=\"262.0\" x2=\"79.1\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"87.1\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><line x1=\"79.1\" y1=\"238.5\" x2=\"235.4\" y2=\"121.5\" stroke=\"#2f6fca\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"79.1\" y1=\"238.5\" x2=\"106.7\" y2=\"45.5\" stroke=\"#2f6fca\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><circle cx=\"235.4\" cy=\"121.5\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"243.4\" y=\"137.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">(8, 6)</text><path d=\"M109.1 238.5 A30 30 0 0 0 103.1 220.5\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"122.7\" y=\"229.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\">v</text><path d=\"M128.7 201.3 A62 62 0 0 0 87.8 177.1\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"119.8\" y=\"174.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\">45°</text><text x=\"113.3\" y=\"68.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">efter</text></svg></span><p>Var hamnar armens spets?</p>",
+    "kgInstruktion": "Svara exakt. Skriv sqrt(2) för √2.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln \\(v\\) i startläget</p><div class=\"facit-matte\">\\[\\cos v=\\frac{8}{10}=0{,}8,\\qquad \\sin v=\\frac{6}{10}=0{,}6\\]</div><p>Efter vridningen är vinkeln \\(v+45^\\circ\\), och spetsen är \\(\\big(10\\cos(v+45^\\circ),\\ 10\\sin(v+45^\\circ)\\big)\\).</p></li><li><p class=\"facit-rubrik\">Additionsformeln för cosinus: \\(\\cos(u+v)=\\cos u\\cos v-\\sin u\\sin v\\)</p><div class=\"facit-matte\">\\[x=10(\\cos v\\cos45^\\circ-\\sin v\\sin45^\\circ)\\]</div><div class=\"facit-matte\">\\[=10(0{,}8-0{,}6)\\cdot\\frac{\\sqrt2}2=\\sqrt2\\]</div></li><li><p class=\"facit-rubrik\">Additionsformeln för sinus: \\(\\sin(u+v)=\\sin u\\cos v+\\cos u\\sin v\\)</p><div class=\"facit-matte\">\\[y=10(\\sin v\\cos45^\\circ+\\cos v\\sin45^\\circ)\\]</div><div class=\"facit-matte\">\\[=10(0{,}6+0{,}8)\\cdot\\frac{\\sqrt2}2=7\\sqrt2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: armen är fortfarande 10 dm</p><div class=\"facit-matte\">\\[x^2+y^2=2+98=100=10^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spetsen hamnar i \\((\\sqrt2,\\ 7\\sqrt2)\\), ungefär \\((1{,}4;\\ 9{,}9)\\).</p></div>",
+    "familj": "Använda additionsformler för sinus och cosinus",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "uttryck",
+      "uttryck"
+    ],
+    "rättSvar": [
+      "sqrt(2)",
+      "7*sqrt(2)"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x",
+      "y"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Spetsens koordinater är \\(10\\cos(v+45^\\circ)\\) och \\(10\\sin(v+45^\\circ)\\). Vad är \\(\\cos v\\) och \\(\\sin v\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.749",
+    "kap": 1,
+    "omr": "additionsformler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "formeln baklänges",
+    "t": "<p>Beräkna \\(\\cos50^\\circ\\cos10^\\circ-\\sin50^\\circ\\sin10^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsformeln för cosinus: \\(\\cos(u+v)=\\cos u\\cos v-\\sin u\\sin v\\)</p><p>Uttrycket har precis formens högerled, med \\(u=50^\\circ\\) och \\(v=10^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Skriv som en enda cosinus</p><div class=\"facit-matte\">\\[\\cos50^\\circ\\cos10^\\circ-\\sin50^\\circ\\sin10^\\circ\\]</div><div class=\"facit-matte\">\\[=\\cos(50^\\circ+10^\\circ)\\]</div></li><li><p class=\"facit-rubrik\">Exakt värde</p><div class=\"facit-matte\">\\[\\cos60^\\circ=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet är \\(\\frac12=0{,}5\\).</p></div>",
+    "familj": "Använda additionsformler för sinus och cosinus",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.5,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken formel har högerledet \\(\\cos u\\cos v-\\sin u\\sin v\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.750",
+    "kap": 1,
+    "omr": "additionsformler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "cos(a − b) ur givna värden",
+    "t": "<p>För två vinklar gäller</p><p>\\[\\sin a=\\frac{5}{13},\\quad \\cos a=\\frac{12}{13},\\]</p><p>\\[\\sin b=\\frac35,\\quad \\cos b=\\frac45.\\]</p><p>Bestäm \\(\\cos(a-b)\\).</p>",
+    "kgInstruktion": "Svara exakt, till exempel som ett bråk.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtraktionsformeln för cosinus: \\(\\cos(u-v)=\\cos u\\cos v+\\sin u\\sin v\\)</p><div class=\"facit-matte\">\\[\\cos(a-b)=\\frac{12}{13}\\cdot\\frac45+\\frac{5}{13}\\cdot\\frac35\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera och addera</p><div class=\"facit-matte\">\\[=\\frac{48}{65}+\\frac{15}{65}=\\frac{63}{65}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos(a-b)=\\frac{63}{65}\\).</p></div>",
+    "familj": "Använda additionsformler för sinus och cosinus",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "63/65",
+    "tolerans": null,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket tecken står mellan termerna i formeln för \\(\\cos(a-b)\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.751",
+    "kap": 1,
+    "omr": "additionsformler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken sinusfunktion visar grafen",
+    "t": "<p>Figuren visar grafen till</p><p>\\[g(x)=\\sin x\\cos60^\\circ+\\cos x\\sin60^\\circ.\\]</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" role=\"img\" aria-label=\"Grafen till g(x) för x från 0° till 360°. Kurvan går mellan −1 och 1, har ett maximum i (30°, 1) och perioden 360°.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"127.8\" y1=\"22.0\" x2=\"127.8\" y2=\"190.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"127.8\" y=\"125.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"211.7\" y1=\"22.0\" x2=\"211.7\" y2=\"190.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"211.7\" y=\"125.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"295.5\" y1=\"22.0\" x2=\"295.5\" y2=\"190.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"295.5\" y=\"125.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"379.4\" y1=\"22.0\" x2=\"379.4\" y2=\"190.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"379.4\" y=\"125.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"44.0\" y1=\"171.0\" x2=\"398.0\" y2=\"171.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"175.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−1</text><line x1=\"44.0\" y1=\"44.2\" x2=\"398.0\" y2=\"44.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"48.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"107.6\" x2=\"406.0\" y2=\"107.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"402.0\" y=\"99.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"44.0\" y1=\"194.0\" x2=\"44.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"44.0,52.7 45.0,52.1 46.0,51.6 47.0,51.0 47.9,50.5 48.9,50.0 49.9,49.5 50.9,49.1 51.9,48.6 52.9,48.2 53.8,47.8 54.8,47.4 55.8,47.1 56.8,46.7 57.8,46.4 58.8,46.1 59.7,45.8 60.7,45.6 61.7,45.4 62.7,45.1 63.7,45.0 64.7,44.8 65.6,44.6 66.6,44.5 67.6,44.4 68.6,44.3 69.6,44.3 70.5,44.2 71.5,44.2 72.5,44.2 73.5,44.2 74.5,44.3 75.5,44.3 76.5,44.4 77.4,44.5 78.4,44.7 79.4,44.8 80.4,45.0 81.4,45.2 82.3,45.4 83.3,45.6 84.3,45.9 85.3,46.2 86.3,46.5 87.3,46.8 88.2,47.1 89.2,47.5 90.2,47.9 91.2,48.3 92.2,48.7 93.2,49.1 94.2,49.6 95.1,50.1 96.1,50.6 97.1,51.1 98.1,51.6 99.1,52.2 100.0,52.8 101.0,53.4 102.0,54.0 103.0,54.6 104.0,55.3 105.0,55.9 105.9,56.6 106.9,57.3 107.9,58.0 108.9,58.8 109.9,59.5 110.9,60.3 111.8,61.1 112.8,61.9 113.8,62.7 114.8,63.5 115.8,64.4 116.8,65.3 117.8,66.1 118.7,67.0 119.7,67.9 120.7,68.8 121.7,69.8 122.7,70.7 123.7,71.7 124.6,72.6 125.6,73.6 126.6,74.6 127.6,75.6 128.6,76.6 129.6,77.7 130.5,78.7 131.5,79.7 132.5,80.8 133.5,81.9 134.5,82.9 135.4,84.0 136.4,85.1 137.4,86.2 138.4,87.3 139.4,88.4 140.4,89.5 141.4,90.6 142.3,91.8 143.3,92.9 144.3,94.0 145.3,95.2 146.3,96.3 147.2,97.5 148.2,98.6 149.2,99.8 150.2,101.0 151.2,102.1 152.2,103.3 153.2,104.5 154.1,105.6 155.1,106.8 156.1,108.0 157.1,109.1 158.1,110.3 159.1,111.5 160.0,112.6 161.0,113.8 162.0,114.9 163.0,116.1 164.0,117.3 164.9,118.4 165.9,119.6 166.9,120.7 167.9,121.8 168.9,123.0 169.9,124.1 170.8,125.2 171.8,126.4 172.8,127.5 173.8,128.6 174.8,129.7 175.8,130.8 176.8,131.8 177.7,132.9 178.7,134.0 179.7,135.0 180.7,136.1 181.7,137.1 182.7,138.2 183.6,139.2 184.6,140.2 185.6,141.2 186.6,142.2 187.6,143.1 188.6,144.1 189.5,145.0 190.5,146.0 191.5,146.9 192.5,147.8 193.5,148.7 194.4,149.6 195.4,150.5 196.4,151.3 197.4,152.2 198.4,153.0 199.4,153.8 200.4,154.6 201.3,155.3 202.3,156.1 203.3,156.9 204.3,157.6 205.3,158.3 206.2,159.0 207.2,159.7 208.2,160.3 209.2,161.0 210.2,161.6 211.2,162.2 212.2,162.8 213.1,163.3 214.1,163.9 215.1,164.4 216.1,164.9 217.1,165.4 218.1,165.9 219.0,166.3 220.0,166.7 221.0,167.2 222.0,167.5 223.0,167.9 223.9,168.3 224.9,168.6 225.9,168.9 226.9,169.2 227.9,169.5 228.9,169.7 229.8,169.9 230.8,170.1 231.8,170.3 232.8,170.5 233.8,170.6 234.8,170.7 235.8,170.8 236.7,170.9 237.7,170.9 238.7,171.0 239.7,171.0 240.7,171.0 241.7,170.9 242.6,170.9 243.6,170.8 244.6,170.7 245.6,170.6 246.6,170.4 247.5,170.3 248.5,170.1 249.5,169.9 250.5,169.7 251.5,169.4 252.5,169.2 253.4,168.9 254.4,168.6 255.4,168.2 256.4,167.9 257.4,167.5 258.4,167.1 259.4,166.7 260.3,166.3 261.3,165.8 262.3,165.3 263.3,164.9 264.3,164.3 265.2,163.8 266.2,163.3 267.2,162.7 268.2,162.1 269.2,161.5 270.2,160.9 271.1,160.2 272.1,159.6 273.1,158.9 274.1,158.2 275.1,157.5 276.1,156.8 277.1,156.0 278.0,155.3 279.0,154.5 280.0,153.7 281.0,152.9 282.0,152.1 283.0,151.2 283.9,150.4 284.9,149.5 285.9,148.6 286.9,147.7 287.9,146.8 288.9,145.9 289.8,144.9 290.8,144.0 291.8,143.0 292.8,142.1 293.8,141.1 294.8,140.1 295.7,139.1 296.7,138.1 297.7,137.0 298.7,136.0 299.7,134.9 300.6,133.9 301.6,132.8 302.6,131.7 303.6,130.6 304.6,129.6 305.6,128.5 306.5,127.4 307.5,126.2 308.5,125.1 309.5,124.0 310.5,122.9 311.5,121.7 312.5,120.6 313.4,119.4 314.4,118.3 315.4,117.1 316.4,116.0 317.4,114.8 318.4,113.7 319.3,112.5 320.3,111.3 321.3,110.2 322.3,109.0 323.3,107.8 324.2,106.7 325.2,105.5 326.2,104.3 327.2,103.2 328.2,102.0 329.2,100.8 330.1,99.7 331.1,98.5 332.1,97.4 333.1,96.2 334.1,95.1 335.1,93.9 336.1,92.8 337.0,91.7 338.0,90.5 339.0,89.4 340.0,88.3 341.0,87.2 341.9,86.1 342.9,85.0 343.9,83.9 344.9,82.8 345.9,81.7 346.9,80.7 347.9,79.6 348.8,78.6 349.8,77.6 350.8,76.5 351.8,75.5 352.8,74.5 353.8,73.5 354.7,72.5 355.7,71.6 356.7,70.6 357.7,69.7 358.7,68.7 359.6,67.8 360.6,66.9 361.6,66.0 362.6,65.2 363.6,64.3 364.6,63.5 365.6,62.6 366.5,61.8 367.5,61.0 368.5,60.2 369.5,59.5 370.5,58.7 371.4,58.0 372.4,57.3 373.4,56.6 374.4,55.9 375.4,55.2 376.4,54.6 377.4,53.9 378.3,53.3 379.3,52.7\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"71.9\" cy=\"44.2\" r=\"4.5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"127.8\" y=\"208.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">90°</text><text x=\"211.7\" y=\"208.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">180°</text><text x=\"295.5\" y=\"208.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">270°</text><text x=\"379.4\" y=\"208.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">360°</text><text x=\"71.9\" y=\"34.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">(30°, 1)</text></svg></span><p>Vilket uttryck är lika med \\(g(x)\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsformeln för sinus: \\(\\sin(u+v)=\\sin u\\cos v+\\cos u\\sin v\\)</p><div class=\"facit-matte\">\\[\\sin x\\cos60^\\circ+\\cos x\\sin60^\\circ=\\sin(x+60^\\circ)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med grafen</p><p>\\(\\sin(x+60^\\circ)\\) har maximum när \\(x+60^\\circ=90^\\circ\\), alltså i \\(x=30^\\circ\\). Det stämmer med punkten \\((30^\\circ,\\ 1)\\) i figuren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g(x)=\\sin(x+60^\\circ)\\).</p></div>",
+    "familj": "Visa och förenkla med additionsformler",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(\\sin(x+60^\\circ)\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(\\sin(x+60^\\circ)\\)",
+        "ratt": true,
+        "kommentar": "Additionsformeln för sinus med \\(u=x\\) och \\(v=60^\\circ\\)."
+      },
+      {
+        "txt": "\\(\\sin(x-60^\\circ)\\)",
+        "ratt": false,
+        "kommentar": "Då skulle det stå minus mellan termerna. Grafen har maximum i \\(x=150^\\circ\\) i så fall."
+      },
+      {
+        "txt": "\\(\\sin x+\\sin60^\\circ\\)",
+        "ratt": false,
+        "kommentar": "Den funktionen går mellan \\(-1+0{,}87\\) och \\(1+0{,}87\\), men grafen går mellan \\(-1\\) och 1."
+      },
+      {
+        "txt": "\\(\\sin(60x)\\)",
+        "ratt": false,
+        "kommentar": "Den har perioden \\(6^\\circ\\), men grafen har perioden \\(360^\\circ\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Jämför uttrycket med additionsformeln för sinus.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.752",
+    "kap": 1,
+    "omr": "additionsformler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "sin(x + 45°) + sin(x − 45°)",
+    "t": "<p>Förenkla \\(\\sin(x+45^\\circ)+\\sin(x-45^\\circ)\\).</p>",
+    "kgInstruktion": "Skriv sqrt(2) för √2.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsformeln för sinus: \\(\\sin(u+v)=\\sin u\\cos v+\\cos u\\sin v\\) och \\(\\sin(u-v)=\\sin u\\cos v-\\cos u\\sin v\\)</p><div class=\"facit-matte\">\\[\\sin(x+45^\\circ)=\\sin x\\cos45^\\circ+\\cos x\\sin45^\\circ\\]</div><div class=\"facit-matte\">\\[\\sin(x-45^\\circ)=\\sin x\\cos45^\\circ-\\cos x\\sin45^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Addera, så tar \\(\\cos x\\)-termerna ut varandra</p><div class=\"facit-matte\">\\[2\\sin x\\cos45^\\circ=2\\cdot\\frac{\\sqrt2}2\\sin x=\\sqrt2\\sin x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=90^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin135^\\circ+\\sin45^\\circ=\\tfrac{\\sqrt2}2+\\tfrac{\\sqrt2}2=\\sqrt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin(x+45^\\circ)+\\sin(x-45^\\circ)=\\sqrt2\\sin x\\).</p></div>",
+    "familj": "Visa och förenkla med additionsformler",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "sqrt(2)*sin(x)",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Utveckla båda termerna. Vilka termer tar ut varandra?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.753",
+    "kap": 1,
+    "omr": "additionsformler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "teckenfel i cos(x + y)",
+    "t": "<p>Hugo skriver</p><p>\\[\\cos(x+y)=\\cos x\\cos y+\\sin x\\sin y.\\]</p><p>Vad är fel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsformeln för cosinus: \\(\\cos(u+v)=\\cos u\\cos v-\\sin u\\sin v\\)</p><p>Additionsformeln för cosinus har minus mellan termerna.</p></li><li><p class=\"facit-rubrik\">Pröva Hugos formel med \\(x=y=90^\\circ\\)</p><div class=\"facit-matte\">\\[\\text{VL}=\\cos180^\\circ=-1\\]</div><div class=\"facit-matte\">\\[\\text{HL}=\\cos90^\\circ\\cos90^\\circ+\\sin90^\\circ\\sin90^\\circ\\]</div><div class=\"facit-matte\">\\[=0+1=1\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Leden är olika, så formeln är fel. Hugos högerled är formeln för \\(\\cos(x-y)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det ska vara minus: \\(\\cos(x+y)=\\cos x\\cos y-\\sin x\\sin y\\).</p></div>",
+    "familj": "Visa och förenkla med additionsformler",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Det ska vara minus mellan termerna.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Det ska vara minus mellan termerna.",
+        "ratt": true,
+        "kommentar": "\\(\\cos(x+y)=\\cos x\\cos y-\\sin x\\sin y\\). Hugos högerled är \\(\\cos(x-y)\\)."
+      },
+      {
+        "txt": "Det ska stå \\(\\sin x\\cos y\\) i stället för \\(\\cos x\\cos y\\).",
+        "ratt": false,
+        "kommentar": "Den termen hör till formeln för \\(\\sin(x+y)\\)."
+      },
+      {
+        "txt": "Det ska vara \\(\\cos x+\\cos y\\).",
+        "ratt": false,
+        "kommentar": "Cosinus kan inte delas upp så. För \\(x=y=0^\\circ\\) blir det \\(1\\ne2\\)."
+      },
+      {
+        "txt": "Inget, formeln är rätt.",
+        "ratt": false,
+        "kommentar": "För \\(x=y=90^\\circ\\) är \\(\\cos180^\\circ=-1\\), men Hugos högerled blir \\(0+1=1\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Pröva formeln med \\(x=y=90^\\circ\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.754",
+    "kap": 1,
+    "omr": "additionsformler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ekvation med en enda lösning",
+    "t": "<p>Lös ekvationen</p><p>\\[\\sin x\\cos20^\\circ+\\cos x\\sin20^\\circ=1\\]</p><p>för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsformeln för sinus: \\(\\sin(u+v)=\\sin u\\cos v+\\cos u\\sin v\\)</p><div class=\"facit-matte\">\\[\\sin x\\cos20^\\circ+\\cos x\\sin20^\\circ=\\sin(x+20^\\circ)\\]</div><div class=\"facit-matte\">\\[\\sin(x+20^\\circ)=1\\]</div></li><li><p class=\"facit-rubrik\">Sinus är 1 bara när vinkeln är \\(90^\\circ\\) plus hela varv</p><div class=\"facit-matte\">\\[x+20^\\circ=90^\\circ+n\\cdot360^\\circ\\]</div><div class=\"facit-matte\">\\[x=70^\\circ+n\\cdot360^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Välj lösningarna i intervallet</p><p>Bara \\(n=0\\) ger ett \\(x\\) mellan \\(0^\\circ\\) och \\(360^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=70^\\circ\\).</p></div>",
+    "familj": "Använda additionsformler för sinus och cosinus",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": 70,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv vänsterledet som en enda sinusfunktion.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.755",
+    "kap": 1,
+    "omr": "additionsformler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "komplementvinklar i en rätvinklig triangel",
+    "t": "<p>Figuren visar en rätvinklig triangel med de spetsiga vinklarna \\(u\\) och \\(v\\). Det gäller att \\(\\sin u=0{,}6\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 190\" role=\"img\" aria-label=\"En rätvinklig triangel med den räta vinkeln nere till höger. De två spetsiga vinklarna är u, nere till vänster, och v, uppe till höger.\" style=\"width:100%;max-width:280px\"><rect x=\"1\" y=\"1\" width=\"278\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60,160 220,160 220,40\" fill=\"#eef4fc\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><path d=\"M209.0 160.0 L209.0 149.0 L220.0 149.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><path d=\"M94.0 160.0 A34 34 0 0 0 87.2 139.6\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"109.3\" y=\"148.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\">u</text><path d=\"M196.0 58.0 A30 30 0 0 0 220.0 70.0\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"199.4\" y=\"86.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\">v</text></svg></span><p>Bestäm \\(\\cos v\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel är \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[u+v=180^\\circ-90^\\circ=90^\\circ\\ \\Rightarrow\\ v=90^\\circ-u\\]</div></li><li><p class=\"facit-rubrik\">Subtraktionsformeln för cosinus: \\(\\cos(u-v)=\\cos u\\cos v+\\sin u\\sin v\\)</p><div class=\"facit-matte\">\\[\\cos(90^\\circ-u)=\\cos90^\\circ\\cos u+\\sin90^\\circ\\sin u\\]</div><div class=\"facit-matte\">\\[=0\\cdot\\cos u+1\\cdot\\sin u=\\sin u\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(\\sin u=0{,}6\\)</p><div class=\"facit-matte\">\\[\\cos v=\\sin u=0{,}6\\]</div><p>Kontroll i triangeln: kateten mittemot \\(u\\) är närliggande katet till \\(v\\), så kvoterna är lika.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos v=0{,}6\\).</p></div>",
+    "familj": "Visa och förenkla med additionsformler",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.6,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor är \\(u+v\\)? Skriv \\(v\\) med hjälp av \\(u\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

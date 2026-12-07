@@ -57686,38 +57686,59 @@ window.BANKMATO1 = [
     ]
   },
   {
-  "id": "4.52",
-  "kap": 4,
-  "omr": "sinussatsen",
-  "kurs": [
-    "1c"
-  ],
-  "niva": "C",
-  "poang": "0/2/0",
-  "t": "<p>Kan en triangel ha A = 42°, a = 12 cm och b = 20 cm, där a och b ligger mittemot A respektive B? Motivera ditt svar.</p><table class=\"data\" style=\"width:100%;max-width:440px;border-collapse:collapse;text-align:center\"><thead><tr><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">Givet</th><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">Värde</th></tr></thead><tbody><tr><td style=\"padding:8px;border:1px solid #8796a5\">A</td><td style=\"padding:8px;border:1px solid #8796a5\">42°</td></tr><tr><td style=\"padding:8px;border:1px solid #8796a5\">a, mot A</td><td style=\"padding:8px;border:1px solid #8796a5\">12 cm</td></tr><tr><td style=\"padding:8px;border:1px solid #8796a5\">b, mot B</td><td style=\"padding:8px;border:1px solid #8796a5\">20 cm</td></tr></tbody></table>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen ger ett omöjligt sinusvärde</p><p>Sinussatsen skulle kräva</p><div class=\"facit-matte\">\\[\\sin B=\\frac{20\\sin42^\\circ}{12}\\approx1{,}12\\]</div></li><li><p class=\"facit-rubrik\">Ett sinusvärde över 1 utesluter triangeln</p><p>Sinus till en vinkel kan inte vara större än 1. Ingen triangel uppfyller därför villkoren.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Nej, villkoren skulle kräva sin B > 1.</strong></p></div>",
-  "familj": "Sinussatsen – samband och problemlösning",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": 1e-09,
-  "självrättning": true,
-  "formaga": [
+    "id": "4.52",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Kan en triangel ha A = 42°, a = 12 cm och b = 20 cm, där a och b ligger mitt emot A respektive B? Motivera ditt svar.</p><table class=\"data\" style=\"width:100%;max-width:440px;border-collapse:collapse;text-align:center\"><thead><tr><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">Givet</th><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">Värde</th></tr></thead><tbody><tr><td style=\"padding:8px;border:1px solid #8796a5\">A</td><td style=\"padding:8px;border:1px solid #8796a5\">42°</td></tr><tr><td style=\"padding:8px;border:1px solid #8796a5\">a, mot A</td><td style=\"padding:8px;border:1px solid #8796a5\">12 cm</td></tr><tr><td style=\"padding:8px;border:1px solid #8796a5\">b, mot B</td><td style=\"padding:8px;border:1px solid #8796a5\">20 cm</td></tr></tbody></table>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen ger ett omöjligt sinusvärde</p><p>Sinussatsen skulle kräva</p><div class=\"facit-matte\">\\[\\sin B=\\frac{20\\sin42^\\circ}{12}\\approx1{,}12\\]</div></li><li><p class=\"facit-rubrik\">Ett sinusvärde över 1 utesluter triangeln</p><p>Sinus till en vinkel kan inte vara större än 1. Ingen triangel uppfyller därför villkoren.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Nej, villkoren skulle kräva sin B > 1.</strong></p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": 1e-09,
+    "självrättning": true,
+    "formaga": [
       "procedur",
       "problemlösning",
       "resonemang"
     ],
-  "ledtrad": "<p>Kontrollera vilket värde sinussatsen ger för sin B.</p>",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "spel": true,
-  "svarFormat": "text",
-  "omrTidigare": [
-    "triangelsatser"
-  ],
-  "alternativ": [{"txt": "Ja, eftersom alla längder är positiva.", "ratt": false, "kommentar": "Positiva sidlängder räcker inte för att alla givna vinklar och sidor ska passa ihop. Sinussatsen måste också vara uppfylld."}, {"txt": "Ja, och B är 90°.", "ratt": false, "kommentar": "Om B vore 90° skulle sin B vara 1. Här kräver de givna värdena ett sinusvärde större än 1."}, {"txt": "Nej, villkoren skulle kräva sin B > 1.", "ratt": true, "kommentar": "Sinussatsen skulle ge sin B ≈ 1,12. Eftersom sinus högst kan vara 1 finns ingen sådan triangel."}, {"txt": "Nej, eftersom b alltid måste vara kortare än a.", "ratt": false, "kommentar": "Sidan b får vara längre än a, om vinkeln B är större än A. Här är problemet i stället att det beräknade sinusvärdet överstiger 1."}]
-},
+    "ledtrad": "<p>Kontrollera vilket värde sinussatsen ger för sin B.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "svarFormat": "text",
+    "omrTidigare": [
+      "triangelsatser"
+    ],
+    "alternativ": [
+      {
+        "txt": "Ja, eftersom alla längder är positiva.",
+        "ratt": false,
+        "kommentar": "Positiva sidlängder räcker inte för att alla givna vinklar och sidor ska passa ihop. Sinussatsen måste också vara uppfylld."
+      },
+      {
+        "txt": "Ja, och B är 90°.",
+        "ratt": false,
+        "kommentar": "Om B vore 90° skulle sin B vara 1. Här kräver de givna värdena ett sinusvärde större än 1."
+      },
+      {
+        "txt": "Nej, villkoren skulle kräva sin B > 1.",
+        "ratt": true,
+        "kommentar": "Sinussatsen skulle ge sin B ≈ 1,12. Eftersom sinus högst kan vara 1 finns ingen sådan triangel."
+      },
+      {
+        "txt": "Nej, eftersom b alltid måste vara kortare än a.",
+        "ratt": false,
+        "kommentar": "Sidan b får vara längre än a, om vinkeln B är större än A. Här är problemet i stället att det beräknade sinusvärdet överstiger 1."
+      }
+    ]
+  },
   {
     "id": "4.53",
     "kap": 4,
@@ -58390,7 +58411,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en triangel är \\(A=52^\\circ\\) och \\(C=71^\\circ\\). Sidorna \\(a\\), \\(b\\) och \\(c\\) ligger mittemot vinklarna \\(A\\), \\(B\\) respektive \\(C\\).</p><p>Vilken ordning på sidornas längder är korrekt?</p>",
+    "t": "<p>I en triangel är \\(A=52^\\circ\\) och \\(C=71^\\circ\\). Sidorna \\(a\\), \\(b\\) och \\(c\\) ligger mitt emot vinklarna \\(A\\), \\(B\\) respektive \\(C\\).</p><p>Hur ska sidorna ordnas efter längd?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel är \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[B=180^\\circ-52^\\circ-71^\\circ=57^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Störst vinkel ligger mittemot längst sida</p><div class=\"facit-matte\">\\[71^\\circ\\gt57^\\circ\\gt52^\\circ\\quad\\Rightarrow\\quad c\\gt b\\gt a\\]</div><p>Det följer av sinussatsen: större sinusvärde ger längre sida när vinklarna är spetsiga.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c\\gt b\\gt a\\)</p></div>",
     "familj": "Använda sinussatsen",
     "geogebra": false,
@@ -59285,7 +59306,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>I en triangel gäller \\(c=11\\) cm, \\(C=54^\\circ\\) och \\(A=73^\\circ\\). Bestäm längden av triangelns längsta sida.</p>",
+    "t": "<p>I en triangel gäller \\(c=11\\) cm, \\(C=54^\\circ\\) och \\(A=73^\\circ\\). Hur lång är triangelns längsta sida?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längst sida ligger mittemot störst vinkel</p><div class=\"facit-matte\">\\[B=180^\\circ-54^\\circ-73^\\circ=53^\\circ\\]</div><p>Störst är \\(A=73^\\circ\\), så sidan a är längst.</p></li><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}\\) med paret \\(c=11\\), \\(C=54^\\circ\\)</p><div class=\"facit-matte\">\\[\\frac{a}{\\sin73^\\circ}=\\frac{11}{\\sin54^\\circ}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(\\sin73^\\circ\\)</p><div class=\"facit-matte\">\\[a=11\\cdot\\frac{\\sin73^\\circ}{\\sin54^\\circ}\\approx13{,}0\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(13{,}0\\) cm</p></div>",
     "familj": "Använda sinussatsen",
@@ -59920,7 +59941,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>I en triangel gäller \\(a=8\\) cm, \\(A=42^\\circ\\), \\(B=71^\\circ\\). Bestäm sidan b.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med markerade mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"67.7,220.0 322.3,220.0 262.0,45.0\" fill=\"#F7F8FA\" stroke=\"#2B2527\" stroke-width=\"2\" /><text x=\"53.7\" y=\"238.0\" font-size=\"13\">A</text><text x=\"330.3\" y=\"238.0\" font-size=\"13\">B</text><text x=\"258.0\" y=\"34.0\" font-size=\"13\">C</text><path d=\"M 84.0 205.3 L 84.7 206.1 L 85.4 206.9 L 86.0 207.8 L 86.6 208.7 L 87.1 209.7 L 87.6 210.6 L 88.0 211.6 L 88.4 212.6 L 88.8 213.6 L 89.0 214.7 L 89.3 215.7 L 89.5 216.8 L 89.6 217.9 L 89.7 218.9 L 89.7 220.0\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.4\" /><text x=\"103.2\" y=\"210.4\" text-anchor=\"middle\" font-size=\"12\">42°</text><path d=\"M 300.3 220.0 L 300.4 218.2 L 300.6 216.4 L 301.0 214.6 L 301.5 212.9 L 302.2 211.2 L 303.0 209.5 L 303.9 208.0 L 304.9 206.5 L 306.1 205.1 L 307.4 203.8 L 308.8 202.6 L 310.3 201.6 L 311.8 200.7 L 313.5 199.9 L 315.1 199.2\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.4\" /><text x=\"291.4\" y=\"201.9\" text-anchor=\"middle\" font-size=\"12\">71°</text><text x=\"307.3\" y=\"127.3\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">a = 8 cm</text><text x=\"154.2\" y=\"120.6\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">b = ?</text></svg></span>",
+    "t": "<p>I en triangel gäller \\(a=8\\) cm, \\(A=42^\\circ\\) och \\(B=71^\\circ\\). Bestäm sidan \\(b\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med markerade mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"67.7,220.0 322.3,220.0 262.0,45.0\" fill=\"#F7F8FA\" stroke=\"#2B2527\" stroke-width=\"2\" /><text x=\"53.7\" y=\"238.0\" font-size=\"13\">A</text><text x=\"330.3\" y=\"238.0\" font-size=\"13\">B</text><text x=\"258.0\" y=\"34.0\" font-size=\"13\">C</text><path d=\"M 84.0 205.3 L 84.7 206.1 L 85.4 206.9 L 86.0 207.8 L 86.6 208.7 L 87.1 209.7 L 87.6 210.6 L 88.0 211.6 L 88.4 212.6 L 88.8 213.6 L 89.0 214.7 L 89.3 215.7 L 89.5 216.8 L 89.6 217.9 L 89.7 218.9 L 89.7 220.0\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.4\" /><text x=\"103.2\" y=\"210.4\" text-anchor=\"middle\" font-size=\"12\">42°</text><path d=\"M 300.3 220.0 L 300.4 218.2 L 300.6 216.4 L 301.0 214.6 L 301.5 212.9 L 302.2 211.2 L 303.0 209.5 L 303.9 208.0 L 304.9 206.5 L 306.1 205.1 L 307.4 203.8 L 308.8 202.6 L 310.3 201.6 L 311.8 200.7 L 313.5 199.9 L 315.1 199.2\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.4\" /><text x=\"291.4\" y=\"201.9\" text-anchor=\"middle\" font-size=\"12\">71°</text><text x=\"307.3\" y=\"127.3\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">a = 8 cm</text><text x=\"154.2\" y=\"120.6\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">b = ?</text></svg></span>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}\\) med det kända paret \\(a=8\\), \\(A=42^\\circ\\)</p><div class=\"facit-matte\">\\[\\frac{b}{\\sin71^\\circ}=\\frac{8}{\\sin42^\\circ}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med sinus för den motstående vinkeln</p><div class=\"facit-matte\">\\[b=8\\cdot\\frac{\\sin71^\\circ}{\\sin42^\\circ}\\approx11{,}3\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b\\approx11{,}3\\) cm</p></div>",
     "familj": "Använda sinussatsen",
     "geogebra": false,
@@ -65481,7 +65502,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Från två punkter A och B på en rak strand är avståndet 120 m. En boj C syns under vinklarna \\(38^\\circ\\) från A och \\(67^\\circ\\) från B, mätta mot sträckan AB. Bestäm avståndet AC.</p>",
+    "t": "<p>Två punkter A och B på en rak strand ligger 120 m från varandra. En boj C syns från A i en riktning som bildar \\(38^\\circ\\) med AB och från B i en riktning som bildar \\(67^\\circ\\) med AB. Bestäm avståndet AC.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel är \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[C=180^\\circ-38^\\circ-67^\\circ=75^\\circ\\]</div><p>Sträckan AB = 120 m ligger mittemot bojen C.</p></li><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}\\): AC ligger mittemot vinkeln vid B</p><div class=\"facit-matte\">\\[\\frac{AC}{\\sin67^\\circ}=\\frac{120}{\\sin75^\\circ}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(\\sin67^\\circ\\)</p><div class=\"facit-matte\">\\[AC=120\\cdot\\frac{\\sin67^\\circ}{\\sin75^\\circ}\\approx114{,}4\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(114{,}4\\) m</p></div>",
     "familj": "Använda sinussatsen",
     "geogebra": false,
@@ -66056,7 +66077,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med markerade mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><polygon points=\"70.0,220.0 320.0,220.0 264.9,83.6\" fill=\"#f8f4e9\" stroke=\"#745637\" stroke-width=\"2\" /><text x=\"55.0\" y=\"238.0\" font-size=\"13\">A</text><text x=\"327.0\" y=\"238.0\" font-size=\"13\">B</text><text x=\"264.9\" y=\"73.6\" font-size=\"13\">C</text><text x=\"307.7\" y=\"147.1\" text-anchor=\"middle\" font-size=\"13\">6,4 cm</text><text x=\"152.8\" y=\"145.2\" text-anchor=\"middle\" font-size=\"13\">x</text><path d=\"M 92.9 203.9 L 93.7 205.1 L 94.4 206.4 L 95.1 207.6 L 95.7 208.9 L 96.2 210.2 L 96.7 211.6 L 97.1 212.9 L 97.4 214.3 L 97.7 215.7 L 97.9 217.2 L 98.0 218.6 L 98.0 220.0\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"112.9\" y=\"210.5\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">35°</text><path d=\"M 292.0 220.0 L 292.1 217.2 L 292.5 214.5 L 293.2 211.8 L 294.2 209.2 L 295.4 206.7 L 296.8 204.3 L 298.4 202.1 L 300.3 200.1 L 302.4 198.2 L 304.6 196.6 L 307.0 195.2 L 309.5 194.0\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"282.7\" y=\"198.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">68°</text></svg></span><p>Bestäm den markerade sidan \\(x\\) med sinussatsen.</p>",
+    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med markerade mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><polygon points=\"70.0,220.0 320.0,220.0 264.9,83.6\" fill=\"#f8f4e9\" stroke=\"#745637\" stroke-width=\"2\" /><text x=\"55.0\" y=\"238.0\" font-size=\"13\">A</text><text x=\"327.0\" y=\"238.0\" font-size=\"13\">B</text><text x=\"264.9\" y=\"73.6\" font-size=\"13\">C</text><text x=\"307.7\" y=\"147.1\" text-anchor=\"middle\" font-size=\"13\">6,4 cm</text><text x=\"152.8\" y=\"145.2\" text-anchor=\"middle\" font-size=\"13\">x</text><path d=\"M 92.9 203.9 L 93.7 205.1 L 94.4 206.4 L 95.1 207.6 L 95.7 208.9 L 96.2 210.2 L 96.7 211.6 L 97.1 212.9 L 97.4 214.3 L 97.7 215.7 L 97.9 217.2 L 98.0 218.6 L 98.0 220.0\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"112.9\" y=\"210.5\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">35°</text><path d=\"M 292.0 220.0 L 292.1 217.2 L 292.5 214.5 L 293.2 211.8 L 294.2 209.2 L 295.4 206.7 L 296.8 204.3 L 298.4 202.1 L 300.3 200.1 L 302.4 198.2 L 304.6 196.6 L 307.0 195.2 L 309.5 194.0\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"282.7\" y=\"198.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">68°</text></svg></span><p>Bestäm sidan \\(x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}\\) med det kända paret sidan 6,4 cm mittemot 35°</p><div class=\"facit-matte\">\\[\\frac{x}{\\sin68^\\circ}=\\frac{6{,}4}{\\sin35^\\circ}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med sinus för den motstående vinkeln</p><div class=\"facit-matte\">\\[x=6{,}4\\cdot\\frac{\\sin68^\\circ}{\\sin35^\\circ}\\approx10{,}35\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10{,}35\\) cm</p></div>",
     "familj": "Använda sinussatsen",
     "geogebra": false,
@@ -66086,7 +66107,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med markerade mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><polygon points=\"70.0,220.0 255.0,220.0 236.6,70.0\" fill=\"#f8f4e9\" stroke=\"#745637\" stroke-width=\"2\" /><text x=\"55.0\" y=\"238.0\" font-size=\"13\">A</text><text x=\"262.0\" y=\"238.0\" font-size=\"13\">B</text><text x=\"236.6\" y=\"60.0\" font-size=\"13\">C</text><text x=\"260.5\" y=\"138.7\" text-anchor=\"middle\" font-size=\"13\">7,2 cm</text><text x=\"140.4\" y=\"135.5\" text-anchor=\"middle\" font-size=\"13\">x</text><path d=\"M 90.8 201.3 L 91.9 202.6 L 92.9 203.9 L 93.9 205.4 L 94.7 206.9 L 95.5 208.4 L 96.1 210.0 L 96.7 211.6 L 97.2 213.2 L 97.5 214.9 L 97.8 216.6 L 97.9 218.3 L 98.0 220.0\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"112.0\" y=\"207.9\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">42°</text><path d=\"M 227.0 220.0 L 227.2 216.6 L 227.8 213.3 L 228.8 210.1 L 230.2 207.0 L 232.0 204.1 L 234.0 201.4 L 236.4 199.1 L 239.1 197.0 L 242.0 195.2 L 245.1 193.8 L 248.3 192.8 L 251.6 192.2\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"221.3\" y=\"194.2\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">83°</text></svg></span><p>Beräkna sidan \\(x\\) från det kända sida–vinkel-paret.</p>",
+    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med markerade mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><polygon points=\"70.0,220.0 255.0,220.0 236.6,70.0\" fill=\"#f8f4e9\" stroke=\"#745637\" stroke-width=\"2\" /><text x=\"55.0\" y=\"238.0\" font-size=\"13\">A</text><text x=\"262.0\" y=\"238.0\" font-size=\"13\">B</text><text x=\"236.6\" y=\"60.0\" font-size=\"13\">C</text><text x=\"260.5\" y=\"138.7\" text-anchor=\"middle\" font-size=\"13\">7,2 cm</text><text x=\"140.4\" y=\"135.5\" text-anchor=\"middle\" font-size=\"13\">x</text><path d=\"M 90.8 201.3 L 91.9 202.6 L 92.9 203.9 L 93.9 205.4 L 94.7 206.9 L 95.5 208.4 L 96.1 210.0 L 96.7 211.6 L 97.2 213.2 L 97.5 214.9 L 97.8 216.6 L 97.9 218.3 L 98.0 220.0\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"112.0\" y=\"207.9\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">42°</text><path d=\"M 227.0 220.0 L 227.2 216.6 L 227.8 213.3 L 228.8 210.1 L 230.2 207.0 L 232.0 204.1 L 234.0 201.4 L 236.4 199.1 L 239.1 197.0 L 242.0 195.2 L 245.1 193.8 L 248.3 192.8 L 251.6 192.2\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"221.3\" y=\"194.2\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">83°</text></svg></span><p>Hur lång är sidan \\(x\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}\\) med det kända paret sidan 7,2 cm mittemot 42°</p><div class=\"facit-matte\">\\[\\frac{x}{\\sin83^\\circ}=\\frac{7{,}2}{\\sin42^\\circ}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med sinus för den motstående vinkeln</p><div class=\"facit-matte\">\\[x=7{,}2\\cdot\\frac{\\sin83^\\circ}{\\sin42^\\circ}\\approx10{,}68\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10{,}68\\) cm</p></div>",
     "familj": "Använda sinussatsen",
     "geogebra": false,
@@ -89299,7 +89320,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>I en triangel är sidan 5 cm mot vinkeln \\(30^\\circ\\). En annan sida ligger mot vinkeln \\(90^\\circ\\). Bestäm den andra sidan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"320\" viewBox=\"0 0 460 320\" style=\"max-width:100%;height:auto;color:#243247\" role=\"img\" aria-label=\"Triangel med givna sidor och korrekt placerade vinklar\"><g font-family=\"Arial,sans-serif\"><polygon points=\"75,245 385,245 385,66.021\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"2.2\"/><text x=\"411.4\" y=\"155.511\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">5 cm</text><text x=\"215\" y=\"129.53\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">b = ?</text><polyline points=\"105,245 104.99,244.215 104.959,243.43 104.908,242.646 104.836,241.864 104.743,241.084 104.631,240.307 104.498,239.533 104.344,238.763 104.171,237.997 103.978,237.235 103.765,236.48 103.532,235.729 103.279,234.986 103.007,234.249 102.716,233.519 102.406,232.798 102.078,232.085 101.73,231.38 101.365,230.685 100.981,230\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"121.364\" y=\"232.577\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\">30°</text><polyline points=\"385,232 372,232 372,245\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/></g></svg></span>",
+    "t": "<p>I en triangel ligger sidan 5 cm mitt emot vinkeln \\(30^\\circ\\). Hur lång är sidan mitt emot vinkeln \\(90^\\circ\\)?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"320\" viewBox=\"0 0 460 320\" style=\"max-width:100%;height:auto;color:#243247\" role=\"img\" aria-label=\"Triangel med givna sidor och korrekt placerade vinklar\"><g font-family=\"Arial,sans-serif\"><polygon points=\"75,245 385,245 385,66.021\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"2.2\"/><text x=\"411.4\" y=\"155.511\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">5 cm</text><text x=\"215\" y=\"129.53\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">b = ?</text><polyline points=\"105,245 104.99,244.215 104.959,243.43 104.908,242.646 104.836,241.864 104.743,241.084 104.631,240.307 104.498,239.533 104.344,238.763 104.171,237.997 103.978,237.235 103.765,236.48 103.532,235.729 103.279,234.986 103.007,234.249 102.716,233.519 102.406,232.798 102.078,232.085 101.73,231.38 101.365,230.685 100.981,230\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"121.364\" y=\"232.577\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\">30°</text><polyline points=\"385,232 372,232 372,245\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/></g></svg></span>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}\\) med sidan 5 mittemot 30°</p><div class=\"facit-matte\">\\[\\frac{b}{\\sin90^\\circ}=\\frac{5}{\\sin30^\\circ}\\]</div></li><li><p class=\"facit-rubrik\">Exakta värden: \\(\\sin30^\\circ=0{,}5\\) och \\(\\sin90^\\circ=1\\)</p><div class=\"facit-matte\">\\[b=\\frac{5\\cdot1}{0{,}5}=10\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\) cm</p></div>",
     "familj": "Använda sinussatsen",
     "geogebra": false,
@@ -99271,7 +99292,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "(1/0/0)",
     "typ": "lika vinklar ger lika motstående sidor",
-    "t": "<p>I en triangel är vinklarna \\(A\\) och \\(B\\) lika stora. Sidan \\(a\\) mittemot \\(A\\) är 8 cm. Hur lång är sidan \\(b\\) mittemot \\(B\\)?</p>",
+    "t": "<p>I en triangel är vinklarna \\(A\\) och \\(B\\) lika stora. Sidan \\(a\\) mitt emot \\(A\\) är 8 cm. Hur lång är sidan \\(b\\) mitt emot \\(B\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: lika vinklar ger lika sidor</p><div class=\"facit-matte\">\\[\\frac{b}{\\sin B}=\\frac{a}{\\sin A}\\ \\text{och}\\ \\sin B=\\sin A\\]</div><p>Triangeln är likbent.</p></li><li><p class=\"facit-rubrik\">Sidan b är lika lång som a</p><div class=\"facit-matte\">\\[b=a=8\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\) cm</p></div>",
     "ledtrad": "<p>Jämför vinklarna mittemot de två sidorna.</p>",
     "traningsniva": 1,
@@ -99300,7 +99321,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "(1/0/0)",
     "typ": "känna igen rätt sida och motstående vinkel",
-    "t": "<p>I en triangel är \\(a=6\\) cm, \\(A=30^\\circ\\) och \\(B=60^\\circ\\). Vilket uttryck ger sidan \\(b\\) mittemot \\(B\\)?</p>",
+    "t": "<p>I en triangel är \\(a=6\\) cm, \\(A=30^\\circ\\) och \\(B=60^\\circ\\). Vilket uttryck ger sidan \\(b\\) mitt emot \\(B\\)?</p>",
     "visaAlternativ": true,
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}\\) med paret \\(a=6\\), \\(A=30^\\circ\\)</p><div class=\"facit-matte\">\\[\\frac{b}{\\sin60^\\circ}=\\frac{6}{\\sin30^\\circ}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(\\sin60^\\circ\\)</p><div class=\"facit-matte\">\\[b=\\frac{6\\sin60^\\circ}{\\sin30^\\circ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{6\\sin60^\\circ}{\\sin30^\\circ}\\)</p></div>",
     "ledtrad": "<p>Para ihop varje sida med vinkeln mittemot.</p>",
@@ -107556,7 +107577,7 @@ window.BANKMATO1 = [
   "niva": "E",
   "typ": "använda ett känt gemensamt värde i sinussatsen",
   "poang": "1/0/0",
-  "t": "<p>I triangeln gäller \\(\\dfrac{a}{\\sin A}=12\\) cm. Vinkeln mittemot sidan \\(b\\) är 30°.</p><p>Bestäm \\(b\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 310\" role=\"img\" aria-label=\"Triangel med sidan a mittemot vinkeln A och sidan b mittemot vinkeln 30 grader.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"310\" fill=\"white\"/><polygon data-geometry=\"triangle\" data-side-a=\"11.59110991546882\" data-side-b=\"5.999999999999999\" data-angle=\"45\" points=\"80.0,245.0 400.0,245.0 197.12812921102034,127.87187078897968\" fill=\"#e8f1fa\" stroke=\"#2b67a2\" stroke-width=\"2.5\"/><text x=\"118.0579679511003\" y=\"170.92983874007996\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">b</text><text x=\"313.06406460551017\" y=\"166.3211986847411\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">a</text><path data-vertex=\"0\" data-angle-arc=\"45.0\" d=\"M104.0 245.0 A24 24 0 0 0 96.97056274847714 228.02943725152286\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"133.58501288565463\" y=\"227.8043609228248\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">A</text><path data-vertex=\"1\" data-angle-arc=\"29.999999999999964\" d=\"M379.2153903091735 233.0 A24 24 0 0 0 376.0 245.0\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"308.23704650253853\" y=\"225.4121907152605\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">30°</text></svg></span>",
+  "t": "<p>I triangeln gäller \\(\\dfrac{a}{\\sin A}=12\\) cm. Vinkeln mitt emot sidan \\(b\\) är 30°.</p><p>Bestäm \\(b\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 310\" role=\"img\" aria-label=\"Triangel med sidan a mitt emot vinkeln A och sidan b mitt emot vinkeln 30 grader.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"310\" fill=\"white\"/><polygon data-geometry=\"triangle\" data-side-a=\"11.59110991546882\" data-side-b=\"5.999999999999999\" data-angle=\"45\" points=\"80.0,245.0 400.0,245.0 197.12812921102034,127.87187078897968\" fill=\"#e8f1fa\" stroke=\"#2b67a2\" stroke-width=\"2.5\"/><text x=\"118.0579679511003\" y=\"170.92983874007996\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">b</text><text x=\"313.06406460551017\" y=\"166.3211986847411\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">a</text><path data-vertex=\"0\" data-angle-arc=\"45.0\" d=\"M104.0 245.0 A24 24 0 0 0 96.97056274847714 228.02943725152286\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"133.58501288565463\" y=\"227.8043609228248\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">A</text><path data-vertex=\"1\" data-angle-arc=\"29.999999999999964\" d=\"M379.2153903091735 233.0 A24 24 0 0 0 376.0 245.0\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"308.23704650253853\" y=\"225.4121907152605\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">30°</text></svg></span>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: alla kvoter är lika</p><div class=\"facit-matte\">\\[\\frac{b}{\\sin30^\\circ}=\\frac{a}{\\sin A}=12\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(\\sin30^\\circ=0{,}5\\)</p><div class=\"facit-matte\">\\[b=12\\cdot0{,}5=6\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\) cm</p></div>",
   "familj": "Använda sinussatsen",
   "formaga": [
@@ -107585,7 +107606,7 @@ window.BANKMATO1 = [
   "niva": "E",
   "typ": "rätta omvända sinusfaktorer i ett lösningsförslag",
   "poang": "1/0/0",
-  "t": "<p>Elin försöker beräkna sidan \\(b\\) och skriver</p><p>\\[b=\\frac{6\\sin45^\\circ}{\\sin75^\\circ}.\\]</p><p>Hon har vänt på sinusfaktorerna. Beräkna det korrekta värdet på \\(b\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 310\" role=\"img\" aria-label=\"Triangel med sidan 6 cm mittemot 45 grader och sidan b cm mittemot 75 grader.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"310\" fill=\"white\"/><polygon data-geometry=\"triangle\" data-side-a=\"7.348469228349535\" data-side-b=\"8.196152422706634\" data-angle=\"45\" points=\"125.88457268119896,245.0 354.11542731880104,245.0 305.88457268119896,65.0\" fill=\"#e8f1fa\" stroke=\"#2b67a2\" stroke-width=\"2.5\"/><text x=\"195.3784760267891\" y=\"139.49390334559013\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">b cm</text><text x=\"358.011848962383\" y=\"152.4942476920269\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">6 cm</text><path data-vertex=\"0\" data-angle-arc=\"45.0\" d=\"M149.88457268119896 245.0 A24 24 0 0 0 142.8551354296761 228.02943725152286\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"179.4695855668536\" y=\"227.8043609228248\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">45°</text><path data-vertex=\"1\" data-angle-arc=\"75.00000000000001\" d=\"M347.90377023634056 221.81778016906236 A24 24 0 0 0 330.11542731880104 245.0\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"317.6211736654042\" y=\"221.99697426559885\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">75°</text></svg></span>",
+  "t": "<p>Elin försöker beräkna sidan \\(b\\) och skriver</p><p>\\[b=\\frac{6\\sin45^\\circ}{\\sin75^\\circ}.\\]</p><p>Hon har bytt plats på de två sinusvärdena. Vilket är det rätta värdet på \\(b\\)?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 310\" role=\"img\" aria-label=\"Triangel med sidan 6 cm mitt emot 45 grader och sidan b cm mitt emot 75 grader.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"310\" fill=\"white\"/><polygon data-geometry=\"triangle\" data-side-a=\"7.348469228349535\" data-side-b=\"8.196152422706634\" data-angle=\"45\" points=\"125.88457268119896,245.0 354.11542731880104,245.0 305.88457268119896,65.0\" fill=\"#e8f1fa\" stroke=\"#2b67a2\" stroke-width=\"2.5\"/><text x=\"195.3784760267891\" y=\"139.49390334559013\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">b cm</text><text x=\"358.011848962383\" y=\"152.4942476920269\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">6 cm</text><path data-vertex=\"0\" data-angle-arc=\"45.0\" d=\"M149.88457268119896 245.0 A24 24 0 0 0 142.8551354296761 228.02943725152286\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"179.4695855668536\" y=\"227.8043609228248\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">45°</text><path data-vertex=\"1\" data-angle-arc=\"75.00000000000001\" d=\"M347.90377023634056 221.81778016906236 A24 24 0 0 0 330.11542731880104 245.0\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"317.6211736654042\" y=\"221.99697426559885\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">75°</text></svg></span>",
   "kgInstruktion": "Avrunda till två decimaler.",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Para ihop sida och motstående vinkel</p><p>6 cm ligger mittemot 45° och b mittemot 75°.</p></li><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}\\)</p><div class=\"facit-matte\">\\[\\frac{b}{\\sin75^\\circ}=\\frac{6}{\\sin45^\\circ}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(\\sin75^\\circ\\)</p><div class=\"facit-matte\">\\[b=\\frac{6\\sin75^\\circ}{\\sin45^\\circ}\\approx8{,}20\\ \\text{cm}\\]</div><p>Kontroll: b ligger mittemot den större vinkeln och är längre än 6 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b\\approx8{,}20\\) cm</p></div>",
   "familj": "Använda sinussatsen",
@@ -107646,7 +107667,7 @@ window.BANKMATO1 = [
   "niva": "C",
   "typ": "bestämma sidor ur förhållande och skillnad",
   "poang": "0/1/0",
-  "t": "<p>Sidan \\(a\\) ligger mittemot 30° och sidan \\(b\\) mittemot 60°. Sidan \\(b\\) är 4 cm längre än sidan \\(a\\).</p><p>Bestäm \\(a\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 310\" role=\"img\" aria-label=\"Triangel med sidan a mittemot 30 grader och sidan b mittemot 60 grader.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"310\" fill=\"white\"/><polygon data-geometry=\"triangle\" data-side-a=\"10.928203230275509\" data-side-b=\"9.464101615137753\" data-angle=\"30\" points=\"80.0,245.0 400.0,245.0 320.0,106.43593539448986\" fill=\"#e8f1fa\" stroke=\"#2b67a2\" stroke-width=\"2.5\"/><text x=\"185.5\" y=\"155.60323098749623\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">b</text><text x=\"385.11473670974874\" y=\"166.21796769724494\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">a</text><path data-vertex=\"0\" data-angle-arc=\"29.999999999999993\" d=\"M104.0 245.0 A24 24 0 0 0 100.78460969082653 233.0\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"171.7629534974615\" y=\"225.41219071526052\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">30°</text><path data-vertex=\"1\" data-angle-arc=\"59.99999999999993\" d=\"M388.0 224.21539030917347 A24 24 0 0 0 376.0 244.99999999999997\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"349.7705265805026\" y=\"220.99999999999997\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">60°</text></svg></span>",
+  "t": "<p>Sidan \\(a\\) ligger mitt emot 30° och sidan \\(b\\) mitt emot 60°. Sidan \\(b\\) är 4 cm längre än sidan \\(a\\).</p><p>Bestäm \\(a\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 310\" role=\"img\" aria-label=\"Triangel med sidan a mitt emot 30 grader och sidan b mitt emot 60 grader.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"310\" fill=\"white\"/><polygon data-geometry=\"triangle\" data-side-a=\"10.928203230275509\" data-side-b=\"9.464101615137753\" data-angle=\"30\" points=\"80.0,245.0 400.0,245.0 320.0,106.43593539448986\" fill=\"#e8f1fa\" stroke=\"#2b67a2\" stroke-width=\"2.5\"/><text x=\"185.5\" y=\"155.60323098749623\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">b</text><text x=\"385.11473670974874\" y=\"166.21796769724494\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">a</text><path data-vertex=\"0\" data-angle-arc=\"29.999999999999993\" d=\"M104.0 245.0 A24 24 0 0 0 100.78460969082653 233.0\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"171.7629534974615\" y=\"225.41219071526052\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">30°</text><path data-vertex=\"1\" data-angle-arc=\"59.99999999999993\" d=\"M388.0 224.21539030917347 A24 24 0 0 0 376.0 244.99999999999997\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"349.7705265805026\" y=\"220.99999999999997\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">60°</text></svg></span>",
   "kgInstruktion": "Avrunda till två decimaler.",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}\\) ger förhållandet mellan sidorna</p><div class=\"facit-matte\">\\[\\frac{b}{a}=\\frac{\\sin60^\\circ}{\\sin30^\\circ}=\\sqrt3\\quad\\Rightarrow\\quad b=\\sqrt3\\,a\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i villkoret \\(b-a=4\\)</p><div class=\"facit-matte\">\\[\\sqrt3\\,a-a=4\\quad\\Rightarrow\\quad a(\\sqrt3-1)=4\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(\\sqrt3-1\\)</p><div class=\"facit-matte\">\\[a=\\frac{4}{\\sqrt3-1}\\approx5{,}46\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a\\approx5{,}46\\) cm</p></div>",
   "familj": "Använda sinussatsen",
@@ -107677,7 +107698,7 @@ window.BANKMATO1 = [
   "niva": "E",
   "typ": "undersöka om dubblerad vinkel ger dubblerad sida",
   "poang": "1/0/0",
-  "t": "<p>Tilde säger: ”Vinkeln 50° är dubbelt så stor som 25°, så sidan \\(b\\) är dubbelt så lång som sidan \\(a\\).”</p><p>Vilket påstående stämmer?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 310\" role=\"img\" aria-label=\"Triangel med sidan a mittemot 25 grader och sidan b mittemot 50 grader.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"310\" fill=\"white\"/><polygon data-geometry=\"triangle\" data-side-a=\"10\" data-side-b=\"7.9306756509658465\" data-angle=\"25\" points=\"80.0,245.0 400.0,245.0 310.00425916583356,137.74725254270476\" fill=\"#e8f1fa\" stroke=\"#2b67a2\" stroke-width=\"2.5\"/><text x=\"182.7461999924365\" y=\"170.09070044728952\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">b</text><text x=\"377.21741843336713\" y=\"177.73278559044275\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">a</text><path data-vertex=\"0\" data-angle-arc=\"24.999999999999996\" d=\"M104.0 245.0 A24 24 0 0 0 101.7513868888796 234.8571617182232\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"172.74812067639368\" y=\"229.43823667588023\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">25°</text><path data-vertex=\"1\" data-angle-arc=\"49.99999999999994\" d=\"M384.573097367523 226.61493336514454 A24 24 0 0 0 376.0 245.0\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"347.4341483518743\" y=\"225.48814081903942\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">50°</text></svg></span>",
+  "t": "<p>Tilde säger: ”Vinkeln 50° är dubbelt så stor som 25°, så sidan \\(b\\) är dubbelt så lång som sidan \\(a\\).”</p><p>Vilket påstående stämmer?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 310\" role=\"img\" aria-label=\"Triangel med sidan a mitt emot 25 grader och sidan b mitt emot 50 grader.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"310\" fill=\"white\"/><polygon data-geometry=\"triangle\" data-side-a=\"10\" data-side-b=\"7.9306756509658465\" data-angle=\"25\" points=\"80.0,245.0 400.0,245.0 310.00425916583356,137.74725254270476\" fill=\"#e8f1fa\" stroke=\"#2b67a2\" stroke-width=\"2.5\"/><text x=\"182.7461999924365\" y=\"170.09070044728952\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">b</text><text x=\"377.21741843336713\" y=\"177.73278559044275\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">a</text><path data-vertex=\"0\" data-angle-arc=\"24.999999999999996\" d=\"M104.0 245.0 A24 24 0 0 0 101.7513868888796 234.8571617182232\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"172.74812067639368\" y=\"229.43823667588023\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">25°</text><path data-vertex=\"1\" data-angle-arc=\"49.99999999999994\" d=\"M384.573097367523 226.61493336514454 A24 24 0 0 0 376.0 245.0\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"347.4341483518743\" y=\"225.48814081903942\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">50°</text></svg></span>",
   "visaAlternativ": true,
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}\\) ger förhållandet mellan sidorna</p><div class=\"facit-matte\">\\[\\frac{b}{a}=\\frac{\\sin50^\\circ}{\\sin25^\\circ}\\approx1{,}81\\]</div></li><li><p class=\"facit-rubrik\">Dubbel vinkel ger inte dubbelt sinusvärde</p><p>Sidorna följer sinusvärdena, inte vinklarna själva.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> b är ungefär 1,81 gånger så lång som a.</p></div>",
   "familj": "Använda sinussatsen",
@@ -114364,7 +114385,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>I triangeln är A = 35° och B = 65°. Sidorna a och b, mittemot dessa vinklar, är tillsammans 20 cm. Bestäm a.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Två sidor med given summa.\"><title>Två sidor med given summa.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"35,65,80\" data-lengths=\"13.309254027424155,7.7516393145679485,12.24836068543205\" points=\"90.000000,285.000000 430.000000,285.000000 346.311262,105.528922\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"66.157\" y=\"292.518\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"451.085\" y=\"298.432\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"352.782\" y=\"81.381\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"414.439\" y=\"183.009\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">a</text><text x=\"201.522\" y=\"171.509\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">b</text><path data-angle-arc=\"35.000000000\" data-center=\"90.000000,285.000000\" d=\"M112.000000 285.000000 A22 22 0 0 0 108.021345 272.381318\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"150.260\" y=\"266.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">35°</text><path data-angle-arc=\"65.000000000\" data-center=\"430.000000,285.000000\" d=\"M420.702398 265.061229 A22 22 0 0 0 408.000000 285.000000\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"392.047\" y=\"260.822\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">65°</text></svg></span>",
+    "t": "<p>I triangeln är A = 35° och B = 65°. Sidorna a och b, mitt emot dessa vinklar, är tillsammans 20 cm. Bestäm a.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Två sidor med given summa.\"><title>Två sidor med given summa.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"35,65,80\" data-lengths=\"13.309254027424155,7.7516393145679485,12.24836068543205\" points=\"90.000000,285.000000 430.000000,285.000000 346.311262,105.528922\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"66.157\" y=\"292.518\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"451.085\" y=\"298.432\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"352.782\" y=\"81.381\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"414.439\" y=\"183.009\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">a</text><text x=\"201.522\" y=\"171.509\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">b</text><path data-angle-arc=\"35.000000000\" data-center=\"90.000000,285.000000\" d=\"M112.000000 285.000000 A22 22 0 0 0 108.021345 272.381318\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"150.260\" y=\"266.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">35°</text><path data-angle-arc=\"65.000000000\" data-center=\"430.000000,285.000000\" d=\"M420.702398 265.061229 A22 22 0 0 0 408.000000 285.000000\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"392.047\" y=\"260.822\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">65°</text></svg></span>",
     "kgInstruktion": "Avrunda till två decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck b med hjälp av a och vinklarna</p><p>Sinussatsen ger b = a·sin65°/sin35°. Använd summan a+b = 20.</p><div class=\"facit-matte\">\\[a\\left(1+\\frac{\\sin65^\\circ}{\\sin35^\\circ}\\right)=20\\]</div></li><li><p class=\"facit-rubrik\">Använd att de två sidorna tillsammans är 20</p><p>Dividera med parentesen för att få a. Båda sidlängderna blir positiva.</p><div data-facit-revision=\"2026-10-25\">\\[a=\\frac{20}{1+\\sin65^\\circ/\\sin35^\\circ}\\approx7{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 7,75 cm.</strong></p></div>",
     "ledtrad": "<p>Skriv den ena sidan som en multipel av den andra.</p>",
@@ -114424,7 +114445,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>En triangel har A = 30°, a = 8 cm och b = 12 cm. Sidorna a och b ligger mittemot A respektive B. Bestäm alla möjliga värden på B. Figuren visar en möjlig form.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"En möjlig form; även en annan triangel kan uppfylla uppgiften.\"><title>En möjlig form; även en annan triangel kan uppfylla uppgiften.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"30,48.59037789072914,101.40962210927086\" data-lengths=\"15.683807467542447,8,12.0\" points=\"90.000000,285.000000 430.000000,285.000000 315.288640,154.929543\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"65.852\" y=\"291.470\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"452.786\" y=\"295.286\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"319.327\" y=\"130.258\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"394.394\" y=\"200.783\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">8 cm</text><text x=\"188.144\" y=\"194.850\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">12 cm</text><path data-angle-arc=\"30.000000000\" data-center=\"90.000000,285.000000\" d=\"M112.000000 285.000000 A22 22 0 0 0 109.052559 274.000000\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"160.909\" y=\"266.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">30°</text></svg></span>",
+    "t": "<p>En triangel har A = 30°, a = 8 cm och b = 12 cm. Sidorna a och b ligger mitt emot A respektive B. Bestäm alla möjliga värden på B. Figuren visar ett av fallen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"En möjlig form; även en annan triangel kan uppfylla uppgiften.\"><title>En möjlig form; även en annan triangel kan uppfylla uppgiften.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"30,48.59037789072914,101.40962210927086\" data-lengths=\"15.683807467542447,8,12.0\" points=\"90.000000,285.000000 430.000000,285.000000 315.288640,154.929543\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"65.852\" y=\"291.470\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"452.786\" y=\"295.286\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"319.327\" y=\"130.258\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"394.394\" y=\"200.783\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">8 cm</text><text x=\"188.144\" y=\"194.850\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">12 cm</text><path data-angle-arc=\"30.000000000\" data-center=\"90.000000,285.000000\" d=\"M112.000000 285.000000 A22 22 0 0 0 109.052559 274.000000\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"160.909\" y=\"266.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">30°</text></svg></span>",
     "kgInstruktion": "Svara i grader. Avrunda till en decimal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen ger sinus för vinkeln B</p><p>Sinussatsen ger</p><div class=\"facit-matte\">\\[\\sin B=\\frac{12\\sin30^\\circ}{8}=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Både den spetsiga och den trubbiga vinkeln är möjliga</p><p>Det ger B ≈ 48,6° eller 180°−48,6° ≈ 131,4°. Båda fungerar: med A = 30° blir vinkelsumman mindre än 180° i båda fallen.</p></li></ol><p class=\"facit-svar\"><strong>Svar: B ≈ 48,6° eller 131,4°.</strong></p></div>",
     "ledtrad": "<p>En sinus kan motsvara både en spetsig och en trubbig vinkel.</p>",
@@ -114467,7 +114488,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Vinkeln A är 40° och den motstående sidan a är okänd. Sidan b, mittemot B, är 10 cm. Vilket är det minsta värde a kan ha för att en triangel ska vara möjlig? Figuren är ett exempel, inte gränsfallet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Exempel på triangel med A=40 grader och b=10 cm.\"><title>Exempel på triangel med A=40 grader och b=10 cm.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"40,60,80\" data-lengths=\"11.371580426032578,7.4222719896855915,10.0\" points=\"90.000000,285.000000 430.000000,285.000000 319.040380,92.812301\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"66.508\" y=\"293.551\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"451.651\" y=\"297.500\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"323.382\" y=\"68.192\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"399.635\" y=\"174.406\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">a</text><text x=\"185.879\" y=\"166.691\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">10 cm</text><path data-angle-arc=\"40.000000000\" data-center=\"90.000000,285.000000\" d=\"M112.000000 285.000000 A22 22 0 0 0 106.852978 270.858673\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"142.202\" y=\"266.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">40°</text></svg></span>",
+    "t": "<p>Vinkeln A är 40° och den motstående sidan a är okänd. Sidan b, mitt emot B, är 10 cm. Vilket är det minsta värde a kan ha för att en triangel ska vara möjlig? Figuren visar ett exempel.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Exempel på triangel med A=40 grader och b=10 cm.\"><title>Exempel på triangel med A=40 grader och b=10 cm.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"40,60,80\" data-lengths=\"11.371580426032578,7.4222719896855915,10.0\" points=\"90.000000,285.000000 430.000000,285.000000 319.040380,92.812301\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"66.508\" y=\"293.551\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"451.651\" y=\"297.500\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"323.382\" y=\"68.192\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"399.635\" y=\"174.406\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">a</text><text x=\"185.879\" y=\"166.691\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">10 cm</text><path data-angle-arc=\"40.000000000\" data-center=\"90.000000,285.000000\" d=\"M112.000000 285.000000 A22 22 0 0 0 106.852978 270.858673\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"142.202\" y=\"266.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">40°</text></svg></span>",
     "kgInstruktion": "Avrunda till två decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinusvärdet för B får inte överstiga 1</p><p>Sinussatsen kräver sin B = 10 sin40°/a. Detta värde får vara högst 1.</p></li><li><p class=\"facit-rubrik\">Gränsfallet B = 90° ger den minsta sidan a</p><p>Därför måste a ≥ 10 sin40°. Gränsen är möjlig: B = 90° ger då C = 50°, så triangeln är inte hopfallen.</p><div data-facit-revision=\"2026-10-25\">\\[a_{\\min}=10\\sin40^\\circ\\approx6{,}43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 6,43 cm.</strong></p></div>",
     "ledtrad": "<p>Hur stort kan sin B som mest vara?</p>",
@@ -114497,7 +114518,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>I en triangel är A = 30°, a = 7 cm och b = 10 cm. Det finns två möjliga trianglar. Bestäm den största möjliga arean. Figuren visar en av formerna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"En av två möjliga trianglar.\"><title>En av två möjliga trianglar.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"30,45.58469140280702,104.41530859719299\" data-lengths=\"13.559233523410743,7,10.0\" points=\"90.000000,285.000000 430.000000,285.000000 307.157288,159.624182\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"65.852\" y=\"291.470\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"453.048\" y=\"294.685\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"310.547\" y=\"134.855\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"389.293\" y=\"202.016\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">7 cm</text><text x=\"184.079\" y=\"197.197\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">10 cm</text><path data-angle-arc=\"30.000000000\" data-center=\"90.000000,285.000000\" d=\"M112.000000 285.000000 A22 22 0 0 0 109.052559 274.000000\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"160.909\" y=\"266.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">30°</text></svg></span>",
+    "t": "<p>I en triangel är A = 30°, a = 7 cm och b = 10 cm. Det finns två möjliga trianglar. Bestäm den största möjliga arean. Figuren visar en av dem.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"En av två möjliga trianglar.\"><title>En av två möjliga trianglar.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"30,45.58469140280702,104.41530859719299\" data-lengths=\"13.559233523410743,7,10.0\" points=\"90.000000,285.000000 430.000000,285.000000 307.157288,159.624182\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"65.852\" y=\"291.470\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"453.048\" y=\"294.685\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"310.547\" y=\"134.855\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"389.293\" y=\"202.016\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">7 cm</text><text x=\"184.079\" y=\"197.197\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">10 cm</text><path data-angle-arc=\"30.000000000\" data-center=\"90.000000,285.000000\" d=\"M112.000000 285.000000 A22 22 0 0 0 109.052559 274.000000\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"160.909\" y=\"266.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">30°</text></svg></span>",
     "kgInstruktion": "Avrunda till två decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det finns två möjliga vinklar B</p><p>Sinussatsen ger sin B = 10 sin30°/7 = 5/7. Därför är B ungefär 45,58° eller 134,42°.</p></li><li><p class=\"facit-rubrik\">Beräkna den tredje sidan i båda trianglarna</p><p>De två C-vinklarna blir ungefär 104,42° och 15,58°. Beräkna sidan c för båda med c = 7 sin C/sin30°.</p><div data-facit-revision=\"2026-10-25\">\\[c_1\\approx13{,}5592,\\quad c_2\\approx3{,}7613\\]</div></li><li><p class=\"facit-rubrik\">Välj den triangel som ger störst area</p><p>Det större c-värdet ger den större arean, eftersom b och A är samma.</p><div class=\"facit-matte\">\\[K_{\\max}=\\frac{10\\cdot c_{\\max}\\cdot\\sin30^\\circ}{2}\\]</div><div data-facit-revision=\"2026-10-25\">\\[K_{\\max}=\\frac{10\\cdot c_1\\cdot\\sin30^\\circ}{2}\\approx33{,}90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 33,90 cm².</strong></p></div>",
     "ledtrad": "<p>Jämför de två möjliga trianglarna innan du väljer area.</p>",
@@ -114557,7 +114578,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>A och B ligger på plan mark, 30 m från varandra. B ligger mellan A och huset. Vinkeln upp till takpunkten C är 40° från A och 65° från B. Hur högt över marken ligger C?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Två observationspunkter och höjden till C.\"><title>Två observationspunkter och höjden till C.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"40,115,25\" data-lengths=\"30.0,45.62895179013298,64.33520761528676\" points=\"134.865873,285.000000 287.209519,285.000000 385.134127,75.000000\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"111.374\" y=\"293.551\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"300.642\" y=\"306.085\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"400.353\" y=\"55.166\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"211.038\" y=\"318.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">30 m</text><path data-angle-arc=\"40.000000000\" data-center=\"134.865873,285.000000\" d=\"M156.865873 285.000000 A22 22 0 0 0 151.718851 270.858673\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"187.068\" y=\"266.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">40°</text><path data-altitude=\"true\" d=\"M385.13412722239207 75.0L385.13412722239207 285.0\" stroke=\"#a15320\" stroke-width=\"2\" stroke-dasharray=\"6 5\" fill=\"none\"/><path d=\"M134.86587277760793 285.0H407.13412722239207\" stroke=\"#8796a5\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M395.13412722239207 285.0v-10h-10\" fill=\"none\" stroke=\"#a15320\" stroke-width=\"1.5\"/><text x=\"385.134\" y=\"308.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">H</text><path d=\"M287.2095190098423 285.0h75\" stroke=\"#8796a5\" stroke-width=\"1.5\" fill=\"none\"/><path data-angle-arc=\"65.000000000\" data-center=\"287.209519,285.000000\" d=\"M309.209519 285.000000 A22 22 0 0 0 296.507121 265.061229\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"325.162\" y=\"260.822\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">65°</text></svg></span>",
+    "t": "<p>A och B ligger på plan mark, 30 m från varandra. B ligger mellan A och huset. Takets högsta punkt C syns under höjdvinkeln 40° från A och 65° från B. Hur högt över marken ligger C?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Två observationspunkter och höjden till C.\"><title>Två observationspunkter och höjden till C.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"40,115,25\" data-lengths=\"30.0,45.62895179013298,64.33520761528676\" points=\"134.865873,285.000000 287.209519,285.000000 385.134127,75.000000\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"111.374\" y=\"293.551\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"300.642\" y=\"306.085\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"400.353\" y=\"55.166\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"211.038\" y=\"318.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">30 m</text><path data-angle-arc=\"40.000000000\" data-center=\"134.865873,285.000000\" d=\"M156.865873 285.000000 A22 22 0 0 0 151.718851 270.858673\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"187.068\" y=\"266.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">40°</text><path data-altitude=\"true\" d=\"M385.13412722239207 75.0L385.13412722239207 285.0\" stroke=\"#a15320\" stroke-width=\"2\" stroke-dasharray=\"6 5\" fill=\"none\"/><path d=\"M134.86587277760793 285.0H407.13412722239207\" stroke=\"#8796a5\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M395.13412722239207 285.0v-10h-10\" fill=\"none\" stroke=\"#a15320\" stroke-width=\"1.5\"/><text x=\"385.134\" y=\"308.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">H</text><path d=\"M287.2095190098423 285.0h75\" stroke=\"#8796a5\" stroke-width=\"1.5\" fill=\"none\"/><path data-angle-arc=\"65.000000000\" data-center=\"287.209519,285.000000\" d=\"M309.209519 285.000000 A22 22 0 0 0 296.507121 265.061229\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"325.162\" y=\"260.822\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">65°</text></svg></span>",
     "kgInstruktion": "Avrunda till två decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm triangelns inre vinklar</p><p>Triangelns vinkel vid B är 180°−65° = 115°. Därför är vinkeln C 25°.</p></li><li><p class=\"facit-rubrik\">Beräkna siktlinjen AC med sinussatsen</p><p>Sinussatsen ger avståndet AC.</p><div class=\"facit-matte\">\\[AC=\\frac{30\\sin115^\\circ}{\\sin25^\\circ}\\]</div><div data-facit-revision=\"2026-10-25\">\\[AC\\approx64{,}3352\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Höjden är siktlinjens vertikala del</p><p>Höjden är den vertikala delen av AC.</p><div class=\"facit-matte\">\\[CH=AC\\sin40^\\circ\\]</div><div data-facit-revision=\"2026-10-25\">\\[CH\\approx41{,}35\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 41,35 m.</strong></p></div>",
     "ledtrad": "<p>Den uppmätta vinkeln vid B är en yttervinkel till triangeln ABC.</p>",
@@ -114617,7 +114638,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>I en triangel är A = 30° och a = 10 cm. Sidan b ligger mittemot B. Hur lång kan b som mest vara? Figuren visar ett exempel.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"En möjlig triangel, inte den med störst b.\"><title>En möjlig triangel, inte den med störst b.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"30,60,90\" data-lengths=\"20.000000000000004,10,17.320508075688775\" points=\"90.000000,285.000000 430.000000,285.000000 345.000000,137.775681\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"65.852\" y=\"291.470\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"451.651\" y=\"297.500\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"351.470\" y=\"113.628\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"412.615\" y=\"196.888\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">10 cm</text><text x=\"203.000\" y=\"186.273\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">b</text><path data-angle-arc=\"30.000000000\" data-center=\"90.000000,285.000000\" d=\"M112.000000 285.000000 A22 22 0 0 0 109.052559 274.000000\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"160.909\" y=\"266.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">30°</text></svg></span>",
+    "t": "<p>I en triangel är A = 30° och a = 10 cm. Sidan b ligger mitt emot B. Hur lång kan b som mest vara? Figuren visar ett exempel.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"En möjlig triangel, inte den med störst b.\"><title>En möjlig triangel, inte den med störst b.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"30,60,90\" data-lengths=\"20.000000000000004,10,17.320508075688775\" points=\"90.000000,285.000000 430.000000,285.000000 345.000000,137.775681\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"65.852\" y=\"291.470\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"451.651\" y=\"297.500\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"351.470\" y=\"113.628\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"412.615\" y=\"196.888\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">10 cm</text><text x=\"203.000\" y=\"186.273\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">b</text><path data-angle-arc=\"30.000000000\" data-center=\"90.000000,285.000000\" d=\"M112.000000 285.000000 A22 22 0 0 0 109.052559 274.000000\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"160.909\" y=\"266.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">30°</text></svg></span>",
     "kgInstruktion": "Avrunda till två decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck b som en funktion av vinkeln B</p><p>Sinussatsen ger b = 10 sin B/sin30° = 20 sin B.</p></li><li><p class=\"facit-rubrik\">Sinus får sitt största värde vid 90°</p><p>Sin B är som störst 1, vid B = 90°. Då blir C = 60°, vilket är en möjlig triangel. Största b är alltså 20 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 20,00 cm.</strong></p></div>",
     "ledtrad": "<p>Vilken möjlig B-vinkel gör sin B störst?</p>",
@@ -114647,7 +114668,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Triangeln har A = 35°, a = 10 cm och b = 14 cm. Vinkeln B är trubbig. Bestäm sidan c mittemot C.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangel med trubbig vinkel B.\"><title>Triangel med trubbig vinkel B.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"35,126.5817821739414,18.418217826058594\" data-lengths=\"5.508432818587934,10,14.0\" points=\"110.044459,285.000000 254.099352,285.000000 409.955541,75.000000\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"86.202\" y=\"292.518\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"265.336\" y=\"307.332\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"427.876\" y=\"57.568\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"355.315\" y=\"197.283\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">10 cm</text><text x=\"243.366\" y=\"156.245\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">14 cm</text><text x=\"182.072\" y=\"318.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">c</text><path data-angle-arc=\"35.000000000\" data-center=\"110.044459,285.000000\" d=\"M132.044459 285.000000 A22 22 0 0 0 128.065804 272.381318\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"170.305\" y=\"266.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">35°</text></svg></span>",
+    "t": "<p>Triangeln har A = 35°, a = 10 cm och b = 14 cm. Vinkeln B är trubbig. Bestäm sidan c mitt emot C.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangel med trubbig vinkel B.\"><title>Triangel med trubbig vinkel B.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"35,126.5817821739414,18.418217826058594\" data-lengths=\"5.508432818587934,10,14.0\" points=\"110.044459,285.000000 254.099352,285.000000 409.955541,75.000000\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"86.202\" y=\"292.518\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"265.336\" y=\"307.332\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"427.876\" y=\"57.568\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"355.315\" y=\"197.283\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">10 cm</text><text x=\"243.366\" y=\"156.245\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">14 cm</text><text x=\"182.072\" y=\"318.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">c</text><path data-angle-arc=\"35.000000000\" data-center=\"110.044459,285.000000\" d=\"M132.044459 285.000000 A22 22 0 0 0 128.065804 272.381318\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"170.305\" y=\"266.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">35°</text></svg></span>",
     "kgInstruktion": "Avrunda till två decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj den trubbiga lösningen för B</p><p>Sinussatsen ger sin B = 14 sin35°/10. Räknarens spetsiga vinkel ska ersättas med dess supplementvinkel eftersom B är trubbig.</p></li><li><p class=\"facit-rubrik\">Bestäm C och därefter sidan c</p><p>Beräkna sedan C = 180°−A−B och använd sinussatsen igen.</p><div class=\"facit-matte\">\\[c=\\frac{10\\sin C}{\\sin35^\\circ}\\]</div><div data-facit-revision=\"2026-10-25\">\\[B\\approx126{,}5818^\\circ,\\quad C\\approx18{,}4182^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Behåll precisionen tills sidlängden är beräknad</p><p>Behåll de oavrundade vinklarna tills sidan är beräknad.</p><div data-facit-revision=\"2026-10-25\">\\[c\\approx5{,}51\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 5,51 cm.</strong></p></div>",
     "ledtrad": "<p>Villkoret ”trubbig” avgör vilken sinuslösning som ska användas.</p>",
@@ -114736,7 +114757,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>I en triangel är A = 50°, a = 10 cm och b = 13 cm. Hur många olika trianglar uppfyller villkoren och har B &gt; 90°? Figuren visar en möjlig form.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"En möjlig form; uppgiften gäller alla trianglar som uppfyller villkoren.\"><title>En möjlig form; uppgiften gäller alla trianglar som uppfyller villkoren.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"50,84.78319691827231,45.21680308172769\" data-lengths=\"9.265485310105007,10,13.0\" points=\"162.307741,285.000000 357.692259,285.000000 338.518664,75.000000\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"139.650\" y=\"295.565\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"376.156\" y=\"301.855\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"345.991\" y=\"51.143\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"376.985\" y=\"177.363\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">10 cm</text><text x=\"228.198\" y=\"161.359\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">13 cm</text><path data-angle-arc=\"50.000000000\" data-center=\"162.307741,285.000000\" d=\"M184.307741 285.000000 A22 22 0 0 0 176.449068 268.147022\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"203.092\" y=\"265.982\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">50°</text></svg></span>",
+    "t": "<p>I en triangel är A = 50°, a = 10 cm och b = 13 cm. Hur många olika trianglar uppfyller villkoren och har en trubbig vinkel B? Figuren visar ett av fallen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"En möjlig form; uppgiften gäller alla trianglar som uppfyller villkoren.\"><title>En möjlig form; uppgiften gäller alla trianglar som uppfyller villkoren.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"50,84.78319691827231,45.21680308172769\" data-lengths=\"9.265485310105007,10,13.0\" points=\"162.307741,285.000000 357.692259,285.000000 338.518664,75.000000\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"139.650\" y=\"295.565\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"376.156\" y=\"301.855\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"345.991\" y=\"51.143\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"376.985\" y=\"177.363\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">10 cm</text><text x=\"228.198\" y=\"161.359\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">13 cm</text><path data-angle-arc=\"50.000000000\" data-center=\"162.307741,285.000000\" d=\"M184.307741 285.000000 A22 22 0 0 0 176.449068 268.147022\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"203.092\" y=\"265.982\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">50°</text></svg></span>",
     "kgInstruktion": "Svara med ett heltal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök båda vinklarna med det givna sinusvärdet</p><p>Sinussatsen ger sin B = 13 sin50°/10 ≈ 0,99586. Det finns en spetsig och en trubbig lösning.</p></li><li><p class=\"facit-rubrik\">Kontrollera att den trubbiga vinkeln ger en positiv vinkel C</p><p>Den trubbiga är ungefär 95,2°. Med A = 50° återstår en positiv C-vinkel, ungefär 34,8°. Den trubbiga lösningen är alltså tillåten.</p></li><li><p class=\"facit-rubrik\">Räkna endast trianglarna med B &gt; 90°</p><p>Endast en av de två möjliga trianglarna har B > 90°.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 1 triangel.</strong></p></div>",
     "ledtrad": "<p>Kontrollera både om sinuslösningen är trubbig och om vinkelsumman tillåter den.</p>",
@@ -114796,7 +114817,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>En triangel har A = 35°, B = 70° och arean 60 cm². Bestäm sidan a mittemot A.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangel med given area och två vinklar.\"><title>Triangel med given area och två vinklar.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"35,70,75\" data-lengths=\"14.664726009066722,8.708061276982322,14.266452393667755\" points=\"90.000000,285.000000 430.000000,285.000000 360.947704,95.280375\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"66.157\" y=\"292.518\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"450.479\" y=\"299.339\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"368.465\" y=\"71.437\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"422.725\" y=\"180.222\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">a</text><path data-angle-arc=\"35.000000000\" data-center=\"90.000000,285.000000\" d=\"M112.000000 285.000000 A22 22 0 0 0 108.021345 272.381318\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"150.260\" y=\"266.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">35°</text><path data-angle-arc=\"70.000000000\" data-center=\"430.000000,285.000000\" d=\"M422.475557 264.326762 A22 22 0 0 0 408.000000 285.000000\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"393.138\" y=\"259.189\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">70°</text></svg></span>",
+    "t": "<p>En triangel har A = 35°, B = 70° och arean 60 cm². Bestäm sidan a mitt emot A.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangel med given area och två vinklar.\"><title>Triangel med given area och två vinklar.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"35,70,75\" data-lengths=\"14.664726009066722,8.708061276982322,14.266452393667755\" points=\"90.000000,285.000000 430.000000,285.000000 360.947704,95.280375\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"66.157\" y=\"292.518\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"450.479\" y=\"299.339\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"368.465\" y=\"71.437\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"422.725\" y=\"180.222\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">a</text><path data-angle-arc=\"35.000000000\" data-center=\"90.000000,285.000000\" d=\"M112.000000 285.000000 A22 22 0 0 0 108.021345 272.381318\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"150.260\" y=\"266.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">35°</text><path data-angle-arc=\"70.000000000\" data-center=\"430.000000,285.000000\" d=\"M422.475557 264.326762 A22 22 0 0 0 408.000000 285.000000\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"393.138\" y=\"259.189\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">70°</text></svg></span>",
     "kgInstruktion": "Avrunda till två decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck b och c med hjälp av sidan a</p><p>Vinkeln C är 75°. Sinussatsen uttrycker de två övriga sidorna med a.</p><div class=\"facit-matte\">\\[b=\\frac{a\\sin70^\\circ}{\\sin35^\\circ},\\quad c=\\frac{a\\sin75^\\circ}{\\sin35^\\circ}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in siduttrycken i triangelns areaformel</p><p>Sätt in dem i areasatsen K = bc sin A/2 och förenkla.</p><div class=\"facit-matte\">\\[60=\\frac{a^2\\sin70^\\circ\\sin75^\\circ}{2\\sin35^\\circ}\\]</div></li><li><p class=\"facit-rubrik\">Välj den positiva lösningen för sidlängden</p><p>Lös ut a² och ta den positiva roten eftersom a är en längd.</p><div data-facit-revision=\"2026-10-25\">\\[a^2=\\frac{120\\sin35^\\circ}{\\sin70^\\circ\\sin75^\\circ}\\]\\[a=\\sqrt{\\frac{120\\sin35^\\circ}{\\sin70^\\circ\\sin75^\\circ}}\\approx8{,}71\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 8,71 cm.</strong></p></div>",
     "ledtrad": "<p>Använd vinklarna för att uttrycka alla längder med samma skala.</p>",
@@ -151235,5 +151256,1033 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Bestäm spetsens höjd i båda lägena. Bommen är hypotenusan.</p>",
     "tillagd": "ma3 trig_ratvinkliga 2026-12-08"
+  },
+  {
+    "id": "4.731",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I triangeln är två vinklar och en sida kända.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\" role=\"img\" aria-label=\"Triangel med vinklarna 40 grader och 75 grader. Sidan 9 cm ligger mitt emot 40 grader och sidan x mitt emot 75 grader\" style=\"max-width:100%;height:auto\"><title>Triangel med vinklarna 40 grader och 75 grader. Sidan 9 cm ligger mitt emot 40 grader och sidan x mitt emot 75 grader</title><rect width=\"340\" height=\"220\" fill=\"#fff\"/><line x1=\"50.0\" y1=\"200.0\" x2=\"300.0\" y2=\"200.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"300.0\" y1=\"200.0\" x2=\"254.1\" y2=\"28.7\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"254.1\" y1=\"28.7\" x2=\"50.0\" y2=\"200.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"84.0,200.0 84.0,199.2 84.0,198.4 83.9,197.6 83.9,196.8 83.8,196.1 83.7,195.3 83.5,194.5 83.4,193.7 83.3,192.9 83.1,192.2 82.9,191.4 82.7,190.6 82.5,189.9 82.2,189.1 81.9,188.4 81.7,187.6 81.4,186.9 81.1,186.2 80.7,185.5 80.4,184.7 80.0,184.0 79.6,183.3 79.2,182.7 78.8,182.0 78.4,181.3 78.0,180.7 77.5,180.0 77.0,179.4 76.5,178.8 76.0,178.1\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"97.0\" y=\"187.9\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40°</text><polyline points=\"292.2,171.0 291.0,171.4 289.7,171.8 288.5,172.3 287.3,172.8 286.1,173.4 285.0,174.0 283.9,174.7 282.8,175.4 281.7,176.2 280.7,177.0 279.7,177.9 278.8,178.8 277.9,179.7 277.0,180.7 276.2,181.7 275.4,182.8 274.7,183.9 274.0,185.0 273.4,186.1 272.8,187.3 272.3,188.5 271.8,189.7 271.4,191.0 271.0,192.2 270.7,193.5 270.5,194.8 270.3,196.1 270.1,197.4 270.0,198.7 270.0,200.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"263.5\" y=\"177.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">75°</text><text x=\"294.4\" y=\"114.7\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9 cm</text><text x=\"140.5\" y=\"105.6\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text></svg></span><p>Bestäm sidan \\(x\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\frac{a}{\\sin A}=\\frac{b}{\\sin B}\\)</p><p>Sidan 9 cm ligger mitt emot 40°, och x ligger mitt emot 75°.</p></li><li><p class=\"facit-rubrik\">Sätt in paren \\(9\\) och \\(40^\\circ\\), \\(x\\) och \\(75^\\circ\\)</p><div class=\"facit-matte\">\\[\\frac{x}{\\sin75^\\circ}=\\frac{9}{\\sin40^\\circ}\\quad\\Rightarrow\\quad x=\\frac{9\\sin75^\\circ}{\\sin40^\\circ}\\approx13{,}52\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx13{,}5\\) cm</p></div>",
+    "familj": "Använda sinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 13.5,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Para ihop varje sida med vinkeln mitt emot den.</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.732",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I triangeln \\(PQR\\) är \\(P=35^\\circ\\), \\(Q=55^\\circ\\) och sidan \\(p=6{,}0\\) cm. Sidan \\(p\\) ligger mitt emot \\(P\\) och sidan \\(q\\) mitt emot \\(Q\\).</p><p>Hur lång är sidan \\(q\\)?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen med triangelns egna bokstäver: \\(\\frac{p}{\\sin P}=\\frac{q}{\\sin Q}\\)</p><div class=\"facit-matte\">\\[\\frac{q}{\\sin55^\\circ}=\\frac{6{,}0}{\\sin35^\\circ}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(\\sin55^\\circ\\)</p><div class=\"facit-matte\">\\[q=\\frac{6{,}0\\sin55^\\circ}{\\sin35^\\circ}\\approx8{,}57\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q\\approx8{,}6\\) cm</p></div>",
+    "familj": "Använda sinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8.6,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sinussatsen fungerar med vilka bokstäver som helst. Para ihop p med P och q med Q.</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.733",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I en triangel är \\(A=48^\\circ\\) och \\(B=77^\\circ\\). Sidan \\(c\\) är 10 cm, och man vill använda sinussatsen för att bestämma sidan \\(a\\).</p><p>Hur stor är vinkeln \\(C\\) mitt emot sidan \\(c\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[C=180^\\circ-48^\\circ-77^\\circ=55^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Nu finns ett par: sidan \\(c\\) och vinkeln \\(C\\)</p><div class=\"facit-matte\">\\[\\frac{a}{\\sin48^\\circ}=\\frac{10}{\\sin55^\\circ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=55^\\circ\\)</p></div>",
+    "familj": "Använda sinussatsen",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 55,
+    "tolerans": 0,
+    "svarFormat": "grader",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vinkelsumman i en triangel är 180°.</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.734",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilka uppgifter om en triangel räcker för att direkt bestämma en sida med sinussatsen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\frac{a}{\\sin A}=\\frac{b}{\\sin B}\\)</p><p>Formeln kräver ett par med en känd sida och vinkeln mitt emot den.</p></li><li><p class=\"facit-rubrik\">Med två vinklar är den tredje också känd</p><p>Då har den kända sidan alltid sin motstående vinkel, och sinussatsen ger de andra sidorna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Två vinklar och en sida</p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Två vinklar och en sida",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Tre sidor",
+        "ratt": false,
+        "kommentar": "Med tre sidor saknas alla vinklar. Då behövs cosinussatsen först."
+      },
+      {
+        "txt": "Två sidor och vinkeln mellan dem",
+        "ratt": false,
+        "kommentar": "Ingen av sidorna har sin motstående vinkel. Då passar cosinussatsen."
+      },
+      {
+        "txt": "Två vinklar och en sida",
+        "ratt": true
+      },
+      {
+        "txt": "Tre vinklar",
+        "ratt": false,
+        "kommentar": "Utan någon sida går det inte att bestämma längder. Trianglar med samma vinklar kan vara olika stora."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sinussatsen behöver en sida och vinkeln mitt emot den.</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.735",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I en triangel är \\(a=10\\) cm, \\(A=30^\\circ\\) och \\(b=8\\) cm.</p><p>Bestäm \\(\\sin B\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen med sinus i täljaren: \\(\\frac{\\sin A}{a}=\\frac{\\sin B}{b}\\)</p><div class=\"facit-matte\">\\[\\frac{\\sin B}{8}=\\frac{\\sin30^\\circ}{10}\\]</div></li><li><p class=\"facit-rubrik\">Exakt värde: \\(\\sin30^\\circ=0{,}5\\)</p><div class=\"facit-matte\">\\[\\sin B=\\frac{8\\cdot0{,}5}{10}=0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin B=0{,}4\\)</p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.4,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp sinussatsen så att sin B står i täljaren.</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.736",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett segel har formen av en triangel. Sidan längs masten är 4,0 m och ligger mitt emot en vinkel på \\(62^\\circ\\). Sidan längs bommen ligger mitt emot en vinkel på \\(48^\\circ\\).</p><p>Hur lång är seglets sida längs bommen?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\frac{a}{\\sin A}=\\frac{b}{\\sin B}\\)</p><div class=\"facit-matte\">\\[\\frac{x}{\\sin48^\\circ}=\\frac{4{,}0}{\\sin62^\\circ}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(\\sin48^\\circ\\)</p><div class=\"facit-matte\">\\[x=\\frac{4{,}0\\sin48^\\circ}{\\sin62^\\circ}\\approx3{,}37\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan längs bommen är \\(3{,}4\\) m.</p></div>",
+    "familj": "Använda sinussatsen",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.4,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken vinkel ligger mitt emot sidan längs bommen?</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.737",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I en triangel är \\(a=7{,}0\\) cm och \\(A=40^\\circ\\).</p><p>Beräkna kvoten \\(\\dfrac{a}{\\sin A}\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten är densamma för alla tre paren i sinussatsen: \\(\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}\\)</p><p>Det räcker att räkna ut den för ett par.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(a=7{,}0\\) och \\(A=40^\\circ\\)</p><div class=\"facit-matte\">\\[\\frac{7{,}0}{\\sin40^\\circ}\\approx10{,}89\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{a}{\\sin A}\\approx10{,}9\\) cm</p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10.9,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Dela sidan med sinus för vinkeln mitt emot.</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.738",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I triangeln är vinkeln \\(v\\) okänd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 165\" width=\"340\" height=\"165\" role=\"img\" aria-label=\"Triangel med vinkeln v och vinkeln 50 grader. Sidan 7 cm ligger mitt emot v och sidan 9 cm mitt emot 50 grader\" style=\"max-width:100%;height:auto\"><title>Triangel med vinkeln v och vinkeln 50 grader. Sidan 7 cm ligger mitt emot v och sidan 9 cm mitt emot 50 grader</title><rect width=\"340\" height=\"165\" fill=\"#fff\"/><line x1=\"50.0\" y1=\"140.0\" x2=\"300.0\" y2=\"140.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"300.0\" y1=\"140.0\" x2=\"204.1\" y2=\"25.7\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"204.1\" y1=\"25.7\" x2=\"50.0\" y2=\"140.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"90.0,140.0 90.0,139.1 90.0,138.3 89.9,137.4 89.9,136.6 89.8,135.8 89.7,134.9 89.6,134.1 89.4,133.2 89.3,132.4 89.1,131.6 88.9,130.7 88.7,129.9 88.5,129.1 88.2,128.3 88.0,127.5 87.7,126.6 87.4,125.8 87.1,125.1 86.8,124.3 86.4,123.5 86.1,122.7 85.7,122.0 85.3,121.2 84.9,120.5 84.5,119.7 84.0,119.0 83.6,118.3 83.1,117.6 82.6,116.9 82.1,116.2\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"103.2\" y=\"127.4\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">v</text><polyline points=\"280.7,117.0 280.1,117.6 279.4,118.2 278.8,118.8 278.2,119.4 277.6,120.1 277.0,120.7 276.5,121.4 275.9,122.1 275.4,122.8 274.9,123.5 274.5,124.3 274.0,125.0 273.6,125.8 273.2,126.5 272.8,127.3 272.5,128.1 272.1,128.9 271.8,129.7 271.5,130.6 271.3,131.4 271.0,132.2 270.8,133.1 270.6,133.9 270.5,134.8 270.3,135.7 270.2,136.5 270.1,137.4 270.1,138.3 270.0,139.1 270.0,140.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"258.3\" y=\"125.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">50°</text><text x=\"265.8\" y=\"76.3\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7 cm</text><text x=\"116.3\" y=\"73.4\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9 cm</text></svg></span><p>Vilken ekvation ger vinkeln \\(v\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen med sinus i täljaren: \\(\\frac{\\sin A}{a}=\\frac{\\sin B}{b}\\)</p><p>Sidan 7 cm ligger mitt emot v, och sidan 9 cm ligger mitt emot 50°.</p></li><li><p class=\"facit-rubrik\">Lös ut \\(\\sin v\\) och använd \\(\\sin^{-1}\\)</p><div class=\"facit-matte\">\\[\\sin v=\\frac{7\\sin50^\\circ}{9}\\approx0{,}596\\quad\\Rightarrow\\quad v\\approx36{,}6^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{\\sin v}{7}=\\dfrac{\\sin50^\\circ}{9}\\)</p></div>",
+    "familj": "Använda sinussatsen",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(\\dfrac{\\sin v}{7}=\\dfrac{\\sin50^\\circ}{9}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(\\dfrac{\\sin v}{9}=\\dfrac{\\sin50^\\circ}{7}\\)",
+        "ratt": false,
+        "kommentar": "Här är sidorna ombytta. Sidan 9 cm ligger mitt emot 50°, inte mitt emot v."
+      },
+      {
+        "txt": "\\(\\dfrac{\\sin v}{7}=\\dfrac{\\sin50^\\circ}{9}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(\\dfrac{7}{\\sin50^\\circ}=\\dfrac{9}{\\sin v}\\)",
+        "ratt": false,
+        "kommentar": "Båda paren är fel. Varje sida ska stå med vinkeln mitt emot sig."
+      },
+      {
+        "txt": "\\(\\sin v=\\dfrac{7}{9}\\)",
+        "ratt": false,
+        "kommentar": "Det gäller bara i en rätvinklig triangel med hypotenusan 9 cm."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken sida ligger mitt emot v?</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.739",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En triangelformad park har en gångväg längs varje sida. Två av hörnens vinklar och en gångväg är kända.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\" role=\"img\" aria-label=\"Triangelformad park ABC med vinkeln 34 grader vid A och 52 grader vid B. Gångvägen BC är 11 m och gångvägen AC är x\" style=\"max-width:100%;height:auto\"><title>Triangelformad park ABC med vinkeln 34 grader vid A och 52 grader vid B. Gångvägen BC är 11 m och gångvägen AC är x</title><rect width=\"360\" height=\"180\" fill=\"#fff\"/><polygon points=\"50.0,150.0 310.0,150.0 220.3,35.2\" fill=\"#3c9a5f\" fill-opacity=\"0.18\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"50.0\" y1=\"150.0\" x2=\"310.0\" y2=\"150.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"310.0\" y1=\"150.0\" x2=\"220.3\" y2=\"35.2\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"220.3\" y1=\"35.2\" x2=\"50.0\" y2=\"150.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"86.0,150.0 86.0,149.3 86.0,148.6 85.9,147.9 85.9,147.2 85.8,146.4 85.7,145.7 85.7,145.0 85.6,144.3 85.4,143.6 85.3,142.9 85.2,142.2 85.0,141.5 84.8,140.8 84.6,140.2 84.4,139.5 84.2,138.8 84.0,138.1 83.7,137.5 83.5,136.8 83.2,136.1 82.9,135.5 82.6,134.8 82.3,134.2 82.0,133.5 81.7,132.9 81.3,132.3 81.0,131.7 80.6,131.1 80.2,130.5 79.8,129.9\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"99.7\" y=\"139.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">34°</text><polyline points=\"291.5,126.4 290.8,126.9 290.1,127.5 289.5,128.1 288.8,128.8 288.2,129.4 287.6,130.1 287.0,130.8 286.4,131.5 285.9,132.2 285.3,132.9 284.8,133.7 284.3,134.5 283.9,135.2 283.4,136.0 283.0,136.8 282.7,137.7 282.3,138.5 282.0,139.3 281.6,140.2 281.4,141.1 281.1,141.9 280.9,142.8 280.7,143.7 280.5,144.6 280.3,145.5 280.2,146.4 280.1,147.3 280.1,148.2 280.0,149.1 280.0,150.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"268.7\" y=\"134.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">52°</text><text x=\"279.3\" y=\"86.5\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">11 m</text><text x=\"125.1\" y=\"82.7\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><circle cx=\"50.0\" cy=\"150.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"32.6\" y=\"159.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"310.0\" cy=\"150.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"327.1\" y=\"160.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"220.3\" cy=\"35.2\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"226.2\" y=\"23.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text></svg></span><p>Hur lång är gångvägen \\(x\\)?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\frac{a}{\\sin A}=\\frac{b}{\\sin B}\\)</p><p>BC = 11 m ligger mitt emot A = 34°, och x = AC ligger mitt emot B = 52°.</p></li><li><p class=\"facit-rubrik\">Sätt in och multiplicera med \\(\\sin52^\\circ\\)</p><div class=\"facit-matte\">\\[x=\\frac{11\\sin52^\\circ}{\\sin34^\\circ}\\approx15{,}50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gångvägen är \\(15{,}5\\) m.</p></div>",
+    "familj": "Använda sinussatsen",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 15.5,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken vinkel ligger mitt emot gångvägen x?</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.740",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I triangeln \\(ABC\\) är \\(A=90^\\circ\\), \\(a=8\\) cm och \\(b=4\\) cm.</p><p>Bestäm vinkeln \\(B\\) med sinussatsen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen med sinus i täljaren: \\(\\frac{\\sin A}{a}=\\frac{\\sin B}{b}\\)</p><div class=\"facit-matte\">\\[\\frac{\\sin B}{4}=\\frac{\\sin90^\\circ}{8}=\\frac18\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sin B=\\frac12\\) och \\(B\\) är spetsig</p><div class=\"facit-matte\">\\[B=30^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B=30^\\circ\\)</p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 30,
+    "tolerans": 0,
+    "svarFormat": "grader",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp sinussatsen med sin B i täljaren. Vad är sin 90°?</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.741",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>På en karta bildar tre orter \\(A\\), \\(B\\) och \\(C\\) en triangel. Avståndet \\(AB\\) är 12 km. Vinkeln vid \\(A\\) är \\(50^\\circ\\) och vinkeln vid \\(C\\) är \\(65^\\circ\\).</p><p>Hur långt är det mellan \\(B\\) och \\(C\\)?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\frac{a}{\\sin A}=\\frac{b}{\\sin B}\\)</p><p>AB ligger mitt emot C, och BC ligger mitt emot A.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(AB=12\\), \\(C=65^\\circ\\) och \\(A=50^\\circ\\)</p><div class=\"facit-matte\">\\[BC=\\frac{12\\sin50^\\circ}{\\sin65^\\circ}\\approx10{,}14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är \\(10{,}1\\) km.</p></div>",
+    "familj": "Använda sinussatsen",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10.1,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "km",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Rita triangeln och skriv ut vinklarna. Vilken vinkel ligger mitt emot AB?</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.742",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I en triangel är \\(b=5{,}0\\) cm, \\(B=30^\\circ\\) och \\(C=45^\\circ\\).</p><p>Bestäm sidan \\(c\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen med paren \\(b,B\\) och \\(c,C\\): \\(\\frac{c}{\\sin C}=\\frac{b}{\\sin B}\\)</p><div class=\"facit-matte\">\\[\\frac{c}{\\sin45^\\circ}=\\frac{5{,}0}{\\sin30^\\circ}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(\\sin45^\\circ\\)</p><div class=\"facit-matte\">\\[c=\\frac{5{,}0\\sin45^\\circ}{\\sin30^\\circ}\\approx7{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c\\approx7{,}1\\) cm</p></div>",
+    "familj": "Använda sinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7.1,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sidan b hör ihop med vinkeln B och sidan c med vinkeln C.</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.743",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I en triangel är \\(A=40^\\circ\\), \\(B=65^\\circ\\) och \\(c=10\\) cm.</p><p>Bestäm sidan \\(a\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[C=180^\\circ-40^\\circ-65^\\circ=75^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Sinussatsen med paret \\(c\\) och \\(C\\): \\(\\frac{a}{\\sin A}=\\frac{c}{\\sin C}\\)</p><div class=\"facit-matte\">\\[a=\\frac{10\\sin40^\\circ}{\\sin75^\\circ}\\approx6{,}65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a\\approx6{,}7\\) cm</p></div>",
+    "familj": "Använda sinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.7,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sidan c har ingen känd vinkel mitt emot sig. Vilken vinkel saknas?</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.744",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I en triangel är \\(a=15\\) cm, \\(A=70^\\circ\\) och \\(b=10\\) cm.</p><p>Hur stor är vinkeln \\(B\\)?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen med sinus i täljaren: \\(\\frac{\\sin A}{a}=\\frac{\\sin B}{b}\\)</p><div class=\"facit-matte\">\\[\\sin B=\\frac{10\\sin70^\\circ}{15}\\approx0{,}6265\\]</div></li><li><p class=\"facit-rubrik\">\\(B\\) är spetsig eftersom \\(b\\lt a\\)</p><div class=\"facit-matte\">\\[B=\\sin^{-1}0{,}6265\\approx38{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B\\approx38{,}8^\\circ\\)</p></div>",
+    "familj": "Använda sinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 38.8,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt sinus i täljaren. Kan B vara trubbig när b är kortare än a?</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.745",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Två brandtorn \\(A\\) och \\(B\\) ligger 8,0 km från varandra. En brand syns från \\(A\\) i en riktning som bildar \\(52^\\circ\\) med linjen \\(AB\\), och från \\(B\\) i en riktning som bildar \\(61^\\circ\\) med linjen \\(AB\\).</p><p>Hur långt från torn A är branden?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[\\text{vinkeln vid branden}=180^\\circ-52^\\circ-61^\\circ=67^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Sträckan från \\(A\\) ligger mitt emot \\(61^\\circ\\), och \\(AB\\) mitt emot \\(67^\\circ\\)</p><div class=\"facit-matte\">\\[\\frac{x}{\\sin61^\\circ}=\\frac{8{,}0}{\\sin67^\\circ}\\quad\\Rightarrow\\quad x\\approx7{,}60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Branden är \\(7{,}6\\) km från torn A.</p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7.6,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "km",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Rita triangeln med branden i tredje hörnet. Vilken vinkel ligger mitt emot avståndet AB?</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.746",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En tunnel ska byggas rakt genom ett berg från \\(A\\) till \\(B\\). Från en punkt \\(C\\) mäter man \\(CA=350\\) m och vinklarna \\(C=48^\\circ\\) och \\(A=74^\\circ\\) i triangeln \\(ABC\\).</p><p>Hur lång blir tunneln?</p>",
+    "kgInstruktion": "Svara i hela meter.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[B=180^\\circ-48^\\circ-74^\\circ=58^\\circ\\]</div></li><li><p class=\"facit-rubrik\">\\(CA\\) ligger mitt emot \\(B\\), och tunneln \\(AB\\) ligger mitt emot \\(C\\)</p><div class=\"facit-matte\">\\[AB=\\frac{350\\sin48^\\circ}{\\sin58^\\circ}\\approx306{,}7\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tunneln blir 307 m lång.</p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 307,
+    "tolerans": 0.5,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken vinkel ligger mitt emot den kända sträckan CA?</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.747",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I en triangel är \\(A=40^\\circ\\), \\(B=65^\\circ\\) och \\(c=10\\) cm. Sam ska bestämma sidan \\(a\\) och skriver \\[\\frac{a}{\\sin40^\\circ}=\\frac{10}{\\sin65^\\circ}.\\]</p><p>Vad är fel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\frac{a}{\\sin A}=\\frac{b}{\\sin B}\\)</p><p>Varje sida ska stå med vinkeln mitt emot sig. Sidan \\(c\\) hör ihop med \\(C\\), inte med \\(B\\).</p></li><li><p class=\"facit-rubrik\">Rätt: \\(C=75^\\circ\\) och \\(\\frac{a}{\\sin40^\\circ}=\\frac{10}{\\sin75^\\circ}\\)</p><div class=\"facit-matte\">\\[a=\\frac{10\\sin40^\\circ}{\\sin75^\\circ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan 10 cm ligger mitt emot \\(C\\), så han behöver först \\(C=75^\\circ\\).</p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "formaga": [
+      "resonemang",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Sidan 10 cm ligger mitt emot \\(C\\), så han behöver först \\(C=75^\\circ\\).",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Han ska använda cosinussatsen i stället.",
+        "ratt": false,
+        "kommentar": "Två vinklar och en sida räcker för sinussatsen när man tar fram den tredje vinkeln."
+      },
+      {
+        "txt": "Han har bytt plats på a och 10.",
+        "ratt": false,
+        "kommentar": "Det spelar ingen roll vilken sida av likhetstecknet ett par står på."
+      },
+      {
+        "txt": "Sidan 10 cm ligger mitt emot \\(C\\), så han behöver först \\(C=75^\\circ\\).",
+        "ratt": true
+      },
+      {
+        "txt": "Inget, uträkningen stämmer.",
+        "ratt": false,
+        "kommentar": "Sidan 10 cm och vinkeln \\(65^\\circ\\) ligger inte mitt emot varandra."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken vinkel ligger mitt emot sidan c?</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.748",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En triangel har vinklarna \\(35^\\circ\\) och \\(62^\\circ\\). Den kortaste sidan är 5,0 cm.</p><p>Hur lång är den längsta sidan?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den kortaste sidan ligger mitt emot den minsta vinkeln</p><div class=\"facit-matte\">\\[\\text{tredje vinkeln}=180^\\circ-35^\\circ-62^\\circ=83^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Den längsta sidan ligger mitt emot \\(83^\\circ\\)</p><div class=\"facit-matte\">\\[\\frac{x}{\\sin83^\\circ}=\\frac{5{,}0}{\\sin35^\\circ}\\quad\\Rightarrow\\quad x\\approx8{,}65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den längsta sidan är \\(8{,}7\\) cm.</p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8.7,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm alla tre vinklarna. Den största vinkeln ligger mitt emot den längsta sidan.</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.749",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En likbent triangel har basen 6,0 cm och basvinklarna \\(72^\\circ\\).</p><p>Hur långa är de två lika långa sidorna?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvinkeln mitt emot basen ur vinkelsumman: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[180^\\circ-2\\cdot72^\\circ=36^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Varje ben ligger mitt emot en basvinkel</p><div class=\"facit-matte\">\\[\\frac{x}{\\sin72^\\circ}=\\frac{6{,}0}{\\sin36^\\circ}\\quad\\Rightarrow\\quad x\\approx9{,}71\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidorna är \\(9{,}7\\) cm.</p></div>",
+    "familj": "Använda sinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9.7,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm toppvinkeln. Vilken vinkel ligger mitt emot basen?</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.750",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En takstol är 9,0 m bred. Taket lutar \\(35^\\circ\\) på ena sidan och \\(50^\\circ\\) på den andra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 200\" width=\"350\" height=\"200\" role=\"img\" aria-label=\"Takstol som en triangel med bredden 9,0 m och lutningarna 35 grader och 50 grader\" style=\"max-width:100%;height:auto\"><title>Takstol som en triangel med bredden 9,0 m och lutningarna 35 grader och 50 grader</title><rect width=\"350\" height=\"200\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"170.0\" x2=\"310.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"310.0\" y1=\"170.0\" x2=\"210.1\" y2=\"50.9\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"210.1\" y1=\"50.9\" x2=\"40.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"80.0,170.0 80.0,169.2 80.0,168.4 79.9,167.6 79.9,166.7 79.8,165.9 79.7,165.1 79.6,164.3 79.5,163.5 79.3,162.7 79.2,161.9 79.0,161.1 78.8,160.3 78.6,159.5 78.4,158.8 78.1,158.0 77.9,157.2 77.6,156.4 77.3,155.7 77.0,154.9 76.7,154.2 76.4,153.4 76.1,152.7 75.7,151.9 75.3,151.2 74.9,150.5 74.5,149.8 74.1,149.1 73.7,148.4 73.2,147.7 72.8,147.1\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"93.4\" y=\"158.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">35°</text><polyline points=\"289.4,145.5 288.7,146.1 288.0,146.7 287.4,147.4 286.7,148.0 286.1,148.7 285.5,149.4 284.9,150.2 284.3,150.9 283.8,151.6 283.3,152.4 282.8,153.2 282.3,154.0 281.8,154.8 281.4,155.6 281.0,156.5 280.6,157.3 280.3,158.2 279.9,159.1 279.6,159.9 279.3,160.8 279.1,161.7 278.9,162.6 278.7,163.5 278.5,164.4 278.3,165.4 278.2,166.3 278.1,167.2 278.1,168.1 278.0,169.1 278.0,170.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"266.5\" y=\"154.7\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">50°</text><text x=\"175.0\" y=\"193.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9,0 m</text></svg></span><p>Hur lång är den längre takbjälken?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[\\text{vinkeln i nocken}=180^\\circ-35^\\circ-50^\\circ=95^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Den längre bjälken ligger mitt emot den större vinkeln \\(50^\\circ\\)</p><div class=\"facit-matte\">\\[\\frac{x}{\\sin50^\\circ}=\\frac{9{,}0}{\\sin95^\\circ}\\quad\\Rightarrow\\quad x\\approx6{,}92\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den längre takbjälken är \\(6{,}9\\) m.</p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.9,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bredden ligger mitt emot vinkeln i nocken.</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.751",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I en triangel är \\(a=6\\) cm, \\(A=45^\\circ\\) och \\(B=60^\\circ\\).</p><p>Bestäm sidan \\(b\\) exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\frac{a}{\\sin A}=\\frac{b}{\\sin B}\\)</p><div class=\"facit-matte\">\\[b=\\frac{6\\sin60^\\circ}{\\sin45^\\circ}\\]</div></li><li><p class=\"facit-rubrik\">Exakta värden: \\(\\sin60^\\circ=\\frac{\\sqrt3}{2}\\) och \\(\\sin45^\\circ=\\frac{\\sqrt2}{2}\\)</p><div class=\"facit-matte\">\\[b=\\frac{6\\sqrt3}{\\sqrt2}=\\frac{6\\sqrt6}{2}=3\\sqrt6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=3\\sqrt6\\) cm</p></div>",
+    "familj": "Använda sinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "3*sqrt(6)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in de exakta värdena och förläng med √2.</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08",
+    "kgInstruktion": "Svara exakt."
+  },
+  {
+    "id": "4.752",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I en triangel är \\(a=4\\) cm, \\(A=30^\\circ\\) och \\(b=4\\sqrt2\\) cm. Vinkeln \\(B\\) är spetsig.</p><p>Hur stor är vinkeln \\(B\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen med sinus i täljaren: \\(\\frac{\\sin A}{a}=\\frac{\\sin B}{b}\\)</p><div class=\"facit-matte\">\\[\\sin B=\\frac{4\\sqrt2\\cdot\\sin30^\\circ}{4}=\\frac{4\\sqrt2\\cdot\\frac12}{4}=\\frac{\\sqrt2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Exakt värde: \\(\\sin45^\\circ=\\frac{\\sqrt2}{2}\\)</p><div class=\"facit-matte\">\\[B=45^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B=45^\\circ\\)</p></div>",
+    "familj": "Använda sinussatsen",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 45,
+    "tolerans": 0,
+    "svarFormat": "grader",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut sin B exakt. Vilken spetsig vinkel har det sinusvärdet?</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.753",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I en triangel är \\(A=110^\\circ\\), \\(B=30^\\circ\\) och \\(a=12\\) cm.</p><p>Bestäm sidan \\(b\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\frac{a}{\\sin A}=\\frac{b}{\\sin B}\\)</p><div class=\"facit-matte\">\\[\\frac{b}{\\sin30^\\circ}=\\frac{12}{\\sin110^\\circ}\\]</div></li><li><p class=\"facit-rubrik\">Sinus för en trubbig vinkel: \\(\\sin110^\\circ=\\sin70^\\circ\\approx0{,}940\\)</p><div class=\"facit-matte\">\\[b=\\frac{12\\cdot0{,}5}{\\sin110^\\circ}\\approx6{,}39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b\\approx6{,}4\\) cm</p></div>",
+    "familj": "Använda sinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.4,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sinussatsen gäller även när en vinkel är trubbig.</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.754",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Två punkter \\(A\\) och \\(B\\) på samma sida av en å ligger 40 m från varandra. Ett träd \\(C\\) står vid andra stranden. Vinklarna i triangeln är \\(A=55^\\circ\\) och \\(B=65^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 230\" width=\"370\" height=\"230\" role=\"img\" aria-label=\"Å med punkterna A och B 40 m isär på ena stranden och trädet C på andra stranden. Vinklarna 55 grader vid A och 65 grader vid B\" style=\"max-width:100%;height:auto\"><title>Å med punkterna A och B 40 m isär på ena stranden och trädet C på andra stranden. Vinklarna 55 grader vid A och 65 grader vid B</title><rect width=\"370\" height=\"230\" fill=\"#fff\"/><line x1=\"90.0\" y1=\"200.0\" x2=\"270.0\" y2=\"200.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"270.0\" y1=\"200.0\" x2=\"198.0\" y2=\"45.7\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"198.0\" y1=\"45.7\" x2=\"90.0\" y2=\"200.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"124.0,200.0 124.0,198.9 123.9,197.8 123.8,196.7 123.7,195.7 123.6,194.6 123.4,193.5 123.2,192.4 122.9,191.4 122.6,190.3 122.3,189.3 121.9,188.3 121.5,187.3 121.1,186.3 120.6,185.3 120.2,184.3 119.6,183.3 119.1,182.4 118.5,181.5 117.9,180.6 117.3,179.7 116.6,178.8 115.9,178.0 115.2,177.2 114.5,176.4 113.7,175.6 112.9,174.9 112.1,174.1 111.2,173.5 110.4,172.8 109.5,172.1\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"134.4\" y=\"181.9\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">55°</text><polyline points=\"257.3,172.8 256.3,173.3 255.3,173.8 254.3,174.4 253.4,175.0 252.4,175.7 251.5,176.4 250.6,177.1 249.8,177.8 249.0,178.6 248.2,179.4 247.4,180.3 246.7,181.1 246.0,182.0 245.3,182.9 244.7,183.9 244.1,184.8 243.6,185.8 243.0,186.8 242.6,187.9 242.1,188.9 241.7,190.0 241.4,191.1 241.0,192.2 240.8,193.3 240.5,194.4 240.3,195.5 240.2,196.6 240.1,197.7 240.0,198.9 240.0,200.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"231.2\" y=\"180.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">65°</text><text x=\"180.0\" y=\"223.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40 m</text><polygon points=\"10.0,31.7 360.0,31.7 360.0,200.0 10.0,200.0\" fill=\"#bcdcf0\" fill-opacity=\"0.45\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"10.0\" y1=\"200.0\" x2=\"360.0\" y2=\"200.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"10.0\" y1=\"45.7\" x2=\"360.0\" y2=\"45.7\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"198.0\" y1=\"45.7\" x2=\"198.0\" y2=\"200.0\" stroke=\"#526777\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\"/><circle cx=\"90.0\" cy=\"200.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"74.1\" y=\"213.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"270.0\" cy=\"200.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"285.4\" y=\"214.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"198.0\" cy=\"45.7\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"200.1\" y=\"32.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text></svg></span><p>Hur bred är ån?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln vid trädet: \\(C=180^\\circ-55^\\circ-65^\\circ=60^\\circ\\)</p><div class=\"facit-matte\">\\[AC=\\frac{40\\sin65^\\circ}{\\sin60^\\circ}\\approx41{,}86\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Bredden är höjden från \\(C\\) mot stranden, i den rätvinkliga triangeln med hypotenusan \\(AC\\)</p><div class=\"facit-matte\">\\[\\text{bredd}=AC\\sin55^\\circ\\approx34{,}3\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ån är \\(34{,}3\\) m bred.</p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 34.3,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först sträckan AC. Bredden är det vinkelräta avståndet till stranden.</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.755",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>I en triangel är \\(a=9{,}0\\) cm, \\(B=50^\\circ\\) och \\(C=60^\\circ\\).</p><p>Bestäm triangelns area.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln \\(A=70^\\circ\\) och sinussatsen ger \\(b\\)</p><div class=\"facit-matte\">\\[b=\\frac{9{,}0\\sin50^\\circ}{\\sin70^\\circ}\\approx7{,}337\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Areasatsen med \\(a\\), \\(b\\) och vinkeln \\(C\\) mellan dem: \\(T=\\frac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[T=\\frac{9{,}0\\cdot7{,}337\\cdot\\sin60^\\circ}{2}\\approx28{,}6\\text{ cm}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är \\(28{,}6\\) cm².</p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 28.6,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Areasatsen behöver två sidor och vinkeln mellan dem. Vilken sida saknas?</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.756",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>I en triangel är \\(A=30^\\circ\\) och \\(B=60^\\circ\\).</p><p>Hur många gånger längre än sidan \\(a\\) är sidan \\(b\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\frac{a}{\\sin A}=\\frac{b}{\\sin B}\\)</p><div class=\"facit-matte\">\\[\\frac{b}{a}=\\frac{\\sin60^\\circ}{\\sin30^\\circ}\\]</div></li><li><p class=\"facit-rubrik\">Exakta värden: \\(\\sin60^\\circ=\\frac{\\sqrt3}{2}\\) och \\(\\sin30^\\circ=\\frac12\\)</p><div class=\"facit-matte\">\\[\\frac{b}{a}=\\frac{\\sqrt3/2}{1/2}=\\sqrt3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan \\(b\\) är \\(\\sqrt3\\) gånger så lång som \\(a\\).</p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "sqrt(3)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv sinussatsen som en kvot b/a.</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08",
+    "kgInstruktion": "Svara exakt."
+  },
+  {
+    "id": "4.757",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En båt kör rakt fram. När den är i punkten \\(A\\) syns en fyr i en riktning som bildar \\(35^\\circ\\) med kursen. Efter 4,0 km, i punkten \\(B\\), bildar riktningen till fyren \\(60^\\circ\\) med kursen.</p><p>Hur långt från fyren är båten i punkten B?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln vid \\(B\\) inne i triangeln är \\(180^\\circ-60^\\circ=120^\\circ\\)</p><div class=\"facit-matte\">\\[\\text{vinkeln vid fyren}=180^\\circ-35^\\circ-120^\\circ=25^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Sträckan \\(BF\\) ligger mitt emot \\(35^\\circ\\), och \\(AB\\) mitt emot \\(25^\\circ\\)</p><div class=\"facit-matte\">\\[BF=\\frac{4{,}0\\sin35^\\circ}{\\sin25^\\circ}\\approx5{,}43\\text{ km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båten är \\(5{,}4\\) km från fyren.</p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5.4,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "km",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Rita kursen och fyren. Vinkeln 60° ligger utanför triangeln.</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.758",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En triangelformad tomt \\(ABC\\) har sidan \\(AB=48\\) m. Vinklarna vid \\(A\\) och \\(B\\) är \\(62^\\circ\\) och \\(71^\\circ\\). Hela tomten ska få ett staket.</p><p>Hur långt blir staketet?</p>",
+    "kgInstruktion": "Svara i hela meter.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[C=180^\\circ-62^\\circ-71^\\circ=47^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Sinussatsen med paret \\(AB\\) och \\(C\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&BC=\\frac{48\\sin62^\\circ}{\\sin47^\\circ}\\approx57{,}95\\text{ m}\\\\&AC=\\frac{48\\sin71^\\circ}{\\sin47^\\circ}\\approx62{,}06\\text{ m}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Staketet går runt hela tomten</p><div class=\"facit-matte\">\\[48+57{,}95+62{,}06\\approx168\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Staketet blir 168 m långt.</p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 168,
+    "tolerans": 0.5,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Staketet är tomtens omkrets. Vilka två sidor saknas?</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.759",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En flaggstång står i en slänt som lutar \\(12^\\circ\\). Från en punkt 20 m nedanför stången, mätt längs slänten, ser man toppen under vinkeln \\(40^\\circ\\) mot horisontalplanet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"360\" height=\"230\" role=\"img\" aria-label=\"Slänt som lutar 12 grader. Från en punkt 20 m nedanför flaggstången längs slänten syns toppen under 40 grader\" style=\"max-width:100%;height:auto\"><title>Slänt som lutar 12 grader. Från en punkt 20 m nedanför flaggstången längs slänten syns toppen under 40 grader</title><rect width=\"360\" height=\"230\" fill=\"#fff\"/><line x1=\"10.0\" y1=\"206.4\" x2=\"305.0\" y2=\"143.7\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"295.0\" y2=\"200.0\" stroke=\"#526777\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\"/><line x1=\"265.0\" y1=\"152.2\" x2=\"265.0\" y2=\"11.2\" stroke=\"#0b6fa4\" stroke-width=\"3.5\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"265.0\" y2=\"11.2\" stroke=\"#b25c17\" stroke-width=\"2\"/><polyline points=\"135.0,200.0 135.0,199.3 135.0,198.7 135.0,198.0 135.0,197.3 134.9,196.7 134.9,196.0 134.9,195.4 134.9,194.7 134.8,194.0 134.8,193.4 134.7,192.7 134.7,192.1 134.6,191.4 134.5,190.7 134.5,190.1 134.4,189.4 134.3,188.8 134.3,188.1 134.2,187.4 134.1,186.8 134.0,186.1 133.9,185.5 133.8,184.8 133.7,184.2 133.6,183.5 133.4,182.9 133.3,182.2 133.2,181.5 133.1,180.9 132.9,180.2\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><polyline points=\"110.0,200.0 110.0,198.4 109.9,196.7 109.8,195.1 109.7,193.5 109.5,191.9 109.3,190.3 109.1,188.6 108.8,187.0 108.5,185.4 108.1,183.9 107.7,182.3 107.3,180.7 106.8,179.1 106.3,177.6 105.8,176.1 105.2,174.5 104.6,173.0 103.9,171.5 103.3,170.0 102.6,168.6 101.8,167.1 101.0,165.7 100.2,164.3 99.4,162.9 98.5,161.5 97.6,160.2 96.6,158.9 95.7,157.5 94.7,156.3 93.6,155.0\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"144.0\" y=\"195.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">12°</text><text x=\"118.0\" y=\"166.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">40°</text><text x=\"175.0\" y=\"160.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">20 m</text><text x=\"275.0\" y=\"81.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">flaggstång</text></svg></span><p>Hur hög är flaggstången?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln vid observatören mellan slänten och siktlinjen</p><div class=\"facit-matte\">\\[40^\\circ-12^\\circ=28^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln vid stångens fot mellan slänten nedåt och stången</p><div class=\"facit-matte\">\\[90^\\circ+12^\\circ=102^\\circ\\quad\\Rightarrow\\quad\\text{vinkeln vid toppen}=180^\\circ-28^\\circ-102^\\circ=50^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Sinussatsen: \\(\\frac{a}{\\sin A}=\\frac{b}{\\sin B}\\)</p><div class=\"facit-matte\">\\[h=\\frac{20\\sin28^\\circ}{\\sin50^\\circ}\\approx12{,}3\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flaggstången är \\(12{,}3\\) m hög.</p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12.3,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Rita triangeln mellan dig, stångens fot och toppen. Bestäm dess tre vinklar.</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.760",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>I fyrhörningen \\(ABCD\\) är \\(AB=8{,}0\\) cm och vinkeln \\(A=70^\\circ\\). Diagonalen \\(BD\\) delar vinkeln \\(B\\) i \\(45^\\circ\\) och \\(50^\\circ\\), och vinkeln \\(C=80^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\" role=\"img\" aria-label=\"Fyrhörning ABCD med AB 8,0 cm, vinkeln A 70 grader, diagonalen BD som delar vinkeln B i 45 och 50 grader, vinkeln C 80 grader och sidan CD lika med x\" style=\"max-width:100%;height:auto\"><title>Fyrhörning ABCD med AB 8,0 cm, vinkeln A 70 grader, diagonalen BD som delar vinkeln B i 45 och 50 grader, vinkeln C 80 grader och sidan CD lika med x</title><rect width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"236.0\" x2=\"280.0\" y2=\"236.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"280.0\" y1=\"236.0\" x2=\"296.9\" y2=\"43.2\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"296.9\" y1=\"43.2\" x2=\"104.0\" y2=\"60.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"104.0\" y1=\"60.0\" x2=\"40.0\" y2=\"236.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"70.0,236.0 70.0,234.8 69.9,233.6 69.8,232.3 69.6,231.1 69.4,229.9 69.1,228.7 68.8,227.6 68.4,226.4 68.0,225.2 67.5,224.1 67.0,223.0 66.5,221.9 65.9,220.8 65.3,219.8 64.6,218.8 63.9,217.8 63.1,216.9 62.3,215.9 61.5,215.0 60.6,214.2 59.7,213.4 58.7,212.6 57.8,211.8 56.8,211.1 55.7,210.5 54.7,209.8 53.6,209.3 52.5,208.7 51.4,208.3 50.3,207.8\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"77.7\" y=\"214.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">70°</text><text x=\"160.0\" y=\"259.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8,0 cm</text><text x=\"198.9\" y=\"38.7\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><line x1=\"280.0\" y1=\"236.0\" x2=\"104.0\" y2=\"60.0\" stroke=\"#203746\" stroke-width=\"1.8\"/><polyline points=\"258.8,214.8 258.2,215.3 257.7,215.9 257.2,216.5 256.7,217.1 256.2,217.7 255.7,218.4 255.3,219.0 254.8,219.7 254.4,220.3 254.0,221.0 253.6,221.7 253.3,222.4 252.9,223.1 252.6,223.8 252.3,224.5 252.0,225.2 251.7,226.0 251.5,226.7 251.2,227.5 251.0,228.2 250.8,229.0 250.7,229.8 250.5,230.5 250.4,231.3 250.3,232.1 250.2,232.9 250.1,233.6 250.0,234.4 250.0,235.2 250.0,236.0\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><polyline points=\"283.8,192.2 282.6,192.1 281.3,192.0 280.0,192.0 278.7,192.0 277.4,192.1 276.2,192.2 274.9,192.3 273.6,192.5 272.4,192.7 271.1,192.9 269.9,193.2 268.6,193.5 267.4,193.8 266.2,194.2 265.0,194.7 263.8,195.1 262.6,195.6 261.4,196.1 260.3,196.7 259.1,197.3 258.0,197.9 256.9,198.6 255.8,199.2 254.8,200.0 253.7,200.7 252.7,201.5 251.7,202.3 250.7,203.1 249.8,204.0 248.9,204.9\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><polyline points=\"269.0,45.6 269.1,46.9 269.3,48.2 269.6,49.5 269.9,50.7 270.3,52.0 270.7,53.2 271.2,54.4 271.8,55.6 272.4,56.7 273.0,57.9 273.7,59.0 274.5,60.0 275.3,61.0 276.2,62.0 277.1,63.0 278.0,63.9 279.0,64.7 280.0,65.5 281.1,66.3 282.2,67.0 283.3,67.7 284.4,68.3 285.6,68.8 286.8,69.3 288.1,69.8 289.3,70.1 290.6,70.5 291.8,70.7 293.1,70.9 294.4,71.1\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"234.0\" y=\"224.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">45°</text><text x=\"270.0\" y=\"180.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">50°</text><text x=\"256.9\" y=\"75.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">80°</text><circle cx=\"40.0\" cy=\"236.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"25.0\" y=\"250.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"280.0\" cy=\"236.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"293.2\" y=\"253.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"296.9\" cy=\"43.2\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"310.5\" y=\"36.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><circle cx=\"104.0\" cy=\"60.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"91.9\" y=\"51.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text></svg></span><p>Bestäm sidan \\(x=CD\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangeln \\(ABD\\): vinkeln vid \\(D\\) är \\(180^\\circ-70^\\circ-45^\\circ=65^\\circ\\)</p><div class=\"facit-matte\">\\[BD=\\frac{8{,}0\\sin70^\\circ}{\\sin65^\\circ}\\approx8{,}295\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Triangeln \\(BCD\\): \\(CD\\) ligger mitt emot \\(50^\\circ\\) och \\(BD\\) mitt emot \\(80^\\circ\\)</p><div class=\"facit-matte\">\\[x=\\frac{8{,}295\\sin50^\\circ}{\\sin80^\\circ}\\approx6{,}5\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx6{,}5\\) cm</p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.5,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Diagonalen BD är gemensam för de två trianglarna. Bestäm den först.</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.761",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Två mätstationer \\(A\\) och \\(B\\) ligger 10 km från varandra. Ett flygplan flyger mellan dem, rakt ovanför linjen \\(AB\\). Från \\(A\\) syns planet under höjdvinkeln \\(30^\\circ\\) och från \\(B\\) under höjdvinkeln \\(45^\\circ\\).</p><p>På vilken höjd flyger planet?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln vid planet ur vinkelsumman i triangeln \\(ABP\\)</p><div class=\"facit-matte\">\\[180^\\circ-30^\\circ-45^\\circ=105^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Avståndet från \\(A\\) till planet ligger mitt emot \\(45^\\circ\\)</p><div class=\"facit-matte\">\\[AP=\\frac{10\\sin45^\\circ}{\\sin105^\\circ}\\approx7{,}32\\text{ km}\\]</div></li><li><p class=\"facit-rubrik\">Höjden i den rätvinkliga triangeln: \\(h=AP\\sin30^\\circ\\)</p><div class=\"facit-matte\">\\[h\\approx7{,}32\\cdot0{,}5\\approx3{,}7\\text{ km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Planet flyger på höjden \\(3{,}7\\) km.</p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.7,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "km",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Rita triangeln A, B och planet. Höjden är en katet i en rätvinklig triangel.</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.762",
+    "kap": 4,
+    "omr": "sinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>I en triangel är \\(A=30^\\circ\\), \\(B=120^\\circ\\) och \\(a=4\\) cm.</p><p>Bestäm triangelns area exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinussatsen med exakta värden: \\(\\frac{b}{\\sin120^\\circ}=\\frac{4}{\\sin30^\\circ}\\)</p><div class=\"facit-matte\">\\[b=\\frac{4\\cdot\\frac{\\sqrt3}{2}}{\\frac12}=4\\sqrt3\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln \\(C=30^\\circ\\) ligger mellan \\(a\\) och \\(b\\). Areasatsen: \\(T=\\frac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[T=\\frac{4\\cdot4\\sqrt3\\cdot\\frac12}{2}=4\\sqrt3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är \\(4\\sqrt3\\) cm².</p></div>",
+    "familj": "Sinussatsen – samband och problemlösning",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "4*sqrt(3)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bestäm b med sinussatsen och använd sedan areasatsen. Vad är sin 120°?</p>",
+    "tillagd": "ma3 sinussatsen 2026-12-08",
+    "kgInstruktion": "Svara exakt."
   }
 ];

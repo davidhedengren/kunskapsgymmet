@@ -115839,5 +115839,502 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>När är derivatan av \\(20\\sin v\\) lika med noll?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.756",
+    "kap": 1,
+    "omr": "trig_ekv_formler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "cos x = 1/2 eller cos x = −1",
+    "t": "<p>Alva löser en ekvation med substitutionen \\(t=\\cos x\\). Hon får \\(t=\\frac12\\) eller \\(t=-1\\).</p><p>Bestäm alla lösningar \\(x\\) för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt tillbaka: \\(\\cos x=t\\)</p><div class=\"facit-matte\">\\[\\cos x=\\frac12\\quad\\text{eller}\\quad \\cos x=-1\\]</div></li><li><p class=\"facit-rubrik\">\\(\\cos x=\\frac12\\) i första och fjärde kvadranten</p><div class=\"facit-matte\">\\[x=60^\\circ\\quad\\text{eller}\\quad x=360^\\circ-60^\\circ=300^\\circ\\]</div></li><li><p class=\"facit-rubrik\">\\(\\cos x=-1\\) längst till vänster på enhetscirkeln</p><div class=\"facit-matte\">\\[x=180^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningarna är \\(x=60^\\circ\\), \\(180^\\circ\\) och \\(300^\\circ\\).</p></div>",
+    "familj": "Trigonometriska ekvationer med andragradssubstitution",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "grader",
+      "grader",
+      "grader"
+    ],
+    "rättSvar": [
+      60,
+      180,
+      300
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Var på enhetscirkeln är x-koordinaten \\(\\frac12\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.757",
+    "kap": 1,
+    "omr": "trig_ekv_formler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "sin x = −0,5 på enhetscirkeln",
+    "t": "<p>Efter en substitution återstår ekvationen \\(\\sin x=-0{,}5\\). Figuren visar enhetscirkeln och linjen \\(y=-0{,}5\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"Enhetscirkeln med en vågrät streckad linje y = −0,5. Linjen skär cirkeln i punkten P i tredje kvadranten och i punkten Q i fjärde kvadranten.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"90.0\" y1=\"125.0\" x2=\"330.0\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"237.0\" x2=\"210.0\" y2=\"13.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"125\" r=\"92\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"332.0\" y=\"119.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><text x=\"218.0\" y=\"21.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><text x=\"306.0\" y=\"141.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">1</text><text x=\"204.0\" y=\"29.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">1</text><line x1=\"15.0\" y1=\"171.0\" x2=\"405.0\" y2=\"171.0\" stroke=\"#c8372d\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><text x=\"15.0\" y=\"164.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">y = −0,5</text><circle cx=\"130.3\" cy=\"171.0\" r=\"5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"120.3\" y=\"163.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">P</text><circle cx=\"289.7\" cy=\"171.0\" r=\"5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"299.7\" y=\"163.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">Q</text></svg></span><p>Vilka vinklar \\(x\\), där \\(0^\\circ\\le x&lt;360^\\circ\\), svarar punkterna P och Q mot?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkeln: \\(\\sin30^\\circ=0{,}5\\)</p><p>P och Q ligger \\(30^\\circ\\) under x-axeln, eftersom sinus är negativ där.</p></li><li><p class=\"facit-rubrik\">P i tredje kvadranten</p><div class=\"facit-matte\">\\[x=180^\\circ+30^\\circ=210^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Q i fjärde kvadranten</p><div class=\"facit-matte\">\\[x=360^\\circ-30^\\circ=330^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> P svarar mot \\(210^\\circ\\) och Q mot \\(330^\\circ\\).</p></div>",
+    "familj": "Trigonometriska ekvationer med andragradssubstitution",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "grader",
+      "grader"
+    ],
+    "rättSvar": [
+      210,
+      330
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>För vilken spetsig vinkel är sinus 0,5?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.758",
+    "kap": 1,
+    "omr": "trig_ekv_formler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tan²x = 3",
+    "t": "<p>Lös ekvationen \\(\\tan^2x=3\\) för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra roten ur båda leden, med båda tecknen</p><div class=\"facit-matte\">\\[\\tan x=\\sqrt3\\quad\\text{eller}\\quad \\tan x=-\\sqrt3\\]</div></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\): \\(\\tan(x+180^\\circ)=\\tan x\\)</p><div class=\"facit-matte\">\\[\\tan x=\\sqrt3:\\ x=60^\\circ\\ \\text{eller}\\ 240^\\circ\\]</div><div class=\"facit-matte\">\\[\\tan x=-\\sqrt3:\\ x=120^\\circ\\ \\text{eller}\\ 300^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningarna är \\(x=60^\\circ\\), \\(120^\\circ\\), \\(240^\\circ\\) och \\(300^\\circ\\).</p></div>",
+    "familj": "Trigonometriska ekvationer med andragradssubstitution",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "grader",
+      "grader",
+      "grader",
+      "grader"
+    ],
+    "rättSvar": [
+      60,
+      120,
+      240,
+      300
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x",
+      "x"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Glöm inte den negativa roten. Vilken period har tangens?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.759",
+    "kap": 1,
+    "omr": "trig_ekv_formler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: vilka ekvationer blir andragradsekvationer i sin x",
+    "t": "<p>Vilka av ekvationerna kan skrivas som en andragradsekvation i \\(\\sin x\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med \\(t=\\sin x\\) ska det bli \\(at^2+bt+c=0\\)</p><p>Den första ekvationen blir direkt</p><div class=\"facit-matte\">\\[2t^2+t-1=0\\]</div></li><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><p>I den andra byts \\(\\cos^2x\\) mot \\(1-\\sin^2x\\).</p><div class=\"facit-matte\">\\[1-\\sin^2x+\\sin x=1\\ \\Leftrightarrow\\ t^2-t=0\\]</div></li><li><p class=\"facit-rubrik\">De andra två</p><p>\\(\\sin x=0{,}3\\) är redan av första graden, och \\(\\sin x=\\cos x\\) blir \\(\\tan x=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är \\(2\\sin^2x+\\sin x=1\\) och \\(\\cos^2x+\\sin x=1\\).</p></div>",
+    "familj": "Trigonometriska ekvationer med andragradssubstitution",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(2\\sin^2x+\\sin x=1\\)",
+        "ratt": true,
+        "kommentar": "Med \\(t=\\sin x\\) blir det \\(2t^2+t-1=0\\)."
+      },
+      {
+        "txt": "\\(\\cos^2x+\\sin x=1\\)",
+        "ratt": true,
+        "kommentar": "Med trigonometriska ettan blir \\(\\cos^2x=1-\\sin^2x\\), och då återstår \\(\\sin^2x-\\sin x=0\\)."
+      },
+      {
+        "txt": "\\(\\sin x=0{,}3\\)",
+        "ratt": false,
+        "kommentar": "Den innehåller bara \\(\\sin x\\) i första graden."
+      },
+      {
+        "txt": "\\(\\sin x=\\cos x\\)",
+        "ratt": false,
+        "kommentar": "Den löses genom att dela med \\(\\cos x\\), så att \\(\\tan x=1\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Kan \\(\\cos^2x\\) skrivas med \\(\\sin x\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.760",
+    "kap": 1,
+    "omr": "trig_ekv_formler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "lösningar ur en tabell",
+    "t": "<p>Tabellen visar \\(\\sin x\\) för några vinklar.</p><table class=\"data\" style=\"width:100%;max-width:240px;text-align:center\"><thead><tr><th scope=\"col\">\\(x\\)</th><th scope=\"col\">\\(\\sin x\\)</th></tr></thead><tbody><tr><td>\\(0^\\circ\\)</td><td>\\(0\\)</td></tr><tr><td>\\(90^\\circ\\)</td><td>\\(1\\)</td></tr><tr><td>\\(150^\\circ\\)</td><td>\\(0{,}5\\)</td></tr><tr><td>\\(210^\\circ\\)</td><td>\\(-0{,}5\\)</td></tr><tr><td>\\(270^\\circ\\)</td><td>\\(-1\\)</td></tr><tr><td>\\(330^\\circ\\)</td><td>\\(-0{,}5\\)</td></tr></tbody></table><p>Vilka av vinklarna i tabellen är lösningar till \\(2\\sin^2x-\\sin x=1\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med \\(t=\\sin x\\) blir det en andragradsekvation</p><div class=\"facit-matte\">\\[2t^2-t-1=0\\ \\Leftrightarrow\\ t^2-\\frac12t-\\frac12=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(t=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[t=\\frac14\\pm\\sqrt{\\frac1{16}+\\frac12}=\\frac14\\pm\\frac34\\]</div><div class=\"facit-matte\">\\[t=1\\quad\\text{eller}\\quad t=-\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Läs i tabellen var \\(\\sin x\\) är 1 eller \\(-0{,}5\\)</p><p>\\(\\sin x=1\\) vid \\(90^\\circ\\), och \\(\\sin x=-0{,}5\\) vid \\(210^\\circ\\) och \\(330^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=210^\\circ\\)</p><div class=\"facit-matte\">\\[2\\cdot0{,}25-(-0{,}5)=0{,}5+0{,}5=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningarna i tabellen är \\(90^\\circ\\), \\(210^\\circ\\) och \\(330^\\circ\\).</p></div>",
+    "familj": "Trigonometriska ekvationer med andragradssubstitution",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "grader",
+      "grader",
+      "grader"
+    ],
+    "rättSvar": [
+      90,
+      210,
+      330
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Sätt \\(t=\\sin x\\). Vilka värden på \\(t\\) löser ekvationen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.761",
+    "kap": 1,
+    "omr": "trig_ekv_formler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tappad lösning vid division med sin x",
+    "t": "<p>Linnea ska lösa \\(\\sin x\\cos x=\\sin x\\) för \\(0^\\circ\\le x&lt;360^\\circ\\). Hon delar båda leden med \\(\\sin x\\) och får \\(\\cos x=1\\), alltså \\(x=0^\\circ\\).</p><p>Vilken lösning har hon tappat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla allt på ena sidan och bryt ut \\(\\sin x\\)</p><div class=\"facit-matte\">\\[\\sin x\\cos x-\\sin x=0\\]</div><div class=\"facit-matte\">\\[\\sin x\\,(\\cos x-1)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en av faktorerna är noll</p><div class=\"facit-matte\">\\[\\sin x=0:\\ x=0^\\circ\\ \\text{eller}\\ 180^\\circ\\]</div><div class=\"facit-matte\">\\[\\cos x=1:\\ x=0^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Varför försvann \\(180^\\circ\\)?</p><p>Man får inte dela med \\(\\sin x\\) när \\(\\sin x=0\\). Lösningarna där \\(\\sin x=0\\) försvinner då.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hon har tappat \\(x=180^\\circ\\).</p></div>",
+    "familj": "Trigonometriska ekvationer med identiteter och faktorisering",
+    "formaga": [
+      "resonemang",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": 180,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Bryt ut \\(\\sin x\\) i stället för att dela med det.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.762",
+    "kap": 1,
+    "omr": "trig_ekv_formler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "rätvinklig triangel med arean 12,5 cm²",
+    "t": "<p>En rätvinklig triangel har hypotenusan 10 cm och arean 12,5 cm². En av de spetsiga vinklarna är \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 205\" role=\"img\" aria-label=\"En rätvinklig triangel med hypotenusan 10 cm vågrätt längst ner. Den räta vinkeln är uppe. Vinkeln x sitter nere till vänster.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"203\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40,170 280,170 201.0,57.2\" fill=\"#eef4fc\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><path d=\"M192.0 63.5 L198.3 72.6 L207.4 66.2\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><path d=\"M74.0 170.0 A34 34 0 0 0 67.9 150.5\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"89.6\" y=\"159.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\">x</text><text x=\"160.0\" y=\"190.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">10 cm</text></svg></span><p>Kateterna är \\(10\\cos x\\) och \\(10\\sin x\\). Hur stor kan vinkeln \\(x\\) vara?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean av en rätvinklig triangel: \\(A=\\frac{ab}2\\)</p><div class=\"facit-matte\">\\[A=\\frac{10\\cos x\\cdot10\\sin x}{2}=50\\sin x\\cos x\\]</div></li><li><p class=\"facit-rubrik\">Dubbla vinkeln för sinus: \\(\\sin2x=2\\sin x\\cos x\\)</p><div class=\"facit-matte\">\\[50\\sin x\\cos x=25\\cdot2\\sin x\\cos x=25\\sin2x\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(25\\sin2x=12{,}5\\)</p><div class=\"facit-matte\">\\[\\sin2x=0{,}5\\]</div><div class=\"facit-matte\">\\[2x=30^\\circ\\quad\\text{eller}\\quad 2x=180^\\circ-30^\\circ=150^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[x=15^\\circ\\quad\\text{eller}\\quad x=75^\\circ\\]</div><p>Båda svaren stämmer: de är triangelns två spetsiga vinklar, \\(15^\\circ+75^\\circ=90^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln är \\(15^\\circ\\) eller \\(75^\\circ\\).</p></div>",
+    "familj": "Trigonometriska ekvationer med identiteter och faktorisering",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "grader",
+      "grader"
+    ],
+    "rättSvar": [
+      15,
+      75
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv arean med \\(\\sin x\\) och \\(\\cos x\\). Vilken formel liknar uttrycket?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.763",
+    "kap": 1,
+    "omr": "trig_ekv_formler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "cos 2x = 0,5 i en graf",
+    "t": "<p>Figuren visar grafen till \\(y=\\cos2x\\) och linjen \\(y=0{,}5\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" role=\"img\" aria-label=\"Grafen till y = cos 2x för x från 0° till 360° och den vågräta linjen y = 0,5. Kurvan har perioden 180° och skär linjen fyra gånger.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"127.8\" y1=\"22.0\" x2=\"127.8\" y2=\"190.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"127.8\" y=\"125.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"211.7\" y1=\"22.0\" x2=\"211.7\" y2=\"190.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"211.7\" y=\"125.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"295.5\" y1=\"22.0\" x2=\"295.5\" y2=\"190.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"295.5\" y=\"125.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"379.4\" y1=\"22.0\" x2=\"379.4\" y2=\"190.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"379.4\" y=\"125.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"44.0\" y1=\"171.0\" x2=\"398.0\" y2=\"171.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"175.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−1</text><line x1=\"44.0\" y1=\"44.2\" x2=\"398.0\" y2=\"44.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"48.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"107.6\" x2=\"406.0\" y2=\"107.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"402.0\" y=\"99.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"44.0\" y1=\"194.0\" x2=\"44.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><line x1=\"44.0\" y1=\"75.9\" x2=\"398.0\" y2=\"75.9\" stroke=\"#c8372d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><polyline points=\"44.0,44.2 45.0,44.2 46.0,44.4 47.0,44.6 47.9,44.9 48.9,45.3 49.9,45.7 50.9,46.3 51.9,46.9 52.9,47.6 53.8,48.4 54.8,49.3 55.8,50.3 56.8,51.3 57.8,52.4 58.8,53.6 59.7,54.9 60.7,56.2 61.7,57.6 62.7,59.1 63.7,60.6 64.7,62.2 65.6,63.9 66.6,65.6 67.6,67.4 68.6,69.2 69.6,71.1 70.5,73.1 71.5,75.0 72.5,77.1 73.5,79.1 74.5,81.2 75.5,83.4 76.5,85.6 77.4,87.8 78.4,90.0 79.4,92.2 80.4,94.5 81.4,96.8 82.3,99.1 83.3,101.4 84.3,103.8 85.3,106.1 86.3,108.4 87.3,110.8 88.2,113.1 89.2,115.4 90.2,117.7 91.2,120.0 92.2,122.3 93.2,124.6 94.2,126.8 95.1,129.0 96.1,131.2 97.1,133.4 98.1,135.5 99.1,137.6 100.0,139.6 101.0,141.6 102.0,143.5 103.0,145.4 104.0,147.3 105.0,149.1 105.9,150.8 106.9,152.5 107.9,154.1 108.9,155.7 109.9,157.2 110.9,158.6 111.8,159.9 112.8,161.2 113.8,162.4 114.8,163.6 115.8,164.6 116.8,165.6 117.8,166.5 118.7,167.3 119.7,168.1 120.7,168.7 121.7,169.3 122.7,169.8 123.7,170.2 124.6,170.5 125.6,170.8 126.6,170.9 127.6,171.0 128.6,171.0 129.6,170.9 130.5,170.7 131.5,170.4 132.5,170.0 133.5,169.6 134.5,169.0 135.4,168.4 136.4,167.7 137.4,166.9 138.4,166.1 139.4,165.1 140.4,164.1 141.4,163.0 142.3,161.9 143.3,160.6 144.3,159.3 145.3,157.9 146.3,156.5 147.2,154.9 148.2,153.4 149.2,151.7 150.2,150.0 151.2,148.2 152.2,146.4 153.2,144.5 154.1,142.6 155.1,140.7 156.1,138.6 157.1,136.6 158.1,134.5 159.1,132.4 160.0,130.2 161.0,128.0 162.0,125.8 163.0,123.5 164.0,121.2 164.9,119.0 165.9,116.7 166.9,114.3 167.9,112.0 168.9,109.7 169.9,107.3 170.8,105.0 171.8,102.7 172.8,100.3 173.8,98.0 174.8,95.7 175.8,93.4 176.8,91.2 177.7,88.9 178.7,86.7 179.7,84.5 180.7,82.4 181.7,80.2 182.7,78.1 183.6,76.1 184.6,74.1 185.6,72.1 186.6,70.2 187.6,68.4 188.6,66.6 189.5,64.8 190.5,63.1 191.5,61.5 192.5,59.9 193.5,58.4 194.4,57.0 195.4,55.6 196.4,54.3 197.4,53.1 198.4,51.9 199.4,50.8 200.4,49.8 201.3,48.9 202.3,48.1 203.3,47.3 204.3,46.6 205.3,46.0 206.2,45.5 207.2,45.1 208.2,44.7 209.2,44.5 210.2,44.3 211.2,44.2 212.2,44.2 213.1,44.3 214.1,44.5 215.1,44.7 216.1,45.0 217.1,45.5 218.1,46.0 219.0,46.6 220.0,47.3 221.0,48.0 222.0,48.9 223.0,49.8 223.9,50.8 224.9,51.8 225.9,53.0 226.9,54.2 227.9,55.5 228.9,56.9 229.8,58.3 230.8,59.8 231.8,61.4 232.8,63.0 233.8,64.7 234.8,66.5 235.8,68.3 236.7,70.1 237.7,72.0 238.7,74.0 239.7,76.0 240.7,78.0 241.7,80.1 242.6,82.2 243.6,84.4 244.6,86.6 245.6,88.8 246.6,91.1 247.5,93.3 248.5,95.6 249.5,97.9 250.5,100.2 251.5,102.5 252.5,104.9 253.4,107.2 254.4,109.6 255.4,111.9 256.4,114.2 257.4,116.5 258.4,118.8 259.4,121.1 260.3,123.4 261.3,125.6 262.3,127.9 263.3,130.1 264.3,132.2 265.2,134.4 266.2,136.5 267.2,138.5 268.2,140.6 269.2,142.5 270.2,144.4 271.1,146.3 272.1,148.1 273.1,149.9 274.1,151.6 275.1,153.3 276.1,154.9 277.1,156.4 278.0,157.8 279.0,159.2 280.0,160.6 281.0,161.8 282.0,163.0 283.0,164.1 283.9,165.1 284.9,166.0 285.9,166.9 286.9,167.7 287.9,168.4 288.9,169.0 289.8,169.5 290.8,170.0 291.8,170.4 292.8,170.6 293.8,170.8 294.8,171.0 295.7,171.0 296.7,170.9 297.7,170.8 298.7,170.5 299.7,170.2 300.6,169.8 301.6,169.3 302.6,168.8 303.6,168.1 304.6,167.4 305.6,166.5 306.5,165.6 307.5,164.7 308.5,163.6 309.5,162.5 310.5,161.3 311.5,160.0 312.5,158.7 313.4,157.2 314.4,155.8 315.4,154.2 316.4,152.6 317.4,150.9 318.4,149.2 319.3,147.4 320.3,145.5 321.3,143.6 322.3,141.7 323.3,139.7 324.2,137.7 325.2,135.6 326.2,133.5 327.2,131.3 328.2,129.2 329.2,126.9 330.1,124.7 331.1,122.4 332.1,120.2 333.1,117.9 334.1,115.6 335.1,113.2 336.1,110.9 337.0,108.6 338.0,106.2 339.0,103.9 340.0,101.6 341.0,99.2 341.9,96.9 342.9,94.6 343.9,92.4 344.9,90.1 345.9,87.9 346.9,85.7 347.9,83.5 348.8,81.4 349.8,79.2 350.8,77.2 351.8,75.1 352.8,73.2 353.8,71.2 354.7,69.3 355.7,67.5 356.7,65.7 357.7,64.0 358.7,62.3 359.6,60.7 360.6,59.2 361.6,57.7 362.6,56.3 363.6,55.0 364.6,53.7 365.6,52.5 366.5,51.4 367.5,50.3 368.5,49.4 369.5,48.5 370.5,47.7 371.4,47.0 372.4,46.3 373.4,45.8 374.4,45.3 375.4,44.9 376.4,44.6 377.4,44.4 378.3,44.2 379.3,44.2\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"127.8\" y=\"208.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">90°</text><text x=\"211.7\" y=\"208.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">180°</text><text x=\"295.5\" y=\"208.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">270°</text><text x=\"379.4\" y=\"208.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">360°</text><text x=\"151.1\" y=\"67.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">y = 0,5</text></svg></span><p>Lös ekvationen \\(\\cos2x=0{,}5\\) för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös för vinkeln \\(2x\\): \\(\\cos v=0{,}5\\) när \\(v=\\pm60^\\circ+n\\cdot360^\\circ\\)</p><div class=\"facit-matte\">\\[2x=\\pm60^\\circ+n\\cdot360^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2, så halveras också perioden</p><div class=\"facit-matte\">\\[x=\\pm30^\\circ+n\\cdot180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Välj lösningarna i intervallet</p><div class=\"facit-matte\">\\[x=30^\\circ,\\ 150^\\circ,\\ 210^\\circ,\\ 330^\\circ\\]</div><p>Det stämmer med de fyra skärningspunkterna i figuren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningarna är \\(x=30^\\circ\\), \\(150^\\circ\\), \\(210^\\circ\\) och \\(330^\\circ\\).</p></div>",
+    "familj": "Trigonometriska ekvationer med identiteter och faktorisering",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "grader",
+      "grader",
+      "grader",
+      "grader"
+    ],
+    "rättSvar": [
+      30,
+      150,
+      210,
+      330
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x",
+      "x"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Lös först \\(\\cos v=0{,}5\\) för \\(v=2x\\). Hur många skärningspunkter ser du?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.764",
+    "kap": 1,
+    "omr": "trig_ekv_formler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: är 30° en lösning",
+    "t": "<p>Är \\(x=30^\\circ\\) en lösning till ekvationen \\(\\cos2x+\\sin x=1\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=30^\\circ\\) i vänsterledet</p><div class=\"facit-matte\">\\[\\cos(2\\cdot30^\\circ)+\\sin30^\\circ=\\cos60^\\circ+\\sin30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Exakta värden</p><div class=\"facit-matte\">\\[=\\frac12+\\frac12=1\\]</div></li><li><p class=\"facit-rubrik\">Jämför med högerledet</p><p>Båda leden är 1, så \\(x=30^\\circ\\) är en lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, \\(x=30^\\circ\\) är en lösning.</p></div>",
+    "familj": "Trigonometriska ekvationer med identiteter och faktorisering",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Ja, vänsterledet blir \\(0{,}5+0{,}5=1\\).",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Ja, vänsterledet blir \\(0{,}5+0{,}5=1\\).",
+        "ratt": true,
+        "kommentar": "\\(\\cos60^\\circ=0{,}5\\) och \\(\\sin30^\\circ=0{,}5\\)."
+      },
+      {
+        "txt": "Nej, vänsterledet blir \\(\\cos30^\\circ+\\sin30^\\circ\\approx1{,}37\\).",
+        "ratt": false,
+        "kommentar": "Det ska vara \\(\\cos2x=\\cos60^\\circ\\), inte \\(\\cos30^\\circ\\)."
+      },
+      {
+        "txt": "Nej, vänsterledet blir \\(2\\cos30^\\circ+\\sin30^\\circ\\approx2{,}2\\).",
+        "ratt": false,
+        "kommentar": "\\(\\cos2x\\) är inte \\(2\\cos x\\)."
+      },
+      {
+        "txt": "Det går inte att avgöra utan att lösa ekvationen.",
+        "ratt": false,
+        "kommentar": "Det räcker att sätta in \\(x=30^\\circ\\) och se om leden blir lika."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Sätt in \\(x=30^\\circ\\). Vad blir \\(2x\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "1.765",
+    "kap": 1,
+    "omr": "trig_ekv_formler",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "cos²x − sin²x = 0",
+    "t": "<p>Lös ekvationen \\(\\cos^2x-\\sin^2x=0\\) för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla vinkeln för cosinus: \\(\\cos2x=\\cos^2x-\\sin^2x\\)</p><div class=\"facit-matte\">\\[\\cos^2x-\\sin^2x=0\\ \\Leftrightarrow\\ \\cos2x=0\\]</div></li><li><p class=\"facit-rubrik\">Cosinus är noll vid \\(90^\\circ\\) plus halva varv</p><div class=\"facit-matte\">\\[2x=90^\\circ+n\\cdot180^\\circ\\]</div><div class=\"facit-matte\">\\[x=45^\\circ+n\\cdot90^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Välj lösningarna i intervallet</p><div class=\"facit-matte\">\\[x=45^\\circ,\\ 135^\\circ,\\ 225^\\circ,\\ 315^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=135^\\circ\\)</p><div class=\"facit-matte\">\\[\\cos^2135^\\circ=\\sin^2135^\\circ=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningarna är \\(x=45^\\circ\\), \\(135^\\circ\\), \\(225^\\circ\\) och \\(315^\\circ\\).</p></div>",
+    "familj": "Trigonometriska ekvationer med identiteter och faktorisering",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "grader",
+      "grader",
+      "grader",
+      "grader"
+    ],
+    "rättSvar": [
+      45,
+      135,
+      225,
+      315
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x",
+      "x"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vänsterledet är en av formlerna för \\(\\cos2x\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

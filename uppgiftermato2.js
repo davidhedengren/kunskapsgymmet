@@ -117419,5 +117419,347 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Hur lång är perioden i figuren? Vilken period har \\(\\tan x\\)?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.830",
+    "kap": 2,
+    "omr": "sinusformad_kurva",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "perioden ur en tabell",
+    "t": "<p>Tabellen visar värden för en sinusformad funktion \\(f\\).</p><table class=\"data\" style=\"width:100%;max-width:240px;text-align:center\"><thead><tr><th scope=\"col\">\\(x\\)</th><th scope=\"col\">\\(f(x)\\)</th></tr></thead><tbody><tr><td>\\(0^\\circ\\)</td><td>\\(1\\)</td></tr><tr><td>\\(45^\\circ\\)</td><td>\\(3\\)</td></tr><tr><td>\\(90^\\circ\\)</td><td>\\(1\\)</td></tr><tr><td>\\(135^\\circ\\)</td><td>\\(-1\\)</td></tr><tr><td>\\(180^\\circ\\)</td><td>\\(1\\)</td></tr><tr><td>\\(225^\\circ\\)</td><td>\\(3\\)</td></tr><tr><td>\\(270^\\circ\\)</td><td>\\(1\\)</td></tr><tr><td>\\(315^\\circ\\)</td><td>\\(-1\\)</td></tr><tr><td>\\(360^\\circ\\)</td><td>\\(1\\)</td></tr></tbody></table><p>Bestäm perioden.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden är avståndet mellan två maximipunkter</p><p>Det största värdet i tabellen är 3. Det antas vid \\(45^\\circ\\) och nästa gång vid \\(225^\\circ\\).</p><div class=\"facit-matte\">\\[T=225^\\circ-45^\\circ=180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: värdena upprepas efter \\(180^\\circ\\)</p><p>Raderna från \\(180^\\circ\\) och nedåt är samma som raderna från \\(0^\\circ\\): 1, 3, 1, −1, 1.</p><p>Perioden är inte \\(90^\\circ\\), eftersom \\(f(45^\\circ)=3\\) men \\(f(135^\\circ)=-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(180^\\circ\\).</p></div>",
+    "familj": "Bestäm trigonometrisk funktion från graf och egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": 180,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Var har \\(f\\) sitt största värde? När kommer det igen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.831",
+    "kap": 2,
+    "omr": "sinusformad_kurva",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: amplitud 3 och medellinjen y = −1",
+    "t": "<p>Vilken funktion har amplituden 3 och medellinjen \\(y=-1\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(y=a\\sin bx+c\\): amplituden är \\(|a|\\) och medellinjen är \\(y=c\\)</p><p>Konstanten \\(c\\) flyttar kurvan upp eller ner, och \\(a\\) sträcker den på höjden.</p></li><li><p class=\"facit-rubrik\">Sätt in amplituden 3 och medellinjen \\(-1\\)</p><div class=\"facit-matte\">\\[a=3,\\quad c=-1\\ \\Rightarrow\\ y=3\\sin x-1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Kurvan svänger mellan \\(-1-3=-4\\) och \\(-1+3=2\\), och mitt emellan ligger \\(-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är \\(y=3\\sin x-1\\).</p></div>",
+    "familj": "Bestäm trigonometrisk funktion från graf och egenskaper",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(y=3\\sin x-1\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=3\\sin x-1\\)",
+        "ratt": true,
+        "kommentar": "Faktorn framför sinus är amplituden, och konstanten är medellinjen."
+      },
+      {
+        "txt": "\\(y=-\\sin x+3\\)",
+        "ratt": false,
+        "kommentar": "Här är amplituden 1 och medellinjen \\(y=3\\)."
+      },
+      {
+        "txt": "\\(y=3\\sin(x-1)\\)",
+        "ratt": false,
+        "kommentar": "Talet 1 förskjuter kurvan i sidled. Medellinjen är \\(y=0\\)."
+      },
+      {
+        "txt": "\\(y=\\sin3x-1\\)",
+        "ratt": false,
+        "kommentar": "Faktorn 3 ändrar perioden till \\(120^\\circ\\). Amplituden är 1."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket tal i formeln bestämmer medellinjen, och vilket bestämmer amplituden?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.832",
+    "kap": 2,
+    "omr": "sinusformad_kurva",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en boj på vågor",
+    "t": "<p>En boj guppar upp och ner på vågor. Bojens höjd över medelnivån är</p><p>\\[h(t)=0{,}4\\sin(90t)\\ \\text{m},\\]</p><p>där \\(t\\) är tiden i sekunder och vinkeln \\(90t\\) är i grader.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"En boj guppar på vågor. En streckad linje visar medelnivån, och en pil visar bojens höjd h över medelnivån när den ligger på en vågtopp.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"20,139.3 24,139.7 28,140.0 32,140.0 36,139.7 40,139.3 44,138.5 48,137.6 52,136.5 56,135.1 60,133.6 64,131.8 68,130.0 72,128.0 76,125.9 80,123.7 84,121.4 88,119.2 92,116.8 96,114.6 100,112.3 104,110.1 108,108.0 112,106.0 116,104.2 120,102.4 124,100.9 128,99.5 132,98.4 136,97.5 140,96.7 144,96.3 148,96.0 152,96.0 156,96.3 160,96.7 164,97.5 168,98.4 172,99.5 176,100.9 180,102.4 184,104.2 188,106.0 192,108.0 196,110.1 200,112.3 204,114.6 208,116.8 212,119.2 216,121.4 220,123.7 224,125.9 228,128.0 232,130.0 236,131.8 240,133.6 244,135.1 248,136.5 252,137.6 256,138.5 260,139.3 264,139.7 268,140.0 272,140.0 276,139.7 280,139.3 284,138.5 288,137.6 292,136.5 296,135.1 300,133.6 304,131.8 308,130.0 312,128.0 316,125.9 320,123.7 324,121.4 328,119.2 332,116.8 336,114.6 340,112.3 340,186 20,186\" fill=\"#dbeafe\"/><polyline points=\"20,139.3 24,139.7 28,140.0 32,140.0 36,139.7 40,139.3 44,138.5 48,137.6 52,136.5 56,135.1 60,133.6 64,131.8 68,130.0 72,128.0 76,125.9 80,123.7 84,121.4 88,119.2 92,116.8 96,114.6 100,112.3 104,110.1 108,108.0 112,106.0 116,104.2 120,102.4 124,100.9 128,99.5 132,98.4 136,97.5 140,96.7 144,96.3 148,96.0 152,96.0 156,96.3 160,96.7 164,97.5 168,98.4 172,99.5 176,100.9 180,102.4 184,104.2 188,106.0 192,108.0 196,110.1 200,112.3 204,114.6 208,116.8 212,119.2 216,121.4 220,123.7 224,125.9 228,128.0 232,130.0 236,131.8 240,133.6 244,135.1 248,136.5 252,137.6 256,138.5 260,139.3 264,139.7 268,140.0 272,140.0 276,139.7 280,139.3 284,138.5 288,137.6 292,136.5 296,135.1 300,133.6 304,131.8 308,130.0 312,128.0 316,125.9 320,123.7 324,121.4 328,119.2 332,116.8 336,114.6 340,112.3\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><line x1=\"20.0\" y1=\"118.0\" x2=\"340.0\" y2=\"118.0\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"24.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#475569\">medelnivå</text><line x1=\"161.0\" y1=\"96.0\" x2=\"184.0\" y2=\"96.0\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><rect x=\"139\" y=\"66\" width=\"22\" height=\"30\" rx=\"5\" fill=\"#c8372d\"/><rect x=\"139\" y=\"76\" width=\"22\" height=\"8\" fill=\"#fff\"/><line x1=\"150.0\" y1=\"66.0\" x2=\"150.0\" y2=\"52.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"50\" r=\"3\" fill=\"#f59e0b\"/><line x1=\"178.0\" y1=\"118.0\" x2=\"178.0\" y2=\"97.0\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M181.9 106.2 L178.0 97.0 L174.1 106.2\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><text x=\"186.0\" y=\"94.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">h</text></svg></span><p>När är bojen för första gången högst upp?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin v\\) är som störst, 1, när \\(v=90^\\circ\\)</p><p>Bojen är högst upp när vinkeln \\(90t\\) är \\(90^\\circ\\) första gången.</p></li><li><p class=\"facit-rubrik\">Lös ut \\(t\\)</p><div class=\"facit-matte\">\\[90t=90\\ \\Rightarrow\\ t=1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[h(1)=0{,}4\\sin90^\\circ=0{,}4\\ \\text{m}\\]</div><p>Det är amplituden, alltså den högsta höjden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bojen är högst upp första gången efter 1 s.</p></div>",
+    "familj": "Sinusformade modeller i sammanhang",
+    "formaga": [
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarEnhet": "s",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>För vilken vinkel är sinus som störst?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.833",
+    "kap": 2,
+    "omr": "sinusformad_kurva",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "cykelpedalens lägsta punkt",
+    "t": "<p>Vevens axel på en cykel sitter 32 cm över marken, och veven är 17 cm lång. Pedalens höjd över marken är</p><p>\\[h(v)=32+17\\sin v\\ \\text{cm},\\]</p><p>där \\(v\\) är vinkeln i figuren.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" role=\"img\" aria-label=\"En cykelvev sedd från sidan. Vevens axel sitter 32 cm över marken, och veven är 17 cm lång. Pedalen går runt i en streckad cirkel, och vinkeln v mellan veven och en streckad linje genom axeln, rakt framåt, är markerad.\" style=\"width:100%;max-width:340px\"><rect x=\"1\" y=\"1\" width=\"338\" height=\"223\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"205.0\" x2=\"320.0\" y2=\"205.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"77\" r=\"68\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\"/><line x1=\"150.0\" y1=\"77.0\" x2=\"248.0\" y2=\"77.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><line x1=\"150.0\" y1=\"77.0\" x2=\"208.9\" y2=\"43.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"77\" r=\"9\" fill=\"#475569\"/><rect x=\"192.9\" y=\"39.0\" width=\"32\" height=\"8\" rx=\"3\" fill=\"#c8372d\"/><path d=\"M180.0 77.0 A30 30 0 0 0 176.0 62.0\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"192.5\" y=\"70.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\">v</text><text x=\"178.9\" y=\"45.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">17 cm</text><line x1=\"60.0\" y1=\"205.0\" x2=\"60.0\" y2=\"77.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"52.0\" y1=\"77.0\" x2=\"68.0\" y2=\"77.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"52.0\" y1=\"205.0\" x2=\"68.0\" y2=\"205.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"68.0\" y1=\"77.0\" x2=\"138.0\" y2=\"77.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"54.0\" y=\"146.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">32 cm</text></svg></span><p>Hur nära marken kommer pedalen som lägst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största och minsta värde: \\(c+a\\) och \\(c-a\\) när \\(a&gt;0\\)</p><p>\\(\\sin v\\) är som minst \\(-1\\), när pedalen är rakt under axeln.</p></li><li><p class=\"facit-rubrik\">Minsta värdet</p><div class=\"facit-matte\">\\[h_{\\min}=32+17\\cdot(-1)=32-17=15\\ \\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Vid \\(v=270^\\circ\\) pekar veven rakt ner, och pedalen är 15 cm över marken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pedalen kommer som lägst 15 cm över marken.</p></div>",
+    "familj": "Sinusformade modeller i sammanhang",
+    "formaga": [
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 15,
+    "tolerans": 1e-09,
+    "svarEnhet": "cm",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket är det minsta värdet som \\(\\sin v\\) kan ha?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.834",
+    "kap": 2,
+    "omr": "sinusformad_kurva",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "perioden för sin(x/2)",
+    "t": "<p>Bestäm perioden för \\(y=5\\sin\\dfrac x2\\), där \\(x\\) är i grader.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(y=a\\sin bx+c\\): \\(T=\\dfrac{360^\\circ}{b}\\)</p><p>Här är \\(b=\\frac12\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(b=\\frac12\\)</p><div class=\"facit-matte\">\\[T=\\frac{360^\\circ}{\\frac12}=720^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>När \\(x\\) ökar med \\(720^\\circ\\) ökar \\(\\frac x2\\) med \\(360^\\circ\\), ett helt varv. Faktorn 5 ändrar bara amplituden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perioden är \\(720^\\circ\\).</p></div>",
+    "familj": "Bestäm trigonometrisk funktion från graf och egenskaper",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": 720,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stort måste \\(x\\) bli för att \\(\\frac x2\\) ska bli ett helt varv?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.835",
+    "kap": 2,
+    "omr": "sinusformad_kurva",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "andetag per minut",
+    "t": "<p>När Noah vilar är luftvolymen i hans lungor</p><p>\\[V(t)=2{,}5+0{,}4\\sin(72t)\\ \\text{liter},\\]</p><p>där \\(t\\) är tiden i sekunder och vinkeln \\(72t\\) är i grader. Figuren visar \\(V(t)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Grafen till V(t) för t från 0 till 12,5 sekunder. Kurvan svänger mellan 2,1 och 2,9 liter och har toppar vid ungefär t = 1,25, 6,25 och 11,25.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"174.9\" y1=\"24.0\" x2=\"174.9\" y2=\"200.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"174.9\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"301.8\" y1=\"24.0\" x2=\"301.8\" y2=\"200.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"301.8\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"48.0\" y1=\"170.7\" x2=\"378.0\" y2=\"170.7\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"174.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2,1</text><line x1=\"48.0\" y1=\"112.0\" x2=\"378.0\" y2=\"112.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"116.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2,5</text><line x1=\"48.0\" y1=\"53.3\" x2=\"378.0\" y2=\"53.3\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"57.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2,9</text><line x1=\"48.0\" y1=\"200.0\" x2=\"386.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"382.0\" y=\"192.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">t (s)</text><line x1=\"48.0\" y1=\"204.0\" x2=\"48.0\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">V (liter)</text><polyline points=\"48.0,112.0 48.9,109.3 49.8,106.7 50.8,104.0 51.7,101.4 52.6,98.8 53.5,96.2 54.4,93.7 55.3,91.2 56.2,88.7 57.2,86.3 58.1,83.9 59.0,81.6 59.9,79.4 60.8,77.2 61.8,75.1 62.7,73.0 63.6,71.1 64.5,69.2 65.4,67.5 66.3,65.8 67.2,64.2 68.2,62.7 69.1,61.3 70.0,60.0 70.9,58.8 71.8,57.8 72.8,56.8 73.7,56.0 74.6,55.2 75.5,54.6 76.4,54.1 77.3,53.7 78.2,53.5 79.2,53.4 80.1,53.3 81.0,53.4 81.9,53.7 82.8,54.0 83.8,54.5 84.7,55.1 85.6,55.8 86.5,56.6 87.4,57.5 88.3,58.6 89.2,59.7 90.2,61.0 91.1,62.4 92.0,63.8 92.9,65.4 93.8,67.1 94.8,68.8 95.7,70.7 96.6,72.6 97.5,74.6 98.4,76.7 99.3,78.9 100.2,81.1 101.2,83.4 102.1,85.7 103.0,88.1 103.9,90.6 104.8,93.1 105.8,95.6 106.7,98.2 107.6,100.8 108.5,103.4 109.4,106.1 110.3,108.7 111.2,111.4 112.2,114.0 113.1,116.7 114.0,119.4 114.9,122.0 115.8,124.6 116.8,127.2 117.7,129.7 118.6,132.3 119.5,134.7 120.4,137.2 121.3,139.5 122.2,141.9 123.2,144.1 124.1,146.3 125.0,148.4 125.9,150.5 126.8,152.5 127.8,154.3 128.7,156.1 129.6,157.8 130.5,159.5 131.4,161.0 132.3,162.4 133.2,163.7 134.2,164.9 135.1,166.0 136.0,167.0 136.9,167.9 137.8,168.6 138.8,169.3 139.7,169.8 140.6,170.2 141.5,170.5 142.4,170.6 143.3,170.7 144.2,170.6 145.2,170.4 146.1,170.1 147.0,169.6 147.9,169.1 148.8,168.4 149.8,167.6 150.7,166.7 151.6,165.7 152.5,164.5 153.4,163.3 154.3,162.0 155.2,160.5 156.2,159.0 157.1,157.3 158.0,155.6 158.9,153.8 159.8,151.9 160.8,149.9 161.7,147.8 162.6,145.6 163.5,143.4 164.4,141.2 165.3,138.8 166.2,136.4 167.2,134.0 168.1,131.5 169.0,129.0 169.9,126.4 170.8,123.8 171.8,121.2 172.7,118.5 173.6,115.9 174.5,113.2 175.4,110.6 176.3,107.9 177.2,105.3 178.2,102.6 179.1,100.0 180.0,97.4 180.9,94.8 181.8,92.3 182.8,89.8 183.7,87.4 184.6,85.0 185.5,82.7 186.4,80.4 187.3,78.2 188.3,76.0 189.2,74.0 190.1,72.0 191.0,70.1 191.9,68.3 192.8,66.5 193.8,64.9 194.7,63.4 195.6,61.9 196.5,60.6 197.4,59.4 198.3,58.2 199.2,57.2 200.2,56.3 201.1,55.5 202.0,54.9 202.9,54.3 203.8,53.9 204.8,53.6 205.7,53.4 206.6,53.3 207.5,53.4 208.4,53.6 209.3,53.8 210.2,54.3 211.2,54.8 212.1,55.4 213.0,56.2 213.9,57.1 214.8,58.1 215.8,59.2 216.7,60.4 217.6,61.7 218.5,63.1 219.4,64.7 220.3,66.3 221.2,68.0 222.2,69.8 223.1,71.7 224.0,73.7 224.9,75.7 225.8,77.8 226.8,80.0 227.7,82.3 228.6,84.6 229.5,87.0 230.4,89.5 231.3,91.9 232.2,94.5 233.2,97.0 234.1,99.6 235.0,102.2 235.9,104.9 236.8,107.5 237.7,110.2 238.7,112.8 239.6,115.5 240.5,118.1 241.4,120.8 242.3,123.4 243.2,126.0 244.2,128.6 245.1,131.1 246.0,133.6 246.9,136.0 247.8,138.5 248.7,140.8 249.7,143.1 250.6,145.3 251.5,147.5 252.4,149.6 253.3,151.6 254.2,153.5 255.2,155.3 256.1,157.1 257.0,158.7 257.9,160.3 258.8,161.8 259.8,163.1 260.7,164.4 261.6,165.5 262.5,166.5 263.4,167.5 264.3,168.3 265.2,169.0 266.2,169.5 267.1,170.0 268.0,170.3 268.9,170.6 269.8,170.7 270.8,170.6 271.7,170.5 272.6,170.2 273.5,169.8 274.4,169.3 275.3,168.7 276.2,168.0 277.2,167.1 278.1,166.2 279.0,165.1 279.9,163.9 280.8,162.6 281.8,161.2 282.7,159.7 283.6,158.1 284.5,156.4 285.4,154.6 286.3,152.8 287.2,150.8 288.2,148.8 289.1,146.6 290.0,144.5 290.9,142.2 291.8,139.9 292.8,137.5 293.7,135.1 294.6,132.6 295.5,130.1 296.4,127.6 297.3,125.0 298.2,122.4 299.2,119.8 300.1,117.1 301.0,114.5 301.9,111.8 302.8,109.1 303.8,106.5 304.7,103.8 305.6,101.2 306.5,98.6 307.4,96.0 308.3,93.5 309.2,91.0 310.2,88.5 311.1,86.1 312.0,83.7 312.9,81.4 313.8,79.2 314.8,77.0 315.7,74.9 316.6,72.9 317.5,71.0 318.4,69.1 319.3,67.3 320.2,65.6 321.2,64.1 322.1,62.6 323.0,61.2 323.9,59.9 324.8,58.7 325.8,57.7 326.7,56.7 327.6,55.9 328.5,55.2 329.4,54.6 330.3,54.1 331.2,53.7 332.2,53.5 333.1,53.4 334.0,53.3 334.9,53.5 335.8,53.7 336.8,54.1 337.7,54.5 338.6,55.1 339.5,55.8 340.4,56.7 341.3,57.6 342.2,58.7 343.2,59.8 344.1,61.1 345.0,62.5 345.9,63.9 346.8,65.5 347.8,67.2 348.7,69.0 349.6,70.8 350.5,72.7 351.4,74.8 352.3,76.9 353.2,79.0 354.2,81.3 355.1,83.6 356.0,85.9 356.9,88.3 357.8,90.8 358.8,93.3 359.7,95.8 360.6,98.4 361.5,101.0 362.4,103.6 363.3,106.3 364.2,108.9 365.2,111.6\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"174.9\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><text x=\"301.8\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">10</text></svg></span><p>Hur många andetag tar Noah per minut?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(y=a\\sin bx+c\\): \\(T=\\dfrac{360^\\circ}{b}\\)</p><div class=\"facit-matte\">\\[T=\\frac{360^\\circ}{72}=5\\ \\text{s}\\]</div><p>Ett andetag, in och ut, tar en period.</p></li><li><p class=\"facit-rubrik\">Antal perioder på en minut</p><div class=\"facit-matte\">\\[\\frac{60\\ \\text{s}}{5\\ \\text{s}}=12\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i figuren</p><p>Topparna ligger ungefär vid \\(t=1{,}25\\), \\(6{,}25\\) och \\(11{,}25\\), alltså 5 s från varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noah tar 12 andetag per minut.</p></div>",
+    "familj": "Sinusformade modeller i sammanhang",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur lång tid tar ett andetag? Läs av eller räkna ut perioden.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.836",
+    "kap": 2,
+    "omr": "sinusformad_kurva",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "växelspänningen i ett vägguttag",
+    "t": "<p>Spänningen i ett vägguttag är</p><p>\\[u(t)=325\\sin(18\\,000t)\\ \\text{V},\\]</p><p>där \\(t\\) är tiden i sekunder och vinkeln \\(18\\,000t\\) är i grader.</p><p>Hur många hela svängningar gör spänningen på en sekund?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(y=a\\sin bx+c\\): \\(T=\\dfrac{360^\\circ}{b}\\)</p><div class=\"facit-matte\">\\[T=\\frac{360^\\circ}{18\\,000}=0{,}02\\ \\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Antal perioder på en sekund</p><div class=\"facit-matte\">\\[\\frac{1\\ \\text{s}}{0{,}02\\ \\text{s}}=50\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Spänningen byter riktning fram och tillbaka 50 gånger per sekund. Det kallas att nätet har frekvensen 50 Hz.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningen gör 50 svängningar per sekund.</p></div>",
+    "familj": "Sinusformade modeller i sammanhang",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 50,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur lång tid tar en svängning?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.837",
+    "kap": 2,
+    "omr": "sinusformad_kurva",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "första maximipunkten",
+    "t": "<p>Bestäm x-koordinaten för den första maximipunkten till \\(y=2\\sin3x+1\\) för \\(x&gt;0\\), där \\(x\\) är i grader.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin v\\) är som störst när \\(v=90^\\circ+n\\cdot360^\\circ\\)</p><p>Den första positiva maximipunkten får vi när \\(3x=90^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[3x=90^\\circ\\ \\Rightarrow\\ x=30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[y(30^\\circ)=2\\sin90^\\circ+1=2+1=3\\]</div><p>3 är det största värdet, \\(c+a=1+2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den första maximipunkten har \\(x=30^\\circ\\).</p></div>",
+    "familj": "Bestäm trigonometrisk funktion från graf och egenskaper",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": 30,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>För vilken vinkel är sinus som störst? Vad ska \\(3x\\) vara då?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.838",
+    "kap": 2,
+    "omr": "sinusformad_kurva",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "antal maximipunkter på ett varv",
+    "t": "<p>Hur många maximipunkter har \\({y=4\\sin4x}\\) i intervallet \\({0^\\circ\\le x&lt;360^\\circ}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden för \\(y=a\\sin bx+c\\): \\(T=\\dfrac{360^\\circ}{b}\\)</p><div class=\"facit-matte\">\\[T=\\frac{360^\\circ}{4}=90^\\circ\\]</div><p>Det finns en maximipunkt i varje period.</p></li><li><p class=\"facit-rubrik\">Maximipunkterna: \\(4x=90^\\circ+n\\cdot360^\\circ\\)</p><div class=\"facit-matte\">\\[x=22{,}5^\\circ+n\\cdot90^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Välj dem i intervallet</p><div class=\"facit-matte\">\\[x=22{,}5^\\circ,\\ 112{,}5^\\circ,\\ 202{,}5^\\circ,\\ 292{,}5^\\circ\\]</div><p>Nästa, \\(382{,}5^\\circ\\), ligger utanför.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kurvan har 4 maximipunkter i intervallet.</p></div>",
+    "familj": "Bestäm trigonometrisk funktion från graf och egenskaper",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många perioder får plats på \\(360^\\circ\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.839",
+    "kap": 2,
+    "omr": "sinusformad_kurva",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: Elins största värde",
+    "t": "<p>Elin säger att \\(y=3\\sin x+2\\) har största värdet 3, eftersom amplituden är 3.</p><p>Vad är rätt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största och minsta värde: \\(c+a\\) och \\(c-a\\) när \\(a&gt;0\\)</p><p>Här är \\(a=3\\) och \\(c=2\\).</p></li><li><p class=\"facit-rubrik\">Räkna ut största och minsta värdet</p><div class=\"facit-matte\">\\[y_{\\max}=2+3=5,\\qquad y_{\\min}=2-3=-1\\]</div></li><li><p class=\"facit-rubrik\">Elins fel</p><p>Amplituden är avståndet från medellinjen till en topp, inte toppens höjd. Bara när medellinjen är \\(y=0\\) är de lika.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Största värdet är 5, inte 3.</p></div>",
+    "familj": "Bestäm trigonometrisk funktion från graf och egenskaper",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Största värdet är 5, eftersom \\(\\sin x\\) högst är 1 och \\(3\\cdot1+2=5\\).",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Största värdet är 5, eftersom \\(\\sin x\\) högst är 1 och \\(3\\cdot1+2=5\\).",
+        "ratt": true,
+        "kommentar": "Kurvan svänger 3 enheter kring medellinjen \\(y=2\\)."
+      },
+      {
+        "txt": "Elin har rätt, eftersom största värdet är lika med amplituden.",
+        "ratt": false,
+        "kommentar": "Det gäller bara när medellinjen är \\(y=0\\). Här är kurvan flyttad 2 uppåt."
+      },
+      {
+        "txt": "Största värdet är 6, eftersom \\(3\\cdot2=6\\).",
+        "ratt": false,
+        "kommentar": "Talet 2 ska adderas, inte multipliceras med amplituden."
+      },
+      {
+        "txt": "Största värdet är 2, eftersom medellinjen är \\(y=2\\).",
+        "ratt": false,
+        "kommentar": "Medellinjen ligger mitt emellan största och minsta värdet."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket är det största värdet som \\(\\sin x\\) kan ha? Vad gör talet 2?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

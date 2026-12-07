@@ -133592,5 +133592,475 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Bestäm först C och k med punkterna. Minskningen per minut är derivatan, med minustecken.</p>",
     "tillagd": "påfyllnad 2026-12-07"
+  },
+  {
+    "id": "3.1288",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till funktionen \\(f\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 320\" width=\"380\" height=\"320\" role=\"img\" aria-label=\"Grafen till f, en parabel med största värdet 4 där x = 2\" style=\"max-width:100%;height:auto\"><title>Grafen till f, en parabel med största värdet 4 där x = 2</title><rect width=\"380\" height=\"320\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"98.7\" y1=\"280.0\" x2=\"98.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"151.3\" y1=\"280.0\" x2=\"151.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"280.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"256.7\" y1=\"280.0\" x2=\"256.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"309.3\" y1=\"280.0\" x2=\"309.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"280.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"362.0\" y2=\"280.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"253.8\" x2=\"362.0\" y2=\"253.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"227.6\" x2=\"362.0\" y2=\"227.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"201.4\" x2=\"362.0\" y2=\"201.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"175.2\" x2=\"362.0\" y2=\"175.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"149.0\" x2=\"362.0\" y2=\"149.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"122.8\" x2=\"362.0\" y2=\"122.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"96.6\" x2=\"362.0\" y2=\"96.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"70.4\" x2=\"362.0\" y2=\"70.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"44.2\" x2=\"362.0\" y2=\"44.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"149.0\" x2=\"363.0\" y2=\"149.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,149.0 363.0,153.1 363.0,144.9\" fill=\"#203746\"/><line x1=\"98.7\" y1=\"280.0\" x2=\"98.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"98.7,8.0 102.7,17.0 94.6,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"145.0\" x2=\"46.0\" y2=\"153.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"167.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"98.7\" y1=\"145.0\" x2=\"98.7\" y2=\"153.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"151.3\" y1=\"145.0\" x2=\"151.3\" y2=\"153.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"151.3\" y=\"167.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"204.0\" y1=\"145.0\" x2=\"204.0\" y2=\"153.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"204.0\" y=\"167.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"256.7\" y1=\"145.0\" x2=\"256.7\" y2=\"153.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"256.7\" y=\"167.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"309.3\" y1=\"145.0\" x2=\"309.3\" y2=\"153.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"309.3\" y=\"167.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"362.0\" y1=\"145.0\" x2=\"362.0\" y2=\"153.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"167.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"94.7\" y1=\"280.0\" x2=\"102.7\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"90.7\" y=\"284.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−5</text><line x1=\"94.7\" y1=\"253.8\" x2=\"102.7\" y2=\"253.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"90.7\" y=\"258.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"94.7\" y1=\"227.6\" x2=\"102.7\" y2=\"227.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"90.7\" y=\"232.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"94.7\" y1=\"201.4\" x2=\"102.7\" y2=\"201.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"90.7\" y=\"205.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"94.7\" y1=\"175.2\" x2=\"102.7\" y2=\"175.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"90.7\" y=\"179.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"94.7\" y1=\"149.0\" x2=\"102.7\" y2=\"149.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"94.7\" y1=\"122.8\" x2=\"102.7\" y2=\"122.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"90.7\" y=\"127.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"94.7\" y1=\"96.6\" x2=\"102.7\" y2=\"96.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"90.7\" y=\"101.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"94.7\" y1=\"70.4\" x2=\"102.7\" y2=\"70.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"90.7\" y=\"74.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"94.7\" y1=\"44.2\" x2=\"102.7\" y2=\"44.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"90.7\" y=\"48.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"94.7\" y1=\"18.0\" x2=\"102.7\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"90.7\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"370.0\" y=\"140.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"107.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,280.0 47.3,276.1 48.6,272.2 49.9,268.4 51.3,264.5 52.6,260.8 53.9,257.0 55.2,253.3 56.5,249.6 57.9,246.0 59.2,242.3 60.5,238.8 61.8,235.2 63.1,231.7 64.4,228.2 65.8,224.7 67.1,221.3 68.4,217.9 69.7,214.6 71.0,211.2 72.3,207.9 73.7,204.7 75.0,201.5 76.3,198.3 77.6,195.1 78.9,192.0 80.2,188.9 81.6,185.8 82.9,182.8 84.2,179.8 85.5,176.8 86.8,173.9 88.1,171.0 89.4,168.1 90.8,165.3 92.1,162.5 93.4,159.7 94.7,157.0 96.0,154.3 97.3,151.6 98.7,149.0 100.0,146.4 101.3,143.8 102.6,141.3 103.9,138.8 105.2,136.3 106.6,133.9 107.9,131.5 109.2,129.1 110.5,126.7 111.8,124.4 113.1,122.2 114.5,119.9 115.8,117.7 117.1,115.5 118.4,113.4 119.7,111.3 121.1,109.2 122.4,107.1 123.7,105.1 125.0,103.2 126.3,101.2 127.6,99.3 128.9,97.4 130.3,95.6 131.6,93.7 132.9,91.9 134.2,90.2 135.5,88.5 136.9,86.8 138.2,85.1 139.5,83.5 140.8,81.9 142.1,80.4 143.4,78.8 144.8,77.4 146.1,75.9 147.4,74.5 148.7,73.1 150.0,71.7 151.3,70.4 152.6,69.1 154.0,67.8 155.3,66.6 156.6,65.4 157.9,64.3 159.2,63.1 160.6,62.0 161.9,61.0 163.2,59.9 164.5,58.9 165.8,58.0 167.1,57.0 168.4,56.1 169.8,55.3 171.1,54.4 172.4,53.6 173.7,52.9 175.0,52.1 176.4,51.4 177.7,50.8 179.0,50.1 180.3,49.5 181.6,48.9 182.9,48.4 184.2,47.9 185.6,47.4 186.9,47.0 188.2,46.6 189.5,46.2 190.8,45.8 192.1,45.5 193.5,45.2 194.8,45.0 196.1,44.8 197.4,44.6 198.7,44.5 200.0,44.3 201.4,44.3 202.7,44.2 204.0,44.2 205.3,44.2 206.6,44.3 208.0,44.3 209.3,44.5 210.6,44.6 211.9,44.8 213.2,45.0 214.5,45.2 215.8,45.5 217.2,45.8 218.5,46.2 219.8,46.6 221.1,47.0 222.4,47.4 223.8,47.9 225.1,48.4 226.4,48.9 227.7,49.5 229.0,50.1 230.3,50.8 231.7,51.4 233.0,52.1 234.3,52.9 235.6,53.6 236.9,54.4 238.2,55.3 239.5,56.1 240.9,57.0 242.2,58.0 243.5,58.9 244.8,59.9 246.1,61.0 247.5,62.0 248.8,63.1 250.1,64.3 251.4,65.4 252.7,66.6 254.0,67.8 255.3,69.1 256.7,70.4 258.0,71.7 259.3,73.1 260.6,74.5 261.9,75.9 263.2,77.4 264.6,78.8 265.9,80.4 267.2,81.9 268.5,83.5 269.8,85.1 271.1,86.8 272.5,88.5 273.8,90.2 275.1,91.9 276.4,93.7 277.7,95.6 279.0,97.4 280.4,99.3 281.7,101.2 283.0,103.2 284.3,105.1 285.6,107.1 287.0,109.2 288.3,111.3 289.6,113.4 290.9,115.5 292.2,117.7 293.5,119.9 294.9,122.2 296.2,124.4 297.5,126.7 298.8,129.1 300.1,131.5 301.4,133.9 302.8,136.3 304.1,138.8 305.4,141.3 306.7,143.8 308.0,146.4 309.3,149.0 310.7,151.6 312.0,154.3 313.3,157.0 314.6,159.7 315.9,162.5 317.2,165.3 318.5,168.1 319.9,171.0 321.2,173.9 322.5,176.8 323.8,179.8 325.1,182.8 326.5,185.8 327.8,188.9 329.1,192.0 330.4,195.1 331.7,198.3 333.0,201.5 334.3,204.7 335.7,207.9 337.0,211.2 338.3,214.6 339.6,217.9 340.9,221.3 342.2,224.7 343.6,228.2 344.9,231.7 346.2,235.2 347.5,238.8 348.8,242.3 350.2,246.0 351.5,249.6 352.8,253.3 354.1,257.0 355.4,260.8 356.7,264.5 358.0,268.4 359.4,272.2 360.7,276.1 362.0,280.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"317.2\" y=\"80.9\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text></svg></span><p>För vilka \\(x\\) är \\(f\\,'(x)\\gt 0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f\\,'(x)\\gt 0\\) där grafen lutar uppåt (funktionen växer)</p><p>Grafen stiger från vänster fram till toppen i \\((2,\\,4)\\) och sjunker sedan.</p></li><li><p class=\"facit-rubrik\">Toppen ligger där \\(x=2\\)</p><p>Till vänster om \\(x=2\\) är lutningen positiv, till höger negativ. I själva toppen är \\(f\\,'(2)=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\lt 2\\)</p></div>",
+    "familj": "Funktionens graf och derivatans graf",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(x\\lt 2\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(x\\lt 2\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x\\gt 2\\)",
+        "ratt": false,
+        "kommentar": "Där sjunker grafen, så derivatan är negativ."
+      },
+      {
+        "txt": "\\(0\\lt x\\lt 4\\)",
+        "ratt": false,
+        "kommentar": "Det är där f(x) är positiv. Frågan gäller derivatan, det vill säga lutningen."
+      },
+      {
+        "txt": "\\(x\\lt 4\\)",
+        "ratt": false,
+        "kommentar": "Mellan x = 2 och x = 4 sjunker grafen, så derivatan är negativ där."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Var lutar grafen uppåt? Leta upp var den slutar stiga.</p>",
+    "tillagd": "påfyllnad 2026-12-07 omgång 2"
+  },
+  {
+    "id": "3.1289",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För en funktion gäller att \\(f\\,'(3)=-2\\).</p><p>Är funktionen växande eller avtagande där \\(x=3\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans tecken visar om funktionen växer: \\(f\\,'(x)\\lt 0\\) ger avtagande</p><p>Tangenten där \\(x=3\\) har lutningen −2. Den lutar nedåt, så funktionen minskar där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avtagande</p></div>",
+    "familj": "Växande och avtagande",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Avtagande",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Avtagande",
+        "ratt": true
+      },
+      {
+        "txt": "Växande",
+        "ratt": false,
+        "kommentar": "En funktion växer där derivatan är positiv. Här är derivatan negativ."
+      },
+      {
+        "txt": "Varken växande eller avtagande",
+        "ratt": false,
+        "kommentar": "Det gäller när derivatan är 0. Här är derivatan −2."
+      },
+      {
+        "txt": "Det går inte att avgöra",
+        "ratt": false,
+        "kommentar": "Derivatans tecken räcker: negativ derivata betyder att funktionen avtar."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivatan är tangentens lutning. Vad betyder en negativ lutning?</p>",
+    "tillagd": "påfyllnad 2026-12-07 omgång 2"
+  },
+  {
+    "id": "3.1290",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Teckentabellen visar tecknet på derivatan till en funktion \\(f\\).</p><table class=\"data\" style=\"width:100%;max-width:360px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-1\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(3\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(f\\,'(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(+\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(0\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(-\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(0\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(+\\)</td></tr></tbody></table><p>Vid vilket \\(x\\) har \\(f\\) en lokal maximipunkt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid en maximipunkt byter \\(f\\,'(x)\\) tecken från \\(+\\) till \\(-\\)</p><p>Funktionen växer fram till punkten och avtar efter den.</p></li><li><p class=\"facit-rubrik\">Läs i tabellen</p><table class=\"data\" style=\"width:100%;max-width:360px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-1\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(3\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(f\\,'(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(+\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(0\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(-\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(0\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(+\\)</td></tr><tr><td style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table><p>Vid \\(x=-1\\) byter derivatan från \\(+\\) till \\(-\\). Vid \\(x=3\\) byter den från \\(-\\) till \\(+\\), och där är det en minimipunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\)</p></div>",
+    "familj": "Växande och avtagande",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Rita pilar under tabellen: uppåt där derivatan är positiv, nedåt där den är negativ.</p>",
+    "tillagd": "påfyllnad 2026-12-07 omgång 2"
+  },
+  {
+    "id": "3.1291",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Funktionen \\(f(x)=x^2-6x\\) är given.</p><p>Bestäm det \\(x\\) där tangenten till grafen har lutningen 0.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är derivatan: \\(\\dfrac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f\\,'(x)=2x-6\\]</div></li><li><p class=\"facit-rubrik\">Lutningen 0: \\(f\\,'(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x-6=0\\\\&x=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Det är parabelns minimipunkt</p><p>Grafen är en parabel som vänder där \\(x=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "familj": "Funktionens graf och derivatans graf",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera och sätt derivatan lika med 0.</p>",
+    "tillagd": "påfyllnad 2026-12-07 omgång 2"
+  },
+  {
+    "id": "3.1292",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till derivatan \\(f\\,'\\) för en funktion \\(f\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 320\" width=\"380\" height=\"320\" role=\"img\" aria-label=\"Grafen till derivatan f′, en rät linje genom (1, 0) och (3, 2)\" style=\"max-width:100%;height:auto\"><title>Grafen till derivatan f′, en rät linje genom (1, 0) och (3, 2)</title><rect width=\"380\" height=\"320\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"91.1\" y1=\"280.0\" x2=\"91.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"136.3\" y1=\"280.0\" x2=\"136.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"181.4\" y1=\"280.0\" x2=\"181.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"226.6\" y1=\"280.0\" x2=\"226.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"271.7\" y1=\"280.0\" x2=\"271.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"316.9\" y1=\"280.0\" x2=\"316.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"280.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"362.0\" y2=\"280.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"250.9\" x2=\"362.0\" y2=\"250.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"221.8\" x2=\"362.0\" y2=\"221.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"192.7\" x2=\"362.0\" y2=\"192.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"163.6\" x2=\"362.0\" y2=\"163.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"134.4\" x2=\"362.0\" y2=\"134.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"105.3\" x2=\"362.0\" y2=\"105.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"76.2\" x2=\"362.0\" y2=\"76.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"47.1\" x2=\"362.0\" y2=\"47.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"163.6\" x2=\"363.0\" y2=\"163.6\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,163.6 363.0,167.6 363.0,159.5\" fill=\"#203746\"/><line x1=\"136.3\" y1=\"280.0\" x2=\"136.3\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"136.3,8.0 140.3,17.0 132.2,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"159.6\" x2=\"46.0\" y2=\"167.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"181.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"91.1\" y1=\"159.6\" x2=\"91.1\" y2=\"167.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"91.1\" y=\"181.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"136.3\" y1=\"159.6\" x2=\"136.3\" y2=\"167.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"181.4\" y1=\"159.6\" x2=\"181.4\" y2=\"167.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"181.4\" y=\"181.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"226.6\" y1=\"159.6\" x2=\"226.6\" y2=\"167.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"226.6\" y=\"181.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"271.7\" y1=\"159.6\" x2=\"271.7\" y2=\"167.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"271.7\" y=\"181.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"316.9\" y1=\"159.6\" x2=\"316.9\" y2=\"167.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"316.9\" y=\"181.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"362.0\" y1=\"159.6\" x2=\"362.0\" y2=\"167.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"181.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"132.3\" y1=\"280.0\" x2=\"140.3\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"128.3\" y=\"284.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"132.3\" y1=\"250.9\" x2=\"140.3\" y2=\"250.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"128.3\" y=\"255.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"132.3\" y1=\"221.8\" x2=\"140.3\" y2=\"221.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"128.3\" y=\"226.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"132.3\" y1=\"192.7\" x2=\"140.3\" y2=\"192.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"128.3\" y=\"197.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"132.3\" y1=\"163.6\" x2=\"140.3\" y2=\"163.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"132.3\" y1=\"134.4\" x2=\"140.3\" y2=\"134.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"128.3\" y=\"138.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"132.3\" y1=\"105.3\" x2=\"140.3\" y2=\"105.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"128.3\" y=\"109.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"132.3\" y1=\"76.2\" x2=\"140.3\" y2=\"76.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"128.3\" y=\"80.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"132.3\" y1=\"47.1\" x2=\"140.3\" y2=\"47.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"128.3\" y=\"51.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"132.3\" y1=\"18.0\" x2=\"140.3\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"128.3\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"370.0\" y=\"154.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"145.3\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,250.9 47.3,250.0 48.6,249.2 49.9,248.3 51.3,247.5 52.6,246.6 53.9,245.8 55.2,244.9 56.5,244.1 57.8,243.2 59.2,242.4 60.5,241.5 61.8,240.7 63.1,239.9 64.4,239.0 65.8,238.2 67.1,237.3 68.4,236.5 69.7,235.6 71.0,234.8 72.3,233.9 73.7,233.1 75.0,232.2 76.3,231.4 77.6,230.5 78.9,229.7 80.2,228.8 81.6,228.0 82.9,227.1 84.2,226.3 85.5,225.4 86.8,224.6 88.1,223.7 89.4,222.9 90.8,222.0 92.1,221.2 93.4,220.3 94.7,219.5 96.0,218.6 97.3,217.8 98.7,216.9 100.0,216.1 101.3,215.2 102.6,214.4 103.9,213.5 105.2,212.7 106.6,211.8 107.9,211.0 109.2,210.1 110.5,209.3 111.8,208.4 113.1,207.6 114.5,206.7 115.8,205.9 117.1,205.0 118.4,204.2 119.7,203.3 121.1,202.5 122.4,201.6 123.7,200.8 125.0,199.9 126.3,199.1 127.6,198.2 128.9,197.4 130.3,196.5 131.6,195.7 132.9,194.9 134.2,194.0 135.5,193.2 136.9,192.3 138.2,191.5 139.5,190.6 140.8,189.8 142.1,188.9 143.4,188.1 144.8,187.2 146.1,186.4 147.4,185.5 148.7,184.7 150.0,183.8 151.3,183.0 152.6,182.1 154.0,181.3 155.3,180.4 156.6,179.6 157.9,178.7 159.2,177.9 160.6,177.0 161.9,176.2 163.2,175.3 164.5,174.5 165.8,173.6 167.1,172.8 168.4,171.9 169.8,171.1 171.1,170.2 172.4,169.4 173.7,168.5 175.0,167.7 176.4,166.8 177.7,166.0 179.0,165.1 180.3,164.3 181.6,163.4 182.9,162.6 184.2,161.7 185.6,160.9 186.9,160.0 188.2,159.2 189.5,158.3 190.8,157.5 192.1,156.6 193.5,155.8 194.8,154.9 196.1,154.1 197.4,153.2 198.7,152.4 200.0,151.5 201.4,150.7 202.7,149.8 204.0,149.0 205.3,148.2 206.6,147.3 207.9,146.5 209.3,145.6 210.6,144.8 211.9,143.9 213.2,143.1 214.5,142.2 215.8,141.4 217.2,140.5 218.5,139.7 219.8,138.8 221.1,138.0 222.4,137.1 223.8,136.3 225.1,135.4 226.4,134.6 227.7,133.7 229.0,132.9 230.3,132.0 231.7,131.2 233.0,130.3 234.3,129.5 235.6,128.6 236.9,127.8 238.2,126.9 239.5,126.1 240.9,125.2 242.2,124.4 243.5,123.5 244.8,122.7 246.1,121.8 247.5,121.0 248.8,120.1 250.1,119.3 251.4,118.4 252.7,117.6 254.0,116.7 255.3,115.9 256.7,115.0 258.0,114.2 259.3,113.3 260.6,112.5 261.9,111.6 263.2,110.8 264.6,109.9 265.9,109.1 267.2,108.2 268.5,107.4 269.8,106.5 271.1,105.7 272.5,104.8 273.8,104.0 275.1,103.1 276.4,102.3 277.7,101.5 279.0,100.6 280.4,99.8 281.7,98.9 283.0,98.1 284.3,97.2 285.6,96.4 287.0,95.5 288.3,94.7 289.6,93.8 290.9,93.0 292.2,92.1 293.5,91.3 294.9,90.4 296.2,89.6 297.5,88.7 298.8,87.9 300.1,87.0 301.4,86.2 302.8,85.3 304.1,84.5 305.4,83.6 306.7,82.8 308.0,81.9 309.3,81.1 310.7,80.2 312.0,79.4 313.3,78.5 314.6,77.7 315.9,76.8 317.2,76.0 318.5,75.1 319.9,74.3 321.2,73.4 322.5,72.6 323.8,71.7 325.1,70.9 326.5,70.0 327.8,69.2 329.1,68.3 330.4,67.5 331.7,66.6 333.0,65.8 334.3,64.9 335.7,64.1 337.0,63.2 338.3,62.4 339.6,61.5 340.9,60.7 342.2,59.8 343.6,59.0 344.9,58.1 346.2,57.3 347.5,56.5 348.8,55.6 350.2,54.8 351.5,53.9 352.8,53.1 354.1,52.2 355.4,51.4 356.7,50.5 358.0,49.7 359.4,48.8 360.7,48.0 362.0,47.1\" fill=\"none\" stroke=\"#22764a\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"244.6\" y=\"64.6\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f′(x)</text></svg></span><p>Vilken lutning har tangenten till grafen för \\(f\\) där \\(x=3\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning till \\(f\\) där \\(x=3\\) är \\(f\\,'(3)\\)</p><p>Grafen visar \\(f\\,'\\), så höjden vid \\(x=3\\) är lutningen.</p></li><li><p class=\"facit-rubrik\">Läs av \\(f\\,'(3)\\) i figuren</p><div class=\"facit-matte\">\\[f\\,'(3)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är 2.</p></div>",
+    "familj": "Funktionens graf och derivatans graf",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Grafen visar derivatan, inte f. Läs av höjden där x = 3.</p>",
+    "tillagd": "påfyllnad 2026-12-07 omgång 2"
+  },
+  {
+    "id": "3.1293",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Funktionen \\(f(x)=x^3-3x\\) är given.</p><p>För vilka \\(x\\) är \\(f\\) avtagande?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera: \\(\\dfrac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f\\,'(x)=3x^2-3=3(x-1)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Nollställen till \\(f\\,'\\)</p><div class=\"facit-matte\">\\[x=-1\\quad\\text{och}\\quad x=1\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell</p><table class=\"data\" style=\"width:100%;max-width:360px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-1\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(1\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(f\\,'(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(+\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(0\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(-\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(0\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(+\\)</td></tr><tr><td style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table><p>Pröva till exempel \\(x=0\\): \\(f\\,'(0)=-3\\lt 0\\).</p></li><li><p class=\"facit-rubrik\">\\(f\\) avtar där \\(f\\,'(x)\\lt 0\\)</p><div class=\"facit-matte\">\\[-1\\lt x\\lt 1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\lt x\\lt 1\\)</p></div>",
+    "familj": "Växande och avtagande",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(-1\\lt x\\lt 1\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(-1\\lt x\\lt 1\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x\\lt -1\\) eller \\(x\\gt 1\\)",
+        "ratt": false,
+        "kommentar": "Där är derivatan positiv, så funktionen växer där."
+      },
+      {
+        "txt": "\\(x\\lt 0\\)",
+        "ratt": false,
+        "kommentar": "För x < −1 är derivatan positiv. Undersök tecknet på 3x² − 3."
+      },
+      {
+        "txt": "\\(-3\\lt x\\lt 3\\)",
+        "ratt": false,
+        "kommentar": "Derivatans nollställen är −1 och 1, inte −3 och 3. Lös 3x² − 3 = 0."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm nollställena till \\(f\\,'\\) och undersök tecknet mellan dem.</p>",
+    "tillagd": "påfyllnad 2026-12-07 omgång 2"
+  },
+  {
+    "id": "3.1294",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till derivatan \\(f\\,'\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"Grafen till f′, en parabel som nuddar x-axeln där x = 2\" style=\"max-width:100%;height:auto\"><title>Grafen till f′, en parabel som nuddar x-axeln där x = 2</title><rect width=\"380\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"98.7\" y1=\"260.0\" x2=\"98.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"151.3\" y1=\"260.0\" x2=\"151.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"260.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"256.7\" y1=\"260.0\" x2=\"256.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"309.3\" y1=\"260.0\" x2=\"309.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"260.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"362.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"225.4\" x2=\"362.0\" y2=\"225.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"190.9\" x2=\"362.0\" y2=\"190.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"156.3\" x2=\"362.0\" y2=\"156.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"121.7\" x2=\"362.0\" y2=\"121.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"87.1\" x2=\"362.0\" y2=\"87.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"52.6\" x2=\"362.0\" y2=\"52.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"190.9\" x2=\"363.0\" y2=\"190.9\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,190.9 363.0,194.9 363.0,186.8\" fill=\"#203746\"/><line x1=\"98.7\" y1=\"260.0\" x2=\"98.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"98.7,8.0 102.7,17.0 94.6,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"186.9\" x2=\"46.0\" y2=\"194.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"208.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"98.7\" y1=\"186.9\" x2=\"98.7\" y2=\"194.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"151.3\" y1=\"186.9\" x2=\"151.3\" y2=\"194.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"151.3\" y=\"208.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"204.0\" y1=\"186.9\" x2=\"204.0\" y2=\"194.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"204.0\" y=\"208.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"256.7\" y1=\"186.9\" x2=\"256.7\" y2=\"194.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"256.7\" y=\"208.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"309.3\" y1=\"186.9\" x2=\"309.3\" y2=\"194.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"309.3\" y=\"208.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"362.0\" y1=\"186.9\" x2=\"362.0\" y2=\"194.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"208.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"94.7\" y1=\"260.0\" x2=\"102.7\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"90.7\" y=\"264.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"94.7\" y1=\"225.4\" x2=\"102.7\" y2=\"225.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"90.7\" y=\"229.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"94.7\" y1=\"190.9\" x2=\"102.7\" y2=\"190.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"94.7\" y1=\"156.3\" x2=\"102.7\" y2=\"156.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"90.7\" y=\"160.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"94.7\" y1=\"121.7\" x2=\"102.7\" y2=\"121.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"90.7\" y=\"126.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"94.7\" y1=\"87.1\" x2=\"102.7\" y2=\"87.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"90.7\" y=\"91.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"94.7\" y1=\"52.6\" x2=\"102.7\" y2=\"52.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"90.7\" y=\"57.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"94.7\" y1=\"18.0\" x2=\"102.7\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"90.7\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"370.0\" y=\"181.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"107.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,35.3 47.3,37.9 48.6,40.4 49.9,43.0 51.3,45.5 52.6,48.0 53.9,50.5 55.2,52.9 56.5,55.3 57.9,57.7 59.2,60.1 60.5,62.5 61.8,64.8 63.1,67.2 64.4,69.5 65.8,71.7 67.1,74.0 68.4,76.2 69.7,78.5 71.0,80.6 72.3,82.8 73.7,85.0 75.0,87.1 76.3,89.2 77.6,91.3 78.9,93.4 80.2,95.4 81.6,97.4 82.9,99.4 84.2,101.4 85.5,103.3 86.8,105.3 88.1,107.2 89.4,109.1 90.8,111.0 92.1,112.8 93.4,114.6 94.7,116.4 96.0,118.2 97.3,120.0 98.7,121.7 100.0,123.4 101.3,125.1 102.6,126.8 103.9,128.5 105.2,130.1 106.6,131.7 107.9,133.3 109.2,134.9 110.5,136.4 111.8,137.9 113.1,139.4 114.5,140.9 115.8,142.4 117.1,143.8 118.4,145.2 119.7,146.6 121.1,148.0 122.4,149.3 123.7,150.7 125.0,152.0 126.3,153.2 127.6,154.5 128.9,155.8 130.3,157.0 131.6,158.2 132.9,159.4 134.2,160.5 135.5,161.6 136.9,162.8 138.2,163.8 139.5,164.9 140.8,166.0 142.1,167.0 143.4,168.0 144.8,169.0 146.1,169.9 147.4,170.9 148.7,171.8 150.0,172.7 151.3,173.6 152.6,174.4 154.0,175.3 155.3,176.1 156.6,176.9 157.9,177.6 159.2,178.4 160.6,179.1 161.9,179.8 163.2,180.5 164.5,181.1 165.8,181.8 167.1,182.4 168.4,183.0 169.8,183.6 171.1,184.1 172.4,184.6 173.7,185.1 175.0,185.6 176.4,186.1 177.7,186.5 179.0,187.0 180.3,187.4 181.6,187.7 182.9,188.1 184.2,188.4 185.6,188.7 186.9,189.0 188.2,189.3 189.5,189.5 190.8,189.8 192.1,190.0 193.5,190.2 194.8,190.3 196.1,190.5 197.4,190.6 198.7,190.7 200.0,190.8 201.4,190.8 202.7,190.8 204.0,190.9 205.3,190.8 206.6,190.8 208.0,190.8 209.3,190.7 210.6,190.6 211.9,190.5 213.2,190.3 214.5,190.2 215.8,190.0 217.2,189.8 218.5,189.5 219.8,189.3 221.1,189.0 222.4,188.7 223.8,188.4 225.1,188.1 226.4,187.7 227.7,187.4 229.0,187.0 230.3,186.5 231.7,186.1 233.0,185.6 234.3,185.1 235.6,184.6 236.9,184.1 238.2,183.6 239.5,183.0 240.9,182.4 242.2,181.8 243.5,181.1 244.8,180.5 246.1,179.8 247.5,179.1 248.8,178.4 250.1,177.6 251.4,176.9 252.7,176.1 254.0,175.3 255.3,174.4 256.7,173.6 258.0,172.7 259.3,171.8 260.6,170.9 261.9,169.9 263.2,169.0 264.6,168.0 265.9,167.0 267.2,166.0 268.5,164.9 269.8,163.8 271.1,162.8 272.5,161.6 273.8,160.5 275.1,159.4 276.4,158.2 277.7,157.0 279.0,155.8 280.4,154.5 281.7,153.2 283.0,152.0 284.3,150.7 285.6,149.3 287.0,148.0 288.3,146.6 289.6,145.2 290.9,143.8 292.2,142.4 293.5,140.9 294.9,139.4 296.2,137.9 297.5,136.4 298.8,134.9 300.1,133.3 301.4,131.7 302.8,130.1 304.1,128.5 305.4,126.8 306.7,125.1 308.0,123.4 309.3,121.7 310.7,120.0 312.0,118.2 313.3,116.4 314.6,114.6 315.9,112.8 317.2,111.0 318.5,109.1 319.9,107.2 321.2,105.3 322.5,103.3 323.8,101.4 325.1,99.4 326.5,97.4 327.8,95.4 329.1,93.4 330.4,91.3 331.7,89.2 333.0,87.1 334.3,85.0 335.7,82.8 337.0,80.6 338.3,78.5 339.6,76.2 340.9,74.0 342.2,71.7 343.6,69.5 344.9,67.2 346.2,64.8 347.5,62.5 348.8,60.1 350.2,57.7 351.5,55.3 352.8,52.9 354.1,50.5 355.4,48.0 356.7,45.5 358.0,43.0 359.4,40.4 360.7,37.9 362.0,35.3\" fill=\"none\" stroke=\"#22764a\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"340.9\" y=\"35.3\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f′(x)</text></svg></span><p>Vilken sorts punkt har grafen till \\(f\\) där \\(x=2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f\\,'(2)=0\\): tangenten till \\(f\\) har lutningen 0 där \\(x=2\\)</p><p>Punkten kan vara en maximipunkt, en minimipunkt eller en terrasspunkt.</p></li><li><p class=\"facit-rubrik\">Undersök tecknet på \\(f\\,'\\) på båda sidor</p><table class=\"data\" style=\"width:100%;max-width:360px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(2\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(f\\,'(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(+\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(0\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(+\\)</td></tr><tr><td style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">terrass</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table><p>Grafen till \\(f\\,'\\) ligger över x-axeln både före och efter \\(x=2\\). Funktionen växer hela tiden och planar bara ut i punkten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En terrasspunkt</p></div>",
+    "familj": "Funktionens graf och derivatans graf",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "En terrasspunkt",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "En terrasspunkt",
+        "ratt": true
+      },
+      {
+        "txt": "En maximipunkt",
+        "ratt": false,
+        "kommentar": "Då skulle f′ byta från positiv till negativ. Här är f′ positiv på båda sidor."
+      },
+      {
+        "txt": "En minimipunkt",
+        "ratt": false,
+        "kommentar": "Då skulle f′ byta från negativ till positiv. Här är f′ positiv på båda sidor."
+      },
+      {
+        "txt": "En nollpunkt till f",
+        "ratt": false,
+        "kommentar": "Figuren visar f′, inte f. Att f′(2) = 0 säger inget om värdet f(2)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivatan är 0 där x = 2. Byter den tecken där?</p>",
+    "tillagd": "påfyllnad 2026-12-07 omgång 2"
+  },
+  {
+    "id": "3.1295",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Funktionen \\(f(x)=2x^3-9x^2+12x\\) är given.</p><p>Bestäm \\(x\\)-koordinaterna för funktionens lokala extrempunkter.</p>",
+    "kgInstruktion": "Skriv en x-koordinat i varje svarsfält. Ordningen spelar ingen roll.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera: \\(\\dfrac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f\\,'(x)=6x^2-18x+12\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(f\\,'(x)=0\\) och dela med 6</p><div class=\"facit-matte\">\\[\\begin{aligned}&6x^2-18x+12=0\\\\&x^2-3x+2=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\dfrac p2\\pm\\sqrt{\\left(\\dfrac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=1{,}5\\pm\\sqrt{1{,}5^2-2}=1{,}5\\pm\\sqrt{0{,}25}=1{,}5\\pm0{,}5\\\\&x_1=1,\\quad x_2=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan byter tecken i båda punkterna</p><table class=\"data\" style=\"width:100%;max-width:360px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(1\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(2\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(f\\,'(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(+\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(0\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(-\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(0\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(+\\)</td></tr><tr><td style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\) (maximipunkt) och \\(x=2\\) (minimipunkt)</p></div>",
+    "familj": "Växande och avtagande",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1,
+      2
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lös \\(f\\,'(x)=0\\). Dela först med 6 och använd pq-formeln.</p>",
+    "tillagd": "påfyllnad 2026-12-07 omgång 2"
+  },
+  {
+    "id": "3.1296",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till derivatan \\(f\\,'\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 320\" width=\"380\" height=\"320\" role=\"img\" aria-label=\"Grafen till f′, en avtagande rät linje som skär x-axeln där x = −1\" style=\"max-width:100%;height:auto\"><title>Grafen till f′, en avtagande rät linje som skär x-axeln där x = −1</title><rect width=\"380\" height=\"320\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"91.1\" y1=\"280.0\" x2=\"91.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"136.3\" y1=\"280.0\" x2=\"136.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"181.4\" y1=\"280.0\" x2=\"181.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"226.6\" y1=\"280.0\" x2=\"226.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"271.7\" y1=\"280.0\" x2=\"271.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"316.9\" y1=\"280.0\" x2=\"316.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"280.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"362.0\" y2=\"280.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"247.2\" x2=\"362.0\" y2=\"247.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"214.5\" x2=\"362.0\" y2=\"214.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"181.8\" x2=\"362.0\" y2=\"181.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"149.0\" x2=\"362.0\" y2=\"149.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"116.2\" x2=\"362.0\" y2=\"116.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"83.5\" x2=\"362.0\" y2=\"83.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"50.8\" x2=\"362.0\" y2=\"50.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"149.0\" x2=\"363.0\" y2=\"149.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,149.0 363.0,153.1 363.0,144.9\" fill=\"#203746\"/><line x1=\"226.6\" y1=\"280.0\" x2=\"226.6\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"226.6,8.0 230.6,17.0 222.5,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"145.0\" x2=\"46.0\" y2=\"153.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"167.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"91.1\" y1=\"145.0\" x2=\"91.1\" y2=\"153.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"91.1\" y=\"167.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"136.3\" y1=\"145.0\" x2=\"136.3\" y2=\"153.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"136.3\" y=\"167.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"181.4\" y1=\"145.0\" x2=\"181.4\" y2=\"153.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"181.4\" y=\"167.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"226.6\" y1=\"145.0\" x2=\"226.6\" y2=\"153.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"271.7\" y1=\"145.0\" x2=\"271.7\" y2=\"153.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"271.7\" y=\"167.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"316.9\" y1=\"145.0\" x2=\"316.9\" y2=\"153.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"316.9\" y=\"167.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"362.0\" y1=\"145.0\" x2=\"362.0\" y2=\"153.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"167.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"222.6\" y1=\"280.0\" x2=\"230.6\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"218.6\" y=\"284.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"222.6\" y1=\"247.2\" x2=\"230.6\" y2=\"247.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"218.6\" y=\"251.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"222.6\" y1=\"214.5\" x2=\"230.6\" y2=\"214.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"218.6\" y=\"219.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"222.6\" y1=\"181.8\" x2=\"230.6\" y2=\"181.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"218.6\" y=\"186.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"222.6\" y1=\"149.0\" x2=\"230.6\" y2=\"149.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"222.6\" y1=\"116.2\" x2=\"230.6\" y2=\"116.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"218.6\" y=\"120.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"222.6\" y1=\"83.5\" x2=\"230.6\" y2=\"83.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"218.6\" y=\"88.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"222.6\" y1=\"50.8\" x2=\"230.6\" y2=\"50.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"218.6\" y=\"55.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"222.6\" y1=\"18.0\" x2=\"230.6\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"218.6\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"370.0\" y=\"140.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"235.6\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,50.8 47.3,51.7 48.6,52.7 49.9,53.6 51.3,54.6 52.6,55.5 53.9,56.5 55.2,57.4 56.5,58.4 57.9,59.3 59.2,60.3 60.5,61.3 61.8,62.2 63.1,63.2 64.4,64.1 65.8,65.1 67.1,66.0 68.4,67.0 69.7,67.9 71.0,68.9 72.3,69.9 73.6,70.8 75.0,71.8 76.3,72.7 77.6,73.7 78.9,74.6 80.2,75.6 81.6,76.5 82.9,77.5 84.2,78.5 85.5,79.4 86.8,80.4 88.1,81.3 89.4,82.3 90.8,83.2 92.1,84.2 93.4,85.1 94.7,86.1 96.0,87.0 97.4,88.0 98.7,89.0 100.0,89.9 101.3,90.9 102.6,91.8 103.9,92.8 105.2,93.7 106.6,94.7 107.9,95.6 109.2,96.6 110.5,97.6 111.8,98.5 113.1,99.5 114.5,100.4 115.8,101.4 117.1,102.3 118.4,103.3 119.7,104.2 121.1,105.2 122.4,106.2 123.7,107.1 125.0,108.1 126.3,109.0 127.6,110.0 128.9,110.9 130.3,111.9 131.6,112.8 132.9,113.8 134.2,114.7 135.5,115.7 136.9,116.7 138.2,117.6 139.5,118.6 140.8,119.5 142.1,120.5 143.4,121.4 144.8,122.4 146.1,123.3 147.4,124.3 148.7,125.3 150.0,126.2 151.3,127.2 152.6,128.1 154.0,129.1 155.3,130.0 156.6,131.0 157.9,131.9 159.2,132.9 160.6,133.9 161.9,134.8 163.2,135.8 164.5,136.7 165.8,137.7 167.1,138.6 168.4,139.6 169.8,140.5 171.1,141.5 172.4,142.4 173.7,143.4 175.0,144.4 176.4,145.3 177.7,146.3 179.0,147.2 180.3,148.2 181.6,149.1 182.9,150.1 184.2,151.0 185.6,152.0 186.9,153.0 188.2,153.9 189.5,154.9 190.8,155.8 192.1,156.8 193.5,157.7 194.8,158.7 196.1,159.6 197.4,160.6 198.7,161.6 200.0,162.5 201.4,163.5 202.7,164.4 204.0,165.4 205.3,166.3 206.6,167.3 207.9,168.2 209.3,169.2 210.6,170.2 211.9,171.1 213.2,172.1 214.5,173.0 215.8,174.0 217.2,174.9 218.5,175.9 219.8,176.8 221.1,177.8 222.4,178.7 223.8,179.7 225.1,180.7 226.4,181.6 227.7,182.6 229.0,183.5 230.3,184.5 231.7,185.4 233.0,186.4 234.3,187.3 235.6,188.3 236.9,189.3 238.2,190.2 239.5,191.2 240.9,192.1 242.2,193.1 243.5,194.0 244.8,195.0 246.1,195.9 247.5,196.9 248.8,197.9 250.1,198.8 251.4,199.8 252.7,200.7 254.0,201.7 255.3,202.6 256.7,203.6 258.0,204.5 259.3,205.5 260.6,206.4 261.9,207.4 263.2,208.4 264.6,209.3 265.9,210.3 267.2,211.2 268.5,212.2 269.8,213.1 271.1,214.1 272.5,215.0 273.8,216.0 275.1,217.0 276.4,217.9 277.7,218.9 279.0,219.8 280.4,220.8 281.7,221.7 283.0,222.7 284.3,223.6 285.6,224.6 287.0,225.6 288.3,226.5 289.6,227.5 290.9,228.4 292.2,229.4 293.5,230.3 294.9,231.3 296.2,232.2 297.5,233.2 298.8,234.1 300.1,235.1 301.4,236.1 302.8,237.0 304.1,238.0 305.4,238.9 306.7,239.9 308.0,240.8 309.3,241.8 310.7,242.7 312.0,243.7 313.3,244.7 314.6,245.6 315.9,246.6 317.2,247.5 318.5,248.5 319.9,249.4 321.2,250.4 322.5,251.3 323.8,252.3 325.1,253.3 326.5,254.2 327.8,255.2 329.1,256.1 330.4,257.1 331.7,258.0 333.0,259.0 334.3,259.9 335.7,260.9 337.0,261.9 338.3,262.8 339.6,263.8 340.9,264.7 342.2,265.7 343.6,266.6 344.9,267.6 346.2,268.5 347.5,269.5 348.8,270.4 350.2,271.4 351.5,272.4 352.8,273.3 354.1,274.3 355.4,275.2 356.7,276.2 358.0,277.1 359.4,278.1 360.7,279.0 362.0,280.0\" fill=\"none\" stroke=\"#22764a\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"64.1\" y=\"31.1\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f′(x)</text></svg></span><p>Grafen till \\(f\\) har en extrempunkt. Är det en maximipunkt eller en minimipunkt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Extrempunkten ligger där \\(f\\,'(x)=0\\)</p><p>Linjen skär x-axeln där \\(x=-1\\).</p></li><li><p class=\"facit-rubrik\">Tecknet på \\(f\\,'\\) före och efter \\(x=-1\\)</p><table class=\"data\" style=\"width:100%;max-width:360px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-1\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(f\\,'(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(+\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(0\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(-\\)</td></tr><tr><td style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td></tr></tbody></table><p>Till vänster ligger linjen över x-axeln (\\(f\\) växer), till höger under (\\(f\\) avtar).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En maximipunkt</p></div>",
+    "familj": "Funktionens graf och derivatans graf",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "En maximipunkt",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "En maximipunkt",
+        "ratt": true
+      },
+      {
+        "txt": "En minimipunkt",
+        "ratt": false,
+        "kommentar": "Vid en minimipunkt byter f′ från negativ till positiv. Här är det tvärtom."
+      },
+      {
+        "txt": "En terrasspunkt",
+        "ratt": false,
+        "kommentar": "Vid en terrasspunkt byter f′ inte tecken. Här byter den från positiv till negativ."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var är f′ positiv och var är den negativ? Växer f före eller efter punkten?</p>",
+    "tillagd": "påfyllnad 2026-12-07 omgång 2"
+  },
+  {
+    "id": "3.1297",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En drönare flyger under 8 sekunder. Figuren visar \\(h\\,'(t)\\), där \\(h(t)\\) är drönarens höjd i meter och \\(t\\) är tiden i sekunder.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 320\" width=\"400\" height=\"320\" role=\"img\" aria-label=\"Grafen till h′(t) för t mellan 0 och 8. Den är positiv fram till t = 5 och negativ efter\" style=\"max-width:100%;height:auto\"><title>Grafen till h′(t) för t mellan 0 och 8. Den är positiv fram till t = 5 och negativ efter</title><rect width=\"400\" height=\"320\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"88.0\" y1=\"280.0\" x2=\"88.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"130.0\" y1=\"280.0\" x2=\"130.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"172.0\" y1=\"280.0\" x2=\"172.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"214.0\" y1=\"280.0\" x2=\"214.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"256.0\" y1=\"280.0\" x2=\"256.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"298.0\" y1=\"280.0\" x2=\"298.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"340.0\" y1=\"280.0\" x2=\"340.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"382.0\" y1=\"280.0\" x2=\"382.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"382.0\" y2=\"280.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"253.8\" x2=\"382.0\" y2=\"253.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"227.6\" x2=\"382.0\" y2=\"227.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"201.4\" x2=\"382.0\" y2=\"201.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"175.2\" x2=\"382.0\" y2=\"175.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"149.0\" x2=\"382.0\" y2=\"149.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"122.8\" x2=\"382.0\" y2=\"122.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"96.6\" x2=\"382.0\" y2=\"96.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"70.4\" x2=\"382.0\" y2=\"70.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"44.2\" x2=\"382.0\" y2=\"44.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"382.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"122.8\" x2=\"383.0\" y2=\"122.8\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"392.0,122.8 383.0,126.9 383.0,118.8\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"118.8\" x2=\"46.0\" y2=\"126.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"88.0\" y1=\"118.8\" x2=\"88.0\" y2=\"126.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"88.0\" y=\"140.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"130.0\" y1=\"118.8\" x2=\"130.0\" y2=\"126.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"130.0\" y=\"140.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"172.0\" y1=\"118.8\" x2=\"172.0\" y2=\"126.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"172.0\" y=\"140.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"214.0\" y1=\"118.8\" x2=\"214.0\" y2=\"126.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"214.0\" y=\"140.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"256.0\" y1=\"118.8\" x2=\"256.0\" y2=\"126.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"256.0\" y=\"140.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"298.0\" y1=\"118.8\" x2=\"298.0\" y2=\"126.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"298.0\" y=\"140.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"340.0\" y1=\"118.8\" x2=\"340.0\" y2=\"126.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"340.0\" y=\"140.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><line x1=\"382.0\" y1=\"118.8\" x2=\"382.0\" y2=\"126.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"382.0\" y=\"140.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"42.0\" y1=\"280.0\" x2=\"50.0\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"284.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−6</text><line x1=\"42.0\" y1=\"253.8\" x2=\"50.0\" y2=\"253.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"258.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−5</text><line x1=\"42.0\" y1=\"227.6\" x2=\"50.0\" y2=\"227.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"232.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"42.0\" y1=\"201.4\" x2=\"50.0\" y2=\"201.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"205.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"42.0\" y1=\"175.2\" x2=\"50.0\" y2=\"175.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"179.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"42.0\" y1=\"149.0\" x2=\"50.0\" y2=\"149.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"153.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"42.0\" y1=\"122.8\" x2=\"50.0\" y2=\"122.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"96.6\" x2=\"50.0\" y2=\"96.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"101.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"42.0\" y1=\"70.4\" x2=\"50.0\" y2=\"70.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"74.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"42.0\" y1=\"44.2\" x2=\"50.0\" y2=\"44.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"48.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"390.0\" y=\"113.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">t</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">h′</text><polyline points=\"46.0,96.6 47.4,95.9 48.8,95.2 50.2,94.6 51.6,93.9 53.0,93.3 54.4,92.6 55.8,92.0 57.2,91.4 58.6,90.8 60.0,90.2 61.4,89.6 62.8,89.1 64.2,88.5 65.6,88.0 67.0,87.4 68.4,86.9 69.8,86.4 71.2,85.9 72.6,85.4 74.0,85.0 75.4,84.5 76.8,84.0 78.2,83.6 79.6,83.2 81.0,82.8 82.4,82.4 83.8,82.0 85.2,81.6 86.6,81.2 88.0,80.9 89.4,80.5 90.8,80.2 92.2,79.9 93.6,79.6 95.0,79.3 96.4,79.0 97.8,78.7 99.2,78.5 100.6,78.2 102.0,78.0 103.4,77.7 104.8,77.5 106.2,77.3 107.6,77.1 109.0,77.0 110.4,76.8 111.8,76.6 113.2,76.5 114.6,76.3 116.0,76.2 117.4,76.1 118.8,76.0 120.2,75.9 121.6,75.8 123.0,75.8 124.4,75.7 125.8,75.7 127.2,75.7 128.6,75.6 130.0,75.6 131.4,75.6 132.8,75.7 134.2,75.7 135.6,75.7 137.0,75.8 138.4,75.8 139.8,75.9 141.2,76.0 142.6,76.1 144.0,76.2 145.4,76.3 146.8,76.5 148.2,76.6 149.6,76.8 151.0,77.0 152.4,77.1 153.8,77.3 155.2,77.5 156.6,77.7 158.0,78.0 159.4,78.2 160.8,78.5 162.2,78.7 163.6,79.0 165.0,79.3 166.4,79.6 167.8,79.9 169.2,80.2 170.6,80.5 172.0,80.9 173.4,81.2 174.8,81.6 176.2,82.0 177.6,82.4 179.0,82.8 180.4,83.2 181.8,83.6 183.2,84.0 184.6,84.5 186.0,85.0 187.4,85.4 188.8,85.9 190.2,86.4 191.6,86.9 193.0,87.4 194.4,88.0 195.8,88.5 197.2,89.1 198.6,89.6 200.0,90.2 201.4,90.8 202.8,91.4 204.2,92.0 205.6,92.6 207.0,93.3 208.4,93.9 209.8,94.6 211.2,95.2 212.6,95.9 214.0,96.6 215.4,97.3 216.8,98.0 218.2,98.7 219.6,99.5 221.0,100.2 222.4,101.0 223.8,101.8 225.2,102.6 226.6,103.4 228.0,104.2 229.4,105.0 230.8,105.8 232.2,106.7 233.6,107.5 235.0,108.4 236.4,109.3 237.8,110.2 239.2,111.1 240.6,112.0 242.0,112.9 243.4,113.8 244.8,114.8 246.2,115.7 247.6,116.7 249.0,117.7 250.4,118.7 251.8,119.7 253.2,120.7 254.6,121.8 256.0,122.8 257.4,123.9 258.8,124.9 260.2,126.0 261.6,127.1 263.0,128.2 264.4,129.3 265.8,130.4 267.2,131.6 268.6,132.7 270.0,133.9 271.4,135.0 272.8,136.2 274.2,137.4 275.6,138.6 277.0,139.8 278.4,141.1 279.8,142.3 281.2,143.6 282.6,144.8 284.0,146.1 285.4,147.4 286.8,148.7 288.2,150.0 289.6,151.3 291.0,152.6 292.4,154.0 293.8,155.3 295.2,156.7 296.6,158.1 298.0,159.5 299.4,160.9 300.8,162.3 302.2,163.7 303.6,165.2 305.0,166.6 306.4,168.1 307.8,169.5 309.2,171.0 310.6,172.5 312.0,174.0 313.4,175.6 314.8,177.1 316.2,178.6 317.6,180.2 319.0,181.8 320.4,183.3 321.8,184.9 323.2,186.5 324.6,188.1 326.0,189.8 327.4,191.4 328.8,193.0 330.2,194.7 331.6,196.4 333.0,198.1 334.4,199.7 335.8,201.5 337.2,203.2 338.6,204.9 340.0,206.6 341.4,208.4 342.8,210.2 344.2,211.9 345.6,213.7 347.0,215.5 348.4,217.3 349.8,219.2 351.2,221.0 352.6,222.8 354.0,224.7 355.4,226.6 356.8,228.4 358.2,230.3 359.6,232.2 361.0,234.1 362.4,236.1 363.8,238.0 365.2,240.0 366.6,241.9 368.0,243.9 369.4,245.9 370.8,247.9 372.2,249.9 373.6,251.9 375.0,253.9 376.4,256.0 377.8,258.0 379.2,260.1 380.6,262.2 382.0,264.3\" fill=\"none\" stroke=\"#22764a\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg></span><p>Vid vilken tidpunkt är drönaren som högst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Drönaren stiger där \\(h\\,'(t)\\gt 0\\) och sjunker där \\(h\\,'(t)\\lt 0\\)</p><table class=\"data\" style=\"width:100%;max-width:360px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(t\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(5\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(h\\,'(t)\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(+\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(0\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(-\\)</td></tr><tr><td style=\"text-align:center;white-space:nowrap\">\\(h(t)\\)</td><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Byte från stigande till sjunkande där \\(h\\,'(t)=0\\)</p><p>Grafen skär t-axeln där \\(t=5\\). Fram till dess stiger drönaren hela tiden, och efter det sjunker den. Därför är höjden störst just där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 5 sekunder.</p></div>",
+    "familj": "Funktionens graf och derivatans graf",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "s",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Höjden ökar så länge h′(t) är positiv. När slutar den öka?</p>",
+    "tillagd": "påfyllnad 2026-12-07 omgång 2"
+  },
+  {
+    "id": "3.1298",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För en funktion \\(f\\) gäller att \\(f\\,'(x)=(x-1)^2(x+2)\\).</p><p>Hur många lokala extrempunkter har \\(f\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen till \\(f\\,'\\)</p><div class=\"facit-matte\">\\[x=1\\quad\\text{och}\\quad x=-2\\]</div></li><li><p class=\"facit-rubrik\">Faktorn \\((x-1)^2\\) är aldrig negativ</p><p>Tecknet på \\(f\\,'(x)\\) bestäms av \\(x+2\\), utom i \\(x=1\\) där derivatan är 0.</p></li><li><p class=\"facit-rubrik\">Teckentabell</p><table class=\"data\" style=\"width:100%;max-width:360px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(-2\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(1\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(f\\,'(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(-\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(0\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(+\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(0\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(+\\)</td></tr><tr><td style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">terrass</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table><p>Derivatan byter tecken bara i \\(x=-2\\). I \\(x=1\\) är det en terrasspunkt, ingen extrempunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En lokal extrempunkt (en minimipunkt där \\(x=-2\\)).</p></div>",
+    "familj": "Växande och avtagande",
+    "formaga": [
+      "resonemang",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Undersök tecknet på derivatan runt båda nollställena. Vad händer med \\((x-1)^2\\) på båda sidor om x = 1?</p>",
+    "tillagd": "påfyllnad 2026-12-07 omgång 2"
+  },
+  {
+    "id": "3.1299",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Funktionen \\(f(x)=x^3+ax^2\\), där \\(a\\) är en konstant, har en lokal extrempunkt där \\(x=4\\).</p><p>Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera: \\(\\dfrac{d}{dx}x^n=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f\\,'(x)=3x^2+2ax\\]</div></li><li><p class=\"facit-rubrik\">I en extrempunkt är \\(f\\,'(4)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3\\cdot4^2+2a\\cdot4=0\\\\&48+8a=0\\\\&a=-6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: derivatan byter tecken i \\(x=4\\)</p><div class=\"facit-matte\">\\[f\\,'(x)=3x^2-12x=3x(x-4)\\]</div><table class=\"data\" style=\"width:100%;max-width:360px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(0\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(4\\)</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(f\\,'(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(+\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(0\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(-\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(0\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(+\\)</td></tr><tr><td style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td><td style=\"text-align:center;white-space:nowrap\">min</td><td style=\"text-align:center;white-space:nowrap\">↗</td></tr></tbody></table><p>I \\(x=4\\) byter derivatan från \\(-\\) till \\(+\\), så det är en minimipunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-6\\)</p></div>",
+    "familj": "Växande och avtagande",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera med a kvar som en konstant. Vad är f′(4) i en extrempunkt?</p>",
+    "tillagd": "påfyllnad 2026-12-07 omgång 2"
   }
 ];

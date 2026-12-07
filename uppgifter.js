@@ -258827,5 +258827,349 @@ window.BANK = [
     "rättSvar": null,
     "tolerans": null,
     "manuellKomplettering": true
+  },
+  {
+    "id": "8.856",
+    "kap": 8,
+    "omr": "multimeter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "avläsning av en analog amperemeter",
+    "t": "<p>Figuren visar skalan på en analog amperemeter som mäter i milliampere.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" role=\"img\" aria-label=\"En analog amperemeter med skalan 0 till 50 milliampere. Det finns fyra smådelar mellan varje femtal. Visaren står två smådelar efter 30.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M88.8 130.0 A140 140 0 0 1 331.2 130.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"88.8\" y1=\"130.0\" x2=\"102.6\" y2=\"138.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"74.9\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">0</text><line x1=\"91.8\" y1=\"125.0\" x2=\"96.9\" y2=\"128.2\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"120.1\" x2=\"100.0\" y2=\"123.5\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"98.5\" y1=\"115.4\" x2=\"103.3\" y2=\"119.0\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"102.1\" y1=\"110.8\" x2=\"106.8\" y2=\"114.6\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"106.0\" y1=\"106.3\" x2=\"114.1\" y2=\"113.7\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"102.0\" x2=\"114.3\" y2=\"106.2\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"114.2\" y1=\"97.9\" x2=\"118.3\" y2=\"102.3\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"118.5\" y1=\"94.0\" x2=\"122.4\" y2=\"98.6\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"123.0\" y1=\"90.3\" x2=\"126.8\" y2=\"95.0\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"127.7\" y1=\"86.7\" x2=\"137.1\" y2=\"99.7\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"118.3\" y=\"78.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">10</text><line x1=\"132.5\" y1=\"83.4\" x2=\"135.8\" y2=\"88.4\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"137.5\" y1=\"80.2\" x2=\"140.6\" y2=\"85.4\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"142.6\" y1=\"77.3\" x2=\"145.4\" y2=\"82.6\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"147.8\" y1=\"74.6\" x2=\"150.4\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"153.1\" y1=\"72.1\" x2=\"157.5\" y2=\"82.2\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"158.5\" y1=\"69.8\" x2=\"160.7\" y2=\"75.4\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"164.0\" y1=\"67.8\" x2=\"165.9\" y2=\"73.5\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"169.5\" y1=\"66.0\" x2=\"171.3\" y2=\"71.7\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"175.2\" y1=\"64.4\" x2=\"176.7\" y2=\"70.2\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"180.9\" y1=\"63.1\" x2=\"184.2\" y2=\"78.7\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"177.6\" y=\"52.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">20</text><line x1=\"186.7\" y1=\"62.0\" x2=\"187.7\" y2=\"67.9\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"192.5\" y1=\"61.1\" x2=\"193.2\" y2=\"67.1\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"198.3\" y1=\"60.5\" x2=\"198.8\" y2=\"66.5\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"204.1\" y1=\"60.1\" x2=\"204.4\" y2=\"66.1\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"60.0\" x2=\"210.0\" y2=\"71.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"215.9\" y1=\"60.1\" x2=\"215.6\" y2=\"66.1\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"221.7\" y1=\"60.5\" x2=\"221.2\" y2=\"66.5\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"227.5\" y1=\"61.1\" x2=\"226.8\" y2=\"67.1\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"233.3\" y1=\"62.0\" x2=\"232.3\" y2=\"67.9\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"239.1\" y1=\"63.1\" x2=\"235.8\" y2=\"78.7\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"242.4\" y=\"52.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">30</text><line x1=\"244.8\" y1=\"64.4\" x2=\"243.3\" y2=\"70.2\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"250.5\" y1=\"66.0\" x2=\"248.7\" y2=\"71.7\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"67.8\" x2=\"254.1\" y2=\"73.5\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"261.5\" y1=\"69.8\" x2=\"259.3\" y2=\"75.4\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"266.9\" y1=\"72.1\" x2=\"262.5\" y2=\"82.2\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"272.2\" y1=\"74.6\" x2=\"269.6\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"277.4\" y1=\"77.3\" x2=\"274.6\" y2=\"82.6\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"282.5\" y1=\"80.2\" x2=\"279.4\" y2=\"85.4\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"287.5\" y1=\"83.4\" x2=\"284.2\" y2=\"88.4\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"292.3\" y1=\"86.7\" x2=\"282.9\" y2=\"99.7\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"301.7\" y=\"78.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">40</text><line x1=\"297.0\" y1=\"90.3\" x2=\"293.2\" y2=\"95.0\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"301.5\" y1=\"94.0\" x2=\"297.6\" y2=\"98.6\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"305.8\" y1=\"97.9\" x2=\"301.7\" y2=\"102.3\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"102.0\" x2=\"305.7\" y2=\"106.2\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"314.0\" y1=\"106.3\" x2=\"305.9\" y2=\"113.7\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"317.9\" y1=\"110.8\" x2=\"313.2\" y2=\"114.6\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"321.5\" y1=\"115.4\" x2=\"316.7\" y2=\"119.0\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"325.0\" y1=\"120.1\" x2=\"320.0\" y2=\"123.5\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"328.2\" y1=\"125.0\" x2=\"323.1\" y2=\"128.2\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"331.2\" y1=\"130.0\" x2=\"317.4\" y2=\"138.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"345.1\" y=\"127.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">50</text><line x1=\"210.0\" y1=\"200.0\" x2=\"248.2\" y2=\"73.6\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"200\" r=\"6\" fill=\"#172b3a\"/><text x=\"150.0\" y=\"164.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">mA</text></svg></span><p>Hur stor ström visar mätaren?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm värdet av en smådel</p><p>Mellan 30 och 40 är det tio steg: fyra smådelar mellan 30 och 35 och fyra mellan 35 och 40. Varje steg är alltså 1 mA.</p></li><li><p class=\"facit-rubrik\">Läs av visaren</p><p>Visaren står två smådelar efter 30 mA.</p><div class=\"facit-matte\">\\[I=30\\ \\text{mA}+2\\cdot1\\ \\text{mA}=32\\ \\text{mA}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mätaren visar 32 mA.</p></div>",
+    "familj": "Välja funktion och mätområde",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 32,
+    "tolerans": 0.01,
+    "svarEnhet": "mA",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket är en smådel värd? Räkna smådelarna mellan 30 och 40.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.857",
+    "kap": 8,
+    "omr": "multimeter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "varför en voltmeter har stor resistans",
+    "t": "<p>En voltmeter kopplas parallellt med en lampa för att mäta spänningen över lampan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 215\" role=\"img\" aria-label=\"Ett batteri och en lampa i en sluten krets. En voltmeter är kopplad parallellt med lampan.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"62.0\" y1=\"114.0\" x2=\"98.0\" y2=\"114.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"71.0\" y1=\"126.0\" x2=\"89.0\" y2=\"126.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"102.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"102.0\" y=\"142.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"80.0\" y1=\"114.0\" x2=\"80.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"60.0\" x2=\"198.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"60\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"201.6\" y1=\"51.6\" x2=\"218.4\" y2=\"68.4\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"201.6\" y1=\"68.4\" x2=\"218.4\" y2=\"51.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"222.0\" y1=\"60.0\" x2=\"340.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"60.0\" x2=\"340.0\" y2=\"190.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"190.0\" x2=\"80.0\" y2=\"190.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"190.0\" x2=\"80.0\" y2=\"126.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"60.0\" x2=\"180.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"110.0\" x2=\"196.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"110\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"210.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">V</text><line x1=\"224.0\" y1=\"110.0\" x2=\"240.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"110.0\" x2=\"240.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"232.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">lampa</text></svg></span><p>Varför ska voltmetern ha mycket stor resistans?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallellkopplade delar har samma spänning: \\(U_V=U_{\\text{lampa}}\\)</p><p>Voltmetern ligger parallellt med lampan och får därför samma spänning som lampan.</p></li><li><p class=\"facit-rubrik\">Strömmen genom voltmetern: \\(I_V=\\dfrac{U}{R_V}\\)</p><p>När \\(R_V\\) är mycket stor blir \\(I_V\\) nästan noll. Kretsen fungerar då som utan mätare, och mätningen blir rätt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med stor resistans går nästan ingen ström genom voltmetern, så den påverkar inte kretsen.</p></div>",
+    "familj": "Koppla in multimetern i kretsen",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Så att nästan ingen ström går genom voltmetern och kretsen inte påverkas",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Så att voltmetern inte går sönder av den höga spänningen",
+        "ratt": false,
+        "kommentar": "Spänningen över lampan är densamma oavsett voltmeterns resistans. Resistansen ska skydda kretsen från att påverkas."
+      },
+      {
+        "txt": "Så att nästan ingen ström går genom voltmetern och kretsen inte påverkas",
+        "ratt": true,
+        "kommentar": "Voltmetern ligger parallellt med lampan. Med stor resistans tar den nästan ingen ström, och lampan får samma ström som utan mätare."
+      },
+      {
+        "txt": "Så att hela strömmen går genom voltmetern",
+        "ratt": false,
+        "kommentar": "Det är tvärtom. Om hela strömmen gick genom voltmetern skulle lampan slockna."
+      },
+      {
+        "txt": "Så att spänningen över lampan blir större",
+        "ratt": false,
+        "kommentar": "Voltmetern ska mäta spänningen, inte ändra den."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Voltmetern är en extra gren bredvid lampan. Vad händer med strömmen i kretsen om grenen leder bra?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.858",
+    "kap": 8,
+    "omr": "multimeter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "strömmen i huvudledningen ur grenströmmarna",
+    "t": "<p>Två lampor är parallellkopplade. Amperemetrarna i grenarna visar 0,30 A och 0,45 A.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" role=\"img\" aria-label=\"Två lampor parallellkopplade till ett batteri. Amperemetrarna i grenarna visar 0,30 och 0,45 ampere. En amperemeter i huvudledningen visar okänd ström.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"42.0\" y1=\"124.0\" x2=\"78.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"51.0\" y1=\"136.0\" x2=\"69.0\" y2=\"136.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"82.0\" y=\"152.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"60.0\" y1=\"124.0\" x2=\"60.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"60.0\" x2=\"106.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"60\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"120.0\" y=\"65.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"134.0\" y1=\"60.0\" x2=\"330.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"136.0\" x2=\"60.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"330.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"120.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">? A</text><line x1=\"220.0\" y1=\"60.0\" x2=\"220.0\" y2=\"98.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"220\" cy=\"110\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"211.6\" y1=\"101.6\" x2=\"228.4\" y2=\"118.4\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"211.6\" y1=\"118.4\" x2=\"228.4\" y2=\"101.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"122.0\" x2=\"220.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"220\" cy=\"160\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"220.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"220.0\" y1=\"174.0\" x2=\"220.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"60.0\" x2=\"330.0\" y2=\"98.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"330\" cy=\"110\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"321.6\" y1=\"101.6\" x2=\"338.4\" y2=\"118.4\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"321.6\" y1=\"118.4\" x2=\"338.4\" y2=\"101.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"122.0\" x2=\"330.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"330\" cy=\"160\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"330.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"330.0\" y1=\"174.0\" x2=\"330.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"240.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">0,30 A</text><text x=\"350.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">0,45 A</text></svg></span><p>Vad visar amperemetern i huvudledningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(I_1=0{,}30\\) A och \\(I_2=0{,}45\\) A i grenarna. Sökt: strömmen \\(I\\) i huvudledningen.</p></li><li><p class=\"facit-rubrik\">Strömmen delar sig i en förgrening: \\(I=I_1+I_2\\)</p><div class=\"facit-matte\">\\[I=0{,}30\\ \\text{A}+0{,}45\\ \\text{A}=0{,}75\\ \\text{A}\\]</div><p>All ström som går in i förgreningen kommer ut i grenarna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amperemetern i huvudledningen visar 0,75 A.</p></div>",
+    "familj": "Koppla in multimetern i kretsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.75,
+    "tolerans": 1e-06,
+    "svarEnhet": "A",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Strömmen i huvudledningen delar sig i de två grenarna. Hur hänger strömmarna ihop?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.859",
+    "kap": 8,
+    "omr": "multimeter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "spänningen över två parallellkopplade lampor",
+    "t": "<p>Två olika lampor, L₁ och L₂, är parallellkopplade till ett batteri. En voltmeter över L₁ visar 4,5 V.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" role=\"img\" aria-label=\"Två lampor L1 och L2 parallellkopplade till ett batteri. En voltmeter över L1 visar 4,5 volt.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"42.0\" y1=\"124.0\" x2=\"78.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"51.0\" y1=\"136.0\" x2=\"69.0\" y2=\"136.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"82.0\" y=\"152.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"60.0\" y1=\"124.0\" x2=\"60.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"60.0\" x2=\"330.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"136.0\" x2=\"60.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"200.0\" x2=\"330.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"60.0\" x2=\"190.0\" y2=\"118.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"190\" cy=\"130\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"181.6\" y1=\"121.6\" x2=\"198.4\" y2=\"138.4\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"181.6\" y1=\"138.4\" x2=\"198.4\" y2=\"121.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"142.0\" x2=\"190.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"90.0\" x2=\"250.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"90.0\" x2=\"250.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"250\" cy=\"130\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"250.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">V</text><line x1=\"250.0\" y1=\"144.0\" x2=\"250.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"170.0\" x2=\"190.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"60.0\" x2=\"330.0\" y2=\"118.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"330\" cy=\"130\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"321.6\" y1=\"121.6\" x2=\"338.4\" y2=\"138.4\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"321.6\" y1=\"138.4\" x2=\"338.4\" y2=\"121.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"142.0\" x2=\"330.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">L₁</text><text x=\"346.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">L₂</text><text x=\"270.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">4,5 V</text></svg></span><p>Vad visar voltmetern om den i stället kopplas över L₂?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Voltmetern över \\(L_1\\) visar 4,5 V. Lamporna är parallellkopplade. Sökt: spänningen \\(U_2\\) över \\(L_2\\).</p></li><li><p class=\"facit-rubrik\">Parallellkopplade delar har samma spänning: \\(U_1=U_2\\)</p><p>Båda lamporna är kopplade direkt mellan samma två ledningar. Spänningen är därför lika stor över dem, även om lamporna är olika.</p><div class=\"facit-matte\">\\[U_2=U_1=4{,}5\\ \\text{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Voltmetern visar 4,5 V även över L₂.</p></div>",
+    "familj": "Koppla in multimetern i kretsen",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4.5,
+    "tolerans": 1e-06,
+    "svarEnhet": "V",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Mellan vilka två ledningar sitter L₁ och L₂? Spelar det roll att lamporna är olika?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.860",
+    "kap": 8,
+    "omr": "multimeter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "resistansen ur en voltmeter och en amperemeter",
+    "t": "<p>För att bestämma resistansen hos ett motstånd kopplar Sara en voltmeter över motståndet och en amperemeter i serie med det. Voltmetern visar 6,0 V och amperemetern 0,25 A.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" role=\"img\" aria-label=\"Ett motstånd R i serie med en amperemeter. Voltmetern över motståndet visar 6,0 volt och amperemetern 0,25 ampere.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"124.0\" x2=\"88.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"61.0\" y1=\"136.0\" x2=\"79.0\" y2=\"136.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"92.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"92.0\" y=\"152.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"70.0\" y1=\"124.0\" x2=\"70.0\" y2=\"70.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"70.0\" x2=\"180.0\" y2=\"70.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"180.0\" y=\"63.0\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"220.0\" y1=\"70.0\" x2=\"330.0\" y2=\"70.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"70.0\" x2=\"330.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"330\" cy=\"130\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"330.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"330.0\" y1=\"144.0\" x2=\"330.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"200.0\" x2=\"70.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"200.0\" x2=\"70.0\" y2=\"136.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"70.0\" x2=\"170.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"30.0\" x2=\"186.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"30\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"200.0\" y=\"35.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">V</text><line x1=\"214.0\" y1=\"30.0\" x2=\"230.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"30.0\" x2=\"230.0\" y2=\"70.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">R</text><text x=\"242.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">6,0 V</text><text x=\"350.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">0,25 A</text></svg></span><p>Hur stor är motståndets resistans?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(U=6{,}0\\) V över motståndet, \\(I=0{,}25\\) A genom det. Sökt: resistansen \\(R\\).</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\), lös ut \\(R\\)</p><div class=\"facit-matte\">\\[R=\\frac UI=\\frac{6{,}0\\ \\text{V}}{0{,}25\\ \\text{A}}=24\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Motståndets resistans är 24 Ω.</p></div>",
+    "familj": "Koppla in multimetern i kretsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 24,
+    "tolerans": 1e-06,
+    "svarEnhet": "Ω",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket samband kopplar ihop spänning, ström och resistans?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.861",
+    "kap": 8,
+    "omr": "multimeter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en lampa där multimetern visar OL",
+    "t": "<p>En glödlampa lyser inte när den sitter i sin hållare. Du skruvar ur den och mäter resistansen mellan lampans två anslutningar. Displayen visar OL.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 235\" role=\"img\" aria-label=\"En multimeter inställd på resistans är kopplad till en glödlampas två anslutningar. Displayen visar OL.\" style=\"width:100%;max-width:460px\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"30\" width=\"140\" height=\"170\" rx=\"14\" fill=\"#e8edf2\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"58\" y=\"48\" width=\"104\" height=\"44\" rx=\"4\" fill=\"#c9d8c2\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"110.0\" y=\"80.0\" font-family=\"Arial,sans-serif\" font-size=\"26\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">OL</text><circle cx=\"110\" cy=\"140\" r=\"26\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"110.0\" y1=\"140.0\" x2=\"110.0\" y2=\"118.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"110.0\" y=\"108.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Ω</text><circle cx=\"80\" cy=\"184\" r=\"6\" fill=\"#172b3a\"/><circle cx=\"140\" cy=\"184\" r=\"6\" fill=\"#c8372d\"/><path d=\"M80 190 C 90 230, 240 220, 279 156\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M140 190 C 160 215, 290 215, 300 176\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"171\" r=\"4\" fill=\"#7d8b97\"/><circle cx=\"300\" cy=\"100\" r=\"40\" fill=\"#fffbe6\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"282\" y=\"140\" width=\"36\" height=\"28\" fill=\"#c9d3dc\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M286 116 L292 86 L300 104 L308 86 L314 116\" fill=\"none\" stroke=\"#8a6a3a\" stroke-width=\"1.6\"/><text x=\"360.0\" y=\"70.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">glödlampa</text></svg></span><p>Vad betyder det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">OL betyder att värdet är större än mätområdet</p><p>Vid resistansmätning visar multimetern OL när det inte finns någon ledande väg mellan mätspetsarna.</p></li><li><p class=\"facit-rubrik\">Tolka mätningen</p><p>En hel glödtråd har liten resistans. När displayen visar OL är glödtråden av, och därför lyser lampan inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Glödtråden är av. Lampan är trasig.</p></div>",
+    "familj": "Välja funktion och mätområde",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Glödtråden är av, så det går ingen ström genom lampan.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Lampan är hel och har resistansen 0 Ω.",
+        "ratt": false,
+        "kommentar": "En hel glödtråd ger ett litet värde på displayen, några ohm, inte OL."
+      },
+      {
+        "txt": "Multimetern måste stå på spänning för att mäta lampan.",
+        "ratt": false,
+        "kommentar": "Resistansmätning är rätt sätt att kontrollera en lampa som inte sitter i en krets."
+      },
+      {
+        "txt": "Glödtråden är av, så det går ingen ström genom lampan.",
+        "ratt": true,
+        "kommentar": "OL betyder att resistansen är större än mätområdet. Kretsen genom lampan är bruten."
+      },
+      {
+        "txt": "Lampan är kortsluten.",
+        "ratt": false,
+        "kommentar": "En kortslutning ger nästan 0 Ω. OL betyder i stället att resistansen är mycket stor."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad visar multimetern när mätspetsarna inte har kontakt med varandra?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.862",
+    "kap": 8,
+    "omr": "multimeter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "spänningen över två av tre lika motstånd",
+    "t": "<p>Tre lika motstånd är seriekopplade till ett batteri på 12 V. En voltmeter kopplas över det andra och det tredje motståndet tillsammans.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" role=\"img\" aria-label=\"Tre lika motstånd i serie med ett batteri på 12 volt. En voltmeter är kopplad över det andra och tredje motståndet tillsammans.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"42.0\" y1=\"134.0\" x2=\"78.0\" y2=\"134.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"51.0\" y1=\"146.0\" x2=\"69.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"82.0\" y=\"162.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"36.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">12 V</text><line x1=\"60.0\" y1=\"134.0\" x2=\"60.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"90.0\" x2=\"110.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"110.0\" y=\"83.0\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"150.0\" y1=\"90.0\" x2=\"190.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"190.0\" y=\"83.0\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"230.0\" y1=\"90.0\" x2=\"270.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"270.0\" y=\"83.0\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"310.0\" y1=\"90.0\" x2=\"350.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"90.0\" x2=\"350.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"200.0\" x2=\"60.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"200.0\" x2=\"60.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">R</text><text x=\"210.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">R</text><text x=\"290.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">R</text><line x1=\"170.0\" y1=\"90.0\" x2=\"170.0\" y2=\"40.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"40.0\" x2=\"236.0\" y2=\"40.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"250\" cy=\"40\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"250.0\" y=\"45.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">V</text><line x1=\"264.0\" y1=\"40.0\" x2=\"330.0\" y2=\"40.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"40.0\" x2=\"330.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"74.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">U = ?</text></svg></span><p>Vad visar voltmetern?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(U=12\\) V över tre lika motstånd i serie. Sökt: spänningen över två av dem.</p></li><li><p class=\"facit-rubrik\">Spänningarna i en seriekrets: \\(U=U_1+U_2+U_3\\)</p><p>Motstånden är lika och har samma ström, så de får lika stor spänning.</p><div class=\"facit-matte\">\\[U_1=U_2=U_3=\\frac{12\\ \\text{V}}{3}=4{,}0\\ \\text{V}\\]</div></li><li><p class=\"facit-rubrik\">Voltmetern mäter över två motstånd</p><div class=\"facit-matte\">\\[U_2+U_3=4{,}0\\ \\text{V}+4{,}0\\ \\text{V}=8{,}0\\ \\text{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Voltmetern visar 8,0 V.</p></div>",
+    "familj": "Koppla in multimetern i kretsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 8.0,
+    "tolerans": 1e-06,
+    "svarEnhet": "V",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur delas batteriets spänning mellan tre lika motstånd i serie?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.863",
+    "kap": 8,
+    "omr": "multimeter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "displayen i mA omräknad till ampere",
+    "t": "<p>En multimeter mäter strömmen genom en lysdiod. Vredet står på mA, och displayen visar 87.0.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 235\" role=\"img\" aria-label=\"En multimeter med vredet på milliampere. Displayen visar 87.0.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"120\" y=\"20\" width=\"180\" height=\"200\" rx=\"14\" fill=\"#e8edf2\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"140\" y=\"38\" width=\"140\" height=\"52\" rx=\"4\" fill=\"#c9d8c2\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"210.0\" y=\"76.0\" font-family=\"Arial,sans-serif\" font-size=\"30\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">87.0</text><circle cx=\"210\" cy=\"152\" r=\"34\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"210.0\" y1=\"152.0\" x2=\"236.0\" y2=\"132.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"252.0\" y=\"128.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">mA</text><text x=\"160.0\" y=\"128.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">V</text><text x=\"160.0\" y=\"186.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">Ω</text><text x=\"262.0\" y=\"186.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">A</text></svg></span><p>Hur stor är strömmen i ampere?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Displayen visar 87,0 med vredet på mA. Sökt: strömmen i A.</p></li><li><p class=\"facit-rubrik\">Prefixet milli: \\(1\\ \\text{mA}=10^{-3}\\ \\text{A}\\)</p><div class=\"facit-matte\">\\[I=87{,}0\\ \\text{mA}=87{,}0\\cdot10^{-3}\\ \\text{A}=0{,}087\\ \\text{A}\\]</div><p>Multimetern visar punkt i stället för decimalkomma.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen är 0,087 A.</p></div>",
+    "familj": "Välja funktion och mätområde",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.087,
+    "tolerans": 1e-06,
+    "svarEnhet": "A",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vredet står på mA. Hur många mA går det på en ampere?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.864",
+    "kap": 8,
+    "omr": "multimeter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken mätare som är amperemetern",
+    "t": "<p>Kretsen har två mätare, M₁ och M₂. Den ena är en voltmeter och den andra en amperemeter. Båda är rätt inkopplade.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" role=\"img\" aria-label=\"En krets med ett batteri och en lampa. Mätaren M1 sitter i ledningen i serie med lampan, och mätaren M2 är kopplad parallellt med lampan.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"62.0\" y1=\"124.0\" x2=\"98.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"71.0\" y1=\"136.0\" x2=\"89.0\" y2=\"136.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"102.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"102.0\" y=\"152.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"80.0\" y1=\"124.0\" x2=\"80.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"60.0\" x2=\"134.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"60\" r=\"16\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"150.0\" y=\"65.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">M₁</text><line x1=\"166.0\" y1=\"60.0\" x2=\"330.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"60.0\" x2=\"330.0\" y2=\"118.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"330\" cy=\"130\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"321.6\" y1=\"121.6\" x2=\"338.4\" y2=\"138.4\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"321.6\" y1=\"138.4\" x2=\"338.4\" y2=\"121.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"142.0\" x2=\"330.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"200.0\" x2=\"80.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"200.0\" x2=\"80.0\" y2=\"136.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"90.0\" x2=\"260.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"90.0\" x2=\"260.0\" y2=\"114.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"260\" cy=\"130\" r=\"16\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"260.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">M₂</text><line x1=\"260.0\" y1=\"146.0\" x2=\"260.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"170.0\" x2=\"330.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"346.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">lampa</text></svg></span><p>Vilken av mätarna är amperemetern?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En amperemeter mäter strömmen genom en del</p><p>Strömmen måste gå genom mätaren. Amperemetern kopplas därför i serie med delen.</p></li><li><p class=\"facit-rubrik\">En voltmeter mäter spänningen över en del</p><p>Voltmetern kopplas parallellt, mellan delens två ändar. M₂ är voltmetern och M₁ amperemetern.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> M₁ är amperemetern.</p></div>",
+    "familj": "Koppla in multimetern i kretsen",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "M₁",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "M₂",
+        "ratt": false,
+        "kommentar": "M₂ är kopplad parallellt med lampan. Så kopplas en voltmeter."
+      },
+      {
+        "txt": "Båda kan vara amperemetrar.",
+        "ratt": false,
+        "kommentar": "En amperemeter parallellt med lampan skulle leda förbi nästan all ström. Den måste sitta i serie."
+      },
+      {
+        "txt": "Det går inte att avgöra utan mätvärden.",
+        "ratt": false,
+        "kommentar": "Inkopplingen räcker. Amperemetern sitter i serie och voltmetern parallellt."
+      },
+      {
+        "txt": "M₁",
+        "ratt": true,
+        "kommentar": "M₁ sitter i ledningen, i serie med lampan. Då går samma ström genom mätaren som genom lampan."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken mätare måste strömmen genom lampan passera?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.865",
+    "kap": 8,
+    "omr": "multimeter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "strömmen i grenen som saknar mätvärde",
+    "t": "<p>En lampa och ett motstånd är parallellkopplade. Amperemetern i huvudledningen visar 0,90 A och amperemetern i lampans gren 0,35 A.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" role=\"img\" aria-label=\"En lampa och ett motstånd parallellkopplade. Amperemetern i huvudledningen visar 0,90 ampere och den i lampans gren 0,35 ampere. Strömmen i motståndets gren är okänd.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"42.0\" y1=\"124.0\" x2=\"78.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"51.0\" y1=\"136.0\" x2=\"69.0\" y2=\"136.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"82.0\" y=\"152.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"60.0\" y1=\"124.0\" x2=\"60.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"60.0\" x2=\"106.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"60\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"120.0\" y=\"65.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"134.0\" y1=\"60.0\" x2=\"330.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"136.0\" x2=\"60.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"330.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"120.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">0,90 A</text><line x1=\"220.0\" y1=\"60.0\" x2=\"220.0\" y2=\"98.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"220\" cy=\"110\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"211.6\" y1=\"101.6\" x2=\"228.4\" y2=\"118.4\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"211.6\" y1=\"118.4\" x2=\"228.4\" y2=\"101.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"122.0\" x2=\"220.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"220\" cy=\"160\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"220.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"220.0\" y1=\"174.0\" x2=\"220.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"60.0\" x2=\"330.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"323.0\" y=\"90.0\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"330.0\" y1=\"130.0\" x2=\"330.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"330\" cy=\"160\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"330.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"330.0\" y1=\"174.0\" x2=\"330.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"240.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">0,35 A</text><text x=\"350.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">?</text></svg></span><p>Vad visar amperemetern i motståndets gren?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(I=0{,}90\\) A i huvudledningen, \\(I_1=0{,}35\\) A genom lampan. Sökt: strömmen \\(I_2\\) genom motståndet.</p></li><li><p class=\"facit-rubrik\">Strömmen delar sig i en förgrening: \\(I=I_1+I_2\\), lös ut \\(I_2\\)</p><div class=\"facit-matte\">\\[I_2=I-I_1=0{,}90\\ \\text{A}-0{,}35\\ \\text{A}=0{,}55\\ \\text{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amperemetern i motståndets gren visar 0,55 A.</p></div>",
+    "familj": "Koppla in multimetern i kretsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.55,
+    "tolerans": 1e-06,
+    "svarEnhet": "A",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Strömmen i huvudledningen delar sig mellan lampan och motståndet. Hur mycket blir kvar till motståndet?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

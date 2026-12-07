@@ -117761,5 +117761,378 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vilket är det största värdet som \\(\\sin x\\) kan ha? Vad gör talet 2?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.840",
+    "kap": 2,
+    "omr": "forskjutna_kurvor",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: förskjuten åt höger och uppåt",
+    "t": "<p>Kurvan \\(y=\\cos x\\) flyttas \\(60^\\circ\\) åt höger och 2 enheter uppåt. Vilken ekvation har den nya kurvan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förskjutning i sidled: \\(y=f(x-v)\\) är \\(y=f(x)\\) flyttad \\(v\\) åt höger</p><p>\\(60^\\circ\\) åt höger ger \\(\\cos(x-60^\\circ)\\).</p></li><li><p class=\"facit-rubrik\">Förskjutning i höjdled: \\(y=f(x)+c\\) är \\(y=f(x)\\) flyttad \\(c\\) uppåt</p><p>2 enheter uppåt ger \\(+2\\) sist.</p><div class=\"facit-matte\">\\[y=\\cos(x-60^\\circ)+2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med maximipunkten</p><p>\\(y=\\cos x\\) har maximum i \\((0^\\circ,\\ 1)\\). Den nya kurvan har maximum i \\((60^\\circ,\\ 3)\\), och \\(\\cos(60^\\circ-60^\\circ)+2=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den nya kurvan är \\(y=\\cos(x-60^\\circ)+2\\).</p></div>",
+    "familj": "Fasförskjutning i trigonometriska funktioner",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(y=\\cos(x-60^\\circ)+2\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=\\cos(x-60^\\circ)+2\\)",
+        "ratt": true,
+        "kommentar": "Minus inne i parentesen flyttar åt höger, och +2 utanför flyttar uppåt."
+      },
+      {
+        "txt": "\\(y=\\cos(x+60^\\circ)+2\\)",
+        "ratt": false,
+        "kommentar": "Plus inne i parentesen flyttar kurvan åt vänster."
+      },
+      {
+        "txt": "\\(y=\\cos(x-60^\\circ)-2\\)",
+        "ratt": false,
+        "kommentar": "−2 flyttar kurvan nedåt."
+      },
+      {
+        "txt": "\\(y=\\cos(x-2)+60^\\circ\\)",
+        "ratt": false,
+        "kommentar": "Talen har bytt plats. Förskjutningen i sidled står inne i parentesen."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Var i formeln står förskjutningen i sidled, och var står den uppåt?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.841",
+    "kap": 2,
+    "omr": "forskjutna_kurvor",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fasförskjutningen ur ett nollställe",
+    "t": "<p>Den streckade kurvan är \\(y=\\sin x\\). Den heldragna kurvan är \\(y=\\sin(x-v)\\), där \\(0^\\circ&lt;v&lt;90^\\circ\\). Den går uppåt genom x-axeln i den markerade punkten.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" role=\"img\" aria-label=\"Den streckade kurvan är y = sin x. Den heldragna kurvan har samma form men är förskjuten åt höger. Den går uppåt genom x-axeln i den markerade punkten x = 75°.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"175.0\" x2=\"398.0\" y2=\"175.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"179.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−1</text><line x1=\"40.0\" y1=\"50.1\" x2=\"398.0\" y2=\"50.1\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"54.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"40.0\" y1=\"112.6\" x2=\"406.0\" y2=\"112.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"402.0\" y=\"104.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"40.0\" y1=\"204.0\" x2=\"40.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"40.0,172.9 41.0,172.6 42.0,172.3 43.0,171.9 44.0,171.5 45.0,171.1 46.0,170.7 47.0,170.3 48.0,169.9 49.0,169.4 49.9,168.9 50.9,168.4 51.9,167.9 52.9,167.3 53.9,166.8 54.9,166.2 55.9,165.6 56.9,165.0 57.9,164.3 58.9,163.7 59.9,163.0 60.9,162.3 61.9,161.6 62.9,160.9 63.9,160.2 64.9,159.4 65.9,158.6 66.8,157.9 67.8,157.1 68.8,156.3 69.8,155.4 70.8,154.6 71.8,153.7 72.8,152.8 73.8,152.0 74.8,151.1 75.8,150.1 76.8,149.2 77.8,148.3 78.8,147.3 79.8,146.4 80.8,145.4 81.8,144.4 82.8,143.4 83.8,142.4 84.8,141.4 85.7,140.4 86.7,139.3 87.7,138.3 88.7,137.2 89.7,136.2 90.7,135.1 91.7,134.0 92.7,133.0 93.7,131.9 94.7,130.8 95.7,129.7 96.7,128.6 97.7,127.4 98.7,126.3 99.7,125.2 100.7,124.1 101.7,122.9 102.7,121.8 103.6,120.7 104.6,119.5 105.6,118.4 106.6,117.2 107.6,116.1 108.6,114.9 109.6,113.8 110.6,112.6 111.6,111.5 112.6,110.3 113.6,109.2 114.6,108.0 115.6,106.9 116.6,105.7 117.6,104.6 118.6,103.4 119.6,102.3 120.5,101.2 121.5,100.1 122.5,98.9 123.5,97.8 124.5,96.7 125.5,95.6 126.5,94.5 127.5,93.4 128.5,92.3 129.5,91.2 130.5,90.1 131.5,89.1 132.5,88.0 133.5,86.9 134.5,85.9 135.5,84.9 136.5,83.8 137.5,82.8 138.4,81.8 139.4,80.8 140.4,79.8 141.4,78.9 142.4,77.9 143.4,76.9 144.4,76.0 145.4,75.1 146.4,74.2 147.4,73.3 148.4,72.4 149.4,71.5 150.4,70.6 151.4,69.8 152.4,69.0 153.4,68.1 154.4,67.3 155.4,66.6 156.4,65.8 157.3,65.0 158.3,64.3 159.3,63.6 160.3,62.9 161.3,62.2 162.3,61.5 163.3,60.9 164.3,60.2 165.3,59.6 166.3,59.0 167.3,58.4 168.3,57.8 169.3,57.3 170.3,56.8 171.3,56.3 172.3,55.8 173.3,55.3 174.2,54.9 175.2,54.4 176.2,54.0 177.2,53.6 178.2,53.3 179.2,52.9 180.2,52.6 181.2,52.3 182.2,52.0 183.2,51.7 184.2,51.5 185.2,51.2 186.2,51.0 187.2,50.8 188.2,50.7 189.2,50.5 190.2,50.4 191.2,50.3 192.2,50.2 193.1,50.2 194.1,50.1 195.1,50.1 196.1,50.1 197.1,50.1 198.1,50.2 199.1,50.2 200.1,50.3 201.1,50.4 202.1,50.6 203.1,50.7 204.1,50.9 205.1,51.1 206.1,51.3 207.1,51.5 208.1,51.8 209.1,52.1 210.0,52.4 211.0,52.7 212.0,53.0 213.0,53.4 214.0,53.8 215.0,54.2 216.0,54.6 217.0,55.0 218.0,55.5 219.0,56.0 220.0,56.5 221.0,57.0 222.0,57.5 223.0,58.1 224.0,58.6 225.0,59.2 226.0,59.8 227.0,60.4 228.0,61.1 228.9,61.8 229.9,62.4 230.9,63.1 231.9,63.8 232.9,64.6 233.9,65.3 234.9,66.1 235.9,66.8 236.9,67.6 237.9,68.4 238.9,69.3 239.9,70.1 240.9,71.0 241.9,71.8 242.9,72.7 243.9,73.6 244.9,74.5 245.8,75.4 246.8,76.3 247.8,77.3 248.8,78.2 249.8,79.2 250.8,80.2 251.8,81.2 252.8,82.2 253.8,83.2 254.8,84.2 255.8,85.2 256.8,86.3 257.8,87.3 258.8,88.4 259.8,89.4 260.8,90.5 261.8,91.6 262.8,92.7 263.8,93.8 264.7,94.9 265.7,96.0 266.7,97.1 267.7,98.2 268.7,99.3 269.7,100.5 270.7,101.6 271.7,102.7 272.7,103.9 273.7,105.0 274.7,106.2 275.7,107.3 276.7,108.4 277.7,109.6 278.7,110.7 279.7,111.9 280.7,113.0 281.6,114.2 282.6,115.3 283.6,116.5 284.6,117.6 285.6,118.8 286.6,119.9 287.6,121.1 288.6,122.2 289.6,123.3 290.6,124.5 291.6,125.6 292.6,126.7 293.6,127.8 294.6,129.0 295.6,130.1 296.6,131.2 297.6,132.3 298.6,133.4 299.6,134.4 300.5,135.5 301.5,136.6 302.5,137.6 303.5,138.7 304.5,139.7 305.5,140.8 306.5,141.8 307.5,142.8 308.5,143.8 309.5,144.8 310.5,145.8 311.5,146.7 312.5,147.7 313.5,148.6 314.5,149.6 315.5,150.5 316.5,151.4 317.4,152.3 318.4,153.2 319.4,154.0 320.4,154.9 321.4,155.7 322.4,156.6 323.4,157.4 324.4,158.2 325.4,158.9 326.4,159.7 327.4,160.4 328.4,161.2 329.4,161.9 330.4,162.6 331.4,163.3 332.4,163.9 333.4,164.6 334.4,165.2 335.3,165.8 336.3,166.4 337.3,167.0 338.3,167.5 339.3,168.1 340.3,168.6 341.3,169.1 342.3,169.6 343.3,170.0 344.3,170.5 345.3,170.9 346.3,171.3 347.3,171.7 348.3,172.0 349.3,172.4 350.3,172.7 351.3,173.0 352.3,173.3 353.2,173.5 354.2,173.8 355.2,174.0 356.2,174.2 357.2,174.4 358.2,174.5 359.2,174.7 360.2,174.8 361.2,174.9 362.2,174.9 363.2,175.0 364.2,175.0 365.2,175.0 366.2,175.0 367.2,175.0 368.2,174.9 369.2,174.8 370.2,174.7 371.2,174.6 372.1,174.5 373.1,174.3 374.1,174.1 375.1,173.9 376.1,173.7 377.1,173.5 378.1,173.2 379.1,172.9\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"40.0,112.6 41.4,110.9 42.8,109.3 44.2,107.7 45.7,106.0 47.1,104.4 48.5,102.8 49.9,101.2 51.3,99.6 52.7,98.0 54.1,96.4 55.5,94.8 57.0,93.3 58.4,91.7 59.8,90.2 61.2,88.7 62.6,87.2 64.0,85.7 65.4,84.2 66.8,82.8 68.3,81.3 69.7,79.9 71.1,78.5 72.5,77.2 73.9,75.9 75.3,74.5 76.7,73.3 78.2,72.0 79.6,70.8 81.0,69.6 82.4,68.4 83.8,67.3 85.2,66.1 86.6,65.1 88.0,64.0 89.5,63.0 90.9,62.0 92.3,61.1 93.7,60.2 95.1,59.3 96.5,58.5 97.9,57.7 99.4,56.9 100.8,56.2 102.2,55.5 103.6,54.9 105.0,54.3 106.4,53.7 107.8,53.2 109.2,52.7 110.7,52.2 112.1,51.8 113.5,51.5 114.9,51.2 116.3,50.9 117.7,50.6 119.1,50.4 120.5,50.3 122.0,50.2 123.4,50.1 124.8,50.1 126.2,50.1 127.6,50.2 129.0,50.3 130.4,50.4 131.9,50.6 133.3,50.9 134.7,51.2 136.1,51.5 137.5,51.8 138.9,52.2 140.3,52.7 141.7,53.2 143.2,53.7 144.6,54.3 146.0,54.9 147.4,55.5 148.8,56.2 150.2,56.9 151.6,57.7 153.1,58.5 154.5,59.3 155.9,60.2 157.3,61.1 158.7,62.0 160.1,63.0 161.5,64.0 162.9,65.1 164.4,66.1 165.8,67.3 167.2,68.4 168.6,69.6 170.0,70.8 171.4,72.0 172.8,73.3 174.2,74.5 175.7,75.9 177.1,77.2 178.5,78.5 179.9,79.9 181.3,81.3 182.7,82.8 184.1,84.2 185.6,85.7 187.0,87.2 188.4,88.7 189.8,90.2 191.2,91.7 192.6,93.3 194.0,94.8 195.4,96.4 196.9,98.0 198.3,99.6 199.7,101.2 201.1,102.8 202.5,104.4 203.9,106.0 205.3,107.7 206.8,109.3 208.2,110.9 209.6,112.6 211.0,114.2 212.4,115.8 213.8,117.5 215.2,119.1 216.6,120.7 218.1,122.3 219.5,123.9 220.9,125.5 222.3,127.1 223.7,128.7 225.1,130.3 226.5,131.9 228.0,133.4 229.4,134.9 230.8,136.5 232.2,138.0 233.6,139.4 235.0,140.9 236.4,142.4 237.8,143.8 239.3,145.2 240.7,146.6 242.1,147.9 243.5,149.3 244.9,150.6 246.3,151.9 247.7,153.1 249.1,154.4 250.6,155.6 252.0,156.7 253.4,157.9 254.8,159.0 256.2,160.1 257.6,161.1 259.0,162.1 260.5,163.1 261.9,164.0 263.3,164.9 264.7,165.8 266.1,166.7 267.5,167.4 268.9,168.2 270.3,168.9 271.8,169.6 273.2,170.3 274.6,170.9 276.0,171.4 277.4,172.0 278.8,172.4 280.2,172.9 281.6,173.3 283.1,173.7 284.5,174.0 285.9,174.2 287.3,174.5 288.7,174.7 290.1,174.8 291.5,174.9 293.0,175.0 294.4,175.0 295.8,175.0 297.2,174.9 298.6,174.8 300.0,174.7 301.4,174.5 302.8,174.2 304.3,174.0 305.7,173.7 307.1,173.3 308.5,172.9 309.9,172.4 311.3,172.0 312.7,171.4 314.2,170.9 315.6,170.3 317.0,169.6 318.4,168.9 319.8,168.2 321.2,167.4 322.6,166.7 324.0,165.8 325.5,164.9 326.9,164.0 328.3,163.1 329.7,162.1 331.1,161.1 332.5,160.1 333.9,159.0 335.3,157.9 336.8,156.7 338.2,155.6 339.6,154.4 341.0,153.1 342.4,151.9 343.8,150.6 345.2,149.3 346.7,147.9 348.1,146.6 349.5,145.2 350.9,143.8 352.3,142.4 353.7,140.9 355.1,139.4 356.5,138.0 358.0,136.5 359.4,134.9 360.8,133.4 362.2,131.9 363.6,130.3 365.0,128.7 366.4,127.1 367.9,125.5 369.3,123.9 370.7,122.3 372.1,120.7 373.5,119.1 374.9,117.5 376.3,115.8 377.7,114.2 379.2,112.6\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><line x1=\"124.8\" y1=\"108.6\" x2=\"124.8\" y2=\"116.6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"124.8\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">90°</text><line x1=\"209.6\" y1=\"108.6\" x2=\"209.6\" y2=\"116.6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"209.6\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">180°</text><line x1=\"294.4\" y1=\"108.6\" x2=\"294.4\" y2=\"116.6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"294.4\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">270°</text><line x1=\"379.2\" y1=\"108.6\" x2=\"379.2\" y2=\"116.6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"379.2\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">360°</text><circle cx=\"110.7\" cy=\"112.6\" r=\"5\" fill=\"#c8372d\"/><text x=\"118.7\" y=\"130.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">75°</text><text x=\"322.6\" y=\"34.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#64748b\" font-weight=\"bold\">y = sin x</text></svg></span><p>Bestäm \\(v\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förskjutning i sidled: \\(y=f(x-v)\\) är \\(y=f(x)\\) flyttad \\(v\\) åt höger</p><p>\\(y=\\sin x\\) går uppåt genom x-axeln vid \\(x=0^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Samma punkt på den heldragna kurvan ligger vid \\(75^\\circ\\)</p><div class=\"facit-matte\">\\[v=75^\\circ-0^\\circ=75^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\sin(75^\\circ-75^\\circ)=\\sin0^\\circ=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=75^\\circ\\).</p></div>",
+    "familj": "Tolka förskjutna kurvor i grafer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": 75,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Var går \\(y=\\sin x\\) uppåt genom x-axeln? Hur långt har den punkten flyttats?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.842",
+    "kap": 2,
+    "omr": "forskjutna_kurvor",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flyttad minimipunkt",
+    "t": "<p>Kurvan \\(y=\\sin x\\) har en minimipunkt i \\((270^\\circ,\\ -1)\\).</p><p>Vid vilket \\(x\\) ligger motsvarande minimipunkt för \\({y=\\sin(x+50^\\circ)}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förskjutning i sidled: \\(y=f(x-v)\\) är \\(y=f(x)\\) flyttad \\(v\\) åt höger</p><p>\\(\\sin(x+50^\\circ)=\\sin(x-(-50^\\circ))\\), så kurvan är flyttad \\(50^\\circ\\) åt vänster.</p></li><li><p class=\"facit-rubrik\">Flytta minimipunkten \\(50^\\circ\\) åt vänster</p><div class=\"facit-matte\">\\[x=270^\\circ-50^\\circ=220^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\sin(220^\\circ+50^\\circ)=\\sin270^\\circ=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimipunkten ligger vid \\(x=220^\\circ\\).</p></div>",
+    "familj": "Fasförskjutning i trigonometriska funktioner",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": 220,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Åt vilket håll flyttar \\(+50^\\circ\\) inne i parentesen kurvan?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.843",
+    "kap": 2,
+    "omr": "forskjutna_kurvor",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "förskjuten okänd funktion",
+    "t": "<p>En periodisk funktion \\(f\\) har en maximipunkt vid \\({x=75^\\circ}\\). Funktionen \\(g\\) är \\(g(x)=f(x+40^\\circ)\\).</p><p>Vid vilket \\(x\\) har \\(g\\) motsvarande maximipunkt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förskjutning i sidled: \\(y=f(x-v)\\) är \\(y=f(x)\\) flyttad \\(v\\) åt höger</p><p>\\(g(x)=f(x+40^\\circ)\\) är grafen till \\(f\\) flyttad \\(40^\\circ\\) åt vänster.</p></li><li><p class=\"facit-rubrik\">Flytta maximipunkten</p><div class=\"facit-matte\">\\[x=75^\\circ-40^\\circ=35^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[g(35^\\circ)=f(35^\\circ+40^\\circ)=f(75^\\circ)\\]</div><p>Det är \\(f\\):s största värde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkten ligger vid \\(x=35^\\circ\\).</p></div>",
+    "familj": "Fasförskjutning i trigonometriska funktioner",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": 35,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket \\(x\\) gör att \\(x+40^\\circ\\) blir \\(75^\\circ\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.844",
+    "kap": 2,
+    "omr": "forskjutna_kurvor",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "största värdet efter förskjutning nedåt",
+    "t": "<p>Kurvan \\(y=\\sin x\\) flyttas 4 enheter nedåt. Vilket är det största värdet för den nya funktionen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förskjutning i höjdled: \\(y=f(x)+c\\) är \\(y=f(x)\\) flyttad \\(c\\) uppåt</p><div class=\"facit-matte\">\\[y=\\sin x-4\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sin x\\) är högst 1</p><div class=\"facit-matte\">\\[y_{\\max}=1-4=-3\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Hela kurvan ligger under x-axeln och svänger mellan \\(-5\\) och \\(-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är \\(-3\\).</p></div>",
+    "familj": "Fasförskjutning i trigonometriska funktioner",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": -3,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket är det största värdet för \\(\\sin x\\)? Vad händer med det när kurvan flyttas?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.845",
+    "kap": 2,
+    "omr": "forskjutna_kurvor",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "den längsta dagen i Umeå",
+    "t": "<p>Dagens längd i Umeå kan beskrivas med</p><p>\\[L(t)=12+7{,}5\\sin\\bigl(0{,}986(t-80)\\bigr),\\]</p><p>där \\(L\\) är dagens längd i timmar, \\(t\\) är dagens nummer under året och vinkeln är i grader.</p><p>Vilken dag är dagen längst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin v\\) är som störst när \\(v=90^\\circ\\)</p><div class=\"facit-matte\">\\[0{,}986(t-80)=90\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t-80=\\frac{90}{0{,}986}\\approx91{,}3\\]</div><div class=\"facit-matte\">\\[t\\approx171{,}3\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Dag 171 är den 20 juni, nära midsommar. Dagen är då \\(12+7{,}5=19{,}5\\) timmar lång. Talet 80 i formeln förskjuter kurvan så att dagen är 12 timmar lång vid vårdagjämningen, dag 80.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dagen är längst dag 171.</p></div>",
+    "familj": "Tolka förskjutna kurvor i grafer",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 171,
+    "tolerans": 0.5,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>För vilken vinkel är sinus som störst? Vad ska \\(t-80\\) vara då?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.846",
+    "kap": 2,
+    "omr": "forskjutna_kurvor",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "maximipunkten till 3cos(x − 20°) − 1",
+    "t": "<p>Bestäm koordinaterna för maximipunkten till \\({y=3\\cos(x-20^\\circ)-1}\\) i intervallet \\({0^\\circ\\le x&lt;360^\\circ}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(y=\\cos x\\) har maximum i \\((0^\\circ,\\ 1)\\)</p><p>Den nya kurvan flyttas, sträcks och lyfts från den punkten.</p></li><li><p class=\"facit-rubrik\">Förskjutning i sidled: \\(y=f(x-v)\\) är \\(y=f(x)\\) flyttad \\(v\\) åt höger</p><div class=\"facit-matte\">\\[x=0^\\circ+20^\\circ=20^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Största värdet: amplituden plus förskjutningen i höjdled</p><div class=\"facit-matte\">\\[y=3\\cdot1-1=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximipunkten är \\((20^\\circ,\\ 2)\\).</p></div>",
+    "familj": "Fasförskjutning i trigonometriska funktioner",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "grader",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      20,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x",
+      "y"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Börja i maximipunkten till \\(y=\\cos x\\). Hur flyttas den?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.847",
+    "kap": 2,
+    "omr": "forskjutna_kurvor",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flerval: maximum vid 60°",
+    "t": "<p>Vilka av funktionerna har en maximipunkt vid \\({x=60^\\circ}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utgå från maximipunkterna</p><p>\\(y=\\sin x\\) har maximum vid \\(90^\\circ\\), och \\(y=\\cos x\\) vid \\(0^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Förskjutning i sidled: \\(y=f(x-v)\\) är \\(y=f(x)\\) flyttad \\(v\\) åt höger</p><div class=\"facit-matte\">\\[\\sin(x+30^\\circ):\\ 90^\\circ-30^\\circ=60^\\circ\\]</div><div class=\"facit-matte\">\\[\\cos(x-60^\\circ):\\ 0^\\circ+60^\\circ=60^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\sin(60^\\circ+30^\\circ)=\\sin90^\\circ=1\\]</div><div class=\"facit-matte\">\\[\\cos(60^\\circ-60^\\circ)=\\cos0^\\circ=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är \\(y=\\sin(x+30^\\circ)\\) och \\(y=\\cos(x-60^\\circ)\\).</p></div>",
+    "familj": "Fasförskjutning i trigonometriska funktioner",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=\\sin(x+30^\\circ)\\)",
+        "ratt": true,
+        "kommentar": "\\(\\sin x\\) har maximum vid \\(90^\\circ\\). Flyttad \\(30^\\circ\\) åt vänster blir det \\(60^\\circ\\)."
+      },
+      {
+        "txt": "\\(y=\\cos(x-60^\\circ)\\)",
+        "ratt": true,
+        "kommentar": "\\(\\cos x\\) har maximum vid \\(0^\\circ\\). Flyttad \\(60^\\circ\\) åt höger blir det \\(60^\\circ\\)."
+      },
+      {
+        "txt": "\\(y=\\sin(x-60^\\circ)\\)",
+        "ratt": false,
+        "kommentar": "Maximum vid \\(90^\\circ+60^\\circ=150^\\circ\\)."
+      },
+      {
+        "txt": "\\(y=\\cos(x+60^\\circ)\\)",
+        "ratt": false,
+        "kommentar": "Maximum vid \\(0^\\circ-60^\\circ\\), alltså \\(300^\\circ\\) inom ett varv."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Var har \\(\\sin x\\) och \\(\\cos x\\) sina maximipunkter?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.848",
+    "kap": 2,
+    "omr": "forskjutna_kurvor",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "elförbrukningen under ett dygn",
+    "t": "<p>Elförbrukningen i en stad under ett dygn beskrivs av</p><p>\\[P(t)=500+150\\sin\\bigl(15(t-8)\\bigr)\\ \\text{MW},\\]</p><p>där \\(t\\) är antalet timmar efter midnatt och vinkeln är i grader.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"Grafen till P(t) = 500 + 150 sin(15(t − 8)) för ett dygn, t från 0 till 24 timmar. Kurvan är lägst tidigt på morgonen och högst på eftermiddagen.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"125.9\" y1=\"22.0\" x2=\"125.9\" y2=\"210.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"125.9\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"201.9\" y1=\"22.0\" x2=\"201.9\" y2=\"210.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"201.9\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"277.8\" y1=\"22.0\" x2=\"277.8\" y2=\"210.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"277.8\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"353.7\" y1=\"22.0\" x2=\"353.7\" y2=\"210.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"353.7\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"50.0\" y1=\"186.5\" x2=\"398.0\" y2=\"186.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"190.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">350</text><line x1=\"50.0\" y1=\"116.0\" x2=\"398.0\" y2=\"116.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">500</text><line x1=\"50.0\" y1=\"45.5\" x2=\"398.0\" y2=\"45.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"49.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">650</text><line x1=\"50.0\" y1=\"210.0\" x2=\"406.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"402.0\" y=\"202.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">t (h)</text><line x1=\"50.0\" y1=\"214.0\" x2=\"50.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"58.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">P (MW)</text><polyline points=\"50.0,177.1 51.0,177.7 51.9,178.4 52.9,179.1 53.9,179.7 54.8,180.3 55.8,180.8 56.8,181.4 57.7,181.9 58.7,182.4 59.7,182.8 60.6,183.3 61.6,183.7 62.6,184.1 63.5,184.4 64.5,184.7 65.5,185.0 66.4,185.3 67.4,185.6 68.4,185.8 69.3,186.0 70.3,186.1 71.3,186.3 72.2,186.4 73.2,186.4 74.2,186.5 75.1,186.5 76.1,186.5 77.1,186.5 78.0,186.4 79.0,186.3 80.0,186.2 80.9,186.0 81.9,185.8 82.9,185.6 83.8,185.4 84.8,185.1 85.8,184.9 86.7,184.5 87.7,184.2 88.7,183.8 89.6,183.4 90.6,183.0 91.6,182.5 92.5,182.1 93.5,181.6 94.5,181.0 95.4,180.5 96.4,179.9 97.4,179.3 98.3,178.7 99.3,178.0 100.3,177.3 101.2,176.6 102.2,175.9 103.2,175.1 104.1,174.3 105.1,173.5 106.1,172.7 107.0,171.9 108.0,171.0 109.0,170.1 109.9,169.2 110.9,168.2 111.9,167.3 112.8,166.3 113.8,165.3 114.8,164.3 115.7,163.2 116.7,162.2 117.7,161.1 118.6,160.0 119.6,158.9 120.6,157.8 121.5,156.6 122.5,155.5 123.5,154.3 124.4,153.1 125.4,151.9 126.4,150.7 127.3,149.5 128.3,148.2 129.3,147.0 130.2,145.7 131.2,144.4 132.2,143.1 133.1,141.8 134.1,140.5 135.1,139.1 136.0,137.8 137.0,136.5 138.0,135.1 138.9,133.8 139.9,132.4 140.9,131.0 141.8,129.6 142.8,128.2 143.8,126.9 144.7,125.5 145.7,124.1 146.7,122.7 147.6,121.3 148.6,119.8 149.6,118.4 150.5,117.0 151.5,115.6 152.5,114.2 153.4,112.8 154.4,111.4 155.4,110.0 156.3,108.6 157.3,107.2 158.3,105.8 159.2,104.4 160.2,103.0 161.2,101.6 162.1,100.2 163.1,98.9 164.1,97.5 165.0,96.1 166.0,94.8 167.0,93.5 167.9,92.1 168.9,90.8 169.9,89.5 170.8,88.2 171.8,86.9 172.8,85.6 173.7,84.4 174.7,83.1 175.7,81.9 176.6,80.6 177.6,79.4 178.6,78.2 179.5,77.0 180.5,75.9 181.5,74.7 182.4,73.6 183.4,72.5 184.4,71.4 185.3,70.3 186.3,69.2 187.3,68.2 188.2,67.2 189.2,66.1 190.2,65.2 191.1,64.2 192.1,63.2 193.1,62.3 194.0,61.4 195.0,60.5 196.0,59.7 196.9,58.8 197.9,58.0 198.9,57.2 199.8,56.5 200.8,55.7 201.8,55.0 202.7,54.3 203.7,53.6 204.7,53.0 205.6,52.4 206.6,51.8 207.6,51.2 208.5,50.7 209.5,50.2 210.5,49.7 211.4,49.2 212.4,48.8 213.4,48.4 214.3,48.0 215.3,47.6 216.3,47.3 217.2,47.0 218.2,46.7 219.2,46.5 220.1,46.2 221.1,46.1 222.1,45.9 223.0,45.8 224.0,45.7 225.0,45.6 225.9,45.5 226.9,45.5 227.9,45.5 228.8,45.5 229.8,45.6 230.8,45.7 231.7,45.8 232.7,46.0 233.7,46.1 234.6,46.3 235.6,46.6 236.6,46.8 237.5,47.1 238.5,47.4 239.5,47.8 240.4,48.1 241.4,48.5 242.4,49.0 243.3,49.4 244.3,49.9 245.3,50.4 246.2,50.9 247.2,51.5 248.2,52.1 249.1,52.7 250.1,53.3 251.1,53.9 252.0,54.6 253.0,55.3 254.0,56.1 254.9,56.8 255.9,57.6 256.9,58.4 257.8,59.2 258.8,60.1 259.8,60.9 260.7,61.8 261.7,62.7 262.7,63.7 263.6,64.6 264.6,65.6 265.6,66.6 266.5,67.6 267.5,68.7 268.5,69.7 269.4,70.8 270.4,71.9 271.4,73.0 272.3,74.1 273.3,75.2 274.3,76.4 275.2,77.6 276.2,78.8 277.2,80.0 278.1,81.2 279.1,82.4 280.1,83.7 281.0,84.9 282.0,86.2 283.0,87.5 283.9,88.8 284.9,90.1 285.9,91.4 286.8,92.7 287.8,94.1 288.8,95.4 289.7,96.8 290.7,98.1 291.7,99.5 292.6,100.9 293.6,102.2 294.6,103.6 295.5,105.0 296.5,106.4 297.5,107.8 298.4,109.2 299.4,110.6 300.4,112.0 301.3,113.4 302.3,114.8 303.3,116.3 304.2,117.7 305.2,119.1 306.2,120.5 307.1,121.9 308.1,123.3 309.1,124.7 310.0,126.1 311.0,127.5 312.0,128.9 312.9,130.3 313.9,131.6 314.9,133.0 315.8,134.4 316.8,135.7 317.8,137.1 318.7,138.4 319.7,139.8 320.7,141.1 321.6,142.4 322.6,143.7 323.6,145.0 324.5,146.3 325.5,147.5 326.5,148.8 327.4,150.0 328.4,151.2 329.4,152.5 330.3,153.7 331.3,154.8 332.3,156.0 333.2,157.2 334.2,158.3 335.2,159.4 336.1,160.5 337.1,161.6 338.1,162.7 339.0,163.7 340.0,164.8 341.0,165.8 341.9,166.7 342.9,167.7 343.9,168.7 344.8,169.6 345.8,170.5 346.8,171.4 347.7,172.2 348.7,173.1 349.7,173.9 350.6,174.7 351.6,175.5 352.6,176.2 353.5,176.9\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"125.9\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><text x=\"201.9\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">12</text><text x=\"277.8\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">18</text><text x=\"353.7\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">24</text></svg></span><p>Hur många timmar efter midnatt är förbrukningen störst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin v\\) är som störst när \\(v=90^\\circ\\)</p><div class=\"facit-matte\">\\[15(t-8)=90\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t-8=6\\ \\Rightarrow\\ t=14\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Förbrukningen är störst klockan 14, och då är den \\(500+150=650\\) MW. Talet 8 förskjuter kurvan så att förbrukningen passerar medelvärdet 500 MW på väg uppåt klockan 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förbrukningen är störst 14 timmar efter midnatt, klockan 14.</p></div>",
+    "familj": "Tolka förskjutna kurvor i grafer",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 14,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad ska vinkeln \\(15(t-8)\\) vara när sinus är störst?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.849",
+    "kap": 2,
+    "omr": "forskjutna_kurvor",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "där två förskjutna vågor skär varandra",
+    "t": "<p>Figuren visar \\(y_1=\\sin x\\) och \\({y_2=\\sin(x-90^\\circ)}\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" role=\"img\" aria-label=\"Två kurvor för x från 0° till 360°: den heldragna blå är y₁ = sin x och den streckade röda är y₂ = sin(x − 90°), som ligger 90° längre åt höger. Kurvorna skär varandra två gånger.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"175.0\" x2=\"398.0\" y2=\"175.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"179.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−1</text><line x1=\"40.0\" y1=\"50.1\" x2=\"398.0\" y2=\"50.1\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"54.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"40.0\" y1=\"112.6\" x2=\"406.0\" y2=\"112.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"402.0\" y=\"104.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"40.0\" y1=\"204.0\" x2=\"40.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"40.0,112.6 41.0,111.4 42.0,110.3 43.0,109.1 44.0,108.0 45.0,106.8 46.0,105.7 47.0,104.5 48.0,103.4 49.0,102.3 49.9,101.1 50.9,100.0 51.9,98.9 52.9,97.7 53.9,96.6 54.9,95.5 55.9,94.4 56.9,93.3 57.9,92.2 58.9,91.1 59.9,90.1 60.9,89.0 61.9,87.9 62.9,86.9 63.9,85.8 64.9,84.8 65.9,83.8 66.8,82.8 67.8,81.8 68.8,80.8 69.8,79.8 70.8,78.8 71.8,77.8 72.8,76.9 73.8,75.9 74.8,75.0 75.8,74.1 76.8,73.2 77.8,72.3 78.8,71.4 79.8,70.6 80.8,69.7 81.8,68.9 82.8,68.1 83.8,67.3 84.8,66.5 85.7,65.7 86.7,65.0 87.7,64.3 88.7,63.5 89.7,62.8 90.7,62.1 91.7,61.5 92.7,60.8 93.7,60.2 94.7,59.6 95.7,59.0 96.7,58.4 97.7,57.8 98.7,57.3 99.7,56.7 100.7,56.2 101.7,55.8 102.7,55.3 103.6,54.8 104.6,54.4 105.6,54.0 106.6,53.6 107.6,53.2 108.6,52.9 109.6,52.6 110.6,52.2 111.6,52.0 112.6,51.7 113.6,51.4 114.6,51.2 115.6,51.0 116.6,50.8 117.6,50.7 118.6,50.5 119.6,50.4 120.5,50.3 121.5,50.2 122.5,50.2 123.5,50.1 124.5,50.1 125.5,50.1 126.5,50.1 127.5,50.2 128.5,50.3 129.5,50.3 130.5,50.5 131.5,50.6 132.5,50.7 133.5,50.9 134.5,51.1 135.5,51.3 136.5,51.6 137.5,51.8 138.4,52.1 139.4,52.4 140.4,52.7 141.4,53.1 142.4,53.4 143.4,53.8 144.4,54.2 145.4,54.6 146.4,55.0 147.4,55.5 148.4,56.0 149.4,56.5 150.4,57.0 151.4,57.5 152.4,58.1 153.4,58.7 154.4,59.2 155.4,59.9 156.4,60.5 157.3,61.1 158.3,61.8 159.3,62.5 160.3,63.2 161.3,63.9 162.3,64.6 163.3,65.3 164.3,66.1 165.3,66.9 166.3,67.7 167.3,68.5 168.3,69.3 169.3,70.1 170.3,71.0 171.3,71.9 172.3,72.7 173.3,73.6 174.2,74.5 175.2,75.5 176.2,76.4 177.2,77.3 178.2,78.3 179.2,79.3 180.2,80.2 181.2,81.2 182.2,82.2 183.2,83.2 184.2,84.3 185.2,85.3 186.2,86.3 187.2,87.4 188.2,88.4 189.2,89.5 190.2,90.6 191.2,91.7 192.2,92.7 193.1,93.8 194.1,94.9 195.1,96.0 196.1,97.2 197.1,98.3 198.1,99.4 199.1,100.5 200.1,101.7 201.1,102.8 202.1,103.9 203.1,105.1 204.1,106.2 205.1,107.4 206.1,108.5 207.1,109.7 208.1,110.8 209.1,112.0 210.0,113.1 211.0,114.3 212.0,115.4 213.0,116.6 214.0,117.7 215.0,118.8 216.0,120.0 217.0,121.1 218.0,122.3 219.0,123.4 220.0,124.5 221.0,125.7 222.0,126.8 223.0,127.9 224.0,129.0 225.0,130.1 226.0,131.2 227.0,132.3 228.0,133.4 228.9,134.5 229.9,135.6 230.9,136.6 231.9,137.7 232.9,138.7 233.9,139.8 234.9,140.8 235.9,141.8 236.9,142.8 237.9,143.8 238.9,144.8 239.9,145.8 240.9,146.8 241.9,147.7 242.9,148.7 243.9,149.6 244.9,150.5 245.8,151.4 246.8,152.3 247.8,153.2 248.8,154.1 249.8,154.9 250.8,155.8 251.8,156.6 252.8,157.4 253.8,158.2 254.8,159.0 255.8,159.7 256.8,160.5 257.8,161.2 258.8,161.9 259.8,162.6 260.8,163.3 261.8,164.0 262.8,164.6 263.8,165.2 264.7,165.8 265.7,166.4 266.7,167.0 267.7,167.6 268.7,168.1 269.7,168.6 270.7,169.1 271.7,169.6 272.7,170.1 273.7,170.5 274.7,170.9 275.7,171.3 276.7,171.7 277.7,172.1 278.7,172.4 279.7,172.7 280.7,173.0 281.6,173.3 282.6,173.6 283.6,173.8 284.6,174.0 285.6,174.2 286.6,174.4 287.6,174.5 288.6,174.7 289.6,174.8 290.6,174.9 291.6,174.9 292.6,175.0 293.6,175.0 294.6,175.0 295.6,175.0 296.6,175.0 297.6,174.9 298.6,174.8 299.6,174.7 300.5,174.6 301.5,174.5 302.5,174.3 303.5,174.1 304.5,173.9 305.5,173.7 306.5,173.4 307.5,173.2 308.5,172.9 309.5,172.6 310.5,172.3 311.5,171.9 312.5,171.5 313.5,171.1 314.5,170.7 315.5,170.3 316.5,169.9 317.4,169.4 318.4,168.9 319.4,168.4 320.4,167.9 321.4,167.3 322.4,166.8 323.4,166.2 324.4,165.6 325.4,165.0 326.4,164.3 327.4,163.7 328.4,163.0 329.4,162.3 330.4,161.6 331.4,160.9 332.4,160.2 333.4,159.4 334.4,158.6 335.3,157.9 336.3,157.1 337.3,156.3 338.3,155.4 339.3,154.6 340.3,153.7 341.3,152.8 342.3,152.0 343.3,151.1 344.3,150.1 345.3,149.2 346.3,148.3 347.3,147.3 348.3,146.4 349.3,145.4 350.3,144.4 351.3,143.4 352.3,142.4 353.2,141.4 354.2,140.4 355.2,139.3 356.2,138.3 357.2,137.2 358.2,136.2 359.2,135.1 360.2,134.0 361.2,133.0 362.2,131.9 363.2,130.8 364.2,129.7 365.2,128.6 366.2,127.4 367.2,126.3 368.2,125.2 369.2,124.1 370.2,122.9 371.2,121.8 372.1,120.7 373.1,119.5 374.1,118.4 375.1,117.2 376.1,116.1 377.1,114.9 378.1,113.8 379.1,112.6\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"40.0,175.0 41.4,175.0 42.8,174.9 44.2,174.8 45.7,174.7 47.1,174.5 48.5,174.2 49.9,174.0 51.3,173.7 52.7,173.3 54.1,172.9 55.5,172.4 57.0,172.0 58.4,171.4 59.8,170.9 61.2,170.3 62.6,169.6 64.0,168.9 65.4,168.2 66.8,167.4 68.3,166.7 69.7,165.8 71.1,164.9 72.5,164.0 73.9,163.1 75.3,162.1 76.7,161.1 78.2,160.1 79.6,159.0 81.0,157.9 82.4,156.7 83.8,155.6 85.2,154.4 86.6,153.1 88.0,151.9 89.5,150.6 90.9,149.3 92.3,147.9 93.7,146.6 95.1,145.2 96.5,143.8 97.9,142.4 99.4,140.9 100.8,139.4 102.2,138.0 103.6,136.5 105.0,134.9 106.4,133.4 107.8,131.9 109.2,130.3 110.7,128.7 112.1,127.1 113.5,125.5 114.9,123.9 116.3,122.3 117.7,120.7 119.1,119.1 120.5,117.5 122.0,115.8 123.4,114.2 124.8,112.6 126.2,110.9 127.6,109.3 129.0,107.7 130.4,106.0 131.9,104.4 133.3,102.8 134.7,101.2 136.1,99.6 137.5,98.0 138.9,96.4 140.3,94.8 141.7,93.3 143.2,91.7 144.6,90.2 146.0,88.7 147.4,87.2 148.8,85.7 150.2,84.2 151.6,82.8 153.1,81.3 154.5,79.9 155.9,78.5 157.3,77.2 158.7,75.9 160.1,74.5 161.5,73.3 162.9,72.0 164.4,70.8 165.8,69.6 167.2,68.4 168.6,67.3 170.0,66.1 171.4,65.1 172.8,64.0 174.2,63.0 175.7,62.0 177.1,61.1 178.5,60.2 179.9,59.3 181.3,58.5 182.7,57.7 184.1,56.9 185.6,56.2 187.0,55.5 188.4,54.9 189.8,54.3 191.2,53.7 192.6,53.2 194.0,52.7 195.4,52.2 196.9,51.8 198.3,51.5 199.7,51.2 201.1,50.9 202.5,50.6 203.9,50.4 205.3,50.3 206.8,50.2 208.2,50.1 209.6,50.1 211.0,50.1 212.4,50.2 213.8,50.3 215.2,50.4 216.6,50.6 218.1,50.9 219.5,51.2 220.9,51.5 222.3,51.8 223.7,52.2 225.1,52.7 226.5,53.2 228.0,53.7 229.4,54.3 230.8,54.9 232.2,55.5 233.6,56.2 235.0,56.9 236.4,57.7 237.8,58.5 239.3,59.3 240.7,60.2 242.1,61.1 243.5,62.0 244.9,63.0 246.3,64.0 247.7,65.1 249.1,66.1 250.6,67.3 252.0,68.4 253.4,69.6 254.8,70.8 256.2,72.0 257.6,73.3 259.0,74.5 260.5,75.9 261.9,77.2 263.3,78.5 264.7,79.9 266.1,81.3 267.5,82.8 268.9,84.2 270.3,85.7 271.8,87.2 273.2,88.7 274.6,90.2 276.0,91.7 277.4,93.3 278.8,94.8 280.2,96.4 281.6,98.0 283.1,99.6 284.5,101.2 285.9,102.8 287.3,104.4 288.7,106.0 290.1,107.7 291.5,109.3 293.0,110.9 294.4,112.6 295.8,114.2 297.2,115.8 298.6,117.5 300.0,119.1 301.4,120.7 302.8,122.3 304.3,123.9 305.7,125.5 307.1,127.1 308.5,128.7 309.9,130.3 311.3,131.9 312.7,133.4 314.2,134.9 315.6,136.5 317.0,138.0 318.4,139.4 319.8,140.9 321.2,142.4 322.6,143.8 324.0,145.2 325.5,146.6 326.9,147.9 328.3,149.3 329.7,150.6 331.1,151.9 332.5,153.1 333.9,154.4 335.3,155.6 336.8,156.7 338.2,157.9 339.6,159.0 341.0,160.1 342.4,161.1 343.8,162.1 345.2,163.1 346.7,164.0 348.1,164.9 349.5,165.8 350.9,166.7 352.3,167.4 353.7,168.2 355.1,168.9 356.5,169.6 358.0,170.3 359.4,170.9 360.8,171.4 362.2,172.0 363.6,172.4 365.0,172.9 366.4,173.3 367.9,173.7 369.3,174.0 370.7,174.2 372.1,174.5 373.5,174.7 374.9,174.8 376.3,174.9 377.7,175.0 379.2,175.0\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><line x1=\"124.8\" y1=\"108.6\" x2=\"124.8\" y2=\"116.6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"124.8\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">90°</text><line x1=\"209.6\" y1=\"108.6\" x2=\"209.6\" y2=\"116.6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"209.6\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">180°</text><line x1=\"294.4\" y1=\"108.6\" x2=\"294.4\" y2=\"116.6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"294.4\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">270°</text><line x1=\"379.2\" y1=\"108.6\" x2=\"379.2\" y2=\"116.6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"379.2\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">360°</text><text x=\"96.5\" y=\"37.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">y₁</text><text x=\"200.2\" y=\"37.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">y₂</text></svg></span><p>För vilka \\(x\\) i intervallet \\({0^\\circ\\le x&lt;360^\\circ}\\) är \\(y_1=y_2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förskjutning i sidled: \\(y=f(x-v)\\) är \\(y=f(x)\\) flyttad \\(v\\) åt höger</p><p>\\(y_2\\) är \\(\\sin x\\) flyttad \\(90^\\circ\\) åt höger. Den streckade kurvan har maximum vid \\(180^\\circ\\) och minimum vid \\(360^\\circ\\). Det är kurvan \\(y=-\\cos x\\).</p><div class=\"facit-matte\">\\[\\sin(x-90^\\circ)=-\\cos x\\]</div></li><li><p class=\"facit-rubrik\">Sätt kurvorna lika och dela med \\(\\cos x\\)</p><div class=\"facit-matte\">\\[\\sin x=-\\cos x\\ \\Leftrightarrow\\ \\tan x=-1\\]</div></li><li><p class=\"facit-rubrik\">Lösningarna ligger ett halvt varv från varandra</p><div class=\"facit-matte\">\\[x=135^\\circ\\quad\\text{eller}\\quad x=315^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i figuren</p><p>Vid \\(135^\\circ\\) skär kurvorna varandra ovanför x-axeln, och vid \\(315^\\circ\\) under den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kurvorna skär varandra vid \\(x=135^\\circ\\) och \\(x=315^\\circ\\).</p></div>",
+    "familj": "Tolka förskjutna kurvor i grafer",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "grader",
+      "grader"
+    ],
+    "rättSvar": [
+      135,
+      315
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Läs av skärningspunkterna i figuren. Kontrollera genom att sätta in värdena.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

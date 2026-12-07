@@ -9992,7 +9992,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Undersök funktionen \\(f_a(x)=\\frac{1}{x-a}+2\\) när parametern \\(a\\) varierar.</p><p>Beskriv hur grafen förändras och ange det \\(x\\)-värde som saknas i definitionsmängden.</p>",
+    "t": "<p>För funktionen \\(f_a\\) gäller att \\(f_a(x)=\\frac{1}{x-a}+2\\), där \\(a\\) är en konstant.</p><p>Hur förändras grafen när \\(a\\) ändras? Vilket \\(x\\)-värde ingår inte i definitionsmängden?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När \\(a\\) ändras flyttas grafen horisontellt.</p></li><li><div class=\"facit-berakning\"><p>Den är inte definierad när nämnaren är noll, alltså när</p><div class=\"facit-matte\">\\[x-a=0\\].</div></div></li><li><div class=\"facit-berakning\"><p>Det uteslutna värdet är därför</p><div class=\"facit-matte\">\\[\\boxed{x=a}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar: \\(x=a\\)</strong></p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
@@ -12411,7 +12411,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Det rationella uttrycket är \\((x+1)/(x-4)\\).</p><p>Bestäm summan av alla reella x-värden för vilka uttrycket inte är definierat.</p>",
+    "t": "<p>Uttrycket är \\[\\frac{x+1}{x-4}\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara nämnaren styr definitionsmängden</p><div class=\"facit-matte\">\\[x-4=0\\quad\\Rightarrow\\quad x=4\\]</div></li><li><p class=\"facit-rubrik\">Ett enda värde – summan är talet självt</p><div class=\"facit-matte\">\\[4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
@@ -12443,7 +12443,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Det rationella uttrycket är \\((2x-3)/(x^2-9)\\).</p><p>Bestäm summan av alla reella x-värden för vilka uttrycket inte är definierat.</p>",
+    "t": "<p>Uttrycket är \\[\\frac{2x-3}{x^2-9}\\]</p><p>Bestäm de värden på \\(x\\) för vilka uttrycket inte är definierat. Vad blir summan av värdena?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln i nämnaren</p><div class=\"facit-matte\">\\[x^2-9=(x-3)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Värdena där uttrycket inte är definierat, och deras summa</p><div class=\"facit-matte\">\\[x=3,\\ x=-3:\\qquad 3+(-3)=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
@@ -12475,7 +12475,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Det rationella uttrycket är \\((x^2+1)/(x^2-5x+6)\\).</p><p>Bestäm summan av alla reella x-värden för vilka uttrycket inte är definierat.</p>",
+    "t": "<p>Uttrycket är \\[\\frac{x^2+1}{x^2-5x+6}\\]</p><p>Bestäm de värden på \\(x\\) för vilka uttrycket inte är definierat. Vad blir summan av värdena?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren: summa \\(-5\\), produkt 6</p><div class=\"facit-matte\">\\[x^2-5x+6=(x-2)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Värdena där uttrycket inte är definierat, och deras summa</p><div class=\"facit-matte\">\\[x=2,\\ x=3:\\qquad 2+3=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
@@ -12507,7 +12507,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Det rationella uttrycket är \\((x-7)/(x^2+x-12)\\).</p><p>Bestäm summan av alla reella x-värden för vilka uttrycket inte är definierat.</p>",
+    "t": "<p>Uttrycket är \\[\\frac{x-7}{x^2+x-12}\\]</p><p>Bestäm de värden på \\(x\\) för vilka uttrycket inte är definierat. Vad blir summan av värdena?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren: summa 1, produkt \\(-12\\)</p><div class=\"facit-matte\">\\[x^2+x-12=(x+4)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Värdena där uttrycket inte är definierat, och deras summa</p><div class=\"facit-matte\">\\[x=-4,\\ x=3:\\qquad -4+3=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
@@ -12539,7 +12539,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Det rationella uttrycket är \\((x+2)/(x^3-x)\\).</p><p>Bestäm summan av alla reella x-värden för vilka uttrycket inte är definierat.</p>",
+    "t": "<p>Uttrycket är \\[\\frac{x+2}{x^3-x}\\]</p><p>Bestäm de värden på \\(x\\) för vilka uttrycket inte är definierat. Vad blir summan av värdena?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut x och använd konjugatregeln</p><div class=\"facit-matte\">\\[x^3-x=x(x^2-1)=x(x-1)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Tre värden gör nämnaren noll</p><div class=\"facit-matte\">\\[x=0,\\quad x=1,\\quad x=-1\\]</div></li><li><p class=\"facit-rubrik\">Summan</p><div class=\"facit-matte\">\\[0+1+(-1)=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
     "geogebra": false,
@@ -71635,7 +71635,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Uttrycket \\(R(x)=\\frac{x+1}{(x-5)(x+2)}\\) är inte definierat för två reella x-värden.</p>",
+    "t": "<p>Uttrycket \\(R(x)=\\frac{x+1}{(x-5)(x+2)}\\) är inte definierat för två värden på \\(x\\). Vilka är de?</p>",
     "kgInstruktion": "Ange det mindre värdet först.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje faktor i nämnaren kan bli noll</p><div class=\"facit-matte\">\\[x-5=0\\Rightarrow x=5,\\qquad x+2=0\\Rightarrow x=-2\\]</div></li><li><p class=\"facit-rubrik\">Ordna värdena, det mindre först</p><div class=\"facit-matte\">\\[-2,\\ 5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) och \\(x=5\\)</p></div>",
     "familj": "Definitionsmängd för rationella uttryck",
@@ -109686,7 +109686,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Vilket av x-värdena i tabellen gör \\(\\dfrac4{x-3}\\) odefinierat?</p><table style=\"border-collapse:collapse;width:100%;max-width:360px\"><thead><tr><th style=\"border:1px solid #8796a5;padding:7px\">x-värde</th></tr></thead><tbody><tr><td style=\"border:1px solid #8796a5;padding:7px;text-align:center\">−3</td></tr><tr><td style=\"border:1px solid #8796a5;padding:7px;text-align:center\">0</td></tr><tr><td style=\"border:1px solid #8796a5;padding:7px;text-align:center\">3</td></tr><tr><td style=\"border:1px solid #8796a5;padding:7px;text-align:center\">6</td></tr></tbody></table>",
+    "t": "<p>För vilket av x-värdena i tabellen är uttrycket \\(\\dfrac4{x-3}\\) inte definierat?</p><table style=\"border-collapse:collapse;width:100%;max-width:360px\"><thead><tr><th style=\"border:1px solid #8796a5;padding:7px\">x-värde</th></tr></thead><tbody><tr><td style=\"border:1px solid #8796a5;padding:7px;text-align:center\">−3</td></tr><tr><td style=\"border:1px solid #8796a5;padding:7px;text-align:center\">0</td></tr><tr><td style=\"border:1px solid #8796a5;padding:7px;text-align:center\">3</td></tr><tr><td style=\"border:1px solid #8796a5;padding:7px;text-align:center\">6</td></tr></tbody></table>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva nämnaren \\(x-3\\) för varje x-värde</p><div class=\"facit-matte\">\\[-3-3=-6,\\qquad 0-3=-3\\]</div><div class=\"facit-matte\">\\[3-3=0,\\qquad 6-3=3\\]</div></li><li><p class=\"facit-rubrik\">Bara \\(x=3\\) ger nämnaren 0</p><p>Då saknar uttrycket värde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
     "ledtrad": "<p>Kontrollera nämnaren för varje x-värde.</p>",
     "rättSvar": 3,
@@ -146792,5 +146792,1131 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Skriv den kvarvarande arean som ett polynom och sätt det lika med 26.</p>",
     "tillagd": "ma3 algebra_polynom 2026-12-07"
+  },
+  {
+    "id": "1.1272",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(R\\) gäller att \\(R(x)=\\dfrac{x+3}{x-1}\\).</p><p>Beräkna \\(R(3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\): \\(R(3)=\\frac{3+3}{3-1}\\)</p><div class=\"facit-matte\">\\[R(3)=\\frac{6}{2}=3\\]</div></li><li><p class=\"facit-rubrik\">Täljare och nämnare räknas var för sig</p><p>Räkna ut täljaren och nämnaren först och dividera sedan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R(3)=3\\)</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Ersätt x med 3 i både täljaren och nämnaren.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1273",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Uttrycket är \\[\\frac{2x+5}{x+4}\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll: \\(\\text{nämnare}\\ne0\\)</p><div class=\"facit-matte\">\\[x+4=0\\quad\\Rightarrow\\quad x=-4\\]</div></li><li><p class=\"facit-rubrik\">Täljaren spelar ingen roll</p><p>Det är bara nämnaren som avgör var uttrycket inte är definierat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket är inte definierat för \\(x=-4\\).</p></div>",
+    "familj": "Definitionsmängd för rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>När blir nämnaren noll?</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1274",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket av uttrycken är definierat för alla reella tal \\(x\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll: \\(\\text{nämnare}\\ne0\\)</p><p>Uttrycket är definierat för alla x bara om nämnaren aldrig blir noll.</p></li><li><p class=\"facit-rubrik\">\\(x^2+1\\ge1\\) för alla x</p><p>\\(x^2\\) är aldrig negativt, så \\(x^2+1\\) är minst 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{x^2+1}\\)</p></div>",
+    "familj": "Definitionsmängd för rationella uttryck",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(\\dfrac{1}{x^2+1}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(\\dfrac{1}{x}\\)",
+        "ratt": false,
+        "kommentar": "Nämnaren är noll när x = 0."
+      },
+      {
+        "txt": "\\(\\dfrac{1}{x^2+1}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(\\dfrac{x}{x-2}\\)",
+        "ratt": false,
+        "kommentar": "Nämnaren är noll när x = 2."
+      },
+      {
+        "txt": "\\(\\dfrac{3}{x^2-1}\\)",
+        "ratt": false,
+        "kommentar": "Nämnaren är noll när x = 1 och x = −1."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kan nämnaren bli noll för något x?</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1275",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För vilket \\(x\\) är uttrycket \\(\\dfrac{x-2}{x+5}\\) lika med noll?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett bråk är noll när täljaren är noll: \\(\\frac{a}{b}=0\\) om \\(a=0\\) och \\(b\\ne0\\)</p><div class=\"facit-matte\">\\[x-2=0\\quad\\Rightarrow\\quad x=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av nämnaren</p><p>För \\(x=2\\) är nämnaren \\(2+5=7\\ne0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>När är ett bråk lika med noll? Titta på täljaren.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1276",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Uttrycket är \\[\\frac{5}{2x-6}\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll: \\(\\text{nämnare}\\ne0\\)</p><div class=\"facit-matte\">\\[2x-6=0\\]</div></li><li><p class=\"facit-rubrik\">Addera 6 och dela med 2</p><div class=\"facit-matte\">\\[2x=6\\quad\\Rightarrow\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket är inte definierat för \\(x=3\\).</p></div>",
+    "familj": "Definitionsmängd för rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt nämnaren lika med noll och lös ekvationen.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1277",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Några kompisar delar lika på 3 pizzor. Om de är \\(x\\) personer får var och en \\(\\dfrac{3}{x}\\) pizza.</p><p>Hur stor del av en pizza får var och en om de är fyra?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\): \\(\\frac{3}{4}\\)</p><div class=\"facit-matte\">\\[\\frac{3}{4}=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Tre pizzor på fyra personer</p><p>Var och en får tre fjärdedelar av en pizza.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje person får 0,75 pizza.</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.75,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur många personer delar? Sätt in det i uttrycket.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1278",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Uttrycket är \\[\\frac{x+1}{x(x-7)}\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll: \\(\\text{nämnare}\\ne0\\), och en produkt är noll när någon faktor är noll</p><div class=\"facit-matte\">\\[x(x-7)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket är inte definierat för \\(x=0\\) och \\(x=7\\).</p></div>",
+    "familj": "Definitionsmängd för rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0,
+      7
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Nämnaren är en produkt. När är en produkt lika med noll?</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1279",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(R\\) gäller att \\(R(x)=\\dfrac{x^2}{x+3}\\).</p><p>Beräkna \\(R(-2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-2\\): \\(R(-2)=\\frac{(-2)^2}{-2+3}\\)</p><div class=\"facit-matte\">\\[R(-2)=\\frac{4}{1}=4\\]</div></li><li><p class=\"facit-rubrik\">\\((-2)^2=4\\)</p><p>Ett negativt tal i kvadrat blir positivt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R(-2)=4\\)</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Var noga med parentesen när du kvadrerar −2.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1280",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till \\(f(x)=\\dfrac{2}{x-1}\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\" role=\"img\" aria-label=\"Grafen till f(x) = 2/(x − 1) med två grenar och en streckad linje vid x = 1\" style=\"max-width:100%;height:auto\"><title>Grafen till f(x) = 2/(x − 1) med två grenar och en streckad linje vid x = 1</title><rect width=\"360\" height=\"280\" fill=\"#fff\"/><line x1=\"83.0\" y1=\"240.0\" x2=\"83.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"120.0\" y1=\"240.0\" x2=\"120.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"240.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"231.0\" y1=\"240.0\" x2=\"231.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.0\" y1=\"240.0\" x2=\"268.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"305.0\" y1=\"240.0\" x2=\"305.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"217.8\" x2=\"342.0\" y2=\"217.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"173.4\" x2=\"342.0\" y2=\"173.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"84.6\" x2=\"342.0\" y2=\"84.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"40.2\" x2=\"342.0\" y2=\"40.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"129.0\" x2=\"343.0\" y2=\"129.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,129.0 343.0,133.1 343.0,125.0\" fill=\"#203746\"/><line x1=\"157.0\" y1=\"240.0\" x2=\"157.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"157.0,8.0 161.1,17.0 152.9,17.0\" fill=\"#203746\"/><line x1=\"83.0\" y1=\"125.0\" x2=\"83.0\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"120.0\" y1=\"125.0\" x2=\"120.0\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"125.0\" x2=\"194.0\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"231.0\" y1=\"125.0\" x2=\"231.0\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"268.0\" y1=\"125.0\" x2=\"268.0\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"305.0\" y1=\"125.0\" x2=\"305.0\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"217.8\" x2=\"161.0\" y2=\"217.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"173.4\" x2=\"161.0\" y2=\"173.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"84.6\" x2=\"161.0\" y2=\"84.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"40.2\" x2=\"161.0\" y2=\"40.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"120.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"166.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"194.0\" y1=\"240.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><polyline points=\"46.0,140.1 46.4,140.1 46.7,140.2 47.1,140.2 47.5,140.2 47.8,140.2 48.2,140.3 48.6,140.3 48.9,140.3 49.3,140.4 49.7,140.4 50.0,140.4 50.4,140.4 50.8,140.5 51.2,140.5 51.5,140.5 51.9,140.6 52.3,140.6 52.6,140.6 53.0,140.7 53.4,140.7 53.7,140.7 54.1,140.7 54.5,140.8 54.8,140.8 55.2,140.8 55.6,140.9 55.9,140.9 56.3,140.9 56.7,141.0 57.0,141.0 57.4,141.0 57.8,141.1 58.1,141.1 58.5,141.1 58.9,141.2 59.3,141.2 59.6,141.2 60.0,141.3 60.4,141.3 60.7,141.3 61.1,141.4 61.5,141.4 61.8,141.4 62.2,141.5 62.6,141.5 62.9,141.5 63.3,141.6 63.7,141.6 64.0,141.6 64.4,141.7 64.8,141.7 65.1,141.7 65.5,141.8 65.9,141.8 66.2,141.9 66.6,141.9 67.0,141.9 67.4,142.0 67.7,142.0 68.1,142.0 68.5,142.1 68.8,142.1 69.2,142.2 69.6,142.2 69.9,142.2 70.3,142.3 70.7,142.3 71.0,142.4 71.4,142.4 71.8,142.4 72.1,142.5 72.5,142.5 72.9,142.6 73.2,142.6 73.6,142.6 74.0,142.7 74.3,142.7 74.7,142.8 75.1,142.8 75.5,142.9 75.8,142.9 76.2,142.9 76.6,143.0 76.9,143.0 77.3,143.1 77.7,143.1 78.0,143.2 78.4,143.2 78.8,143.3 79.1,143.3 79.5,143.3 79.9,143.4 80.2,143.4 80.6,143.5 81.0,143.5 81.3,143.6 81.7,143.6 82.1,143.7 82.4,143.7 82.8,143.8 83.2,143.8 83.6,143.9 83.9,143.9 84.3,144.0 84.7,144.0 85.0,144.1 85.4,144.1 85.8,144.2 86.1,144.2 86.5,144.3 86.9,144.3 87.2,144.4 87.6,144.4 88.0,144.5 88.3,144.5 88.7,144.6 89.1,144.7 89.4,144.7 89.8,144.8 90.2,144.8 90.5,144.9 90.9,144.9 91.3,145.0 91.7,145.1 92.0,145.1 92.4,145.2 92.8,145.2 93.1,145.3 93.5,145.3 93.9,145.4 94.2,145.5 94.6,145.5 95.0,145.6 95.3,145.6 95.7,145.7 96.1,145.8 96.4,145.8 96.8,145.9 97.2,146.0 97.5,146.0 97.9,146.1 98.3,146.2 98.6,146.2 99.0,146.3 99.4,146.4 99.7,146.4 100.1,146.5 100.5,146.6 100.9,146.6 101.2,146.7 101.6,146.8 102.0,146.8 102.3,146.9 102.7,147.0 103.1,147.1 103.4,147.1 103.8,147.2 104.2,147.3 104.5,147.4 104.9,147.4 105.3,147.5 105.6,147.6 106.0,147.7 106.4,147.7 106.7,147.8 107.1,147.9 107.5,148.0 107.8,148.1 108.2,148.2 108.6,148.2 109.0,148.3 109.3,148.4 109.7,148.5 110.1,148.6 110.4,148.7 110.8,148.7 111.2,148.8 111.5,148.9 111.9,149.0 112.3,149.1 112.6,149.2 113.0,149.3 113.4,149.4 113.7,149.5 114.1,149.6 114.5,149.7 114.8,149.8 115.2,149.9 115.6,149.9 115.9,150.0 116.3,150.1 116.7,150.2 117.1,150.3 117.4,150.5 117.8,150.6 118.2,150.7 118.5,150.8 118.9,150.9 119.3,151.0 119.6,151.1 120.0,151.2 120.4,151.3 120.7,151.4 121.1,151.5 121.5,151.7 121.8,151.8 122.2,151.9 122.6,152.0 122.9,152.1 123.3,152.2 123.7,152.4 124.0,152.5 124.4,152.6 124.8,152.7 125.2,152.9 125.5,153.0 125.9,153.1 126.3,153.3 126.6,153.4 127.0,153.5 127.4,153.7 127.7,153.8 128.1,153.9 128.5,154.1 128.8,154.2 129.2,154.4 129.6,154.5 129.9,154.6 130.3,154.8 130.7,154.9 131.0,155.1 131.4,155.2 131.8,155.4 132.1,155.6 132.5,155.7 132.9,155.9 133.3,156.0 133.6,156.2 134.0,156.4 134.4,156.5 134.7,156.7 135.1,156.9 135.5,157.1 135.8,157.2 136.2,157.4 136.6,157.6 136.9,157.8 137.3,158.0 137.7,158.2 138.0,158.4 138.4,158.5 138.8,158.7 139.1,158.9 139.5,159.1 139.9,159.4 140.2,159.6 140.6,159.8 141.0,160.0 141.4,160.2 141.7,160.4 142.1,160.6 142.5,160.9 142.8,161.1 143.2,161.3 143.6,161.6 143.9,161.8 144.3,162.1 144.7,162.3 145.0,162.5 145.4,162.8 145.8,163.1 146.1,163.3 146.5,163.6 146.9,163.9 147.2,164.1 147.6,164.4 148.0,164.7 148.3,165.0 148.7,165.3 149.1,165.6 149.5,165.9 149.8,166.2 150.2,166.5 150.6,166.8 150.9,167.1 151.3,167.5 151.7,167.8 152.0,168.1 152.4,168.5 152.8,168.8 153.1,169.2 153.5,169.6 153.9,169.9 154.2,170.3 154.6,170.7 155.0,171.1 155.3,171.5 155.7,171.9 156.1,172.3 156.4,172.7 156.8,173.2 157.2,173.6 157.5,174.1 157.9,174.5 158.3,175.0 158.7,175.5 159.0,176.0 159.4,176.5 159.8,177.0 160.1,177.5 160.5,178.0 160.9,178.6 161.2,179.1 161.6,179.7 162.0,180.3 162.3,180.9 162.7,181.5 163.1,182.1 163.4,182.8 163.8,183.4 164.2,184.1 164.5,184.8 164.9,185.5 165.3,186.2 165.6,186.9 166.0,187.7 166.4,188.5 166.8,189.3 167.1,190.1 167.5,191.0 167.9,191.8 168.2,192.7 168.6,193.7 169.0,194.6 169.3,195.6 169.7,196.6 170.1,197.6 170.4,198.7 170.8,199.8 171.2,201.0 171.5,202.1 171.9,203.4 172.3,204.6 172.6,205.9 173.0,207.3 173.4,208.7 173.7,210.1 174.1,211.6 174.5,213.2 174.9,214.8 175.2,216.5 175.6,218.2 176.0,220.0 176.3,221.9 176.7,223.9 177.1,226.0 177.4,228.1 177.8,230.4 178.2,232.8 178.5,235.2 178.9,237.8 179.3,240.0 179.6,240.0 180.0,240.0 180.4,240.0 180.7,240.0 181.1,240.0 181.5,240.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\"/><polyline points=\"206.5,18.0 206.9,18.0 207.3,18.0 207.6,18.0 208.0,18.0 208.4,18.0 208.7,18.0 209.1,20.2 209.5,22.8 209.8,25.2 210.2,27.6 210.6,29.9 210.9,32.0 211.3,34.1 211.7,36.1 212.0,38.0 212.4,39.8 212.8,41.5 213.1,43.2 213.5,44.8 213.9,46.4 214.3,47.9 214.6,49.3 215.0,50.7 215.4,52.1 215.7,53.4 216.1,54.6 216.5,55.9 216.8,57.0 217.2,58.2 217.6,59.3 217.9,60.4 218.3,61.4 218.7,62.4 219.0,63.4 219.4,64.3 219.8,65.3 220.1,66.2 220.5,67.0 220.9,67.9 221.2,68.7 221.6,69.5 222.0,70.3 222.4,71.1 222.7,71.8 223.1,72.5 223.5,73.2 223.8,73.9 224.2,74.6 224.6,75.2 224.9,75.9 225.3,76.5 225.7,77.1 226.0,77.7 226.4,78.3 226.8,78.9 227.1,79.4 227.5,80.0 227.9,80.5 228.2,81.0 228.6,81.5 229.0,82.0 229.3,82.5 229.7,83.0 230.1,83.5 230.5,83.9 230.8,84.4 231.2,84.8 231.6,85.3 231.9,85.7 232.3,86.1 232.7,86.5 233.0,86.9 233.4,87.3 233.8,87.7 234.1,88.1 234.5,88.4 234.9,88.8 235.2,89.2 235.6,89.5 236.0,89.9 236.3,90.2 236.7,90.5 237.1,90.9 237.4,91.2 237.8,91.5 238.2,91.8 238.5,92.1 238.9,92.4 239.3,92.7 239.7,93.0 240.0,93.3 240.4,93.6 240.8,93.9 241.1,94.1 241.5,94.4 241.9,94.7 242.2,94.9 242.6,95.2 243.0,95.5 243.3,95.7 243.7,95.9 244.1,96.2 244.4,96.4 244.8,96.7 245.2,96.9 245.5,97.1 245.9,97.4 246.3,97.6 246.6,97.8 247.0,98.0 247.4,98.2 247.8,98.4 248.1,98.6 248.5,98.9 248.9,99.1 249.2,99.3 249.6,99.5 250.0,99.6 250.3,99.8 250.7,100.0 251.1,100.2 251.4,100.4 251.8,100.6 252.2,100.8 252.5,100.9 252.9,101.1 253.3,101.3 253.6,101.5 254.0,101.6 254.4,101.8 254.7,102.0 255.1,102.1 255.5,102.3 255.9,102.4 256.2,102.6 256.6,102.8 257.0,102.9 257.3,103.1 257.7,103.2 258.1,103.4 258.4,103.5 258.8,103.6 259.2,103.8 259.5,103.9 259.9,104.1 260.3,104.2 260.6,104.3 261.0,104.5 261.4,104.6 261.7,104.7 262.1,104.9 262.5,105.0 262.8,105.1 263.2,105.3 263.6,105.4 264.0,105.5 264.3,105.6 264.7,105.8 265.1,105.9 265.4,106.0 265.8,106.1 266.2,106.2 266.5,106.3 266.9,106.5 267.3,106.6 267.6,106.7 268.0,106.8 268.4,106.9 268.7,107.0 269.1,107.1 269.5,107.2 269.8,107.3 270.2,107.4 270.6,107.5 270.9,107.7 271.3,107.8 271.7,107.9 272.1,108.0 272.4,108.1 272.8,108.1 273.2,108.2 273.5,108.3 273.9,108.4 274.3,108.5 274.6,108.6 275.0,108.7 275.4,108.8 275.7,108.9 276.1,109.0 276.5,109.1 276.8,109.2 277.2,109.3 277.6,109.3 277.9,109.4 278.3,109.5 278.7,109.6 279.0,109.7 279.4,109.8 279.8,109.8 280.2,109.9 280.5,110.0 280.9,110.1 281.3,110.2 281.6,110.3 282.0,110.3 282.4,110.4 282.7,110.5 283.1,110.6 283.5,110.6 283.8,110.7 284.2,110.8 284.6,110.9 284.9,110.9 285.3,111.0 285.7,111.1 286.0,111.2 286.4,111.2 286.8,111.3 287.1,111.4 287.5,111.4 287.9,111.5 288.3,111.6 288.6,111.6 289.0,111.7 289.4,111.8 289.7,111.8 290.1,111.9 290.5,112.0 290.8,112.0 291.2,112.1 291.6,112.2 291.9,112.2 292.3,112.3 292.7,112.4 293.0,112.4 293.4,112.5 293.8,112.5 294.1,112.6 294.5,112.7 294.9,112.7 295.2,112.8 295.6,112.8 296.0,112.9 296.3,112.9 296.7,113.0 297.1,113.1 297.5,113.1 297.8,113.2 298.2,113.2 298.6,113.3 298.9,113.3 299.3,113.4 299.7,113.5 300.0,113.5 300.4,113.6 300.8,113.6 301.1,113.7 301.5,113.7 301.9,113.8 302.2,113.8 302.6,113.9 303.0,113.9 303.3,114.0 303.7,114.0 304.1,114.1 304.4,114.1 304.8,114.2 305.2,114.2 305.6,114.3 305.9,114.3 306.3,114.4 306.7,114.4 307.0,114.5 307.4,114.5 307.8,114.6 308.1,114.6 308.5,114.7 308.9,114.7 309.2,114.7 309.6,114.8 310.0,114.8 310.3,114.9 310.7,114.9 311.1,115.0 311.4,115.0 311.8,115.1 312.2,115.1 312.5,115.1 312.9,115.2 313.3,115.2 313.7,115.3 314.0,115.3 314.4,115.4 314.8,115.4 315.1,115.4 315.5,115.5 315.9,115.5 316.2,115.6 316.6,115.6 317.0,115.6 317.3,115.7 317.7,115.7 318.1,115.8 318.4,115.8 318.8,115.8 319.2,115.9 319.5,115.9 319.9,116.0 320.3,116.0 320.6,116.0 321.0,116.1 321.4,116.1 321.8,116.1 322.1,116.2 322.5,116.2 322.9,116.3 323.2,116.3 323.6,116.3 324.0,116.4 324.3,116.4 324.7,116.4 325.1,116.5 325.4,116.5 325.8,116.5 326.2,116.6 326.5,116.6 326.9,116.6 327.3,116.7 327.6,116.7 328.0,116.7 328.4,116.8 328.7,116.8 329.1,116.8 329.5,116.9 329.9,116.9 330.2,116.9 330.6,117.0 331.0,117.0 331.3,117.0 331.7,117.1 332.1,117.1 332.4,117.1 332.8,117.2 333.2,117.2 333.5,117.2 333.9,117.3 334.3,117.3 334.6,117.3 335.0,117.3 335.4,117.4 335.7,117.4 336.1,117.4 336.5,117.5 336.8,117.5 337.2,117.5 337.6,117.6 338.0,117.6 338.3,117.6 338.7,117.6 339.1,117.7 339.4,117.7 339.8,117.7 340.2,117.8 340.5,117.8 340.9,117.8 341.3,117.8 341.6,117.9 342.0,117.9\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\"/><text x=\"83.0\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"120.0\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"194.0\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"231.0\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"268.0\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"305.0\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"149.0\" y=\"222.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"149.0\" y=\"177.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"149.0\" y=\"89.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"149.0\" y=\"44.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text></svg></span><p>För vilket \\(x\\) är \\(f\\) inte definierad?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll: \\(\\text{nämnare}\\ne0\\)</p><div class=\"facit-matte\">\\[x-1=0\\quad\\Rightarrow\\quad x=1\\]</div></li><li><p class=\"facit-rubrik\">Avbrottet i grafen vid \\(x=1\\)</p><p>Grafen har två delar som aldrig når den streckade linjen \\(x=1\\). Där saknar funktionen värde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f\\) är inte definierad för \\(x=1\\).</p></div>",
+    "familj": "Definitionsmängd för rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Var har grafen ett avbrott? Kontrollera med nämnaren.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1281",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Varför är uttrycket \\(\\dfrac{x+2}{x-2}\\) inte definierat för \\(x=2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\): \\(\\frac{2+2}{2-2}=\\frac{4}{0}\\)</p><p>Det går inte att dividera med noll.</p></li><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll: \\(\\text{nämnare}\\ne0\\)</p><p>Därför är x = 2 inte med i definitionsmängden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nämnaren blir 0.</p></div>",
+    "familj": "Definitionsmängd för rationella uttryck",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Nämnaren blir 0.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Täljaren blir 0.",
+        "ratt": false,
+        "kommentar": "Täljaren blir 4. En täljare som är 0 gör bara bråket lika med 0."
+      },
+      {
+        "txt": "Nämnaren blir 0.",
+        "ratt": true
+      },
+      {
+        "txt": "Uttrycket blir negativt.",
+        "ratt": false,
+        "kommentar": "Negativa värden är tillåtna. Problemet är division med noll."
+      },
+      {
+        "txt": "Uttrycket kan förkortas.",
+        "ratt": false,
+        "kommentar": "Täljaren och nämnaren har ingen gemensam faktor."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in x = 2 i täljaren och nämnaren.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1282",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En pool fylls med vatten. Med \\(n\\) lika stora pumpar tar det \\(\\dfrac{30}{n}\\) timmar.</p><p>Hur lång tid tar det med 3 pumpar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=3\\): \\(\\frac{30}{3}\\)</p><div class=\"facit-matte\">\\[\\frac{30}{3}=10\\]</div></li><li><p class=\"facit-rubrik\">Fler pumpar ger kortare tid</p><p>Med en pump tar det 30 timmar. Tre pumpar fyller poolen på 10 timmar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar 10 timmar.</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "h",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Ersätt n med antalet pumpar.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1283",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\dfrac{7}{x+2{,}5}\\).</p><p>Vilket värde på \\(x\\) ingår inte i definitionsmängden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll: \\(\\text{nämnare}\\ne0\\)</p><div class=\"facit-matte\">\\[x+2{,}5=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=-2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2{,}5\\) ingår inte.</p></div>",
+    "familj": "Definitionsmängd för rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -2.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>För vilket x blir nämnaren noll?</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1284",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Uttrycket är \\[\\frac{x^2-4}{x^2+3x}\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll: \\(\\text{nämnare}\\ne0\\). Bryt ut x</p><div class=\"facit-matte\">\\[x^2+3x=x(x+3)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x=-3\\]</div></li><li><p class=\"facit-rubrik\">Täljaren påverkar inte</p><p>Att täljaren är noll för \\(x=\\pm2\\) betyder bara att uttrycket är noll där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket är inte definierat för \\(x=0\\) och \\(x=-3\\).</p></div>",
+    "familj": "Definitionsmängd för rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -3,
+      0
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut x ur nämnaren. Täljaren påverkar inte definitionsmängden.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1285",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(R\\) gäller att \\(R(x)=\\dfrac{x+5}{x-1}\\).</p><p>Lös ekvationen \\(R(x)=3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(x-1\\), där \\(x\\ne1\\)</p><div class=\"facit-matte\">\\[x+5=3(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(x\\) i högerledet</p><div class=\"facit-matte\">\\[\\begin{aligned}&x+5=3x-3\\\\&8=2x\\quad\\Rightarrow\\quad x=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pröva \\(x=4\\) i \\(R(x)\\)</p><p>\\(R(4)=\\frac{9}{3}=3\\). Det stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera båda leden med nämnaren.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1286",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Omar påstår att uttrycket \\(\\dfrac{2}{x^2+4}\\) inte är definierat för \\(x=2\\) och \\(x=-2\\).</p><p>Vilken kommentar är rätt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=\\pm2\\) i nämnaren: \\((\\pm2)^2+4=8\\)</p><p>Nämnaren är 8, inte 0.</p></li><li><p class=\"facit-rubrik\">\\(x^2+4\\ge4\\) för alla x</p><p>Nämnaren blir aldrig noll. Omar har tänkt som om nämnaren vore x² − 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> x² + 4 kan aldrig bli 0, så uttrycket är definierat för alla x.</p></div>",
+    "familj": "Definitionsmängd för rationella uttryck",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "x² + 4 kan aldrig bli 0, så uttrycket är definierat för alla x.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Omar har rätt.",
+        "ratt": false,
+        "kommentar": "För x = 2 är nämnaren 4 + 4 = 8, inte 0."
+      },
+      {
+        "txt": "x² + 4 kan aldrig bli 0, så uttrycket är definierat för alla x.",
+        "ratt": true
+      },
+      {
+        "txt": "Uttrycket är bara inte definierat för x = 2.",
+        "ratt": false,
+        "kommentar": "Nämnaren är 8 för både x = 2 och x = −2."
+      },
+      {
+        "txt": "Uttrycket är inte definierat för x = 0.",
+        "ratt": false,
+        "kommentar": "För x = 0 är nämnaren 4."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in x = 2 i nämnaren. Blir den noll?</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1287",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett företag har fasta kostnader på 2 000 kr och tillverkningskostnaden 15 kr per produkt. Medelkostnaden per produkt är \\(M(x)=\\dfrac{2\\,000+15x}{x}\\) kronor, där \\(x\\) är antalet produkter.</p><p>Hur stor är medelkostnaden när 100 produkter tillverkas?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=100\\): \\(M(100)=\\frac{2\\,000+15\\cdot100}{100}\\)</p><div class=\"facit-matte\">\\[M(100)=\\frac{3\\,500}{100}=35\\]</div></li><li><p class=\"facit-rubrik\">Vad medelkostnaden betyder</p><p>De fasta kostnaderna delas på alla produkter. Varje produkt kostar i genomsnitt 35 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelkostnaden är 35 kr per produkt.</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 35,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ersätt x med 100 och räkna ut täljaren först.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1288",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Uttrycket \\(\\dfrac{3}{x^2-a}\\) är inte definierat för \\(x=4\\).</p><p>Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll: \\(\\text{nämnare}\\ne0\\) när \\(x=4\\)</p><div class=\"facit-matte\">\\[4^2-a=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=16\\)</p></div>",
+    "familj": "Definitionsmängd för rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 16,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Nämnaren ska vara noll när x = 4.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1289",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Uttrycket är \\[\\frac{x+1}{x^2+2x-8}\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll: \\(\\text{nämnare}\\ne0\\)</p><div class=\"facit-matte\">\\[x^2+2x-8=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-1\\pm\\sqrt{1+8}=-1\\pm3\\\\&x=2\\quad\\text{eller}\\quad x=-4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket är inte definierat för \\(x=-4\\) och \\(x=2\\).</p></div>",
+    "familj": "Definitionsmängd för rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -4,
+      2
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt nämnaren lika med noll och lös andragradsekvationen.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1290",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Halten av ett läkemedel i blodet \\(t\\) timmar efter en injektion är \\(c(t)=\\dfrac{50t}{t^2+25}\\) mg/l.</p><p>Hur hög är halten efter 5 timmar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=5\\): \\(c(5)=\\frac{50\\cdot5}{5^2+25}\\)</p><div class=\"facit-matte\">\\[c(5)=\\frac{250}{50}=5\\]</div></li><li><p class=\"facit-rubrik\">Enheten för \\(c(t)\\) är mg/l</p><p>Efter 5 timmar är halten 5 mg/l.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Halten är 5 mg/l.</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "mg/l",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ersätt t med 5 i både täljaren och nämnaren.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1291",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För hur många värden på \\(x\\) är uttrycket \\(\\dfrac{x-1}{x^3-4x}\\) inte definierat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll: \\(\\text{nämnare}\\ne0\\). Bryt ut x</p><div class=\"facit-matte\">\\[x^3-4x=x(x^2-4)=x(x-2)(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[x=0,\\quad x=2,\\quad x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket är inte definierat för tre värden på x.</p></div>",
+    "familj": "Definitionsmängd för rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Faktorisera nämnaren helt. Hur många faktorer kan bli noll?</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1292",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vilket av uttrycken är inte definierat för \\(x=-2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll: \\(\\text{nämnare}\\ne0\\). Sätt in \\(x=-2\\) i varje nämnare</p><p>\\(x-2=-4\\), 3, \\(x^2-4=0\\) och \\(x^2+4=8\\).</p></li><li><p class=\"facit-rubrik\">Bara \\(x^2-4\\) blir noll</p><div class=\"facit-matte\">\\[(-2)^2-4=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x}{x^2-4}\\)</p></div>",
+    "familj": "Definitionsmängd för rationella uttryck",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(\\dfrac{x}{x^2-4}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(\\dfrac{1}{x-2}\\)",
+        "ratt": false,
+        "kommentar": "För x = −2 är nämnaren −4."
+      },
+      {
+        "txt": "\\(\\dfrac{x+2}{3}\\)",
+        "ratt": false,
+        "kommentar": "Nämnaren är 3. Att täljaren blir 0 gör bara uttrycket lika med 0."
+      },
+      {
+        "txt": "\\(\\dfrac{x}{x^2-4}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(\\dfrac{2}{x^2+4}\\)",
+        "ratt": false,
+        "kommentar": "För x = −2 är nämnaren 8."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in x = −2 i nämnarna.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1293",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Två resistorer på \\(R_1\\) och \\(R_2\\) ohm är parallellkopplade. Den totala resistansen är \\(R=\\dfrac{R_1R_2}{R_1+R_2}\\).</p><p>Beräkna \\(R\\) när \\(R_1=6\\) och \\(R_2=3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in: \\(R=\\frac{6\\cdot3}{6+3}\\)</p><div class=\"facit-matte\">\\[R=\\frac{18}{9}=2\\]</div></li><li><p class=\"facit-rubrik\">Mindre än den minsta resistorn</p><p>Den totala resistansen är mindre än den minsta resistorn, som det ska vara vid parallellkoppling.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala resistansen är 2 ohm.</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "ohm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut täljaren och nämnaren var för sig.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1294",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(R\\) gäller att \\(R(x)=\\dfrac{1}{x}+\\dfrac{1}{x+1}\\).</p><p>Beräkna \\(R(1)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\): \\(R(1)=\\frac{1}{1}+\\frac{1}{2}\\)</p><div class=\"facit-matte\">\\[R(1)=1+0{,}5=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Skriv med gemensam nämnare 2</p><div class=\"facit-matte\">\\[\\frac{2}{2}+\\frac{1}{2}=\\frac{3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R(1)=1{,}5\\)</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut de två bråken var för sig och addera.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1295",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Uttrycket \\(\\dfrac{x-2}{x^2+bx+9}\\), där \\(b\\gt0\\), är inte definierat för exakt ett värde på \\(x\\).</p><p>Bestäm \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{b}{2}\\pm\\sqrt{\\frac{b^2}{4}-9}\\)</p><p>Nämnaren ska ha exakt ett nollställe, så rotuttrycket måste vara noll.</p></li><li><p class=\"facit-rubrik\">Rotuttrycket är noll: \\(\\frac{b^2}{4}=9\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&b^2=36\\\\&b=6\\quad(b\\gt0)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pröva \\(b=6\\)</p><p>\\(x^2+6x+9=(x+3)^2\\) är noll bara för \\(x=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=6\\)</p></div>",
+    "familj": "Definitionsmängd för rationella uttryck",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>När har en andragradsekvation exakt en lösning?</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1296",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>I en tank finns 40 liter vatten med 2 kg salt. Man häller i \\(x\\) liter rent vatten. Salthalten blir då \\(c(x)=\\dfrac{2}{40+x}\\) kg per liter.</p><p>Hur mycket vatten ska hällas i för att salthalten ska bli 0,025 kg per liter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationen \\(\\frac{2}{40+x}=0{,}025\\)</p><div class=\"facit-matte\">\\[2=0{,}025(40+x)\\]</div></li><li><p class=\"facit-rubrik\">Byt plats på nämnaren och \\(0{,}025\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&40+x=\\frac{2}{0{,}025}=80\\\\&x=40\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pröva \\(x=40\\)</p><p>\\(\\frac{2}{80}=0{,}025\\). Det stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Man ska hälla i 40 liter.</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 40,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "liter",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera båda leden med nämnaren 40 + x.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1297",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Uttrycket \\(\\dfrac{x^2-9}{x-3}\\) kan förenklas till \\(x+3\\).</p><p>För vilket \\(x\\) har uttrycken olika värden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-9=(x+3)(x-3)\\)</p><div class=\"facit-matte\">\\[\\frac{(x+3)(x-3)}{x-3}=x+3\\quad\\text{om}\\quad x\\ne3\\]</div></li><li><p class=\"facit-rubrik\">För \\(x=3\\)</p><p>Det ursprungliga uttrycket är inte definierat, men \\(x+3=6\\). Uttrycken skiljer sig bara där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "familj": "Definitionsmängd för rationella uttryck",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Förkortningen går bara att göra när faktorn man stryker inte är noll.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1298",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Lös ekvationen \\(\\dfrac{x-1}{x+1}=x-1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(x+1\\), där \\(x\\ne-1\\)</p><div class=\"facit-matte\">\\[x-1=(x-1)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Samla allt i ett led och bryt ut</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x-1)(x+1)-(x-1)=0\\\\&(x-1)(x+1-1)=0\\\\&x(x-1)=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><p>\\(x=0\\) eller \\(x=1\\). Båda är tillåtna eftersom \\(x\\ne-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) eller \\(x=1\\)</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0,
+      1
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dividera inte med x − 1, för då försvinner en lösning. Bryt ut i stället.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1299",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För en lins gäller \\(\\dfrac{1}{f}=\\dfrac{1}{a}+\\dfrac{1}{b}\\), där \\(f\\) är brännvidden, \\(a\\) avståndet till föremålet och \\(b\\) avståndet till bilden.</p><p>En lins har brännvidden 10 cm och föremålet står 30 cm från linsen. Hur långt från linsen hamnar bilden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(\\frac{1}{b}=\\frac{1}{f}-\\frac{1}{a}\\)</p><div class=\"facit-matte\">\\[\\frac{1}{b}=\\frac{1}{10}-\\frac{1}{30}\\]</div></li><li><p class=\"facit-rubrik\">Gemensam nämnare 30</p><div class=\"facit-matte\">\\[\\frac{1}{b}=\\frac{3}{30}-\\frac{1}{30}=\\frac{2}{30}=\\frac{1}{15}\\]</div></li><li><p class=\"facit-rubrik\">Vänd båda bråken: \\(b=15\\)</p><p>Om ett bråk med täljaren 1 är lika med en femtondel, är nämnaren 15.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bilden hamnar 15 cm från linsen.</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 15,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lös ut 1/b och skriv bråken med gemensam nämnare.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1300",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\dfrac{ax+b}{x-2}\\). Man vet att \\(f(0)=-1\\) och \\(f(4)=7\\).</p><p>Bestäm \\(a\\) och \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\): \\(f(0)=\\frac{b}{-2}=-1\\)</p><div class=\"facit-matte\">\\[b=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\): \\(f(4)=\\frac{4a+2}{2}=7\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4a+2=14\\\\&a=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pröva båda villkoren</p><p>\\(f(x)=\\frac{3x+2}{x-2}\\) ger \\(f(0)=-1\\) och \\(f(4)=\\frac{14}{2}=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\) och \\(b=2\\).</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": [
+      true,
+      true
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Börja med f(0). Då försvinner a.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1301",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Två rör fyller en bassäng. Det första röret fyller den ensamt på 6 timmar. Båda rören tillsammans fyller den på 4 timmar.</p><p>Hur lång tid tar det för det andra röret ensamt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel per timme: \\(\\frac{1}{6}+\\frac{1}{x}=\\frac{1}{4}\\)</p><p>\\(x\\) är tiden i timmar för det andra röret.</p></li><li><p class=\"facit-rubrik\">Lös ut \\(\\frac{1}{x}\\) med gemensam nämnare 12</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{1}{x}=\\frac{1}{4}-\\frac{1}{6}=\\frac{3}{12}-\\frac{2}{12}=\\frac{1}{12}\\\\&x=12\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det andra röret behöver 12 timmar.</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "h",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Hur stor del av bassängen fyller varje rör på en timme?</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
+  },
+  {
+    "id": "1.1302",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Uttrycket \\(\\dfrac{x+1}{x^2-2x+k}\\) är inte definierat för exakt ett värde på \\(x\\).</p><p>Bestäm \\(k\\) och detta värde på \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">pq-formeln: \\(x=1\\pm\\sqrt{1-k}\\)</p><p>Nämnaren har exakt ett nollställe när rotuttrycket är noll.</p></li><li><p class=\"facit-rubrik\">\\(1-k=0\\)</p><div class=\"facit-matte\">\\[k=1\\quad\\Rightarrow\\quad x^2-2x+1=(x-1)^2\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren \\((x-1)^2\\) är noll för ett enda \\(x\\)</p><p>\\((x-1)^2=0\\) ger \\(x=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=1\\) och \\(x=1\\).</p></div>",
+    "familj": "Definitionsmängd för rationella uttryck",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1,
+      1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": [
+      true,
+      true
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>När har nämnaren exakt ett nollställe? Använd pq-formeln.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "k",
+      "x"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1303",
+    "kap": 1,
+    "omr": "rationella_uttryck",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Ella cyklar 10 km till träningen med farten \\(v\\) km/h och hem igen med farten \\(v+5\\) km/h. Hela cyklingen tar 1 timme och 40 minuter.</p><p>Bestäm farten till träningen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid är sträcka delat med fart: \\(t=\\frac{s}{v}\\)</p><div class=\"facit-matte\">\\[\\frac{10}{v}+\\frac{10}{v+5}=\\frac{5}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(3v(v+5)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&30(v+5)+30v=5v(v+5)\\\\&5v^2-35v-150=0\\\\&v^2-7v-30=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln med \\(p=-7\\) och \\(q=-30\\). Farten kan inte vara negativ</p><div class=\"facit-matte\">\\[\\begin{aligned}&v=3{,}5\\pm\\sqrt{12{,}25+30}=3{,}5\\pm6{,}5\\\\&v=10\\quad(v=-3\\text{ förkastas})\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten till träningen är 10 km/h.</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "km/h",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>1 timme och 40 minuter är 5/3 timme. Skriv tiden för varje sträcka med t = s/v.</p>",
+    "tillagd": "ma3 rationella_uttryck 2026-12-07"
   }
 ];

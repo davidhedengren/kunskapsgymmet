@@ -58418,5 +58418,1055 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "spel": true,
     "ledtrad": "<p>Lös h(x) = 8 och dela med −0,02. Sträckan är skillnaden mellan lösningarna.</p>",
     "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1291",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Skriv \\(\\lg3+\\lg7\\) som en logaritm.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan blir logaritmen av produkten: \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\lg3+\\lg7=\\lg(3\\cdot7)=\\lg21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lg21\\)</p></div>",
+    "familj": "Förenkla med logaritmlagarna",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "\\(\\lg21\\)",
+    "tolerans": null,
+    "svarFormat": "en_logaritm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Två logaritmer som adderas kan slås ihop till logaritmen av en produkt.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1292",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Skriv \\(\\lg36-\\lg4\\) som en enda logaritm.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En differens blir logaritmen av en kvot: \\(\\lg a-\\lg b=\\lg\\frac{a}{b}\\)</p><div class=\"facit-matte\">\\[\\lg36-\\lg4=\\lg\\frac{36}{4}=\\lg9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lg9\\)</p></div>",
+    "familj": "Förenkla med logaritmlagarna",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "\\(\\lg9\\)",
+    "tolerans": null,
+    "svarFormat": "en_logaritm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>När två logaritmer subtraheras divideras talen innanför.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1293",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Skriv \\(3\\lg2\\) som logaritmen av ett tal.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn framför blir en exponent: \\(p\\lg a=\\lg a^p\\)</p><div class=\"facit-matte\">\\[3\\lg2=\\lg2^3=\\lg8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lg8\\)</p></div>",
+    "familj": "Förenkla med logaritmlagarna",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "\\(\\lg8\\)",
+    "tolerans": null,
+    "svarFormat": "en_logaritm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Talet framför logaritmen kan flyttas upp som exponent.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1294",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Beräkna \\(\\lg500+\\lg2\\) utan räknare.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slå ihop med produktlagen \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\lg500+\\lg2=\\lg(500\\cdot2)=\\lg1000\\]</div></li><li><p class=\"facit-rubrik\">\\(1000=10^3\\), och logaritmen är exponenten</p><div class=\"facit-matte\">\\[\\lg1000=\\lg10^3=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\)</p></div>",
+    "familj": "Förenkla med logaritmlagarna",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Slå ihop till en logaritm. Vilket tal får du innanför, och vilken tiopotens är det?</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1295",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Beräkna \\(\\lg4000-\\lg40\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotlagen: \\(\\lg a-\\lg b=\\lg\\frac{a}{b}\\)</p><div class=\"facit-matte\">\\[\\lg4000-\\lg40=\\lg\\frac{4000}{40}=\\lg100\\]</div></li><li><p class=\"facit-rubrik\">\\(100=10^2\\)</p><div class=\"facit-matte\">\\[\\lg100=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\)</p></div>",
+    "familj": "Förenkla med logaritmlagarna",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur många gånger går 40 i 4000?</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1296",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Skriv \\(\\lg2+\\lg3+\\lg5\\) som en enda logaritm.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla tre termerna slås ihop: \\(\\lg a+\\lg b+\\lg c=\\lg(abc)\\)</p><div class=\"facit-matte\">\\[\\lg2+\\lg3+\\lg5=\\lg(2\\cdot3\\cdot5)=\\lg30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lg30\\)</p></div>",
+    "familj": "Förenkla med logaritmlagarna",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "\\(\\lg30\\)",
+    "tolerans": null,
+    "svarFormat": "en_logaritm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Produktlagen fungerar även när det är tre termer.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1297",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Beräkna \\(\\lg0{,}5+\\lg20\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktlagen: \\(\\lg0{,}5+\\lg20=\\lg(0{,}5\\cdot20)\\)</p><div class=\"facit-matte\">\\[\\lg(0{,}5\\cdot20)=\\lg10\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg10=1\\), eftersom \\(10^1=10\\)</p><div class=\"facit-matte\">\\[\\lg10=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\)</p></div>",
+    "familj": "Förenkla med logaritmlagarna",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Slå ihop till en logaritm. Vad blir 0,5 · 20?</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1298",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Beräkna \\(\\lg8+3\\lg5\\) utan räknare.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta upp faktorn 3 som exponent: \\(p\\lg a=\\lg a^p\\)</p><div class=\"facit-matte\">\\[3\\lg5=\\lg5^3=\\lg125\\]</div></li><li><p class=\"facit-rubrik\">Produktlagen: \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\lg8+\\lg125=\\lg(8\\cdot125)=\\lg1000=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\)</p></div>",
+    "familj": "Förenkla med logaritmlagarna",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Börja med att skriva \\(3\\lg5\\) som logaritmen av ett tal.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1299",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Skriv \\(2\\lg6-\\lg4\\) som en enda logaritm.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Först potenslagen: \\(p\\lg a=\\lg a^p\\)</p><div class=\"facit-matte\">\\[2\\lg6=\\lg6^2=\\lg36\\]</div></li><li><p class=\"facit-rubrik\">Sedan kvotlagen: \\(\\lg a-\\lg b=\\lg\\frac{a}{b}\\)</p><div class=\"facit-matte\">\\[\\lg36-\\lg4=\\lg\\frac{36}{4}=\\lg9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lg9\\)</p></div>",
+    "familj": "Förenkla med logaritmlagarna",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "\\(\\lg9\\)",
+    "tolerans": null,
+    "svarFormat": "en_logaritm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Talet 2 framför logaritmen kan bli en exponent. Vad blir sedan kvoten?</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1300",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Antag att \\(x\\gt 0\\). Skriv \\(\\lg(6x^2)-\\lg(2x)\\) som en enda logaritm.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotlagen: \\(\\lg a-\\lg b=\\lg\\frac{a}{b}\\)</p><div class=\"facit-matte\">\\[\\lg(6x^2)-\\lg(2x)=\\lg\\frac{6x^2}{2x}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta bråket med \\(2x\\)</p><div class=\"facit-matte\">\\[\\frac{6x^2}{2x}=3x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lg(3x)\\)</p></div>",
+    "familj": "Förenkla med logaritmlagarna",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "\\(\\lg(3x)\\)",
+    "tolerans": null,
+    "svarFormat": "en_logaritm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dividera uttrycken innanför logaritmerna och förkorta.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1301",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Antag att \\(x\\gt 0\\). Förenkla \\(\\lg(5x)+\\lg\\frac{20}{x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktlagen: \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\lg(5x)+\\lg\\frac{20}{x}=\\lg\\left(5x\\cdot\\frac{20}{x}\\right)\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\) förkortas bort och \\(5\\cdot20=100\\)</p><div class=\"facit-matte\">\\[\\lg100=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\)</p></div>",
+    "familj": "Förenkla med logaritmlagarna",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Slå ihop till en logaritm. Vad händer med x när du multiplicerar?</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1302",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Skriv \\(\\frac12\\lg49\\) som logaritmen av ett heltal.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn blir en exponent: \\(p\\lg a=\\lg a^p\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac12\\lg49=\\lg49^{1/2}\\\\&=\\lg\\sqrt{49}=\\lg7\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lg7\\)</p></div>",
+    "familj": "Förenkla med logaritmlagarna",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "\\(\\lg7\\)",
+    "tolerans": null,
+    "svarFormat": "en_logaritm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Att upphöja till en halv är samma sak som att dra kvadratroten.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1303",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(\\lg x+\\lg4=\\lg20\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slå ihop vänsterledet med \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\lg(4x)=\\lg20\\]</div></li><li><p class=\"facit-rubrik\">Lika logaritmer har lika tal innanför</p><div class=\"facit-matte\">\\[\\begin{aligned}&4x=20\\\\&x=5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+    "familj": "Lösa logaritmekvationer",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv vänsterledet som en enda logaritm. Vad måste då gälla för talen innanför?</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1304",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(\\lg x-\\lg2=\\lg9\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotlagen: \\(\\lg a-\\lg b=\\lg\\frac{a}{b}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{x}{2}=\\lg9\\]</div></li><li><p class=\"facit-rubrik\">Talen innanför logaritmerna är lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{x}{2}=9\\\\&x=18\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=18\\)</p></div>",
+    "familj": "Lösa logaritmekvationer",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 18,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Slå ihop vänsterledet till logaritmen av en kvot.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1305",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket tal \\(a\\) gör att \\(\\lg2+\\lg a=\\lg6\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktlagen: \\(\\lg2+\\lg a=\\lg(2a)\\)</p><div class=\"facit-matte\">\\[\\lg(2a)=\\lg6\\]</div></li><li><p class=\"facit-rubrik\">Talen innanför måste vara lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&2a=6\\\\&a=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\)</p></div>",
+    "familj": "Lösa logaritmekvationer",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad blir \\(\\lg2+\\lg a\\) skrivet som en enda logaritm?</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1306",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(\\lg x+\\lg5=2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktlagen: \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\lg(5x)=2\\]</div></li><li><p class=\"facit-rubrik\">Logaritmens definition: \\(\\lg y=2\\) betyder \\(y=10^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&5x=100\\\\&x=20\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=20\\)</p></div>",
+    "familj": "Lösa logaritmekvationer",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Slå ihop vänsterledet. Vilket tal har logaritmen 2?</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1307",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(\\lg(4x)-\\lg2=2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotlagen: \\(\\lg(4x)-\\lg2=\\lg\\frac{4x}{2}=\\lg(2x)\\)</p><div class=\"facit-matte\">\\[\\lg(2x)=2\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg(2x)=2\\) betyder \\(2x=10^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x=100\\\\&x=50\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=50\\)</p></div>",
+    "familj": "Lösa logaritmekvationer",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 50,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Förenkla kvoten innanför logaritmen först.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1308",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(\\lg x+\\lg(4x)=2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktlagen: \\(\\lg x+\\lg(4x)=\\lg(4x^2)\\)</p><div class=\"facit-matte\">\\[\\lg(4x^2)=2\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg(4x^2)=2\\) betyder \\(4x^2=10^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4x^2=100\\\\&x^2=25\\\\&x=\\pm5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg x\\) finns bara för \\(x\\gt 0\\)</p><p>\\(x=-5\\) är ingen lösning. Kontroll: \\(\\lg5+\\lg20=\\lg100=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+    "familj": "Lösa logaritmekvationer",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Slå ihop till en logaritm och lös ut x². Vilka x går att sätta in i lg x?</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1309",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Elin löser ekvationen \\(\\lg x+\\lg(x+3)=1\\). Hon får andragradsekvationen \\(x^2+3x-10=0\\) med lösningarna \\(x=2\\) och \\(x=-5\\).</p><p>Vilket eller vilka av värdena löser Elins ursprungliga ekvation?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva \\(x=2\\) i \\(\\lg x+\\lg(x+3)=1\\)</p><div class=\"facit-matte\">\\[\\lg2+\\lg5=\\lg10=1\\]</div></li><li><p class=\"facit-rubrik\">Pröva \\(x=-5\\): \\(\\lg(-5)\\) finns inte</p><p>Logaritmen är bara definierad för positiva tal, så x = −5 är ingen lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bara \\(x=2\\)</p></div>",
+    "familj": "Lösa logaritmekvationer",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Bara \\(x=2\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Bara \\(x=2\\)",
+        "ratt": true
+      },
+      {
+        "txt": "Bara \\(x=-5\\)",
+        "ratt": false,
+        "kommentar": "\\(x=-5\\) ger \\(\\lg(-5)\\), som inte finns. \\(x=2\\) fungerar däremot."
+      },
+      {
+        "txt": "Både \\(x=2\\) och \\(x=-5\\)",
+        "ratt": false,
+        "kommentar": "\\(x=-5\\) ger \\(\\lg(-5)\\), som inte är definierat."
+      },
+      {
+        "txt": "Inget av dem",
+        "ratt": false,
+        "kommentar": "\\(x=2\\) ger \\(\\lg2+\\lg5=\\lg10=1\\), så det värdet stämmer."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in värdena i den ursprungliga ekvationen. Vilka tal går det att ta logaritmen av?</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1310",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Lös ekvationen \\(\\lg(x+2)+\\lg(x-1)=1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktlagen: \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\lg\\big((x+2)(x-1)\\big)=1\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg y=1\\) betyder \\(y=10\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x+2)(x-1)=10\\\\&x^2+x-2=10\\\\&x^2+x-12=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-\\frac12\\pm\\sqrt{\\frac14+12}=-\\frac12\\pm\\frac72\\\\&x_1=3,\\quad x_2=-4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Båda logaritmerna kräver \\(x\\gt 1\\)</p><p>\\(x=-4\\) ger \\(\\lg(-2)\\), som inte finns. Kontroll: \\(\\lg5+\\lg2=\\lg10=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "familj": "Lösa logaritmekvationer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv vänsterledet som en logaritm. Pröva sedan lösningarna i den ursprungliga ekvationen.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1311",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Lös ekvationen \\(\\lg(x+6)-\\lg(x-3)=1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotlagen: \\(\\lg a-\\lg b=\\lg\\frac{a}{b}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{x+6}{x-3}=1\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg y=1\\) betyder \\(y=10\\). Multiplicera sedan med \\(x-3\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{x+6}{x-3}=10\\\\&x+6=10x-30\\\\&36=9x\\\\&x=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: logaritmerna kräver \\(x\\gt 3\\)</p><div class=\"facit-matte\">\\[\\lg10-\\lg1=1-0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+    "familj": "Lösa logaritmekvationer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Slå ihop vänsterledet till logaritmen av en kvot. Vilket tal har logaritmen 1?</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1312",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Lös ekvationen \\(2\\lg(x-1)=\\lg(x+11)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen: \\(p\\lg a=\\lg a^p\\)</p><div class=\"facit-matte\">\\[\\lg(x-1)^2=\\lg(x+11)\\]</div></li><li><p class=\"facit-rubrik\">Talen innanför är lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x-1)^2=x+11\\\\&x^2-2x+1=x+11\\\\&x^2-3x-10=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=\\frac32\\pm\\sqrt{\\frac94+10}=\\frac32\\pm\\frac72\\\\&x_1=5,\\quad x_2=-2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg(x-1)\\) kräver \\(x\\gt 1\\)</p><p>\\(x=-2\\) är ingen lösning. Kontroll: \\(2\\lg4=\\lg16\\) och \\(\\lg(5+11)=\\lg16\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+    "familj": "Lösa logaritmekvationer",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Flytta upp 2 som exponent. Glöm inte att pröva lösningarna.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1313",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Det gäller att \\(\\lg2\\approx0{,}301\\).</p><p>Bestäm \\(\\lg20\\) utan räknare.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(20=2\\cdot10\\), så produktlagen ger \\(\\lg20=\\lg2+\\lg10\\)</p><div class=\"facit-matte\">\\[\\lg20\\approx0{,}301+1=1{,}301\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lg20\\approx1{,}301\\)</p></div>",
+    "familj": "Tillämpa logaritmlagarna",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.301,
+    "tolerans": 0.0005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv 20 som en produkt där den ena faktorn är 10.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1314",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Tabellen visar några logaritmer.</p><table class=\"data\" style=\"width:100%;max-width:340px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th><th scope=\"col\" style=\"text-align:center\">7</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(\\lg x\\)</td><td style=\"text-align:center;white-space:nowrap\">0,301</td><td style=\"text-align:center;white-space:nowrap\">0,477</td><td style=\"text-align:center;white-space:nowrap\">0,845</td></tr></tbody></table><p>Bestäm \\(\\lg21\\) med hjälp av tabellen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(21=3\\cdot7\\), och produktlagen ger \\(\\lg21=\\lg3+\\lg7\\)</p><div class=\"facit-matte\">\\[\\lg21\\approx0{,}477+0{,}845=1{,}322\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lg21\\approx1{,}322\\)</p></div>",
+    "familj": "Tillämpa logaritmlagarna",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.322,
+    "tolerans": 0.0005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv 21 som en produkt av två tal som finns i tabellen.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1315",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I tabellen står logaritmerna för tre tal.</p><table class=\"data\" style=\"width:100%;max-width:340px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th><th scope=\"col\" style=\"text-align:center\">7</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(\\lg x\\)</td><td style=\"text-align:center;white-space:nowrap\">0,301</td><td style=\"text-align:center;white-space:nowrap\">0,477</td><td style=\"text-align:center;white-space:nowrap\">0,845</td></tr></tbody></table><p>Bestäm \\(\\lg3{,}5\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(3{,}5=\\frac{7}{2}\\), och kvotlagen ger \\(\\lg3{,}5=\\lg7-\\lg2\\)</p><div class=\"facit-matte\">\\[\\lg3{,}5\\approx0{,}845-0{,}301=0{,}544\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lg3{,}5\\approx0{,}544\\)</p></div>",
+    "familj": "Tillämpa logaritmlagarna",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.544,
+    "tolerans": 0.0005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv 3,5 som en kvot av två tal i tabellen.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1316",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till \\(y=\\lg x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"400\" height=\"300\" role=\"img\" aria-label=\"Grafen till y = lg x för x mellan 0 och 10, med punkten där x = 2 markerad\" style=\"max-width:100%;height:auto\"><title>Grafen till y = lg x för x mellan 0 och 10, med punkten där x = 2 markerad</title><rect width=\"400\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"78.0\" y1=\"260.0\" x2=\"78.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"110.0\" y1=\"260.0\" x2=\"110.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"142.0\" y1=\"260.0\" x2=\"142.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"174.0\" y1=\"260.0\" x2=\"174.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"206.0\" y1=\"260.0\" x2=\"206.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"238.0\" y1=\"260.0\" x2=\"238.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"270.0\" y1=\"260.0\" x2=\"270.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"302.0\" y1=\"260.0\" x2=\"302.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"334.0\" y1=\"260.0\" x2=\"334.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"366.0\" y1=\"260.0\" x2=\"366.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"382.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"245.8\" x2=\"382.0\" y2=\"245.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"231.5\" x2=\"382.0\" y2=\"231.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"217.3\" x2=\"382.0\" y2=\"217.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"203.1\" x2=\"382.0\" y2=\"203.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"188.8\" x2=\"382.0\" y2=\"188.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"174.6\" x2=\"382.0\" y2=\"174.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"160.4\" x2=\"382.0\" y2=\"160.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"146.1\" x2=\"382.0\" y2=\"146.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"131.9\" x2=\"382.0\" y2=\"131.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"117.6\" x2=\"382.0\" y2=\"117.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"103.4\" x2=\"382.0\" y2=\"103.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"89.2\" x2=\"382.0\" y2=\"89.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"74.9\" x2=\"382.0\" y2=\"74.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"60.7\" x2=\"382.0\" y2=\"60.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"46.5\" x2=\"382.0\" y2=\"46.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"32.2\" x2=\"382.0\" y2=\"32.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"382.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"188.8\" x2=\"383.0\" y2=\"188.8\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"392.0,188.8 383.0,192.9 383.0,184.8\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"184.8\" x2=\"46.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"78.0\" y1=\"184.8\" x2=\"78.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"110.0\" y1=\"184.8\" x2=\"110.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"142.0\" y1=\"184.8\" x2=\"142.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"174.0\" y1=\"184.8\" x2=\"174.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"206.0\" y1=\"184.8\" x2=\"206.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"238.0\" y1=\"184.8\" x2=\"238.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"270.0\" y1=\"184.8\" x2=\"270.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"302.0\" y1=\"184.8\" x2=\"302.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"334.0\" y1=\"184.8\" x2=\"334.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"366.0\" y1=\"184.8\" x2=\"366.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"260.0\" x2=\"50.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"245.8\" x2=\"50.0\" y2=\"245.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"231.5\" x2=\"50.0\" y2=\"231.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"217.3\" x2=\"50.0\" y2=\"217.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"203.1\" x2=\"50.0\" y2=\"203.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"188.8\" x2=\"50.0\" y2=\"188.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"174.6\" x2=\"50.0\" y2=\"174.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"160.4\" x2=\"50.0\" y2=\"160.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"146.1\" x2=\"50.0\" y2=\"146.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"131.9\" x2=\"50.0\" y2=\"131.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"117.6\" x2=\"50.0\" y2=\"117.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"103.4\" x2=\"50.0\" y2=\"103.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"89.2\" x2=\"50.0\" y2=\"89.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"74.9\" x2=\"50.0\" y2=\"74.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"60.7\" x2=\"50.0\" y2=\"60.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"46.5\" x2=\"50.0\" y2=\"46.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"32.2\" x2=\"50.0\" y2=\"32.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"390.0\" y=\"179.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><text x=\"110.0\" y=\"206.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"174.0\" y=\"206.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"238.0\" y=\"206.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"302.0\" y=\"206.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"366.0\" y=\"206.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><text x=\"38.0\" y=\"250.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−0,4</text><text x=\"38.0\" y=\"221.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−0,2</text><text x=\"38.0\" y=\"164.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,2</text><text x=\"38.0\" y=\"136.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,4</text><text x=\"38.0\" y=\"107.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,6</text><text x=\"38.0\" y=\"79.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,8</text><text x=\"38.0\" y=\"51.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><polyline points=\"57.0,255.1 58.3,247.8 59.7,241.4 61.0,235.5 62.4,230.1 63.8,225.2 65.1,220.7 66.5,216.4 67.8,212.4 69.2,208.7 70.6,205.2 71.9,201.9 73.3,198.7 74.6,195.7 76.0,192.8 77.4,190.1 78.7,187.4 80.1,184.9 81.4,182.5 82.8,180.2 84.2,177.9 85.5,175.8 86.9,173.7 88.2,171.7 89.6,169.7 91.0,167.8 92.3,166.0 93.7,164.2 95.0,162.4 96.4,160.7 97.8,159.1 99.1,157.5 100.5,155.9 101.8,154.4 103.2,152.9 104.6,151.5 105.9,150.0 107.3,148.7 108.6,147.3 110.0,146.0 111.4,144.7 112.7,143.4 114.1,142.2 115.4,140.9 116.8,139.7 118.2,138.6 119.5,137.4 120.9,136.3 122.2,135.2 123.6,134.1 125.0,133.0 126.3,131.9 127.7,130.9 129.0,129.9 130.4,128.9 131.8,127.9 133.1,126.9 134.5,125.9 135.8,125.0 137.2,124.1 138.6,123.2 139.9,122.3 141.3,121.4 142.6,120.5 144.0,119.6 145.4,118.8 146.7,117.9 148.1,117.1 149.4,116.3 150.8,115.5 152.2,114.7 153.5,113.9 154.9,113.1 156.2,112.4 157.6,111.6 159.0,110.8 160.3,110.1 161.7,109.4 163.0,108.7 164.4,107.9 165.8,107.2 167.1,106.5 168.5,105.8 169.8,105.2 171.2,104.5 172.6,103.8 173.9,103.2 175.3,102.5 176.6,101.9 178.0,101.2 179.4,100.6 180.7,100.0 182.1,99.3 183.4,98.7 184.8,98.1 186.2,97.5 187.5,96.9 188.9,96.3 190.2,95.7 191.6,95.2 193.0,94.6 194.3,94.0 195.7,93.4 197.0,92.9 198.4,92.3 199.8,91.8 201.1,91.2 202.5,90.7 203.8,90.2 205.2,89.6 206.6,89.1 207.9,88.6 209.3,88.1 210.6,87.6 212.0,87.0 213.4,86.5 214.7,86.0 216.1,85.5 217.4,85.1 218.8,84.6 220.2,84.1 221.5,83.6 222.9,83.1 224.2,82.6 225.6,82.2 227.0,81.7 228.3,81.2 229.7,80.8 231.0,80.3 232.4,79.9 233.8,79.4 235.1,79.0 236.5,78.5 237.8,78.1 239.2,77.7 240.6,77.2 241.9,76.8 243.3,76.4 244.6,75.9 246.0,75.5 247.4,75.1 248.7,74.7 250.1,74.3 251.4,73.9 252.8,73.5 254.2,73.1 255.5,72.7 256.9,72.3 258.2,71.9 259.6,71.5 261.0,71.1 262.3,70.7 263.7,70.3 265.0,69.9 266.4,69.5 267.8,69.1 269.1,68.8 270.5,68.4 271.8,68.0 273.2,67.6 274.6,67.3 275.9,66.9 277.3,66.5 278.6,66.2 280.0,65.8 281.4,65.5 282.7,65.1 284.1,64.8 285.4,64.4 286.8,64.1 288.2,63.7 289.5,63.4 290.9,63.0 292.2,62.7 293.6,62.3 295.0,62.0 296.3,61.7 297.7,61.3 299.0,61.0 300.4,60.7 301.8,60.3 303.1,60.0 304.5,59.7 305.8,59.3 307.2,59.0 308.6,58.7 309.9,58.4 311.3,58.1 312.6,57.7 314.0,57.4 315.4,57.1 316.7,56.8 318.1,56.5 319.4,56.2 320.8,55.9 322.2,55.6 323.5,55.3 324.9,55.0 326.2,54.7 327.6,54.4 329.0,54.1 330.3,53.8 331.7,53.5 333.0,53.2 334.4,52.9 335.8,52.6 337.1,52.3 338.5,52.0 339.8,51.7 341.2,51.5 342.6,51.2 343.9,50.9 345.3,50.6 346.6,50.3 348.0,50.0 349.4,49.8 350.7,49.5 352.1,49.2 353.4,48.9 354.8,48.7 356.2,48.4 357.5,48.1 358.9,47.9 360.2,47.6 361.6,47.3 363.0,47.1 364.3,46.8 365.7,46.5 367.0,46.3 368.4,46.0 369.8,45.7 371.1,45.5 372.5,45.2 373.8,45.0 375.2,44.7 376.6,44.5 377.9,44.2 379.3,44.0 380.6,43.7 382.0,43.5\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"244.4\" y=\"46.5\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = lg x</text><line x1=\"110.0\" y1=\"188.8\" x2=\"110.0\" y2=\"146.0\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"46.0\" y1=\"146.0\" x2=\"110.0\" y2=\"146.0\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><circle cx=\"110.0\" cy=\"146.0\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg></span><p>Läs av \\(\\lg2\\) i figuren och bestäm sedan \\(\\lg8\\) med en logaritmlag.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av i figuren</p><p>\\(\\lg2\\approx0{,}3\\)</p></li><li><p class=\"facit-rubrik\">\\(8=2^3\\), och potenslagen ger \\(\\lg8=3\\lg2\\)</p><div class=\"facit-matte\">\\[\\lg8\\approx3\\cdot0{,}3=0{,}9\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i figuren</p><p>Grafen ligger nära \\(y=0{,}9\\) när \\(x=8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lg8\\approx0{,}9\\)</p></div>",
+    "familj": "Tillämpa logaritmlagarna",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.9,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken potens av 2 är 8?</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1317",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I figuren är grafen till \\(y=\\lg x\\) ritad.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"400\" height=\"300\" role=\"img\" aria-label=\"Grafen till y = lg x för x mellan 0 och 10, med punkten där x = 3 markerad\" style=\"max-width:100%;height:auto\"><title>Grafen till y = lg x för x mellan 0 och 10, med punkten där x = 3 markerad</title><rect width=\"400\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"78.0\" y1=\"260.0\" x2=\"78.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"110.0\" y1=\"260.0\" x2=\"110.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"142.0\" y1=\"260.0\" x2=\"142.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"174.0\" y1=\"260.0\" x2=\"174.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"206.0\" y1=\"260.0\" x2=\"206.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"238.0\" y1=\"260.0\" x2=\"238.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"270.0\" y1=\"260.0\" x2=\"270.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"302.0\" y1=\"260.0\" x2=\"302.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"334.0\" y1=\"260.0\" x2=\"334.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"366.0\" y1=\"260.0\" x2=\"366.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"382.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"245.8\" x2=\"382.0\" y2=\"245.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"231.5\" x2=\"382.0\" y2=\"231.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"217.3\" x2=\"382.0\" y2=\"217.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"203.1\" x2=\"382.0\" y2=\"203.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"188.8\" x2=\"382.0\" y2=\"188.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"174.6\" x2=\"382.0\" y2=\"174.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"160.4\" x2=\"382.0\" y2=\"160.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"146.1\" x2=\"382.0\" y2=\"146.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"131.9\" x2=\"382.0\" y2=\"131.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"117.6\" x2=\"382.0\" y2=\"117.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"103.4\" x2=\"382.0\" y2=\"103.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"89.2\" x2=\"382.0\" y2=\"89.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"74.9\" x2=\"382.0\" y2=\"74.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"60.7\" x2=\"382.0\" y2=\"60.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"46.5\" x2=\"382.0\" y2=\"46.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"32.2\" x2=\"382.0\" y2=\"32.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"382.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"188.8\" x2=\"383.0\" y2=\"188.8\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"392.0,188.8 383.0,192.9 383.0,184.8\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"184.8\" x2=\"46.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"78.0\" y1=\"184.8\" x2=\"78.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"110.0\" y1=\"184.8\" x2=\"110.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"142.0\" y1=\"184.8\" x2=\"142.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"174.0\" y1=\"184.8\" x2=\"174.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"206.0\" y1=\"184.8\" x2=\"206.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"238.0\" y1=\"184.8\" x2=\"238.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"270.0\" y1=\"184.8\" x2=\"270.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"302.0\" y1=\"184.8\" x2=\"302.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"334.0\" y1=\"184.8\" x2=\"334.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"366.0\" y1=\"184.8\" x2=\"366.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"260.0\" x2=\"50.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"245.8\" x2=\"50.0\" y2=\"245.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"231.5\" x2=\"50.0\" y2=\"231.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"217.3\" x2=\"50.0\" y2=\"217.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"203.1\" x2=\"50.0\" y2=\"203.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"188.8\" x2=\"50.0\" y2=\"188.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"174.6\" x2=\"50.0\" y2=\"174.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"160.4\" x2=\"50.0\" y2=\"160.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"146.1\" x2=\"50.0\" y2=\"146.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"131.9\" x2=\"50.0\" y2=\"131.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"117.6\" x2=\"50.0\" y2=\"117.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"103.4\" x2=\"50.0\" y2=\"103.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"89.2\" x2=\"50.0\" y2=\"89.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"74.9\" x2=\"50.0\" y2=\"74.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"60.7\" x2=\"50.0\" y2=\"60.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"46.5\" x2=\"50.0\" y2=\"46.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"32.2\" x2=\"50.0\" y2=\"32.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"390.0\" y=\"179.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><text x=\"110.0\" y=\"206.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"174.0\" y=\"206.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"238.0\" y=\"206.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"302.0\" y=\"206.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"366.0\" y=\"206.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><text x=\"38.0\" y=\"250.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−0,4</text><text x=\"38.0\" y=\"221.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−0,2</text><text x=\"38.0\" y=\"164.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,2</text><text x=\"38.0\" y=\"136.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,4</text><text x=\"38.0\" y=\"107.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,6</text><text x=\"38.0\" y=\"79.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,8</text><text x=\"38.0\" y=\"51.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><polyline points=\"57.0,255.1 58.3,247.8 59.7,241.4 61.0,235.5 62.4,230.1 63.8,225.2 65.1,220.7 66.5,216.4 67.8,212.4 69.2,208.7 70.6,205.2 71.9,201.9 73.3,198.7 74.6,195.7 76.0,192.8 77.4,190.1 78.7,187.4 80.1,184.9 81.4,182.5 82.8,180.2 84.2,177.9 85.5,175.8 86.9,173.7 88.2,171.7 89.6,169.7 91.0,167.8 92.3,166.0 93.7,164.2 95.0,162.4 96.4,160.7 97.8,159.1 99.1,157.5 100.5,155.9 101.8,154.4 103.2,152.9 104.6,151.5 105.9,150.0 107.3,148.7 108.6,147.3 110.0,146.0 111.4,144.7 112.7,143.4 114.1,142.2 115.4,140.9 116.8,139.7 118.2,138.6 119.5,137.4 120.9,136.3 122.2,135.2 123.6,134.1 125.0,133.0 126.3,131.9 127.7,130.9 129.0,129.9 130.4,128.9 131.8,127.9 133.1,126.9 134.5,125.9 135.8,125.0 137.2,124.1 138.6,123.2 139.9,122.3 141.3,121.4 142.6,120.5 144.0,119.6 145.4,118.8 146.7,117.9 148.1,117.1 149.4,116.3 150.8,115.5 152.2,114.7 153.5,113.9 154.9,113.1 156.2,112.4 157.6,111.6 159.0,110.8 160.3,110.1 161.7,109.4 163.0,108.7 164.4,107.9 165.8,107.2 167.1,106.5 168.5,105.8 169.8,105.2 171.2,104.5 172.6,103.8 173.9,103.2 175.3,102.5 176.6,101.9 178.0,101.2 179.4,100.6 180.7,100.0 182.1,99.3 183.4,98.7 184.8,98.1 186.2,97.5 187.5,96.9 188.9,96.3 190.2,95.7 191.6,95.2 193.0,94.6 194.3,94.0 195.7,93.4 197.0,92.9 198.4,92.3 199.8,91.8 201.1,91.2 202.5,90.7 203.8,90.2 205.2,89.6 206.6,89.1 207.9,88.6 209.3,88.1 210.6,87.6 212.0,87.0 213.4,86.5 214.7,86.0 216.1,85.5 217.4,85.1 218.8,84.6 220.2,84.1 221.5,83.6 222.9,83.1 224.2,82.6 225.6,82.2 227.0,81.7 228.3,81.2 229.7,80.8 231.0,80.3 232.4,79.9 233.8,79.4 235.1,79.0 236.5,78.5 237.8,78.1 239.2,77.7 240.6,77.2 241.9,76.8 243.3,76.4 244.6,75.9 246.0,75.5 247.4,75.1 248.7,74.7 250.1,74.3 251.4,73.9 252.8,73.5 254.2,73.1 255.5,72.7 256.9,72.3 258.2,71.9 259.6,71.5 261.0,71.1 262.3,70.7 263.7,70.3 265.0,69.9 266.4,69.5 267.8,69.1 269.1,68.8 270.5,68.4 271.8,68.0 273.2,67.6 274.6,67.3 275.9,66.9 277.3,66.5 278.6,66.2 280.0,65.8 281.4,65.5 282.7,65.1 284.1,64.8 285.4,64.4 286.8,64.1 288.2,63.7 289.5,63.4 290.9,63.0 292.2,62.7 293.6,62.3 295.0,62.0 296.3,61.7 297.7,61.3 299.0,61.0 300.4,60.7 301.8,60.3 303.1,60.0 304.5,59.7 305.8,59.3 307.2,59.0 308.6,58.7 309.9,58.4 311.3,58.1 312.6,57.7 314.0,57.4 315.4,57.1 316.7,56.8 318.1,56.5 319.4,56.2 320.8,55.9 322.2,55.6 323.5,55.3 324.9,55.0 326.2,54.7 327.6,54.4 329.0,54.1 330.3,53.8 331.7,53.5 333.0,53.2 334.4,52.9 335.8,52.6 337.1,52.3 338.5,52.0 339.8,51.7 341.2,51.5 342.6,51.2 343.9,50.9 345.3,50.6 346.6,50.3 348.0,50.0 349.4,49.8 350.7,49.5 352.1,49.2 353.4,48.9 354.8,48.7 356.2,48.4 357.5,48.1 358.9,47.9 360.2,47.6 361.6,47.3 363.0,47.1 364.3,46.8 365.7,46.5 367.0,46.3 368.4,46.0 369.8,45.7 371.1,45.5 372.5,45.2 373.8,45.0 375.2,44.7 376.6,44.5 377.9,44.2 379.3,44.0 380.6,43.7 382.0,43.5\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"244.4\" y=\"46.5\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = lg x</text><line x1=\"142.0\" y1=\"188.8\" x2=\"142.0\" y2=\"120.9\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"46.0\" y1=\"120.9\" x2=\"142.0\" y2=\"120.9\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><circle cx=\"142.0\" cy=\"120.9\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg></span><p>Använd figuren för att bestämma \\(\\lg300\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(\\lg3\\) i figuren</p><p>\\(\\lg3\\approx0{,}48\\)</p></li><li><p class=\"facit-rubrik\">\\(300=3\\cdot100\\), så produktlagen ger \\(\\lg300=\\lg3+\\lg100\\)</p><div class=\"facit-matte\">\\[\\lg300\\approx0{,}48+2=2{,}48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lg300\\approx2{,}48\\)</p></div>",
+    "familj": "Tillämpa logaritmlagarna",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2.48,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv 300 som en produkt med en tiopotens. Vilken av faktorerna kan du läsa av i figuren?</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1318",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Sätt \\(a=\\lg2\\) och \\(b=\\lg3\\).</p><p>Skriv \\(\\lg12\\) med hjälp av \\(a\\) och \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(12=2\\cdot2\\cdot3\\), så \\(\\lg12=\\lg2+\\lg2+\\lg3\\)</p><div class=\"facit-matte\">\\[\\lg12=a+a+b=2a+b\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lg12=2a+b\\)</p></div>",
+    "familj": "Tillämpa logaritmlagarna",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2a+b",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela upp 12 i faktorer som bara är tvåor och treor.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1319",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Låt \\(a=\\lg2\\) och \\(b=\\lg3\\). Uttryck \\(\\lg1{,}5\\) i \\(a\\) och \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(1{,}5=\\frac{3}{2}\\), och kvotlagen ger \\(\\lg1{,}5=\\lg3-\\lg2\\)</p><div class=\"facit-matte\">\\[\\lg1{,}5=b-a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lg1{,}5=b-a\\)</p></div>",
+    "familj": "Tillämpa logaritmlagarna",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "b-a",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv 1,5 som ett bråk med heltal i täljare och nämnare.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1320",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ljudnivån i decibel ges av \\(L=10\\lg\\frac{I}{I_0}\\), där \\(I\\) är ljudets intensitet och \\(I_0\\) är en konstant.</p><p>Hur mycket ökar ljudnivån när intensiteten blir 100 gånger så stor?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten \\(100I\\) och produktlagen \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&L_{\\text{ny}}=10\\lg\\frac{100I}{I_0}=10\\left(\\lg100+\\lg\\frac{I}{I_0}\\right)\\\\&=10\\cdot2+10\\lg\\frac{I}{I_0}=20+L\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med 20 dB.</p></div>",
+    "familj": "Tillämpa logaritmlagarna",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "dB",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv \\(\\lg\\frac{100I}{I_0}\\) som en summa av två logaritmer.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1321",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För ljudnivån gäller \\(L=10\\lg\\frac{I}{I_0}\\) dB, där \\(I\\) är intensiteten.</p><p>Hur många gånger större måste intensiteten bli för att ljudnivån ska öka med 30 dB?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten blir \\(k\\) gånger så stor. Produktlagen \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&10\\lg\\frac{kI}{I_0}=10\\lg k+10\\lg\\frac{I}{I_0}\\\\&\\text{ökningen är }10\\lg k\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(10\\lg k=30\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\lg k=3\\\\&k=10^3=1000\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1000 gånger större.</p></div>",
+    "familj": "Tillämpa logaritmlagarna",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1000,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv ljudnivån för intensiteten \\(kI\\) med produktlagen. Vilken term är ökningen?</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1322",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>pH-värdet i en lösning är \\(\\text{pH}=-\\lg c\\), där \\(c\\) är koncentrationen av vätejoner i mol/dm³.</p><p>I lösning A är koncentrationen 1000 gånger så stor som i lösning B. Hur mycket lägre pH har lösning A?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Koncentrationen i A är \\(1000c\\), där \\(c\\) är koncentrationen i B. Produktlagen \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{pH}_A=-\\lg(1000c)=-(\\lg1000+\\lg c)\\\\&=-3-\\lg c=\\text{pH}_B-3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> pH är 3 lägre i lösning A.</p></div>",
+    "familj": "Tillämpa logaritmlagarna",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv \\(\\lg(1000c)\\) som en summa av två logaritmer.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1323",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett jordskalvs magnitud beräknas med \\(M=\\lg\\frac{A}{A_0}\\), där \\(A\\) är det största utslaget på en seismograf och \\(A_0\\) är ett jämförelseutslag.</p><p>Ett skalv har magnituden 4,6. Vid ett annat skalv blir utslaget 10 gånger så stort. Vilken magnitud har det skalvet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utslaget blir \\(10A\\). Produktlagen \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&M_{\\text{ny}}=\\lg\\frac{10A}{A_0}=\\lg10+\\lg\\frac{A}{A_0}\\\\&=1+4{,}6=5{,}6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnituden 5,6.</p></div>",
+    "familj": "Tillämpa logaritmlagarna",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5.6,
+    "tolerans": 0.001,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Utslaget blir tio gånger så stort. Vad är \\(\\lg10\\)?</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1324",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Det gäller att \\(\\lg2=a\\).</p><p>Skriv \\(\\lg5\\) med hjälp av \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(5=\\frac{10}{2}\\), och kvotlagen ger \\(\\lg5=\\lg10-\\lg2\\)</p><div class=\"facit-matte\">\\[\\lg5=1-a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lg5=1-a\\)</p></div>",
+    "familj": "Tillämpa logaritmlagarna",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "1-a",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Talet 5 är inte en produkt av tvåor. Vilken kvot med 2 i nämnaren blir 5?</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
+  },
+  {
+    "id": "2.1325",
+    "kap": 2,
+    "omr": "logaritmlagar",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Ljudnivån i decibel är \\(L=10\\lg\\frac{I}{I_0}\\), där \\(I\\) är intensiteten och \\(I_0\\) en konstant.</p><p>En högtalare ger ljudnivån 70 dB vid en viss plats. Två likadana högtalare ger dubbelt så stor intensitet där. Hur hög blir ljudnivån med två högtalare? Det gäller att \\(\\lg2\\approx0{,}30\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla intensiteten. Produktlagen \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&L_2=10\\lg\\frac{2I}{I_0}=10\\lg2+10\\lg\\frac{I}{I_0}\\\\&\\approx10\\cdot0{,}30+70=73\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 73 dB.</p></div>",
+    "familj": "Tillämpa logaritmlagarna",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 73,
+    "tolerans": 0.2,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "dB",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Intensiteten fördubblas. Skriv den nya ljudnivån som en summa där den ena termen är 70 dB.</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07"
   }
 ];

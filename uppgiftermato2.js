@@ -114323,5 +114323,383 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Utveckla kvadraten. Vilka termer kan slås ihop?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.790",
+    "kap": 3,
+    "omr": "kort_om_derivator",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tangentens lutning i en figur",
+    "t": "<p>Figuren visar grafen till \\(f(x)=x^2-4x+5\\) och tangenten i punkten P, där \\(x=3\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 260\" role=\"img\" aria-label=\"Grafen till f(x) = x² − 4x + 5, en parabel med lägsta punkten i (2, 1). En röd rät linje tangerar parabeln i punkten P = (3, 2).\" style=\"width:100%;max-width:330px\"><rect x=\"1\" y=\"1\" width=\"328\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"116.0\" y1=\"22.0\" x2=\"116.0\" y2=\"226.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"116.0\" y=\"216.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"164.0\" y1=\"22.0\" x2=\"164.0\" y2=\"226.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"164.0\" y=\"216.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"212.0\" y1=\"22.0\" x2=\"212.0\" y2=\"226.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"212.0\" y=\"216.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"260.0\" y1=\"22.0\" x2=\"260.0\" y2=\"226.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"260.0\" y=\"216.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"44.0\" y1=\"171.6\" x2=\"308.0\" y2=\"171.6\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"175.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"144.4\" x2=\"308.0\" y2=\"144.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"148.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"44.0\" y1=\"117.2\" x2=\"308.0\" y2=\"117.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"121.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3</text><line x1=\"44.0\" y1=\"90.0\" x2=\"308.0\" y2=\"90.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"94.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"44.0\" y1=\"62.8\" x2=\"308.0\" y2=\"62.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"66.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">5</text><line x1=\"44.0\" y1=\"35.6\" x2=\"308.0\" y2=\"35.6\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"39.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6</text><line x1=\"44.0\" y1=\"198.8\" x2=\"316.0\" y2=\"198.8\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"312.0\" y=\"190.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"68.0\" y1=\"230.0\" x2=\"68.0\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"76.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"68.2,63.3 68.9,64.9 69.7,66.5 70.4,68.2 71.1,69.8 71.9,71.4 72.6,73.0 73.3,74.6 74.1,76.1 74.8,77.7 75.5,79.2 76.3,80.7 77.0,82.2 77.7,83.7 78.5,85.2 79.2,86.7 79.9,88.2 80.7,89.6 81.4,91.1 82.1,92.5 82.9,93.9 83.6,95.3 84.3,96.7 85.1,98.0 85.8,99.4 86.5,100.8 87.3,102.1 88.0,103.4 88.7,104.7 89.5,106.0 90.2,107.3 90.9,108.6 91.7,109.8 92.4,111.1 93.1,112.3 93.9,113.5 94.6,114.7 95.3,115.9 96.1,117.1 96.8,118.3 97.5,119.4 98.3,120.6 99.0,121.7 99.7,122.8 100.5,123.9 101.2,125.0 101.9,126.1 102.7,127.2 103.4,128.2 104.1,129.3 104.9,130.3 105.6,131.3 106.3,132.3 107.1,133.3 107.8,134.3 108.5,135.3 109.3,136.2 110.0,137.2 110.7,138.1 111.5,139.0 112.2,139.9 112.9,140.8 113.7,141.7 114.4,142.6 115.1,143.4 115.9,144.2 116.6,145.1 117.3,145.9 118.1,146.7 118.8,147.5 119.5,148.3 120.3,149.0 121.0,149.8 121.7,150.5 122.5,151.2 123.2,151.9 123.9,152.6 124.7,153.3 125.4,154.0 126.1,154.7 126.9,155.3 127.6,156.0 128.3,156.6 129.1,157.2 129.8,157.8 130.5,158.4 131.3,159.0 132.0,159.5 132.7,160.1 133.5,160.6 134.2,161.1 134.9,161.6 135.7,162.1 136.4,162.6 137.1,163.1 137.9,163.5 138.6,164.0 139.3,164.4 140.1,164.8 140.8,165.2 141.5,165.6 142.3,166.0 143.0,166.4 143.7,166.8 144.5,167.1 145.2,167.4 145.9,167.7 146.7,168.1 147.4,168.3 148.1,168.6 148.9,168.9 149.6,169.2 150.3,169.4 151.1,169.6 151.8,169.8 152.5,170.0 153.3,170.2 154.0,170.4 154.7,170.6 155.5,170.7 156.2,170.9 156.9,171.0 157.7,171.1 158.4,171.2 159.1,171.3 159.9,171.4 160.6,171.5 161.3,171.5 162.1,171.6 162.8,171.6 163.5,171.6 164.3,171.6 165.0,171.6 165.7,171.6 166.5,171.5 167.2,171.5 167.9,171.4 168.7,171.3 169.4,171.3 170.1,171.2 170.9,171.0 171.6,170.9 172.3,170.8 173.1,170.6 173.8,170.5 174.5,170.3 175.3,170.1 176.0,169.9 176.7,169.7 177.5,169.5 178.2,169.2 178.9,169.0 179.7,168.7 180.4,168.4 181.1,168.1 181.9,167.8 182.6,167.5 183.3,167.2 184.1,166.8 184.8,166.5 185.5,166.1 186.3,165.7 187.0,165.4 187.7,165.0 188.5,164.5 189.2,164.1 189.9,163.7 190.7,163.2 191.4,162.7 192.1,162.3 192.9,161.8 193.6,161.3 194.3,160.7 195.1,160.2 195.8,159.7 196.5,159.1 197.3,158.5 198.0,158.0 198.7,157.4 199.5,156.7 200.2,156.1 200.9,155.5 201.7,154.9 202.4,154.2 203.1,153.5 203.9,152.8 204.6,152.1 205.3,151.4 206.1,150.7 206.8,150.0 207.5,149.2 208.3,148.5 209.0,147.7 209.7,146.9 210.5,146.1 211.2,145.3 211.9,144.5 212.7,143.6 213.4,142.8 214.1,141.9 214.9,141.1 215.6,140.2 216.3,139.3 217.1,138.4 217.8,137.4 218.5,136.5 219.3,135.5 220.0,134.6 220.7,133.6 221.5,132.6 222.2,131.6 222.9,130.6 223.7,129.6 224.4,128.5 225.1,127.5 225.9,126.4 226.6,125.3 227.3,124.2 228.1,123.1 228.8,122.0 229.5,120.9 230.3,119.8 231.0,118.6 231.7,117.4 232.5,116.3 233.2,115.1 233.9,113.9 234.7,112.6 235.4,111.4 236.1,110.2 236.9,108.9 237.6,107.6 238.3,106.4 239.1,105.1 239.8,103.8 240.5,102.5 241.3,101.1 242.0,99.8 242.7,98.4 243.5,97.0 244.2,95.7 244.9,94.3 245.7,92.9 246.4,91.4 247.1,90.0 247.9,88.6 248.6,87.1 249.3,85.6 250.1,84.2 250.8,82.7 251.5,81.1 252.3,79.6 253.0,78.1 253.7,76.5 254.5,75.0 255.2,73.4 255.9,71.8 256.7,70.2 257.4,68.6 258.1,67.0 258.9,65.4 259.6,63.7 260.3,62.0 261.1,60.4 261.8,58.7 262.5,57.0 263.3,55.3 264.0,53.5 264.7,51.8 265.5,50.1 266.2,48.3 266.9,46.5 267.7,44.7 268.4,42.9 269.1,41.1 269.9,39.3 270.6,37.4 271.3,35.6 272.1,33.7 272.8,31.9 273.5,30.0 274.3,28.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"143.0,222.6 143.7,221.8 144.5,220.9 145.2,220.1 145.9,219.3 146.7,218.4 147.4,217.6 148.1,216.8 148.9,216.0 149.6,215.1 150.3,214.3 151.1,213.5 151.8,212.6 152.5,211.8 153.3,211.0 154.0,210.1 154.7,209.3 155.5,208.5 156.2,207.6 156.9,206.8 157.7,206.0 158.4,205.1 159.1,204.3 159.9,203.5 160.6,202.7 161.3,201.8 162.1,201.0 162.8,200.2 163.5,199.3 164.3,198.5 165.0,197.7 165.7,196.8 166.5,196.0 167.2,195.2 167.9,194.3 168.7,193.5 169.4,192.7 170.1,191.8 170.9,191.0 171.6,190.2 172.3,189.4 173.1,188.5 173.8,187.7 174.5,186.9 175.3,186.0 176.0,185.2 176.7,184.4 177.5,183.5 178.2,182.7 178.9,181.9 179.7,181.0 180.4,180.2 181.1,179.4 181.9,178.6 182.6,177.7 183.3,176.9 184.1,176.1 184.8,175.2 185.5,174.4 186.3,173.6 187.0,172.7 187.7,171.9 188.5,171.1 189.2,170.2 189.9,169.4 190.7,168.6 191.4,167.7 192.1,166.9 192.9,166.1 193.6,165.3 194.3,164.4 195.1,163.6 195.8,162.8 196.5,161.9 197.3,161.1 198.0,160.3 198.7,159.4 199.5,158.6 200.2,157.8 200.9,156.9 201.7,156.1 202.4,155.3 203.1,154.4 203.9,153.6 204.6,152.8 205.3,152.0 206.1,151.1 206.8,150.3 207.5,149.5 208.3,148.6 209.0,147.8 209.7,147.0 210.5,146.1 211.2,145.3 211.9,144.5 212.7,143.6 213.4,142.8 214.1,142.0 214.9,141.2 215.6,140.3 216.3,139.5 217.1,138.7 217.8,137.8 218.5,137.0 219.3,136.2 220.0,135.3 220.7,134.5 221.5,133.7 222.2,132.8 222.9,132.0 223.7,131.2 224.4,130.3 225.1,129.5 225.9,128.7 226.6,127.9 227.3,127.0 228.1,126.2 228.8,125.4 229.5,124.5 230.3,123.7 231.0,122.9 231.7,122.0 232.5,121.2 233.2,120.4 233.9,119.5 234.7,118.7 235.4,117.9 236.1,117.0 236.9,116.2 237.6,115.4 238.3,114.6 239.1,113.7 239.8,112.9 240.5,112.1 241.3,111.2 242.0,110.4 242.7,109.6 243.5,108.7 244.2,107.9 244.9,107.1 245.7,106.2 246.4,105.4 247.1,104.6 247.9,103.8 248.6,102.9 249.3,102.1 250.1,101.3 250.8,100.4 251.5,99.6 252.3,98.8 253.0,97.9 253.7,97.1 254.5,96.3 255.2,95.4 255.9,94.6 256.7,93.8 257.4,92.9 258.1,92.1 258.9,91.3 259.6,90.5 260.3,89.6 261.1,88.8 261.8,88.0 262.5,87.1 263.3,86.3 264.0,85.5 264.7,84.6 265.5,83.8 266.2,83.0 266.9,82.1 267.7,81.3 268.4,80.5 269.1,79.6 269.9,78.8 270.6,78.0 271.3,77.2 272.1,76.3 272.8,75.5 273.5,74.7 274.3,73.8 275.0,73.0 275.7,72.2 276.5,71.3 277.2,70.5 277.9,69.7 278.7,68.8 279.4,68.0 280.1,67.2 280.9,66.4 281.6,65.5 282.3,64.7 283.1,63.9 283.8,63.0 284.5,62.2 285.3,61.4 286.0,60.5 286.7,59.7 287.5,58.9 288.2,58.0 288.9,57.2 289.7,56.4 290.4,55.5 291.1,54.7 291.9,53.9 292.6,53.1 293.3,52.2 294.1,51.4 294.8,50.6 295.5,49.7 296.3,48.9 297.0,48.1 297.7,47.2\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"212.0\" cy=\"144.4\" r=\"4.5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"222.0\" y=\"162.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">P</text><text x=\"119.0\" y=\"108.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">y = f(x)</text></svg></span><p>Bestäm tangentens lutning.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning i punkten är derivatans värde: \\(k=f'(3)\\)</p><p>Derivera först och sätt sedan in \\(x=3\\).</p></li><li><p class=\"facit-rubrik\">Deriveringsregeln för potenser: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=2x-4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><div class=\"facit-matte\">\\[f'(3)=2\\cdot3-4=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i figuren</p><p>Från P går tangenten 1 steg åt höger och 2 steg uppåt, alltså lutningen 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är 2.</p></div>",
+    "familj": "Grundläggande deriveringsregler",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Tangentens lutning är derivatans värde i punkten.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.791",
+    "kap": 3,
+    "omr": "kort_om_derivator",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "temperaturen i en ugn",
+    "t": "<p>Gustav sätter på en ugn. Temperaturen \\(t\\) minuter senare är</p><p>\\[T(t)=20+15t-0{,}5t^2\\]</p><p>grader Celsius. Hur snabbt stiger temperaturen efter 4 minuter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hur snabbt temperaturen stiger är derivatan \\(T'(t)\\)</p><p>Enheten blir grader per minut.</p></li><li><p class=\"facit-rubrik\">Deriveringsregeln för potenser: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[T'(t)=15-0{,}5\\cdot2t=15-t\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=4\\)</p><div class=\"facit-matte\">\\[T'(4)=15-4=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen stiger med 11 °C/min.</p></div>",
+    "familj": "Grundläggande deriveringsregler",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 11,
+    "tolerans": 1e-09,
+    "svarEnhet": "°C/min",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Derivera \\(T(t)\\) och sätt in \\(t=4\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.792",
+    "kap": 3,
+    "omr": "kort_om_derivator",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilka funktioner har derivatan 6x²",
+    "t": "<p>Vilka av funktionerna har derivatan \\(f'(x)=6x^2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln för potenser: \\(D(x^n)=nx^{n-1}\\)</p><p>Derivera varje funktion och jämför med \\(6x^2\\).</p></li><li><p class=\"facit-rubrik\">Derivera alternativen</p><div class=\"facit-matte\">\\[D(2x^3)=6x^2\\]</div><div class=\"facit-matte\">\\[D(2x^3+5)=6x^2+0=6x^2\\]</div><div class=\"facit-matte\">\\[D(6x^3)=18x^2,\\qquad D(12x)=12\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Två funktioner har derivatan \\(6x^2\\). De skiljer sig bara med en konstant, och en konstant har derivatan 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2x^3\\) och \\(f(x)=2x^3+5\\) har derivatan \\(6x^2\\).</p></div>",
+    "familj": "Grundläggande deriveringsregler",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(f(x)=2x^3\\)",
+        "ratt": true,
+        "kommentar": "\\(D(2x^3)=2\\cdot3x^2=6x^2\\)."
+      },
+      {
+        "txt": "\\(f(x)=2x^3+5\\)",
+        "ratt": true,
+        "kommentar": "Konstanten 5 har derivatan 0, så derivatan blir \\(6x^2\\)."
+      },
+      {
+        "txt": "\\(f(x)=6x^3\\)",
+        "ratt": false,
+        "kommentar": "\\(D(6x^3)=18x^2\\). Exponenten 3 multipliceras också med."
+      },
+      {
+        "txt": "\\(f(x)=12x\\)",
+        "ratt": false,
+        "kommentar": "\\(12x\\) är derivatan av \\(6x^2\\), inte en funktion med derivatan \\(6x^2\\). \\(D(12x)=12\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Derivera varje alternativ. Vad händer med en konstant?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.793",
+    "kap": 3,
+    "omr": "kort_om_derivator",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bakteriekultur som växer",
+    "t": "<p>Antalet bakterier i en odling är</p><p>\\[N(t)=500e^{0{,}2t}\\]</p><p>där \\(t\\) är tiden i timmar. Hur snabbt ökar antalet bakterier vid starten, när \\(t=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningstakten är derivatan \\(N'(t)\\)</p><p>Enheten blir bakterier per timme.</p></li><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(e^{kx})=ke^{kx}\\)</p><div class=\"facit-matte\">\\[N'(t)=500\\cdot0{,}2e^{0{,}2t}=100e^{0{,}2t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[N'(0)=100e^{0}=100\\cdot1=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet ökar med 100 bakterier/h vid starten.</p></div>",
+    "familj": "Grundläggande deriveringsregler",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 100,
+    "tolerans": 1e-09,
+    "svarEnhet": "bakterier/h",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad blir derivatan av \\(e^{0{,}2t}\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.794",
+    "kap": 3,
+    "omr": "kort_om_derivator",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "farten för en gunga",
+    "t": "<p>En gunga svänger fram och tillbaka. Gungans läge i sidled är</p><p>\\[x(t)=0{,}3\\sin2t\\]</p><p>meter, där \\(t\\) är tiden i sekunder. Vilken hastighet har gungan när \\(t=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är derivatan av läget: \\(v(t)=x'(t)\\)</p><p>Läget är i meter och tiden i sekunder, så hastigheten blir i m/s.</p></li><li><p class=\"facit-rubrik\">Derivatan av sinus: \\(D(\\sin kx)=k\\cos kx\\)</p><div class=\"facit-matte\">\\[x'(t)=0{,}3\\cdot2\\cos2t=0{,}6\\cos2t\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[x'(0)=0{,}6\\cos0=0{,}6\\cdot1=0{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är 0,6 m/s när \\(t=0\\).</p></div>",
+    "familj": "Grundläggande deriveringsregler",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.6,
+    "tolerans": 1e-09,
+    "svarEnhet": "m/s",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Derivera \\(\\sin2t\\). Glöm inte den inre derivatan.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.795",
+    "kap": 3,
+    "omr": "kort_om_derivator",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tangenten till y = √x",
+    "t": "<p>Figuren visar grafen till \\(y=\\sqrt x\\) och tangenten i punkten \\((4,\\ 2)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Grafen till y = √x för x från 0 till 9 och en röd rät linje som tangerar kurvan i punkten (4, 2).\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"132.2\" y1=\"22.0\" x2=\"132.2\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"132.2\" y=\"189.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"191.0\" y1=\"22.0\" x2=\"191.0\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"191.0\" y=\"189.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"249.8\" y1=\"22.0\" x2=\"249.8\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"249.8\" y=\"189.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"308.6\" y1=\"22.0\" x2=\"308.6\" y2=\"196.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"308.6\" y=\"189.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">8</text><line x1=\"44.0\" y1=\"129.7\" x2=\"338.0\" y2=\"129.7\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"67.4\" y=\"133.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"44.0\" y1=\"88.3\" x2=\"338.0\" y2=\"88.3\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"67.4\" y=\"92.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"44.0\" y1=\"46.9\" x2=\"338.0\" y2=\"46.9\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"67.4\" y=\"50.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3</text><line x1=\"44.0\" y1=\"171.1\" x2=\"346.0\" y2=\"171.1\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"342.0\" y=\"163.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x</text><line x1=\"73.4\" y1=\"200.0\" x2=\"73.4\" y2=\"14.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"81.4\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">y</text><polyline points=\"73.4,171.1 74.2,164.2 75.0,161.4 75.8,159.2 76.7,157.3 77.5,155.7 78.3,154.2 79.1,152.9 79.9,151.6 80.8,150.4 81.6,149.3 82.4,148.2 83.2,147.2 84.0,146.2 84.8,145.3 85.7,144.4 86.5,143.5 87.3,142.7 88.1,141.8 88.9,141.0 89.7,140.3 90.5,139.5 91.4,138.8 92.2,138.0 93.0,137.3 93.8,136.6 94.6,135.9 95.4,135.3 96.3,134.6 97.1,134.0 97.9,133.3 98.7,132.7 99.5,132.1 100.3,131.5 101.2,130.9 102.0,130.3 102.8,129.7 103.6,129.1 104.4,128.6 105.2,128.0 106.1,127.5 106.9,126.9 107.7,126.4 108.5,125.9 109.3,125.3 110.2,124.8 111.0,124.3 111.8,123.8 112.6,123.3 113.4,122.8 114.2,122.3 115.0,121.8 115.9,121.4 116.7,120.9 117.5,120.4 118.3,119.9 119.1,119.5 120.0,119.0 120.8,118.6 121.6,118.1 122.4,117.7 123.2,117.2 124.0,116.8 124.9,116.3 125.7,115.9 126.5,115.5 127.3,115.0 128.1,114.6 128.9,114.2 129.8,113.8 130.6,113.4 131.4,113.0 132.2,112.6 133.0,112.1 133.8,111.7 134.7,111.3 135.5,110.9 136.3,110.6 137.1,110.2 137.9,109.8 138.7,109.4 139.6,109.0 140.4,108.6 141.2,108.2 142.0,107.9 142.8,107.5 143.6,107.1 144.4,106.7 145.3,106.4 146.1,106.0 146.9,105.6 147.7,105.3 148.5,104.9 149.3,104.6 150.2,104.2 151.0,103.8 151.8,103.5 152.6,103.1 153.4,102.8 154.2,102.4 155.1,102.1 155.9,101.8 156.7,101.4 157.5,101.1 158.3,100.7 159.2,100.4 160.0,100.1 160.8,99.7 161.6,99.4 162.4,99.1 163.2,98.7 164.1,98.4 164.9,98.1 165.7,97.7 166.5,97.4 167.3,97.1 168.1,96.8 168.9,96.5 169.8,96.1 170.6,95.8 171.4,95.5 172.2,95.2 173.0,94.9 173.9,94.6 174.7,94.3 175.5,93.9 176.3,93.6 177.1,93.3 177.9,93.0 178.8,92.7 179.6,92.4 180.4,92.1 181.2,91.8 182.0,91.5 182.8,91.2 183.7,90.9 184.5,90.6 185.3,90.3 186.1,90.0 186.9,89.7 187.7,89.4 188.6,89.2 189.4,88.9 190.2,88.6 191.0,88.3 191.8,88.0 192.6,87.7 193.4,87.4 194.3,87.1 195.1,86.9 195.9,86.6 196.7,86.3 197.5,86.0 198.3,85.7 199.2,85.5 200.0,85.2 200.8,84.9 201.6,84.6 202.4,84.4 203.3,84.1 204.1,83.8 204.9,83.5 205.7,83.3 206.5,83.0 207.3,82.7 208.2,82.4 209.0,82.2 209.8,81.9 210.6,81.6 211.4,81.4 212.2,81.1 213.0,80.9 213.9,80.6 214.7,80.3 215.5,80.1 216.3,79.8 217.1,79.5 217.9,79.3 218.8,79.0 219.6,78.8 220.4,78.5 221.2,78.2 222.0,78.0 222.8,77.7 223.7,77.5 224.5,77.2 225.3,77.0 226.1,76.7 226.9,76.5 227.8,76.2 228.6,76.0 229.4,75.7 230.2,75.5 231.0,75.2 231.8,75.0 232.7,74.7 233.5,74.5 234.3,74.2 235.1,74.0 235.9,73.7 236.7,73.5 237.6,73.3 238.4,73.0 239.2,72.8 240.0,72.5 240.8,72.3 241.6,72.0 242.5,71.8 243.3,71.6 244.1,71.3 244.9,71.1 245.7,70.8 246.5,70.6 247.3,70.4 248.2,70.1 249.0,69.9 249.8,69.7 250.6,69.4 251.4,69.2 252.2,69.0 253.1,68.7 253.9,68.5 254.7,68.3 255.5,68.0 256.3,67.8 257.1,67.6 258.0,67.3 258.8,67.1 259.6,66.9 260.4,66.7 261.2,66.4 262.1,66.2 262.9,66.0 263.7,65.7 264.5,65.5 265.3,65.3 266.1,65.1 266.9,64.8 267.8,64.6 268.6,64.4 269.4,64.2 270.2,64.0 271.0,63.7 271.9,63.5 272.7,63.3 273.5,63.1 274.3,62.8 275.1,62.6 275.9,62.4 276.8,62.2 277.6,62.0 278.4,61.8 279.2,61.5 280.0,61.3 280.8,61.1 281.6,60.9 282.5,60.7 283.3,60.5 284.1,60.2 284.9,60.0 285.7,59.8 286.5,59.6 287.4,59.4 288.2,59.2 289.0,59.0 289.8,58.7 290.6,58.5 291.4,58.3 292.3,58.1 293.1,57.9 293.9,57.7 294.7,57.5 295.5,57.3 296.4,57.1 297.2,56.8 298.0,56.6 298.8,56.4 299.6,56.2 300.4,56.0 301.2,55.8 302.1,55.6 302.9,55.4 303.7,55.2 304.5,55.0 305.3,54.8 306.1,54.6 307.0,54.4 307.8,54.2 308.6,54.0 309.4,53.8 310.2,53.6 311.1,53.4 311.9,53.2 312.7,53.0 313.5,52.8 314.3,52.5 315.1,52.3 315.9,52.1 316.8,51.9 317.6,51.7 318.4,51.5 319.2,51.3 320.0,51.2 320.9,51.0 321.7,50.8 322.5,50.6 323.3,50.4 324.1,50.2 324.9,50.0 325.8,49.8 326.6,49.6 327.4,49.4 328.2,49.2 329.0,49.0 329.8,48.8 330.6,48.6 331.5,48.4 332.3,48.2 333.1,48.0 333.9,47.8 334.7,47.6 335.5,47.4 336.4,47.2 337.2,47.0 338.0,46.9\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"73.4,129.7 74.2,129.4 75.0,129.1 75.8,128.9 76.7,128.6 77.5,128.3 78.3,128.0 79.1,127.7 79.9,127.4 80.8,127.1 81.6,126.8 82.4,126.5 83.2,126.3 84.0,126.0 84.8,125.7 85.7,125.4 86.5,125.1 87.3,124.8 88.1,124.5 88.9,124.2 89.7,124.0 90.5,123.7 91.4,123.4 92.2,123.1 93.0,122.8 93.8,122.5 94.6,122.2 95.4,121.9 96.3,121.7 97.1,121.4 97.9,121.1 98.7,120.8 99.5,120.5 100.3,120.2 101.2,119.9 102.0,119.6 102.8,119.4 103.6,119.1 104.4,118.8 105.2,118.5 106.1,118.2 106.9,117.9 107.7,117.6 108.5,117.3 109.3,117.1 110.2,116.8 111.0,116.5 111.8,116.2 112.6,115.9 113.4,115.6 114.2,115.3 115.0,115.0 115.9,114.8 116.7,114.5 117.5,114.2 118.3,113.9 119.1,113.6 120.0,113.3 120.8,113.0 121.6,112.7 122.4,112.5 123.2,112.2 124.0,111.9 124.9,111.6 125.7,111.3 126.5,111.0 127.3,110.7 128.1,110.4 128.9,110.2 129.8,109.9 130.6,109.6 131.4,109.3 132.2,109.0 133.0,108.7 133.8,108.4 134.7,108.1 135.5,107.8 136.3,107.6 137.1,107.3 137.9,107.0 138.7,106.7 139.6,106.4 140.4,106.1 141.2,105.8 142.0,105.5 142.8,105.3 143.6,105.0 144.4,104.7 145.3,104.4 146.1,104.1 146.9,103.8 147.7,103.5 148.5,103.2 149.3,103.0 150.2,102.7 151.0,102.4 151.8,102.1 152.6,101.8 153.4,101.5 154.2,101.2 155.1,100.9 155.9,100.7 156.7,100.4 157.5,100.1 158.3,99.8 159.2,99.5 160.0,99.2 160.8,98.9 161.6,98.6 162.4,98.4 163.2,98.1 164.1,97.8 164.9,97.5 165.7,97.2 166.5,96.9 167.3,96.6 168.1,96.3 168.9,96.1 169.8,95.8 170.6,95.5 171.4,95.2 172.2,94.9 173.0,94.6 173.9,94.3 174.7,94.0 175.5,93.8 176.3,93.5 177.1,93.2 177.9,92.9 178.8,92.6 179.6,92.3 180.4,92.0 181.2,91.7 182.0,91.5 182.8,91.2 183.7,90.9 184.5,90.6 185.3,90.3 186.1,90.0 186.9,89.7 187.7,89.4 188.6,89.1 189.4,88.9 190.2,88.6 191.0,88.3 191.8,88.0 192.6,87.7 193.4,87.4 194.3,87.1 195.1,86.8 195.9,86.6 196.7,86.3 197.5,86.0 198.3,85.7 199.2,85.4 200.0,85.1 200.8,84.8 201.6,84.5 202.4,84.3 203.3,84.0 204.1,83.7 204.9,83.4 205.7,83.1 206.5,82.8 207.3,82.5 208.2,82.2 209.0,82.0 209.8,81.7 210.6,81.4 211.4,81.1 212.2,80.8 213.0,80.5 213.9,80.2 214.7,79.9 215.5,79.7 216.3,79.4 217.1,79.1 217.9,78.8 218.8,78.5 219.6,78.2 220.4,77.9 221.2,77.6 222.0,77.4 222.8,77.1 223.7,76.8 224.5,76.5 225.3,76.2 226.1,75.9 226.9,75.6 227.8,75.3 228.6,75.1 229.4,74.8 230.2,74.5 231.0,74.2 231.8,73.9 232.7,73.6 233.5,73.3 234.3,73.0 235.1,72.8 235.9,72.5 236.7,72.2 237.6,71.9 238.4,71.6 239.2,71.3 240.0,71.0 240.8,70.7 241.6,70.4 242.5,70.2 243.3,69.9 244.1,69.6 244.9,69.3 245.7,69.0 246.5,68.7 247.3,68.4 248.2,68.1 249.0,67.9 249.8,67.6 250.6,67.3 251.4,67.0 252.2,66.7 253.1,66.4 253.9,66.1 254.7,65.8 255.5,65.6 256.3,65.3 257.1,65.0 258.0,64.7 258.8,64.4 259.6,64.1 260.4,63.8 261.2,63.5 262.1,63.3 262.9,63.0 263.7,62.7 264.5,62.4 265.3,62.1 266.1,61.8 266.9,61.5 267.8,61.2 268.6,61.0 269.4,60.7 270.2,60.4 271.0,60.1 271.9,59.8 272.7,59.5 273.5,59.2 274.3,58.9 275.1,58.7 275.9,58.4 276.8,58.1 277.6,57.8 278.4,57.5 279.2,57.2 280.0,56.9 280.8,56.6 281.6,56.4 282.5,56.1 283.3,55.8 284.1,55.5 284.9,55.2 285.7,54.9 286.5,54.6 287.4,54.3 288.2,54.0 289.0,53.8 289.8,53.5 290.6,53.2 291.4,52.9 292.3,52.6 293.1,52.3 293.9,52.0 294.7,51.7 295.5,51.5 296.4,51.2 297.2,50.9 298.0,50.6 298.8,50.3 299.6,50.0 300.4,49.7 301.2,49.4 302.1,49.2 302.9,48.9 303.7,48.6 304.5,48.3 305.3,48.0 306.1,47.7 307.0,47.4 307.8,47.1 308.6,46.9 309.4,46.6 310.2,46.3 311.1,46.0 311.9,45.7 312.7,45.4 313.5,45.1 314.3,44.8 315.1,44.6 315.9,44.3 316.8,44.0 317.6,43.7 318.4,43.4 319.2,43.1 320.0,42.8 320.9,42.5 321.7,42.3 322.5,42.0 323.3,41.7 324.1,41.4 324.9,41.1 325.8,40.8 326.6,40.5 327.4,40.2 328.2,40.0 329.0,39.7 329.8,39.4 330.6,39.1 331.5,38.8 332.3,38.5 333.1,38.2 333.9,37.9 334.7,37.7 335.5,37.4 336.4,37.1 337.2,36.8 338.0,36.5\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"191.0\" cy=\"88.3\" r=\"4.5\" fill=\"#172b3a\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"195.0\" y=\"108.3\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">(4, 2)</text><text x=\"253.8\" y=\"109.9\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">y = √x</text></svg></span><p>Bestäm tangentens ekvation på formen \\(y=kx+m\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv roten som en potens</p><div class=\"facit-matte\">\\[y=\\sqrt x=x^{1/2}\\]</div></li><li><p class=\"facit-rubrik\">Deriveringsregeln för potenser: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[y'=\\frac12x^{-1/2}=\\frac{1}{2\\sqrt x}\\]</div></li><li><p class=\"facit-rubrik\">Tangentens ekvation: \\(y=kx+m\\) med \\(k=f'(a)\\)</p><div class=\"facit-matte\">\\[k=\\frac{1}{2\\sqrt4}=\\frac14=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Sätt in punkten \\((4,\\ 2)\\) och lös ut \\(m\\)</p><div class=\"facit-matte\">\\[2=0{,}25\\cdot4+m\\]</div><div class=\"facit-matte\">\\[m=2-1=1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i figuren</p><p>Tangenten skär y-axeln i \\(y=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangenten är \\(y=0{,}25x+1\\).</p></div>",
+    "familj": "Grundläggande deriveringsregler",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      0.25,
+      1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "k",
+      "m"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Bestäm först lutningen \\(k\\) med derivatan i \\(x=4\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.796",
+    "kap": 3,
+    "omr": "kort_om_derivator",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "skriv om kvoten innan du deriverar",
+    "t": "<p>Derivera</p><p>\\[f(x)=\\frac{x^2+3}{x}.\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp kvoten i två termer</p><div class=\"facit-matte\">\\[f(x)=\\frac{x^2}{x}+\\frac3x=x+3x^{-1}\\]</div></li><li><p class=\"facit-rubrik\">Deriveringsregeln för potenser: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=1+3\\cdot(-1)x^{-2}=1-3x^{-2}\\]</div></li><li><p class=\"facit-rubrik\">Skriv med bråk</p><div class=\"facit-matte\">\\[f'(x)=1-\\frac{3}{x^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=1-\\dfrac{3}{x^2}\\).</p></div>",
+    "familj": "Grundläggande deriveringsregler",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "1-3/x^2",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Dela upp bråket i två termer och skriv \\(\\frac3x\\) som en potens.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.797",
+    "kap": 3,
+    "omr": "kort_om_derivator",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "där kurvan har lutningen 12",
+    "t": "<p>I vilka punkter har kurvan \\(y=x^3\\) lutningen 12? Ange x-koordinaterna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kurvans lutning är derivatans värde</p><div class=\"facit-matte\">\\[y'=3x^2\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med 12</p><div class=\"facit-matte\">\\[3x^2=12\\]</div><div class=\"facit-matte\">\\[x^2=4\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt4=\\pm2\\]</div><p>Både \\(x=2\\) och \\(x=-2\\) ger \\(3x^2=12\\), eftersom \\(x^2\\) är positivt i båda fallen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kurvan har lutningen 12 där \\(x=2\\) och \\(x=-2\\).</p></div>",
+    "familj": "Grundläggande deriveringsregler",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      2,
+      -2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv en ekvation där derivatan är 12.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.798",
+    "kap": 3,
+    "omr": "kort_om_derivator",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "den glömda inre derivatan",
+    "t": "<p>Sara deriverar \\(f(x)=3e^{2x}\\) och får \\(f'(x)=3e^{2x}\\).</p><p>Vad har hon gjort fel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(e^{kx})=ke^{kx}\\)</p><p>Här är \\(k=2\\).</p></li><li><p class=\"facit-rubrik\">Derivera rätt</p><div class=\"facit-matte\">\\[f'(x)=3\\cdot2e^{2x}=6e^{2x}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med Saras svar</p><p>Sara har skrivit av funktionen. Hon har glömt faktorn 2 från exponenten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sara har glömt faktorn 2. Rätt derivata är \\(6e^{2x}\\).</p></div>",
+    "familj": "Grundläggande deriveringsregler",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Hon har glömt att multiplicera med 2 från exponenten.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Hon har glömt att multiplicera med 2 från exponenten.",
+        "ratt": true,
+        "kommentar": "\\(D(e^{2x})=2e^{2x}\\), så \\(f'(x)=3\\cdot2e^{2x}=6e^{2x}\\)."
+      },
+      {
+        "txt": "Hon ska ha minskat exponenten med 1.",
+        "ratt": false,
+        "kommentar": "Regeln \\(D(x^n)=nx^{n-1}\\) gäller potenser av \\(x\\), inte exponentialfunktioner."
+      },
+      {
+        "txt": "Konstanten 3 ska försvinna vid deriveringen.",
+        "ratt": false,
+        "kommentar": "En faktor står kvar. Det är en ensam konstant term som får derivatan 0."
+      },
+      {
+        "txt": "Inget, svaret är rätt.",
+        "ratt": false,
+        "kommentar": "Det gäller bara för \\(e^x\\). Med \\(e^{2x}\\) tillkommer faktorn 2."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad är derivatan av \\(e^{kx}\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.799",
+    "kap": 3,
+    "omr": "kort_om_derivator",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "derivatan av 4 cos x",
+    "t": "<p>Funktionen är \\(f(x)=4\\cos x\\).</p><p>Bestäm \\(f'\\left(\\frac\\pi2\\right)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av cosinus: \\(D(\\cos x)=-\\sin x\\)</p><div class=\"facit-matte\">\\[f'(x)=4\\cdot(-\\sin x)=-4\\sin x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=\\frac\\pi2\\)</p><div class=\"facit-matte\">\\[f'\\left(\\frac\\pi2\\right)=-4\\sin\\frac\\pi2=-4\\cdot1=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'\\left(\\frac\\pi2\\right)=-4\\).</p></div>",
+    "familj": "Grundläggande deriveringsregler",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": -4,
+    "tolerans": 1e-09,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad är derivatan av \\(\\cos x\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

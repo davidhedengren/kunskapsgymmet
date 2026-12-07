@@ -72932,5 +72932,689 @@ window.BANK2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Flödet ändras fast fältet är konstant. Varför?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.631",
+    "kap": 3,
+    "omr": "kast_elfalt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "rörelseenergin för en aluminiumjon",
+    "t": "<p>En aluminiumjon har laddningen \\(+3e\\). Den startar från stillastående och accelereras mellan två plattor med spänningen 800 V.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"En aluminiumjon med laddningen plus tre e accelereras från stillastående mellan två plattor med spänningen 800 volt.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"100.0\" y1=\"45.0\" x2=\"100.0\" y2=\"165.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"45.0\" x2=\"280.0\" y2=\"98.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"112.0\" x2=\"280.0\" y2=\"165.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"35.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"280.0\" y=\"35.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><circle cx=\"118\" cy=\"105\" r=\"9\" fill=\"#c8372d\"/><text x=\"118.0\" y=\"109.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#ffffff\" font-weight=\"bold\"></text><line x1=\"131.0\" y1=\"105.0\" x2=\"350.0\" y2=\"105.0\" stroke=\"#c8372d\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M340.8 108.9 L350.0 105.0 L340.8 101.1\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><text x=\"124.0\" y=\"138.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">Al³⁺</text><text x=\"190.0\" y=\"186.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">U = 800 V</text></svg></span><p>Hur stor rörelseenergi får jonen, uttryckt i elektronvolt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(Q=+3e\\), \\(U=800\\) V, startfart 0. Sökt: rörelseenergin \\(E_k\\) i eV.</p></li><li><p class=\"facit-rubrik\">Fältets arbete blir rörelseenergi: \\(E_k=QU\\)</p><p>En laddning \\(e\\) som går igenom 1 V får 1 eV. Laddningen \\(3e\\) får därför 3 eV per volt.</p><div class=\"facit-matte\">\\[E_k=3e\\cdot800\\ \\text{V}=2\\,400\\ \\text{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jonen får rörelseenergin 2 400 eV (2,4 keV).</p></div>",
+    "familj": "Laddningar som accelereras och böjs av i elektriska fält",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2400,
+    "tolerans": 0,
+    "svarEnhet": "eV",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många elektronvolt får laddningen e för varje volt? Jonen har tre sådana laddningar.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.632",
+    "kap": 3,
+    "omr": "kast_elfalt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "protonens acceleration mellan plattor",
+    "t": "<p>Två horisontella plattor är 2,0 cm från varandra och har spänningen 200 V. En proton befinner sig mellan plattorna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 195\" role=\"img\" aria-label=\"En proton mellan två horisontella plattor som är 2,0 centimeter från varandra och har spänningen 200 volt. Protonen accelereras nedåt mot den negativa plattan.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"193\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"90.0\" y1=\"50.0\" x2=\"330.0\" y2=\"50.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"150.0\" x2=\"330.0\" y2=\"150.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"342.0\" y=\"56.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"342.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"70.0\" y1=\"50.0\" x2=\"70.0\" y2=\"150.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"64.0\" y1=\"50.0\" x2=\"76.0\" y2=\"50.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"64.0\" y1=\"150.0\" x2=\"76.0\" y2=\"150.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">2,0 cm</text><circle cx=\"210\" cy=\"72\" r=\"12\" fill=\"#c8372d\"/><text x=\"210.0\" y=\"76.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#ffffff\" font-weight=\"bold\">+</text><line x1=\"210.0\" y1=\"86.0\" x2=\"210.0\" y2=\"132.0\" stroke=\"#c8372d\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M206.1 122.8 L210.0 132.0 L213.9 122.8\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"222.0\" y=\"116.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">a = ?</text><text x=\"210.0\" y=\"182.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">U = 200 V</text></svg></span><p>Hur stor acceleration får protonen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(U=200\\) V, \\(d=0{,}020\\) m. Protonens laddning \\(e=1{,}602\\cdot10^{-19}\\) C och massa \\(m=1{,}673\\cdot10^{-27}\\) kg. Sökt: accelerationen \\(a\\).</p></li><li><p class=\"facit-rubrik\">Homogent fält: \\(E=\\dfrac Ud\\)</p><div class=\"facit-matte\">\\[E=\\frac{200\\ \\text{V}}{0{,}020\\ \\text{m}}=1{,}0\\cdot10^4\\ \\text{V/m}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag med den elektriska kraften: \\(eE=ma\\)</p><p>Tyngdkraften är försumbar jämfört med den elektriska kraften.</p><div class=\"facit-matte\">\\[a=\\frac{eE}{m}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in protonens laddning och massa</p><div class=\"facit-matte\">\\[a=\\frac{1{,}602\\cdot10^{-19}\\cdot1{,}0\\cdot10^4}{1{,}673\\cdot10^{-27}}\\ \\text{m/s}^2\\]</div><div class=\"facit-matte\">\\[a\\approx9{,}6\\cdot10^{11}\\ \\text{m/s}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protonen får accelerationen ungefär \\(9{,}6\\cdot10^{11}\\) m/s².</p></div>",
+    "familj": "Laddningar som accelereras och böjs av i elektriska fält",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 957561267184.698,
+    "tolerans": 100000000.0,
+    "svarEnhet": "m/s²",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Bestäm först fältstyrkan mellan plattorna. Vilken kraft verkar då på protonen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.633",
+    "kap": 3,
+    "omr": "kast_elfalt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "spänningen som stoppar en elektron",
+    "t": "<p>En elektron kommer in genom ett litet hål i en positiv platta med farten \\(5{,}0\\cdot10^6\\) m/s. Den rör sig rakt mot en negativ platta och bromsas av fältet mellan plattorna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 205\" role=\"img\" aria-label=\"En elektron med farten 5,0 gånger tio upphöjt till sex meter per sekund kommer in genom ett hål i den positiva plattan och rör sig mot den negativa plattan.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"203\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"180.0\" y1=\"45.0\" x2=\"180.0\" y2=\"98.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"112.0\" x2=\"180.0\" y2=\"165.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"45.0\" x2=\"350.0\" y2=\"165.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"35.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"350.0\" y=\"35.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><circle cx=\"90\" cy=\"105\" r=\"8\" fill=\"#2f6fca\"/><text x=\"90.0\" y=\"109.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#ffffff\" font-weight=\"bold\"></text><line x1=\"102.0\" y1=\"105.0\" x2=\"220.0\" y2=\"105.0\" stroke=\"#2f6fca\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M210.8 108.9 L220.0 105.0 L210.8 101.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"30.0\" y=\"80.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">v = 5,0 · 10⁶ m/s</text><text x=\"265.0\" y=\"190.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">U = ?</text></svg></span><p>Hur stor måste spänningen mellan plattorna minst vara för att elektronen ska stanna innan den når den negativa plattan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(v=5{,}0\\cdot10^6\\) m/s, slutfart 0. Elektronens laddning \\(e=1{,}602\\cdot10^{-19}\\) C och massa \\(m=9{,}109\\cdot10^{-31}\\) kg. Sökt: spänningen \\(U\\).</p></li><li><p class=\"facit-rubrik\">Hela rörelseenergin ska tas upp av fältet: \\(eU=\\dfrac{mv^2}{2}\\)</p><p>Elektronen stannar precis vid den negativa plattan när fältets arbete är lika stort som rörelseenergin.</p><div class=\"facit-matte\">\\[U=\\frac{mv^2}{2e}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in elektronens massa, laddning och fart</p><div class=\"facit-matte\">\\[U=\\frac{9{,}109\\cdot10^{-31}\\cdot(5{,}0\\cdot10^6)^2}{2\\cdot1{,}602\\cdot10^{-19}}\\ \\text{V}\\]</div><div class=\"facit-matte\">\\[U\\approx71\\ \\text{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningen måste vara minst ungefär 71 V.</p></div>",
+    "familj": "Laddningar som accelereras och böjs av i elektriska fält",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 71.07521847690387,
+    "tolerans": 0.01,
+    "svarEnhet": "V",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor rörelseenergi har elektronen? Hur stort arbete gör fältet på elektronen mellan plattorna?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.634",
+    "kap": 3,
+    "omr": "kast_elfalt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "farten efter 2,0 cm i ett fält på 5,0 kV/m",
+    "t": "<p>En elektron startar från stillastående vid den negativa plattan och dras mot den positiva plattan 2,0 cm bort. Fältet mellan plattorna är homogent med fältstyrkan 5,0 kV/m.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"En elektron startar från stillastående vid den negativa plattan och dras 2,0 centimeter mot den positiva plattan. Fältet mellan plattorna är 5,0 kilovolt per meter.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"90.0\" y1=\"50.0\" x2=\"330.0\" y2=\"50.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"160.0\" x2=\"330.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"342.0\" y=\"56.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"342.0\" y=\"166.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"120.0\" y1=\"58.0\" x2=\"120.0\" y2=\"150.0\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M116.1 140.8 L120.0 150.0 L123.9 140.8\" fill=\"none\" stroke=\"#9aa9b6\" stroke-width=\"1.4\"/><line x1=\"300.0\" y1=\"58.0\" x2=\"300.0\" y2=\"150.0\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M296.1 140.8 L300.0 150.0 L303.9 140.8\" fill=\"none\" stroke=\"#9aa9b6\" stroke-width=\"1.4\"/><text x=\"128.0\" y=\"112.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">E</text><line x1=\"70.0\" y1=\"50.0\" x2=\"70.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"64.0\" y1=\"50.0\" x2=\"76.0\" y2=\"50.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"64.0\" y1=\"160.0\" x2=\"76.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">2,0 cm</text><circle cx=\"210\" cy=\"150\" r=\"7\" fill=\"#2f6fca\"/><text x=\"210.0\" y=\"154.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#ffffff\" font-weight=\"bold\"></text><line x1=\"210.0\" y1=\"140.0\" x2=\"210.0\" y2=\"66.0\" stroke=\"#2f6fca\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M213.9 75.2 L210.0 66.0 L206.1 75.2\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"222.0\" y=\"86.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">v = ?</text><text x=\"210.0\" y=\"186.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">E = 5,0 kV/m</text></svg></span><p>Hur stor fart har elektronen när den når den positiva plattan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(E=5{,}0\\cdot10^3\\) V/m, \\(d=0{,}020\\) m, startfart 0. Elektronens laddning \\(e=1{,}602\\cdot10^{-19}\\) C och massa \\(m=9{,}109\\cdot10^{-31}\\) kg. Sökt: farten \\(v\\).</p></li><li><p class=\"facit-rubrik\">Spänningen i ett homogent fält: \\(U=Ed\\)</p><div class=\"facit-matte\">\\[U=5{,}0\\cdot10^3\\ \\text{V/m}\\cdot0{,}020\\ \\text{m}=100\\ \\text{V}\\]</div></li><li><p class=\"facit-rubrik\">Fältets arbete blir rörelseenergi: \\(eU=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2eU}{m}}\\]</div><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot100}{9{,}109\\cdot10^{-31}}}\\ \\text{m/s}\\]</div><div class=\"facit-matte\">\\[v\\approx5{,}9\\cdot10^6\\ \\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har farten ungefär \\(5{,}9\\cdot10^6\\) m/s.</p></div>",
+    "familj": "Laddningar som accelereras och böjs av i elektriska fält",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 5930767.5500370255,
+    "tolerans": 1000.0,
+    "svarEnhet": "m/s",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken spänning går elektronen igenom på 2,0 cm?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.635",
+    "kap": 3,
+    "omr": "kast_elfalt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken platta som är positiv",
+    "t": "<p>En elektron skjuts in mitt mellan två horisontella plattor. Mellan plattorna böjs banan av nedåt, som i figuren.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"En elektron skjuts in mitt mellan två horisontella plattor och böjs av nedåt. Plattornas tecken är okända.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"110.0\" y1=\"45.0\" x2=\"330.0\" y2=\"45.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"165.0\" x2=\"330.0\" y2=\"165.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"98.0\" y=\"51.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">?</text><text x=\"98.0\" y=\"171.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">?</text><path d=\"M40.0 105.0 L110.0 105.0 L117.3 105.0 L124.7 105.2 L132.0 105.5 L139.3 105.8 L146.7 106.2 L154.0 106.8 L161.3 107.5 L168.7 108.2 L176.0 109.0 L183.3 110.0 L190.7 111.0 L198.0 112.2 L205.3 113.5 L212.7 114.8 L220.0 116.2 L227.3 117.8 L234.7 119.5 L242.0 121.2 L249.3 123.1 L256.7 125.0 L264.0 127.0 L271.3 129.2 L278.7 131.4 L286.0 133.8 L293.3 136.2 L300.7 138.8 L308.0 141.4 L315.3 144.2 L322.7 147.1 L330.0 150.0 L392.0 175.4\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path d=\"M382.0 175.5 L392.0 175.4 L384.9 168.3\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"105\" r=\"8\" fill=\"#2f6fca\"/><text x=\"40.0\" y=\"109.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#ffffff\" font-weight=\"bold\"></text><text x=\"40.0\" y=\"90.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">e⁻</text></svg></span><p>Vilken av plattorna är positiv?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olika laddningar attraherar varandra</p><p>Elektronen är negativ, så den elektriska kraften pekar mot den positiva plattan.</p><p>Banan böjs nedåt. Kraften är alltså riktad nedåt, och den undre plattan är positiv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den undre plattan är positiv.</p></div>",
+    "familj": "Banor och samband i elektriska fält",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den undre plattan",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Den undre plattan",
+        "ratt": true,
+        "kommentar": "Elektronen är negativ och dras mot den positiva plattan. Banan böjs nedåt, så den undre plattan är positiv."
+      },
+      {
+        "txt": "Den övre plattan",
+        "ratt": false,
+        "kommentar": "Då skulle den negativa elektronen dras uppåt, mot den övre plattan, och banan böjas uppåt."
+      },
+      {
+        "txt": "Båda plattorna är positiva.",
+        "ratt": false,
+        "kommentar": "Då finns inget fält mellan plattorna som drar elektronen åt ena hållet, och banan skulle inte böjas av."
+      },
+      {
+        "txt": "Det går inte att avgöra utan elektronens fart.",
+        "ratt": false,
+        "kommentar": "Farten påverkar hur mycket banan böjs, men inte åt vilket håll. Riktningen bestäms av laddningens tecken och plattornas laddning."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Åt vilket håll verkar kraften på elektronen? Vilken laddning drar en elektron till sig?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.636",
+    "kap": 3,
+    "omr": "kast_elfalt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vad som är oförändrat mellan plattorna",
+    "t": "<p>En elektron skjuts in mitt mellan två horisontella plattor, parallellt med dem. Den övre plattan är positiv, och elektronens bana böjs uppåt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 195\" role=\"img\" aria-label=\"En elektron skjuts in mitt mellan två horisontella plattor, där den övre är positiv. Banan böjs uppåt och elektronen lämnar plattorna snett uppåt.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"193\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"80.0\" y1=\"50.0\" x2=\"330.0\" y2=\"50.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"170.0\" x2=\"330.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"342.0\" y=\"56.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"342.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><path d=\"M30.0 110.0 L80.0 110.0 L88.3 110.0 L96.7 109.9 L105.0 109.7 L113.3 109.5 L121.7 109.2 L130.0 108.8 L138.3 108.4 L146.7 107.9 L155.0 107.3 L163.3 106.7 L171.7 106.0 L180.0 105.2 L188.3 104.4 L196.7 103.5 L205.0 102.5 L213.3 101.5 L221.7 100.4 L230.0 99.2 L238.3 98.0 L246.7 96.7 L255.0 95.3 L263.3 93.9 L271.7 92.4 L280.0 90.8 L288.3 89.2 L296.7 87.5 L305.0 85.7 L313.3 83.9 L321.7 82.0 L330.0 80.0 L392.0 65.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path d=\"M384.0 71.1 L392.0 65.1 L382.1 63.5\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"110\" r=\"8\" fill=\"#2f6fca\"/><text x=\"30.0\" y=\"114.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#ffffff\" font-weight=\"bold\"></text><text x=\"30.0\" y=\"95.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">in</text><text x=\"384.0\" y=\"54.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">ut</text></svg></span><p>Vilken storhet är lika stor när elektronen lämnar plattorna som när den kom in?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften \\(F=eE\\) är vinkelrät mot plattorna</p><p>Fältet mellan plattorna är vinkelrätt mot dem. Därför har kraften ingen del parallellt med plattorna.</p><p>Parallellt med plattorna är rörelsen likformig, precis som den horisontella rörelsen i ett kast. Vinkelrätt mot plattorna ökar farten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten parallellt med plattorna är oförändrad.</p></div>",
+    "familj": "Banor och samband i elektriska fält",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Farten parallellt med plattorna",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Farten parallellt med plattorna",
+        "ratt": true,
+        "kommentar": "Den elektriska kraften är vinkelrät mot plattorna. Parallellt med plattorna verkar ingen kraft, så den farten ändras inte."
+      },
+      {
+        "txt": "Farten vinkelrätt mot plattorna",
+        "ratt": false,
+        "kommentar": "Den är noll när elektronen kommer in och växer sedan, eftersom kraften verkar i den riktningen."
+      },
+      {
+        "txt": "Elektronens totala fart",
+        "ratt": false,
+        "kommentar": "Farten vinkelrätt mot plattorna tillkommer, så den totala farten blir större."
+      },
+      {
+        "txt": "Elektronens rörelseenergi",
+        "ratt": false,
+        "kommentar": "Fältet uträttar arbete på elektronen när den förflyttas mot den positiva plattan, så rörelseenergin ökar."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Åt vilket håll verkar den elektriska kraften? Vilken del av farten kan den då ändra?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.637",
+    "kap": 3,
+    "omr": "kast_elfalt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "farten vinkelrätt mot plattorna efter 3,0 ns",
+    "t": "<p>I ett oscilloskop passerar en elektron mellan två plattor på \\(3{,}0\\cdot10^{-9}\\) s. Den kommer in parallellt med plattorna och får accelerationen \\(5{,}0\\cdot10^{14}\\) m/s² vinkelrätt mot dem.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 205\" role=\"img\" aria-label=\"En elektron böjs av uppåt mellan två horisontella plattor. Accelerationen är riktad uppåt, och den sökta farten vinkelrätt mot plattorna är markerad där elektronen lämnar plattorna.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"203\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"70.0\" y1=\"60.0\" x2=\"340.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"180.0\" x2=\"340.0\" y2=\"180.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"58.0\" y=\"66.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"58.0\" y=\"186.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><path d=\"M20.0 120.0 L70.0 120.0 L79.0 120.0 L88.0 119.9 L97.0 119.7 L106.0 119.5 L115.0 119.2 L124.0 118.8 L133.0 118.4 L142.0 117.9 L151.0 117.3 L160.0 116.7 L169.0 116.0 L178.0 115.2 L187.0 114.4 L196.0 113.5 L205.0 112.5 L214.0 111.5 L223.0 110.4 L232.0 109.2 L241.0 108.0 L250.0 106.7 L259.0 105.3 L268.0 103.9 L277.0 102.4 L286.0 100.8 L295.0 99.2 L304.0 97.5 L313.0 95.7 L322.0 93.9 L331.0 92.0 L340.0 90.0 L372.0 82.9\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path d=\"M363.9 88.7 L372.0 82.9 L362.2 81.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"120\" r=\"8\" fill=\"#2f6fca\"/><text x=\"20.0\" y=\"124.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#ffffff\" font-weight=\"bold\"></text><line x1=\"230.0\" y1=\"112.0\" x2=\"230.0\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M233.9 85.2 L230.0 76.0 L226.1 85.2\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"240.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">a</text><line x1=\"372.0\" y1=\"86.0\" x2=\"372.0\" y2=\"44.0\" stroke=\"#c8372d\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M375.9 53.2 L372.0 44.0 L368.1 53.2\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"372.0\" y=\"32.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">v⊥ = ?</text></svg></span><p>Hur stor fart vinkelrätt mot plattorna har elektronen när den lämnar plattorna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(a=5{,}0\\cdot10^{14}\\) m/s², \\(t=3{,}0\\cdot10^{-9}\\) s. Vinkelrätt mot plattorna är startfarten 0. Sökt: farten \\(v_\\perp\\).</p></li><li><p class=\"facit-rubrik\">Hastighetsformeln vinkelrätt mot plattorna: \\(v_\\perp=at\\)</p><p>Accelerationen är konstant, och elektronen har ingen fart vinkelrätt mot plattorna när den kommer in.</p><div class=\"facit-matte\">\\[v_\\perp=5{,}0\\cdot10^{14}\\ \\text{m/s}^2\\cdot3{,}0\\cdot10^{-9}\\ \\text{s}\\]</div><div class=\"facit-matte\">\\[v_\\perp=1{,}5\\cdot10^6\\ \\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten vinkelrätt mot plattorna är \\(1{,}5\\cdot10^6\\) m/s.</p></div>",
+    "familj": "Banor och samband i elektriska fält",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1500000.0,
+    "tolerans": 1000.0,
+    "svarEnhet": "m/s",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor är farten vinkelrätt mot plattorna när elektronen kommer in? Accelerationen är konstant.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.638",
+    "kap": 3,
+    "omr": "kast_elfalt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vinkeln när elektronen lämnar plattorna",
+    "t": "<p>När en elektron lämnar två plattor har den farten \\(2{,}0\\cdot10^7\\) m/s parallellt med plattorna och \\(4{,}0\\cdot10^6\\) m/s vinkelrätt mot dem.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 200\" role=\"img\" aria-label=\"En elektron lämnar två plattor snett uppåt. Hastigheten delas upp i 2,0 gånger tio upphöjt till sju meter per sekund parallellt med plattorna och 4,0 gånger tio upphöjt till sex meter per sekund vinkelrätt mot dem.\" style=\"width:100%;max-width:460px\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"50.0\" y1=\"50.0\" x2=\"190.0\" y2=\"50.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"170.0\" x2=\"190.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"56.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"38.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><path d=\"M18.0 110.0 L50.0 110.0 L54.7 110.0 L59.3 109.9 L64.0 109.7 L68.7 109.5 L73.3 109.2 L78.0 108.8 L82.7 108.4 L87.3 107.9 L92.0 107.3 L96.7 106.7 L101.3 106.0 L106.0 105.2 L110.7 104.4 L115.3 103.5 L120.0 102.5 L124.7 101.5 L129.3 100.4 L134.0 99.2 L138.7 98.0 L143.3 96.7 L148.0 95.3 L152.7 93.9 L157.3 92.4 L162.0 90.8 L166.7 89.2 L171.3 87.5 L176.0 85.7 L180.7 83.9 L185.3 82.0 L190.0 80.0 L222.0 66.3\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path d=\"M215.1 73.5 L222.0 66.3 L212.0 66.3\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\"/><circle cx=\"18\" cy=\"110\" r=\"7\" fill=\"#2f6fca\"/><text x=\"18.0\" y=\"114.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#ffffff\" font-weight=\"bold\"></text><line x1=\"245.0\" y1=\"150.0\" x2=\"365.0\" y2=\"150.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M355.8 153.9 L365.0 150.0 L355.8 146.1\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"365.0\" y1=\"150.0\" x2=\"365.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M368.9 109.2 L365.0 100.0 L361.1 109.2\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"245.0\" y1=\"150.0\" x2=\"365.0\" y2=\"100.0\" stroke=\"#2f6fca\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M358.0 107.1 L365.0 100.0 L355.0 99.9\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><path d=\"M279.0 150.0 A34 34 0 0 0 276.4 136.9\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"301.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">θ</text><text x=\"295.0\" y=\"116.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">v</text><text x=\"305.0\" y=\"172.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2,0 · 10⁷ m/s</text><text x=\"373.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">4,0 · 10⁶ m/s</text><text x=\"305.0\" y=\"188.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">(inte skalenligt)</text></svg></span><p>Hur stor vinkel bildar elektronens hastighet med plattorna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(v_\\parallel=2{,}0\\cdot10^7\\) m/s, \\(v_\\perp=4{,}0\\cdot10^6\\) m/s. Sökt: vinkeln \\(\\theta\\) mot plattorna.</p></li><li><p class=\"facit-rubrik\">Delarna bildar en rätvinklig triangel: \\(\\tan\\theta=v_\\perp/v_\\parallel\\)</p><p>Farten parallellt med plattorna är den närliggande kateten och farten vinkelrätt mot dem den motstående.</p></li><li><p class=\"facit-rubrik\">Sätt in och använd \\(\\tan^{-1}\\)</p><div class=\"facit-matte\">\\[\\tan\\theta=\\frac{4{,}0\\cdot10^6}{2{,}0\\cdot10^7}=0{,}20\\]</div><div class=\"facit-matte\">\\[\\theta=\\tan^{-1}0{,}20\\approx11^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten bildar vinkeln ungefär 11° med plattorna.</p></div>",
+    "familj": "Banor och samband i elektriska fält",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "grader",
+    "rättSvar": 11.309932474020215,
+    "tolerans": 0.01,
+    "svarEnhet": "°",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Rita hastigheten som en rätvinklig triangel. Vilken trigonometrisk funktion kopplar ihop de två kateterna?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.639",
+    "kap": 3,
+    "omr": "kast_elfalt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "elektron och proton genom samma spänning",
+    "t": "<p>En elektron och en proton startar från stillastående och accelereras genom lika stora spänningar \\(U\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 185\" role=\"img\" aria-label=\"Till vänster accelereras en elektron från den negativa plattan mot den positiva. Till höger accelereras en proton från den positiva plattan mot den negativa. Spänningen U är lika stor i båda fallen.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"183\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"50.0\" y1=\"50.0\" x2=\"50.0\" y2=\"140.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"50.0\" x2=\"170.0\" y2=\"140.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"170.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">+</text><circle cx=\"68\" cy=\"95\" r=\"12\" fill=\"#2f6fca\"/><text x=\"68.0\" y=\"99.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#ffffff\" font-weight=\"bold\"></text><line x1=\"84.0\" y1=\"95.0\" x2=\"132.0\" y2=\"95.0\" stroke=\"#2f6fca\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M122.8 98.9 L132.0 95.0 L122.8 91.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><text x=\"110.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">elektron</text><text x=\"110.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">U</text><line x1=\"250.0\" y1=\"50.0\" x2=\"250.0\" y2=\"140.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"370.0\" y1=\"50.0\" x2=\"370.0\" y2=\"140.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"370.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">+</text><circle cx=\"352\" cy=\"95\" r=\"12\" fill=\"#c8372d\"/><text x=\"352.0\" y=\"99.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#ffffff\" font-weight=\"bold\">+</text><line x1=\"336.0\" y1=\"95.0\" x2=\"288.0\" y2=\"95.0\" stroke=\"#c8372d\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M297.2 91.1 L288.0 95.0 L297.2 98.9\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><text x=\"310.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">proton</text><text x=\"310.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">U</text></svg></span><p>Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältets arbete blir rörelseenergi: \\(E_k=QU\\)</p><p>Elektronen och protonen har laddningar som är lika stora, \\(e\\). Båda får alltså rörelseenergin \\(eU\\).</p></li><li><p class=\"facit-rubrik\">Samma rörelseenergi med olika massor: \\(E_k=\\dfrac{mv^2}{2}\\)</p><p>Protonens massa är ungefär 1 800 gånger elektronens. För att \\(\\dfrac{mv^2}{2}\\) ska bli lika stort måste elektronen ha mycket större fart.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De får lika stor rörelseenergi, och elektronen får störst fart.</p></div>",
+    "familj": "Banor och samband i elektriska fält",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "De får lika stor rörelseenergi, men elektronen får störst fart.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "De får lika stor rörelseenergi, men elektronen får störst fart.",
+        "ratt": true,
+        "kommentar": "Laddningarna är lika stora, så fältet gör lika stort arbete på båda. Elektronen har mycket mindre massa och får därför större fart."
+      },
+      {
+        "txt": "Protonen får störst rörelseenergi eftersom den har störst massa.",
+        "ratt": false,
+        "kommentar": "Rörelseenergin beror på laddningen och spänningen, \\(E_k=QU\\), inte på massan."
+      },
+      {
+        "txt": "De får lika stor fart eftersom laddningarna är lika stora.",
+        "ratt": false,
+        "kommentar": "Lika stor laddning ger lika stor rörelseenergi. Med olika massor blir farterna olika."
+      },
+      {
+        "txt": "Elektronen får störst rörelseenergi eftersom den är lättast.",
+        "ratt": false,
+        "kommentar": "Massan påverkar farten men inte rörelseenergin, som är \\(eU\\) för båda."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad avgör hur stort arbete fältet gör på en laddning? Vad händer med farten om massan är mindre men rörelseenergin densamma?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.640",
+    "kap": 3,
+    "omr": "kast_elfalt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "antalet extra elektroner på ett svävande plastkorn",
+    "t": "<p>Ett litet plastkorn med massan \\(4{,}9\\cdot10^{-15}\\) kg har några extra elektroner. Det svävar stilla mellan två horisontella plattor där fältstyrkan är \\(1{,}5\\cdot10^5\\) V/m.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 205\" role=\"img\" aria-label=\"Ett laddat plastkorn svävar stilla mellan två horisontella plattor. Den elektriska kraften uppåt är lika stor som tyngdkraften nedåt.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"203\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"90.0\" y1=\"45.0\" x2=\"330.0\" y2=\"45.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"165.0\" x2=\"330.0\" y2=\"165.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"342.0\" y=\"51.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"342.0\" y=\"171.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><circle cx=\"210\" cy=\"105\" r=\"7\" fill=\"#8a6a3a\"/><line x1=\"210.0\" y1=\"96.0\" x2=\"210.0\" y2=\"58.0\" stroke=\"#c8372d\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M213.9 67.2 L210.0 58.0 L206.1 67.2\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"220.0\" y=\"74.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">F</text><line x1=\"210.0\" y1=\"114.0\" x2=\"210.0\" y2=\"152.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M206.1 142.8 L210.0 152.0 L213.9 142.8\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"220.0\" y=\"144.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">mg</text><text x=\"210.0\" y=\"192.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">E = 1,5 · 10⁵ V/m</text></svg></span><p>Hur många extra elektroner har plastkornet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=4{,}9\\cdot10^{-15}\\) kg, \\(E=1{,}5\\cdot10^5\\) V/m, \\(g=9{,}82\\) m/s². Sökt: antalet extra elektroner \\(n\\).</p></li><li><p class=\"facit-rubrik\">Kornet svävar, så krafterna tar ut varandra: \\(QE=mg\\)</p><div class=\"facit-matte\">\\[Q=\\frac{mg}{E}=\\frac{4{,}9\\cdot10^{-15}\\cdot9{,}82}{1{,}5\\cdot10^5}\\ \\text{C}\\]</div><div class=\"facit-matte\">\\[Q\\approx3{,}2\\cdot10^{-19}\\ \\text{C}\\]</div></li><li><p class=\"facit-rubrik\">Antalet elektroner: \\(n=\\dfrac{Q}{e}\\)</p><div class=\"facit-matte\">\\[n=\\frac{3{,}2\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx2\\]</div><p>Laddningen är två elementarladdningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Plastkornet har 2 extra elektroner.</p></div>",
+    "familj": "Banor och samband i elektriska fält",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 0,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka två krafter verkar på kornet? Hur stor laddning behövs för att de ska vara lika stora?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.641",
+    "kap": 3,
+    "omr": "vaxelstrom_spole_kondensator",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "reaktansen ur en graf",
+    "t": "<p>Grafen visar hur reaktansen för en spole beror på frekvensen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" role=\"img\" aria-label=\"Reaktansen för en spole som funktion av frekvensen. Grafen är en rät linje genom origo som går genom punkten 200 hertz, 50 ohm.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"129.4\" y1=\"26.0\" x2=\"129.4\" y2=\"224.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"129.4\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">100</text><line x1=\"210.9\" y1=\"26.0\" x2=\"210.9\" y2=\"224.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"210.9\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">200</text><line x1=\"292.3\" y1=\"26.0\" x2=\"292.3\" y2=\"224.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"292.3\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">300</text><line x1=\"48.0\" y1=\"179.0\" x2=\"390.0\" y2=\"179.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"183.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">25</text><line x1=\"48.0\" y1=\"134.0\" x2=\"390.0\" y2=\"134.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"138.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">50</text><line x1=\"48.0\" y1=\"89.0\" x2=\"390.0\" y2=\"89.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"93.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">75</text><line x1=\"48.0\" y1=\"44.0\" x2=\"390.0\" y2=\"44.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"48.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">100</text><line x1=\"48.0\" y1=\"224.0\" x2=\"398.0\" y2=\"224.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"216.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">f (Hz)</text><line x1=\"48.0\" y1=\"228.0\" x2=\"48.0\" y2=\"18.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">X (Ω)</text><polyline points=\"48.0,224.0 49.0,223.5 49.9,223.0 50.9,222.4 51.8,221.9 52.8,221.4 53.7,220.8 54.6,220.3 55.6,219.8 56.5,219.3 57.5,218.7 58.5,218.2 59.4,217.7 60.4,217.2 61.3,216.7 62.2,216.1 63.2,215.6 64.2,215.1 65.1,214.6 66.0,214.0 67.0,213.5 68.0,213.0 68.9,212.4 69.8,211.9 70.8,211.4 71.8,210.9 72.7,210.4 73.7,209.8 74.6,209.3 75.5,208.8 76.5,208.2 77.5,207.7 78.4,207.2 79.3,206.7 80.3,206.1 81.2,205.6 82.2,205.1 83.2,204.6 84.1,204.1 85.1,203.5 86.0,203.0 87.0,202.5 87.9,202.0 88.8,201.4 89.8,200.9 90.8,200.4 91.7,199.8 92.7,199.3 93.6,198.8 94.5,198.3 95.5,197.8 96.4,197.2 97.4,196.7 98.3,196.2 99.3,195.7 100.2,195.1 101.2,194.6 102.2,194.1 103.1,193.5 104.0,193.0 105.0,192.5 106.0,192.0 106.9,191.5 107.8,190.9 108.8,190.4 109.8,189.9 110.7,189.3 111.7,188.8 112.6,188.3 113.6,187.8 114.5,187.2 115.5,186.7 116.4,186.2 117.3,185.7 118.3,185.2 119.2,184.6 120.2,184.1 121.1,183.6 122.1,183.1 123.0,182.5 124.0,182.0 125.0,181.5 125.9,180.9 126.8,180.4 127.8,179.9 128.8,179.4 129.7,178.8 130.7,178.3 131.6,177.8 132.6,177.3 133.5,176.8 134.4,176.2 135.4,175.7 136.4,175.2 137.3,174.7 138.2,174.1 139.2,173.6 140.1,173.1 141.1,172.6 142.1,172.0 143.0,171.5 143.9,171.0 144.9,170.4 145.9,169.9 146.8,169.4 147.8,168.9 148.7,168.3 149.7,167.8 150.6,167.3 151.6,166.8 152.5,166.2 153.4,165.7 154.4,165.2 155.3,164.7 156.3,164.2 157.2,163.6 158.2,163.1 159.2,162.6 160.1,162.1 161.1,161.5 162.0,161.0 162.9,160.5 163.9,159.9 164.9,159.4 165.8,158.9 166.8,158.4 167.7,157.8 168.6,157.3 169.6,156.8 170.6,156.3 171.5,155.8 172.5,155.2 173.4,154.7 174.3,154.2 175.3,153.6 176.2,153.1 177.2,152.6 178.2,152.1 179.1,151.5 180.0,151.0 181.0,150.5 181.9,150.0 182.9,149.4 183.9,148.9 184.8,148.4 185.7,147.9 186.7,147.3 187.7,146.8 188.6,146.3 189.6,145.8 190.5,145.2 191.4,144.7 192.4,144.2 193.3,143.7 194.3,143.2 195.2,142.6 196.2,142.1 197.2,141.6 198.1,141.1 199.0,140.5 200.0,140.0 201.0,139.5 201.9,138.9 202.8,138.4 203.8,137.9 204.8,137.4 205.7,136.8 206.7,136.3 207.6,135.8 208.6,135.3 209.5,134.8 210.4,134.2 211.4,133.7 212.3,133.2 213.3,132.7 214.2,132.1 215.2,131.6 216.1,131.1 217.1,130.6 218.1,130.0 219.0,129.5 219.9,129.0 220.9,128.4 221.8,127.9 222.8,127.4 223.8,126.9 224.7,126.4 225.6,125.8 226.6,125.3 227.6,124.8 228.5,124.2 229.4,123.7 230.4,123.2 231.3,122.7 232.3,122.1 233.2,121.6 234.2,121.1 235.2,120.6 236.1,120.0 237.0,119.5 238.0,119.0 239.0,118.5 239.9,118.0 240.8,117.4 241.8,116.9 242.8,116.4 243.7,115.8 244.6,115.3 245.6,114.8 246.6,114.3 247.5,113.8 248.5,113.2 249.4,112.7 250.3,112.2 251.3,111.7 252.2,111.1 253.2,110.6 254.1,110.1 255.1,109.5 256.0,109.0 257.0,108.5 257.9,108.0 258.9,107.5 259.9,106.9 260.8,106.4 261.8,105.9 262.7,105.3 263.6,104.8 264.6,104.3 265.6,103.8 266.5,103.3 267.5,102.7 268.4,102.2 269.3,101.7 270.3,101.1 271.2,100.6 272.2,100.1 273.1,99.6 274.1,99.0 275.0,98.5 276.0,98.0 277.0,97.5 277.9,97.0 278.9,96.4 279.8,95.9 280.8,95.4 281.7,94.8 282.6,94.3 283.6,93.8 284.5,93.3 285.5,92.8 286.4,92.2 287.4,91.7 288.4,91.2 289.3,90.7 290.2,90.1 291.2,89.6 292.1,89.1 293.1,88.6 294.1,88.0 295.0,87.5 295.9,87.0 296.9,86.4 297.9,85.9 298.8,85.4 299.8,84.9 300.7,84.4 301.6,83.8 302.6,83.3 303.6,82.8 304.5,82.2 305.4,81.7 306.4,81.2 307.3,80.7 308.3,80.1 309.2,79.6 310.2,79.1 311.2,78.6 312.1,78.1 313.1,77.5 314.0,77.0 314.9,76.5 315.9,75.9 316.9,75.4 317.8,74.9 318.8,74.4 319.7,73.8 320.6,73.3 321.6,72.8 322.6,72.3 323.5,71.8 324.4,71.2 325.4,70.7 326.4,70.2 327.3,69.7 328.3,69.1 329.2,68.6 330.1,68.1 331.1,67.5 332.0,67.0 333.0,66.5 333.9,66.0 334.9,65.5 335.9,64.9 336.8,64.4 337.8,63.9 338.7,63.4 339.7,62.8 340.6,62.3 341.5,61.8 342.5,61.2 343.4,60.7 344.4,60.2 345.4,59.7 346.3,59.2 347.2,58.6 348.2,58.1 349.1,57.6 350.1,57.0 351.1,56.5 352.0,56.0 353.0,55.5 353.9,54.9 354.8,54.4 355.8,53.9 356.8,53.4 357.7,52.9 358.6,52.3 359.6,51.8 360.6,51.3 361.5,50.8 362.5,50.2 363.4,49.7 364.4,49.2 365.3,48.6 366.2,48.1 367.2,47.6 368.1,47.1 369.1,46.6 370.1,46.0 371.0,45.5 371.9,45.0 372.9,44.5 373.9,43.9 374.8,43.4 375.8,42.9 376.7,42.3 377.6,41.8 378.6,41.3 379.6,40.8 380.5,40.3 381.4,39.7 382.4,39.2 383.3,38.7 384.3,38.1 385.2,37.6 386.2,37.1 387.2,36.6 388.1,36.0 389.1,35.5 390.0,35.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"210.9\" y1=\"224.0\" x2=\"210.9\" y2=\"134.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"48.0\" y1=\"134.0\" x2=\"210.9\" y2=\"134.0\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"210.9\" cy=\"134.0\" r=\"4.5\" fill=\"#c8372d\"/><line x1=\"373.7\" y1=\"220.0\" x2=\"373.7\" y2=\"228.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"373.7\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">400</text></svg></span><p>Hur stor är spolens reaktans vid 320 Hz?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Ur grafen: \\(X_L=50\\ \\Omega\\) vid \\(f=200\\) Hz. Sökt: \\(X_L\\) vid 320 Hz.</p></li><li><p class=\"facit-rubrik\">Reaktansen är proportionell mot frekvensen: \\(X_L=2\\pi fL\\)</p><p>Grafen är en rät linje genom origo, så reaktansen ökar lika många gånger som frekvensen.</p></li><li><p class=\"facit-rubrik\">Räkna om från 200 Hz till 320 Hz</p><div class=\"facit-matte\">\\[\\frac{320}{200}=1{,}6\\]</div><div class=\"facit-matte\">\\[X_L=1{,}6\\cdot50\\ \\Omega=80\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktansen är 80 Ω vid 320 Hz.</p></div>",
+    "familj": "Reaktans och frekvens i grafer och kretsar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 80,
+    "tolerans": 0,
+    "svarEnhet": "Ω",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Läs av en punkt där linjen går genom ett jämnt rutnätsvärde. Hur många gånger större är 320 Hz?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.642",
+    "kap": 3,
+    "omr": "vaxelstrom_spole_kondensator",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "induktansen ur en graf",
+    "t": "<p>Grafen visar hur reaktansen för en spole beror på frekvensen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" role=\"img\" aria-label=\"Reaktansen för en spole som funktion av frekvensen. Grafen är en rät linje genom origo som går genom punkten 400 hertz, 50 ohm.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"113.8\" y1=\"26.0\" x2=\"113.8\" y2=\"224.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"113.8\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">100</text><line x1=\"179.5\" y1=\"26.0\" x2=\"179.5\" y2=\"224.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"179.5\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">200</text><line x1=\"245.3\" y1=\"26.0\" x2=\"245.3\" y2=\"224.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"245.3\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">300</text><line x1=\"311.1\" y1=\"26.0\" x2=\"311.1\" y2=\"224.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"311.1\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">400</text><line x1=\"48.0\" y1=\"195.7\" x2=\"390.0\" y2=\"195.7\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"199.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">10</text><line x1=\"48.0\" y1=\"167.4\" x2=\"390.0\" y2=\"167.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"171.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">20</text><line x1=\"48.0\" y1=\"139.1\" x2=\"390.0\" y2=\"139.1\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"143.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">30</text><line x1=\"48.0\" y1=\"110.9\" x2=\"390.0\" y2=\"110.9\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"114.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">40</text><line x1=\"48.0\" y1=\"82.6\" x2=\"390.0\" y2=\"82.6\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"86.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">50</text><line x1=\"48.0\" y1=\"54.3\" x2=\"390.0\" y2=\"54.3\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"58.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">60</text><line x1=\"48.0\" y1=\"224.0\" x2=\"398.0\" y2=\"224.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"216.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">f (Hz)</text><line x1=\"48.0\" y1=\"228.0\" x2=\"48.0\" y2=\"18.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">X (Ω)</text><polyline points=\"48.0,224.0 49.0,223.5 49.9,223.0 50.9,222.5 51.8,222.0 52.8,221.4 53.7,220.9 54.6,220.4 55.6,219.9 56.5,219.4 57.5,218.9 58.5,218.4 59.4,217.9 60.4,217.4 61.3,216.9 62.2,216.3 63.2,215.8 64.2,215.3 65.1,214.8 66.0,214.3 67.0,213.8 68.0,213.3 68.9,212.8 69.8,212.3 70.8,211.7 71.8,211.2 72.7,210.7 73.7,210.2 74.6,209.7 75.5,209.2 76.5,208.7 77.5,208.2 78.4,207.7 79.3,207.1 80.3,206.6 81.2,206.1 82.2,205.6 83.2,205.1 84.1,204.6 85.1,204.1 86.0,203.6 86.9,203.1 87.9,202.5 88.8,202.0 89.8,201.5 90.8,201.0 91.7,200.5 92.6,200.0 93.6,199.5 94.5,199.0 95.5,198.5 96.4,198.0 97.4,197.4 98.3,196.9 99.3,196.4 100.2,195.9 101.2,195.4 102.2,194.9 103.1,194.4 104.0,193.9 105.0,193.4 106.0,192.8 106.9,192.3 107.8,191.8 108.8,191.3 109.8,190.8 110.7,190.3 111.6,189.8 112.6,189.3 113.6,188.8 114.5,188.3 115.5,187.7 116.4,187.2 117.3,186.7 118.3,186.2 119.2,185.7 120.2,185.2 121.2,184.7 122.1,184.2 123.0,183.7 124.0,183.1 125.0,182.6 125.9,182.1 126.8,181.6 127.8,181.1 128.8,180.6 129.7,180.1 130.7,179.6 131.6,179.1 132.6,178.5 133.5,178.0 134.5,177.5 135.4,177.0 136.4,176.5 137.3,176.0 138.2,175.5 139.2,175.0 140.1,174.5 141.1,173.9 142.1,173.4 143.0,172.9 143.9,172.4 144.9,171.9 145.8,171.4 146.8,170.9 147.8,170.4 148.7,169.9 149.7,169.4 150.6,168.8 151.6,168.3 152.5,167.8 153.4,167.3 154.4,166.8 155.3,166.3 156.3,165.8 157.2,165.3 158.2,164.8 159.2,164.2 160.1,163.7 161.1,163.2 162.0,162.7 162.9,162.2 163.9,161.7 164.9,161.2 165.8,160.7 166.8,160.2 167.7,159.7 168.7,159.1 169.6,158.6 170.6,158.1 171.5,157.6 172.5,157.1 173.4,156.6 174.4,156.1 175.3,155.6 176.2,155.1 177.2,154.5 178.2,154.0 179.1,153.5 180.0,153.0 181.0,152.5 181.9,152.0 182.9,151.5 183.8,151.0 184.8,150.5 185.8,149.9 186.7,149.4 187.7,148.9 188.6,148.4 189.6,147.9 190.5,147.4 191.5,146.9 192.4,146.4 193.3,145.9 194.3,145.3 195.2,144.8 196.2,144.3 197.2,143.8 198.1,143.3 199.0,142.8 200.0,142.3 200.9,141.8 201.9,141.3 202.8,140.8 203.8,140.2 204.8,139.7 205.7,139.2 206.7,138.7 207.6,138.2 208.6,137.7 209.5,137.2 210.4,136.7 211.4,136.2 212.3,135.6 213.3,135.1 214.2,134.6 215.2,134.1 216.1,133.6 217.1,133.1 218.0,132.6 219.0,132.1 219.9,131.6 220.9,131.1 221.8,130.5 222.8,130.0 223.8,129.5 224.7,129.0 225.6,128.5 226.6,128.0 227.6,127.5 228.5,127.0 229.4,126.5 230.4,125.9 231.3,125.4 232.3,124.9 233.3,124.4 234.2,123.9 235.1,123.4 236.1,122.9 237.1,122.4 238.0,121.9 239.0,121.3 239.9,120.8 240.8,120.3 241.8,119.8 242.8,119.3 243.7,118.8 244.6,118.3 245.6,117.8 246.6,117.3 247.5,116.8 248.5,116.2 249.4,115.7 250.3,115.2 251.3,114.7 252.2,114.2 253.2,113.7 254.2,113.2 255.1,112.7 256.0,112.2 257.0,111.6 258.0,111.1 258.9,110.6 259.8,110.1 260.8,109.6 261.8,109.1 262.7,108.6 263.7,108.1 264.6,107.6 265.5,107.0 266.5,106.5 267.5,106.0 268.4,105.5 269.3,105.0 270.3,104.5 271.2,104.0 272.2,103.5 273.1,103.0 274.1,102.5 275.0,101.9 276.0,101.4 276.9,100.9 277.9,100.4 278.9,99.9 279.8,99.4 280.8,98.9 281.7,98.4 282.6,97.9 283.6,97.3 284.5,96.8 285.5,96.3 286.4,95.8 287.4,95.3 288.4,94.8 289.3,94.3 290.2,93.8 291.2,93.3 292.1,92.7 293.1,92.2 294.1,91.7 295.0,91.2 295.9,90.7 296.9,90.2 297.9,89.7 298.8,89.2 299.8,88.7 300.7,88.2 301.6,87.6 302.6,87.1 303.6,86.6 304.5,86.1 305.4,85.6 306.4,85.1 307.3,84.6 308.3,84.1 309.2,83.6 310.2,83.0 311.1,82.5 312.1,82.0 313.1,81.5 314.0,81.0 314.9,80.5 315.9,80.0 316.8,79.5 317.8,79.0 318.8,78.4 319.7,77.9 320.6,77.4 321.6,76.9 322.6,76.4 323.5,75.9 324.4,75.4 325.4,74.9 326.4,74.4 327.3,73.8 328.2,73.3 329.2,72.8 330.1,72.3 331.1,71.8 332.1,71.3 333.0,70.8 333.9,70.3 334.9,69.8 335.9,69.3 336.8,68.7 337.8,68.2 338.7,67.7 339.7,67.2 340.6,66.7 341.5,66.2 342.5,65.7 343.4,65.2 344.4,64.7 345.3,64.1 346.3,63.6 347.2,63.1 348.2,62.6 349.2,62.1 350.1,61.6 351.1,61.1 352.0,60.6 353.0,60.1 353.9,59.6 354.8,59.0 355.8,58.5 356.8,58.0 357.7,57.5 358.6,57.0 359.6,56.5 360.6,56.0 361.5,55.5 362.4,55.0 363.4,54.4 364.4,53.9 365.3,53.4 366.2,52.9 367.2,52.4 368.1,51.9 369.1,51.4 370.1,50.9 371.0,50.4 371.9,49.8 372.9,49.3 373.9,48.8 374.8,48.3 375.8,47.8 376.7,47.3 377.7,46.8 378.6,46.3 379.6,45.8 380.5,45.3 381.4,44.7 382.4,44.2 383.4,43.7 384.3,43.2 385.2,42.7 386.2,42.2 387.1,41.7 388.1,41.2 389.1,40.7 390.0,40.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"311.1\" y1=\"224.0\" x2=\"311.1\" y2=\"82.6\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"48.0\" y1=\"82.6\" x2=\"311.1\" y2=\"82.6\" stroke=\"#c8372d\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"311.1\" cy=\"82.6\" r=\"4.5\" fill=\"#c8372d\"/><line x1=\"376.8\" y1=\"220.0\" x2=\"376.8\" y2=\"228.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"376.8\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">500</text></svg></span><p>Hur stor induktans har spolen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Ur grafen: \\(X_L=50\\ \\Omega\\) vid \\(f=400\\) Hz. Sökt: induktansen \\(L\\).</p></li><li><p class=\"facit-rubrik\">Induktiv reaktans: \\(X_L=2\\pi fL\\), lös ut \\(L\\)</p><div class=\"facit-matte\">\\[L=\\frac{X_L}{2\\pi f}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in den avlästa punkten</p><div class=\"facit-matte\">\\[L=\\frac{50\\ \\Omega}{2\\pi\\cdot400\\ \\text{Hz}}\\approx0{,}020\\ \\text{H}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spolen har induktansen ungefär 0,020 H (20 mH).</p></div>",
+    "familj": "Reaktans och frekvens i grafer och kretsar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.019894367886486918,
+    "tolerans": 1e-05,
+    "svarEnhet": "H",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Välj en punkt på linjen som är lätt att läsa av. Vilket samband kopplar ihop reaktans, frekvens och induktans?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.643",
+    "kap": 3,
+    "omr": "vaxelstrom_spole_kondensator",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "strömmen när frekvensen fördubblas",
+    "t": "<p>En spole är ansluten till en växelspänning med effektivvärdet 230 V och frekvensen 50 Hz. Spolens resistans är försumbar. Frekvensen ökas till 100 Hz medan spänningen är densamma.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"En spole ansluten till en växelspänning på 230 volt. Frekvensen ökas från 50 till 100 hertz. En amperemeter mäter strömmen.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"150.0\" y1=\"55.0\" x2=\"200.0\" y2=\"55.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M200.0 55 q 10 -18 20 0 q 10 -18 20 0 q 10 -18 20 0 q 10 -18 20 0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.6\"/><line x1=\"280.0\" y1=\"55.0\" x2=\"330.0\" y2=\"55.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"55.0\" x2=\"330.0\" y2=\"165.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"165.0\" x2=\"226.0\" y2=\"165.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"254.0\" y1=\"165.0\" x2=\"330.0\" y2=\"165.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"55.0\" x2=\"150.0\" y2=\"93.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"127.0\" x2=\"150.0\" y2=\"165.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"110.0\" r=\"17\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><text x=\"150.0\" y=\"116.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">~</text><text x=\"240.0\" y=\"29.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">spole</text><circle cx=\"240.0\" cy=\"165\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"240.0\" y=\"171.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><text x=\"124.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">230 V</text><text x=\"124.0\" y=\"126.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">50 Hz → 100 Hz</text></svg></span><p>Hur ändras strömmen genom spolen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Induktiv reaktans: \\(X_L=2\\pi fL\\)</p><p>När frekvensen fördubblas blir reaktansen dubbelt så stor.</p></li><li><p class=\"facit-rubrik\">Ohms lag för spolen: \\(I=\\dfrac{U}{X_L}\\)</p><p>Spänningen är densamma och reaktansen dubbelt så stor. Strömmen blir därför hälften så stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen halveras.</p></div>",
+    "familj": "Reaktans och frekvens i grafer och kretsar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Strömmen halveras.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Strömmen halveras.",
+        "ratt": true,
+        "kommentar": "Reaktansen fördubblas när frekvensen fördubblas. Med samma spänning blir strömmen hälften så stor."
+      },
+      {
+        "txt": "Strömmen fördubblas.",
+        "ratt": false,
+        "kommentar": "Det skulle gälla om reaktansen halverades. För en spole ökar reaktansen med frekvensen."
+      },
+      {
+        "txt": "Strömmen är oförändrad.",
+        "ratt": false,
+        "kommentar": "Så är det för ett vanligt motstånd. En spoles reaktans beror på frekvensen."
+      },
+      {
+        "txt": "Strömmen blir en fjärdedel så stor.",
+        "ratt": false,
+        "kommentar": "Reaktansen är proportionell mot frekvensen, inte mot kvadraten på den."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med spolens reaktans när frekvensen fördubblas?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.644",
+    "kap": 3,
+    "omr": "vaxelstrom_spole_kondensator",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken graf som hör till en spole",
+    "t": "<p>Graferna visar reaktansen \\(X\\) som funktion av frekvensen \\(f\\) för fyra olika komponenter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 285\" role=\"img\" aria-label=\"Fyra grafer med reaktansen X mot frekvensen f. A är en rät linje genom origo, B en kurva som avtar, C en horisontell linje och D en rät linje som börjar ovanför origo.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"283\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"50.0\" y1=\"125.0\" x2=\"210.0\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"125.0\" x2=\"50.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"208.0\" y=\"141.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">f</text><text x=\"44.0\" y=\"47.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">X</text><path d=\"M50 125 L202 43\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><text x=\"130.0\" y=\"25.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"260.0\" y1=\"125.0\" x2=\"420.0\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"125.0\" x2=\"260.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"418.0\" y=\"141.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">f</text><text x=\"254.0\" y=\"47.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">X</text><path d=\"M272.0 39.0 L276.0 60.7 L280.0 75.0 L284.0 84.1 L288.0 90.4 L292.0 95.0 L296.0 98.5 L300.0 101.3 L304.0 103.6 L308.0 105.4 L312.0 107.0 L316.0 108.3 L320.0 109.5 L324.0 110.5 L328.0 111.4 L332.0 112.1 L336.0 112.8 L340.0 113.5 L344.0 114.0 L348.0 114.5 L352.0 115.0 L356.0 115.4 L360.0 115.8 L364.0 116.2 L368.0 116.5 L372.0 116.8 L376.0 117.1 L380.0 117.4 L384.0 117.6 L388.0 117.9 L392.0 118.1 L396.0 118.3 L400.0 118.5 L404.0 118.7 L408.0 118.8 L412.0 119.0 L416.0 119.2\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><text x=\"340.0\" y=\"25.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><line x1=\"50.0\" y1=\"260.0\" x2=\"210.0\" y2=\"260.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"260.0\" x2=\"50.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"208.0\" y=\"276.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">f</text><text x=\"44.0\" y=\"182.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">X</text><path d=\"M50 210 L202 210\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><text x=\"130.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><line x1=\"260.0\" y1=\"260.0\" x2=\"420.0\" y2=\"260.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"260.0\" x2=\"260.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"418.0\" y=\"276.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">f</text><text x=\"254.0\" y=\"182.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">X</text><path d=\"M260 230 L412 178\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><text x=\"340.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text></svg></span><p>Vilken graf kan höra till en ideal spole?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Induktiv reaktans: \\(X_L=2\\pi fL\\)</p><p>Reaktansen är proportionell mot frekvensen. Om frekvensen fördubblas, fördubblas reaktansen.</p><p>Vid \\(f=0\\), alltså likström, är reaktansen 0. Grafen är därför en rät linje genom origo, graf A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graf A hör till en ideal spole.</p></div>",
+    "familj": "Reaktans och frekvens i grafer och kretsar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Graf A",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Graf A",
+        "ratt": true,
+        "kommentar": "En spoles reaktans är proportionell mot frekvensen. Grafen blir en rät linje genom origo."
+      },
+      {
+        "txt": "Graf B",
+        "ratt": false,
+        "kommentar": "Här minskar reaktansen när frekvensen ökar. För en spole ökar den."
+      },
+      {
+        "txt": "Graf C",
+        "ratt": false,
+        "kommentar": "Här beror reaktansen inte på frekvensen. En spoles reaktans ökar med frekvensen."
+      },
+      {
+        "txt": "Graf D",
+        "ratt": false,
+        "kommentar": "Linjen ökar, men vid frekvensen 0 skulle reaktansen inte vara 0. En ideal spole har ingen reaktans vid likström."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad blir \\(X_L\\) när \\(f=0\\)? Hur ändras \\(X_L\\) när \\(f\\) ökar?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.645",
+    "kap": 3,
+    "omr": "vaxelstrom_spole_kondensator",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "spolen i en högtalares delningsfilter",
+    "t": "<p>En bashögtalare är kopplad till förstärkaren genom en spole med induktansen 0,80 mH. Spolen dämpar de ljusa tonerna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 190\" role=\"img\" aria-label=\"En förstärkare kopplad till en bashögtalare genom en spole med induktansen 0,80 millihenry.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"80\" width=\"96\" height=\"60\" rx=\"6\" fill=\"#eef4fc\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"78.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">förstärkare</text><line x1=\"126.0\" y1=\"100.0\" x2=\"180.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M180 100 q 10 -18 20 0 q 10 -18 20 0 q 10 -18 20 0 q 10 -18 20 0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.6\"/><line x1=\"260.0\" y1=\"100.0\" x2=\"330.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"126.0\" y1=\"120.0\" x2=\"330.0\" y2=\"120.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"330\" y=\"92\" width=\"14\" height=\"36\" fill=\"#dbe4ec\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M344 92 L372 70 L372 150 L344 128 Z\" fill=\"#dbe4ec\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"220.0\" y=\"66.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">L = 0,80 mH</text><text x=\"352.0\" y=\"172.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">bashögtalare</text></svg></span><p>Hur stor är spolens reaktans för en ton med frekvensen 2,0 kHz?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(L=0{,}80\\cdot10^{-3}\\) H, \\(f=2{,}0\\cdot10^3\\) Hz. Sökt: reaktansen \\(X_L\\).</p></li><li><p class=\"facit-rubrik\">Induktiv reaktans: \\(X_L=2\\pi fL\\)</p><div class=\"facit-matte\">\\[X_L=2\\pi\\cdot2{,}0\\cdot10^3\\ \\text{Hz}\\cdot0{,}80\\cdot10^{-3}\\ \\text{H}\\]</div><div class=\"facit-matte\">\\[X_L\\approx10\\ \\Omega\\]</div><p>Vid låga frekvenser är reaktansen liten, så bastonerna går igenom spolen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktansen är ungefär 10 Ω.</p></div>",
+    "familj": "Induktiv och kapacitiv reaktans",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 10.053096491487338,
+    "tolerans": 0.001,
+    "svarEnhet": "Ω",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Omvandla mH och kHz till H och Hz innan du sätter in.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.646",
+    "kap": 3,
+    "omr": "vaxelstrom_spole_kondensator",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "strömmen genom en drossel i en lysrörsarmatur",
+    "t": "<p>I en äldre lysrörsarmatur sitter en drossel, en spole med induktansen 1,2 H. Spänningen över drosseln har effektivvärdet 160 V och frekvensen är 50 Hz. Drosselns resistans är försumbar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" role=\"img\" aria-label=\"En drossel med induktansen 1,2 henry ansluten till 160 volt och 50 hertz. En amperemeter mäter strömmen.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"150.0\" y1=\"60.0\" x2=\"200.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M200.0 60 q 10 -18 20 0 q 10 -18 20 0 q 10 -18 20 0 q 10 -18 20 0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.6\"/><line x1=\"280.0\" y1=\"60.0\" x2=\"330.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"60.0\" x2=\"330.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"170.0\" x2=\"226.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"254.0\" y1=\"170.0\" x2=\"330.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"60.0\" x2=\"150.0\" y2=\"98.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"132.0\" x2=\"150.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"115.0\" r=\"17\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><text x=\"150.0\" y=\"121.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">~</text><text x=\"240.0\" y=\"34.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">L = 1,2 H</text><circle cx=\"240.0\" cy=\"170\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"240.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><text x=\"240.0\" y=\"202.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">I = ?</text><text x=\"124.0\" y=\"112.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">160 V</text><text x=\"124.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">50 Hz</text></svg></span><p>Hur stor är strömmens effektivvärde?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(L=1{,}2\\) H, \\(U=160\\) V, \\(f=50\\) Hz. Sökt: strömmen \\(I\\).</p></li><li><p class=\"facit-rubrik\">Induktiv reaktans: \\(X_L=2\\pi fL\\)</p><div class=\"facit-matte\">\\[X_L=2\\pi\\cdot50\\ \\text{Hz}\\cdot1{,}2\\ \\text{H}\\approx377\\ \\Omega\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag för spolen: \\(U=X_L I\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{U}{X_L}=\\frac{160\\ \\text{V}}{377\\ \\Omega}\\approx0{,}42\\ \\text{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmens effektivvärde är ungefär 0,42 A.</p></div>",
+    "familj": "Induktiv och kapacitiv reaktans",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.42441318157838753,
+    "tolerans": 0.0001,
+    "svarEnhet": "A",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Bestäm först drosselns reaktans. Den fungerar som resistansen i Ohms lag.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.647",
+    "kap": 3,
+    "omr": "vaxelstrom_spole_kondensator",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "frekvensen som ger reaktansen 100 Ω",
+    "t": "<p>En spole har induktansen 25 mH.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"En spole med induktansen 25 millihenry ansluten till en växelspänning med okänd frekvens. Reaktansen ska vara 100 ohm.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"150.0\" y1=\"60.0\" x2=\"200.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M200.0 60 q 10 -18 20 0 q 10 -18 20 0 q 10 -18 20 0 q 10 -18 20 0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.6\"/><line x1=\"280.0\" y1=\"60.0\" x2=\"330.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"60.0\" x2=\"330.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"170.0\" x2=\"330.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"60.0\" x2=\"150.0\" y2=\"98.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"132.0\" x2=\"150.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"115.0\" r=\"17\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><text x=\"150.0\" y=\"121.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">~</text><text x=\"240.0\" y=\"34.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">L = 25 mH</text><text x=\"124.0\" y=\"122.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">f = ?</text><text x=\"240.0\" y=\"124.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">X = 100 Ω</text></svg></span><p>Vid vilken frekvens är spolens reaktans 100 Ω?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(L=25\\cdot10^{-3}\\) H, \\(X_L=100\\ \\Omega\\). Sökt: frekvensen \\(f\\).</p></li><li><p class=\"facit-rubrik\">Induktiv reaktans: \\(X_L=2\\pi fL\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{X_L}{2\\pi L}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in reaktansen och induktansen</p><div class=\"facit-matte\">\\[f=\\frac{100\\ \\Omega}{2\\pi\\cdot25\\cdot10^{-3}\\ \\text{H}}\\approx640\\ \\text{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktansen är 100 Ω vid ungefär 640 Hz.</p></div>",
+    "familj": "Induktiv och kapacitiv reaktans",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 636.6197723675814,
+    "tolerans": 0.01,
+    "svarEnhet": "Hz",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Lös ut frekvensen ur sambandet för induktiv reaktans.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.648",
+    "kap": 3,
+    "omr": "vaxelstrom_spole_kondensator",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "likspänning eller växelspänning genom samma spole",
+    "t": "<p>En spole har en liten resistans i lindningen. Den kopplas först till ett batteri på 6,0 V och sedan till en växelspänning med effektivvärdet 6,0 V och frekvensen 50 Hz.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 210\" role=\"img\" aria-label=\"Samma spole kopplas till vänster till ett batteri på 6,0 volt och till höger till en växelspänning med effektivvärdet 6,0 volt. I båda kretsarna mäter en amperemeter strömmen.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"50.0\" y1=\"60.0\" x2=\"75.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M75.0 60 q 10 -18 20 0 q 10 -18 20 0 q 10 -18 20 0 q 10 -18 20 0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.6\"/><line x1=\"155.0\" y1=\"60.0\" x2=\"180.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"60.0\" x2=\"180.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"160.0\" x2=\"101.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"129.0\" y1=\"160.0\" x2=\"180.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"60.0\" x2=\"50.0\" y2=\"105.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"115.0\" x2=\"50.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"33.0\" y1=\"105.0\" x2=\"67.0\" y2=\"105.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"41.0\" y1=\"115.0\" x2=\"59.0\" y2=\"115.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"115.0\" cy=\"160\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"115.0\" y=\"166.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><text x=\"115.0\" y=\"196.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">likspänning 6,0 V</text><line x1=\"260.0\" y1=\"60.0\" x2=\"285.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M285.0 60 q 10 -18 20 0 q 10 -18 20 0 q 10 -18 20 0 q 10 -18 20 0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.6\"/><line x1=\"365.0\" y1=\"60.0\" x2=\"390.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"390.0\" y1=\"60.0\" x2=\"390.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"160.0\" x2=\"311.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"339.0\" y1=\"160.0\" x2=\"390.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"60.0\" x2=\"260.0\" y2=\"93.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"127.0\" x2=\"260.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"260\" cy=\"110.0\" r=\"17\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"116.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">~</text><circle cx=\"325.0\" cy=\"160\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"325.0\" y=\"166.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><text x=\"325.0\" y=\"196.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">växelspänning 6,0 V</text></svg></span><p>I vilken krets blir strömmen störst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med likspänning är frekvensen 0: \\(X_L=2\\pi fL=0\\)</p><p>Det är bara lindningens lilla resistans som begränsar strömmen.</p></li><li><p class=\"facit-rubrik\">Med växelspänning är \\(X_L=2\\pi fL>0\\)</p><p>Spolen hindrar strömmen både med sin resistans och sin reaktans, så strömmen blir mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen blir störst i kretsen med batteriet.</p></div>",
+    "familj": "Reaktans och frekvens i grafer och kretsar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "I kretsen med batteriet",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "I kretsen med batteriet",
+        "ratt": true,
+        "kommentar": "Med likspänning begränsas strömmen bara av lindningens resistans. Med växelspänning tillkommer reaktansen."
+      },
+      {
+        "txt": "I kretsen med växelspänningen",
+        "ratt": false,
+        "kommentar": "Med växelspänning har spolen reaktans utöver resistansen, så strömmen blir mindre."
+      },
+      {
+        "txt": "Strömmen blir lika stor, eftersom spänningarna är lika stora.",
+        "ratt": false,
+        "kommentar": "Spolen hindrar strömmen mer när strömmen hela tiden ändras, alltså vid växelspänning."
+      },
+      {
+        "txt": "Det går inte att avgöra utan spolens induktans.",
+        "ratt": false,
+        "kommentar": "Induktansen påverkar hur mycket mindre strömmen blir, men med växelspänning blir den alltid mindre."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken frekvens har en likspänning? Vad blir spolens reaktans då?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.649",
+    "kap": 3,
+    "omr": "vaxelstrom_spole_kondensator",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "reaktansen ur två mätare",
+    "t": "<p>En spole med försumbar resistans är ansluten till en växelspänning. En voltmeter över spolen visar 3,0 V och en amperemeter i kretsen visar 25 mA. Båda visar effektivvärden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 225\" role=\"img\" aria-label=\"En spole ansluten till en växelspänning. Voltmetern över spolen visar 3,0 volt och amperemetern visar 25 milliampere.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"223\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"150.0\" y1=\"50.0\" x2=\"200.0\" y2=\"50.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M200.0 50 q 10 -18 20 0 q 10 -18 20 0 q 10 -18 20 0 q 10 -18 20 0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.6\"/><line x1=\"280.0\" y1=\"50.0\" x2=\"330.0\" y2=\"50.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"50.0\" x2=\"330.0\" y2=\"180.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"180.0\" x2=\"226.0\" y2=\"180.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"254.0\" y1=\"180.0\" x2=\"330.0\" y2=\"180.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"50.0\" x2=\"150.0\" y2=\"98.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"132.0\" x2=\"150.0\" y2=\"180.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"115.0\" r=\"17\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><text x=\"150.0\" y=\"121.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">~</text><circle cx=\"240.0\" cy=\"180\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"240.0\" y=\"186.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><text x=\"240.0\" y=\"212.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">25 mA</text><line x1=\"200.0\" y1=\"50.0\" x2=\"200.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"100.0\" x2=\"226.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"254.0\" y1=\"100.0\" x2=\"280.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"100.0\" x2=\"280.0\" y2=\"50.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"240.0\" cy=\"100\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"240.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">V</text><text x=\"240.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">3,0 V</text></svg></span><p>Hur stor är spolens reaktans?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(U=3{,}0\\) V, \\(I=25\\cdot10^{-3}\\) A. Sökt: reaktansen \\(X_L\\).</p></li><li><p class=\"facit-rubrik\">Ohms lag för spolen: \\(U=X_L I\\), lös ut \\(X_L\\)</p><div class=\"facit-matte\">\\[X_L=\\frac{U}{I}=\\frac{3{,}0\\ \\text{V}}{0{,}025\\ \\text{A}}=120\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spolens reaktans är 120 Ω.</p></div>",
+    "familj": "Induktiv och kapacitiv reaktans",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 120,
+    "tolerans": 0,
+    "svarEnhet": "Ω",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Reaktansen används som resistansen i Ohms lag. Tänk på att strömmen är given i mA.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.650",
+    "kap": 3,
+    "omr": "vaxelstrom_spole_kondensator",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "frekvensen som ger strömmen 50 mA",
+    "t": "<p>En spole med induktansen 0,15 H och försumbar resistans är ansluten till en tongenerator. Spänningen har effektivvärdet 12 V, och frekvensen kan ändras.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 225\" role=\"img\" aria-label=\"En spole med induktansen 0,15 henry ansluten till 12 volt med okänd frekvens. Amperemetern ska visa 50 milliampere.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"223\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"150.0\" y1=\"60.0\" x2=\"200.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M200.0 60 q 10 -18 20 0 q 10 -18 20 0 q 10 -18 20 0 q 10 -18 20 0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.6\"/><line x1=\"280.0\" y1=\"60.0\" x2=\"330.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"60.0\" x2=\"330.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"170.0\" x2=\"226.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"254.0\" y1=\"170.0\" x2=\"330.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"60.0\" x2=\"150.0\" y2=\"98.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"132.0\" x2=\"150.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"115.0\" r=\"17\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><text x=\"150.0\" y=\"121.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">~</text><text x=\"240.0\" y=\"34.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">L = 0,15 H</text><circle cx=\"240.0\" cy=\"170\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"240.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><text x=\"240.0\" y=\"202.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">50 mA</text><text x=\"124.0\" y=\"112.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">12 V</text><text x=\"124.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">f = ?</text></svg></span><p>Vid vilken frekvens har strömmen effektivvärdet 50 mA?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(L=0{,}15\\) H, \\(U=12\\) V, \\(I=50\\cdot10^{-3}\\) A. Sökt: frekvensen \\(f\\).</p></li><li><p class=\"facit-rubrik\">Ohms lag för spolen: \\(U=X_L I\\), lös ut \\(X_L\\)</p><div class=\"facit-matte\">\\[X_L=\\frac{U}{I}=\\frac{12\\ \\text{V}}{0{,}050\\ \\text{A}}=240\\ \\Omega\\]</div></li><li><p class=\"facit-rubrik\">Induktiv reaktans: \\(X_L=2\\pi fL\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{X_L}{2\\pi L}=\\frac{240\\ \\Omega}{2\\pi\\cdot0{,}15\\ \\text{H}}\\]</div><div class=\"facit-matte\">\\[f\\approx250\\ \\text{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen är 50 mA vid ungefär 250 Hz.</p></div>",
+    "familj": "Induktiv och kapacitiv reaktans",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 254.64790894703253,
+    "tolerans": 0.01,
+    "svarEnhet": "Hz",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken reaktans behövs för att strömmen ska bli 50 mA?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

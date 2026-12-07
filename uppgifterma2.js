@@ -57365,5 +57365,1058 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "spel": true,
     "ledtrad": "<p>Pröva ett positivt, ett negativt och ett tredje slags tal för a. Hur många lösningar ger vart och ett?</p>",
     "tillagd": "påfyllnad 2026-12-07 omgång 2"
+  },
+  {
+    "id": "2.1262",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En delfin hoppar upp ur vattnet. Delfinens höjd över vattenytan är \\(h(t)=-5t^2+10t\\) meter, där \\(t\\) är tiden i sekunder efter att den lämnade vattnet.</p><p>Hur högt över vattnet är delfinen efter 0,5 s?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0{,}5\\) i \\(h(t)=-5t^2+10t\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&h(0{,}5)=-5\\cdot0{,}5^2+10\\cdot0{,}5\\\\&=-5\\cdot0{,}25+5\\\\&=-1{,}25+5=3{,}75\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,75 m över vattnet.</p></div>",
+    "familj": "Rörelse- och höjdmodeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.75,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in 0,5 i stället för t. Räkna ut \\(0{,}5^2\\) först.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1263",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar hur högt en vattenstråle från en fontän är på olika avstånd från munstycket.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"380\" height=\"260\" role=\"img\" aria-label=\"Vattenstrålens höjd h meter som funktion av avståndet x meter från munstycket, med högsta punkten i (2, 3)\" style=\"max-width:100%;height:auto\"><title>Vattenstrålens höjd h meter som funktion av avståndet x meter från munstycket, med högsta punkten i (2, 3)</title><rect width=\"380\" height=\"260\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"102.4\" y1=\"220.0\" x2=\"102.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"158.9\" y1=\"220.0\" x2=\"158.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"215.3\" y1=\"220.0\" x2=\"215.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"271.7\" y1=\"220.0\" x2=\"271.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"328.1\" y1=\"220.0\" x2=\"328.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"362.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"169.5\" x2=\"362.0\" y2=\"169.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"119.0\" x2=\"362.0\" y2=\"119.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"68.5\" x2=\"362.0\" y2=\"68.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"363.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,220.0 363.0,224.1 363.0,215.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"216.0\" x2=\"46.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"102.4\" y1=\"216.0\" x2=\"102.4\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"102.4\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"158.9\" y1=\"216.0\" x2=\"158.9\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"158.9\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"215.3\" y1=\"216.0\" x2=\"215.3\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"215.3\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"271.7\" y1=\"216.0\" x2=\"271.7\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"271.7\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"328.1\" y1=\"216.0\" x2=\"328.1\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"328.1\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"42.0\" y1=\"220.0\" x2=\"50.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"169.5\" x2=\"50.0\" y2=\"169.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"174.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"42.0\" y1=\"119.0\" x2=\"50.0\" y2=\"119.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"123.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"42.0\" y1=\"68.5\" x2=\"50.0\" y2=\"68.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"73.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"370.0\" y=\"211.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\">x (m)</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">h (m)</text><polyline points=\"46.0,169.5 47.0,167.6 48.1,165.8 49.1,164.0 50.2,162.1 51.2,160.4 52.3,158.6 53.3,156.8 54.4,155.1 55.4,153.4 56.5,151.6 57.5,150.0 58.6,148.3 59.6,146.6 60.6,145.0 61.7,143.4 62.7,141.8 63.8,140.2 64.8,138.6 65.9,137.1 66.9,135.5 68.0,134.0 69.0,132.5 70.1,131.0 71.1,129.6 72.2,128.1 73.2,126.7 74.2,125.3 75.3,123.9 76.3,122.5 77.4,121.1 78.4,119.8 79.5,118.5 80.5,117.2 81.6,115.9 82.6,114.6 83.7,113.3 84.7,112.1 85.8,110.9 86.8,109.7 87.8,108.5 88.9,107.3 89.9,106.2 91.0,105.0 92.0,103.9 93.1,102.8 94.1,101.7 95.2,100.7 96.2,99.6 97.3,98.6 98.3,97.6 99.4,96.6 100.4,95.6 101.4,94.6 102.5,93.7 103.5,92.8 104.6,91.9 105.6,91.0 106.7,90.1 107.7,89.2 108.8,88.4 109.8,87.6 110.9,86.8 111.9,86.0 113.0,85.2 114.0,84.5 115.0,83.7 116.1,83.0 117.1,82.3 118.2,81.6 119.2,81.0 120.3,80.3 121.3,79.7 122.4,79.1 123.4,78.5 124.5,77.9 125.5,77.3 126.6,76.8 127.6,76.2 128.6,75.7 129.7,75.2 130.7,74.8 131.8,74.3 132.8,73.9 133.9,73.4 134.9,73.0 136.0,72.7 137.0,72.3 138.1,71.9 139.1,71.6 140.2,71.3 141.2,71.0 142.2,70.7 143.3,70.4 144.3,70.2 145.4,69.9 146.4,69.7 147.5,69.5 148.5,69.3 149.6,69.2 150.6,69.0 151.7,68.9 152.7,68.8 153.8,68.7 154.8,68.6 155.8,68.6 156.9,68.5 157.9,68.5 159.0,68.5 160.0,68.5 161.1,68.5 162.1,68.6 163.2,68.6 164.2,68.7 165.3,68.8 166.3,68.9 167.4,69.1 168.4,69.2 169.4,69.4 170.5,69.6 171.5,69.8 172.6,70.0 173.6,70.2 174.7,70.5 175.7,70.8 176.8,71.0 177.8,71.4 178.9,71.7 179.9,72.0 181.0,72.4 182.0,72.7 183.0,73.1 184.1,73.6 185.1,74.0 186.2,74.4 187.2,74.9 188.3,75.4 189.3,75.9 190.4,76.4 191.4,76.9 192.5,77.5 193.5,78.0 194.6,78.6 195.6,79.2 196.6,79.8 197.7,80.5 198.7,81.1 199.8,81.8 200.8,82.5 201.9,83.2 202.9,83.9 204.0,84.6 205.0,85.4 206.1,86.2 207.1,87.0 208.2,87.8 209.2,88.6 210.2,89.4 211.3,90.3 212.3,91.2 213.4,92.1 214.4,93.0 215.5,93.9 216.5,94.9 217.6,95.8 218.6,96.8 219.7,97.8 220.7,98.8 221.8,99.9 222.8,100.9 223.8,102.0 224.9,103.1 225.9,104.2 227.0,105.3 228.0,106.4 229.1,107.6 230.1,108.8 231.2,110.0 232.2,111.2 233.3,112.4 234.3,113.6 235.4,114.9 236.4,116.2 237.4,117.5 238.5,118.8 239.5,120.1 240.6,121.5 241.6,122.8 242.7,124.2 243.7,125.6 244.8,127.0 245.8,128.5 246.9,129.9 247.9,131.4 249.0,132.9 250.0,134.4 251.0,135.9 252.1,137.4 253.1,139.0 254.2,140.6 255.2,142.2 256.3,143.8 257.3,145.4 258.4,147.0 259.4,148.7 260.5,150.4 261.5,152.1 262.6,153.8 263.6,155.5 264.6,157.2 265.7,159.0 266.7,160.8 267.8,162.6 268.8,164.4 269.9,166.2 270.9,168.1 272.0,170.0 273.0,171.8 274.1,173.7 275.1,175.7 276.2,177.6 277.2,179.6 278.2,181.5 279.3,183.5 280.3,185.5 281.4,187.6 282.4,189.6 283.5,191.7 284.5,193.7 285.6,195.8 286.6,197.9 287.7,200.1 288.7,202.2 289.8,204.4 290.8,206.6 291.8,208.8 292.9,211.0 293.9,213.2 295.0,215.4 296.0,217.7 297.1,220.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"266.1\" y=\"48.3\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">vattenstrålen</text></svg></span><p>Hur långt från munstycket når strålen sin högsta punkt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av grafens högsta punkt: \\((x,\\ h)=(2,\\ 3)\\)</p><p>Toppen ligger mitt i strålens bana.</p></li><li><p class=\"facit-rubrik\">Tolka koordinaterna</p><p>x-koordinaten är avståndet från munstycket och y-koordinaten är höjden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 m från munstycket.</p></div>",
+    "familj": "Rörelse- och höjdmodeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Leta upp toppen på kurvan. Vilket av talen i punkten är ett avstånd längs marken?</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1264",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En basketboll kastas snett uppåt. Bollens höjd är \\(h(t)=-5t^2+8t+2\\) meter efter \\(t\\) sekunder.</p><p>Vad betyder \\(h(1)=5\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(h(t)\\) är höjden i meter vid tiden \\(t\\) sekunder</p><p>I \\(h(1)=5\\) är \\(t=1\\) och höjden \\(5\\).</p></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[h(1)=-5+8+2=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 s efter kastet är bollen 5 m över marken.</p></div>",
+    "familj": "Rörelse- och höjdmodeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "1 s efter kastet är bollen 5 m över marken.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "1 s efter kastet är bollen 5 m över marken.",
+        "ratt": true
+      },
+      {
+        "txt": "Efter 5 s är bollen 1 m över marken.",
+        "ratt": false,
+        "kommentar": "Talet inom parentesen är tiden, och funktionsvärdet är höjden."
+      },
+      {
+        "txt": "Bollen når som högst 5 m.",
+        "ratt": false,
+        "kommentar": "h(1) är höjden just efter 1 s, inte bollens högsta höjd."
+      },
+      {
+        "txt": "Bollen landar efter 1 s.",
+        "ratt": false,
+        "kommentar": "Bollen är 5 m upp i luften efter 1 s, så den har inte landat."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken storhet står inom parentesen och vilken är funktionsvärdet?</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1265",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En liten raket skjuts rakt upp. Tabellen visar raketens höjd \\(h\\) meter efter \\(t\\) sekunder. Höjden kan beskrivas med en andragradsfunktion.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(t\\) (s)</th><th scope=\"col\" style=\"text-align:center\">0</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th><th scope=\"col\" style=\"text-align:center\">4</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(h\\) (m)</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">15</td><td style=\"text-align:center;white-space:nowrap\">20</td><td style=\"text-align:center;white-space:nowrap\">15</td><td style=\"text-align:center;white-space:nowrap\">0</td></tr></tbody></table><p>Efter hur många sekunder är raketen som högst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Leta efter lika höjder i tabellen</p><p>\\(h(1)=h(3)=15\\) och \\(h(0)=h(4)=0\\).</p></li><li><p class=\"facit-rubrik\">En andragradsfunktion är symmetrisk: toppen ligger mitt emellan, \\(t=\\frac{1+3}{2}\\)</p><div class=\"facit-matte\">\\[t=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 2 s.</p></div>",
+    "familj": "Rörelse- och höjdmodeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "s",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Titta på höjderna. Vilka tidpunkter har samma höjd, och vad ligger mitt emellan dem?</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1266",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En kula rullar uppför en ramp och sedan tillbaka. Sträckan uppför rampen är \\(s(t)=6t-t^2\\) meter efter \\(t\\) sekunder.</p><p>Hur långt upp på rampen kommer kulan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen: bryt ut \\(t\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6t-t^2=0\\\\&t(6-t)=0\\\\&t_1=0,\\quad t_2=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan nollställena: \\(t=\\frac{t_1+t_2}{2}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0+6}{2}=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i modellen</p><div class=\"facit-matte\">\\[s(3)=6\\cdot3-3^2=18-9=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 m upp på rampen.</p></div>",
+    "familj": "Rörelse- och höjdmodeller",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>När är kulan tillbaka vid start? Den vänder mitt emellan start och återkomst.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1267",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En groda hoppar. Hoppets höjd är \\(h(x)=x-0{,}25x^2\\) decimeter, där \\(x\\) är avståndet i decimeter från där grodan hoppade.</p><p>Hur högt hoppar grodan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen: bryt ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x-0{,}25x^2=0\\\\&x(1-0{,}25x)=0\\\\&x_1=0,\\quad x_2=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{0+4}{2}=2\\]</div></li><li><p class=\"facit-rubrik\">Högsta höjden</p><div class=\"facit-matte\">\\[h(2)=2-0{,}25\\cdot4=2-1=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 dm.</p></div>",
+    "familj": "Rörelse- och höjdmodeller",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "dm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var landar grodan? Den är som högst mitt emellan avstampet och landningen.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1268",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Elias kastar upp en nyckel till sin kompis på balkongen. Nyckelns höjd är \\(h(t)=-5t^2+10t+1{,}2\\) meter efter \\(t\\) sekunder.</p><p>Efter hur lång tid är nyckeln på samma höjd igen som när den kastades?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden när den kastas: \\(h(0)\\)</p><div class=\"facit-matte\">\\[h(0)=1{,}2\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(h(t)=1{,}2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-5t^2+10t+1{,}2=1{,}2\\\\&-5t^2+10t=0\\\\&t(-5t+10)=0\\\\&t=0\\quad\\text{eller}\\quad t=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka lösningarna</p><p>\\(t=0\\) är när nyckeln kastas. Den andra lösningen är svaret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 2 s.</p></div>",
+    "familj": "Rörelse- och höjdmodeller",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "s",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna först ut höjden när t = 0. När har nyckeln samma höjd igen?</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1269",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En modellraket skjuts upp från marken. Höjden är \\(h(t)=-4{,}9t^2+39{,}2t\\) meter efter \\(t\\) sekunder.</p><p>Hur länge är raketen i luften?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Raketen landar när \\(h(t)=0\\): bryt ut \\(t\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-4{,}9t^2+39{,}2t=0\\\\&t(-4{,}9t+39{,}2)=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[\\begin{aligned}&t=0\\quad\\text{eller}\\quad -4{,}9t+39{,}2=0\\\\&t=\\frac{39{,}2}{4{,}9}=8\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka</p><p>\\(t=0\\) är uppskjutningen, så raketen landar efter 8 s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 s.</p></div>",
+    "familj": "Rörelse- och höjdmodeller",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "s",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken höjd har raketen när den landar? Bryt ut t ur uttrycket.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1270",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En vattenraket skjuts upp på skolgården. Höjden är \\(h(t)=-5t^2+30t\\) meter efter \\(t\\) sekunder.</p><p>Hur högt kommer raketen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen: \\(h(t)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-5t^2+30t=0\\\\&-5t(t-6)=0\\\\&t_1=0,\\quad t_2=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan nollställena: \\(t=\\frac{t_1+t_2}{2}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0+6}{2}=3\\]</div></li><li><p class=\"facit-rubrik\">Högsta höjden</p><div class=\"facit-matte\">\\[h(3)=-5\\cdot9+30\\cdot3=-45+90=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 m.</p></div>",
+    "familj": "Rörelse- och höjdmodeller",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 45,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Raketen är som högst mitt emellan uppskjutning och landning. När landar den?</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1271",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Mira hoppar från en tiometersvikt. Hennes höjd över vattnet är \\(h(t)=-5t^2+5t+10\\) meter efter \\(t\\) sekunder.</p><p>Efter hur lång tid når hon vattnet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hon når vattnet när \\(h(t)=0\\). Dela med \\(-5\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-5t^2+5t+10=0\\\\&t^2-t-2=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&t=\\frac12\\pm\\sqrt{\\frac14+2}=\\frac12\\pm\\sqrt{\\frac94}=\\frac12\\pm\\frac32\\\\&t_1=-1,\\quad t_2=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka lösningarna</p><p>Tiden räknas från hoppet, så \\(t=-1\\) passar inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 2 s.</p></div>",
+    "familj": "Rörelse- och höjdmodeller",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "s",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt h(t) = 0 och dela med −5 så att du kan använda pq-formeln.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1272",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Ali kastar en boll från marken. Samtidigt kastar Sara en boll från en balkong. Efter \\(t\\) sekunder är Alis boll \\(a(t)=-5t^2+20t\\) meter över marken och Saras boll \\(b(t)=-5t^2+15t+10\\) meter över marken.</p><p>Efter hur lång tid är bollarna på samma höjd?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma höjd: \\(a(t)=b(t)\\)</p><div class=\"facit-matte\">\\[-5t^2+20t=-5t^2+15t+10\\]</div></li><li><p class=\"facit-rubrik\">Termen \\(-5t^2\\) finns i båda leden och tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&20t=15t+10\\\\&5t=10\\\\&t=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\begin{aligned}&a(2)=-20+40=20\\\\&b(2)=-20+30+10=20\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 2 s (båda är då 20 m upp).</p></div>",
+    "familj": "Rörelse- och höjdmodeller",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "s",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt uttrycken lika. Vad händer med t²-termerna?</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1273",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En boll sparkas rakt upp från marken. Höjden kan beskrivas med \\(h(t)=-5t^2+bt\\), där \\(h\\) är höjden i meter och \\(t\\) tiden i sekunder. Bollen är som högst efter 2 s.</p><p>Bestäm konstanten \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen: bryt ut \\(t\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-5t^2+bt=t(-5t+b)=0\\\\&t_1=0,\\quad t_2=\\frac{b}{5}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan nollställena: \\(t=\\frac{t_1+t_2}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{0+\\frac{b}{5}}{2}=\\frac{b}{10}\\]</div></li><li><p class=\"facit-rubrik\">Toppen ska ligga vid 2 s</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{b}{10}=2\\\\&b=20\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(h(t)=-5t^2+20t\\) har nollställena 0 och 4, och mitt emellan ligger \\(t=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=20\\)</p></div>",
+    "familj": "Rörelse- och höjdmodeller",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Uttryck nollställena med b. Var ligger toppen i förhållande till nollställena?</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1274",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Ett basketskott följer \\(h(x)=-0{,}1x^2+0{,}9x+2\\), där \\(h\\) är höjden i meter och \\(x\\) är avståndet i meter från spelaren. Korgen sitter 3,05 m över golvet, och bollen går ner i korgen på väg nedåt.</p><p>Hur långt från korgen står spelaren?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bollen är i korgens höjd när \\(h(x)=3{,}05\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-0{,}1x^2+0{,}9x+2=3{,}05\\\\&-0{,}1x^2+0{,}9x-1{,}05=0\\\\&x^2-9x+10{,}5=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=4{,}5\\pm\\sqrt{20{,}25-10{,}5}=4{,}5\\pm\\sqrt{9{,}75}\\\\&x_1\\approx1{,}38,\\quad x_2\\approx7{,}62\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Välj rätt lösning</p><p>Bollen är på väg uppåt vid \\(x\\approx1{,}38\\) m och på väg nedåt vid \\(x\\approx7{,}62\\) m. Toppen ligger vid x = 4,5 m, mitt emellan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx7{,}6\\) m.</p></div>",
+    "familj": "Rörelse- och höjdmodeller",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7.6,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lös h(x) = 3,05. Du får två lösningar. Vilken av dem är bollen på väg nedåt?</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1275",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Grafen visar arean \\(A(x)\\) cm² för en rektangel med omkretsen 24 cm, där \\(x\\) cm är längden på den ena sidan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"380\" height=\"270\" role=\"img\" aria-label=\"Grafen till arean A i kvadratcentimeter som funktion av sidan x centimeter, med högsta punkten i (6, 36)\" style=\"max-width:100%;height:auto\"><title>Grafen till arean A i kvadratcentimeter som funktion av sidan x centimeter, med högsta punkten i (6, 36)</title><rect width=\"380\" height=\"270\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"230.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"96.6\" y1=\"230.0\" x2=\"96.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"147.1\" y1=\"230.0\" x2=\"147.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"197.7\" y1=\"230.0\" x2=\"197.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"248.2\" y1=\"230.0\" x2=\"248.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"298.8\" y1=\"230.0\" x2=\"298.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"349.4\" y1=\"230.0\" x2=\"349.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"230.0\" x2=\"362.0\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"199.7\" x2=\"362.0\" y2=\"199.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"169.4\" x2=\"362.0\" y2=\"169.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.1\" x2=\"362.0\" y2=\"139.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"108.9\" x2=\"362.0\" y2=\"108.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"78.6\" x2=\"362.0\" y2=\"78.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"48.3\" x2=\"362.0\" y2=\"48.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"230.0\" x2=\"363.0\" y2=\"230.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,230.0 363.0,234.1 363.0,225.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"230.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"226.0\" x2=\"46.0\" y2=\"234.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"96.6\" y1=\"226.0\" x2=\"96.6\" y2=\"234.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"96.6\" y=\"248.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"147.1\" y1=\"226.0\" x2=\"147.1\" y2=\"234.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"147.1\" y=\"248.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"197.7\" y1=\"226.0\" x2=\"197.7\" y2=\"234.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"197.7\" y=\"248.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"248.2\" y1=\"226.0\" x2=\"248.2\" y2=\"234.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"248.2\" y=\"248.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"298.8\" y1=\"226.0\" x2=\"298.8\" y2=\"234.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"298.8\" y=\"248.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"349.4\" y1=\"226.0\" x2=\"349.4\" y2=\"234.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"349.4\" y=\"248.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><line x1=\"42.0\" y1=\"230.0\" x2=\"50.0\" y2=\"230.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"199.7\" x2=\"50.0\" y2=\"199.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"204.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"42.0\" y1=\"169.4\" x2=\"50.0\" y2=\"169.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"173.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><line x1=\"42.0\" y1=\"139.1\" x2=\"50.0\" y2=\"139.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"143.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">18</text><line x1=\"42.0\" y1=\"108.9\" x2=\"50.0\" y2=\"108.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"113.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">24</text><line x1=\"42.0\" y1=\"78.6\" x2=\"50.0\" y2=\"78.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"83.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"42.0\" y1=\"48.3\" x2=\"50.0\" y2=\"48.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"52.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">36</text><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">42</text><text x=\"370.0\" y=\"221.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\">x (cm)</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">A (cm²)</text><polyline points=\"46.0,230.0 47.3,227.0 48.5,224.0 49.8,221.0 51.1,218.1 52.3,215.2 53.6,212.3 54.8,209.4 56.1,206.6 57.4,203.8 58.6,201.0 59.9,198.2 61.2,195.5 62.4,192.8 63.7,190.1 65.0,187.4 66.2,184.8 67.5,182.2 68.8,179.6 70.0,177.0 71.3,174.5 72.5,172.0 73.8,169.5 75.1,167.0 76.3,164.6 77.6,162.2 78.9,159.8 80.1,157.4 81.4,155.1 82.7,152.8 83.9,150.5 85.2,148.2 86.4,146.0 87.7,143.8 89.0,141.6 90.2,139.5 91.5,137.3 92.8,135.2 94.0,133.1 95.3,131.1 96.6,129.0 97.8,127.0 99.1,125.1 100.4,123.1 101.6,121.2 102.9,119.3 104.1,117.4 105.4,115.5 106.7,113.7 107.9,111.9 109.2,110.1 110.5,108.4 111.7,106.6 113.0,104.9 114.3,103.3 115.5,101.6 116.8,100.0 118.0,98.4 119.3,96.8 120.6,95.2 121.8,93.7 123.1,92.2 124.4,90.7 125.6,89.3 126.9,87.9 128.2,86.5 129.4,85.1 130.7,83.7 132.0,82.4 133.2,81.1 134.5,79.8 135.7,78.6 137.0,77.4 138.3,76.2 139.5,75.0 140.8,73.8 142.1,72.7 143.3,71.6 144.6,70.5 145.9,69.5 147.1,68.5 148.4,67.5 149.6,66.5 150.9,65.6 152.2,64.6 153.4,63.7 154.7,62.9 156.0,62.0 157.2,61.2 158.5,60.4 159.8,59.6 161.0,58.9 162.3,58.2 163.6,57.5 164.8,56.8 166.1,56.2 167.3,55.6 168.6,55.0 169.9,54.4 171.1,53.9 172.4,53.3 173.7,52.8 174.9,52.4 176.2,51.9 177.5,51.5 178.7,51.1 180.0,50.8 181.2,50.4 182.5,50.1 183.8,49.8 185.0,49.5 186.3,49.3 187.6,49.1 188.8,48.9 190.1,48.7 191.4,48.6 192.6,48.5 193.9,48.4 195.2,48.3 196.4,48.3 197.7,48.3 198.9,48.3 200.2,48.3 201.5,48.4 202.7,48.5 204.0,48.6 205.3,48.7 206.5,48.9 207.8,49.1 209.1,49.3 210.3,49.5 211.6,49.8 212.8,50.1 214.1,50.4 215.4,50.8 216.6,51.1 217.9,51.5 219.2,51.9 220.4,52.4 221.7,52.8 223.0,53.3 224.2,53.9 225.5,54.4 226.8,55.0 228.0,55.6 229.3,56.2 230.5,56.8 231.8,57.5 233.1,58.2 234.3,58.9 235.6,59.6 236.9,60.4 238.1,61.2 239.4,62.0 240.7,62.9 241.9,63.7 243.2,64.6 244.4,65.6 245.7,66.5 247.0,67.5 248.2,68.5 249.5,69.5 250.8,70.5 252.0,71.6 253.3,72.7 254.6,73.8 255.8,75.0 257.1,76.2 258.4,77.4 259.6,78.6 260.9,79.8 262.1,81.1 263.4,82.4 264.7,83.7 265.9,85.1 267.2,86.5 268.5,87.9 269.7,89.3 271.0,90.7 272.3,92.2 273.5,93.7 274.8,95.2 276.0,96.8 277.3,98.4 278.6,100.0 279.8,101.6 281.1,103.3 282.4,104.9 283.6,106.6 284.9,108.4 286.2,110.1 287.4,111.9 288.7,113.7 290.0,115.5 291.2,117.4 292.5,119.3 293.7,121.2 295.0,123.1 296.3,125.1 297.5,127.0 298.8,129.0 300.1,131.1 301.3,133.1 302.6,135.2 303.9,137.3 305.1,139.5 306.4,141.6 307.6,143.8 308.9,146.0 310.2,148.2 311.4,150.5 312.7,152.8 314.0,155.1 315.2,157.4 316.5,159.8 317.8,162.2 319.0,164.6 320.3,167.0 321.6,169.5 322.8,172.0 324.1,174.5 325.3,177.0 326.6,179.6 327.9,182.2 329.1,184.8 330.4,187.4 331.7,190.1 332.9,192.8 334.2,195.5 335.5,198.2 336.7,201.0 338.0,203.8 339.2,206.6 340.5,209.4 341.8,212.3 343.0,215.2 344.3,218.1 345.6,221.0 346.8,224.0 348.1,227.0 349.4,230.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"314.0\" y=\"38.2\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A(x)</text></svg></span><p>Hur stor är den största möjliga arean?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av grafens högsta punkt: \\((x,\\ A)=(6,\\ 36)\\)</p><p>Kurvan vänder där.</p></li><li><p class=\"facit-rubrik\">Tolka</p><p>När sidan är 6 cm är arean 36 cm², och ingen annan sida ger större area.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 cm².</p></div>",
+    "familj": "Optimering",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 36,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Leta upp kurvans högsta punkt. Vilken koordinat är arean?</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1276",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En klubb säljer biljetter till en loppis. Tabellen visar intäkten vid några olika biljettpriser. Intäkten kan beskrivas med en andragradsfunktion av priset.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">Pris (kr)</th><th scope=\"col\" style=\"text-align:center\">30</th><th scope=\"col\" style=\"text-align:center\">40</th><th scope=\"col\" style=\"text-align:center\">50</th><th scope=\"col\" style=\"text-align:center\">60</th><th scope=\"col\" style=\"text-align:center\">70</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">Intäkt (kr)</td><td style=\"text-align:center;white-space:nowrap\">4 200</td><td style=\"text-align:center;white-space:nowrap\">4 800</td><td style=\"text-align:center;white-space:nowrap\">5 000</td><td style=\"text-align:center;white-space:nowrap\">4 800</td><td style=\"text-align:center;white-space:nowrap\">4 200</td></tr></tbody></table><p>Vid vilket pris är intäkten störst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika intäkter på var sida</p><p>30 kr och 70 kr ger 4 200 kr, och 40 kr och 60 kr ger 4 800 kr.</p></li><li><p class=\"facit-rubrik\">Symmetri: största värdet ligger mitt emellan, \\(\\frac{40+60}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{40+60}{2}=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 kr.</p></div>",
+    "familj": "Optimering",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 50,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilka priser ger samma intäkt? Det största värdet ligger mitt emellan dem.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1277",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Noor har 12 m kantsten till ett rektangulärt odlingsland. Om ena sidan är \\(x\\) m blir arean \\(A(x)=x(6-x)\\) m².</p><p>Beräkna arean när \\(x=2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i \\(A(x)=x(6-x)\\)</p><div class=\"facit-matte\">\\[A(2)=2\\cdot(6-2)=2\\cdot4=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 m².</p></div>",
+    "familj": "Optimering",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m²",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in 2 på båda ställena där x står.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1278",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett tryckeri säljer \\(x\\) tröjor per dag. Vinsten är \\(V(x)=-0{,}5x^2+40x-200\\) kronor.</p><p>Hur många tröjor per dag ger störst vinst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Leta upp två \\(x\\) med samma vinst: \\(V(x)=-200\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-0{,}5x^2+40x=0\\\\&x(-0{,}5x+40)=0\\\\&x=0\\quad\\text{eller}\\quad x=80\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan: \\(x=\\frac{0+80}{2}\\)</p><div class=\"facit-matte\">\\[x=40\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av vinsten</p><div class=\"facit-matte\">\\[V(40)=-0{,}5\\cdot1600+1600-200=600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 tröjor (vinsten blir då 600 kr).</p></div>",
+    "familj": "Optimering",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 40,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "tröjor",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vinsten är lika stor för två antal där −0,5x² + 40x = 0. Toppen ligger mitt emellan dem.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1279",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En kaninhage ska byggas mot en husvägg. Till de tre andra sidorna finns 16 m nät. Arean är \\(A(x)=x(16-2x)\\) m².</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\" width=\"320\" height=\"190\" role=\"img\" aria-label=\"Rektangulär hage mot en husvägg med sidorna x, 16 minus 2x och x\" style=\"max-width:100%;height:auto\"><title>Rektangulär hage mot en husvägg med sidorna x, 16 minus 2x och x</title><rect width=\"320\" height=\"190\" fill=\"#fff\"/><rect x=\"20.0\" y=\"20.0\" width=\"280.0\" height=\"14.0\" rx=\"0\" fill=\"#d9d4cc\" stroke=\"#203746\" stroke-width=\"1.5\"/><text x=\"160.0\" y=\"31.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\">husvägg</text><line x1=\"70.0\" y1=\"34.0\" x2=\"70.0\" y2=\"150.0\" stroke=\"#b25c17\" stroke-width=\"3\"/><line x1=\"70.0\" y1=\"150.0\" x2=\"250.0\" y2=\"150.0\" stroke=\"#b25c17\" stroke-width=\"3\"/><line x1=\"250.0\" y1=\"150.0\" x2=\"250.0\" y2=\"34.0\" stroke=\"#b25c17\" stroke-width=\"3\"/><text x=\"58.0\" y=\"97.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"262.0\" y=\"97.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" font-style=\"italic\">x</text><text x=\"160.0\" y=\"174.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\">16 − 2x</text></svg></span><p>Hur stor kan hagen bli som mest?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen</p><div class=\"facit-matte\">\\[\\begin{aligned}&x(16-2x)=0\\\\&x_1=0,\\quad x_2=8\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{0+8}{2}=4\\]</div></li><li><p class=\"facit-rubrik\">Största arean</p><div class=\"facit-matte\">\\[A(4)=4\\cdot(16-8)=4\\cdot8=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 m² (med sidorna 4 m, 8 m och 4 m).</p></div>",
+    "familj": "Optimering",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 32,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m²",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>När blir arean noll? Det största värdet ligger mitt emellan.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1280",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Summan av två tal är 14. Hur stor kan produkten av talen bli som mest?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla ena talet \\(x\\). Då är det andra \\(14-x\\)</p><div class=\"facit-matte\">\\[P(x)=x(14-x)\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x_1=0,\\quad x_2=14\\\\&x=\\frac{0+14}{2}=7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Största produkten</p><div class=\"facit-matte\">\\[P(7)=7\\cdot7=49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49.</p></div>",
+    "familj": "Optimering",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 49,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kalla ena talet x. Skriv produkten som en funktion av x.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1281",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En kaffebar säljer 200 koppar per dag när en kopp kostar 30 kr. För varje krona som priset höjs säljs 5 koppar färre. Intäkten blir då \\(I(x)=(30+x)(200-5x)\\) kronor, där \\(x\\) är prishöjningen i kronor.</p><p>Vilket pris ger störst intäkt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen: en faktor i taget</p><div class=\"facit-matte\">\\[\\begin{aligned}&30+x=0\\quad\\Rightarrow\\quad x=-30\\\\&200-5x=0\\quad\\Rightarrow\\quad x=40\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{-30+40}{2}=5\\]</div></li><li><p class=\"facit-rubrik\">Priset och intäkten</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{pris}=30+5=35\\text{ kr}\\\\&I(5)=35\\cdot175=6\\,125\\text{ kr}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 kr (intäkten blir då 6 125 kr).</p></div>",
+    "familj": "Optimering",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 35,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Funktionen är redan faktoriserad. Läs av nollställena. Glöm inte att frågan gäller priset, inte höjningen.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1282",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En 40 cm bred plåt bockas till en ränna. Kanterna blir x cm höga och botten blir (40 − 2x) cm bred.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 170\" width=\"330\" height=\"170\" role=\"img\" aria-label=\"Tvärsnitt av en ränna: botten 40 minus 2x och två kanter x, alla i centimeter\" style=\"max-width:100%;height:auto\"><title>Tvärsnitt av en ränna: botten 40 minus 2x och två kanter x, alla i centimeter</title><rect width=\"330\" height=\"170\" fill=\"#fff\"/><line x1=\"70.0\" y1=\"25.0\" x2=\"70.0\" y2=\"125.0\" stroke=\"#0b6fa4\" stroke-width=\"4\"/><line x1=\"70.0\" y1=\"125.0\" x2=\"260.0\" y2=\"125.0\" stroke=\"#0b6fa4\" stroke-width=\"4\"/><line x1=\"260.0\" y1=\"125.0\" x2=\"260.0\" y2=\"25.0\" stroke=\"#0b6fa4\" stroke-width=\"4\"/><text x=\"58.0\" y=\"80.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"272.0\" y=\"80.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" font-style=\"italic\">x</text><text x=\"165.0\" y=\"150.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\">40 − 2x</text></svg></span><p>Hur höga ska kanterna vara för att rännans tvärsnitt ska få så stor area som möjligt? Hur stor blir arean?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean av tvärsnittet: \\(A=\\text{höjd}\\cdot\\text{bredd}\\)</p><div class=\"facit-matte\">\\[A(x)=x(40-2x)\\]</div></li><li><p class=\"facit-rubrik\">Nollställen</p><div class=\"facit-matte\">\\[\\begin{aligned}&x(40-2x)=0\\\\&x_1=0,\\quad x_2=20\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{0+20}{2}=10\\]</div></li><li><p class=\"facit-rubrik\">Största arean</p><div class=\"facit-matte\">\\[A(10)=10\\cdot20=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kanterna ska vara 10 cm höga. Arean blir 200 cm².</p></div>",
+    "familj": "Optimering",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      10,
+      200
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": [
+      true,
+      true
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Teckna arean av rektangeln som en funktion av x.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "kantens höjd x =",
+      "största arean ="
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm²"
+    ]
+  },
+  {
+    "id": "2.1283",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Ett bageri bakar \\(x\\) bullar i timmen. Kostnaden per bulle är \\(K(x)=0{,}02x^2-4x+250\\) öre.</p><p>Hur många bullar i timmen ger lägst kostnad per bulle?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Leta upp två \\(x\\) med samma kostnad: \\(K(x)=250\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}02x^2-4x=0\\\\&x(0{,}02x-4)=0\\\\&x=0\\quad\\text{eller}\\quad x=200\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan: \\(x=\\frac{0+200}{2}\\)</p><div class=\"facit-matte\">\\[x=100\\]</div></li><li><p class=\"facit-rubrik\">Lägsta kostnaden</p><div class=\"facit-matte\">\\[K(100)=0{,}02\\cdot10\\,000-400+250=50\\text{ öre}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 bullar i timmen (50 öre per bulle).</p></div>",
+    "familj": "Optimering",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 100,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "bullar",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Funktionen saknar heltalsnollställen. Vilka x ger samma värde som när x = 0?</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1284",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar ett valv över en gång. Den streckade linjen visar höjden 3 m.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"380\" height=\"260\" role=\"img\" aria-label=\"Ett valv h meter som funktion av x meter med högsta punkten (4, 5) och en streckad linje på höjden 3 m\" style=\"max-width:100%;height:auto\"><title>Ett valv h meter som funktion av x meter med högsta punkten (4, 5) och en streckad linje på höjden 3 m</title><rect width=\"380\" height=\"260\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"85.5\" y1=\"220.0\" x2=\"85.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"125.0\" y1=\"220.0\" x2=\"125.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"164.5\" y1=\"220.0\" x2=\"164.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"220.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.5\" y1=\"220.0\" x2=\"243.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"283.0\" y1=\"220.0\" x2=\"283.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.5\" y1=\"220.0\" x2=\"322.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"220.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"362.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"186.3\" x2=\"362.0\" y2=\"186.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"152.7\" x2=\"362.0\" y2=\"152.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"119.0\" x2=\"362.0\" y2=\"119.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"85.3\" x2=\"362.0\" y2=\"85.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"51.7\" x2=\"362.0\" y2=\"51.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"363.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,220.0 363.0,224.1 363.0,215.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"216.0\" x2=\"46.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"85.5\" y1=\"216.0\" x2=\"85.5\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"85.5\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"125.0\" y1=\"216.0\" x2=\"125.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"125.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"164.5\" y1=\"216.0\" x2=\"164.5\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"164.5\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"204.0\" y1=\"216.0\" x2=\"204.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"204.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"243.5\" y1=\"216.0\" x2=\"243.5\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"243.5\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"283.0\" y1=\"216.0\" x2=\"283.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"283.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"322.5\" y1=\"216.0\" x2=\"322.5\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"322.5\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><line x1=\"362.0\" y1=\"216.0\" x2=\"362.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"42.0\" y1=\"220.0\" x2=\"50.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"186.3\" x2=\"50.0\" y2=\"186.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"190.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"42.0\" y1=\"152.7\" x2=\"50.0\" y2=\"152.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"157.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"42.0\" y1=\"119.0\" x2=\"50.0\" y2=\"119.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"123.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"42.0\" y1=\"85.3\" x2=\"50.0\" y2=\"85.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"89.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"42.0\" y1=\"51.7\" x2=\"50.0\" y2=\"51.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"56.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"370.0\" y=\"211.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\">x (m)</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">h (m)</text><line x1=\"46.0\" y1=\"119.0\" x2=\"362.0\" y2=\"119.0\" stroke=\"#b13b19\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><polyline points=\"79.1,220.0 80.1,217.2 81.2,214.4 82.2,211.7 83.3,209.0 84.3,206.3 85.3,203.6 86.4,200.9 87.4,198.3 88.5,195.7 89.5,193.1 90.5,190.6 91.6,188.0 92.6,185.5 93.7,183.0 94.7,180.5 95.7,178.1 96.8,175.7 97.8,173.3 98.9,170.9 99.9,168.6 100.9,166.2 102.0,163.9 103.0,161.7 104.1,159.4 105.1,157.2 106.2,155.0 107.2,152.8 108.2,150.6 109.3,148.5 110.3,146.4 111.4,144.3 112.4,142.2 113.4,140.1 114.5,138.1 115.5,136.1 116.6,134.2 117.6,132.2 118.6,130.3 119.7,128.4 120.7,126.5 121.8,124.6 122.8,122.8 123.8,121.0 124.9,119.2 125.9,117.4 127.0,115.7 128.0,114.0 129.1,112.3 130.1,110.6 131.1,108.9 132.2,107.3 133.2,105.7 134.3,104.1 135.3,102.6 136.3,101.1 137.4,99.5 138.4,98.1 139.5,96.6 140.5,95.2 141.5,93.8 142.6,92.4 143.6,91.0 144.7,89.6 145.7,88.3 146.7,87.0 147.8,85.8 148.8,84.5 149.9,83.3 150.9,82.1 152.0,80.9 153.0,79.7 154.0,78.6 155.1,77.5 156.1,76.4 157.2,75.3 158.2,74.3 159.2,73.3 160.3,72.3 161.3,71.3 162.4,70.4 163.4,69.4 164.4,68.5 165.5,67.7 166.5,66.8 167.6,66.0 168.6,65.2 169.6,64.4 170.7,63.6 171.7,62.9 172.8,62.2 173.8,61.5 174.9,60.8 175.9,60.2 176.9,59.6 178.0,59.0 179.0,58.4 180.1,57.9 181.1,57.3 182.1,56.8 183.2,56.3 184.2,55.9 185.3,55.5 186.3,55.0 187.3,54.7 188.4,54.3 189.4,54.0 190.5,53.6 191.5,53.3 192.5,53.1 193.6,52.8 194.6,52.6 195.7,52.4 196.7,52.2 197.8,52.1 198.8,52.0 199.8,51.9 200.9,51.8 201.9,51.7 203.0,51.7 204.0,51.7 205.0,51.7 206.1,51.7 207.1,51.8 208.2,51.9 209.2,52.0 210.2,52.1 211.3,52.2 212.3,52.4 213.4,52.6 214.4,52.8 215.5,53.1 216.5,53.4 217.5,53.6 218.6,54.0 219.6,54.3 220.7,54.7 221.7,55.0 222.7,55.5 223.8,55.9 224.8,56.3 225.9,56.8 226.9,57.3 227.9,57.9 229.0,58.4 230.0,59.0 231.1,59.6 232.1,60.2 233.1,60.8 234.2,61.5 235.2,62.2 236.3,62.9 237.3,63.6 238.4,64.4 239.4,65.2 240.4,66.0 241.5,66.8 242.5,67.7 243.6,68.5 244.6,69.4 245.6,70.4 246.7,71.3 247.7,72.3 248.8,73.3 249.8,74.3 250.8,75.3 251.9,76.4 252.9,77.5 254.0,78.6 255.0,79.7 256.0,80.9 257.1,82.1 258.1,83.3 259.2,84.5 260.2,85.8 261.3,87.0 262.3,88.3 263.3,89.6 264.4,91.0 265.4,92.4 266.5,93.8 267.5,95.2 268.5,96.6 269.6,98.1 270.6,99.5 271.7,101.1 272.7,102.6 273.7,104.1 274.8,105.7 275.8,107.3 276.9,108.9 277.9,110.6 278.9,112.3 280.0,114.0 281.0,115.7 282.1,117.4 283.1,119.2 284.2,121.0 285.2,122.8 286.2,124.6 287.3,126.5 288.3,128.4 289.4,130.3 290.4,132.2 291.4,134.2 292.5,136.1 293.5,138.1 294.6,140.1 295.6,142.2 296.6,144.3 297.7,146.4 298.7,148.5 299.8,150.6 300.8,152.8 301.8,155.0 302.9,157.2 303.9,159.4 305.0,161.7 306.0,163.9 307.1,166.2 308.1,168.6 309.1,170.9 310.2,173.3 311.2,175.7 312.3,178.1 313.3,180.5 314.3,183.0 315.4,185.5 316.4,188.0 317.5,190.6 318.5,193.1 319.5,195.7 320.6,198.3 321.6,200.9 322.7,203.6 323.7,206.3 324.7,209.0 325.8,211.7 326.8,214.4 327.9,217.2 328.9,220.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"334.3\" y=\"105.5\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">h = 3</text><text x=\"204.0\" y=\"34.8\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">valvet</text></svg></span><p>Mellan vilka x-värden är valvet minst 3 m högt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av var kurvan skär linjen \\(h=3\\)</p><p>Skärningspunkterna är \\((2,\\ 3)\\) och \\((6,\\ 3)\\).</p></li><li><p class=\"facit-rubrik\">Valvet ligger över linjen mellan skärningspunkterna</p><div class=\"facit-matte\">\\[2\\le x\\le 6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\le x\\le6\\).</p></div>",
+    "familj": "Olikheter och intervall",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      6
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": [
+      true,
+      true
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Var skär kurvan den streckade linjen? Där emellan ligger kurvan ovanför linjen.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "från x =",
+      "till x ="
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
+    ]
+  },
+  {
+    "id": "2.1285",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En boll skjuts upp. Höjden är \\(h(t)=-5t^2+20t\\) meter efter \\(t\\) sekunder.</p><p>Vad beskriver lösningarna till olikheten \\(h(t)\\gt10\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(h(t)\\gt10\\) betyder att höjden är större än 10 m</p><p>Lösningarna är de tider \\(t\\) då bollen är högre än 10 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tiden då bollen är mer än 10 m över marken</p></div>",
+    "familj": "Olikheter och intervall",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Tiden då bollen är mer än 10 m över marken",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Tiden då bollen är mer än 10 m över marken",
+        "ratt": true
+      },
+      {
+        "txt": "Höjden efter 10 s",
+        "ratt": false,
+        "kommentar": "Då skulle det stå h(10). Här är det höjden som jämförs med 10."
+      },
+      {
+        "txt": "Den största höjden bollen når",
+        "ratt": false,
+        "kommentar": "Den största höjden är ett enda värde. Olikheten ger ett tidsintervall."
+      },
+      {
+        "txt": "Tiden tills bollen landar",
+        "ratt": false,
+        "kommentar": "Bollen landar när h(t) = 0, inte när höjden är 10 m."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>\\(h(t)\\) är en höjd. Vad betyder det att den är större än 10?</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1286",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Grafen visar höjden för en pil som skjuts rakt upp.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"380\" height=\"270\" role=\"img\" aria-label=\"En pils höjd h meter som funktion av tiden t sekunder, med en streckad linje på höjden 40 m\" style=\"max-width:100%;height:auto\"><title>En pils höjd h meter som funktion av tiden t sekunder, med en streckad linje på höjden 40 m</title><rect width=\"380\" height=\"270\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"230.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"95.4\" y1=\"230.0\" x2=\"95.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"144.8\" y1=\"230.0\" x2=\"144.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.1\" y1=\"230.0\" x2=\"194.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.5\" y1=\"230.0\" x2=\"243.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"292.9\" y1=\"230.0\" x2=\"292.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.2\" y1=\"230.0\" x2=\"342.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"230.0\" x2=\"362.0\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"187.6\" x2=\"362.0\" y2=\"187.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"145.2\" x2=\"362.0\" y2=\"145.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"102.8\" x2=\"362.0\" y2=\"102.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"60.4\" x2=\"362.0\" y2=\"60.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"230.0\" x2=\"363.0\" y2=\"230.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,230.0 363.0,234.1 363.0,225.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"230.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"226.0\" x2=\"46.0\" y2=\"234.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"95.4\" y1=\"226.0\" x2=\"95.4\" y2=\"234.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"95.4\" y=\"248.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"144.8\" y1=\"226.0\" x2=\"144.8\" y2=\"234.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"144.8\" y=\"248.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"194.1\" y1=\"226.0\" x2=\"194.1\" y2=\"234.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"194.1\" y=\"248.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"243.5\" y1=\"226.0\" x2=\"243.5\" y2=\"234.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"243.5\" y=\"248.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"292.9\" y1=\"226.0\" x2=\"292.9\" y2=\"234.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"292.9\" y=\"248.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"342.2\" y1=\"226.0\" x2=\"342.2\" y2=\"234.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"342.2\" y=\"248.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"42.0\" y1=\"230.0\" x2=\"50.0\" y2=\"230.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"187.6\" x2=\"50.0\" y2=\"187.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"192.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"42.0\" y1=\"145.2\" x2=\"50.0\" y2=\"145.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"149.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"42.0\" y1=\"102.8\" x2=\"50.0\" y2=\"102.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"107.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"42.0\" y1=\"60.4\" x2=\"50.0\" y2=\"60.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"64.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">50</text><text x=\"370.0\" y=\"221.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\">t (s)</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">h (m)</text><line x1=\"46.0\" y1=\"60.4\" x2=\"362.0\" y2=\"60.4\" stroke=\"#b13b19\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><polyline points=\"46.0,230.0 47.2,226.8 48.5,223.7 49.7,220.6 50.9,217.5 52.2,214.4 53.4,211.4 54.6,208.4 55.9,205.4 57.1,202.5 58.3,199.5 59.6,196.6 60.8,193.7 62.0,190.9 63.3,188.1 64.5,185.3 65.8,182.5 67.0,179.8 68.2,177.1 69.5,174.4 70.7,171.7 71.9,169.1 73.2,166.5 74.4,163.9 75.6,161.3 76.9,158.8 78.1,156.3 79.3,153.8 80.6,151.3 81.8,148.9 83.0,146.5 84.3,144.2 85.5,141.8 86.7,139.5 88.0,137.2 89.2,134.9 90.4,132.7 91.7,130.5 92.9,128.3 94.1,126.1 95.4,124.0 96.6,121.9 97.8,119.8 99.1,117.8 100.3,115.7 101.5,113.7 102.8,111.8 104.0,109.8 105.2,107.9 106.5,106.0 107.7,104.1 109.0,102.3 110.2,100.5 111.4,98.7 112.7,96.9 113.9,95.2 115.1,93.5 116.4,91.8 117.6,90.1 118.8,88.5 120.1,86.9 121.3,85.3 122.5,83.8 123.8,82.2 125.0,80.8 126.2,79.3 127.5,77.8 128.7,76.4 129.9,75.0 131.2,73.7 132.4,72.3 133.6,71.0 134.9,69.7 136.1,68.5 137.3,67.2 138.6,66.0 139.8,64.9 141.0,63.7 142.3,62.6 143.5,61.5 144.8,60.4 146.0,59.4 147.2,58.3 148.5,57.3 149.7,56.4 150.9,55.4 152.2,54.5 153.4,53.6 154.6,52.8 155.9,51.9 157.1,51.1 158.3,50.3 159.6,49.6 160.8,48.9 162.0,48.2 163.3,47.5 164.5,46.8 165.7,46.2 167.0,45.6 168.2,45.0 169.4,44.5 170.7,44.0 171.9,43.5 173.1,43.0 174.4,42.6 175.6,42.2 176.8,41.8 178.1,41.4 179.3,41.1 180.5,40.8 181.8,40.5 183.0,40.3 184.2,40.0 185.5,39.8 186.7,39.7 188.0,39.5 189.2,39.4 190.4,39.3 191.7,39.3 192.9,39.2 194.1,39.2 195.4,39.2 196.6,39.3 197.8,39.3 199.1,39.4 200.3,39.5 201.5,39.7 202.8,39.8 204.0,40.0 205.2,40.3 206.5,40.5 207.7,40.8 208.9,41.1 210.2,41.4 211.4,41.8 212.6,42.2 213.9,42.6 215.1,43.0 216.3,43.5 217.6,44.0 218.8,44.5 220.0,45.0 221.3,45.6 222.5,46.2 223.8,46.8 225.0,47.5 226.2,48.2 227.5,48.9 228.7,49.6 229.9,50.3 231.2,51.1 232.4,51.9 233.6,52.8 234.9,53.6 236.1,54.5 237.3,55.4 238.6,56.4 239.8,57.3 241.0,58.3 242.3,59.4 243.5,60.4 244.7,61.5 246.0,62.6 247.2,63.7 248.4,64.9 249.7,66.0 250.9,67.2 252.1,68.5 253.4,69.7 254.6,71.0 255.8,72.3 257.1,73.7 258.3,75.0 259.5,76.4 260.8,77.8 262.0,79.3 263.2,80.8 264.5,82.2 265.7,83.8 267.0,85.3 268.2,86.9 269.4,88.5 270.7,90.1 271.9,91.8 273.1,93.5 274.4,95.2 275.6,96.9 276.8,98.7 278.1,100.5 279.3,102.3 280.5,104.1 281.8,106.0 283.0,107.9 284.2,109.8 285.5,111.8 286.7,113.7 287.9,115.7 289.2,117.8 290.4,119.8 291.6,121.9 292.9,124.0 294.1,126.1 295.3,128.3 296.6,130.5 297.8,132.7 299.0,134.9 300.3,137.2 301.5,139.5 302.8,141.8 304.0,144.2 305.2,146.5 306.5,148.9 307.7,151.3 308.9,153.8 310.2,156.3 311.4,158.8 312.6,161.3 313.9,163.9 315.1,166.5 316.3,169.1 317.6,171.7 318.8,174.4 320.0,177.1 321.3,179.8 322.5,182.5 323.7,185.3 325.0,188.1 326.2,190.9 327.4,193.7 328.7,196.6 329.9,199.5 331.1,202.5 332.4,205.4 333.6,208.4 334.8,211.4 336.1,214.4 337.3,217.5 338.5,220.6 339.8,223.7 341.0,226.8 342.2,230.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"327.4\" y=\"45.6\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">h = 40</text></svg></span><p>Hur länge är pilen högre än 40 m?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av när grafen skär linjen \\(h=40\\)</p><p>Grafen skär linjen när \\(t=2\\) och \\(t=4\\).</p></li><li><p class=\"facit-rubrik\">Tiden däremellan</p><div class=\"facit-matte\">\\[4-2=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 s.</p></div>",
+    "familj": "Olikheter och intervall",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "s",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Var skär kurvan den streckade linjen? Räkna tiden mellan skärningspunkterna.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+  },
+  {
+    "id": "2.1287",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Temperaturen i ett växthus en solig dag är \\(T(t)=-0{,}5t^2+8t+4\\) °C, där \\(t\\) är antalet timmar efter klockan 06.00. När det är minst 28 °C måste fönstren öppnas.</p><p>Under vilka tider ska fönstren vara öppna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsen: lös \\(T(t)=28\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-0{,}5t^2+8t+4=28\\\\&-0{,}5t^2+8t-24=0\\\\&t^2-16t+48=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&t=8\\pm\\sqrt{64-48}=8\\pm4\\\\&t_1=4,\\quad t_2=12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Temperaturen är högre mellan lösningarna (grafen vänder nedåt)</p><p>\\(4\\le t\\le12\\), det vill säga mellan klockan 10.00 och 18.00.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4\\le t\\le12\\), mellan klockan 10.00 och 18.00.</p></div>",
+    "familj": "Olikheter och intervall",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      4,
+      12
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": [
+      true,
+      true
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lös först T(t) = 28. Grafen är en parabel som vänder nedåt.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "från t =",
+      "till t ="
+    ],
+    "svarEnhet": [
+      "h",
+      "h"
+    ],
+    "kgInstruktion": "Svara med värden på t (timmar efter 06.00)."
+  },
+  {
+    "id": "2.1288",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En kiosk säljer \\(x\\) glassar per dag. Vinsten är \\(V(x)=-x^2+50x-400\\) kronor.</p><p>För vilka antal glassar går kiosken med vinst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsen: lös \\(V(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-x^2+50x-400=0\\\\&x^2-50x+400=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=25\\pm\\sqrt{625-400}=25\\pm15\\\\&x_1=10,\\quad x_2=40\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Vinsten är positiv mellan nollställena (parabeln vänder nedåt)</p><div class=\"facit-matte\">\\[10\\lt x\\lt40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När kiosken säljer mellan 10 och 40 glassar (fler än 10 och färre än 40).</p></div>",
+    "familj": "Olikheter och intervall",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      10,
+      40
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": [
+      true,
+      true
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lös V(x) = 0. Är vinsten positiv mellan nollställena eller utanför dem?</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "fler än",
+      "färre än"
+    ]
+  },
+  {
+    "id": "2.1289",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett rektangulärt odlingsland har omkretsen 20 m. Om ena sidan är \\(x\\) m blir arean \\(A(x)=x(10-x)\\) m².</p><p>Arean ska vara minst 21 m². Vilka värden kan x ha?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsen: lös \\(A(x)=21\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x(10-x)=21\\\\&10x-x^2=21\\\\&x^2-10x+21=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=5\\pm\\sqrt{25-21}=5\\pm2\\\\&x_1=3,\\quad x_2=7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Arean är större mellan lösningarna</p><div class=\"facit-matte\">\\[3\\le x\\le7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\le x\\le7\\) (meter).</p></div>",
+    "familj": "Olikheter och intervall",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      7
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": [
+      true,
+      true
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lös A(x) = 21. Arean är som störst när x = 5, så svaret är ett intervall runt 5.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "från x =",
+      "till x ="
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
+    ]
+  },
+  {
+    "id": "2.1290",
+    "kap": 2,
+    "omr": "andragradsfunktioner_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En golfboll slås från marken och följer \\(h(x)=-0{,}02x^2+1{,}2x\\), där \\(h\\) är höjden och \\(x\\) avståndet från utslaget, båda i meter.</p><p>Hur lång sträcka, räknat längs marken, är bollen högre än 8 m?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsen: lös \\(h(x)=8\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-0{,}02x^2+1{,}2x=8\\\\&-0{,}02x^2+1{,}2x-8=0\\\\&x^2-60x+400=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=30\\pm\\sqrt{900-400}=30\\pm\\sqrt{500}\\\\&x_1\\approx7{,}64,\\quad x_2\\approx52{,}36\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan mellan gränserna</p><div class=\"facit-matte\">\\[52{,}36-7{,}64\\approx44{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx45\\) m (44,7 m).</p></div>",
+    "familj": "Olikheter och intervall",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 44.7,
+    "tolerans": 0.5,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lös h(x) = 8 och dela med −0,02. Sträckan är skillnaden mellan lösningarna.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
   }
 ];

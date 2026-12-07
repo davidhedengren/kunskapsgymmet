@@ -113290,7 +113290,7 @@ window.BANKMATO1 = [
   "t": "<p>Bestäm alla primitiva funktioner till funktionen för x &gt; 0.</p><div class=\"facit-matte\">\\[f(x)=\\left(\\sqrt{x}-\\frac1{\\sqrt{x}}\\right)(x+2)\\]</div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera rottermerna med båda termerna i parentesen</p><p>Multiplicera in båda termerna och samla dem med samma exponent.</p><div class=\"facit-matte\">\\[f(x)=x^{3/2}+x^{1/2}-2x^{-1/2}\\]</div></li><li><p class=\"facit-rubrik\">Integrera de tre samlade potenserna</p><p>Integrera de tre potenserna.</p><div class=\"facit-matte\">\\[F(x)=\\frac25x^{5/2}+\\frac23x^{3/2}\\]</div><div class=\"facit-matte\">\\[\\phantom{F(x)={}}-4\\sqrt{x}+C\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera de tre termerna genom derivering</p><p>Kontroll: derivatorna är x³ᐟ², √x och −2/√x, vilket ger den förenklade funktionen.</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(F(x)=\\frac25x^{5/2}+\\frac23x^{3/2}-4\\sqrt{x}+C\\).</strong></p></div>",
   "ledtrad": "<p>Multiplicera parenteserna innan du integrerar.</p>",
-  "rättSvar": "2*x^(5/2)/5+2*x^(3/2)/3-4*sqrt(x)+C",
+  "rättSvar": "2/5*x^(5/2)+2/3*x^(3/2)-4*sqrt(x)+C",
   "svarstyp": "uttryck",
   "svarFormat": "primitiva",
   "tolerans": null

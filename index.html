@@ -2332,6 +2332,8 @@ html[data-theme="dark"] .kursstampel{color:#EB8076;border-color:#EB8076;backgrou
 .aklass-elev b{font-size:13.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .aklass-elev small{font-size:12px;color:var(--ink3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .aklass-elev select{flex:0 0 auto;min-width:130px}
+.aklass-elev .aklass-val{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;flex:0 1 auto;min-width:auto}
+.aklass-elev .aklass-larare{font-size:12px;color:var(--ink3);align-self:center}
 .admin-sok{flex:1;min-width:190px;padding:9px 12px;border:1px solid var(--hair);border-radius:12px;background:var(--surface2);color:var(--ink);font:inherit;font-size:13px}
 .admin-filter{flex:0 1 175px;min-width:145px}
 .admin-lista{display:flex;flex-direction:column;gap:8px}
@@ -2352,6 +2354,10 @@ html[data-theme="dark"] .kursstampel{color:#EB8076;border-color:#EB8076;backgrou
 .admin-mini strong{display:block;font-size:13px;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .admin-mini span{display:block;margin-top:2px;font-size:9.5px;color:var(--ink3);line-height:1.25}
 .admin-actions{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin-top:9px}
+.admin-placering{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:9px}
+.admin-placering:empty{display:none}
+.admin-placering label{display:flex;gap:6px;align-items:center;font-size:12px;color:var(--ink3)}
+.admin-placering select{min-width:150px}
 .admin-rapportknapp{padding:5px 8px;border-radius:9px;border:1px solid var(--hair);background:var(--surface);font-size:11px;font-weight:650;color:var(--ink2)}
 .admin-rapportknapp:hover{border-color:var(--hair2);color:var(--accInk)}
 .admin-report .rapporttext{margin-top:8px;font-size:12px;line-height:1.5;color:var(--ink2);font-family:var(--read)}
@@ -4220,7 +4226,7 @@ async function synkaProfil(){
   }
 }
 
-const BANK_VERSION="2026-12-06-fy1-n3normalkraft";
+const BANK_VERSION="2026-12-07-felrapporter";
 
 const PASS_KEY="kunskapsgymmet-pagaende-pass";
 const PASS_LIVSTID=12*3600*1000;
@@ -6477,23 +6483,34 @@ function kgAdminRita(){
 }
 
 /* ===== Admin: klasser ===== */
-let kgAdminKlassData=null;
+let kgAdminKlassData=null, kgAdminElevskolor=null;
 async function kgAdminRitaKlasser(host,ladda=true){
   if(ladda || !kgAdminKlassData){
     host.innerHTML='<p class="modal-text">Hämtar klasser…</p>';
     try{ kgAdminKlassData=await kgAdminRpc("kg_admin_klasser"); }
     catch(e){ host.innerHTML=`<p class="modal-text">${esc(/inte installerad/.test(e.message)?"Klasserna är inte aktiverade. Kör sql/2026-10-01-klasser.sql i Supabase.":e.message)}</p>`; return; }
+    /* Elevens skola styr lärarnas elevlista. Klassvyn fungerar även innan skolfunktionen är installerad. */
+    try{ kgAdminElevskolor=await kgAdminRpc("kg_admin_elevskolor"); }
+    catch(e){ kgAdminElevskolor={ok:false,fel:/inte installerad/.test(e.message)?"Skolval per elev: kör sql/2026-12-07-admin-elevskola.sql i Supabase.":e.message}; }
   }
   const d=kgAdminKlassData, klasser=d.klasser||[];
+  const sk=kgAdminElevskolor?.ok?kgAdminElevskolor:null, skolor=sk?.skolor||[], larare=new Set((sk?.larare||[]).map(String));
+  const skolnamn=uid=>{ const id=sk?.elevskola?.[uid]; return id==null?"":(skolor.find(s=>Number(s.id)===Number(id))?.namn||""); };
   const sok=(document.getElementById("admin-klass-sok")?.value||"").trim().toLowerCase();
   const val=(uid,akt)=>`<select class="admin-sok admin-filter" aria-label="Klass" onchange="kgAdminSattKlass('${esc(uid)}',this.value)">
       <option value="">Ingen klass</option>
       ${klasser.map(k=>`<option value="${Number(k.id)}"${Number(k.id)===Number(akt)?" selected":""}>${esc(k.namn)}</option>`).join("")}
     </select>`;
-  const elev=(e,akt)=>`<div class="aklass-elev"><span><b>${esc(e.namn||"")}</b><small>${esc(e.epost||"")} · ${Number(e.xp)||0} XP</small></span>${val(e.user_id,akt)}</div>`;
-  const matchar=e=>!sok || [e.namn,e.epost].some(v=>String(v||"").toLowerCase().includes(sok));
+  const skolval=uid=>!sk?"":larare.has(String(uid))?`<span class="aklass-larare">Lärare – skola i lärarprofilen</span>`
+    :`<select class="admin-sok admin-filter" aria-label="Skola" title="Elevens skola styr lärarnas elevlista" onchange="kgAdminSattElevskola('${esc(uid)}',this.value)">
+      <option value="">Ingen skola</option>
+      ${skolor.map(s=>`<option value="${Number(s.id)}"${Number(s.id)===Number(sk.elevskola?.[uid])?" selected":""}>${esc(s.namn)}</option>`).join("")}
+    </select>`;
+  const elev=(e,akt)=>`<div class="aklass-elev"><span><b>${esc(e.namn||"")}</b><small>${esc([e.epost||"",(Number(e.xp)||0)+" XP",skolnamn(e.user_id)].filter(Boolean).join(" · "))}</small></span><span class="aklass-val">${val(e.user_id,akt)}${skolval(e.user_id)}</span></div>`;
+  const matchar=e=>!sok || [e.namn,e.epost,skolnamn(e.user_id)].some(v=>String(v||"").toLowerCase().includes(sok));
   const utan=(d.utan_klass||[]).filter(matchar);
   host.innerHTML=`
+    ${kgAdminElevskolor&&!sk?`<p class="modal-text">${esc(kgAdminElevskolor.fel||"Elevernas skolor kunde inte hämtas.")}</p>`:""}
     <div class="admin-verktyg">
       <input class="admin-sok" id="admin-ny-klass" placeholder="Ny klass, t.ex. TE23B" maxlength="40"
         onkeydown="if(event.key==='Enter')kgAdminNyKlass()">
@@ -6527,8 +6544,7 @@ async function kgAdminKlassAnrop(namn,kropp,klart){
   try{
     const r=await kgAdminRpc(namn,kropp);
     if(r && r.ok===false){
-      toast({namn:"Skriv ett namn på 1–40 tecken.",namn_upptaget:"Det finns redan en klass med det namnet.",
-        lararklass:"Klassen Lärare kan inte tas bort.",okand_klass:"Klassen finns inte längre."}[r.code]||"Det gick inte att spara.");
+      toast(KG_ADMIN_KODER[r.code]||"Det gick inte att spara.");
       return;
     }
     if(klart) toast(klart);
@@ -6551,6 +6567,11 @@ function kgAdminTaBortKlass(id,namn){
 }
 function kgAdminSattKlass(uid,klass){
   kgAdminKlassAnrop("kg_admin_satt_klass",{p_user:uid,p_klass:klass?Number(klass):null},klass?"Eleven är flyttad.":"Eleven är borttagen ur klassen.");
+}
+/* Admin sätter elevens skola, så att eleven syns i skolans lärares elevlista (2026-12-07). */
+function kgAdminSattElevskola(uid,skola){
+  kgAdminKlassAnrop("kg_admin_satt_elevskola",{p_user:uid,p_skola:skola?Number(skola):null},
+    skola?"Elevens skola är sparad. Eleven syns nu i skolans lärares elevlista.":"Elevens skola är borttagen.");
 }
 
 function kgAdminRitaLista(){
@@ -6635,7 +6656,7 @@ function kgAdminUserKort(u){
   const statusklass=u.online?" online":idag?" today":"";
   const ui=Number(u.uppgifter_idag)||0, ri=Number(u.ratt_idag)||0;
   const uv=Number(u.uppgifter_7d)||0, rv=Number(u.ratt_7d)||0;
-  return `<details class="admin-user${u.online?" online":""}" ${kgAdminOppnaUsers.has(u.user_id)?"open":""} ontoggle="this.open?kgAdminOppnaUsers.add('${esc(u.user_id)}'):kgAdminOppnaUsers.delete('${esc(u.user_id)}')">
+  return `<details class="admin-user${u.online?" online":""}" ${kgAdminOppnaUsers.has(u.user_id)?"open":""} ontoggle="if(this.open){kgAdminOppnaUsers.add('${esc(u.user_id)}');kgAdminVisaPlacering('${esc(u.user_id)}');}else kgAdminOppnaUsers.delete('${esc(u.user_id)}')">
     <summary class="admin-user-topp">
       <div class="ident"><b>${esc(u.namn||"Okänd")}</b><small>${esc(u.epost||"Ingen e-post")}</small></div>
       <span class="admin-user-snabb">${kgAdminTal(ui)} uppgifter idag</span>
@@ -6662,8 +6683,58 @@ function kgAdminUserKort(u){
       <button class="admin-rapportknapp" onclick="kgAdminVisaRapporterFor('${u.user_id}')">Felrapporter: ${Number(u.rapporter)||0}${Number(u.oppna_rapporter)?` · ${Number(u.oppna_rapporter)} öppna`:""}</button>
       <span class="admin-meta" style="margin:0">${Number(u.aktiva_dagar_30d)||0} aktiva dagar / 30</span>
     </div>
+    <div class="admin-placering" id="admin-plac-${esc(u.user_id)}"></div>
     </div>
   </details>`;
+}
+
+/* Klass och skola i det utfällda användarkortet (2026-12-07). Samma data och RPC:er som fliken Klasser.
+   Skolan styr lärarnas elevlista; lärarkonton har sin skola i lärarprofilen. */
+const KG_ADMIN_KODER={namn:"Skriv ett namn på 1–40 tecken.",namn_upptaget:"Det finns redan en klass med det namnet.",
+  lararklass:"Klassen Lärare kan inte tas bort.",okand_klass:"Klassen finns inte längre.",
+  larare:"Lärarkonton har sin skola i lärarprofilen.",okand_skola:"Skolan finns inte längre.",okand_elev:"Kontot finns inte längre."};
+async function kgAdminPlaceringData(){
+  if(!kgAdminKlassData) kgAdminKlassData=await kgAdminRpc("kg_admin_klasser");
+  if(!kgAdminElevskolor){
+    try{ kgAdminElevskolor=await kgAdminRpc("kg_admin_elevskolor"); }
+    catch(e){ kgAdminElevskolor={ok:false,fel:/inte installerad/.test(e.message)?"Skolval: kör sql/2026-12-07-admin-elevskola.sql i Supabase.":e.message}; }
+  }
+}
+function kgAdminPlaceringHtml(uid){
+  const klasser=kgAdminKlassData?.klasser||[];
+  const akt=klasser.find(k=>(k.elever||[]).some(e=>e.user_id===uid))?.id??null;
+  const sk=kgAdminElevskolor?.ok?kgAdminElevskolor:null;
+  const klassval=`<label>Klass <select class="admin-sok admin-filter" onchange="kgAdminAndraPlacering('${esc(uid)}','klass',this.value)">
+      <option value="">Ingen klass</option>
+      ${klasser.map(k=>`<option value="${Number(k.id)}"${Number(k.id)===Number(akt)?" selected":""}>${esc(k.namn)}</option>`).join("")}
+    </select></label>`;
+  const skolval=!sk?`<span class="admin-meta" style="margin:0">${esc(kgAdminElevskolor?.fel||"Skolorna kunde inte hämtas.")}</span>`
+    :(sk.larare||[]).map(String).includes(String(uid))?`<span class="admin-meta" style="margin:0">Lärare – skola i lärarprofilen</span>`
+    :`<label>Skola <select class="admin-sok admin-filter" title="Elevens skola styr lärarnas elevlista" onchange="kgAdminAndraPlacering('${esc(uid)}','skola',this.value)">
+      <option value="">Ingen skola</option>
+      ${(sk.skolor||[]).map(s=>`<option value="${Number(s.id)}"${Number(s.id)===Number(sk.elevskola?.[uid])?" selected":""}>${esc(s.namn)}</option>`).join("")}
+    </select></label>`;
+  return klassval+skolval;
+}
+async function kgAdminVisaPlacering(uid){
+  const ruta=()=>document.getElementById("admin-plac-"+uid);
+  if(!ruta()) return;
+  if(!kgAdminKlassData || !kgAdminElevskolor){
+    ruta().innerHTML='<span class="admin-meta" style="margin:0">Hämtar klass och skola …</span>';
+    try{ await kgAdminPlaceringData(); }
+    catch(e){ if(ruta()) ruta().innerHTML=`<span class="admin-meta" style="margin:0">${esc(/inte installerad/.test(e.message)?"Klasserna är inte aktiverade.":e.message)}</span>`; return; }
+  }
+  if(ruta()) ruta().innerHTML=kgAdminPlaceringHtml(uid);
+}
+async function kgAdminAndraPlacering(uid,typ,varde){
+  const klass=typ==="klass", id=varde?Number(varde):null;
+  try{
+    const r=await kgAdminRpc(klass?"kg_admin_satt_klass":"kg_admin_satt_elevskola",klass?{p_user:uid,p_klass:id}:{p_user:uid,p_skola:id});
+    if(r && r.ok===false) toast(KG_ADMIN_KODER[r.code]||"Det gick inte att spara.");
+    else toast(klass?(id?"Eleven är flyttad.":"Eleven är borttagen ur klassen."):(id?"Elevens skola är sparad. Eleven syns nu i skolans lärares elevlista.":"Elevens skola är borttagen."));
+  }catch(e){ toast(e.message); }
+  kgAdminKlassData=null; kgAdminElevskolor=null;   // hämtas om, så att kortet visar det som faktiskt sparades
+  await kgAdminVisaPlacering(uid);
 }
 
 function kgAdminRitaDetalj(host){
@@ -11139,7 +11210,8 @@ function rentNumerisktSvar(anv,facit,meta){
 /* Bråksvar ska vara ett helt svar, inte bara börja med ett korrekt tal.
    Likvärdiga bråk och exakt decimalform godtas i värdeuppgifter. */
 function rentBrakSvar(anv,facit,meta){
-  let s=stadaSvar(hogerled(anv)).replace(/^\\\(|\\\)$/g,"").trim();
+  /* Mellanslag efter ett inledande minustecken: "- 1/3" (felrapport 2026-12-07, Ma1 2.23 b). */
+  let s=stadaSvar(hogerled(anv)).replace(/^\\\(|\\\)$/g,"").trim().replace(/^([+-])\s+(?=[\d.,(\\])/,"$1");
   s=s.replace(/\\(?:d?frac)\s*\{([^{}]+)\}\s*\{([^{}]+)\}/g,"$1/$2");
   /* Kortformer som \frac74 och \frac{7}4, samt parenteser runt ett rent tal
      som bråkknappen ger: (7)/(4). */
@@ -12489,6 +12561,26 @@ function fysikVardesiffrorRatt(anv,facit,enhet,t,idx,format){
    Strikt som förut: exakta svar, avrundning av ett givet tal, avrundningsgränser, enhetsomvandlingar
    och avrundningsområden, heltal i matte (antal, kronbelopp). Funktionen är självständig, eftersom
    testerna plockar ut funktioner ur filen var för sig. */
+/* Bråkfacit som inte går jämnt ut (−1/3) när frågan inte kräver exakt form: ett korrekt avrundat decimaltal
+   med minst två värdesiffror godtas, t.ex. −0,33 (felrapport 2026-12-07, Ma1 2.23 b). Bråk som går jämnt ut
+   (3/4 = 0,75) ska skrivas exakt, och områden där bråkform eller avrundning tränas påverkas inte. */
+function brakDecimalRatt(anv,facit,t,format){
+  if(!(format==="bråk"||format==="brak") || typeof facit!=="string") return false;
+  const m=facit.trim().match(/^([+-]?\d+)\s*\/\s*(\d+)$/);
+  if(!m || !+m[2] || /\//.test(String(anv))) return false;
+  if(/brak|avrundning|overslag|decimaltal/i.test(String(t?.omr||""))) return false;
+  if(/exakt(?!\s+eller)|bråkform|förkorta|enklaste form/i.test((String(t?.t||"")+" "+String(t?.kgInstruktion||"")).replace(/<[^>]*>/g," "))) return false;
+  const sgd=(a,b)=>b?sgd(b,a%b):a;
+  let namn=+m[2]/sgd(Math.abs(+m[1]),+m[2]);
+  while(namn%2===0) namn/=2;
+  while(namn%5===0) namn/=5;
+  if(namn===1) return false;
+  const a=skrivetMattal(stadaSvar(hogerled(anv)).replace(/^([+-−])\s+(?=\d)/,"$1"));
+  const fv=+m[1]/+m[2];
+  if(!a || a.enhet || a.digits<2 || !fv) return false;
+  const ex=Math.floor(Math.log10(Math.abs(fv)));
+  return Math.abs(a.value-fv)<=0.5*10**(ex-a.digits+1)*(1+1e-9);
+}
 function rimligAvrundningRatt(anv,facit,enhet,t,idx,format){
   if(!(format==null || format==="numeriskt") || typeof facit!=="number" || !Number.isFinite(facit) || facit===0) return false;
   const OMRADEN=["avrundning","overslag_grunder","matnogg","decimaltal_positionssystem","tiopotenser_prefix",
@@ -12585,6 +12677,7 @@ function delSvarRattBas(anv,facit,enhet,tol,t,idx,format){
   }
   if(friAvrundningRatt(anv,facit,enhet,t,format)) return true;
   if(typeof rimligAvrundningRatt==="function" && rimligAvrundningRatt(anv,facit,enhet,t,idx,format)) return true;
+  if(typeof brakDecimalRatt==="function" && brakDecimalRatt(anv,facit,t,format)) return true;
   /* Facit skrivet i LaTeX jämförs i samma form som eleven skriver. */
   if(typeof facit==="string" && /\\[a-zA-Z]/.test(facit)){
     const p=latexToPlain(facit);
@@ -15446,13 +15539,20 @@ function visatSvar(v,tol,format){
   const text=visatFacitUttryck(visatFacitTal(v,tol),format);
   return /\\[a-zA-Z]/.test(text) && !text.includes("\\(") ? "\\("+text+"\\)" : text;
 }
+const UTTRYCKSFORMAT=new Set(["uttryck","primitiva","primitiv","faktoriserat","kvadratkompletterat","diffekv_losning"]);
 function facitText(d,kvar){
   return (kvar.length?kvar:d.svar.map((v,j)=>({v,j})))
     .map(k=>{
       /* LaTeX-facit (\frac, \sin ...) visas som formel i stället för som rå kod. */
       /* "<" i olikheter (1<x<=7) skulle annars tolkas som en HTML-tagg. */
       const v=visatSvar(k.v,d.tol?.[k.j],d.format?.[k.j]).replace(/<(?!\/?(?:sup|sub|b|i|em|strong|br)\b)/g,"&lt;");
-      const text=(/\\[a-zA-Z]/.test(v) && !v.includes("\\(")) ? "\\("+v+"\\)" : v;
+      let text=(/\\[a-zA-Z]/.test(v) && !v.includes("\\(")) ? "\\("+v+"\\)" : v;
+      /* Uttryck och primitiva funktioner visas som formel, som elevens eget svar under "Så läses ditt svar",
+         inte som 2·x^(5/2)/5+…-4·sqrt(x) (felrapport 2026-12-07, Ma3 3.1229). */
+      if(text===v && UTTRYCKSFORMAT.has(String(d.format?.[k.j]||"")) && !/[<&]/.test(v) && formelBehovs(v)){
+        const {latex,ok}=formelLatex(v);
+        if(ok && latex) text="\\("+latex+"\\)";
+      }
       return text+(d.enhet[k.j]?" "+d.enhet[k.j]:"");
     })
     .join(" eller ");
@@ -15534,7 +15634,10 @@ function markPart(i,ok,facit){
   if(dot) dot.className=ok?"done":"miss";
   if(!ok && facit){
     const c=document.getElementById("corr-"+i);
-    if(c){ c.hidden=false; c.innerHTML=`Rätt svar: <b>${facit}</b>`; renderMath(c); }
+    /* Alla primitiva funktioner: påminn om konstanten när den saknas i svaret (felrapport 2026-12-07, Ma3 3.1229). */
+    const utanKonstant=/\+\s*C\s*(?:\\\))?\s*$/.test(String(facit)) && inp
+      && !/(?:^|[+\-−])\s*[A-DF-WYZa-df-wyz]\s*(?:$|[+\-−])/.test(String(inp.value).replace(/\s+/g,""));
+    if(c){ c.hidden=false; c.innerHTML=`Rätt svar: <b>${facit}</b>`+(utanKonstant?"<br>Alla primitiva funktioner har en konstant, till exempel +C.":""); renderMath(c); }
   }
 }
 

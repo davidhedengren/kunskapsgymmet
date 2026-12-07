@@ -1770,7 +1770,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En andragradsfunktion har nollställena \\(x=-2\\) och \\(x=1\\). Dessutom är \\(f(0)=2\\).</p><p>Bestäm \\(f(x)\\).</p>",
+    "t": "<p>Andragradsfunktionen \\(f\\) har nollställena \\(x=-2\\) och \\(x=1\\), och \\(f(0)=2\\).</p><p>Bestäm \\(f(x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje nollställe r ger en faktor \\((x-r)\\)</p><div class=\"facit-matte\">\\[f(x)=k(x+2)(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Bestäm k med \\(f(0)=2\\)</p><div class=\"facit-matte\">\\[f(0)=k\\cdot2\\cdot(-1)=-2k\\]</div><div class=\"facit-matte\">\\[-2k=2\\quad\\Rightarrow\\quad k=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-(x+2)(x-1)\\)</p></div>",
     "familj": "Bestämma polynomfunktion från villkor",
     "geogebra": false,
@@ -1994,7 +1994,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En andragradsfunktion har nollställena \\(x=-1\\) och \\(x=3\\). Dessutom är \\(f(0)=-3\\).</p><p>Bestäm \\(f(x)\\).</p>",
+    "t": "<p>Grafen till andragradsfunktionen \\(f\\) skär x-axeln där \\(x=-1\\) och \\(x=3\\) och y-axeln i \\((0,\\ -3)\\).</p><p>Bestäm \\(f(x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena \\(-1\\) och 3 ger faktorerna</p><div class=\"facit-matte\">\\[f(x)=k(x+1)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\) och använd \\(f(0)=-3\\)</p><div class=\"facit-matte\">\\[k\\cdot1\\cdot(-3)=-3\\quad\\Rightarrow\\quad k=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=(x+1)(x-3)\\)</p></div>",
     "familj": "Bestämma polynomfunktion från villkor",
     "geogebra": false,
@@ -2219,7 +2219,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En andragradsfunktion har nollställena \\(x=1\\) och \\(x=4\\). Dessutom är \\(f(0)=5\\).</p><p>Bestäm \\(f(x)\\).</p>",
+    "t": "<p>En andragradsfunktion \\(f\\) har nollställena \\(x=1\\) och \\(x=4\\). Grafen skär y-axeln i \\((0,\\ 5)\\).</p><p>Bestäm \\(f(x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorform med en okänd konstant</p><div class=\"facit-matte\">\\[f(x)=k(x-1)(x-4)\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(f(0)=5\\) bestämmer k</p><div class=\"facit-matte\">\\[k\\cdot(-1)\\cdot(-4)=4k=5\\quad\\Rightarrow\\quad k=\\frac54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=\\tfrac54(x-1)(x-4)\\)</p></div>",
     "familj": "Bestämma polynomfunktion från villkor",
     "geogebra": false,
@@ -2632,7 +2632,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2(x-1)^2-3\\).</p><p>Bestäm symmetrilinje, extrempunkt och om extrempunkten är en maximi- eller minimipunkt.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2(x-1)^2-3\\).</p><p>Bestäm grafens symmetrilinje och extrempunkt. Är extrempunkten en maximi- eller en minimipunkt?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Uttrycket är på formen \\(a(x-h)^2+k\\).</p></li><li><p>Symmetrilinjen är därför \\(x=h\\), alltså \\(x=1\\).</p></li><li><p>Extrempunkten är \\((1,-3)\\).</p></li><li><p>Eftersom \\(a=2\\) är positiv öppnar parabeln uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> symmetrilinje \\(x=1\\), minimipunkt \\((1,-3)\\).</p></div>",
     "familj": "Andragradsfunktioner och extremvärden",
     "geogebra": false,
@@ -2774,7 +2774,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-(x-2)^2+4\\).</p><p>Bestäm symmetrilinje, extrempunkt och om extrempunkten är en maximi- eller minimipunkt.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-(x-2)^2+4\\).</p><p>Ange symmetrilinjen och koordinaterna för extrempunkten. Avgör också om det är en maximi- eller minimipunkt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Uttrycket är på formen \\(a(x-h)^2+k\\).</p></li><li><p>Symmetrilinjen är därför \\(x=h\\), alltså \\(x=2\\).</p></li><li><p>Extrempunkten är \\((2,4)\\).</p></li><li><p>Eftersom \\(a=-1\\) är negativ öppnar parabeln nedåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> symmetrilinje \\(x=2\\), maximipunkt \\((2,4)\\).</p></div>",
     "familj": "Andragradsfunktioner och extremvärden",
     "geogebra": false,
@@ -2961,7 +2961,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3(x+2)^2+1\\).</p><p>Bestäm symmetrilinje, extrempunkt och om extrempunkten är en maximi- eller minimipunkt.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3(x+2)^2+1\\).</p><p>Grafen till \\(f\\) har en extrempunkt. Bestäm dess koordinater och grafens symmetrilinje. Vilken sorts extrempunkt är det?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Uttrycket är på formen \\(a(x-h)^2+k\\).</p></li><li><p>Symmetrilinjen är därför \\(x=h\\), alltså \\(x=-2\\).</p></li><li><p>Extrempunkten är \\((-2,1)\\).</p></li><li><p>Eftersom \\(a=3\\) är positiv öppnar parabeln uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> symmetrilinje \\(x=-2\\), minimipunkt \\((-2,1)\\).</p></div>",
     "familj": "Andragradsfunktioner och extremvärden",
     "geogebra": false,
@@ -3327,7 +3327,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En tredjegradsfunktion har nollställena \\(x=-2, x=1\\) och \\(x=3\\). Grafen går dessutom genom punkten \\((0,6)\\).</p><p>Bestäm ett funktionsuttryck.</p>",
+    "t": "<p>En tredjegradsfunktion har nollställena \\(x=-2, x=1\\) och \\(x=3\\). Grafen går genom punkten \\((0,\\ 6)\\).</p><p>Bestäm ett uttryck för funktionen.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre nollställen ger tre faktorer</p><div class=\"facit-matte\">\\[f(x)=k(x+2)(x-1)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Punkten \\((0,6)\\) bestämmer k</p><div class=\"facit-matte\">\\[f(0)=k\\cdot2\\cdot(-1)\\cdot(-3)=6k\\]</div><div class=\"facit-matte\">\\[6k=6\\quad\\Rightarrow\\quad k=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=(x+2)(x-1)(x-3)\\)</p></div>",
     "familj": "Bestämma polynomfunktion från villkor",
     "geogebra": false,
@@ -3599,7 +3599,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En tredjegradsfunktion har nollställena \\(x=-1, x=2\\) och \\(x=4\\). Grafen går dessutom genom punkten \\((0,-8)\\).</p><p>Bestäm ett funktionsuttryck.</p>",
+    "t": "<p>Grafen till tredjegradsfunktionen \\(f\\) skär x-axeln där \\(x=-1\\), \\(x=2\\) och \\(x=4\\) och y-axeln i \\((0,\\ -8)\\).</p><p>Bestäm \\(f(x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje nollställe r ger en faktor \\((x-r)\\)</p><div class=\"facit-matte\">\\[f(x)=k(x+1)(x-2)(x-4)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in punkten \\((0,-8)\\)</p><div class=\"facit-matte\">\\[k\\cdot1\\cdot(-2)\\cdot(-4)=8k=-8\\quad\\Rightarrow\\quad k=-1\\]</div></li><li><p class=\"facit-rubrik\">Rimligt: negativt k</p><p>Faktorernas produkt är positiv i \\(x=0\\) (två negativa faktorer), men \\(f(0)\\) är negativt. Då måste k vara negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-(x+1)(x-2)(x-4)\\)</p></div>",
     "familj": "Bestämma polynomfunktion från villkor",
     "geogebra": false,
@@ -3635,7 +3635,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "4/0/0",
-    "t": "<p>Låt \\(f(x)=x^{2} + 4 x + 3\\).</p><p>a) Bestäm \\(f(-1)\\).<br>b) Bestäm \\(f(0)\\).<br>c) Bestäm \\(f(2)\\).<br>d) Bestäm funktionens symmetrilinje.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+4x+3\\).</p><p>a) Bestäm \\(f(-1)\\).<br>b) Bestäm \\(f(0)\\).<br>c) Bestäm \\(f(2)\\).<br>d) Bestäm funktionens symmetrilinje.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-1\\)</p><div class=\"facit-matte\">\\[f(-1)=(-1)^2+4\\cdot(-1)+3=1-4+3=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara konstanttermen blir kvar</p><div class=\"facit-matte\">\\[f(0)=0+0+3=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f(2)=4+8+3=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+4x=(x+2)^2-4\\)</p><div class=\"facit-matte\">\\[f(x)=(x+2)^2-4+3=(x+2)^2-1\\]</div></li><li><p class=\"facit-rubrik\">Vändpunkten är där parentesen är 0</p><div class=\"facit-matte\">\\[x+2=0\\quad\\Rightarrow\\quad x=-2\\]</div><p>Symmetrilinjen går genom vändpunkten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div></div>",
     "familj": "Andragradsfunktioner och extremvärden",
     "geogebra": false,
@@ -3670,7 +3670,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Låt \\(f(x)=x^{2} + 4 x + 3\\).</p><div class=\"spel-en-del\">Bestäm \\(f(-1)\\).</div>",
+        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+4x+3\\).</p><div class=\"spel-en-del\">Bestäm \\(f(-1)\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-1\\)</p><div class=\"facit-matte\">\\[f(-1)=(-1)^2+4\\cdot(-1)+3=1-4+3=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
         "ledtrad": "<p>Utnyttja parabelns struktur. Nollställena ligger symmetriskt kring symmetrilinjen, och i formen \\(a(x-h)^2+k\\) kan du läsa av extrempunkten \\((h,k)\\).</p>",
         "niva": "E",
@@ -3678,7 +3678,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Låt \\(f(x)=x^{2} + 4 x + 3\\).</p><div class=\"spel-en-del\">Bestäm \\(f(0)\\).</div>",
+        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+4x+3\\).</p><div class=\"spel-en-del\">Bestäm \\(f(0)\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara konstanttermen blir kvar</p><div class=\"facit-matte\">\\[f(0)=0+0+3=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
         "ledtrad": "<p>Utnyttja parabelns struktur. Nollställena ligger symmetriskt kring symmetrilinjen, och i formen \\(a(x-h)^2+k\\) kan du läsa av extrempunkten \\((h,k)\\).</p>",
         "niva": "E",
@@ -3686,7 +3686,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Låt \\(f(x)=x^{2} + 4 x + 3\\).</p><div class=\"spel-en-del\">Bestäm \\(f(2)\\).</div>",
+        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+4x+3\\).</p><div class=\"spel-en-del\">Bestäm \\(f(2)\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f(2)=4+8+3=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div>",
         "ledtrad": "<p>Utnyttja parabelns struktur. Nollställena ligger symmetriskt kring symmetrilinjen, och i formen \\(a(x-h)^2+k\\) kan du läsa av extrempunkten \\((h,k)\\).</p>",
         "niva": "E",
@@ -3694,7 +3694,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "d",
-        "t": "<p>Låt \\(f(x)=x^{2} + 4 x + 3\\).</p><div class=\"spel-en-del\">Bestäm funktionens symmetrilinje.</div>",
+        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+4x+3\\).</p><div class=\"spel-en-del\">Bestäm funktionens symmetrilinje.</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+4x=(x+2)^2-4\\)</p><div class=\"facit-matte\">\\[f(x)=(x+2)^2-4+3=(x+2)^2-1\\]</div></li><li><p class=\"facit-rubrik\">Vändpunkten är där parentesen är 0</p><div class=\"facit-matte\">\\[x+2=0\\quad\\Rightarrow\\quad x=-2\\]</div><p>Symmetrilinjen går genom vändpunkten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div>",
         "ledtrad": "<p>Utnyttja parabelns struktur. Nollställena ligger symmetriskt kring symmetrilinjen, och i formen \\(a(x-h)^2+k\\) kan du läsa av extrempunkten \\((h,k)\\).</p>",
         "niva": "E",
@@ -3816,7 +3816,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En tredjegradsfunktion har nollställena \\(x=-3, x=1\\) och \\(x=2\\). Grafen går dessutom genom punkten \\((0,12)\\).</p><p>Bestäm ett funktionsuttryck.</p>",
+    "t": "<p>En tredjegradsfunktion har nollställena \\(x=-3, x=1\\) och \\(x=2\\). Grafen skär y-axeln i \\((0,\\ 12)\\).</p><p>Bestäm funktionen.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorform med nollställena \\(-3\\), 1 och 2</p><div class=\"facit-matte\">\\[f(x)=k(x+3)(x-1)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Grafen går genom \\((0,12)\\)</p><div class=\"facit-matte\">\\[k\\cdot3\\cdot(-1)\\cdot(-2)=6k=12\\quad\\Rightarrow\\quad k=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2(x+3)(x-1)(x-2)\\)</p></div>",
     "familj": "Bestämma polynomfunktion från villkor",
     "geogebra": false,
@@ -3996,7 +3996,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "4/0/0",
-    "t": "<p>Låt \\(f(x)=3 x^{2} + 1\\).</p><p>a) Bestäm \\(f(-1)\\).<br>b) Bestäm \\(f(0)\\).<br>c) Bestäm \\(f(2)\\).<br>d) Bestäm funktionens symmetrilinje.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x^2+1\\).</p><p>a) Bestäm \\(f(-1)\\).<br>b) Bestäm \\(f(0)\\).<br>c) Bestäm \\(f(2)\\).<br>d) Bestäm funktionens symmetrilinje.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((-1)^2=1\\)</p><div class=\"facit-matte\">\\[f(-1)=3\\cdot1+1=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Termen med x försvinner</p><div class=\"facit-matte\">\\[f(0)=3\\cdot0+1=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera 2 först, sedan gånger 3</p><div class=\"facit-matte\">\\[f(2)=3\\cdot4+1=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen x-term: grafen är symmetrisk kring y-axeln</p><div class=\"facit-matte\">\\[f(-x)=3(-x)^2+1=3x^2+1=f(x)\\]</div></li><li><p class=\"facit-rubrik\">Vändpunkten ligger där \\(x=0\\)</p><p>Symmetrilinjen är y-axeln, \\(x=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\)</p></div></div>",
     "familj": "Andragradsfunktioner och extremvärden",
     "geogebra": false,
@@ -4031,7 +4031,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Låt \\(f(x)=3 x^{2} + 1\\).</p><div class=\"spel-en-del\">Bestäm \\(f(-1)\\).</div>",
+        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x^2+1\\).</p><div class=\"spel-en-del\">Bestäm \\(f(-1)\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((-1)^2=1\\)</p><div class=\"facit-matte\">\\[f(-1)=3\\cdot1+1=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
         "ledtrad": "<p>Utnyttja parabelns struktur. Nollställena ligger symmetriskt kring symmetrilinjen, och i formen \\(a(x-h)^2+k\\) kan du läsa av extrempunkten \\((h,k)\\).</p>",
         "niva": "E",
@@ -4039,7 +4039,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Låt \\(f(x)=3 x^{2} + 1\\).</p><div class=\"spel-en-del\">Bestäm \\(f(0)\\).</div>",
+        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x^2+1\\).</p><div class=\"spel-en-del\">Bestäm \\(f(0)\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Termen med x försvinner</p><div class=\"facit-matte\">\\[f(0)=3\\cdot0+1=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
         "ledtrad": "<p>Utnyttja parabelns struktur. Nollställena ligger symmetriskt kring symmetrilinjen, och i formen \\(a(x-h)^2+k\\) kan du läsa av extrempunkten \\((h,k)\\).</p>",
         "niva": "E",
@@ -4047,7 +4047,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Låt \\(f(x)=3 x^{2} + 1\\).</p><div class=\"spel-en-del\">Bestäm \\(f(2)\\).</div>",
+        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x^2+1\\).</p><div class=\"spel-en-del\">Bestäm \\(f(2)\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera 2 först, sedan gånger 3</p><div class=\"facit-matte\">\\[f(2)=3\\cdot4+1=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13</p></div>",
         "ledtrad": "<p>Utnyttja parabelns struktur. Nollställena ligger symmetriskt kring symmetrilinjen, och i formen \\(a(x-h)^2+k\\) kan du läsa av extrempunkten \\((h,k)\\).</p>",
         "niva": "E",
@@ -4055,7 +4055,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "d",
-        "t": "<p>Låt \\(f(x)=3 x^{2} + 1\\).</p><div class=\"spel-en-del\">Bestäm funktionens symmetrilinje.</div>",
+        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x^2+1\\).</p><div class=\"spel-en-del\">Bestäm funktionens symmetrilinje.</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen x-term: grafen är symmetrisk kring y-axeln</p><div class=\"facit-matte\">\\[f(-x)=3(-x)^2+1=3x^2+1=f(x)\\]</div></li><li><p class=\"facit-rubrik\">Vändpunkten ligger där \\(x=0\\)</p><p>Symmetrilinjen är y-axeln, \\(x=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\)</p></div>",
         "ledtrad": "<p>Utnyttja parabelns struktur. Nollställena ligger symmetriskt kring symmetrilinjen, och i formen \\(a(x-h)^2+k\\) kan du läsa av extrempunkten \\((h,k)\\).</p>",
         "niva": "E",
@@ -7058,7 +7058,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Funktionen \\(f(x)=(x-2)^2-1\\) används endast för \\(0\\le x\\le5\\).</p><p>Bestäm funktionens minsta och största värde på detta intervall.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=(x-2)^2-1\\), där \\(0\\le x\\le5\\).</p><p>Bestäm funktionens minsta och största värde.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Parabelns minimipunkt är \\((2,-1)\\), som ligger i intervallet.</p></li><li><p>Alltså är minsta värdet \\(-1\\).</p></li><li><p>För största värdet kontrolleras ändpunkterna: \\(f(0)=3\\) och \\(f(5)=8\\).</p></li><li><p>Största värdet är därför \\(8\\).</p></li></ol></div>",
     "familj": "Andragradsfunktioner och extremvärden",
     "geogebra": false,
@@ -7909,7 +7909,7 @@ window.BANKMATO1 = [
     ],
     "niva": "A",
     "poang": "1/1/2",
-    "t": "<p>En polynomfunktion av lägsta möjliga grad har nollställena \\(-2\\) och \\(1\\). Vid \\(x=1\\) tangerar grafen x-axeln, och \\(f(2)=16\\).</p><p>Bestäm funktionen och förklara hur villkoret om tangering påverkar graden.</p>",
+    "t": "<p>En polynomfunktion av lägsta möjliga grad har nollställena \\(-2\\) och \\(1\\). Vid \\(x=1\\) tangerar grafen x-axeln, och \\(f(2)=16\\).</p><p>Bestäm funktionen. Förklara också varför tangeringen påverkar polynomets grad.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tangering vid \\(x=1\\) betyder att nollstället är minst dubbelt.</p></li><li><p>Lägsta möjliga grad fås därför av</p><p>\\[f(x)=k(x+2)(x-1)^2.\\]</p></li><li><p>Villkoret \\(f(2)=16\\) ger \\(k\\cdot4\\cdot1=16\\Rightarrow k=4\\).</p></li><li><p>Alltså \\(\\boxed{f(x)=4(x+2)(x-1)^2}\\), en tredjegradsfunktion.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar: \\(f(x)=4(x+2)(x-1)^2\\)</strong></p></div>",
     "familj": "Bestämma polynomfunktion från villkor",
     "geogebra": false,
@@ -8578,7 +8578,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Ett andragradspolynom \\(p\\) har nollställena \\(x=2\\) och \\(x=5\\). Dessutom är \\(p(0)=n\\).</p><p>Bestäm \\(n\\) om \\(p(-1)=-18\\).</p>",
+    "t": "<p>Ett andragradspolynom \\(p\\) har nollställena \\(x=2\\) och \\(x=5\\), och \\(p(-1)=-18\\).</p><p>Bestäm \\(p(0)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena 2 och 5 ger faktorerna</p><div class=\"facit-matte\">\\[p(x)=k(x-2)(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Bestäm k med \\(p(-1)=-18\\)</p><div class=\"facit-matte\">\\[k(-3)(-6)=18k=-18\\quad\\Rightarrow\\quad k=-1\\]</div></li><li><p class=\"facit-rubrik\">n är värdet i \\(x=0\\)</p><div class=\"facit-matte\">\\[n=p(0)=-1\\cdot(-2)\\cdot(-5)=-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=-10\\)</p></div>",
     "familj": "Bestämma polynomfunktion från villkor",
     "geogebra": false,
@@ -8642,40 +8642,40 @@ window.BANKMATO1 = [
   ]
 },
   {
-  "id": "1.219",
-  "kap": 1,
-  "omr": "polynomfunktioner",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "niva": "C",
-  "poang": "0/1/0",
-  "t": "<p>Ett tredjegradspolynom där koefficienten framför \\(x^3\\) är 1 har nollställena \\(-2\\), \\(1\\) och \\(a\\). Dessutom är \\(p(0)=8\\).</p><p>Bestäm \\(a\\) och skriv polynomet i faktoriserad form.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom koefficienten framför \\(x^3\\) är 1 är</p><p>\\[p(x)=(x+2)(x-1)(x-a).\\]</p></li><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[x=0\\]:</div></div><p>\\[8=2\\cdot(-1)\\cdot(-a)=2a\\Rightarrow a=4.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{a=4}\\) och \\(\\boxed{p(x)=(x+2)(x-1)(x-4)}\\).</p></div>",
-  "familj": "Bestämma polynomfunktion från villkor",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "uttryck",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": false,
-  "formaga": [
-    "procedur",
-    "begrepp"
-  ],
-  "familjTidigare": [
-    "Polynomrötter, faktorisering och polynomekvationer",
-    "Faktorisera och lösa polynomekvationer"
-  ],
-  "ledtrad": "<p>Nollställena ger faktorerna \\(x+2\\), \\(x-1\\) och \\(x-a\\). Använd sedan villkoret \\(p(0)=8\\) för att bestämma \\(a\\).</p>",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "spel": false,
-  "omrTidigare": [
-    "polynom"
-  ]
-},
+    "id": "1.219",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Tredjegradspolynomet \\(p\\) har nollställena \\(-2\\), \\(1\\) och \\(a\\), och \\(p(0)=8\\). Koefficienten framför \\(x^3\\) är 1.</p><p>Bestäm \\(a\\) och skriv polynomet i faktoriserad form.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom koefficienten framför \\(x^3\\) är 1 är</p><p>\\[p(x)=(x+2)(x-1)(x-a).\\]</p></li><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[x=0\\]:</div></div><p>\\[8=2\\cdot(-1)\\cdot(-a)=2a\\Rightarrow a=4.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{a=4}\\) och \\(\\boxed{p(x)=(x+2)(x-1)(x-4)}\\).</p></div>",
+    "familj": "Bestämma polynomfunktion från villkor",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "uttryck",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": false,
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "familjTidigare": [
+      "Polynomrötter, faktorisering och polynomekvationer",
+      "Faktorisera och lösa polynomekvationer"
+    ],
+    "ledtrad": "<p>Nollställena ger faktorerna \\(x+2\\), \\(x-1\\) och \\(x-a\\). Använd sedan villkoret \\(p(0)=8\\) för att bestämma \\(a\\).</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": false,
+    "omrTidigare": [
+      "polynom"
+    ]
+  },
   {
     "id": "1.220",
     "kap": 1,
@@ -8785,7 +8785,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En andragradsfunktion \\(f\\) har symmetrilinjen \\(x=3\\). Dessutom gäller \\(f(1)=7\\) och funktionens minsta värde är \\(-1\\).</p><p>Bestäm \\(f(x)\\).</p>",
+    "t": "<p>En andragradsfunktion \\(f\\) har symmetrilinjen \\(x=3\\). Funktionens minsta värde är \\(-1\\) och \\(f(1)=7\\).</p><p>Bestäm \\(f(x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minsta värdet ligger på symmetrilinjen</p><p>Vändpunkten är därför \\((3,\\,-1)\\).</p></li><li><p class=\"facit-rubrik\">Skriv funktionen med vändpunkten</p><div class=\"facit-matte\">\\[f(x)=a(x-3)^2-1\\]</div></li><li><p class=\"facit-rubrik\">Bestäm a med \\(f(1)=7\\)</p><div class=\"facit-matte\">\\[a(1-3)^2-1=4a-1=7\\quad\\Rightarrow\\quad a=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2(x-3)^2-1\\)</p></div>",
     "familj": "Andragradsfunktioner och extremvärden",
     "geogebra": false,
@@ -9193,7 +9193,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Funktionen \\(f(x)=(x-2)^2+1\\) är given. En ny funktion definieras av \\(g(x)=2f(x)-3\\).</p><p>Bestäm \\(g(x)\\) i förenklad form och ange dess minsta värde.</p>",
+    "t": "<p>För funktionerna \\(f\\) och \\(g\\) gäller att \\(f(x)=(x-2)^2+1\\) och \\(g(x)=2f(x)-3\\).</p><p>Förenkla \\(g(x)\\) och ange funktionens minsta värde.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi sätter in uttrycket för \\(f(x)\\):</p><p>\\[g(x)=2((x-2)^2+1)-3=2(x-2)^2-1.\\]</p></li><li><div class=\"facit-berakning\"><p>I utvecklad form blir detta</p><div class=\"facit-matte\">\\[g(x)=2 x^{2} - 8 x + 7\\].</div></div></li><li><p>Eftersom \\(2(x-2)^2\\ge 0\\) blir minsta värdet \\(-1\\).</p></li></ol></div>",
     "familj": "Andragradsfunktioner och extremvärden",
     "geogebra": false,
@@ -71466,7 +71466,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En funktion har formen \\(f(x)=2x+b\\) och \\(f(0)=5\\). Vilket värde har parametern \\(b\\)?</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x+b\\) och \\(f(0)=5\\). Bestäm \\(b\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f(0)=2\\cdot0+b=b\\]</div></li><li><p class=\"facit-rubrik\">\\(f(0)=5\\) ger b direkt</p><div class=\"facit-matte\">\\[b=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
     "familj": "Bestämma polynomfunktion från villkor",
     "geogebra": false,
@@ -92852,7 +92852,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett andragradspolynom har nollställena \\(x=7\\) och \\(x=-3\\) och koefficienten framför \\(x^2\\) är 1. Vad är konstanttermen?</p>",
+    "t": "<p>Polynomet \\(p(x)=x^2+bx+c\\) har nollställena \\(x=7\\) och \\(x=-3\\). Bestäm konstanttermen \\(c\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje nollställe r ger en faktor \\((x-r)\\)</p><div class=\"facit-matte\">\\[(x-7)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Konstanttermen är produkten av talen i parenteserna</p><div class=\"facit-matte\">\\[(-7)\\cdot3=-21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-21\\)</p></div>",
     "familj": "Bestämma polynomfunktion från villkor",
     "geogebra": false,
@@ -92886,7 +92886,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett andragradspolynom har nollställena \\(x=5\\) och \\(x=-5\\) och koefficienten framför \\(x^2\\) är 1. Vad är konstanttermen?</p>",
+    "t": "<p>Ett andragradspolynom har nollställena \\(x=5\\) och \\(x=-5\\). Koefficienten framför \\(x^2\\) är 1. Hur stor är konstanttermen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena \\(\\pm5\\) ger konjugatfaktorerna</p><div class=\"facit-matte\">\\[(x-5)(x+5)=x^2-25\\]</div></li><li><p class=\"facit-rubrik\">Läs av konstanttermen</p><div class=\"facit-matte\">\\[-25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-25\\)</p></div>",
     "familj": "Bestämma polynomfunktion från villkor",
     "geogebra": false,
@@ -118788,7 +118788,7 @@ window.BANKMATO1 = [
   "niva": "C",
   "poang": "0/1/0",
   "typ": "tredjegradsfunktion med en dubbelrot",
-  "t": "<p>En tredjegradsfunktion \\(f\\) har en dubbelrot i \\(x=0\\) och ett nollställe i \\(x=3\\). Dessutom är \\(f(1)=-4\\). Bestäm \\(f(x)\\).</p>",
+  "t": "<p>En tredjegradsfunktion \\(f\\) har en dubbelrot i \\(x=0\\) och ett nollställe i \\(x=3\\). Grafen går genom punkten \\((1,\\ -4)\\). Bestäm \\(f(x)\\).</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En dubbelrot i 0 ger faktorn x två gånger</p><div class=\"facit-matte\">\\[f(x)=a\\cdot x^2(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Villkoret f(1) = −4 bestämmer a</p><div class=\"facit-matte\">\\[a\\cdot1\\cdot(1-3)=-2a=-4\\quad\\Rightarrow\\quad a=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2x^2(x-3)=2x^3-6x^2\\)</p></div>",
   "familj": "Bestämma polynomfunktion från villkor",
   "formaga": [
@@ -126080,7 +126080,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>a) En andragradsfunktion har nollställena \\(x=-2\\) och \\(x=3\\), och koefficienten framför \\(x^2\\) är 1. Bestäm \\(f(x)\\).</p><p>b) En andragradsfunktion har nollställena \\(x=-2\\) och \\(x=3\\). Dessutom är \\(f(0)=-12\\). Bestäm \\(f(x)\\).</p><p>c) En tredjegradsfunktion har nollställena \\(x=1\\), \\(x=4\\), \\(x=2\\). Dessutom är \\(f(3)=6\\). Bestäm \\(f(x)\\).</p>",
+    "t": "<p>a) En andragradsfunktion har nollställena \\(x=-2\\) och \\(x=3\\), och koefficienten framför \\(x^2\\) är 1. Bestäm \\(f(x)\\).</p><p>b) En andragradsfunktion har nollställena \\(x=-2\\) och \\(x=3\\), och \\(f(0)=-12\\). Bestäm \\(f(x)\\).</p><p>c) En tredjegradsfunktion har nollställena \\(x=1\\), \\(x=4\\), \\(x=2\\), och \\(f(3)=6\\). Bestäm \\(f(x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorsatsen: nollstället \\(x=a\\) ger faktorn \\((x-a)\\)</p><div class=\"facit-matte\">\\[f(x)=(x+2)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Utveckla om du vill skriva funktionen i allmän form</p><div class=\"facit-matte\">\\[f(x)=x^2-x-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=(x+2)(x-3)=x^2-x-6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena ger formen \\(f(x)=k(x-a)(x-b)\\)</p><div class=\"facit-matte\">\\[f(x)=k(x+2)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(0)=-12\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k\\cdot (0+2)(0-3)=-12\\\\&\\Rightarrow\\;k=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=2(x+2)(x-3)\\\\&=2x^2-2x-12\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2(x+2)(x-3)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre nollställen ger formen \\(f(x)=k(x-a)(x-b)(x-c)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=k\\,(x-1)(x-4)(x-2)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(3)=6\\)</p><div class=\"facit-matte\">\\[k\\cdot -2=6\\;\\Rightarrow\\;k=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=-3(x-1)(x-4)(x-2)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-3(x-1)(x-4)(x-2)\\)</p></div></div></div></div>",
     "ledtrad": "<p>Varje nollställe a ger en faktor (x − a).</p>",
     "rättSvar": [
@@ -126120,7 +126120,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "En andragradsfunktion har nollställena \\(x=-2\\) och \\(x=3\\). Dessutom är \\(f(0)=-12\\). Bestäm \\(f(x)\\).",
+        "fraga": "En andragradsfunktion har nollställena \\(x=-2\\) och \\(x=3\\), och \\(f(0)=-12\\). Bestäm \\(f(x)\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena ger formen \\(f(x)=k(x-a)(x-b)\\)</p><div class=\"facit-matte\">\\[f(x)=k(x+2)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(0)=-12\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k\\cdot (0+2)(0-3)=-12\\\\&\\Rightarrow\\;k=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=2(x+2)(x-3)\\\\&=2x^2-2x-12\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2(x+2)(x-3)\\)</p></div>",
         "ledtrad": "<p>Skriv f(x) = k(x − a)(x − b) och använd villkoret f(0) = -12 för att bestämma k.</p>",
         "niva": "C",
@@ -126130,7 +126130,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "fraga": "En tredjegradsfunktion har nollställena \\(x=1\\), \\(x=4\\), \\(x=2\\). Dessutom är \\(f(3)=6\\). Bestäm \\(f(x)\\).",
+        "fraga": "En tredjegradsfunktion har nollställena \\(x=1\\), \\(x=4\\), \\(x=2\\), och \\(f(3)=6\\). Bestäm \\(f(x)\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre nollställen ger formen \\(f(x)=k(x-a)(x-b)(x-c)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=k\\,(x-1)(x-4)(x-2)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(3)=6\\)</p><div class=\"facit-matte\">\\[k\\cdot -2=6\\;\\Rightarrow\\;k=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=-3(x-1)(x-4)(x-2)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-3(x-1)(x-4)(x-2)\\)</p></div>",
         "ledtrad": "<p>Skriv funktionen med en okänd konstant k framför faktorerna och bestäm k med villkoret.</p>",
         "niva": "C",
@@ -126160,7 +126160,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>a) En andragradsfunktion har nollställena \\(x=1\\) och \\(x=5\\), och koefficienten framför \\(x^2\\) är 1. Bestäm \\(f(x)\\).</p><p>b) En andragradsfunktion har nollställena \\(x=1\\) och \\(x=5\\). Dessutom är \\(f(0)=10\\). Bestäm \\(f(x)\\).</p><p>c) En tredjegradsfunktion har nollställena \\(x=0\\), \\(x=3\\), \\(x=-1\\). Dessutom är \\(f(2)=-12\\). Bestäm \\(f(x)\\).</p>",
+    "t": "<p>a) En andragradsfunktion har nollställena \\(x=1\\) och \\(x=5\\), och koefficienten framför \\(x^2\\) är 1. Bestäm \\(f(x)\\).</p><p>b) En andragradsfunktion har nollställena \\(x=1\\) och \\(x=5\\), och \\(f(0)=10\\). Bestäm \\(f(x)\\).</p><p>c) En tredjegradsfunktion har nollställena \\(x=0\\), \\(x=3\\), \\(x=-1\\), och \\(f(2)=-12\\). Bestäm \\(f(x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorsatsen: nollstället \\(x=a\\) ger faktorn \\((x-a)\\)</p><div class=\"facit-matte\">\\[f(x)=(x-1)(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Utveckla om du vill skriva funktionen i allmän form</p><div class=\"facit-matte\">\\[f(x)=x^2-6x+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=(x-1)(x-5)=x^2-6x+5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena ger formen \\(f(x)=k(x-a)(x-b)\\)</p><div class=\"facit-matte\">\\[f(x)=k(x-1)(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(0)=10\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k\\cdot (0-1)(0-5)=10\\\\&\\Rightarrow\\;k=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=2(x-1)(x-5)\\\\&=2x^2-12x+10\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2(x-1)(x-5)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre nollställen ger formen \\(f(x)=k(x-a)(x-b)(x-c)\\)</p><div class=\"facit-matte\">\\[f(x)=k\\,x(x-3)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(2)=-12\\)</p><div class=\"facit-matte\">\\[k\\cdot -6=-12\\;\\Rightarrow\\;k=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[f(x)=2x(x-3)(x+1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2x(x-3)(x+1)\\)</p></div></div></div></div>",
     "ledtrad": "<p>Varje nollställe a ger en faktor (x − a).</p>",
     "rättSvar": [
@@ -126200,7 +126200,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "En andragradsfunktion har nollställena \\(x=1\\) och \\(x=5\\). Dessutom är \\(f(0)=10\\). Bestäm \\(f(x)\\).",
+        "fraga": "En andragradsfunktion har nollställena \\(x=1\\) och \\(x=5\\), och \\(f(0)=10\\). Bestäm \\(f(x)\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena ger formen \\(f(x)=k(x-a)(x-b)\\)</p><div class=\"facit-matte\">\\[f(x)=k(x-1)(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(0)=10\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k\\cdot (0-1)(0-5)=10\\\\&\\Rightarrow\\;k=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=2(x-1)(x-5)\\\\&=2x^2-12x+10\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2(x-1)(x-5)\\)</p></div>",
         "ledtrad": "<p>Skriv f(x) = k(x − a)(x − b) och använd villkoret f(0) = 10 för att bestämma k.</p>",
         "niva": "C",
@@ -126210,7 +126210,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "fraga": "En tredjegradsfunktion har nollställena \\(x=0\\), \\(x=3\\), \\(x=-1\\). Dessutom är \\(f(2)=-12\\). Bestäm \\(f(x)\\).",
+        "fraga": "En tredjegradsfunktion har nollställena \\(x=0\\), \\(x=3\\), \\(x=-1\\), och \\(f(2)=-12\\). Bestäm \\(f(x)\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre nollställen ger formen \\(f(x)=k(x-a)(x-b)(x-c)\\)</p><div class=\"facit-matte\">\\[f(x)=k\\,x(x-3)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(2)=-12\\)</p><div class=\"facit-matte\">\\[k\\cdot -6=-12\\;\\Rightarrow\\;k=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[f(x)=2x(x-3)(x+1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2x(x-3)(x+1)\\)</p></div>",
         "ledtrad": "<p>Skriv funktionen med en okänd konstant k framför faktorerna och bestäm k med villkoret.</p>",
         "niva": "C",
@@ -126240,7 +126240,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>a) En andragradsfunktion har nollställena \\(x=-4\\) och \\(x=2\\), och koefficienten framför \\(x^2\\) är 1. Bestäm \\(f(x)\\).</p><p>b) En andragradsfunktion har nollställena \\(x=-4\\) och \\(x=2\\). Dessutom är \\(f(0)=16\\). Bestäm \\(f(x)\\).</p><p>c) En tredjegradsfunktion har nollställena \\(x=-1\\), \\(x=1\\), \\(x=3\\). Dessutom är \\(f(2)=30\\). Bestäm \\(f(x)\\).</p>",
+    "t": "<p>a) En andragradsfunktion har nollställena \\(x=-4\\) och \\(x=2\\), och koefficienten framför \\(x^2\\) är 1. Bestäm \\(f(x)\\).</p><p>b) En andragradsfunktion har nollställena \\(x=-4\\) och \\(x=2\\), och \\(f(0)=16\\). Bestäm \\(f(x)\\).</p><p>c) En tredjegradsfunktion har nollställena \\(x=-1\\), \\(x=1\\), \\(x=3\\), och \\(f(2)=30\\). Bestäm \\(f(x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorsatsen: nollstället \\(x=a\\) ger faktorn \\((x-a)\\)</p><div class=\"facit-matte\">\\[f(x)=(x+4)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Utveckla om du vill skriva funktionen i allmän form</p><div class=\"facit-matte\">\\[f(x)=x^2+2x-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=(x+4)(x-2)=x^2+2x-8\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena ger formen \\(f(x)=k(x-a)(x-b)\\)</p><div class=\"facit-matte\">\\[f(x)=k(x+4)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(0)=16\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k\\cdot (0+4)(0-2)=16\\\\&\\Rightarrow\\;k=-2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=-2(x+4)(x-2)\\\\&=-2x^2-4x+16\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-2(x+4)(x-2)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre nollställen ger formen \\(f(x)=k(x-a)(x-b)(x-c)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=k\\,(x+1)(x-1)(x-3)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(2)=30\\)</p><div class=\"facit-matte\">\\[k\\cdot -3=30\\;\\Rightarrow\\;k=-10\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=-10(x+1)(x-1)(x-3)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-10(x+1)(x-1)(x-3)\\)</p></div></div></div></div>",
     "ledtrad": "<p>Varje nollställe a ger en faktor (x − a).</p>",
     "rättSvar": [
@@ -126280,7 +126280,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "En andragradsfunktion har nollställena \\(x=-4\\) och \\(x=2\\). Dessutom är \\(f(0)=16\\). Bestäm \\(f(x)\\).",
+        "fraga": "En andragradsfunktion har nollställena \\(x=-4\\) och \\(x=2\\), och \\(f(0)=16\\). Bestäm \\(f(x)\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena ger formen \\(f(x)=k(x-a)(x-b)\\)</p><div class=\"facit-matte\">\\[f(x)=k(x+4)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(0)=16\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k\\cdot (0+4)(0-2)=16\\\\&\\Rightarrow\\;k=-2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=-2(x+4)(x-2)\\\\&=-2x^2-4x+16\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-2(x+4)(x-2)\\)</p></div>",
         "ledtrad": "<p>Skriv f(x) = k(x − a)(x − b) och använd villkoret f(0) = 16 för att bestämma k.</p>",
         "niva": "C",
@@ -126290,7 +126290,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "fraga": "En tredjegradsfunktion har nollställena \\(x=-1\\), \\(x=1\\), \\(x=3\\). Dessutom är \\(f(2)=30\\). Bestäm \\(f(x)\\).",
+        "fraga": "En tredjegradsfunktion har nollställena \\(x=-1\\), \\(x=1\\), \\(x=3\\), och \\(f(2)=30\\). Bestäm \\(f(x)\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre nollställen ger formen \\(f(x)=k(x-a)(x-b)(x-c)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=k\\,(x+1)(x-1)(x-3)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(2)=30\\)</p><div class=\"facit-matte\">\\[k\\cdot -3=30\\;\\Rightarrow\\;k=-10\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=-10(x+1)(x-1)(x-3)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-10(x+1)(x-1)(x-3)\\)</p></div>",
         "ledtrad": "<p>Skriv funktionen med en okänd konstant k framför faktorerna och bestäm k med villkoret.</p>",
         "niva": "C",
@@ -126320,7 +126320,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>a) En andragradsfunktion har nollställena \\(x=-3\\) och \\(x=-1\\), och koefficienten framför \\(x^2\\) är 1. Bestäm \\(f(x)\\).</p><p>b) En andragradsfunktion har nollställena \\(x=-3\\) och \\(x=-1\\). Dessutom är \\(f(0)=6\\). Bestäm \\(f(x)\\).</p><p>c) En tredjegradsfunktion har nollställena \\(x=0\\), \\(x=2\\), \\(x=4\\). Dessutom är \\(f(1)=6\\). Bestäm \\(f(x)\\).</p>",
+    "t": "<p>a) En andragradsfunktion har nollställena \\(x=-3\\) och \\(x=-1\\), och koefficienten framför \\(x^2\\) är 1. Bestäm \\(f(x)\\).</p><p>b) En andragradsfunktion har nollställena \\(x=-3\\) och \\(x=-1\\), och \\(f(0)=6\\). Bestäm \\(f(x)\\).</p><p>c) En tredjegradsfunktion har nollställena \\(x=0\\), \\(x=2\\), \\(x=4\\), och \\(f(1)=6\\). Bestäm \\(f(x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorsatsen: nollstället \\(x=a\\) ger faktorn \\((x-a)\\)</p><div class=\"facit-matte\">\\[f(x)=(x+3)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Utveckla om du vill skriva funktionen i allmän form</p><div class=\"facit-matte\">\\[f(x)=x^2+4x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=(x+3)(x+1)=x^2+4x+3\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena ger formen \\(f(x)=k(x-a)(x-b)\\)</p><div class=\"facit-matte\">\\[f(x)=k(x+3)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(0)=6\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k\\cdot (0+3)(0+1)=6\\\\&\\Rightarrow\\;k=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=2(x+3)(x+1)\\\\&=2x^2+8x+6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2(x+3)(x+1)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre nollställen ger formen \\(f(x)=k(x-a)(x-b)(x-c)\\)</p><div class=\"facit-matte\">\\[f(x)=k\\,x(x-2)(x-4)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(1)=6\\)</p><div class=\"facit-matte\">\\[k\\cdot 3=6\\;\\Rightarrow\\;k=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[f(x)=2x(x-2)(x-4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2x(x-2)(x-4)\\)</p></div></div></div></div>",
     "ledtrad": "<p>Varje nollställe a ger en faktor (x − a).</p>",
     "rättSvar": [
@@ -126360,7 +126360,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "En andragradsfunktion har nollställena \\(x=-3\\) och \\(x=-1\\). Dessutom är \\(f(0)=6\\). Bestäm \\(f(x)\\).",
+        "fraga": "En andragradsfunktion har nollställena \\(x=-3\\) och \\(x=-1\\), och \\(f(0)=6\\). Bestäm \\(f(x)\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena ger formen \\(f(x)=k(x-a)(x-b)\\)</p><div class=\"facit-matte\">\\[f(x)=k(x+3)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(0)=6\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k\\cdot (0+3)(0+1)=6\\\\&\\Rightarrow\\;k=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=2(x+3)(x+1)\\\\&=2x^2+8x+6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2(x+3)(x+1)\\)</p></div>",
         "ledtrad": "<p>Skriv f(x) = k(x − a)(x − b) och använd villkoret f(0) = 6 för att bestämma k.</p>",
         "niva": "C",
@@ -126370,7 +126370,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "fraga": "En tredjegradsfunktion har nollställena \\(x=0\\), \\(x=2\\), \\(x=4\\). Dessutom är \\(f(1)=6\\). Bestäm \\(f(x)\\).",
+        "fraga": "En tredjegradsfunktion har nollställena \\(x=0\\), \\(x=2\\), \\(x=4\\), och \\(f(1)=6\\). Bestäm \\(f(x)\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre nollställen ger formen \\(f(x)=k(x-a)(x-b)(x-c)\\)</p><div class=\"facit-matte\">\\[f(x)=k\\,x(x-2)(x-4)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(1)=6\\)</p><div class=\"facit-matte\">\\[k\\cdot 3=6\\;\\Rightarrow\\;k=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[f(x)=2x(x-2)(x-4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2x(x-2)(x-4)\\)</p></div>",
         "ledtrad": "<p>Skriv funktionen med en okänd konstant k framför faktorerna och bestäm k med villkoret.</p>",
         "niva": "C",
@@ -126400,7 +126400,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>a) En andragradsfunktion har nollställena \\(x=2\\) och \\(x=6\\), och koefficienten framför \\(x^2\\) är 1. Bestäm \\(f(x)\\).</p><p>b) En andragradsfunktion har nollställena \\(x=2\\) och \\(x=6\\). Dessutom är \\(f(0)=-24\\). Bestäm \\(f(x)\\).</p><p>c) En tredjegradsfunktion har nollställena \\(x=-2\\), \\(x=0\\), \\(x=1\\). Dessutom är \\(f(2)=-32\\). Bestäm \\(f(x)\\).</p>",
+    "t": "<p>a) En andragradsfunktion har nollställena \\(x=2\\) och \\(x=6\\), och koefficienten framför \\(x^2\\) är 1. Bestäm \\(f(x)\\).</p><p>b) En andragradsfunktion har nollställena \\(x=2\\) och \\(x=6\\), och \\(f(0)=-24\\). Bestäm \\(f(x)\\).</p><p>c) En tredjegradsfunktion har nollställena \\(x=-2\\), \\(x=0\\), \\(x=1\\), och \\(f(2)=-32\\). Bestäm \\(f(x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorsatsen: nollstället \\(x=a\\) ger faktorn \\((x-a)\\)</p><div class=\"facit-matte\">\\[f(x)=(x-2)(x-6)\\]</div></li><li><p class=\"facit-rubrik\">Utveckla om du vill skriva funktionen i allmän form</p><div class=\"facit-matte\">\\[f(x)=x^2-8x+12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=(x-2)(x-6)=x^2-8x+12\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena ger formen \\(f(x)=k(x-a)(x-b)\\)</p><div class=\"facit-matte\">\\[f(x)=k(x-2)(x-6)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(0)=-24\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k\\cdot (0-2)(0-6)=-24\\\\&\\Rightarrow\\;k=-2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=-2(x-2)(x-6)\\\\&=-2x^2+16x-24\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-2(x-2)(x-6)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre nollställen ger formen \\(f(x)=k(x-a)(x-b)(x-c)\\)</p><div class=\"facit-matte\">\\[f(x)=k\\,(x+2)x(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(2)=-32\\)</p><div class=\"facit-matte\">\\[k\\cdot 8=-32\\;\\Rightarrow\\;k=-4\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[f(x)=-4(x+2)x(x-1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-4(x+2)x(x-1)\\)</p></div></div></div></div>",
     "ledtrad": "<p>Varje nollställe a ger en faktor (x − a).</p>",
     "rättSvar": [
@@ -126440,7 +126440,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "En andragradsfunktion har nollställena \\(x=2\\) och \\(x=6\\). Dessutom är \\(f(0)=-24\\). Bestäm \\(f(x)\\).",
+        "fraga": "En andragradsfunktion har nollställena \\(x=2\\) och \\(x=6\\), och \\(f(0)=-24\\). Bestäm \\(f(x)\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena ger formen \\(f(x)=k(x-a)(x-b)\\)</p><div class=\"facit-matte\">\\[f(x)=k(x-2)(x-6)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(0)=-24\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k\\cdot (0-2)(0-6)=-24\\\\&\\Rightarrow\\;k=-2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=-2(x-2)(x-6)\\\\&=-2x^2+16x-24\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-2(x-2)(x-6)\\)</p></div>",
         "ledtrad": "<p>Skriv f(x) = k(x − a)(x − b) och använd villkoret f(0) = -24 för att bestämma k.</p>",
         "niva": "C",
@@ -126450,7 +126450,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "fraga": "En tredjegradsfunktion har nollställena \\(x=-2\\), \\(x=0\\), \\(x=1\\). Dessutom är \\(f(2)=-32\\). Bestäm \\(f(x)\\).",
+        "fraga": "En tredjegradsfunktion har nollställena \\(x=-2\\), \\(x=0\\), \\(x=1\\), och \\(f(2)=-32\\). Bestäm \\(f(x)\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre nollställen ger formen \\(f(x)=k(x-a)(x-b)(x-c)\\)</p><div class=\"facit-matte\">\\[f(x)=k\\,(x+2)x(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(2)=-32\\)</p><div class=\"facit-matte\">\\[k\\cdot 8=-32\\;\\Rightarrow\\;k=-4\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[f(x)=-4(x+2)x(x-1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-4(x+2)x(x-1)\\)</p></div>",
         "ledtrad": "<p>Skriv funktionen med en okänd konstant k framför faktorerna och bestäm k med villkoret.</p>",
         "niva": "C",
@@ -126480,7 +126480,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>a) En andragradsfunktion har nollställena \\(x=-5\\) och \\(x=1\\), och koefficienten framför \\(x^2\\) är 1. Bestäm \\(f(x)\\).</p><p>b) En andragradsfunktion har nollställena \\(x=-5\\) och \\(x=1\\). Dessutom är \\(f(0)=15\\). Bestäm \\(f(x)\\).</p><p>c) En tredjegradsfunktion har nollställena \\(x=1\\), \\(x=3\\), \\(x=-3\\). Dessutom är \\(f(0)=18\\). Bestäm \\(f(x)\\).</p>",
+    "t": "<p>a) En andragradsfunktion har nollställena \\(x=-5\\) och \\(x=1\\), och koefficienten framför \\(x^2\\) är 1. Bestäm \\(f(x)\\).</p><p>b) En andragradsfunktion har nollställena \\(x=-5\\) och \\(x=1\\), och \\(f(0)=15\\). Bestäm \\(f(x)\\).</p><p>c) En tredjegradsfunktion har nollställena \\(x=1\\), \\(x=3\\), \\(x=-3\\), och \\(f(0)=18\\). Bestäm \\(f(x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorsatsen: nollstället \\(x=a\\) ger faktorn \\((x-a)\\)</p><div class=\"facit-matte\">\\[f(x)=(x+5)(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Utveckla om du vill skriva funktionen i allmän form</p><div class=\"facit-matte\">\\[f(x)=x^2+4x-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=(x+5)(x-1)=x^2+4x-5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena ger formen \\(f(x)=k(x-a)(x-b)\\)</p><div class=\"facit-matte\">\\[f(x)=k(x+5)(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(0)=15\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k\\cdot (0+5)(0-1)=15\\\\&\\Rightarrow\\;k=-3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=-3(x+5)(x-1)\\\\&=-3x^2-12x+15\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-3(x+5)(x-1)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre nollställen ger formen \\(f(x)=k(x-a)(x-b)(x-c)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=k\\,(x-1)(x-3)(x+3)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(0)=18\\)</p><div class=\"facit-matte\">\\[k\\cdot 9=18\\;\\Rightarrow\\;k=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=2(x-1)(x-3)(x+3)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2(x-1)(x-3)(x+3)\\)</p></div></div></div></div>",
     "ledtrad": "<p>Varje nollställe a ger en faktor (x − a).</p>",
     "rättSvar": [
@@ -126520,7 +126520,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "En andragradsfunktion har nollställena \\(x=-5\\) och \\(x=1\\). Dessutom är \\(f(0)=15\\). Bestäm \\(f(x)\\).",
+        "fraga": "En andragradsfunktion har nollställena \\(x=-5\\) och \\(x=1\\), och \\(f(0)=15\\). Bestäm \\(f(x)\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena ger formen \\(f(x)=k(x-a)(x-b)\\)</p><div class=\"facit-matte\">\\[f(x)=k(x+5)(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(0)=15\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k\\cdot (0+5)(0-1)=15\\\\&\\Rightarrow\\;k=-3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=-3(x+5)(x-1)\\\\&=-3x^2-12x+15\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-3(x+5)(x-1)\\)</p></div>",
         "ledtrad": "<p>Skriv f(x) = k(x − a)(x − b) och använd villkoret f(0) = 15 för att bestämma k.</p>",
         "niva": "C",
@@ -126530,7 +126530,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "fraga": "En tredjegradsfunktion har nollställena \\(x=1\\), \\(x=3\\), \\(x=-3\\). Dessutom är \\(f(0)=18\\). Bestäm \\(f(x)\\).",
+        "fraga": "En tredjegradsfunktion har nollställena \\(x=1\\), \\(x=3\\), \\(x=-3\\), och \\(f(0)=18\\). Bestäm \\(f(x)\\).",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre nollställen ger formen \\(f(x)=k(x-a)(x-b)(x-c)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=k\\,(x-1)(x-3)(x+3)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(0)=18\\)</p><div class=\"facit-matte\">\\[k\\cdot 9=18\\;\\Rightarrow\\;k=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)\\\\&=2(x-1)(x-3)(x+3)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2(x-1)(x-3)(x+3)\\)</p></div>",
         "ledtrad": "<p>Skriv funktionen med en okänd konstant k framför faktorerna och bestäm k med villkoret.</p>",
         "niva": "C",
@@ -141206,5 +141206,1169 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>En extrempunkt har f′(x) = 0. Kontrollera sedan med andraderivatan att det är en minimipunkt.</p>",
     "tillagd": "ma3 andraderivatan 2026-12-07"
+  },
+  {
+    "id": "1.1145",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till andragradsfunktionen \\(f\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\" role=\"img\" aria-label=\"Parabel som öppnar sig nedåt med högsta punkten i (2, 5)\" style=\"max-width:100%;height:auto\"><title>Parabel som öppnar sig nedåt med högsta punkten i (2, 5)</title><rect width=\"360\" height=\"280\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"110.3\" y1=\"240.0\" x2=\"110.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"174.7\" y1=\"240.0\" x2=\"174.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"239.0\" y1=\"240.0\" x2=\"239.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"303.4\" y1=\"240.0\" x2=\"303.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"342.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"208.3\" x2=\"342.0\" y2=\"208.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"176.6\" x2=\"342.0\" y2=\"176.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"144.9\" x2=\"342.0\" y2=\"144.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"113.1\" x2=\"342.0\" y2=\"113.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"81.4\" x2=\"342.0\" y2=\"81.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"49.7\" x2=\"342.0\" y2=\"49.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"208.3\" x2=\"343.0\" y2=\"208.3\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,208.3 343.0,212.3 343.0,204.2\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"204.3\" x2=\"46.0\" y2=\"212.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"110.3\" y1=\"204.3\" x2=\"110.3\" y2=\"212.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"174.7\" y1=\"204.3\" x2=\"174.7\" y2=\"212.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"239.0\" y1=\"204.3\" x2=\"239.0\" y2=\"212.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"303.4\" y1=\"204.3\" x2=\"303.4\" y2=\"212.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"240.0\" x2=\"50.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"208.3\" x2=\"50.0\" y2=\"208.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"176.6\" x2=\"50.0\" y2=\"176.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"144.9\" x2=\"50.0\" y2=\"144.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"113.1\" x2=\"50.0\" y2=\"113.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"81.4\" x2=\"50.0\" y2=\"81.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"49.7\" x2=\"50.0\" y2=\"49.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"199.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,176.6 47.2,174.3 48.4,172.0 49.5,169.7 50.7,167.4 51.9,165.2 53.1,163.0 54.3,160.8 55.4,158.6 56.6,156.5 57.8,154.4 59.0,152.3 60.2,150.2 61.3,148.1 62.5,146.1 63.7,144.1 64.9,142.1 66.1,140.1 67.2,138.2 68.4,136.2 69.6,134.3 70.8,132.4 72.0,130.6 73.1,128.7 74.3,126.9 75.5,125.1 76.7,123.3 77.9,121.5 79.0,119.8 80.2,118.1 81.4,116.4 82.6,114.7 83.8,113.1 84.9,111.4 86.1,109.8 87.3,108.2 88.5,106.7 89.6,105.1 90.8,103.6 92.0,102.1 93.2,100.6 94.4,99.1 95.5,97.7 96.7,96.3 97.9,94.9 99.1,93.5 100.3,92.1 101.4,90.8 102.6,89.5 103.8,88.2 105.0,86.9 106.2,85.7 107.3,84.5 108.5,83.3 109.7,82.1 110.9,80.9 112.1,79.8 113.2,78.6 114.4,77.5 115.6,76.5 116.8,75.4 118.0,74.4 119.1,73.4 120.3,72.4 121.5,71.4 122.7,70.4 123.9,69.5 125.0,68.6 126.2,67.7 127.4,66.8 128.6,66.0 129.8,65.2 130.9,64.4 132.1,63.6 133.3,62.8 134.5,62.1 135.7,61.4 136.8,60.7 138.0,60.0 139.2,59.4 140.4,58.7 141.6,58.1 142.7,57.5 143.9,57.0 145.1,56.4 146.3,55.9 147.5,55.4 148.6,54.9 149.8,54.5 151.0,54.0 152.2,53.6 153.4,53.2 154.5,52.8 155.7,52.5 156.9,52.1 158.1,51.8 159.3,51.5 160.4,51.3 161.6,51.0 162.8,50.8 164.0,50.6 165.2,50.4 166.3,50.3 167.5,50.1 168.7,50.0 169.9,49.9 171.0,49.8 172.2,49.8 173.4,49.7 174.6,49.7 175.8,49.7 176.9,49.8 178.1,49.8 179.3,49.9 180.5,50.0 181.7,50.1 182.8,50.2 184.0,50.4 185.2,50.6 186.4,50.8 187.6,51.0 188.7,51.2 189.9,51.5 191.1,51.8 192.3,52.1 193.5,52.4 194.6,52.8 195.8,53.1 197.0,53.5 198.2,53.9 199.4,54.4 200.5,54.8 201.7,55.3 202.9,55.8 204.1,56.3 205.3,56.9 206.4,57.4 207.6,58.0 208.8,58.6 210.0,59.2 211.2,59.9 212.3,60.6 213.5,61.3 214.7,62.0 215.9,62.7 217.1,63.5 218.2,64.2 219.4,65.0 220.6,65.9 221.8,66.7 223.0,67.6 224.1,68.4 225.3,69.3 226.5,70.3 227.7,71.2 228.9,72.2 230.0,73.2 231.2,74.2 232.4,75.2 233.6,76.3 234.8,77.3 235.9,78.4 237.1,79.6 238.3,80.7 239.5,81.9 240.7,83.0 241.8,84.2 243.0,85.5 244.2,86.7 245.4,88.0 246.6,89.3 247.7,90.6 248.9,91.9 250.1,93.3 251.3,94.6 252.4,96.0 253.6,97.4 254.8,98.9 256.0,100.3 257.2,101.8 258.3,103.3 259.5,104.8 260.7,106.4 261.9,107.9 263.1,109.5 264.2,111.1 265.4,112.8 266.6,114.4 267.8,116.1 269.0,117.8 270.1,119.5 271.3,121.2 272.5,123.0 273.7,124.8 274.9,126.6 276.0,128.4 277.2,130.2 278.4,132.1 279.6,134.0 280.8,135.9 281.9,137.8 283.1,139.8 284.3,141.7 285.5,143.7 286.7,145.7 287.8,147.8 289.0,149.8 290.2,151.9 291.4,154.0 292.6,156.1 293.7,158.3 294.9,160.4 296.1,162.6 297.3,164.8 298.5,167.0 299.6,169.3 300.8,171.5 302.0,173.8 303.2,176.1 304.4,178.5 305.5,180.8 306.7,183.2 307.9,185.6 309.1,188.0 310.3,190.5 311.4,192.9 312.6,195.4 313.8,197.9 315.0,200.4 316.2,203.0 317.3,205.5 318.5,208.1 319.7,210.7 320.9,213.4 322.1,216.0 323.2,218.7 324.4,221.4 325.6,224.1 326.8,226.8 328.0,229.6 329.1,232.4\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"110.3\" y=\"226.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"174.7\" y=\"226.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"239.0\" y=\"226.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"303.4\" y=\"226.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"38.0\" y=\"244.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"38.0\" y=\"181.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"38.0\" y=\"149.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"38.0\" y=\"117.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"38.0\" y=\"85.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"38.0\" y=\"54.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text></svg></span><p>Vilket är funktionens största värde?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största värdet är y-koordinaten för grafens högsta punkt</p><p>Grafens högsta punkt, maximipunkten, är \\((2,\\ 5)\\).</p></li><li><p class=\"facit-rubrik\">Funktionens största värde är \\(f(2)=5\\)</p><p>Inget annat x ger ett större funktionsvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Största värdet är 5.</p></div>",
+    "familj": "Andragradsfunktioner och extremvärden",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Leta upp grafens högsta punkt. Vilken y-koordinat har den?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1146",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till andragradsfunktionen \\(f\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\" role=\"img\" aria-label=\"Parabel som skär x-axeln i x = 1 och x = 5\" style=\"max-width:100%;height:auto\"><title>Parabel som skär x-axeln i x = 1 och x = 5</title><rect width=\"360\" height=\"280\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"92.2\" y1=\"240.0\" x2=\"92.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"138.5\" y1=\"240.0\" x2=\"138.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"184.8\" y1=\"240.0\" x2=\"184.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"231.0\" y1=\"240.0\" x2=\"231.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"277.2\" y1=\"240.0\" x2=\"277.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"323.5\" y1=\"240.0\" x2=\"323.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"215.3\" x2=\"342.0\" y2=\"215.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"190.7\" x2=\"342.0\" y2=\"190.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"166.0\" x2=\"342.0\" y2=\"166.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"141.3\" x2=\"342.0\" y2=\"141.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"116.7\" x2=\"342.0\" y2=\"116.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"92.0\" x2=\"342.0\" y2=\"92.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"67.3\" x2=\"342.0\" y2=\"67.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"42.7\" x2=\"342.0\" y2=\"42.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"116.7\" x2=\"343.0\" y2=\"116.7\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,116.7 343.0,120.7 343.0,112.6\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"112.7\" x2=\"46.0\" y2=\"120.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"92.2\" y1=\"112.7\" x2=\"92.2\" y2=\"120.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"138.5\" y1=\"112.7\" x2=\"138.5\" y2=\"120.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"184.8\" y1=\"112.7\" x2=\"184.8\" y2=\"120.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"231.0\" y1=\"112.7\" x2=\"231.0\" y2=\"120.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"277.2\" y1=\"112.7\" x2=\"277.2\" y2=\"120.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"323.5\" y1=\"112.7\" x2=\"323.5\" y2=\"120.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"215.3\" x2=\"50.0\" y2=\"215.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"190.7\" x2=\"50.0\" y2=\"190.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"166.0\" x2=\"50.0\" y2=\"166.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"141.3\" x2=\"50.0\" y2=\"141.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"116.7\" x2=\"50.0\" y2=\"116.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"92.0\" x2=\"50.0\" y2=\"92.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"67.3\" x2=\"50.0\" y2=\"67.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"42.7\" x2=\"50.0\" y2=\"42.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"107.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"64.5,48.6 65.5,51.4 66.5,54.1 67.5,56.8 68.5,59.5 69.5,62.2 70.5,64.8 71.5,67.5 72.5,70.1 73.5,72.7 74.5,75.2 75.5,77.8 76.5,80.3 77.5,82.8 78.5,85.2 79.5,87.7 80.5,90.1 81.5,92.5 82.5,94.9 83.5,97.2 84.5,99.5 85.5,101.8 86.5,104.1 87.5,106.4 88.5,108.6 89.6,110.8 90.6,113.0 91.6,115.2 92.6,117.3 93.6,119.4 94.6,121.5 95.6,123.6 96.6,125.7 97.6,127.7 98.6,129.7 99.6,131.7 100.6,133.6 101.6,135.6 102.6,137.5 103.6,139.4 104.6,141.2 105.6,143.1 106.6,144.9 107.6,146.7 108.6,148.4 109.6,150.2 110.6,151.9 111.6,153.6 112.6,155.3 113.6,157.0 114.6,158.6 115.6,160.2 116.6,161.8 117.6,163.4 118.6,164.9 119.6,166.4 120.6,167.9 121.6,169.4 122.6,170.8 123.6,172.2 124.6,173.6 125.6,175.0 126.6,176.4 127.6,177.7 128.6,179.0 129.6,180.3 130.6,181.6 131.6,182.8 132.6,184.0 133.6,185.2 134.6,186.4 135.6,187.5 136.6,188.7 137.7,189.8 138.7,190.8 139.7,191.9 140.7,192.9 141.7,193.9 142.7,194.9 143.7,195.9 144.7,196.8 145.7,197.7 146.7,198.6 147.7,199.5 148.7,200.3 149.7,201.1 150.7,201.9 151.7,202.7 152.7,203.5 153.7,204.2 154.7,204.9 155.7,205.6 156.7,206.3 157.7,206.9 158.7,207.5 159.7,208.1 160.7,208.7 161.7,209.2 162.7,209.7 163.7,210.2 164.7,210.7 165.7,211.2 166.7,211.6 167.7,212.0 168.7,212.4 169.7,212.7 170.7,213.1 171.7,213.4 172.7,213.7 173.7,213.9 174.7,214.2 175.7,214.4 176.7,214.6 177.7,214.8 178.7,214.9 179.7,215.0 180.7,215.1 181.7,215.2 182.7,215.3 183.7,215.3 184.7,215.3 185.8,215.3 186.8,215.3 187.8,215.2 188.8,215.1 189.8,215.0 190.8,214.9 191.8,214.8 192.8,214.6 193.8,214.4 194.8,214.2 195.8,213.9 196.8,213.7 197.8,213.4 198.8,213.1 199.8,212.7 200.8,212.4 201.8,212.0 202.8,211.6 203.8,211.2 204.8,210.7 205.8,210.2 206.8,209.7 207.8,209.2 208.8,208.7 209.8,208.1 210.8,207.5 211.8,206.9 212.8,206.3 213.8,205.6 214.8,204.9 215.8,204.2 216.8,203.5 217.8,202.7 218.8,201.9 219.8,201.1 220.8,200.3 221.8,199.5 222.8,198.6 223.8,197.7 224.8,196.8 225.8,195.9 226.8,194.9 227.8,193.9 228.8,192.9 229.8,191.9 230.8,190.8 231.8,189.8 232.8,188.7 233.9,187.5 234.9,186.4 235.9,185.2 236.9,184.0 237.9,182.8 238.9,181.6 239.9,180.3 240.9,179.0 241.9,177.7 242.9,176.4 243.9,175.0 244.9,173.6 245.9,172.2 246.9,170.8 247.9,169.4 248.9,167.9 249.9,166.4 250.9,164.9 251.9,163.4 252.9,161.8 253.9,160.2 254.9,158.6 255.9,157.0 256.9,155.3 257.9,153.6 258.9,151.9 259.9,150.2 260.9,148.4 261.9,146.7 262.9,144.9 263.9,143.1 264.9,141.2 265.9,139.4 266.9,137.5 267.9,135.6 268.9,133.6 269.9,131.7 270.9,129.7 271.9,127.7 272.9,125.7 273.9,123.6 274.9,121.5 275.9,119.4 276.9,117.3 277.9,115.2 278.9,113.0 279.9,110.8 280.9,108.6 282.0,106.4 283.0,104.1 284.0,101.8 285.0,99.5 286.0,97.2 287.0,94.9 288.0,92.5 289.0,90.1 290.0,87.7 291.0,85.2 292.0,82.8 293.0,80.3 294.0,77.8 295.0,75.2 296.0,72.7 297.0,70.1 298.0,67.5 299.0,64.8 300.0,62.2 301.0,59.5 302.0,56.8 303.0,54.1 304.0,51.4 305.0,48.6\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"92.2\" y=\"134.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"138.5\" y=\"134.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"184.8\" y=\"134.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"231.0\" y=\"134.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"277.2\" y=\"134.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"323.5\" y=\"134.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"38.0\" y=\"219.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"38.0\" y=\"195.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"38.0\" y=\"170.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"38.0\" y=\"145.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"38.0\" y=\"96.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"38.0\" y=\"71.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"38.0\" y=\"47.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text></svg></span><p>Bestäm symmetrilinjens ekvation.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen skär x-axeln i två punkter</p><p>Nollställena är \\(x=1\\) och \\(x=5\\).</p></li><li><p class=\"facit-rubrik\">Symmetrilinjen går mitt emellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{1+5}{2}=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i figuren</p><p>Den lägsta punkten \\((3,\\ -4)\\) ligger på linjen \\(x=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "familj": "Andragradsfunktioner och extremvärden",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>En parabel är symmetrisk. Var ligger mitten mellan de två skärningspunkterna med x-axeln?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1147",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=(x-4)(x+2)\\).</p><p>Bestäm funktionens nollställen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(a\\cdot b=0\\) när \\(a=0\\) eller \\(b=0\\)</p><p>Sätt varje faktor lika med noll.</p></li><li><p class=\"facit-rubrik\">Lös de två ekvationerna</p><div class=\"facit-matte\">\\[\\begin{aligned}&x-4=0\\quad\\Rightarrow\\quad x=4\\\\&x+2=0\\quad\\Rightarrow\\quad x=-2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nollställena är \\(x=-2\\) och \\(x=4\\).</p></div>",
+    "familj": "Bestämma polynomfunktion från villkor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -2,
+      4
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>En produkt är noll när någon av faktorerna är noll.</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1148",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En basketboll kastas mot korgen. En modell för bollens höjd \\(h\\) meter över marken efter \\(t\\) sekunder är</p><div class=\"facit-matte\">\\[h(t)=2+8t-5t^2\\]</div><p>Från vilken höjd kastas bollen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bollen kastas när \\(t=0\\)</p><div class=\"facit-matte\">\\[h(0)=2+8\\cdot0-5\\cdot0^2=2\\]</div></li><li><p class=\"facit-rubrik\">Tolka värdet</p><p>Bollen lämnar handen 2 m över marken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen kastas från höjden 2 m.</p></div>",
+    "familj": "Andragradsfunktioner och extremvärden",
+    "formaga": [
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket värde har t i samma ögonblick som bollen kastas?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1149",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken av funktionerna nedan har en maximipunkt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tecknet på \\(a\\) i \\(f(x)=ax^2+bx+c\\) avgör formen</p><p>Är koefficienten framför x² negativ öppnar sig parabeln nedåt och har en maximipunkt. Är den positiv har parabeln en minimipunkt.</p></li><li><p class=\"facit-rubrik\">Bara \\(g\\) har negativ koefficient framför \\(x^2\\)</p><p>Grafen till \\(g(x)=-x^2+4x\\) öppnar sig nedåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g(x)=-x^2+4x\\)</p></div>",
+    "familj": "Andragradsfunktioner och extremvärden",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(g(x)=-x^2+4x\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(f(x)=2x^2-3x\\)",
+        "ratt": false,
+        "kommentar": "Koefficienten framför x² är 2, så grafen har en minimipunkt."
+      },
+      {
+        "txt": "\\(g(x)=-x^2+4x\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(h(x)=x^2-9\\)",
+        "ratt": false,
+        "kommentar": "Parabeln öppnar sig uppåt och har en minimipunkt i (0, −9)."
+      },
+      {
+        "txt": "\\(k(x)=5+x^2\\)",
+        "ratt": false,
+        "kommentar": "Termen x² står sist men har ändå koefficienten +1. Grafen har en minimipunkt i (0, 5)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Titta på tecknet framför x²-termen i varje funktion.</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1150",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till tredjegradsfunktionen \\(f\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\" role=\"img\" aria-label=\"Tredjegradskurva som skär x-axeln i x = −2, x = 0 och x = 3\" style=\"max-width:100%;height:auto\"><title>Tredjegradskurva som skär x-axeln i x = −2, x = 0 och x = 3</title><rect width=\"360\" height=\"280\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"86.0\" y1=\"240.0\" x2=\"86.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"126.0\" y1=\"240.0\" x2=\"126.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"166.0\" y1=\"240.0\" x2=\"166.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"206.0\" y1=\"240.0\" x2=\"206.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"246.0\" y1=\"240.0\" x2=\"246.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"286.0\" y1=\"240.0\" x2=\"286.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"326.0\" y1=\"240.0\" x2=\"326.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"342.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"206.4\" x2=\"342.0\" y2=\"206.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"172.7\" x2=\"342.0\" y2=\"172.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.1\" x2=\"342.0\" y2=\"139.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"105.5\" x2=\"342.0\" y2=\"105.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"71.8\" x2=\"342.0\" y2=\"71.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"38.2\" x2=\"342.0\" y2=\"38.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.1\" x2=\"343.0\" y2=\"139.1\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,139.1 343.0,143.1 343.0,135.0\" fill=\"#203746\"/><line x1=\"166.0\" y1=\"240.0\" x2=\"166.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"166.0,8.0 170.1,17.0 161.9,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"135.1\" x2=\"46.0\" y2=\"143.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"86.0\" y1=\"135.1\" x2=\"86.0\" y2=\"143.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"126.0\" y1=\"135.1\" x2=\"126.0\" y2=\"143.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"166.0\" y1=\"135.1\" x2=\"166.0\" y2=\"143.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"206.0\" y1=\"135.1\" x2=\"206.0\" y2=\"143.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"246.0\" y1=\"135.1\" x2=\"246.0\" y2=\"143.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"286.0\" y1=\"135.1\" x2=\"286.0\" y2=\"143.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"326.0\" y1=\"135.1\" x2=\"326.0\" y2=\"143.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"162.0\" y1=\"240.0\" x2=\"170.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"162.0\" y1=\"206.4\" x2=\"170.0\" y2=\"206.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"162.0\" y1=\"172.7\" x2=\"170.0\" y2=\"172.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"162.0\" y1=\"139.1\" x2=\"170.0\" y2=\"139.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"162.0\" y1=\"105.5\" x2=\"170.0\" y2=\"105.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"162.0\" y1=\"71.8\" x2=\"170.0\" y2=\"71.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"162.0\" y1=\"38.2\" x2=\"170.0\" y2=\"38.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"130.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"175.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"56.2,237.7 57.4,232.6 58.5,227.6 59.6,222.7 60.7,218.0 61.8,213.3 62.9,208.8 64.0,204.4 65.2,200.0 66.3,195.8 67.4,191.8 68.5,187.8 69.6,183.9 70.8,180.2 71.9,176.5 73.0,173.0 74.1,169.5 75.2,166.2 76.3,163.0 77.4,159.8 78.6,156.8 79.7,153.9 80.8,151.0 81.9,148.3 83.0,145.7 84.2,143.1 85.3,140.7 86.4,138.3 87.5,136.0 88.6,133.8 89.7,131.7 90.8,129.7 92.0,127.8 93.1,126.0 94.2,124.3 95.3,122.6 96.4,121.0 97.6,119.5 98.7,118.1 99.8,116.8 100.9,115.5 102.0,114.3 103.1,113.2 104.2,112.2 105.4,111.2 106.5,110.3 107.6,109.5 108.7,108.8 109.8,108.1 111.0,107.5 112.1,107.0 113.2,106.5 114.3,106.1 115.4,105.7 116.5,105.5 117.6,105.2 118.8,105.1 119.9,105.0 121.0,104.9 122.1,105.0 123.2,105.0 124.3,105.2 125.5,105.3 126.6,105.6 127.7,105.9 128.8,106.2 129.9,106.6 131.0,107.0 132.2,107.5 133.3,108.1 134.4,108.6 135.5,109.2 136.6,109.9 137.8,110.6 138.9,111.4 140.0,112.1 141.1,113.0 142.2,113.8 143.3,114.7 144.4,115.7 145.6,116.6 146.7,117.6 147.8,118.7 148.9,119.7 150.0,120.8 151.1,121.9 152.3,123.1 153.4,124.3 154.5,125.5 155.6,126.7 156.7,128.0 157.8,129.2 159.0,130.5 160.1,131.8 161.2,133.2 162.3,134.5 163.4,135.9 164.6,137.3 165.7,138.7 166.8,140.1 167.9,141.5 169.0,142.9 170.1,144.4 171.2,145.8 172.4,147.3 173.5,148.8 174.6,150.2 175.7,151.7 176.8,153.2 178.0,154.7 179.1,156.2 180.2,157.7 181.3,159.1 182.4,160.6 183.5,162.1 184.6,163.6 185.8,165.1 186.9,166.5 188.0,168.0 189.1,169.4 190.2,170.9 191.3,172.3 192.5,173.7 193.6,175.1 194.7,176.5 195.8,177.9 196.9,179.2 198.0,180.6 199.2,181.9 200.3,183.2 201.4,184.5 202.5,185.8 203.6,187.0 204.7,188.2 205.9,189.4 207.0,190.6 208.1,191.7 209.2,192.8 210.3,193.9 211.4,194.9 212.6,196.0 213.7,196.9 214.8,197.9 215.9,198.8 217.0,199.7 218.2,200.5 219.3,201.3 220.4,202.1 221.5,202.8 222.6,203.5 223.7,204.1 224.8,204.7 226.0,205.3 227.1,205.8 228.2,206.3 229.3,206.7 230.4,207.0 231.5,207.3 232.7,207.6 233.8,207.8 234.9,208.0 236.0,208.1 237.1,208.1 238.2,208.1 239.4,208.0 240.5,207.9 241.6,207.7 242.7,207.5 243.8,207.2 244.9,206.8 246.1,206.3 247.2,205.8 248.3,205.3 249.4,204.6 250.5,203.9 251.6,203.1 252.8,202.3 253.9,201.4 255.0,200.4 256.1,199.3 257.2,198.1 258.3,196.9 259.5,195.6 260.6,194.2 261.7,192.8 262.8,191.2 263.9,189.6 265.1,187.9 266.2,186.1 267.3,184.2 268.4,182.3 269.5,180.2 270.6,178.1 271.7,175.9 272.9,173.6 274.0,171.1 275.1,168.6 276.2,166.0 277.3,163.3 278.4,160.6 279.6,157.7 280.7,154.7 281.8,151.6 282.9,148.4 284.0,145.1 285.1,141.7 286.3,138.2 287.4,134.6 288.5,130.9 289.6,127.1 290.7,123.2 291.9,119.2 293.0,115.0 294.1,110.8 295.2,106.4 296.3,101.9 297.4,97.3 298.5,92.6 299.7,87.8 300.8,82.9 301.9,77.8 303.0,72.6 304.1,67.3 305.2,61.9 306.4,56.3 307.5,50.6 308.6,44.8 309.7,38.9 310.8,32.8 311.9,26.7 313.1,20.3\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"157.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"86.0\" y=\"157.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"126.0\" y=\"157.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"206.0\" y=\"157.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"246.0\" y=\"157.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"286.0\" y=\"157.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"326.0\" y=\"157.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"158.0\" y=\"244.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"158.0\" y=\"210.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"158.0\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"158.0\" y=\"110.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"158.0\" y=\"76.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"158.0\" y=\"42.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text></svg></span><p>Ange funktionens nollställen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena är lösningarna till \\(f(x)=0\\)</p><p>Det är x-koordinaterna för punkterna där grafen skär x-axeln.</p></li><li><p class=\"facit-rubrik\">Läs av i figuren</p><p>Grafen skär x-axeln där \\(x=-2\\), \\(x=0\\) och \\(x=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nollställena är \\(x=-2\\), \\(x=0\\) och \\(x=3\\).</p></div>",
+    "familj": "Bestämma polynomfunktion från villkor",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -2,
+      0,
+      3
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x"
+    ],
+    "antalSvar": 3,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Var skär grafen x-axeln?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1151",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Grafen till \\(f(x)=x^2+bx+3\\) går genom punkten \\((2,\\ 3)\\).</p><p>Bestäm \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten ligger på grafen, så \\(f(2)=3\\)</p><div class=\"facit-matte\">\\[2^2+b\\cdot2+3=3\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(b\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4+2b+3=3\\\\&2b=-4\\\\&b=-2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=-2\\)</p></div>",
+    "familj": "Bestämma polynomfunktion från villkor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in x = 2 och y = 3 i funktionsuttrycket.</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1152",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I vilken punkt skär grafen till \\(f(x)=x^3-2x^2+5x-4\\) \\(y\\)-axeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På \\(y\\)-axeln är \\(x=0\\)</p><div class=\"facit-matte\">\\[f(0)=0^3-2\\cdot0^2+5\\cdot0-4=-4\\]</div></li><li><p class=\"facit-rubrik\">Skärningspunkten</p><p>Grafen skär \\(y\\)-axeln i \\((0,\\ -4)\\). Det är polynomets konstantterm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((0,\\ -4)\\)</p></div>",
+    "familj": "Bestämma polynomfunktion från villkor",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0,
+      -4
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": [
+      true,
+      true
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket x-värde har alla punkter på y-axeln?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x",
+      "y"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1153",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-2x^3+x+1\\).</p><p>Vilket påstående om grafen är sant?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När \\(x\\) ligger långt från 0 bestämmer termen \\(-2x^3\\) tecknet</p><p>De andra termerna blir små i jämförelse.</p></li><li><p class=\"facit-rubrik\">Tecknet på \\(-2x^3\\)</p><p>För stora positiva \\(x\\) är \\(-2x^3\\) negativ, så grafen går nedåt till höger. För stora negativa \\(x\\) är \\(-2x^3\\) positiv, så grafen går uppåt till vänster.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen går uppåt till vänster och nedåt till höger.</p></div>",
+    "familj": "Bestämma polynomfunktion från villkor",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Grafen går uppåt till vänster och nedåt till höger.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Grafen går nedåt till vänster och uppåt till höger.",
+        "ratt": false,
+        "kommentar": "Så ser grafen ut när koefficienten framför x³ är positiv. Här är den −2."
+      },
+      {
+        "txt": "Grafen går nedåt åt båda hållen.",
+        "ratt": false,
+        "kommentar": "Så kan en andragradsfunktion se ut. En tredjegradsgraf går åt olika håll till vänster och till höger."
+      },
+      {
+        "txt": "Grafen går uppåt till vänster och nedåt till höger.",
+        "ratt": true
+      },
+      {
+        "txt": "Grafen har en maximipunkt men ingen minimipunkt.",
+        "ratt": false,
+        "kommentar": "En tredjegradsfunktion har antingen två extrempunkter eller ingen. Den kan inte ha bara en."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad händer med −2x³ när x är ett stort positivt tal? Ett stort negativt tal?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1154",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Tabellen visar några värden för andragradsfunktionen \\(f\\).</p><table class=\"data\" style=\"width:100%;max-width:360px\"><thead><tr><th scope=\"col\">\\(x\\)</th><th scope=\"col\">0</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th></tr></thead><tbody><tr><td style=\"white-space:nowrap;text-align:right\">\\(f(x)\\)</td><td style=\"white-space:nowrap;text-align:right\">7</td><td style=\"white-space:nowrap;text-align:right\">2</td><td style=\"white-space:nowrap;text-align:right\">−1</td><td style=\"white-space:nowrap;text-align:right\">−2</td><td style=\"white-space:nowrap;text-align:right\">−1</td><td style=\"white-space:nowrap;text-align:right\">2</td></tr></tbody></table><p>Vilket är funktionens minsta värde? Motivera ditt svar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika funktionsvärden ligger symmetriskt kring symmetrilinjen</p><p>\\(f(2)=f(4)=-1\\) och \\(f(1)=f(5)=2\\), så symmetrilinjen är \\(x=3\\).</p></li><li><p class=\"facit-rubrik\">Minsta värdet ligger på symmetrilinjen: \\(f(3)\\)</p><p>\\(f(3)=-2\\) är mindre än alla andra värden i tabellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minsta värdet är −2.</p></div>",
+    "familj": "Andragradsfunktioner och extremvärden",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilka x-värden ger samma funktionsvärde? Var ligger mitten?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1155",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Undersök om \\(x=1\\) är ett nollställe till \\(p(x)=x^3-2x^2-x+2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x=1\\) är ett nollställe om \\(p(1)=0\\)</p><div class=\"facit-matte\">\\[p(1)=1^3-2\\cdot1^2-1+2=1-2-1+2=0\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Eftersom \\(p(1)=0\\) är \\(x=1\\) ett nollställe.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, eftersom \\(p(1)=0\\).</p></div>",
+    "familj": "Bestämma polynomfunktion från villkor",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Ja, eftersom \\(p(1)=0\\).",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Nej, eftersom \\(p(1)=2\\).",
+        "ratt": false,
+        "kommentar": "Räkna igen: 1 − 2 − 1 + 2 = 0."
+      },
+      {
+        "txt": "Ja, eftersom \\(p(1)=0\\).",
+        "ratt": true
+      },
+      {
+        "txt": "Nej, ett tredjegradspolynom har bara negativa nollställen.",
+        "ratt": false,
+        "kommentar": "Nollställen kan vara både positiva och negativa. Pröva genom att sätta in x = 1."
+      },
+      {
+        "txt": "Det går inte att avgöra utan en graf.",
+        "ratt": false,
+        "kommentar": "Du kan avgöra det genom att räkna ut p(1)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in x = 1 i polynomet. Vad måste du få för att det ska vara ett nollställe?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1156",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett företag säljer \\(x\\) tusen exemplar av en produkt. Vinsten är då \\(V(x)=-2x^2+40x-50\\) tusen kronor.</p><p>Beräkna \\(V(5)\\) och förklara vad värdet betyder i det här sammanhanget.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\) i \\(V(x)=-2x^2+40x-50\\)</p><div class=\"facit-matte\">\\[V(5)=-2\\cdot25+40\\cdot5-50=-50+200-50=100\\]</div></li><li><p class=\"facit-rubrik\">Tolka</p><p>När företaget säljer 5 000 exemplar blir vinsten 100 000 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(5)=100\\), vinsten är 100 000 kr när företaget säljer 5 000 exemplar.</p></div>",
+    "familj": "Andragradsfunktioner och extremvärden",
+    "formaga": [
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 100,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in x = 5. Tänk på att både x och V(x) räknas i tusental.</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1157",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>När Sara stöter kula följer kulan banan</p><div class=\"facit-matte\">\\[y=-0{,}05x^2+0{,}6x+2\\]</div><p>där \\(y\\) är höjden över marken i meter och \\(x\\) är avståndet i meter längs marken från utkastet.</p><p>Hur högt över marken är kulan som högst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kulan är på höjden 2 m när \\(-0{,}05x^2+0{,}6x=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x(-0{,}05x+0{,}6)=0\\\\&x=0\\quad\\text{eller}\\quad x=12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Högsta punkten ligger mitt emellan: \\(x=\\frac{0+12}{2}=6\\)</p><div class=\"facit-matte\">\\[y(6)=-0{,}05\\cdot36+0{,}6\\cdot6+2=-1{,}8+3{,}6+2=3{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kulan är som högst 3,8 m över marken.</p></div>",
+    "familj": "Andragradsfunktioner och extremvärden",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut x ur −0,05x² + 0,6x. Var är kulan på samma höjd som vid utkastet?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1158",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till andragradsfunktionen \\(f\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 320\" width=\"360\" height=\"320\" role=\"img\" aria-label=\"Parabel som skär x-axeln i x = −1 och x = 5 och y-axeln i (0, 5)\" style=\"max-width:100%;height:auto\"><title>Parabel som skär x-axeln i x = −1 och x = 5 och y-axeln i (0, 5)</title><rect width=\"360\" height=\"320\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"83.0\" y1=\"280.0\" x2=\"83.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"120.0\" y1=\"280.0\" x2=\"120.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"157.0\" y1=\"280.0\" x2=\"157.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"280.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"231.0\" y1=\"280.0\" x2=\"231.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.0\" y1=\"280.0\" x2=\"268.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"305.0\" y1=\"280.0\" x2=\"305.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"280.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"259.8\" x2=\"342.0\" y2=\"259.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"219.5\" x2=\"342.0\" y2=\"219.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.2\" x2=\"342.0\" y2=\"179.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"138.9\" x2=\"342.0\" y2=\"138.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.6\" x2=\"342.0\" y2=\"98.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"58.3\" x2=\"342.0\" y2=\"58.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"219.5\" x2=\"343.0\" y2=\"219.5\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,219.5 343.0,223.6 343.0,215.5\" fill=\"#203746\"/><line x1=\"120.0\" y1=\"280.0\" x2=\"120.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"120.0,8.0 124.0,17.0 116.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"215.5\" x2=\"46.0\" y2=\"223.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"83.0\" y1=\"215.5\" x2=\"83.0\" y2=\"223.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"120.0\" y1=\"215.5\" x2=\"120.0\" y2=\"223.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"157.0\" y1=\"215.5\" x2=\"157.0\" y2=\"223.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"215.5\" x2=\"194.0\" y2=\"223.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"231.0\" y1=\"215.5\" x2=\"231.0\" y2=\"223.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"268.0\" y1=\"215.5\" x2=\"268.0\" y2=\"223.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"305.0\" y1=\"215.5\" x2=\"305.0\" y2=\"223.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"215.5\" x2=\"342.0\" y2=\"223.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"259.8\" x2=\"124.0\" y2=\"259.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"219.5\" x2=\"124.0\" y2=\"219.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"179.2\" x2=\"124.0\" y2=\"179.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"138.9\" x2=\"124.0\" y2=\"138.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"98.6\" x2=\"124.0\" y2=\"98.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"58.3\" x2=\"124.0\" y2=\"58.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"18.0\" x2=\"124.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"210.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"129.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"66.3,278.0 67.5,273.9 68.6,269.8 69.7,265.7 70.8,261.6 71.9,257.6 73.0,253.7 74.1,249.7 75.2,245.8 76.3,242.0 77.4,238.1 78.6,234.3 79.7,230.6 80.8,226.9 81.9,223.2 83.0,219.5 84.1,215.9 85.2,212.4 86.3,208.8 87.4,205.3 88.5,201.9 89.7,198.4 90.8,195.0 91.9,191.7 93.0,188.4 94.1,185.1 95.2,181.8 96.3,178.6 97.4,175.4 98.5,172.3 99.6,169.2 100.8,166.1 101.9,163.1 103.0,160.1 104.1,157.2 105.2,154.2 106.3,151.4 107.4,148.5 108.5,145.7 109.6,142.9 110.7,140.2 111.9,137.5 113.0,134.8 114.1,132.2 115.2,129.6 116.3,127.0 117.4,124.5 118.5,122.0 119.6,119.6 120.7,117.2 121.8,114.8 123.0,112.4 124.1,110.1 125.2,107.9 126.3,105.6 127.4,103.5 128.5,101.3 129.6,99.2 130.7,97.1 131.8,95.0 132.9,93.0 134.1,91.0 135.2,89.1 136.3,87.2 137.4,85.3 138.5,83.5 139.6,81.7 140.7,79.9 141.8,78.2 142.9,76.5 144.1,74.9 145.2,73.3 146.3,71.7 147.4,70.2 148.5,68.6 149.6,67.2 150.7,65.7 151.8,64.3 152.9,63.0 154.0,61.7 155.1,60.4 156.3,59.1 157.4,57.9 158.5,56.7 159.6,55.6 160.7,54.5 161.8,53.4 162.9,52.4 164.0,51.4 165.1,50.4 166.2,49.5 167.4,48.6 168.5,47.7 169.6,46.9 170.7,46.2 171.8,45.4 172.9,44.7 174.0,44.0 175.1,43.4 176.2,42.8 177.3,42.2 178.5,41.7 179.6,41.2 180.7,40.8 181.8,40.3 182.9,40.0 184.0,39.6 185.1,39.3 186.2,39.0 187.3,38.8 188.4,38.6 189.6,38.4 190.7,38.3 191.8,38.2 192.9,38.2 194.0,38.2 195.1,38.2 196.2,38.2 197.3,38.3 198.4,38.4 199.5,38.6 200.7,38.8 201.8,39.0 202.9,39.3 204.0,39.6 205.1,40.0 206.2,40.3 207.3,40.8 208.4,41.2 209.5,41.7 210.6,42.2 211.8,42.8 212.9,43.4 214.0,44.0 215.1,44.7 216.2,45.4 217.3,46.2 218.4,46.9 219.5,47.7 220.6,48.6 221.8,49.5 222.9,50.4 224.0,51.4 225.1,52.4 226.2,53.4 227.3,54.5 228.4,55.6 229.5,56.7 230.6,57.9 231.7,59.1 232.9,60.4 234.0,61.7 235.1,63.0 236.2,64.3 237.3,65.7 238.4,67.2 239.5,68.6 240.6,70.2 241.7,71.7 242.8,73.3 243.9,74.9 245.1,76.5 246.2,78.2 247.3,79.9 248.4,81.7 249.5,83.5 250.6,85.3 251.7,87.2 252.8,89.1 253.9,91.0 255.0,93.0 256.2,95.0 257.3,97.1 258.4,99.2 259.5,101.3 260.6,103.5 261.7,105.6 262.8,107.9 263.9,110.1 265.0,112.4 266.1,114.8 267.3,117.2 268.4,119.6 269.5,122.0 270.6,124.5 271.7,127.0 272.8,129.6 273.9,132.2 275.0,134.8 276.1,137.5 277.2,140.2 278.4,142.9 279.5,145.7 280.6,148.5 281.7,151.4 282.8,154.2 283.9,157.2 285.0,160.1 286.1,163.1 287.2,166.1 288.3,169.2 289.5,172.3 290.6,175.4 291.7,178.6 292.8,181.8 293.9,185.1 295.0,188.4 296.1,191.7 297.2,195.0 298.3,198.4 299.4,201.9 300.6,205.3 301.7,208.8 302.8,212.4 303.9,215.9 305.0,219.5 306.1,223.2 307.2,226.9 308.3,230.6 309.4,234.3 310.5,238.1 311.7,242.0 312.8,245.8 313.9,249.7 315.0,253.7 316.1,257.6 317.2,261.6 318.3,265.7 319.4,269.8 320.5,273.9 321.6,278.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"237.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"83.0\" y=\"237.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"157.0\" y=\"237.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"194.0\" y=\"237.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"231.0\" y=\"237.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"268.0\" y=\"237.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"305.0\" y=\"237.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"342.0\" y=\"237.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"112.0\" y=\"264.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"112.0\" y=\"183.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"112.0\" y=\"143.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"112.0\" y=\"103.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"112.0\" y=\"62.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"112.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><circle cx=\"120.0\" cy=\"118.8\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"128.0\" y=\"136.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(0, 5)</text></svg></span><p>Bestäm \\(f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena ger faktorerna</p><p>Grafen skär x-axeln där \\(x=-1\\) och \\(x=5\\), så</p><div class=\"facit-matte\">\\[f(x)=k(x+1)(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Grafen går genom \\((0,\\ 5)\\), så \\(f(0)=5\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k(0+1)(0-5)=5\\\\&-5k=5\\\\&k=-1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Funktionen och en kontroll</p><div class=\"facit-matte\">\\[f(x)=-(x+1)(x-5)\\]</div><p>Toppen ligger på \\(x=2\\): \\(f(2)=-3\\cdot(-3)=9\\), som i figuren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-(x+1)(x-5)\\)</p></div>",
+    "familj": "Bestämma polynomfunktion från villkor",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "-(x+1)(x-5)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Börja med f(x) = k(x + 1)(x − 5). Vilken punkt i figuren bestämmer k?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07",
+    "kgInstruktion": "Du kan svara i faktorform eller utan parenteser."
+  },
+  {
+    "id": "1.1159",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Linnea ska bygga en rektangulär hage längs en husvägg. Hon har 40 m staket till de tre andra sidorna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\" role=\"img\" aria-label=\"Rektangulär hage mot en vägg. De två sidorna vinkelrätt mot väggen är x meter.\" style=\"max-width:100%;height:auto\"><title>Rektangulär hage mot en vägg. De två sidorna vinkelrätt mot väggen är x meter.</title><rect width=\"340\" height=\"190\" fill=\"#fff\"/><rect x=\"30\" y=\"22\" width=\"280\" height=\"18\" fill=\"#c9d3da\" stroke=\"#203746\" stroke-width=\"1.5\"/><text x=\"170.0\" y=\"36.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">vägg</text><line x1=\"50.0\" y1=\"40.0\" x2=\"50.0\" y2=\"140.0\" stroke=\"#0b6fa4\" stroke-width=\"3\"/><line x1=\"290.0\" y1=\"40.0\" x2=\"290.0\" y2=\"140.0\" stroke=\"#0b6fa4\" stroke-width=\"3\"/><line x1=\"50.0\" y1=\"140.0\" x2=\"290.0\" y2=\"140.0\" stroke=\"#0b6fa4\" stroke-width=\"3\"/><text x=\"62.0\" y=\"95.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" font-style=\"italic\">x</text><text x=\"278.0\" y=\"95.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"170.0\" y=\"164.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">staket</text></svg></span><p>Om sidorna vinkelrätt mot väggen är \\(x\\) m blir hagens area \\(A(x)=x(40-2x)\\) m².</p><p>Bestäm den största area hagen kan få.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena: \\(A(x)=0\\) när \\(x=0\\) eller \\(x=20\\)</p><p>Det ger två ”hagar” utan area.</p></li><li><p class=\"facit-rubrik\">Största arean finns på symmetrilinjen \\(x=\\frac{0+20}{2}=10\\)</p><div class=\"facit-matte\">\\[A(10)=10\\cdot(40-20)=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största arean är 200 m².</p></div>",
+    "familj": "Andragradsfunktioner och extremvärden",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 200,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m²",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var är arean noll? Den största arean ligger mitt emellan.</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1160",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm \\(a\\) och \\(b\\) så att funktionen \\(f(x)=x^2+ax+b\\) får nollställena \\(x=-3\\) och \\(x=4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv funktionen i faktorform</p><div class=\"facit-matte\">\\[f(x)=(x+3)(x-4)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ut parenteserna</p><div class=\"facit-matte\">\\[(x+3)(x-4)=x^2-4x+3x-12=x^2-x-12\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(x^2+ax+b\\)</p><p>Koefficienterna ger \\(a=-1\\) och \\(b=-12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-1\\) och \\(b=-12\\)</p></div>",
+    "familj": "Bestämma polynomfunktion från villkor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -1,
+      -12
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": [
+      true,
+      true
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv f(x) med en faktor för varje nollställe och multiplicera ut.</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1161",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-8x+c\\). Funktionens minsta värde är 3.</p><p>Bestäm \\(c\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrilinjen: \\(x^2-8x=x(x-8)\\) är noll för \\(x=0\\) och \\(x=8\\)</p><p>Grafen till \\(f\\) har samma symmetrilinje, mitt emellan: \\(x=4\\).</p></li><li><p class=\"facit-rubrik\">Minsta värdet är \\(f(4)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&16-32+c=3\\\\&c=19\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[f(4)=16-32+19=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=19\\)</p></div>",
+    "familj": "Andragradsfunktioner och extremvärden",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 19,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Konstanten c flyttar bara grafen uppåt eller nedåt. Var ligger symmetrilinjen?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1162",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till funktionen \\(f\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\" role=\"img\" aria-label=\"Tredjegradskurva med en topp i (−1, 4) och en dal i (1, 0)\" style=\"max-width:100%;height:auto\"><title>Tredjegradskurva med en topp i (−1, 4) och en dal i (1, 0)</title><rect width=\"360\" height=\"280\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"95.3\" y1=\"240.0\" x2=\"95.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"144.7\" y1=\"240.0\" x2=\"144.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"240.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.3\" y1=\"240.0\" x2=\"243.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"292.7\" y1=\"240.0\" x2=\"292.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"240.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"342.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"215.3\" x2=\"342.0\" y2=\"215.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"190.7\" x2=\"342.0\" y2=\"190.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"166.0\" x2=\"342.0\" y2=\"166.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"141.3\" x2=\"342.0\" y2=\"141.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"116.7\" x2=\"342.0\" y2=\"116.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"92.0\" x2=\"342.0\" y2=\"92.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"67.3\" x2=\"342.0\" y2=\"67.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"42.7\" x2=\"342.0\" y2=\"42.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"166.0\" x2=\"343.0\" y2=\"166.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,166.0 343.0,170.1 343.0,161.9\" fill=\"#203746\"/><line x1=\"194.0\" y1=\"240.0\" x2=\"194.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"194.0,8.0 198.1,17.0 189.9,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"162.0\" x2=\"46.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"95.3\" y1=\"162.0\" x2=\"95.3\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"144.7\" y1=\"162.0\" x2=\"144.7\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"162.0\" x2=\"194.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"243.3\" y1=\"162.0\" x2=\"243.3\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"292.7\" y1=\"162.0\" x2=\"292.7\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"162.0\" x2=\"342.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"240.0\" x2=\"198.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"215.3\" x2=\"198.0\" y2=\"215.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"190.7\" x2=\"198.0\" y2=\"190.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"166.0\" x2=\"198.0\" y2=\"166.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"141.3\" x2=\"198.0\" y2=\"141.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"116.7\" x2=\"198.0\" y2=\"116.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"92.0\" x2=\"198.0\" y2=\"92.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"67.3\" x2=\"198.0\" y2=\"67.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"42.7\" x2=\"198.0\" y2=\"42.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"18.0\" x2=\"198.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"157.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"203.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"81.8,238.2 82.9,232.0 83.9,225.9 84.9,220.0 85.9,214.2 86.9,208.5 87.9,202.9 88.9,197.5 89.9,192.2 90.9,187.1 91.9,182.1 92.9,177.2 93.9,172.4 94.9,167.8 95.9,163.2 97.0,158.9 98.0,154.6 99.0,150.4 100.0,146.4 101.0,142.5 102.0,138.7 103.0,135.0 104.0,131.4 105.0,127.9 106.0,124.6 107.0,121.4 108.0,118.2 109.0,115.2 110.1,112.3 111.1,109.5 112.1,106.8 113.1,104.2 114.1,101.7 115.1,99.3 116.1,96.9 117.1,94.7 118.1,92.6 119.1,90.6 120.1,88.7 121.1,86.9 122.1,85.1 123.1,83.5 124.2,81.9 125.2,80.4 126.2,79.0 127.2,77.7 128.2,76.5 129.2,75.4 130.2,74.3 131.2,73.3 132.2,72.4 133.2,71.6 134.2,70.9 135.2,70.2 136.2,69.6 137.2,69.1 138.3,68.6 139.3,68.3 140.3,67.9 141.3,67.7 142.3,67.5 143.3,67.4 144.3,67.3 145.3,67.3 146.3,67.4 147.3,67.5 148.3,67.7 149.3,68.0 150.3,68.3 151.3,68.6 152.4,69.0 153.4,69.5 154.4,70.0 155.4,70.6 156.4,71.2 157.4,71.8 158.4,72.5 159.4,73.3 160.4,74.1 161.4,74.9 162.4,75.8 163.4,76.7 164.4,77.6 165.4,78.6 166.5,79.6 167.5,80.7 168.5,81.8 169.5,82.9 170.5,84.1 171.5,85.2 172.5,86.5 173.5,87.7 174.5,89.0 175.5,90.2 176.5,91.6 177.5,92.9 178.5,94.2 179.5,95.6 180.6,97.0 181.6,98.4 182.6,99.8 183.6,101.3 184.6,102.7 185.6,104.2 186.6,105.6 187.6,107.1 188.6,108.6 189.6,110.1 190.6,111.6 191.6,113.1 192.6,114.6 193.7,116.1 194.7,117.7 195.7,119.2 196.7,120.7 197.7,122.2 198.7,123.7 199.7,125.2 200.7,126.7 201.7,128.1 202.7,129.6 203.7,131.1 204.7,132.5 205.7,133.9 206.7,135.4 207.8,136.8 208.8,138.1 209.8,139.5 210.8,140.9 211.8,142.2 212.8,143.5 213.8,144.8 214.8,146.0 215.8,147.2 216.8,148.5 217.8,149.6 218.8,150.8 219.8,151.9 220.8,153.0 221.9,154.0 222.9,155.0 223.9,156.0 224.9,156.9 225.9,157.8 226.9,158.7 227.9,159.5 228.9,160.3 229.9,161.0 230.9,161.7 231.9,162.3 232.9,162.9 233.9,163.5 234.9,164.0 236.0,164.4 237.0,164.8 238.0,165.2 239.0,165.4 240.0,165.7 241.0,165.8 242.0,165.9 243.0,166.0 244.0,166.0 245.0,165.9 246.0,165.8 247.0,165.6 248.0,165.3 249.0,165.0 250.1,164.6 251.1,164.1 252.1,163.5 253.1,162.9 254.1,162.2 255.1,161.5 256.1,160.6 257.1,159.7 258.1,158.7 259.1,157.6 260.1,156.5 261.1,155.2 262.1,153.9 263.1,152.5 264.2,151.0 265.2,149.4 266.2,147.7 267.2,145.9 268.2,144.1 269.2,142.1 270.2,140.1 271.2,137.9 272.2,135.7 273.2,133.4 274.2,130.9 275.2,128.4 276.2,125.7 277.2,123.0 278.3,120.2 279.3,117.2 280.3,114.2 281.3,111.0 282.3,107.7 283.3,104.3 284.3,100.8 285.3,97.2 286.3,93.5 287.3,89.7 288.3,85.7 289.3,81.7 290.3,77.5 291.4,73.1 292.4,68.7 293.4,64.2 294.4,59.5 295.4,54.7 296.4,49.7 297.4,44.7 298.4,39.5 299.4,34.2 300.4,28.7 301.4,23.1\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"95.3\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"144.7\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"243.3\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"292.7\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"342.0\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"186.0\" y=\"244.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"186.0\" y=\"219.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"186.0\" y=\"195.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"186.0\" y=\"145.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"186.0\" y=\"121.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"186.0\" y=\"96.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"186.0\" y=\"71.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"186.0\" y=\"47.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"186.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text></svg></span><p>Hur många lösningar har ekvationen \\(f(x)=2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lösningarna är x-koordinaterna där grafen skär linjen \\(y=2\\)</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\" role=\"img\" aria-label=\"Tredjegradskurva med en topp i (−1, 4) och en dal i (1, 0) och linjen y = 2\" style=\"max-width:100%;height:auto\"><title>Tredjegradskurva med en topp i (−1, 4) och en dal i (1, 0) och linjen y = 2</title><rect width=\"360\" height=\"280\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"95.3\" y1=\"240.0\" x2=\"95.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"144.7\" y1=\"240.0\" x2=\"144.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"240.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.3\" y1=\"240.0\" x2=\"243.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"292.7\" y1=\"240.0\" x2=\"292.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"240.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"342.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"215.3\" x2=\"342.0\" y2=\"215.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"190.7\" x2=\"342.0\" y2=\"190.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"166.0\" x2=\"342.0\" y2=\"166.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"141.3\" x2=\"342.0\" y2=\"141.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"116.7\" x2=\"342.0\" y2=\"116.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"92.0\" x2=\"342.0\" y2=\"92.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"67.3\" x2=\"342.0\" y2=\"67.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"42.7\" x2=\"342.0\" y2=\"42.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"166.0\" x2=\"343.0\" y2=\"166.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,166.0 343.0,170.1 343.0,161.9\" fill=\"#203746\"/><line x1=\"194.0\" y1=\"240.0\" x2=\"194.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"194.0,8.0 198.1,17.0 189.9,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"162.0\" x2=\"46.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"95.3\" y1=\"162.0\" x2=\"95.3\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"144.7\" y1=\"162.0\" x2=\"144.7\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"162.0\" x2=\"194.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"243.3\" y1=\"162.0\" x2=\"243.3\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"292.7\" y1=\"162.0\" x2=\"292.7\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"162.0\" x2=\"342.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"240.0\" x2=\"198.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"215.3\" x2=\"198.0\" y2=\"215.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"190.7\" x2=\"198.0\" y2=\"190.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"166.0\" x2=\"198.0\" y2=\"166.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"141.3\" x2=\"198.0\" y2=\"141.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"116.7\" x2=\"198.0\" y2=\"116.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"92.0\" x2=\"198.0\" y2=\"92.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"67.3\" x2=\"198.0\" y2=\"67.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"42.7\" x2=\"198.0\" y2=\"42.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"18.0\" x2=\"198.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"157.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"203.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"46.0\" y1=\"116.7\" x2=\"342.0\" y2=\"116.7\" stroke=\"#b13b19\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><polyline points=\"81.8,238.2 82.9,232.0 83.9,225.9 84.9,220.0 85.9,214.2 86.9,208.5 87.9,202.9 88.9,197.5 89.9,192.2 90.9,187.1 91.9,182.1 92.9,177.2 93.9,172.4 94.9,167.8 95.9,163.2 97.0,158.9 98.0,154.6 99.0,150.4 100.0,146.4 101.0,142.5 102.0,138.7 103.0,135.0 104.0,131.4 105.0,127.9 106.0,124.6 107.0,121.4 108.0,118.2 109.0,115.2 110.1,112.3 111.1,109.5 112.1,106.8 113.1,104.2 114.1,101.7 115.1,99.3 116.1,96.9 117.1,94.7 118.1,92.6 119.1,90.6 120.1,88.7 121.1,86.9 122.1,85.1 123.1,83.5 124.2,81.9 125.2,80.4 126.2,79.0 127.2,77.7 128.2,76.5 129.2,75.4 130.2,74.3 131.2,73.3 132.2,72.4 133.2,71.6 134.2,70.9 135.2,70.2 136.2,69.6 137.2,69.1 138.3,68.6 139.3,68.3 140.3,67.9 141.3,67.7 142.3,67.5 143.3,67.4 144.3,67.3 145.3,67.3 146.3,67.4 147.3,67.5 148.3,67.7 149.3,68.0 150.3,68.3 151.3,68.6 152.4,69.0 153.4,69.5 154.4,70.0 155.4,70.6 156.4,71.2 157.4,71.8 158.4,72.5 159.4,73.3 160.4,74.1 161.4,74.9 162.4,75.8 163.4,76.7 164.4,77.6 165.4,78.6 166.5,79.6 167.5,80.7 168.5,81.8 169.5,82.9 170.5,84.1 171.5,85.2 172.5,86.5 173.5,87.7 174.5,89.0 175.5,90.2 176.5,91.6 177.5,92.9 178.5,94.2 179.5,95.6 180.6,97.0 181.6,98.4 182.6,99.8 183.6,101.3 184.6,102.7 185.6,104.2 186.6,105.6 187.6,107.1 188.6,108.6 189.6,110.1 190.6,111.6 191.6,113.1 192.6,114.6 193.7,116.1 194.7,117.7 195.7,119.2 196.7,120.7 197.7,122.2 198.7,123.7 199.7,125.2 200.7,126.7 201.7,128.1 202.7,129.6 203.7,131.1 204.7,132.5 205.7,133.9 206.7,135.4 207.8,136.8 208.8,138.1 209.8,139.5 210.8,140.9 211.8,142.2 212.8,143.5 213.8,144.8 214.8,146.0 215.8,147.2 216.8,148.5 217.8,149.6 218.8,150.8 219.8,151.9 220.8,153.0 221.9,154.0 222.9,155.0 223.9,156.0 224.9,156.9 225.9,157.8 226.9,158.7 227.9,159.5 228.9,160.3 229.9,161.0 230.9,161.7 231.9,162.3 232.9,162.9 233.9,163.5 234.9,164.0 236.0,164.4 237.0,164.8 238.0,165.2 239.0,165.4 240.0,165.7 241.0,165.8 242.0,165.9 243.0,166.0 244.0,166.0 245.0,165.9 246.0,165.8 247.0,165.6 248.0,165.3 249.0,165.0 250.1,164.6 251.1,164.1 252.1,163.5 253.1,162.9 254.1,162.2 255.1,161.5 256.1,160.6 257.1,159.7 258.1,158.7 259.1,157.6 260.1,156.5 261.1,155.2 262.1,153.9 263.1,152.5 264.2,151.0 265.2,149.4 266.2,147.7 267.2,145.9 268.2,144.1 269.2,142.1 270.2,140.1 271.2,137.9 272.2,135.7 273.2,133.4 274.2,130.9 275.2,128.4 276.2,125.7 277.2,123.0 278.3,120.2 279.3,117.2 280.3,114.2 281.3,111.0 282.3,107.7 283.3,104.3 284.3,100.8 285.3,97.2 286.3,93.5 287.3,89.7 288.3,85.7 289.3,81.7 290.3,77.5 291.4,73.1 292.4,68.7 293.4,64.2 294.4,59.5 295.4,54.7 296.4,49.7 297.4,44.7 298.4,39.5 299.4,34.2 300.4,28.7 301.4,23.1\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"95.3\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"144.7\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"243.3\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"292.7\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"342.0\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"186.0\" y=\"244.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"186.0\" y=\"219.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"186.0\" y=\"195.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"186.0\" y=\"145.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"186.0\" y=\"121.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"186.0\" y=\"96.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"186.0\" y=\"71.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"186.0\" y=\"47.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"186.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text></svg></span></li><li><p class=\"facit-rubrik\">Räkna skärningspunkterna</p><p>Linjen skär grafen till vänster om toppen \\((-1,\\ 4)\\), mellan toppen och dalen \\((1,\\ 0)\\) och till höger om dalen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ekvationen har tre lösningar.</p></div>",
+    "familj": "Bestämma polynomfunktion från villkor",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Rita linjen y = 2 i figuren. Hur många gånger skär den grafen?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1163",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För andragradsfunktionen \\(f\\) gäller att \\(f(1)=10\\) och \\(f(7)=10\\).</p><p>Ange symmetrilinjens ekvation.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkter med samma funktionsvärde ligger lika långt från symmetrilinjen</p><p>Punkterna \\((1,\\ 10)\\) och \\((7,\\ 10)\\) är spegelbilder av varandra.</p></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan: \\(x=\\frac{1+7}{2}\\)</p><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+    "familj": "Andragradsfunktioner och extremvärden",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Grafen är symmetrisk. Var ligger mitten mellan två punkter på samma höjd?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1164",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Polynomet \\(p(x)=x^3-7x+6\\) har nollställena \\(x=1\\) och \\(x=2\\).</p><p>Bestäm det tredje nollstället.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorform med det okända nollstället \\(r\\)</p><div class=\"facit-matte\">\\[p(x)=(x-1)(x-2)(x-r)\\]</div></li><li><p class=\"facit-rubrik\">Konstanttermen: \\((-1)\\cdot(-2)\\cdot(-r)=-2r\\) ska vara 6</p><div class=\"facit-matte\">\\[\\begin{aligned}&-2r=6\\\\&r=-3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[p(-3)=-27+21+6=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tredje nollstället är \\(x=-3\\).</p></div>",
+    "familj": "Bestämma polynomfunktion från villkor",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv p(x) i faktorform med en okänd faktor (x − r). Vad blir konstanttermen?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1165",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En klubb säljer lotter. Om priset är \\(x\\) kronor per lott blir vinsten \\(V(x)=-x^2+60x-500\\) kronor.</p><p>Vilket pris ger störst vinst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena: \\(V(x)=0\\) ger \\(x^2-60x+500=0\\)</p><p>Med pq-formeln: \\(x=-\\tfrac p2\\pm\\sqrt{\\left(\\tfrac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=30\\pm\\sqrt{900-500}=30\\pm20\\]</div></li><li><p class=\"facit-rubrik\">Nollställena är \\(x=10\\) och \\(x=50\\)</p><p>Störst vinst ger priset mitt emellan, på symmetrilinjen \\(x=\\frac{10+50}{2}=30\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset 30 kr ger störst vinst.</p></div>",
+    "familj": "Andragradsfunktioner och extremvärden",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 30,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var är vinsten noll? Den största vinsten ligger mitt emellan.</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1166",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till tredjegradsfunktionen \\(f\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\" role=\"img\" aria-label=\"Tredjegradskurva som skär x-axeln i x = −1, 1 och 3 och y-axeln i (0, 3)\" style=\"max-width:100%;height:auto\"><title>Tredjegradskurva som skär x-axeln i x = −1, 1 och 3 och y-axeln i (0, 3)</title><rect width=\"360\" height=\"280\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"95.3\" y1=\"240.0\" x2=\"95.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"144.7\" y1=\"240.0\" x2=\"144.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"240.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.3\" y1=\"240.0\" x2=\"243.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"292.7\" y1=\"240.0\" x2=\"292.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"240.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"342.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"215.3\" x2=\"342.0\" y2=\"215.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"190.7\" x2=\"342.0\" y2=\"190.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"166.0\" x2=\"342.0\" y2=\"166.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"141.3\" x2=\"342.0\" y2=\"141.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"116.7\" x2=\"342.0\" y2=\"116.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"92.0\" x2=\"342.0\" y2=\"92.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"67.3\" x2=\"342.0\" y2=\"67.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"42.7\" x2=\"342.0\" y2=\"42.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"141.3\" x2=\"343.0\" y2=\"141.3\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,141.3 343.0,145.4 343.0,137.3\" fill=\"#203746\"/><line x1=\"144.7\" y1=\"240.0\" x2=\"144.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"144.7,8.0 148.7,17.0 140.6,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"137.3\" x2=\"46.0\" y2=\"145.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"95.3\" y1=\"137.3\" x2=\"95.3\" y2=\"145.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"144.7\" y1=\"137.3\" x2=\"144.7\" y2=\"145.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"137.3\" x2=\"194.0\" y2=\"145.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"243.3\" y1=\"137.3\" x2=\"243.3\" y2=\"145.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"292.7\" y1=\"137.3\" x2=\"292.7\" y2=\"145.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"137.3\" x2=\"342.0\" y2=\"145.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"240.0\" x2=\"148.7\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"215.3\" x2=\"148.7\" y2=\"215.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"190.7\" x2=\"148.7\" y2=\"190.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"166.0\" x2=\"148.7\" y2=\"166.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"141.3\" x2=\"148.7\" y2=\"141.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"116.7\" x2=\"148.7\" y2=\"116.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"92.0\" x2=\"148.7\" y2=\"92.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"67.3\" x2=\"148.7\" y2=\"67.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"42.7\" x2=\"148.7\" y2=\"42.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"18.0\" x2=\"148.7\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"132.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"153.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"76.6,238.8 77.7,231.8 78.8,225.0 79.9,218.3 81.0,211.8 82.1,205.5 83.2,199.4 84.3,193.4 85.3,187.6 86.4,181.9 87.5,176.4 88.6,171.0 89.7,165.8 90.8,160.8 91.9,155.9 93.0,151.1 94.1,146.5 95.1,142.1 96.2,137.8 97.3,133.6 98.4,129.6 99.5,125.7 100.6,121.9 101.7,118.3 102.8,114.9 103.9,111.5 105.0,108.3 106.0,105.2 107.1,102.3 108.2,99.4 109.3,96.7 110.4,94.2 111.5,91.7 112.6,89.4 113.7,87.2 114.8,85.1 115.8,83.1 116.9,81.2 118.0,79.5 119.1,77.8 120.2,76.3 121.3,74.9 122.4,73.6 123.5,72.3 124.6,71.2 125.7,70.2 126.7,69.3 127.8,68.5 128.9,67.8 130.0,67.2 131.1,66.7 132.2,66.2 133.3,65.9 134.4,65.6 135.5,65.5 136.5,65.4 137.6,65.4 138.7,65.5 139.8,65.6 140.9,65.9 142.0,66.2 143.1,66.6 144.2,67.1 145.3,67.6 146.4,68.3 147.4,69.0 148.5,69.7 149.6,70.5 150.7,71.4 151.8,72.4 152.9,73.4 154.0,74.5 155.1,75.6 156.2,76.8 157.2,78.0 158.3,79.3 159.4,80.7 160.5,82.1 161.6,83.5 162.7,85.0 163.8,86.6 164.9,88.2 166.0,89.8 167.1,91.5 168.1,93.2 169.2,94.9 170.3,96.7 171.4,98.5 172.5,100.4 173.6,102.3 174.7,104.2 175.8,106.1 176.9,108.1 177.9,110.1 179.0,112.1 180.1,114.1 181.2,116.2 182.3,118.3 183.4,120.4 184.5,122.5 185.6,124.6 186.7,126.7 187.8,128.9 188.8,131.0 189.9,133.2 191.0,135.4 192.1,137.6 193.2,139.7 194.3,141.9 195.4,144.1 196.5,146.3 197.6,148.4 198.6,150.6 199.7,152.8 200.8,154.9 201.9,157.1 203.0,159.2 204.1,161.3 205.2,163.4 206.3,165.5 207.4,167.6 208.5,169.6 209.5,171.6 210.6,173.6 211.7,175.6 212.8,177.6 213.9,179.5 215.0,181.4 216.1,183.3 217.2,185.1 218.3,186.9 219.3,188.7 220.4,190.4 221.5,192.1 222.6,193.7 223.7,195.4 224.8,196.9 225.9,198.4 227.0,199.9 228.1,201.3 229.2,202.7 230.2,204.0 231.3,205.3 232.4,206.5 233.5,207.7 234.6,208.8 235.7,209.8 236.8,210.8 237.9,211.7 239.0,212.6 240.0,213.4 241.1,214.1 242.2,214.7 243.3,215.3 244.4,215.8 245.5,216.3 246.6,216.6 247.7,216.9 248.8,217.1 249.8,217.2 250.9,217.3 252.0,217.2 253.1,217.1 254.2,216.9 255.3,216.6 256.4,216.2 257.5,215.7 258.6,215.2 259.7,214.5 260.7,213.7 261.8,212.9 262.9,211.9 264.0,210.9 265.1,209.7 266.2,208.4 267.3,207.0 268.4,205.6 269.5,204.0 270.5,202.3 271.6,200.5 272.7,198.5 273.8,196.5 274.9,194.3 276.0,192.1 277.1,189.7 278.2,187.2 279.3,184.5 280.4,181.7 281.4,178.9 282.5,175.8 283.6,172.7 284.7,169.4 285.8,166.0 286.9,162.4 288.0,158.8 289.1,154.9 290.2,151.0 291.2,146.9 292.3,142.6 293.4,138.3 294.5,133.7 295.6,129.0 296.7,124.2 297.8,119.2 298.9,114.1 300.0,108.8 301.1,103.4 302.1,97.8 303.2,92.0 304.3,86.1 305.4,80.1 306.5,73.8 307.6,67.4 308.7,60.8 309.8,54.1 310.9,47.2 311.9,40.1 313.0,32.9 314.1,25.5\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"159.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"95.3\" y=\"159.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"194.0\" y=\"159.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"243.3\" y=\"159.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"292.7\" y=\"159.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"342.0\" y=\"159.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"136.7\" y=\"244.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"136.7\" y=\"219.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"136.7\" y=\"195.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"136.7\" y=\"170.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"136.7\" y=\"121.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"136.7\" y=\"96.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"136.7\" y=\"71.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"136.7\" y=\"47.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"136.7\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text></svg></span><p>Vilket funktionsuttryck hör till grafen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena \\(-1\\), \\(1\\) och \\(3\\) ger faktorerna</p><div class=\"facit-matte\">\\[f(x)=k(x+1)(x-1)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Grafen skär \\(y\\)-axeln i \\((0,\\ 3)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(0)=k\\cdot1\\cdot(-1)\\cdot(-3)=3k\\\\&3k=3\\quad\\Rightarrow\\quad k=1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=(x+1)(x-1)(x-3)\\)</p></div>",
+    "familj": "Bestämma polynomfunktion från villkor",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(f(x)=(x+1)(x-1)(x-3)\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(f(x)=(x-1)(x+1)(x+3)\\)",
+        "ratt": false,
+        "kommentar": "Faktorn (x + 3) ger nollstället x = −3, men grafen skär x-axeln i x = 3."
+      },
+      {
+        "txt": "\\(f(x)=-(x+1)(x-1)(x-3)\\)",
+        "ratt": false,
+        "kommentar": "Då blir f(0) = −3 och grafen går nedåt till höger. Figuren visar f(0) = 3."
+      },
+      {
+        "txt": "\\(f(x)=2(x+1)(x-1)(x-3)\\)",
+        "ratt": false,
+        "kommentar": "Nollställena stämmer, men f(0) blir 6. Grafen skär y-axeln i (0, 3)."
+      },
+      {
+        "txt": "\\(f(x)=(x+1)(x-1)(x-3)\\)",
+        "ratt": true
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Läs av nollställena och var grafen skär y-axeln. Pröva varje alternativ.</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1167",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Grafen till \\(f(x)=-x^2+6x-5\\) och linjen \\(y=3\\) skär varandra i två punkter.</p><p>Beräkna skärningspunkternas x-koordinater.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(f(x)=3\\) och skriv på normalform</p><div class=\"facit-matte\">\\[\\begin{aligned}&-x^2+6x-5=3\\\\&x^2-6x+8=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\tfrac p2\\pm\\sqrt{\\left(\\tfrac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=3\\pm\\sqrt{9-8}=3\\pm1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[f(2)=-4+12-5=3,\\quad f(4)=-16+24-5=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\) och \\(x=4\\)</p></div>",
+    "familj": "Andragradsfunktioner och extremvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      4
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>I skärningspunkterna har grafen och linjen samma y-värde.</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1168",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Figuren visar grafen till tredjegradspolynomet \\(f\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 320\" width=\"360\" height=\"320\" role=\"img\" aria-label=\"Tredjegradskurva som skär x-axeln i x = −2, 1 och 4 och går genom (0, 4)\" style=\"max-width:100%;height:auto\"><title>Tredjegradskurva som skär x-axeln i x = −2, 1 och 4 och går genom (0, 4)</title><rect width=\"360\" height=\"320\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"83.0\" y1=\"280.0\" x2=\"83.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"120.0\" y1=\"280.0\" x2=\"120.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"157.0\" y1=\"280.0\" x2=\"157.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"280.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"231.0\" y1=\"280.0\" x2=\"231.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.0\" y1=\"280.0\" x2=\"268.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"305.0\" y1=\"280.0\" x2=\"305.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"280.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"342.0\" y2=\"280.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"239.7\" x2=\"342.0\" y2=\"239.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"199.4\" x2=\"342.0\" y2=\"199.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"159.1\" x2=\"342.0\" y2=\"159.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"118.8\" x2=\"342.0\" y2=\"118.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"78.5\" x2=\"342.0\" y2=\"78.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"38.2\" x2=\"342.0\" y2=\"38.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"159.1\" x2=\"343.0\" y2=\"159.1\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,159.1 343.0,163.1 343.0,155.0\" fill=\"#203746\"/><line x1=\"157.0\" y1=\"280.0\" x2=\"157.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"157.0,8.0 161.1,17.0 152.9,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"155.1\" x2=\"46.0\" y2=\"163.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"83.0\" y1=\"155.1\" x2=\"83.0\" y2=\"163.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"120.0\" y1=\"155.1\" x2=\"120.0\" y2=\"163.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"157.0\" y1=\"155.1\" x2=\"157.0\" y2=\"163.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"155.1\" x2=\"194.0\" y2=\"163.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"231.0\" y1=\"155.1\" x2=\"231.0\" y2=\"163.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"268.0\" y1=\"155.1\" x2=\"268.0\" y2=\"163.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"305.0\" y1=\"155.1\" x2=\"305.0\" y2=\"163.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"155.1\" x2=\"342.0\" y2=\"163.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"280.0\" x2=\"161.0\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"239.7\" x2=\"161.0\" y2=\"239.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"199.4\" x2=\"161.0\" y2=\"199.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"159.1\" x2=\"161.0\" y2=\"159.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"118.8\" x2=\"161.0\" y2=\"118.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"78.5\" x2=\"161.0\" y2=\"78.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"38.2\" x2=\"161.0\" y2=\"38.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"150.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"166.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"64.3,275.5 65.4,266.8 66.6,258.3 67.7,250.0 68.9,242.0 70.0,234.1 71.2,226.4 72.4,219.0 73.5,211.7 74.7,204.6 75.8,197.7 77.0,191.0 78.1,184.5 79.3,178.1 80.5,172.0 81.6,166.0 82.8,160.2 83.9,154.6 85.1,149.2 86.2,143.9 87.4,138.8 88.5,133.9 89.7,129.1 90.9,124.5 92.0,120.1 93.2,115.8 94.3,111.7 95.5,107.8 96.6,104.0 97.8,100.4 99.0,96.9 100.1,93.6 101.3,90.4 102.4,87.4 103.6,84.5 104.7,81.8 105.9,79.2 107.0,76.7 108.2,74.4 109.4,72.2 110.5,70.2 111.7,68.3 112.8,66.5 114.0,64.9 115.1,63.3 116.3,61.9 117.5,60.7 118.6,59.5 119.8,58.5 120.9,57.6 122.1,56.8 123.2,56.1 124.4,55.6 125.5,55.1 126.7,54.8 127.9,54.5 129.0,54.4 130.2,54.4 131.3,54.4 132.5,54.6 133.6,54.9 134.8,55.2 136.0,55.7 137.1,56.3 138.3,56.9 139.4,57.6 140.6,58.5 141.7,59.4 142.9,60.4 144.1,61.4 145.2,62.6 146.4,63.8 147.5,65.1 148.7,66.5 149.8,68.0 151.0,69.5 152.1,71.1 153.3,72.7 154.5,74.5 155.6,76.2 156.8,78.1 157.9,80.0 159.1,82.0 160.2,84.0 161.4,86.1 162.6,88.2 163.7,90.4 164.9,92.6 166.0,94.8 167.2,97.2 168.3,99.5 169.5,101.9 170.6,104.4 171.8,106.8 173.0,109.3 174.1,111.9 175.3,114.5 176.4,117.1 177.6,119.7 178.7,122.4 179.9,125.1 181.0,127.8 182.2,130.5 183.4,133.2 184.5,136.0 185.7,138.8 186.8,141.6 188.0,144.4 189.1,147.2 190.3,150.0 191.5,152.8 192.6,155.7 193.8,158.5 194.9,161.3 196.1,164.2 197.2,167.0 198.4,169.8 199.6,172.6 200.7,175.5 201.9,178.3 203.0,181.0 204.2,183.8 205.3,186.6 206.5,189.3 207.6,192.0 208.8,194.7 210.0,197.4 211.1,200.0 212.3,202.6 213.4,205.2 214.6,207.8 215.7,210.3 216.9,212.8 218.1,215.3 219.2,217.7 220.4,220.1 221.5,222.4 222.7,224.7 223.8,226.9 225.0,229.1 226.1,231.3 227.3,233.4 228.5,235.4 229.6,237.4 230.8,239.3 231.9,241.2 233.1,243.0 234.2,244.7 235.4,246.4 236.6,248.0 237.7,249.6 238.9,251.1 240.0,252.5 241.2,253.8 242.3,255.1 243.5,256.3 244.6,257.4 245.8,258.4 247.0,259.3 248.1,260.2 249.3,261.0 250.4,261.6 251.6,262.2 252.7,262.7 253.9,263.1 255.1,263.5 256.2,263.7 257.4,263.8 258.5,263.8 259.7,263.7 260.8,263.5 262.0,263.2 263.1,262.8 264.3,262.3 265.5,261.6 266.6,260.9 267.8,260.0 268.9,259.1 270.1,258.0 271.2,256.7 272.4,255.4 273.6,253.9 274.7,252.3 275.9,250.6 277.0,248.7 278.2,246.8 279.3,244.6 280.5,242.4 281.6,240.0 282.8,237.4 284.0,234.8 285.1,231.9 286.3,229.0 287.4,225.9 288.6,222.6 289.7,219.2 290.9,215.6 292.1,211.9 293.2,208.0 294.4,204.0 295.5,199.8 296.7,195.4 297.8,190.9 299.0,186.2 300.1,181.3 301.3,176.3 302.5,171.1 303.6,165.8 304.8,160.2 305.9,154.5 307.1,148.6 308.2,142.5 309.4,136.2 310.6,129.8 311.7,123.2 312.9,116.3 314.0,109.3 315.2,102.1 316.3,94.7 317.5,87.1 318.6,79.4 319.8,71.4 321.0,63.2 322.1,54.8 323.3,46.2 324.4,37.4 325.6,28.4 326.7,19.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"177.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"83.0\" y=\"177.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"120.0\" y=\"177.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"194.0\" y=\"177.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"231.0\" y=\"177.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"268.0\" y=\"177.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"305.0\" y=\"177.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"342.0\" y=\"177.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"149.0\" y=\"284.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−6</text><text x=\"149.0\" y=\"244.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"149.0\" y=\"203.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"149.0\" y=\"123.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"149.0\" y=\"83.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"149.0\" y=\"42.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><circle cx=\"157.0\" cy=\"78.5\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"165.0\" y=\"68.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(0, 4)</text></svg></span><p>Bestäm \\(f(x)\\) algebraiskt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena ger faktorerna</p><p>Grafen skär x-axeln där \\(x=-2\\), \\(x=1\\) och \\(x=4\\).</p><div class=\"facit-matte\">\\[f(x)=k(x+2)(x-1)(x-4)\\]</div></li><li><p class=\"facit-rubrik\">Punkten \\((0,\\ 4)\\) bestämmer \\(k\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k\\cdot2\\cdot(-1)\\cdot(-4)=4\\\\&8k=4\\\\&k=0{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in k i faktorformen</p><div class=\"facit-matte\">\\[f(x)=0{,}5(x+2)(x-1)(x-4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=0{,}5(x+2)(x-1)(x-4)\\)</p></div>",
+    "familj": "Bestämma polynomfunktion från villkor",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "0.5(x+2)(x-1)(x-4)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv f(x) = k(x + 2)(x − 1)(x − 4). Använd punkten (0, 4) för att bestämma k.</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07",
+    "kgInstruktion": "Du kan svara i faktorform."
+  },
+  {
+    "id": "1.1169",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Maja ska bygga två lika stora rektangulära hagar bredvid varandra mot en ladugårdsvägg. Hon har 30 m stängsel. Se figur.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\" role=\"img\" aria-label=\"Två hagar bredvid varandra mot en vägg. De tre stängslen vinkelrätt mot väggen är x meter.\" style=\"max-width:100%;height:auto\"><title>Två hagar bredvid varandra mot en vägg. De tre stängslen vinkelrätt mot väggen är x meter.</title><rect width=\"340\" height=\"190\" fill=\"#fff\"/><rect x=\"30\" y=\"22\" width=\"280\" height=\"18\" fill=\"#c9d3da\" stroke=\"#203746\" stroke-width=\"1.5\"/><text x=\"170.0\" y=\"36.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">vägg</text><line x1=\"50.0\" y1=\"40.0\" x2=\"50.0\" y2=\"140.0\" stroke=\"#0b6fa4\" stroke-width=\"3\"/><line x1=\"170.0\" y1=\"40.0\" x2=\"170.0\" y2=\"140.0\" stroke=\"#0b6fa4\" stroke-width=\"3\"/><line x1=\"290.0\" y1=\"40.0\" x2=\"290.0\" y2=\"140.0\" stroke=\"#0b6fa4\" stroke-width=\"3\"/><line x1=\"50.0\" y1=\"140.0\" x2=\"290.0\" y2=\"140.0\" stroke=\"#0b6fa4\" stroke-width=\"3\"/><text x=\"62.0\" y=\"95.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" font-style=\"italic\">x</text><text x=\"182.0\" y=\"95.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" font-style=\"italic\">x</text><text x=\"278.0\" y=\"95.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"170.0\" y=\"164.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">stängsel</text></svg></span><p>Hur stor area kan de två hagarna få tillsammans som mest?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna hagarnas area tillsammans</p><p>De tre stängslen vinkelrätt mot väggen är x m var. Resten, 30 − 3x m, blir sidan längs väggen.</p><div class=\"facit-matte\">\\[A(x)=x(30-3x)\\]</div></li><li><p class=\"facit-rubrik\">Nollställena \\(x=0\\) och \\(x=10\\) ger symmetrilinjen \\(x=\\frac{0+10}{2}=5\\)</p><p>Den största arean ligger på symmetrilinjen.</p></li><li><p class=\"facit-rubrik\">Största arean</p><div class=\"facit-matte\">\\[A(5)=5\\cdot(30-15)=75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hagarna kan tillsammans få arean 75 m² som mest.</p></div>",
+    "familj": "Andragradsfunktioner och extremvärden",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 75,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m²",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kalla stängslen vinkelrätt mot väggen x. Hur lång blir då sidan längs väggen?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1170",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Bestäm \\(k\\) så att funktionen \\(f(x)=x^2-4x+k\\) har exakt ett nollställe.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena ges av \\(x^2-4x+k=0\\) och pq-formeln: \\(x=-\\tfrac p2\\pm\\sqrt{\\left(\\tfrac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4-k}\\]</div></li><li><p class=\"facit-rubrik\">Exakt en lösning när rotuttrycket är noll</p><div class=\"facit-matte\">\\[\\begin{aligned}&4-k=0\\\\&k=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(f(x)=x^2-4x+4=(x-2)^2\\) är noll bara för \\(x=2\\). Grafen tangerar x-axeln där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\)</p></div>",
+    "familj": "Bestämma polynomfunktion från villkor",
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lös f(x) = 0 med pq-formeln. När finns det bara en lösning?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1171",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Andragradsfunktionen \\(f\\) har symmetrilinjen \\(x=2\\) och ett nollställe i \\(x=-1\\). Grafen skär \\(y\\)-axeln i \\((0,\\ 10)\\).</p><p>Bestäm \\(f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det andra nollstället ligger lika långt från symmetrilinjen</p><p>\\(-1\\) ligger 3 steg till vänster om \\(x=2\\), så det andra nollstället är \\(x=2+3=5\\).</p></li><li><p class=\"facit-rubrik\">Faktorform: \\(f(x)=k(x+1)(x-5)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(0)=k\\cdot1\\cdot(-5)=10\\\\&k=-2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in k i faktorformen</p><div class=\"facit-matte\">\\[f(x)=-2(x+1)(x-5)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-2(x+1)(x-5)\\)</p></div>",
+    "familj": "Andragradsfunktioner och extremvärden",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "-2(x+1)(x-5)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var ligger det andra nollstället, om grafen är symmetrisk kring x = 2?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07",
+    "kgInstruktion": "Du kan svara i faktorform eller utan parenteser."
+  },
+  {
+    "id": "1.1172",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En simhoppare hoppar från en trampolin. Hennes höjd över vattnet är \\(h(t)=3+4t-5t^2\\) meter, \\(t\\) sekunder efter avstampet.</p><p>Under hur lång tid är hon högre än 3,6 m över vattnet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(h(t)=3{,}6\\) och skriv på normalform</p><div class=\"facit-matte\">\\[\\begin{aligned}&3+4t-5t^2=3{,}6\\\\&5t^2-4t+0{,}6=0\\\\&t^2-0{,}8t+0{,}12=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(t=-\\tfrac p2\\pm\\sqrt{\\left(\\tfrac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[t=0{,}4\\pm\\sqrt{0{,}16-0{,}12}=0{,}4\\pm0{,}2\\]</div><p>Hon är på höjden 3,6 m när \\(t=0{,}2\\) och \\(t=0{,}6\\).</p></li><li><p class=\"facit-rubrik\">Mellan tidpunkterna är hon högre än 3,6 m</p><div class=\"facit-matte\">\\[0{,}6-0{,}2=0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hon är högre än 3,6 m under 0,4 s.</p></div>",
+    "familj": "Andragradsfunktioner och extremvärden",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "s",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>När är hon exakt 3,6 m över vattnet? Hur lång tid går det mellan de tidpunkterna?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1173",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Figuren visar grafen till tredjegradsfunktionen \\(f\\). Grafen tangerar x-axeln i en punkt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\" role=\"img\" aria-label=\"Tredjegradskurva som tangerar x-axeln i x = −1, skär den i x = 3 och går genom (1, −4)\" style=\"max-width:100%;height:auto\"><title>Tredjegradskurva som tangerar x-axeln i x = −1, skär den i x = 3 och går genom (1, −4)</title><rect width=\"360\" height=\"280\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"95.3\" y1=\"240.0\" x2=\"95.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"144.7\" y1=\"240.0\" x2=\"144.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"240.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.3\" y1=\"240.0\" x2=\"243.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"292.7\" y1=\"240.0\" x2=\"292.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"240.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"342.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"195.6\" x2=\"342.0\" y2=\"195.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"151.2\" x2=\"342.0\" y2=\"151.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"106.8\" x2=\"342.0\" y2=\"106.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"62.4\" x2=\"342.0\" y2=\"62.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"106.8\" x2=\"343.0\" y2=\"106.8\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,106.8 343.0,110.9 343.0,102.8\" fill=\"#203746\"/><line x1=\"144.7\" y1=\"240.0\" x2=\"144.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"144.7,8.0 148.7,17.0 140.6,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"102.8\" x2=\"46.0\" y2=\"110.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"95.3\" y1=\"102.8\" x2=\"95.3\" y2=\"110.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"144.7\" y1=\"102.8\" x2=\"144.7\" y2=\"110.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"102.8\" x2=\"194.0\" y2=\"110.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"243.3\" y1=\"102.8\" x2=\"243.3\" y2=\"110.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"292.7\" y1=\"102.8\" x2=\"292.7\" y2=\"110.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"102.8\" x2=\"342.0\" y2=\"110.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"240.0\" x2=\"148.7\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"195.6\" x2=\"148.7\" y2=\"195.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"151.2\" x2=\"148.7\" y2=\"151.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"106.8\" x2=\"148.7\" y2=\"106.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"62.4\" x2=\"148.7\" y2=\"62.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"18.0\" x2=\"148.7\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"97.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"153.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,162.3 47.2,159.4 48.4,156.6 49.5,153.9 50.7,151.3 51.9,148.8 53.1,146.3 54.3,144.0 55.5,141.7 56.6,139.5 57.8,137.4 59.0,135.3 60.2,133.4 61.4,131.5 62.5,129.7 63.7,127.9 64.9,126.3 66.1,124.7 67.3,123.2 68.5,121.8 69.6,120.4 70.8,119.1 72.0,117.9 73.2,116.8 74.4,115.7 75.5,114.7 76.7,113.7 77.9,112.8 79.1,112.0 80.3,111.3 81.5,110.6 82.6,109.9 83.8,109.4 85.0,108.8 86.2,108.4 87.4,108.0 88.6,107.7 89.7,107.4 90.9,107.2 92.1,107.0 93.3,106.9 94.5,106.8 95.6,106.8 96.8,106.8 98.0,106.9 99.2,107.1 100.4,107.3 101.6,107.5 102.7,107.8 103.9,108.1 105.1,108.5 106.3,108.9 107.5,109.3 108.6,109.8 109.8,110.3 111.0,110.9 112.2,111.5 113.4,112.2 114.6,112.9 115.7,113.6 116.9,114.4 118.1,115.2 119.3,116.0 120.5,116.9 121.6,117.7 122.8,118.7 124.0,119.6 125.2,120.6 126.4,121.6 127.6,122.6 128.7,123.7 129.9,124.8 131.1,125.9 132.3,127.0 133.5,128.2 134.6,129.4 135.8,130.6 137.0,131.8 138.2,133.0 139.4,134.3 140.6,135.6 141.7,136.8 142.9,138.1 144.1,139.5 145.3,140.8 146.5,142.1 147.6,143.5 148.8,144.9 150.0,146.2 151.2,147.6 152.4,149.0 153.6,150.4 154.7,151.8 155.9,153.2 157.1,154.6 158.3,156.0 159.5,157.4 160.6,158.9 161.8,160.3 163.0,161.7 164.2,163.1 165.4,164.5 166.6,165.9 167.7,167.4 168.9,168.8 170.1,170.1 171.3,171.5 172.5,172.9 173.6,174.3 174.8,175.6 176.0,177.0 177.2,178.3 178.4,179.7 179.6,181.0 180.7,182.3 181.9,183.6 183.1,184.8 184.3,186.1 185.5,187.3 186.7,188.5 187.8,189.7 189.0,190.9 190.2,192.1 191.4,193.2 192.6,194.3 193.7,195.4 194.9,196.4 196.1,197.5 197.3,198.5 198.5,199.4 199.7,200.4 200.8,201.3 202.0,202.2 203.2,203.0 204.4,203.9 205.6,204.6 206.7,205.4 207.9,206.1 209.1,206.8 210.3,207.4 211.5,208.0 212.7,208.6 213.8,209.1 215.0,209.6 216.2,210.1 217.4,210.5 218.6,210.8 219.7,211.1 220.9,211.4 222.1,211.6 223.3,211.8 224.5,211.9 225.7,212.0 226.8,212.0 228.0,212.0 229.2,211.9 230.4,211.8 231.6,211.6 232.7,211.4 233.9,211.1 235.1,210.8 236.3,210.4 237.5,209.9 238.7,209.4 239.8,208.8 241.0,208.1 242.2,207.4 243.4,206.7 244.6,205.8 245.7,204.9 246.9,204.0 248.1,202.9 249.3,201.8 250.5,200.7 251.7,199.4 252.8,198.1 254.0,196.8 255.2,195.3 256.4,193.8 257.6,192.2 258.8,190.5 259.9,188.8 261.1,187.0 262.3,185.1 263.5,183.1 264.7,181.0 265.8,178.9 267.0,176.7 268.2,174.4 269.4,172.0 270.6,169.5 271.8,167.0 272.9,164.3 274.1,161.6 275.3,158.8 276.5,155.9 277.7,152.9 278.8,149.8 280.0,146.7 281.2,143.4 282.4,140.0 283.6,136.6 284.8,133.1 285.9,129.4 287.1,125.7 288.3,121.8 289.5,117.9 290.7,113.9 291.8,109.7 293.0,105.5 294.2,101.2 295.4,96.7 296.6,92.2 297.8,87.5 298.9,82.8 300.1,77.9 301.3,72.9 302.5,67.9 303.7,62.7 304.8,57.4 306.0,52.0 307.2,46.4 308.4,40.8 309.6,35.1 310.8,29.2 311.9,23.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"124.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"95.3\" y=\"124.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"194.0\" y=\"124.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"243.3\" y=\"124.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"292.7\" y=\"124.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"342.0\" y=\"124.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"136.7\" y=\"244.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−6</text><text x=\"136.7\" y=\"200.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"136.7\" y=\"155.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"136.7\" y=\"66.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"136.7\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><circle cx=\"194.0\" cy=\"195.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"186.0\" y=\"215.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(1, −4)</text></svg></span><p>Bestäm \\(f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangering i \\(x=-1\\) ger en dubbelrot</p><p>Faktorn \\((x+1)\\) finns två gånger. Nollstället \\(x=3\\) ger faktorn \\((x-3)\\).</p><div class=\"facit-matte\">\\[f(x)=k(x+1)^2(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Punkten \\((1,\\ -4)\\) bestämmer \\(k\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k\\cdot2^2\\cdot(-2)=-4\\\\&-8k=-4\\\\&k=0{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in k i faktorformen</p><div class=\"facit-matte\">\\[f(x)=0{,}5(x+1)^2(x-3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=0{,}5(x+1)^2(x-3)\\)</p></div>",
+    "familj": "Bestämma polynomfunktion från villkor",
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "0.5(x+1)^2(x-3)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Där grafen bara nuddar x-axeln finns en dubbelrot. Hur många gånger ska faktorn då stå?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07",
+    "kgInstruktion": "Du kan svara i faktorform."
+  },
+  {
+    "id": "1.1174",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En rektangel har ett hörn i origo och två sidor längs axlarna. Det motstående hörnet \\(P\\) ligger på linjen \\(y=6-2x\\), där \\(x\\gt 0\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 280\" width=\"320\" height=\"280\" role=\"img\" aria-label=\"Rektangel med ett hörn i origo och motstående hörn P på linjen y = 6 − 2x\" style=\"max-width:100%;height:auto\"><title>Rektangel med ett hörn i origo och motstående hörn P på linjen y = 6 − 2x</title><rect width=\"320\" height=\"280\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"121.3\" y1=\"240.0\" x2=\"121.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"196.6\" y1=\"240.0\" x2=\"196.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"271.9\" y1=\"240.0\" x2=\"271.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"302.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"208.3\" x2=\"302.0\" y2=\"208.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"176.6\" x2=\"302.0\" y2=\"176.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"144.9\" x2=\"302.0\" y2=\"144.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"113.1\" x2=\"302.0\" y2=\"113.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"81.4\" x2=\"302.0\" y2=\"81.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"49.7\" x2=\"302.0\" y2=\"49.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"302.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"303.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"312.0,240.0 303.0,244.1 303.0,235.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"236.0\" x2=\"46.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"121.3\" y1=\"236.0\" x2=\"121.3\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"121.3\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"196.6\" y1=\"236.0\" x2=\"196.6\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"196.6\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"271.9\" y1=\"236.0\" x2=\"271.9\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"271.9\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"42.0\" y1=\"240.0\" x2=\"50.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"208.3\" x2=\"50.0\" y2=\"208.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"212.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"42.0\" y1=\"176.6\" x2=\"50.0\" y2=\"176.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"181.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"42.0\" y1=\"144.9\" x2=\"50.0\" y2=\"144.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"149.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"42.0\" y1=\"113.1\" x2=\"50.0\" y2=\"113.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"117.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"42.0\" y1=\"81.4\" x2=\"50.0\" y2=\"81.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"85.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"42.0\" y1=\"49.7\" x2=\"50.0\" y2=\"49.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"54.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"310.0\" y=\"231.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"46.0\" y1=\"49.7\" x2=\"271.9\" y2=\"240.0\" stroke=\"#0b6fa4\" stroke-width=\"2.6\"/><polygon points=\"46.0,240.0 121.3,240.0 121.3,113.1 46.0,113.1\" fill=\"#b25c17\" fill-opacity=\"0.18\" stroke=\"#b25c17\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"121.3\" cy=\"113.1\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"129.3\" y=\"105.1\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text><text x=\"241.8\" y=\"138.5\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 6 − 2x</text></svg></span><p>Bestäm rektangelns största möjliga area.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna arean</p><p>Hörnet \\(P\\) har koordinaterna \\((x,\\ 6-2x)\\), så sidorna är \\(x\\) och \\(6-2x\\).</p><div class=\"facit-matte\">\\[A(x)=x(6-2x)\\]</div></li><li><p class=\"facit-rubrik\">Nollställena \\(x=0\\) och \\(x=3\\) ger symmetrilinjen \\(x=1{,}5\\)</p><div class=\"facit-matte\">\\[A(1{,}5)=1{,}5\\cdot(6-3)=4{,}5\\]</div><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 280\" width=\"320\" height=\"280\" role=\"img\" aria-label=\"Rektangel med ett hörn i origo och motstående hörn P på linjen y = 6 − 2x\" style=\"max-width:100%;height:auto\"><title>Rektangel med ett hörn i origo och motstående hörn P på linjen y = 6 − 2x</title><rect width=\"320\" height=\"280\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"121.3\" y1=\"240.0\" x2=\"121.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"196.6\" y1=\"240.0\" x2=\"196.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"271.9\" y1=\"240.0\" x2=\"271.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"302.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"208.3\" x2=\"302.0\" y2=\"208.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"176.6\" x2=\"302.0\" y2=\"176.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"144.9\" x2=\"302.0\" y2=\"144.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"113.1\" x2=\"302.0\" y2=\"113.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"81.4\" x2=\"302.0\" y2=\"81.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"49.7\" x2=\"302.0\" y2=\"49.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"302.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"303.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"312.0,240.0 303.0,244.1 303.0,235.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"236.0\" x2=\"46.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"121.3\" y1=\"236.0\" x2=\"121.3\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"121.3\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"196.6\" y1=\"236.0\" x2=\"196.6\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"196.6\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"271.9\" y1=\"236.0\" x2=\"271.9\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"271.9\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"42.0\" y1=\"240.0\" x2=\"50.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"208.3\" x2=\"50.0\" y2=\"208.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"212.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"42.0\" y1=\"176.6\" x2=\"50.0\" y2=\"176.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"181.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"42.0\" y1=\"144.9\" x2=\"50.0\" y2=\"144.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"149.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"42.0\" y1=\"113.1\" x2=\"50.0\" y2=\"113.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"117.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"42.0\" y1=\"81.4\" x2=\"50.0\" y2=\"81.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"85.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"42.0\" y1=\"49.7\" x2=\"50.0\" y2=\"49.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"54.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"310.0\" y=\"231.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"46.0\" y1=\"49.7\" x2=\"271.9\" y2=\"240.0\" stroke=\"#0b6fa4\" stroke-width=\"2.6\"/><polygon points=\"46.0,240.0 158.9,240.0 158.9,144.9 46.0,144.9\" fill=\"#b25c17\" fill-opacity=\"0.18\" stroke=\"#b25c17\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"158.9\" cy=\"144.9\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"166.9\" y=\"136.9\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text><text x=\"241.8\" y=\"138.5\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 6 − 2x</text></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största arean är 4,5 areaenheter.</p></div>",
+    "familj": "Andragradsfunktioner och extremvärden",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Låt P = (x, 6 − 2x). Teckna arean och leta upp var den är noll.</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07"
+  },
+  {
+    "id": "1.1175",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För tredjegradsfunktionen \\(f\\) gäller att \\(f(x)=x^3+bx^2+cx\\). Grafen skär x-axeln i \\(x=-2\\) och \\(x=5\\).</p><p>Bestäm \\(b\\) och \\(c\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstanttermen saknas, så \\(x=0\\) är också ett nollställe</p><div class=\"facit-matte\">\\[f(x)=x(x^2+bx+c)\\]</div><p>Funktionen har därför tre nollställen: 0, −2 och 5.</p></li><li><p class=\"facit-rubrik\">Faktorform och multiplikation</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)=x(x+2)(x-5)\\\\&=x(x^2-3x-10)\\\\&=x^3-3x^2-10x\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(x^3+bx^2+cx\\)</p><p>\\(b=-3\\) och \\(c=-10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=-3\\) och \\(c=-10\\)</p></div>",
+    "familj": "Bestämma polynomfunktion från villkor",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -3,
+      -10
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": [
+      true,
+      true
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut x. Vilket nollställe ger den faktorn?</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "b",
+      "c"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1176",
+    "kap": 1,
+    "omr": "polynomfunktioner",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Andragradsfunktionen \\(f(x)=ax^2+bx+c\\) har maximipunkten \\((3,\\ 8)\\) och skär \\(y\\)-axeln i \\((0,\\ -10)\\).</p><p>Bestäm \\(a\\), \\(b\\) och \\(c\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Maximipunkten \\((3,\\ 8)\\) ger formen \\(f(x)=a(x-3)^2+8\\)</p><p>Grafen har symmetrilinjen x = 3 och största värdet 8.</p></li><li><p class=\"facit-rubrik\">Punkten \\((0,\\ -10)\\) bestämmer \\(a\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&a\\cdot9+8=-10\\\\&a=-2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Utveckla med kvadreringsregeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)=-2(x^2-6x+9)+8\\\\&=-2x^2+12x-10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(a=-2\\lt 0\\), så punkten är en maximipunkt, och \\(f(0)=-10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-2\\), \\(b=12\\) och \\(c=-10\\)</p></div>",
+    "familj": "Andragradsfunktioner och extremvärden",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -2,
+      12,
+      -10
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": [
+      true,
+      true,
+      true
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv f(x) = a(x − 3)² + 8 och sätt in punkten (0, −10).</p>",
+    "tillagd": "ma3 polynomfunktioner 2026-12-07",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ],
+    "antalSvar": 3
   }
 ];

@@ -6483,7 +6483,7 @@ function kgAdminRita(){
 }
 
 /* ===== Admin: klasser ===== */
-let kgAdminKlassData=null, kgAdminElevskolor=null;
+let kgAdminKlassData=null, kgAdminElevskolor=null, kgAdminKlassFilter="alla";
 async function kgAdminRitaKlasser(host,ladda=true){
   if(ladda || !kgAdminKlassData){
     host.innerHTML='<p class="modal-text">Hämtar klasser…</p>';
@@ -6507,8 +6507,24 @@ async function kgAdminRitaKlasser(host,ladda=true){
       ${skolor.map(s=>`<option value="${Number(s.id)}"${Number(s.id)===Number(sk.elevskola?.[uid])?" selected":""}>${esc(s.namn)}</option>`).join("")}
     </select>`;
   const elev=(e,akt)=>`<div class="aklass-elev"><span><b>${esc(e.namn||"")}</b><small>${esc([e.epost||"",(Number(e.xp)||0)+" XP",skolnamn(e.user_id)].filter(Boolean).join(" · "))}</small></span><span class="aklass-val">${val(e.user_id,akt)}${skolval(e.user_id)}</span></div>`;
-  const matchar=e=>!sok || [e.namn,e.epost,skolnamn(e.user_id)].some(v=>String(v||"").toLowerCase().includes(sok));
+  /* Filter för elever som saknar skola eller klass (2026-12-07). Lärarkonton räknas inte: de har sin skola i
+     lärarprofilen. Skolfiltren kräver sql/2026-12-07-admin-elevskola.sql. */
+  const arElev=uid=>!larare.has(String(uid));
+  const saknarSkola=uid=>!!sk && arElev(uid) && sk.elevskola?.[uid]==null;
+  const utanKlassIds=new Set((d.utan_klass||[]).map(e=>String(e.user_id)));
+  const allaKonton=[...klasser.flatMap(k=>k.elever||[]),...(d.utan_klass||[])];
+  const antal={
+    utanskola:allaKonton.filter(e=>saknarSkola(e.user_id)).length,
+    utanklass:(d.utan_klass||[]).filter(e=>arElev(e.user_id)).length,
+    utanbada:(d.utan_klass||[]).filter(e=>saknarSkola(e.user_id)).length};
+  if(!sk && kgAdminKlassFilter!=="utanklass") kgAdminKlassFilter="alla";
+  const filt=kgAdminKlassFilter, filtrerar=filt!=="alla";
+  const iFilter=e=>filt==="alla" || (filt==="utanskola"&&saknarSkola(e.user_id))
+    || (filt==="utanklass"&&arElev(e.user_id)&&utanKlassIds.has(String(e.user_id)))
+    || (filt==="utanbada"&&saknarSkola(e.user_id)&&utanKlassIds.has(String(e.user_id)));
+  const matchar=e=>iFilter(e) && (!sok || [e.namn,e.epost,skolnamn(e.user_id)].some(v=>String(v||"").toLowerCase().includes(sok)));
   const utan=(d.utan_klass||[]).filter(matchar);
+  const oppna=n=>(sok||filtrerar)&&n?" open":"";
   host.innerHTML=`
     ${kgAdminElevskolor&&!sk?`<p class="modal-text">${esc(kgAdminElevskolor.fel||"Elevernas skolor kunde inte hämtas.")}</p>`:""}
     <div class="admin-verktyg">
@@ -6516,10 +6532,17 @@ async function kgAdminRitaKlasser(host,ladda=true){
         onkeydown="if(event.key==='Enter')kgAdminNyKlass()">
       <button class="btn sm primary" onclick="kgAdminNyKlass()">Lägg till klass</button>
       <input class="admin-sok" id="admin-klass-sok" value="${esc(sok)}" placeholder="Sök elev" oninput="kgAdminRitaKlasser(document.getElementById('adminlista'),false)">
+      <select class="admin-sok admin-filter" id="admin-klass-filter" aria-label="Visa elever" onchange="kgAdminKlassFilter=this.value;kgAdminRitaKlasser(document.getElementById('adminlista'),false)">
+        <option value="alla"${filt==="alla"?" selected":""}>Alla elever</option>
+        ${sk?`<option value="utanskola"${filt==="utanskola"?" selected":""}>Saknar skola (${antal.utanskola})</option>`:""}
+        <option value="utanklass"${filt==="utanklass"?" selected":""}>Saknar klass (${antal.utanklass})</option>
+        ${sk?`<option value="utanbada"${filt==="utanbada"?" selected":""}>Saknar både skola och klass (${antal.utanbada})</option>`:""}
+      </select>
     </div>
     ${klasser.map(k=>{
       const elever=(k.elever||[]).filter(matchar);
-      return `<details class="aklass"${sok&&elever.length?" open":""}>
+      if(filtrerar && !elever.length) return "";
+      return `<details class="aklass"${oppna(elever.length)}>
         <summary><b>${esc(k.namn)}</b>${k.larare&&k.namn.trim().toLowerCase()!=="lärare"?`<span class="pt-upp-chip">Lärarklass</span>`:""}<span class="aklass-antal">${(k.elever||[]).length} ${(k.elever||[]).length===1?"elev":"elever"}</span></summary>
         ${k.skapad_av?`<p class="aklass-skapare">Skapad av ${esc(k.skapad_av.namn||"")}${k.skapad_av.epost?` (${esc(k.skapad_av.epost)})`:""}</p>`:""}
         <div class="aklass-verktyg">
@@ -6532,11 +6555,12 @@ async function kgAdminRitaKlasser(host,ladda=true){
         ${elever.length?elever.map(e=>elev(e,k.id)).join(""):`<p class="modal-text">${sok?"Ingen träff i klassen.":"Inga elever i klassen än."}</p>`}
       </details>`;
     }).join("")}
-    <details class="aklass"${sok&&utan.length?" open":""}>
+    ${filtrerar && !utan.length && !klasser.some(k=>(k.elever||[]).some(matchar))?'<p class="modal-text">Ingen elev i urvalet.</p>':""}
+    ${filtrerar && !utan.length?"":`<details class="aklass"${oppna(utan.length)}>
       <summary><b>Utan klass</b><span class="aklass-antal">${(d.utan_klass||[]).length} ${(d.utan_klass||[]).length===1?"konto":"konton"}</span></summary>
       ${utan.slice(0,200).map(e=>elev(e,null)).join("")||'<p class="modal-text">Inga konton.</p>'}
       ${utan.length>200?`<p class="modal-text">Visar 200 av ${utan.length}. Sök för att hitta fler.</p>`:""}
-    </details>`;
+    </details>`}`;
   const f=document.getElementById("admin-klass-sok");
   if(f && sok){ f.focus(); f.setSelectionRange(f.value.length,f.value.length); }
 }

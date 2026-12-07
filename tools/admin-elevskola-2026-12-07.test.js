@@ -36,6 +36,18 @@ test('Adminvyn: skolväljare per elev, fungerar utan SQL-filen och sparar via RP
    flytta elever och byta skola också, alltså när jag är inne på eleven i denna menyn”). Provkört med ersatt
    kgAdminRpc: valen laddas när kortet fälls ut, sparar via kg_admin_satt_klass och kg_admin_satt_elevskola och
    visar sedan det som hämtats om. Lärarkonton får klassval men ingen skolväljare. */
+/* ”kan jag se om fler saknar skola/klass?” (2026-12-07): filter i fliken Klasser. Provkört med testdata: Saknar skola
+   visar elever utan skola i alla klasser och utan klass, Saknar klass bara Utan klass, lärarkonton räknas inte, och
+   sökningen fungerar ovanpå filtret. Utan SQL-filen finns bara Saknar klass. */
+test('Klasser: filter för elever som saknar skola, klass eller båda', () => {
+  assert.match(html, /id="admin-klass-filter" aria-label="Visa elever"/);
+  assert.match(html, /Saknar skola \(\$\{antal\.utanskola\}\)/);
+  assert.match(html, /Saknar klass \(\$\{antal\.utanklass\}\)/);
+  assert.match(html, /Saknar både skola och klass \(\$\{antal\.utanbada\}\)/);
+  assert.match(html, /const saknarSkola=uid=>!!sk && arElev\(uid\) && sk\.elevskola\?\.\[uid\]==null;/);
+  assert.match(html, /if\(filtrerar && !elever\.length\) return "";/);
+});
+
 test('Användarkortet: klass- och skolval när kortet fälls ut', () => {
   assert.match(html, /<div class="admin-placering" id="admin-plac-\$\{esc\(u\.user_id\)\}"><\/div>/);
   assert.match(html, /if\(this\.open\)\{kgAdminOppnaUsers\.add\('\$\{esc\(u\.user_id\)\}'\);kgAdminVisaPlacering\('\$\{esc\(u\.user_id\)\}'\);\}/);

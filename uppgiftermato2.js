@@ -113491,5 +113491,409 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Största och minsta värde kan finnas där derivatan är noll, men också i intervallets ändpunkter.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.715",
+    "kap": 5,
+    "omr": "de_moivre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kvadrat i polär form",
+    "t": "<p>Talet är \\(z=3(\\cos25^\\circ+i\\sin25^\\circ)\\).</p><p>Skriv \\(z^2\\) på formen \\(r(\\cos v+i\\sin v)\\).</p>",
+    "kgInstruktion": "Ange v i grader.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De Moivres formel: \\(\\big(r(\\cos v+i\\sin v)\\big)^n=r^n(\\cos nv+i\\sin nv)\\)</p><p>Med \\(n=2\\) kvadreras absolutbeloppet och argumentet fördubblas.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(r=3\\), \\(v=25^\\circ\\) och \\(n=2\\)</p><div class=\"facit-matte\">\\[z^2=3^2\\big(\\cos(2\\cdot25^\\circ)+i\\sin(2\\cdot25^\\circ)\\big)\\]</div><div class=\"facit-matte\">\\[=9(\\cos50^\\circ+i\\sin50^\\circ)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z^2=9(\\cos50^\\circ+i\\sin50^\\circ)\\), alltså \\(r=9\\) och \\(v=50^\\circ\\).</p></div>",
+    "familj": "Potenser i polär form och i talplanet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "grader"
+    ],
+    "rättSvar": [
+      9,
+      50
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "r",
+      "v"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med absolutbeloppet och med argumentet när talet kvadreras?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.716",
+    "kap": 5,
+    "omr": "de_moivre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "potens med radianer",
+    "t": "<p>Beräkna \\(\\left(\\sqrt2\\left(\\cos\\frac\\pi8+i\\sin\\frac\\pi8\\right)\\right)^4\\) och skriv svaret på formen \\(a+bi\\).</p>",
+    "kgInstruktion": "Skriv i för den imaginära enheten.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De Moivres formel: \\(\\big(r(\\cos v+i\\sin v)\\big)^n=r^n(\\cos nv+i\\sin nv)\\)</p><div class=\"facit-matte\">\\[\\left(\\sqrt2\\right)^4\\left(\\cos\\frac{4\\pi}8+i\\sin\\frac{4\\pi}8\\right)\\]</div></li><li><p class=\"facit-rubrik\">Förenkla absolutbeloppet och argumentet</p><div class=\"facit-matte\">\\[\\left(\\sqrt2\\right)^4=\\left(\\left(\\sqrt2\\right)^2\\right)^2=2^2=4\\]</div><div class=\"facit-matte\">\\[\\frac{4\\pi}8=\\frac\\pi2\\]</div></li><li><p class=\"facit-rubrik\">Skriv på formen \\(a+bi\\)</p><div class=\"facit-matte\">\\[4\\left(\\cos\\frac\\pi2+i\\sin\\frac\\pi2\\right)=4(0+1\\cdot i)=4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Potensen är \\(4i\\).</p></div>",
+    "familj": "Potenser av komplexa tal med de Moivres formel",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "4*i",
+    "tolerans": null,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Upphöj absolutbeloppet till 4 och multiplicera argumentet med 4.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.717",
+    "kap": 5,
+    "omr": "de_moivre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "i upphöjt till 50",
+    "t": "<p>Beräkna \\(i^{50}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(i\\) i polär form</p><p>\\(i\\) ligger på avståndet 1 från origo, rakt upp på den imaginära axeln.</p><div class=\"facit-matte\">\\[i=1\\cdot\\left(\\cos\\frac\\pi2+i\\sin\\frac\\pi2\\right)\\]</div></li><li><p class=\"facit-rubrik\">De Moivres formel: \\(\\big(r(\\cos v+i\\sin v)\\big)^n=r^n(\\cos nv+i\\sin nv)\\)</p><div class=\"facit-matte\">\\[i^{50}=1^{50}\\left(\\cos\\frac{50\\pi}2+i\\sin\\frac{50\\pi}2\\right)\\]</div><div class=\"facit-matte\">\\[=\\cos25\\pi+i\\sin25\\pi\\]</div></li><li><p class=\"facit-rubrik\">Dra bort hela varv, \\(2\\pi\\) åt gången</p><div class=\"facit-matte\">\\[25\\pi=12\\cdot2\\pi+\\pi\\]</div><div class=\"facit-matte\">\\[\\cos\\pi+i\\sin\\pi=-1+0\\cdot i=-1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(i^4=1\\)</p><div class=\"facit-matte\">\\[i^{50}=\\left(i^4\\right)^{12}\\cdot i^2=1\\cdot(-1)=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(i^{50}=-1\\).</p></div>",
+    "familj": "Potenser av komplexa tal med de Moivres formel",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": -1,
+    "tolerans": 1e-09,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv \\(i\\) i polär form. Vilket argument har \\(i\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.718",
+    "kap": 5,
+    "omr": "de_moivre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kvadranten för en potens",
+    "t": "<p>I vilken kvadrant i det komplexa talplanet ligger \\((\\cos50^\\circ+i\\sin50^\\circ)^5\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De Moivres formel: \\(\\big(r(\\cos v+i\\sin v)\\big)^n=r^n(\\cos nv+i\\sin nv)\\)</p><div class=\"facit-matte\">\\[(\\cos50^\\circ+i\\sin50^\\circ)^5=\\cos250^\\circ+i\\sin250^\\circ\\]</div><p>Absolutbeloppet är \\(1^5=1\\), så bara argumentet ändras.</p></li><li><p class=\"facit-rubrik\">Placera argumentet \\(250^\\circ\\)</p><div class=\"facit-matte\">\\[180^\\circ&lt;250^\\circ&lt;270^\\circ\\]</div><p>Talet ligger i tredje kvadranten. Där är både realdelen och imaginärdelen negativa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Potensen ligger i tredje kvadranten.</p></div>",
+    "familj": "Potenser i polär form och i talplanet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Tredje kvadranten",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Första kvadranten",
+        "ratt": false,
+        "kommentar": "Talet \\(\\cos50^\\circ+i\\sin50^\\circ\\) ligger i första kvadranten, men potensen har argumentet \\(5\\cdot50^\\circ=250^\\circ\\)."
+      },
+      {
+        "txt": "Andra kvadranten",
+        "ratt": false,
+        "kommentar": "Andra kvadranten har argument mellan \\(90^\\circ\\) och \\(180^\\circ\\), men \\(250^\\circ\\) är större än \\(180^\\circ\\)."
+      },
+      {
+        "txt": "Tredje kvadranten",
+        "ratt": true,
+        "kommentar": "Argumentet \\(250^\\circ\\) ligger mellan \\(180^\\circ\\) och \\(270^\\circ\\)."
+      },
+      {
+        "txt": "Fjärde kvadranten",
+        "ratt": false,
+        "kommentar": "Fjärde kvadranten har argument mellan \\(270^\\circ\\) och \\(360^\\circ\\), men \\(250^\\circ\\) är mindre än \\(270^\\circ\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket argument får potensen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.719",
+    "kap": 5,
+    "omr": "de_moivre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fel med absolutbeloppet",
+    "t": "<p>Lisa beräknar \\(\\big(2(\\cos40^\\circ+i\\sin40^\\circ)\\big)^3\\) och får \\(6(\\cos120^\\circ+i\\sin120^\\circ)\\).</p><p>Vad har hon gjort fel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De Moivres formel: \\(\\big(r(\\cos v+i\\sin v)\\big)^n=r^n(\\cos nv+i\\sin nv)\\)</p><p>Absolutbeloppet upphöjs till \\(n\\) och argumentet multipliceras med \\(n\\).</p></li><li><p class=\"facit-rubrik\">Räkna rätt med \\(r=2\\), \\(v=40^\\circ\\) och \\(n=3\\)</p><div class=\"facit-matte\">\\[2^3\\big(\\cos(3\\cdot40^\\circ)+i\\sin(3\\cdot40^\\circ)\\big)\\]</div><div class=\"facit-matte\">\\[=8(\\cos120^\\circ+i\\sin120^\\circ)\\]</div></li><li><p class=\"facit-rubrik\">Jämför med Lisas svar</p><p>Argumentet \\(120^\\circ\\) stämmer, men Lisa har räknat \\(2\\cdot3=6\\) i stället för \\(2^3=8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lisa har multiplicerat absolutbeloppet med 3. Rätt svar är \\(8(\\cos120^\\circ+i\\sin120^\\circ)\\).</p></div>",
+    "familj": "Potenser av komplexa tal med de Moivres formel",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Hon har multiplicerat absolutbeloppet med 3 i stället för att upphöja det till 3.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Hon har multiplicerat absolutbeloppet med 3 i stället för att upphöja det till 3.",
+        "ratt": true,
+        "kommentar": "Absolutbeloppet ska upphöjas: \\(2^3=8\\), inte \\(2\\cdot3=6\\)."
+      },
+      {
+        "txt": "Argumentet ska upphöjas till 3 i stället för att multipliceras med 3.",
+        "ratt": false,
+        "kommentar": "Argumentet multipliceras med exponenten. \\(3\\cdot40^\\circ=120^\\circ\\) är rätt."
+      },
+      {
+        "txt": "Argumentet ska vara \\(40^\\circ+3=43^\\circ\\).",
+        "ratt": false,
+        "kommentar": "Exponenten läggs inte till argumentet. Den multipliceras med argumentet."
+      },
+      {
+        "txt": "Inget, svaret är rätt.",
+        "ratt": false,
+        "kommentar": "Absolutbeloppet blir \\(2^3=8\\), så svaret ska börja med 8."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad ska hända med talet 2 när hela talet upphöjs till 3?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.720",
+    "kap": 5,
+    "omr": "de_moivre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "potens av ett tal i en figur",
+    "t": "<p>Figuren visar talet \\(z\\) i det komplexa talplanet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 230\" role=\"img\" aria-label=\"Talet z i det komplexa talplanet. Sträckan från origo till z har längden 2, och vinkeln från den positiva reella axeln till sträckan är π/6, markerad med en båge.\" style=\"width:100%;max-width:300px\"><rect x=\"1\" y=\"1\" width=\"298\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"40.0\" y2=\"200.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"159.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"157.0\" y1=\"24.0\" x2=\"157.0\" y2=\"200.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"157.0\" y=\"159.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"215.5\" y1=\"24.0\" x2=\"215.5\" y2=\"200.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"215.5\" y=\"159.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"274.0\" y1=\"24.0\" x2=\"274.0\" y2=\"200.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"274.0\" y=\"159.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"40.0\" y1=\"82.7\" x2=\"274.0\" y2=\"82.7\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"92.5\" y=\"86.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">i</text><line x1=\"40.0\" y1=\"24.0\" x2=\"274.0\" y2=\"24.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"92.5\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2i</text><line x1=\"40.0\" y1=\"141.3\" x2=\"282.0\" y2=\"141.3\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"278.0\" y=\"133.3\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"98.5\" y1=\"204.0\" x2=\"98.5\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"106.5\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><line x1=\"98.5\" y1=\"141.3\" x2=\"199.8\" y2=\"82.7\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><polyline points=\"139.4,141.3 139.4,140.6 139.4,139.9 139.4,139.2 139.4,138.5 139.3,137.8 139.2,137.0 139.1,136.3 139.1,135.6 138.9,134.9 138.8,134.2 138.7,133.5 138.6,132.8 138.4,132.1 138.2,131.4 138.1,130.7 137.9,130.0 137.7,129.3 137.4,128.6 137.2,128.0 137.0,127.3 136.7,126.6 136.5,125.9 136.2,125.3 135.9,124.6 135.6,124.0 135.3,123.3 135.0,122.7 134.7,122.1 134.3,121.4 134.0,120.8\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><text x=\"144.1\" y=\"133.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">π/6</text><text x=\"143.2\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">2</text><circle cx=\"199.8\" cy=\"82.7\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"207.8\" y=\"74.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">z</text></svg></span><p>Beräkna \\(z^4\\) och skriv svaret på formen \\(a+bi\\).</p>",
+    "kgInstruktion": "Svara exakt på formen a + bi. Skriv sqrt(3) för √3.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av i figuren</p><p>Avståndet till origo är 2 och vinkeln mot den positiva reella axeln är \\(\\frac\\pi6\\).</p><div class=\"facit-matte\">\\[z=2\\left(\\cos\\frac\\pi6+i\\sin\\frac\\pi6\\right)\\]</div></li><li><p class=\"facit-rubrik\">De Moivres formel: \\(\\big(r(\\cos v+i\\sin v)\\big)^n=r^n(\\cos nv+i\\sin nv)\\)</p><div class=\"facit-matte\">\\[z^4=2^4\\left(\\cos\\frac{4\\pi}6+i\\sin\\frac{4\\pi}6\\right)\\]</div><div class=\"facit-matte\">\\[=16\\left(\\cos\\frac{2\\pi}3+i\\sin\\frac{2\\pi}3\\right)\\]</div></li><li><p class=\"facit-rubrik\">Exakta värden för \\(\\frac{2\\pi}3\\)</p><div class=\"facit-matte\">\\[\\cos\\frac{2\\pi}3=-\\frac12,\\qquad \\sin\\frac{2\\pi}3=\\frac{\\sqrt3}2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 16</p><div class=\"facit-matte\">\\[z^4=16\\left(-\\frac12+\\frac{\\sqrt3}2\\,i\\right)=-8+8\\sqrt3\\,i\\]</div><p>Kontroll: argumentet \\(\\frac{2\\pi}3\\) ligger i andra kvadranten, där realdelen är negativ och imaginärdelen positiv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z^4=-8+8\\sqrt3\\,i\\).</p></div>",
+    "familj": "Potenser i polär form och i talplanet",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "-8+8*sqrt(3)*i",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv först \\(z\\) i polär form med hjälp av figuren.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.721",
+    "kap": 5,
+    "omr": "de_moivre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "nästa potens i figuren",
+    "t": "<p>Figuren visar talen \\(z\\), \\(z^2\\) och \\(z^3\\) i det komplexa talplanet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 223\" role=\"img\" aria-label=\"Det komplexa talplanet med rutnät. Punkterna z = 1 + i, z² = 2i och z³ = −2 + 2i är markerade, och streckade sträckor går från origo till var och en.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"221\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"40.0\" y2=\"193.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"168.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−3</text><line x1=\"82.3\" y1=\"24.0\" x2=\"82.3\" y2=\"193.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"82.3\" y=\"168.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−2</text><line x1=\"124.7\" y1=\"24.0\" x2=\"124.7\" y2=\"193.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"124.7\" y=\"168.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"209.3\" y1=\"24.0\" x2=\"209.3\" y2=\"193.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"209.3\" y=\"168.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"251.7\" y1=\"24.0\" x2=\"251.7\" y2=\"193.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"251.7\" y=\"168.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"294.0\" y1=\"24.0\" x2=\"294.0\" y2=\"193.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"294.0\" y=\"168.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"40.0\" y1=\"108.5\" x2=\"294.0\" y2=\"108.5\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"112.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">i</text><line x1=\"40.0\" y1=\"66.2\" x2=\"294.0\" y2=\"66.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"70.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2i</text><line x1=\"40.0\" y1=\"24.0\" x2=\"294.0\" y2=\"24.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3i</text><line x1=\"40.0\" y1=\"150.8\" x2=\"302.0\" y2=\"150.8\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"298.0\" y=\"142.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"167.0\" y1=\"197.0\" x2=\"167.0\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"175.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><line x1=\"167.0\" y1=\"150.8\" x2=\"209.3\" y2=\"108.5\" stroke=\"#9fb6d3\" stroke-width=\"2.4\" stroke-dasharray=\"5 4\"/><line x1=\"167.0\" y1=\"150.8\" x2=\"167.0\" y2=\"66.2\" stroke=\"#9fb6d3\" stroke-width=\"2.4\" stroke-dasharray=\"5 4\"/><line x1=\"167.0\" y1=\"150.8\" x2=\"82.3\" y2=\"66.2\" stroke=\"#9fb6d3\" stroke-width=\"2.4\" stroke-dasharray=\"5 4\"/><circle cx=\"209.3\" cy=\"108.5\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"218.3\" y=\"102.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">z</text><circle cx=\"167.0\" cy=\"66.2\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"176.0\" y=\"58.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">z²</text><circle cx=\"82.3\" cy=\"66.2\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"73.3\" y=\"58.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">z³</text></svg></span><p>Var ligger \\(z^4\\)? Skriv svaret på formen \\(a+bi\\).</p>",
+    "kgInstruktion": "Skriv i för den imaginära enheten.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(z\\) och skriv det i polär form</p><div class=\"facit-matte\">\\[z=1+i,\\qquad |z|=\\sqrt{1^2+1^2}=\\sqrt2\\]</div><div class=\"facit-matte\">\\[\\arg z=45^\\circ\\]</div></li><li><p class=\"facit-rubrik\">De Moivres formel: \\(\\big(r(\\cos v+i\\sin v)\\big)^n=r^n(\\cos nv+i\\sin nv)\\)</p><div class=\"facit-matte\">\\[z^4=\\left(\\sqrt2\\right)^4\\big(\\cos(4\\cdot45^\\circ)+i\\sin(4\\cdot45^\\circ)\\big)\\]</div><div class=\"facit-matte\">\\[=4(\\cos180^\\circ+i\\sin180^\\circ)\\]</div></li><li><p class=\"facit-rubrik\">Skriv på formen \\(a+bi\\)</p><div class=\"facit-matte\">\\[z^4=4(-1+0\\cdot i)=-4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med figuren</p><p>Varje ny potens vrids \\(45^\\circ\\) moturs och blir \\(\\sqrt2\\) gånger längre. \\(z^3\\) har argumentet \\(135^\\circ\\) och längden \\(2\\sqrt2\\), så \\(z^4\\) får argumentet \\(180^\\circ\\) och längden 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z^4=-4\\).</p></div>",
+    "familj": "Potenser i polär form och i talplanet",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "-4",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket absolutbelopp och argument har \\(z\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.722",
+    "kap": 5,
+    "omr": "de_moivre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "punkt i ett ritprogram",
+    "t": "<p>I ett ritprogram ligger en punkt först i talet 1. Varje gång Nora trycker på en knapp multipliceras punktens läge med \\(w=2(\\cos20^\\circ+i\\sin20^\\circ)\\). Figuren visar punkten efter ett och två tryck.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 266\" role=\"img\" aria-label=\"Det komplexa talplanet. Punkten ligger först i 1 på den reella axeln (start). Efter ett tryck ligger den på avståndet 2 från origo med vinkeln 20°, och efter två tryck på avståndet 4 med vinkeln 40°.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"264\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"40.0\" y2=\"236.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"211.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">−1</text><line x1=\"167.0\" y1=\"24.0\" x2=\"167.0\" y2=\"236.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"167.0\" y=\"211.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"209.3\" y1=\"24.0\" x2=\"209.3\" y2=\"236.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"209.3\" y=\"211.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"251.7\" y1=\"24.0\" x2=\"251.7\" y2=\"236.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"251.7\" y=\"211.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"40.0\" y1=\"151.2\" x2=\"294.0\" y2=\"151.2\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"76.3\" y=\"155.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">i</text><line x1=\"40.0\" y1=\"108.8\" x2=\"294.0\" y2=\"108.8\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"76.3\" y=\"112.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2i</text><line x1=\"40.0\" y1=\"66.4\" x2=\"294.0\" y2=\"66.4\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"76.3\" y=\"70.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3i</text><line x1=\"40.0\" y1=\"24.0\" x2=\"294.0\" y2=\"24.0\" stroke=\"#e3e9f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"76.3\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4i</text><line x1=\"40.0\" y1=\"193.6\" x2=\"302.0\" y2=\"193.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"298.0\" y=\"185.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">Re</text><line x1=\"82.3\" y1=\"240.0\" x2=\"82.3\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"90.3\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Im</text><line x1=\"82.3\" y1=\"193.6\" x2=\"124.7\" y2=\"193.6\" stroke=\"#9fb6d3\" stroke-width=\"2.4\" stroke-dasharray=\"5 4\"/><circle cx=\"124.7\" cy=\"193.6\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"124.7\" y=\"211.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">start</text><line x1=\"82.3\" y1=\"193.6\" x2=\"161.9\" y2=\"164.6\" stroke=\"#9fb6d3\" stroke-width=\"2.4\" stroke-dasharray=\"5 4\"/><circle cx=\"161.9\" cy=\"164.6\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"171.9\" y=\"178.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">1 tryck</text><line x1=\"82.3\" y1=\"193.6\" x2=\"212.1\" y2=\"84.6\" stroke=\"#9fb6d3\" stroke-width=\"2.4\" stroke-dasharray=\"5 4\"/><circle cx=\"212.1\" cy=\"84.6\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"222.1\" y=\"88.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">2 tryck</text></svg></span><p>Var ligger punkten efter sex tryck? Skriv svaret på formen \\(a+bi\\).</p>",
+    "kgInstruktion": "Svara exakt på formen a + bi. Skriv sqrt(3) för √3.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läget efter sex tryck</p><p>Startläget 1 multipliceras med \\(w\\) sex gånger.</p><div class=\"facit-matte\">\\[1\\cdot w^6=w^6\\]</div></li><li><p class=\"facit-rubrik\">De Moivres formel: \\(\\big(r(\\cos v+i\\sin v)\\big)^n=r^n(\\cos nv+i\\sin nv)\\)</p><div class=\"facit-matte\">\\[w^6=2^6\\big(\\cos(6\\cdot20^\\circ)+i\\sin(6\\cdot20^\\circ)\\big)\\]</div><div class=\"facit-matte\">\\[=64(\\cos120^\\circ+i\\sin120^\\circ)\\]</div></li><li><p class=\"facit-rubrik\">Exakta värden för \\(120^\\circ\\)</p><div class=\"facit-matte\">\\[\\cos120^\\circ=-\\frac12,\\qquad \\sin120^\\circ=\\frac{\\sqrt3}2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 64</p><div class=\"facit-matte\">\\[w^6=64\\left(-\\frac12+\\frac{\\sqrt3}2\\,i\\right)=-32+32\\sqrt3\\,i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter sex tryck ligger punkten i \\(-32+32\\sqrt3\\,i\\).</p></div>",
+    "familj": "Potenser av komplexa tal med de Moivres formel",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "rättSvar": "-32+32*sqrt(3)*i",
+    "tolerans": null,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Varje tryck dubblar avståndet till origo och vrider punkten \\(20^\\circ\\). Vilken potens av \\(w\\) söks?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.723",
+    "kap": 5,
+    "omr": "de_moivre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "talet bestäms ur sin kub",
+    "t": "<p>Talet \\(z\\) har ett argument mellan \\(0^\\circ\\) och \\(90^\\circ\\), och</p><p>\\[z^3=8(\\cos120^\\circ+i\\sin120^\\circ).\\]</p><p>Bestäm \\(|z|\\) och \\(\\arg z\\).</p>",
+    "kgInstruktion": "Ange argumentet i grader.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ansätt \\(z=r(\\cos v+i\\sin v)\\) och använd de Moivres formel: \\(\\big(r(\\cos v+i\\sin v)\\big)^n=r^n(\\cos nv+i\\sin nv)\\)</p><div class=\"facit-matte\">\\[z^3=r^3(\\cos3v+i\\sin3v)\\]</div></li><li><p class=\"facit-rubrik\">Jämför absolutbeloppen</p><div class=\"facit-matte\">\\[r^3=8\\ \\Rightarrow\\ r=2\\]</div></li><li><p class=\"facit-rubrik\">Jämför argumenten, som får skilja sig med hela varv</p><div class=\"facit-matte\">\\[3v=120^\\circ+n\\cdot360^\\circ\\]</div><div class=\"facit-matte\">\\[v=40^\\circ+n\\cdot120^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Välj argumentet mellan \\(0^\\circ\\) och \\(90^\\circ\\)</p><p>\\(n=0\\) ger \\(40^\\circ\\), \\(n=1\\) ger \\(160^\\circ\\) och \\(n=2\\) ger \\(280^\\circ\\). Bara \\(40^\\circ\\) ligger i intervallet.</p></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\big(2(\\cos40^\\circ+i\\sin40^\\circ)\\big)^3\\]</div><div class=\"facit-matte\">\\[=2^3(\\cos120^\\circ+i\\sin120^\\circ)\\]</div><div class=\"facit-matte\">\\[=8(\\cos120^\\circ+i\\sin120^\\circ)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(|z|=2\\) och \\(\\arg z=40^\\circ\\).</p></div>",
+    "familj": "Potenser av komplexa tal med de Moivres formel",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "grader"
+    ],
+    "rättSvar": [
+      2,
+      40
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "|z|",
+      "arg z"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket tal upphöjt till 3 ger 8? Vilken vinkel gånger 3 ger \\(120^\\circ\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.724",
+    "kap": 5,
+    "omr": "de_moivre",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "absolutbelopp mindre än 1",
+    "t": "<p>Talet är \\(z=0{,}9(\\cos30^\\circ+i\\sin30^\\circ)\\).</p><p>Hur ligger punkterna \\(z, z^2, z^3, \\ldots\\) i det komplexa talplanet när exponenten växer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De Moivres formel: \\(\\big(r(\\cos v+i\\sin v)\\big)^n=r^n(\\cos nv+i\\sin nv)\\)</p><div class=\"facit-matte\">\\[z^n=0{,}9^n(\\cos(n\\cdot30^\\circ)+i\\sin(n\\cdot30^\\circ))\\]</div></li><li><p class=\"facit-rubrik\">Argumentet ökar med \\(30^\\circ\\) per potens</p><p>Punkterna vrids moturs runt origo, ett varv på 12 potenser.</p></li><li><p class=\"facit-rubrik\">Absolutbeloppet \\(0{,}9^n\\) minskar</p><div class=\"facit-matte\">\\[0{,}9^1=0{,}9,\\quad 0{,}9^2=0{,}81,\\quad 0{,}9^{10}\\approx0{,}35\\]</div><p>Punkterna bildar en spiral in mot origo.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkterna går runt origo i en spiral och kommer allt närmare origo.</p></div>",
+    "familj": "Potenser i polär form och i talplanet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "De går runt origo och kommer allt närmare origo.",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "De går runt origo och kommer allt närmare origo.",
+        "ratt": true,
+        "kommentar": "Varje ny potens vrids \\(30^\\circ\\) och har absolutbeloppet \\(0{,}9^n\\), som minskar mot 0."
+      },
+      {
+        "txt": "De ligger på en cirkel med radien 0,9.",
+        "ratt": false,
+        "kommentar": "Absolutbeloppet för \\(z^n\\) är \\(0{,}9^n\\), inte 0,9. Det minskar för varje potens."
+      },
+      {
+        "txt": "De går runt origo och kommer allt längre från origo.",
+        "ratt": false,
+        "kommentar": "Ett tal mindre än 1 blir mindre när det upphöjs, till exempel \\(0{,}9^2=0{,}81\\)."
+      },
+      {
+        "txt": "De ligger på en rät linje genom origo.",
+        "ratt": false,
+        "kommentar": "Argumentet ökar med \\(30^\\circ\\) för varje potens, så punkterna hamnar åt olika håll från origo."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med \\(0{,}9^n\\) när \\(n\\) växer?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

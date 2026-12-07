@@ -1379,6 +1379,7 @@ html[data-theme="dark"] .kursstampel{color:#EB8076;border-color:#EB8076;backgrou
   letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);
 }
 .deltaggar{display:flex;gap:5px;flex-wrap:wrap}
+.nivaval{margin-top:10px}
 .area.stack .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
 .area-ring{position:relative;width:42px;height:42px;flex:none;display:grid;place-items:center;transition:transform .42s var(--lyft,var(--ease))}
 .area-ring .ring{width:42px;height:42px}
@@ -8997,7 +8998,7 @@ function showAreaPicker(record){
         <h1>Punktträna</h1>
         <p>${state.course==="hist"
           ?"Träna ett område isolerat för att lära verktygen, eller använd Blanda i kapitlet när du vill avgöra själv vilket historiskt verktyg som behövs."
-          :"Klicka ett delmoment för att träna det ensamt, eller siktet för att blanda flera."}</p>
+          :"Klicka ett delmoment för att träna det ensamt, eller siktet för att blanda flera. Under Välj nivå kan du träna på en nivå du redan har låst upp."}</p>
       </div>
     </div>
     ${kapitel.map(kap=>{
@@ -9025,6 +9026,17 @@ function showAreaPicker(record){
                     onclick="startCardFamily('${esc(k.key)}','${esc(f.family)}')">${esc(familyName(f.family))}</button>`).join("")}
                 </div>
               </div>`:""}
+              ${(()=>{
+                /* Nivåval (2026-12-07): visas när eleven har låst upp mer än nivå 1 i kortet. */
+                const nv=state.course==="hist" ? [] : kortetsValbaraNivaer(k);
+                return nv.length>1 ? `<div class="delmoment nivaval">
+                  <span class="dellbl">Välj nivå</span>
+                  <div class="deltaggar" role="group" aria-label="Träna ${esc(k.name)} på en nivå du har låst upp">
+                    ${nv.map(L=>`<button class="tag nivaknapp" style="cursor:pointer"
+                      onclick="startCardLevel('${esc(k.key)}','${L}')" aria-label="Träna nivå ${L}">Nivå ${L}</button>`).join("")}
+                  </div>
+                </div>` : "";
+              })()}
               <span class="foot">
                 <span class="meter ${s.mcls}"><i data-w="${Math.round(s.m*100)}%"></i></span>
                 <span class="state">${s.label}</span>
@@ -9700,6 +9712,33 @@ function tranarNivaLage(area){
   return {oppen,kampar:(state.formFel||0)>=2 ? (state.formFelNiva||null) : null,finns};
 }
 
+/* Nivåval (användarbeslut 2026-12-07): träningen är adaptiv, men en elev som har nått en nivå i ett
+   område ska kunna välja att träna på den nivån igen, utan att först behöva ta sig upp efter några
+   slarvfel eller svar i fel format. Högsta upplåsta nivån sparas per område i cp.nivaUpplast och
+   sjunker aldrig. En nivå räknas som upplåst när eleven har svarat rätt på den eller när tränaren har
+   öppnat den (minst 35 % chans, se tranarNivaLage). Äldre profiler får nivån ur cp.nivaOppnad och
+   svarshistoriken. Valet görs i Punktträna och startar ett pass på den nivån (startCardLevel). */
+function nivaUpplastOmrade(area,cp=ensureCourseProfile()){
+  let max=Number(cp.nivaUpplast?.[area])||1;
+  for(const L of cp.nivaOppnad?.[area]||[]) max=Math.max(max,Number(L)||1);
+  for(const h of cp.history||[]) if(h?.area===area && h.ok) max=Math.max(max,Number(nivaForId(h.id))||1);
+  return Math.min(5,max);
+}
+function noteraNivaUpplast(area,lage,niva,ratt,cp=ensureCourseProfile()){
+  if(!area) return;
+  let max=Number(cp.nivaUpplast?.[area])||1;
+  if(ratt) max=Math.max(max,Number(niva)||1);
+  if(lage) for(const L of NIVAER) if(lage.oppen?.[L]) max=Math.max(max,Number(L));
+  if(max>1) (cp.nivaUpplast ||= {})[area]=Math.min(5,max);
+}
+/* Nivåerna eleven kan välja i ett kort: de som finns i kortets områden, upp till den högsta upplåsta. */
+function kortetsValbaraNivaer(kort,cp=ensureCourseProfile()){
+  const omr=new Set(kort.omr), finns=new Set();
+  availableTasks().forEach(t=>{ if(omr.has(t.omr)) finns.add(levelOf(t)); });
+  const upp=Math.max(1,...kort.omr.map(o=>nivaUpplastOmrade(o,cp)));
+  return NIVAER.filter(L=>finns.has(L) && Number(L)<=upp);
+}
+
 function tranarKommentar(t,fore,efter,ggForslag){
   if(!fore || !efter || state.noXp) return;
   const namn=`<b>${esc(areaName(t.omr)||"området")}</b>`;
@@ -9709,9 +9748,11 @@ function tranarKommentar(t,fore,efter,ggForslag){
   const ny=NIVAER.find(L=>efter.finns[L] && efter.oppen[L] && !fore.oppen[L] && !sett.includes(L));
   if(ny) sett.push(ny);
   let text=null;
-  if(efter.kampar && efter.kampar!==fore.kampar && !ggForslag)
+  /* I ett pass på en nivå som eleven själv valt byter motorn inte nivå, så tränaren lovar inget sådant. */
+  const egenNiva=!!state.focusNiva;
+  if(efter.kampar && efter.kampar!==fore.kampar && !ggForslag && !egenNiva)
     text=`Vi tar ett par lite enklare uppgifter i ${namn} och bygger upp igen.`;
-  else if(fore.kampar && !efter.kampar)
+  else if(fore.kampar && !efter.kampar && !egenNiva)
     text=`Snyggt! Nu kör vi nivå ${fore.kampar} i ${namn} igen.`;
   else if(ny)
     text=`Bra jobbat! Nu öppnas nivå ${ny} i ${namn}.`;
@@ -10493,6 +10534,11 @@ function kedjaStarta(t){
   if(vald>0 && !state.focusNiva){
     const st=formagaLas(t.omr);
     while(start<vald && formForvantad(st,FORM_B[levelOf(delar[start].task)])>KEDJA_UNDER) start++;
+  }else if(vald>0){
+    /* Pass på vald nivå (2026-12-07): delar under den lägsta valda nivån hoppas över, så att den som
+       valt nivå 5 börjar på nivå 5. Delkorten är självbärande med egna mellanresultat. */
+    const golv=Math.min(...[].concat(state.focusNiva).map(Number));
+    while(start<vald && levelNumber(delar[start].task)<golv) start++;
   }
   const hoppade=delar.slice(0,start).map((d,i)=>({etikett:d.etikett,fraga:i?d.kort:d.hel,under:true}));
   state.kedja={ursprungsId:t.ursprungsId,intro:delning.intro,delar,index:start,gjorda:hoppade,valdNiva};
@@ -15912,7 +15958,9 @@ function finishAttempt(resultat){
   if(state.prov && !blad) provRegistrera(t,correct);
   const genomgangForslag=correct ? null : hittaGenomgangForslag(t,cp);
   state.ggForslag=genomgangForslag;
-  tranarKommentar(t,nivaFore,tranarNivaLage(t.omr),genomgangForslag);
+  const nivaEfter=tranarNivaLage(t.omr);
+  if(!state.noXp) noteraNivaUpplast(t.omr,nivaEfter,niva,correct,cp);
+  tranarKommentar(t,nivaFore,nivaEfter,genomgangForslag);
 
   if(correct && !state.noXp && !state.solutionShown) profile.utanFacit=(profile.utanFacit||0)+1;
   if(new Date().getHours()<7) profile.morgon=1;

@@ -265129,5 +265129,346 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Lös ut \\(r^2\\) ur gravitationslagen först.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.825",
+    "kap": 9,
+    "omr": "fusion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bindningsenergikurvan och fusion",
+    "t": "<p>Grafen visar bindningsenergin per nukleon för olika atomkärnor.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 292\" role=\"img\" aria-label=\"Graf över bindningsenergi per nukleon i MeV mot masstal. Kurvan stiger brant från väte till helium-4, når sin topp vid järn-56 med ungefär 8,8 MeV och sjunker sedan långsamt till ungefär 7,6 MeV vid uran-238.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"290\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"34.0\" x2=\"40.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">0</text><line x1=\"102.7\" y1=\"34.0\" x2=\"102.7\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.7\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">40</text><line x1=\"165.3\" y1=\"34.0\" x2=\"165.3\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"165.3\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">80</text><line x1=\"228.0\" y1=\"34.0\" x2=\"228.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"228.0\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">120</text><line x1=\"290.7\" y1=\"34.0\" x2=\"290.7\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"290.7\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">160</text><line x1=\"353.3\" y1=\"34.0\" x2=\"353.3\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"353.3\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">200</text><line x1=\"416.0\" y1=\"34.0\" x2=\"416.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"416.0\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">240</text><line x1=\"40.0\" y1=\"240.0\" x2=\"416.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0</text><line x1=\"40.0\" y1=\"198.8\" x2=\"416.0\" y2=\"198.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"202.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"40.0\" y1=\"157.6\" x2=\"416.0\" y2=\"157.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"161.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"40.0\" y1=\"116.4\" x2=\"416.0\" y2=\"116.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"120.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6</text><line x1=\"40.0\" y1=\"75.2\" x2=\"416.0\" y2=\"75.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"79.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">8</text><line x1=\"40.0\" y1=\"34.0\" x2=\"416.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">10</text><line x1=\"40.0\" y1=\"240.0\" x2=\"424.0\" y2=\"240.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"420.0\" y=\"232.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"40.0\" y1=\"244.0\" x2=\"40.0\" y2=\"26.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"43.1,217.1 44.2,193.5 45.2,152.6 46.3,94.4 47.3,106.3 48.4,118.3 49.4,130.2 50.4,126.4 51.5,121.5 52.5,115.7 53.6,109.8 54.6,104.1 55.7,98.5 56.7,93.0 57.8,87.4 58.8,81.8 59.8,80.8 60.9,79.7 61.9,78.7 63.0,77.7 64.0,76.6 65.1,75.6 66.1,75.4 67.2,75.3 68.2,75.1 69.2,74.9 70.3,74.8 71.3,74.6 72.4,73.9 73.4,73.1 74.5,72.4 75.5,71.7 76.6,71.0 77.6,70.3 78.6,69.5 79.7,68.8 80.7,68.1 81.8,67.4 82.8,66.7 83.9,65.9 84.9,65.8 86.0,65.7 87.0,65.6 88.0,65.5 89.1,65.4 90.1,65.2 91.2,65.1 92.2,65.0 93.3,64.9 94.3,64.8 95.4,64.7 96.4,64.6 97.4,64.4 98.5,64.3 99.5,64.2 100.6,64.1 101.6,64.0 102.7,63.9 103.7,63.7 104.8,63.5 105.8,63.3 106.8,63.0 107.9,62.8 108.9,62.6 110.0,62.4 111.0,62.2 112.1,62.0 113.1,61.8 114.2,61.6 115.2,61.4 116.2,61.2 117.3,61.0 118.3,60.8 119.4,60.6 120.4,60.4 121.5,60.2 122.5,60.0 123.6,59.8 124.6,59.5 125.6,59.3 126.7,59.1 127.7,58.9 128.8,59.0 129.8,59.0 130.9,59.1 131.9,59.1 133.0,59.2 134.0,59.2 135.0,59.2 136.1,59.3 137.1,59.3 138.2,59.4 139.2,59.4 140.3,59.5 141.3,59.5 142.4,59.6 143.4,59.6 144.4,59.7 145.5,59.7 146.5,59.8 147.6,59.8 148.6,59.8 149.7,59.9 150.7,59.9 151.8,60.0 152.8,60.0 153.8,60.1 154.9,60.1 155.9,60.2 157.0,60.2 158.0,60.3 159.1,60.3 160.1,60.3 161.2,60.4 162.2,60.4 163.2,60.5 164.3,60.5 165.3,60.6 166.4,60.6 167.4,60.7 168.5,60.8 169.5,60.9 170.6,61.0 171.6,61.0 172.6,61.1 173.7,61.2 174.7,61.3 175.8,61.3 176.8,61.4 177.9,61.5 178.9,61.6 180.0,61.6 181.0,61.7 182.0,61.8 183.1,61.9 184.1,61.9 185.2,62.0 186.2,62.1 187.3,62.2 188.3,62.2 189.4,62.3 190.4,62.4 191.4,62.5 192.5,62.5 193.5,62.6 194.6,62.7 195.6,62.8 196.7,62.8 197.7,62.9 198.8,63.0 199.8,63.0 200.8,63.1 201.9,63.1 202.9,63.2 204.0,63.3 205.0,63.3 206.1,63.4 207.1,63.5 208.2,63.5 209.2,63.6 210.2,63.6 211.3,63.7 212.3,63.8 213.4,63.8 214.4,63.9 215.5,64.0 216.5,64.0 217.6,64.1 218.6,64.1 219.6,64.2 220.7,64.3 221.7,64.3 222.8,64.4 223.8,64.4 224.9,64.5 225.9,64.6 227.0,64.6 228.0,64.7 229.0,64.8 230.1,64.9 231.1,65.0 232.2,65.1 233.2,65.2 234.3,65.3 235.3,65.4 236.4,65.5 237.4,65.6 238.4,65.7 239.5,65.8 240.5,65.8 241.6,65.9 242.6,66.0 243.7,66.1 244.7,66.2 245.8,66.3 246.8,66.4 247.8,66.5 248.9,66.6 249.9,66.7 251.0,66.8 252.0,66.9 253.1,67.0 254.1,67.1 255.2,67.2 256.2,67.3 257.2,67.4 258.3,67.5 259.3,67.6 260.4,67.7 261.4,67.8 262.5,67.9 263.5,68.0 264.6,68.1 265.6,68.2 266.6,68.3 267.7,68.3 268.7,68.4 269.8,68.5 270.8,68.6 271.9,68.7 272.9,68.8 274.0,68.9 275.0,69.0 276.0,69.1 277.1,69.2 278.1,69.3 279.2,69.5 280.2,69.6 281.3,69.7 282.3,69.8 283.4,69.9 284.4,70.0 285.4,70.1 286.5,70.2 287.5,70.3 288.6,70.4 289.6,70.6 290.7,70.7 291.7,70.8 292.8,70.9 293.8,71.0 294.8,71.1 295.9,71.2 296.9,71.3 298.0,71.4 299.0,71.5 300.1,71.7 301.1,71.8 302.2,71.9 303.2,72.0 304.2,72.1 305.3,72.2 306.3,72.3 307.4,72.4 308.4,72.5 309.5,72.6 310.5,72.8 311.6,72.9 312.6,73.0 313.6,73.1 314.7,73.2 315.7,73.3 316.8,73.4 317.8,73.5 318.9,73.6 319.9,73.7 321.0,73.9 322.0,74.0 323.0,74.1 324.1,74.2 325.1,74.2 326.2,74.3 327.2,74.4 328.3,74.5 329.3,74.6 330.4,74.7 331.4,74.8 332.4,74.9 333.5,75.0 334.5,75.1 335.6,75.2 336.6,75.3 337.7,75.4 338.7,75.5 339.8,75.5 340.8,75.6 341.8,75.7 342.9,75.8 343.9,75.9 345.0,76.0 346.0,76.1 347.1,76.2 348.1,76.3 349.2,76.4 350.2,76.5 351.2,76.6 352.3,76.7 353.3,76.8 354.4,76.9 355.4,76.9 356.5,77.0 357.5,77.1 358.6,77.2 359.6,77.3 360.6,77.4 361.7,77.5 362.7,77.6 363.8,77.7 364.8,77.8 365.9,77.9 366.9,78.0 368.0,78.2 369.0,78.3 370.0,78.4 371.1,78.6 372.1,78.7 373.2,78.8 374.2,79.0 375.3,79.1 376.3,79.3 377.4,79.4 378.4,79.5 379.4,79.7 380.5,79.8 381.5,79.9 382.6,80.1 383.6,80.2 384.7,80.3 385.7,80.5 386.8,80.6 387.8,80.8 388.8,80.9 389.9,81.0 390.9,81.2 392.0,81.3 393.0,81.4 394.1,81.6 395.1,81.7 396.2,81.9 397.2,82.0 398.2,82.1 399.3,82.3 400.3,82.4 401.4,82.5 402.4,82.7 403.5,82.8 404.5,83.0 405.6,83.1 406.6,83.2 407.6,83.4 408.7,83.5 409.7,83.6 410.8,83.8 411.8,83.9 412.9,84.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"127.7\" cy=\"58.9\" r=\"4.5\" fill=\"#c8372d\"/><text x=\"127.7\" y=\"46.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">järn-56</text><circle cx=\"412.9\" cy=\"84.1\" r=\"4\" fill=\"#172b3a\"/><text x=\"406.9\" y=\"104.1\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">uran-238</text><text x=\"240.0\" y=\"284.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">masstal A</text><text x=\"10.0\" y=\"18.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">bindningsenergi per nukleon (MeV)</text></svg></span><p>För vilka kärnor kan fusion frigöra energi?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hög bindningsenergi per nukleon betyder hårt bundna nukleoner</p><p>Energi frigörs när nukleonerna hamnar i en kärna där de är hårdare bundna, alltså högre upp på kurvan.</p></li><li><p class=\"facit-rubrik\">Fusion av lätta kärnor</p><p>Till vänster om toppen stiger kurvan. När lätta kärnor slås ihop till en tyngre kärna hamnar den högre upp, och energi frigörs. Till höger om toppen är det i stället fission som frigör energi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fusion frigör energi för de lätta kärnorna, till vänster om toppen vid järn-56.</p></div>",
+    "familj": "Fusion och energi",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "De lätta kärnorna, till vänster om toppen",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "De lätta kärnorna, till vänster om toppen",
+        "ratt": true,
+        "kommentar": "När lätta kärnor slås ihop hamnar produkten högre upp på kurvan. Nukleonerna blir hårdare bundna, och energi frigörs."
+      },
+      {
+        "txt": "De tunga kärnorna, till höger om toppen",
+        "ratt": false,
+        "kommentar": "Tunga kärnor frigör energi när de klyvs, alltså vid fission."
+      },
+      {
+        "txt": "Kärnor nära järn-56",
+        "ratt": false,
+        "kommentar": "Järn-56 ligger på toppen. Varken fusion eller fission av järn frigör energi."
+      },
+      {
+        "txt": "Alla kärnor, oavsett masstal",
+        "ratt": false,
+        "kommentar": "Om två tunga kärnor slås ihop hamnar produkten längre ned på kurvan, och då krävs energi."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Var på kurvan hamnar kärnan som bildas när två lätta kärnor slås ihop?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.826",
+    "kap": 9,
+    "omr": "fusion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "gravitationen håller ihop solens plasma",
+    "t": "<p>I solens inre är temperaturen omkring 15 miljoner kelvin, och där sker fusion. Solen har inga väggar och inga magneter som håller plasmat på plats.</p><p>Vad håller ihop det heta plasmat i solen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Solens massa drar ihop plasmat</p><p>Solen har massan \\(2\\cdot10^{30}\\) kg. Gravitationen från all denna massa drar plasmat inåt, så att trycket och tätheten blir mycket höga i centrum.</p></li><li><p class=\"facit-rubrik\">Varför det inte går på jorden</p><p>En reaktor på jorden har för liten massa för att gravitationen ska hålla ihop plasmat. Där används i stället starka magnetfält.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gravitationen från solens egen massa håller ihop plasmat.</p></div>",
+    "familj": "Fusion och energi",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Gravitationen från solens egen massa",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Gravitationen från solens egen massa",
+        "ratt": true,
+        "kommentar": "Solens enorma massa drar ihop gasen och ger högt tryck och hög täthet i centrum."
+      },
+      {
+        "txt": "Den starka kraften mellan protonerna",
+        "ratt": false,
+        "kommentar": "Den starka kraften verkar bara på avstånd av ungefär en kärndiameter."
+      },
+      {
+        "txt": "Elektriska krafter mellan protonerna",
+        "ratt": false,
+        "kommentar": "Protonerna har samma laddning och stöter bort varandra."
+      },
+      {
+        "txt": "Solens yttre lager fungerar som en fast vägg",
+        "ratt": false,
+        "kommentar": "Solen består helt av gas och plasma. Den har ingen fast yta."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken kraft gör att solen är ett klot över huvud taget?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.827",
+    "kap": 9,
+    "omr": "fusion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tokamakens magnetfält",
+    "t": "<p>I en fusionsreaktor av typen tokamak är plasmat över 100 miljoner grader varmt. Magnetfält från stora spolar håller plasmat i en ring, en bit från reaktorns väggar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 246\" role=\"img\" aria-label=\"En tokamak sedd snett ovanifrån: en ring av hett plasma omges av magnetspolar som sitter runt ringen.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"244\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"51\" y=\"98\" width=\"18\" height=\"44\" rx=\"4\" fill=\"#d9a441\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><rect x=\"95\" y=\"46\" width=\"18\" height=\"44\" rx=\"4\" fill=\"#d9a441\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><rect x=\"201\" y=\"24\" width=\"18\" height=\"44\" rx=\"4\" fill=\"#d9a441\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><rect x=\"307\" y=\"46\" width=\"18\" height=\"44\" rx=\"4\" fill=\"#d9a441\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><rect x=\"351\" y=\"98\" width=\"18\" height=\"44\" rx=\"4\" fill=\"#d9a441\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><rect x=\"307\" y=\"150\" width=\"18\" height=\"44\" rx=\"4\" fill=\"#d9a441\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><rect x=\"201\" y=\"172\" width=\"18\" height=\"44\" rx=\"4\" fill=\"#d9a441\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><rect x=\"95\" y=\"150\" width=\"18\" height=\"44\" rx=\"4\" fill=\"#d9a441\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><ellipse cx=\"210\" cy=\"120\" rx=\"150\" ry=\"74\" fill=\"none\" stroke=\"#4a5b6a\" stroke-width=\"16\" opacity=\"0.35\"/><ellipse cx=\"210\" cy=\"120\" rx=\"150\" ry=\"74\" fill=\"none\" stroke=\"#e0559b\" stroke-width=\"7\"/><ellipse cx=\"210\" cy=\"120\" rx=\"88\" ry=\"34\" fill=\"#f4f7fa\" stroke=\"#4a5b6a\" stroke-width=\"1.4\"/><line x1=\"300.0\" y1=\"198.0\" x2=\"318.0\" y2=\"222.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"320.0\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">magnetspole</text><line x1=\"130.0\" y1=\"183.0\" x2=\"100.0\" y2=\"222.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b0306f\" font-weight=\"bold\">plasma i en ring</text></svg></span><p>Varför får plasmat inte ligga mot väggarna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Plasmat måste vara mycket varmt</p><p>Kärnorna måste ha så stor rörelseenergi att de kan komma nära varandra trots att de stöter bort varandra elektriskt. Det kräver temperaturer över 100 miljoner grader.</p></li><li><p class=\"facit-rubrik\">Kontakt med väggen</p><p>Om plasmat rör väggen avger det sin energi dit. Plasmat kyls och fusionen stannar, och väggmaterialet skadas. Plasmat består av laddade partiklar, så magnetfält kan hålla det borta från väggarna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Väggarna skulle kyla plasmat så att fusionen stannar, och väggarna skulle skadas.</p></div>",
+    "familj": "Fusion och energi",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Väggarna skulle kyla plasmat så att fusionen stannar, och väggarna skulle skadas",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Väggarna skulle kyla plasmat så att fusionen stannar, och väggarna skulle skadas",
+        "ratt": true,
+        "kommentar": "Ett plasma som rör väggarna förlorar snabbt sin energi, och väggarna klarar inte värmen."
+      },
+      {
+        "txt": "Plasmat skulle sväva bort om det inte hölls fast",
+        "ratt": false,
+        "kommentar": "Plasmat är en gas av laddade partiklar. Det är inte tyngdlöst."
+      },
+      {
+        "txt": "Magnetfältet ger plasmat den energi som behövs för fusion",
+        "ratt": false,
+        "kommentar": "Magnetfältet håller plasmat på plats. Det värms på andra sätt."
+      },
+      {
+        "txt": "Plasmat består av oladdade partiklar som väggarna laddar upp",
+        "ratt": false,
+        "kommentar": "Plasmat består av laddade partiklar. Därför kan magnetfält styra det."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med en het gas som rör vid en kall vägg?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.828",
+    "kap": 9,
+    "omr": "fusion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "energi per kilogram bränsle",
+    "t": "<p>Tabellen visar hur mycket energi som frigörs per kilogram av tre bränslen.</p><table class=\"data\"><thead><tr><th>Bränsle</th><th>Energi per kilogram</th></tr></thead><tbody><tr><td>Stenkol (förbränning)</td><td>30 MJ</td></tr><tr><td>Uran-235 (fission)</td><td>\\(8{,}2\\cdot10^{13}\\) J</td></tr><tr><td>Deuterium och tritium (fusion)</td><td>\\(3{,}4\\cdot10^{14}\\) J</td></tr></tbody></table><p>Hur många gånger mer energi per kilogram ger fusionsbränslet än stenkol?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Stenkol \\(30\\ \\text{MJ}=3{,}0\\cdot10^7\\) J per kg, fusionsbränsle \\(3{,}4\\cdot10^{14}\\) J per kg. Sökt: kvoten.</p></li><li><p class=\"facit-rubrik\">Dela energierna med varandra</p><div class=\"facit-matte\">\\[\\dfrac{3{,}4\\cdot10^{14}\\ \\text{J}}{3{,}0\\cdot10^{7}\\ \\text{J}}\\approx1{,}1\\cdot10^{7}\\]</div></li><li><p class=\"facit-rubrik\">Vad betyder det?</p><p>Ett kilogram fusionsbränsle ger lika mycket energi som ungefär elva tusen ton stenkol.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fusionsbränslet ger ungefär \\(1{,}1\\cdot10^{7}\\) gånger så mycket energi per kilogram.</p></div>",
+    "familj": "Fusion och energi",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 11333333.333333334,
+    "tolerans": 120000.0,
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Gör om 30 MJ till joule först.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.829",
+    "kap": 9,
+    "omr": "fusion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "rekordet i JET",
+    "t": "<p>År 2021 slog fusionsreaktorn JET i England rekord. Under 5,0 s frigjordes energin 59 MJ.</p><p>Hur stor var reaktorns medeleffekt under de fem sekunderna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(E=59\\) MJ, \\(t=5{,}0\\) s. Sökt: medeleffekten \\(P\\).</p></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\)</p><div class=\"facit-matte\">\\[P=\\dfrac{59\\ \\text{MJ}}{5{,}0\\ \\text{s}}\\approx12\\ \\text{MW}\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>Ett vanligt kärnkraftverk ger ungefär 1 000 MW el hela tiden. JET var ett försök och gav ingen el.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medeleffekten var ungefär 12 MW.</p></div>",
+    "familj": "Fusion och energi",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 11.8,
+    "tolerans": 0.12,
+    "svarEnhet": "MW",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Effekt är energi per tid.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.830",
+    "kap": 9,
+    "omr": "fusion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "solens energi på en timme",
+    "t": "<p>Fusionen i solen gör att den strålar ut effekten \\(3{,}85\\cdot10^{26}\\) W.</p><p>Hur mycket energi strålar solen ut under en timme?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(P=3{,}85\\cdot10^{26}\\) W, \\(t=1\\ \\text{h}=3\\,600\\) s. Sökt: energin \\(E\\).</p></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=3{,}85\\cdot10^{26}\\ \\text{W}\\cdot3\\,600\\ \\text{s}\\]</div><div class=\"facit-matte\">\\[E\\approx1{,}4\\cdot10^{30}\\ \\text{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Solen strålar ut ungefär \\(1{,}4\\cdot10^{30}\\) J på en timme.</p></div>",
+    "familj": "Fusion och energi",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.386e+30,
+    "tolerans": 1.4e+28,
+    "svarEnhet": "J",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många sekunder är en timme?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.831",
+    "kap": 9,
+    "omr": "fusion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "laserförsöket i USA",
+    "t": "<p>Vid ett försök i USA år 2022 träffade laserljus med energin 2,05 MJ en liten kula med fusionsbränsle. Fusionen i kulan frigjorde 3,15 MJ.</p><p>Hur många gånger mer energi frigjordes än laserljuset förde in?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Tillförd energi 2,05 MJ, frigjord energi 3,15 MJ. Sökt: kvoten.</p></li><li><p class=\"facit-rubrik\">Dela frigjord energi med tillförd energi</p><div class=\"facit-matte\">\\[\\dfrac{3{,}15\\ \\text{MJ}}{2{,}05\\ \\text{MJ}}\\approx1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Är det en energikälla?</p><p>Det var första gången fusion gav mer energi än laserljuset förde in. Men lasrarna behövde ungefär 300 MJ från elnätet, så hela anläggningen gav ingen energi över.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det frigjordes ungefär 1,5 gånger så mycket energi.</p></div>",
+    "familj": "Fusion och energi",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.5365853658536586,
+    "tolerans": 0.016,
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Dela den frigjorda energin med den tillförda.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.832",
+    "kap": 9,
+    "omr": "fusion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bindningsenergi per nukleon i en tabell",
+    "t": "<p>Tabellen visar bindningsenergin per nukleon för några lätta kärnor.</p><table class=\"data\"><thead><tr><th>Kärna</th><th>Bindningsenergi per nukleon</th></tr></thead><tbody><tr><td>\\({}^{2}\\mathrm H\\)</td><td>1,11 MeV</td></tr><tr><td>\\({}^{3}\\mathrm H\\)</td><td>2,83 MeV</td></tr><tr><td>\\({}^{3}\\mathrm{He}\\)</td><td>2,57 MeV</td></tr><tr><td>\\({}^{4}\\mathrm{He}\\)</td><td>7,07 MeV</td></tr></tbody></table><p>Två deuteriumkärnor, \\({}^{2}\\mathrm H\\), slås ihop till en helium-4-kärna. Hur mycket energi frigörs?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bindningsenergin för hela kärnan</p><p>Multiplicera bindningsenergin per nukleon med antalet nukleoner.</p><div class=\"facit-matte\">\\[{}^{2}\\mathrm H:\\ 2\\cdot1{,}11=2{,}22\\ \\text{MeV}\\]</div><div class=\"facit-matte\">\\[{}^{4}\\mathrm{He}:\\ 4\\cdot7{,}07=28{,}28\\ \\text{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Frigjord energi är ökningen av bindningsenergin</p><div class=\"facit-matte\">\\[E=28{,}28-2\\cdot2{,}22\\ \\text{MeV}\\]</div><div class=\"facit-matte\">\\[E\\approx23{,}8\\ \\text{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det frigörs ungefär 24 MeV.</p></div>",
+    "familj": "Fusion och energi",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 23.84,
+    "tolerans": 0.24,
+    "svarEnhet": "MeV",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor är bindningsenergin för hela kärnan, före och efter?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.833",
+    "kap": 9,
+    "omr": "fusion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "reaktioner per sekund i ett fusionskraftverk",
+    "t": "<p>Ett fusionskraftverk ska ge värmeeffekten 500 MW. Varje D–T-reaktion frigör 17,6 MeV.</p><p>Hur många reaktioner måste ske varje sekund?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(P=500\\ \\text{MW}=5{,}00\\cdot10^8\\) W, energin per reaktion 17,6 MeV. Sökt: antal reaktioner per sekund.</p></li><li><p class=\"facit-rubrik\">Energin per reaktion i joule</p><div class=\"facit-matte\">\\[17{,}6\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\ \\text{J}\\]</div><div class=\"facit-matte\">\\[\\approx2{,}82\\cdot10^{-12}\\ \\text{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal per sekund = effekten delad med energin per reaktion</p><div class=\"facit-matte\">\\[N=\\dfrac{5{,}00\\cdot10^8\\ \\text{J/s}}{2{,}82\\cdot10^{-12}\\ \\text{J}}\\]</div><div class=\"facit-matte\">\\[N\\approx1{,}8\\cdot10^{20}\\ \\text{per sekund}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det måste ske ungefär \\(1{,}8\\cdot10^{20}\\) reaktioner varje sekund.</p></div>",
+    "familj": "Fusion och energi",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.773351492452616e+20,
+    "tolerans": 1.7733514924526162e+18,
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många joule är 17,6 MeV?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.834",
+    "kap": 9,
+    "omr": "fusion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "deuterium i havsvatten",
+    "t": "<p>En liter havsvatten innehåller ungefär 0,033 g deuterium. Om all deuterium fusioneras frigörs ungefär \\(3{,}5\\cdot10^{11}\\) J per gram. En liter bensin ger 34 MJ när den förbränns.</p><p>Hur många liter bensin motsvarar deuteriumet i en liter havsvatten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=0{,}033\\) g, \\(3{,}5\\cdot10^{11}\\) J per gram, bensin \\(34\\ \\text{MJ}=3{,}4\\cdot10^7\\) J per liter. Sökt: antal liter bensin.</p></li><li><p class=\"facit-rubrik\">Energin ur deuteriumet</p><div class=\"facit-matte\">\\[E=0{,}033\\cdot3{,}5\\cdot10^{11}\\ \\text{J}\\approx1{,}16\\cdot10^{10}\\ \\text{J}\\]</div></li><li><p class=\"facit-rubrik\">Dela med bensinens energi per liter</p><div class=\"facit-matte\">\\[\\dfrac{1{,}16\\cdot10^{10}\\ \\text{J}}{3{,}4\\cdot10^{7}\\ \\text{J}}\\approx340\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En liter havsvatten motsvarar ungefär 340 liter bensin.</p></div>",
+    "familj": "Fusion och energi",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 339.70588235294116,
+    "tolerans": 3.4,
+    "svarEnhet": "liter",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först ut hur mycket energi deuteriumet ger.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

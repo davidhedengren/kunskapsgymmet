@@ -269049,5 +269049,456 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Hur stor är accelerationen i de två delarna?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.895",
+    "kap": 9,
+    "omr": "sonderfall",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "moderkärnan till kväve-14",
+    "t": "<p>Kväve-14 (atomnummer 7) bildas när en annan kärna beta-minus-sönderfaller.</p><p>Vilken var moderkärnan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad som ändras vid beta-minus</p><p>En neutron blir en proton. Atomnumret ökar med 1 och masstalet är oförändrat.</p></li><li><p class=\"facit-rubrik\">Räkna baklänges</p><p>Moderkärnan har atomnumret \\(7-1=6\\), alltså kol, och masstalet 14.</p><div class=\"facit-matte\">\\[{}^{14}_{6}\\mathrm{C}\\rightarrow{}^{14}_{7}\\mathrm{N}+e^-+\\bar\\nu\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Moderkärnan var kol-14.</p></div>",
+    "familj": "Beta-minus-sönderfall",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "kol-14",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "kol-14",
+        "ratt": true,
+        "kommentar": "Atomnumret ökar med 1 vid beta-minus, så moderkärnan har atomnumret 6. Masstalet är detsamma."
+      },
+      {
+        "txt": "bor-14",
+        "ratt": false,
+        "kommentar": "Bor har atomnumret 5. Då skulle dotterkärnan få atomnumret 6."
+      },
+      {
+        "txt": "syre-14",
+        "ratt": false,
+        "kommentar": "Syre-14 blir kväve-14 vid beta-plus, inte beta-minus."
+      },
+      {
+        "txt": "kväve-15",
+        "ratt": false,
+        "kommentar": "Det är samma grundämne, och masstalet ändras inte vid betasönderfall."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Ökar eller minskar atomnumret vid beta-minus?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.896",
+    "kap": 9,
+    "omr": "sonderfall",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "gammafotonen från barium-137",
+    "t": "<p>Figuren visar hur cesium-137 sönderfaller. Först bildas en exciterad bariumkärna, som sedan sänder ut en gammafoton.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 270\" role=\"img\" aria-label=\"Sönderfallsschema. Cesium-137 beta-minus-sönderfaller till en exciterad bariumkärna på nivån 0,662 MeV. Bariumkärnan sänder sedan ut en gammafoton och hamnar på nivån 0.\" style=\"width:100%;max-width:450px\"><rect x=\"1\" y=\"1\" width=\"448\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"46.0\" x2=\"150.0\" y2=\"46.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"90.0\" y=\"34.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">cesium-137</text><line x1=\"180.0\" y1=\"92.0\" x2=\"360.0\" y2=\"92.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"366.0\" y=\"97.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#4a5b6a\">0,662 MeV</text><line x1=\"180.0\" y1=\"230.0\" x2=\"360.0\" y2=\"230.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"366.0\" y=\"235.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#4a5b6a\">0</text><text x=\"270.0\" y=\"256.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">barium-137</text><line x1=\"130.0\" y1=\"49.0\" x2=\"186.5\" y2=\"82.4\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M196.0 88.0 L183.7 87.1 L189.3 77.7 Z\" fill=\"#c8372d\"/><text x=\"146.0\" y=\"75.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">β⁻</text><line x1=\"250.0\" y1=\"95.0\" x2=\"250.0\" y2=\"216.0\" stroke=\"#2f6fca\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M250.0 227.0 L244.5 216.0 L255.5 216.0 Z\" fill=\"#2f6fca\"/><text x=\"258.0\" y=\"166.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">γ</text></svg></span><p>Hur stor energi har gammafotonen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonen tar med sig skillnaden mellan nivåerna</p><p>Bariumkärnan går från nivån 0,662 MeV till nivån 0.</p></li><li><p class=\"facit-rubrik\">Energin: \\(E_\\gamma=E_{\\text{före}}-E_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[E_\\gamma=0{,}662\\ \\text{MeV}-0=0{,}662\\ \\text{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gammafotonen har energin 0,662 MeV.</p></div>",
+    "familj": "Beta-plus-sönderfall, elektroninfångning och gamma",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.662,
+    "tolerans": 0.002,
+    "svarEnhet": "MeV",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Mellan vilka nivåer hoppar bariumkärnan?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.897",
+    "kap": 9,
+    "omr": "sonderfall",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "rätt reaktionsformel för strontium-90",
+    "t": "<p>Strontium-90 beta-minus-sönderfaller till yttrium-90.</p><p>Vilken reaktionsformel är rätt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Masstal och laddning bevaras</p><p>Summan av masstalen och summan av laddningarna ska vara lika före och efter.</p></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[{}^{90}_{38}\\mathrm{Sr}\\rightarrow{}^{90}_{39}\\mathrm{Y}+e^-+\\bar\\nu\\]</div><p>Masstal: \\(90=90+0\\). Laddning: \\(38=39+(-1)\\). Vid beta-minus följer också en antineutrino med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rätt formel är Sr-90 → Y-90 + e⁻ + antineutrino.</p></div>",
+    "familj": "Beta-minus-sönderfall",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\({}^{90}_{38}\\mathrm{Sr}\\rightarrow{}^{90}_{39}\\mathrm{Y}+e^-+\\bar\\nu\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\({}^{90}_{38}\\mathrm{Sr}\\rightarrow{}^{90}_{39}\\mathrm{Y}+e^-+\\bar\\nu\\)",
+        "ratt": true,
+        "kommentar": "Masstalet är 90 på båda sidor och laddningen 38 = 39 − 1."
+      },
+      {
+        "txt": "\\({}^{90}_{38}\\mathrm{Sr}\\rightarrow{}^{89}_{39}\\mathrm{Y}+e^-+\\bar\\nu\\)",
+        "ratt": false,
+        "kommentar": "Masstalet ändras inte vid beta-minus."
+      },
+      {
+        "txt": "\\({}^{90}_{38}\\mathrm{Sr}\\rightarrow{}^{90}_{39}\\mathrm{Y}+e^++\\nu\\)",
+        "ratt": false,
+        "kommentar": "Laddningen stämmer inte: till höger blir den 39 + 1 = 40."
+      },
+      {
+        "txt": "\\({}^{90}_{38}\\mathrm{Sr}\\rightarrow{}^{90}_{39}\\mathrm{Y}+e^-\\)",
+        "ratt": false,
+        "kommentar": "Antineutrinon saknas."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna masstal och laddning på båda sidor.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.898",
+    "kap": 9,
+    "omr": "sonderfall",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "positronen vid en PET-undersökning",
+    "t": "<p>Vid en PET-undersökning får patienten ett ämne med fluor-18, som beta-plus-sönderfaller i kroppen. Positronen hinner bara några millimeter innan något händer med den.</p><p>Vad händer med positronen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positronen är elektronens antipartikel</p><p>När en positron möter en elektron förintas båda.</p></li><li><p class=\"facit-rubrik\">Energin blir strålning</p><p>Massan omvandlas till två gammafotoner som går åt motsatta håll. Kameran registrerar dem, och datorn räknar ut var i kroppen sönderfallet skedde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Positronen förintas tillsammans med en elektron, och två gammafotoner bildas.</p></div>",
+    "familj": "Beta-plus-sönderfall, elektroninfångning och gamma",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den möter en elektron, och båda förintas så att två gammafotoner bildas",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Den möter en elektron, och båda förintas så att två gammafotoner bildas",
+        "ratt": true,
+        "kommentar": "Det är gammafotonerna som kameran runt patienten registrerar."
+      },
+      {
+        "txt": "Den fångas in av en annan kärna i kroppen",
+        "ratt": false,
+        "kommentar": "Positronen är positiv och stöts bort av kärnorna."
+      },
+      {
+        "txt": "Den lämnar kroppen och träffar kameran",
+        "ratt": false,
+        "kommentar": "Positronen stoppas efter några millimeter i kroppen."
+      },
+      {
+        "txt": "Den blir en neutron",
+        "ratt": false,
+        "kommentar": "En positron kan inte bli en neutron. Det är protonen i kärnan som blev en neutron."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer när en partikel möter sin antipartikel?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.899",
+    "kap": 9,
+    "omr": "sonderfall",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kol-10 har för få neutroner",
+    "t": "<p>Kol har de stabila isotoperna kol-12 och kol-13. Kol-10 är radioaktiv.</p><p>Hur sönderfaller kol-10 troligast?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med de stabila isotoperna</p><p>Kol har 6 protoner. Kol-12 har 6 neutroner och kol-13 har 7. Kol-10 har bara \\(10-6=4\\) neutroner.</p></li><li><p class=\"facit-rubrik\">För få neutroner ger beta-plus</p><p>Kärnan blir stabilare om en proton blir en neutron, och det sker vid beta-plus-sönderfall (eller elektroninfångning).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kol-10 sönderfaller troligast med beta-plus.</p></div>",
+    "familj": "Beta-plus-sönderfall, elektroninfångning och gamma",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Med beta-plus",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Med beta-plus",
+        "ratt": true,
+        "kommentar": "Kol-10 har för få neutroner. Vid beta-plus blir en proton en neutron."
+      },
+      {
+        "txt": "Med beta-minus",
+        "ratt": false,
+        "kommentar": "Beta-minus gör en neutron till en proton. Då blir det ännu färre neutroner."
+      },
+      {
+        "txt": "Med gammastrålning",
+        "ratt": false,
+        "kommentar": "Gammastrålning ändrar inte antalet protoner och neutroner."
+      },
+      {
+        "txt": "Med alfasönderfall",
+        "ratt": false,
+        "kommentar": "Alfasönderfall är vanligt hos tunga kärnor, inte hos lätta kärnor som kol."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många neutroner har kol-10 jämfört med kol-12?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.900",
+    "kap": 9,
+    "omr": "sonderfall",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "laddningen vid beta-plus",
+    "t": "<p>Vid beta-plus-sönderfall blir en proton i kärnan en neutron, och en positron skickas ut.</p><p>Varför måste partikeln som skickas ut vara positivt laddad?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningen bevaras</p><p>Den totala laddningen är lika stor före och efter en kärnreaktion.</p></li><li><p class=\"facit-rubrik\">Räkna laddningen</p><div class=\"facit-matte\">\\[p\\rightarrow n+e^++\\nu\\]</div><p>Före: +1. Efter: \\(0+1+0=+1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Laddningen bevaras. Protonens laddning +1 följer med positronen ut.</p></div>",
+    "familj": "Beta-plus-sönderfall, elektroninfångning och gamma",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Laddningen är densamma före och efter sönderfallet",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Laddningen är densamma före och efter sönderfallet",
+        "ratt": true,
+        "kommentar": "Protonen har laddningen +1 och neutronen 0, så +1 måste följa med ut."
+      },
+      {
+        "txt": "Positiva partiklar stöts ut av kärnans protoner",
+        "ratt": false,
+        "kommentar": "Det förklarar inte varför partikeln måste vara positiv."
+      },
+      {
+        "txt": "Alla partiklar som lämnar kärnan är positiva",
+        "ratt": false,
+        "kommentar": "Vid beta-minus skickas en negativ elektron ut."
+      },
+      {
+        "txt": "Neutronen lämnar sin laddning till positronen",
+        "ratt": false,
+        "kommentar": "Neutronen har ingen laddning."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken laddning har protonen och neutronen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.901",
+    "kap": 9,
+    "omr": "sonderfall",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "varför elektronerna får olika energi",
+    "t": "<p>Fosfor-32 beta-minus-sönderfaller, och varje sönderfall frigör lika mycket energi. Ändå får elektronerna olika rörelseenergi, som grafen visar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 270\" role=\"img\" aria-label=\"Antalet elektroner mot deras rörelseenergi när fosfor-32 beta-minus-sönderfaller. Kurvan börjar vid 0, har sitt största värde vid ungefär 0,6 MeV och når noll vid 1,7 MeV.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"120.0\" y1=\"40.0\" x2=\"120.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"120.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">0,5</text><line x1=\"210.0\" y1=\"40.0\" x2=\"210.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1,0</text><line x1=\"300.0\" y1=\"40.0\" x2=\"300.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"300.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1,5</text><line x1=\"390.0\" y1=\"40.0\" x2=\"390.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"390.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2,0</text><line x1=\"30.0\" y1=\"220.0\" x2=\"398.0\" y2=\"220.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"212.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"30.0\" y1=\"224.0\" x2=\"30.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"42.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"30.0,220.0 31.0,207.0 32.0,201.4 33.0,197.1 34.0,193.4 35.0,190.0 36.0,187.0 37.0,184.1 38.0,181.4 39.0,178.8 40.0,176.3 41.0,174.0 42.0,171.6 43.0,169.4 44.0,167.2 45.0,165.1 46.0,163.0 47.0,161.0 48.0,159.0 49.0,157.0 50.0,155.1 51.0,153.2 52.0,151.3 53.0,149.5 54.0,147.7 55.0,145.9 56.0,144.1 57.0,142.4 58.0,140.7 59.0,139.0 60.0,137.3 61.0,135.7 62.0,134.1 63.0,132.5 64.0,130.9 65.0,129.3 66.0,127.8 67.0,126.3 68.0,124.8 69.0,123.3 70.0,121.8 71.0,120.4 72.0,118.9 73.0,117.5 74.0,116.1 75.0,114.7 76.0,113.4 77.0,112.0 78.0,110.7 79.0,109.4 80.0,108.1 81.0,106.9 82.0,105.6 83.0,104.4 84.0,103.2 85.0,102.0 86.0,100.8 87.0,99.6 88.0,98.5 89.0,97.3 90.0,96.2 91.0,95.1 92.0,94.1 93.0,93.0 94.0,92.0 95.0,91.0 96.0,90.0 97.0,89.0 98.0,88.0 99.0,87.1 100.0,86.1 101.0,85.2 102.0,84.3 103.0,83.5 104.0,82.6 105.0,81.8 106.0,80.9 107.0,80.1 108.0,79.4 109.0,78.6 110.0,77.8 111.0,77.1 112.0,76.4 113.0,75.7 114.0,75.0 115.0,74.4 116.0,73.8 117.0,73.1 118.0,72.6 119.0,72.0 120.0,71.4 121.0,70.9 122.0,70.4 123.0,69.9 124.0,69.4 125.0,68.9 126.0,68.5 127.0,68.0 128.0,67.6 129.0,67.2 130.0,66.9 131.0,66.5 132.0,66.2 133.0,65.9 134.0,65.6 135.0,65.3 136.0,65.1 137.0,64.8 138.0,64.6 139.0,64.4 140.0,64.2 141.0,64.1 142.0,63.9 143.0,63.8 144.0,63.7 145.0,63.6 146.0,63.6 147.0,63.5 148.0,63.5 149.0,63.5 150.0,63.5 151.0,63.5 152.0,63.6 153.0,63.6 154.0,63.7 155.0,63.8 156.0,63.9 157.0,64.1 158.0,64.2 159.0,64.4 160.0,64.6 161.0,64.8 162.0,65.0 163.0,65.3 164.0,65.6 165.0,65.8 166.0,66.1 167.0,66.5 168.0,66.8 169.0,67.2 170.0,67.5 171.0,67.9 172.0,68.3 173.0,68.7 174.0,69.2 175.0,69.6 176.0,70.1 177.0,70.6 178.0,71.1 179.0,71.6 180.0,72.2 181.0,72.7 182.0,73.3 183.0,73.9 184.0,74.5 185.0,75.1 186.0,75.8 187.0,76.4 188.0,77.1 189.0,77.8 190.0,78.5 191.0,79.2 192.0,79.9 193.0,80.6 194.0,81.4 195.0,82.2 196.0,83.0 197.0,83.8 198.0,84.6 199.0,85.4 200.0,86.2 201.0,87.1 202.0,88.0 203.0,88.8 204.0,89.7 205.0,90.6 206.0,91.6 207.0,92.5 208.0,93.4 209.0,94.4 210.0,95.4 211.0,96.3 212.0,97.3 213.0,98.3 214.0,99.4 215.0,100.4 216.0,101.4 217.0,102.5 218.0,103.5 219.0,104.6 220.0,105.7 221.0,106.8 222.0,107.9 223.0,109.0 224.0,110.1 225.0,111.2 226.0,112.3 227.0,113.5 228.0,114.6 229.0,115.8 230.0,116.9 231.0,118.1 232.0,119.3 233.0,120.5 234.0,121.7 235.0,122.9 236.0,124.1 237.0,125.3 238.0,126.5 239.0,127.7 240.0,128.9 241.0,130.2 242.0,131.4 243.0,132.6 244.0,133.9 245.0,135.1 246.0,136.4 247.0,137.6 248.0,138.9 249.0,140.1 250.0,141.4 251.0,142.7 252.0,143.9 253.0,145.2 254.0,146.5 255.0,147.7 256.0,149.0 257.0,150.3 258.0,151.5 259.0,152.8 260.0,154.1 261.0,155.3 262.0,156.6 263.0,157.9 264.0,159.1 265.0,160.4 266.0,161.7 267.0,162.9 268.0,164.2 269.0,165.4 270.0,166.6 271.0,167.9 272.0,169.1 273.0,170.3 274.0,171.6 275.0,172.8 276.0,174.0 277.0,175.2 278.0,176.4 279.0,177.6 280.0,178.8 281.0,179.9 282.0,181.1 283.0,182.2 284.0,183.4 285.0,184.5 286.0,185.7 287.0,186.8 288.0,187.9 289.0,189.0 290.0,190.1 291.0,191.1 292.0,192.2 293.0,193.2 294.0,194.3 295.0,195.3 296.0,196.3 297.0,197.3 298.0,198.2 299.0,199.2 300.0,200.2 301.0,201.1 302.0,202.0 303.0,202.9 304.0,203.8 305.0,204.6 306.0,205.5 307.0,206.3 308.0,207.1 309.0,207.9 310.0,208.6 311.0,209.4 312.0,210.1 313.0,210.8 314.0,211.5 315.0,212.1 316.0,212.8 317.0,213.4 318.0,214.0 319.0,214.5 320.0,215.1 321.0,215.6 322.0,216.1 323.0,216.5 324.0,217.0 325.0,217.4 326.0,217.8 327.0,218.1 328.0,218.4 329.0,218.7 330.0,219.0 331.0,219.2 332.0,219.4 333.0,219.6 334.0,219.8 335.0,219.9 336.0,219.9 337.0,220.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"337.8\" cy=\"220.0\" r=\"4.5\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"2\"/><line x1=\"48.0\" y1=\"220.0\" x2=\"48.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"66.0\" y1=\"220.0\" x2=\"66.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"84.0\" y1=\"220.0\" x2=\"84.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"102.0\" y1=\"220.0\" x2=\"102.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"138.0\" y1=\"220.0\" x2=\"138.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"156.0\" y1=\"220.0\" x2=\"156.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"174.0\" y1=\"220.0\" x2=\"174.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"192.0\" y1=\"220.0\" x2=\"192.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"228.0\" y1=\"220.0\" x2=\"228.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"246.0\" y1=\"220.0\" x2=\"246.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"264.0\" y1=\"220.0\" x2=\"264.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"282.0\" y1=\"220.0\" x2=\"282.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"318.0\" y1=\"220.0\" x2=\"318.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"336.0\" y1=\"220.0\" x2=\"336.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"354.0\" y1=\"220.0\" x2=\"354.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"372.0\" y1=\"220.0\" x2=\"372.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"390.0\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">rörelseenergi (MeV)</text><text x=\"38.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">antal elektroner</text></svg></span><p>Vad är förklaringen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största energin</p><p>Ingen elektron får mer än ungefär 1,7 MeV. Det är den energi som frigörs vid sönderfallet.</p></li><li><p class=\"facit-rubrik\">Energin delas</p><p>Vid beta-minus skickas både en elektron och en antineutrino ut. De delar på energin på olika sätt i varje sönderfall, så elektronernas energi varierar från 0 upp till 1,7 MeV. Det var så man förstod att neutrinon måste finnas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin delas mellan elektronen och en antineutrino.</p></div>",
+    "familj": "Beta-minus-sönderfall",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Energin delas mellan elektronen och en antineutrino",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Energin delas mellan elektronen och en antineutrino",
+        "ratt": true,
+        "kommentar": "Delningen blir olika i varje sönderfall. Antineutrinon syns inte i mätningen."
+      },
+      {
+        "txt": "Fosforkärnorna har olika massa",
+        "ratt": false,
+        "kommentar": "Alla fosfor-32-kärnor är likadana."
+      },
+      {
+        "txt": "Elektronerna bromsas olika mycket inne i kärnan",
+        "ratt": false,
+        "kommentar": "Det förklarar inte varför ingen elektron får mer än 1,7 MeV."
+      },
+      {
+        "txt": "En del av energin blir alltid gammastrålning",
+        "ratt": false,
+        "kommentar": "Fosfor-32 sänder inte ut gammastrålning, och gammafotoner har bestämda energier."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka partiklar skickas ut vid beta-minus?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.902",
+    "kap": 9,
+    "omr": "sonderfall",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "antineutrinons energi ur spektrumet",
+    "t": "<p>Grafen visar rörelseenergin hos elektronerna när fosfor-32 beta-minus-sönderfaller.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 270\" role=\"img\" aria-label=\"Antalet elektroner mot deras rörelseenergi när fosfor-32 beta-minus-sönderfaller. Kurvan börjar vid 0, har sitt största värde vid ungefär 0,6 MeV och når noll vid 1,7 MeV.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"120.0\" y1=\"40.0\" x2=\"120.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"120.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">0,5</text><line x1=\"210.0\" y1=\"40.0\" x2=\"210.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1,0</text><line x1=\"300.0\" y1=\"40.0\" x2=\"300.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"300.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1,5</text><line x1=\"390.0\" y1=\"40.0\" x2=\"390.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"390.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2,0</text><line x1=\"30.0\" y1=\"220.0\" x2=\"398.0\" y2=\"220.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"212.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"30.0\" y1=\"224.0\" x2=\"30.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"42.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"30.0,220.0 31.0,207.0 32.0,201.4 33.0,197.1 34.0,193.4 35.0,190.0 36.0,187.0 37.0,184.1 38.0,181.4 39.0,178.8 40.0,176.3 41.0,174.0 42.0,171.6 43.0,169.4 44.0,167.2 45.0,165.1 46.0,163.0 47.0,161.0 48.0,159.0 49.0,157.0 50.0,155.1 51.0,153.2 52.0,151.3 53.0,149.5 54.0,147.7 55.0,145.9 56.0,144.1 57.0,142.4 58.0,140.7 59.0,139.0 60.0,137.3 61.0,135.7 62.0,134.1 63.0,132.5 64.0,130.9 65.0,129.3 66.0,127.8 67.0,126.3 68.0,124.8 69.0,123.3 70.0,121.8 71.0,120.4 72.0,118.9 73.0,117.5 74.0,116.1 75.0,114.7 76.0,113.4 77.0,112.0 78.0,110.7 79.0,109.4 80.0,108.1 81.0,106.9 82.0,105.6 83.0,104.4 84.0,103.2 85.0,102.0 86.0,100.8 87.0,99.6 88.0,98.5 89.0,97.3 90.0,96.2 91.0,95.1 92.0,94.1 93.0,93.0 94.0,92.0 95.0,91.0 96.0,90.0 97.0,89.0 98.0,88.0 99.0,87.1 100.0,86.1 101.0,85.2 102.0,84.3 103.0,83.5 104.0,82.6 105.0,81.8 106.0,80.9 107.0,80.1 108.0,79.4 109.0,78.6 110.0,77.8 111.0,77.1 112.0,76.4 113.0,75.7 114.0,75.0 115.0,74.4 116.0,73.8 117.0,73.1 118.0,72.6 119.0,72.0 120.0,71.4 121.0,70.9 122.0,70.4 123.0,69.9 124.0,69.4 125.0,68.9 126.0,68.5 127.0,68.0 128.0,67.6 129.0,67.2 130.0,66.9 131.0,66.5 132.0,66.2 133.0,65.9 134.0,65.6 135.0,65.3 136.0,65.1 137.0,64.8 138.0,64.6 139.0,64.4 140.0,64.2 141.0,64.1 142.0,63.9 143.0,63.8 144.0,63.7 145.0,63.6 146.0,63.6 147.0,63.5 148.0,63.5 149.0,63.5 150.0,63.5 151.0,63.5 152.0,63.6 153.0,63.6 154.0,63.7 155.0,63.8 156.0,63.9 157.0,64.1 158.0,64.2 159.0,64.4 160.0,64.6 161.0,64.8 162.0,65.0 163.0,65.3 164.0,65.6 165.0,65.8 166.0,66.1 167.0,66.5 168.0,66.8 169.0,67.2 170.0,67.5 171.0,67.9 172.0,68.3 173.0,68.7 174.0,69.2 175.0,69.6 176.0,70.1 177.0,70.6 178.0,71.1 179.0,71.6 180.0,72.2 181.0,72.7 182.0,73.3 183.0,73.9 184.0,74.5 185.0,75.1 186.0,75.8 187.0,76.4 188.0,77.1 189.0,77.8 190.0,78.5 191.0,79.2 192.0,79.9 193.0,80.6 194.0,81.4 195.0,82.2 196.0,83.0 197.0,83.8 198.0,84.6 199.0,85.4 200.0,86.2 201.0,87.1 202.0,88.0 203.0,88.8 204.0,89.7 205.0,90.6 206.0,91.6 207.0,92.5 208.0,93.4 209.0,94.4 210.0,95.4 211.0,96.3 212.0,97.3 213.0,98.3 214.0,99.4 215.0,100.4 216.0,101.4 217.0,102.5 218.0,103.5 219.0,104.6 220.0,105.7 221.0,106.8 222.0,107.9 223.0,109.0 224.0,110.1 225.0,111.2 226.0,112.3 227.0,113.5 228.0,114.6 229.0,115.8 230.0,116.9 231.0,118.1 232.0,119.3 233.0,120.5 234.0,121.7 235.0,122.9 236.0,124.1 237.0,125.3 238.0,126.5 239.0,127.7 240.0,128.9 241.0,130.2 242.0,131.4 243.0,132.6 244.0,133.9 245.0,135.1 246.0,136.4 247.0,137.6 248.0,138.9 249.0,140.1 250.0,141.4 251.0,142.7 252.0,143.9 253.0,145.2 254.0,146.5 255.0,147.7 256.0,149.0 257.0,150.3 258.0,151.5 259.0,152.8 260.0,154.1 261.0,155.3 262.0,156.6 263.0,157.9 264.0,159.1 265.0,160.4 266.0,161.7 267.0,162.9 268.0,164.2 269.0,165.4 270.0,166.6 271.0,167.9 272.0,169.1 273.0,170.3 274.0,171.6 275.0,172.8 276.0,174.0 277.0,175.2 278.0,176.4 279.0,177.6 280.0,178.8 281.0,179.9 282.0,181.1 283.0,182.2 284.0,183.4 285.0,184.5 286.0,185.7 287.0,186.8 288.0,187.9 289.0,189.0 290.0,190.1 291.0,191.1 292.0,192.2 293.0,193.2 294.0,194.3 295.0,195.3 296.0,196.3 297.0,197.3 298.0,198.2 299.0,199.2 300.0,200.2 301.0,201.1 302.0,202.0 303.0,202.9 304.0,203.8 305.0,204.6 306.0,205.5 307.0,206.3 308.0,207.1 309.0,207.9 310.0,208.6 311.0,209.4 312.0,210.1 313.0,210.8 314.0,211.5 315.0,212.1 316.0,212.8 317.0,213.4 318.0,214.0 319.0,214.5 320.0,215.1 321.0,215.6 322.0,216.1 323.0,216.5 324.0,217.0 325.0,217.4 326.0,217.8 327.0,218.1 328.0,218.4 329.0,218.7 330.0,219.0 331.0,219.2 332.0,219.4 333.0,219.6 334.0,219.8 335.0,219.9 336.0,219.9 337.0,220.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"337.8\" cy=\"220.0\" r=\"4.5\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"2\"/><line x1=\"48.0\" y1=\"220.0\" x2=\"48.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"66.0\" y1=\"220.0\" x2=\"66.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"84.0\" y1=\"220.0\" x2=\"84.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"102.0\" y1=\"220.0\" x2=\"102.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"138.0\" y1=\"220.0\" x2=\"138.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"156.0\" y1=\"220.0\" x2=\"156.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"174.0\" y1=\"220.0\" x2=\"174.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"192.0\" y1=\"220.0\" x2=\"192.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"228.0\" y1=\"220.0\" x2=\"228.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"246.0\" y1=\"220.0\" x2=\"246.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"264.0\" y1=\"220.0\" x2=\"264.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"282.0\" y1=\"220.0\" x2=\"282.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"318.0\" y1=\"220.0\" x2=\"318.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"336.0\" y1=\"220.0\" x2=\"336.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"354.0\" y1=\"220.0\" x2=\"354.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"372.0\" y1=\"220.0\" x2=\"372.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"390.0\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">rörelseenergi (MeV)</text><text x=\"38.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">antal elektroner</text></svg></span><p>I ett av sönderfallen får elektronen rörelseenergin 0,50 MeV. Hur mycket energi får antineutrinon? Bortse från dotterkärnans rörelseenergi.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den frigjorda energin ur grafen</p><p>Den största energi som en elektron kan få är energin som frigörs vid sönderfallet. Kurvan når noll vid ungefär 1,7 MeV.</p></li><li><p class=\"facit-rubrik\">Energin delas: \\(E=E_e+E_{\\bar\\nu}\\)</p><div class=\"facit-matte\">\\[E_{\\bar\\nu}=1{,}7\\ \\text{MeV}-0{,}50\\ \\text{MeV}=1{,}2\\ \\text{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antineutrinon får ungefär 1,2 MeV.</p></div>",
+    "familj": "Beta-minus-sönderfall",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.2,
+    "tolerans": 0.02,
+    "svarEnhet": "MeV",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor energi får elektronen som mest?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.903",
+    "kap": 9,
+    "omr": "sonderfall",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "två gammafotoner från magnesium-24",
+    "t": "<p>Natrium-24 beta-minus-sönderfaller till en exciterad magnesiumkärna. Magnesiumkärnan går till grundtillståndet i två steg och sänder ut två gammafotoner, γ₁ och γ₂.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 270\" role=\"img\" aria-label=\"Sönderfallsschema. Natrium-24 beta-minus-sönderfaller till en magnesiumkärna på nivån 4,12 MeV. Kärnan sänder ut gammafotonen γ₁ och hamnar på nivån 1,37 MeV, och sedan gammafotonen γ₂ och hamnar på nivån 0.\" style=\"width:100%;max-width:450px\"><rect x=\"1\" y=\"1\" width=\"448\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"46.0\" x2=\"150.0\" y2=\"46.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"90.0\" y=\"34.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">natrium-24</text><line x1=\"180.0\" y1=\"92.0\" x2=\"360.0\" y2=\"92.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"366.0\" y=\"97.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#4a5b6a\">4,12 MeV</text><line x1=\"180.0\" y1=\"184.1\" x2=\"360.0\" y2=\"184.1\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"366.0\" y=\"189.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#4a5b6a\">1,37 MeV</text><line x1=\"180.0\" y1=\"230.0\" x2=\"360.0\" y2=\"230.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"366.0\" y=\"235.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#4a5b6a\">0</text><text x=\"270.0\" y=\"256.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">magnesium-24</text><line x1=\"130.0\" y1=\"49.0\" x2=\"186.5\" y2=\"82.4\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M196.0 88.0 L183.7 87.1 L189.3 77.7 Z\" fill=\"#c8372d\"/><text x=\"146.0\" y=\"75.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">β⁻</text><line x1=\"250.0\" y1=\"95.0\" x2=\"250.0\" y2=\"170.1\" stroke=\"#2f6fca\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M250.0 181.1 L244.5 170.1 L255.5 170.1 Z\" fill=\"#2f6fca\"/><text x=\"258.0\" y=\"143.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">γ₁</text><line x1=\"310.0\" y1=\"187.1\" x2=\"310.0\" y2=\"216.0\" stroke=\"#2f6fca\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M310.0 227.0 L304.5 216.0 L315.5 216.0 Z\" fill=\"#2f6fca\"/><text x=\"318.0\" y=\"212.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">γ₂</text></svg></span><p>Hur stor energi har var och en av fotonerna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje foton tar med sig skillnaden mellan två nivåer</p><p>γ₁ sänds ut när kärnan går från 4,12 MeV till 1,37 MeV, och γ₂ när den går från 1,37 MeV till 0.</p></li><li><p class=\"facit-rubrik\">Energin: \\(E_\\gamma=E_{\\text{före}}-E_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[E_1=4{,}12\\ \\text{MeV}-1{,}37\\ \\text{MeV}=2{,}75\\ \\text{MeV}\\]</div><div class=\"facit-matte\">\\[E_2=1{,}37\\ \\text{MeV}-0=1{,}37\\ \\text{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Tillsammans har fotonerna energin \\(2{,}75+1{,}37=4{,}12\\) MeV, lika mycket som nivån 4,12 MeV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> γ₁ har energin 2,75 MeV och γ₂ har 1,37 MeV.</p></div>",
+    "familj": "Beta-plus-sönderfall, elektroninfångning och gamma",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      2.75,
+      1.37
+    ],
+    "tolerans": [
+      0.01,
+      0.01
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "γ₁",
+      "γ₂"
+    ],
+    "svarEnhet": [
+      "MeV",
+      "MeV"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Läs av nivåerna före och efter varje foton.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.904",
+    "kap": 9,
+    "omr": "sonderfall",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "röntgenstrålning efter elektroninfångning",
+    "t": "<p>Järn-55 sönderfaller genom elektroninfångning. Kärnan fångar in en elektron från atomens innersta skal. Efteråt mäter man röntgenstrålning från atomen.</p><p>Varför uppstår röntgenstrålningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tomt hål i innersta skalet</p><p>När kärnan har fångat in en elektron saknas det en elektron i det innersta skalet.</p></li><li><p class=\"facit-rubrik\">Elektronerna faller ner</p><p>En elektron från ett yttre skal faller ner och fyller hålet. Den går till en lägre energinivå, och energiskillnaden sänds ut som en röntgenfoton.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron från ett yttre skal fyller den tomma platsen och sänder ut en röntgenfoton.</p></div>",
+    "familj": "Beta-plus-sönderfall, elektroninfångning och gamma",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "En elektron från ett yttre skal fyller platsen som blev tom och sänder ut en foton",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "En elektron från ett yttre skal fyller platsen som blev tom och sänder ut en foton",
+        "ratt": true,
+        "kommentar": "Elektronen faller till en lägre energinivå, och skillnaden blir en röntgenfoton."
+      },
+      {
+        "txt": "Kärnan sänder ut röntgenstrålning när protonen blir en neutron",
+        "ratt": false,
+        "kommentar": "Strålning från kärnan efter ett sönderfall är gammastrålning. Röntgenstrålningen kommer från elektronskalen."
+      },
+      {
+        "txt": "Neutrinon bromsas i atomen och sänder ut strålning",
+        "ratt": false,
+        "kommentar": "Neutrinon passerar nästan aldrig något."
+      },
+      {
+        "txt": "Elektronen som fångas in sänder ut strålning på väg in i kärnan",
+        "ratt": false,
+        "kommentar": "Den infångade elektronen försvinner in i kärnan och sänder inte ut någon röntgenfoton."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad saknas i atomen efter infångningen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

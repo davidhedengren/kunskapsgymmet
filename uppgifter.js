@@ -266550,5 +266550,452 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Hur stor är bindningsenergin för hela kärnan, före och efter?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.855",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "gluonerna i en proton",
+    "t": "<p>Figuren visar en proton. Kvarkarna hålls ihop av kraftförmedlande partiklar, som här är ritade som fjädrar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 244\" role=\"img\" aria-label=\"En proton ritad som en cirkel med två uppkvarkar och en nedkvark. Kvarkarna är förbundna med tre fjädrar, och en av fjädrarna är markerad med ett frågetecken.\" style=\"width:100%;max-width:300px\"><rect x=\"1\" y=\"1\" width=\"298\" height=\"242\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"150\" cy=\"118\" r=\"92\" fill=\"#f4f7fa\" stroke=\"#4a5b6a\" stroke-width=\"1.6\"/><polyline points=\"139.1,85.1 131.3,86.7 139.1,97.2 126.0,95.9 133.8,106.4 120.8,105.0 128.6,115.6 115.6,114.2 123.4,124.7 110.3,123.3 112.9,130.9\" fill=\"none\" stroke=\"#d9a441\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"124.0,150.0 129.2,156.0 134.4,144.0 139.6,156.0 144.8,144.0 150.0,156.0 155.2,144.0 160.4,156.0 165.6,144.0 170.8,156.0 176.0,150.0\" fill=\"none\" stroke=\"#d9a441\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"187.1,130.9 189.7,123.3 176.6,124.7 184.4,114.2 171.4,115.6 179.2,105.0 166.2,106.4 174.0,95.9 160.9,97.2 168.7,86.7 160.9,85.1\" fill=\"none\" stroke=\"#d9a441\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"150\" cy=\"66\" r=\"20\" fill=\"#c8372d\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"71.3\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">u</text><circle cx=\"102\" cy=\"150\" r=\"20\" fill=\"#c8372d\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"102.0\" y=\"155.3\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">u</text><circle cx=\"198\" cy=\"150\" r=\"20\" fill=\"#2f6fca\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"198.0\" y=\"155.3\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">d</text><text x=\"150.0\" y=\"232.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">proton</text><line x1=\"156\" y1=\"156\" x2=\"246\" y2=\"212\" stroke=\"#172b3a\" stroke-width=\"1.3\"/><text x=\"250.0\" y=\"220.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">?</text></svg></span><p>Vad kallas de kraftförmedlande partiklarna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilken kraft håller ihop kvarkarna?</p><p>Två av kvarkarna är uppkvarkar med positiv laddning, som stöter bort varandra. Det som ändå håller ihop dem är den starka kraften.</p></li><li><p class=\"facit-rubrik\">Den starka kraftens partikel</p><p>Den starka kraften förmedlas av gluoner. Namnet kommer från engelskans <em>glue</em>, lim.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvarkarna hålls ihop av gluoner.</p></div>",
+    "familj": "Elementarpartiklar och kvarkar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Gluoner",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Gluoner",
+        "ratt": true,
+        "kommentar": "Gluonerna förmedlar den starka kraften, som håller ihop kvarkarna."
+      },
+      {
+        "txt": "Fotoner",
+        "ratt": false,
+        "kommentar": "Fotoner förmedlar den elektromagnetiska kraften. Den skulle trycka isär de två positiva uppkvarkarna."
+      },
+      {
+        "txt": "W- och Z-bosoner",
+        "ratt": false,
+        "kommentar": "De förmedlar den svaga kraften, som gör att kärnor kan sönderfalla."
+      },
+      {
+        "txt": "Elektroner",
+        "ratt": false,
+        "kommentar": "Elektroner är leptoner och finns utanför kärnan. De förmedlar ingen kraft."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken av de fyra krafterna håller ihop kvarkarna?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.856",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "partiklarna i vanlig materia",
+    "t": "<p>Figuren visar standardmodellens tolv materiepartiklar, ordnade i tre generationer.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 260\" role=\"img\" aria-label=\"Standardmodellens tolv materiepartiklar i en tabell med tre kolumner, generation 1, 2 och 3. Kvarkar: u, c, t och d, s, b. Leptoner: e, myon, tau och de tre neutrinerna.\" style=\"width:100%;max-width:330px\"><rect x=\"1\" y=\"1\" width=\"328\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><text x=\"135.0\" y=\"34.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">1</text><text x=\"205.0\" y=\"34.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">2</text><text x=\"275.0\" y=\"34.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">3</text><text x=\"205.0\" y=\"14.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">generation</text><rect x=\"104\" y=\"46\" width=\"62\" height=\"46\" rx=\"8\" fill=\"#fff\" stroke=\"#7b3fa0\" stroke-width=\"2\"/><text x=\"135.0\" y=\"76.0\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">u</text><rect x=\"174\" y=\"46\" width=\"62\" height=\"46\" rx=\"8\" fill=\"#fff\" stroke=\"#7b3fa0\" stroke-width=\"2\"/><text x=\"205.0\" y=\"76.0\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">c</text><rect x=\"244\" y=\"46\" width=\"62\" height=\"46\" rx=\"8\" fill=\"#fff\" stroke=\"#7b3fa0\" stroke-width=\"2\"/><text x=\"275.0\" y=\"76.0\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">t</text><rect x=\"104\" y=\"100\" width=\"62\" height=\"46\" rx=\"8\" fill=\"#fff\" stroke=\"#7b3fa0\" stroke-width=\"2\"/><text x=\"135.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">d</text><rect x=\"174\" y=\"100\" width=\"62\" height=\"46\" rx=\"8\" fill=\"#fff\" stroke=\"#7b3fa0\" stroke-width=\"2\"/><text x=\"205.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">s</text><rect x=\"244\" y=\"100\" width=\"62\" height=\"46\" rx=\"8\" fill=\"#fff\" stroke=\"#7b3fa0\" stroke-width=\"2\"/><text x=\"275.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">b</text><rect x=\"104\" y=\"154\" width=\"62\" height=\"46\" rx=\"8\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\"/><text x=\"135.0\" y=\"184.0\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">e</text><rect x=\"174\" y=\"154\" width=\"62\" height=\"46\" rx=\"8\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\"/><text x=\"205.0\" y=\"184.0\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">μ</text><rect x=\"244\" y=\"154\" width=\"62\" height=\"46\" rx=\"8\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\"/><text x=\"275.0\" y=\"184.0\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">τ</text><rect x=\"104\" y=\"208\" width=\"62\" height=\"46\" rx=\"8\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\"/><text x=\"131.0\" y=\"238\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#172b3a\">ν<tspan font-size=\"13\" dy=\"5\">e</tspan></text><rect x=\"174\" y=\"208\" width=\"62\" height=\"46\" rx=\"8\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\"/><text x=\"201.0\" y=\"238\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#172b3a\">ν<tspan font-size=\"13\" dy=\"5\">μ</tspan></text><rect x=\"244\" y=\"208\" width=\"62\" height=\"46\" rx=\"8\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\"/><text x=\"271.0\" y=\"238\" font-family=\"Arial,sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#172b3a\">ν<tspan font-size=\"13\" dy=\"5\">τ</tspan></text><text x=\"90.0\" y=\"101.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#7b3fa0\" font-weight=\"bold\">kvarkar</text><text x=\"90.0\" y=\"209.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f7d4a\" font-weight=\"bold\">leptoner</text></svg></span><p>Vilka av partiklarna bygger upp atomerna i allt omkring oss?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad atomerna består av</p><p>En atom har en kärna av protoner och neutroner och elektroner runt kärnan.</p></li><li><p class=\"facit-rubrik\">Från atomer till elementarpartiklar</p><p>En proton är uud och en neutron är udd. Atomerna består alltså av uppkvarkar, nedkvarkar och elektroner, som alla finns i generation 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Atomerna består av uppkvarkar, nedkvarkar och elektroner.</p></div>",
+    "familj": "Elementarpartiklar och kvarkar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Uppkvarkar, nedkvarkar och elektroner",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Uppkvarkar, nedkvarkar och elektroner",
+        "ratt": true,
+        "kommentar": "Protoner och neutroner består av u och d, och runt kärnan finns elektroner. Alla finns i generation 1."
+      },
+      {
+        "txt": "Alla tolv partiklarna i figuren",
+        "ratt": false,
+        "kommentar": "Partiklarna i generation 2 och 3 är tyngre och sönderfaller snabbt. De bildas bara vid kollisioner med hög energi."
+      },
+      {
+        "txt": "Protoner, neutroner och elektroner",
+        "ratt": false,
+        "kommentar": "Protoner och neutroner finns inte i tabellen. De är inga elementarpartiklar, eftersom de består av kvarkar."
+      },
+      {
+        "txt": "Uppkvarkar, nedkvarkar och neutriner",
+        "ratt": false,
+        "kommentar": "Neutriner finns inte i atomerna. Det som kretsar runt kärnan är elektroner."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka kvarkar finns i protoner och neutroner?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.857",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "higgsbosonen",
+    "t": "<p>År 2012 hittade forskare vid CERN i Genève higgsbosonen. Det var den sista partikeln i standardmodellen som ingen hade observerat. Partikeln hör ihop med higgsfältet, som finns överallt.</p><p>Vad förklarar higgsfältet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Higgsfältet ger massa</p><p>Kvarkarna, elektronerna och W- och Z-bosonerna får sin massa genom att växelverka med higgsfältet. Higgsbosonen är en krusning i fältet, och den visade att fältet finns.</p></li><li><p class=\"facit-rubrik\">Protonens massa</p><p>Kvarkarnas massa är bara någon procent av protonens massa. Resten kommer från energin i den starka kraften mellan kvarkarna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Higgsfältet förklarar varför elementarpartiklarna har massa.</p></div>",
+    "familj": "Elementarpartiklar och kvarkar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Varför elementarpartiklarna har massa",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Varför elementarpartiklarna har massa",
+        "ratt": true,
+        "kommentar": "Partiklar som växelverkar med higgsfältet får massa."
+      },
+      {
+        "txt": "Varför kvarkarna hålls ihop i protonen",
+        "ratt": false,
+        "kommentar": "Det gör den starka kraften, som förmedlas av gluoner."
+      },
+      {
+        "txt": "Varför vissa atomkärnor sönderfaller",
+        "ratt": false,
+        "kommentar": "Det förklaras av den svaga och den starka kraften."
+      },
+      {
+        "txt": "Varför ljus böjs av när det passerar nära solen",
+        "ratt": false,
+        "kommentar": "Det förklaras av gravitationen i allmänna relativitetsteorin. Gravitationen ingår inte i standardmodellen."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad saknade standardmodellen en förklaring till?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.858",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "neutriner från solen",
+    "t": "<p>Fusionen i solen ger enorma mängder neutriner. Varje sekund går ungefär 65 miljarder neutriner från solen genom varje kvadratcentimeter av din kropp. Ändå märker du ingenting.</p><p>Varför?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Neutrinons egenskaper</p><p>Neutrinon är en lepton utan laddning och med mycket liten massa. Den påverkas inte av den elektromagnetiska kraften eller den starka kraften.</p></li><li><p class=\"facit-rubrik\">Därför märks den inte</p><p>Neutrinon växelverkar bara genom den svaga kraften, som har mycket kort räckvidd. Nästan alla neutriner går därför rakt igenom kroppen och hela jorden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Neutrinerna är oladdade och påverkas nästan bara av den svaga kraften, så de går rakt igenom kroppen.</p></div>",
+    "familj": "Elementarpartiklar och kvarkar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Neutriner är oladdade och påverkas nästan bara av den svaga kraften, så de går rakt igenom",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Neutriner är oladdade och påverkas nästan bara av den svaga kraften, så de går rakt igenom",
+        "ratt": true,
+        "kommentar": "En neutrino kan gå genom hela jorden utan att stöta i något."
+      },
+      {
+        "txt": "Jordens atmosfär stoppar nästan alla neutriner",
+        "ratt": false,
+        "kommentar": "Neutrinerna går rakt igenom hela jorden. De kommer upp genom marken även på natten."
+      },
+      {
+        "txt": "Neutrinerna rör sig så långsamt att de inte hinner fram",
+        "ratt": false,
+        "kommentar": "Neutriner rör sig nästan med ljusets fart."
+      },
+      {
+        "txt": "Neutrinerna sönderfaller innan de når jorden",
+        "ratt": false,
+        "kommentar": "Neutriner sönderfaller inte. De når jorden efter drygt åtta minuter."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken laddning har en neutrino?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.859",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "antiväte",
+    "t": "<p>Vid CERN har forskare tillverkat antiväte, alltså väteatomer av antimateria.</p><p>Vad består en antiväteatom av?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vanligt väte</p><p>En väteatom består av en proton och en elektron.</p></li><li><p class=\"facit-rubrik\">Byt varje partikel mot sin antipartikel</p><p>Protonens antipartikel är antiprotonen, med laddningen \\(-e\\). Elektronens antipartikel är positronen, med laddningen \\(+e\\). Antiväteatomen är alltså också oladdad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En antiväteatom består av en antiproton och en positron.</p></div>",
+    "familj": "Elementarpartiklar och kvarkar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "En antiproton och en positron",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "En antiproton och en positron",
+        "ratt": true,
+        "kommentar": "Både kärnan och partikeln runt den är utbytta mot sina antipartiklar."
+      },
+      {
+        "txt": "En proton och en positron",
+        "ratt": false,
+        "kommentar": "Kärnan måste också vara av antimateria, alltså en antiproton."
+      },
+      {
+        "txt": "En antiproton och en elektron",
+        "ratt": false,
+        "kommentar": "Elektronen är vanlig materia. Dess antipartikel är positronen."
+      },
+      {
+        "txt": "En antineutron och en positron",
+        "ratt": false,
+        "kommentar": "Vätets kärna är en proton, så antivätets kärna är en antiproton."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad består en vanlig väteatom av?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.860",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "laddningen hos lambdapartikeln",
+    "t": "<p>Lambdapartikeln är en baryon som består av en uppkvark, en nedkvark och en s-kvark.</p><p>Vilken laddning har lambdapartikeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvarkarnas laddningar</p><p>Uppkvarken har laddningen \\(+\\tfrac23e\\). Nedkvarken och s-kvarken har båda laddningen \\(-\\tfrac13e\\).</p></li><li><p class=\"facit-rubrik\">Addera laddningarna</p><div class=\"facit-matte\">\\[Q=+\\tfrac23e-\\tfrac13e-\\tfrac13e\\]</div><div class=\"facit-matte\">\\[Q=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lambdapartikeln har laddningen 0.</p></div>",
+    "familj": "Kvarkarnas laddning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0,
+    "tolerans": 0,
+    "svarEnhet": "e",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Slå upp kvarkarnas laddningar och lägg ihop dem.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.861",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "myonen är en lepton",
+    "t": "<p>När kosmisk strålning träffar atmosfären bildas myoner, som når ner till marken. En myon har laddningen \\(-e\\) och består inte av några mindre delar. Den liknar elektronen men är ungefär 200 gånger tyngre.</p><p>Till vilken grupp i standardmodellen hör myonen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Myonen är en elementarpartikel</p><p>Den består inte av mindre delar, så den är varken en baryon eller en meson.</p></li><li><p class=\"facit-rubrik\">Laddningen avgör</p><p>Kvarkar har laddningar som är tredjedelar av \\(e\\). Myonen har laddningen \\(-e\\) och liknar elektronen. Den är alltså en lepton, i generation 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Myonen hör till leptonerna.</p></div>",
+    "familj": "Elementarpartiklar och kvarkar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Leptonerna",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Leptonerna",
+        "ratt": true,
+        "kommentar": "Myonen är en elementarpartikel med laddningen −e, precis som elektronen."
+      },
+      {
+        "txt": "Kvarkarna",
+        "ratt": false,
+        "kommentar": "Kvarkar har laddningen ±⅓e eller ±⅔e, och de finns aldrig ensamma."
+      },
+      {
+        "txt": "De kraftförmedlande partiklarna",
+        "ratt": false,
+        "kommentar": "Myonen förmedlar ingen kraft. Den är en materiepartikel."
+      },
+      {
+        "txt": "Baryonerna",
+        "ratt": false,
+        "kommentar": "En baryon består av tre kvarkar. Myonen består inte av några mindre delar."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken grupp hör elektronen till?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.862",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "baryon med en s-kvark",
+    "t": "<p>En baryon har laddningen \\(+e\\). En av dess tre kvarkar är en s-kvark. De två andra är uppkvarkar eller nedkvarkar.</p><p>Vilka är de två andra kvarkarna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvarkarnas laddningar</p><p>Uppkvarken har \\(+\\tfrac23e\\). Nedkvarken och s-kvarken har \\(-\\tfrac13e\\).</p></li><li><p class=\"facit-rubrik\">Vad måste de två andra ge?</p><div class=\"facit-matte\">\\[Q_1+Q_2-\\tfrac13e=+e\\]</div><div class=\"facit-matte\">\\[Q_1+Q_2=+\\tfrac43e\\]</div><p>Det blir \\(+\\tfrac43e\\) bara om båda är uppkvarkar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De två andra kvarkarna är uppkvarkar.</p></div>",
+    "familj": "Kvarkarnas laddning",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Två uppkvarkar",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Två uppkvarkar",
+        "ratt": true,
+        "kommentar": "Två uppkvarkar och en s-kvark ger +⅔e + ⅔e − ⅓e = +e."
+      },
+      {
+        "txt": "En uppkvark och en nedkvark",
+        "ratt": false,
+        "kommentar": "Då blir laddningen +⅔e − ⅓e − ⅓e = 0."
+      },
+      {
+        "txt": "Två nedkvarkar",
+        "ratt": false,
+        "kommentar": "Då blir laddningen −⅓e − ⅓e − ⅓e = −e."
+      },
+      {
+        "txt": "En uppkvark och en anti-nedkvark",
+        "ratt": false,
+        "kommentar": "En baryon består av tre kvarkar och innehåller inga antikvarkar."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor laddning måste de två andra kvarkarna ha tillsammans?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.863",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en reaktion som bryter mot laddningens bevarande",
+    "t": "<p>Tabellen visar fyra tänkta reaktioner. Där finns neutroner (n), protoner (p), elektroner och positroner (e), neutriner och antineutriner (\\(\\nu\\)) och pioner (\\(\\pi\\)). Ett upphöjt tecken visar laddningen.</p><table class=\"data\"><thead><tr><th>Nr</th><th>Reaktion</th></tr></thead><tbody><tr><td>1</td><td>\\(\\mathrm n\\rightarrow\\mathrm p+\\mathrm e^-+\\bar\\nu\\)</td></tr><tr><td>2</td><td>\\(\\mathrm p+\\mathrm p\\rightarrow\\mathrm p+\\mathrm n+\\pi^+\\)</td></tr><tr><td>3</td><td>\\(\\pi^-+\\mathrm p\\rightarrow\\mathrm n+\\pi^0\\)</td></tr><tr><td>4</td><td>\\(\\mathrm n\\rightarrow\\mathrm p+\\mathrm e^++\\nu\\)</td></tr></tbody></table><p>Vilken av reaktionerna kan aldrig ske?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningen bevaras alltid</p><p>Summan av laddningarna måste vara lika stor före och efter reaktionen.</p></li><li><p class=\"facit-rubrik\">Räkna i reaktion 4</p><div class=\"facit-matte\">\\[\\text{före: }0\\]</div><div class=\"facit-matte\">\\[\\text{efter: }+1+1+0=+2\\]</div><p>Laddningen ökar, så reaktion 4 kan aldrig ske. I reaktion 1, 2 och 3 är laddningen lika före och efter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktion 4 kan aldrig ske, eftersom laddningen inte bevaras.</p></div>",
+    "familj": "Elementarpartiklar och kvarkar",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Reaktion 4",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Reaktion 4",
+        "ratt": true,
+        "kommentar": "Före är laddningen 0 och efter +2e."
+      },
+      {
+        "txt": "Reaktion 1",
+        "ratt": false,
+        "kommentar": "Före 0, efter +e − e + 0 = 0. Laddningen bevaras."
+      },
+      {
+        "txt": "Reaktion 2",
+        "ratt": false,
+        "kommentar": "Före +2e, efter +e + 0 + e = +2e. Laddningen bevaras."
+      },
+      {
+        "txt": "Reaktion 3",
+        "ratt": false,
+        "kommentar": "Före −e + e = 0, efter 0 + 0 = 0. Laddningen bevaras."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Lägg ihop laddningarna före och efter pilen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.864",
+    "kap": 9,
+    "omr": "standardmodellen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kvarkar i en vattenmolekyl",
+    "t": "<p>En vattenmolekyl består av två väteatomer, \\({}^{1}\\mathrm H\\), och en syreatom, \\({}^{16}\\mathrm O\\).</p><p>Hur många kvarkar finns det i molekylens atomkärnor?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal nukleoner</p><p>Masstalet anger antalet nukleoner i kärnan.</p><div class=\"facit-matte\">\\[2\\cdot1+16=18\\ \\text{nukleoner}\\]</div></li><li><p class=\"facit-rubrik\">Tre kvarkar i varje nukleon</p><p>Både protoner (uud) och neutroner (udd) består av tre kvarkar.</p><div class=\"facit-matte\">\\[18\\cdot3=54\\ \\text{kvarkar}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns 54 kvarkar i vattenmolekylens atomkärnor.</p></div>",
+    "familj": "Elementarpartiklar och kvarkar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 54,
+    "tolerans": 0,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många nukleoner finns det i molekylen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

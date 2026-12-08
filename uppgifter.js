@@ -265812,5 +265812,400 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vilken enhet ska en sträcka ha? Sätt in enheterna i varje formel.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.835",
+    "kap": 9,
+    "omr": "karnreaktioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "pil i ett N–Z-diagram",
+    "t": "<p>Diagrammet visar antalet neutroner och protoner i en kärna före och efter ett sönderfall. Pilen går från moderkärnan till dotterkärnan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 274\" role=\"img\" aria-label=\"Ett rutnät med antal neutroner N från 124 till 129 vågrätt och antal protoner Z från 82 till 86 lodrätt. En pil går från rutan N = 128, Z = 86 snett ned till vänster till rutan N = 126, Z = 84.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"272\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"110.0\" y1=\"26.0\" x2=\"110.0\" y2=\"226.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"26.0\" x2=\"150.0\" y2=\"226.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"26.0\" x2=\"190.0\" y2=\"226.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"26.0\" x2=\"230.0\" y2=\"226.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"270.0\" y1=\"26.0\" x2=\"270.0\" y2=\"226.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"26.0\" x2=\"310.0\" y2=\"226.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"26.0\" x2=\"350.0\" y2=\"226.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"26.0\" x2=\"350.0\" y2=\"26.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"66.0\" x2=\"350.0\" y2=\"66.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"106.0\" x2=\"350.0\" y2=\"106.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"146.0\" x2=\"350.0\" y2=\"146.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"186.0\" x2=\"350.0\" y2=\"186.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"226.0\" x2=\"350.0\" y2=\"226.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">124</text><text x=\"170.0\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">125</text><text x=\"210.0\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">126</text><text x=\"250.0\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">127</text><text x=\"290.0\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">128</text><text x=\"330.0\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">129</text><text x=\"102.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">86</text><text x=\"102.0\" y=\"90.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">85</text><text x=\"102.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">84</text><text x=\"102.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">83</text><text x=\"102.0\" y=\"210.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">82</text><rect x=\"273.0\" y=\"29.0\" width=\"34\" height=\"34\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"193.0\" y=\"109.0\" width=\"34\" height=\"34\" fill=\"#f6d5d1\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><line x1=\"282.0\" y1=\"54.0\" x2=\"225.8\" y2=\"110.2\" stroke=\"#c8372d\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><path d=\"M218.0 118.0 L221.9 106.3 L229.7 114.1 Z\" fill=\"#c8372d\"/><text x=\"230.0\" y=\"264.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">antal neutroner N</text><text x=\"70\" y=\"126.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"700\" transform=\"rotate(-90 70 126.0)\">antal protoner Z</text></svg></span><p>Vilket sönderfall visar pilen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av före och efter</p><p>Före: \\(N=128\\), \\(Z=86\\). Efter: \\(N=126\\), \\(Z=84\\).</p></li><li><p class=\"facit-rubrik\">Vad har kärnan förlorat?</p><p>Två protoner och två neutroner, alltså en heliumkärna \\({}^{4}_{2}\\mathrm{He}\\). Det är ett alfasönderfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pilen visar ett alfasönderfall.</p></div>",
+    "familj": "Reaktionsformler och bevarandelagar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Alfasönderfall",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Alfasönderfall",
+        "ratt": true,
+        "kommentar": "Både protonerna och neutronerna minskar med 2. Kärnan har förlorat en heliumkärna."
+      },
+      {
+        "txt": "Beta-minus-sönderfall",
+        "ratt": false,
+        "kommentar": "Då blir en neutron en proton. Z ökar med 1 och N minskar med 1."
+      },
+      {
+        "txt": "Beta-plus-sönderfall",
+        "ratt": false,
+        "kommentar": "Då blir en proton en neutron. Z minskar med 1 och N ökar med 1."
+      },
+      {
+        "txt": "Gammasönderfall",
+        "ratt": false,
+        "kommentar": "Vid gammasönderfall ändras varken Z eller N, så kärnan flyttar sig inte i diagrammet."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många protoner och hur många neutroner har kärnan förlorat?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.836",
+    "kap": 9,
+    "omr": "karnreaktioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "sönderfallskedjan från uran-238",
+    "t": "<p>Uran-238 sönderfaller i flera steg. Figuren visar de tre första.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 112\" role=\"img\" aria-label=\"En sönderfallskedja: U-238 med Z = 92 sönderfaller med alfa till Th-234, som sönderfaller med beta-minus till Pa-234, som sönderfaller med beta-minus till U-234.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"110\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"12\" y=\"44\" width=\"72\" height=\"56\" rx=\"6\" fill=\"#f4f7fa\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"48.0\" y=\"67.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">U-238</text><text x=\"48.0\" y=\"89.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">Z = 92</text><rect x=\"120\" y=\"44\" width=\"72\" height=\"56\" rx=\"6\" fill=\"#f4f7fa\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"156.0\" y=\"67.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Th-234</text><text x=\"156.0\" y=\"89.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">Z = ?</text><rect x=\"228\" y=\"44\" width=\"72\" height=\"56\" rx=\"6\" fill=\"#f4f7fa\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"264.0\" y=\"67.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Pa-234</text><text x=\"264.0\" y=\"89.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">Z = ?</text><rect x=\"336\" y=\"44\" width=\"72\" height=\"56\" rx=\"6\" fill=\"#f4f7fa\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"372.0\" y=\"67.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">U-234</text><text x=\"372.0\" y=\"89.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">Z = ?</text><line x1=\"87.0\" y1=\"72.0\" x2=\"106.0\" y2=\"72.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M117.0 72.0 L106.0 77.5 L106.0 66.5 Z\" fill=\"#c8372d\"/><text x=\"102.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">α</text><line x1=\"195.0\" y1=\"72.0\" x2=\"214.0\" y2=\"72.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M225.0 72.0 L214.0 77.5 L214.0 66.5 Z\" fill=\"#c8372d\"/><text x=\"210.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">β⁻</text><line x1=\"303.0\" y1=\"72.0\" x2=\"322.0\" y2=\"72.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M333.0 72.0 L322.0 77.5 L322.0 66.5 Z\" fill=\"#c8372d\"/><text x=\"318.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">β⁻</text></svg></span><p>Vilket atomnummer har protaktinium-234 (Pa-234)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: Z minskar med 2</p><div class=\"facit-matte\">\\[Z_{\\text{Th}}=92-2=90\\]</div></li><li><p class=\"facit-rubrik\">Beta-minus-sönderfall: Z ökar med 1</p><p>En neutron blir en proton.</p><div class=\"facit-matte\">\\[Z_{\\text{Pa}}=90+1=91\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med nästa steg</p><p>Ett beta-minus-sönderfall till ger \\(Z=92\\), alltså uran igen. Det stämmer med figuren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protaktinium-234 har atomnumret 91.</p></div>",
+    "familj": "Reaktionsformler och bevarandelagar",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 91,
+    "tolerans": 0,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur ändras atomnumret vid ett alfasönderfall och vid ett beta-minus-sönderfall?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.837",
+    "kap": 9,
+    "omr": "karnreaktioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "neutronerna vid ett alfasönderfall",
+    "t": "<p>Radium-226 alfasönderfaller till radon-222.</p><p>Hur ändras antalet neutroner i kärnan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfapartikeln: \\({}^{4}_{2}\\mathrm{He}\\)</p><p>Den består av två protoner och två neutroner.</p></li><li><p class=\"facit-rubrik\">Räkna neutronerna: \\(N=A-Z\\)</p><div class=\"facit-matte\">\\[N_{\\text{Ra}}=226-88=138\\]</div><div class=\"facit-matte\">\\[N_{\\text{Rn}}=222-86=136\\]</div><p>Antalet neutroner minskar med 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet neutroner minskar med 2.</p></div>",
+    "familj": "Alfasönderfall",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Det minskar med 2",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Det minskar med 2",
+        "ratt": true,
+        "kommentar": "Alfapartikeln innehåller två neutroner."
+      },
+      {
+        "txt": "Det minskar med 4",
+        "ratt": false,
+        "kommentar": "Det är masstalet som minskar med 4: två protoner och två neutroner."
+      },
+      {
+        "txt": "Det ökar med 2",
+        "ratt": false,
+        "kommentar": "Kärnan förlorar neutroner. Den får inga nya."
+      },
+      {
+        "txt": "Det ändras inte",
+        "ratt": false,
+        "kommentar": "Alfapartikeln är en heliumkärna med två protoner och två neutroner."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad består en alfapartikel av?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.838",
+    "kap": 9,
+    "omr": "karnreaktioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken reaktionsformel är fel",
+    "t": "<p>Tabellen visar fyra reaktionsformler. En av dem är fel.</p><table class=\"data\"><thead><tr><th>Nr</th><th>Reaktionsformel</th></tr></thead><tbody><tr><td>1</td><td>\\({}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^{4}_{2}\\mathrm{He}\\)</td></tr><tr><td>2</td><td>\\({}^{14}_{6}\\mathrm{C}\\rightarrow{}^{14}_{7}\\mathrm{N}+{}^{0}_{-1}\\mathrm{e}+\\bar\\nu\\)</td></tr><tr><td>3</td><td>\\({}^{235}_{92}\\mathrm{U}+{}^{1}_{0}\\mathrm{n}\\rightarrow{}^{141}_{56}\\mathrm{Ba}+{}^{92}_{36}\\mathrm{Kr}+3\\,{}^{1}_{0}\\mathrm{n}\\)</td></tr><tr><td>4</td><td>\\({}^{24}_{11}\\mathrm{Na}\\rightarrow{}^{24}_{12}\\mathrm{Mg}+{}^{0}_{+1}\\mathrm{e}+\\nu\\)</td></tr></tbody></table><p>Vilken reaktionsformel är fel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bevarandelagarna</p><p>Summan av masstalen och summan av laddningstalen ska vara lika före och efter.</p></li><li><p class=\"facit-rubrik\">Kontrollera laddningen i reaktion 4</p><div class=\"facit-matte\">\\[\\text{före: }11\\]</div><div class=\"facit-matte\">\\[\\text{efter: }12+1=13\\]</div><p>Laddningen bevaras inte. Natrium-24 sönderfaller i själva verket med beta-minus, alltså med en elektron.</p></li><li><p class=\"facit-rubrik\">De andra stämmer</p><p>I reaktion 1, 2 och 3 stämmer både masstal och laddning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktion 4 är fel, eftersom laddningen inte bevaras.</p></div>",
+    "familj": "Reaktionsformler och bevarandelagar",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Reaktion 4",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Reaktion 1",
+        "ratt": false,
+        "kommentar": "Masstal: \\(226=222+4\\). Laddning: \\(88=86+2\\). Den stämmer."
+      },
+      {
+        "txt": "Reaktion 2",
+        "ratt": false,
+        "kommentar": "Masstal: \\(14=14+0\\). Laddning: \\(6=7-1\\). Den stämmer."
+      },
+      {
+        "txt": "Reaktion 3",
+        "ratt": false,
+        "kommentar": "Masstal: \\(235+1=141+92+3\\). Laddning: \\(92=56+36\\). Den stämmer."
+      },
+      {
+        "txt": "Reaktion 4",
+        "ratt": true,
+        "kommentar": "Laddningen före är 11 men efter \\(12+1=13\\). Laddningen bevaras inte."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Summera de nedre talen före och efter pilen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.839",
+    "kap": 9,
+    "omr": "karnreaktioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "massminskningen ur energin",
+    "t": "<p>Vid en kärnreaktion frigörs energin 4,8 MeV.</p><p>Hur stor är massminskningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(E=4{,}8\\) MeV. Sökt: massminskningen \\(\\Delta m\\) i u.</p></li><li><p class=\"facit-rubrik\">Omvandling: \\(1\\ \\text{u}\\) motsvarar \\(931{,}5\\ \\text{MeV}\\)</p><div class=\"facit-matte\">\\[\\Delta m=\\dfrac{4{,}8}{931{,}5}\\ \\text{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m\\approx5{,}2\\cdot10^{-3}\\ \\text{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan minskar med ungefär \\(5{,}2\\cdot10^{-3}\\) u.</p></div>",
+    "familj": "Energi i kärnreaktioner",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.0051529790660225444,
+    "tolerans": 5e-05,
+    "svarEnhet": "u",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många MeV motsvarar 1 u?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.840",
+    "kap": 9,
+    "omr": "karnreaktioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vart den saknade massan tar vägen",
+    "t": "<p>Vid ett alfasönderfall är dotterkärnan och alfapartikeln tillsammans lite lättare än moderkärnan.</p><p>Vad har hänt med den saknade massan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Masstalet bevaras</p><p>Antalet protoner och neutroner är detsamma före och efter. Ingen nukleon försvinner.</p></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\)</p><p>Nukleonerna är hårdare bundna efter sönderfallet. Massminskningen motsvarar den energi som frigörs, och den mesta blir rörelseenergi hos alfapartikeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den saknade massan motsvarar frigjord energi, främst alfapartikelns rörelseenergi.</p></div>",
+    "familj": "Energi i kärnreaktioner",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den motsvarar energi som frigörs, främst som rörelseenergi hos alfapartikeln",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Den motsvarar energi som frigörs, främst som rörelseenergi hos alfapartikeln",
+        "ratt": true,
+        "kommentar": "Massa och energi hänger ihop enligt \\(E=mc^2\\)."
+      },
+      {
+        "txt": "Några nukleoner har försvunnit",
+        "ratt": false,
+        "kommentar": "Antalet nukleoner är lika före och efter. Masstalet bevaras."
+      },
+      {
+        "txt": "Massan har använts för att bygga ihop alfapartikeln",
+        "ratt": false,
+        "kommentar": "Alfapartikeln fanns redan som nukleoner i kärnan."
+      },
+      {
+        "txt": "Den har blivit nya elektroner",
+        "ratt": false,
+        "kommentar": "Vid alfasönderfall bildas inga elektroner."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Tänk på \\(E=mc^2\\).</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.841",
+    "kap": 9,
+    "omr": "karnreaktioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fluor-18 tillverkas i en cyklotron",
+    "t": "<p>På sjukhus tillverkas fluor-18 till PET-undersökningar. Protoner skjuts mot syre-18:</p><p>\\[{}^{18}_{8}\\mathrm{O}+{}^{1}_{1}\\mathrm{H}\\rightarrow{}^{18}_{9}\\mathrm{F}+X\\]</p><p>Vilket masstal och vilket atomnummer har \\(X\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Masstalet bevaras</p><div class=\"facit-matte\">\\[18+1=18+A\\]</div><div class=\"facit-matte\">\\[A=1\\]</div></li><li><p class=\"facit-rubrik\">Laddningen bevaras</p><div class=\"facit-matte\">\\[8+1=9+Z\\]</div><div class=\"facit-matte\">\\[Z=0\\]</div></li><li><p class=\"facit-rubrik\">Vilken partikel?</p><p>Masstal 1 och laddning 0 är en neutron.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(X\\) har masstalet 1 och atomnumret 0. Det är en neutron.</p></div>",
+    "familj": "Reaktionsformler och bevarandelagar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      1,
+      0
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "masstal",
+      "atomnummer"
+    ],
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Summan av masstalen är lika före och efter pilen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.842",
+    "kap": 9,
+    "omr": "karnreaktioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "toriumserien till bly-208",
+    "t": "<p>Torium-232 (atomnummer 90) sönderfaller i många steg och blir till slut den stabila kärnan bly-208 (atomnummer 82). Stegen är alfasönderfall och beta-minus-sönderfall.</p><p>Hur många alfasönderfall och hur många beta-minus-sönderfall sker?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara alfasönderfall ändrar masstalet</p><p>Masstalet minskar med 4 per alfasönderfall.</p><div class=\"facit-matte\">\\[\\dfrac{232-208}{4}=6\\ \\text{alfasönderfall}\\]</div></li><li><p class=\"facit-rubrik\">Atomnumret efter sex alfasönderfall</p><div class=\"facit-matte\">\\[90-6\\cdot2=78\\]</div></li><li><p class=\"facit-rubrik\">Beta-minus höjer atomnumret med 1</p><div class=\"facit-matte\">\\[82-78=4\\ \\text{beta-minus-sönderfall}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det sker 6 alfasönderfall och 4 beta-minus-sönderfall.</p></div>",
+    "familj": "Alfasönderfall",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      6,
+      4
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "antal alfasönderfall",
+      "antal beta-minus-sönderfall"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken sorts sönderfall ändrar masstalet?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.843",
+    "kap": 9,
+    "omr": "karnreaktioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "Rutherfords reaktion kräver energi",
+    "t": "<p>År 1919 sköt Rutherford alfapartiklar mot kväve och fick syre och protoner:</p><p>\\[{}^{14}_{7}\\mathrm{N}+{}^{4}_{2}\\mathrm{He}\\rightarrow{}^{17}_{8}\\mathrm{O}+{}^{1}_{1}\\mathrm{H}\\]</p><table class=\"data\"><thead><tr><th>Atom</th><th>Massa (u)</th></tr></thead><tbody><tr><td>kväve-14</td><td>14,003074</td></tr><tr><td>helium-4</td><td>4,002603</td></tr><tr><td>syre-17</td><td>16,999132</td></tr><tr><td>väte-1</td><td>1,007825</td></tr></tbody></table><p>Massan efter reaktionen är större än före. Energin tas från alfapartikelns rörelseenergi. Hur mycket energi krävs?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan före och efter</p><div class=\"facit-matte\">\\[m_{\\text{före}}=14{,}003074+4{,}002603\\ \\text{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{före}}=18{,}005677\\ \\text{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{efter}}=16{,}999132+1{,}007825\\ \\text{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{efter}}=18{,}006957\\ \\text{u}\\]</div></li><li><p class=\"facit-rubrik\">Massökningen</p><div class=\"facit-matte\">\\[\\Delta m=18{,}006957-18{,}005677\\ \\text{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=0{,}001280\\ \\text{u}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla: \\(1\\ \\text{u}\\) motsvarar \\(931{,}5\\ \\text{MeV}\\)</p><div class=\"facit-matte\">\\[E=0{,}001280\\cdot931{,}5\\ \\text{MeV}\\approx1{,}2\\ \\text{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktionen kräver ungefär 1,2 MeV.</p></div>",
+    "familj": "Energi i kärnreaktioner",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.1923200000011924,
+    "tolerans": 0.012,
+    "svarEnhet": "MeV",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna ut hur mycket större massan är efter reaktionen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.844",
+    "kap": 9,
+    "omr": "karnreaktioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bor-10 fångar en neutron",
+    "t": "<p>Vissa neutrondetektorer innehåller bor-10. När en borkärna fångar en neutron sker reaktionen</p><p>\\[{}^{10}_{5}\\mathrm{B}+{}^{1}_{0}\\mathrm{n}\\rightarrow{}^{7}_{3}\\mathrm{Li}+{}^{4}_{2}\\mathrm{He}\\]</p><table class=\"data\"><thead><tr><th>Partikel</th><th>Massa (u)</th></tr></thead><tbody><tr><td>bor-10</td><td>10,012937</td></tr><tr><td>neutron</td><td>1,008665</td></tr><tr><td>litium-7</td><td>7,016004</td></tr><tr><td>helium-4</td><td>4,002603</td></tr></tbody></table><p>Hur mycket energi frigörs?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan före och efter</p><div class=\"facit-matte\">\\[m_{\\text{före}}=10{,}012937+1{,}008665\\ \\text{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{före}}=11{,}021602\\ \\text{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{efter}}=7{,}016004+4{,}002603\\ \\text{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{efter}}=11{,}018607\\ \\text{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskningen</p><div class=\"facit-matte\">\\[\\Delta m=11{,}021602-11{,}018607\\ \\text{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=0{,}002995\\ \\text{u}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla: \\(1\\ \\text{u}\\) motsvarar \\(931{,}5\\ \\text{MeV}\\)</p><div class=\"facit-matte\">\\[E=0{,}002995\\cdot931{,}5\\ \\text{MeV}\\approx2{,}8\\ \\text{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Varför det fungerar i en detektor</p><p>Litiumkärnan och alfapartikeln får rörelseenergi och joniserar gasen i detektorn. Neutronen själv har ingen laddning och joniserar nästan inte alls.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det frigörs ungefär 2,8 MeV.</p></div>",
+    "familj": "Energi i kärnreaktioner",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.789842500001937,
+    "tolerans": 0.028,
+    "svarEnhet": "MeV",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Jämför den sammanlagda massan före och efter.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

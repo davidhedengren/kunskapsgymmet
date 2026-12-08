@@ -271620,5 +271620,330 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vilken koppling drar bara det sista släpet?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1407",
+    "kap": 4,
+    "omr": "fjadrar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "mätserie med vikter",
+    "t": "<p>Wilma hänger olika vikter i en fjäder och mäter förlängningen. Tabellen visar resultatet.</p><table class=\"data\"><thead><tr><th>Massa (g)</th><th>Förlängning (cm)</th></tr></thead><tbody><tr><td>100</td><td>2,0</td></tr><tr><td>200</td><td>4,0</td></tr><tr><td>300</td><td>6,0</td></tr></tbody></table><p>Hur mycket förlängs fjädern när en vikt med massan 500 g hänger i den?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\), förlängningen är proportionell mot kraften</p><p>Tabellen visar att förlängningen ökar med 2,0 cm för varje 100 g.</p></li><li><p class=\"facit-rubrik\">500 g är fem gånger 100 g</p><div class=\"facit-matte\">\\[x=5\\cdot2{,}0\\ \\text{cm}=10\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädern förlängs 10 cm.</p></div>",
+    "familj": "Fjäderdiagram, mätdata och kalibrering",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 10,
+    "tolerans": 0.1,
+    "svarEnhet": "cm",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket förlängs fjädern för varje 100 g?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1408",
+    "kap": 4,
+    "omr": "fjadrar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "när Hookes lag slutar gälla",
+    "t": "<p>En fjäder dras ut allt mer. Diagrammet visar fjäderkraften F som funktion av förlängningen x.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" role=\"img\" aria-label=\"Fjäderkraften F som funktion av förlängningen x. Grafen är en rät linje från origo till 24 newton vid 6 centimeter. Efter 6 centimeter böjer grafen av och planar ut.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"120.8\" y1=\"40.0\" x2=\"120.8\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"120.8\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"193.5\" y1=\"40.0\" x2=\"193.5\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"193.5\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"266.3\" y1=\"40.0\" x2=\"266.3\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"266.3\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"339.1\" y1=\"40.0\" x2=\"339.1\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"339.1\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">8</text><line x1=\"48.0\" y1=\"198.3\" x2=\"390.0\" y2=\"198.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"202.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">5</text><line x1=\"48.0\" y1=\"166.7\" x2=\"390.0\" y2=\"166.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"170.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">10</text><line x1=\"48.0\" y1=\"135.0\" x2=\"390.0\" y2=\"135.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"139.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">15</text><line x1=\"48.0\" y1=\"103.3\" x2=\"390.0\" y2=\"103.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"107.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">20</text><line x1=\"48.0\" y1=\"71.7\" x2=\"390.0\" y2=\"71.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"75.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">25</text><line x1=\"48.0\" y1=\"230.0\" x2=\"398.0\" y2=\"230.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"222.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"48.0\" y1=\"234.0\" x2=\"48.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"42.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"48.0,230.0 49.0,229.3 49.9,228.7 50.9,228.0 51.8,227.4 52.8,226.7 53.7,226.0 54.6,225.4 55.6,224.7 56.5,224.0 57.5,223.4 58.5,222.7 59.4,222.1 60.4,221.4 61.3,220.7 62.2,220.1 63.2,219.4 64.2,218.8 65.1,218.1 66.0,217.4 67.0,216.8 68.0,216.1 68.9,215.4 69.8,214.8 70.8,214.1 71.8,213.5 72.7,212.8 73.7,212.1 74.6,211.5 75.5,210.8 76.5,210.2 77.5,209.5 78.4,208.8 79.3,208.2 80.3,207.5 81.2,206.8 82.2,206.2 83.2,205.5 84.1,204.9 85.0,204.2 86.0,203.5 87.0,202.9 87.9,202.2 88.8,201.6 89.8,200.9 90.8,200.2 91.7,199.6 92.7,198.9 93.6,198.2 94.6,197.6 95.5,196.9 96.4,196.3 97.4,195.6 98.3,194.9 99.3,194.3 100.2,193.6 101.2,193.0 102.2,192.3 103.1,191.6 104.0,191.0 105.0,190.3 105.9,189.6 106.9,189.0 107.8,188.3 108.8,187.7 109.8,187.0 110.7,186.3 111.7,185.7 112.6,185.0 113.6,184.4 114.5,183.7 115.5,183.0 116.4,182.4 117.3,181.7 118.3,181.1 119.2,180.4 120.2,179.7 121.2,179.1 122.1,178.4 123.0,177.7 124.0,177.1 124.9,176.4 125.9,175.8 126.8,175.1 127.8,174.4 128.8,173.8 129.7,173.1 130.7,172.5 131.6,171.8 132.6,171.1 133.5,170.5 134.4,169.8 135.4,169.1 136.4,168.5 137.3,167.8 138.2,167.2 139.2,166.5 140.2,165.8 141.1,165.2 142.0,164.5 143.0,163.9 143.9,163.2 144.9,162.5 145.9,161.9 146.8,161.2 147.8,160.5 148.7,159.9 149.7,159.2 150.6,158.6 151.6,157.9 152.5,157.2 153.4,156.6 154.4,155.9 155.3,155.3 156.3,154.6 157.2,153.9 158.2,153.3 159.1,152.6 160.1,151.9 161.1,151.3 162.0,150.6 162.9,150.0 163.9,149.3 164.9,148.6 165.8,148.0 166.8,147.3 167.7,146.7 168.6,146.0 169.6,145.3 170.6,144.7 171.5,144.0 172.5,143.3 173.4,142.7 174.4,142.0 175.3,141.4 176.2,140.7 177.2,140.0 178.2,139.4 179.1,138.7 180.1,138.1 181.0,137.4 182.0,136.7 182.9,136.1 183.8,135.4 184.8,134.7 185.7,134.1 186.7,133.4 187.7,132.8 188.6,132.1 189.6,131.4 190.5,130.8 191.5,130.1 192.4,129.5 193.3,128.8 194.3,128.1 195.2,127.5 196.2,126.8 197.1,126.1 198.1,125.5 199.1,124.8 200.0,124.2 200.9,123.5 201.9,122.8 202.8,122.2 203.8,121.5 204.8,120.9 205.7,120.2 206.6,119.5 207.6,118.9 208.6,118.2 209.5,117.5 210.4,116.9 211.4,116.2 212.3,115.6 213.3,114.9 214.2,114.2 215.2,113.6 216.1,112.9 217.1,112.3 218.1,111.6 219.0,110.9 219.9,110.3 220.9,109.6 221.8,108.9 222.8,108.3 223.7,107.6 224.7,107.0 225.6,106.3 226.6,105.6 227.6,105.0 228.5,104.3 229.4,103.7 230.4,103.0 231.3,102.3 232.3,101.7 233.2,101.0 234.2,100.3 235.2,99.7 236.1,99.0 237.1,98.4 238.0,97.7 239.0,97.0 239.9,96.4 240.8,95.7 241.8,95.1 242.8,94.4 243.7,93.7 244.6,93.1 245.6,92.4 246.6,91.8 247.5,91.1 248.5,90.4 249.4,89.8 250.3,89.1 251.3,88.4 252.2,87.8 253.2,87.1 254.1,86.5 255.1,85.8 256.0,85.1 257.0,84.5 258.0,83.8 258.9,83.2 259.9,82.5 260.8,81.8 261.8,81.2 262.7,80.5 263.6,79.8 264.6,79.2 265.5,78.5 266.5,77.9 267.5,77.2 268.4,76.6 269.4,75.9 270.3,75.3 271.2,74.6 272.2,74.0 273.1,73.4 274.1,72.8 275.0,72.2 276.0,71.6 277.0,71.0 277.9,70.4 278.9,69.8 279.8,69.3 280.8,68.7 281.7,68.1 282.6,67.6 283.6,67.0 284.5,66.5 285.5,66.0 286.4,65.4 287.4,64.9 288.4,64.4 289.3,63.9 290.2,63.4 291.2,62.9 292.2,62.4 293.1,61.9 294.0,61.4 295.0,61.0 295.9,60.5 296.9,60.1 297.9,59.6 298.8,59.2 299.8,58.7 300.7,58.3 301.6,57.9 302.6,57.5 303.6,57.0 304.5,56.6 305.4,56.2 306.4,55.8 307.4,55.5 308.3,55.1 309.2,54.7 310.2,54.3 311.2,54.0 312.1,53.6 313.1,53.3 314.0,53.0 314.9,52.6 315.9,52.3 316.8,52.0 317.8,51.7 318.8,51.4 319.7,51.0 320.7,50.8 321.6,50.5 322.6,50.2 323.5,49.9 324.4,49.6 325.4,49.4 326.4,49.1 327.3,48.9 328.2,48.6 329.2,48.4 330.2,48.2 331.1,47.9 332.0,47.7 333.0,47.5 333.9,47.3 334.9,47.1 335.9,46.9 336.8,46.7 337.8,46.6 338.7,46.4 339.7,46.2 340.6,46.1 341.5,45.9 342.5,45.8 343.4,45.6 344.4,45.5 345.4,45.4 346.3,45.3 347.2,45.1 348.2,45.0 349.2,44.9 350.1,44.8 351.1,44.8 352.0,44.7 353.0,44.6 353.9,44.5 354.9,44.5 355.8,44.4 356.7,44.4\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"390.0\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">x (cm)</text><text x=\"56.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">F (N)</text></svg></span><p>Upp till vilken förlängning gäller Hookes lag för fjädern?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\)</p><p>När Hookes lag gäller är kraften proportionell mot förlängningen. Grafen är då en rät linje genom origo.</p></li><li><p class=\"facit-rubrik\">Läs av var linjen böjer av</p><p>Grafen är rak från origo fram till \\(x=6\\) cm och böjer sedan av. Där har fjädern dragits ut så mycket att den inte längre följer Hookes lag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hookes lag gäller upp till förlängningen 6 cm.</p></div>",
+    "familj": "Fjäderdiagram, mätdata och kalibrering",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 6,
+    "tolerans": 0.06,
+    "svarEnhet": "cm",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Var slutar grafen att vara en rät linje?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1409",
+    "kap": 4,
+    "omr": "fjadrar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "stötdämparfjädern",
+    "t": "<p>En fjäder i en bils hjulupphängning har fjäderkonstanten 30 kN/m. När bilen kör över ett gupp trycks fjädern ihop 2,0 cm extra.</p><p>Hur mycket ökar kraften från fjädern?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(k=30\\ \\text{kN/m}=30\\,000\\ \\text{N/m}\\), \\(x=2{,}0\\ \\text{cm}=0{,}020\\) m. Sökt: kraftökningen \\(F\\).</p></li><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\)</p><div class=\"facit-matte\">\\[F=30\\,000\\ \\text{N/m}\\cdot0{,}020\\ \\text{m}=600\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften från fjädern ökar med 600 N.</p></div>",
+    "familj": "Hookes lag och fjäderkonstant",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 600,
+    "tolerans": 6,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Gör om kN/m till N/m och cm till m.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1410",
+    "kap": 4,
+    "omr": "fjadrar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tre fjädrar med samma vikt",
+    "t": "<p>Tre fjädrar som är lika långa obelastade har fått var sin vikt med massan 1 kg.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" role=\"img\" aria-label=\"Tre fjädrar A, B och C hänger från samma bom med var sin vikt på 1 kilogram. De är lika långa obelastade. Fjäder A är kortast med vikten, B är längst och C är mitt emellan.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"30.0\" x2=\"400.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"4\" stroke-linecap=\"round\"/><polyline points=\"110.0,30.0 110.0,36.0 121.0,37.7 99.0,41.1 121.0,44.6 99.0,48.0 121.0,51.4 99.0,54.9 121.0,58.3 99.0,61.7 121.0,65.1 99.0,68.6 121.0,72.0 99.0,75.4 121.0,78.9 99.0,82.3 110.0,84.0 110.0,90.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\"/><rect x=\"92\" y=\"90\" width=\"36\" height=\"28\" rx=\"3\" fill=\"#dfe5ea\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><text x=\"110.0\" y=\"109.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">1 kg</text><text x=\"84.0\" y=\"65.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">A</text><polyline points=\"220.0,30.0 220.0,36.0 231.0,40.9 209.0,50.8 231.0,60.6 209.0,70.5 231.0,80.4 209.0,90.2 231.0,100.1 209.0,109.9 231.0,119.8 209.0,129.6 231.0,139.5 209.0,149.4 231.0,159.2 209.0,169.1 220.0,174.0 220.0,180.0\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><rect x=\"202\" y=\"180\" width=\"36\" height=\"28\" rx=\"3\" fill=\"#dfe5ea\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><text x=\"220.0\" y=\"199.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">1 kg</text><text x=\"194.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">B</text><polyline points=\"330.0,30.0 330.0,36.0 341.0,39.1 319.0,45.4 341.0,51.7 319.0,58.0 341.0,64.3 319.0,70.6 341.0,76.9 319.0,83.1 341.0,89.4 319.0,95.7 341.0,102.0 319.0,108.3 341.0,114.6 319.0,120.9 330.0,124.0 330.0,130.0\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"2\"/><rect x=\"312\" y=\"130\" width=\"36\" height=\"28\" rx=\"3\" fill=\"#dfe5ea\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><text x=\"330.0\" y=\"149.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">1 kg</text><text x=\"304.0\" y=\"85.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"#2f7d4a\" font-weight=\"bold\">C</text></svg></span><p>Vilken av fjädrarna har störst fjäderkonstant?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(k=\\dfrac{F}{x}\\)</p><p>Alla fjädrar dras med samma kraft, tyngden av 1 kg.</p></li><li><p class=\"facit-rubrik\">Minst förlängning ger störst \\(k\\)</p><p>När \\(F\\) är densamma blir \\(k\\) störst där \\(x\\) är minst. Fjäder A förlängs minst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäder A har störst fjäderkonstant.</p></div>",
+    "familj": "Hookes lag och fjäderkonstant",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Fjäder A",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Fjäder A",
+        "ratt": true,
+        "kommentar": "Den förlängs minst av samma kraft och är därför styvast."
+      },
+      {
+        "txt": "Fjäder B",
+        "ratt": false,
+        "kommentar": "B förlängs mest. Den är mjukast och har minst fjäderkonstant."
+      },
+      {
+        "txt": "Fjäder C",
+        "ratt": false,
+        "kommentar": "C förlängs mer än A, så den är mindre styv än A."
+      },
+      {
+        "txt": "Alla har samma fjäderkonstant",
+        "ratt": false,
+        "kommentar": "Samma kraft ger olika förlängning, så fjäderkonstanterna är olika."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken fjäder förlängs minst av samma kraft?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1411",
+    "kap": 4,
+    "omr": "fjadrar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fjäderkonstant i N/cm",
+    "t": "<p>På en förpackning med fjädrar står det att fjäderkonstanten är 0,25 N/cm.</p><p>Hur stor är fjäderkonstanten i N/m?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjäderkonstant: \\(k=\\dfrac{F}{x}\\), kraft per förlängning</p><p>0,25 N/cm betyder att kraften 0,25 N förlänger fjädern 1 cm.</p></li><li><p class=\"facit-rubrik\">En meter är 100 cm</p><p>För att förlänga fjädern 1 m, alltså 100 cm, behövs 100 gånger så stor kraft.</p><div class=\"facit-matte\">\\[k=0{,}25\\cdot100\\ \\text{N/m}=25\\ \\text{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten är 25 N/m.</p></div>",
+    "familj": "Hookes lag och fjäderkonstant",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 25,
+    "tolerans": 0.25,
+    "svarEnhet": "N/m",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor kraft behövs för att förlänga fjädern 100 cm?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1412",
+    "kap": 4,
+    "omr": "fjadrar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "två fjädrar med samma kraft",
+    "t": "<p>Två fjädrar, A och B, dras med samma kraft. Fjäder A förlängs 3,0 cm och fjäder B förlängs 6,0 cm.</p><p>Hur många gånger större är fjäderkonstanten för A än för B?</p>",
+    "kgInstruktion": "Svara med ett tal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(k=\\dfrac{F}{x}\\)</p><p>Med samma kraft \\(F\\) är fjäderkonstanten omvänt proportionell mot förlängningen.</p></li><li><p class=\"facit-rubrik\">Jämför</p><div class=\"facit-matte\">\\[\\dfrac{k_A}{k_B}=\\dfrac{F/3{,}0}{F/6{,}0}=\\dfrac{6{,}0}{3{,}0}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjäderkonstanten för A är 2 gånger så stor som för B.</p></div>",
+    "familj": "Hookes lag och fjäderkonstant",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 0.02,
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken av fjädrarna är styvast?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1413",
+    "kap": 4,
+    "omr": "fjadrar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bungeelinan",
+    "t": "<p>Efter ett bungeehopp hänger Kim stilla i linan. Kim väger 70 kg, och linan fungerar som en fjäder med fjäderkonstanten 140 N/m.</p><p>Hur mycket är linan förlängd?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=70\\) kg, \\(k=140\\) N/m, \\(g=9{,}82\\ \\text{m/s}^2\\). Kim hänger stilla. Sökt: förlängningen \\(x\\).</p></li><li><p class=\"facit-rubrik\">Jämvikt: \\(kx=mg\\)</p><p>Linans kraft uppåt är lika stor som tyngdkraften.</p><div class=\"facit-matte\">\\[mg=70\\cdot9{,}82\\ \\text{N}\\approx687\\ \\text{N}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut förlängningen: \\(x=\\dfrac{mg}{k}\\)</p><div class=\"facit-matte\">\\[x=\\dfrac{687\\ \\text{N}}{140\\ \\text{N/m}}\\approx4{,}9\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linan är förlängd ungefär 4,9 m.</p></div>",
+    "familj": "Hookes lag och fjäderkonstant",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4.91,
+    "tolerans": 0.049100000000000005,
+    "svarEnhet": "m",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor kraft måste linan dra uppåt med?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1414",
+    "kap": 4,
+    "omr": "fjadrar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fjädern som delas på mitten",
+    "t": "<p>En fjäder har fjäderkonstanten 200 N/m. Den klipps av på mitten, så att det blir två lika långa fjädrar.</p><p>Hur stor är fjäderkonstanten för en av halvorna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela fjädern är två halvor i serie</p><p>När hela fjädern dras med kraften \\(F\\) dras varje halva med samma kraft, och varje halva förlängs halva sträckan.</p></li><li><p class=\"facit-rubrik\">Hookes lag: \\(k=\\dfrac{F}{x}\\)</p><p>Samma kraft ger halva förlängningen, så fjäderkonstanten blir dubbelt så stor.</p><div class=\"facit-matte\">\\[k_{\\text{halva}}=2\\cdot200\\ \\text{N/m}=400\\ \\text{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En halva har fjäderkonstanten 400 N/m.</p></div>",
+    "familj": "Fjädrar i serie och parallellt",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 400,
+    "tolerans": 4,
+    "svarEnhet": "N/m",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket förlängs en halva när hela fjädern förlängs 2 cm?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1415",
+    "kap": 4,
+    "omr": "fjadrar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fjäderns längd mot kraften",
+    "t": "<p>Diagrammet visar en fjäders hela längd L när den dras med olika stor kraft F.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" role=\"img\" aria-label=\"Fjäderns hela längd L som funktion av kraften F. Grafen är en rät linje från 12 centimeter vid 0 newton till 24 centimeter vid 6 newton.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"101.4\" y1=\"40.0\" x2=\"101.4\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"101.4\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"154.9\" y1=\"40.0\" x2=\"154.9\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"154.9\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"208.3\" y1=\"40.0\" x2=\"208.3\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"208.3\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"261.8\" y1=\"40.0\" x2=\"261.8\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"261.8\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"315.2\" y1=\"40.0\" x2=\"315.2\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"315.2\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"368.6\" y1=\"40.0\" x2=\"368.6\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"368.6\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"48.0\" y1=\"192.0\" x2=\"390.0\" y2=\"192.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"196.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6</text><line x1=\"48.0\" y1=\"154.0\" x2=\"390.0\" y2=\"154.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"158.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">12</text><line x1=\"48.0\" y1=\"116.0\" x2=\"390.0\" y2=\"116.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">18</text><line x1=\"48.0\" y1=\"78.0\" x2=\"390.0\" y2=\"78.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"82.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">24</text><line x1=\"48.0\" y1=\"40.0\" x2=\"390.0\" y2=\"40.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">30</text><line x1=\"48.0\" y1=\"230.0\" x2=\"398.0\" y2=\"230.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"222.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"48.0\" y1=\"234.0\" x2=\"48.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"42.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"48.0,154.0 49.0,153.8 49.9,153.5 50.9,153.3 51.8,153.1 52.8,152.9 53.7,152.6 54.6,152.4 55.6,152.2 56.5,152.0 57.5,151.7 58.5,151.5 59.4,151.3 60.4,151.1 61.3,150.8 62.2,150.6 63.2,150.4 64.2,150.2 65.1,149.9 66.0,149.7 67.0,149.5 68.0,149.3 68.9,149.0 69.8,148.8 70.8,148.6 71.8,148.4 72.7,148.1 73.7,147.9 74.6,147.7 75.5,147.5 76.5,147.2 77.5,147.0 78.4,146.8 79.3,146.6 80.3,146.3 81.2,146.1 82.2,145.9 83.2,145.7 84.1,145.4 85.1,145.2 86.0,145.0 87.0,144.8 87.9,144.5 88.8,144.3 89.8,144.1 90.8,143.9 91.7,143.6 92.7,143.4 93.6,143.2 94.5,143.0 95.5,142.7 96.4,142.5 97.4,142.3 98.3,142.1 99.3,141.8 100.2,141.6 101.2,141.4 102.2,141.2 103.1,140.9 104.0,140.7 105.0,140.5 106.0,140.3 106.9,140.0 107.9,139.8 108.8,139.6 109.8,139.4 110.7,139.1 111.7,138.9 112.6,138.7 113.6,138.5 114.5,138.2 115.5,138.0 116.4,137.8 117.3,137.6 118.3,137.3 119.2,137.1 120.2,136.9 121.1,136.7 122.1,136.4 123.1,136.2 124.0,136.0 124.9,135.8 125.9,135.5 126.9,135.3 127.8,135.1 128.8,134.9 129.7,134.6 130.7,134.4 131.6,134.2 132.6,134.0 133.5,133.7 134.4,133.5 135.4,133.3 136.4,133.1 137.3,132.8 138.2,132.6 139.2,132.4 140.2,132.2 141.1,131.9 142.0,131.7 143.0,131.5 143.9,131.3 144.9,131.0 145.8,130.8 146.8,130.6 147.8,130.4 148.7,130.1 149.7,129.9 150.6,129.7 151.6,129.5 152.5,129.2 153.4,129.0 154.4,128.8 155.3,128.6 156.3,128.3 157.2,128.1 158.2,127.9 159.2,127.7 160.1,127.4 161.0,127.2 162.0,127.0 162.9,126.8 163.9,126.5 164.9,126.3 165.8,126.1 166.8,125.9 167.7,125.6 168.7,125.4 169.6,125.2 170.6,125.0 171.5,124.7 172.5,124.5 173.4,124.3 174.4,124.1 175.3,123.8 176.2,123.6 177.2,123.4 178.2,123.1 179.1,122.9 180.0,122.7 181.0,122.5 181.9,122.2 182.9,122.0 183.8,121.8 184.8,121.6 185.8,121.3 186.7,121.1 187.7,120.9 188.6,120.7 189.6,120.4 190.5,120.2 191.5,120.0 192.4,119.8 193.3,119.5 194.3,119.3 195.2,119.1 196.2,118.9 197.2,118.6 198.1,118.4 199.0,118.2 200.0,118.0 201.0,117.7 201.9,117.5 202.8,117.3 203.8,117.1 204.7,116.8 205.7,116.6 206.6,116.4 207.6,116.2 208.6,115.9 209.5,115.7 210.4,115.5 211.4,115.3 212.3,115.0 213.3,114.8 214.2,114.6 215.2,114.4 216.1,114.1 217.1,113.9 218.1,113.7 219.0,113.5 219.9,113.2 220.9,113.0 221.8,112.8 222.8,112.6 223.7,112.3 224.7,112.1 225.6,111.9 226.6,111.7 227.6,111.4 228.5,111.2 229.4,111.0 230.4,110.8 231.3,110.5 232.3,110.3 233.2,110.1 234.2,109.9 235.2,109.6 236.1,109.4 237.1,109.2 238.0,109.0 239.0,108.7 239.9,108.5 240.8,108.3 241.8,108.1 242.8,107.8 243.7,107.6 244.7,107.4 245.6,107.2 246.6,106.9 247.5,106.7 248.5,106.5 249.4,106.3 250.3,106.0 251.3,105.8 252.2,105.6 253.2,105.4 254.2,105.1 255.1,104.9 256.0,104.7 257.0,104.5 258.0,104.2 258.9,104.0 259.9,103.8 260.8,103.6 261.8,103.3 262.7,103.1 263.6,102.9 264.6,102.7 265.6,102.4 266.5,102.2 267.5,102.0 268.4,101.8 269.3,101.5 270.3,101.3 271.2,101.1 272.2,100.9 273.1,100.6 274.1,100.4 275.1,100.2 276.0,100.0 276.9,99.7 277.9,99.5 278.9,99.3 279.8,99.1 280.8,98.8 281.7,98.6 282.7,98.4 283.6,98.2 284.5,97.9 285.5,97.7 286.4,97.5 287.4,97.3 288.4,97.0 289.3,96.8 290.2,96.6 291.2,96.4 292.1,96.1 293.1,95.9 294.1,95.7 295.0,95.5 296.0,95.2 296.9,95.0 297.9,94.8 298.8,94.6 299.8,94.3 300.7,94.1 301.6,93.9 302.6,93.7 303.6,93.4 304.5,93.2 305.4,93.0 306.4,92.7 307.3,92.5 308.3,92.3 309.2,92.1 310.2,91.8 311.2,91.6 312.1,91.4 313.0,91.2 314.0,90.9 314.9,90.7 315.9,90.5 316.8,90.3 317.8,90.0 318.8,89.8 319.7,89.6 320.7,89.4 321.6,89.1 322.6,88.9 323.5,88.7 324.4,88.5 325.4,88.2 326.3,88.0 327.3,87.8 328.2,87.6 329.2,87.3 330.1,87.1 331.1,86.9 332.1,86.7 333.0,86.4 333.9,86.2 334.9,86.0 335.9,85.8 336.8,85.5 337.8,85.3 338.7,85.1 339.7,84.9 340.6,84.6 341.6,84.4 342.5,84.2 343.4,84.0 344.4,83.7 345.4,83.5 346.3,83.3 347.2,83.1 348.2,82.8 349.2,82.6 350.1,82.4 351.1,82.2 352.0,81.9 353.0,81.7 353.9,81.5 354.9,81.3 355.8,81.0 356.7,80.8 357.7,80.6 358.6,80.4 359.6,80.1 360.5,79.9 361.5,79.7 362.5,79.5 363.4,79.2 364.4,79.0 365.3,78.8 366.2,78.6 367.2,78.3 368.1,78.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"390.0\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">F (N)</text><text x=\"56.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">L (cm)</text></svg></span><p>Hur lång är fjädern obelastad, och hur stor är fjäderkonstanten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Obelastad längd</p><p>Utan kraft, \\(F=0\\), är längden 12 cm. Det är där grafen skär den lodräta axeln.</p></li><li><p class=\"facit-rubrik\">Förlängning vid 6 N</p><div class=\"facit-matte\">\\[x=24\\ \\text{cm}-12\\ \\text{cm}=12\\ \\text{cm}=0{,}12\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Hookes lag: \\(k=\\dfrac{F}{x}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{6\\ \\text{N}}{0{,}12\\ \\text{m}}=50\\ \\text{N/m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädern är 12 cm obelastad och har fjäderkonstanten 50 N/m.</p></div>",
+    "familj": "Fjäderdiagram, mätdata och kalibrering",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      12,
+      50
+    ],
+    "tolerans": [
+      0.12,
+      0.5
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "obelastad längd",
+      "fjäderkonstant"
+    ],
+    "svarEnhet": [
+      "cm",
+      "N/m"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Grafen visar hela längden, inte förlängningen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1416",
+    "kap": 4,
+    "omr": "fjadrar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bilen på fyra fjädrar",
+    "t": "<p>En bil med massan 1 200 kg står på plan mark. Tyngden fördelas lika på fyra fjädrar, en vid varje hjul. Varje fjäder har fjäderkonstanten 25 kN/m.</p><p>Hur mycket är varje fjäder hoptryckt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=1\\,200\\) kg, fyra fjädrar med \\(k=25\\,000\\) N/m, \\(g=9{,}82\\ \\text{m/s}^2\\). Sökt: hoptryckningen \\(x\\).</p></li><li><p class=\"facit-rubrik\">Kraften på en fjäder</p><div class=\"facit-matte\">\\[F=\\dfrac{mg}{4}=\\dfrac{1\\,200\\cdot9{,}82}{4}\\ \\text{N}\\approx2\\,950\\ \\text{N}\\]</div></li><li><p class=\"facit-rubrik\">Hookes lag: \\(x=\\dfrac{F}{k}\\)</p><div class=\"facit-matte\">\\[x=\\dfrac{2\\,950\\ \\text{N}}{25\\,000\\ \\text{N/m}}\\approx0{,}12\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje fjäder är hoptryckt ungefär 0,12 m.</p></div>",
+    "familj": "Fjädrar i serie och parallellt",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.11784,
+    "tolerans": 0.0011784,
+    "svarEnhet": "m",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor del av bilens tyngd bär en fjäder?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

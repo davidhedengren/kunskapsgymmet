@@ -274851,5 +274851,301 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vilken form har ytan under grafen?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1425",
+    "kap": 4,
+    "omr": "moment",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "parkbänken med två personer",
+    "t": "<p>Två personer sitter på en parkbänk. Den ena har tyngden 600 N och den andra 750 N. Bänken har tyngden 250 N.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 215\" role=\"img\" aria-label=\"En parkbänk på två ben. Två personer sitter på bänken. Den ena har tyngden 600 newton och den andra 750 newton. Bänken har tyngden 250 newton.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"200.0\" x2=\"420.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"80\" y=\"140\" width=\"280\" height=\"12\" fill=\"#e9d3b0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><rect x=\"100\" y=\"152\" width=\"10\" height=\"48\" fill=\"#9aa6b2\" stroke=\"#172b3a\"/><rect x=\"330\" y=\"152\" width=\"10\" height=\"48\" fill=\"#9aa6b2\" stroke=\"#172b3a\"/><circle cx=\"150\" cy=\"94\" r=\"9\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"150.0\" y1=\"103.0\" x2=\"150.0\" y2=\"140.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"140.0\" x2=\"168.0\" y2=\"140.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"168.0\" y1=\"140.0\" x2=\"168.0\" y2=\"162.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"114.0\" x2=\"164.0\" y2=\"126.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"270\" cy=\"94\" r=\"9\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"270.0\" y1=\"103.0\" x2=\"270.0\" y2=\"140.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"270.0\" y1=\"140.0\" x2=\"288.0\" y2=\"140.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"288.0\" y1=\"140.0\" x2=\"288.0\" y2=\"162.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"270.0\" y1=\"114.0\" x2=\"284.0\" y2=\"126.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"158.0\" y=\"70.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">600 N</text><text x=\"278.0\" y=\"70.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">750 N</text><text x=\"220.0\" y=\"175.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">bänken 250 N</text></svg></span><p>Hur stor kraft verkar från marken på bänkens två ben tillsammans?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&F_1=600\\ \\text{N}\\\\&F_2=750\\ \\text{N}\\\\&F_\\text{bänk}=250\\ \\text{N}\\end{aligned}\\]</div><p>Sökt: stödkraften \\(N\\) från marken på båda benen.</p></li><li><p class=\"facit-rubrik\">Kraftjämvikt: \\(F_\\text{upp}=F_\\text{ned}\\)</p><p>Bänken är i vila. Stödkrafterna uppåt tar ut alla tyngder nedåt.</p><div class=\"facit-matte\">\\[N=600\\ \\text{N}+750\\ \\text{N}+250\\ \\text{N}=1600\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Marken trycker på de två benen med 1600 N tillsammans.</p></div>",
+    "familj": "Stödkrafter och balkar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1600,
+    "tolerans": 1e-09,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Bänken rör sig inte. Vad gäller då för krafterna uppåt och nedåt?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1426",
+    "kap": 4,
+    "omr": "moment",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "katten på brädan mellan två stolar",
+    "t": "<p>En bräda ligger på två stolar. En katt lägger sig på brädan nära den vänstra stolen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" role=\"img\" aria-label=\"En bräda ligger på två stolar. En katt ligger på brädan nära den vänstra stolen.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"200.0\" x2=\"420.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"50\" y=\"120\" width=\"60\" height=\"10\" fill=\"#e9d3b0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"54.0\" y1=\"130.0\" x2=\"54.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"106.0\" y1=\"130.0\" x2=\"106.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><rect x=\"330\" y=\"120\" width=\"60\" height=\"10\" fill=\"#e9d3b0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"334.0\" y1=\"130.0\" x2=\"334.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"386.0\" y1=\"130.0\" x2=\"386.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><rect x=\"56\" y=\"110\" width=\"328\" height=\"10\" fill=\"#c99a63\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><ellipse cx=\"130\" cy=\"98\" rx=\"24\" ry=\"12\" fill=\"#e2a05a\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><circle cx=\"104\" cy=\"86\" r=\"10\" fill=\"#e2a05a\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><polygon points=\"98,78 101,68 106,77\" fill=\"#e2a05a\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><polygon points=\"104,77 110,68 112,79\" fill=\"#e2a05a\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><path d=\"M154 96 Q 172 84 166 70\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"80.0\" y=\"225.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">vänster stol</text><text x=\"360.0\" y=\"225.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">höger stol</text></svg></span><p>Vilken stol får bära mest av kattens tyngd?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Momentjämvikt kring den högra stolen: \\(N_V\\cdot l=F_\\text{katt}\\cdot l_\\text{katt}\\)</p><p>Katten är långt från den högra stolen, så \\(l_\\text{katt}\\) är nästan lika stor som avståndet \\(l\\) mellan stolarna. Då blir \\(N_V\\) nästan lika stor som kattens tyngd.</p></li><li><p class=\"facit-rubrik\">Kraftjämvikt: \\(N_V+N_H=F_\\text{katt}\\)</p><p>Den högra stolen bär resten, som är en liten del.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den vänstra stolen bär mest.</p></div>",
+    "familj": "Stödkrafter och balkar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den vänstra stolen",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Den vänstra stolen",
+        "ratt": true,
+        "kommentar": "Katten ligger närmast den stolen. Den stolen bär den största delen av tyngden."
+      },
+      {
+        "txt": "Den högra stolen",
+        "ratt": false,
+        "kommentar": "Den högra stolen är längre bort från katten och bär mindre."
+      },
+      {
+        "txt": "Stolarna bär lika mycket",
+        "ratt": false,
+        "kommentar": "Det gäller bara om katten ligger mitt emellan stolarna."
+      },
+      {
+        "txt": "Det beror på hur lång brädan är",
+        "ratt": false,
+        "kommentar": "Det som avgör är var katten ligger i förhållande till stolarna."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Tänk dig att katten ligger precis ovanför den vänstra stolen. Vilken stol bär då allt?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1427",
+    "kap": 4,
+    "omr": "moment",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "hammarens tyngdpunkt",
+    "t": "<p>En hammare har ett lätt trähandtag och ett tungt järnhuvud.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 185\" role=\"img\" aria-label=\"En hammare med ett långt trähandtag och ett tungt järnhuvud. Fyra punkter är markerade: A i handtagets ände, B mitt på handtaget, C på handtaget strax intill huvudet och D mitt i huvudet.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"183\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"60\" y=\"92\" width=\"300\" height=\"16\" rx=\"6\" fill=\"#e9d3b0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><rect x=\"350\" y=\"50\" width=\"40\" height=\"100\" rx=\"4\" fill=\"#8d8d86\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><circle cx=\"70\" cy=\"100\" r=\"5\" fill=\"#c8372d\"/><text x=\"70.0\" y=\"82.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">A</text><circle cx=\"205\" cy=\"100\" r=\"5\" fill=\"#c8372d\"/><text x=\"205.0\" y=\"82.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">B</text><circle cx=\"325\" cy=\"100\" r=\"5\" fill=\"#c8372d\"/><text x=\"325.0\" y=\"82.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">C</text><circle cx=\"370\" cy=\"100\" r=\"5\" fill=\"#c8372d\"/><text x=\"370.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">D</text><text x=\"130.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">trähandtag</text><text x=\"370.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">järnhuvud</text></svg></span><p>Vilken av punkterna A–D ligger närmast hammarens tyngdpunkt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdpunkten ligger där hammaren balanserar: \\(\\sum M_\\text{medurs}=\\sum M_\\text{moturs}\\)</p><p>Om hammaren läggs på ett stöd i tyngdpunkten väger den jämnt.</p></li><li><p class=\"facit-rubrik\">Den tunga delen behöver en kort momentarm</p><p>Järnhuvudet är tungt, så stödet måste ligga nära huvudet. Handtaget är lätt men långt och drar tyngdpunkten en liten bit ut på handtaget.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten C ligger närmast tyngdpunkten.</p></div>",
+    "familj": "Tyngdpunkt och tippning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Punkten C",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Punkten A",
+        "ratt": false,
+        "kommentar": "A är handtagets ände. Där finns nästan ingen massa."
+      },
+      {
+        "txt": "Punkten B",
+        "ratt": false,
+        "kommentar": "B är mitt på handtaget. Det vore tyngdpunkten om huvudet vore lika lätt som handtaget."
+      },
+      {
+        "txt": "Punkten C",
+        "ratt": true,
+        "kommentar": "Huvudet är mycket tyngre än handtaget, så tyngdpunkten ligger nära huvudet men lite ut på handtaget."
+      },
+      {
+        "txt": "Punkten D",
+        "ratt": false,
+        "kommentar": "Tyngdpunkten hamnar inte mitt i huvudet, eftersom handtaget också har en massa som drar den mot handtaget."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Var skulle du sätta fingret för att balansera hammaren?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1428",
+    "kap": 4,
+    "omr": "moment",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "skottkärran med last",
+    "t": "<p>En skottkärra är lastad med sand. Lastens tyngd är 600 N och verkar 0,40 m från hjulets axel. Handtagen är 1,2 m från axeln. Bortse från skottkärrans egen tyngd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 275\" role=\"img\" aria-label=\"En skottkärra med hjulet till vänster. Lasten har tyngden 600 newton och verkar 0,40 meter från hjulets axel. Handtagen är 1,2 meter från axeln, och där lyfter man med kraften F uppåt.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"273\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"210.0\" x2=\"420.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"186\" r=\"24\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><circle cx=\"70\" cy=\"186\" r=\"4\" fill=\"#172b3a\"/><line x1=\"70.0\" y1=\"186.0\" x2=\"390.0\" y2=\"150.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"90,140 210,128 196,178 100,184\" fill=\"#7fa7cf\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"177.0\" y1=\"180.0\" x2=\"177.0\" y2=\"240.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"177.0\" y1=\"150.0\" x2=\"177.0\" y2=\"194.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M177.0 205.0 L171.5 194.0 L182.5 194.0 Z\" fill=\"#c8372d\"/><text x=\"189.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">600 N</text><line x1=\"390.0\" y1=\"150.0\" x2=\"390.0\" y2=\"101.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M390.0 90.0 L395.5 101.0 L384.5 101.0 Z\" fill=\"#2f6fca\"/><text x=\"400.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">F</text><line x1=\"70.0\" y1=\"212.0\" x2=\"70.0\" y2=\"250.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"390.0\" y1=\"152.0\" x2=\"390.0\" y2=\"250.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"236.0\" x2=\"177.0\" y2=\"236.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"230.0\" x2=\"70.0\" y2=\"242.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"177.0\" y1=\"230.0\" x2=\"177.0\" y2=\"242.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"123.5\" y=\"229.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">0,40 m</text><line x1=\"70.0\" y1=\"262.0\" x2=\"390.0\" y2=\"262.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"256.0\" x2=\"70.0\" y2=\"268.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"390.0\" y1=\"256.0\" x2=\"390.0\" y2=\"268.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"230.0\" y=\"255.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">1,2 m</text></svg></span><p>Hur stor kraft uppåt behövs vid handtagen för att lyfta skottkärran?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&F_\\text{last}=600\\ \\text{N}\\\\&l_\\text{last}=0{,}40\\ \\text{m}\\\\&l_F=1{,}2\\ \\text{m}\\end{aligned}\\]</div><p>Sökt: kraften \\(F\\) vid handtagen.</p></li><li><p class=\"facit-rubrik\">Momentjämvikt: \\(\\sum M_\\text{medurs}=\\sum M_\\text{moturs}\\) kring hjulets axel</p><p>Lasten vrider skottkärran nedåt, kraften vid handtagen vrider den uppåt.</p><div class=\"facit-matte\">\\[F\\cdot1{,}2\\ \\text{m}=600\\ \\text{N}\\cdot0{,}40\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(F\\)</p><div class=\"facit-matte\">\\[F=\\dfrac{600\\ \\text{N}\\cdot0{,}40\\ \\text{m}}{1{,}2\\ \\text{m}}=200\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det behövs kraften 200 N.</p></div>",
+    "familj": "Momentjämvikt och hävstänger",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 200,
+    "tolerans": 1e-09,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Välj hjulets axel som vridpunkt.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1429",
+    "kap": 4,
+    "omr": "moment",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "mobilen som hänger i taket",
+    "t": "<p>En mobil hänger i taket. En stjärna med tyngden 0,30 N hänger 12 cm till vänster om tråden, och en gran hänger 18 cm till höger. Pinnen väger nästan ingenting och är i balans.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 205\" role=\"img\" aria-label=\"En mobil som hänger i taket i en tråd. En lätt pinne hänger i tråden. En stjärna med tyngden 0,30 newton hänger 12 centimeter till vänster om tråden. En okänd figur hänger 18 centimeter till höger.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"203\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"420.0\" y2=\"20.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"20.0\" x2=\"190.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"80.0\" x2=\"370.0\" y2=\"80.0\" stroke=\"#8a6a3c\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"80.0\" x2=\"70.0\" y2=\"130.0\" stroke=\"#172b3a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"370.0\" y1=\"80.0\" x2=\"370.0\" y2=\"130.0\" stroke=\"#172b3a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"146\" r=\"16\" fill=\"#f3c06b\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"370,130 386,165 354,165\" fill=\"#9ec9a8\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"70.0\" y=\"192.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">0,30 N</text><text x=\"370.0\" y=\"192.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">?</text><line x1=\"70.0\" y1=\"64.0\" x2=\"190.0\" y2=\"64.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"58.0\" x2=\"70.0\" y2=\"70.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"58.0\" x2=\"190.0\" y2=\"70.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"57.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">12 cm</text><line x1=\"190.0\" y1=\"64.0\" x2=\"370.0\" y2=\"64.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"58.0\" x2=\"190.0\" y2=\"70.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"370.0\" y1=\"58.0\" x2=\"370.0\" y2=\"70.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"57.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">18 cm</text></svg></span><p>Vilken tyngd har granen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&F_\\text{stjärna}=0{,}30\\ \\text{N}\\\\&l_\\text{stjärna}=12\\ \\text{cm}\\\\&l_\\text{gran}=18\\ \\text{cm}\\end{aligned}\\]</div><p>Sökt: granens tyngd \\(F\\).</p></li><li><p class=\"facit-rubrik\">Momentjämvikt: \\(\\sum M_\\text{medurs}=\\sum M_\\text{moturs}\\) kring tråden</p><div class=\"facit-matte\">\\[F\\cdot18\\ \\text{cm}=0{,}30\\ \\text{N}\\cdot12\\ \\text{cm}\\]</div><p>Längderna får stå i cm, eftersom enheten finns på båda sidor och tar ut sig.</p></li><li><p class=\"facit-rubrik\">Lös ut \\(F\\)</p><div class=\"facit-matte\">\\[F=\\dfrac{0{,}30\\ \\text{N}\\cdot12\\ \\text{cm}}{18\\ \\text{cm}}=0{,}20\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Granen har tyngden 0,20 N.</p></div>",
+    "familj": "Momentjämvikt och hävstänger",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.2,
+    "tolerans": 1e-09,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Granen sitter längre ut än stjärnan. Ska den vara tyngre eller lättare?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1430",
+    "kap": 4,
+    "omr": "moment",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "parkeringsbommen",
+    "t": "<p>En parkeringsbom är 3,0 m lång och kan vrida sig kring en axel i ena änden. Bommens tyngd är 160 N och verkar mitt på bommen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 250\" role=\"img\" aria-label=\"En parkeringsbom som är 3,0 meter lång. Den kan vrida sig kring en axel i vänstra änden. Bommens tyngd 160 newton verkar mitt på bommen.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"200.0\" x2=\"420.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"90\" width=\"30\" height=\"110\" fill=\"#9aa6b2\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><circle cx=\"55\" cy=\"110\" r=\"6\" fill=\"#172b3a\"/><rect x=\"55\" y=\"103\" width=\"30\" height=\"14\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"85\" y=\"103\" width=\"30\" height=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"115\" y=\"103\" width=\"30\" height=\"14\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"145\" y=\"103\" width=\"30\" height=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"175\" y=\"103\" width=\"30\" height=\"14\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"205\" y=\"103\" width=\"30\" height=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"235\" y=\"103\" width=\"30\" height=\"14\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"265\" y=\"103\" width=\"30\" height=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"295\" y=\"103\" width=\"30\" height=\"14\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"325\" y=\"103\" width=\"30\" height=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"355\" y=\"103\" width=\"30\" height=\"14\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1\"/><circle cx=\"220\" cy=\"110\" r=\"5\" fill=\"#172b3a\"/><line x1=\"220.0\" y1=\"117.0\" x2=\"220.0\" y2=\"164.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M220.0 175.0 L214.5 164.0 L225.5 164.0 Z\" fill=\"#2f6fca\"/><text x=\"232.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">160 N</text><text x=\"55.0\" y=\"80.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">axel</text><line x1=\"55.0\" y1=\"232.0\" x2=\"385.0\" y2=\"232.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"55.0\" y1=\"226.0\" x2=\"55.0\" y2=\"238.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"385.0\" y1=\"226.0\" x2=\"385.0\" y2=\"238.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"225.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">3,0 m</text><line x1=\"55.0\" y1=\"117.0\" x2=\"55.0\" y2=\"240.0\" stroke=\"#4a5b6a\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"385.0\" y1=\"117.0\" x2=\"385.0\" y2=\"240.0\" stroke=\"#4a5b6a\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/></svg></span><p>Hur stort kraftmoment ger bommens tyngd kring axeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&F=160\\ \\text{N}\\\\&l=\\dfrac{3{,}0\\ \\text{m}}{2}=1{,}5\\ \\text{m}\\end{aligned}\\]</div><p>Sökt: kraftmomentet \\(M\\) kring axeln.</p></li><li><p class=\"facit-rubrik\">Kraftmoment: \\(M=F\\cdot l\\)</p><p>Momentarmen är avståndet från axeln till mitten av bommen, där tyngden verkar.</p><div class=\"facit-matte\">\\[M=160\\ \\text{N}\\cdot1{,}5\\ \\text{m}=240\\ \\text{Nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraftmomentet är 240 Nm.</p></div>",
+    "familj": "Kraftmoment och momentarm",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 240,
+    "tolerans": 1e-09,
+    "svarEnhet": "Nm",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Var verkar tyngden, och hur långt är det från axeln?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1431",
+    "kap": 4,
+    "omr": "moment",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "skiftnyckeln som dras snett",
+    "t": "<p>Kraften 50 N drar snett i änden av en skiftnyckel, 0,30 m från mutterns mitt. Det vinkelräta avståndet från mutterns mitt till kraftens verkningslinje är 0,20 m.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 215\" role=\"img\" aria-label=\"En skiftnyckel som griper om en mutter. Kraften 50 newton drar snett i nyckelns ände, 0,30 meter från mutterns mitt. Det vinkelräta avståndet från mutterns mitt till kraftens verkningslinje är 0,20 meter.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"80\" cy=\"150\" r=\"22\" fill=\"#c9d3dc\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><circle cx=\"80\" cy=\"150\" r=\"4\" fill=\"#172b3a\"/><rect x=\"96\" y=\"143\" width=\"240\" height=\"14\" rx=\"6\" fill=\"#8d8d86\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"330.0\" y1=\"150.0\" x2=\"278.6\" y2=\"104.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M270.4 96.7 L282.3 99.9 L274.9 108.1 Z\" fill=\"#c8372d\"/><text x=\"262.0\" y=\"118.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">50 N</text><line x1=\"270.4\" y1=\"96.7\" x2=\"191.1\" y2=\"25.8\" stroke=\"#c8372d\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polyline points=\"197.1,31.1 191.8,37.1 185.8,31.8\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"1.4\"/><line x1=\"80.0\" y1=\"150.0\" x2=\"191.1\" y2=\"25.8\" stroke=\"#2f7d4a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"122.0\" y=\"80.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#2f7d4a\" font-weight=\"bold\">0,20 m</text><line x1=\"80.0\" y1=\"175.0\" x2=\"80.0\" y2=\"200.0\" stroke=\"#4a5b6a\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"160.0\" x2=\"330.0\" y2=\"200.0\" stroke=\"#4a5b6a\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"192.0\" x2=\"330.0\" y2=\"192.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"186.0\" x2=\"80.0\" y2=\"198.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"186.0\" x2=\"330.0\" y2=\"198.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"205.0\" y=\"185.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">0,30 m</text></svg></span><p>Hur stort är kraftmomentet kring muttern?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&F=50\\ \\text{N}\\\\&l=0{,}20\\ \\text{m}\\ \\text{(vinkelrätt mot kraften)}\\end{aligned}\\]</div><p>Sökt: kraftmomentet \\(M\\).</p></li><li><p class=\"facit-rubrik\">Kraftmoment: \\(M=F\\cdot l\\)</p><p>Momentarmen \\(l\\) är det vinkelräta avståndet från vridpunkten till kraftens verkningslinje, alltså 0,20 m och inte 0,30 m.</p><div class=\"facit-matte\">\\[M=50\\ \\text{N}\\cdot0{,}20\\ \\text{m}=10\\ \\text{Nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraftmomentet är 10 Nm.</p></div>",
+    "familj": "Kraftmoment och momentarm",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 10,
+    "tolerans": 1e-09,
+    "svarEnhet": "Nm",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket av de två avstånden är momentarmen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1432",
+    "kap": 4,
+    "omr": "moment",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "hanteln med olika vikter",
+    "t": "<p>En hantel har en lätt stång. Vikten i ena änden har massan 2,0 kg och vikten i andra änden 6,0 kg. Avståndet mellan vikternas mittpunkter är 0,40 m.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 190\" role=\"img\" aria-label=\"En hantel med en lätt stång. Vikten i ena änden har massan 2,0 kilogram och vikten i andra änden 6,0 kilogram. Avståndet mellan vikternas mittpunkter är 0,40 meter.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"80.0\" y1=\"110.0\" x2=\"360.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"50\" y=\"85\" width=\"30\" height=\"50\" rx=\"4\" fill=\"#5f6b76\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><rect x=\"360\" y=\"65\" width=\"44\" height=\"90\" rx=\"6\" fill=\"#5f6b76\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"65.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">2,0 kg</text><text x=\"382.0\" y=\"175.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">6,0 kg</text><line x1=\"65.0\" y1=\"40.0\" x2=\"382.0\" y2=\"40.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"65.0\" y1=\"34.0\" x2=\"65.0\" y2=\"46.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"382.0\" y1=\"34.0\" x2=\"382.0\" y2=\"46.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"223.5\" y=\"33.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">0,40 m</text></svg></span><p>Hur långt från mitten av den tunga vikten ska du hålla stången för att hanteln ska vara i balans?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&m_1=2{,}0\\ \\text{kg}\\\\&m_2=6{,}0\\ \\text{kg}\\\\&\\text{avstånd}\\ 0{,}40\\ \\text{m}\\end{aligned}\\]</div><p>Sökt: avståndet \\(x\\) från den tunga vikten till balanspunkten.</p></li><li><p class=\"facit-rubrik\">Momentjämvikt: \\(\\sum M_\\text{medurs}=\\sum M_\\text{moturs}\\) kring handen</p><p>Om handen är \\(x\\) från den tunga vikten är den \\(0{,}40-x\\) från den lätta.</p><div class=\"facit-matte\">\\[6{,}0\\cdot g\\cdot x=2{,}0\\cdot g\\cdot(0{,}40-x)\\]</div><p>\\(g\\) finns på båda sidor och tar ut sig.</p></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[6{,}0x=0{,}80-2{,}0x\\]</div><div class=\"facit-matte\">\\[8{,}0x=0{,}80\\quad\\Rightarrow\\quad x=0{,}10\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Du ska hålla stången 0,10 m från mitten av den tunga vikten.</p></div>",
+    "familj": "Tyngdpunkt och tippning",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.1,
+    "tolerans": 1e-09,
+    "svarEnhet": "m",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Den tunga vikten behöver kortare momentarm. Kalla avståndet till den för x.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1433",
+    "kap": 4,
+    "omr": "moment",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "plankan med en låda nära ena stödet",
+    "t": "<p>En lätt planka är 4,0 m lång och vilar på ett stöd i varje ände. En låda med tyngden 400 N står 1,0 m från det vänstra stödet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 245\" role=\"img\" aria-label=\"En lätt planka som är 4,0 meter lång vilar på ett stöd i varje ände, V till vänster och H till höger. En låda med tyngden 400 newton står 1,0 meter från det vänstra stödet.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"243\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"60\" y=\"120\" width=\"320\" height=\"12\" fill=\"#e9d3b0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"70,132 54,164 86,164\" fill=\"#9aa6b2\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"370,132 354,164 386,164\" fill=\"#9aa6b2\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><rect x=\"115\" y=\"82\" width=\"60\" height=\"38\" fill=\"#c99a63\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"145.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">400 N</text><line x1=\"70.0\" y1=\"170.0\" x2=\"70.0\" y2=\"212.0\" stroke=\"#4a5b6a\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"132.0\" x2=\"145.0\" y2=\"212.0\" stroke=\"#4a5b6a\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"370.0\" y1=\"170.0\" x2=\"370.0\" y2=\"212.0\" stroke=\"#4a5b6a\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"200.0\" x2=\"145.0\" y2=\"200.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"194.0\" x2=\"70.0\" y2=\"206.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"194.0\" x2=\"145.0\" y2=\"206.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"107.5\" y=\"193.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">1,0 m</text><line x1=\"70.0\" y1=\"230.0\" x2=\"370.0\" y2=\"230.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"224.0\" x2=\"70.0\" y2=\"236.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"370.0\" y1=\"224.0\" x2=\"370.0\" y2=\"236.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"223.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">4,0 m</text><text x=\"44.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">V</text><text x=\"396.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">H</text></svg></span><p>Hur stor kraft verkar från det högra stödet på plankan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&F=400\\ \\text{N}\\\\&l_F=1{,}0\\ \\text{m}\\ \\text{från V}\\\\&l_H=4{,}0\\ \\text{m}\\ \\text{från V}\\end{aligned}\\]</div><p>Sökt: stödkraften \\(N_H\\).</p></li><li><p class=\"facit-rubrik\">Momentjämvikt: \\(\\sum M_\\text{medurs}=\\sum M_\\text{moturs}\\) kring det vänstra stödet</p><p>Stödkraften från V har ingen momentarm kring V och kommer inte med.</p><div class=\"facit-matte\">\\[N_H\\cdot4{,}0\\ \\text{m}=400\\ \\text{N}\\cdot1{,}0\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(N_H\\)</p><div class=\"facit-matte\">\\[N_H=\\dfrac{400\\ \\text{N}\\cdot1{,}0\\ \\text{m}}{4{,}0\\ \\text{m}}=100\\ \\text{N}\\]</div><p>Kontroll: det vänstra stödet bär resten, \\(400\\ \\text{N}-100\\ \\text{N}=300\\ \\text{N}\\). Lådan står närmast V, och V bär mest.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det högra stödet trycker på plankan med 100 N.</p></div>",
+    "familj": "Stödkrafter och balkar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 100,
+    "tolerans": 1e-09,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Välj det vänstra stödet som vridpunkt.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

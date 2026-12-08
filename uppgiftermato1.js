@@ -55863,7 +55863,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I triangeln är två sidor 7 cm och 9 cm och den mellanliggande vinkeln 48°.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med markerade mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"133.7,210.0 256.3,175.6 202.7,55.0\" fill=\"#F7F8FA\" stroke=\"#2B2527\" stroke-width=\"2\" /><text x=\"120.7\" y=\"228.0\" font-size=\"13\" fill=\"#2B2527\">A</text><text x=\"264.3\" y=\"193.6\" font-size=\"13\" fill=\"#2B2527\">B</text><text x=\"198.7\" y=\"43.0\" font-size=\"13\" fill=\"#2B2527\">C</text><text x=\"153.5\" y=\"126.0\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">9 cm</text><text x=\"244.1\" y=\"108.8\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">7 cm</text><text x=\"199.3\" y=\"208.2\" text-anchor=\"middle\" font-size=\"13\" fill=\"#2A5D9E\">?</text><path d=\"M 212.4 76.9 L 211.2 77.4 L 209.9 77.9 L 208.6 78.2 L 207.3 78.5 L 206.0 78.8 L 204.7 78.9 L 203.3 79.0 L 202.0 79.0 L 200.7 78.9 L 199.3 78.8 L 198.0 78.5 L 196.7 78.2 L 195.4 77.9 L 194.1 77.4 L 192.9 76.9\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><text x=\"202.7\" y=\"99.0\" text-anchor=\"middle\" font-size=\"12.5\">48°</text></svg></span><p>Bestäm den tredje sidan.</p>",
+    "t": "<p>I triangeln är två sidor 7 cm och 9 cm och vinkeln mellan dem är \\(48^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med givna mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"133.7,210.0 256.3,175.6 202.7,55.0\" fill=\"#F7F8FA\" stroke=\"#2B2527\" stroke-width=\"2\" /><text x=\"120.7\" y=\"228.0\" font-size=\"13\" fill=\"#2B2527\">A</text><text x=\"264.3\" y=\"193.6\" font-size=\"13\" fill=\"#2B2527\">B</text><text x=\"198.7\" y=\"43.0\" font-size=\"13\" fill=\"#2B2527\">C</text><text x=\"153.5\" y=\"126.0\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">9 cm</text><text x=\"244.1\" y=\"108.8\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">7 cm</text><text x=\"199.3\" y=\"208.2\" text-anchor=\"middle\" font-size=\"13\" fill=\"#2A5D9E\">?</text><path d=\"M 212.4 76.9 L 211.2 77.4 L 209.9 77.9 L 208.6 78.2 L 207.3 78.5 L 206.0 78.8 L 204.7 78.9 L 203.3 79.0 L 202.0 79.0 L 200.7 78.9 L 199.3 78.8 L 198.0 78.5 L 196.7 78.2 L 195.4 77.9 L 194.1 77.4 L 192.9 76.9\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><text x=\"202.7\" y=\"99.0\" text-anchor=\"middle\" font-size=\"12.5\">48°</text></svg></span><p>Bestäm den tredje sidan.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj cosinussatsen</p><p>Två sidor och deras mellanliggande vinkel är givna. Den sökta sidan ligger mot vinkeln 48°:</p><div class=\"facit-matte\">\\[c^2=a^2+b^2-2ab\\cos48^\\circ.\\]</div></li><li><p class=\"facit-rubrik\">Sätt in längderna</p><div class=\"facit-matte\">\\[c^2=7^2+9^2-2\\cdot7\\cdot9\\cos48^\\circ\\approx45{,}6895.\\]</div></li><li><p class=\"facit-rubrik\">Ta den positiva roten</p><p>En sidlängd är positiv:</p><div class=\"facit-matte\">\\[c=\\sqrt{7^2+9^2-2\\cdot7\\cdot9\\cos48^\\circ}\\approx6{,}76\\,\\text{cm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär \\(6{,}76\\,\\text{cm}\\).</p></div>",
     "familj": "Använda cosinussatsen",
     "geogebra": false,
@@ -55876,7 +55876,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Två sidor och den mellanliggande vinkeln är kända. Det är ett direkt fall för cosinussatsen.</p>",
+    "ledtrad": "<p>Vinkeln \\(48^\\circ\\) ligger mellan de två kända sidorna. Den tredje sidan ligger mitt emot den.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -56083,7 +56083,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En triangel har sidorna 5,5 cm, 8,2 cm och 10,0 cm. Bestäm vinkeln mittemot sidan 10,0 cm.</p>",
+    "t": "<p>En triangel har sidorna 5,5 cm, 8,2 cm och 10,0 cm. Bestäm vinkeln mitt emot sidan 10,0 cm.</p>",
     "kgInstruktion": "Avrunda till en decimal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln C ligger mittemot sidan 10,0 cm</p><div class=\"facit-matte\">\\[10^2=5{,}5^2+8{,}2^2-2\\cdot5{,}5\\cdot8{,}2\\cos C\\]</div></li><li><p class=\"facit-rubrik\">Cosinussatsen löst för vinkeln: \\(\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}\\)</p><div class=\"facit-matte\">\\[\\cos C=\\frac{30{,}25+67{,}24-100}{90{,}2}\\approx-0{,}0278\\]</div></li><li><p class=\"facit-rubrik\">Invers cosinus: negativt värde ger trubbig vinkel</p><div class=\"facit-matte\">\\[C\\approx91{,}6^\\circ\\]</div><p>Negativt cosinusvärde ger en trubbig vinkel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(91{,}6^\\circ\\)</p></div>",
     "familj": "Använda cosinussatsen",
@@ -56097,7 +56097,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "grader",
-    "ledtrad": "<p>Skriv cosinussatsen så att sidan 10,0 cm står ensam på vänster sida. Lös sedan ut cosinusvärdet.</p>",
+    "ledtrad": "<p>Skriv cosinussatsen så att sidan 10,0 cm står ensam i vänsterledet. Lös sedan ut cosinusvärdet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -59517,7 +59517,7 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "°",
-    "ledtrad": "<p>Du känner till alla tre sidorna. Skriv cosinussatsen för vinkeln som ligger mittemot sidan 7,5 cm.</p>",
+    "ledtrad": "<p>Du känner till alla tre sidorna. Vinkeln mellan 5,5 cm och 8,2 cm ligger mitt emot sidan 7,5 cm.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -59630,7 +59630,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>I triangeln är två sidor 6 cm och 10 cm och den mellanliggande vinkeln 90°.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med markerade mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"75.0,145.0 315.0,205.0 165.0,55.0\" fill=\"#F7F8FA\" stroke=\"#2B2527\" stroke-width=\"2\" /><text x=\"62.0\" y=\"163.0\" font-size=\"13\" fill=\"#2B2527\">A</text><text x=\"323.0\" y=\"223.0\" font-size=\"13\" fill=\"#2B2527\">B</text><text x=\"161.0\" y=\"43.0\" font-size=\"13\" fill=\"#2B2527\">C</text><text x=\"108.7\" y=\"88.7\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">6 cm</text><text x=\"251.3\" y=\"118.7\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">10 cm</text><text x=\"191.1\" y=\"190.5\" text-anchor=\"middle\" font-size=\"13\" fill=\"#2A5D9E\">?</text><path d=\"M 182.0 72.0 L 180.1 73.7 L 178.1 75.1 L 175.9 76.4 L 173.6 77.4 L 171.2 78.2 L 168.8 78.7 L 166.3 79.0 L 163.7 79.0 L 161.2 78.7 L 158.8 78.2 L 156.4 77.4 L 154.1 76.4 L 151.9 75.1 L 149.9 73.7 L 148.0 72.0\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><text x=\"165.0\" y=\"99.0\" text-anchor=\"middle\" font-size=\"12.5\">90°</text></svg></span><p>a) Visa att cosinussatsen i detta fall övergår i Pythagoras sats.<br>b) Bestäm den tredje sidan.</p>",
+    "t": "<p>I triangeln är två sidor 6 cm och 10 cm och vinkeln mellan dem är \\(90^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med givna mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"75.0,145.0 315.0,205.0 165.0,55.0\" fill=\"#F7F8FA\" stroke=\"#2B2527\" stroke-width=\"2\" /><text x=\"62.0\" y=\"163.0\" font-size=\"13\" fill=\"#2B2527\">A</text><text x=\"323.0\" y=\"223.0\" font-size=\"13\" fill=\"#2B2527\">B</text><text x=\"161.0\" y=\"43.0\" font-size=\"13\" fill=\"#2B2527\">C</text><text x=\"108.7\" y=\"88.7\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">6 cm</text><text x=\"251.3\" y=\"118.7\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">10 cm</text><text x=\"191.1\" y=\"190.5\" text-anchor=\"middle\" font-size=\"13\" fill=\"#2A5D9E\">?</text><path d=\"M 182.0 72.0 L 180.1 73.7 L 178.1 75.1 L 175.9 76.4 L 173.6 77.4 L 171.2 78.2 L 168.8 78.7 L 166.3 79.0 L 163.7 79.0 L 161.2 78.7 L 158.8 78.2 L 156.4 77.4 L 154.1 76.4 L 151.9 75.1 L 149.9 73.7 L 148.0 72.0\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><text x=\"165.0\" y=\"99.0\" text-anchor=\"middle\" font-size=\"12.5\">90°</text></svg></span><p>a) Visa att cosinussatsen i detta fall övergår i Pythagoras sats.<br>b) Bestäm den tredje sidan.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När den mellanliggande vinkeln är \\(90^\\circ\\) gäller \\(\\cos90^\\circ=0\\).</p></li><li><p>Cosinussatsen</p><p>\\[c^2=a^2+b^2-2ab\\cos C\\]</p></li><li><p>blir därför \\[c^2=a^2+b^2,\\]</p></li><li><p>vilket är Pythagoras sats.</p></li><li><p>Med \\(a=6\\) och \\(b=10\\):</p><p>\\[c=\\sqrt{6^2+10^2}=\\sqrt{136}=2\\sqrt{34}\\approx11{,}66\\text{ cm}.\\]</p></li></ol></div>",
     "familj": "Använda cosinussatsen",
     "geogebra": false,
@@ -59759,7 +59759,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>I triangeln är två sidor 13 cm och 7 cm och den mellanliggande vinkeln 28°.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med markerade mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"165.3,210.0 224.7,138.5 203.9,55.0\" fill=\"#F7F8FA\" stroke=\"#2B2527\" stroke-width=\"2\" /><text x=\"152.3\" y=\"228.0\" font-size=\"13\" fill=\"#2B2527\">A</text><text x=\"232.7\" y=\"156.5\" font-size=\"13\" fill=\"#2B2527\">B</text><text x=\"199.9\" y=\"43.0\" font-size=\"13\" fill=\"#2B2527\">C</text><text x=\"169.1\" y=\"128.6\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">13 cm</text><text x=\"229.8\" y=\"92.9\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">7 cm</text><text x=\"207.3\" y=\"184.5\" text-anchor=\"middle\" font-size=\"13\" fill=\"#2A5D9E\">?</text><path d=\"M 209.7 78.3 L 209.0 78.5 L 208.2 78.6 L 207.4 78.7 L 206.6 78.8 L 205.9 78.9 L 205.1 79.0 L 204.3 79.0 L 203.5 79.0 L 202.7 79.0 L 202.0 78.9 L 201.2 78.8 L 200.4 78.7 L 199.6 78.6 L 198.9 78.5 L 198.1 78.3\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><text x=\"203.9\" y=\"99.0\" text-anchor=\"middle\" font-size=\"12.5\">28°</text></svg></span><p>Bestäm den tredje sidan.</p>",
+    "t": "<p>I triangeln är två sidor 13 cm och 7 cm och vinkeln mellan dem är \\(28^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med givna mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"165.3,210.0 224.7,138.5 203.9,55.0\" fill=\"#F7F8FA\" stroke=\"#2B2527\" stroke-width=\"2\" /><text x=\"152.3\" y=\"228.0\" font-size=\"13\" fill=\"#2B2527\">A</text><text x=\"232.7\" y=\"156.5\" font-size=\"13\" fill=\"#2B2527\">B</text><text x=\"199.9\" y=\"43.0\" font-size=\"13\" fill=\"#2B2527\">C</text><text x=\"169.1\" y=\"128.6\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">13 cm</text><text x=\"229.8\" y=\"92.9\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">7 cm</text><text x=\"207.3\" y=\"184.5\" text-anchor=\"middle\" font-size=\"13\" fill=\"#2A5D9E\">?</text><path d=\"M 209.7 78.3 L 209.0 78.5 L 208.2 78.6 L 207.4 78.7 L 206.6 78.8 L 205.9 78.9 L 205.1 79.0 L 204.3 79.0 L 203.5 79.0 L 202.7 79.0 L 202.0 78.9 L 201.2 78.8 L 200.4 78.7 L 199.6 78.6 L 198.9 78.5 L 198.1 78.3\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><text x=\"203.9\" y=\"99.0\" text-anchor=\"middle\" font-size=\"12.5\">28°</text></svg></span><p>Bestäm den tredje sidan.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) med vinkeln 28°</p><div class=\"facit-matte\">\\[c^2=13^2+7^2-2\\cdot13\\cdot7\\cos28^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Beräkna med räknare</p><div class=\"facit-matte\">\\[c^2\\approx218-160{,}70=57{,}30\\quad\\Rightarrow\\quad c\\approx7{,}57\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c\\approx7{,}57\\) cm</p></div>",
     "familj": "Använda cosinussatsen",
     "geogebra": false,
@@ -59772,7 +59772,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Du känner till två sidor och vinkeln mellan dem. Vilken triangelsats använder just dessa tre uppgifter direkt?</p>",
+    "ledtrad": "<p>Den okända sidan ligger mitt emot vinkeln \\(28^\\circ\\). Skriv cosinussatsen med den sidan i vänsterledet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -59886,7 +59886,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>I triangeln är två sidor 6,5 cm och 9,2 cm och den mellanliggande vinkeln 75°.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med markerade mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"93.5,164.5 296.5,210.0 177.5,55.0\" fill=\"#F7F8FA\" stroke=\"#2B2527\" stroke-width=\"2\" /><text x=\"80.5\" y=\"182.5\" font-size=\"13\" fill=\"#2B2527\">A</text><text x=\"304.5\" y=\"228.0\" font-size=\"13\" fill=\"#2B2527\">B</text><text x=\"173.5\" y=\"43.0\" font-size=\"13\" fill=\"#2B2527\">C</text><text x=\"122.8\" y=\"100.0\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">6,5 cm</text><text x=\"249.7\" y=\"122.8\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">9,2 cm</text><text x=\"191.5\" y=\"202.9\" text-anchor=\"middle\" font-size=\"13\" fill=\"#2A5D9E\">?</text><path d=\"M 192.2 74.0 L 190.4 75.2 L 188.6 76.3 L 186.7 77.2 L 184.8 77.9 L 182.7 78.4 L 180.7 78.8 L 178.6 79.0 L 176.5 79.0 L 174.4 78.8 L 172.4 78.4 L 170.3 77.9 L 168.4 77.2 L 166.5 76.3 L 164.7 75.2 L 162.9 74.0\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><text x=\"177.5\" y=\"99.0\" text-anchor=\"middle\" font-size=\"12.5\">75°</text></svg></span><p>Bestäm den tredje sidan.</p>",
+    "t": "<p>I triangeln är två sidor 6,5 cm och 9,2 cm och vinkeln mellan dem är \\(75^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med givna mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"93.5,164.5 296.5,210.0 177.5,55.0\" fill=\"#F7F8FA\" stroke=\"#2B2527\" stroke-width=\"2\" /><text x=\"80.5\" y=\"182.5\" font-size=\"13\" fill=\"#2B2527\">A</text><text x=\"304.5\" y=\"228.0\" font-size=\"13\" fill=\"#2B2527\">B</text><text x=\"173.5\" y=\"43.0\" font-size=\"13\" fill=\"#2B2527\">C</text><text x=\"122.8\" y=\"100.0\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">6,5 cm</text><text x=\"249.7\" y=\"122.8\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">9,2 cm</text><text x=\"191.5\" y=\"202.9\" text-anchor=\"middle\" font-size=\"13\" fill=\"#2A5D9E\">?</text><path d=\"M 192.2 74.0 L 190.4 75.2 L 188.6 76.3 L 186.7 77.2 L 184.8 77.9 L 182.7 78.4 L 180.7 78.8 L 178.6 79.0 L 176.5 79.0 L 174.4 78.8 L 172.4 78.4 L 170.3 77.9 L 168.4 77.2 L 166.5 76.3 L 164.7 75.2 L 162.9 74.0\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><text x=\"177.5\" y=\"99.0\" text-anchor=\"middle\" font-size=\"12.5\">75°</text></svg></span><p>Bestäm den tredje sidan.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) med vinkeln 75°</p><div class=\"facit-matte\">\\[c^2=6{,}5^2+9{,}2^2-2\\cdot6{,}5\\cdot9{,}2\\cos75^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Beräkna med räknare</p><div class=\"facit-matte\">\\[c^2\\approx126{,}89-30{,}96=95{,}93\\quad\\Rightarrow\\quad c\\approx9{,}79\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c\\approx9{,}79\\) cm</p></div>",
     "familj": "Använda cosinussatsen",
     "geogebra": false,
@@ -59899,7 +59899,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Du känner till två sidor och vinkeln mellan dem. Vilken triangelsats använder just dessa tre uppgifter direkt?</p>",
+    "ledtrad": "<p>Vinkeln \\(75^\\circ\\) ligger mellan sidorna 6,5 cm och 9,2 cm. Vilken triangelsats använder två sidor och vinkeln mellan dem?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -60167,7 +60167,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Den största vinkeln ligger mittemot den längsta sidan. Använd cosinussatsen för vinkeln mot sidan 10 cm.</p>",
+    "ledtrad": "<p>Den största vinkeln ligger mitt emot den längsta sidan, 10 cm.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
@@ -60609,7 +60609,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Två sidor i en triangel är a och b. Visa med cosinussatsen att den tredje sidan är som längst när den mellanliggande vinkeln är 180° i gränsfallet.</p>",
+    "t": "<p>Två sidor i en triangel är \\(a\\) och \\(b\\). Vinkeln \\(C\\) mellan dem kan ändras.</p><p>Visa med cosinussatsen att den tredje sidan blir längre när \\(C\\) ökar. Vilket värde närmar sig den tredje sidan när \\(C\\) närmar sig \\(180^\\circ\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Cosinussatsen ger</p><p>\\[c^2=a^2+b^2-2ab\\cos C.\\]</p></li><li><p>När \\(C\\) ökar mot 180° minskar \\(\\cos C\\) mot \\(-1\\).</p></li><li><p>Då ökar högerledet mot</p><p>\\[a^2+b^2+2ab=(a+b)^2.\\]</p></li><li><p>Alltså närmar sig \\(c\\) värdet \\(a+b\\).</p></li><li><p>Det är gränsfallet där triangeln plattas ut.</p></li></ol></div>",
     "familj": "Använda cosinussatsen",
     "geogebra": false,
@@ -64633,7 +64633,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>Konstruera en triangel där två sidor är 6,0 cm och 8,0 cm och den mellanliggande vinkeln är \\(73^\\circ\\). Mät den tredje sidan och kontrollera med cosinussatsen.</p>",
+    "t": "<p>Konstruera en triangel där två sidor är 6,0 cm och 8,0 cm och vinkeln mellan dem är \\(73^\\circ\\). Mät den tredje sidan och kontrollera med cosinussatsen.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>GeoGebra ger den tredje sidan till ungefär \\(\\boxed{8{,}48\\text{ cm}}\\).</p></li><li><p>Cosinussatsen ger samma resultat.</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(8{,}48\\text{ cm}\\)</strong></p></div>",
     "familj": "Använda cosinussatsen",
     "geogebra": true,
@@ -64647,7 +64647,7 @@ window.BANKMATO1 = [
     ],
     "manuellKomplettering": true,
     "spel": false,
-    "ledtrad": "<p>Konstruera först de två sidorna och den mellanliggande vinkeln. Mät den tredje sidan och kontrollera sedan mätningen med cosinussatsen.</p>",
+    "ledtrad": "<p>Rita först den ena sidan och vinkeln \\(73^\\circ\\) i ena änden. Mät sedan av den andra sidan längs vinkelns andra ben.</p>",
     "traningsniva": 3,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -65418,7 +65418,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med två sidor och mellanliggande vinkel\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"55,220 266.5,220 287.2,45.0\" fill=\"#F8F3EC\" stroke=\"#2B2527\" stroke-width=\"2\" /><path d=\"M 73.4 206.2 L 73.9 207.0 L 74.5 207.8 L 75.0 208.6 L 75.5 209.5 L 75.9 210.4 L 76.3 211.3 L 76.6 212.2 L 77.0 213.2 L 77.2 214.1 L 77.5 215.1 L 77.7 216.1 L 77.8 217.0 L 77.9 218.0 L 78.0 219.0 L 78.0 220.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"1.5\"/><text x=\"92.0\" y=\"211.6\" text-anchor=\"middle\" font-size=\"12\" fill=\"#B43123\">37°</text><text x=\"160.7\" y=\"235.0\" text-anchor=\"middle\" font-size=\"12.5\">8 cm</text><text x=\"162.1\" y=\"120.5\" text-anchor=\"middle\" font-size=\"12.5\">11 cm</text></svg></span><p>Två sidor och den mellanliggande vinkeln är markerade i triangeln. Bestäm den tredje sidan.</p>",
+    "t": "<span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med två sidor och vinkeln mellan dem\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"55,220 266.5,220 287.2,45.0\" fill=\"#F8F3EC\" stroke=\"#2B2527\" stroke-width=\"2\" /><path d=\"M 73.4 206.2 L 73.9 207.0 L 74.5 207.8 L 75.0 208.6 L 75.5 209.5 L 75.9 210.4 L 76.3 211.3 L 76.6 212.2 L 77.0 213.2 L 77.2 214.1 L 77.5 215.1 L 77.7 216.1 L 77.8 217.0 L 77.9 218.0 L 78.0 219.0 L 78.0 220.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"1.5\"/><text x=\"92.0\" y=\"211.6\" text-anchor=\"middle\" font-size=\"12\" fill=\"#B43123\">37°</text><text x=\"160.7\" y=\"235.0\" text-anchor=\"middle\" font-size=\"12.5\">8 cm</text><text x=\"162.1\" y=\"120.5\" text-anchor=\"middle\" font-size=\"12.5\">11 cm</text></svg></span><p>Bestäm triangelns tredje sida.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) med vinkeln 37°</p><div class=\"facit-matte\">\\[c^2=8^2+11^2-2\\cdot8\\cdot11\\cos37^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Beräkna med räknare</p><div class=\"facit-matte\">\\[c^2\\approx185-140{,}56=44{,}44\\quad\\Rightarrow\\quad c\\approx6{,}67\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,67 cm</p></div>",
     "familj": "Använda cosinussatsen",
     "geogebra": false,
@@ -65430,7 +65430,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Två sidor och den mellanliggande vinkeln är kända. Det är precis den situation där cosinussatsen ger den tredje sidan direkt.</p>",
+    "ledtrad": "<p>Sidorna 8 cm och 11 cm möts vid vinkeln \\(37^\\circ\\). Den tredje sidan ligger mitt emot vinkeln.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -65448,7 +65448,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med två sidor och mellanliggande vinkel\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"55,220 210.5,220 191.7,45.0\" fill=\"#F8F3EC\" stroke=\"#2B2527\" stroke-width=\"2\" /><path d=\"M 69.2 201.9 L 70.2 202.8 L 71.2 203.7 L 72.2 204.7 L 73.1 205.8 L 73.9 206.9 L 74.7 208.1 L 75.4 209.3 L 76.0 210.5 L 76.5 211.8 L 77.0 213.1 L 77.3 214.5 L 77.6 215.8 L 77.8 217.2 L 78.0 218.6 L 78.0 220.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"1.5\"/><text x=\"90.1\" y=\"206.9\" text-anchor=\"middle\" font-size=\"12\" fill=\"#B43123\">52°</text><text x=\"132.7\" y=\"235.0\" text-anchor=\"middle\" font-size=\"12.5\">7 cm</text><text x=\"111.5\" y=\"123.3\" text-anchor=\"middle\" font-size=\"12.5\">10 cm</text></svg></span><p>Beräkna den okända tredje sidan i triangeln.</p>",
+    "t": "<span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med två sidor och vinkeln mellan dem\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"55,220 210.5,220 191.7,45.0\" fill=\"#F8F3EC\" stroke=\"#2B2527\" stroke-width=\"2\" /><path d=\"M 69.2 201.9 L 70.2 202.8 L 71.2 203.7 L 72.2 204.7 L 73.1 205.8 L 73.9 206.9 L 74.7 208.1 L 75.4 209.3 L 76.0 210.5 L 76.5 211.8 L 77.0 213.1 L 77.3 214.5 L 77.6 215.8 L 77.8 217.2 L 78.0 218.6 L 78.0 220.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"1.5\"/><text x=\"90.1\" y=\"206.9\" text-anchor=\"middle\" font-size=\"12\" fill=\"#B43123\">52°</text><text x=\"132.7\" y=\"235.0\" text-anchor=\"middle\" font-size=\"12.5\">7 cm</text><text x=\"111.5\" y=\"123.3\" text-anchor=\"middle\" font-size=\"12.5\">10 cm</text></svg></span><p>Beräkna den okända tredje sidan i triangeln.</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) med vinkeln 52°</p><div class=\"facit-matte\">\\[c^2=7^2+10^2-2\\cdot7\\cdot10\\cos52^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Beräkna med räknare</p><div class=\"facit-matte\">\\[c^2\\approx149-86{,}19=62{,}81\\quad\\Rightarrow\\quad c\\approx7{,}93\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,93 cm</p></div>",
     "familj": "Använda cosinussatsen",
@@ -65461,7 +65461,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Använd cosinussatsen med sidorna 7 cm och 10 cm och den mellanliggande vinkeln \\(52^\\circ\\).</p>",
+    "ledtrad": "<p>Sätt in sidorna 7 cm och 10 cm och vinkeln \\(52^\\circ\\) mellan dem i cosinussatsen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -65479,7 +65479,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med två sidor och mellanliggande vinkel\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"55,220 180.8,220 125.7,45.0\" fill=\"#F8F3EC\" stroke=\"#2B2527\" stroke-width=\"2\" /><path d=\"M 63.6 198.7 L 65.3 199.4 L 66.9 200.3 L 68.4 201.3 L 69.8 202.4 L 71.2 203.6 L 72.4 205.0 L 73.5 206.4 L 74.6 207.9 L 75.5 209.5 L 76.2 211.1 L 76.9 212.8 L 77.4 214.6 L 77.7 216.4 L 77.9 218.2 L 78.0 220.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"1.5\"/><text x=\"87.3\" y=\"202.2\" text-anchor=\"middle\" font-size=\"12\" fill=\"#B43123\">68°</text><text x=\"117.9\" y=\"235.0\" text-anchor=\"middle\" font-size=\"12.5\">6 cm</text><text x=\"76.4\" y=\"126.9\" text-anchor=\"middle\" font-size=\"12.5\">9 cm</text></svg></span><p>Bestäm avståndet mellan de två markerade hörnen, alltså triangelns tredje sida.</p>",
+    "t": "<span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med två sidor och vinkeln mellan dem\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"55,220 180.8,220 125.7,45.0\" fill=\"#F8F3EC\" stroke=\"#2B2527\" stroke-width=\"2\" /><path d=\"M 63.6 198.7 L 65.3 199.4 L 66.9 200.3 L 68.4 201.3 L 69.8 202.4 L 71.2 203.6 L 72.4 205.0 L 73.5 206.4 L 74.6 207.9 L 75.5 209.5 L 76.2 211.1 L 76.9 212.8 L 77.4 214.6 L 77.7 216.4 L 77.9 218.2 L 78.0 220.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"1.5\"/><text x=\"87.3\" y=\"202.2\" text-anchor=\"middle\" font-size=\"12\" fill=\"#B43123\">68°</text><text x=\"117.9\" y=\"235.0\" text-anchor=\"middle\" font-size=\"12.5\">6 cm</text><text x=\"76.4\" y=\"126.9\" text-anchor=\"middle\" font-size=\"12.5\">9 cm</text></svg></span><p>Hur lång är triangelns tredje sida?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) med vinkeln 68°</p><div class=\"facit-matte\">\\[c^2=6^2+9^2-2\\cdot6\\cdot9\\cos68^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Beräkna med räknare</p><div class=\"facit-matte\">\\[c^2\\approx117-40{,}46=76{,}54\\quad\\Rightarrow\\quad c\\approx8{,}75\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,75 cm</p></div>",
     "familj": "Använda cosinussatsen",
     "geogebra": false,
@@ -65491,7 +65491,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Sätt den okända tredje sidan ensam i cosinussatsen och använd vinkeln \\(68^\\circ\\) mellan de två kända sidorna.</p>",
+    "ledtrad": "<p>Den okända sidan ligger mitt emot vinkeln \\(68^\\circ\\). Skriv den ensam i vänsterledet i cosinussatsen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -65901,7 +65901,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med markerade mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><polygon points=\"70.0,220.0 320.0,220.0 187.5,89.4\" fill=\"#f8f4e9\" stroke=\"#745637\" stroke-width=\"2\" /><text x=\"55.0\" y=\"238.0\" font-size=\"13\">A</text><text x=\"327.0\" y=\"238.0\" font-size=\"13\">B</text><text x=\"187.5\" y=\"79.4\" font-size=\"13\">C</text><text x=\"268.9\" y=\"149.4\" text-anchor=\"middle\" font-size=\"13\">x</text><text x=\"113.6\" y=\"149.6\" text-anchor=\"middle\" font-size=\"13\">5,2 cm</text><text x=\"195.9\" y=\"236.0\" text-anchor=\"middle\" font-size=\"13\">7,4 cm</text><path d=\"M 88.7 199.2 L 90.1 200.5 L 91.4 202.0 L 92.7 203.5 L 93.7 205.2 L 94.7 206.9 L 95.6 208.6 L 96.3 210.4 L 96.9 212.3 L 97.4 214.2 L 97.7 216.1 L 97.9 218.0 L 98.0 220.0\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"111.1\" y=\"205.7\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">48°</text></svg></span><p>Bestäm sidan \\(x\\) med en lämplig triangelsats.</p>",
+    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med givna mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><polygon points=\"70.0,220.0 320.0,220.0 187.5,89.4\" fill=\"#f8f4e9\" stroke=\"#745637\" stroke-width=\"2\" /><text x=\"55.0\" y=\"238.0\" font-size=\"13\">A</text><text x=\"327.0\" y=\"238.0\" font-size=\"13\">B</text><text x=\"187.5\" y=\"79.4\" font-size=\"13\">C</text><text x=\"268.9\" y=\"149.4\" text-anchor=\"middle\" font-size=\"13\">x</text><text x=\"113.6\" y=\"149.6\" text-anchor=\"middle\" font-size=\"13\">5,2 cm</text><text x=\"195.9\" y=\"236.0\" text-anchor=\"middle\" font-size=\"13\">7,4 cm</text><path d=\"M 88.7 199.2 L 90.1 200.5 L 91.4 202.0 L 92.7 203.5 L 93.7 205.2 L 94.7 206.9 L 95.6 208.6 L 96.3 210.4 L 96.9 212.3 L 97.4 214.2 L 97.7 216.1 L 97.9 218.0 L 98.0 220.0\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"111.1\" y=\"205.7\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">48°</text></svg></span><p>Bestäm sidan \\(x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två sidor och mellanliggande vinkel: cosinussatsen</p><div class=\"facit-matte\">\\[x^2=5{,}2^2+7{,}4^2-2\\cdot5{,}2\\cdot7{,}4\\cos48^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Beräkna med räknare</p><div class=\"facit-matte\">\\[x^2\\approx81{,}80-51{,}50=30{,}30\\quad\\Rightarrow\\quad x\\approx5{,}5\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,5 cm</p></div>",
     "familj": "Använda cosinussatsen",
     "geogebra": false,
@@ -65913,7 +65913,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Två sidor och den mellanliggande vinkeln är kända. Använd cosinussatsen för den tredje sidan.</p>",
+    "ledtrad": "<p>Vinkeln \\(48^\\circ\\) ligger mellan sidorna 5,2 cm och 7,4 cm, och \\(x\\) ligger mitt emot den.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -65931,7 +65931,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med markerade mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><polygon points=\"70.0,220.0 293.4,220.0 118.7,70.0\" fill=\"#f8f4e9\" stroke=\"#745637\" stroke-width=\"2\" /><text x=\"55.0\" y=\"238.0\" font-size=\"13\">A</text><text x=\"300.4\" y=\"238.0\" font-size=\"13\">B</text><text x=\"118.7\" y=\"60.0\" font-size=\"13\">C</text><text x=\"220.1\" y=\"137.3\" text-anchor=\"middle\" font-size=\"13\">x</text><text x=\"79.4\" y=\"139.4\" text-anchor=\"middle\" font-size=\"13\">6 cm</text><text x=\"187.9\" y=\"234.8\" text-anchor=\"middle\" font-size=\"13\">8,5 cm</text><path d=\"M 78.7 193.4 L 81.4 194.4 L 84.0 195.8 L 86.5 197.3 L 88.7 199.2 L 90.8 201.3 L 92.7 203.5 L 94.2 206.0 L 95.6 208.6 L 96.6 211.3 L 97.4 214.2 L 97.8 217.1 L 98.0 220.0\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"106.4\" y=\"197.5\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">72°</text></svg></span><p>Beräkna den okända sidan \\(x\\).</p>",
+    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med givna mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><polygon points=\"70.0,220.0 293.4,220.0 118.7,70.0\" fill=\"#f8f4e9\" stroke=\"#745637\" stroke-width=\"2\" /><text x=\"55.0\" y=\"238.0\" font-size=\"13\">A</text><text x=\"300.4\" y=\"238.0\" font-size=\"13\">B</text><text x=\"118.7\" y=\"60.0\" font-size=\"13\">C</text><text x=\"220.1\" y=\"137.3\" text-anchor=\"middle\" font-size=\"13\">x</text><text x=\"79.4\" y=\"139.4\" text-anchor=\"middle\" font-size=\"13\">6 cm</text><text x=\"187.9\" y=\"234.8\" text-anchor=\"middle\" font-size=\"13\">8,5 cm</text><path d=\"M 78.7 193.4 L 81.4 194.4 L 84.0 195.8 L 86.5 197.3 L 88.7 199.2 L 90.8 201.3 L 92.7 203.5 L 94.2 206.0 L 95.6 208.6 L 96.6 211.3 L 97.4 214.2 L 97.8 217.1 L 98.0 220.0\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"106.4\" y=\"197.5\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">72°</text></svg></span><p>Beräkna den okända sidan \\(x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två sidor och mellanliggande vinkel: cosinussatsen</p><div class=\"facit-matte\">\\[x^2=6^2+8{,}5^2-2\\cdot6\\cdot8{,}5\\cos72^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Beräkna med räknare</p><div class=\"facit-matte\">\\[x^2\\approx108{,}25-31{,}52=76{,}73\\quad\\Rightarrow\\quad x\\approx8{,}76\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,76 cm</p></div>",
     "familj": "Använda cosinussatsen",
     "geogebra": false,
@@ -65943,7 +65943,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Två sidor och den mellanliggande vinkeln är kända. Använd cosinussatsen för den tredje sidan.</p>",
+    "ledtrad": "<p>Vilken sida ligger mitt emot vinkeln \\(72^\\circ\\)? Skriv cosinussatsen med \\(x^2\\) i vänsterledet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -65961,7 +65961,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med markerade mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><polygon points=\"70.0,220.0 320.0,220.0 178.0,144.4\" fill=\"#f8f4e9\" stroke=\"#745637\" stroke-width=\"2\" /><text x=\"55.0\" y=\"238.0\" font-size=\"13\">A</text><text x=\"327.0\" y=\"238.0\" font-size=\"13\">B</text><text x=\"178.0\" y=\"134.4\" font-size=\"13\">C</text><text x=\"264.7\" y=\"178.9\" text-anchor=\"middle\" font-size=\"13\">x</text><text x=\"108.3\" y=\"179.2\" text-anchor=\"middle\" font-size=\"13\">4,8 cm</text><text x=\"198.5\" y=\"235.6\" text-anchor=\"middle\" font-size=\"13\">9,1 cm</text><path d=\"M 92.9 203.9 L 93.7 205.1 L 94.4 206.4 L 95.1 207.6 L 95.7 208.9 L 96.2 210.2 L 96.7 211.6 L 97.1 212.9 L 97.4 214.3 L 97.7 215.7 L 97.9 217.2 L 98.0 218.6 L 98.0 220.0\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"112.9\" y=\"210.5\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">35°</text></svg></span><p>Två sidor och en vinkel är givna. Bestäm sidan \\(x\\).</p>",
+    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med givna mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><polygon points=\"70.0,220.0 320.0,220.0 178.0,144.4\" fill=\"#f8f4e9\" stroke=\"#745637\" stroke-width=\"2\" /><text x=\"55.0\" y=\"238.0\" font-size=\"13\">A</text><text x=\"327.0\" y=\"238.0\" font-size=\"13\">B</text><text x=\"178.0\" y=\"134.4\" font-size=\"13\">C</text><text x=\"264.7\" y=\"178.9\" text-anchor=\"middle\" font-size=\"13\">x</text><text x=\"108.3\" y=\"179.2\" text-anchor=\"middle\" font-size=\"13\">4,8 cm</text><text x=\"198.5\" y=\"235.6\" text-anchor=\"middle\" font-size=\"13\">9,1 cm</text><path d=\"M 92.9 203.9 L 93.7 205.1 L 94.4 206.4 L 95.1 207.6 L 95.7 208.9 L 96.2 210.2 L 96.7 211.6 L 97.1 212.9 L 97.4 214.3 L 97.7 215.7 L 97.9 217.2 L 98.0 218.6 L 98.0 220.0\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"112.9\" y=\"210.5\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">35°</text></svg></span><p>Två sidor och en vinkel är givna. Bestäm sidan \\(x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två sidor och mellanliggande vinkel: cosinussatsen</p><div class=\"facit-matte\">\\[x^2=4{,}8^2+9{,}1^2-2\\cdot4{,}8\\cdot9{,}1\\cos35^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Beräkna med räknare</p><div class=\"facit-matte\">\\[x^2\\approx105{,}85-71{,}56=34{,}29\\quad\\Rightarrow\\quad x\\approx5{,}86\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,86 cm</p></div>",
     "familj": "Använda cosinussatsen",
     "geogebra": false,
@@ -65973,7 +65973,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Två sidor och den mellanliggande vinkeln är kända. Använd cosinussatsen för den tredje sidan.</p>",
+    "ledtrad": "<p>Två sidor och vinkeln \\(35^\\circ\\) mellan dem är kända. Vilken triangelsats passar då?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -66004,7 +66004,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Två sidor och den mellanliggande vinkeln är kända. Använd cosinussatsen för den tredje sidan.</p>",
+    "ledtrad": "<p>Triangeln är likbent. Sätt in båda sidorna 7,2 cm och vinkeln \\(110^\\circ\\) i cosinussatsen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -66023,7 +66023,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med markerade mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><polygon points=\"70.0,220.0 320.0,220.0 148.1,84.7\" fill=\"#f8f4e9\" stroke=\"#745637\" stroke-width=\"2\" /><text x=\"55.0\" y=\"238.0\" font-size=\"13\">A</text><text x=\"327.0\" y=\"238.0\" font-size=\"13\">B</text><text x=\"148.1\" y=\"74.7\" font-size=\"13\">C</text><text x=\"248.9\" y=\"146.2\" text-anchor=\"middle\" font-size=\"13\">7 cm</text><text x=\"93.8\" y=\"147.5\" text-anchor=\"middle\" font-size=\"13\">5 cm</text><text x=\"200.2\" y=\"235.1\" text-anchor=\"middle\" font-size=\"13\">8 cm</text><path d=\"M 84.0 195.8 L 86.1 197.1 L 88.0 198.6 L 89.8 200.2 L 91.4 202.0 L 92.9 203.9 L 94.2 206.0 L 95.4 208.2 L 96.3 210.4 L 97.0 212.8 L 97.6 215.1 L 97.9 217.6 L 98.0 220.0\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"109.0\" y=\"201.5\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">v</text></svg></span><p>Bestäm vinkeln \\(v\\) och ange vilken triangelsats som passar.</p>",
+    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med givna mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><polygon points=\"70.0,220.0 320.0,220.0 148.1,84.7\" fill=\"#f8f4e9\" stroke=\"#745637\" stroke-width=\"2\" /><text x=\"55.0\" y=\"238.0\" font-size=\"13\">A</text><text x=\"327.0\" y=\"238.0\" font-size=\"13\">B</text><text x=\"148.1\" y=\"74.7\" font-size=\"13\">C</text><text x=\"248.9\" y=\"146.2\" text-anchor=\"middle\" font-size=\"13\">7 cm</text><text x=\"93.8\" y=\"147.5\" text-anchor=\"middle\" font-size=\"13\">5 cm</text><text x=\"200.2\" y=\"235.1\" text-anchor=\"middle\" font-size=\"13\">8 cm</text><path d=\"M 84.0 195.8 L 86.1 197.1 L 88.0 198.6 L 89.8 200.2 L 91.4 202.0 L 92.9 203.9 L 94.2 206.0 L 95.4 208.2 L 96.3 210.4 L 97.0 212.8 L 97.6 215.1 L 97.9 217.6 L 98.0 220.0\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"109.0\" y=\"201.5\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">v</text></svg></span><p>Bestäm vinkeln \\(v\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla tre sidor kända: cosinussatsen för vinkeln mot 7 cm</p><div class=\"facit-matte\">\\[7^2=5^2+8^2-2\\cdot5\\cdot8\\cos v\\]</div></li><li><p class=\"facit-rubrik\">Cosinussatsen löst för vinkeln: \\(\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}\\)</p><div class=\"facit-matte\">\\[\\cos v=\\frac{25+64-49}{80}=\\frac12\\quad\\Rightarrow\\quad v=60^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60^\\circ\\)</p></div>",
     "familj": "Använda cosinussatsen",
     "geogebra": false,
@@ -66035,7 +66035,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Alla tre sidor är kända. Skriv cosinussatsen så att den markerade vinkeln ligger mot rätt sida och lös sedan ut vinkeln.</p>",
+    "ledtrad": "<p>Alla tre sidorna är kända. Vilken sida ligger mitt emot \\(v\\)? Den ska stå ensam i vänsterledet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -66053,7 +66053,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med markerade mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><polygon points=\"70.0,220.0 245.9,220.0 97.4,70.0\" fill=\"#f8f4e9\" stroke=\"#745637\" stroke-width=\"2\" /><text x=\"55.0\" y=\"238.0\" font-size=\"13\">A</text><text x=\"252.9\" y=\"238.0\" font-size=\"13\">B</text><text x=\"97.4\" y=\"60.0\" font-size=\"13\">C</text><text x=\"184.5\" y=\"135.5\" text-anchor=\"middle\" font-size=\"13\">9 cm</text><text x=\"69.2\" y=\"138.3\" text-anchor=\"middle\" font-size=\"13\">6,5 cm</text><text x=\"164.0\" y=\"234.8\" text-anchor=\"middle\" font-size=\"13\">7,5 cm</text><path d=\"M 75.0 192.5 L 78.2 193.2 L 81.2 194.3 L 84.1 195.8 L 86.8 197.6 L 89.3 199.7 L 91.5 202.1 L 93.4 204.7 L 95.0 207.5 L 96.3 210.5 L 97.3 213.6 L 97.8 216.8 L 98.0 220.0\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"104.6\" y=\"195.2\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">v</text></svg></span><p>Beräkna den markerade vinkeln \\(v\\).</p>",
+    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med givna mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><polygon points=\"70.0,220.0 245.9,220.0 97.4,70.0\" fill=\"#f8f4e9\" stroke=\"#745637\" stroke-width=\"2\" /><text x=\"55.0\" y=\"238.0\" font-size=\"13\">A</text><text x=\"252.9\" y=\"238.0\" font-size=\"13\">B</text><text x=\"97.4\" y=\"60.0\" font-size=\"13\">C</text><text x=\"184.5\" y=\"135.5\" text-anchor=\"middle\" font-size=\"13\">9 cm</text><text x=\"69.2\" y=\"138.3\" text-anchor=\"middle\" font-size=\"13\">6,5 cm</text><text x=\"164.0\" y=\"234.8\" text-anchor=\"middle\" font-size=\"13\">7,5 cm</text><path d=\"M 75.0 192.5 L 78.2 193.2 L 81.2 194.3 L 84.1 195.8 L 86.8 197.6 L 89.3 199.7 L 91.5 202.1 L 93.4 204.7 L 95.0 207.5 L 96.3 210.5 L 97.3 213.6 L 97.8 216.8 L 98.0 220.0\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"104.6\" y=\"195.2\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">v</text></svg></span><p>Bestäm vinkeln \\(v\\) i triangeln.</p>",
     "kgInstruktion": "Avrunda till en decimal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln v ligger mittemot sidan 9 cm</p><div class=\"facit-matte\">\\[9^2=6{,}5^2+7{,}5^2-2\\cdot6{,}5\\cdot7{,}5\\cos v\\]</div></li><li><p class=\"facit-rubrik\">Cosinussatsen löst för vinkeln: \\(\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}\\)</p><div class=\"facit-matte\">\\[\\cos v=\\frac{42{,}25+56{,}25-81}{97{,}5}\\approx0{,}179\\]</div><div class=\"facit-matte\">\\[\\Rightarrow v\\approx79{,}7^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(79{,}7^\\circ\\)</p></div>",
     "familj": "Använda cosinussatsen",
@@ -66066,7 +66066,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Alla tre sidor är kända. Skriv cosinussatsen så att den markerade vinkeln ligger mot rätt sida och lös sedan ut vinkeln.</p>",
+    "ledtrad": "<p>Skriv cosinussatsen med sidan mitt emot \\(v\\) i vänsterledet och lös ut \\(\\cos v\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -66802,7 +66802,7 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
-    "ledtrad": "<p>Två sidor och vinkeln mellan dem är kända. Använd cosinussatsen.</p>",
+    "ledtrad": "<p>Sätt in 7,0 cm, 10,0 cm och \\(\\cos60^\\circ=0{,}5\\) i cosinussatsen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -66901,7 +66901,7 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "grader",
     "svarEnhet": "°",
-    "ledtrad": "<p>Använd cosinussatsen och lös sedan ut vinkeln med invers cosinus.</p>",
+    "ledtrad": "<p>Vinkeln mellan sidorna 5,0 cm och 7,0 cm ligger mitt emot sidan 8,0 cm.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -67574,7 +67574,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"320\" viewBox=\"0 0 460 320\" style=\"max-width:100%;height:auto;color:#243247\" role=\"img\" aria-label=\"Triangel med givna sidor och korrekt placerade vinklar\"><g font-family=\"Arial,sans-serif\"><polygon points=\"75,245 385,245 193.891,130.18\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"2.2\"/><text x=\"55.68\" y=\"250.172\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">A</text><text x=\"404.495\" y=\"249.467\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">B</text><text x=\"187.891\" y=\"111.101\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">C</text><text x=\"308.604\" y=\"155.703\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">13,30 m</text><text x=\"111.104\" y=\"163.421\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">9,86 m</text><text x=\"230\" y=\"275\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">c = ?</text><polyline points=\"172.312,151.02 174.309,152.907 176.471,154.604 178.779,156.095 181.214,157.369 183.755,158.415 186.381,159.224 189.07,159.79 191.8,160.107 194.547,160.173 197.288,159.987 200.002,159.551 202.663,158.869 205.252,157.946 207.745,156.79 210.121,155.41 212.362,153.819 214.447,152.03 216.361,150.058 218.085,147.918 219.607,145.63\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"199.327\" y=\"177.871\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\">105°</text></g></svg></span><p>I en triangel är två sidor 13,30 m och 9,86 m. De två övriga vinklarna är 31° och 44°, så vinkeln mellan de givna sidorna är 105°.</p><p>Beräkna längden av den tredje sidan.</p>",
+    "t": "<span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"320\" viewBox=\"0 0 460 320\" style=\"max-width:100%;height:auto;color:#243247\" role=\"img\" aria-label=\"Triangel med givna sidor och korrekt placerade vinklar\"><g font-family=\"Arial,sans-serif\"><polygon points=\"75,245 385,245 193.891,130.18\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"2.2\"/><text x=\"55.68\" y=\"250.172\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">A</text><text x=\"404.495\" y=\"249.467\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">B</text><text x=\"187.891\" y=\"111.101\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">C</text><text x=\"308.604\" y=\"155.703\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">13,30 m</text><text x=\"111.104\" y=\"163.421\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">9,86 m</text><text x=\"230\" y=\"275\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">c = ?</text><polyline points=\"172.312,151.02 174.309,152.907 176.471,154.604 178.779,156.095 181.214,157.369 183.755,158.415 186.381,159.224 189.07,159.79 191.8,160.107 194.547,160.173 197.288,159.987 200.002,159.551 202.663,158.869 205.252,157.946 207.745,156.79 210.121,155.41 212.362,153.819 214.447,152.03 216.361,150.058 218.085,147.918 219.607,145.63\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"199.327\" y=\"177.871\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\">105°</text></g></svg></span><p>I en triangel är två sidor 13,30 m och 9,86 m. De två andra vinklarna är \\(31^\\circ\\) och \\(44^\\circ\\).</p><p>Beräkna längden av den tredje sidan.</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) med vinkeln 105°</p><div class=\"facit-matte\">\\[c^2=13{,}30^2+9{,}86^2-2\\cdot13{,}30\\cdot9{,}86\\cos105^\\circ\\]</div></li><li><p class=\"facit-rubrik\">\\(\\cos105^\\circ\\lt0\\): sista termen blir positiv</p><div class=\"facit-matte\">\\[c^2\\approx274{,}11+67{,}88=341{,}99\\quad\\Rightarrow\\quad c\\approx18{,}49\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 18,49 m</p></div>",
     "familj": "Använda cosinussatsen",
@@ -67587,7 +67587,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Den tredje sidan ligger mittemot vinkeln 105°. Använd cosinussatsen.</p>",
+    "ledtrad": "<p>Vinkeln mellan de givna sidorna står i figuren. Den tredje sidan ligger mitt emot den vinkeln.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -88883,7 +88883,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>I cosinussatsen blir cos 90°=0.</p>",
+    "ledtrad": "<p>I cosinussatsen blir \\(\\cos90^\\circ=0\\). Vad finns kvar av formeln?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -89461,7 +89461,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>cos 90° = 0. Kom ihåg att ta kvadratroten för att få sidans längd.</p>",
+    "ledtrad": "<p>Sätt in \\(\\cos90^\\circ=0\\) i cosinussatsen. Då försvinner sista termen.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -89495,7 +89495,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>cos 90° = 0. Kom ihåg att ta kvadratroten för att få sidans längd.</p>",
+    "ledtrad": "<p>Med \\(\\cos90^\\circ=0\\) blir cosinussatsen samma sak som Pythagoras sats.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -89918,7 +89918,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>cos 90° = 0. Kom ihåg att ta kvadratroten för att få sidans längd.</p>",
+    "ledtrad": "<p>Sista termen \\(2ab\\cos90^\\circ\\) blir 0. Dra roten ur \\(c^2\\) på slutet.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -89985,7 +89985,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Använd cosinussatsen med den mellanliggande vinkeln 60°.</p>",
+    "ledtrad": "<p>Vinkeln \\(60^\\circ\\) ligger mellan sidorna 9 cm och 12 cm. Vilket exakt värde har \\(\\cos60^\\circ\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -90019,7 +90019,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>cos 90° = 0. Kom ihåg att ta kvadratroten för att få sidans längd.</p>",
+    "ledtrad": "<p>Vad blir \\(2\\cdot5\\cdot12\\cdot\\cos90^\\circ\\)? Dra sedan roten ur \\(c^2\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -107342,7 +107342,7 @@ window.BANKMATO1 = [
   "geogebra": false,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vilken sida ligger mittemot vinkeln 60°?</p>",
+  "ledtrad": "<p>Vilken sida ligger mitt emot vinkeln \\(60^\\circ\\)?</p>",
   "alternativ": [
     {
       "txt": "\\(x^2=7^2+4^2\\)",
@@ -107456,7 +107456,7 @@ window.BANKMATO1 = [
   "niva": "E",
   "typ": "bestämma en trubbig vinkel från tre sidlängder",
   "poang": "1/0/0",
-  "t": "<p>Beräkna den markerade vinkeln \\(v\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 305\" role=\"img\" aria-label=\"Triangel med sidor 7 cm, 5 cm och 10 cm. Vinkeln v ligger mellan sidorna 7 och 5 cm.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"305\" fill=\"white\"/><polygon data-geometry=\"triangle\" data-side-a=\"7\" data-side-b=\"5\" data-angle=\"111.80374798938259\" points=\"147.0967741935484,245.0 400.0,245.0 80.0,77.27791680751568\" fill=\"#e8f1fa\" stroke=\"#2b67a2\" stroke-width=\"2.5\"/><text x=\"273.5483870967742\" y=\"279.0\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">7 cm</text><text x=\"86.62300266998074\" y=\"176.9103869751864\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">5 cm</text><text x=\"253.46269221339674\" y=\"140.45324411804356\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">10 cm</text><path data-angle-arc=\"111.80374798938259\" d=\"M174.0967741935484 245.0 A27 27 0 0 0 137.06820276497697 219.9315386371233\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"174.00614590145503\" y=\"210.2522237818804\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">v</text></svg></span>",
+  "t": "<p>Bestäm vinkeln \\(v\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 305\" role=\"img\" aria-label=\"Triangel med sidor 7 cm, 5 cm och 10 cm. Vinkeln v ligger mellan sidorna 7 och 5 cm.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"305\" fill=\"white\"/><polygon data-geometry=\"triangle\" data-side-a=\"7\" data-side-b=\"5\" data-angle=\"111.80374798938259\" points=\"147.0967741935484,245.0 400.0,245.0 80.0,77.27791680751568\" fill=\"#e8f1fa\" stroke=\"#2b67a2\" stroke-width=\"2.5\"/><text x=\"273.5483870967742\" y=\"279.0\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">7 cm</text><text x=\"86.62300266998074\" y=\"176.9103869751864\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">5 cm</text><text x=\"253.46269221339674\" y=\"140.45324411804356\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">10 cm</text><path data-angle-arc=\"111.80374798938259\" d=\"M174.0967741935484 245.0 A27 27 0 0 0 137.06820276497697 219.9315386371233\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"174.00614590145503\" y=\"210.2522237818804\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#087f8c\">v</text></svg></span>",
   "kgInstruktion": "Avrunda till en decimal.",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidan 10 cm ligger mittemot v</p><div class=\"facit-matte\">\\[10^2=7^2+5^2-2\\cdot7\\cdot5\\cos v\\]</div></li><li><p class=\"facit-rubrik\">Cosinussatsen löst för vinkeln: \\(\\cos C=\\dfrac{a^2+b^2-c^2}{2ab}\\)</p><div class=\"facit-matte\">\\[\\cos v=\\frac{49+25-100}{70}=-\\frac{13}{35}\\]</div></li><li><p class=\"facit-rubrik\">Invers cosinus ger den trubbiga vinkeln v</p><div class=\"facit-matte\">\\[v\\approx111{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v\\approx111{,}8^\\circ\\)</p></div>",
   "familj": "Använda cosinussatsen",
@@ -107472,7 +107472,7 @@ window.BANKMATO1 = [
   "geogebra": false,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vilken av de tre sidorna ligger mittemot vinkeln som söks?</p>",
+  "ledtrad": "<p>Vilken av de tre sidorna ligger mitt emot vinkeln som söks?</p>",
   "svarFormat": "numeriskt",
   "svarEnhet": "°",
   "kurs": [
@@ -107503,7 +107503,7 @@ window.BANKMATO1 = [
   "geogebra": false,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>De två vinklar som ligger mittemot diagonalerna har summan 180°. Vad händer om du adderar två cosinussamband?</p>",
+  "ledtrad": "<p>Vinklarna mitt emot de två diagonalerna är tillsammans \\(180^\\circ\\). Vad händer om du adderar de två cosinussambanden?</p>",
   "svarFormat": "numeriskt",
   "svarEnhet": "cm",
   "kurs": [
@@ -109188,9 +109188,9 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Två sidor i en triangel är 6,0 cm och 8,0 cm. Vinkeln mellan dem är 60°. Hur lång är den tredje sidan?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 300\" role=\"img\" aria-label=\"Två sidor i en triangel och mellanliggande vinkel\" style=\"width:100%;max-width:500px\"><title>Två sidor i en triangel och mellanliggande vinkel</title><rect width=\"500\" height=\"300\" rx=\"12\" fill=\"#fff\"/><path d=\"M80 235L400 235L200 27.154Z\" fill=\"#e8f3f8\" stroke=\"#24435e\" stroke-width=\"3\"/><text x=\"240\" y=\"266\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">8,0 cm</text><text x=\"115\" y=\"121\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">6,0 cm</text><text x=\"327\" y=\"117\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">c</text><path d=\"M120 235A40 40 0 0 0 100 200.359\" fill=\"none\" stroke=\"#b65d14\" stroke-width=\"2\"/><text x=\"143\" y=\"213\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">60°</text></svg></span>",
+    "t": "<p>Två sidor i en triangel är 6,0 cm och 8,0 cm. Vinkeln mellan dem är 60°. Hur lång är den tredje sidan?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 300\" role=\"img\" aria-label=\"Två sidor i en triangel och vinkeln mellan dem\" style=\"width:100%;max-width:500px\"><title>Två sidor i en triangel och vinkeln mellan dem</title><rect width=\"500\" height=\"300\" rx=\"12\" fill=\"#fff\"/><path d=\"M80 235L400 235L200 27.154Z\" fill=\"#e8f3f8\" stroke=\"#24435e\" stroke-width=\"3\"/><text x=\"240\" y=\"266\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">8,0 cm</text><text x=\"115\" y=\"121\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">6,0 cm</text><text x=\"327\" y=\"117\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">c</text><path d=\"M120 235A40 40 0 0 0 100 200.359\" fill=\"none\" stroke=\"#b65d14\" stroke-width=\"2\"/><text x=\"143\" y=\"213\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">60°</text></svg></span>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) med vinkeln 60°</p><div class=\"facit-matte\">\\[c^2=6^2+8^2-2\\cdot6\\cdot8\\cdot\\frac12=100-48=52\\]</div></li><li><p class=\"facit-rubrik\">Positiva kvadratroten ur 52</p><div class=\"facit-matte\">\\[c=\\sqrt{52}\\approx7{,}21\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ungefär 7,21 cm</p></div>",
-    "ledtrad": "<p>Triangeln är inte rätvinklig.</p>",
+    "ledtrad": "<p>Triangeln är inte rätvinklig. Vinkeln \\(60^\\circ\\) ligger mellan de två kända sidorna.</p>",
     "rättSvar": 7.211102550927978,
     "svarFormat": "numeriskt",
     "svarstyp": "numeriskt",
@@ -114850,61 +114850,61 @@ window.BANKMATO1 = [
     "svarEnhet": "cm"
   },
   {
-  "id": "4.549",
-  "kap": 4,
-  "omr": "cosinussatsen",
-  "kurs": [
-    "1c"
-  ],
-  "familj": "Cosinussatsen – samband och problemlösning",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "procedur"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>Två sidor i en triangel är x cm och (x+3) cm. Vinkeln mellan dem är 60° och den tredje sidan är 7 cm. Bestäm x.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangel med två sidlängder som beror på x.\"><title>Triangel med två sidlängder som beror på x.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"60.00000000000001,38.21321070173819,81.78678929826181\" data-lengths=\"7.999999999999999,7,5.0\" points=\"90.000000,285.000000 430.000000,285.000000 196.250000,100.969602\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"68.349\" y=\"297.500\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"453.623\" y=\"293.183\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"191.525\" y=\"76.420\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"332.269\" y=\"168.668\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">7 cm</text><text x=\"118.010\" y=\"178.485\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x</text><text x=\"260.000\" y=\"318.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x + 3</text><path data-angle-arc=\"60.000000000\" data-center=\"90.000000,285.000000\" d=\"M112.000000 285.000000 A22 22 0 0 0 101.000000 265.947441\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"128.971\" y=\"262.500\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">60°</text></svg></span>",
-  "kgInstruktion": "Svara med ett heltal.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in sidorna x och x + 3 i cosinussatsen</p><p>Cosinussatsen ger en ekvation för x.</p><div class=\"facit-matte\">\\[\\begin{aligned}49={}&x^2+(x+3)^2\\\\&-2x(x+3)\\cos60^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna till en andragradsekvation</p><p>Använd cos60° = 1/2 och utveckla parenteserna.</p><div class=\"facit-matte\">\\[x^2+3x-40=0\\]</div></li><li><p class=\"facit-rubrik\">Välj roten som ger positiva sidlängder</p><p>Faktorisera: (x+8)(x−5) = 0. Roten −8 ger negativa längder, så x = 5. Sidorna blir 5, 8 och 7 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 5.</strong></p></div>",
-  "ledtrad": "<p>Skriv cosinussatsen med den kända sidan ensam i vänsterledet.</p>",
-  "rättSvar": 5,
-  "svarstyp": "numeriskt",
-  "svarFormat": "numeriskt",
-  "tolerans": 0
-},
+    "id": "4.549",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Två sidor i en triangel är \\(x\\) cm och \\((x+3)\\) cm. Vinkeln mellan dem är \\(60^\\circ\\), och den tredje sidan är 7 cm.</p><p>Bestäm \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangel med två sidlängder som beror på x.\"><title>Triangel med två sidlängder som beror på x.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"60.00000000000001,38.21321070173819,81.78678929826181\" data-lengths=\"7.999999999999999,7,5.0\" points=\"90.000000,285.000000 430.000000,285.000000 196.250000,100.969602\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"68.349\" y=\"297.500\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"453.623\" y=\"293.183\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"191.525\" y=\"76.420\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"332.269\" y=\"168.668\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">7 cm</text><text x=\"118.010\" y=\"178.485\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x</text><text x=\"260.000\" y=\"318.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x + 3</text><path data-angle-arc=\"60.000000000\" data-center=\"90.000000,285.000000\" d=\"M112.000000 285.000000 A22 22 0 0 0 101.000000 265.947441\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"128.971\" y=\"262.500\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">60°</text></svg></span>",
+    "kgInstruktion": "Svara med ett heltal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in sidorna x och x + 3 i cosinussatsen</p><p>Cosinussatsen ger en ekvation för x.</p><div class=\"facit-matte\">\\[\\begin{aligned}49={}&x^2+(x+3)^2\\\\&-2x(x+3)\\cos60^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna till en andragradsekvation</p><p>Använd cos60° = 1/2 och utveckla parenteserna.</p><div class=\"facit-matte\">\\[x^2+3x-40=0\\]</div></li><li><p class=\"facit-rubrik\">Välj roten som ger positiva sidlängder</p><p>Faktorisera: (x+8)(x−5) = 0. Roten −8 ger negativa längder, så x = 5. Sidorna blir 5, 8 och 7 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 5.</strong></p></div>",
+    "ledtrad": "<p>Skriv cosinussatsen med den kända sidan ensam i vänsterledet.</p>",
+    "rättSvar": 5,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0
+  },
   {
-  "id": "4.550",
-  "kap": 4,
-  "omr": "cosinussatsen",
-  "kurs": [
-    "1c"
-  ],
-  "familj": "Cosinussatsen – samband och problemlösning",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "procedur"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>Två sidor i en triangel är x cm och 2x cm. Vinkeln mellan dem är 120° och den motstående sidan är 14 cm. Bestäm x.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangel med en trubbig vinkel.\"><title>Triangel med en trubbig vinkel.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"120.00000000000001,19.106605350869078,40.89339464913091\" data-lengths=\"10.583005244258366,14,5.291502622129177\" points=\"158.000000,285.000000 430.000000,285.000000 90.000000,167.220545\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"145.500\" y=\"306.651\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"454.653\" y=\"289.149\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"70.724\" y=\"151.301\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"269.492\" y=\"198.708\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">14 cm</text><text x=\"98.885\" y=\"240.610\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x</text><text x=\"294.000\" y=\"318.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">2x</text><path data-angle-arc=\"120.000000000\" data-center=\"158.000000,285.000000\" d=\"M180.000000 285.000000 A22 22 0 0 0 147.000000 265.947441\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"180.500\" y=\"246.029\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">120°</text></svg></span>",
-  "kgInstruktion": "Avrunda till två decimaler.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen kopplar den kända sidan till x</p><p>Sätt in de två siduttrycken och den trubbiga vinkeln i cosinussatsen.</p><div class=\"facit-matte\">\\[14^2=x^2+(2x)^2-4x^2\\cos120^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Välj den positiva roten ur x² = 28</p><p>Eftersom cos120° = −1/2 blir högerledet 7x². Därför är x² = 28. Endast den positiva roten kan vara en längd.</p><div data-facit-revision=\"2026-10-25\">\\[x=\\sqrt{28}\\approx5{,}29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 5,29.</strong></p></div>",
-  "ledtrad": "<p>Var noggrann med minustecknet när cosinus är negativt.</p>",
-  "rättSvar": 5.2915026221291805,
-  "svarstyp": "numeriskt",
-  "svarFormat": "numeriskt",
-  "tolerans": 0.005
-},
+    "id": "4.550",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Två sidor i en triangel är \\(x\\) cm och \\(2x\\) cm. Vinkeln mellan dem är \\(120^\\circ\\), och sidan mitt emot vinkeln är 14 cm.</p><p>Bestäm \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangel med en trubbig vinkel.\"><title>Triangel med en trubbig vinkel.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"120.00000000000001,19.106605350869078,40.89339464913091\" data-lengths=\"10.583005244258366,14,5.291502622129177\" points=\"158.000000,285.000000 430.000000,285.000000 90.000000,167.220545\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"145.500\" y=\"306.651\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"454.653\" y=\"289.149\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"70.724\" y=\"151.301\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"269.492\" y=\"198.708\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">14 cm</text><text x=\"98.885\" y=\"240.610\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x</text><text x=\"294.000\" y=\"318.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">2x</text><path data-angle-arc=\"120.000000000\" data-center=\"158.000000,285.000000\" d=\"M180.000000 285.000000 A22 22 0 0 0 147.000000 265.947441\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"180.500\" y=\"246.029\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">120°</text></svg></span>",
+    "kgInstruktion": "Avrunda till två decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen kopplar den kända sidan till x</p><p>Sätt in de två siduttrycken och den trubbiga vinkeln i cosinussatsen.</p><div class=\"facit-matte\">\\[14^2=x^2+(2x)^2-4x^2\\cos120^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Välj den positiva roten ur x² = 28</p><p>Eftersom cos120° = −1/2 blir högerledet 7x². Därför är x² = 28. Endast den positiva roten kan vara en längd.</p><div data-facit-revision=\"2026-10-25\">\\[x=\\sqrt{28}\\approx5{,}29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 5,29.</strong></p></div>",
+    "ledtrad": "<p>Var noggrann med minustecknet när cosinus är negativt.</p>",
+    "rättSvar": 5.2915026221291805,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0.005
+  },
   {
   "id": "4.551",
   "kap": 4,
@@ -114936,64 +114936,64 @@ window.BANKMATO1 = [
   "svarEnhet": "cm²"
 },
   {
-  "id": "4.552",
-  "kap": 4,
-  "omr": "cosinussatsen",
-  "kurs": [
-    "1c"
-  ],
-  "familj": "Cosinussatsen – samband och problemlösning",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "procedur",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>I triangeln är AB = 14 cm, AC = 10 cm och BC = 12 cm. M är mittpunkten på AB. Bestäm CM.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangel med median CM.\"><title>Triangel med median CM.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"57.12165043562251,44.415308597192976,78.46304096718451\" data-lengths=\"14.0,12,10.000000000000002\" points=\"90.000000,285.000000 430.000000,285.000000 221.836735,81.042487\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"68.042\" y=\"296.952\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"453.146\" y=\"294.449\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"219.070\" y=\"56.196\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"350.571\" y=\"157.860\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">12 cm</text><text x=\"124.810\" y=\"162.913\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">10 cm</text><text x=\"260.000\" y=\"346.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">14 cm</text><path data-median=\"true\" d=\"M221.83673469387756 81.04248672335984L260.0 285.0\" stroke=\"#a15320\" stroke-width=\"2\" stroke-dasharray=\"6 5\" fill=\"none\"/><text x=\"260.000\" y=\"308.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">M</text></svg></span>",
-  "kgInstruktion": "Avrunda till två decimaler.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm cosinus för vinkeln vid A</p><p>I hela triangeln ger cosinussatsen vinkeln vid A.</p><div class=\"facit-matte\">\\[\\cos A=\\frac{14^2+10^2-12^2}{2\\cdot14\\cdot10}=\\frac{19}{35}\\]</div></li><li><p class=\"facit-rubrik\">Medianen delar basen i två lika delar</p><p>AM är 7 cm. Använd samma vinkel i den mindre triangeln ACM.</p><div class=\"facit-matte\">\\[\\begin{aligned}CM^2&=10^2+7^2-140\\cdot\\frac{19}{35}\\\\&=73\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ta den positiva roten för medianens längd</p><p>Ta den positiva kvadratroten.</p><div data-facit-revision=\"2026-10-25\">\\[CM=\\sqrt{73}\\approx8{,}54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 8,54 cm.</strong></p></div>",
-  "ledtrad": "<p>Bestäm en vinkel som är gemensam för ABC och ACM.</p>",
-  "rättSvar": 8.54400374531753,
-  "svarstyp": "numeriskt",
-  "svarFormat": "numeriskt",
-  "tolerans": 0.005,
-  "svarEnhet": "cm"
-},
+    "id": "4.552",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>I triangeln \\(ABC\\) är \\(AB=14\\) cm, \\(AC=10\\) cm och \\(BC=12\\) cm. Punkten \\(M\\) är mittpunkt på \\(AB\\).</p><p>Bestäm \\(CM\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangel med median CM.\"><title>Triangel med median CM.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"57.12165043562251,44.415308597192976,78.46304096718451\" data-lengths=\"14.0,12,10.000000000000002\" points=\"90.000000,285.000000 430.000000,285.000000 221.836735,81.042487\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"68.042\" y=\"296.952\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"453.146\" y=\"294.449\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"219.070\" y=\"56.196\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"350.571\" y=\"157.860\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">12 cm</text><text x=\"124.810\" y=\"162.913\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">10 cm</text><text x=\"260.000\" y=\"346.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">14 cm</text><path data-median=\"true\" d=\"M221.83673469387756 81.04248672335984L260.0 285.0\" stroke=\"#a15320\" stroke-width=\"2\" stroke-dasharray=\"6 5\" fill=\"none\"/><text x=\"260.000\" y=\"308.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">M</text></svg></span>",
+    "kgInstruktion": "Avrunda till två decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm cosinus för vinkeln vid A</p><p>I hela triangeln ger cosinussatsen vinkeln vid A.</p><div class=\"facit-matte\">\\[\\cos A=\\frac{14^2+10^2-12^2}{2\\cdot14\\cdot10}=\\frac{19}{35}\\]</div></li><li><p class=\"facit-rubrik\">Medianen delar basen i två lika delar</p><p>AM är 7 cm. Använd samma vinkel i den mindre triangeln ACM.</p><div class=\"facit-matte\">\\[\\begin{aligned}CM^2&=10^2+7^2-140\\cdot\\frac{19}{35}\\\\&=73\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ta den positiva roten för medianens längd</p><p>Ta den positiva kvadratroten.</p><div data-facit-revision=\"2026-10-25\">\\[CM=\\sqrt{73}\\approx8{,}54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 8,54 cm.</strong></p></div>",
+    "ledtrad": "<p>Bestäm en vinkel som triangeln \\(ABC\\) och triangeln \\(ACM\\) har gemensam.</p>",
+    "rättSvar": 8.54400374531753,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0.005,
+    "svarEnhet": "cm"
+  },
   {
-  "id": "4.553",
-  "kap": 4,
-  "omr": "cosinussatsen",
-  "kurs": [
-    "1c"
-  ],
-  "familj": "Cosinussatsen – samband och problemlösning",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "procedur"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>En vandrare går 3 km från A till B. Vid B svänger vandraren 60° från sin tidigare färdriktning och går ytterligare 4 km till C. Hur långt är det fågelvägen från A till C?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"En vandring med en markerad sväng.\"><title>En vandring med en markerad sväng.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"34.71500395394824,119.99999999999999,25.284996046051774\" data-lengths=\"2.999999999999997,4,6.082762530298216\" points=\"108.445554,285.000000 290.310889,285.000000 411.554446,75.000000\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"84.584\" y=\"292.458\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"302.811\" y=\"306.651\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"428.490\" y=\"56.610\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"379.622\" y=\"196.564\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">4 km</text><text x=\"199.378\" y=\"318.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">3 km</text><path d=\"M290.3108891324553 285.0h75\" stroke=\"#8796a5\" stroke-width=\"1.5\" fill=\"none\"/><path data-angle-arc=\"60.000000000\" data-center=\"290.310889,285.000000\" d=\"M312.310889 285.000000 A22 22 0 0 0 301.310889 265.947441\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"329.282\" y=\"262.500\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">60°</text></svg></span>",
-  "kgInstruktion": "Avrunda till två decimaler.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangelns inre vinkel är 120°</p><p>Svängen mäts från den fortsatta färdriktningen. Triangelns inre vinkel B är därför 180°−60° = 120°.</p></li><li><p class=\"facit-rubrik\">Beräkna avståndet med cosinussatsen</p><p>Cosinussatsen ger det raka avståndet.</p><div class=\"facit-matte\">\\[\\begin{aligned}AC^2&=3^2+4^2-24\\cos120^\\circ\\\\&=37\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet är den positiva roten ur 37</p><p>Avståndet är den positiva roten ur 37.</p><div data-facit-revision=\"2026-10-25\">\\[AC=\\sqrt{37}\\approx6{,}08\\text{ km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 6,08 km.</strong></p></div>",
-  "ledtrad": "<p>Skilj svängens vinkel från den inre vinkeln i triangeln.</p>",
-  "rättSvar": 6.082762530298219,
-  "svarstyp": "numeriskt",
-  "svarFormat": "numeriskt",
-  "tolerans": 0.005,
-  "svarEnhet": "km"
-},
+    "id": "4.553",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En vandrare går 3 km från A till B. Vid B svänger vandraren 60° från sin tidigare färdriktning och går ytterligare 4 km till C. Hur långt är det fågelvägen från A till C?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"En vandring med en sväng vid B.\"><title>En vandring med en sväng vid B.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"34.71500395394824,119.99999999999999,25.284996046051774\" data-lengths=\"2.999999999999997,4,6.082762530298216\" points=\"108.445554,285.000000 290.310889,285.000000 411.554446,75.000000\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"84.584\" y=\"292.458\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"302.811\" y=\"306.651\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"428.490\" y=\"56.610\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"379.622\" y=\"196.564\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">4 km</text><text x=\"199.378\" y=\"318.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">3 km</text><path d=\"M290.3108891324553 285.0h75\" stroke=\"#8796a5\" stroke-width=\"1.5\" fill=\"none\"/><path data-angle-arc=\"60.000000000\" data-center=\"290.310889,285.000000\" d=\"M312.310889 285.000000 A22 22 0 0 0 301.310889 265.947441\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"329.282\" y=\"262.500\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">60°</text></svg></span>",
+    "kgInstruktion": "Avrunda till två decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangelns inre vinkel är 120°</p><p>Svängen mäts från den fortsatta färdriktningen. Triangelns inre vinkel B är därför 180°−60° = 120°.</p></li><li><p class=\"facit-rubrik\">Beräkna avståndet med cosinussatsen</p><p>Cosinussatsen ger det raka avståndet.</p><div class=\"facit-matte\">\\[\\begin{aligned}AC^2&=3^2+4^2-24\\cos120^\\circ\\\\&=37\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet är den positiva roten ur 37</p><p>Avståndet är den positiva roten ur 37.</p><div data-facit-revision=\"2026-10-25\">\\[AC=\\sqrt{37}\\approx6{,}08\\text{ km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 6,08 km.</strong></p></div>",
+    "ledtrad": "<p>Vinkeln i triangeln vid \\(B\\) är inte \\(60^\\circ\\). Hur stor blir den när vandraren svänger \\(60^\\circ\\)?</p>",
+    "rättSvar": 6.082762530298219,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0.005,
+    "svarEnhet": "km"
+  },
   {
   "id": "4.554",
   "kap": 4,
@@ -115025,155 +115025,155 @@ window.BANKMATO1 = [
   "svarEnhet": "km"
 },
   {
-  "id": "4.555",
-  "kap": 4,
-  "omr": "cosinussatsen",
-  "kurs": [
-    "1c"
-  ],
-  "familj": "Cosinussatsen – samband och problemlösning",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "procedur",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>Två vajrar går från punkter A och B på plan mark till toppen C på en mast. AB = 10 m, AC = 8 m och BC = 9 m. Hur hög är masten?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Två vajrar till en mast med höjdfot H.\"><title>Två vajrar till en mast med höjdfot H.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"58.75155873778753,49.45839812649548,71.79004313571699\" data-lengths=\"9.999999999999998,9,8.000000000000002\" points=\"106.477938,285.000000 413.522062,285.000000 233.901249,75.000000\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"84.692\" y=\"297.263\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"436.229\" y=\"295.458\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"231.876\" y=\"50.082\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"345.750\" y=\"161.150\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">9 m</text><text x=\"145.397\" y=\"164.956\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">8 m</text><text x=\"260.000\" y=\"346.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">10 m</text><path data-altitude=\"true\" d=\"M233.90124943326256 75.0L233.90124943326256 285.0\" stroke=\"#a15320\" stroke-width=\"2\" stroke-dasharray=\"6 5\" fill=\"none\"/><path d=\"M243.90124943326256 285.0v-10h-10\" fill=\"none\" stroke=\"#a15320\" stroke-width=\"1.5\"/><text x=\"233.901\" y=\"308.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">H</text></svg></span>",
-  "kgInstruktion": "Avrunda till två decimaler.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm vinkeln mellan kablarna</p><p>Bestäm vinkeln C mellan vajrarna.</p><div class=\"facit-matte\">\\[\\cos C=\\frac{8^2+9^2-10^2}{2\\cdot8\\cdot9}=\\frac{45}{144}\\]</div></li><li><p class=\"facit-rubrik\">Skriv triangelns area på två sätt</p><p>Triangelns area kan skrivas på två sätt.</p><div class=\"facit-matte\">\\[\\frac{8\\cdot9\\sin C}{2}=\\frac{10h}{2}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut mastens höjd</p><p>Därför är h = 7,2 sin C. Använd oavrundad vinkel.</p><div data-facit-revision=\"2026-10-25\">\\[h=7{,}2\\sqrt{1-\\left(\\frac{45}{144}\\right)^2}\\approx6{,}84\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 6,84 m.</strong></p></div>",
-  "ledtrad": "<p>Triangelns area kopplar ihop vajrarna med den vertikala höjden.</p>",
-  "rättSvar": 6.8394078691067985,
-  "svarstyp": "numeriskt",
-  "svarFormat": "numeriskt",
-  "tolerans": 0.005,
-  "svarEnhet": "m"
-},
+    "id": "4.555",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Två vajrar går från punkterna \\(A\\) och \\(B\\) på plan mark till toppen \\(C\\) på en mast. \\(AB=10\\) m, \\(AC=8\\) m och \\(BC=9\\) m. Hur hög är masten?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Två vajrar till en mast med höjdfot H.\"><title>Två vajrar till en mast med höjdfot H.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"58.75155873778753,49.45839812649548,71.79004313571699\" data-lengths=\"9.999999999999998,9,8.000000000000002\" points=\"106.477938,285.000000 413.522062,285.000000 233.901249,75.000000\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"84.692\" y=\"297.263\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"436.229\" y=\"295.458\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"231.876\" y=\"50.082\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"345.750\" y=\"161.150\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">9 m</text><text x=\"145.397\" y=\"164.956\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">8 m</text><text x=\"260.000\" y=\"346.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">10 m</text><path data-altitude=\"true\" d=\"M233.90124943326256 75.0L233.90124943326256 285.0\" stroke=\"#a15320\" stroke-width=\"2\" stroke-dasharray=\"6 5\" fill=\"none\"/><path d=\"M243.90124943326256 285.0v-10h-10\" fill=\"none\" stroke=\"#a15320\" stroke-width=\"1.5\"/><text x=\"233.901\" y=\"308.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">H</text></svg></span>",
+    "kgInstruktion": "Avrunda till två decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm vinkeln mellan kablarna</p><p>Bestäm vinkeln C mellan vajrarna.</p><div class=\"facit-matte\">\\[\\cos C=\\frac{8^2+9^2-10^2}{2\\cdot8\\cdot9}=\\frac{45}{144}\\]</div></li><li><p class=\"facit-rubrik\">Skriv triangelns area på två sätt</p><p>Triangelns area kan skrivas på två sätt.</p><div class=\"facit-matte\">\\[\\frac{8\\cdot9\\sin C}{2}=\\frac{10h}{2}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut mastens höjd</p><p>Därför är h = 7,2 sin C. Använd oavrundad vinkel.</p><div data-facit-revision=\"2026-10-25\">\\[h=7{,}2\\sqrt{1-\\left(\\frac{45}{144}\\right)^2}\\approx6{,}84\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 6,84 m.</strong></p></div>",
+    "ledtrad": "<p>Triangelns area kopplar ihop vajrarna med den vertikala höjden.</p>",
+    "rättSvar": 6.8394078691067985,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0.005,
+    "svarEnhet": "m"
+  },
   {
-  "id": "4.556",
-  "kap": 4,
-  "omr": "cosinussatsen",
-  "kurs": [
-    "1c"
-  ],
-  "familj": "Cosinussatsen – samband och problemlösning",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "procedur",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>En triangel har sidorna 6 cm, 8 cm och 11 cm. Den kortaste sidan ska förlängas tills vinkeln mittemot 11 cm blir rät. De andra två sidorna behåller sina längder. Hur mycket ska den kortaste sidan förlängas?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangeln före förlängningen.\"><title>Triangeln före förlängningen.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"102.63562509302113,32.157208609345645,45.20716629763322\" data-lengths=\"7.999999999999998,11,6.000000000000001\" points=\"140.064013,285.000000 427.013664,285.000000 92.986336,75.000000\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"124.439\" y=\"304.516\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"451.036\" y=\"291.924\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"78.562\" y=\"54.581\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"277.241\" y=\"152.576\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">11 cm</text><text x=\"84.613\" y=\"187.154\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">6 cm</text><text x=\"283.539\" y=\"318.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">8 cm</text></svg></span>",
-  "kgInstruktion": "Avrunda till två decimaler.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats ger den nya sidlängden</p><p>När vinkeln blir 90° är cosinusledet noll. Om den nya längden är x blir cosinussatsen</p><div class=\"facit-matte\">\\[11^2=x^2+8^2\\]</div></li><li><p class=\"facit-rubrik\">Dra bort den ursprungliga längden 6</p><p>Därför är x = √57 ≈ 7,55 cm. Frågan gäller ökningen, så dra bort den ursprungliga längden 6 cm.</p><div data-facit-revision=\"2026-10-25\">\\[x-6=\\sqrt{57}-6\\approx1{,}55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 1,55 cm.</strong></p></div>",
-  "ledtrad": "<p>Bestäm först den nya längden och sedan skillnaden mot den gamla.</p>",
-  "rättSvar": 1.5498344352707498,
-  "svarstyp": "numeriskt",
-  "svarFormat": "numeriskt",
-  "tolerans": 0.005,
-  "svarEnhet": "cm"
-},
+    "id": "4.556",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En triangel har sidorna 6 cm, 8 cm och 11 cm. Den kortaste sidan ska förlängas tills vinkeln mitt emot sidan 11 cm blir rät. De andra två sidorna behåller sina längder. Hur mycket ska den kortaste sidan förlängas?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangeln före förlängningen.\"><title>Triangeln före förlängningen.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"102.63562509302113,32.157208609345645,45.20716629763322\" data-lengths=\"7.999999999999998,11,6.000000000000001\" points=\"140.064013,285.000000 427.013664,285.000000 92.986336,75.000000\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"124.439\" y=\"304.516\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"451.036\" y=\"291.924\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"78.562\" y=\"54.581\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"277.241\" y=\"152.576\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">11 cm</text><text x=\"84.613\" y=\"187.154\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">6 cm</text><text x=\"283.539\" y=\"318.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">8 cm</text></svg></span>",
+    "kgInstruktion": "Avrunda till två decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats ger den nya sidlängden</p><p>När vinkeln blir 90° är cosinusledet noll. Om den nya längden är x blir cosinussatsen</p><div class=\"facit-matte\">\\[11^2=x^2+8^2\\]</div></li><li><p class=\"facit-rubrik\">Dra bort den ursprungliga längden 6</p><p>Därför är x = √57 ≈ 7,55 cm. Frågan gäller ökningen, så dra bort den ursprungliga längden 6 cm.</p><div data-facit-revision=\"2026-10-25\">\\[x-6=\\sqrt{57}-6\\approx1{,}55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 1,55 cm.</strong></p></div>",
+    "ledtrad": "<p>Bestäm först den nya längden och sedan skillnaden mot den gamla.</p>",
+    "rättSvar": 1.5498344352707498,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0.005,
+    "svarEnhet": "cm"
+  },
   {
-  "id": "4.557",
-  "kap": 4,
-  "omr": "cosinussatsen",
-  "kurs": [
-    "1c"
-  ],
-  "familj": "Cosinussatsen – samband och problemlösning",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "procedur",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>I fyrhörningen ABCD är AB = 6 cm, BC = 8 cm, CD = 7 cm och DA = 5 cm. Vinkeln B är 60°. Bestäm vinkeln D.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 410\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Fyrhörning med gemensam diagonal AC.\"><title>Fyrhörning med gemensam diagonal AC.</title><rect width=\"520\" height=\"410\" fill=\"white\" rx=\"10\"/><polygon points=\"155.00000,220.00000 201.59482,58.59082 356.91087,220.00000 209.36062,349.01520\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><path d=\"M155 220L356.9108714259834 220\" fill=\"none\" stroke=\"#a15320\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\"/><text x=\"133.000\" y=\"220.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"201.595\" y=\"35.591\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"379.911\" y=\"220.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"209.361\" y=\"373.015\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">D</text><text x=\"143.710\" y=\"129.311\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">6 cm</text><text x=\"305.194\" y=\"114.334\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">8 cm</text><text x=\"306.832\" y=\"311.609\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">7 cm</text><text x=\"149.005\" y=\"298.486\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">5 cm</text><path data-angle-arc=\"60.000000000\" data-center=\"201.594816,58.590821\" d=\"M195.493114 79.727737 A22 22 0 0 0 216.849072 74.443508\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"212.403\" y=\"102.273\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">60°</text></svg></span>",
-  "kgInstruktion": "Avrunda till två decimaler.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna diagonalen AC i den första triangeln</p><p>Diagonalen AC kan beräknas i triangeln ABC.</p><div class=\"facit-matte\">\\[\\begin{aligned}AC^2&=6^2+8^2-96\\cos60^\\circ\\\\&=52\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Använd samma diagonal i triangeln ADC</p><p>Samma diagonal ingår i triangeln ADC. Där ger cosinussatsen</p><div class=\"facit-matte\">\\[\\cos D=\\frac{5^2+7^2-52}{2\\cdot5\\cdot7}=\\frac{22}{70}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla cosinusvärdet till vinkeln D</p><p>Ta invers cosinus för att få D.</p><div data-facit-revision=\"2026-10-25\">\\[D=\\arccos\\left(\\frac{11}{35}\\right)\\approx71{,}68^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 71,68 °.</strong></p></div>",
-  "ledtrad": "<p>Diagonalen är länken mellan de två trianglarna.</p>",
-  "rättSvar": 71.68230158880154,
-  "svarstyp": "numeriskt",
-  "svarFormat": "numeriskt",
-  "tolerans": 0.005,
-  "svarEnhet": "°"
-},
+    "id": "4.557",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>I fyrhörningen \\(ABCD\\) är \\(AB=6\\) cm, \\(BC=8\\) cm, \\(CD=7\\) cm och \\(DA=5\\) cm. Vinkeln \\(B\\) är \\(60^\\circ\\).</p><p>Bestäm vinkeln \\(D\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 410\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Fyrhörning med gemensam diagonal AC.\"><title>Fyrhörning med gemensam diagonal AC.</title><rect width=\"520\" height=\"410\" fill=\"white\" rx=\"10\"/><polygon points=\"155.00000,220.00000 201.59482,58.59082 356.91087,220.00000 209.36062,349.01520\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><path d=\"M155 220L356.9108714259834 220\" fill=\"none\" stroke=\"#a15320\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\"/><text x=\"133.000\" y=\"220.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"201.595\" y=\"35.591\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"379.911\" y=\"220.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"209.361\" y=\"373.015\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">D</text><text x=\"143.710\" y=\"129.311\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">6 cm</text><text x=\"305.194\" y=\"114.334\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">8 cm</text><text x=\"306.832\" y=\"311.609\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">7 cm</text><text x=\"149.005\" y=\"298.486\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">5 cm</text><path data-angle-arc=\"60.000000000\" data-center=\"201.594816,58.590821\" d=\"M195.493114 79.727737 A22 22 0 0 0 216.849072 74.443508\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"212.403\" y=\"102.273\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">60°</text></svg></span>",
+    "kgInstruktion": "Avrunda till två decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna diagonalen AC i den första triangeln</p><p>Diagonalen AC kan beräknas i triangeln ABC.</p><div class=\"facit-matte\">\\[\\begin{aligned}AC^2&=6^2+8^2-96\\cos60^\\circ\\\\&=52\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Använd samma diagonal i triangeln ADC</p><p>Samma diagonal ingår i triangeln ADC. Där ger cosinussatsen</p><div class=\"facit-matte\">\\[\\cos D=\\frac{5^2+7^2-52}{2\\cdot5\\cdot7}=\\frac{22}{70}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla cosinusvärdet till vinkeln D</p><p>Ta invers cosinus för att få D.</p><div data-facit-revision=\"2026-10-25\">\\[D=\\arccos\\left(\\frac{11}{35}\\right)\\approx71{,}68^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 71,68 °.</strong></p></div>",
+    "ledtrad": "<p>Diagonalen är länken mellan de två trianglarna.</p>",
+    "rättSvar": 71.68230158880154,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0.005,
+    "svarEnhet": "°"
+  },
   {
-  "id": "4.558",
-  "kap": 4,
-  "omr": "cosinussatsen",
-  "kurs": [
-    "1c"
-  ],
-  "familj": "Cosinussatsen – samband och problemlösning",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "procedur",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>Två sidor i en triangel är x cm och 2x cm. Vinkeln mellan dem är 60° och arean är 6√3 cm². Bestäm den tredje sidan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangel med givet sidförhållande och area.\"><title>Triangel med givet sidförhållande och area.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"60.00000000000001,30.000000000000004,90.0\" data-lengths=\"6.928203230275509,6,3.4641016151377544\" points=\"90.000000,285.000000 430.000000,285.000000 175.000000,137.775681\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"68.349\" y=\"297.500\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"454.148\" y=\"291.470\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"168.530\" y=\"113.628\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"317.000\" y=\"186.273\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">a</text><text x=\"107.385\" y=\"196.888\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x</text><text x=\"260.000\" y=\"318.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">2x</text><path data-angle-arc=\"60.000000000\" data-center=\"90.000000,285.000000\" d=\"M112.000000 285.000000 A22 22 0 0 0 101.000000 265.947441\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"128.971\" y=\"262.500\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">60°</text></svg></span>",
-  "kgInstruktion": "Avrunda till heltal.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean bestämmer värdet på x²</p><p>Areasatsen bestämmer först x².</p><div class=\"facit-matte\">\\[6\\sqrt3=\\frac{x\\cdot2x\\sin60^\\circ}{2}=\\frac{x^2\\sqrt3}{2}\\]</div></li><li><p class=\"facit-rubrik\">Cosinussatsen ger den tredje sidans kvadrat</p><p>Alltså är x² = 12. Cosinussatsen ger den tredje sidan a.</p><div class=\"facit-matte\">\\[\\begin{aligned}a^2&=x^2+4x^2-4x^2\\cos60^\\circ\\\\&=3x^2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Välj den positiva sidlängden</p><p>Därför är a² = 36 och a = 6 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 6 cm.</strong></p></div>",
-  "ledtrad": "<p>Du behöver inte beräkna x som decimaltal: x² räcker i båda satserna.</p>",
-  "rättSvar": 6,
-  "svarstyp": "numeriskt",
-  "svarFormat": "numeriskt",
-  "tolerans": 0,
-  "svarEnhet": "cm"
-},
+    "id": "4.558",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Två sidor i en triangel är \\(x\\) cm och \\(2x\\) cm. Vinkeln mellan dem är \\(60^\\circ\\), och arean är \\(6\\sqrt3\\) cm².</p><p>Bestäm den tredje sidan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangel med givet sidförhållande och area.\"><title>Triangel med givet sidförhållande och area.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"60.00000000000001,30.000000000000004,90.0\" data-lengths=\"6.928203230275509,6,3.4641016151377544\" points=\"90.000000,285.000000 430.000000,285.000000 175.000000,137.775681\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"68.349\" y=\"297.500\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"454.148\" y=\"291.470\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"168.530\" y=\"113.628\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"317.000\" y=\"186.273\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">a</text><text x=\"107.385\" y=\"196.888\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x</text><text x=\"260.000\" y=\"318.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">2x</text><path data-angle-arc=\"60.000000000\" data-center=\"90.000000,285.000000\" d=\"M112.000000 285.000000 A22 22 0 0 0 101.000000 265.947441\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"128.971\" y=\"262.500\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">60°</text></svg></span>",
+    "kgInstruktion": "Avrunda till heltal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean bestämmer värdet på x²</p><p>Areasatsen bestämmer först x².</p><div class=\"facit-matte\">\\[6\\sqrt3=\\frac{x\\cdot2x\\sin60^\\circ}{2}=\\frac{x^2\\sqrt3}{2}\\]</div></li><li><p class=\"facit-rubrik\">Cosinussatsen ger den tredje sidans kvadrat</p><p>Alltså är x² = 12. Cosinussatsen ger den tredje sidan a.</p><div class=\"facit-matte\">\\[\\begin{aligned}a^2&=x^2+4x^2-4x^2\\cos60^\\circ\\\\&=3x^2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Välj den positiva sidlängden</p><p>Därför är a² = 36 och a = 6 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 6 cm.</strong></p></div>",
+    "ledtrad": "<p>Du behöver inte beräkna \\(x\\) som decimaltal. Det räcker med \\(x^2\\) i båda satserna.</p>",
+    "rättSvar": 6,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0,
+    "svarEnhet": "cm"
+  },
   {
-  "id": "4.559",
-  "kap": 4,
-  "omr": "cosinussatsen",
-  "kurs": [
-    "1c"
-  ],
-  "familj": "Cosinussatsen – samband och problemlösning",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "procedur",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>Triangeln har AB = 10 cm, AC = 12 cm och BC = 14 cm. AD delar vinkeln A i två lika stora delar. D ligger på BC. Bestäm AD.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangel med vinkelbisektris AD.\"><title>Triangel med vinkelbisektris AD.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"78.46304096718453,57.12165043562251,44.41530859719296\" data-lengths=\"9.999999999999996,14,12.0\" points=\"170.695686,285.000000 349.304314,285.000000 213.561757,75.000000\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"151.331\" y=\"300.811\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"371.262\" y=\"296.952\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"208.933\" y=\"50.432\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"312.541\" y=\"159.892\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">14 cm</text><text x=\"155.568\" y=\"172.537\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">12 cm</text><text x=\"260.000\" y=\"346.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">10 cm</text><path data-bisector=\"0\" d=\"M170.69568646103 285.0L287.6031514574998 189.54545454545456\" stroke=\"#a15320\" stroke-width=\"2\" stroke-dasharray=\"6 5\" fill=\"none\"/><text x=\"311.603\" y=\"189.545\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">D</text></svg></span>",
-  "kgInstruktion": "Avrunda till två decimaler.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bisektrissatsen delar basen i förhållandet 10 : 12</p><p>Bisektrissatsen ger BD/DC = 10/12. Eftersom hela BC är 14 cm blir BD = 14·10/22 = 70/11 cm.</p></li><li><p class=\"facit-rubrik\">Bestäm cosinus för vinkeln vid B</p><p>Bestäm cos B i hela triangeln.</p><div class=\"facit-matte\">\\[\\cos B=\\frac{10^2+14^2-12^2}{2\\cdot10\\cdot14}=\\frac{19}{35}\\]</div></li><li><p class=\"facit-rubrik\">Använd cosinussatsen i triangeln ABD</p><p>Använd sedan cosinussatsen i triangeln ABD.</p><div class=\"facit-matte\">\\[\\begin{aligned}AD^2={}&10^2+\\left(\\frac{70}{11}\\right)^2\\\\&-2\\cdot10\\cdot\\frac{70}{11}\\cdot\\frac{19}{35}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna bisektrisens längd utan mellanavrundning</p><p>Ta den positiva roten utan att mellanavrunda BD.</p><div data-facit-revision=\"2026-10-25\">\\[AD^2=\\frac{8640}{121}\\]\\[AD=\\frac{24\\sqrt{15}}{11}\\approx8{,}45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 8,45 cm.</strong></p></div>",
-  "ledtrad": "<p>Bisektrissatsen delar den motstående sidan i ett känt förhållande.</p>",
-  "rättSvar": 8.450145482634365,
-  "svarstyp": "numeriskt",
-  "svarFormat": "numeriskt",
-  "tolerans": 0.005,
-  "svarEnhet": "cm"
-},
+    "id": "4.559",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>I triangeln \\(ABC\\) är \\(AB=10\\) cm, \\(AC=12\\) cm och \\(BC=14\\) cm. Sträckan \\(AD\\) delar vinkeln \\(A\\) mitt itu, och \\(D\\) ligger på \\(BC\\).</p><p>Bestäm \\(AD\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangel med vinkelbisektris AD.\"><title>Triangel med vinkelbisektris AD.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"78.46304096718453,57.12165043562251,44.41530859719296\" data-lengths=\"9.999999999999996,14,12.0\" points=\"170.695686,285.000000 349.304314,285.000000 213.561757,75.000000\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"151.331\" y=\"300.811\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"371.262\" y=\"296.952\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"208.933\" y=\"50.432\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"312.541\" y=\"159.892\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">14 cm</text><text x=\"155.568\" y=\"172.537\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">12 cm</text><text x=\"260.000\" y=\"346.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">10 cm</text><path data-bisector=\"0\" d=\"M170.69568646103 285.0L287.6031514574998 189.54545454545456\" stroke=\"#a15320\" stroke-width=\"2\" stroke-dasharray=\"6 5\" fill=\"none\"/><text x=\"311.603\" y=\"189.545\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">D</text></svg></span>",
+    "kgInstruktion": "Avrunda till två decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bisektrissatsen delar basen i förhållandet 10 : 12</p><p>Bisektrissatsen ger BD/DC = 10/12. Eftersom hela BC är 14 cm blir BD = 14·10/22 = 70/11 cm.</p></li><li><p class=\"facit-rubrik\">Bestäm cosinus för vinkeln vid B</p><p>Bestäm cos B i hela triangeln.</p><div class=\"facit-matte\">\\[\\cos B=\\frac{10^2+14^2-12^2}{2\\cdot10\\cdot14}=\\frac{19}{35}\\]</div></li><li><p class=\"facit-rubrik\">Använd cosinussatsen i triangeln ABD</p><p>Använd sedan cosinussatsen i triangeln ABD.</p><div class=\"facit-matte\">\\[\\begin{aligned}AD^2={}&10^2+\\left(\\frac{70}{11}\\right)^2\\\\&-2\\cdot10\\cdot\\frac{70}{11}\\cdot\\frac{19}{35}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna bisektrisens längd utan mellanavrundning</p><p>Ta den positiva roten utan att mellanavrunda BD.</p><div data-facit-revision=\"2026-10-25\">\\[AD^2=\\frac{8640}{121}\\]\\[AD=\\frac{24\\sqrt{15}}{11}\\approx8{,}45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 8,45 cm.</strong></p></div>",
+    "ledtrad": "<p>Bisektrissatsen delar den motstående sidan i ett känt förhållande.</p>",
+    "rättSvar": 8.450145482634365,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0.005,
+    "svarEnhet": "cm"
+  },
   {
   "id": "4.560",
   "kap": 4,
@@ -115205,34 +115205,34 @@ window.BANKMATO1 = [
   "svarEnhet": "°"
 },
   {
-  "id": "4.561",
-  "kap": 4,
-  "omr": "cosinussatsen",
-  "kurs": [
-    "1c"
-  ],
-  "familj": "Cosinussatsen – samband och problemlösning",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "procedur",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>En triangels sidor är x cm, (x+1) cm och (x+2) cm. Den största vinkeln är 120°. Bestäm x.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangel med tre siduttryck.\"><title>Triangel med tre siduttryck.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"120.00000000000001,21.78678929826181,38.21321070173818\" data-lengths=\"2.4999999999999996,3.5,1.5\" points=\"168.461538,285.000000 430.000000,285.000000 90.000000,149.100629\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"155.962\" y=\"306.651\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"454.550\" y=\"289.725\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"71.102\" y=\"132.734\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"270.862\" y=\"189.876\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x + 2</text><text x=\"104.116\" y=\"231.550\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x</text><text x=\"299.231\" y=\"318.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x + 1</text><path data-angle-arc=\"120.000000000\" data-center=\"168.461538,285.000000\" d=\"M190.461538 285.000000 A22 22 0 0 0 157.461538 265.947441\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"190.962\" y=\"246.029\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">120°</text></svg></span>",
-  "kgInstruktion": "Avrunda till två decimaler.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största vinkeln ligger mot den längsta sidan</p><p>Största vinkeln ligger mittemot längsta sidan, x+2. Cosinussatsen ger</p><div class=\"facit-matte\">\\[\\begin{gathered}(x+2)^2=x^2+(x+1)^2\\\\{}-2x(x+1)\\cos120^\\circ\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna efter insättning i cosinussatsen</p><p>Med cos120° = −1/2 förenklas ekvationen till</p><div class=\"facit-matte\">\\[2x^2-x-3=0\\]</div></li><li><p class=\"facit-rubrik\">Förkasta den negativa roten och kontrollera triangeln</p><p>Faktorisering ger (2x−3)(x+1) = 0. Roten x = −1 kan inte vara en längd. Med x = 1,5 blir sidorna 1,5; 2,5 och 3,5 cm, vilket är en möjlig triangel.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 1,50.</strong></p></div>",
-  "ledtrad": "<p>Börja med att koppla den största vinkeln till rätt motstående sida.</p>",
-  "rättSvar": 1.5,
-  "svarstyp": "numeriskt",
-  "svarFormat": "numeriskt",
-  "tolerans": 0.005
-},
+    "id": "4.561",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En triangel har sidorna \\(x\\) cm, \\((x+1)\\) cm och \\((x+2)\\) cm. Den största vinkeln är \\(120^\\circ\\).</p><p>Bestäm \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Triangel med tre siduttryck.\"><title>Triangel med tre siduttryck.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"120.00000000000001,21.78678929826181,38.21321070173818\" data-lengths=\"2.4999999999999996,3.5,1.5\" points=\"168.461538,285.000000 430.000000,285.000000 90.000000,149.100629\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"155.962\" y=\"306.651\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"454.550\" y=\"289.725\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"71.102\" y=\"132.734\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"270.862\" y=\"189.876\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x + 2</text><text x=\"104.116\" y=\"231.550\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x</text><text x=\"299.231\" y=\"318.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x + 1</text><path data-angle-arc=\"120.000000000\" data-center=\"168.461538,285.000000\" d=\"M190.461538 285.000000 A22 22 0 0 0 157.461538 265.947441\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"190.962\" y=\"246.029\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">120°</text></svg></span>",
+    "kgInstruktion": "Avrunda till två decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största vinkeln ligger mot den längsta sidan</p><p>Största vinkeln ligger mittemot längsta sidan, x+2. Cosinussatsen ger</p><div class=\"facit-matte\">\\[\\begin{gathered}(x+2)^2=x^2+(x+1)^2\\\\{}-2x(x+1)\\cos120^\\circ\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna efter insättning i cosinussatsen</p><p>Med cos120° = −1/2 förenklas ekvationen till</p><div class=\"facit-matte\">\\[2x^2-x-3=0\\]</div></li><li><p class=\"facit-rubrik\">Förkasta den negativa roten och kontrollera triangeln</p><p>Faktorisering ger (2x−3)(x+1) = 0. Roten x = −1 kan inte vara en längd. Med x = 1,5 blir sidorna 1,5; 2,5 och 3,5 cm, vilket är en möjlig triangel.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 1,50.</strong></p></div>",
+    "ledtrad": "<p>Börja med att koppla den största vinkeln till rätt motstående sida.</p>",
+    "rättSvar": 1.5,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0.005
+  },
   {
   "id": "4.562",
   "kap": 4,
@@ -115264,35 +115264,35 @@ window.BANKMATO1 = [
   "svarEnhet": "cm"
 },
   {
-  "id": "4.563",
-  "kap": 4,
-  "omr": "cosinussatsen",
-  "kurs": [
-    "1c"
-  ],
-  "familj": "Cosinussatsen – samband och problemlösning",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "procedur",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>En regelbunden femhörning är inskriven i en cirkel med radien 6 cm. Bestäm femhörningens omkrets.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Regelbunden femhörning i en cirkel med två radier markerade.\"><title>Regelbunden femhörning i en cirkel med två radier markerade.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><circle cx=\"260\" cy=\"195\" r=\"130\" fill=\"none\" stroke=\"#9aabba\" stroke-width=\"1.5\"/><polygon points=\"260.00000,65.00000 383.63735,154.82779 336.41208,300.17221 183.58792,300.17221 136.36265,154.82779\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><path d=\"M260 195L260.0 65.0\" fill=\"none\" stroke=\"#a15320\" stroke-width=\"2.5\"/><path d=\"M260 195L383.63734711837 154.82779073125684\" fill=\"none\" stroke=\"#a15320\" stroke-width=\"2.5\"/><path data-angle-arc=\"72.000000000\" data-center=\"260.000000,195.000000\" d=\"M260.000000 173.000000 A22 22 0 0 1 280.923243 188.201626\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"286.450\" y=\"158.594\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">v</text><text x=\"242.000\" y=\"214.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">O</text><text x=\"228.000\" y=\"135.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">6 cm</text></svg></span>",
-  "kgInstruktion": "Avrunda till två decimaler.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela ett helt varv i fem medelpunktsvinklar</p><p>De fem lika stora medelpunktsvinklarna är 360°/5 = 72°.</p></li><li><p class=\"facit-rubrik\">Beräkna en sida med cosinussatsen</p><p>Två radier och en sida bildar en triangel. Cosinussatsen ger sidlängden a.</p><div class=\"facit-matte\">\\[a^2=6^2+6^2-2\\cdot6\\cdot6\\cos72^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera sidlängden med fem</p><p>Alla fem sidor är lika långa. Beräkna 5a med oavrundad sidlängd.</p><div data-facit-revision=\"2026-10-25\">\\[O=5\\sqrt{72-72\\cos72^\\circ}\\approx35{,}27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 35,27 cm.</strong></p></div>",
-  "ledtrad": "<p>Dela femhörningen i fem likadana trianglar med spets i cirkelns centrum.</p>",
-  "rättSvar": 35.26711513754839,
-  "svarstyp": "numeriskt",
-  "svarFormat": "numeriskt",
-  "tolerans": 0.005,
-  "svarEnhet": "cm"
-},
+    "id": "4.563",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En regelbunden femhörning är inskriven i en cirkel med radien 6 cm. Bestäm femhörningens omkrets.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Regelbunden femhörning i en cirkel med två radier inritade.\"><title>Regelbunden femhörning i en cirkel med två radier inritade.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><circle cx=\"260\" cy=\"195\" r=\"130\" fill=\"none\" stroke=\"#9aabba\" stroke-width=\"1.5\"/><polygon points=\"260.00000,65.00000 383.63735,154.82779 336.41208,300.17221 183.58792,300.17221 136.36265,154.82779\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><path d=\"M260 195L260.0 65.0\" fill=\"none\" stroke=\"#a15320\" stroke-width=\"2.5\"/><path d=\"M260 195L383.63734711837 154.82779073125684\" fill=\"none\" stroke=\"#a15320\" stroke-width=\"2.5\"/><path data-angle-arc=\"72.000000000\" data-center=\"260.000000,195.000000\" d=\"M260.000000 173.000000 A22 22 0 0 1 280.923243 188.201626\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"286.450\" y=\"158.594\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#087f8c\">v</text><text x=\"242.000\" y=\"214.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">O</text><text x=\"228.000\" y=\"135.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">6 cm</text></svg></span>",
+    "kgInstruktion": "Avrunda till två decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela ett helt varv i fem medelpunktsvinklar</p><p>De fem lika stora medelpunktsvinklarna är 360°/5 = 72°.</p></li><li><p class=\"facit-rubrik\">Beräkna en sida med cosinussatsen</p><p>Två radier och en sida bildar en triangel. Cosinussatsen ger sidlängden a.</p><div class=\"facit-matte\">\\[a^2=6^2+6^2-2\\cdot6\\cdot6\\cos72^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera sidlängden med fem</p><p>Alla fem sidor är lika långa. Beräkna 5a med oavrundad sidlängd.</p><div data-facit-revision=\"2026-10-25\">\\[O=5\\sqrt{72-72\\cos72^\\circ}\\approx35{,}27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 35,27 cm.</strong></p></div>",
+    "ledtrad": "<p>Dela femhörningen i fem likadana trianglar med spets i cirkelns centrum.</p>",
+    "rättSvar": 35.26711513754839,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0.005,
+    "svarEnhet": "cm"
+  },
   {
   "id": "4.564",
   "kap": 4,
@@ -115354,35 +115354,35 @@ window.BANKMATO1 = [
   "svarEnhet": "%"
 },
   {
-  "id": "4.566",
-  "kap": 4,
-  "omr": "cosinussatsen",
-  "kurs": [
-    "1c"
-  ],
-  "familj": "Cosinussatsen – samband och problemlösning",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "procedur",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>I triangeln är AB = 7 cm, AC = 10 cm och BC = 15 cm. Höjden från C träffar linjen genom A och B i H, utanför sidan AB. Hur långt är det från A till H?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Trubbig triangel med höjdfoten utanför basen.\"><title>Trubbig triangel med höjdfoten utanför basen.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"122.8783495643775,34.047732369991536,23.073918065630963\" data-lengths=\"6.9999999999999964,15,10.0\" points=\"240.353051,285.000000 415.389506,285.000000 104.610494,75.000000\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"228.401\" y=\"306.958\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"439.294\" y=\"292.319\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"87.114\" y=\"57.143\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"278.417\" y=\"152.745\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">15 cm</text><text x=\"141.373\" y=\"200.108\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">10 cm</text><text x=\"327.871\" y=\"346.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">7 cm</text><path data-altitude=\"true\" d=\"M104.61049444219216 75.0L104.61049444219216 285.0\" stroke=\"#a15320\" stroke-width=\"2\" stroke-dasharray=\"6 5\" fill=\"none\"/><path d=\"M104.61049444219216 285.0H415.38950555780787\" stroke=\"#8796a5\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M114.61049444219216 285.0v-10h-10\" fill=\"none\" stroke=\"#a15320\" stroke-width=\"1.5\"/><text x=\"104.610\" y=\"308.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">H</text></svg></span>",
-  "kgInstruktion": "Avrunda till två decimaler.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm cosinus för den trubbiga vinkeln A</p><p>Vinkeln A är trubbig. Cosinussatsen ger</p><div class=\"facit-matte\">\\[\\cos A=\\frac{7^2+10^2-15^2}{2\\cdot7\\cdot10}=-\\frac{19}{35}\\]</div></li><li><p class=\"facit-rubrik\">Använd den spetsiga yttervinkeln i den rätvinkliga triangeln</p><p>I den räta triangeln ACH är vinkeln vid A i stället 180°−A. Därför gäller</p><div class=\"facit-matte\">\\[\\begin{aligned}AH&=10\\cos(180^\\circ-A)\\\\&=-10\\cos A\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det positiva avståndet AH</p><p>Insättning ger AH = 38/7 cm. Avståndet är positivt trots att cos A är negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 5,43 cm.</strong></p></div>",
-  "ledtrad": "<p>H ligger på andra sidan A än B. Rita därför baslinjens förlängning.</p>",
-  "rättSvar": 5.428571428571429,
-  "svarstyp": "numeriskt",
-  "svarFormat": "numeriskt",
-  "tolerans": 0.005,
-  "svarEnhet": "cm"
-},
+    "id": "4.566",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>I triangeln \\(ABC\\) är \\(AB=7\\) cm, \\(AC=10\\) cm och \\(BC=15\\) cm. Höjden från \\(C\\) träffar linjen genom \\(A\\) och \\(B\\) i punkten \\(H\\), utanför sidan \\(AB\\).</p><p>Hur långt är det från \\(A\\) till \\(H\\)?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 390\" style=\"width:100%;max-width:520px\" role=\"img\" aria-label=\"Trubbig triangel med höjdfoten utanför basen.\"><title>Trubbig triangel med höjdfoten utanför basen.</title><rect width=\"520\" height=\"390\" fill=\"white\" rx=\"10\"/><polygon data-geometry=\"triangle\" data-angles=\"122.8783495643775,34.047732369991536,23.073918065630963\" data-lengths=\"6.9999999999999964,15,10.0\" points=\"240.353051,285.000000 415.389506,285.000000 104.610494,75.000000\" fill=\"#edf6fb\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"228.401\" y=\"306.958\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">A</text><text x=\"439.294\" y=\"292.319\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">B</text><text x=\"87.114\" y=\"57.143\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">C</text><text x=\"278.417\" y=\"152.745\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">15 cm</text><text x=\"141.373\" y=\"200.108\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">10 cm</text><text x=\"327.871\" y=\"346.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">7 cm</text><path data-altitude=\"true\" d=\"M104.61049444219216 75.0L104.61049444219216 285.0\" stroke=\"#a15320\" stroke-width=\"2\" stroke-dasharray=\"6 5\" fill=\"none\"/><path d=\"M104.61049444219216 285.0H415.38950555780787\" stroke=\"#8796a5\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M114.61049444219216 285.0v-10h-10\" fill=\"none\" stroke=\"#a15320\" stroke-width=\"1.5\"/><text x=\"104.610\" y=\"308.000\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">H</text></svg></span>",
+    "kgInstruktion": "Avrunda till två decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm cosinus för den trubbiga vinkeln A</p><p>Vinkeln A är trubbig. Cosinussatsen ger</p><div class=\"facit-matte\">\\[\\cos A=\\frac{7^2+10^2-15^2}{2\\cdot7\\cdot10}=-\\frac{19}{35}\\]</div></li><li><p class=\"facit-rubrik\">Använd den spetsiga yttervinkeln i den rätvinkliga triangeln</p><p>I den räta triangeln ACH är vinkeln vid A i stället 180°−A. Därför gäller</p><div class=\"facit-matte\">\\[\\begin{aligned}AH&=10\\cos(180^\\circ-A)\\\\&=-10\\cos A\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det positiva avståndet AH</p><p>Insättning ger AH = 38/7 cm. Avståndet är positivt trots att cos A är negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 5,43 cm.</strong></p></div>",
+    "ledtrad": "<p>\\(H\\) ligger på förlängningen av \\(BA\\), bortom \\(A\\). Bestäm först vinkeln \\(A\\) i triangeln.</p>",
+    "rättSvar": 5.428571428571429,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0.005,
+    "svarEnhet": "cm"
+  },
   {
   "id": "3.1233",
   "kap": 3,
@@ -129633,7 +129633,7 @@ window.BANKMATO1 = [
     "t": "<p>I parallellogrammen \\(ABCD\\) är sidan \\(AB=8{,}0\\) cm och sidan \\(AD=5{,}0\\) cm. Diagonalen \\(BD\\) är 11 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 392 214\" width=\"392\" height=\"214\" role=\"img\" aria-label=\"Parallellogrammen ABCD med AB = 8,0 cm och AD = 5,0 cm. Diagonalen BD är 11 cm och är utritad. Diagonalen AC är streckad. Vinkeln A är trubbig.\" style=\"max-width:100%;height:auto\"><title>Parallellogrammen ABCD med AB = 8,0 cm och AD = 5,0 cm. Diagonalen BD är 11 cm och är utritad. Diagonalen AC är streckad. Vinkeln A är trubbig.</title><rect width=\"392\" height=\"214\" fill=\"#fff\"/><polygon points=\"112.0,180.0 352.0,180.0 292.0,42.5 52.0,42.5\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"352.0\" y1=\"180.0\" x2=\"52.0\" y2=\"42.5\" stroke=\"#b25c17\" stroke-width=\"2.4\"/><line x1=\"112.0\" y1=\"180.0\" x2=\"292.0\" y2=\"42.5\" stroke=\"#526777\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><text x=\"108.0\" y=\"200.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"358.0\" y=\"200.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">B</text><text x=\"300.0\" y=\"36.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">C</text><text x=\"44.0\" y=\"36.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">D</text><text x=\"232.0\" y=\"201.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">8,0 cm</text><text x=\"72.0\" y=\"115.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\">5,0 cm</text><text x=\"150.0\" y=\"74.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">11 cm</text></svg></span><p>a) Bestäm vinkeln \\(A\\).</p><p>b) Bestäm längden av diagonalen \\(AC\\).</p><p>c) För varje parallellogram med sidorna \\(a\\) och \\(b\\) och diagonalerna \\(d_1\\) och \\(d_2\\) gäller \\(d_1^2+d_2^2=k\\,(a^2+b^2)\\) för ett bestämt tal \\(k\\). Bestäm \\(k\\).</p>",
     "kgInstruktion": "Avrunda till en decimal. Avrunda till två decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen i triangeln \\(ABD\\): \\(a^2=b^2+c^2-2bc\\cos A\\)</p><p>Triangeln ABD har sidorna 8,0 cm, 5,0 cm och 11 cm, där 11 cm står mot vinkeln A.</p><div class=\"facit-matte\">\\[\\begin{aligned}&11^2=8{,}0^2+5{,}0^2\\\\&\\qquad-2\\cdot8{,}0\\cdot5{,}0\\cdot\\cos A\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos A\\)</p><div class=\"facit-matte\">\\[\\cos A=\\frac{64+25-121}{80}=-0{,}4\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln är trubbig eftersom cosinusvärdet är negativt</p><div class=\"facit-matte\">\\[A=\\cos^{-1}(-0{,}4)\\approx113{,}6^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\approx113{,}6^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen i triangeln \\(ABD\\): \\(a^2=b^2+c^2-2bc\\cos A\\)</p><p>Triangeln ABD har sidorna 8,0 cm, 5,0 cm och 11 cm, där 11 cm står mot vinkeln A.</p><div class=\"facit-matte\">\\[\\begin{aligned}&11^2=8{,}0^2+5{,}0^2\\\\&\\qquad-2\\cdot8{,}0\\cdot5{,}0\\cdot\\cos A\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos A\\)</p><div class=\"facit-matte\">\\[\\cos A=\\frac{64+25-121}{80}=-0{,}4\\]</div></li><li><p class=\"facit-rubrik\">Närliggande vinklar i en parallellogram har summan 180°: \\(\\cos(180^\\circ-A)=-\\cos A\\)</p><div class=\"facit-matte\">\\[\\cos B=0{,}4\\]</div></li><li><p class=\"facit-rubrik\">Cosinussatsen i triangeln \\(ABC\\), där \\(BC=AD=5{,}0\\) cm</p><div class=\"facit-matte\">\\[\\begin{aligned}&AC^2=8{,}0^2+5{,}0^2-2\\cdot8{,}0\\cdot5{,}0\\cdot0{,}4\\\\&AC^2=89-32=57\\\\&AC=\\sqrt{57}\\approx7{,}55\\ \\text{cm}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(AC=\\sqrt{57}\\approx7{,}55\\) cm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen för båda diagonalerna: \\(d^2=a^2+b^2-2ab\\cos v\\)</p><p>Kalla vinkeln mellan sidorna för \\(v\\). Den ena diagonalen står mot \\(v\\), den andra mot \\(180^\\circ-v\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&d_1^2=a^2+b^2-2ab\\cos v\\\\&d_2^2=a^2+b^2-2ab\\cos(180^\\circ-v)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(\\cos(180^\\circ-v)=-\\cos v\\)</p><div class=\"facit-matte\">\\[d_2^2=a^2+b^2+2ab\\cos v\\]</div></li><li><p class=\"facit-rubrik\">Addera de två sambanden</p><p>Termerna med \\(\\cos v\\) tar ut varandra.</p><div class=\"facit-matte\">\\[d_1^2+d_2^2=2a^2+2b^2=2\\,(a^2+b^2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med uppgiftens parallellogram</p><div class=\"facit-matte\">\\[11^2+57=178=2\\cdot(8{,}0^2+5{,}0^2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2\\)</p></div></div></div></div>",
-    "ledtrad": "<p>Diagonalen BD delar parallellogrammen i två trianglar där alla sidor är kända.</p>",
+    "ledtrad": "<p>Diagonalen \\(BD\\) delar parallellogrammen i två trianglar där alla sidor är kända.</p>",
     "rättSvar": [
       113.5782,
       7.54983,
@@ -167240,5 +167240,1046 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Andragradsekvationen kan ha en dubbelrot, men den kan också ha roten \\(x=0\\), som inte är tillåten.</p>",
     "tillagd": "ma3 rationella_ekvationer 2026-12-08"
+  },
+  {
+    "id": "4.827",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\" role=\"img\" aria-label=\"Triangeln ABC där AB är 6,0 cm, AC är 9,0 cm och vinkeln A är 50 grader. Sidan BC är okänd\" style=\"max-width:100%;height:auto\"><title>Triangeln ABC där AB är 6,0 cm, AC är 9,0 cm och vinkeln A är 50 grader. Sidan BC är okänd</title><rect width=\"340\" height=\"220\" fill=\"#fff\"/><line x1=\"103.9\" y1=\"186.0\" x2=\"236.1\" y2=\"186.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"236.1\" y1=\"186.0\" x2=\"231.4\" y2=\"34.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"231.4\" y1=\"34.0\" x2=\"103.9\" y2=\"186.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"131.9,186.0 131.8,185.2 131.8,184.4 131.8,183.6 131.7,182.7 131.6,181.9 131.4,181.1 131.3,180.3 131.1,179.5 130.9,178.8 130.7,178.0 130.4,177.2 130.2,176.4 129.9,175.7 129.6,174.9 129.2,174.2 128.9,173.4 128.5,172.7 128.1,172.0 127.7,171.3 127.3,170.6 126.8,169.9 126.3,169.3 125.8,168.6 125.3,168.0 124.8,167.4 124.2,166.8 123.7,166.2 123.1,165.6 122.5,165.1 121.9,164.6\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"143.7\" y=\"172.4\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">50°</text><text x=\"170.0\" y=\"209.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6,0 cm</text><text x=\"153.8\" y=\"103.4\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9,0 cm</text><text x=\"251.8\" y=\"114.4\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">?</text><circle cx=\"103.9\" cy=\"186.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"88.3\" y=\"200.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"236.1\" cy=\"186.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"248.2\" y=\"204.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"231.4\" cy=\"34.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"238.1\" y=\"22.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text></svg></span><p>Bestäm längden av sidan \\(BC\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><p>Sidan \\(BC\\) ligger mitt emot vinkeln \\(A\\), och de kända sidorna \\(AB\\) och \\(AC\\) möts i \\(A\\).</p></li><li><p class=\"facit-rubrik\">Sätt in sidorna och vinkeln</p><div class=\"facit-matte\">\\[BC^2=6{,}0^2+9{,}0^2-2\\cdot6{,}0\\cdot9{,}0\\cdot\\cos50^\\circ\\approx47{,}58\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur, \\(BC\\gt0\\)</p><div class=\"facit-matte\">\\[BC\\approx\\sqrt{47{,}58}\\approx6{,}90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(BC\\approx6{,}9\\) cm</p></div>",
+    "familj": "Använda cosinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.9,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken vinkel ligger mitt emot \\(BC\\)? Den vinkeln ska stå i \\(\\cos\\)-termen.</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.828",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I vilket av fallen ska man använda cosinussatsen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen binder ihop tre sidor och en vinkel: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><p>Om alla tre sidorna är kända finns bara en obekant, vinkeln, i formeln.</p></li><li><p class=\"facit-rubrik\">De andra fallen</p><p>Två vinklar och en sida, eller två sidor och en vinkel mitt emot en av dem, löses med sinussatsen. I en rätvinklig triangel räcker Pythagoras sats och sinus, cosinus och tangens.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tre sidor är kända och en vinkel söks.</p></div>",
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Tre sidor är kända och en vinkel söks.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Två vinklar och en sida är kända och en annan sida söks.",
+        "ratt": false,
+        "kommentar": "Här finns en sida och vinkeln mitt emot den. Då passar sinussatsen."
+      },
+      {
+        "txt": "Triangeln är rätvinklig och en katet och hypotenusan är kända.",
+        "ratt": false,
+        "kommentar": "Pythagoras sats eller sinus och cosinus räcker i en rätvinklig triangel."
+      },
+      {
+        "txt": "Tre sidor är kända och en vinkel söks.",
+        "ratt": true
+      },
+      {
+        "txt": "Två sidor och vinkeln mitt emot den ena är kända och en annan vinkel söks.",
+        "ratt": false,
+        "kommentar": "Sidan och vinkeln mitt emot den bildar ett par. Då passar sinussatsen."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilka storheter finns med i \\(c^2=a^2+b^2-2ab\\cos C\\)?</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.829",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Två sidor i en triangel är 5 cm och 8 cm, och vinkeln mellan dem är \\(60^\\circ\\).</p><p>Bestäm den tredje sidan.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[c^2=5^2+8^2-2\\cdot5\\cdot8\\cdot\\cos60^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Exakt värde: \\(\\cos60^\\circ=0{,}5\\)</p><div class=\"facit-matte\">\\[c^2=25+64-40=49\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur, \\(c\\gt0\\)</p><div class=\"facit-matte\">\\[c=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den tredje sidan är 7 cm.</p></div>",
+    "familj": "Använda cosinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket exakt värde har \\(\\cos60^\\circ\\)?</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.830",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En triangel har sidorna 3 cm, 5 cm och 7 cm.</p><p>Bestäm den största vinkeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största vinkeln ligger mitt emot den längsta sidan</p><p>Kalla vinkeln \\(C\\), mitt emot 7 cm.</p></li><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[7^2=3^2+5^2-2\\cdot3\\cdot5\\cdot\\cos C\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos C\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&49&=34-30\\cos C\\\\&\\cos C&=-\\frac{15}{30}=-0{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Negativt \\(\\cos C\\) ger en trubbig vinkel</p><div class=\"facit-matte\">\\[C=120^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=120^\\circ\\)</p></div>",
+    "familj": "Använda cosinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 120,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Den största vinkeln ligger mitt emot den längsta sidan.</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.831",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I triangeln \\(ABC\\) är \\(a=6\\) cm, \\(b=4\\) cm och \\(c=5\\) cm.</p><p>Bestäm \\(\\cos A\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen med vinkeln \\(A\\): \\(a^2=b^2+c^2-2bc\\cos A\\)</p><div class=\"facit-matte\">\\[6^2=4^2+5^2-2\\cdot4\\cdot5\\cdot\\cos A\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos A\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&36&=41-40\\cos A\\\\&\\cos A&=\\frac{5}{40}=0{,}125\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos A=0{,}125\\)</p></div>",
+    "familj": "Använda cosinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.125,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sidan \\(a\\) ligger mitt emot \\(A\\). Skriv cosinussatsen med \\(a^2\\) i vänsterledet.</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.832",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Två raka vägar går ut från en korsning med vinkeln 70° mellan sig. Elin har cyklat 2,0 km på den ena vägen och Omar 3,5 km på den andra.</p><p>Hur långt är det fågelvägen mellan Elin och Omar?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korsningen, Elin och Omar bildar en triangel</p><p>Sidorna 2,0 km och 3,5 km möts i korsningen, där vinkeln är \\(70^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[d^2=2{,}0^2+3{,}5^2-2\\cdot2{,}0\\cdot3{,}5\\cdot\\cos70^\\circ\\approx11{,}46\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur, \\(d\\gt0\\)</p><div class=\"facit-matte\">\\[d\\approx3{,}39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 3,4 km.</p></div>",
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.4,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "km",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Rita triangeln med korsningen i ett hörn. Vilken vinkel ligger mellan de kända sidorna?</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.833",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\" role=\"img\" aria-label=\"Trubbvinklig triangel med sidorna 5 cm och 6 cm och vinkeln 130 grader mellan dem. Den tredje sidan är x\" style=\"max-width:100%;height:auto\"><title>Trubbvinklig triangel med sidorna 5 cm och 6 cm och vinkeln 130 grader mellan dem. Den tredje sidan är x</title><rect width=\"340\" height=\"220\" fill=\"#fff\"/><line x1=\"152.4\" y1=\"180.6\" x2=\"306.0\" y2=\"180.6\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"306.0\" y1=\"180.6\" x2=\"34.0\" y2=\"39.4\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"34.0\" y1=\"39.4\" x2=\"152.4\" y2=\"180.6\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"176.4,180.6 176.4,178.8 176.2,177.0 175.8,175.2 175.4,173.4 174.7,171.7 174.0,170.1 173.2,168.5 172.2,166.9 171.1,165.5 169.9,164.1 168.6,162.8 167.2,161.7 165.7,160.6 164.2,159.7 162.6,158.8 160.9,158.1 159.2,157.5 157.4,157.1 155.6,156.8 153.8,156.6 152.0,156.6 150.2,156.7 148.4,156.9 146.6,157.3 144.9,157.8 143.2,158.4 141.5,159.2 140.0,160.1 138.5,161.1 137.0,162.2\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"169.3\" y=\"149.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">130°</text><text x=\"229.2\" y=\"203.6\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5 cm</text><text x=\"79.4\" y=\"126.6\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6 cm</text><text x=\"178.3\" y=\"99.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text></svg></span><p>Bestäm \\(x\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[x^2=5^2+6^2-2\\cdot5\\cdot6\\cdot\\cos130^\\circ\\]</div></li><li><p class=\"facit-rubrik\">\\(\\cos130^\\circ\\) är negativt</p><div class=\"facit-matte\">\\[x^2\\approx61+38{,}57=99{,}57\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur, \\(x\\gt0\\)</p><div class=\"facit-matte\">\\[x\\approx9{,}98\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx10{,}0\\) cm</p></div>",
+    "familj": "Använda cosinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10.0,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vinkeln är trubbig. Vilket tecken har \\(\\cos130^\\circ\\)?</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.834",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I triangeln \\(ABC\\) är vinkeln \\(C\\) trubbig.</p><p>Vad gäller för sidorna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><p>Jämför med Pythagoras sats \\(c^2=a^2+b^2\\). Skillnaden är termen \\(-2ab\\cos C\\).</p></li><li><p class=\"facit-rubrik\">Trubbig vinkel: \\(\\cos C\\lt0\\)</p><div class=\"facit-matte\">\\[-2ab\\cos C\\gt0\\quad\\Rightarrow\\quad c^2\\gt a^2+b^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c^2\\gt a^2+b^2\\)</p></div>",
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(c^2\\gt a^2+b^2\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(c^2\\lt a^2+b^2\\)",
+        "ratt": false,
+        "kommentar": "Det gäller när \\(C\\) är spetsig, för då är \\(\\cos C\\gt0\\)."
+      },
+      {
+        "txt": "\\(c^2=a^2+b^2\\)",
+        "ratt": false,
+        "kommentar": "Det gäller bara när \\(C=90^\\circ\\)."
+      },
+      {
+        "txt": "\\(c^2\\gt a^2+b^2\\)",
+        "ratt": true
+      },
+      {
+        "txt": "Det går inte att avgöra utan vinkelns storlek.",
+        "ratt": false,
+        "kommentar": "Tecknet på \\(\\cos C\\) räcker, och det är negativt för alla trubbiga vinklar."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket tecken har \\(\\cos C\\) när \\(C\\) är större än \\(90^\\circ\\)?</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.835",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En fotbollsspelare står 16 m från den ena målstolpen och 18 m från den andra. Vinkeln mellan siktlinjerna till stolparna är 24°.</p><p>Hur brett är målet?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spelaren och stolparna bildar en triangel</p><p>Sidorna 16 m och 18 m möts vid spelaren, där vinkeln är \\(24^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[b^2=16^2+18^2-2\\cdot16\\cdot18\\cdot\\cos24^\\circ\\approx53{,}80\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur, \\(b\\gt0\\)</p><div class=\"facit-matte\">\\[b\\approx7{,}33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Målet är 7,3 m brett.</p></div>",
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7.3,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Målets bredd är sidan mitt emot vinkeln vid spelaren.</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.836",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I triangeln \\(PQR\\) är \\(PQ=5{,}0\\) cm, \\(QR=8{,}0\\) cm och vinkeln \\(Q=65^\\circ\\).</p><p>Bestäm \\(PR\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) med vinkeln \\(Q\\)</p><p>Sidorna \\(PQ\\) och \\(QR\\) möts i \\(Q\\), och \\(PR\\) ligger mitt emot \\(Q\\).</p></li><li><p class=\"facit-rubrik\">Sätt in sidorna och vinkeln</p><div class=\"facit-matte\">\\[PR^2=5{,}0^2+8{,}0^2-2\\cdot5{,}0\\cdot8{,}0\\cdot\\cos65^\\circ\\approx55{,}19\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur, \\(PR\\gt0\\)</p><div class=\"facit-matte\">\\[PR\\approx7{,}43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(PR\\approx7{,}4\\) cm</p></div>",
+    "familj": "Använda cosinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7.4,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket hörn har sidorna \\(PQ\\) och \\(QR\\) gemensamt?</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.837",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm vinkeln \\(v\\) i triangeln.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\" role=\"img\" aria-label=\"Triangel med sidorna 4 cm, 6 cm och 8 cm. Vinkeln v ligger mellan sidorna 4 cm och 6 cm\" style=\"max-width:100%;height:auto\"><title>Triangel med sidorna 4 cm, 6 cm och 8 cm. Vinkeln v ligger mellan sidorna 4 cm och 6 cm</title><rect width=\"340\" height=\"220\" fill=\"#fff\"/><line x1=\"72.9\" y1=\"185.2\" x2=\"306.0\" y2=\"185.2\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"306.0\" y1=\"185.2\" x2=\"34.0\" y2=\"34.8\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"34.0\" y1=\"34.8\" x2=\"72.9\" y2=\"185.2\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"96.9,185.2 96.8,183.8 96.7,182.3 96.5,180.9 96.2,179.5 95.8,178.1 95.3,176.7 94.7,175.3 94.1,174.0 93.4,172.8 92.6,171.5 91.7,170.4 90.8,169.3 89.7,168.2 88.7,167.2 87.6,166.3 86.4,165.4 85.1,164.6 83.9,163.9 82.6,163.3 81.2,162.7 79.8,162.3 78.4,161.9 77.0,161.6 75.5,161.4 74.1,161.3 72.6,161.2 71.2,161.3 69.7,161.5 68.3,161.7 66.9,162.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"97.4\" y=\"158.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">v</text><text x=\"189.4\" y=\"208.2\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6 cm</text><text x=\"36.0\" y=\"119.5\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4 cm</text><text x=\"178.7\" y=\"99.2\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8 cm</text></svg></span>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln \\(v\\) ligger mitt emot sidan 8 cm. Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[8^2=4^2+6^2-2\\cdot4\\cdot6\\cdot\\cos v\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&64&=52-48\\cos v\\\\&\\cos v&=-\\frac{12}{48}=-0{,}25\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(v=\\cos^{-1}(-0{,}25)\\)</p><div class=\"facit-matte\">\\[v\\approx104{,}48^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v\\approx104{,}5^\\circ\\)</p></div>",
+    "familj": "Använda cosinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 104.5,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken sida ligger mitt emot \\(v\\)? Den sidan står ensam i vänsterledet.</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.838",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En trekantig tomt har sidorna 9 m, 10 m och 11 m.</p><p>Bestäm vinkeln mellan sidorna 10 m och 11 m.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ligger mitt emot sidan 9 m. Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[9^2=10^2+11^2-2\\cdot10\\cdot11\\cdot\\cos v\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&81&=221-220\\cos v\\\\&\\cos v&=\\frac{140}{220}\\approx0{,}636\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(v=\\cos^{-1}0{,}636\\)</p><div class=\"facit-matte\">\\[v\\approx50{,}48^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v\\approx50{,}5^\\circ\\)</p></div>",
+    "familj": "Använda cosinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 50.5,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vinkeln mellan två sidor ligger mitt emot den tredje sidan.</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.839",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Parallellogrammen \\(ABCD\\) har sidorna 10 cm och 7 cm, och den spetsiga vinkeln är \\(55^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" width=\"380\" height=\"220\" role=\"img\" aria-label=\"Parallellogrammen ABCD med AB 10 cm, AD 7 cm och vinkeln A 55 grader. Diagonalen BD är streckad\" style=\"max-width:100%;height:auto\"><title>Parallellogrammen ABCD med AB 10 cm, AD 7 cm och vinkeln A 55 grader. Diagonalen BD är streckad</title><rect width=\"380\" height=\"220\" fill=\"#fff\"/><line x1=\"34.0\" y1=\"173.8\" x2=\"256.6\" y2=\"173.8\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"256.6\" y1=\"173.8\" x2=\"346.0\" y2=\"46.2\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"346.0\" y1=\"46.2\" x2=\"123.4\" y2=\"46.2\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"123.4\" y1=\"46.2\" x2=\"34.0\" y2=\"173.8\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"60.0,173.8 60.0,173.0 59.9,172.2 59.9,171.3 59.8,170.5 59.7,169.7 59.5,168.9 59.4,168.1 59.2,167.2 58.9,166.4 58.7,165.6 58.4,164.9 58.1,164.1 57.8,163.3 57.4,162.6 57.1,161.8 56.7,161.1 56.2,160.4 55.8,159.7 55.3,159.0 54.9,158.3 54.3,157.6 53.8,157.0 53.3,156.4 52.7,155.8 52.1,155.2 51.5,154.6 50.9,154.1 50.2,153.5 49.6,153.0 48.9,152.5\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"71.3\" y=\"159.4\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">55°</text><text x=\"145.3\" y=\"196.8\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10 cm</text><text x=\"63.9\" y=\"104.7\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7 cm</text><line x1=\"256.6\" y1=\"173.8\" x2=\"123.4\" y2=\"46.2\" stroke=\"#526777\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"34.0\" cy=\"173.8\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"17.3\" y=\"185.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"256.6\" cy=\"173.8\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"269.6\" y=\"191.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"346.0\" cy=\"46.2\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"362.7\" y=\"44.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><circle cx=\"123.4\" cy=\"46.2\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"110.4\" y=\"38.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text></svg></span><p>Bestäm längden av den kortare diagonalen \\(BD\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangeln \\(ABD\\)</p><p>Diagonalen \\(BD\\) ligger mitt emot den spetsiga vinkeln \\(A\\).</p></li><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[BD^2=10^2+7^2-2\\cdot10\\cdot7\\cdot\\cos55^\\circ\\approx68{,}70\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur, \\(BD\\gt0\\)</p><div class=\"facit-matte\">\\[BD\\approx8{,}29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(BD\\approx8{,}3\\) cm</p></div>",
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8.3,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Diagonalen delar parallellogrammen i två trianglar. Vilken vinkel ligger mitt emot den kortare diagonalen?</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.840",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En triangel har sidorna 7 cm, 8 cm och 9 cm.</p><p>Bestäm den minsta vinkeln.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta vinkeln ligger mitt emot den kortaste sidan</p><p>Kalla vinkeln \\(v\\), mitt emot 7 cm.</p></li><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[7^2=8^2+9^2-2\\cdot8\\cdot9\\cdot\\cos v\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&49&=145-144\\cos v\\\\&\\cos v&=\\frac{96}{144}\\approx0{,}667\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(v=\\cos^{-1}0{,}667\\)</p><div class=\"facit-matte\">\\[v\\approx48{,}19^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v\\approx48{,}2^\\circ\\)</p></div>",
+    "familj": "Använda cosinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 48.2,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken sida ligger mitt emot den minsta vinkeln?</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.841",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En drönare flyger 12 km rakt fram. Sedan svänger den 40° åt höger och flyger 8 km till.</p><p>Hur långt från startplatsen är drönaren då?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln i triangeln där drönaren svänger</p><p>Drönaren ändrar riktning \\(40^\\circ\\), så vinkeln mellan sträckorna är \\(180^\\circ-40^\\circ=140^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[d^2=12^2+8^2-2\\cdot12\\cdot8\\cdot\\cos140^\\circ\\approx355{,}1\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur, \\(d\\gt0\\)</p><div class=\"facit-matte\">\\[d\\approx18{,}84\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Drönaren är 18,8 km från startplatsen.</p></div>",
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 18.8,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "km",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Rita färden. Vinkeln i triangeln där drönaren svänger är inte 40°.</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.842",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En likbent triangel har två sidor som är 10 cm och en bas som är 7 cm.</p><p>Bestäm toppvinkeln.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toppvinkeln ligger mellan de lika långa sidorna, mitt emot basen. Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[7^2=10^2+10^2-2\\cdot10\\cdot10\\cdot\\cos v\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&49&=200-200\\cos v\\\\&\\cos v&=\\frac{151}{200}=0{,}755\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(v=\\cos^{-1}0{,}755\\)</p><div class=\"facit-matte\">\\[v\\approx40{,}97^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v\\approx41{,}0^\\circ\\)</p></div>",
+    "familj": "Använda cosinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 41.0,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Toppvinkeln ligger mitt emot basen.</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.843",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Två sidor i en triangel är 5 cm och 8 cm. Vinkeln mellan dem ökas från 60° till 90°.</p><p>Hur mycket längre blir den tredje sidan?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln \\(60^\\circ\\): Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[c_1^2=25+64-80\\cdot0{,}5=49\\quad\\Rightarrow\\quad c_1=7\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln \\(90^\\circ\\): \\(\\cos90^\\circ=0\\)</p><div class=\"facit-matte\">\\[c_2^2=25+64=89\\quad\\Rightarrow\\quad c_2\\approx9{,}43\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mellan sidorna</p><div class=\"facit-matte\">\\[c_2-c_1\\approx9{,}43-7=2{,}43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den tredje sidan blir 2,4 cm längre.</p></div>",
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2.4,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm den tredje sidan för båda vinklarna och jämför.</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.844",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En romb har sidan 5 cm. Den ena diagonalen är 8 cm.</p><p>Bestäm rombens trubbiga vinkel.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen delar romben i två likbenta trianglar</p><p>Triangeln har sidorna 5, 5 och 8 cm. Vinkeln \\(v\\) mitt emot diagonalen är en av rombens vinklar.</p></li><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[8^2=5^2+5^2-2\\cdot5\\cdot5\\cdot\\cos v\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&64&=50-50\\cos v\\\\&\\cos v&=-\\frac{14}{50}=-0{,}28\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Negativt \\(\\cos v\\): trubbig vinkel</p><div class=\"facit-matte\">\\[v=\\cos^{-1}(-0{,}28)\\approx106{,}26^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v\\approx106{,}3^\\circ\\)</p></div>",
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 106.3,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Diagonalen och två sidor bildar en triangel. Vilken vinkel ligger mitt emot diagonalen?</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.845",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En triangel har hörnen \\(A=(0,\\,0)\\), \\(B=(6,\\,0)\\) och \\(C=(2,\\,4)\\).</p><p>Bestäm vinkeln \\(A\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&AB&=6\\\\&AC&=\\sqrt{2^2+4^2}=\\sqrt{20}\\\\&BC&=\\sqrt{4^2+4^2}=\\sqrt{32}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Cosinussatsen med \\(BC\\) mitt emot \\(A\\)</p><div class=\"facit-matte\">\\[32=36+20-2\\cdot6\\cdot\\sqrt{20}\\cdot\\cos A\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos A\\)</p><div class=\"facit-matte\">\\[\\cos A=\\frac{24}{12\\sqrt{20}}\\approx0{,}447\\]</div></li><li><p class=\"facit-rubrik\">\\(A=\\cos^{-1}0{,}447\\)</p><div class=\"facit-matte\">\\[A\\approx63{,}43^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\approx63{,}4^\\circ\\)</p></div>",
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 63.4,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först sidornas längder med avståndsformeln.</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.846",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En triangel har sidorna 6 cm, 7 cm och 10 cm.</p><p>Är triangeln spetsvinklig, rätvinklig eller trubbvinklig?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök den största vinkeln, mitt emot 10 cm. Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[10^2=6^2+7^2-2\\cdot6\\cdot7\\cdot\\cos v\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&100&=85-84\\cos v\\\\&\\cos v&=-\\frac{15}{84}\\lt0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Negativt \\(\\cos v\\)</p><p>Den största vinkeln är trubbig, så triangeln är trubbvinklig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Triangeln är trubbvinklig.</p></div>",
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Trubbvinklig",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Spetsvinklig",
+        "ratt": false,
+        "kommentar": "Då skulle \\(10^2\\) vara mindre än \\(6^2+7^2=85\\), men \\(10^2=100\\)."
+      },
+      {
+        "txt": "Trubbvinklig",
+        "ratt": true
+      },
+      {
+        "txt": "Rätvinklig",
+        "ratt": false,
+        "kommentar": "Då skulle \\(6^2+7^2=10^2\\) gälla, men \\(85\\neq100\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Det räcker att undersöka den största vinkeln. Vilket tecken får cosinusvärdet?</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.847",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En trekantig gräsmatta har två kanter som är 12 m och 15 m. Vinkeln mellan dem är 110°. Hela gräsmattan ska ha ett staket runt om.</p><p>Hur långt blir staketet?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den tredje kanten. Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[c^2=12^2+15^2-2\\cdot12\\cdot15\\cdot\\cos110^\\circ\\approx492{,}1\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur, \\(c\\gt0\\)</p><div class=\"facit-matte\">\\[c\\approx22{,}18\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop de tre kanterna</p><div class=\"facit-matte\">\\[12+15+22{,}18\\approx49{,}18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Staketet blir 49,2 m.</p></div>",
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 49.2,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först den tredje kanten. Staketet går runt alla tre kanterna.</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.848",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\" role=\"img\" aria-label=\"Triangeln ABC med AB 9 cm, BC 6 cm och AC 11 cm. Vinkeln v ligger vid hörnet B\" style=\"max-width:100%;height:auto\"><title>Triangeln ABC med AB 9 cm, BC 6 cm och AC 11 cm. Vinkeln v ligger vid hörnet B</title><rect width=\"340\" height=\"220\" fill=\"#fff\"/><line x1=\"53.1\" y1=\"186.0\" x2=\"281.3\" y2=\"186.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"281.3\" y1=\"186.0\" x2=\"286.9\" y2=\"34.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"286.9\" y1=\"34.0\" x2=\"53.1\" y2=\"186.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"282.2,162.0 280.9,162.0 279.6,162.1 278.3,162.2 277.0,162.4 275.8,162.6 274.5,163.0 273.3,163.4 272.1,163.8 270.9,164.3 269.8,164.9 268.7,165.6 267.6,166.3 266.6,167.0 265.6,167.9 264.6,168.7 263.7,169.6 262.9,170.6 262.1,171.6 261.3,172.7 260.6,173.7 260.0,174.9 259.4,176.0 258.9,177.2 258.5,178.4 258.1,179.6 257.8,180.9 257.6,182.2 257.4,183.4 257.3,184.7 257.3,186.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"253.5\" y=\"162.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">v</text><text x=\"167.2\" y=\"209.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9 cm</text><text x=\"302.1\" y=\"115.7\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6 cm</text><text x=\"160.2\" y=\"99.9\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">11 cm</text><circle cx=\"53.1\" cy=\"186.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"36.0\" y=\"196.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"281.3\" cy=\"186.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"296.1\" y=\"201.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"286.9\" cy=\"34.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"298.0\" y=\"24.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text></svg></span><p>Bestäm vinkeln \\(v\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln \\(v\\) vid \\(B\\) ligger mitt emot \\(AC=11\\) cm. Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[11^2=9^2+6^2-2\\cdot9\\cdot6\\cdot\\cos v\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&121&=117-108\\cos v\\\\&\\cos v&=-\\frac{4}{108}\\approx-0{,}037\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(v=\\cos^{-1}(-0{,}037)\\)</p><div class=\"facit-matte\">\\[v\\approx92{,}12^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v\\approx92{,}1^\\circ\\)</p></div>",
+    "familj": "Använda cosinussatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 92.1,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken sida ligger mitt emot hörnet \\(B\\)?</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.849",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En cirkel har medelpunkten \\(O\\) och radien 10 cm. Punkterna \\(A\\) och \\(B\\) ligger på cirkeln, och vinkeln \\(AOB\\) är \\(75^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 240\" width=\"340\" height=\"240\" role=\"img\" aria-label=\"Cirkel med medelpunkten O och radien 10 cm. Radierna OA och OB bildar vinkeln 75 grader. Kordan AB är dragen\" style=\"max-width:100%;height:auto\"><title>Cirkel med medelpunkten O och radien 10 cm. Radierna OA och OB bildar vinkeln 75 grader. Kordan AB är dragen</title><rect width=\"340\" height=\"240\" fill=\"#fff\"/><circle cx=\"170.0\" cy=\"120.0\" r=\"90\" fill=\"none\" stroke=\"#526777\" stroke-width=\"1.8\"/><line x1=\"170.0\" y1=\"120.0\" x2=\"254.6\" y2=\"150.8\" stroke=\"#203746\" stroke-width=\"2.2\"/><line x1=\"170.0\" y1=\"120.0\" x2=\"221.6\" y2=\"46.3\" stroke=\"#203746\" stroke-width=\"2.2\"/><line x1=\"254.6\" y1=\"150.8\" x2=\"221.6\" y2=\"46.3\" stroke=\"#b25c17\" stroke-width=\"2.6\"/><circle cx=\"170.0\" cy=\"120.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"254.6\" cy=\"150.8\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"221.6\" cy=\"46.3\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"154.0\" y=\"126.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">O</text><text x=\"202.0\" y=\"118.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">75°</text><text x=\"173.8\" y=\"85.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10 cm</text><text x=\"268.6\" y=\"164.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"225.6\" y=\"36.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text></svg></span><p>Bestäm längden av kordan \\(AB\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangeln \\(AOB\\) har två sidor som är radier</p><p>\\(OA=OB=10\\) cm och vinkeln mellan dem är \\(75^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[AB^2=10^2+10^2-2\\cdot10\\cdot10\\cdot\\cos75^\\circ\\approx148{,}2\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur, \\(AB\\gt0\\)</p><div class=\"facit-matte\">\\[AB\\approx12{,}18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(AB\\approx12{,}2\\) cm</p></div>",
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12.2,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilka sidor i triangeln \\(AOB\\) känner du redan?</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.850",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>I triangeln \\(ABC\\) är \\(a=5\\) cm, \\(c=7\\) cm och vinkeln \\(C=60^\\circ\\).</p><p>Bestäm \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen med vinkeln \\(C\\), mitt emot \\(c\\)</p><div class=\"facit-matte\">\\[7^2=5^2+b^2-2\\cdot5\\cdot b\\cdot\\cos60^\\circ\\]</div></li><li><p class=\"facit-rubrik\">\\(\\cos60^\\circ=0{,}5\\) ger en andragradsekvation i \\(b\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&49&=25+b^2-5b\\\\&b^2-5b-24&=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(b=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[b=2{,}5\\pm\\sqrt{6{,}25+24}=2{,}5\\pm5{,}5\\]</div></li><li><p class=\"facit-rubrik\">En sida måste vara positiv</p><p>\\(b=8\\) eller \\(b=-3\\). Roten \\(b=-3\\) förkastas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=8\\) cm</p></div>",
+    "familj": "Använda cosinussatsen",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sidan \\(b\\) är okänd, men vinkeln \\(C\\) och sidan \\(c\\) mitt emot den är kända. Skriv cosinussatsen med \\(c^2\\) i vänsterledet.</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.851",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En rektangel är 12 cm lång och 5 cm bred.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\" role=\"img\" aria-label=\"Rektangel som är 12 cm lång och 5 cm bred med båda diagonalerna streckade. Vinkeln v ligger mellan diagonalerna\" style=\"max-width:100%;height:auto\"><title>Rektangel som är 12 cm lång och 5 cm bred med båda diagonalerna streckade. Vinkeln v ligger mellan diagonalerna</title><rect width=\"360\" height=\"200\" fill=\"#fff\"/><line x1=\"34.0\" y1=\"160.8\" x2=\"326.0\" y2=\"160.8\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"326.0\" y1=\"160.8\" x2=\"326.0\" y2=\"39.2\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"326.0\" y1=\"39.2\" x2=\"34.0\" y2=\"39.2\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"34.0\" y1=\"39.2\" x2=\"34.0\" y2=\"160.8\" stroke=\"#203746\" stroke-width=\"2.4\"/><text x=\"180.0\" y=\"183.8\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12 cm</text><text x=\"344.0\" y=\"105.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5 cm</text><line x1=\"34.0\" y1=\"160.8\" x2=\"326.0\" y2=\"39.2\" stroke=\"#526777\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"326.0\" y1=\"160.8\" x2=\"34.0\" y2=\"39.2\" stroke=\"#526777\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"214.0\" y=\"105.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">v</text></svg></span><p>Bestäm den spetsiga vinkeln \\(v\\) mellan diagonalerna.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(d^2=12^2+5^2\\)</p><div class=\"facit-matte\">\\[d=\\sqrt{169}=13\\]</div></li><li><p class=\"facit-rubrik\">Diagonalerna delar varandra mitt itu</p><p>Diagonalernas halvor, 6,5 cm och 6,5 cm, bildar en triangel med kortsidan 5 cm. Den spetsiga vinkeln ligger mitt emot kortsidan.</p></li><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[5^2=6{,}5^2+6{,}5^2-2\\cdot6{,}5\\cdot6{,}5\\cdot\\cos v\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\cos v&=\\frac{84{,}5-25}{84{,}5}\\approx0{,}704\\\\&v&\\approx45{,}24^\\circ\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v\\approx45{,}2^\\circ\\)</p></div>",
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 45.2,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur långa är diagonalerna, och var skär de varandra?</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.852",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En triangel har sidorna 7 cm, 8 cm och 13 cm.</p><p>Bestäm triangelns area.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) med vinkeln mitt emot 13 cm</p><div class=\"facit-matte\">\\[13^2=7^2+8^2-2\\cdot7\\cdot8\\cdot\\cos C\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos C\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&169&=113-112\\cos C\\\\&\\cos C&=-0{,}5\\quad\\Rightarrow\\quad C=120^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[T=\\frac{7\\cdot8\\cdot\\sin120^\\circ}{2}=14\\sqrt3\\approx24{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 24,2 cm².</p></div>",
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 24.2,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ingen vinkel är given. Bestäm först en vinkel med cosinussatsen och använd sedan areasatsen.</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.853",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En likbent triangel har basen 10 cm och toppvinkeln 40°.</p><p>Hur långa är de två lika långa sidorna?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla de lika långa sidorna \\(x\\). Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[10^2=x^2+x^2-2\\cdot x\\cdot x\\cdot\\cos40^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x^2\\)</p><div class=\"facit-matte\">\\[100=x^2(2-2\\cos40^\\circ)\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\), \\(x\\gt0\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{\\frac{100}{2-2\\cos40^\\circ}}\\approx14{,}62\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidorna är \\(14{,}6\\) cm.</p></div>",
+    "familj": "Använda cosinussatsen",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 14.6,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Toppvinkeln ligger mitt emot basen. Kalla de lika långa sidorna \\(x\\).</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.854",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>I triangeln \\(ABC\\) är \\(AB=10\\) cm, \\(BC=7{,}0\\) cm och vinkeln \\(B=50^\\circ\\).</p><p>Bestäm vinkeln \\(A\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Först sidan \\(AC\\), mitt emot \\(B\\). Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[AC^2=10^2+7^2-2\\cdot10\\cdot7\\cdot\\cos50^\\circ\\approx59{,}01\\quad\\Rightarrow\\quad AC\\approx7{,}68\\]</div></li><li><p class=\"facit-rubrik\">Sedan vinkeln \\(A\\), mitt emot \\(BC\\)</p><div class=\"facit-matte\">\\[7^2=10^2+7{,}68^2-2\\cdot10\\cdot7{,}68\\cdot\\cos A\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos A\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\cos A&=\\frac{100+59{,}01-49}{2\\cdot10\\cdot7{,}68}\\approx0{,}716\\\\&A&\\approx44{,}27^\\circ\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\approx44{,}3^\\circ\\)</p></div>",
+    "familj": "Använda cosinussatsen",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 44.3,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först sidan \\(AC\\). Sedan känner du alla tre sidorna.</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.855",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>I triangeln \\(ABC\\) är \\(a=7{,}0\\) cm, \\(b=9{,}0\\) cm och vinkeln \\(A=40^\\circ\\).</p><p>Bestäm sidan \\(c\\). Det finns två möjliga trianglar.</p>",
+    "kgInstruktion": "Svara med två decimaler. Skriv en längd i varje svarsfält. Ordningen spelar ingen roll.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen med vinkeln \\(A\\): \\(a^2=b^2+c^2-2bc\\cos A\\)</p><div class=\"facit-matte\">\\[7^2=9^2+c^2-2\\cdot9\\cdot c\\cdot\\cos40^\\circ\\]</div></li><li><p class=\"facit-rubrik\">En andragradsekvation i \\(c\\)</p><div class=\"facit-matte\">\\[c^2-13{,}789c+32=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(c=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[c=6{,}894\\pm\\sqrt{47{,}53-32}=6{,}894\\pm3{,}941\\]</div></li><li><p class=\"facit-rubrik\">Båda rötterna är positiva</p><p>\\(c\\approx10{,}84\\) cm eller \\(c\\approx2{,}95\\) cm. Båda ger en triangel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c\\approx10{,}84\\) cm eller \\(c\\approx2{,}95\\) cm</p></div>",
+    "familj": "Använda cosinussatsen",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      10.84,
+      2.95
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      0.005,
+      0.005
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "Sida",
+      "Sida"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv cosinussatsen med den kända vinkeln \\(A\\). Då blir \\(c\\) obekant i en andragradsekvation.</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.856",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En parallellogram har sidorna 5 cm och 7 cm. Den ena diagonalen är 8 cm.</p><p>Bestäm den andra diagonalen.</p>",
+    "kgInstruktion": "Svara med två decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen 8 cm ligger mitt emot vinkeln \\(v\\). Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&8^2&=5^2+7^2-2\\cdot5\\cdot7\\cdot\\cos v\\\\&\\cos v&=\\frac{74-64}{70}=\\frac17\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Den andra diagonalen ligger mitt emot grannvinkeln \\(180^\\circ-v\\)</p><p>\\(\\cos(180^\\circ-v)=-\\cos v=-\\frac17\\)</p></li><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) för den andra diagonalen</p><div class=\"facit-matte\">\\[d^2=5^2+7^2-2\\cdot5\\cdot7\\cdot\\left(-\\frac17\\right)=74+10=84\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur, \\(d\\gt0\\)</p><div class=\"facit-matte\">\\[d=\\sqrt{84}\\approx9{,}17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sqrt{84}\\approx9{,}17\\) cm</p></div>",
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9.17,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Grannvinklarna i en parallellogram är tillsammans 180°. Hur hänger deras cosinusvärden ihop?</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.857",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Två båtar lämnar en hamn samtidigt. Den ena håller farten 10 km/h och den andra 16 km/h. Båda kör rakt fram, och vinkeln mellan deras färdriktningar är 60°.</p><p>Efter hur lång tid är det 21 km mellan båtarna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter \\(t\\) timmar har båtarna kört \\(10t\\) km och \\(16t\\) km. Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[21^2=(10t)^2+(16t)^2-2\\cdot10t\\cdot16t\\cdot\\cos60^\\circ\\]</div></li><li><p class=\"facit-rubrik\">\\(\\cos60^\\circ=0{,}5\\)</p><div class=\"facit-matte\">\\[441=100t^2+256t^2-160t^2=196t^2\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t\\), \\(t\\gt0\\)</p><div class=\"facit-matte\">\\[t^2=\\frac{441}{196}\\quad\\Rightarrow\\quad t=\\frac{21}{14}=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 1,5 timmar.</p></div>",
+    "familj": "Cosinussatsen – samband och problemlösning",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.5,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "h",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv båtarnas sträckor med tiden \\(t\\). Vilken triangel bildar hamnen och båtarna?</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
+  },
+  {
+    "id": "4.858",
+    "kap": 4,
+    "omr": "cosinussatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>I triangeln \\(ABC\\) är \\(AB=8\\) cm, \\(AC=6\\) cm och \\(A=60^\\circ\\). Punkten \\(M\\) är mittpunkt på \\(BC\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" role=\"img\" aria-label=\"Triangeln ABC med AB 8 cm, AC 6 cm och vinkeln A 60 grader. Sträckan AM går till mittpunkten M på BC\" style=\"max-width:100%;height:auto\"><title>Triangeln ABC med AB 8 cm, AC 6 cm och vinkeln A 60 grader. Sträckan AM går till mittpunkten M på BC</title><rect width=\"340\" height=\"230\" fill=\"#fff\"/><line x1=\"45.3\" y1=\"196.0\" x2=\"294.7\" y2=\"196.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"294.7\" y1=\"196.0\" x2=\"138.8\" y2=\"34.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"138.8\" y1=\"34.0\" x2=\"45.3\" y2=\"196.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"67.3,196.0 67.3,195.2 67.2,194.5 67.2,193.7 67.1,192.9 67.0,192.2 66.8,191.4 66.6,190.7 66.4,189.9 66.2,189.2 66.0,188.5 65.7,187.8 65.4,187.1 65.1,186.4 64.7,185.7 64.3,185.0 63.9,184.3 63.5,183.7 63.1,183.1 62.6,182.5 62.1,181.9 61.6,181.3 61.1,180.7 60.6,180.2 60.0,179.7 59.4,179.1 58.8,178.7 58.2,178.2 57.6,177.8 57.0,177.3 56.3,176.9\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"78.2\" y=\"182.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\"></text><text x=\"170.0\" y=\"219.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8 cm</text><text x=\"76.5\" y=\"111.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6 cm</text><line x1=\"45.3\" y1=\"196.0\" x2=\"216.8\" y2=\"115.0\" stroke=\"#b25c17\" stroke-width=\"2.4\"/><circle cx=\"216.8\" cy=\"115.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"232.8\" y=\"111.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">M</text><text x=\"73.6\" y=\"167.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60°</text><circle cx=\"45.3\" cy=\"196.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"29.0\" y=\"208.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"294.7\" cy=\"196.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"311.4\" y=\"207.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"138.8\" cy=\"34.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"135.4\" y=\"21.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text></svg></span><p>Bestäm längden av \\(AM\\).</p>",
+    "kgInstruktion": "Svara med två decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Först \\(BC\\). Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\)</p><div class=\"facit-matte\">\\[BC^2=8^2+6^2-2\\cdot8\\cdot6\\cdot\\cos60^\\circ=52\\quad\\Rightarrow\\quad BM=\\frac{\\sqrt{52}}{2}=\\sqrt{13}\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln \\(B\\) i triangeln \\(ABC\\)</p><div class=\"facit-matte\">\\[\\cos B=\\frac{8^2+52-6^2}{2\\cdot8\\cdot\\sqrt{52}}=\\frac{80}{16\\sqrt{52}}=\\frac{5}{\\sqrt{52}}\\]</div></li><li><p class=\"facit-rubrik\">Cosinussatsen i triangeln \\(ABM\\)</p><div class=\"facit-matte\">\\[AM^2=8^2+13-2\\cdot8\\cdot\\sqrt{13}\\cdot\\frac{5}{\\sqrt{52}}=77-40=37\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur, \\(AM\\gt0\\)</p><div class=\"facit-matte\">\\[AM=\\sqrt{37}\\approx6{,}08\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(AM=\\sqrt{37}\\approx6{,}08\\) cm</p></div>",
+    "familj": "Använda cosinussatsen",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.08,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bestäm \\(BC\\) och vinkeln \\(B\\) först. Då känner du två sidor och vinkeln mellan dem i triangeln \\(ABM\\).</p>",
+    "tillagd": "ma3 cosinussatsen 2026-12-08"
   }
 ];

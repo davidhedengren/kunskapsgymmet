@@ -56655,7 +56655,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En triangel har två sidor 6,0 cm och 10,0 cm. Arean är 24 cm² och vinkeln \\(C\\) mellan de två sidorna är spetsig. Bestäm \\(C\\).</p>",
+    "t": "<p>En triangel har två sidor som är 6,0 cm och 10,0 cm. Arean är 24 cm² och vinkeln \\(C\\) mellan de två sidorna är spetsig. Bestäm \\(C\\).</p>",
     "kgInstruktion": "Avrunda till en decimal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\) med den kända arean 24</p><div class=\"facit-matte\">\\[24=\\frac{6\\cdot10\\cdot\\sin C}{2}=30\\sin C\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 30</p><div class=\"facit-matte\">\\[\\sin C=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">C är spetsig, så bara den spetsiga lösningen gäller</p><div class=\"facit-matte\">\\[C=\\sin^{-1}0{,}8\\approx53{,}1^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(53{,}1^\\circ\\)</p></div>",
     "familj": "Areasatsen",
@@ -60217,7 +60217,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En triangel har sidorna 8 cm och 11 cm med mellanliggande vinkel 42°. Bestäm arean.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med markerade mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"143.6,167.7 246.4,210.0 186.9,55.0\" fill=\"#F7F8FA\" stroke=\"#2B2527\" stroke-width=\"2\" /><text x=\"130.6\" y=\"185.7\" font-size=\"13\" fill=\"#2B2527\">A</text><text x=\"254.4\" y=\"228.0\" font-size=\"13\" fill=\"#2B2527\">B</text><text x=\"182.9\" y=\"43.0\" font-size=\"13\" fill=\"#2B2527\">C</text><text x=\"150.3\" y=\"105.6\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">8 cm</text><text x=\"231.6\" y=\"126.8\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">11 cm</text><path d=\"M 195.5 77.4 L 194.4 77.8 L 193.3 78.1 L 192.1 78.4 L 191.0 78.6 L 189.8 78.8 L 188.6 78.9 L 187.5 79.0 L 186.3 79.0 L 185.1 78.9 L 184.0 78.8 L 182.8 78.6 L 181.7 78.4 L 180.5 78.1 L 179.4 77.8 L 178.3 77.4\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><text x=\"186.9\" y=\"99.0\" text-anchor=\"middle\" font-size=\"12.5\">42°</text></svg></span>",
+    "t": "<p>En triangel har sidorna 8 cm och 11 cm, och vinkeln mellan dem är 42°. Hur stor är arean?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med markerade mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><polygon points=\"143.6,167.7 246.4,210.0 186.9,55.0\" fill=\"#F7F8FA\" stroke=\"#2B2527\" stroke-width=\"2\" /><text x=\"130.6\" y=\"185.7\" font-size=\"13\" fill=\"#2B2527\">A</text><text x=\"254.4\" y=\"228.0\" font-size=\"13\" fill=\"#2B2527\">B</text><text x=\"182.9\" y=\"43.0\" font-size=\"13\" fill=\"#2B2527\">C</text><text x=\"150.3\" y=\"105.6\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">8 cm</text><text x=\"231.6\" y=\"126.8\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"#2A5D9E\">11 cm</text><path d=\"M 195.5 77.4 L 194.4 77.8 L 193.3 78.1 L 192.1 78.4 L 191.0 78.6 L 189.8 78.8 L 188.6 78.9 L 187.5 79.0 L 186.3 79.0 L 185.1 78.9 L 184.0 78.8 L 182.8 78.6 L 181.7 78.4 L 180.5 78.1 L 179.4 77.8 L 178.3 77.4\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><text x=\"186.9\" y=\"99.0\" text-anchor=\"middle\" font-size=\"12.5\">42°</text></svg></span>",
     "kgInstruktion": "Avrunda till en decimal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\) med vinkeln 42° mellan sidorna</p><div class=\"facit-matte\">\\[T=\\frac{8\\cdot11\\cdot\\sin42^\\circ}{2}\\approx29{,}4\\ \\text{cm}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(29{,}4\\) cm²</p></div>",
     "familj": "Areasatsen",
@@ -60231,7 +60231,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Du känner till två sidor och vinkeln mellan dem. Sätt in dessa direkt i areasatsen.</p>",
+    "ledtrad": "<p>Du känner till två sidor och vinkeln mellan dem. Vilken areaformel använder just de tre måtten?</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
@@ -60345,7 +60345,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>En triangel har två sidor 10 cm och 14 cm. För vilken mellanliggande vinkel blir arean störst? Motivera.</p>",
+    "t": "<p>En triangel har två sidor som är 10 cm och 14 cm. Vinkeln mellan sidorna kan ändras.</p><p>För vilken vinkel blir arean störst? Motivera.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Areasatsen ger</p><p>\\[T=\\frac12\\cdot10\\cdot14\\sin C=70\\sin C.\\]</p></li><li><p>För en triangelvinkel är \\(\\sin C\\) som störst när \\(C=90^\\circ\\).</p></li><li><p>Då blir arean maximal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{90^\\circ}\\).</p></div>",
     "familj": "Areasatsen",
     "geogebra": false,
@@ -63079,7 +63079,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En likbent triangel har två lika sidor som är 6,4 cm och den mellanliggande vinkeln är \\(38^\\circ\\).</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"260\" viewBox=\"0 0 390 260\" role=\"img\" aria-label=\"Likbent triangel med vinkeln 38 grader mellan de lika sidorna\"><rect x=\"0\" y=\"0\" width=\"390\" height=\"260\" fill=\"#fff\" /><polygon points=\"138.5,220 251.5,220 195,56\" fill=\"#F7F8FA\" stroke=\"#2B2527\" stroke-width=\"2\" /><text x=\"125.6\" y=\"236.5\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#2B2527\">A</text><text x=\"264.4\" y=\"236.5\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#2B2527\">B</text><text x=\"195\" y=\"42\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#2B2527\">C</text><path d=\"M 187.2 78.7 L 188.3 79 L 189.4 79.3 L 190.5 79.6 L 191.6 79.8 L 192.7 79.9 L 193.9 80 L 195 80 L 196.1 80 L 197.3 79.9 L 198.4 79.8 L 199.5 79.6 L 200.6 79.3 L 201.7 79 L 202.8 78.7\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.45\" stroke-linecap=\"round\" /><text x=\"195\" y=\"100\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12.5\" fill=\"#2B2527\">38°</text><text x=\"239.3\" y=\"136.5\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12.5\" fill=\"#2A5D9E\">6,4 cm</text><text x=\"150.7\" y=\"136.5\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12.5\" fill=\"#2A5D9E\">6,4 cm</text></svg></span><p>Beräkna triangelns area.</p>",
+    "t": "<p>En likbent triangel har två lika långa sidor som är 6,4 cm, och vinkeln mellan dem är \\(38^\\circ\\).</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"260\" viewBox=\"0 0 390 260\" role=\"img\" aria-label=\"Likbent triangel med vinkeln 38 grader mellan de lika sidorna\"><rect x=\"0\" y=\"0\" width=\"390\" height=\"260\" fill=\"#fff\" /><polygon points=\"138.5,220 251.5,220 195,56\" fill=\"#F7F8FA\" stroke=\"#2B2527\" stroke-width=\"2\" /><text x=\"125.6\" y=\"236.5\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#2B2527\">A</text><text x=\"264.4\" y=\"236.5\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#2B2527\">B</text><text x=\"195\" y=\"42\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#2B2527\">C</text><path d=\"M 187.2 78.7 L 188.3 79 L 189.4 79.3 L 190.5 79.6 L 191.6 79.8 L 192.7 79.9 L 193.9 80 L 195 80 L 196.1 80 L 197.3 79.9 L 198.4 79.8 L 199.5 79.6 L 200.6 79.3 L 201.7 79 L 202.8 78.7\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.45\" stroke-linecap=\"round\" /><text x=\"195\" y=\"100\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12.5\" fill=\"#2B2527\">38°</text><text x=\"239.3\" y=\"136.5\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12.5\" fill=\"#2A5D9E\">6,4 cm</text><text x=\"150.7\" y=\"136.5\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12.5\" fill=\"#2A5D9E\">6,4 cm</text></svg></span><p>Beräkna triangelns area.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\) med de lika sidorna och toppvinkeln 38°</p><div class=\"facit-matte\">\\[T=\\frac{6{,}4\\cdot6{,}4\\cdot\\sin38^\\circ}{2}\\approx12{,}6\\ \\text{cm}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12{,}6\\) cm²</p></div>",
     "familj": "Areasatsen",
     "geogebra": false,
@@ -63092,7 +63092,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>De två kända sidorna omsluter vinkeln \\(38^\\circ\\). Vilken areaformel använder två sidor och den mellanliggande vinkeln?</p>",
+    "ledtrad": "<p>De två lika långa sidorna möts i vinkeln \\(38^\\circ\\). Vilken areaformel använder två sidor och vinkeln mellan dem?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -64692,7 +64692,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>I en triangel är två sidor 5 cm och 8 cm och den mellanliggande vinkeln \\(v\\) varierar mellan \\(10^\\circ\\) och \\(170^\\circ\\).</p><p>Undersök hur triangelns area beror på \\(v\\). Vid vilken vinkel blir arean störst? Förklara med areasatsen.</p>",
+    "t": "<p>I en triangel är två sidor 5 cm och 8 cm. Vinkeln \\(v\\) mellan dem kan variera från \\(10^\\circ\\) till \\(170^\\circ\\).</p><p>Undersök hur triangelns area beror på \\(v\\). Vid vilken vinkel blir arean störst? Förklara med areasatsen.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Arean följer</p><div class=\"facit-matte\">\\[T=\\frac{5\\cdot8\\sin v}{2}=20\\sin v\\].</div></div></li><li><p>Den blir störst när \\(\\sin v=1\\), alltså vid \\(\\boxed{v=90^\\circ}\\).</p></li><li><p>Då är största arean \\(20\\text{ cm}^2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(v=90^\\circ\\)</strong></p></div>",
     "familj": "Areasatsen",
     "geogebra": false,
@@ -66851,7 +66851,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"320\" viewBox=\"0 0 460 320\" style=\"max-width:100%;height:auto;color:#243247\" role=\"img\" aria-label=\"Triangel med givna sidor och korrekt placerade vinklar\"><g font-family=\"Arial,sans-serif\"><polygon points=\"99.715,245 258.772,245 75,40\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"2.2\"/><text x=\"88.753\" y=\"261.728\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">A</text><text x=\"275.937\" y=\"255.264\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">B</text><text x=\"65.935\" y=\"22.173\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">C</text><text x=\"194.585\" y=\"117.669\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">12,0 cm</text><text x=\"53.999\" y=\"146.522\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">9,0 cm</text><polyline points=\"78.591,69.784 79.499,69.661 80.402,69.51 81.301,69.331 82.194,69.125 83.08,68.891 83.959,68.631 84.829,68.344 85.69,68.031 86.541,67.691 87.381,67.326 88.21,66.935 89.026,66.519 89.829,66.078 90.619,65.613 91.394,65.125 92.153,64.612 92.897,64.077 93.624,63.519 94.334,62.939 95.025,62.338\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"94.81\" y=\"83.722\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\">35°</text></g></svg></span><p>En triangel har sidorna 9,0 cm och 12,0 cm med mellanliggande vinkel 35°. Bestäm triangelns area.</p>",
+    "t": "<span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"320\" viewBox=\"0 0 460 320\" style=\"max-width:100%;height:auto;color:#243247\" role=\"img\" aria-label=\"Triangel med givna sidor och korrekt placerade vinklar\"><g font-family=\"Arial,sans-serif\"><polygon points=\"99.715,245 258.772,245 75,40\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"2.2\"/><text x=\"88.753\" y=\"261.728\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">A</text><text x=\"275.937\" y=\"255.264\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">B</text><text x=\"65.935\" y=\"22.173\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">C</text><text x=\"194.585\" y=\"117.669\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">12,0 cm</text><text x=\"53.999\" y=\"146.522\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"14\" fill=\"currentColor\">9,0 cm</text><polyline points=\"78.591,69.784 79.499,69.661 80.402,69.51 81.301,69.331 82.194,69.125 83.08,68.891 83.959,68.631 84.829,68.344 85.69,68.031 86.541,67.691 87.381,67.326 88.21,66.935 89.026,66.519 89.829,66.078 90.619,65.613 91.394,65.125 92.153,64.612 92.897,64.077 93.624,63.519 94.334,62.939 95.025,62.338\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"94.81\" y=\"83.722\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"13\" fill=\"currentColor\">35°</text></g></svg></span><p>En triangel har sidorna 9,0 cm och 12,0 cm, och vinkeln mellan dem är 35°. Bestäm triangelns area.</p>",
     "kgInstruktion": "Avrunda till en decimal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\) med vinkeln 35° mellan sidorna</p><div class=\"facit-matte\">\\[T=\\frac{9{,}0\\cdot12{,}0\\cdot\\sin35^\\circ}{2}\\approx31{,}0\\ \\text{cm}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(31{,}0\\) cm²</p></div>",
     "familj": "Areasatsen",
@@ -67622,7 +67622,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Två sidor och den mellanliggande vinkeln är kända. Använd areasatsen \\(A=ab\\sin C/2\\).</p>",
+    "ledtrad": "<p>Två sidor och vinkeln mellan dem är kända. Sätt in dem i areasatsen \\(T=\\dfrac{ab\\sin C}{2}\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -89136,7 +89136,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Använd de två givna sidorna och vinkeln mellan dem i areasatsen. Vinkeln behöver inte vara rät.</p>",
+    "ledtrad": "<p>Sidorna 8 cm och 5 cm möts i vinkeln \\(50^\\circ\\). Sätt in de tre måtten i areasatsen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -89641,7 +89641,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Använd de två givna sidorna och vinkeln mellan dem i areasatsen. Vinkeln behöver inte vara rät.</p>",
+    "ledtrad": "<p>Vinkeln \\(120^\\circ\\) är trubbig, men areasatsen fungerar ändå. Vad är \\(\\sin120^\\circ\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -89953,7 +89953,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Använd de två givna sidorna och vinkeln mellan dem i areasatsen. Vinkeln behöver inte vara rät.</p>",
+    "ledtrad": "<p>Vilka två sidor möts i vinkeln \\(40^\\circ\\)? Sätt in dem och vinkeln i areasatsen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -90694,7 +90694,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Använd de två givna sidorna och vinkeln mellan dem i areasatsen. Vinkeln behöver inte vara rät.</p>",
+    "ledtrad": "<p>Vinkeln \\(150^\\circ\\) är trubbig. Jämför \\(\\sin150^\\circ\\) med \\(\\sin30^\\circ\\) och sätt in i areasatsen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -103083,7 +103083,7 @@ window.BANKMATO1 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vilket är det största värdet som sin v kan ha?</p>",
+  "ledtrad": "<p>Arean är \\(\\dfrac{6\\cdot10\\cdot\\sin v}{2}\\), där \\(v\\) är vinkeln mellan sidorna. Vilket är det största värde som \\(\\sin v\\) kan ha?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 30,
   "tolerans": 0,
@@ -103144,7 +103144,7 @@ window.BANKMATO1 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Ställ upp areasatsen och lös ut sin v.</p>",
+  "ledtrad": "<p>Sätt in sidorna och arean i areasatsen och lös ut \\(\\sin v\\), där \\(v\\) är vinkeln mellan de lika långa sidorna.</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 90,
   "tolerans": 0,
@@ -159825,5 +159825,1022 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Skriv tangentens ekvation med a och sätt x = 0. Jämför sedan med −e².</p>",
     "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "4.763",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm arean av triangeln \\(ABC\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\" role=\"img\" aria-label=\"Triangeln ABC där AB är 7,0 cm, AC är 10,0 cm och vinkeln A mellan dem är 35 grader\" style=\"max-width:100%;height:auto\"><title>Triangeln ABC där AB är 7,0 cm, AC är 10,0 cm och vinkeln A mellan dem är 35 grader</title><rect width=\"340\" height=\"220\" fill=\"#fff\"/><line x1=\"61.5\" y1=\"186.0\" x2=\"247.0\" y2=\"186.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"247.0\" y1=\"186.0\" x2=\"278.5\" y2=\"34.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"278.5\" y1=\"34.0\" x2=\"61.5\" y2=\"186.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"91.5,186.0 91.5,185.4 91.4,184.8 91.4,184.2 91.4,183.6 91.3,183.0 91.2,182.3 91.2,181.7 91.1,181.1 91.0,180.5 90.8,179.9 90.7,179.3 90.6,178.7 90.4,178.2 90.3,177.6 90.1,177.0 89.9,176.4 89.7,175.8 89.5,175.2 89.2,174.7 89.0,174.1 88.8,173.6 88.5,173.0 88.2,172.5 87.9,171.9 87.7,171.4 87.4,170.8 87.0,170.3 86.7,169.8 86.4,169.3 86.0,168.8\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"105.3\" y=\"177.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">35°</text><text x=\"154.2\" y=\"209.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7,0 cm</text><text x=\"159.7\" y=\"100.3\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10,0 cm</text><circle cx=\"61.5\" cy=\"186.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"44.6\" y=\"197.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"247.0\" cy=\"186.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"259.8\" y=\"203.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"278.5\" cy=\"34.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"289.9\" y=\"25.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text></svg></span>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><p>Sidorna 7,0 cm och 10,0 cm möts i hörnet \\(A\\), så vinkeln mellan dem är \\(35^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Sätt in de två sidorna och vinkeln</p><div class=\"facit-matte\">\\[T=\\frac{7{,}0\\cdot10{,}0\\cdot\\sin35^\\circ}{2}\\approx20{,}08\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 20,1 cm².</p></div>",
+    "familj": "Areasatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 20.1,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken vinkel ligger mellan de två sidor som är givna?</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.764",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilka uppgifter om en triangel behövs för att direkt beräkna arean med areasatsen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><p>I formeln finns två sidor \\(a\\) och \\(b\\) och vinkeln \\(C\\), som ligger mellan just de sidorna.</p></li><li><p class=\"facit-rubrik\">Andra uppgifter kräver ett steg till</p><p>Med andra kombinationer måste man först bestämma en vinkel eller sida med sinussatsen eller cosinussatsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Två sidor och vinkeln mellan dem</p></div>",
+    "familj": "Areasatsen",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Två sidor och vinkeln mellan dem",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Två sidor och en vinkel som inte ligger mellan dem",
+        "ratt": false,
+        "kommentar": "Vinkeln måste ligga mellan sidorna. Annars behöver du först bestämma den vinkeln."
+      },
+      {
+        "txt": "Tre vinklar",
+        "ratt": false,
+        "kommentar": "Utan någon längd går arean inte att bestämma. Trianglar med samma vinklar kan vara olika stora."
+      },
+      {
+        "txt": "Två sidor och vinkeln mellan dem",
+        "ratt": true
+      },
+      {
+        "txt": "En sida och två vinklar",
+        "ratt": false,
+        "kommentar": "Då behövs först sinussatsen för att få en sida till."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Titta på vilka mått som ingår i formeln och hur de ligger i triangeln.</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.765",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Två sidor i en triangel är 6 cm och 8 cm, och vinkeln mellan dem är \\(150^\\circ\\).</p><p>Bestäm triangelns area.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[T=\\frac{6\\cdot8\\cdot\\sin150^\\circ}{2}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sin150^\\circ=\\sin30^\\circ=0{,}5\\)</p><div class=\"facit-matte\">\\[T=\\frac{48\\cdot0{,}5}{2}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 12 cm².</p></div>",
+    "familj": "Areasatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vinkeln är trubbig, men areasatsen fungerar på samma sätt.</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.766",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En trekantig blomrabatt har två kanter som är 3,2 m och 4,5 m. Vinkeln mellan kanterna är 75°.</p><p>Hur stor är rabattens area?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[T=\\frac{3{,}2\\cdot4{,}5\\cdot\\sin75^\\circ}{2}\\approx6{,}95\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rabatten är 7,0 m².</p></div>",
+    "familj": "Areasatsen",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7.0,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m²",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kanterna är två sidor, och vinkeln ligger mellan dem.</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.767",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En triangel har arean 20 cm². Båda sidorna kring en av vinklarna görs dubbelt så långa, men vinkeln är densamma.</p><p>Hur stor blir den nya triangelns area?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><p>Arean är proportionell mot produkten \\(ab\\).</p></li><li><p class=\"facit-rubrik\">Båda faktorerna fördubblas</p><div class=\"facit-matte\">\\[\\frac{(2a)(2b)\\sin C}{2}=4\\cdot\\frac{ab\\sin C}{2}\\]</div></li><li><p class=\"facit-rubrik\">Den nya arean</p><div class=\"facit-matte\">\\[4\\cdot20=80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den nya arean är 80 cm².</p></div>",
+    "familj": "Areasatsen i sammansatta figurer och omvända problem",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 80,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur påverkas produkten \\(ab\\) när båda faktorerna fördubblas?</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.768",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En liksidig triangel har sidan 12 cm.</p><p>Bestäm triangelns area.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en liksidig triangel är alla vinklar 60°</p><p>Två sidor är 12 cm och vinkeln mellan dem är 60°.</p></li><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[T=\\frac{12\\cdot12\\cdot\\sin60^\\circ}{2}=36\\sqrt3\\approx62{,}35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 62,4 cm².</p></div>",
+    "familj": "Areasatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 62.4,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur stora är vinklarna i en liksidig triangel?</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.769",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En triangel har arean 15 cm². Två av sidorna är 6 cm och 10 cm, och \\(C\\) är vinkeln mellan dem.</p><p>Bestäm \\(\\sin C\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[15=\\frac{6\\cdot10\\cdot\\sin C}{2}=30\\sin C\\]</div></li><li><p class=\"facit-rubrik\">Dividera med 30</p><div class=\"facit-matte\">\\[\\sin C=\\frac{15}{30}=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin C=0{,}5\\)</p></div>",
+    "familj": "Areasatsen i sammansatta figurer och omvända problem",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.5,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in det du vet i areasatsen och lös ut \\(\\sin C\\).</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.770",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar en trekantig tomt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\" role=\"img\" aria-label=\"Triangeln PQR där PQ är 8,4 m, PR är 5,6 m och vinkeln P är 48 grader\" style=\"max-width:100%;height:auto\"><title>Triangeln PQR där PQ är 8,4 m, PR är 5,6 m och vinkeln P är 48 grader</title><rect width=\"340\" height=\"220\" fill=\"#fff\"/><line x1=\"34.0\" y1=\"177.4\" x2=\"306.0\" y2=\"177.4\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"306.0\" y1=\"177.4\" x2=\"155.3\" y2=\"42.6\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"155.3\" y1=\"42.6\" x2=\"34.0\" y2=\"177.4\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"64.0,177.4 64.0,176.5 64.0,175.7 63.9,174.9 63.8,174.0 63.7,173.2 63.6,172.4 63.4,171.6 63.3,170.7 63.1,169.9 62.8,169.1 62.6,168.3 62.3,167.5 62.0,166.7 61.7,165.9 61.4,165.2 61.1,164.4 60.7,163.7 60.3,162.9 59.9,162.2 59.4,161.5 59.0,160.8 58.5,160.1 58.0,159.4 57.5,158.7 57.0,158.1 56.4,157.5 55.9,156.8 55.3,156.2 54.7,155.7 54.1,155.1\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"76.0\" y=\"163.7\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">48°</text><text x=\"170.0\" y=\"200.4\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8,4 m</text><text x=\"81.3\" y=\"103.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5,6 m</text><circle cx=\"34.0\" cy=\"177.4\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"17.0\" y=\"188.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text><circle cx=\"306.0\" cy=\"177.4\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"323.1\" y=\"187.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">Q</text><circle cx=\"155.3\" cy=\"42.6\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"153.4\" y=\"29.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">R</text></svg></span><p>Bestäm tomtens area.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><p>Sidorna \\(PQ\\) och \\(PR\\) möts i \\(P\\), där vinkeln är \\(48^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Sätt in tomtens mått</p><div class=\"facit-matte\">\\[T=\\frac{8{,}4\\cdot5{,}6\\cdot\\sin48^\\circ}{2}\\approx17{,}48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tomtens area är 17,5 m².</p></div>",
+    "familj": "Areasatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 17.5,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m²",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Areasatsen fungerar med vilka bokstäver som helst.</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.771",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I triangeln \\(ABC\\) är \\(a=4{,}0\\) cm, \\(b=7{,}0\\) cm och \\(C=115^\\circ\\).</p><p>Bestäm triangelns area.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><p>Sidorna \\(a\\) och \\(b\\) möts i hörnet \\(C\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(a\\), \\(b\\) och den trubbiga vinkeln \\(C\\)</p><div class=\"facit-matte\">\\[T=\\frac{4{,}0\\cdot7{,}0\\cdot\\sin115^\\circ}{2}\\approx12{,}69\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 12,7 cm².</p></div>",
+    "familj": "Areasatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12.7,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sidan \\(a\\) ligger mitt emot \\(A\\) och sidan \\(b\\) mitt emot \\(B\\). Vilket hörn har de gemensamt?</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.772",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett trekantigt tygstycke har två kanter som är 40 cm och 25 cm. Vinkeln mellan kanterna är 30°.</p><p>Bestäm tygstyckets area.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[T=\\frac{40\\cdot25\\cdot\\sin30^\\circ}{2}\\]</div></li><li><p class=\"facit-rubrik\">Exakt värde: \\(\\sin30^\\circ=0{,}5\\)</p><div class=\"facit-matte\">\\[T=\\frac{1000\\cdot0{,}5}{2}=250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tygstycket är 250 cm².</p></div>",
+    "familj": "Areasatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 250,
+    "tolerans": 0.5,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket exakt värde har \\(\\sin30^\\circ\\)?</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.773",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Två trianglar har båda sidorna 5 cm och 8 cm. I triangel I är vinkeln mellan sidorna 30°, och i triangel II är den 90°.</p><p>Hur många gånger så stor är arean av triangel II som arean av triangel I?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><p>Sidorna är lika, så areorna förhåller sig som sinusvärdena.</p></li><li><p class=\"facit-rubrik\">Jämför \\(\\sin90^\\circ\\) och \\(\\sin30^\\circ\\)</p><div class=\"facit-matte\">\\[\\frac{\\sin90^\\circ}{\\sin30^\\circ}=\\frac{1}{0{,}5}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean av triangel II är 2 gånger så stor.</p></div>",
+    "familj": "Areasatsen i sammansatta figurer och omvända problem",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Bara vinkeln skiljer. Jämför sinusvärdena.</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.774",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En skylt har formen av en triangel. Två av kanterna är 5,0 dm och 6,5 dm, och vinkeln mellan dem är 128°.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\" role=\"img\" aria-label=\"Trubbvinklig triangel med sidorna 5,0 dm och 6,5 dm och vinkeln 128 grader mellan dem\" style=\"max-width:100%;height:auto\"><title>Trubbvinklig triangel med sidorna 5,0 dm och 6,5 dm och vinkeln 128 grader mellan dem</title><rect width=\"340\" height=\"220\" fill=\"#fff\"/><line x1=\"155.2\" y1=\"186.0\" x2=\"303.6\" y2=\"186.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"303.6\" y1=\"186.0\" x2=\"36.4\" y2=\"34.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"36.4\" y1=\"34.0\" x2=\"155.2\" y2=\"186.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"181.2,186.0 181.1,184.1 180.9,182.1 180.5,180.2 180.0,178.4 179.4,176.5 178.6,174.8 177.7,173.1 176.7,171.4 175.6,169.9 174.3,168.4 172.9,167.0 171.5,165.7 169.9,164.6 168.3,163.5 166.6,162.6 164.8,161.8 163.0,161.2 161.1,160.7 159.2,160.3 157.3,160.1 155.4,160.0 153.4,160.1 151.5,160.3 149.6,160.6 147.7,161.1 145.9,161.7 144.1,162.5 142.4,163.4 140.8,164.4 139.2,165.5\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"173.6\" y=\"153.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">128°</text><text x=\"229.4\" y=\"209.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5,0 dm</text><text x=\"81.6\" y=\"126.1\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6,5 dm</text></svg></span><p>Bestäm skyltens area.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[T=\\frac{5{,}0\\cdot6{,}5\\cdot\\sin128^\\circ}{2}\\approx12{,}81\\]</div></li><li><p class=\"facit-rubrik\">Trubbig vinkel: \\(\\sin128^\\circ=\\sin52^\\circ\\)</p><p>Sinusvärdet är positivt, så arean blir positiv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skyltens area är 12,8 dm².</p></div>",
+    "familj": "Areasatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12.8,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "dm²",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Använd vinkeln mellan de två kanterna, även om den är trubbig.</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.775",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En romb har sidan 6 cm och en vinkel som är 70°.</p><p>Bestäm rombens area.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En diagonal delar romben i två likadana trianglar</p><p>Varje triangel har sidorna 6 cm och 6 cm med vinkeln 70° mellan dem.</p></li><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[T=\\frac{6\\cdot6\\cdot\\sin70^\\circ}{2}\\approx16{,}91\\]</div></li><li><p class=\"facit-rubrik\">Två trianglar</p><div class=\"facit-matte\">\\[2\\cdot16{,}91\\approx33{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rombens area är 33,8 cm².</p></div>",
+    "familj": "Areasatsen i sammansatta figurer och omvända problem",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 33.8,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dra en diagonal. Vilka trianglar får du?</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.776",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En triangel har arean 18 cm². Två av sidorna är 5 cm och 9 cm, och vinkeln \\(C\\) mellan dem är spetsig.</p><p>Bestäm \\(C\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[18=\\frac{5\\cdot9\\cdot\\sin C}{2}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\sin C\\)</p><div class=\"facit-matte\">\\[\\sin C=\\frac{36}{45}=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">Spetsig vinkel: \\(C=\\sin^{-1}0{,}8\\)</p><div class=\"facit-matte\">\\[C\\approx53{,}13^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C\\approx53{,}1^\\circ\\)</p></div>",
+    "familj": "Areasatsen i sammansatta figurer och omvända problem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 53.1,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in arean och sidorna i areasatsen och lös ut \\(\\sin C\\) först.</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.777",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En triangel har arean 25 cm². En sida är 8,0 cm, och vinkeln mellan den sidan och sidan \\(x\\) är \\(50^\\circ\\).</p><p>Bestäm \\(x\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[25=\\frac{8{,}0\\cdot x\\cdot\\sin50^\\circ}{2}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=\\frac{50}{8{,}0\\sin50^\\circ}\\approx8{,}16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx8{,}2\\) cm</p></div>",
+    "familj": "Areasatsen i sammansatta figurer och omvända problem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8.2,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in arean och de kända måtten i areasatsen och lös ut \\(x\\).</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.778",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Två sidor i en triangel är 45 mm och 60 mm, och vinkeln mellan dem är 52°.</p><p>Bestäm triangelns area i cm².</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör om till cm</p><div class=\"facit-matte\">\\[\\begin{aligned}&45\\ \\text{mm}=4{,}5\\ \\text{cm}\\\\&60\\ \\text{mm}=6{,}0\\ \\text{cm}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[T=\\frac{4{,}5\\cdot6{,}0\\cdot\\sin52^\\circ}{2}\\approx10{,}64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 10,6 cm².</p></div>",
+    "familj": "Areasatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10.6,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Gör om sidorna till cm innan du räknar.</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.779",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I triangeln \\(ABC\\) är \\(AB=7\\) cm, \\(AC=9\\) cm, \\(B=70^\\circ\\) och \\(C=50^\\circ\\).</p><p>Bestäm triangelns area.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidorna \\(AB\\) och \\(AC\\) möts i \\(A\\). Vinkelsumman: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[A=180^\\circ-70^\\circ-50^\\circ=60^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[T=\\frac{7\\cdot9\\cdot\\sin60^\\circ}{2}\\approx27{,}28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 27,3 cm².</p></div>",
+    "familj": "Areasatsen i sammansatta figurer och omvända problem",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 27.3,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken vinkel ligger mellan \\(AB\\) och \\(AC\\)? Den är inte given direkt.</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.780",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Fyrhörningen \\(ABCD\\) delas av diagonalen \\(BD\\) i två trianglar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\" role=\"img\" aria-label=\"Fyrhörning med diagonalen BD som är 10 cm. AB är 6 cm och bildar vinkeln 40 grader med BD. BC är 7 cm och bildar vinkeln 55 grader med BD\" style=\"max-width:100%;height:auto\"><title>Fyrhörning med diagonalen BD som är 10 cm. AB är 6 cm och bildar vinkeln 40 grader med BD. BC är 7 cm och bildar vinkeln 55 grader med BD</title><rect width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"79.9\" y1=\"111.2\" x2=\"171.9\" y2=\"34.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"171.9\" y1=\"34.0\" x2=\"280.1\" y2=\"111.2\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"280.1\" y1=\"111.2\" x2=\"160.3\" y2=\"226.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"160.3\" y1=\"226.0\" x2=\"79.9\" y2=\"111.2\" stroke=\"#203746\" stroke-width=\"2.4\"/><text x=\"114.3\" y=\"63.8\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6 cm</text><text x=\"105.3\" y=\"183.9\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7 cm</text><line x1=\"79.9\" y1=\"111.2\" x2=\"280.1\" y2=\"111.2\" stroke=\"#526777\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"137.9\" y=\"99.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40°</text><text x=\"129.9\" y=\"137.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">55°</text><text x=\"202.0\" y=\"103.2\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10 cm</text><circle cx=\"79.9\" cy=\"111.2\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"62.0\" y=\"114.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"171.9\" cy=\"34.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"171.7\" y=\"21.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"280.1\" cy=\"111.2\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"298.0\" y=\"114.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text><circle cx=\"160.3\" cy=\"226.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"158.1\" y=\"248.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text></svg></span><p>Bestäm fyrhörningens area.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangeln \\(ABD\\): sidorna 6 cm och 10 cm med vinkeln \\(40^\\circ\\)</p><div class=\"facit-matte\">\\[T_1=\\frac{6\\cdot10\\cdot\\sin40^\\circ}{2}\\approx19{,}28\\]</div></li><li><p class=\"facit-rubrik\">Triangeln \\(CBD\\): sidorna 7 cm och 10 cm med vinkeln \\(55^\\circ\\)</p><div class=\"facit-matte\">\\[T_2=\\frac{7\\cdot10\\cdot\\sin55^\\circ}{2}\\approx28{,}67\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop de två trianglarnas areor</p><div class=\"facit-matte\">\\[T_1+T_2\\approx47{,}95\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fyrhörningens area är 48,0 cm².</p></div>",
+    "familj": "Areasatsen i sammansatta figurer och omvända problem",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 48.0,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Beräkna arean av de två trianglarna var för sig.</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.781",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I en triangel ändras vinkeln mellan två sidor från 30° till 60°. Sidorna har samma längd som förut.</p><p>Hur många gånger så stor blir arean?</p>",
+    "kgInstruktion": "Svara med två decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><p>Sidorna är oförändrade, så arean ändras med faktorn \\(\\dfrac{\\sin60^\\circ}{\\sin30^\\circ}\\).</p></li><li><p class=\"facit-rubrik\">Exakta värden</p><div class=\"facit-matte\">\\[\\frac{\\sin60^\\circ}{\\sin30^\\circ}=\\frac{\\sqrt3/2}{1/2}=\\sqrt3\\approx1{,}73\\]</div></li><li><p class=\"facit-rubrik\">Arean fördubblas inte</p><p>Vinkeln fördubblas, men sinusvärdet blir inte dubbelt så stort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean blir \\(\\sqrt3\\approx1{,}73\\) gånger så stor.</p></div>",
+    "familj": "Areasatsen",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.73,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Jämför sinusvärdena för de två vinklarna.</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.782",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I triangeln \\(ABC\\) är \\(AB=12\\) cm, \\(AC=9{,}0\\) cm och \\(A=40^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\" role=\"img\" aria-label=\"Triangeln ABC med AB 12 cm, AC 9,0 cm och vinkeln A 40 grader. Höjden h från C mot AB är streckad\" style=\"max-width:100%;height:auto\"><title>Triangeln ABC med AB 12 cm, AC 9,0 cm och vinkeln A 40 grader. Höjden h från C mot AB är streckad</title><rect width=\"340\" height=\"220\" fill=\"#fff\"/><line x1=\"34.0\" y1=\"175.6\" x2=\"306.0\" y2=\"175.6\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"306.0\" y1=\"175.6\" x2=\"190.3\" y2=\"44.4\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"190.3\" y1=\"44.4\" x2=\"34.0\" y2=\"175.6\" stroke=\"#203746\" stroke-width=\"2.4\"/><polyline points=\"64.0,175.6 64.0,174.9 64.0,174.2 63.9,173.5 63.9,172.8 63.8,172.1 63.7,171.4 63.6,170.7 63.5,170.0 63.3,169.3 63.2,168.6 63.0,168.0 62.8,167.3 62.6,166.6 62.4,166.0 62.2,165.3 61.9,164.7 61.7,164.0 61.4,163.4 61.1,162.7 60.8,162.1 60.5,161.5 60.2,160.9 59.8,160.3 59.4,159.7 59.1,159.1 58.7,158.5 58.3,157.9 57.9,157.4 57.4,156.8 57.0,156.3\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"77.2\" y=\"164.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40°</text><text x=\"170.0\" y=\"198.6\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12 cm</text><text x=\"100.6\" y=\"101.2\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9,0 cm</text><line x1=\"190.3\" y1=\"44.4\" x2=\"190.3\" y2=\"175.6\" stroke=\"#b25c17\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"202.3\" y=\"115.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">h</text><circle cx=\"34.0\" cy=\"175.6\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"16.8\" y=\"185.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"306.0\" cy=\"175.6\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"323.1\" y=\"186.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"190.3\" cy=\"44.4\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"193.0\" y=\"31.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text></svg></span><p>Bestäm höjden \\(h\\) från \\(C\\) mot \\(AB\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus i den rätvinkliga triangeln: \\(\\sin A=\\dfrac{h}{AC}\\)</p><div class=\"facit-matte\">\\[h=9{,}0\\cdot\\sin40^\\circ\\approx5{,}79\\]</div></li><li><p class=\"facit-rubrik\">Samma höjd finns i areasatsen: \\(T=\\dfrac{AB\\cdot h}{2}=\\dfrac{AB\\cdot AC\\cdot\\sin A}{2}\\)</p><p>Det är därför areasatsen fungerar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h\\approx5{,}8\\) cm</p></div>",
+    "familj": "Areasatsen",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5.8,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Höjden och \\(AC\\) ingår i en rätvinklig triangel med vinkeln \\(A\\).</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.783",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En triangel har arean 12 cm². Två av sidorna är 6 cm och 8 cm, och vinkeln \\(v\\) mellan dem är trubbig.</p><p>Bestäm \\(v\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[12=\\frac{6\\cdot8\\cdot\\sin v}{2}=24\\sin v\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\sin v\\)</p><div class=\"facit-matte\">\\[\\sin v=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Två vinklar har \\(\\sin v=0{,}5\\): \\(30^\\circ\\) och \\(180^\\circ-30^\\circ\\)</p><div class=\"facit-matte\">\\[v=150^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Den trubbiga vinkeln</p><p>30° är spetsig, så den söks inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=150^\\circ\\)</p></div>",
+    "familj": "Areasatsen i sammansatta figurer och omvända problem",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 150,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilka två vinklar mellan 0° och 180° har \\(\\sin v=0{,}5\\)?</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.784",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I triangeln \\(ABC\\) är \\(AB=8{,}0\\) cm, \\(BC=6{,}0\\) cm och \\(B=72^\\circ\\).</p><p>Bestäm triangelns area.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidorna \\(AB\\) och \\(BC\\) möts i hörnet \\(B\\)</p><p>Vinkeln mellan dem är \\(B=72^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[T=\\frac{8{,}0\\cdot6{,}0\\cdot\\sin72^\\circ}{2}\\approx22{,}83\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 22,8 cm².</p></div>",
+    "familj": "Areasatsen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 22.8,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilket hörn har sidorna \\(AB\\) och \\(BC\\) gemensamt?</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.785",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Parallellogrammen \\(ABCD\\) har arean 40 cm². Sidorna är \\(AB=8{,}0\\) cm och \\(AD=6{,}0\\) cm.</p><p>Bestäm den spetsiga vinkeln \\(A\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen \\(BD\\) delar parallellogrammen i två likadana trianglar</p><div class=\"facit-matte\">\\[T_{ABD}=\\frac{40}{2}=20\\]</div></li><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[20=\\frac{8{,}0\\cdot6{,}0\\cdot\\sin A}{2}\\quad\\Rightarrow\\quad\\sin A=\\frac{40}{48}\\approx0{,}833\\]</div></li><li><p class=\"facit-rubrik\">Spetsig vinkel: \\(A=\\sin^{-1}0{,}833\\)</p><div class=\"facit-matte\">\\[A\\approx56{,}44^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\approx56{,}4^\\circ\\)</p></div>",
+    "familj": "Areasatsen i sammansatta figurer och omvända problem",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 56.4,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Parallellogrammens area är dubbelt så stor som en av trianglarna.</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.786",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En triangel har sidorna 5,0 cm, 7,0 cm och 8,0 cm.</p><p>Bestäm triangelns area.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) med vinkeln \\(C\\) mitt emot sidan 7,0 cm</p><div class=\"facit-matte\">\\[7^2=5^2+8^2-2\\cdot5\\cdot8\\cos C\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos C\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&49=89-80\\cos C\\\\&\\cos C=0{,}5\\quad\\Rightarrow\\quad C=60^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\) med sidorna 5,0 och 8,0 cm kring \\(C\\)</p><div class=\"facit-matte\">\\[T=\\frac{5\\cdot8\\cdot\\sin60^\\circ}{2}=10\\sqrt3\\approx17{,}32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 17,3 cm².</p></div>",
+    "familj": "Areasatsen i sammansatta figurer och omvända problem",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 17.3,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ingen vinkel är given. Bestäm först en vinkel med cosinussatsen.</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.787",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Triangeln \\(ABC\\) har arean 30 cm². Punkten \\(D\\) ligger på \\(AB\\) så att \\(AD=\\frac25AB\\), och punkten \\(E\\) är mittpunkt på \\(AC\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" role=\"img\" aria-label=\"Triangeln ABC med punkten D på AB och punkten E mitt på AC. Triangeln ADE är markerad\" style=\"max-width:100%;height:auto\"><title>Triangeln ABC med punkten D på AB och punkten E mitt på AC. Triangeln ADE är markerad</title><rect width=\"340\" height=\"230\" fill=\"#fff\"/><line x1=\"46.4\" y1=\"196.0\" x2=\"293.6\" y2=\"196.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"293.6\" y1=\"196.0\" x2=\"159.8\" y2=\"34.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"159.8\" y1=\"34.0\" x2=\"46.4\" y2=\"196.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><polygon points=\"46.4,196.0 145.3,196.0 103.1,115.0\" fill=\"#b25c17\" fill-opacity=\"0.25\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"145.3\" y1=\"196.0\" x2=\"103.1\" y2=\"115.0\" stroke=\"#b25c17\" stroke-width=\"2.2\"/><circle cx=\"145.3\" cy=\"196.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"103.1\" cy=\"115.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"145.3\" y=\"218.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text><text x=\"87.1\" y=\"113.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">E</text><circle cx=\"46.4\" cy=\"196.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"30.0\" y=\"208.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"293.6\" cy=\"196.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"310.2\" y=\"208.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"159.8\" cy=\"34.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"158.7\" y=\"21.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text></svg></span><p>Bestäm arean av triangeln \\(ADE\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\) för båda trianglarna med vinkeln \\(A\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&T_{ABC}=\\frac{AB\\cdot AC\\cdot\\sin A}{2}=30\\\\&T_{ADE}=\\frac{AD\\cdot AE\\cdot\\sin A}{2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(AD=\\frac25AB\\) och \\(AE=\\frac12AC\\)</p><div class=\"facit-matte\">\\[T_{ADE}=\\frac25\\cdot\\frac12\\cdot\\frac{AB\\cdot AC\\cdot\\sin A}{2}=\\frac15\\cdot30=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Triangeln ADE har arean 6 cm².</p></div>",
+    "familj": "Areasatsen i sammansatta figurer och omvända problem",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv båda areorna med vinkeln \\(A\\). Vad skiljer dem åt?</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.788",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En regelbunden tolvhörning är inskriven i en cirkel med radien 10 cm.</p><p>Bestäm tolvhörningens area.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela i tolv likadana trianglar från cirkelns mittpunkt</p><p>Varje triangel har två sidor som är radier, 10 cm.</p></li><li><p class=\"facit-rubrik\">Vinkeln vid mittpunkten</p><div class=\"facit-matte\">\\[\\frac{360^\\circ}{12}=30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[T=\\frac{10\\cdot10\\cdot\\sin30^\\circ}{2}=25\\]</div></li><li><p class=\"facit-rubrik\">Tolv trianglar</p><div class=\"facit-matte\">\\[12\\cdot25=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tolvhörningens area är 300 cm².</p></div>",
+    "familj": "Areasatsen",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 300,
+    "tolerans": 0.5,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela figuren i trianglar med ett hörn i cirkelns mittpunkt.</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.789",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>I en triangel är en sida dubbelt så lång som en annan sida. Vinkeln mellan dessa sidor är \\(30^\\circ\\), och arean är 25 cm².</p><p>Bestäm den kortare sidans längd.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla sidorna \\(x\\) och \\(2x\\). Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[25=\\frac{x\\cdot2x\\cdot\\sin30^\\circ}{2}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sin30^\\circ=0{,}5\\)</p><div class=\"facit-matte\">\\[25=\\frac{2x^2\\cdot0{,}5}{2}=\\frac{x^2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\) (\\(x\\gt0\\))</p><div class=\"facit-matte\">\\[x^2=50\\quad\\Rightarrow\\quad x=\\sqrt{50}\\approx7{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kortare sidan är \\(\\sqrt{50}\\approx7{,}1\\) cm.</p></div>",
+    "familj": "Areasatsen i sammansatta figurer och omvända problem",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7.1,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kalla den kortare sidan \\(x\\). Hur lång är då den andra sidan?</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.790",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En triangel har två sidor som är 6 cm och 10 cm. Arean är \\(15\\sqrt2\\) cm².</p><p>Bestäm alla möjliga värden på vinkeln mellan de två sidorna.</p>",
+    "kgInstruktion": "Skriv en vinkel i varje svarsfält. Ordningen spelar ingen roll.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[15\\sqrt2=\\frac{6\\cdot10\\cdot\\sin v}{2}=30\\sin v\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\sin v\\)</p><div class=\"facit-matte\">\\[\\sin v=\\frac{\\sqrt2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Två vinklar mellan \\(0^\\circ\\) och \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_1=45^\\circ\\\\&v_2=180^\\circ-45^\\circ=135^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Båda trianglarna finns</p><p>Med vinkeln 45° blir triangeln spetsig, och med 135° blir den trubbig. Arean är densamma.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45^\\circ\\) eller \\(135^\\circ\\)</p></div>",
+    "familj": "Areasatsen i sammansatta figurer och omvända problem",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      45,
+      135
+    ],
+    "svarFormat": [
+      "grader",
+      "grader"
+    ],
+    "tolerans": [
+      0.05,
+      0.05
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "Vinkel",
+      "Vinkel"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilka två vinklar har samma sinusvärde?</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.791",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En triangel har två sidor som är 6 cm och 8 cm. Arean är \\(12\\sqrt3\\) cm².</p><p>Bestäm den tredje sidans längd. Det finns två möjligheter.</p>",
+    "kgInstruktion": "Svara med två decimaler. Skriv en längd i varje svarsfält. Ordningen spelar ingen roll.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[12\\sqrt3=\\frac{6\\cdot8\\cdot\\sin v}{2}\\quad\\Rightarrow\\quad\\sin v=\\frac{\\sqrt3}{2}\\]</div></li><li><p class=\"facit-rubrik\">Två möjliga vinklar</p><div class=\"facit-matte\">\\[\\begin{aligned}&v=60^\\circ\\\\&v=120^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) med \\(v=60^\\circ\\)</p><div class=\"facit-matte\">\\[c^2=36+64-96\\cdot0{,}5=52\\quad\\Rightarrow\\quad c\\approx7{,}21\\]</div></li><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) med \\(v=120^\\circ\\)</p><div class=\"facit-matte\">\\[c^2=36+64-96\\cdot(-0{,}5)=148\\quad\\Rightarrow\\quad c\\approx12{,}17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sqrt{52}\\approx7{,}21\\) cm eller \\(\\sqrt{148}\\approx12{,}17\\) cm</p></div>",
+    "familj": "Areasatsen i sammansatta figurer och omvända problem",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      7.21,
+      12.17
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      0.005,
+      0.005
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "Sida",
+      "Sida"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först de möjliga vinklarna med areasatsen.</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.792",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Diagonalerna i fyrhörningen \\(ABCD\\) är \\(AC=9\\) cm och \\(BD=12\\) cm. De skär varandra under vinkeln \\(70^\\circ\\), men de delar inte varandra mitt itu.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\" role=\"img\" aria-label=\"Fyrhörningen ABCD med diagonalerna AC och BD streckade. Diagonalerna skär varandra under vinkeln 70 grader\" style=\"max-width:100%;height:auto\"><title>Fyrhörningen ABCD med diagonalerna AC och BD streckade. Diagonalerna skär varandra under vinkeln 70 grader</title><rect width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"103.4\" y1=\"146.0\" x2=\"142.4\" y2=\"226.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"142.4\" y1=\"226.0\" x2=\"256.6\" y2=\"146.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"256.6\" y1=\"146.0\" x2=\"212.3\" y2=\"34.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"212.3\" y1=\"34.0\" x2=\"103.4\" y2=\"146.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"103.4\" y1=\"146.0\" x2=\"256.6\" y2=\"146.0\" stroke=\"#526777\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"142.4\" y1=\"226.0\" x2=\"212.3\" y2=\"34.0\" stroke=\"#526777\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"201.5\" y=\"140.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">70°</text><circle cx=\"103.4\" cy=\"146.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"85.5\" y=\"152.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"142.4\" cy=\"226.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"135.5\" y=\"247.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"256.6\" cy=\"146.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"274.5\" y=\"152.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><circle cx=\"212.3\" cy=\"34.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"217.8\" y=\"21.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text></svg></span><p>Bestäm fyrhörningens area.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalernas delar: \\(AC=p+q\\) och \\(BD=r+s\\)</p><p>Diagonalerna delar fyrhörningen i fyra trianglar med hörn i skärningspunkten. Vinklarna där är 70° eller 110°, och \\(\\sin110^\\circ=\\sin70^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\) för de fyra trianglarna</p><div class=\"facit-matte\">\\[T=\\frac{\\sin70^\\circ}{2}(pr+ps+qr+qs)=\\frac{\\sin70^\\circ}{2}(p+q)(r+s)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(p+q=9\\) och \\(r+s=12\\)</p><div class=\"facit-matte\">\\[T=\\frac{9\\cdot12\\cdot\\sin70^\\circ}{2}\\approx50{,}74\\]</div></li><li><p class=\"facit-rubrik\">Var diagonalerna skär varandra spelar ingen roll</p><p>Bara diagonalernas längder och vinkeln mellan dem påverkar arean.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fyrhörningens area är 50,7 cm².</p></div>",
+    "familj": "Areasatsen i sammansatta figurer och omvända problem",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 50.7,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Dela fyrhörningen i fyra trianglar med hörn i diagonalernas skärningspunkt.</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.793",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>I triangeln \\(ABC\\) är \\(AB=8\\) cm, \\(AC=5\\) cm och \\(A=60^\\circ\\). Linjen \\(AD\\) delar vinkeln \\(A\\) mitt itu, och \\(D\\) ligger på \\(BC\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" role=\"img\" aria-label=\"Triangeln ABC med AB 8 cm, AC 5 cm och vinkeln A 60 grader. Linjen AD delar vinkeln A i två vinklar på 30 grader\" style=\"max-width:100%;height:auto\"><title>Triangeln ABC med AB 8 cm, AC 5 cm och vinkeln A 60 grader. Linjen AD delar vinkeln A i två vinklar på 30 grader</title><rect width=\"340\" height=\"230\" fill=\"#fff\"/><line x1=\"34.0\" y1=\"188.6\" x2=\"306.0\" y2=\"188.6\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"306.0\" y1=\"188.6\" x2=\"119.0\" y2=\"41.4\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"119.0\" y1=\"41.4\" x2=\"34.0\" y2=\"188.6\" stroke=\"#203746\" stroke-width=\"2.4\"/><text x=\"170.0\" y=\"211.6\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8 cm</text><text x=\"60.9\" y=\"111.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5 cm</text><line x1=\"34.0\" y1=\"188.6\" x2=\"190.9\" y2=\"98.0\" stroke=\"#b25c17\" stroke-width=\"2.4\"/><circle cx=\"190.9\" cy=\"98.0\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"206.9\" y=\"96.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text><text x=\"78.0\" y=\"180.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30°</text><text x=\"64.0\" y=\"158.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30°</text><circle cx=\"34.0\" cy=\"188.6\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"17.4\" y=\"200.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"306.0\" cy=\"188.6\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"323.1\" y=\"199.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"119.0\" cy=\"41.4\" r=\"4\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"113.1\" y=\"29.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text></svg></span><p>Bestäm längden av \\(AD\\).</p>",
+    "kgInstruktion": "Svara med två decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trianglarna \\(ABD\\) och \\(ADC\\) bildar tillsammans triangeln \\(ABC\\)</p><div class=\"facit-matte\">\\[T_{ABD}+T_{ADC}=T_{ABC}\\]</div></li><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\) i alla tre trianglarna. Kalla \\(AD=x\\)</p><div class=\"facit-matte\">\\[\\frac{8x\\sin30^\\circ}{2}+\\frac{5x\\sin30^\\circ}{2}=\\frac{8\\cdot5\\cdot\\sin60^\\circ}{2}\\]</div></li><li><p class=\"facit-rubrik\">Förenkla med \\(\\sin30^\\circ=\\frac12\\) och \\(\\sin60^\\circ=\\frac{\\sqrt3}{2}\\)</p><div class=\"facit-matte\">\\[2x+\\frac{5x}{4}=10\\sqrt3\\quad\\Rightarrow\\quad\\frac{13x}{4}=10\\sqrt3\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=\\frac{40\\sqrt3}{13}\\approx5{,}33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(AD=\\dfrac{40\\sqrt3}{13}\\approx5{,}33\\) cm</p></div>",
+    "familj": "Areasatsen",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5.33,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Arean av hela triangeln är summan av de två mindre trianglarnas areor.</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
+  },
+  {
+    "id": "4.794",
+    "kap": 4,
+    "omr": "areasatsen",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En regelbunden 100-hörning är inskriven i en cirkel med radien 1.</p><p>Bestäm 100-hörningens area och jämför med cirkelns area.</p>",
+    "kgInstruktion": "Svara med tre decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hundra likadana trianglar från mittpunkten</p><div class=\"facit-matte\">\\[\\text{vinkeln vid mittpunkten}=\\frac{360^\\circ}{100}=3{,}6^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\) med två radier som sidor</p><div class=\"facit-matte\">\\[T=100\\cdot\\frac{1\\cdot1\\cdot\\sin3{,}6^\\circ}{2}=50\\sin3{,}6^\\circ\\approx3{,}1395\\]</div></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(\\pi r^2=\\pi\\approx3{,}1416\\)</p><p>100-hörningen fyller nästan hela cirkeln. Ju fler hörn, desto närmare π kommer arean.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är cirka \\(3{,}140\\), nästan lika med cirkelns area \\(\\pi\\approx3{,}142\\).</p></div>",
+    "familj": "Areasatsen",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.14,
+    "tolerans": 0.0006,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Dela 100-hörningen i trianglar med ett hörn i mittpunkten.</p>",
+    "tillagd": "ma3 areasatsen 2026-12-08"
   }
 ];

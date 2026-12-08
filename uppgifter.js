@@ -267381,5 +267381,433 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Gör om 4 m till centimeter.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.875",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "strålbehandling med jodkorn i prostatan",
+    "t": "<p>Vid en behandling av prostatacancer placeras ett sextiotal små korn med radioaktivt jod-125 direkt i prostatan. Kornen sitter kvar och strålar under flera månader.</p><p>Vad är fördelen med att placera strålkällan inne i tumören?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålning skadar celler</p><p>Joniserande strålning skadar arvsmassan i cellerna. Det vill man ska hända i tumören men inte i den friska vävnaden runt om.</p></li><li><p class=\"facit-rubrik\">Källan i tumören</p><p>Strålningen från kornen har kort räckvidd och avtar snabbt med avståndet. Tumören får en hög dos, medan till exempel urinblåsan och tarmen får mycket mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tumören får en hög dos, medan den friska vävnaden runt om får mycket mindre.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Tumören får en hög dos, medan frisk vävnad längre bort får mycket mindre",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Tumören får en hög dos, medan frisk vävnad längre bort får mycket mindre",
+        "ratt": true,
+        "kommentar": "Strålningen avtar snabbt med avståndet från kornen."
+      },
+      {
+        "txt": "Kornen gör tumören mindre radioaktiv",
+        "ratt": false,
+        "kommentar": "Tumören blir inte radioaktiv. Det är kornen som strålar."
+      },
+      {
+        "txt": "Strålningen från kornen är inte joniserande",
+        "ratt": false,
+        "kommentar": "Behandlingen fungerar just för att strålningen joniserar och skadar cellerna."
+      },
+      {
+        "txt": "Kornen kyler tumören så att den slutar växa",
+        "ratt": false,
+        "kommentar": "Kornen verkar genom strålningen, inte genom temperaturen."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur ändras dosen när man kommer längre bort från kornen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.876",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "sterilisering av sprutor",
+    "t": "<p>Engångssprutor steriliseras med gammastrålning efter att de har packats i plastförpackningar.</p><p>Varför fungerar det, och varför är sprutorna ofarliga att använda efteråt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gammastrålning går igenom förpackningen</p><p>Plastförpackningen stoppar nästan ingen gammastrålning, så sprutorna kan steriliseras när de redan är förslutna.</p></li><li><p class=\"facit-rubrik\">Bakterierna dör, sprutorna blir inte radioaktiva</p><p>Strålningen joniserar och skadar bakteriernas arvsmassa. Den gör inte atomkärnorna i plasten instabila, så sprutorna strålar inte efteråt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gammastrålningen går igenom förpackningen och dödar bakterierna, och sprutorna blir inte radioaktiva.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Gammastrålningen går igenom förpackningen och dödar bakterierna, och sprutorna blir inte radioaktiva",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Gammastrålningen går igenom förpackningen och dödar bakterierna, och sprutorna blir inte radioaktiva",
+        "ratt": true,
+        "kommentar": "Gammastrålning har lång räckvidd och skadar bakteriernas arvsmassa."
+      },
+      {
+        "txt": "Gammastrålningen värmer sprutorna så mycket att bakterierna dör",
+        "ratt": false,
+        "kommentar": "Uppvärmningen är mycket liten. Det är joniseringen som dödar bakterierna."
+      },
+      {
+        "txt": "Sprutorna blir radioaktiva en kort stund och strålar sedan ut bakterierna",
+        "ratt": false,
+        "kommentar": "Föremål som bestrålas med gammastrålning blir inte radioaktiva."
+      },
+      {
+        "txt": "Gammastrålningen stoppas av plasten, och plasten blir giftig för bakterier",
+        "ratt": false,
+        "kommentar": "Gammastrålning går lätt igenom en tunn plastförpackning."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad gör joniserande strålning med en levande cell?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.877",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "behandlingen delas upp på många tillfällen",
+    "t": "<p>En patient ska få dosen 60 Gy i en tumör. I stället för en enda stor behandling får hon 2 Gy om dagen i sex veckor.</p><p>Varför delar man upp behandlingen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålningen träffar också frisk vävnad</p><p>Strålen går genom frisk vävnad på väg till tumören, och den vävnaden skadas också.</p></li><li><p class=\"facit-rubrik\">Tid att reparera</p><p>Friska celler är bättre än tumörceller på att reparera strålskador. Med ett dygn mellan behandlingarna hinner den friska vävnaden återhämta sig, medan skadorna i tumören byggs på.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frisk vävnad hinner reparera sig mellan behandlingarna, men tumören klarar det sämre.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Frisk vävnad hinner reparera sina skador mellan behandlingarna, men tumörcellerna klarar det sämre",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Frisk vävnad hinner reparera sina skador mellan behandlingarna, men tumörcellerna klarar det sämre",
+        "ratt": true,
+        "kommentar": "Därför kan tumören få en hög total dos utan att den friska vävnaden skadas lika mycket."
+      },
+      {
+        "txt": "Strålkällan räcker bara till 2 Gy om dagen",
+        "ratt": false,
+        "kommentar": "Maskinen kan ge mycket större doser. Uppdelningen är ett medicinskt val."
+      },
+      {
+        "txt": "Den totala dosen blir mindre om den delas upp",
+        "ratt": false,
+        "kommentar": "Den totala dosen är fortfarande 60 Gy."
+      },
+      {
+        "txt": "Tumören blir radioaktiv om den får hela dosen på en gång",
+        "ratt": false,
+        "kommentar": "Tumören blir inte radioaktiv av strålbehandlingen."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med frisk vävnad mellan två behandlingar?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.878",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "röntgenröret",
+    "t": "<p>Figuren visar ett röntgenrör. Elektroner accelereras från katoden och träffar anoden med stor fart.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Ett röntgenrör: elektroner lämnar en uppvärmd katod till vänster, accelereras åt höger och träffar en anod av volfram. Från anoden går röntgenstrålning ut nedåt.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"40\" width=\"300\" height=\"100\" rx=\"46\" fill=\"#f4f7fa\" stroke=\"#4a5b6a\" stroke-width=\"1.8\"/><rect x=\"62\" y=\"72\" width=\"22\" height=\"36\" rx=\"3\" fill=\"#4a5b6a\"/><path d=\"M84 80 l8 5 l-8 5 l8 5 l-8 5\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2\"/><path d=\"M318 62 L318 118 L270 118 L292 62 Z\" fill=\"#b87333\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"104.0\" y1=\"80.0\" x2=\"268.0\" y2=\"80.0\" stroke=\"#2f6fca\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M276.0 80.0 L268.0 84.0 L268.0 76.0 Z\" fill=\"#2f6fca\"/><line x1=\"104.0\" y1=\"90.0\" x2=\"268.0\" y2=\"90.0\" stroke=\"#2f6fca\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M276.0 90.0 L268.0 94.0 L268.0 86.0 Z\" fill=\"#2f6fca\"/><line x1=\"104.0\" y1=\"100.0\" x2=\"268.0\" y2=\"100.0\" stroke=\"#2f6fca\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M276.0 100.0 L268.0 104.0 L268.0 96.0 Z\" fill=\"#2f6fca\"/><text x=\"190.0\" y=\"72.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">elektroner</text><path d=\"M286 122 q6 8 0 16 q-6 8 0 16 q6 8 0 16\" fill=\"none\" stroke=\"#7b3fa0\" stroke-width=\"2.2\"/><path d=\"M280 172 L292 172 L286 184 Z\" fill=\"#7b3fa0\"/><text x=\"300.0\" y=\"182.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#7b3fa0\" font-weight=\"bold\">röntgenstrålning</text><text x=\"73.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">katod (−)</text><text x=\"300.0\" y=\"32.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">anod (+)</text></svg></span><p>Hur bildas röntgenstrålningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronerna får stor rörelseenergi</p><p>Spänningen mellan katoden och anoden accelererar elektronerna. Vid 100 kV får varje elektron rörelseenergin 100 keV.</p></li><li><p class=\"facit-rubrik\">Inbromsningen ger strålning</p><p>När elektronerna bromsas in i anoden avger de energi som röntgenfotoner, bromsstrålning. Det mesta av energin blir ändå värme, därför måste anoden kylas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronerna bromsas in i anoden, och en del av rörelseenergin blir röntgenfotoner.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Elektronerna bromsas in i anoden, och en del av deras rörelseenergi blir röntgenfotoner",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Elektronerna bromsas in i anoden, och en del av deras rörelseenergi blir röntgenfotoner",
+        "ratt": true,
+        "kommentar": "Strålningen kallas bromsstrålning."
+      },
+      {
+        "txt": "Anoden är radioaktiv och sänder ut röntgenstrålning",
+        "ratt": false,
+        "kommentar": "Anoden är vanlig volfram. Strålningen upphör när strömmen stängs av."
+      },
+      {
+        "txt": "Elektronerna omvandlas till fotoner när de lämnar katoden",
+        "ratt": false,
+        "kommentar": "Elektronerna finns kvar. De bromsas in när de träffar anoden."
+      },
+      {
+        "txt": "Glaset i röret lyser när elektronerna passerar",
+        "ratt": false,
+        "kommentar": "Röntgenstrålningen kommer från anoden, där elektronerna bromsas."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med elektronernas rörelseenergi när de träffar anoden?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.879",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "jod till sköldkörteln",
+    "t": "<p>När sköldkörteln ska undersökas eller behandlas får patienten radioaktivt jod, till exempel jod-123 eller jod-131.</p><p>Varför används just jod?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kroppens kemi bestämmer vart ämnet går</p><p>En radioaktiv isotop beter sig kemiskt precis som en stabil isotop av samma grundämne.</p></li><li><p class=\"facit-rubrik\">Sköldkörteln samlar jod</p><p>Sköldkörteln tar upp jod för att tillverka hormoner. Radioaktivt jod hamnar därför i sköldkörteln, där det kan ge en bild eller strålbehandla den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sköldkörteln tar upp jod från blodet, så det radioaktiva jodet samlas där.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Sköldkörteln tar upp jod från blodet, så ämnet samlas där",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Sköldkörteln tar upp jod från blodet, så ämnet samlas där",
+        "ratt": true,
+        "kommentar": "Sköldkörteln behöver jod för att tillverka sina hormoner."
+      },
+      {
+        "txt": "Jod är det enda grundämnet som har radioaktiva isotoper",
+        "ratt": false,
+        "kommentar": "Nästan alla grundämnen har radioaktiva isotoper."
+      },
+      {
+        "txt": "Jod sänder inte ut någon strålning utanför sköldkörteln",
+        "ratt": false,
+        "kommentar": "Ämnet strålar var det än befinner sig."
+      },
+      {
+        "txt": "Jod har längst halveringstid av alla spårämnen",
+        "ratt": false,
+        "kommentar": "Jod-123 har halveringstiden 13 h. Det är var ämnet tar vägen som avgör valet."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket ämne behöver sköldkörteln för att tillverka sina hormoner?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.880",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "masken vid strålbehandling",
+    "t": "<p>Vid strålbehandling av en tumör i halsen ligger patienten med en tättsittande plastmask över huvudet. Masken är fäst i britsen, så att huvudet ligger exakt likadant vid varje behandling.</p><p>Varför är det viktigt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålen är noga riktad</p><p>Behandlingen planeras så att strålen täcker tumören med några millimeters marginal.</p></li><li><p class=\"facit-rubrik\">Samma läge varje gång</p><p>Om patienten ligger på samma sätt varje gång träffar strålen tumören, och frisk vävnad som ryggmärg och spottkörtlar skonas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Masken gör att strålen träffar tumören och inte den friska vävnaden runt om.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Strålen ska träffa tumören och inte den friska vävnaden runt om",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Strålen ska träffa tumören och inte den friska vävnaden runt om",
+        "ratt": true,
+        "kommentar": "Om huvudet flyttas några millimeter kan strålen missa delar av tumören och träffa frisk vävnad."
+      },
+      {
+        "txt": "Masken skärmar ansiktet från strålningen",
+        "ratt": false,
+        "kommentar": "En tunn plastmask stoppar nästan ingen strålning."
+      },
+      {
+        "txt": "Masken hindrar att patienten blir radioaktiv",
+        "ratt": false,
+        "kommentar": "Patienten blir inte radioaktiv av strålbehandling utifrån."
+      },
+      {
+        "txt": "Masken gör att dosen blir större",
+        "ratt": false,
+        "kommentar": "Dosen bestäms av maskinen. Masken avgör bara var strålen träffar."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer om huvudet ligger lite fel?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.881",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "råd efter behandling med jod-131",
+    "t": "<p>En patient har behandlats med jod-131 mot en för aktiv sköldkörtel. Hon får rådet att inte hålla små barn i famnen de närmaste dagarna.</p><p>Varför?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jod-131 strålar inne i kroppen</p><p>Jod-131 sänder ut betastrålning, som stannar i sköldkörteln, och gammastrålning, som går ut ur kroppen.</p></li><li><p class=\"facit-rubrik\">Avstånd och tid skyddar</p><p>Med större avstånd och kortare tid nära patienten får barnet mindre strålning. Efter några veckor har det mesta av jodet sönderfallit eller lämnat kroppen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jodet sänder ut gammastrålning som går ut ur kroppen och når den som är nära.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Jodet i sköldkörteln sänder ut gammastrålning som når personer nära patienten",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Jodet i sköldkörteln sänder ut gammastrålning som når personer nära patienten",
+        "ratt": true,
+        "kommentar": "Gammastrålningen går ut ur kroppen, och barn är extra känsliga för strålning."
+      },
+      {
+        "txt": "Patienten kan smitta barnet med strålsjuka",
+        "ratt": false,
+        "kommentar": "Strålning smittar inte. Det är strålningen från jodet som når barnet."
+      },
+      {
+        "txt": "Barnet blir radioaktivt av att röra vid patienten",
+        "ratt": false,
+        "kommentar": "Barnet blir inte radioaktivt av strålningen."
+      },
+      {
+        "txt": "Alfastrålningen från jodet går genom kläderna",
+        "ratt": false,
+        "kommentar": "Jod-131 sänder ut beta- och gammastrålning, inte alfa."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken av jodets strålning tar sig ut ur kroppen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.882",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "koboltkällan blir svagare",
+    "t": "<p>En strålbehandlingsmaskin innehåller en källa med kobolt-60, som har halveringstiden 5,3 år. När källan är ny tar en behandling 2,0 minuter.</p><p>Hur lång tid tar samma behandling 10,6 år senare, om källan inte byts?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(T_{1/2}=5{,}3\\) år, \\(t=10{,}6\\) år, behandlingstid 2,0 min med ny källa. Sökt: ny behandlingstid.</p></li><li><p class=\"facit-rubrik\">Antal halveringstider</p><div class=\"facit-matte\">\\[\\dfrac{10{,}6\\ \\text{år}}{5{,}3\\ \\text{år}}=2\\]</div><p>Aktiviteten har halverats två gånger och är en fjärdedel av den ursprungliga.</p></li><li><p class=\"facit-rubrik\">Samma dos med en fjärdedel av aktiviteten</p><p>För att tumören ska få samma dos måste behandlingen pågå fyra gånger så länge.</p><div class=\"facit-matte\">\\[4\\cdot2{,}0\\ \\text{min}=8{,}0\\ \\text{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Behandlingen tar 8,0 minuter.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 8.0,
+    "tolerans": 0.08,
+    "svarEnhet": "min",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor del av aktiviteten finns kvar efter 10,6 år?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.883",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "molybdengeneratorn",
+    "t": "<p>Sjukhusets teknetium-99m tillverkas i en generator med molybden-99, som sönderfaller till teknetium. Molybden-99 har halveringstiden 66 h. Generatorn byts när molybdenets aktivitet har sjunkit till en fjärdedel.</p><p>Hur många dygn används generatorn?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(T_{1/2}=66\\) h, aktiviteten ska sjunka till \\(\\tfrac14\\). Sökt: tiden i dygn.</p></li><li><p class=\"facit-rubrik\">En fjärdedel är två halveringstider</p><div class=\"facit-matte\">\\[1\\rightarrow\\tfrac12\\rightarrow\\tfrac14\\]</div><div class=\"facit-matte\">\\[t=2\\cdot66\\ \\text{h}=132\\ \\text{h}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till dygn</p><div class=\"facit-matte\">\\[\\dfrac{132\\ \\text{h}}{24\\ \\text{h/dygn}}=5{,}5\\ \\text{dygn}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Generatorn används i 5,5 dygn.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 5.5,
+    "tolerans": 0.055,
+    "svarEnhet": "dygn",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många halveringstider tar det innan en fjärdedel finns kvar?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.884",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "dosen i en sköldkörtel",
+    "t": "<p>Vid en undersökning sönderfaller \\(2{,}0\\cdot10^{9}\\) jodkärnor i en patients sköldkörtel, som har massan 20 g. Vid varje sönderfall tar sköldkörteln i genomsnitt upp energin 0,19 MeV.</p><p>Hur stor absorberad dos får sköldkörteln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(N=2{,}0\\cdot10^{9}\\), 0,19 MeV per sönderfall, \\(m=20\\ \\text{g}=0{,}020\\) kg. Sökt: absorberad dos \\(D\\).</p></li><li><p class=\"facit-rubrik\">Energi per sönderfall i joule</p><div class=\"facit-matte\">\\[0{,}19\\cdot10^{6}\\cdot1{,}602\\cdot10^{-19}\\ \\text{J}\\]</div><div class=\"facit-matte\">\\[\\approx3{,}04\\cdot10^{-14}\\ \\text{J}\\]</div></li><li><p class=\"facit-rubrik\">Hela energin</p><div class=\"facit-matte\">\\[E=2{,}0\\cdot10^{9}\\cdot3{,}04\\cdot10^{-14}\\ \\text{J}\\]</div><div class=\"facit-matte\">\\[E\\approx6{,}09\\cdot10^{-5}\\ \\text{J}\\]</div></li><li><p class=\"facit-rubrik\">Absorberad dos: \\(D=\\dfrac{E}{m}\\)</p><div class=\"facit-matte\">\\[D=\\dfrac{6{,}09\\cdot10^{-5}\\ \\text{J}}{0{,}020\\ \\text{kg}}\\]</div><div class=\"facit-matte\">\\[D\\approx3{,}0\\cdot10^{-3}\\ \\text{Gy}=3{,}0\\ \\text{mGy}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sköldkörteln får den absorberade dosen 3,0 mGy.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3.0437999999999996,
+    "tolerans": 0.030437999999999996,
+    "svarEnhet": "mGy",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först ut hur mycket energi sköldkörteln tar upp.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

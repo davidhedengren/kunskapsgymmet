@@ -263759,5 +263759,351 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vilka metoder använder röntgenstrålning eller radioaktiva ämnen?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.815",
+    "kap": 9,
+    "omr": "em_stralning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "våglängden avläst i en figur",
+    "t": "<p>Figuren visar en radiovåg vid ett visst ögonblick. Skalan under vågen är i meter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" role=\"img\" aria-label=\"En radiovåg ritad längs en sträcka från 0 till 6 meter. Vågen gör tre hela svängningar på de sex metrarna.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polyline points=\"40.0,100.0 41.4,96.4 42.8,92.8 44.2,89.3 45.7,85.8 47.1,82.4 48.5,79.1 49.9,76.0 51.3,73.0 52.8,70.1 54.2,67.5 55.6,65.0 57.0,62.8 58.4,60.8 59.8,59.0 61.2,57.5 62.7,56.3 64.1,55.3 65.5,54.6 66.9,54.1 68.3,54.0 69.8,54.1 71.2,54.6 72.6,55.3 74.0,56.3 75.4,57.5 76.8,59.0 78.2,60.8 79.7,62.8 81.1,65.0 82.5,67.5 83.9,70.1 85.3,73.0 86.8,76.0 88.2,79.1 89.6,82.4 91.0,85.8 92.4,89.3 93.8,92.8 95.2,96.4 96.7,100.0 98.1,103.6 99.5,107.2 100.9,110.7 102.3,114.2 103.8,117.6 105.2,120.9 106.6,124.0 108.0,127.0 109.4,129.9 110.8,132.5 112.2,135.0 113.7,137.2 115.1,139.2 116.5,141.0 117.9,142.5 119.3,143.7 120.8,144.7 122.2,145.4 123.6,145.9 125.0,146.0 126.4,145.9 127.8,145.4 129.2,144.7 130.7,143.7 132.1,142.5 133.5,141.0 134.9,139.2 136.3,137.2 137.8,135.0 139.2,132.5 140.6,129.9 142.0,127.0 143.4,124.0 144.8,120.9 146.2,117.6 147.7,114.2 149.1,110.7 150.5,107.2 151.9,103.6 153.3,100.0 154.8,96.4 156.2,92.8 157.6,89.3 159.0,85.8 160.4,82.4 161.8,79.1 163.2,76.0 164.7,73.0 166.1,70.1 167.5,67.5 168.9,65.0 170.3,62.8 171.8,60.8 173.2,59.0 174.6,57.5 176.0,56.3 177.4,55.3 178.8,54.6 180.2,54.1 181.7,54.0 183.1,54.1 184.5,54.6 185.9,55.3 187.3,56.3 188.8,57.5 190.2,59.0 191.6,60.8 193.0,62.8 194.4,65.0 195.8,67.5 197.2,70.1 198.7,73.0 200.1,76.0 201.5,79.1 202.9,82.4 204.3,85.8 205.8,89.3 207.2,92.8 208.6,96.4 210.0,100.0 211.4,103.6 212.8,107.2 214.2,110.7 215.7,114.2 217.1,117.6 218.5,120.9 219.9,124.0 221.3,127.0 222.8,129.9 224.2,132.5 225.6,135.0 227.0,137.2 228.4,139.2 229.8,141.0 231.2,142.5 232.7,143.7 234.1,144.7 235.5,145.4 236.9,145.9 238.3,146.0 239.8,145.9 241.2,145.4 242.6,144.7 244.0,143.7 245.4,142.5 246.8,141.0 248.3,139.2 249.7,137.2 251.1,135.0 252.5,132.5 253.9,129.9 255.3,127.0 256.8,124.0 258.2,120.9 259.6,117.6 261.0,114.2 262.4,110.7 263.8,107.2 265.2,103.6 266.7,100.0 268.1,96.4 269.5,92.8 270.9,89.3 272.3,85.8 273.8,82.4 275.2,79.1 276.6,76.0 278.0,73.0 279.4,70.1 280.8,67.5 282.2,65.0 283.7,62.8 285.1,60.8 286.5,59.0 287.9,57.5 289.3,56.3 290.8,55.3 292.2,54.6 293.6,54.1 295.0,54.0 296.4,54.1 297.8,54.6 299.2,55.3 300.7,56.3 302.1,57.5 303.5,59.0 304.9,60.8 306.3,62.8 307.8,65.0 309.2,67.5 310.6,70.1 312.0,73.0 313.4,76.0 314.8,79.1 316.2,82.4 317.7,85.8 319.1,89.3 320.5,92.8 321.9,96.4 323.3,100.0 324.8,103.6 326.2,107.2 327.6,110.7 329.0,114.2 330.4,117.6 331.8,120.9 333.2,124.0 334.7,127.0 336.1,129.9 337.5,132.5 338.9,135.0 340.3,137.2 341.8,139.2 343.2,141.0 344.6,142.5 346.0,143.7 347.4,144.7 348.8,145.4 350.2,145.9 351.7,146.0 353.1,145.9 354.5,145.4 355.9,144.7 357.3,143.7 358.8,142.5 360.2,141.0 361.6,139.2 363.0,137.2 364.4,135.0 365.8,132.5 367.2,129.9 368.7,127.0 370.1,124.0 371.5,120.9 372.9,117.6 374.3,114.2 375.8,110.7 377.2,107.2 378.6,103.6 380.0,100.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\"/><line x1=\"40.0\" y1=\"100.0\" x2=\"380.0\" y2=\"100.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><line x1=\"40.0\" y1=\"180.0\" x2=\"380.0\" y2=\"180.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"174.0\" x2=\"40.0\" y2=\"186.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">0</text><line x1=\"96.7\" y1=\"174.0\" x2=\"96.7\" y2=\"186.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"96.7\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">1</text><line x1=\"153.3\" y1=\"174.0\" x2=\"153.3\" y2=\"186.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"153.3\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">2</text><line x1=\"210.0\" y1=\"174.0\" x2=\"210.0\" y2=\"186.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">3</text><line x1=\"266.7\" y1=\"174.0\" x2=\"266.7\" y2=\"186.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"266.7\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">4</text><line x1=\"323.3\" y1=\"174.0\" x2=\"323.3\" y2=\"186.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"323.3\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">5</text><line x1=\"380.0\" y1=\"174.0\" x2=\"380.0\" y2=\"186.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"380.0\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">6</text><text x=\"410.0\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">m</text></svg></span><p>Hur lång är våglängden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Vågen gör tre hela svängningar på sträckan 6 m. Sökt: våglängden \\(\\lambda\\).</p></li><li><p class=\"facit-rubrik\">Våglängden är längden av en hel svängning</p><p>En hel svängning är från en topp till nästa topp, eller från en dal till nästa dal.</p></li><li><p class=\"facit-rubrik\">Dela sträckan med antalet svängningar</p><div class=\"facit-matte\">\\[\\lambda=\\dfrac{6\\ \\text{m}}{3}=2{,}0\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 2,0 m.</p></div>",
+    "familj": "Det elektromagnetiska spektrumet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.0,
+    "tolerans": 0.02,
+    "svarEnhet": "m",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många hela svängningar ser du? Hur lång sträcka tar de?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.816",
+    "kap": 9,
+    "omr": "em_stralning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken våg som har högst frekvens",
+    "t": "<p>Figuren visar två elektromagnetiska vågor i vakuum, ritade över lika lång sträcka.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 252\" role=\"img\" aria-label=\"Två vågor ritade över lika lång sträcka. Våg A gör två svängningar och våg B gör fyra svängningar.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"250\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><text x=\"26.0\" y=\"68.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"50.0\" y1=\"62.0\" x2=\"390.0\" y2=\"62.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><polyline points=\"50.0,62.0 51.4,60.4 52.8,58.9 54.2,57.3 55.7,55.8 57.1,54.2 58.5,52.7 59.9,51.2 61.3,49.8 62.8,48.4 64.2,47.0 65.6,45.7 67.0,44.4 68.4,43.1 69.8,41.9 71.2,40.8 72.7,39.7 74.1,38.7 75.5,37.7 76.9,36.8 78.3,36.0 79.8,35.3 81.2,34.6 82.6,34.0 84.0,33.5 85.4,33.0 86.8,32.7 88.2,32.4 89.7,32.2 91.1,32.0 92.5,32.0 93.9,32.0 95.3,32.2 96.8,32.4 98.2,32.7 99.6,33.0 101.0,33.5 102.4,34.0 103.8,34.6 105.2,35.3 106.7,36.0 108.1,36.8 109.5,37.7 110.9,38.7 112.3,39.7 113.8,40.8 115.2,41.9 116.6,43.1 118.0,44.4 119.4,45.7 120.8,47.0 122.2,48.4 123.7,49.8 125.1,51.2 126.5,52.7 127.9,54.2 129.3,55.8 130.8,57.3 132.2,58.9 133.6,60.4 135.0,62.0 136.4,63.6 137.8,65.1 139.2,66.7 140.7,68.2 142.1,69.8 143.5,71.3 144.9,72.8 146.3,74.2 147.8,75.6 149.2,77.0 150.6,78.3 152.0,79.6 153.4,80.9 154.8,82.1 156.2,83.2 157.7,84.3 159.1,85.3 160.5,86.3 161.9,87.2 163.3,88.0 164.8,88.7 166.2,89.4 167.6,90.0 169.0,90.5 170.4,91.0 171.8,91.3 173.2,91.6 174.7,91.8 176.1,92.0 177.5,92.0 178.9,92.0 180.3,91.8 181.8,91.6 183.2,91.3 184.6,91.0 186.0,90.5 187.4,90.0 188.8,89.4 190.2,88.7 191.7,88.0 193.1,87.2 194.5,86.3 195.9,85.3 197.3,84.3 198.8,83.2 200.2,82.1 201.6,80.9 203.0,79.6 204.4,78.3 205.8,77.0 207.2,75.6 208.7,74.2 210.1,72.8 211.5,71.3 212.9,69.8 214.3,68.2 215.8,66.7 217.2,65.1 218.6,63.6 220.0,62.0 221.4,60.4 222.8,58.9 224.2,57.3 225.7,55.8 227.1,54.2 228.5,52.7 229.9,51.2 231.3,49.8 232.8,48.4 234.2,47.0 235.6,45.7 237.0,44.4 238.4,43.1 239.8,41.9 241.2,40.8 242.7,39.7 244.1,38.7 245.5,37.7 246.9,36.8 248.3,36.0 249.8,35.3 251.2,34.6 252.6,34.0 254.0,33.5 255.4,33.0 256.8,32.7 258.2,32.4 259.7,32.2 261.1,32.0 262.5,32.0 263.9,32.0 265.3,32.2 266.8,32.4 268.2,32.7 269.6,33.0 271.0,33.5 272.4,34.0 273.8,34.6 275.2,35.3 276.7,36.0 278.1,36.8 279.5,37.7 280.9,38.7 282.3,39.7 283.8,40.8 285.2,41.9 286.6,43.1 288.0,44.4 289.4,45.7 290.8,47.0 292.2,48.4 293.7,49.8 295.1,51.2 296.5,52.7 297.9,54.2 299.3,55.8 300.8,57.3 302.2,58.9 303.6,60.4 305.0,62.0 306.4,63.6 307.8,65.1 309.2,66.7 310.7,68.2 312.1,69.8 313.5,71.3 314.9,72.8 316.3,74.2 317.8,75.6 319.2,77.0 320.6,78.3 322.0,79.6 323.4,80.9 324.8,82.1 326.2,83.2 327.7,84.3 329.1,85.3 330.5,86.3 331.9,87.2 333.3,88.0 334.8,88.7 336.2,89.4 337.6,90.0 339.0,90.5 340.4,91.0 341.8,91.3 343.2,91.6 344.7,91.8 346.1,92.0 347.5,92.0 348.9,92.0 350.3,91.8 351.8,91.6 353.2,91.3 354.6,91.0 356.0,90.5 357.4,90.0 358.8,89.4 360.2,88.7 361.7,88.0 363.1,87.2 364.5,86.3 365.9,85.3 367.3,84.3 368.8,83.2 370.2,82.1 371.6,80.9 373.0,79.6 374.4,78.3 375.8,77.0 377.2,75.6 378.7,74.2 380.1,72.8 381.5,71.3 382.9,69.8 384.3,68.2 385.8,66.7 387.2,65.1 388.6,63.6 390.0,62.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\"/><text x=\"26.0\" y=\"178.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><line x1=\"50.0\" y1=\"172.0\" x2=\"390.0\" y2=\"172.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><polyline points=\"50.0,172.0 51.4,168.9 52.8,165.8 54.2,162.7 55.7,159.8 57.1,157.0 58.5,154.4 59.9,151.9 61.3,149.7 62.8,147.7 64.2,146.0 65.6,144.6 67.0,143.5 68.4,142.7 69.8,142.2 71.2,142.0 72.7,142.2 74.1,142.7 75.5,143.5 76.9,144.6 78.3,146.0 79.8,147.7 81.2,149.7 82.6,151.9 84.0,154.4 85.4,157.0 86.8,159.8 88.2,162.7 89.7,165.8 91.1,168.9 92.5,172.0 93.9,175.1 95.3,178.2 96.8,181.3 98.2,184.2 99.6,187.0 101.0,189.6 102.4,192.1 103.8,194.3 105.2,196.3 106.7,198.0 108.1,199.4 109.5,200.5 110.9,201.3 112.3,201.8 113.8,202.0 115.2,201.8 116.6,201.3 118.0,200.5 119.4,199.4 120.8,198.0 122.2,196.3 123.7,194.3 125.1,192.1 126.5,189.6 127.9,187.0 129.3,184.2 130.8,181.3 132.2,178.2 133.6,175.1 135.0,172.0 136.4,168.9 137.8,165.8 139.2,162.7 140.7,159.8 142.1,157.0 143.5,154.4 144.9,151.9 146.3,149.7 147.8,147.7 149.2,146.0 150.6,144.6 152.0,143.5 153.4,142.7 154.8,142.2 156.2,142.0 157.7,142.2 159.1,142.7 160.5,143.5 161.9,144.6 163.3,146.0 164.8,147.7 166.2,149.7 167.6,151.9 169.0,154.4 170.4,157.0 171.8,159.8 173.2,162.7 174.7,165.8 176.1,168.9 177.5,172.0 178.9,175.1 180.3,178.2 181.8,181.3 183.2,184.2 184.6,187.0 186.0,189.6 187.4,192.1 188.8,194.3 190.2,196.3 191.7,198.0 193.1,199.4 194.5,200.5 195.9,201.3 197.3,201.8 198.8,202.0 200.2,201.8 201.6,201.3 203.0,200.5 204.4,199.4 205.8,198.0 207.2,196.3 208.7,194.3 210.1,192.1 211.5,189.6 212.9,187.0 214.3,184.2 215.8,181.3 217.2,178.2 218.6,175.1 220.0,172.0 221.4,168.9 222.8,165.8 224.2,162.7 225.7,159.8 227.1,157.0 228.5,154.4 229.9,151.9 231.3,149.7 232.8,147.7 234.2,146.0 235.6,144.6 237.0,143.5 238.4,142.7 239.8,142.2 241.2,142.0 242.7,142.2 244.1,142.7 245.5,143.5 246.9,144.6 248.3,146.0 249.8,147.7 251.2,149.7 252.6,151.9 254.0,154.4 255.4,157.0 256.8,159.8 258.2,162.7 259.7,165.8 261.1,168.9 262.5,172.0 263.9,175.1 265.3,178.2 266.8,181.3 268.2,184.2 269.6,187.0 271.0,189.6 272.4,192.1 273.8,194.3 275.2,196.3 276.7,198.0 278.1,199.4 279.5,200.5 280.9,201.3 282.3,201.8 283.8,202.0 285.2,201.8 286.6,201.3 288.0,200.5 289.4,199.4 290.8,198.0 292.2,196.3 293.7,194.3 295.1,192.1 296.5,189.6 297.9,187.0 299.3,184.2 300.8,181.3 302.2,178.2 303.6,175.1 305.0,172.0 306.4,168.9 307.8,165.8 309.2,162.7 310.7,159.8 312.1,157.0 313.5,154.4 314.9,151.9 316.3,149.7 317.8,147.7 319.2,146.0 320.6,144.6 322.0,143.5 323.4,142.7 324.8,142.2 326.2,142.0 327.7,142.2 329.1,142.7 330.5,143.5 331.9,144.6 333.3,146.0 334.8,147.7 336.2,149.7 337.6,151.9 339.0,154.4 340.4,157.0 341.8,159.8 343.2,162.7 344.7,165.8 346.1,168.9 347.5,172.0 348.9,175.1 350.3,178.2 351.8,181.3 353.2,184.2 354.6,187.0 356.0,189.6 357.4,192.1 358.8,194.3 360.2,196.3 361.7,198.0 363.1,199.4 364.5,200.5 365.9,201.3 367.3,201.8 368.8,202.0 370.2,201.8 371.6,201.3 373.0,200.5 374.4,199.4 375.8,198.0 377.2,196.3 378.7,194.3 380.1,192.1 381.5,189.6 382.9,187.0 384.3,184.2 385.8,181.3 387.2,178.2 388.6,175.1 390.0,172.0\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.6\"/><line x1=\"50.0\" y1=\"222.0\" x2=\"390.0\" y2=\"222.0\" stroke=\"#172b3a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">samma sträcka för båda vågorna</text></svg></span><p>Vilken våg har högst frekvens?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför våglängderna</p><p>Våg B gör fyra svängningar där A gör två. B:s våglängd är alltså hälften så lång som A:s.</p></li><li><p class=\"facit-rubrik\">Vågekvationen: \\(c=f\\lambda\\)</p><p>Alla elektromagnetiska vågor har samma fart \\(c\\) i vakuum. Då ger kortare våglängd högre frekvens, eftersom \\(f=\\dfrac{c}{\\lambda}\\). B har dubbelt så hög frekvens som A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våg B har högst frekvens.</p></div>",
+    "familj": "Det elektromagnetiska spektrumet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Våg B",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Våg A",
+        "ratt": false,
+        "kommentar": "A har längre våglängd. Med samma fart betyder det lägre frekvens."
+      },
+      {
+        "txt": "Våg B",
+        "ratt": true,
+        "kommentar": "B har halva våglängden och därför dubbla frekvensen."
+      },
+      {
+        "txt": "De har samma frekvens",
+        "ratt": false,
+        "kommentar": "Vågorna har olika våglängd men samma fart, så frekvenserna är olika."
+      },
+      {
+        "txt": "Det går inte att avgöra utan att veta amplituden",
+        "ratt": false,
+        "kommentar": "Frekvensen beror på våglängden och farten, inte på amplituden."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken våg har kortast våglängd? Alla elektromagnetiska vågor har samma fart i vakuum.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.817",
+    "kap": 9,
+    "omr": "em_stralning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "strålning med våglängden 12 cm",
+    "t": "<p>Tabellen visar ungefär vilka våglängder de olika sorternas elektromagnetisk strålning har.</p><table class=\"data\"><tr><th>Strålning</th><th>Våglängd</th></tr><tr><td>radiovågor</td><td>längre än 30 cm</td></tr><tr><td>mikrovågor</td><td>1 mm – 30 cm</td></tr><tr><td>infraröd strålning</td><td>700 nm – 1 mm</td></tr><tr><td>synligt ljus</td><td>400 nm – 700 nm</td></tr><tr><td>ultraviolett strålning</td><td>10 nm – 400 nm</td></tr><tr><td>röntgenstrålning</td><td>kortare än 10 nm</td></tr></table><p>En mikrovågsugn och ett wifi-nätverk använder strålning med våglängden ungefär 12 cm. Vilken sorts strålning är det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med tabellens gränser</p><p>12 cm är kortare än 30 cm men längre än 1 mm = 0,1 cm.</p></li><li><p class=\"facit-rubrik\">Läs av raden</p><p>Intervallet 1 mm – 30 cm är mikrovågor. Därför kallas ugnen mikrovågsugn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är mikrovågor.</p></div>",
+    "familj": "Det elektromagnetiska spektrumet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Mikrovågor",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Radiovågor",
+        "ratt": false,
+        "kommentar": "Radiovågor är längre än 30 cm. 12 cm är kortare."
+      },
+      {
+        "txt": "Mikrovågor",
+        "ratt": true,
+        "kommentar": "12 cm ligger mellan 1 mm och 30 cm."
+      },
+      {
+        "txt": "Infraröd strålning",
+        "ratt": false,
+        "kommentar": "Infraröd strålning har våglängder kortare än 1 mm."
+      },
+      {
+        "txt": "Synligt ljus",
+        "ratt": false,
+        "kommentar": "Synligt ljus har våglängder runt 500 nm, ungefär en halv miljondel av 12 cm."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket intervall i tabellen innehåller 12 cm? Tänk på att 1 mm = 0,1 cm.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.818",
+    "kap": 9,
+    "omr": "em_stralning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "radiosignalen från Mars",
+    "t": "<p>En robotbil på Mars skickar mätdata till jorden med radiovågor. Just nu är avståndet mellan Mars och jorden \\(2{,}25\\cdot10^{11}\\) m.</p><p>Hur många minuter tar det innan mätdatan når jorden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(s=2{,}25\\cdot10^{11}\\) m. Radiovågor går med ljusets fart \\(c=3{,}00\\cdot10^{8}\\) m/s. Sökt: tiden \\(t\\) i minuter.</p></li><li><p class=\"facit-rubrik\">Tid vid konstant fart: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\dfrac{2{,}25\\cdot10^{11}\\ \\text{m}}{3{,}00\\cdot10^{8}\\ \\text{m/s}}=750\\ \\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till minuter</p><div class=\"facit-matte\">\\[\\dfrac{750\\ \\text{s}}{60\\ \\text{s/min}}=12{,}5\\ \\text{min}\\]</div><p>Därför kan man inte styra robotbilen direkt från jorden. Varje kommando kommer fram först efter mer än tolv minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar ungefär 12,5 minuter.</p></div>",
+    "familj": "Det elektromagnetiska spektrumet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 12.508338892595065,
+    "tolerans": 0.13,
+    "svarEnhet": "min",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Med vilken fart går radiovågor?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.819",
+    "kap": 9,
+    "omr": "em_stralning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fotonens energi avläst i en graf",
+    "t": "<p>Grafen visar hur energin hos en foton beror på våglängden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" role=\"img\" aria-label=\"Fotonens energi i elektronvolt som funktion av våglängden från 300 till 800 nanometer. Energin är ungefär 4,1 eV vid 300 nm, 2,5 eV vid 500 nm och 1,55 eV vid 800 nm.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"34.0\" x2=\"52.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">300</text><line x1=\"120.8\" y1=\"34.0\" x2=\"120.8\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"120.8\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">400</text><line x1=\"189.6\" y1=\"34.0\" x2=\"189.6\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"189.6\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">500</text><line x1=\"258.4\" y1=\"34.0\" x2=\"258.4\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"258.4\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">600</text><line x1=\"327.2\" y1=\"34.0\" x2=\"327.2\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"327.2\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">700</text><line x1=\"396.0\" y1=\"34.0\" x2=\"396.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"396.0\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">800</text><line x1=\"52.0\" y1=\"226.0\" x2=\"396.0\" y2=\"226.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"230.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,5</text><line x1=\"52.0\" y1=\"202.0\" x2=\"396.0\" y2=\"202.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"206.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"52.0\" y1=\"178.0\" x2=\"396.0\" y2=\"178.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"182.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1,5</text><line x1=\"52.0\" y1=\"154.0\" x2=\"396.0\" y2=\"154.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"158.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"52.0\" y1=\"130.0\" x2=\"396.0\" y2=\"130.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"134.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2,5</text><line x1=\"52.0\" y1=\"106.0\" x2=\"396.0\" y2=\"106.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3</text><line x1=\"52.0\" y1=\"82.0\" x2=\"396.0\" y2=\"82.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"86.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3,5</text><line x1=\"52.0\" y1=\"58.0\" x2=\"396.0\" y2=\"58.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"62.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"52.0\" y1=\"250.0\" x2=\"404.0\" y2=\"250.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"400.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"52.0\" y1=\"254.0\" x2=\"52.0\" y2=\"26.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"52.0,51.6 53.0,52.5 53.9,53.4 54.9,54.3 55.8,55.2 56.8,56.1 57.7,57.0 58.7,57.8 59.6,58.7 60.6,59.5 61.6,60.4 62.5,61.2 63.5,62.0 64.4,62.9 65.4,63.7 66.3,64.5 67.3,65.3 68.2,66.1 69.2,66.9 70.2,67.6 71.1,68.4 72.1,69.2 73.0,69.9 74.0,70.7 74.9,71.4 75.9,72.2 76.8,72.9 77.8,73.6 78.8,74.4 79.7,75.1 80.7,75.8 81.6,76.5 82.6,77.2 83.5,77.9 84.5,78.6 85.4,79.3 86.4,79.9 87.4,80.6 88.3,81.3 89.3,81.9 90.2,82.6 91.2,83.3 92.1,83.9 93.1,84.5 94.0,85.2 95.0,85.8 96.0,86.4 96.9,87.1 97.9,87.7 98.8,88.3 99.8,88.9 100.7,89.5 101.7,90.1 102.6,90.7 103.6,91.3 104.6,91.9 105.5,92.4 106.5,93.0 107.4,93.6 108.4,94.2 109.3,94.7 110.3,95.3 111.2,95.8 112.2,96.4 113.2,96.9 114.1,97.5 115.1,98.0 116.0,98.6 117.0,99.1 117.9,99.6 118.9,100.2 119.8,100.7 120.8,101.2 121.8,101.7 122.7,102.2 123.7,102.7 124.6,103.2 125.6,103.7 126.5,104.2 127.5,104.7 128.4,105.2 129.4,105.7 130.4,106.2 131.3,106.7 132.3,107.2 133.2,107.6 134.2,108.1 135.1,108.6 136.1,109.0 137.0,109.5 138.0,110.0 139.0,110.4 139.9,110.9 140.9,111.3 141.8,111.8 142.8,112.2 143.7,112.6 144.7,113.1 145.6,113.5 146.6,114.0 147.6,114.4 148.5,114.8 149.5,115.2 150.4,115.7 151.4,116.1 152.3,116.5 153.3,116.9 154.2,117.3 155.2,117.7 156.2,118.1 157.1,118.5 158.1,118.9 159.0,119.3 160.0,119.7 160.9,120.1 161.9,120.5 162.8,120.9 163.8,121.3 164.8,121.7 165.7,122.1 166.7,122.5 167.6,122.8 168.6,123.2 169.5,123.6 170.5,124.0 171.4,124.3 172.4,124.7 173.4,125.1 174.3,125.4 175.3,125.8 176.2,126.1 177.2,126.5 178.1,126.9 179.1,127.2 180.0,127.6 181.0,127.9 182.0,128.3 182.9,128.6 183.9,128.9 184.8,129.3 185.8,129.6 186.7,130.0 187.7,130.3 188.6,130.6 189.6,131.0 190.6,131.3 191.5,131.6 192.5,131.9 193.4,132.3 194.4,132.6 195.3,132.9 196.3,133.2 197.2,133.5 198.2,133.9 199.2,134.2 200.1,134.5 201.1,134.8 202.0,135.1 203.0,135.4 203.9,135.7 204.9,136.0 205.8,136.3 206.8,136.6 207.8,136.9 208.7,137.2 209.7,137.5 210.6,137.8 211.6,138.1 212.5,138.4 213.5,138.7 214.4,139.0 215.4,139.3 216.4,139.6 217.3,139.8 218.3,140.1 219.2,140.4 220.2,140.7 221.1,141.0 222.1,141.2 223.0,141.5 224.0,141.8 225.0,142.1 225.9,142.3 226.9,142.6 227.8,142.9 228.8,143.1 229.7,143.4 230.7,143.7 231.6,143.9 232.6,144.2 233.6,144.4 234.5,144.7 235.5,145.0 236.4,145.2 237.4,145.5 238.3,145.7 239.3,146.0 240.2,146.2 241.2,146.5 242.2,146.7 243.1,147.0 244.1,147.2 245.0,147.5 246.0,147.7 246.9,148.0 247.9,148.2 248.8,148.4 249.8,148.7 250.8,148.9 251.7,149.2 252.7,149.4 253.6,149.6 254.6,149.9 255.5,150.1 256.5,150.3 257.4,150.6 258.4,150.8 259.4,151.0 260.3,151.3 261.3,151.5 262.2,151.7 263.2,151.9 264.1,152.2 265.1,152.4 266.0,152.6 267.0,152.8 268.0,153.0 268.9,153.3 269.9,153.5 270.8,153.7 271.8,153.9 272.7,154.1 273.7,154.3 274.6,154.6 275.6,154.8 276.6,155.0 277.5,155.2 278.5,155.4 279.4,155.6 280.4,155.8 281.3,156.0 282.3,156.2 283.2,156.4 284.2,156.6 285.2,156.8 286.1,157.0 287.1,157.2 288.0,157.4 289.0,157.6 289.9,157.8 290.9,158.0 291.8,158.2 292.8,158.4 293.8,158.6 294.7,158.8 295.7,159.0 296.6,159.2 297.6,159.4 298.5,159.6 299.5,159.8 300.4,160.0 301.4,160.2 302.4,160.3 303.3,160.5 304.3,160.7 305.2,160.9 306.2,161.1 307.1,161.3 308.1,161.5 309.0,161.6 310.0,161.8 311.0,162.0 311.9,162.2 312.9,162.4 313.8,162.5 314.8,162.7 315.7,162.9 316.7,163.1 317.6,163.3 318.6,163.4 319.6,163.6 320.5,163.8 321.5,163.9 322.4,164.1 323.4,164.3 324.3,164.5 325.3,164.6 326.2,164.8 327.2,165.0 328.2,165.1 329.1,165.3 330.1,165.5 331.0,165.6 332.0,165.8 332.9,166.0 333.9,166.1 334.8,166.3 335.8,166.5 336.8,166.6 337.7,166.8 338.7,166.9 339.6,167.1 340.6,167.3 341.5,167.4 342.5,167.6 343.4,167.7 344.4,167.9 345.4,168.1 346.3,168.2 347.3,168.4 348.2,168.5 349.2,168.7 350.1,168.8 351.1,169.0 352.0,169.1 353.0,169.3 354.0,169.4 354.9,169.6 355.9,169.7 356.8,169.9 357.8,170.0 358.7,170.2 359.7,170.3 360.6,170.5 361.6,170.6 362.6,170.8 363.5,170.9 364.5,171.1 365.4,171.2 366.4,171.4 367.3,171.5 368.3,171.7 369.2,171.8 370.2,171.9 371.2,172.1 372.1,172.2 373.1,172.4 374.0,172.5 375.0,172.6 375.9,172.8 376.9,172.9 377.8,173.1 378.8,173.2 379.8,173.3 380.7,173.5 381.7,173.6 382.6,173.7 383.6,173.9 384.5,174.0 385.5,174.2 386.4,174.3 387.4,174.4 388.4,174.6 389.3,174.7 390.3,174.8 391.2,174.9 392.2,175.1 393.1,175.2 394.1,175.3 395.0,175.5 396.0,175.6\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"396.0\" y=\"288.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">våglängd (nm)</text><text x=\"60.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">fotonens energi (eV)</text></svg></span><p>Vilken våglängd har en foton med energin 2,5 eV?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Fotonens energi 2,5 eV. Sökt: våglängden \\(\\lambda\\).</p></li><li><p class=\"facit-rubrik\">Läs av i grafen</p><p>Gå vågrätt från 2,5 eV till kurvan och sedan lodrätt ned till våglängdsaxeln. Det ger ungefär 500 nm.</p></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\) som kontroll</p><div class=\"facit-matte\">\\[\\lambda=\\dfrac{hc}{E}=\\dfrac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{2{,}5\\cdot1{,}60\\cdot10^{-19}}\\ \\text{m}\\]</div><div class=\"facit-matte\">\\[\\lambda\\approx4{,}97\\cdot10^{-7}\\ \\text{m}\\approx500\\ \\text{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är ungefär 500 nm.</p></div>",
+    "familj": "Fotonenergi",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 495.9987016229712,
+    "tolerans": 12,
+    "svarEnhet": "nm",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Börja på energiaxeln vid 2,5 eV.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.820",
+    "kap": 9,
+    "omr": "em_stralning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "gallret i mikrovågsugnens lucka",
+    "t": "<p>Mikrovågsugnens lucka har ett metallgaller med små hål, ungefär 2 mm stora. Mikrovågorna i ugnen har våglängden 12 cm.</p><p>Varför kan du se in i ugnen genom hålen, medan mikrovågorna stannar inne?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför hålen med våglängderna</p><p>Hålen är 2 mm. Mikrovågorna har våglängden 120 mm, alltså 60 gånger mer än hålen. Synligt ljus har våglängden ungefär 0,0005 mm, flera tusen gånger mindre än hålen.</p></li><li><p class=\"facit-rubrik\">Långa vågor kommer inte igenom små hål</p><p>Ett metallgaller med hål som är mycket mindre än våglängden fungerar för vågen som en hel metallvägg och reflekterar den. Ljus med mycket kort våglängd går rakt igenom hålen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hålen är mycket mindre än mikrovågornas våglängd men mycket större än ljusets.</p></div>",
+    "familj": "Det elektromagnetiska spektrumet",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Hålen är mycket mindre än mikrovågornas våglängd men mycket större än ljusets",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Hålen är mycket mindre än mikrovågornas våglängd men mycket större än ljusets",
+        "ratt": true,
+        "kommentar": "Vågor med mycket längre våglängd än hålen kommer inte igenom. Ljuset har våglängden ungefär 0,0005 mm."
+      },
+      {
+        "txt": "Mikrovågor är långsammare än ljus och hinner inte ut",
+        "ratt": false,
+        "kommentar": "Alla elektromagnetiska vågor har samma fart i luft."
+      },
+      {
+        "txt": "Ljus har längre våglängd än mikrovågor",
+        "ratt": false,
+        "kommentar": "Det är tvärtom. Ljusets våglängd är ungefär 500 nm."
+      },
+      {
+        "txt": "Glaset i luckan stoppar mikrovågorna",
+        "ratt": false,
+        "kommentar": "Det är metallgallret som stoppar dem. Glas släpper igenom mikrovågor."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Jämför storleken på hålen med mikrovågornas och ljusets våglängd.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.821",
+    "kap": 9,
+    "omr": "em_stralning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "chokladförsöket i mikrovågsugnen",
+    "t": "<p>Gustav tar ut snurrtallriken ur mikrovågsugnen och värmer en chokladkaka en kort stund. Chokladen smälter bara på vissa fläckar. Avståndet mellan två grannfläckar är halva våglängden för mikrovågorna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" role=\"img\" aria-label=\"En chokladkaka efter en stund i mikrovågsugnen utan snurrtallrik. Tre smälta fläckar ligger på rad, och avståndet mellan två grannfläckar är 6,1 cm.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"70\" width=\"360\" height=\"70\" rx=\"6\" fill=\"#7b4a2c\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"90.0\" y1=\"70.0\" x2=\"90.0\" y2=\"140.0\" stroke=\"#5d3820\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"70.0\" x2=\"150.0\" y2=\"140.0\" stroke=\"#5d3820\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"70.0\" x2=\"210.0\" y2=\"140.0\" stroke=\"#5d3820\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"270.0\" y1=\"70.0\" x2=\"270.0\" y2=\"140.0\" stroke=\"#5d3820\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"70.0\" x2=\"330.0\" y2=\"140.0\" stroke=\"#5d3820\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><ellipse cx=\"80\" cy=\"105\" rx=\"16\" ry=\"12\" fill=\"#c58a5c\" stroke=\"#5d3820\" stroke-width=\"1\"/><ellipse cx=\"202\" cy=\"105\" rx=\"16\" ry=\"12\" fill=\"#c58a5c\" stroke=\"#5d3820\" stroke-width=\"1\"/><ellipse cx=\"324\" cy=\"105\" rx=\"16\" ry=\"12\" fill=\"#c58a5c\" stroke=\"#5d3820\" stroke-width=\"1\"/><text x=\"210.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">smälta fläckar</text><line x1=\"80.0\" y1=\"56.0\" x2=\"80.0\" y2=\"90.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"56.0\" x2=\"202.0\" y2=\"90.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"324.0\" y1=\"56.0\" x2=\"324.0\" y2=\"90.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"162.0\" x2=\"80.0\" y2=\"178.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"162.0\" x2=\"202.0\" y2=\"178.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"82.0\" y1=\"170.0\" x2=\"200.0\" y2=\"170.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"141.0\" y=\"192.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">6,1 cm</text><line x1=\"202.0\" y1=\"162.0\" x2=\"202.0\" y2=\"178.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"324.0\" y1=\"162.0\" x2=\"324.0\" y2=\"178.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"204.0\" y1=\"170.0\" x2=\"322.0\" y2=\"170.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"263.0\" y=\"192.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">6,1 cm</text></svg></span><p>Vilken frekvens har mikrovågorna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Avståndet mellan grannfläckar 6,1 cm \\(=\\dfrac{\\lambda}{2}\\). Sökt: frekvensen \\(f\\).</p></li><li><p class=\"facit-rubrik\">Våglängden</p><div class=\"facit-matte\">\\[\\lambda=2\\cdot6{,}1\\ \\text{cm}=12{,}2\\ \\text{cm}=0{,}122\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Vågekvationen: \\(c=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\dfrac{c}{\\lambda}=\\dfrac{3{,}00\\cdot10^{8}\\ \\text{m/s}}{0{,}122\\ \\text{m}}\\approx2{,}46\\cdot10^{9}\\ \\text{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med ugnen</p><p>Det är 2,46 GHz. På typskylten står oftast 2,45 GHz, så försöket stämmer bra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mikrovågorna har frekvensen ungefär 2,46 GHz.</p></div>",
+    "familj": "Det elektromagnetiska spektrumet",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.457377049180328,
+    "tolerans": 0.03,
+    "svarEnhet": "GHz",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först ut hela våglängden.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.822",
+    "kap": 9,
+    "omr": "em_stralning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fotoner från Bluetooth och 5G",
+    "t": "<p>Hörlurar med Bluetooth använder frekvensen 2,4 GHz. Ett 5G-nät använder frekvensen 3,5 GHz.</p><p>Hur många gånger större energi har en foton från 5G-nätet än en foton från hörlurarna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(f_{\\text{5G}}=3{,}5\\) GHz, \\(f_{\\text{BT}}=2{,}4\\) GHz. Sökt: kvoten mellan fotonenergierna.</p></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\)</p><p>Energin är proportionell mot frekvensen. Plancks konstant tar ut sig i kvoten.</p><div class=\"facit-matte\">\\[\\dfrac{E_{\\text{5G}}}{E_{\\text{BT}}}=\\dfrac{h\\cdot3{,}5\\ \\text{GHz}}{h\\cdot2{,}4\\ \\text{GHz}}=\\dfrac{3{,}5}{2{,}4}\\approx1{,}46\\]</div></li><li><p class=\"facit-rubrik\">Fortfarande små energier</p><p>Båda fotonerna har energin ungefär \\(10^{-5}\\) eV, långt under de cirka 10 eV som behövs för att jonisera en atom.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En 5G-foton har ungefär 1,46 gånger så stor energi.</p></div>",
+    "familj": "Fotonenergi",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.4583333333333335,
+    "tolerans": 0.015,
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur beror fotonens energi på frekvensen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.823",
+    "kap": 9,
+    "omr": "em_stralning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "våglängden från en grön lysdiod",
+    "t": "<p>Diagrammet visar energin hos fotonerna från fyra lysdioder.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 290\" role=\"img\" aria-label=\"Stapeldiagram över fotonenergin hos fyra lysdioder: röd 1,9 eV, gul 2,1 eV, grön 2,3 eV och blå 2,7 eV.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"205.7\" x2=\"396.0\" y2=\"205.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"209.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,5</text><line x1=\"52.0\" y1=\"171.3\" x2=\"396.0\" y2=\"171.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"175.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"52.0\" y1=\"137.0\" x2=\"396.0\" y2=\"137.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"141.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1,5</text><line x1=\"52.0\" y1=\"102.7\" x2=\"396.0\" y2=\"102.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"106.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"52.0\" y1=\"68.3\" x2=\"396.0\" y2=\"68.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"72.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2,5</text><line x1=\"52.0\" y1=\"34.0\" x2=\"396.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3</text><line x1=\"52.0\" y1=\"240.0\" x2=\"404.0\" y2=\"240.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"400.0\" y=\"232.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"52.0\" y1=\"244.0\" x2=\"52.0\" y2=\"26.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><text x=\"396.0\" y=\"278.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">lysdiod</text><text x=\"60.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">fotonens energi (eV)</text><rect x=\"97.3\" y=\"109.5\" width=\"44\" height=\"130.5\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1\"/><text x=\"119.3\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">röd</text><rect x=\"172.1\" y=\"95.8\" width=\"44\" height=\"144.2\" fill=\"#e0b422\" stroke=\"#172b3a\" stroke-width=\"1\"/><text x=\"194.1\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">gul</text><rect x=\"246.9\" y=\"82.1\" width=\"44\" height=\"157.9\" fill=\"#2f9d4a\" stroke=\"#172b3a\" stroke-width=\"1\"/><text x=\"268.9\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">grön</text><rect x=\"321.7\" y=\"54.6\" width=\"44\" height=\"185.4\" fill=\"#2f6fca\" stroke=\"#172b3a\" stroke-width=\"1\"/><text x=\"343.7\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">blå</text></svg></span><p>Vilken våglängd har ljuset från den gröna lysdioden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Ur diagrammet: den gröna lysdioden har fotonenergin \\(E=2{,}3\\) eV. Sökt: våglängden \\(\\lambda\\).</p></li><li><p class=\"facit-rubrik\">Räkna om till joule</p><div class=\"facit-matte\">\\[E=2{,}3\\cdot1{,}60\\cdot10^{-19}\\ \\text{J}=3{,}68\\cdot10^{-19}\\ \\text{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\dfrac{hc}{E}=\\dfrac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{3{,}68\\cdot10^{-19}}\\ \\text{m}\\]</div><div class=\"facit-matte\">\\[\\lambda\\approx5{,}4\\cdot10^{-7}\\ \\text{m}=540\\ \\text{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset från den gröna lysdioden har våglängden ungefär 540 nm.</p></div>",
+    "familj": "Fotonenergi",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 539.1290235032296,
+    "tolerans": 6,
+    "svarEnhet": "nm",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Läs av energin. Hur hänger fotonens energi ihop med våglängden?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.824",
+    "kap": 9,
+    "omr": "em_stralning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "avståndet till närmaste stjärnan i meter",
+    "t": "<p>Ett ljusår är den sträcka som ljuset går på ett år. Den närmaste stjärnan efter solen, Proxima Centauri, ligger 4,2 ljusår bort.</p><p>Hur långt bort är stjärnan i meter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>4,2 ljusår. Ljusets fart \\(c=3{,}00\\cdot10^{8}\\) m/s. Ett år \\(=365\\cdot24\\cdot3\\,600\\ \\text{s}\\approx3{,}15\\cdot10^{7}\\) s. Sökt: avståndet \\(s\\).</p></li><li><p class=\"facit-rubrik\">Ett ljusår: \\(s=c\\cdot t\\)</p><div class=\"facit-matte\">\\[s=3{,}00\\cdot10^{8}\\ \\text{m/s}\\cdot3{,}15\\cdot10^{7}\\ \\text{s}\\]</div><div class=\"facit-matte\">\\[s\\approx9{,}46\\cdot10^{15}\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Gånger 4,2</p><div class=\"facit-matte\">\\[4{,}2\\cdot9{,}46\\cdot10^{15}\\ \\text{m}\\approx4{,}0\\cdot10^{16}\\ \\text{m}\\]</div><p>Ljuset vi ser från stjärnan i dag lämnade den för 4,2 år sedan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan är ungefär \\(4{,}0\\cdot10^{16}\\) m bort.</p></div>",
+    "familj": "Det elektromagnetiska spektrumet",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3.9736067616e+16,
+    "tolerans": 397360676160000.0,
+    "svarEnhet": "m",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först ut hur långt ljuset går på ett år.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

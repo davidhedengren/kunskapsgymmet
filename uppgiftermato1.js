@@ -101617,7 +101617,7 @@ window.BANKMATO1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "fjärdegradspolynom i reella faktorer",
-  "t": "<p>Vilket alternativ är den fullständiga faktoriseringen av \\(x^4-16\\) med reella koefficienter?</p>",
+  "t": "<p>Vilken är den fullständiga faktoriseringen av \\(x^4-16\\) med reella koefficienter?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln första gången: \\(x^4-16=(x^2)^2-4^2\\)</p><div class=\"facit-matte\">\\[x^4-16=(x^2-4)(x^2+4)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln igen på \\(x^2-4\\)</p><div class=\"facit-matte\">\\[x^2-4=(x-2)(x+2)\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2+4\\) går inte att faktorisera med reella tal</p><p>\\(x^2+4\\ge4\\) för alla x, så den faktorn har inga reella nollställen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> (x − 2)(x + 2)(x² + 4)</p></div>",
   "familj": "Faktorisera polynom",
   "formaga": [
@@ -108177,7 +108177,7 @@ window.BANKMATO1 = [
   "typ": "Saknad faktor i en uppdelad rektangel",
   "poang": "(1/0/0)",
   "familj": "Faktorisera polynom",
-  "t": "<p>Rektangeln har höjden 3 cm och arean \\(6x+15\\) cm², där \\(x\\gt0\\). Fyll i parentesen: \\[6x+15=3\\bigl(\\boxed{\\phantom{2x+5}}\\bigr).\\] Svara med ett förenklat uttryck för det som ska stå i rutan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 250\" role=\"img\" aria-label=\"Två rektangeldelar med gemensam höjd 3 och areorna 6x och 15.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"250\" fill=\"white\"/><rect x=\"100\" y=\"65\" width=\"185\" height=\"115\" rx=\"0\" fill=\"#e3eff8\" stroke=\"#2b67a2\" stroke-width=\"2\"/><rect x=\"285\" y=\"65\" width=\"100\" height=\"115\" rx=\"0\" fill=\"#e9f3ef\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"192\" y=\"130\" font-family=\"Arial,sans-serif\" font-size=\"24\" text-anchor=\"middle\" fill=\"#243447\">6x</text><text x=\"335\" y=\"130\" font-family=\"Arial,sans-serif\" font-size=\"24\" text-anchor=\"middle\" fill=\"#243447\">15</text><text x=\"82\" y=\"130\" font-family=\"Arial,sans-serif\" font-size=\"21\" text-anchor=\"end\" fill=\"#243447\">3</text><text x=\"240\" y=\"225\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">Längder i cm, areor i cm²</text></svg></span>",
+  "t": "<p>Rektangeln har höjden 3 cm och arean \\(6x+15\\) cm², där \\(x\\gt0\\). Fyll i parentesen: \\[6x+15=3\\bigl(\\boxed{\\phantom{2x+5}}\\bigr).\\]</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 250\" role=\"img\" aria-label=\"Två rektangeldelar med gemensam höjd 3 och areorna 6x och 15.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"250\" fill=\"white\"/><rect x=\"100\" y=\"65\" width=\"185\" height=\"115\" rx=\"0\" fill=\"#e3eff8\" stroke=\"#2b67a2\" stroke-width=\"2\"/><rect x=\"285\" y=\"65\" width=\"100\" height=\"115\" rx=\"0\" fill=\"#e9f3ef\" stroke=\"#087f8c\" stroke-width=\"2\"/><text x=\"192\" y=\"130\" font-family=\"Arial,sans-serif\" font-size=\"24\" text-anchor=\"middle\" fill=\"#243447\">6x</text><text x=\"335\" y=\"130\" font-family=\"Arial,sans-serif\" font-size=\"24\" text-anchor=\"middle\" fill=\"#243447\">15</text><text x=\"82\" y=\"130\" font-family=\"Arial,sans-serif\" font-size=\"21\" text-anchor=\"end\" fill=\"#243447\">3</text><text x=\"240\" y=\"225\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">Längder i cm, areor i cm²</text></svg></span>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje delarea med höjden 3</p><div class=\"facit-matte\">\\[\\frac{6x}{3}=2x,\\qquad \\frac{15}{3}=5\\]</div></li><li><p class=\"facit-rubrik\">Hela bredden är summan av bredderna</p><div class=\"facit-matte\">\\[6x+15=3(2x+5)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x+5\\)</p></div>",
   "formaga": [
     "begrepp",
@@ -108194,7 +108194,8 @@ window.BANKMATO1 = [
   "rättSvar": "2x+5",
   "tolerans": null,
   "svarFormat": "förenklat_polynom",
-  "svarEnhet": null
+  "svarEnhet": null,
+  "kgInstruktion": "Svara med ett förenklat uttryck för det som ska stå i rutan."
 },
 {
   "id": "1.901",
@@ -153397,5 +153398,1095 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Bestäm k ur halveringstiden. Vilken andel finns kvar?</p>",
     "tillagd": "ma3 exp_tillampningar 2026-12-08"
+  },
+  {
+    "id": "1.1304",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Faktorisera \\(5x^2-15x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda termerna innehåller faktorn \\(5x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&5x^2=5x\\cdot x\\\\&15x=5x\\cdot3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[5x^2-15x=5x(x-3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x(x-3)\\)</p></div>",
+    "familj": "Faktorisera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "5x(x-3)",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken är den största faktorn som finns i båda termerna?</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1305",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Faktorisera \\(x^2-49\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda termerna är kvadrater: \\(x^2\\) och \\(49=7^2\\)</p><div class=\"facit-matte\">\\[x^2-49=x^2-7^2\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-7^2=(x+7)(x-7)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x+7)(x-7)\\)</p></div>",
+    "familj": "Faktorisera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(x+7)(x-7)",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv 49 som en kvadrat. Vilken regel passar en skillnad mellan två kvadrater?</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1306",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Faktorisera \\(x^2+10x+25\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första och sista termen är kvadrater: \\(x^2\\) och \\(25=5^2\\)</p><div class=\"facit-matte\">\\[2\\cdot x\\cdot5=10x\\ \\text{stämmer med mittentermen}\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln baklänges: \\(a^2+2ab+b^2=(a+b)^2\\)</p><div class=\"facit-matte\">\\[x^2+10x+25=(x+5)^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x+5)^2\\)</p></div>",
+    "familj": "Faktorisera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(x+5)^2",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Är mittentermen två gånger produkten av x och 5?</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1307",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Faktorisera \\(4x^3+8x^2\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn är \\(4x^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4x^3=4x^2\\cdot x\\\\&8x^2=4x^2\\cdot2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[4x^3+8x^2=4x^2(x+2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x^2(x+2)\\)</p></div>",
+    "familj": "Faktorisera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "4x^2(x+2)",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Både talet 4 och x² finns i båda termerna.</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1308",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Faktorisera \\(9x^2-1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda termerna är kvadrater: \\(9x^2=(3x)^2\\) och \\(1=1^2\\)</p><div class=\"facit-matte\">\\[9x^2-1=(3x)^2-1^2\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[(3x)^2-1^2=(3x+1)(3x-1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3x+1)(3x-1)\\)</p></div>",
+    "familj": "Faktorisera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(3x+1)(3x-1)",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket uttryck i kvadrat blir 9x²?</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1309",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Faktorisera \\(x^2-x-6\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x^2-x-6=0\\quad\\Rightarrow\\quad x=\\frac12\\pm\\sqrt{\\frac14+6}=\\frac12\\pm\\frac52\\]</div></li><li><p class=\"facit-rubrik\">Nollställena \\(3\\) och \\(-2\\) ger faktorerna \\((x-3)\\) och \\((x+2)\\)</p><div class=\"facit-matte\">\\[x^2-x-6=(x-3)(x+2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x-3)(x+2)\\)</p></div>",
+    "familj": "Faktorisera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(x-3)(x+2)",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Bestäm polynomets nollställen. Varje nollställe a ger en faktor (x − a).</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1310",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett andragradspolynom \\(p(x)\\) har nollställena \\(1\\) och \\(-4\\). Koefficienten framför \\(x^2\\) är 1.</p><p>Skriv \\(p(x)\\) i faktorform.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje nollställe \\(a\\) ger en faktor \\((x-a)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=1:\\ (x-1)\\\\&x=-4:\\ (x-(-4))=(x+4)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten 1 framför \\(x^2\\) ger ingen extra faktor</p><div class=\"facit-matte\">\\[p(x)=(x-1)(x+4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(x)=(x-1)(x+4)\\)</p></div>",
+    "familj": "Faktorform och nollställen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(x-1)(x+4)",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Nollstället −4 ger en faktor med plustecken.</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1311",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm nollställena till \\(p(x)=(2x-6)(x+1)\\).</p>",
+    "kgInstruktion": "Skriv ett nollställe i varje svarsfält. Ordningen spelar ingen roll.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(ab=0\\) om \\(a=0\\) eller \\(b=0\\)</p><div class=\"facit-matte\">\\[2x-6=0\\quad\\text{eller}\\quad x+1=0\\]</div></li><li><p class=\"facit-rubrik\">Lös varje faktor för sig</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x=6\\ \\Rightarrow\\ x=3\\\\&x=-1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nollställena är \\(x=3\\) och \\(x=-1\\).</p></div>",
+    "familj": "Faktorform och nollställen",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      -1
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Produkten är noll när någon av faktorerna är noll.</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08"
+  },
+  {
+    "id": "1.1312",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Polynomet \\(p(x)=x(x+2)(x-7)\\) har tre nollställen.</p><p>Vilket är det största nollstället?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(ab=0\\) om \\(a=0\\) eller \\(b=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=0\\\\&x+2=0\\ \\Rightarrow\\ x=-2\\\\&x-7=0\\ \\Rightarrow\\ x=7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför \\(0\\), \\(-2\\) och \\(7\\)</p><div class=\"facit-matte\">\\[x=7\\ \\text{är störst}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största nollstället är \\(x=7\\).</p></div>",
+    "familj": "Faktorform och nollställen",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt varje faktor lika med noll. Faktorn x ger också ett nollställe.</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08"
+  },
+  {
+    "id": "1.1313",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Polynomet \\(p(x)=x^2+bx+c\\) kan skrivas \\((x-1)(x-5)\\).</p><p>Bestäm \\(c\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut faktorformen</p><div class=\"facit-matte\">\\[(x-1)(x-5)=x^2-5x-x+5=x^2-6x+5\\]</div></li><li><p class=\"facit-rubrik\">Konstanttermen är produkten av \\(-1\\) och \\(-5\\)</p><div class=\"facit-matte\">\\[c=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=5\\)</p></div>",
+    "familj": "Faktorform och nollställen",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera ut parenteserna och jämför konstanttermerna.</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08"
+  },
+  {
+    "id": "1.1314",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett polynom har faktorformen \\(p(x)=3(x-1)(x+2)\\).</p><p>Bestäm \\(p(0)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\) i faktorformen</p><div class=\"facit-matte\">\\[p(0)=3(0-1)(0+2)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera faktorerna</p><div class=\"facit-matte\">\\[p(0)=3\\cdot(-1)\\cdot2=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(0)=-6\\)</p></div>",
+    "familj": "Faktorform och nollställen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -6,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Du behöver inte multiplicera ut. Sätt in x = 0 direkt.</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08"
+  },
+  {
+    "id": "1.1315",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till \\(p(x)=x^2+bx+c\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\" role=\"img\" aria-label=\"Grafen till ett andragradspolynom som skär x-axeln i x = −2 och x = 3\" style=\"max-width:100%;height:auto\"><title>Grafen till ett andragradspolynom som skär x-axeln i x = −2 och x = 3</title><rect width=\"360\" height=\"280\" fill=\"#fff\"/><line x1=\"78.9\" y1=\"240.0\" x2=\"78.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"111.8\" y1=\"240.0\" x2=\"111.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"144.7\" y1=\"240.0\" x2=\"144.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"210.4\" y1=\"240.0\" x2=\"210.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.3\" y1=\"240.0\" x2=\"243.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"276.2\" y1=\"240.0\" x2=\"276.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"309.1\" y1=\"240.0\" x2=\"309.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"212.2\" x2=\"342.0\" y2=\"212.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"184.5\" x2=\"342.0\" y2=\"184.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"156.8\" x2=\"342.0\" y2=\"156.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"101.2\" x2=\"342.0\" y2=\"101.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"73.5\" x2=\"342.0\" y2=\"73.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"45.8\" x2=\"342.0\" y2=\"45.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"129.0\" x2=\"343.0\" y2=\"129.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,129.0 343.0,133.1 343.0,125.0\" fill=\"#203746\"/><line x1=\"177.6\" y1=\"240.0\" x2=\"177.6\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"177.6,8.0 181.6,17.0 173.5,17.0\" fill=\"#203746\"/><line x1=\"78.9\" y1=\"125.0\" x2=\"78.9\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"111.8\" y1=\"125.0\" x2=\"111.8\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"144.7\" y1=\"125.0\" x2=\"144.7\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"210.4\" y1=\"125.0\" x2=\"210.4\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"243.3\" y1=\"125.0\" x2=\"243.3\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"276.2\" y1=\"125.0\" x2=\"276.2\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"309.1\" y1=\"125.0\" x2=\"309.1\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"173.6\" y1=\"212.2\" x2=\"181.6\" y2=\"212.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"173.6\" y1=\"184.5\" x2=\"181.6\" y2=\"184.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"173.6\" y1=\"156.8\" x2=\"181.6\" y2=\"156.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"173.6\" y1=\"101.2\" x2=\"181.6\" y2=\"101.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"173.6\" y1=\"73.5\" x2=\"181.6\" y2=\"73.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"173.6\" y1=\"45.8\" x2=\"181.6\" y2=\"45.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"120.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"186.6\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"70.4,19.7 71.5,23.3 72.6,26.8 73.8,30.3 74.9,33.7 76.0,37.1 77.1,40.5 78.3,43.9 79.4,47.2 80.5,50.5 81.6,53.7 82.8,57.0 83.9,60.2 85.0,63.3 86.1,66.4 87.2,69.5 88.4,72.6 89.5,75.6 90.6,78.6 91.7,81.6 92.9,84.5 94.0,87.4 95.1,90.3 96.2,93.1 97.4,95.9 98.5,98.7 99.6,101.4 100.7,104.1 101.9,106.8 103.0,109.4 104.1,112.1 105.2,114.6 106.4,117.2 107.5,119.7 108.6,122.2 109.7,124.6 110.8,127.0 112.0,129.4 113.1,131.8 114.2,134.1 115.3,136.4 116.5,138.6 117.6,140.8 118.7,143.0 119.8,145.2 121.0,147.3 122.1,149.4 123.2,151.4 124.3,153.5 125.5,155.4 126.6,157.4 127.7,159.3 128.8,161.2 129.9,163.1 131.1,164.9 132.2,166.7 133.3,168.5 134.4,170.2 135.6,171.9 136.7,173.6 137.8,175.2 138.9,176.8 140.1,178.4 141.2,179.9 142.3,181.4 143.4,182.9 144.6,184.4 145.7,185.8 146.8,187.1 147.9,188.5 149.1,189.8 150.2,191.1 151.3,192.3 152.4,193.5 153.5,194.7 154.7,195.9 155.8,197.0 156.9,198.1 158.0,199.1 159.2,200.2 160.3,201.1 161.4,202.1 162.5,203.0 163.7,203.9 164.8,204.8 165.9,205.6 167.0,206.4 168.2,207.2 169.3,207.9 170.4,208.6 171.5,209.2 172.6,209.9 173.8,210.5 174.9,211.0 176.0,211.6 177.1,212.1 178.3,212.5 179.4,213.0 180.5,213.4 181.6,213.8 182.8,214.1 183.9,214.4 185.0,214.7 186.1,214.9 187.3,215.1 188.4,215.3 189.5,215.5 190.6,215.6 191.8,215.7 192.9,215.7 194.0,215.7 195.1,215.7 196.2,215.7 197.4,215.6 198.5,215.5 199.6,215.3 200.7,215.1 201.9,214.9 203.0,214.7 204.1,214.4 205.2,214.1 206.4,213.8 207.5,213.4 208.6,213.0 209.7,212.5 210.9,212.1 212.0,211.6 213.1,211.0 214.2,210.5 215.4,209.9 216.5,209.2 217.6,208.6 218.7,207.9 219.8,207.2 221.0,206.4 222.1,205.6 223.2,204.8 224.3,203.9 225.5,203.0 226.6,202.1 227.7,201.1 228.8,200.2 230.0,199.1 231.1,198.1 232.2,197.0 233.3,195.9 234.5,194.7 235.6,193.5 236.7,192.3 237.8,191.1 238.9,189.8 240.1,188.5 241.2,187.1 242.3,185.8 243.4,184.4 244.6,182.9 245.7,181.4 246.8,179.9 247.9,178.4 249.1,176.8 250.2,175.2 251.3,173.6 252.4,171.9 253.6,170.2 254.7,168.5 255.8,166.7 256.9,164.9 258.1,163.1 259.2,161.2 260.3,159.3 261.4,157.4 262.5,155.4 263.7,153.5 264.8,151.4 265.9,149.4 267.0,147.3 268.2,145.2 269.3,143.0 270.4,140.8 271.5,138.6 272.7,136.4 273.8,134.1 274.9,131.8 276.0,129.4 277.2,127.0 278.3,124.6 279.4,122.2 280.5,119.7 281.6,117.2 282.8,114.6 283.9,112.1 285.0,109.4 286.1,106.8 287.3,104.1 288.4,101.4 289.5,98.7 290.6,95.9 291.8,93.1 292.9,90.3 294.0,87.4 295.1,84.5 296.3,81.6 297.4,78.6 298.5,75.6 299.6,72.6 300.8,69.5 301.9,66.4 303.0,63.3 304.1,60.2 305.2,57.0 306.4,53.7 307.5,50.5 308.6,47.2 309.7,43.9 310.9,40.5 312.0,37.1 313.1,33.7 314.2,30.3 315.4,26.8 316.5,23.3 317.6,19.7\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"78.9\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"111.8\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"144.7\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"210.4\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"243.3\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"276.2\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"309.1\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"169.6\" y=\"216.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−6</text><text x=\"169.6\" y=\"189.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"169.6\" y=\"161.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"169.6\" y=\"105.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"169.6\" y=\"78.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"169.6\" y=\"50.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><circle cx=\"111.8\" cy=\"129.0\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"276.2\" cy=\"129.0\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg></span><p>Skriv \\(p(x)\\) i faktorform.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen skär x-axeln i nollställena</p><div class=\"facit-matte\">\\[x=-2\\quad\\text{och}\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Varje nollställe \\(a\\) ger en faktor \\((x-a)\\)</p><div class=\"facit-matte\">\\[p(x)=(x+2)(x-3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(x)=(x+2)(x-3)\\)</p></div>",
+    "familj": "Faktorform och nollställen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(x+2)(x-3)",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Var skär grafen x-axeln?</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1316",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Faktorisera \\(2x^2-8\\) fullständigt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[2x^2-8=2(x^2-4)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[2(x^2-4)=2(x+2)(x-2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(x+2)(x-2)\\)</p></div>",
+    "familj": "Faktorisera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2(x+2)(x-2)",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut 2 först. Kan det som blir kvar faktoriseras igen?</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1317",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Faktorisera \\(3x^3-12x^2+12x\\) fullständigt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[3x^3-12x^2+12x=3x(x^2-4x+4)\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln baklänges: \\(a^2-2ab+b^2=(a-b)^2\\)</p><div class=\"facit-matte\">\\[x^2-4x+4=(x-2)^2\\quad\\Rightarrow\\quad3x(x-2)^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x(x-2)^2\\)</p></div>",
+    "familj": "Faktorisera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "3x(x-2)^2",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut 3x. Känner du igen parentesen?</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1318",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Faktorisera \\(3x^2-3x-18\\) fullständigt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[3x^2-3x-18=3(x^2-x-6)\\]</div></li><li><p class=\"facit-rubrik\">Nollställena till \\(x^2-x-6\\) med pq-formeln: \\(x=\\frac12\\pm\\frac52\\)</p><div class=\"facit-matte\">\\[x^2-x-6=(x-3)(x+2)\\quad\\Rightarrow\\quad3(x-3)(x+2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(x-3)(x+2)\\)</p></div>",
+    "familj": "Faktorisera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "3(x-3)(x+2)",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut 3 så att koefficienten framför x² blir 1.</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1319",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vilket av uttrycken är inte fullständigt faktoriserat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-9=(x+3)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Parentesen \\((x^2-9)\\) kan delas upp i två faktorer till</p><div class=\"facit-matte\">\\[2x(x^2-9)=2x(x+3)(x-3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x(x^2-9)\\)</p></div>",
+    "familj": "Faktorisera polynom",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(2x(x^2-9)\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(2x(x+3)(x-3)\\)",
+        "ratt": false,
+        "kommentar": "Alla faktorer är av första graden. Det går inte att faktorisera mer."
+      },
+      {
+        "txt": "\\((x+1)^2\\)",
+        "ratt": false,
+        "kommentar": "Faktorn (x + 1) står två gånger. Det är fullständigt faktoriserat."
+      },
+      {
+        "txt": "\\(2x(x^2-9)\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x(x^2+4)\\)",
+        "ratt": false,
+        "kommentar": "x² + 4 har inga reella nollställen och kan inte faktoriseras med reella tal."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kan någon av parenteserna faktoriseras igen?</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08"
+  },
+  {
+    "id": "1.1320",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Faktorisera \\(x^4-9x^2\\) fullständigt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[x^4-9x^2=x^2(x^2-9)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2(x^2-9)=x^2(x+3)(x-3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2(x+3)(x-3)\\)</p></div>",
+    "familj": "Faktorisera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x^2(x+3)(x-3)",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut x². Vad blir kvar?</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1321",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(x^3-9x=0\\).</p>",
+    "kgInstruktion": "Skriv en lösning i varje svarsfält. Ordningen spelar ingen roll.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[x^3-9x=x(x^2-9)=x(x+3)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(ab=0\\) om \\(a=0\\) eller \\(b=0\\)</p><div class=\"facit-matte\">\\[x=0\\quad x=-3\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\), \\(x=-3\\) och \\(x=3\\)</p></div>",
+    "familj": "Faktorform och nollställen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0,
+      -3,
+      3
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      0,
+      0,
+      0
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x"
+    ],
+    "antalSvar": 3,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Faktorisera vänsterledet först. Dela inte med x, då försvinner en lösning.</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08"
+  },
+  {
+    "id": "1.1322",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett andragradspolynom har nollställena 2 och 5. Grafen skär y-axeln i \\((0,\\,20)\\).</p><p>Skriv polynomet i faktorform.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena ger \\(p(x)=k(x-2)(x-5)\\)</p><p>Konstanten k bestäms av att \\(p(0)=20\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[k(0-2)(0-5)=10k=20\\quad\\Rightarrow\\quad k=2\\]</div></li><li><p class=\"facit-rubrik\">Faktorformen med k = 2</p><div class=\"facit-matte\">\\[p(x)=2(x-2)(x-5)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(x)=2(x-2)(x-5)\\)</p></div>",
+    "familj": "Faktorform och nollställen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2(x-2)(x-5)",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv p(x) = k(x − 2)(x − 5) och använd punkten (0, 20).</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1323",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Polynomet \\(p(x)=x^2-10x+25\\) har bara ett nollställe.</p><p>Vilket?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln baklänges: \\(a^2-2ab+b^2=(a-b)^2\\)</p><div class=\"facit-matte\">\\[x^2-10x+25=(x-5)^2\\]</div></li><li><p class=\"facit-rubrik\">\\((x-5)^2=0\\) bara när \\(x=5\\)</p><div class=\"facit-matte\">\\[x=5\\ \\text{är ett dubbelt nollställe}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nollstället är \\(x=5\\).</p></div>",
+    "familj": "Faktorform och nollställen",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Känner du igen en kvadreringsregel?</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08"
+  },
+  {
+    "id": "1.1324",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(x^3+6x^2+9x=0\\).</p>",
+    "kgInstruktion": "Skriv en lösning i varje svarsfält. Ordningen spelar ingen roll.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[x(x^2+6x+9)=0\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln baklänges: \\(a^2+2ab+b^2=(a+b)^2\\)</p><div class=\"facit-matte\">\\[x(x+3)^2=0\\quad\\Rightarrow\\quad x=0\\ \\text{eller}\\ x=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) och \\(x=-3\\)</p></div>",
+    "familj": "Faktorform och nollställen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0,
+      -3
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut x och titta på parentesen.</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08"
+  },
+  {
+    "id": "1.1325",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lisa ska faktorisera \\(x^2-9x\\) och skriver \\((x+3)(x-3)\\).</p><p>Vad är fel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera ut: \\((x+3)(x-3)=x^2-9\\)</p><p>Det är inte samma polynom. Termen −9x har blivit −9.</p></li><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[x^2-9x=x(x-9)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det ska vara \\(x(x-9)\\). Man bryter ut \\(x\\), det finns ingen konjugatregel här.</p></div>",
+    "familj": "Faktorisera polynom",
+    "formaga": [
+      "resonemang",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Det ska vara \\(x(x-9)\\). Man bryter ut \\(x\\), det finns ingen konjugatregel här.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Det ska vara \\((x+9)(x-9)\\).",
+        "ratt": false,
+        "kommentar": "Det blir \\(x^2-81\\), inte \\(x^2-9x\\)."
+      },
+      {
+        "txt": "Inget, svaret stämmer.",
+        "ratt": false,
+        "kommentar": "\\((x+3)(x-3)=x^2-9\\). Termen \\(-9x\\) innehåller x, men \\(-9\\) gör det inte."
+      },
+      {
+        "txt": "Det ska vara \\(x(x-9)\\). Man bryter ut \\(x\\), det finns ingen konjugatregel här.",
+        "ratt": true
+      },
+      {
+        "txt": "Det ska vara \\((x-3)^2\\).",
+        "ratt": false,
+        "kommentar": "\\((x-3)^2=x^2-6x+9\\), inte \\(x^2-9x\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera ut Lisas svar. Får du tillbaka x² − 9x?</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08"
+  },
+  {
+    "id": "1.1326",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Faktorisera \\(4x^2-12x+9\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första och sista termen är kvadrater: \\(4x^2=(2x)^2\\) och \\(9=3^2\\)</p><div class=\"facit-matte\">\\[2\\cdot2x\\cdot3=12x\\ \\text{stämmer med mittentermen}\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln baklänges: \\(a^2-2ab+b^2=(a-b)^2\\)</p><div class=\"facit-matte\">\\[4x^2-12x+9=(2x-3)^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2x-3)^2\\)</p></div>",
+    "familj": "Faktorisera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(2x-3)^2",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilka uttryck i kvadrat blir 4x² och 9? Stämmer mittentermen?</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1327",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Polynomet \\(p(x)=x^3-7x+6\\) har nollstället \\(x=1\\).</p><p>Faktorisera \\(p(x)\\) fullständigt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorsatsen: om \\(p(a)=0\\) är \\((x-a)\\) en faktor i \\(p(x)\\)</p><div class=\"facit-matte\">\\[p(1)=1-7+6=0\\quad\\Rightarrow\\quad(x-1)\\ \\text{är en faktor}\\]</div></li><li><p class=\"facit-rubrik\">Polynomdivision: \\(\\frac{x^3-7x+6}{x-1}\\)</p><div class=\"facit-matte\">\\[\\frac{x^3-7x+6}{x-1}=x^2+x-6\\]</div></li><li><p class=\"facit-rubrik\">Nollställena till \\(x^2+x-6\\) med pq-formeln: \\(x=-\\frac12\\pm\\frac52\\)</p><div class=\"facit-matte\">\\[x^2+x-6=(x-2)(x+3)\\quad\\Rightarrow\\quad p(x)=(x-1)(x-2)(x+3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(x)=(x-1)(x-2)(x+3)\\)</p></div>",
+    "familj": "Faktorform och nollställen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(x-1)(x-2)(x+3)",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela p(x) med (x − 1). Faktorisera sedan kvoten.</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1328",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Faktorisera \\(x^3-3x^2-x+3\\) fullständigt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gruppera två och två: \\(x^2(x-3)-1\\cdot(x-3)\\)</p><div class=\"facit-matte\">\\[x^3-3x^2-x+3=x^2(x-3)-(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn \\((x-3)\\)</p><div class=\"facit-matte\">\\[(x-3)(x^2-1)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[(x-3)(x+1)(x-1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x-3)(x+1)(x-1)\\)</p></div>",
+    "familj": "Faktorisera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(x-3)(x+1)(x-1)",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut x² ur de två första termerna. Vad står kvar i de två sista?</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1329",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Polynomet \\(p(x)=x^3+ax^2+bx\\) har nollställena \\(2\\) och \\(-5\\).</p><p>Bestäm \\(a\\) och \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det finns ingen konstantterm, så \\(x=0\\) är också ett nollställe</p><div class=\"facit-matte\">\\[p(x)=x(x-2)(x+5)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ut faktorformen och ordna efter grad</p><div class=\"facit-matte\">\\[x(x^2+3x-10)=x^3+3x^2-10x\\]</div></li><li><p class=\"facit-rubrik\">Jämför koefficienterna</p><div class=\"facit-matte\">\\[a=3,\\quad b=-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\) och \\(b=-10\\)</p></div>",
+    "familj": "Faktorform och nollställen",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      -10
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": [
+      true,
+      true
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut x ur p(x). Vilket nollställe ger faktorn x?</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1330",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Ett rätblock har volymen \\(V(x)=x^3+5x^2+6x\\) cm³. Rätblockets kanter kan skrivas som förstagradsuttryck i \\(x\\).</p><p>Skriv volymen som en produkt av tre kanter.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[x^3+5x^2+6x=x(x^2+5x+6)\\]</div></li><li><p class=\"facit-rubrik\">Nollställena till \\(x^2+5x+6\\) med pq-formeln: \\(x=-\\frac52\\pm\\frac12\\)</p><div class=\"facit-matte\">\\[x^2+5x+6=(x+2)(x+3)\\quad\\Rightarrow\\quad V(x)=x(x+2)(x+3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kanterna är \\(x\\), \\(x+2\\) och \\(x+3\\) cm: \\(V(x)=x(x+2)(x+3)\\).</p></div>",
+    "familj": "Faktorisera polynom",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x(x+2)(x+3)",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut x och faktorisera det som blir kvar.</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1331",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Bestäm det positiva talet \\(k\\) så att \\(x^2+kx+9\\) kan skrivas som en kvadrat \\((x+a)^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln baklänges: \\(a^2+2ab+b^2=(a+b)^2\\)</p><div class=\"facit-matte\">\\[(x+a)^2=x^2+2ax+a^2\\]</div></li><li><p class=\"facit-rubrik\">Jämför konstanttermerna och mittentermerna</p><div class=\"facit-matte\">\\[a^2=9\\ \\Rightarrow\\ a=3\\quad\\Rightarrow\\quad k=2a=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=6\\)</p></div>",
+    "familj": "Faktorisera polynom",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera ut (x + a)² och jämför med x² + kx + 9.</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08"
+  },
+  {
+    "id": "1.1332",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Faktorisera \\(x^4-81\\) så långt som möjligt med reella koefficienter.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^4-81=(x^2)^2-9^2=(x^2+9)(x^2-9)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln en gång till</p><div class=\"facit-matte\">\\[x^2-9=(x+3)(x-3)\\quad\\Rightarrow\\quad(x^2+9)(x+3)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2+9\\) har inga reella nollställen</p><p>\\(x^2+9\\ge9\\) för alla x, så faktorn kan inte delas upp mer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x^2+9)(x+3)(x-3)\\)</p></div>",
+    "familj": "Faktorisera polynom",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(x^2+9)(x+3)(x-3)",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv x⁴ som (x²)². Använd konjugatregeln två gånger.</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1333",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Polynomet \\(p(x)=x^3-2x^2+kx+6\\) har nollstället \\(x=3\\).</p><p>Bestäm alla nollställen till \\(p(x)\\).</p>",
+    "kgInstruktion": "Skriv ett nollställe i varje svarsfält. Ordningen spelar ingen roll.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) och bestäm \\(k\\)</p><div class=\"facit-matte\">\\[27-18+3k+6=0\\quad\\Rightarrow\\quad k=-5\\]</div></li><li><p class=\"facit-rubrik\">Polynomdivision med \\((x-3)\\)</p><div class=\"facit-matte\">\\[\\frac{x^3-2x^2-5x+6}{x-3}=x^2+x-2\\]</div></li><li><p class=\"facit-rubrik\">Nollställena till \\(x^2+x-2\\) med pq-formeln: \\(x=-\\frac12\\pm\\frac32\\)</p><div class=\"facit-matte\">\\[x=1\\quad\\text{och}\\quad x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nollställena är \\(x=3\\), \\(x=1\\) och \\(x=-2\\).</p></div>",
+    "familj": "Faktorform och nollställen",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      1,
+      -2
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      0,
+      0,
+      0
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x"
+    ],
+    "antalSvar": 3,
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bestäm k först. Dela sedan med faktorn som hör till x = 3.</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08"
+  },
+  {
+    "id": "1.1334",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Figuren visar grafen till ett tredjegradspolynom \\(p(x)\\). Grafen skär x-axeln i \\(x=-1\\), tangerar den i \\(x=2\\) och går genom \\((0,\\,8)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\" role=\"img\" aria-label=\"Grafen till ett tredjegradspolynom som skär x-axeln i x = −1, tangerar x-axeln i x = 2 och går genom punkten (0, 8)\" style=\"max-width:100%;height:auto\"><title>Grafen till ett tredjegradspolynom som skär x-axeln i x = −1, tangerar x-axeln i x = 2 och går genom punkten (0, 8)</title><rect width=\"360\" height=\"280\" fill=\"#fff\"/><line x1=\"194.0\" y1=\"240.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.3\" y1=\"240.0\" x2=\"243.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"292.7\" y1=\"240.0\" x2=\"292.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"195.6\" x2=\"342.0\" y2=\"195.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"106.8\" x2=\"342.0\" y2=\"106.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"62.4\" x2=\"342.0\" y2=\"62.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"151.2\" x2=\"343.0\" y2=\"151.2\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,151.2 343.0,155.2 343.0,147.1\" fill=\"#203746\"/><line x1=\"144.7\" y1=\"240.0\" x2=\"144.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"144.7,8.0 148.7,17.0 140.6,17.0\" fill=\"#203746\"/><line x1=\"194.0\" y1=\"147.2\" x2=\"194.0\" y2=\"155.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"243.3\" y1=\"147.2\" x2=\"243.3\" y2=\"155.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"292.7\" y1=\"147.2\" x2=\"292.7\" y2=\"155.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"195.6\" x2=\"148.7\" y2=\"195.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"106.8\" x2=\"148.7\" y2=\"106.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"62.4\" x2=\"148.7\" y2=\"62.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"142.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"153.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"78.1,238.4 79.0,232.9 79.9,227.4 80.8,222.1 81.7,216.9 82.6,211.8 83.6,206.8 84.5,201.9 85.4,197.1 86.3,192.4 87.2,187.8 88.1,183.3 89.0,178.9 90.0,174.6 90.9,170.4 91.8,166.3 92.7,162.2 93.6,158.3 94.5,154.5 95.4,150.7 96.4,147.1 97.3,143.5 98.2,140.1 99.1,136.7 100.0,133.4 100.9,130.2 101.8,127.1 102.8,124.1 103.7,121.1 104.6,118.2 105.5,115.5 106.4,112.8 107.3,110.1 108.3,107.6 109.2,105.2 110.1,102.8 111.0,100.5 111.9,98.3 112.8,96.1 113.7,94.0 114.7,92.0 115.6,90.1 116.5,88.3 117.4,86.5 118.3,84.8 119.2,83.2 120.1,81.6 121.1,80.1 122.0,78.7 122.9,77.3 123.8,76.0 124.7,74.8 125.6,73.6 126.5,72.5 127.5,71.4 128.4,70.5 129.3,69.5 130.2,68.7 131.1,67.9 132.0,67.1 132.9,66.5 133.9,65.8 134.8,65.3 135.7,64.7 136.6,64.3 137.5,63.9 138.4,63.5 139.4,63.2 140.3,62.9 141.2,62.7 142.1,62.6 143.0,62.5 143.9,62.4 144.8,62.4 145.8,62.4 146.7,62.5 147.6,62.6 148.5,62.8 149.4,63.0 150.3,63.2 151.2,63.5 152.2,63.9 153.1,64.2 154.0,64.6 154.9,65.1 155.8,65.5 156.7,66.1 157.6,66.6 158.6,67.2 159.5,67.8 160.4,68.4 161.3,69.1 162.2,69.8 163.1,70.6 164.1,71.3 165.0,72.1 165.9,72.9 166.8,73.8 167.7,74.7 168.6,75.6 169.5,76.5 170.5,77.4 171.4,78.4 172.3,79.4 173.2,80.4 174.1,81.4 175.0,82.4 175.9,83.5 176.9,84.6 177.8,85.7 178.7,86.8 179.6,87.9 180.5,89.0 181.4,90.2 182.3,91.4 183.3,92.5 184.2,93.7 185.1,94.9 186.0,96.1 186.9,97.3 187.8,98.5 188.7,99.7 189.7,101.0 190.6,102.2 191.5,103.4 192.4,104.7 193.3,105.9 194.2,107.1 195.2,108.4 196.1,109.6 197.0,110.8 197.9,112.0 198.8,113.3 199.7,114.5 200.6,115.7 201.6,116.9 202.5,118.1 203.4,119.3 204.3,120.5 205.2,121.7 206.1,122.8 207.0,124.0 208.0,125.1 208.9,126.3 209.8,127.4 210.7,128.5 211.6,129.6 212.5,130.6 213.4,131.7 214.4,132.7 215.3,133.7 216.2,134.7 217.1,135.7 218.0,136.7 218.9,137.6 219.8,138.5 220.8,139.4 221.7,140.2 222.6,141.1 223.5,141.9 224.4,142.7 225.3,143.4 226.3,144.1 227.2,144.8 228.1,145.5 229.0,146.1 229.9,146.7 230.8,147.3 231.7,147.8 232.7,148.3 233.6,148.8 234.5,149.2 235.4,149.6 236.3,149.9 237.2,150.2 238.1,150.5 239.1,150.7 240.0,150.9 240.9,151.0 241.8,151.1 242.7,151.2 243.6,151.2 244.5,151.2 245.5,151.1 246.4,150.9 247.3,150.8 248.2,150.5 249.1,150.2 250.0,149.9 250.9,149.5 251.9,149.1 252.8,148.6 253.7,148.1 254.6,147.5 255.5,146.8 256.4,146.1 257.4,145.3 258.3,144.5 259.2,143.6 260.1,142.6 261.0,141.6 261.9,140.6 262.8,139.4 263.8,138.2 264.7,136.9 265.6,135.6 266.5,134.2 267.4,132.7 268.3,131.2 269.2,129.6 270.2,127.9 271.1,126.2 272.0,124.4 272.9,122.5 273.8,120.5 274.7,118.5 275.6,116.4 276.6,114.2 277.5,111.9 278.4,109.6 279.3,107.2 280.2,104.7 281.1,102.1 282.0,99.5 283.0,96.7 283.9,93.9 284.8,91.0 285.7,88.0 286.6,84.9 287.5,81.8 288.5,78.5 289.4,75.2 290.3,71.7 291.2,68.2 292.1,64.6 293.0,60.9 293.9,57.1 294.9,53.3 295.8,49.3 296.7,45.2 297.6,41.1\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"194.0\" y=\"169.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"243.3\" y=\"169.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"292.7\" y=\"169.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"136.7\" y=\"200.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"136.7\" y=\"111.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"136.7\" y=\"66.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><circle cx=\"144.7\" cy=\"62.4\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"152.7\" y=\"54.4\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(0, 8)</text><circle cx=\"95.3\" cy=\"151.2\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"243.3\" cy=\"151.2\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg></span><p>Skriv \\(p(x)\\) i faktorform.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett nollställe där grafen tangerar x-axeln är dubbelt</p><div class=\"facit-matte\">\\[p(x)=k(x+1)(x-2)^2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in punkten \\((0,\\,8)\\)</p><div class=\"facit-matte\">\\[k\\cdot1\\cdot(-2)^2=4k=8\\quad\\Rightarrow\\quad k=2\\]</div></li><li><p class=\"facit-rubrik\">Faktorformen med k = 2</p><div class=\"facit-matte\">\\[p(x)=2(x+1)(x-2)^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(x)=2(x+1)(x-2)^2\\)</p></div>",
+    "familj": "Faktorform och nollställen",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2(x+1)(x-2)^2",
+    "tolerans": null,
+    "svarFormat": "faktoriserat",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Vilken faktor hör till nollstället där grafen bara nuddar x-axeln?</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08",
+    "kgInstruktion": "Svara som en produkt."
+  },
+  {
+    "id": "1.1335",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Ett tredjegradspolynom \\(p(x)\\) har nollställena \\(-1\\), \\(2\\) och \\(4\\), och \\(p(0)=16\\).</p><p>Bestäm \\(p(3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena ger \\(p(x)=k(x+1)(x-2)(x-4)\\)</p><div class=\"facit-matte\">\\[p(0)=k\\cdot1\\cdot(-2)\\cdot(-4)=8k=16\\quad\\Rightarrow\\quad k=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><div class=\"facit-matte\">\\[p(3)=2\\cdot4\\cdot1\\cdot(-1)=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(3)=-8\\)</p></div>",
+    "familj": "Faktorform och nollställen",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -8,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv p(x) med en okänd konstant framför faktorerna och använd p(0) = 16.</p>",
+    "tillagd": "ma3 faktorisera_polynom 2026-12-08"
   }
 ];

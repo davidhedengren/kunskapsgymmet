@@ -273356,5 +273356,367 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vilken av metallerna har lägst resistivitet?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.936",
+    "kap": 8,
+    "omr": "coulomb",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kraften när den ena laddningen fördubblas",
+    "t": "<p>Två laddade kulor stöter bort varandra med kraften 0,24 N. Sedan får den ena kulan dubbelt så stor laddning. Avståndet mellan kulorna är detsamma.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 205\" role=\"img\" aria-label=\"Överst två positivt laddade kulor Q1 och Q2 som stöter bort varandra med kraften 0,24 newton. Nederst samma kulor på samma avstånd, men den högra kulan har laddningen 2 Q2. Kraften är okänd.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"203\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"120\" cy=\"55\" r=\"15\" fill=\"#fbe0e0\" stroke=\"#c8372d\" stroke-width=\"2.4\"/><line x1=\"114.0\" y1=\"55.0\" x2=\"126.0\" y2=\"55.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"49.0\" x2=\"120.0\" y2=\"61.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"300\" cy=\"55\" r=\"15\" fill=\"#fbe0e0\" stroke=\"#c8372d\" stroke-width=\"2.4\"/><line x1=\"294.0\" y1=\"55.0\" x2=\"306.0\" y2=\"55.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"49.0\" x2=\"300.0\" y2=\"61.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"104.0\" y1=\"55.0\" x2=\"65.0\" y2=\"55.0\" stroke=\"#172b3a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M54.0 55.0 L65.0 49.5 L65.0 60.5 Z\" fill=\"#172b3a\"/><line x1=\"316.0\" y1=\"55.0\" x2=\"355.0\" y2=\"55.0\" stroke=\"#172b3a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M366.0 55.0 L355.0 60.5 L355.0 49.5 Z\" fill=\"#172b3a\"/><text x=\"120.0\" y=\"90.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">Q₁</text><text x=\"300.0\" y=\"90.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">Q₂</text><text x=\"210.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">0,24 N</text><circle cx=\"120\" cy=\"150\" r=\"15\" fill=\"#fbe0e0\" stroke=\"#c8372d\" stroke-width=\"2.4\"/><line x1=\"114.0\" y1=\"150.0\" x2=\"126.0\" y2=\"150.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"144.0\" x2=\"120.0\" y2=\"156.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"300\" cy=\"150\" r=\"19\" fill=\"#fbe0e0\" stroke=\"#c8372d\" stroke-width=\"2.4\"/><line x1=\"294.0\" y1=\"150.0\" x2=\"306.0\" y2=\"150.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"144.0\" x2=\"300.0\" y2=\"156.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"104.0\" y1=\"150.0\" x2=\"65.0\" y2=\"150.0\" stroke=\"#172b3a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M54.0 150.0 L65.0 144.5 L65.0 155.5 Z\" fill=\"#172b3a\"/><line x1=\"320.0\" y1=\"150.0\" x2=\"359.0\" y2=\"150.0\" stroke=\"#172b3a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M370.0 150.0 L359.0 155.5 L359.0 144.5 Z\" fill=\"#172b3a\"/><text x=\"120.0\" y=\"185.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">Q₁</text><text x=\"300.0\" y=\"189.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">2Q₂</text><text x=\"210.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">?</text></svg></span><p>Hur stor blir kraften mellan kulorna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(F_1=0{,}24\\) N. Den ena laddningen blir \\(2Q_2\\), samma avstånd. Sökt: den nya kraften \\(F_2\\).</p></li><li><p class=\"facit-rubrik\">Coulombs lag: \\(F=k\\dfrac{|Q_1Q_2|}{r^2}\\)</p><p>Med samma avstånd är kraften proportionell mot produkten av laddningarna. Dubbla laddningen på den ena kulan ger dubbla kraften.</p><div class=\"facit-matte\">\\[F_2=2\\cdot0{,}24\\ \\text{N}=0{,}48\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften blir 0,48 N.</p></div>",
+    "familj": "Coulombs lag",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.48,
+    "tolerans": 1e-09,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur beror kraften på laddningen hos den ena kulan?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.937",
+    "kap": 8,
+    "omr": "coulomb",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "båda laddningarna halveras",
+    "t": "<p>Två laddade kulor påverkar varandra med en elektrisk kraft. Båda kulornas laddningar halveras, och avståndet mellan dem är detsamma.</p><p>Hur stor blir kraften jämfört med förut?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Coulombs lag: \\(F=k\\dfrac{|Q_1Q_2|}{r^2}\\)</p><p>Med samma avstånd är kraften proportionell mot produkten \\(Q_1Q_2\\).</p></li><li><p class=\"facit-rubrik\">Båda laddningarna halveras</p><div class=\"facit-matte\">\\[F_2=k\\dfrac{(Q_1/2)\\cdot(Q_2/2)}{r^2}\\]</div><div class=\"facit-matte\">\\[F_2=\\dfrac{1}{4}\\cdot k\\dfrac{Q_1Q_2}{r^2}=\\dfrac{F_1}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften blir en fjärdedel så stor.</p></div>",
+    "familj": "Coulombs lag",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "En fjärdedel så stor",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Hälften så stor",
+        "ratt": false,
+        "kommentar": "Båda laddningarna halveras. Produkten av laddningarna blir då en fjärdedel."
+      },
+      {
+        "txt": "Lika stor",
+        "ratt": false,
+        "kommentar": "Kraften beror på laddningarna. Mindre laddningar ger mindre kraft."
+      },
+      {
+        "txt": "En fjärdedel så stor",
+        "ratt": true,
+        "kommentar": "Produkten av laddningarna blir \\(\\tfrac{1}{2}\\cdot\\tfrac{1}{2}=\\tfrac{1}{4}\\) av den förra."
+      },
+      {
+        "txt": "Dubbelt så stor",
+        "ratt": false,
+        "kommentar": "Mindre laddningar ger mindre kraft, inte större."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med produkten av laddningarna?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.938",
+    "kap": 8,
+    "omr": "coulomb",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kraften mellan protonen och elektronen i en väteatom",
+    "t": "<p>I en väteatom är avståndet mellan protonen och elektronen ungefär \\(5{,}3\\cdot10^{-11}\\) m.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 145\" role=\"img\" aria-label=\"En proton och en elektron på avståndet 5,3 gånger 10 upphöjt till minus 11 meter.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"143\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"90\" cy=\"70\" r=\"18\" fill=\"#fbe0e0\" stroke=\"#c8372d\" stroke-width=\"2.4\"/><line x1=\"84.0\" y1=\"70.0\" x2=\"96.0\" y2=\"70.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"64.0\" x2=\"90.0\" y2=\"76.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"340\" cy=\"70\" r=\"11\" fill=\"#dfe9f8\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><line x1=\"334.0\" y1=\"70.0\" x2=\"346.0\" y2=\"70.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"120.0\" x2=\"340.0\" y2=\"120.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"114.0\" x2=\"90.0\" y2=\"126.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"114.0\" x2=\"340.0\" y2=\"126.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"113.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4a5b6a\">5,3·10⁻¹¹ m</text><text x=\"90.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">proton</text><text x=\"340.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">elektron</text></svg></span><p>Hur stor är den elektriska kraften mellan protonen och elektronen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(r=5{,}3\\cdot10^{-11}\\) m. Protonen har laddningen \\(e\\) och elektronen \\(-e\\), med \\(e=1{,}602\\cdot10^{-19}\\) C. \\(k=8{,}99\\cdot10^{9}\\ \\text{Nm}^2/\\text{C}^2\\). Sökt: kraften \\(F\\).</p></li><li><p class=\"facit-rubrik\">Coulombs lag: \\(F=k\\dfrac{|Q_1Q_2|}{r^2}\\)</p><div class=\"facit-matte\">\\[F=8{,}99\\cdot10^{9}\\cdot\\dfrac{(1{,}602\\cdot10^{-19})^2}{(5{,}3\\cdot10^{-11})^2}\\ \\text{N}\\]</div><div class=\"facit-matte\">\\[F\\approx8{,}2\\cdot10^{-8}\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften är ungefär \\(8{,}2\\cdot10^{-8}\\) N.</p></div>",
+    "familj": "Coulombs lag",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 8.2e-08,
+    "tolerans": 4e-10,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Slå upp k och elementarladdningen i formelsamlingen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.939",
+    "kap": 8,
+    "omr": "coulomb",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ballongen och metallskeden",
+    "t": "<p>Om du gnider en ballong mot håret blir ballongen laddad. Om du håller en metallsked i handen och gnider den mot håret blir skeden inte laddad.</p><p>Varför blir skeden inte laddad?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ledare och isolatorer</p><p>Ballongen är en isolator. Laddningen stannar där den hamnar. Metall är en ledare, så laddningen kan röra sig genom skeden.</p></li><li><p class=\"facit-rubrik\">Laddningen bevaras men sprids: \\(Q_\\text{före}=Q_\\text{efter}\\)</p><p>När du håller i skeden leds laddningen vidare till handen och kroppen. Den sprids över en så stor yta att skeden i stort sett blir oladdad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skeden blir inte laddad, eftersom metallen leder bort laddningen genom handen och kroppen.</p></div>",
+    "familj": "Ledare, influens och laddningsutjämning",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Metallen leder bort laddningen genom handen och kroppen",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Metall kan inte ta emot eller lämna ifrån sig elektroner",
+        "ratt": false,
+        "kommentar": "Metaller har många elektroner som kan röra sig fritt."
+      },
+      {
+        "txt": "Metallen leder bort laddningen genom handen och kroppen",
+        "ratt": true,
+        "kommentar": "Skeden är en ledare. Laddningen sprids till handen och kroppen."
+      },
+      {
+        "txt": "Skeden är för tung för att bli laddad",
+        "ratt": false,
+        "kommentar": "Massan avgör inte om ett föremål kan bli laddat."
+      },
+      {
+        "txt": "Hår kan bara ge laddning till plast och gummi",
+        "ratt": false,
+        "kommentar": "Det är ledningsförmågan hos skeden som avgör, inte vilket material håret gnids mot."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad är skillnaden mellan en ledare och en isolator?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.940",
+    "kap": 8,
+    "omr": "coulomb",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ballongen som fastnar på väggen",
+    "t": "<p>En negativt laddad ballong hålls intill en vägg och fastnar där. Väggen är oladdad.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" role=\"img\" aria-label=\"En negativt laddad ballong intill en vägg. Väggen är oladdad, men positiv laddning har samlats på sidan närmast ballongen och negativ laddning på den bortre sidan.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"240\" y=\"20\" width=\"60\" height=\"200\" fill=\"#efe6d8\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"254.0\" y=\"55.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"286.0\" y=\"55.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"254.0\" y=\"85.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"286.0\" y=\"85.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"254.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"286.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"254.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"286.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"254.0\" y=\"175.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"286.0\" y=\"175.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><ellipse cx=\"170\" cy=\"110\" rx=\"56\" ry=\"66\" fill=\"#f6b7b2\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><path d=\"M170 176 l-6 10 l12 0 Z\" fill=\"#f6b7b2\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><path d=\"M170 186 C 160 205, 180 215, 168 232\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"150.0\" y=\"92.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"186.0\" y=\"92.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"140.0\" y=\"122.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"196.0\" y=\"122.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"168.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"270.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">vägg</text><text x=\"80.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">ballong</text></svg></span><p>Varför fastnar ballongen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Influens</p><p>Ballongens negativa laddning stöter bort elektroner i väggens yta en liten bit. Närmast ballongen blir det då ett överskott av positiv laddning.</p></li><li><p class=\"facit-rubrik\">Coulombs lag: \\(F=k\\dfrac{|Q_1Q_2|}{r^2}\\)</p><p>Kraften är större ju mindre avståndet är. Den positiva laddningen ligger närmast och dras till ballongen mer än den negativa stöts bort. Totalt dras ballongen mot väggen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Laddningarna i väggens yta förskjuts så att positiv laddning hamnar närmast ballongen. Därför dras ballongen mot väggen.</p></div>",
+    "familj": "Ledare, influens och laddningsutjämning",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Laddningarna i väggens yta förskjuts, så att positiv laddning hamnar närmast ballongen",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Väggen var positivt laddad redan från början",
+        "ratt": false,
+        "kommentar": "Väggen är oladdad. Den har lika mycket positiv och negativ laddning."
+      },
+      {
+        "txt": "Ballongen blir magnetisk när den laddas",
+        "ratt": false,
+        "kommentar": "Det är en elektrisk kraft, inte en magnetisk."
+      },
+      {
+        "txt": "Laddningarna i väggens yta förskjuts, så att positiv laddning hamnar närmast ballongen",
+        "ratt": true,
+        "kommentar": "Det kallas influens. Den positiva laddningen ligger närmare ballongen än den negativa och attraheras mer."
+      },
+      {
+        "txt": "Luften trycker ballongen mot väggen",
+        "ratt": false,
+        "kommentar": "Luften trycker lika mycket från alla håll. Det förklarar inte varför ballongen fastnar."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med elektronerna i väggen när den negativa ballongen kommer nära?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.941",
+    "kap": 8,
+    "omr": "coulomb",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "två kulor med olika laddning som nuddar varandra",
+    "t": "<p>Två likadana metallkulor har laddningarna +8,0 nC och −2,0 nC. Kulorna får nudda varandra och flyttas sedan isär.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 270\" role=\"img\" aria-label=\"Två likadana metallkulor. Före: den vänstra har laddningen plus 8,0 nanocoulomb och den högra minus 2,0 nanocoulomb. Efter att de har nuddat varandra har båda samma okända laddning.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><text x=\"70.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">före</text><circle cx=\"150\" cy=\"80\" r=\"20\" fill=\"#fbe0e0\" stroke=\"#c8372d\" stroke-width=\"2.4\"/><line x1=\"144.0\" y1=\"80.0\" x2=\"156.0\" y2=\"80.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"74.0\" x2=\"150.0\" y2=\"86.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"260\" cy=\"80\" r=\"20\" fill=\"#dfe9f8\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><line x1=\"254.0\" y1=\"80.0\" x2=\"266.0\" y2=\"80.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">+8,0 nC</text><text x=\"260.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">−2,0 nC</text><text x=\"70.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">efter</text><circle cx=\"150\" cy=\"210\" r=\"20\" fill=\"#fbe0e0\" stroke=\"#c8372d\" stroke-width=\"2.4\"/><line x1=\"144.0\" y1=\"210.0\" x2=\"156.0\" y2=\"210.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"204.0\" x2=\"150.0\" y2=\"216.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"260\" cy=\"210\" r=\"20\" fill=\"#fbe0e0\" stroke=\"#c8372d\" stroke-width=\"2.4\"/><line x1=\"254.0\" y1=\"210.0\" x2=\"266.0\" y2=\"210.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"204.0\" x2=\"260.0\" y2=\"216.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"255.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">?</text><text x=\"260.0\" y=\"255.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">?</text></svg></span><p>Hur stor laddning har varje kula efteråt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(Q_1=+8{,}0\\) nC, \\(Q_2=-2{,}0\\) nC, likadana kulor. Sökt: laddningen \\(Q\\) på varje kula efteråt.</p></li><li><p class=\"facit-rubrik\">Laddningen bevaras: \\(Q_1+Q_2=2Q\\)</p><div class=\"facit-matte\">\\[Q_1+Q_2=8{,}0\\ \\text{nC}+(-2{,}0\\ \\text{nC})=6{,}0\\ \\text{nC}\\]</div><p>Kulorna är likadana, så de delar lika på den totala laddningen.</p><div class=\"facit-matte\">\\[Q=\\dfrac{6{,}0\\ \\text{nC}}{2}=+3{,}0\\ \\text{nC}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje kula har laddningen +3,0 nC.</p></div>",
+    "familj": "Ledare, influens och laddningsutjämning",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3.0,
+    "tolerans": 1e-09,
+    "svarEnhet": "nC",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor är den totala laddningen? Hur delas den mellan två likadana kulor?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.942",
+    "kap": 8,
+    "omr": "coulomb",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kraften på en laddning mellan plus och minus",
+    "t": "<p>En liten positiv laddning q ligger mitt emellan laddningarna +Q och −Q.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 145\" role=\"img\" aria-label=\"Tre laddningar på en rad. Till vänster plus Q, i mitten en liten positiv laddning q och till höger minus Q.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"143\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"80.0\" x2=\"400.0\" y2=\"80.0\" stroke=\"#c9d3dc\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"80\" cy=\"80\" r=\"18\" fill=\"#fbe0e0\" stroke=\"#c8372d\" stroke-width=\"2.4\"/><line x1=\"74.0\" y1=\"80.0\" x2=\"86.0\" y2=\"80.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"74.0\" x2=\"80.0\" y2=\"86.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"220\" cy=\"80\" r=\"11\" fill=\"#fbe0e0\" stroke=\"#c8372d\" stroke-width=\"2.4\"/><line x1=\"214.0\" y1=\"80.0\" x2=\"226.0\" y2=\"80.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"74.0\" x2=\"220.0\" y2=\"86.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"360\" cy=\"80\" r=\"18\" fill=\"#dfe9f8\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><line x1=\"354.0\" y1=\"80.0\" x2=\"366.0\" y2=\"80.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">+Q</text><text x=\"220.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">q</text><text x=\"360.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">−Q</text></svg></span><p>Åt vilket håll är den totala elektriska kraften på q?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika laddningar stöter bort varandra, olika drar till sig</p><p>+Q stöter bort den positiva laddningen q, alltså åt höger. −Q drar till sig q, också åt höger.</p></li><li><p class=\"facit-rubrik\">Den totala kraften: \\(F_\\text{tot}=F_1+F_2\\)</p><p>Båda krafterna pekar åt höger, så de läggs ihop. Den totala kraften är åt höger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala kraften på q är åt höger.</p></div>",
+    "familj": "Kraftresultant från flera laddningar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Åt höger",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Åt vänster",
+        "ratt": false,
+        "kommentar": "+Q stöter bort q åt höger, och −Q drar q åt höger. Ingen av krafterna pekar åt vänster."
+      },
+      {
+        "txt": "Kraften är noll",
+        "ratt": false,
+        "kommentar": "Krafterna tar inte ut varandra. Båda pekar åt samma håll."
+      },
+      {
+        "txt": "Rakt uppåt",
+        "ratt": false,
+        "kommentar": "Alla laddningar ligger på samma linje, så krafterna är riktade längs linjen."
+      },
+      {
+        "txt": "Åt höger",
+        "ratt": true,
+        "kommentar": "+Q stöter bort q och −Q drar till sig q. Båda krafterna pekar åt höger."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Rita kraften från varje laddning för sig. Åt vilket håll pekar de?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.943",
+    "kap": 8,
+    "omr": "coulomb",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kraften ur en mättabell",
+    "t": "<p>Ida mäter kraften mellan två laddade kulor vid olika avstånd. Laddningarna är desamma hela tiden.</p><table class=\"data\"><thead><tr><th>Avstånd (cm)</th><th>Kraft (N)</th></tr></thead><tbody><tr><td>10</td><td>4,8</td></tr><tr><td>20</td><td>1,2</td></tr><tr><td>40</td><td>?</td></tr></tbody></table><p>Hur stor är kraften när avståndet är 40 cm?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(F=4{,}8\\) N vid 10 cm och \\(F=1{,}2\\) N vid 20 cm. Sökt: kraften vid 40 cm.</p></li><li><p class=\"facit-rubrik\">Coulombs lag: \\(F=k\\dfrac{|Q_1Q_2|}{r^2}\\)</p><p>Kraften är omvänt proportionell mot kvadraten på avståndet. Dubbla avståndet ger en fjärdedel av kraften. Det stämmer med tabellen: \\(4{,}8/4=1{,}2\\).</p></li><li><p class=\"facit-rubrik\">Från 20 cm till 40 cm</p><div class=\"facit-matte\">\\[F=\\dfrac{1{,}2\\ \\text{N}}{4}=0{,}30\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften är 0,30 N vid 40 cm.</p></div>",
+    "familj": "Coulombs lag",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.3,
+    "tolerans": 1e-09,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur ändras kraften när avståndet fördubblas från 10 cm till 20 cm?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.944",
+    "kap": 8,
+    "omr": "coulomb",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vad Coulombkraften inte beror på",
+    "t": "<p>Två små laddade kulor påverkar varandra med en elektrisk kraft.</p><p>Vilket av följande påverkar inte hur stor den elektriska kraften är?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Coulombs lag: \\(F=k\\dfrac{|Q_1Q_2|}{r^2}\\)</p><p>I formeln finns laddningarna \\(Q_1\\) och \\(Q_2\\) och avståndet \\(r\\), men inte massorna.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Den elektriska kraften beror inte på kulornas massor. Massan avgör däremot hur stor accelerationen blir.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kulornas massor påverkar inte den elektriska kraften.</p></div>",
+    "familj": "Coulombs lag",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Kulornas massor",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Kulornas laddningar",
+        "ratt": false,
+        "kommentar": "Kraften är proportionell mot produkten av laddningarna."
+      },
+      {
+        "txt": "Avståndet mellan kulorna",
+        "ratt": false,
+        "kommentar": "Kraften minskar när avståndet ökar."
+      },
+      {
+        "txt": "Kulornas massor",
+        "ratt": true,
+        "kommentar": "Massan finns inte med i Coulombs lag. Den elektriska kraften beror bara på laddningarna och avståndet."
+      },
+      {
+        "txt": "Både laddningarna och avståndet",
+        "ratt": false,
+        "kommentar": "Båda finns med i Coulombs lag och påverkar kraften."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka storheter finns med i Coulombs lag?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

@@ -272642,5 +272642,399 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vilken laddning är det som skapar fältet i P?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.401",
+    "kap": 2,
+    "omr": "densitet",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "densiteten hos en guldtacka",
+    "t": "<p>En guldtacka har massan 1,0 kg och volymen 52 cm³.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 205\" role=\"img\" aria-label=\"En guldtacka med massan 1,0 kilogram och volymen 52 kubikcentimeter.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"203\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"110,150 330,150 300,90 140,90\" fill=\"#e2b84a\" stroke=\"#8a6a12\" stroke-width=\"1.8\"/><polygon points=\"140,90 300,90 320,70 160,70\" fill=\"#f0d27a\" stroke=\"#8a6a12\" stroke-width=\"1.8\"/><polygon points=\"300,90 320,70 350,130 330,150\" fill=\"#c99d2e\" stroke=\"#8a6a12\" stroke-width=\"1.8\"/><text x=\"220.0\" y=\"126.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#6b500c\" font-weight=\"bold\">GULD</text><text x=\"160.0\" y=\"185.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">m = 1,0 kg</text><text x=\"290.0\" y=\"185.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">V = 52 cm³</text></svg></span><p>Hur stor är guldets densitet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=1{,}0\\ \\text{kg}=1000\\) g, \\(V=52\\ \\text{cm}^3\\). Sökt: densiteten \\(\\rho\\).</p></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><p>Massan skrivs i gram, så att densiteten blir i g/cm³.</p><div class=\"facit-matte\">\\[\\rho=\\dfrac{1000\\ \\text{g}}{52\\ \\text{cm}^3}\\approx19\\ \\text{g/cm}^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Guldets densitet är ungefär 19 g/cm³.</p></div>",
+    "familj": "Massa, volym och densitet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 19.23076923076923,
+    "tolerans": 1e-06,
+    "svarEnhet": "g/cm³",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv massan i gram och dela med volymen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.402",
+    "kap": 2,
+    "omr": "densitet",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "densiteten hos en isbit",
+    "t": "<p>En isbit har massan 18,4 g och volymen 20 cm³.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 215\" role=\"img\" aria-label=\"En isbit med massan 18,4 gram och volymen 20 kubikcentimeter.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"150,70 240,70 240,160 150,160\" fill=\"#dcefff\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"150,70 192.0,40.0 282.0,40.0 240,70\" fill=\"#eef8ff\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"240,70 282.0,40.0 282.0,130.0 240,160\" fill=\"#c4e2fa\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><path d=\"M162 84 L182 84\" stroke=\"#fff\" stroke-width=\"4\"/><text x=\"150.0\" y=\"195.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">m = 18,4 g</text><text x=\"280.0\" y=\"195.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">V = 20 cm³</text></svg></span><p>Hur stor är isens densitet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=18{,}4\\) g, \\(V=20\\ \\text{cm}^3\\). Sökt: densiteten \\(\\rho\\).</p></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\dfrac{18{,}4\\ \\text{g}}{20\\ \\text{cm}^3}=0{,}92\\ \\text{g/cm}^3\\]</div><p>Isen har lägre densitet än vatten. Därför flyter isbitar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Isens densitet är 0,92 g/cm³.</p></div>",
+    "familj": "Massa, volym och densitet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.92,
+    "tolerans": 1e-06,
+    "svarEnhet": "g/cm³",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Densiteten är massan delad med volymen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.403",
+    "kap": 2,
+    "omr": "densitet",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vätskor som lagt sig i skikt",
+    "t": "<p>Tre vätskor som inte blandas med varandra har hällts i ett glas. De har lagt sig i skikt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 250\" role=\"img\" aria-label=\"Ett glas med tre vätskor som har lagt sig i skikt: vätskan A överst, vätskan B i mitten och vätskan C längst ned.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"150\" y=\"60\" width=\"120\" height=\"55\" fill=\"#f3e08a\"/><line x1=\"276.0\" y1=\"87.5\" x2=\"300.0\" y2=\"87.5\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"306.0\" y=\"92.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">vätskan A</text><rect x=\"150\" y=\"115\" width=\"120\" height=\"55\" fill=\"#bfe0f5\"/><line x1=\"276.0\" y1=\"142.5\" x2=\"300.0\" y2=\"142.5\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"306.0\" y=\"147.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">vätskan B</text><rect x=\"150\" y=\"170\" width=\"120\" height=\"55\" fill=\"#c98b3c\"/><line x1=\"276.0\" y1=\"197.5\" x2=\"300.0\" y2=\"197.5\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"306.0\" y=\"202.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">vätskan C</text><line x1=\"150.0\" y1=\"30.0\" x2=\"150.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"270.0\" y1=\"30.0\" x2=\"270.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"225.0\" x2=\"270.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></span><p>Vilken av vätskorna har störst densitet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Densiteten avgör ordningen: \\(\\rho=\\dfrac{m}{V}\\)</p><p>Lika stora volymer av vätskorna har olika massa. Den vätska som har störst massa per volym sjunker längst ned.</p></li><li><p class=\"facit-rubrik\">Läs av glaset</p><p>Vätskan C ligger längst ned och har därför störst densitet. Vätskan A överst har minst densitet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vätskan C har störst densitet.</p></div>",
+    "familj": "Densitet, flytförmåga och modeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Vätskan C, som ligger längst ned",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Vätskan A, som ligger överst",
+        "ratt": false,
+        "kommentar": "En vätska med liten densitet lägger sig ovanpå en vätska med större densitet."
+      },
+      {
+        "txt": "Vätskan B, som ligger i mitten",
+        "ratt": false,
+        "kommentar": "B ligger ovanpå C. Då har C större densitet än B."
+      },
+      {
+        "txt": "Vätskan C, som ligger längst ned",
+        "ratt": true,
+        "kommentar": "Den vätska som har störst densitet sjunker till botten."
+      },
+      {
+        "txt": "Alla tre har samma densitet",
+        "ratt": false,
+        "kommentar": "Vätskor med samma densitet skulle inte lägga sig i skikt i en bestämd ordning."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken vätska sjunker till botten?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.404",
+    "kap": 2,
+    "omr": "densitet",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "två material i samma diagram",
+    "t": "<p>Diagrammet visar massan som funktion av volymen för två material A och B.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 290\" role=\"img\" aria-label=\"Massan m i gram som funktion av volymen V i kubikcentimeter för två material A och B. Båda graferna är räta linjer genom origo. Linjen A är brantare än linjen B.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"111.8\" y1=\"40.0\" x2=\"111.8\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"111.8\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"175.5\" y1=\"40.0\" x2=\"175.5\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"175.5\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"239.3\" y1=\"40.0\" x2=\"239.3\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"239.3\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"303.1\" y1=\"40.0\" x2=\"303.1\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"303.1\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">8</text><line x1=\"366.9\" y1=\"40.0\" x2=\"366.9\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"366.9\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">10</text><line x1=\"48.0\" y1=\"195.6\" x2=\"386.0\" y2=\"195.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"199.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">20</text><line x1=\"48.0\" y1=\"151.1\" x2=\"386.0\" y2=\"151.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"155.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">40</text><line x1=\"48.0\" y1=\"106.7\" x2=\"386.0\" y2=\"106.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"110.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">60</text><line x1=\"48.0\" y1=\"62.2\" x2=\"386.0\" y2=\"62.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"66.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">80</text><line x1=\"48.0\" y1=\"240.0\" x2=\"394.0\" y2=\"240.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"390.0\" y=\"232.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"48.0\" y1=\"244.0\" x2=\"48.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"42.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"48.0,240.0 48.9,239.5 49.9,239.0 50.8,238.4 51.8,237.9 52.7,237.4 53.6,236.9 54.6,236.3 55.5,235.8 56.5,235.3 57.4,234.8 58.3,234.2 59.3,233.7 60.2,233.2 61.1,232.7 62.1,232.1 63.0,231.6 64.0,231.1 64.9,230.6 65.8,230.1 66.8,229.5 67.7,229.0 68.7,228.5 69.6,228.0 70.5,227.4 71.5,226.9 72.4,226.4 73.3,225.9 74.3,225.3 75.2,224.8 76.2,224.3 77.1,223.8 78.0,223.2 79.0,222.7 79.9,222.2 80.9,221.7 81.8,221.2 82.7,220.6 83.7,220.1 84.6,219.6 85.6,219.1 86.5,218.5 87.4,218.0 88.4,217.5 89.3,217.0 90.2,216.4 91.2,215.9 92.1,215.4 93.1,214.9 94.0,214.4 94.9,213.8 95.9,213.3 96.8,212.8 97.8,212.3 98.7,211.7 99.6,211.2 100.6,210.7 101.5,210.2 102.5,209.6 103.4,209.1 104.3,208.6 105.3,208.1 106.2,207.5 107.2,207.0 108.1,206.5 109.0,206.0 110.0,205.5 110.9,204.9 111.8,204.4 112.8,203.9 113.7,203.4 114.7,202.8 115.6,202.3 116.5,201.8 117.5,201.3 118.4,200.7 119.4,200.2 120.3,199.7 121.2,199.2 122.2,198.6 123.1,198.1 124.1,197.6 125.0,197.1 125.9,196.6 126.9,196.0 127.8,195.5 128.7,195.0 129.7,194.5 130.6,193.9 131.6,193.4 132.5,192.9 133.4,192.4 134.4,191.8 135.3,191.3 136.3,190.8 137.2,190.3 138.1,189.7 139.1,189.2 140.0,188.7 140.9,188.2 141.9,187.7 142.8,187.1 143.8,186.6 144.7,186.1 145.6,185.6 146.6,185.0 147.5,184.5 148.5,184.0 149.4,183.5 150.3,182.9 151.3,182.4 152.2,181.9 153.2,181.4 154.1,180.8 155.0,180.3 156.0,179.8 156.9,179.3 157.9,178.8 158.8,178.2 159.7,177.7 160.7,177.2 161.6,176.7 162.5,176.1 163.5,175.6 164.4,175.1 165.4,174.6 166.3,174.0 167.2,173.5 168.2,173.0 169.1,172.5 170.1,172.0 171.0,171.4 171.9,170.9 172.9,170.4 173.8,169.9 174.8,169.3 175.7,168.8 176.6,168.3 177.6,167.8 178.5,167.2 179.4,166.7 180.4,166.2 181.3,165.7 182.3,165.1 183.2,164.6 184.1,164.1 185.1,163.6 186.0,163.1 187.0,162.5 187.9,162.0 188.8,161.5 189.8,161.0 190.7,160.4 191.7,159.9 192.6,159.4 193.5,158.9 194.5,158.3 195.4,157.8 196.3,157.3 197.3,156.8 198.2,156.2 199.2,155.7 200.1,155.2 201.0,154.7 202.0,154.2 202.9,153.6 203.9,153.1 204.8,152.6 205.7,152.1 206.7,151.5 207.6,151.0 208.6,150.5 209.5,150.0 210.4,149.4 211.4,148.9 212.3,148.4 213.2,147.9 214.2,147.3 215.1,146.8 216.1,146.3 217.0,145.8 217.9,145.3 218.9,144.7 219.8,144.2 220.8,143.7 221.7,143.2 222.6,142.6 223.6,142.1 224.5,141.6 225.5,141.1 226.4,140.5 227.3,140.0 228.3,139.5 229.2,139.0 230.1,138.4 231.1,137.9 232.0,137.4 233.0,136.9 233.9,136.4 234.8,135.8 235.8,135.3 236.7,134.8 237.7,134.3 238.6,133.7 239.5,133.2 240.5,132.7 241.4,132.2 242.3,131.6 243.3,131.1 244.2,130.6 245.2,130.1 246.1,129.6 247.0,129.0 248.0,128.5 248.9,128.0 249.9,127.5 250.8,126.9 251.7,126.4 252.7,125.9 253.6,125.4 254.6,124.8 255.5,124.3 256.4,123.8 257.4,123.3 258.3,122.7 259.2,122.2 260.2,121.7 261.1,121.2 262.1,120.7 263.0,120.1 263.9,119.6 264.9,119.1 265.8,118.6 266.8,118.0 267.7,117.5 268.6,117.0 269.6,116.5 270.5,115.9 271.5,115.4 272.4,114.9 273.3,114.4 274.3,113.8 275.2,113.3 276.1,112.8 277.1,112.3 278.0,111.8 279.0,111.2 279.9,110.7 280.8,110.2 281.8,109.7 282.7,109.1 283.7,108.6 284.6,108.1 285.5,107.6 286.5,107.0 287.4,106.5 288.4,106.0 289.3,105.5 290.2,104.9 291.2,104.4 292.1,103.9 293.0,103.4 294.0,102.9 294.9,102.3 295.9,101.8 296.8,101.3 297.7,100.8 298.7,100.2 299.6,99.7 300.6,99.2 301.5,98.7 302.4,98.1 303.4,97.6 304.3,97.1 305.3,96.6 306.2,96.0 307.1,95.5 308.1,95.0 309.0,94.5 309.9,94.0 310.9,93.4 311.8,92.9 312.8,92.4 313.7,91.9 314.6,91.3 315.6,90.8 316.5,90.3 317.5,89.8 318.4,89.2 319.3,88.7 320.3,88.2 321.2,87.7 322.2,87.2 323.1,86.6 324.0,86.1 325.0,85.6 325.9,85.1 326.8,84.5 327.8,84.0 328.7,83.5 329.7,83.0 330.6,82.4 331.5,81.9 332.5,81.4 333.4,80.9 334.4,80.3 335.3,79.8 336.2,79.3 337.2,78.8 338.1,78.3 339.1,77.7 340.0,77.2 340.9,76.7 341.9,76.2 342.8,75.6 343.8,75.1 344.7,74.6 345.6,74.1 346.6,73.5 347.5,73.0 348.4,72.5 349.4,72.0 350.3,71.4 351.3,70.9 352.2,70.4 353.1,69.9 354.1,69.4 355.0,68.8 356.0,68.3 356.9,67.8 357.8,67.3 358.8,66.7 359.7,66.2 360.7,65.7 361.6,65.2 362.5,64.6 363.5,64.1 364.4,63.6 365.3,63.1 366.3,62.5\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"48.0,240.0 48.9,239.8 49.9,239.6 50.8,239.4 51.8,239.2 52.7,239.0 53.6,238.8 54.6,238.6 55.5,238.4 56.5,238.2 57.4,238.0 58.3,237.8 59.3,237.6 60.2,237.4 61.1,237.3 62.1,237.1 63.0,236.9 64.0,236.7 64.9,236.5 65.8,236.3 66.8,236.1 67.7,235.9 68.7,235.7 69.6,235.5 70.5,235.3 71.5,235.1 72.4,234.9 73.3,234.7 74.3,234.5 75.2,234.3 76.2,234.1 77.1,233.9 78.0,233.7 79.0,233.5 79.9,233.3 80.9,233.1 81.8,232.9 82.7,232.7 83.7,232.5 84.6,232.3 85.6,232.1 86.5,232.0 87.4,231.8 88.4,231.6 89.3,231.4 90.2,231.2 91.2,231.0 92.1,230.8 93.1,230.6 94.0,230.4 94.9,230.2 95.9,230.0 96.8,229.8 97.8,229.6 98.7,229.4 99.6,229.2 100.6,229.0 101.5,228.8 102.5,228.6 103.4,228.4 104.3,228.2 105.3,228.0 106.2,227.8 107.2,227.6 108.1,227.4 109.0,227.2 110.0,227.0 110.9,226.8 111.8,226.7 112.8,226.5 113.7,226.3 114.7,226.1 115.6,225.9 116.5,225.7 117.5,225.5 118.4,225.3 119.4,225.1 120.3,224.9 121.2,224.7 122.2,224.5 123.1,224.3 124.1,224.1 125.0,223.9 125.9,223.7 126.9,223.5 127.8,223.3 128.7,223.1 129.7,222.9 130.6,222.7 131.6,222.5 132.5,222.3 133.4,222.1 134.4,221.9 135.3,221.7 136.3,221.5 137.2,221.4 138.1,221.2 139.1,221.0 140.0,220.8 140.9,220.6 141.9,220.4 142.8,220.2 143.8,220.0 144.7,219.8 145.6,219.6 146.6,219.4 147.5,219.2 148.5,219.0 149.4,218.8 150.3,218.6 151.3,218.4 152.2,218.2 153.2,218.0 154.1,217.8 155.0,217.6 156.0,217.4 156.9,217.2 157.9,217.0 158.8,216.8 159.7,216.6 160.7,216.4 161.6,216.2 162.5,216.1 163.5,215.9 164.4,215.7 165.4,215.5 166.3,215.3 167.2,215.1 168.2,214.9 169.1,214.7 170.1,214.5 171.0,214.3 171.9,214.1 172.9,213.9 173.8,213.7 174.8,213.5 175.7,213.3 176.6,213.1 177.6,212.9 178.5,212.7 179.4,212.5 180.4,212.3 181.3,212.1 182.3,211.9 183.2,211.7 184.1,211.5 185.1,211.3 186.0,211.1 187.0,210.9 187.9,210.8 188.8,210.6 189.8,210.4 190.7,210.2 191.7,210.0 192.6,209.8 193.5,209.6 194.5,209.4 195.4,209.2 196.3,209.0 197.3,208.8 198.2,208.6 199.2,208.4 200.1,208.2 201.0,208.0 202.0,207.8 202.9,207.6 203.9,207.4 204.8,207.2 205.7,207.0 206.7,206.8 207.6,206.6 208.6,206.4 209.5,206.2 210.4,206.0 211.4,205.8 212.3,205.6 213.2,205.5 214.2,205.3 215.1,205.1 216.1,204.9 217.0,204.7 217.9,204.5 218.9,204.3 219.8,204.1 220.8,203.9 221.7,203.7 222.6,203.5 223.6,203.3 224.5,203.1 225.5,202.9 226.4,202.7 227.3,202.5 228.3,202.3 229.2,202.1 230.1,201.9 231.1,201.7 232.0,201.5 233.0,201.3 233.9,201.1 234.8,200.9 235.8,200.7 236.7,200.5 237.7,200.3 238.6,200.2 239.5,200.0 240.5,199.8 241.4,199.6 242.3,199.4 243.3,199.2 244.2,199.0 245.2,198.8 246.1,198.6 247.0,198.4 248.0,198.2 248.9,198.0 249.9,197.8 250.8,197.6 251.7,197.4 252.7,197.2 253.6,197.0 254.6,196.8 255.5,196.6 256.4,196.4 257.4,196.2 258.3,196.0 259.2,195.8 260.2,195.6 261.1,195.4 262.1,195.2 263.0,195.0 263.9,194.9 264.9,194.7 265.8,194.5 266.8,194.3 267.7,194.1 268.6,193.9 269.6,193.7 270.5,193.5 271.5,193.3 272.4,193.1 273.3,192.9 274.3,192.7 275.2,192.5 276.1,192.3 277.1,192.1 278.0,191.9 279.0,191.7 279.9,191.5 280.8,191.3 281.8,191.1 282.7,190.9 283.7,190.7 284.6,190.5 285.5,190.3 286.5,190.1 287.4,189.9 288.4,189.7 289.3,189.6 290.2,189.4 291.2,189.2 292.1,189.0 293.0,188.8 294.0,188.6 294.9,188.4 295.9,188.2 296.8,188.0 297.7,187.8 298.7,187.6 299.6,187.4 300.6,187.2 301.5,187.0 302.4,186.8 303.4,186.6 304.3,186.4 305.3,186.2 306.2,186.0 307.1,185.8 308.1,185.6 309.0,185.4 309.9,185.2 310.9,185.0 311.8,184.8 312.8,184.6 313.7,184.4 314.6,184.3 315.6,184.1 316.5,183.9 317.5,183.7 318.4,183.5 319.3,183.3 320.3,183.1 321.2,182.9 322.2,182.7 323.1,182.5 324.0,182.3 325.0,182.1 325.9,181.9 326.8,181.7 327.8,181.5 328.7,181.3 329.7,181.1 330.6,180.9 331.5,180.7 332.5,180.5 333.4,180.3 334.4,180.1 335.3,179.9 336.2,179.7 337.2,179.5 338.1,179.3 339.1,179.1 340.0,179.0 340.9,178.8 341.9,178.6 342.8,178.4 343.8,178.2 344.7,178.0 345.6,177.8 346.6,177.6 347.5,177.4 348.4,177.2 349.4,177.0 350.3,176.8 351.3,176.6 352.2,176.4 353.1,176.2 354.1,176.0 355.0,175.8 356.0,175.6 356.9,175.4 357.8,175.2 358.8,175.0 359.7,174.8 360.7,174.6 361.6,174.4 362.5,174.2 363.5,174.0 364.4,173.8 365.3,173.7 366.3,173.5\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"386.0\" y=\"278.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">V (cm³)</text><text x=\"56.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">m (g)</text><text x=\"372.9\" y=\"84.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">A</text><text x=\"372.9\" y=\"167.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">B</text></svg></span><p>Vilket material har störst densitet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><p>Densiteten är massan per volym, alltså linjens lutning i ett diagram med \\(m\\) mot \\(V\\).</p></li><li><p class=\"facit-rubrik\">Jämför vid samma volym</p><p>Vid \\(V=10\\ \\text{cm}^3\\) har A massan 80 g och B massan 30 g. Material A har densiteten 8,0 g/cm³ och material B 3,0 g/cm³.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Material A har störst densitet.</p></div>",
+    "familj": "Densitet ur diagram och mätdata",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Material A",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Material B",
+        "ratt": false,
+        "kommentar": "Vid samma volym har B mindre massa än A."
+      },
+      {
+        "txt": "Material A",
+        "ratt": true,
+        "kommentar": "Linjen A är brantast. Vid samma volym har A störst massa."
+      },
+      {
+        "txt": "Båda har samma densitet",
+        "ratt": false,
+        "kommentar": "Linjerna har olika lutning, så kvoten m/V är olika."
+      },
+      {
+        "txt": "Det går inte att avgöra utan fler mätvärden",
+        "ratt": false,
+        "kommentar": "Diagrammet räcker. Jämför massorna vid samma volym."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket material har störst massa vid samma volym?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.405",
+    "kap": 2,
+    "omr": "densitet",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "densiteten hos diskmedel ur en tabell",
+    "t": "<p>Noah häller olika mängder diskmedel i ett mätglas och väger diskmedlet varje gång. Glasets massa är inte medräknad.</p><table class=\"data\"><thead><tr><th>Volym (cm³)</th><th>Massa (g)</th></tr></thead><tbody><tr><td>50</td><td>52</td></tr><tr><td>100</td><td>104</td></tr><tr><td>150</td><td>156</td></tr></tbody></table><p>Hur stor är diskmedlets densitet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Till exempel \\(V=100\\ \\text{cm}^3\\) och \\(m=104\\) g. Sökt: densiteten \\(\\rho\\).</p></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><p>Alla rader ger samma kvot. Välj en rad.</p><div class=\"facit-matte\">\\[\\rho=\\dfrac{104\\ \\text{g}}{100\\ \\text{cm}^3}=1{,}04\\ \\text{g/cm}^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Diskmedlets densitet är 1,04 g/cm³.</p></div>",
+    "familj": "Densitet ur diagram och mätdata",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.04,
+    "tolerans": 1e-06,
+    "svarEnhet": "g/cm³",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Välj en rad i tabellen och dela massan med volymen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.406",
+    "kap": 2,
+    "omr": "densitet",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "densiteten hos en sockerbit",
+    "t": "<p>En sockerbit är 2,0 cm lång, 1,5 cm bred och 1,0 cm hög. Den har massan 4,8 g.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 225\" role=\"img\" aria-label=\"En sockerbit formad som ett rätblock. Den är 2,0 centimeter lång, 1,5 centimeter djup och 1,0 centimeter hög. Massan är 4,8 gram.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"223\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"140,90 300,90 300,150 140,150\" fill=\"#ffffff\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"140,90 189.0,55.0 349.0,55.0 300,90\" fill=\"#f6f6f6\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"300,90 349.0,55.0 349.0,115.0 300,150\" fill=\"#e8e8e8\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"220.0\" y=\"172.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">2,0 cm</text><text x=\"130.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">1,0 cm</text><text x=\"358.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">1,5 cm</text><text x=\"220.0\" y=\"210.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">m = 4,8 g</text></svg></span><p>Hur stor är sockerbitens densitet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Måtten 2,0 cm, 1,5 cm och 1,0 cm, \\(m=4{,}8\\) g. Sökt: densiteten \\(\\rho\\).</p></li><li><p class=\"facit-rubrik\">Rätblockets volym: \\(V=l\\cdot b\\cdot h\\)</p><div class=\"facit-matte\">\\[V=2{,}0\\ \\text{cm}\\cdot1{,}5\\ \\text{cm}\\cdot1{,}0\\ \\text{cm}=3{,}0\\ \\text{cm}^3\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\dfrac{4{,}8\\ \\text{g}}{3{,}0\\ \\text{cm}^3}=1{,}6\\ \\text{g/cm}^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sockerbitens densitet är 1,6 g/cm³.</p></div>",
+    "familj": "Densitet med geometri",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.6,
+    "tolerans": 1e-06,
+    "svarEnhet": "g/cm³",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först ut volymen av rätblocket.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.407",
+    "kap": 2,
+    "omr": "densitet",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fartyget av stål som flyter",
+    "t": "<p>En kula av massivt stål sjunker i vatten. Ett stort fartyg av stål flyter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 215\" role=\"img\" aria-label=\"Ett fartyg av stål i genomskärning. Skrovet är tunt och fyllt med luft inuti. Fartyget flyter med en del av skrovet under vattenytan.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"130\" width=\"400\" height=\"80\" fill=\"#cfe6f7\"/><line x1=\"20.0\" y1=\"130.0\" x2=\"420.0\" y2=\"130.0\" stroke=\"#2f6fca\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M70 95 L370 95 L340 165 L100 165 Z\" fill=\"#8d99a6\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M86 103 L354 103 L330 157 L110 157 Z\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1\"/><text x=\"220.0\" y=\"122.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">luft</text><text x=\"395.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">stål</text><line x1=\"360.0\" y1=\"112.0\" x2=\"350.0\" y2=\"125.0\" stroke=\"#172b3a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"400.0\" y=\"190.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">vatten</text></svg></span><p>Varför flyter fartyget?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medeldensitet: \\(\\rho=\\dfrac{m_\\text{totalt}}{V_\\text{totalt}}\\)</p><p>För ett ihåligt föremål räknas hela volymen, även luften inuti.</p></li><li><p class=\"facit-rubrik\">Jämför kulan och fartyget</p><p>Kulan är massiv och har stålets densitet, som är mycket högre än vattnets. Fartyget är tunt stål runt en stor volym luft. Dess medeldensitet är lägre än vattnets, och därför flyter det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fartyget flyter eftersom det är fyllt med luft. Hela fartyget har lägre densitet än vatten.</p></div>",
+    "familj": "Sammansatta och ihåliga föremål",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Fartyget är fyllt med luft, så hela fartyget har lägre densitet än vatten",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Fartyget är så stort att vattnet inte orkar dra ned det",
+        "ratt": false,
+        "kommentar": "Storleken i sig avgör inte. En stor massiv stålkloss sjunker också."
+      },
+      {
+        "txt": "Stålet i fartyget har lägre densitet än stålet i kulan",
+        "ratt": false,
+        "kommentar": "Det är samma material, så stålet har samma densitet."
+      },
+      {
+        "txt": "Fartyget är fyllt med luft, så hela fartyget har lägre densitet än vatten",
+        "ratt": true,
+        "kommentar": "Fartygets massa delas med hela volymen, även luften inuti. Medeldensiteten blir lägre än vattnets."
+      },
+      {
+        "txt": "Vatten har högre densitet än stål",
+        "ratt": false,
+        "kommentar": "Stål har mycket högre densitet än vatten. Därför sjunker kulan."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Tänk på hela fartygets volym, inte bara stålets.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.408",
+    "kap": 2,
+    "omr": "densitet",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "medeldensiteten hos en hammare",
+    "t": "<p>En hammare har ett huvud av järn och ett skaft av trä. Huvudet har massan 600 g och volymen 76 cm³. Skaftet har massan 150 g och volymen 250 cm³.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" role=\"img\" aria-label=\"En hammare med ett huvud av järn och ett skaft av trä. Huvudet har massan 600 gram och volymen 76 kubikcentimeter. Skaftet har massan 150 gram och volymen 250 kubikcentimeter.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"60\" y=\"92\" width=\"300\" height=\"20\" rx=\"6\" fill=\"#c99a5b\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><rect x=\"330\" y=\"50\" width=\"56\" height=\"104\" rx=\"4\" fill=\"#7d8b97\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><text x=\"358.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">järn</text><text x=\"358.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">600 g</text><text x=\"358.0\" y=\"194.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">76 cm³</text><text x=\"190.0\" y=\"80.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">trä</text><text x=\"190.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">150 g</text><text x=\"190.0\" y=\"154.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">250 cm³</text></svg></span><p>Hur stor är hammarens medeldensitet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Huvudet: 600 g och \\(76\\ \\text{cm}^3\\). Skaftet: 150 g och \\(250\\ \\text{cm}^3\\). Sökt: medeldensiteten \\(\\rho\\).</p></li><li><p class=\"facit-rubrik\">Lägg ihop massorna och volymerna</p><div class=\"facit-matte\">\\[m=600\\ \\text{g}+150\\ \\text{g}=750\\ \\text{g}\\]</div><div class=\"facit-matte\">\\[V=76\\ \\text{cm}^3+250\\ \\text{cm}^3=326\\ \\text{cm}^3\\]</div></li><li><p class=\"facit-rubrik\">Medeldensitet: \\(\\rho=\\dfrac{m_\\text{totalt}}{V_\\text{totalt}}\\)</p><div class=\"facit-matte\">\\[\\rho=\\dfrac{750\\ \\text{g}}{326\\ \\text{cm}^3}\\approx2{,}3\\ \\text{g/cm}^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hammarens medeldensitet är ungefär 2,3 g/cm³.</p></div>",
+    "familj": "Sammansatta och ihåliga föremål",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.3006134969325154,
+    "tolerans": 1e-06,
+    "svarEnhet": "g/cm³",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna ut hela hammarens massa och hela dess volym.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.409",
+    "kap": 2,
+    "omr": "densitet",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "densiteten hos ett betongblock",
+    "t": "<p>Ett betongblock har ställts ut för att stänga av en gata. Blocket har massan 1,2 ton och volymen 0,50 m³.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 220\" role=\"img\" aria-label=\"Ett betongblock på en gata. Massan är 1,2 ton och volymen 0,50 kubikmeter.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"170\" width=\"400\" height=\"12\" fill=\"#b8b8b0\"/><line x1=\"20.0\" y1=\"170.0\" x2=\"420.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"140,90 290,90 290,170 140,170\" fill=\"#c9c9c2\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"140,90 182.0,60.0 332.0,60.0 290,90\" fill=\"#dcdcd6\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"290,90 332.0,60.0 332.0,140.0 290,170\" fill=\"#b0b0a8\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"150.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">m = 1,2 ton</text><text x=\"290.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">V = 0,50 m³</text></svg></span><p>Hur stor är betongens densitet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=1{,}2\\ \\text{ton}=1200\\) kg, \\(V=0{,}50\\ \\text{m}^3\\). Sökt: densiteten \\(\\rho\\).</p></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\dfrac{1200\\ \\text{kg}}{0{,}50\\ \\text{m}^3}=2400\\ \\text{kg/m}^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Betongens densitet är 2400 kg/m³.</p></div>",
+    "familj": "Massa, volym och densitet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2400,
+    "tolerans": 1e-06,
+    "svarEnhet": "kg/m³",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Ett ton är 1000 kg.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.410",
+    "kap": 2,
+    "omr": "densitet",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "massan av vattnet i ett akvarium",
+    "t": "<p>Ett akvarium innehåller 60 liter vatten.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 235\" role=\"img\" aria-label=\"Ett akvarium som innehåller 60 liter vatten, med en fisk och några växter.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"110\" y=\"95\" width=\"220\" height=\"95\" fill=\"#cfe6f7\"/><line x1=\"110.0\" y1=\"95.0\" x2=\"330.0\" y2=\"95.0\" stroke=\"#2f6fca\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"70\" width=\"220\" height=\"120\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><path d=\"M170 140 q 14 -12 28 0 q -14 12 -28 0 Z M198 140 l 10 -7 l 0 14 Z\" fill=\"#c8372d\"/><path d=\"M260 190 q -6 -30 4 -60 M275 190 q 8 -26 -2 -50\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"2.4\"/><text x=\"220.0\" y=\"220.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">60 liter vatten</text></svg></span><p>Hur stor massa har vattnet?</p>",
+    "kgInstruktion": "Vattnets densitet är 1,00 g/cm³ (1000 kg/m³).",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(V=60\\ \\text{liter}=60\\ \\text{dm}^3=0{,}060\\ \\text{m}^3\\). Vattnets densitet är \\(1000\\ \\text{kg/m}^3\\). Sökt: massan \\(m\\).</p></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\) ger \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m=1000\\ \\text{kg/m}^3\\cdot0{,}060\\ \\text{m}^3=60\\ \\text{kg}\\]</div><p>Varje liter vatten har massan 1 kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattnet har massan 60 kg.</p></div>",
+    "familj": "Massa, volym och densitet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 60,
+    "tolerans": 1e-06,
+    "svarEnhet": "kg",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor massa har en liter vatten?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.411",
+    "kap": 2,
+    "omr": "densitet",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "luften i en varmluftsballong",
+    "t": "<p>En brännare värmer upp luften i en varmluftsballong. Luften utvidgar sig, och en del av den strömmar ut genom öppningen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 255\" role=\"img\" aria-label=\"En varmluftsballong. En brännare under öppningen värmer upp luften inne i ballongen.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"253\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M220 30 C 300 30, 320 110, 270 160 L 240 185 L 200 185 L 170 160 C 120 110, 140 30, 220 30 Z\" fill=\"#f3c06b\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"205.0\" y1=\"185.0\" x2=\"205.0\" y2=\"215.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"185.0\" x2=\"235.0\" y2=\"215.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><rect x=\"200\" y=\"215\" width=\"40\" height=\"26\" fill=\"#a0784a\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><path d=\"M220 205 q -8 -10 0 -22 q 8 12 0 22 Z\" fill=\"#c8372d\"/><text x=\"220.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">varm luft</text><text x=\"330.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">brännare</text><line x1=\"326.0\" y1=\"196.0\" x2=\"232.0\" y2=\"198.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></svg></span><p>Vad händer med densiteten hos luften i ballongen när den värms upp?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><p>Varm luft tar större plats än kall luft. Ett kilogram luft får större volym när den värms upp.</p></li><li><p class=\"facit-rubrik\">Mindre massa per volym</p><p>Med större volym för samma massa blir kvoten \\(m/V\\) mindre. Den varma luften i ballongen har lägre densitet än den kalla luften runt omkring, och därför stiger ballongen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Densiteten hos luften i ballongen minskar.</p></div>",
+    "familj": "Densitet, flytförmåga och modeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Densiteten minskar",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Densiteten ökar",
+        "ratt": false,
+        "kommentar": "Uppvärmd luft tar större plats. Samma massa i större volym ger lägre densitet."
+      },
+      {
+        "txt": "Densiteten minskar",
+        "ratt": true,
+        "kommentar": "Luften utvidgar sig, så varje kubikmeter innehåller mindre massa."
+      },
+      {
+        "txt": "Densiteten är oförändrad",
+        "ratt": false,
+        "kommentar": "Volymen per kilogram luft ökar när luften värms upp, så densiteten ändras."
+      },
+      {
+        "txt": "Densiteten blir noll",
+        "ratt": false,
+        "kommentar": "Ballongen innehåller fortfarande luft som har massa. Densiteten minskar men blir inte noll."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med volymen när luft värms upp?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

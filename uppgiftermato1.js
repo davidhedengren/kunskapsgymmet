@@ -8093,7 +8093,7 @@ window.BANKMATO1 = [
     ],
     "niva": "A",
     "poang": "0/1/3",
-    "t": "<p>Bestäm alla reella x-värden för vilka uttrycket</p><p>\\[\\frac{2x+\\frac{1}{x}}{\\frac{x}{x+1}-\\frac{1}{x+2}}\\]</p><p>inte är definierat. Motivera att inga värden saknas.</p>",
+    "t": "<p>Uttrycket är</p><p>\\[\\frac{2x+\\frac{1}{x}}{\\frac{x}{x+1}-\\frac{1}{x+2}}\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat. Motivera att du har fått med alla värden.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Först ger de synliga nämnarna villkoren \\(x\\neq0,-1,-2\\).</p></li><li><p>Hela nämnaren får dessutom inte bli noll:</p><p>\\[\\frac{x}{x+1}-\\frac1{x+2}=\\frac{x(x+2)-(x+1)}{(x+1)(x+2)}=\\frac{x^2+x-1}{(x+1)(x+2)}.\\]</p></li><li><p>Alltså måste även \\(x^2+x-1\\neq0\\).</p></li><li><p>pq-formeln ger rötterna</p><p>\\[x=-\\frac12\\pm\\sqrt{\\frac14+1}=\\frac{-1\\pm\\sqrt5}{2}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> uttrycket är inte definierat för</p><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\boxed{x=0,-1,-2,\\frac{-1+\\sqrt5}{2},\\frac{-1-\\sqrt5}{2}}.\\]</p></li></ol></div>",
     "familj": "Räkna med rationella uttryck",
     "geogebra": false,
@@ -103290,7 +103290,7 @@ window.BANKMATO1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "antal bitar av ett rep",
-  "t": "<p>Ett rep är \\(\\dfrac{x^2-1}{6}\\) m långt. Det delas i bitar som är \\(\\dfrac{x+1}{3}\\) m långa (\\(x\\gt1\\)). Delningen går jämnt upp, utan någon rest. Hur många bitar blir det? Förenkla så långt som möjligt.</p>",
+  "t": "<p>Ett rep som är \\(\\dfrac{x^2-1}{6}\\) m långt delas i bitar som är \\(\\dfrac{x+1}{3}\\) m långa, där \\(x\\gt1\\). Delningen går jämnt upp, utan någon rest. Hur många bitar blir det? Förenkla så långt som möjligt.</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal bitar = repets längd delat med en bits längd</p><div class=\"facit-matte\">\\[\\frac{x^2-1}{6}\\div\\frac{x+1}{3}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och multiplikation med det omvända bråket</p><div class=\"facit-matte\">\\[\\frac{(x-1)(x+1)}{6}\\cdot\\frac{3}{x+1}\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x+1)\\) och förkorta 3 med 6</p><div class=\"facit-matte\">\\[\\frac{x-1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x-1}{2}\\) bitar</p></div>",
   "familj": "Rationella uttryck i tillämpningar och grafer",
   "formaga": [
@@ -105404,7 +105404,7 @@ window.BANKMATO1 = [
   "niva": "E",
   "typ": "skilja noll täljare från otillåten divisor",
   "poang": "1/0/0",
-  "t": "<p>För vilka värden på \\(x\\) saknar uttrycket ett värde? \\[\\frac{x-1}{x+2}\\div\\frac{x-3}{x+2}.\\]</p>",
+  "t": "<p>Uttrycket är \\[\\frac{x-1}{x+2}\\div\\frac{x-3}{x+2}\\]</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
   "visaAlternativ": true,
   "kgInstruktion": "Välj alla alternativ som stämmer.",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnarna får inte vara noll</p><div class=\"facit-matte\">\\[x+2=0\\quad\\Rightarrow\\quad x=-2\\]</div></li><li><p class=\"facit-rubrik\">Bråket man delar med får inte vara noll</p><div class=\"facit-matte\">\\[\\frac{x-3}{x+2}=0\\quad\\Leftrightarrow\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Det första bråket får vara noll</p><p>Vid \\(x=1\\) blir uttrycket \\(0\\div(\\ldots)=0\\), vilket är tillåtet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) och \\(x=3\\)</p></div>",
@@ -109986,7 +109986,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>En cyklist färdas 6 km med farten \\(x\\) km/h och sedan ytterligare 6 km med farten \\(2x\\) km/h, där \\(x\\gt0\\). Inga pauser görs. Skriv ett förenklat uttryck för medelfarten under hela färden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 180\" role=\"img\" aria-label=\"Två sträckor efter varandra\" style=\"width:100%;max-width:500px\"><title>Två sträckor efter varandra</title><rect width=\"500\" height=\"180\" fill=\"#fff\" rx=\"10\"/><path d=\"M45 80H455\" fill=\"none\" stroke=\"#146a96\" stroke-width=\"4\"/><circle cx=\"45\" cy=\"80\" r=\"5\" fill=\"#172e46\"/><text x=\"45\" y=\"115\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">Start</text><circle cx=\"250\" cy=\"80\" r=\"5\" fill=\"#172e46\"/><text x=\"250\" y=\"115\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">Mellanpunkt</text><circle cx=\"455\" cy=\"80\" r=\"5\" fill=\"#172e46\"/><text x=\"455\" y=\"115\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">Mål</text><text x=\"145\" y=\"50\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">6 km, fart x km/h</text><text x=\"350\" y=\"50\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">6 km, fart 2x km/h</text></svg></span>",
+    "t": "<p>En cyklist färdas 6 km med farten \\(x\\) km/h och sedan ytterligare 6 km med farten \\(2x\\) km/h, där \\(x\\gt0\\). Cyklisten stannar inte på vägen. Skriv ett förenklat uttryck för medelfarten under hela färden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 180\" role=\"img\" aria-label=\"Två sträckor efter varandra\" style=\"width:100%;max-width:500px\"><title>Två sträckor efter varandra</title><rect width=\"500\" height=\"180\" fill=\"#fff\" rx=\"10\"/><path d=\"M45 80H455\" fill=\"none\" stroke=\"#146a96\" stroke-width=\"4\"/><circle cx=\"45\" cy=\"80\" r=\"5\" fill=\"#172e46\"/><text x=\"45\" y=\"115\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">Start</text><circle cx=\"250\" cy=\"80\" r=\"5\" fill=\"#172e46\"/><text x=\"250\" y=\"115\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">Mellanpunkt</text><circle cx=\"455\" cy=\"80\" r=\"5\" fill=\"#172e46\"/><text x=\"455\" y=\"115\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">Mål</text><text x=\"145\" y=\"50\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">6 km, fart x km/h</text><text x=\"350\" y=\"50\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">6 km, fart 2x km/h</text></svg></span>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid = sträcka delat med fart, för varje del</p><div class=\"facit-matte\">\\[t_1=\\frac6x,\\qquad t_2=\\frac6{2x}=\\frac3x\\]</div></li><li><p class=\"facit-rubrik\">Hela tiden</p><div class=\"facit-matte\">\\[t=\\frac6x+\\frac3x=\\frac9x\\ \\text{h}\\]</div></li><li><p class=\"facit-rubrik\">Medelfart = hela sträckan delat med hela tiden</p><div class=\"facit-matte\">\\[v=12\\div\\frac9x=12\\cdot\\frac x9=\\frac{4x}{3}\\ \\text{km/h}\\]</div></li><li><p class=\"facit-rubrik\">Varför inte \\(1{,}5x\\)?</p><p>Cyklisten är längre tid på den långsamma sträckan, så medelfarten blir lägre än medelvärdet av farterna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{4x}{3}\\) km/h</p></div>",
     "ledtrad": "<p>Bestäm först tiden på varje sträcka.</p>",
     "rättSvar": "4*x/3",
@@ -110016,14 +110016,15 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Det kostar 400 kr att starta en tryckning och sedan 8 kr per affisch. Styckkostnaden är kostnaden per affisch. Hur mycket lägre blir styckkostnaden om man beställer \\(2n\\) affischer i stället för \\(n\\)? Antalet \\(n\\) är ett positivt heltal. Svara med ett uttryck i kr.</p><table style=\"border-collapse:collapse;width:100%;max-width:360px\"><thead><tr><th style=\"border:1px solid #8796a5;padding:7px\">Kostnad</th><th style=\"border:1px solid #8796a5;padding:7px\">Belopp</th></tr></thead><tbody><tr><td style=\"border:1px solid #8796a5;padding:7px;text-align:center\">Startavgift</td><td style=\"border:1px solid #8796a5;padding:7px;text-align:center\">400 kr</td></tr><tr><td style=\"border:1px solid #8796a5;padding:7px;text-align:center\">Varje affisch</td><td style=\"border:1px solid #8796a5;padding:7px;text-align:center\">8 kr</td></tr></tbody></table>",
+    "t": "<p>Det kostar 400 kr att starta en tryckning och sedan 8 kr per affisch. Styckkostnaden är kostnaden per affisch. Hur mycket lägre blir styckkostnaden om man beställer \\(2n\\) affischer i stället för \\(n\\)?</p><table style=\"border-collapse:collapse;width:100%;max-width:360px\"><thead><tr><th style=\"border:1px solid #8796a5;padding:7px\">Kostnad</th><th style=\"border:1px solid #8796a5;padding:7px\">Belopp</th></tr></thead><tbody><tr><td style=\"border:1px solid #8796a5;padding:7px;text-align:center\">Startavgift</td><td style=\"border:1px solid #8796a5;padding:7px;text-align:center\">400 kr</td></tr><tr><td style=\"border:1px solid #8796a5;padding:7px;text-align:center\">Varje affisch</td><td style=\"border:1px solid #8796a5;padding:7px;text-align:center\">8 kr</td></tr></tbody></table>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Styckkostnad vid n affischer</p><div class=\"facit-matte\">\\[K(n)=\\frac{400+8n}{n}=\\frac{400}{n}+8\\]</div></li><li><p class=\"facit-rubrik\">Styckkostnad vid 2n affischer</p><div class=\"facit-matte\">\\[K(2n)=\\frac{400+16n}{2n}=\\frac{200}{n}+8\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden – startavgiften delas på dubbelt så många</p><div class=\"facit-matte\">\\[K(n)-K(2n)=\\frac{400}{n}-\\frac{200}{n}=\\frac{200}{n}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{200}{n}\\) kr</p></div>",
     "ledtrad": "<p>Den fasta kostnaden fördelas på olika många affischer.</p>",
     "rättSvar": "200/n",
     "svarFormat": "uttryck",
     "svarstyp": "uttryck",
     "tolerans": null,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "kgInstruktion": "Svara med ett uttryck i kr."
   },
   {
     "id": "1.923",
@@ -154488,5 +154489,1026 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Skriv p(x) med en okänd konstant framför faktorerna och använd p(0) = 16.</p>",
     "tillagd": "ma3 faktorisera_polynom 2026-12-08"
+  },
+  {
+    "id": "1.1336",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla \\(\\dfrac{3}{x}\\cdot\\dfrac{x^2}{6}\\). Här är \\(x\\ne0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation av bråk: \\(\\frac ab\\cdot\\frac cd=\\frac{ac}{bd}\\)</p><div class=\"facit-matte\">\\[\\frac{3}{x}\\cdot\\frac{x^2}{6}=\\frac{3x^2}{6x}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(3x\\)</p><div class=\"facit-matte\">\\[\\frac{3x^2}{6x}=\\frac{3x\\cdot x}{3x\\cdot2}=\\frac{x}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x}{2}\\)</p></div>",
+    "familj": "Multiplicera rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x/2",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Vad kan du sedan förkorta med?</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1337",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Beräkna värdet av \\(\\dfrac{x+1}{x}\\cdot\\dfrac{x}{x-1}\\) när \\(x=3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn \\(x\\) finns i en täljare och i en nämnare och kan strykas</p><div class=\"facit-matte\">\\[\\frac{x+1}{x}\\cdot\\frac{x}{x-1}=\\frac{x+1}{x-1}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><div class=\"facit-matte\">\\[\\frac{3+1}{3-1}=\\frac{4}{2}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet är 2.</p></div>",
+    "familj": "Multiplicera rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Förenkla först. Vilken faktor kan du stryka?</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1338",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla \\(\\dfrac{3}{x}+\\dfrac{5}{x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma nämnare: \\(\\frac ac+\\frac bc=\\frac{a+b}{c}\\)</p><div class=\"facit-matte\">\\[\\frac{3}{x}+\\frac{5}{x}=\\frac{3+5}{x}=\\frac{8}{x}\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren ändras inte</p><p>När nämnarna är lika adderar man bara täljarna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{8}{x}\\)</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "8/x",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Bråken har samma nämnare. Vad gör du med täljarna?</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1339",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla \\(\\dfrac{x}{3}-\\dfrac{x}{6}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare 6: \\(\\frac{x}{3}=\\frac{2x}{6}\\)</p><div class=\"facit-matte\">\\[\\frac{x}{3}-\\frac{x}{6}=\\frac{2x}{6}-\\frac{x}{6}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac ac-\\frac bc=\\frac{a-b}{c}\\)</p><div class=\"facit-matte\">\\[\\frac{2x-x}{6}=\\frac{x}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x}{6}\\)</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x/6",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Förläng det första bråket så att båda får nämnaren 6.</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1340",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken är den minsta gemensamma nämnaren till \\(\\dfrac{1}{x}\\) och \\(\\dfrac{1}{x^2}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^2=x\\cdot x\\) innehåller faktorn \\(x\\)</p><p>Både \\(x\\) och \\(x^2\\) går jämnt upp i \\(x^2\\).</p></li><li><p class=\"facit-rubrik\">Förläng \\(\\frac1x\\) med \\(x\\): \\(\\frac1x=\\frac{x}{x^2}\\)</p><p>Då har båda bråken nämnaren \\(x^2\\). En mindre nämnare finns inte, eftersom \\(x^2\\) måste ingå.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2\\)</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(x^2\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(x^3\\)",
+        "ratt": false,
+        "kommentar": "x³ är en gemensam nämnare, men inte den minsta. x² räcker."
+      },
+      {
+        "txt": "\\(x\\)",
+        "ratt": false,
+        "kommentar": "1/x² kan inte skrivas med nämnaren x."
+      },
+      {
+        "txt": "\\(x^2\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x+x^2\\)",
+        "ratt": false,
+        "kommentar": "En gemensam nämnare får man inte genom att addera nämnarna."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kan du förlänga det ena bråket så att nämnarna blir lika?</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1341",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla \\(\\dfrac{x}{2}\\div\\dfrac{x}{6}\\). Här är \\(x\\ne0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk: \\(\\frac ab\\div\\frac cd=\\frac ab\\cdot\\frac dc\\)</p><div class=\"facit-matte\">\\[\\frac{x}{2}\\div\\frac{x}{6}=\\frac{x}{2}\\cdot\\frac{6}{x}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera och förkorta med \\(2x\\)</p><div class=\"facit-matte\">\\[\\frac{6x}{2x}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\)</p></div>",
+    "familj": "Dividera rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vänd på det andra bråket och multiplicera.</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1342",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket uttryck är lika med \\(\\dfrac{2}{x}\\div\\dfrac{3}{x+1}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk: \\(\\frac ab\\div\\frac cd=\\frac ab\\cdot\\frac dc\\)</p><div class=\"facit-matte\">\\[\\frac{2}{x}\\div\\frac{3}{x+1}=\\frac{2}{x}\\cdot\\frac{x+1}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation av bråk: \\(\\frac ab\\cdot\\frac cd=\\frac{ac}{bd}\\)</p><div class=\"facit-matte\">\\[\\frac{2}{x}\\cdot\\frac{x+1}{3}=\\frac{2(x+1)}{3x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2(x+1)}{3x}\\)</p></div>",
+    "familj": "Dividera rationella uttryck",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(\\dfrac{2(x+1)}{3x}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(\\dfrac{6}{x(x+1)}\\)",
+        "ratt": false,
+        "kommentar": "Det är produkten av bråken. Vid division vänder man på det andra bråket."
+      },
+      {
+        "txt": "\\(\\dfrac{3x}{2(x+1)}\\)",
+        "ratt": false,
+        "kommentar": "Här har det första bråket vänts i stället för det andra."
+      },
+      {
+        "txt": "\\(\\dfrac{2(x+1)}{3x}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(\\dfrac{2}{3}\\)",
+        "ratt": false,
+        "kommentar": "x och x + 1 är olika faktorer och kan inte strykas mot varandra."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket av bråken ska vändas vid division?</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1343",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla \\(\\dfrac{6}{x}\\div3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dela med 3 är att multiplicera med \\(\\frac13\\)</p><div class=\"facit-matte\">\\[\\frac{6}{x}\\div3=\\frac{6}{x}\\cdot\\frac{1}{3}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 3</p><div class=\"facit-matte\">\\[\\frac{6}{3x}=\\frac{2}{x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{x}\\)</p></div>",
+    "familj": "Dividera rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2/x",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Att dela med 3 är samma sak som att multiplicera med 1/3.</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1344",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett tåg kör 240 km med medelfarten \\(v\\) km/h.</p><p>Skriv ett uttryck för restiden i timmar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid är sträcka delat med fart: \\(t=\\frac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{240}{v}\\]</div></li><li><p class=\"facit-rubrik\">Med farten 80 km/h tar resan 3 timmar</p><p>\\(\\frac{240}{80}=3\\). Uttrycket ger en rimlig tid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Restiden är \\(\\dfrac{240}{v}\\) timmar.</p></div>",
+    "familj": "Rationella uttryck i tillämpningar och grafer",
+    "formaga": [
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "240/v",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur räknar man ut tiden när man vet sträckan och farten?</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1345",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Triangeln har basen \\(\\dfrac{8}{x}\\) cm och höjden \\(x\\) cm, där \\(x\\gt0\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 205\" width=\"340\" height=\"205\" role=\"img\" aria-label=\"Triangel med basen 8/x cm och höjden x cm, där höjden är streckad\" style=\"max-width:100%;height:auto\"><title>Triangel med basen 8/x cm och höjden x cm, där höjden är streckad</title><rect width=\"340\" height=\"205\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"170.0\" x2=\"300.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"300.0\" y1=\"170.0\" x2=\"120.0\" y2=\"40.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><line x1=\"120.0\" y1=\"40.0\" x2=\"40.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"2.4\"/><text x=\"170.0\" y=\"194.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8/x cm</text><line x1=\"120.0\" y1=\"40.0\" x2=\"120.0\" y2=\"170.0\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><polyline points=\"120,158 132,158 132,170\" fill=\"none\" stroke=\"#526777\" stroke-width=\"1.4\"/><text x=\"128.0\" y=\"110.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x cm</text></svg></span><p>Beräkna triangelns area.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\frac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[A=\\frac{\\frac{8}{x}\\cdot x}{2}\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\) i nämnaren tar ut \\(x\\) i höjden</p><div class=\"facit-matte\">\\[\\frac{8}{x}\\cdot x=8\\quad\\Rightarrow\\quad A=\\frac{8}{2}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 4 cm².</p></div>",
+    "familj": "Rationella uttryck i tillämpningar och grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera basen med höjden först. Vad händer med x?</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1346",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Skriv \\(2+\\dfrac{1}{x}\\) som ett enda bråk.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 2 som ett bråk med nämnaren \\(x\\): \\(2=\\frac{2x}{x}\\)</p><div class=\"facit-matte\">\\[2+\\frac{1}{x}=\\frac{2x}{x}+\\frac{1}{x}\\]</div></li><li><p class=\"facit-rubrik\">Samma nämnare: \\(\\frac ac+\\frac bc=\\frac{a+b}{c}\\)</p><div class=\"facit-matte\">\\[\\frac{2x}{x}+\\frac{1}{x}=\\frac{2x+1}{x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2x+1}{x}\\)</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(2x+1)/x",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv 2 som ett bråk med samma nämnare som 1/x.</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1347",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla \\(\\dfrac{x+2}{4}\\cdot8\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 8 som \\(\\frac81\\) och multiplicera</p><div class=\"facit-matte\">\\[\\frac{x+2}{4}\\cdot\\frac{8}{1}=\\frac{8(x+2)}{4}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta \\(\\frac84=2\\)</p><div class=\"facit-matte\">\\[\\frac{8(x+2)}{4}=2(x+2)=2x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x+4\\)</p></div>",
+    "familj": "Multiplicera rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2x+4",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Dela 8 med nämnaren 4 först.</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1348",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla \\(\\dfrac{x^2-9}{4x}\\cdot\\dfrac{2x}{x+3}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-9=(x+3)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation av bråk: \\(\\frac ab\\cdot\\frac cd=\\frac{ac}{bd}\\)</p><div class=\"facit-matte\">\\[\\frac{(x+3)(x-3)}{4x}\\cdot\\frac{2x}{x+3}=\\frac{(x+3)(x-3)\\cdot2x}{4x(x+3)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\(2x\\) och \\((x+3)\\)</p><div class=\"facit-matte\">\\[\\frac{x-3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x-3}{2}\\)</p></div>",
+    "familj": "Multiplicera rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(x-3)/2",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Faktorisera x² − 9 innan du multiplicerar ihop.</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1349",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla \\(\\dfrac{x^2+2x}{x^2-1}\\cdot\\dfrac{x+1}{x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(x\\): \\(x^2+2x=x(x+2)\\)</p><p>Nämnaren faktoriseras med konjugatregeln: \\(x^2-1=(x+1)(x-1)\\).</p></li><li><p class=\"facit-rubrik\">Multiplikation av bråk: \\(\\frac ab\\cdot\\frac cd=\\frac{ac}{bd}\\)</p><div class=\"facit-matte\">\\[\\frac{x(x+2)}{(x+1)(x-1)}\\cdot\\frac{x+1}{x}=\\frac{x(x+2)(x+1)}{(x+1)(x-1)\\cdot x}\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\(x\\) och \\((x+1)\\)</p><div class=\"facit-matte\">\\[\\frac{x+2}{x-1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+2}{x-1}\\)</p></div>",
+    "familj": "Multiplicera rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(x+2)/(x-1)",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Faktorisera både täljaren och nämnaren i det första bråket.</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1350",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla \\(\\dfrac{x+4}{x-1}-\\dfrac{5}{x-1}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma nämnare: \\(\\frac ac-\\frac bc=\\frac{a-b}{c}\\)</p><div class=\"facit-matte\">\\[\\frac{x+4-5}{x-1}=\\frac{x-1}{x-1}\\]</div></li><li><p class=\"facit-rubrik\">Täljaren och nämnaren är lika när \\(x\\ne1\\)</p><div class=\"facit-matte\">\\[\\frac{x-1}{x-1}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\)</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Subtrahera täljarna. Vad blir kvar?</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1351",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Skriv \\(\\dfrac{2}{x}+\\dfrac{1}{x-3}\\) som ett enda bråk.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare \\(x(x-3)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{2}{x}=\\frac{2(x-3)}{x(x-3)}\\\\&\\frac{1}{x-3}=\\frac{x}{x(x-3)}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma nämnare: \\(\\frac ac+\\frac bc=\\frac{a+b}{c}\\)</p><div class=\"facit-matte\">\\[\\frac{2(x-3)+x}{x(x-3)}=\\frac{2x-6+x}{x(x-3)}=\\frac{3x-6}{x(x-3)}\\]</div></li><li><p class=\"facit-rubrik\">Täljaren kan skrivas \\(3(x-2)\\)</p><div class=\"facit-matte\">\\[\\frac{3(x-2)}{x(x-3)}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3x-6}{x(x-3)}\\)</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(3x-6)/(x(x-3))",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Förläng båda bråken så att de får nämnaren x(x − 3).</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1352",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla \\(\\dfrac{x}{x^2-4}-\\dfrac{2}{x^2-4}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljarna subtraheras och nämnaren \\(x^2-4\\) behålls</p><div class=\"facit-matte\">\\[\\frac{x-2}{x^2-4}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[\\frac{x-2}{(x+2)(x-2)}=\\frac{1}{x+2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{x+2}\\)</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "1/(x+2)",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Subtrahera täljarna först. Kan nämnaren faktoriseras?</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1353",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla \\(\\dfrac{x^2-16}{3}\\div\\dfrac{x+4}{6}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk: \\(\\frac ab\\div\\frac cd=\\frac ab\\cdot\\frac dc\\)</p><div class=\"facit-matte\">\\[\\frac{x^2-16}{3}\\cdot\\frac{6}{x+4}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-16=(x+4)(x-4)\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x+4)\\) och förkorta \\(\\frac63=2\\)</p><div class=\"facit-matte\">\\[\\frac{(x+4)(x-4)\\cdot6}{3(x+4)}=2(x-4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(x-4)\\) eller \\(2x-8\\)</p></div>",
+    "familj": "Dividera rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2(x-4)",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vänd på det andra bråket och faktorisera x² − 16.</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1354",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla \\(\\dfrac{x/3}{x^2/6}\\). Här är \\(x\\ne0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bråkstrecket betyder division: \\(\\frac{a/b}{c/d}=\\frac ab\\div\\frac cd\\)</p><div class=\"facit-matte\">\\[\\frac{x}{3}\\div\\frac{x^2}{6}=\\frac{x}{3}\\cdot\\frac{6}{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera och förkorta med \\(3x\\)</p><div class=\"facit-matte\">\\[\\frac{6x}{3x^2}=\\frac{2}{x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{x}\\)</p></div>",
+    "familj": "Dividera rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2/x",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv det stora bråkstrecket som en division.</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1355",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Elin förenklar \\(\\dfrac{1}{x}+\\dfrac{1}{3}\\) och får \\(\\dfrac{2}{x+3}\\).</p><p>Vilket svar är rätt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare \\(3x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{1}{x}=\\frac{3}{3x}\\\\&\\frac{1}{3}=\\frac{x}{3x}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma nämnare: \\(\\frac ac+\\frac bc=\\frac{a+b}{c}\\)</p><div class=\"facit-matte\">\\[\\frac{3}{3x}+\\frac{x}{3x}=\\frac{x+3}{3x}\\]</div></li><li><p class=\"facit-rubrik\">Elin har adderat täljarna och nämnarna var för sig</p><p>Med \\(x=1\\) är \\(\\frac11+\\frac13=\\frac43\\), men Elins svar ger \\(\\frac24\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+3}{3x}\\)</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(\\dfrac{x+3}{3x}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Elin har rätt.",
+        "ratt": false,
+        "kommentar": "Man får inte addera täljare och nämnare var för sig. Pröva med x = 1."
+      },
+      {
+        "txt": "\\(\\dfrac{2}{3x}\\)",
+        "ratt": false,
+        "kommentar": "Nämnaren är rätt, men täljarna har inte förlängts. 1/x blir 3/(3x) och 1/3 blir x/(3x)."
+      },
+      {
+        "txt": "\\(\\dfrac{x+3}{3x}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(\\dfrac{1}{x+3}\\)",
+        "ratt": false,
+        "kommentar": "Bråk adderas inte genom att nämnarna adderas."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken gemensam nämnare behöver bråken?</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1356",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En rektangel har arean \\(\\dfrac{x^2-1}{x}\\) cm² och bredden \\(\\dfrac{x+1}{x}\\) cm, där \\(x\\gt1\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 180\" width=\"340\" height=\"180\" role=\"img\" aria-label=\"Rektangel med bredden (x + 1)/x cm, okänd höjd och arean (x² − 1)/x cm²\" style=\"max-width:100%;height:auto\"><title>Rektangel med bredden (x + 1)/x cm, okänd höjd och arean (x² − 1)/x cm²</title><rect width=\"340\" height=\"180\" fill=\"#fff\"/><rect x=\"70.0\" y=\"30.0\" width=\"200.0\" height=\"110.0\" rx=\"3\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\"/><text x=\"170.0\" y=\"92.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">A = (x² − 1)/x cm²</text><text x=\"170.0\" y=\"166.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(x + 1)/x cm</text><text x=\"54.0\" y=\"92.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"bold\">?</text></svg></span><p>Bestäm rektangelns höjd.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden är arean delad med bredden: \\(h=\\frac{A}{b}\\)</p><div class=\"facit-matte\">\\[h=\\frac{x^2-1}{x}\\div\\frac{x+1}{x}=\\frac{x^2-1}{x}\\cdot\\frac{x}{x+1}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-1=(x+1)(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\(x\\) och \\((x+1)\\)</p><div class=\"facit-matte\">\\[h=\\frac{(x+1)(x-1)\\cdot x}{x(x+1)}=x-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Höjden är \\(x-1\\) cm.</p></div>",
+    "familj": "Rationella uttryck i tillämpningar och grafer",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x-1",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Arean är bredden gånger höjden. Hur får du fram höjden?</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1357",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Anna målar ett staket på \\(x\\) timmar. Bo behöver \\(2x\\) timmar för samma staket.</p><p>Hur stor del av staketet målar de tillsammans på en timme?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Del per timme: \\(\\frac1x\\) för Anna och \\(\\frac1{2x}\\) för Bo</p><p>Den som behöver x timmar för hela staketet målar en x-del på en timme.</p></li><li><p class=\"facit-rubrik\">Gemensam nämnare \\(2x\\): \\(\\frac1x=\\frac2{2x}\\)</p><div class=\"facit-matte\">\\[\\frac{2}{2x}+\\frac{1}{2x}=\\frac{3}{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De målar \\(\\dfrac{3}{2x}\\) av staketet på en timme.</p></div>",
+    "familj": "Rationella uttryck i tillämpningar och grafer",
+    "formaga": [
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "3/(2x)",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur stor del av staketet hinner var och en måla på en timme?</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1358",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla \\(\\dfrac{4x^3}{x+1}\\div\\dfrac{2x}{(x+1)^2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk: \\(\\frac ab\\div\\frac cd=\\frac ab\\cdot\\frac dc\\)</p><div class=\"facit-matte\">\\[\\frac{4x^3}{x+1}\\cdot\\frac{(x+1)^2}{2x}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(2x\\) och \\((x+1)\\)</p><div class=\"facit-matte\">\\[\\frac{4x^3(x+1)^2}{2x(x+1)}=2x^2(x+1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2(x+1)\\)</p></div>",
+    "familj": "Dividera rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2x^2(x+1)",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vänd på det andra bråket. Hur många faktorer x + 1 blir kvar?</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1359",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Ett tåg kör 240 km. Om medelfarten ökar från \\(v\\) km/h till \\(v+20\\) km/h blir restiden kortare.</p><p>Skriv ett uttryck i \\(v\\) för hur många timmar kortare restiden blir.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Restiden är \\(t=\\frac{s}{v}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_1=\\frac{240}{v}\\\\&t_2=\\frac{240}{v+20}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Gemensam nämnare \\(v(v+20)\\)</p><div class=\"facit-matte\">\\[\\frac{240}{v}-\\frac{240}{v+20}=\\frac{240(v+20)-240v}{v(v+20)}\\]</div></li><li><p class=\"facit-rubrik\">I täljaren tar \\(240v\\) ut varandra</p><div class=\"facit-matte\">\\[\\frac{240v+4\\,800-240v}{v(v+20)}=\\frac{4\\,800}{v(v+20)}\\]</div></li><li><p class=\"facit-rubrik\">Med \\(v=80\\) blir skillnaden \\(\\frac{4\\,800}{8\\,000}=0{,}6\\) h</p><p>Det är 36 minuter, vilket är rimligt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Restiden blir \\(\\dfrac{4\\,800}{v(v+20)}\\) timmar kortare.</p></div>",
+    "familj": "Rationella uttryck i tillämpningar och grafer",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "4800/(v(v+20))",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv restiden för båda farterna och subtrahera.</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08",
+    "kgInstruktion": "Skriv svaret som ett enda förkortat bråk."
+  },
+  {
+    "id": "1.1360",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Förenkla \\(\\dfrac{x+1}{x^2-x}-\\dfrac{1}{x-1}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(x\\): \\(x^2-x=x(x-1)\\)</p><p>Den gemensamma nämnaren är \\(x(x-1)\\).</p></li><li><p class=\"facit-rubrik\">Förläng \\(\\frac{1}{x-1}\\) med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{x+1}{x(x-1)}-\\frac{x}{x(x-1)}=\\frac{x+1-x}{x(x-1)}\\]</div></li><li><p class=\"facit-rubrik\">Täljaren blir 1</p><div class=\"facit-matte\">\\[\\frac{1}{x(x-1)}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{x(x-1)}\\)</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "1/(x(x-1))",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Faktorisera den första nämnaren. Vad behöver det andra bråket förlängas med?</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1361",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Förenkla \\(\\dfrac{x^2+5x+6}{x^2-4}\\div\\dfrac{x+3}{x-2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x^2+5x+6=0\\quad\\Rightarrow\\quad x=-\\frac52\\pm\\sqrt{\\frac{25}{4}-6}=-\\frac52\\pm\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Nollställena \\(-2\\) och \\(-3\\) ger \\(x^2+5x+6=(x+2)(x+3)\\)</p><p>Med konjugatregeln är \\(x^2-4=(x+2)(x-2)\\).</p></li><li><p class=\"facit-rubrik\">Division med ett bråk: \\(\\frac ab\\div\\frac cd=\\frac ab\\cdot\\frac dc\\)</p><div class=\"facit-matte\">\\[\\frac{(x+2)(x+3)}{(x+2)(x-2)}\\cdot\\frac{x-2}{x+3}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\)</p></div>",
+    "familj": "Dividera rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Faktorisera täljaren och nämnaren i det första bråket.</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1362",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Två resistorer är parallellkopplade. Den ena har resistansen \\(R_1=x\\) ohm och den andra \\(R_2=x+2\\) ohm. För den totala resistansen \\(R\\) gäller \\(\\dfrac1R=\\dfrac1{R_1}+\\dfrac1{R_2}\\).</p><p>Skriv \\(R\\) som ett uttryck i \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in: \\(\\frac1R=\\frac1x+\\frac1{x+2}\\)</p><div class=\"facit-matte\">\\[\\frac1R=\\frac{x+2+x}{x(x+2)}=\\frac{2x+2}{x(x+2)}\\]</div></li><li><p class=\"facit-rubrik\">Vänd båda leden: om \\(\\frac1R=\\frac ab\\) är \\(R=\\frac ba\\)</p><div class=\"facit-matte\">\\[R=\\frac{x(x+2)}{2x+2}\\]</div></li><li><p class=\"facit-rubrik\">Med \\(x=4\\) blir \\(R=\\frac{24}{10}=2{,}4\\) ohm</p><p>Det är mindre än 4 ohm, som det ska vara vid parallellkoppling.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=\\dfrac{x(x+2)}{2x+2}\\)</p></div>",
+    "familj": "Rationella uttryck i tillämpningar och grafer",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x(x+2)/(2x+2)",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv högerledet som ett enda bråk och vänd sedan båda leden.</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1363",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Bestäm talen \\(a\\) och \\(b\\) så att \\[\\frac{a}{x-1}+\\frac{b}{x+1}=\\frac{4x}{x^2-1}\\] för alla \\(x\\ne\\pm1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare \\((x-1)(x+1)=x^2-1\\)</p><div class=\"facit-matte\">\\[\\frac{a(x+1)+b(x-1)}{x^2-1}=\\frac{4x}{x^2-1}\\]</div></li><li><p class=\"facit-rubrik\">Täljarna ska vara lika för alla x</p><div class=\"facit-matte\">\\[\\begin{aligned}&(a+b)x+(a-b)=4x\\\\&a+b=4\\quad\\text{och}\\quad a-b=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(a-b=0\\) ger \\(a=b\\), och \\(a+b=4\\) ger \\(a=b=2\\)</p><p>Pröva: \\(\\frac{2(x+1)+2(x-1)}{x^2-1}=\\frac{4x}{x^2-1}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\) och \\(b=2\\)</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": [
+      true,
+      true
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv vänsterledet med nämnaren x² − 1 och jämför täljarna.</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1364",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Förenkla \\[\\frac{\\dfrac1x-\\dfrac12}{x-2}.\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv täljaren som ett bråk med nämnaren \\(2x\\)</p><div class=\"facit-matte\">\\[\\frac1x-\\frac12=\\frac{2}{2x}-\\frac{x}{2x}=\\frac{2-x}{2x}\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(x-2\\): \\(\\frac{a}{b}\\div c=\\frac{a}{bc}\\)</p><div class=\"facit-matte\">\\[\\frac{2-x}{2x(x-2)}\\]</div></li><li><p class=\"facit-rubrik\">Byt tecken: \\(2-x=-(x-2)\\)</p><div class=\"facit-matte\">\\[\\frac{-(x-2)}{2x(x-2)}=-\\frac{1}{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\dfrac{1}{2x}\\)</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "-1/(2x)",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv täljaren som ett enda bråk. Jämför sedan 2 − x med x − 2.</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1365",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För en lins gäller \\(\\dfrac1f=\\dfrac1a+\\dfrac1b\\), där \\(f\\) är brännvidden, \\(a\\) avståndet till föremålet och \\(b\\) avståndet till bilden.</p><p>En lins har brännvidden 10 cm. Skriv \\(b\\) som ett uttryck i \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(\\frac1b=\\frac1f-\\frac1a\\) med \\(f=10\\)</p><div class=\"facit-matte\">\\[\\frac1b=\\frac1{10}-\\frac1a\\]</div></li><li><p class=\"facit-rubrik\">Gemensam nämnare \\(10a\\)</p><div class=\"facit-matte\">\\[\\frac1b=\\frac{a}{10a}-\\frac{10}{10a}=\\frac{a-10}{10a}\\]</div></li><li><p class=\"facit-rubrik\">Vänd båda leden: \\(b=\\frac{10a}{a-10}\\)</p><p>Med \\(a=30\\) blir \\(b=\\frac{300}{20}=15\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\dfrac{10a}{a-10}\\)</p></div>",
+    "familj": "Rationella uttryck i tillämpningar och grafer",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "10a/(a-10)",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Lös ut 1/b, skriv högerledet som ett bråk och vänd sedan båda leden.</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1366",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Förenkla \\(\\dfrac{x^3-x}{x^2+2x+1}\\div\\dfrac{x^2-x}{2x+2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut och faktorisera med konjugatregeln \\(a^2-b^2=(a+b)(a-b)\\) och kvadreringsregeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^3-x=x(x+1)(x-1)\\\\&x^2+2x+1=(x+1)^2\\\\&x^2-x=x(x-1)\\\\&2x+2=2(x+1)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Division med ett bråk: \\(\\frac ab\\div\\frac cd=\\frac ab\\cdot\\frac dc\\)</p><div class=\"facit-matte\">\\[\\frac{x(x+1)(x-1)}{(x+1)^2}\\cdot\\frac{2(x+1)}{x(x-1)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\(x\\), \\((x-1)\\) och \\((x+1)^2\\)</p><div class=\"facit-matte\">\\[\\frac{2x(x+1)^2(x-1)}{x(x+1)^2(x-1)}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\)</p></div>",
+    "familj": "Dividera rationella uttryck",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Faktorisera alla fyra uttrycken innan du vänder och multiplicerar.</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1367",
+    "kap": 1,
+    "omr": "rakna_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För vilket positivt tal \\(a\\) gäller \\[\\frac{x}{x-a}-\\frac{a}{x+a}=\\frac{x^2+9}{x^2-9}\\] för alla \\(x\\) där uttrycken är definierade?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare \\((x-a)(x+a)=x^2-a^2\\)</p><div class=\"facit-matte\">\\[\\frac{x(x+a)-a(x-a)}{x^2-a^2}\\]</div></li><li><p class=\"facit-rubrik\">I täljaren tar \\(ax\\) och \\(-ax\\) ut varandra</p><div class=\"facit-matte\">\\[\\frac{x^2+ax-ax+a^2}{x^2-a^2}=\\frac{x^2+a^2}{x^2-a^2}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(\\frac{x^2+9}{x^2-9}\\)</p><div class=\"facit-matte\">\\[a^2=9\\quad\\Rightarrow\\quad a=3\\quad(a\\gt0)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\)</p></div>",
+    "familj": "Räkna med rationella uttryck",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv vänsterledet som ett enda bråk och jämför med högerledet.</p>",
+    "tillagd": "ma3 rakna_rationella 2026-12-08"
   }
 ];

@@ -266207,5 +266207,348 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Jämför den sammanlagda massan före och efter.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.845",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "klyvning av plutonium-239",
+    "t": "<p>I en reaktor bildas plutonium-239, som också kan klyvas av neutroner. En möjlig klyvning är</p>\\[{}^{239}_{94}\\mathrm{Pu}+{}^{1}_{0}\\mathrm n\\rightarrow{}^{134}_{54}\\mathrm{Xe}+X+3\\,{}^{1}_{0}\\mathrm n\\]<p>Vilket masstal har kärnan \\(X\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Masstalet bevaras</p><p>Summan av masstalen är lika stor före och efter pilen. De tre neutronerna har masstalet 1 var.</p><div class=\"facit-matte\">\\[239+1=134+A+3\\cdot1\\]</div><div class=\"facit-matte\">\\[A=240-137=103\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med atomnumret</p><div class=\"facit-matte\">\\[94+0=54+Z\\]</div><div class=\"facit-matte\">\\[Z=40\\]</div><p>Atomnummer 40 är zirkonium, så \\(X\\) är zirkonium-103.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kärnan \\(X\\) har masstalet 103.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 103,
+    "tolerans": 0,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Glöm inte de tre neutronerna efter pilen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.846",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "neutroner per generation i tre reaktorer",
+    "t": "<p>Grafen visar antalet fria neutroner i tre reaktorer, generation för generation. Varje generation är de neutroner som bildas vid klyvningarna i generationen före.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 292\" role=\"img\" aria-label=\"Graf över antalet fria neutroner i generation 0 till 5 för tre reaktorer. I reaktor A ökar antalet från 100 till ungefär 760. I reaktor B är det 100 i varje generation. I reaktor C minskar det från 100 till ungefär 17.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"290\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"48.0\" y1=\"34.0\" x2=\"48.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">0</text><line x1=\"112.6\" y1=\"34.0\" x2=\"112.6\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"112.6\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"177.3\" y1=\"34.0\" x2=\"177.3\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"177.3\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"241.9\" y1=\"34.0\" x2=\"241.9\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"241.9\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"306.6\" y1=\"34.0\" x2=\"306.6\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"306.6\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"371.2\" y1=\"34.0\" x2=\"371.2\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"371.2\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"48.0\" y1=\"240.0\" x2=\"410.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"244.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0</text><line x1=\"48.0\" y1=\"188.5\" x2=\"410.0\" y2=\"188.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"192.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">200</text><line x1=\"48.0\" y1=\"137.0\" x2=\"410.0\" y2=\"137.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"141.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">400</text><line x1=\"48.0\" y1=\"85.5\" x2=\"410.0\" y2=\"85.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"89.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">600</text><line x1=\"48.0\" y1=\"34.0\" x2=\"410.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">800</text><line x1=\"48.0\" y1=\"240.0\" x2=\"418.0\" y2=\"240.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"414.0\" y=\"232.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"48.0\" y1=\"244.0\" x2=\"48.0\" y2=\"26.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"48.0,214.2 49.0,214.1 50.0,213.9 51.0,213.8 52.0,213.6 53.0,213.4 54.0,213.3 55.0,213.1 56.0,212.9 57.0,212.7 58.1,212.6 59.1,212.4 60.1,212.2 61.1,212.0 62.1,211.9 63.1,211.7 64.1,211.5 65.1,211.3 66.1,211.2 67.1,211.0 68.1,210.8 69.1,210.6 70.1,210.4 71.1,210.2 72.1,210.0 73.1,209.9 74.1,209.7 75.2,209.5 76.2,209.3 77.2,209.1 78.2,208.9 79.2,208.7 80.2,208.5 81.2,208.3 82.2,208.1 83.2,207.9 84.2,207.7 85.2,207.5 86.2,207.3 87.2,207.1 88.2,206.9 89.2,206.7 90.2,206.4 91.2,206.2 92.2,206.0 93.2,205.8 94.3,205.6 95.3,205.4 96.3,205.1 97.3,204.9 98.3,204.7 99.3,204.5 100.3,204.3 101.3,204.0 102.3,203.8 103.3,203.6 104.3,203.3 105.3,203.1 106.3,202.9 107.3,202.6 108.3,202.4 109.3,202.2 110.3,201.9 111.3,201.7 112.4,201.4 113.4,201.2 114.4,201.0 115.4,200.7 116.4,200.5 117.4,200.2 118.4,200.0 119.4,199.7 120.4,199.4 121.4,199.2 122.4,198.9 123.4,198.7 124.4,198.4 125.4,198.2 126.4,197.9 127.4,197.6 128.4,197.4 129.4,197.1 130.5,196.8 131.5,196.5 132.5,196.3 133.5,196.0 134.5,195.7 135.5,195.4 136.5,195.1 137.5,194.9 138.5,194.6 139.5,194.3 140.5,194.0 141.5,193.7 142.5,193.4 143.5,193.1 144.5,192.8 145.5,192.5 146.5,192.2 147.6,191.9 148.6,191.6 149.6,191.3 150.6,191.0 151.6,190.7 152.6,190.4 153.6,190.1 154.6,189.8 155.6,189.4 156.6,189.1 157.6,188.8 158.6,188.5 159.6,188.1 160.6,187.8 161.6,187.5 162.6,187.1 163.6,186.8 164.6,186.5 165.7,186.1 166.7,185.8 167.7,185.5 168.7,185.1 169.7,184.8 170.7,184.4 171.7,184.1 172.7,183.7 173.7,183.4 174.7,183.0 175.7,182.6 176.7,182.3 177.7,181.9 178.7,181.5 179.7,181.2 180.7,180.8 181.7,180.4 182.7,180.0 183.8,179.7 184.8,179.3 185.8,178.9 186.8,178.5 187.8,178.1 188.8,177.7 189.8,177.3 190.8,176.9 191.8,176.5 192.8,176.1 193.8,175.7 194.8,175.3 195.8,174.9 196.8,174.5 197.8,174.1 198.8,173.7 199.8,173.3 200.8,172.8 201.8,172.4 202.9,172.0 203.9,171.6 204.9,171.1 205.9,170.7 206.9,170.2 207.9,169.8 208.9,169.4 209.9,168.9 210.9,168.5 211.9,168.0 212.9,167.6 213.9,167.1 214.9,166.6 215.9,166.2 216.9,165.7 217.9,165.2 218.9,164.8 219.9,164.3 221.0,163.8 222.0,163.3 223.0,162.8 224.0,162.4 225.0,161.9 226.0,161.4 227.0,160.9 228.0,160.4 229.0,159.9 230.0,159.4 231.0,158.8 232.0,158.3 233.0,157.8 234.0,157.3 235.0,156.8 236.0,156.2 237.0,155.7 238.0,155.2 239.1,154.6 240.1,154.1 241.1,153.6 242.1,153.0 243.1,152.5 244.1,151.9 245.1,151.4 246.1,150.8 247.1,150.2 248.1,149.7 249.1,149.1 250.1,148.5 251.1,147.9 252.1,147.4 253.1,146.8 254.1,146.2 255.1,145.6 256.1,145.0 257.2,144.4 258.2,143.8 259.2,143.2 260.2,142.6 261.2,141.9 262.2,141.3 263.2,140.7 264.2,140.1 265.2,139.4 266.2,138.8 267.2,138.2 268.2,137.5 269.2,136.9 270.2,136.2 271.2,135.6 272.2,134.9 273.2,134.2 274.2,133.6 275.3,132.9 276.3,132.2 277.3,131.5 278.3,130.8 279.3,130.2 280.3,129.5 281.3,128.8 282.3,128.1 283.3,127.3 284.3,126.6 285.3,125.9 286.3,125.2 287.3,124.5 288.3,123.7 289.3,123.0 290.3,122.3 291.3,121.5 292.4,120.8 293.4,120.0 294.4,119.3 295.4,118.5 296.4,117.7 297.4,116.9 298.4,116.2 299.4,115.4 300.4,114.6 301.4,113.8 302.4,113.0 303.4,112.2 304.4,111.4 305.4,110.6 306.4,109.8 307.4,108.9 308.4,108.1 309.4,107.3 310.4,106.4 311.5,105.6 312.5,104.7 313.5,103.9 314.5,103.0 315.5,102.2 316.5,101.3 317.5,100.4 318.5,99.5 319.5,98.6 320.5,97.7 321.5,96.8 322.5,95.9 323.5,95.0 324.5,94.1 325.5,93.2 326.5,92.2 327.5,91.3 328.6,90.4 329.6,89.4 330.6,88.5 331.6,87.5 332.6,86.5 333.6,85.6 334.6,84.6 335.6,83.6 336.6,82.6 337.6,81.6 338.6,80.6 339.6,79.6 340.6,78.6 341.6,77.6 342.6,76.6 343.6,75.5 344.6,74.5 345.6,73.4 346.6,72.4 347.7,71.3 348.7,70.3 349.7,69.2 350.7,68.1 351.7,67.0 352.7,65.9 353.7,64.8 354.7,63.7 355.7,62.6 356.7,61.5 357.7,60.3 358.7,59.2 359.7,58.1 360.7,56.9 361.7,55.8 362.7,54.6 363.7,53.4 364.8,52.2 365.8,51.0 366.8,49.8 367.8,48.6 368.8,47.4 369.8,46.2 370.8,45.0\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"48.0,214.2 49.0,214.2 50.0,214.2 51.0,214.2 52.0,214.2 53.0,214.2 54.0,214.2 55.0,214.2 56.0,214.2 57.0,214.2 58.1,214.2 59.1,214.2 60.1,214.2 61.1,214.2 62.1,214.2 63.1,214.2 64.1,214.2 65.1,214.2 66.1,214.2 67.1,214.2 68.1,214.2 69.1,214.2 70.1,214.2 71.1,214.2 72.1,214.2 73.1,214.2 74.1,214.2 75.2,214.2 76.2,214.2 77.2,214.2 78.2,214.2 79.2,214.2 80.2,214.2 81.2,214.2 82.2,214.2 83.2,214.2 84.2,214.2 85.2,214.2 86.2,214.2 87.2,214.2 88.2,214.2 89.2,214.2 90.2,214.2 91.2,214.2 92.2,214.2 93.2,214.2 94.3,214.2 95.3,214.2 96.3,214.2 97.3,214.2 98.3,214.2 99.3,214.2 100.3,214.2 101.3,214.2 102.3,214.2 103.3,214.2 104.3,214.2 105.3,214.2 106.3,214.2 107.3,214.2 108.3,214.2 109.3,214.2 110.3,214.2 111.3,214.2 112.4,214.2 113.4,214.2 114.4,214.2 115.4,214.2 116.4,214.2 117.4,214.2 118.4,214.2 119.4,214.2 120.4,214.2 121.4,214.2 122.4,214.2 123.4,214.2 124.4,214.2 125.4,214.2 126.4,214.2 127.4,214.2 128.4,214.2 129.4,214.2 130.5,214.2 131.5,214.2 132.5,214.2 133.5,214.2 134.5,214.2 135.5,214.2 136.5,214.2 137.5,214.2 138.5,214.2 139.5,214.2 140.5,214.2 141.5,214.2 142.5,214.2 143.5,214.2 144.5,214.2 145.5,214.2 146.5,214.2 147.6,214.2 148.6,214.2 149.6,214.2 150.6,214.2 151.6,214.2 152.6,214.2 153.6,214.2 154.6,214.2 155.6,214.2 156.6,214.2 157.6,214.2 158.6,214.2 159.6,214.2 160.6,214.2 161.6,214.2 162.6,214.2 163.6,214.2 164.6,214.2 165.7,214.2 166.7,214.2 167.7,214.2 168.7,214.2 169.7,214.2 170.7,214.2 171.7,214.2 172.7,214.2 173.7,214.2 174.7,214.2 175.7,214.2 176.7,214.2 177.7,214.2 178.7,214.2 179.7,214.2 180.7,214.2 181.7,214.2 182.7,214.2 183.8,214.2 184.8,214.2 185.8,214.2 186.8,214.2 187.8,214.2 188.8,214.2 189.8,214.2 190.8,214.2 191.8,214.2 192.8,214.2 193.8,214.2 194.8,214.2 195.8,214.2 196.8,214.2 197.8,214.2 198.8,214.2 199.8,214.2 200.8,214.2 201.8,214.2 202.9,214.2 203.9,214.2 204.9,214.2 205.9,214.2 206.9,214.2 207.9,214.2 208.9,214.2 209.9,214.2 210.9,214.2 211.9,214.2 212.9,214.2 213.9,214.2 214.9,214.2 215.9,214.2 216.9,214.2 217.9,214.2 218.9,214.2 219.9,214.2 221.0,214.2 222.0,214.2 223.0,214.2 224.0,214.2 225.0,214.2 226.0,214.2 227.0,214.2 228.0,214.2 229.0,214.2 230.0,214.2 231.0,214.2 232.0,214.2 233.0,214.2 234.0,214.2 235.0,214.2 236.0,214.2 237.0,214.2 238.0,214.2 239.1,214.2 240.1,214.2 241.1,214.2 242.1,214.2 243.1,214.2 244.1,214.2 245.1,214.2 246.1,214.2 247.1,214.2 248.1,214.2 249.1,214.2 250.1,214.2 251.1,214.2 252.1,214.2 253.1,214.2 254.1,214.2 255.1,214.2 256.1,214.2 257.2,214.2 258.2,214.2 259.2,214.2 260.2,214.2 261.2,214.2 262.2,214.2 263.2,214.2 264.2,214.2 265.2,214.2 266.2,214.2 267.2,214.2 268.2,214.2 269.2,214.2 270.2,214.2 271.2,214.2 272.2,214.2 273.2,214.2 274.2,214.2 275.3,214.2 276.3,214.2 277.3,214.2 278.3,214.2 279.3,214.2 280.3,214.2 281.3,214.2 282.3,214.2 283.3,214.2 284.3,214.2 285.3,214.2 286.3,214.2 287.3,214.2 288.3,214.2 289.3,214.2 290.3,214.2 291.3,214.2 292.4,214.2 293.4,214.2 294.4,214.2 295.4,214.2 296.4,214.2 297.4,214.2 298.4,214.2 299.4,214.2 300.4,214.2 301.4,214.2 302.4,214.2 303.4,214.2 304.4,214.2 305.4,214.2 306.4,214.2 307.4,214.2 308.4,214.2 309.4,214.2 310.4,214.2 311.5,214.2 312.5,214.2 313.5,214.2 314.5,214.2 315.5,214.2 316.5,214.2 317.5,214.2 318.5,214.2 319.5,214.2 320.5,214.2 321.5,214.2 322.5,214.2 323.5,214.2 324.5,214.2 325.5,214.2 326.5,214.2 327.5,214.2 328.6,214.2 329.6,214.2 330.6,214.2 331.6,214.2 332.6,214.2 333.6,214.2 334.6,214.2 335.6,214.2 336.6,214.2 337.6,214.2 338.6,214.2 339.6,214.2 340.6,214.2 341.6,214.2 342.6,214.2 343.6,214.2 344.6,214.2 345.6,214.2 346.6,214.2 347.7,214.2 348.7,214.2 349.7,214.2 350.7,214.2 351.7,214.2 352.7,214.2 353.7,214.2 354.7,214.2 355.7,214.2 356.7,214.2 357.7,214.2 358.7,214.2 359.7,214.2 360.7,214.2 361.7,214.2 362.7,214.2 363.7,214.2 364.8,214.2 365.8,214.2 366.8,214.2 367.8,214.2 368.8,214.2 369.8,214.2 370.8,214.2\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"48.0,214.2 49.0,214.4 50.0,214.5 51.0,214.7 52.0,214.8 53.0,215.0 54.0,215.1 55.0,215.2 56.0,215.4 57.0,215.5 58.1,215.6 59.1,215.8 60.1,215.9 61.1,216.0 62.1,216.2 63.1,216.3 64.1,216.4 65.1,216.6 66.1,216.7 67.1,216.8 68.1,217.0 69.1,217.1 70.1,217.2 71.1,217.3 72.1,217.5 73.1,217.6 74.1,217.7 75.2,217.8 76.2,218.0 77.2,218.1 78.2,218.2 79.2,218.3 80.2,218.4 81.2,218.6 82.2,218.7 83.2,218.8 84.2,218.9 85.2,219.0 86.2,219.1 87.2,219.3 88.2,219.4 89.2,219.5 90.2,219.6 91.2,219.7 92.2,219.8 93.2,219.9 94.3,220.1 95.3,220.2 96.3,220.3 97.3,220.4 98.3,220.5 99.3,220.6 100.3,220.7 101.3,220.8 102.3,220.9 103.3,221.0 104.3,221.1 105.3,221.2 106.3,221.3 107.3,221.4 108.3,221.5 109.3,221.6 110.3,221.7 111.3,221.8 112.4,221.9 113.4,222.0 114.4,222.1 115.4,222.2 116.4,222.3 117.4,222.4 118.4,222.5 119.4,222.6 120.4,222.7 121.4,222.8 122.4,222.9 123.4,223.0 124.4,223.1 125.4,223.2 126.4,223.3 127.4,223.4 128.4,223.5 129.4,223.6 130.5,223.7 131.5,223.8 132.5,223.8 133.5,223.9 134.5,224.0 135.5,224.1 136.5,224.2 137.5,224.3 138.5,224.4 139.5,224.5 140.5,224.5 141.5,224.6 142.5,224.7 143.5,224.8 144.5,224.9 145.5,225.0 146.5,225.1 147.6,225.1 148.6,225.2 149.6,225.3 150.6,225.4 151.6,225.5 152.6,225.5 153.6,225.6 154.6,225.7 155.6,225.8 156.6,225.9 157.6,225.9 158.6,226.0 159.6,226.1 160.6,226.2 161.6,226.2 162.6,226.3 163.6,226.4 164.6,226.5 165.7,226.5 166.7,226.6 167.7,226.7 168.7,226.8 169.7,226.8 170.7,226.9 171.7,227.0 172.7,227.1 173.7,227.1 174.7,227.2 175.7,227.3 176.7,227.3 177.7,227.4 178.7,227.5 179.7,227.6 180.7,227.6 181.7,227.7 182.7,227.8 183.8,227.8 184.8,227.9 185.8,228.0 186.8,228.0 187.8,228.1 188.8,228.2 189.8,228.2 190.8,228.3 191.8,228.4 192.8,228.4 193.8,228.5 194.8,228.5 195.8,228.6 196.8,228.7 197.8,228.7 198.8,228.8 199.8,228.9 200.8,228.9 201.8,229.0 202.9,229.0 203.9,229.1 204.9,229.2 205.9,229.2 206.9,229.3 207.9,229.3 208.9,229.4 209.9,229.5 210.9,229.5 211.9,229.6 212.9,229.6 213.9,229.7 214.9,229.7 215.9,229.8 216.9,229.9 217.9,229.9 218.9,230.0 219.9,230.0 221.0,230.1 222.0,230.1 223.0,230.2 224.0,230.2 225.0,230.3 226.0,230.4 227.0,230.4 228.0,230.5 229.0,230.5 230.0,230.6 231.0,230.6 232.0,230.7 233.0,230.7 234.0,230.8 235.0,230.8 236.0,230.9 237.0,230.9 238.0,231.0 239.1,231.0 240.1,231.1 241.1,231.1 242.1,231.2 243.1,231.2 244.1,231.3 245.1,231.3 246.1,231.4 247.1,231.4 248.1,231.5 249.1,231.5 250.1,231.6 251.1,231.6 252.1,231.7 253.1,231.7 254.1,231.7 255.1,231.8 256.1,231.8 257.2,231.9 258.2,231.9 259.2,232.0 260.2,232.0 261.2,232.1 262.2,232.1 263.2,232.1 264.2,232.2 265.2,232.2 266.2,232.3 267.2,232.3 268.2,232.4 269.2,232.4 270.2,232.4 271.2,232.5 272.2,232.5 273.2,232.6 274.2,232.6 275.3,232.7 276.3,232.7 277.3,232.7 278.3,232.8 279.3,232.8 280.3,232.9 281.3,232.9 282.3,232.9 283.3,233.0 284.3,233.0 285.3,233.0 286.3,233.1 287.3,233.1 288.3,233.2 289.3,233.2 290.3,233.2 291.3,233.3 292.4,233.3 293.4,233.3 294.4,233.4 295.4,233.4 296.4,233.5 297.4,233.5 298.4,233.5 299.4,233.6 300.4,233.6 301.4,233.6 302.4,233.7 303.4,233.7 304.4,233.7 305.4,233.8 306.4,233.8 307.4,233.8 308.4,233.9 309.4,233.9 310.4,233.9 311.5,234.0 312.5,234.0 313.5,234.0 314.5,234.1 315.5,234.1 316.5,234.1 317.5,234.2 318.5,234.2 319.5,234.2 320.5,234.3 321.5,234.3 322.5,234.3 323.5,234.4 324.5,234.4 325.5,234.4 326.5,234.5 327.5,234.5 328.6,234.5 329.6,234.6 330.6,234.6 331.6,234.6 332.6,234.6 333.6,234.7 334.6,234.7 335.6,234.7 336.6,234.8 337.6,234.8 338.6,234.8 339.6,234.8 340.6,234.9 341.6,234.9 342.6,234.9 343.6,235.0 344.6,235.0 345.6,235.0 346.6,235.0 347.7,235.1 348.7,235.1 349.7,235.1 350.7,235.2 351.7,235.2 352.7,235.2 353.7,235.2 354.7,235.3 355.7,235.3 356.7,235.3 357.7,235.3 358.7,235.4 359.7,235.4 360.7,235.4 361.7,235.4 362.7,235.5 363.7,235.5 364.8,235.5 365.8,235.5 366.8,235.6 367.8,235.6 368.8,235.6 369.8,235.6 370.8,235.7\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"48.0\" cy=\"214.2\" r=\"4\" fill=\"#c8372d\"/><circle cx=\"112.6\" cy=\"201.4\" r=\"4\" fill=\"#c8372d\"/><circle cx=\"177.3\" cy=\"182.1\" r=\"4\" fill=\"#c8372d\"/><circle cx=\"241.9\" cy=\"153.1\" r=\"4\" fill=\"#c8372d\"/><circle cx=\"306.6\" cy=\"109.6\" r=\"4\" fill=\"#c8372d\"/><circle cx=\"371.2\" cy=\"44.5\" r=\"4\" fill=\"#c8372d\"/><circle cx=\"48.0\" cy=\"214.2\" r=\"4\" fill=\"#2f6fca\"/><circle cx=\"112.6\" cy=\"214.2\" r=\"4\" fill=\"#2f6fca\"/><circle cx=\"177.3\" cy=\"214.2\" r=\"4\" fill=\"#2f6fca\"/><circle cx=\"241.9\" cy=\"214.2\" r=\"4\" fill=\"#2f6fca\"/><circle cx=\"306.6\" cy=\"214.2\" r=\"4\" fill=\"#2f6fca\"/><circle cx=\"371.2\" cy=\"214.2\" r=\"4\" fill=\"#2f6fca\"/><circle cx=\"48.0\" cy=\"214.2\" r=\"4\" fill=\"#2f7d4a\"/><circle cx=\"112.6\" cy=\"222.0\" r=\"4\" fill=\"#2f7d4a\"/><circle cx=\"177.3\" cy=\"227.4\" r=\"4\" fill=\"#2f7d4a\"/><circle cx=\"241.9\" cy=\"231.2\" r=\"4\" fill=\"#2f7d4a\"/><circle cx=\"306.6\" cy=\"233.8\" r=\"4\" fill=\"#2f7d4a\"/><circle cx=\"371.2\" cy=\"235.7\" r=\"4\" fill=\"#2f7d4a\"/><text x=\"383.2\" y=\"49.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">A</text><text x=\"383.2\" y=\"210.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">B</text><text x=\"383.2\" y=\"232.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f7d4a\" font-weight=\"bold\">C</text><text x=\"232.0\" y=\"284.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">generation</text><text x=\"10.0\" y=\"18.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">antal fria neutroner</text></svg></span><p>Vilken reaktor är i jämn drift, med samma effekt hela tiden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn drift betyder lika många klyvningar hela tiden</p><p>Varje klyvning ger samma energi. Lika många klyvningar per sekund ger samma effekt.</p></li><li><p class=\"facit-rubrik\">Läs av kurvorna</p><p>B ligger kvar på 100 neutroner. Där orsakar i genomsnitt exakt en neutron från varje klyvning en ny klyvning. A växer och C minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktor B är i jämn drift.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Reaktor B",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Reaktor B",
+        "ratt": true,
+        "kommentar": "Antalet neutroner är detsamma i varje generation, så det sker lika många klyvningar per sekund."
+      },
+      {
+        "txt": "Reaktor A",
+        "ratt": false,
+        "kommentar": "I A växer antalet neutroner för varje generation. Klyvningarna blir fler och effekten ökar."
+      },
+      {
+        "txt": "Reaktor C",
+        "ratt": false,
+        "kommentar": "I C minskar antalet neutroner. Kedjereaktionen dör ut, som när reaktorn stängs av."
+      },
+      {
+        "txt": "Alla tre, eftersom alla började med 100 neutroner",
+        "ratt": false,
+        "kommentar": "Det som avgör är hur antalet ändras från generation till generation, inte hur många det var från början."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken kurva ändras inte från generation till generation?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.847",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "anrikat uran",
+    "t": "<p>Naturligt uran består till 0,7 % av uran-235. Resten är nästan bara uran-238, som inte klyvs av långsamma neutroner. Bränslet i de svenska reaktorerna är anrikat uran.</p><p>Vad betyder det att uranet är anrikat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara uran-235 klyvs av långsamma neutroner</p><p>I naturligt uran är bara 7 kärnor av 1 000 uran-235. Det räcker inte för att hålla igång en kedjereaktion i en vanlig reaktor.</p></li><li><p class=\"facit-rubrik\">Anrikning</p><p>Vid anrikning ökas andelen uran-235 till några procent. Resten av bränslet är fortfarande uran-238.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Anrikat uran har en högre andel uran-235 än naturligt uran, några procent i stället för 0,7 %.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Andelen uran-235 har ökats till några procent",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Andelen uran-235 har ökats till några procent",
+        "ratt": true,
+        "kommentar": "Med fler uran-235-kärnor fångas tillräckligt många neutroner av kärnor som kan klyvas."
+      },
+      {
+        "txt": "Allt uran-238 har tagits bort",
+        "ratt": false,
+        "kommentar": "Bränslet består fortfarande mest av uran-238. Bara några procent är uran-235."
+      },
+      {
+        "txt": "Uranet har blandats med vatten som bromsar neutronerna",
+        "ratt": false,
+        "kommentar": "Vattnet är moderatorn och finns runt bränslestavarna. Det är inte det som menas med anrikning."
+      },
+      {
+        "txt": "Uranet har gjorts mer radioaktivt i en accelerator",
+        "ratt": false,
+        "kommentar": "Vid anrikning skiljs isotoperna åt. Inga kärnor ändras."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken av isotoperna behövs för kedjereaktionen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.848",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "energin i ett kilogram uran-235 i kWh",
+    "t": "<p>Om alla kärnor i ett kilogram uran-235 klyvs frigörs \\(8{,}2\\cdot10^{13}\\) J.</p><p>Hur många kWh är det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(E=8{,}2\\cdot10^{13}\\) J. Sökt: energin i kWh.</p></li><li><p class=\"facit-rubrik\">Omvandling: \\(1\\ \\text{kWh}=3{,}6\\cdot10^{6}\\ \\text{J}\\)</p><p>En kilowattimme är 1 000 W under 3 600 s.</p><div class=\"facit-matte\">\\[E=\\dfrac{8{,}2\\cdot10^{13}}{3{,}6\\cdot10^{6}}\\ \\text{kWh}\\]</div><div class=\"facit-matte\">\\[E\\approx2{,}3\\cdot10^{7}\\ \\text{kWh}\\]</div></li><li><p class=\"facit-rubrik\">Vad betyder det?</p><p>En villa använder ungefär 20 000 kWh på ett år. Ett kilogram uran-235 ger alltså lika mycket energi som drygt tusen villor använder på ett år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är ungefär \\(2{,}3\\cdot10^{7}\\) kWh.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 22777777.777777776,
+    "tolerans": 230000.0,
+    "svarEnhet": "kWh",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många joule är en kilowattimme?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.849",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "energi per nukleon vid klyvning",
+    "t": "<p>När en urankärna med 235 nukleoner klyvs frigörs ungefär 200 MeV.</p><p>Hur mycket energi är det per nukleon?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(E=200\\) MeV, 235 nukleoner. Sökt: energin per nukleon.</p></li><li><p class=\"facit-rubrik\">Dela energin med antalet nukleoner</p><div class=\"facit-matte\">\\[\\dfrac{200\\ \\text{MeV}}{235}\\approx0{,}85\\ \\text{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med kemi</p><p>Vid förbränning frigörs bara några elektronvolt per molekyl. Vid klyvning är det nästan en miljon elektronvolt per nukleon.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det frigörs ungefär 0,85 MeV per nukleon.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.851063829787234,
+    "tolerans": 0.0085,
+    "svarEnhet": "MeV",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Dela upp energin lika på alla nukleoner.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.850",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ett dygns elproduktion",
+    "t": "<p>En reaktor i ett kärnkraftverk ger den elektriska effekten 1 200 MW.</p><p>Hur många GWh elektrisk energi ger den under ett dygn?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(P=1\\,200\\ \\text{MW}=1{,}2\\ \\text{GW}\\), \\(t=24\\) h. Sökt: energin \\(E\\) i GWh.</p></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=1{,}2\\ \\text{GW}\\cdot24\\ \\text{h}\\]</div><div class=\"facit-matte\">\\[E\\approx29\\ \\text{GWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reaktorn ger ungefär 29 GWh el under ett dygn.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 28.8,
+    "tolerans": 0.29,
+    "svarEnhet": "GWh",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna med effekten i GW och tiden i timmar.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.851",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "energikedjan i ett kärnkraftverk",
+    "t": "<p>I ett kärnkraftverk omvandlas energi i flera steg innan den når elnätet.</p><p>Vilken ordning är rätt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I reaktorn</p><p>Klyvningsprodukterna får stor rörelseenergi. De bromsas i bränslet, som blir varmt och värmer vattnet, så att det bildas ånga.</p></li><li><p class=\"facit-rubrik\">I turbinen och generatorn</p><p>Ångan sätter turbinen i rörelse. Turbinen driver generatorn, där rörelseenergin omvandlas till elektrisk energi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kärnenergi blir värme i vattnet, sedan rörelseenergi i ångan och turbinen och sist elektrisk energi i generatorn.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "kärnenergi → värme i vattnet → rörelseenergi i ånga och turbin → elektrisk energi",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "kärnenergi → värme i vattnet → rörelseenergi i ånga och turbin → elektrisk energi",
+        "ratt": true,
+        "kommentar": "Klyvningarna värmer vattnet, ångan driver turbinen och generatorn ger el."
+      },
+      {
+        "txt": "kärnenergi → elektrisk energi → värme i vattnet → rörelseenergi i turbinen",
+        "ratt": false,
+        "kommentar": "Reaktorn ger ingen el direkt. Elen kommer från generatorn, som drivs av turbinen."
+      },
+      {
+        "txt": "kärnenergi → rörelseenergi i turbinen → värme i vattnet → elektrisk energi",
+        "ratt": false,
+        "kommentar": "Det är ångan från det uppvärmda vattnet som driver turbinen, så värmen kommer före turbinen."
+      },
+      {
+        "txt": "värme i vattnet → kärnenergi → rörelseenergi i turbinen → elektrisk energi",
+        "ratt": false,
+        "kommentar": "Energin kommer från klyvningarna i bränslet. Det är de som värmer vattnet."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad är det som får turbinen att snurra?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.852",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "uran-235 som går åt på ett dygn",
+    "t": "<p>En reaktor utvecklar värmeeffekten 3 000 MW. Ett gram uran-235 ger \\(8{,}2\\cdot10^{10}\\) J när alla kärnor klyvs.</p><p>Hur stor massa uran-235 klyvs i reaktorn under ett dygn?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(P=3\\,000\\ \\text{MW}=3{,}0\\cdot10^{9}\\) W, \\(t=24\\ \\text{h}=86\\,400\\) s, \\(8{,}2\\cdot10^{10}\\) J per gram. Sökt: massan uran-235.</p></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=3{,}0\\cdot10^{9}\\ \\text{W}\\cdot86\\,400\\ \\text{s}\\]</div><div class=\"facit-matte\">\\[E\\approx2{,}59\\cdot10^{14}\\ \\text{J}\\]</div></li><li><p class=\"facit-rubrik\">Dela med energin per gram</p><div class=\"facit-matte\">\\[m=\\dfrac{2{,}59\\cdot10^{14}\\ \\text{J}}{8{,}2\\cdot10^{10}\\ \\text{J/g}}\\]</div><div class=\"facit-matte\">\\[m\\approx3\\,200\\ \\text{g}=3{,}2\\ \\text{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det klyvs ungefär 3,2 kg uran-235 under ett dygn.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3.1609756097560977,
+    "tolerans": 0.032,
+    "svarEnhet": "kg",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket energi utvecklar reaktorn under ett dygn?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.853",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "massminskningen i en reaktor under ett år",
+    "t": "<p>En reaktor utvecklar värmeeffekten 2 800 MW under ett helt år. Värmen förs bort med vatten och ånga.</p><p>Hur mycket har massan av bränslet och klyvningsprodukterna minskat efter året?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(P=2\\,800\\ \\text{MW}=2{,}8\\cdot10^{9}\\) W, \\(t=365\\cdot24\\cdot3\\,600\\ \\text{s}\\approx3{,}15\\cdot10^{7}\\) s. Sökt: massminskningen \\(\\Delta m\\).</p></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=2{,}8\\cdot10^{9}\\ \\text{W}\\cdot3{,}15\\cdot10^{7}\\ \\text{s}\\]</div><div class=\"facit-matte\">\\[E\\approx8{,}83\\cdot10^{16}\\ \\text{J}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\,c^2\\)</p><div class=\"facit-matte\">\\[\\Delta m=\\dfrac{E}{c^2}=\\dfrac{8{,}83\\cdot10^{16}\\ \\text{J}}{(3{,}00\\cdot10^{8}\\ \\text{m/s})^2}\\]</div><div class=\"facit-matte\">\\[\\Delta m\\approx0{,}98\\ \\text{kg}\\]</div></li><li><p class=\"facit-rubrik\">Vart tog massan vägen?</p><p>Bränslet förvandlas till klyvningsprodukter, men nästan all massa finns kvar. Bara knappt ett kilogram motsvarar energin som har förts bort som värme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan minskar med ungefär 0,98 kg under året.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.9824294693237787,
+    "tolerans": 0.0098,
+    "svarEnhet": "kg",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först ut hur mycket energi som förs bort under året.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.854",
+    "kap": 9,
+    "omr": "fission",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "frigjord energi ur en tabell över bindningsenergi",
+    "t": "<p>En urankärna klyvs enligt</p>\\[{}^{235}_{92}\\mathrm U+{}^{1}_{0}\\mathrm n\\rightarrow{}^{141}_{56}\\mathrm{Ba}+{}^{92}_{36}\\mathrm{Kr}+3\\,{}^{1}_{0}\\mathrm n\\]<p>Tabellen visar bindningsenergin per nukleon för kärnorna.</p><table class=\"data\"><thead><tr><th>Kärna</th><th>Bindningsenergi per nukleon</th></tr></thead><tbody><tr><td>uran-235</td><td>7,59 MeV</td></tr><tr><td>barium-141</td><td>8,33 MeV</td></tr><tr><td>krypton-92</td><td>8,51 MeV</td></tr></tbody></table><p>Hur mycket energi frigörs vid klyvningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bindningsenergin för hela kärnan</p><p>Multiplicera bindningsenergin per nukleon med antalet nukleoner. Fria neutroner har ingen bindningsenergi.</p><div class=\"facit-matte\">\\[{}^{235}\\mathrm U:\\ 235\\cdot7{,}59\\approx1\\,784\\ \\text{MeV}\\]</div><div class=\"facit-matte\">\\[{}^{141}\\mathrm{Ba}:\\ 141\\cdot8{,}33\\approx1\\,175\\ \\text{MeV}\\]</div><div class=\"facit-matte\">\\[{}^{92}\\mathrm{Kr}:\\ 92\\cdot8{,}51\\approx783\\ \\text{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Frigjord energi är ökningen av bindningsenergin</p><div class=\"facit-matte\">\\[E=1\\,175+783-1\\,784\\ \\text{MeV}\\]</div><div class=\"facit-matte\">\\[E\\approx174\\ \\text{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det frigörs ungefär 170 MeV.</p></div>",
+    "familj": "Fission och energiutvinning",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 173.79999999999995,
+    "tolerans": 1.7,
+    "svarEnhet": "MeV",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor är bindningsenergin för hela kärnan, före och efter?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

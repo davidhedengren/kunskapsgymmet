@@ -268297,5 +268297,371 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Hur beror de två krafterna på avståndet?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.828",
+    "kap": 5,
+    "omr": "blandat_energi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "stavhopparens energi",
+    "t": "<p>En stavhoppare springer mot ribban, sätter ned staven och böjer den. Staven rätar sedan ut sig och lyfter hopparen över ribban.</p><p>Vilken ordning visar hur energin omvandlas?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ansatsen</p><p>Hopparen springer och får rörelseenergi.</p></li><li><p class=\"facit-rubrik\">Staven böjs och rätar ut sig</p><p>När staven böjs blir rörelseenergin elastisk energi i staven. När staven rätar ut sig blir den elastiska energin lägesenergi, och hopparen kommer högt upp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelseenergi blir elastisk energi i staven och sedan lägesenergi.</p></div>",
+    "familj": "Blandat – energi och rörelsemängd",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "rörelseenergi → elastisk energi i staven → lägesenergi",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "rörelseenergi → elastisk energi i staven → lägesenergi",
+        "ratt": true,
+        "kommentar": "Farten från ansatsen böjer staven, och när staven rätar ut sig lyfts hopparen."
+      },
+      {
+        "txt": "lägesenergi → elastisk energi i staven → rörelseenergi",
+        "ratt": false,
+        "kommentar": "Hopparen börjar på marken med låg lägesenergi."
+      },
+      {
+        "txt": "elastisk energi i staven → rörelseenergi → lägesenergi",
+        "ratt": false,
+        "kommentar": "Staven har ingen energi innan den böjs."
+      },
+      {
+        "txt": "rörelseenergi → lägesenergi → elastisk energi i staven",
+        "ratt": false,
+        "kommentar": "Staven böjs innan hopparen kommer upp. Det är den som lyfter hopparen."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad har hopparen mest av precis före hoppet?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.829",
+    "kap": 5,
+    "omr": "blandat_energi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "storheter och enheter",
+    "t": "<p>Tabellen visar fyra storheter och deras enheter. En enhet saknas.</p><table class=\"data\"><thead><tr><th>Storhet</th><th>Enhet</th></tr></thead><tbody><tr><td>arbete</td><td>J</td></tr><tr><td>effekt</td><td>W</td></tr><tr><td>kraft</td><td>N</td></tr><tr><td>rörelsemängd</td><td>?</td></tr></tbody></table><p>Vilken enhet har rörelsemängd?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängd: \\(p=mv\\)</p><p>Enheten blir massans enhet gånger hastighetens enhet.</p><div class=\"facit-matte\">\\[[p]=\\text{kg}\\cdot\\text{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Samma enhet som impuls</p><p>Impuls mäts i N·s. Eftersom \\(1\\ \\text{N}=1\\ \\text{kg}\\cdot\\text{m/s}^2\\) är N·s samma enhet som kg·m/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelsemängd har enheten kg·m/s.</p></div>",
+    "familj": "Blandat – energi och rörelsemängd",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "kg·m/s",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "kg·m/s",
+        "ratt": true,
+        "kommentar": "Rörelsemängd är massa gånger hastighet."
+      },
+      {
+        "txt": "J",
+        "ratt": false,
+        "kommentar": "Joule är enheten för energi och arbete."
+      },
+      {
+        "txt": "W",
+        "ratt": false,
+        "kommentar": "Watt är enheten för effekt, energi per sekund."
+      },
+      {
+        "txt": "kg·m/s²",
+        "ratt": false,
+        "kommentar": "kg·m/s² är samma sak som newton, alltså enheten för kraft."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur räknar man ut rörelsemängd?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.830",
+    "kap": 5,
+    "omr": "blandat_energi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "elcykelns batteri",
+    "t": "<p>Batteriet i en elcykel lagrar 500 Wh när det är fulladdat.</p><p>Hur många megajoule är det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(E=500\\) Wh. Sökt: energin i MJ.</p></li><li><p class=\"facit-rubrik\">Omvandling: \\(1\\ \\text{Wh}=3\\,600\\ \\text{J}\\)</p><p>En wattimme är 1 W under 3 600 s.</p><div class=\"facit-matte\">\\[E=500\\cdot3\\,600\\ \\text{J}=1\\,800\\,000\\ \\text{J}\\]</div><div class=\"facit-matte\">\\[E=1{,}8\\ \\text{MJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Batteriet lagrar 1,8 MJ.</p></div>",
+    "familj": "Enhetsomvandling",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.8,
+    "tolerans": 0.018,
+    "svarEnhet": "MJ",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många sekunder är en timme?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.831",
+    "kap": 5,
+    "omr": "blandat_energi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "effekten ur ett E–t-diagram",
+    "t": "<p>Diagrammet visar hur mycket energi en elmotor har omvandlat efter olika lång tid.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" role=\"img\" aria-label=\"Energin som en motor omvandlar som funktion av tiden. Grafen är en rät linje från origo till 750 J vid 25 s.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"111.3\" y1=\"40.0\" x2=\"111.3\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"111.3\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"174.7\" y1=\"40.0\" x2=\"174.7\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"174.7\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">10</text><line x1=\"238.0\" y1=\"40.0\" x2=\"238.0\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"238.0\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">15</text><line x1=\"301.3\" y1=\"40.0\" x2=\"301.3\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"301.3\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">20</text><line x1=\"364.7\" y1=\"40.0\" x2=\"364.7\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"364.7\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">25</text><line x1=\"48.0\" y1=\"194.4\" x2=\"390.0\" y2=\"194.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"198.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">150</text><line x1=\"48.0\" y1=\"158.8\" x2=\"390.0\" y2=\"158.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"162.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">300</text><line x1=\"48.0\" y1=\"123.1\" x2=\"390.0\" y2=\"123.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"127.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">450</text><line x1=\"48.0\" y1=\"87.5\" x2=\"390.0\" y2=\"87.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"91.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">600</text><line x1=\"48.0\" y1=\"51.9\" x2=\"390.0\" y2=\"51.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"55.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">750</text><line x1=\"48.0\" y1=\"230.0\" x2=\"398.0\" y2=\"230.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"222.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"48.0\" y1=\"234.0\" x2=\"48.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"42.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"48.0,230.0 49.0,229.5 49.9,228.9 50.9,228.4 51.8,227.9 52.8,227.3 53.7,226.8 54.6,226.3 55.6,225.7 56.5,225.2 57.5,224.7 58.5,224.1 59.4,223.6 60.4,223.1 61.3,222.5 62.2,222.0 63.2,221.4 64.2,220.9 65.1,220.4 66.0,219.8 67.0,219.3 68.0,218.8 68.9,218.2 69.8,217.7 70.8,217.2 71.8,216.6 72.7,216.1 73.7,215.6 74.6,215.0 75.5,214.5 76.5,214.0 77.5,213.4 78.4,212.9 79.3,212.4 80.3,211.8 81.2,211.3 82.2,210.8 83.2,210.2 84.1,209.7 85.0,209.2 86.0,208.6 87.0,208.1 87.9,207.6 88.8,207.0 89.8,206.5 90.8,206.0 91.7,205.4 92.7,204.9 93.6,204.3 94.5,203.8 95.5,203.3 96.4,202.7 97.4,202.2 98.3,201.7 99.3,201.1 100.2,200.6 101.2,200.1 102.2,199.5 103.1,199.0 104.0,198.5 105.0,197.9 106.0,197.4 106.9,196.9 107.8,196.3 108.8,195.8 109.8,195.3 110.7,194.7 111.7,194.2 112.6,193.7 113.5,193.1 114.5,192.6 115.5,192.1 116.4,191.5 117.3,191.0 118.3,190.5 119.2,189.9 120.2,189.4 121.2,188.9 122.1,188.3 123.0,187.8 124.0,187.2 125.0,186.7 125.9,186.2 126.8,185.6 127.8,185.1 128.8,184.6 129.7,184.0 130.7,183.5 131.6,183.0 132.6,182.4 133.5,181.9 134.4,181.4 135.4,180.8 136.3,180.3 137.3,179.8 138.2,179.2 139.2,178.7 140.1,178.2 141.1,177.6 142.0,177.1 143.0,176.6 143.9,176.0 144.9,175.5 145.8,175.0 146.8,174.4 147.8,173.9 148.7,173.4 149.7,172.8 150.6,172.3 151.6,171.8 152.5,171.2 153.4,170.7 154.4,170.2 155.3,169.6 156.3,169.1 157.2,168.5 158.2,168.0 159.2,167.5 160.1,166.9 161.1,166.4 162.0,165.9 162.9,165.3 163.9,164.8 164.9,164.3 165.8,163.7 166.8,163.2 167.7,162.7 168.7,162.1 169.6,161.6 170.6,161.1 171.5,160.5 172.4,160.0 173.4,159.5 174.3,158.9 175.3,158.4 176.2,157.9 177.2,157.3 178.2,156.8 179.1,156.3 180.1,155.7 181.0,155.2 181.9,154.7 182.9,154.1 183.8,153.6 184.8,153.1 185.8,152.5 186.7,152.0 187.7,151.4 188.6,150.9 189.6,150.4 190.5,149.8 191.4,149.3 192.4,148.8 193.3,148.2 194.3,147.7 195.2,147.2 196.2,146.6 197.2,146.1 198.1,145.6 199.1,145.0 200.0,144.5 200.9,144.0 201.9,143.4 202.8,142.9 203.8,142.4 204.8,141.8 205.7,141.3 206.7,140.8 207.6,140.2 208.6,139.7 209.5,139.2 210.4,138.6 211.4,138.1 212.3,137.6 213.3,137.0 214.2,136.5 215.2,135.9 216.2,135.4 217.1,134.9 218.1,134.3 219.0,133.8 219.9,133.3 220.9,132.7 221.8,132.2 222.8,131.7 223.7,131.1 224.7,130.6 225.7,130.1 226.6,129.5 227.6,129.0 228.5,128.5 229.4,127.9 230.4,127.4 231.3,126.9 232.3,126.3 233.2,125.8 234.2,125.3 235.2,124.7 236.1,124.2 237.1,123.7 238.0,123.1 239.0,122.6 239.9,122.1 240.8,121.5 241.8,121.0 242.8,120.5 243.7,119.9 244.7,119.4 245.6,118.8 246.6,118.3 247.5,117.8 248.5,117.2 249.4,116.7 250.3,116.2 251.3,115.6 252.2,115.1 253.2,114.6 254.1,114.0 255.1,113.5 256.1,113.0 257.0,112.4 257.9,111.9 258.9,111.4 259.9,110.8 260.8,110.3 261.8,109.8 262.7,109.2 263.6,108.7 264.6,108.2 265.6,107.6 266.5,107.1 267.4,106.6 268.4,106.0 269.4,105.5 270.3,105.0 271.2,104.4 272.2,103.9 273.1,103.4 274.1,102.8 275.0,102.3 276.0,101.8 276.9,101.2 277.9,100.7 278.9,100.1 279.8,99.6 280.8,99.1 281.7,98.5 282.6,98.0 283.6,97.5 284.5,96.9 285.5,96.4 286.4,95.9 287.4,95.3 288.4,94.8 289.3,94.3 290.2,93.7 291.2,93.2 292.1,92.7 293.1,92.1 294.1,91.6 295.0,91.1 295.9,90.5 296.9,90.0 297.9,89.5 298.8,88.9 299.8,88.4 300.7,87.9 301.6,87.3 302.6,86.8 303.6,86.3 304.5,85.7 305.4,85.2 306.4,84.7 307.4,84.1 308.3,83.6 309.2,83.0 310.2,82.5 311.1,82.0 312.1,81.4 313.1,80.9 314.0,80.4 314.9,79.8 315.9,79.3 316.9,78.8 317.8,78.2 318.8,77.7 319.7,77.2 320.6,76.6 321.6,76.1 322.6,75.6 323.5,75.0 324.4,74.5 325.4,74.0 326.4,73.4 327.3,72.9 328.2,72.4 329.2,71.8 330.1,71.3 331.1,70.8 332.1,70.2 333.0,69.7 333.9,69.2 334.9,68.6 335.9,68.1 336.8,67.5 337.8,67.0 338.7,66.5 339.6,65.9 340.6,65.4 341.6,64.9 342.5,64.3 343.4,63.8 344.4,63.3 345.4,62.7 346.3,62.2 347.2,61.7 348.2,61.1 349.1,60.6 350.1,60.1 351.1,59.5 352.0,59.0 352.9,58.5 353.9,57.9 354.9,57.4 355.8,56.9 356.8,56.3 357.7,55.8 358.6,55.3 359.6,54.7 360.6,54.2 361.5,53.7 362.4,53.1 363.4,52.6 364.4,52.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"390.0\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">t (s)</text><text x=\"56.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">E (J)</text></svg></span><p>Hur stor är motorns effekt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\)</p><p>Effekten är energin per sekund, alltså lutningen på grafen.</p></li><li><p class=\"facit-rubrik\">Läs av en punkt</p><p>Vid \\(t=25\\) s är \\(E=750\\) J.</p><div class=\"facit-matte\">\\[P=\\dfrac{750\\ \\text{J}}{25\\ \\text{s}}=30\\ \\text{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Motorns effekt är 30 W.</p></div>",
+    "familj": "Blandat – energi och rörelsemängd",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 30,
+    "tolerans": 0.3,
+    "svarEnhet": "W",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket energi omvandlas varje sekund?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.832",
+    "kap": 5,
+    "omr": "blandat_energi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "krockkudden",
+    "t": "<p>Vid en krock bromsas föraren av krockkudden i stället för av ratten. Föraren har samma fart före krocken i båda fallen och stannar helt.</p><p>Vad blir mindre med krockkudden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impuls: \\(F\\cdot\\Delta t=\\Delta p\\)</p><p>Föraren stannar i båda fallen, så ändringen av rörelsemängd \\(\\Delta p\\) är densamma.</p></li><li><p class=\"facit-rubrik\">Längre tid ger mindre kraft</p><p>Krockkudden trycks ihop och gör att inbromsningen tar längre tid. När \\(\\Delta t\\) blir större blir \\(F\\) mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften på föraren blir mindre, eftersom inbromsningen tar längre tid.</p></div>",
+    "familj": "Blandat – energi och rörelsemängd",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Kraften på föraren, eftersom inbromsningen tar längre tid",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Kraften på föraren, eftersom inbromsningen tar längre tid",
+        "ratt": true,
+        "kommentar": "Impulsen är densamma, men den fördelas på en längre tid."
+      },
+      {
+        "txt": "Förarens ändring av rörelsemängd",
+        "ratt": false,
+        "kommentar": "Föraren stannar i båda fallen, så ändringen är densamma."
+      },
+      {
+        "txt": "Impulsen på föraren",
+        "ratt": false,
+        "kommentar": "Impulsen är lika med ändringen av rörelsemängd och är densamma."
+      },
+      {
+        "txt": "Förarens rörelseenergi före krocken",
+        "ratt": false,
+        "kommentar": "Farten före krocken är densamma, så rörelseenergin är densamma."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad är samma i båda fallen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.833",
+    "kap": 5,
+    "omr": "blandat_energi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tyngdkraftens arbete på en bok",
+    "t": "<p>En bok med massan 1,2 kg faller ned från ett bord som är 0,80 m högt.</p><p>Hur stort arbete uträttar tyngdkraften på boken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=1{,}2\\) kg, \\(h=0{,}80\\) m, \\(g=9{,}82\\ \\text{m/s}^2\\). Sökt: tyngdkraftens arbete \\(W\\).</p></li><li><p class=\"facit-rubrik\">Arbete: \\(W=F\\cdot s\\)</p><p>Tyngdkraften \\(mg\\) verkar nedåt, och boken rör sig 0,80 m nedåt.</p><div class=\"facit-matte\">\\[W=mg\\cdot h=1{,}2\\cdot9{,}82\\cdot0{,}80\\ \\text{J}\\]</div><div class=\"facit-matte\">\\[W\\approx9{,}4\\ \\text{J}\\]</div></li><li><p class=\"facit-rubrik\">Vart tar energin vägen?</p><p>Arbetet blir rörelseenergi. Boken når golvet med rörelseenergin 9,4 J.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tyngdkraften uträttar arbetet 9,4 J.</p></div>",
+    "familj": "Blandat – energi och rörelsemängd",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 9.427200000000001,
+    "tolerans": 0.09427200000000001,
+    "svarEnhet": "J",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor är tyngdkraften, och hur långt verkar den?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.834",
+    "kap": 5,
+    "omr": "blandat_energi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "arbetet när man bär en väska",
+    "t": "<p>Eva bär en väska med massan 8,0 kg 20 m bort längs en plan korridor. Hon går med jämn fart och håller väskan på samma höjd hela tiden.</p><p>Hur stort arbete uträttar Eva på väskan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbete: \\(W=F\\cdot s\\) i kraftens riktning</p><p>Bara den del av rörelsen som är i kraftens riktning räknas.</p></li><li><p class=\"facit-rubrik\">Kraften är vinkelrät mot rörelsen</p><p>Eva håller upp väskan med en kraft rakt uppåt. Väskan flyttas horisontellt och varken höjs eller får större fart. Varken lägesenergin eller rörelseenergin ändras, så arbetet är 0 J.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Eva uträttar inget arbete på väskan, 0 J.</p></div>",
+    "familj": "Blandat – energi och rörelsemängd",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "0 J",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "0 J",
+        "ratt": true,
+        "kommentar": "Kraften från handen är riktad uppåt, men väskan rör sig horisontellt."
+      },
+      {
+        "txt": "\\(8{,}0\\cdot9{,}82\\cdot20\\ \\text{J}\\approx1{,}6\\ \\text{kJ}\\)",
+        "ratt": false,
+        "kommentar": "Kraften och rörelsen är vinkelräta mot varandra, så kraften uträttar inget arbete."
+      },
+      {
+        "txt": "\\(8{,}0\\cdot20\\ \\text{J}=160\\ \\text{J}\\)",
+        "ratt": false,
+        "kommentar": "Massan gånger sträckan är inget arbete."
+      },
+      {
+        "txt": "Det går inte att avgöra utan att veta hur lång tid det tar",
+        "ratt": false,
+        "kommentar": "Arbetet beror på kraft och sträcka i kraftens riktning, inte på tiden."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Åt vilket håll är kraften från handen riktad?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.835",
+    "kap": 5,
+    "omr": "blandat_energi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bromssträckan vid dubbel fart",
+    "t": "<p>En bil som kör i 50 km/h har bromssträckan 14 m. Bromskraften är lika stor i båda fallen.</p><p>Hur lång blir bromssträckan om bilen kör i 100 km/h?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bromsarbetet tar bort rörelseenergin</p><div class=\"facit-matte\">\\[F\\cdot s=\\dfrac{mv^2}{2}\\]</div><p>Med samma bromskraft \\(F\\) är bromssträckan proportionell mot \\(v^2\\).</p></li><li><p class=\"facit-rubrik\">Dubbel fart</p><p>När farten fördubblas blir \\(v^2\\) fyra gånger så stort, och då blir bromssträckan fyra gånger så lång.</p><div class=\"facit-matte\">\\[s=4\\cdot14\\ \\text{m}=56\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bromssträckan blir 56 m.</p></div>",
+    "familj": "Blandat – energi och rörelsemängd",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 56,
+    "tolerans": 0.56,
+    "svarEnhet": "m",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur ändras rörelseenergin när farten fördubblas?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.836",
+    "kap": 5,
+    "omr": "blandat_energi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "pumpen som lyfter vatten",
+    "t": "<p>En pump lyfter 120 kg vatten varje minut från en brunn upp till ett förråd 8,0 m högre upp.</p><p>Hur stor effekt behövs för att lyfta vattnet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=120\\) kg på \\(t=60\\) s, \\(h=8{,}0\\) m, \\(g=9{,}82\\ \\text{m/s}^2\\). Sökt: effekten \\(P\\).</p></li><li><p class=\"facit-rubrik\">Lägesenergi: \\(E=mgh\\)</p><div class=\"facit-matte\">\\[E=120\\cdot9{,}82\\cdot8{,}0\\ \\text{J}\\approx9\\,430\\ \\text{J}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\)</p><div class=\"facit-matte\">\\[P=\\dfrac{9\\,430\\ \\text{J}}{60\\ \\text{s}}\\approx157\\ \\text{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det behövs ungefär 157 W.</p></div>",
+    "familj": "Blandat – energi och rörelsemängd",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 157.12,
+    "tolerans": 1.5712000000000002,
+    "svarEnhet": "W",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket lägesenergi får vattnet på en minut?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.837",
+    "kap": 5,
+    "omr": "blandat_energi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "skidliften",
+    "t": "<p>En skidlift drar en skidåkare som väger 75 kg uppför backen i figuren. Det tar 2,5 minuter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 220\" role=\"img\" aria-label=\"En backe ritad som en triangel. Längs backen är det 300 m, och höjdskillnaden är 60 m. En skidåkare dras upp längs backen.\" style=\"width:100%;max-width:450px\"><rect x=\"1\" y=\"1\" width=\"448\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M40 200 L380 70 L380 200 Z\" fill=\"#eef4fc\" stroke=\"#4a5b6a\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"147.9\" r=\"7\" fill=\"#c8372d\"/><text x=\"200.0\" y=\"118.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">300 m</text><line x1=\"398.0\" y1=\"70.0\" x2=\"398.0\" y2=\"200.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"393.0\" y1=\"70.0\" x2=\"403.0\" y2=\"70.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"393.0\" y1=\"200.0\" x2=\"403.0\" y2=\"200.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"406.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">60 m</text></svg></span><p>Hur stor effekt går åt till att öka skidåkarens lägesenergi?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=75\\) kg, höjdskillnad \\(h=60\\) m, \\(t=2{,}5\\ \\text{min}=150\\) s. Sökt: effekten \\(P\\).</p></li><li><p class=\"facit-rubrik\">Lägesenergi: \\(E=mgh\\)</p><p>Det är höjdskillnaden som räknas, inte sträckan längs backen.</p><div class=\"facit-matte\">\\[E=75\\cdot9{,}82\\cdot60\\ \\text{J}\\approx44\\,200\\ \\text{J}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\)</p><div class=\"facit-matte\">\\[P=\\dfrac{44\\,200\\ \\text{J}}{150\\ \\text{s}}\\approx295\\ \\text{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det går åt ungefär 295 W.</p></div>",
+    "familj": "Blandat – energi och rörelsemängd",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 294.6,
+    "tolerans": 2.946,
+    "svarEnhet": "W",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken av sträckorna i figuren avgör lägesenergin?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

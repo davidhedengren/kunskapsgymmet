@@ -265470,5 +265470,347 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Räkna först ut hur mycket energi deuteriumet ger.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.391",
+    "kap": 2,
+    "omr": "enheter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "hastighetsmätaren visar 90 km/h",
+    "t": "<p>En bils hastighetsmätare visar farten.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 190\" role=\"img\" aria-label=\"En hastighetsmätare med skala från 0 till 160 km/h. Nålen pekar på 90.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M76 160 A 134 134 0 0 1 344 160 L344 184 L76 184 Z\" fill=\"#1e2a36\"/><path d=\"M90 160 A 120 120 0 0 1 330 160\" fill=\"none\" stroke=\"#c8d0d8\" stroke-width=\"3\"/><line x1=\"90.0\" y1=\"160.0\" x2=\"104.0\" y2=\"160.0\" stroke=\"#c8d0d8\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"122.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8d0d8\" font-weight=\"bold\">0</text><line x1=\"92.3\" y1=\"136.6\" x2=\"99.2\" y2=\"138.0\" stroke=\"#c8d0d8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"99.1\" y1=\"114.1\" x2=\"112.1\" y2=\"119.4\" stroke=\"#c8d0d8\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"128.7\" y=\"131.3\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8d0d8\" font-weight=\"bold\">20</text><line x1=\"110.2\" y1=\"93.3\" x2=\"116.0\" y2=\"97.2\" stroke=\"#c8d0d8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"125.1\" y1=\"75.1\" x2=\"135.0\" y2=\"85.0\" stroke=\"#c8d0d8\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"147.8\" y=\"102.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8d0d8\" font-weight=\"bold\">40</text><line x1=\"143.3\" y1=\"60.2\" x2=\"147.2\" y2=\"66.0\" stroke=\"#c8d0d8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"164.1\" y1=\"49.1\" x2=\"169.4\" y2=\"62.1\" stroke=\"#c8d0d8\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"176.3\" y=\"83.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8d0d8\" font-weight=\"bold\">60</text><line x1=\"186.6\" y1=\"42.3\" x2=\"188.0\" y2=\"49.2\" stroke=\"#c8d0d8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"40.0\" x2=\"210.0\" y2=\"54.0\" stroke=\"#c8d0d8\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"77.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8d0d8\" font-weight=\"bold\">80</text><line x1=\"233.4\" y1=\"42.3\" x2=\"232.0\" y2=\"49.2\" stroke=\"#c8d0d8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"255.9\" y1=\"49.1\" x2=\"250.6\" y2=\"62.1\" stroke=\"#c8d0d8\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"243.7\" y=\"83.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8d0d8\" font-weight=\"bold\">100</text><line x1=\"276.7\" y1=\"60.2\" x2=\"272.8\" y2=\"66.0\" stroke=\"#c8d0d8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"294.9\" y1=\"75.1\" x2=\"285.0\" y2=\"85.0\" stroke=\"#c8d0d8\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"272.2\" y=\"102.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8d0d8\" font-weight=\"bold\">120</text><line x1=\"309.8\" y1=\"93.3\" x2=\"304.0\" y2=\"97.2\" stroke=\"#c8d0d8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"320.9\" y1=\"114.1\" x2=\"307.9\" y2=\"119.4\" stroke=\"#c8d0d8\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"291.3\" y=\"131.3\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8d0d8\" font-weight=\"bold\">140</text><line x1=\"327.7\" y1=\"136.6\" x2=\"320.8\" y2=\"138.0\" stroke=\"#c8d0d8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"160.0\" x2=\"316.0\" y2=\"160.0\" stroke=\"#c8d0d8\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"298.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8d0d8\" font-weight=\"bold\">160</text><line x1=\"210.0\" y1=\"160.0\" x2=\"229.9\" y2=\"60.0\" stroke=\"#ff5a4f\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"160\" r=\"9\" fill=\"#ff5a4f\"/><text x=\"256.0\" y=\"148.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8d0d8\" font-weight=\"bold\">km/h</text></svg></span><p>Hur många meter per sekund kör bilen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandlingen: \\(1\\ \\text{km/h}=\\dfrac{1}{3{,}6}\\ \\text{m/s}\\)</p><div class=\"facit-matte\">\\[1\\ \\text{km/h}=\\dfrac{1\\,000\\ \\text{m}}{3\\,600\\ \\text{s}}=\\dfrac{1}{3{,}6}\\ \\text{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3,6</p><div class=\"facit-matte\">\\[\\dfrac{90}{3{,}6}\\ \\text{m/s}=25\\ \\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bilen kör 25 m/s.</p></div>",
+    "familj": "Enhetsomvandling",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 25,
+    "tolerans": 0.25,
+    "svarEnhet": "m/s",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många meter är en kilometer, och hur många sekunder är en timme?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.392",
+    "kap": 2,
+    "omr": "enheter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "maratonloppet i sekunder",
+    "t": "<p>År 2023 sprang Kelvin Kiptum maraton på 2 h 0 min 35 s.</p><p>Hur många sekunder är det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En timme: \\(1\\ \\text{h}=3\\,600\\ \\text{s}\\)</p><div class=\"facit-matte\">\\[2\\ \\text{h}=2\\cdot3\\,600\\ \\text{s}=7\\,200\\ \\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till sekunderna</p><div class=\"facit-matte\">\\[7\\,200\\ \\text{s}+35\\ \\text{s}=7\\,235\\ \\text{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Loppet tog 7 235 s.</p></div>",
+    "familj": "Enhetsomvandling",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 7235,
+    "tolerans": 0,
+    "svarEnhet": "s",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många sekunder är en timme?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.393",
+    "kap": 2,
+    "omr": "enheter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "avståndet till solen i grundpotensform",
+    "t": "<p>Avståndet från jorden till solen är ungefär 150 miljoner kilometer.</p><p>Hur många meter är det? Skriv svaret i grundpotensform.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Miljoner kilometer i kilometer</p><div class=\"facit-matte\">\\[150\\ \\text{miljoner km}=150\\cdot10^{6}\\ \\text{km}\\]</div><div class=\"facit-matte\">\\[150\\cdot10^{6}\\ \\text{km}=1{,}5\\cdot10^{8}\\ \\text{km}\\]</div></li><li><p class=\"facit-rubrik\">Kilometer i meter: \\(1\\ \\text{km}=10^3\\ \\text{m}\\)</p><div class=\"facit-matte\">\\[1{,}5\\cdot10^{8}\\cdot10^{3}\\ \\text{m}=1{,}5\\cdot10^{11}\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är \\(1{,}5\\cdot10^{11}\\) m.</p></div>",
+    "familj": "Prefix och tiopotenser",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 150000000000.0,
+    "tolerans": 1500000000.0,
+    "svarEnhet": "m",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv 150 miljoner som en tiopotens först.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.394",
+    "kap": 2,
+    "omr": "enheter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "sprutan i kubikcentimeter",
+    "t": "<p>Figuren visar en spruta med vätska.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 130\" role=\"img\" aria-label=\"En spruta med skala från 0 till 5 ml i steg om 0,5 ml. Vätskan når fram till 3,5 ml.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"128\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"60\" y=\"70\" width=\"308.0\" height=\"40\" rx=\"4\" fill=\"#f4f7fa\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"60\" y=\"72\" width=\"192.5\" height=\"36\" fill=\"#bcd7f2\"/><line x1=\"26.0\" y1=\"90.0\" x2=\"60.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"52\" y=\"82\" width=\"8\" height=\"16\" fill=\"#172b3a\"/><rect x=\"252.5\" y=\"72\" width=\"9\" height=\"36\" fill=\"#55606b\"/><line x1=\"261.5\" y1=\"90.0\" x2=\"398.0\" y2=\"90.0\" stroke=\"#55606b\" stroke-width=\"6\" stroke-linecap=\"round\"/><rect x=\"398.0\" y=\"66\" width=\"8\" height=\"48\" fill=\"#55606b\"/><line x1=\"60.0\" y1=\"70.0\" x2=\"60.0\" y2=\"86.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"62.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">0</text><line x1=\"87.5\" y1=\"70.0\" x2=\"87.5\" y2=\"79.0\" stroke=\"#172b3a\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"115.0\" y1=\"70.0\" x2=\"115.0\" y2=\"86.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"115.0\" y=\"62.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">1</text><line x1=\"142.5\" y1=\"70.0\" x2=\"142.5\" y2=\"79.0\" stroke=\"#172b3a\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"70.0\" x2=\"170.0\" y2=\"86.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"62.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">2</text><line x1=\"197.5\" y1=\"70.0\" x2=\"197.5\" y2=\"79.0\" stroke=\"#172b3a\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"225.0\" y1=\"70.0\" x2=\"225.0\" y2=\"86.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"225.0\" y=\"62.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">3</text><line x1=\"252.5\" y1=\"70.0\" x2=\"252.5\" y2=\"79.0\" stroke=\"#172b3a\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"70.0\" x2=\"280.0\" y2=\"86.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"62.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">4</text><line x1=\"307.5\" y1=\"70.0\" x2=\"307.5\" y2=\"79.0\" stroke=\"#172b3a\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"335.0\" y1=\"70.0\" x2=\"335.0\" y2=\"86.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"335.0\" y=\"62.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">5</text><text x=\"364.0\" y=\"62.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">ml</text></svg></span><p>Hur många kubikcentimeter vätska innehåller sprutan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av skalan</p><p>Vätskan når fram till 3,5 ml.</p></li><li><p class=\"facit-rubrik\">En milliliter är en kubikcentimeter: \\(1\\ \\text{ml}=1\\ \\text{cm}^3\\)</p><div class=\"facit-matte\">\\[3{,}5\\ \\text{ml}=3{,}5\\ \\text{cm}^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sprutan innehåller 3,5 cm³.</p></div>",
+    "familj": "Area- och volymenheter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3.5,
+    "tolerans": 0.035,
+    "svarEnhet": "cm³",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många kubikcentimeter är en milliliter?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.395",
+    "kap": 2,
+    "omr": "enheter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "atomavståndet i pikometer",
+    "t": "<p>I en kopparkristall är avståndet mellan två grannatomer ungefär 0,26 nm.</p><p>Hur många pikometer är det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Prefixen: \\(1\\ \\text{nm}=10^{-9}\\ \\text{m}\\) och \\(1\\ \\text{pm}=10^{-12}\\ \\text{m}\\)</p><p>En nanometer är tusen pikometer.</p><div class=\"facit-matte\">\\[1\\ \\text{nm}=1\\,000\\ \\text{pm}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 1 000</p><div class=\"facit-matte\">\\[0{,}26\\ \\text{nm}=0{,}26\\cdot1\\,000\\ \\text{pm}=260\\ \\text{pm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 260 pm.</p></div>",
+    "familj": "Prefix och tiopotenser",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 260,
+    "tolerans": 2.6,
+    "svarEnhet": "pm",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många pikometer går det på en nanometer?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.396",
+    "kap": 2,
+    "omr": "enheter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "rimlig promenadfart",
+    "t": "<p>Vilken av farterna är rimlig för en människa som promenerar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör om till km/h: \\(1\\ \\text{m/s}=3{,}6\\ \\text{km/h}\\)</p><div class=\"facit-matte\">\\[1{,}4\\ \\text{m/s}\\cdot3{,}6\\approx5\\ \\text{km/h}\\]</div><div class=\"facit-matte\">\\[14\\ \\text{m/s}\\cdot3{,}6\\approx50\\ \\text{km/h}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med erfarenhet</p><p>En människa promenerar ungefär 5 km på en timme. Det stämmer med 1,4 m/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En rimlig promenadfart är 1,4 m/s.</p></div>",
+    "familj": "Rimlighet och enhetskontroll",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "1,4 m/s",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "1,4 m/s",
+        "ratt": true,
+        "kommentar": "Det är ungefär 5 km/h, en vanlig promenadtakt."
+      },
+      {
+        "txt": "14 m/s",
+        "ratt": false,
+        "kommentar": "Det är 50 km/h, snabbare än världens snabbaste sprinter."
+      },
+      {
+        "txt": "0,14 km/h",
+        "ratt": false,
+        "kommentar": "Det är bara drygt 2 meter per minut."
+      },
+      {
+        "txt": "140 km/h",
+        "ratt": false,
+        "kommentar": "Det är farten för en bil på motorväg."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur långt hinner du gå på en timme?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.397",
+    "kap": 2,
+    "omr": "enheter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "rimlig tjocklek för ett papper",
+    "t": "<p>En bunt med 500 kopieringspapper är ungefär 5 cm tjock.</p><p>Vilken tjocklek har ett papper?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela buntens tjocklek med antalet papper</p><div class=\"facit-matte\">\\[\\dfrac{5\\ \\text{cm}}{500}=0{,}01\\ \\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till millimeter: \\(1\\ \\text{cm}=10\\ \\text{mm}\\)</p><div class=\"facit-matte\">\\[0{,}01\\ \\text{cm}=0{,}1\\ \\text{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett papper är ungefär 0,1 mm tjockt.</p></div>",
+    "familj": "Rimlighet och enhetskontroll",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "0,1 mm",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "0,1 mm",
+        "ratt": true,
+        "kommentar": "5 cm delat på 500 ger 0,01 cm, alltså 0,1 mm."
+      },
+      {
+        "txt": "0,1 µm",
+        "ratt": false,
+        "kommentar": "Det är tusen gånger för tunt. En bunt på 500 papper skulle bara bli 0,05 mm."
+      },
+      {
+        "txt": "1 mm",
+        "ratt": false,
+        "kommentar": "Då skulle bunten bli 50 cm tjock."
+      },
+      {
+        "txt": "1 cm",
+        "ratt": false,
+        "kommentar": "Då skulle bunten bli 5 m tjock."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Dela buntens tjocklek med antalet papper.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.398",
+    "kap": 2,
+    "omr": "enheter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kakelplattor på ett golv",
+    "t": "<p>Ett golv ska täckas med kvadratiska plattor.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"Ett golv som är 4,0 m långt och 3,0 m brett. I ena hörnet ligger några kvadratiska plattor med sidan 20 cm.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"90\" y=\"24\" width=\"240.0\" height=\"180.0\" fill=\"#f4efe6\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"90.0\" y=\"192.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"90.0\" y=\"180.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"90.0\" y=\"168.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"90.0\" y=\"156.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"90.0\" y=\"144.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"102.0\" y=\"192.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"102.0\" y=\"180.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"102.0\" y=\"168.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"102.0\" y=\"156.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"102.0\" y=\"144.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"114.0\" y=\"192.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"114.0\" y=\"180.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"114.0\" y=\"168.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"114.0\" y=\"156.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"114.0\" y=\"144.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"126.0\" y=\"192.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"126.0\" y=\"180.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"126.0\" y=\"168.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"126.0\" y=\"156.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"126.0\" y=\"144.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"138.0\" y=\"192.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"138.0\" y=\"180.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"138.0\" y=\"168.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"138.0\" y=\"156.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"138.0\" y=\"144.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"150.0\" y=\"192.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"150.0\" y=\"180.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"150.0\" y=\"168.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"150.0\" y=\"156.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><rect x=\"150.0\" y=\"144.0\" width=\"12.0\" height=\"12.0\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"0.8\"/><line x1=\"90.0\" y1=\"220.0\" x2=\"330.0\" y2=\"220.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"214.0\" x2=\"90.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"214.0\" x2=\"330.0\" y2=\"226.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">4,0 m</text><line x1=\"74.0\" y1=\"24.0\" x2=\"74.0\" y2=\"204.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"68.0\" y1=\"24.0\" x2=\"80.0\" y2=\"24.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"68.0\" y1=\"204.0\" x2=\"80.0\" y2=\"204.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"66.0\" y=\"119.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">3,0 m</text><text x=\"250.0\" y=\"84.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">en platta:</text><text x=\"250.0\" y=\"102.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">20 cm × 20 cm</text></svg></span><p>Hur många plattor behövs?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Area av en rektangel: \\(A=l\\cdot b\\)</p><div class=\"facit-matte\">\\[A_{\\text{golv}}=4{,}0\\ \\text{m}\\cdot3{,}0\\ \\text{m}=12\\ \\text{m}^2\\]</div></li><li><p class=\"facit-rubrik\">En plattas area i kvadratmeter</p><div class=\"facit-matte\">\\[20\\ \\text{cm}=0{,}20\\ \\text{m}\\]</div><div class=\"facit-matte\">\\[A_{\\text{platta}}=0{,}20\\ \\text{m}\\cdot0{,}20\\ \\text{m}=0{,}040\\ \\text{m}^2\\]</div></li><li><p class=\"facit-rubrik\">Antal plattor</p><div class=\"facit-matte\">\\[\\dfrac{12\\ \\text{m}^2}{0{,}040\\ \\text{m}^2}=300\\]</div></li><li><p class=\"facit-rubrik\">Kontroll längs kanterna</p><p>Längs 4,0 m ryms 20 plattor och längs 3,0 m ryms 15 plattor. \\(20\\cdot15=300\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det behövs 300 plattor.</p></div>",
+    "familj": "Area- och volymenheter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 300,
+    "tolerans": 0,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv golvets och plattans area i samma enhet.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.399",
+    "kap": 2,
+    "omr": "enheter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "akvariets volym i liter",
+    "t": "<p>Ett akvarium har formen av ett rätblock.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 262\" role=\"img\" aria-label=\"Ett rätblocksformat akvarium som är 60 cm långt, 30 cm djupt och 40 cm högt.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"260\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M70 70 L130 30 L370 30 L310 70 Z\" fill=\"#e3eef8\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><path d=\"M310 70 L370 30 L370 190 L310 230 Z\" fill=\"#cfe2f4\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><rect x=\"70\" y=\"70\" width=\"240\" height=\"160\" fill=\"#bcd7f2\" fill-opacity=\"0.7\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><text x=\"190.0\" y=\"254.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">60 cm</text><text x=\"60.0\" y=\"155.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">40 cm</text><text x=\"352.0\" y=\"224.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">30 cm</text></svg></span><p>Hur många liter vatten rymmer akvariet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volym av ett rätblock: \\(V=l\\cdot b\\cdot h\\)</p><div class=\"facit-matte\">\\[V=60\\ \\text{cm}\\cdot30\\ \\text{cm}\\cdot40\\ \\text{cm}=72\\,000\\ \\text{cm}^3\\]</div></li><li><p class=\"facit-rubrik\">Kubikcentimeter i liter: \\(1\\ \\text{liter}=1\\ \\text{dm}^3=1\\,000\\ \\text{cm}^3\\)</p><div class=\"facit-matte\">\\[\\dfrac{72\\,000}{1\\,000}\\ \\text{liter}=72\\ \\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Annat sätt: räkna i decimeter</p><div class=\"facit-matte\">\\[6{,}0\\ \\text{dm}\\cdot3{,}0\\ \\text{dm}\\cdot4{,}0\\ \\text{dm}=72\\ \\text{dm}^3\\]</div><div class=\"facit-matte\">\\[72\\ \\text{dm}^3=72\\ \\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Akvariet rymmer 72 liter.</p></div>",
+    "familj": "Area- och volymenheter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 72,
+    "tolerans": 0.72,
+    "svarEnhet": "liter",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många kubikcentimeter är en liter?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "2.400",
+    "kap": 2,
+    "omr": "enheter",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "enhetskontroll av en sträckformel",
+    "t": "<p>Tim har glömt formeln för sträckan som ett föremål rör sig från stillastående med konstant acceleration \\(a\\) under tiden \\(t\\).</p><p>Vilken av formlerna kan vara rätt, om man bara ser på enheterna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enheterna för \\(a\\) och \\(t\\)</p><p>Accelerationen har enheten \\(\\text{m/s}^2\\) och tiden \\(\\text{s}\\). Sträckan ska få enheten \\(\\text{m}\\). Talet 2 har ingen enhet.</p></li><li><p class=\"facit-rubrik\">Pröva \\(s=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[\\dfrac{\\text{m}}{\\text{s}^2}\\cdot\\text{s}^2=\\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Pröva de andra</p><p>\\(\\dfrac{at}{2}\\) ger \\(\\text{m/s}\\), \\(\\dfrac{a}{2t}\\) ger \\(\\text{m/s}^3\\) och \\(\\dfrac{2a}{t^2}\\) ger \\(\\text{m/s}^4\\). Bara den första formeln ger en sträcka.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Formeln \\(s=\\dfrac{at^2}{2}\\) har rätt enhet.</p></div>",
+    "familj": "Rimlighet och enhetskontroll",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(s=\\dfrac{at^2}{2}\\)",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(s=\\dfrac{at^2}{2}\\)",
+        "ratt": true,
+        "kommentar": "Enheten blir \\(\\text{m/s}^2\\cdot\\text{s}^2=\\text{m}\\), en sträcka."
+      },
+      {
+        "txt": "\\(s=\\dfrac{at}{2}\\)",
+        "ratt": false,
+        "kommentar": "Enheten blir \\(\\text{m/s}^2\\cdot\\text{s}=\\text{m/s}\\), en fart."
+      },
+      {
+        "txt": "\\(s=\\dfrac{a}{2t}\\)",
+        "ratt": false,
+        "kommentar": "Enheten blir \\(\\text{m/s}^3\\)."
+      },
+      {
+        "txt": "\\(s=\\dfrac{2a}{t^2}\\)",
+        "ratt": false,
+        "kommentar": "Enheten blir \\(\\text{m/s}^4\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken enhet ska en sträcka ha? Sätt in enheterna i varje formel.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

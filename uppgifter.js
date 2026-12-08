@@ -275717,5 +275717,319 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Hur många kWh använder aggregatet?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1434",
+    "kap": 4,
+    "omr": "friktion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "hundspannet med kälken",
+    "t": "<p>En hund drar en kälke med massan 30 kg över snön. Hunden drar med kraften 90 N, och friktionen på kälken är 30 N.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 215\" role=\"img\" aria-label=\"En hund drar en kälke med massan 30 kilogram över snön med kraften 90 newton åt höger. Friktionen 30 newton verkar åt vänster.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"172.0\" x2=\"420.0\" y2=\"172.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"172\" width=\"400\" height=\"12\" fill=\"#eef4fc\"/><path d=\"M60 160 L 170 160 Q 186 160 190 150\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><rect x=\"70\" y=\"132\" width=\"90\" height=\"26\" fill=\"#dfe8f3\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"115.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">30 kg</text><line x1=\"190.0\" y1=\"150.0\" x2=\"296.0\" y2=\"140.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><ellipse cx=\"330\" cy=\"140\" rx=\"34\" ry=\"13\" fill=\"#8a6a3c\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><circle cx=\"368\" cy=\"126\" r=\"11\" fill=\"#8a6a3c\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><polygon points=\"362,118 366,106 372,117\" fill=\"#8a6a3c\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><line x1=\"306.0\" y1=\"150.0\" x2=\"302.0\" y2=\"172.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"316.0\" y1=\"150.0\" x2=\"320.0\" y2=\"172.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"344.0\" y1=\"150.0\" x2=\"340.0\" y2=\"172.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"352.0\" y1=\"150.0\" x2=\"356.0\" y2=\"172.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M296 136 Q 284 124 290 114\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"200.0\" y1=\"100.0\" x2=\"279.0\" y2=\"100.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M290.0 100.0 L279.0 105.5 L279.0 94.5 Z\" fill=\"#c8372d\"/><text x=\"245.0\" y=\"88.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">90 N</text><line x1=\"70.0\" y1=\"150.0\" x2=\"31.0\" y2=\"150.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M20.0 150.0 L31.0 144.5 L31.0 155.5 Z\" fill=\"#2f6fca\"/><text x=\"46.0\" y=\"138.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">30 N</text><text x=\"46.0\" y=\"202.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">friktion</text></svg></span><p>Hur stor acceleration får kälken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&m=30\\ \\text{kg}\\\\&F_\\text{drag}=90\\ \\text{N}\\\\&F_f=30\\ \\text{N}\\ \\text{(bakåt)}\\end{aligned}\\]</div><p>Sökt: accelerationen \\(a\\).</p></li><li><p class=\"facit-rubrik\">Resulterande kraft: \\(F_\\text{res}=F_\\text{drag}-F_f\\)</p><div class=\"facit-matte\">\\[F_\\text{res}=90\\ \\text{N}-30\\ \\text{N}=60\\ \\text{N}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_\\text{res}=ma\\)</p><div class=\"facit-matte\">\\[a=\\dfrac{60\\ \\text{N}}{30\\ \\text{kg}}=2{,}0\\ \\text{m/s}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kälken får accelerationen 2,0 m/s².</p></div>",
+    "familj": "Friktion och Newtons andra lag",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.0,
+    "tolerans": 1e-09,
+    "svarEnhet": "m/s²",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Friktionen bromsar. Hur stor kraft blir kvar framåt?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1435",
+    "kap": 4,
+    "omr": "friktion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "soffan som skjuts med konstant fart",
+    "t": "<p>Elsa skjuter en soffa över golvet med kraften 200 N. Soffan glider med konstant fart.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 215\" role=\"img\" aria-label=\"En soffa skjuts åt höger med kraften 200 newton och glider med konstant fart. Friktionen från golvet är okänd och verkar åt vänster.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"180.0\" x2=\"420.0\" y2=\"180.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"110\" width=\"150\" height=\"50\" rx=\"8\" fill=\"#7fa7cf\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><rect x=\"150\" y=\"80\" width=\"150\" height=\"34\" rx=\"8\" fill=\"#6f97bf\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"162.0\" y1=\"160.0\" x2=\"162.0\" y2=\"180.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"288.0\" y1=\"160.0\" x2=\"288.0\" y2=\"180.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"122.0\" x2=\"137.0\" y2=\"122.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M148.0 122.0 L137.0 127.5 L137.0 116.5 Z\" fill=\"#c8372d\"/><text x=\"100.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">200 N</text><line x1=\"150.0\" y1=\"170.0\" x2=\"103.0\" y2=\"170.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M92.0 170.0 L103.0 164.5 L103.0 175.5 Z\" fill=\"#2f6fca\"/><text x=\"122.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">?</text><text x=\"122.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">friktion</text><line x1=\"170.0\" y1=\"40.0\" x2=\"249.0\" y2=\"40.0\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M260.0 40.0 L249.0 45.5 L249.0 34.5 Z\" fill=\"#2f7d4a\"/><text x=\"270.0\" y=\"45.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f7d4a\" font-weight=\"bold\">konstant fart</text></svg></span><p>Hur stor är friktionen på soffan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&F=200\\ \\text{N}\\\\&v\\ \\text{konstant}\\end{aligned}\\]</div><p>Sökt: friktionen \\(F_f\\).</p></li><li><p class=\"facit-rubrik\">Konstant fart ger \\(a=0\\), alltså \\(F_\\text{res}=0\\)</p><p>Newtons första lag: krafterna längs golvet tar ut varandra.</p></li><li><p class=\"facit-rubrik\">Kraftjämvikt längs golvet: \\(F_f=F\\)</p><div class=\"facit-matte\">\\[F_f=200\\ \\text{N}\\]</div><p>Friktionen är lika stor som skjutkraften men riktad åt andra hållet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Friktionen är 200 N.</p></div>",
+    "familj": "Rita krafter med friktion",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 200,
+    "tolerans": 1e-09,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad betyder konstant fart för den resulterande kraften?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1436",
+    "kap": 4,
+    "omr": "friktion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "boken som ligger still",
+    "t": "<p>En bok ligger still på ett bord. Bordsskivan är plan, och ingen skjuter eller drar i boken.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 220\" role=\"img\" aria-label=\"En bok ligger still på ett bord. Ingen skjuter eller drar i boken.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"60\" y=\"130\" width=\"320\" height=\"14\" fill=\"#e9d3b0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"80.0\" y1=\"144.0\" x2=\"80.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"360.0\" y1=\"144.0\" x2=\"360.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"170\" y=\"104\" width=\"100\" height=\"26\" rx=\"3\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"176.0\" y1=\"112.0\" x2=\"264.0\" y2=\"112.0\" stroke=\"#f3d6d3\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></svg></span><p>Hur stor är friktionen på boken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraftjämvikt längs bordet: \\(F_f=F_\\text{längs bordet}\\)</p><p>Boken är i vila, så de krafter som verkar längs bordet tar ut varandra.</p></li><li><p class=\"facit-rubrik\">Ingen annan kraft verkar längs bordet</p><p>Då behövs ingen friktion för att hålla boken kvar, och friktionen är noll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Friktionen är noll.</p></div>",
+    "familj": "Rita krafter med friktion",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Noll",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Lika stor som bokens tyngd",
+        "ratt": false,
+        "kommentar": "Tyngden verkar nedåt och tas ut av normalkraften från bordet. Den har inget med friktionen att göra här."
+      },
+      {
+        "txt": "Noll",
+        "ratt": true,
+        "kommentar": "Ingen kraft försöker flytta boken längs bordet. Då behövs ingen friktion."
+      },
+      {
+        "txt": "Lika stor som den största vilofriktionen",
+        "ratt": false,
+        "kommentar": "Det är bara den största möjliga vilofriktionen. Friktionen blir bara så stor som behövs."
+      },
+      {
+        "txt": "Friktionstalet gånger normalkraften",
+        "ratt": false,
+        "kommentar": "Det gäller glidfriktion, och boken glider inte."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Finns det någon kraft som försöker flytta boken längs bordet?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1437",
+    "kap": 4,
+    "omr": "friktion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "lådan på lastbilsflaket",
+    "t": "<p>En låda står på flaket till en lastbil. Lastbilen startar och accelererar framåt, och lådan följer med utan att glida.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 205\" role=\"img\" aria-label=\"En lastbil startar och accelererar åt höger. En låda står på flaket och glider inte.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"203\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"190.0\" x2=\"420.0\" y2=\"190.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"120\" width=\"230\" height=\"16\" fill=\"#9aa6b2\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><rect x=\"290\" y=\"80\" width=\"80\" height=\"80\" rx=\"8\" fill=\"#dfe8f3\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><rect x=\"330\" y=\"90\" width=\"32\" height=\"26\" fill=\"#bcd3ea\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><rect x=\"60\" y=\"136\" width=\"310\" height=\"24\" fill=\"#dfe8f3\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><circle cx=\"110\" cy=\"168\" r=\"20\" fill=\"#172b3a\"/><circle cx=\"110\" cy=\"168\" r=\"7\" fill=\"#9aa6b2\"/><circle cx=\"330\" cy=\"168\" r=\"20\" fill=\"#172b3a\"/><circle cx=\"330\" cy=\"168\" r=\"7\" fill=\"#9aa6b2\"/><rect x=\"140\" y=\"82\" width=\"60\" height=\"38\" fill=\"#c99a63\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"170.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">låda</text><line x1=\"300.0\" y1=\"40.0\" x2=\"379.0\" y2=\"40.0\" stroke=\"#2f7d4a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M390.0 40.0 L379.0 45.5 L379.0 34.5 Z\" fill=\"#2f7d4a\"/><text x=\"345.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f7d4a\" font-weight=\"bold\">a</text><text x=\"200.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">lastbilen startar</text></svg></span><p>Åt vilket håll verkar friktionen från flaket på lådan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_\\text{res}=ma\\)</p><p>Lådan har samma acceleration som lastbilen, framåt. Då måste den resulterande kraften på lådan peka framåt.</p></li><li><p class=\"facit-rubrik\">Vilofriktionen är den enda kraften längs flaket</p><p>Friktionen är alltså riktad framåt. Den hindrar lådan från att halka bakåt på flaket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Friktionen verkar framåt.</p></div>",
+    "familj": "Rita krafter med friktion",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Framåt",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Bakåt, eftersom lådan vill glida bakåt",
+        "ratt": false,
+        "kommentar": "Lådan vill glida bakåt i förhållande till flaket. Friktionen motverkar det och verkar därför framåt."
+      },
+      {
+        "txt": "Framåt",
+        "ratt": true,
+        "kommentar": "Lådan accelererar framåt. Den enda kraften längs flaket är friktionen, så den måste peka framåt."
+      },
+      {
+        "txt": "Det verkar ingen friktion, eftersom lådan inte glider",
+        "ratt": false,
+        "kommentar": "Lådan accelererar. Då måste en kraft verka på den. Det är vilofriktionen."
+      },
+      {
+        "txt": "Nedåt, mot flaket",
+        "ratt": false,
+        "kommentar": "Friktionen verkar längs ytan, inte vinkelrätt mot den."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Lådan accelererar framåt. Vilken kraft ger den accelerationen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1438",
+    "kap": 4,
+    "omr": "friktion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tegelstenen på två olika sidor",
+    "t": "<p>Samma tegelsten dras med konstant fart över ett golv, först på sin stora sida och sedan på en smalare sida.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 185\" role=\"img\" aria-label=\"Samma tegelsten dras över ett golv på två sätt. I läge 1 ligger den på sin stora sida. I läge 2 står den på en smalare sida.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"183\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"170.0\" x2=\"420.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"50\" y=\"140\" width=\"140\" height=\"30\" fill=\"#c8664a\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"120.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">1</text><line x1=\"190.0\" y1=\"155.0\" x2=\"219.0\" y2=\"155.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M230.0 155.0 L219.0 160.5 L219.0 149.5 Z\" fill=\"#c8372d\"/><rect x=\"270\" y=\"110\" width=\"70\" height=\"60\" fill=\"#c8664a\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"305.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">2</text><line x1=\"340.0\" y1=\"140.0\" x2=\"379.0\" y2=\"140.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M390.0 140.0 L379.0 145.5 L379.0 134.5 Z\" fill=\"#c8372d\"/></svg></span><p>Hur ändras glidfriktionen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Friktionskraft: \\(F_f=\\mu\\cdot F_N\\)</p><p>Friktionen beror bara på friktionstalet \\(\\mu\\) och normalkraften \\(F_N\\).</p></li><li><p class=\"facit-rubrik\">Jämför de två lägena</p><p>Samma sten på samma golv ger samma \\(\\mu\\) och samma \\(F_N=mg\\). Kontaktytan finns inte med i formeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Glidfriktionen är lika stor i båda lägena.</p></div>",
+    "familj": "Vilo- och glidfriktion",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den är lika stor i båda lägena",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Den blir mindre på den smala sidan",
+        "ratt": false,
+        "kommentar": "Glidfriktionen beror på normalkraften och friktionstalet, inte på hur stor kontaktytan är."
+      },
+      {
+        "txt": "Den blir större på den smala sidan",
+        "ratt": false,
+        "kommentar": "Trycket mot golvet blir större, men normalkraften är densamma. Friktionen ändras inte."
+      },
+      {
+        "txt": "Den är lika stor i båda lägena",
+        "ratt": true,
+        "kommentar": "Normalkraften är tegelstenens tyngd i båda lägena, och underlaget är detsamma."
+      },
+      {
+        "txt": "Den blir noll på den smala sidan",
+        "ratt": false,
+        "kommentar": "Stenen ligger fortfarande mot golvet. Då finns det friktion."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka storheter finns med i formeln för glidfriktion?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1439",
+    "kap": 4,
+    "omr": "friktion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "friktionstalet ur en tabell",
+    "t": "<p>En kloss dras med konstant fart över tre olika underlag. Normalkraften på klossen är 5,0 N. Tabellen visar glidfriktionen.</p><table class=\"data\"><thead><tr><th>underlag</th><th>glidfriktion (N)</th></tr></thead><tbody><tr><td>is</td><td>0,25</td></tr><tr><td>trä</td><td>1,5</td></tr><tr><td>gummi</td><td>4,0</td></tr></tbody></table><p>Hur stort är friktionstalet mellan klossen och trä?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&F_N=5{,}0\\ \\text{N}\\\\&F_f=1{,}5\\ \\text{N}\\ \\text{(trä)}\\end{aligned}\\]</div><p>Sökt: friktionstalet \\(\\mu\\).</p></li><li><p class=\"facit-rubrik\">Friktionskraft: \\(F_f=\\mu\\cdot F_N\\)</p><p>Lös ut friktionstalet: \\(\\mu=\\dfrac{F_f}{F_N}\\).</p><div class=\"facit-matte\">\\[\\mu=\\dfrac{1{,}5\\ \\text{N}}{5{,}0\\ \\text{N}}=0{,}30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Friktionstalet är 0,30.</p></div>",
+    "familj": "Vilo- och glidfriktion",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.3,
+    "tolerans": 1e-09,
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Läs av friktionen för trä i tabellen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1440",
+    "kap": 4,
+    "omr": "friktion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "hästen som drar en släde",
+    "t": "<p>En häst drar en släde över snön med konstant fart. Hästen drar med kraften 400 N, och normalkraften på släden är 2000 N.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 210\" role=\"img\" aria-label=\"En häst drar en släde över snön med konstant fart. Hästen drar med kraften 400 newton. Friktionen verkar bakåt.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"168.0\" x2=\"420.0\" y2=\"168.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"168\" width=\"400\" height=\"12\" fill=\"#eef4fc\"/><path d=\"M50 160 L 180 160 Q 196 160 200 148\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><rect x=\"60\" y=\"120\" width=\"110\" height=\"38\" fill=\"#c99a63\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"200.0\" y1=\"148.0\" x2=\"288.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><ellipse cx=\"330\" cy=\"104\" rx=\"44\" ry=\"20\" fill=\"#6b4a2b\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><path d=\"M366 96 L 392 62 L 404 70 L 380 104 Z\" fill=\"#6b4a2b\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"298.0\" y1=\"120.0\" x2=\"292.0\" y2=\"168.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"120.0\" x2=\"316.0\" y2=\"168.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"120.0\" x2=\"344.0\" y2=\"168.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"362.0\" y1=\"120.0\" x2=\"368.0\" y2=\"168.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"70.0\" x2=\"279.0\" y2=\"70.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M290.0 70.0 L279.0 75.5 L279.0 64.5 Z\" fill=\"#c8372d\"/><text x=\"250.0\" y=\"58.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">400 N</text><line x1=\"60.0\" y1=\"150.0\" x2=\"29.0\" y2=\"150.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M18.0 150.0 L29.0 144.5 L29.0 155.5 Z\" fill=\"#2f6fca\"/><text x=\"40.0\" y=\"199.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">friktion</text></svg></span><p>Hur stort är friktionstalet mellan släden och snön?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&F_\\text{drag}=400\\ \\text{N}\\\\&F_N=2000\\ \\text{N}\\\\&v\\ \\text{konstant}\\end{aligned}\\]</div><p>Sökt: friktionstalet \\(\\mu\\).</p></li><li><p class=\"facit-rubrik\">Konstant fart: \\(F_f=F_\\text{drag}\\)</p><div class=\"facit-matte\">\\[F_f=400\\ \\text{N}\\]</div></li><li><p class=\"facit-rubrik\">Friktionskraft: \\(F_f=\\mu\\cdot F_N\\)</p><div class=\"facit-matte\">\\[\\mu=\\dfrac{F_f}{F_N}=\\dfrac{400\\ \\text{N}}{2000\\ \\text{N}}=0{,}20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Friktionstalet är 0,20.</p></div>",
+    "familj": "Vilo- och glidfriktion",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.2,
+    "tolerans": 1e-09,
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor är friktionen när släden har konstant fart?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1441",
+    "kap": 4,
+    "omr": "friktion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bilen som tvärbromsar",
+    "t": "<p>En bil tvärbromsar på torr asfalt och glider med låsta hjul. Friktionstalet mellan däcken och vägen är 0,70.</p><p>Hur stor är bilens retardation?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\mu=0{,}70\\\\&F_N=mg\\ \\text{(plan väg)}\\end{aligned}\\]</div><p>Sökt: retardationen \\(a\\).</p></li><li><p class=\"facit-rubrik\">Friktionskraft: \\(F_f=\\mu\\cdot F_N\\)</p><div class=\"facit-matte\">\\[F_f=0{,}70\\cdot mg\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_\\text{res}=ma\\) där friktionen är den resulterande kraften</p><div class=\"facit-matte\">\\[ma=0{,}70\\cdot mg\\quad\\Rightarrow\\quad a=0{,}70\\cdot g\\]</div><p>Massan tar ut sig, så svaret gäller för alla bilar med samma friktionstal.</p><div class=\"facit-matte\">\\[a=0{,}70\\cdot9{,}82\\ \\text{m/s}^2\\approx6{,}9\\ \\text{m/s}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Retardationen är ungefär 6,9 m/s².</p></div>",
+    "familj": "Friktion och Newtons andra lag",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 6.9,
+    "tolerans": 0.05,
+    "svarEnhet": "m/s²",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Bilens massa är inte given. Skriv friktionen med m och se vad som händer.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1442",
+    "kap": 4,
+    "omr": "friktion",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "friktionen på kälken ur accelerationen",
+    "t": "<p>Ida drar en kälke med massan 12 kg över snön med kraften 30 N. Kälken får accelerationen 0,50 m/s².</p><p>Hur stor är friktionen på kälken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&m=12\\ \\text{kg}\\\\&F_\\text{drag}=30\\ \\text{N}\\\\&a=0{,}50\\ \\text{m/s}^2\\end{aligned}\\]</div><p>Sökt: friktionen \\(F_f\\).</p></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_\\text{res}=ma\\)</p><div class=\"facit-matte\">\\[F_\\text{res}=12\\ \\text{kg}\\cdot0{,}50\\ \\text{m/s}^2=6{,}0\\ \\text{N}\\]</div></li><li><p class=\"facit-rubrik\">Resulterande kraft: \\(F_\\text{res}=F_\\text{drag}-F_f\\)</p><div class=\"facit-matte\">\\[F_f=30\\ \\text{N}-6{,}0\\ \\text{N}=24\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Friktionen är 24 N.</p></div>",
+    "familj": "Friktion och Newtons andra lag",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 24,
+    "tolerans": 1e-09,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först ut hur stor resulterande kraft som behövs för accelerationen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

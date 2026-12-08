@@ -114,7 +114,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Det rationella uttrycket</p><p>\\[R(x)=\\frac{x+3}{x^2-9}\\]</p><p>är inte definierat för alla reella \\(x\\).</p><p>a) Ange för vilka \\(x\\) uttrycket inte är definierat.<br>b) Förklara varför uttrycket inte är definierat för dessa värden, även om det kan förkortas.</p>",
+    "t": "<p>Uttrycket är</p><p>\\[R(x)=\\frac{x+3}{x^2-9}\\]</p><p>a) Ange för vilka \\(x\\) uttrycket inte är definierat.<br>b) Förklara varför uttrycket inte är definierat för dessa värden, även om det kan förkortas.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttrycket är odefinierat där nämnaren är noll</p><div class=\"facit-matte\">\\[x^2-9=0\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a-b)(a+b)\\)</p><div class=\"facit-matte\">\\[x^2-9=(x-3)(x+3)\\]</div><p>Produkten är noll när en faktor är noll: \\(x=3\\) eller \\(x=-3\\).</p></li><li><p class=\"facit-rubrik\">b) Förkortningen ändrar inte det ursprungliga uttrycket</p><div class=\"facit-matte\">\\[\\frac{x+3}{(x-3)(x+3)}=\\frac{1}{x-3}\\quad\\text{bara när }x\\ne-3\\]</div><p>Sätter man in \\(x=-3\\) i originalet blir nämnaren 0, och man får inte dividera med 0. Därför är uttrycket inte definierat för \\(x=-3\\), även om faktorn \\(x+3\\) senare kan strykas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(x=-3\\) och \\(x=3\\). b) Originalets nämnare blir 0 för båda värdena, och förkortningen ändrar inte vilket uttryck man började med.</p></div>",
     "familj": "Förenkla och ange definitionsvillkor",
     "geogebra": false,
@@ -71794,7 +71794,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Förenkla \\(\\frac{x^2-4x}{x-4}\\). Ange också för vilket \\(x\\) uttrycket inte är definierat.</p><p>a) Förenklat uttryck<br>b) \\(x\\)-värde där uttrycket inte är definierat</p>",
+    "t": "<p>Uttrycket är \\(\\frac{x^2-4x}{x-4}\\).</p><p>a) Förenkla uttrycket.<br>b) Ange för vilket \\(x\\) uttrycket inte är definierat.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut x ur täljaren</p><div class=\"facit-matte\">\\[x^2-4x=x(x-4)\\]</div></li><li><p class=\"facit-rubrik\">a) Stryk \\((x-4)\\) uppe och nere</p><div class=\"facit-matte\">\\[\\frac{x(x-4)}{x-4}=x\\]</div></li><li><p class=\"facit-rubrik\">b) Originalets nämnare \\(x-4\\) får inte vara noll</p><div class=\"facit-matte\">\\[x-4=0\\quad\\Leftrightarrow\\quad x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(x\\) &nbsp; b) \\(x=4\\)</p></div>",
     "familj": "Förenkla och ange definitionsvillkor",
     "geogebra": false,
@@ -128001,7 +128001,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Uttrycket är \\(\\dfrac{x^2+x-6}{x^2-6x+8}\\).</p><p>a) Förkorta uttrycket så långt som möjligt.</p><p>b) Vilka värden på x är inte tillåtna i uttrycket?</p><p>c) Lös ekvationen \\(\\dfrac{x^2+x-6}{x^2-6x+8}=2\\).</p>",
+    "t": "<p>Uttrycket är \\(\\dfrac{x^2+x-6}{x^2-6x+8}\\).</p><p>a) Förkorta uttrycket så långt som möjligt.</p><p>b) Ange för vilka \\(x\\) uttrycket inte är definierat.</p><p>c) Lös ekvationen \\(\\dfrac{x^2+x-6}{x^2-6x+8}=2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren med hjälp av dess nollställen</p><div class=\"facit-matte\">\\[x^2+x-6=(x-2)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera nämnaren på samma sätt</p><div class=\"facit-matte\">\\[x^2-6x+8=(x-2)(x-4)\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x-2)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x-2)(x+3)}{(x-2)(x-4)}\\\\&=\\dfrac{x+3}{x-4}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+3}{x-4}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det ursprungliga uttrycket är inte definierat där nämnaren är noll</p><div class=\"facit-matte\">\\[(x-2)(x-4)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är noll när någon faktor är noll</p><p>Nämnaren är noll för \\(x=2\\) och \\(x=4\\). Båda ska uteslutas, även \\(x=2\\) vars faktor försvinner när man förkortar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\), \\(x=4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det förenklade uttrycket gäller för alla tillåtna x</p><div class=\"facit-matte\">\\[\\dfrac{x+3}{x-4}=2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med nämnaren</p><div class=\"facit-matte\">\\[x+3=2(x-4)=2x-8\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna i vänsterledet och talen i högerledet</p><div class=\"facit-matte\">\\[-x=-11\\Rightarrow x=11\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att lösningen är tillåten</p><p>\\(x=11\\) är inte ett av de uteslutna värdena \\(x=2\\) och \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=11\\)</p></div></div></div></div>",
     "ledtrad": "<p>Faktorisera täljare och nämnare. Båda har en faktor gemensamt.</p>",
     "rättSvar": [
@@ -128050,7 +128050,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Vilka värden på x är inte tillåtna i uttrycket?",
+        "fraga": "Ange för vilka \\(x\\) uttrycket inte är definierat.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det ursprungliga uttrycket är inte definierat där nämnaren är noll</p><div class=\"facit-matte\">\\[(x-2)(x-4)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är noll när någon faktor är noll</p><p>Nämnaren är noll för \\(x=2\\) och \\(x=4\\). Båda ska uteslutas, även \\(x=2\\) vars faktor försvinner när man förkortar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\), \\(x=4\\)</p></div>",
         "ledtrad": "<p>Utgå från nämnaren i det ursprungliga uttrycket, inte i det förkortade.</p>",
         "niva": "E",
@@ -128091,7 +128091,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Uttrycket är \\(\\dfrac{x^2-3x-4}{x^2-x-2}\\).</p><p>a) Förkorta uttrycket så långt som möjligt.</p><p>b) Vilka värden på x är inte tillåtna i uttrycket?</p><p>c) Lös ekvationen \\(\\dfrac{x^2-3x-4}{x^2-x-2}=3\\).</p>",
+    "t": "<p>Uttrycket är \\(\\dfrac{x^2-3x-4}{x^2-x-2}\\).</p><p>a) Förkorta uttrycket så långt som möjligt.</p><p>b) Ange för vilka \\(x\\) uttrycket inte är definierat.</p><p>c) Lös ekvationen \\(\\dfrac{x^2-3x-4}{x^2-x-2}=3\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren med hjälp av dess nollställen</p><div class=\"facit-matte\">\\[x^2-3x-4=(x+1)(x-4)\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera nämnaren på samma sätt</p><div class=\"facit-matte\">\\[x^2-x-2=(x+1)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x+1)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+1)(x-4)}{(x+1)(x-2)}\\\\&=\\dfrac{x-4}{x-2}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x-4}{x-2}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det ursprungliga uttrycket är inte definierat där nämnaren är noll</p><div class=\"facit-matte\">\\[(x+1)(x-2)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är noll när någon faktor är noll</p><p>Nämnaren är noll för \\(x=-1\\) och \\(x=2\\). Båda ska uteslutas, även \\(x=-1\\) vars faktor försvinner när man förkortar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\), \\(x=2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det förenklade uttrycket gäller för alla tillåtna x</p><div class=\"facit-matte\">\\[\\dfrac{x-4}{x-2}=3\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med nämnaren</p><div class=\"facit-matte\">\\[x-4=3(x-2)=3x-6\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna i vänsterledet och talen i högerledet</p><div class=\"facit-matte\">\\[-2x=-2\\Rightarrow x=1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att lösningen är tillåten</p><p>\\(x=1\\) är inte ett av de uteslutna värdena \\(x=-1\\) och \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\)</p></div></div></div></div>",
     "ledtrad": "<p>Faktorisera täljare och nämnare. Båda har en faktor gemensamt.</p>",
     "rättSvar": [
@@ -128140,7 +128140,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Vilka värden på x är inte tillåtna i uttrycket?",
+        "fraga": "Ange för vilka \\(x\\) uttrycket inte är definierat.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det ursprungliga uttrycket är inte definierat där nämnaren är noll</p><div class=\"facit-matte\">\\[(x+1)(x-2)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är noll när någon faktor är noll</p><p>Nämnaren är noll för \\(x=-1\\) och \\(x=2\\). Båda ska uteslutas, även \\(x=-1\\) vars faktor försvinner när man förkortar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\), \\(x=2\\)</p></div>",
         "ledtrad": "<p>Utgå från nämnaren i det ursprungliga uttrycket, inte i det förkortade.</p>",
         "niva": "E",
@@ -128181,7 +128181,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Uttrycket är \\(\\dfrac{x^2-4x+3}{x^2-x-6}\\).</p><p>a) Förkorta uttrycket så långt som möjligt.</p><p>b) Vilka värden på x är inte tillåtna i uttrycket?</p><p>c) Lös ekvationen \\(\\dfrac{x^2-4x+3}{x^2-x-6}=2\\).</p>",
+    "t": "<p>Uttrycket är \\(\\dfrac{x^2-4x+3}{x^2-x-6}\\).</p><p>a) Förkorta uttrycket så långt som möjligt.</p><p>b) Ange för vilka \\(x\\) uttrycket inte är definierat.</p><p>c) Lös ekvationen \\(\\dfrac{x^2-4x+3}{x^2-x-6}=2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren med hjälp av dess nollställen</p><div class=\"facit-matte\">\\[x^2-4x+3=(x-3)(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera nämnaren på samma sätt</p><div class=\"facit-matte\">\\[x^2-x-6=(x-3)(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x-3)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x-3)(x-1)}{(x-3)(x+2)}\\\\&=\\dfrac{x-1}{x+2}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x-1}{x+2}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det ursprungliga uttrycket är inte definierat där nämnaren är noll</p><div class=\"facit-matte\">\\[(x-3)(x+2)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är noll när någon faktor är noll</p><p>Nämnaren är noll för \\(x=-2\\) och \\(x=3\\). Båda ska uteslutas, även \\(x=3\\) vars faktor försvinner när man förkortar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\), \\(x=3\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det förenklade uttrycket gäller för alla tillåtna x</p><div class=\"facit-matte\">\\[\\dfrac{x-1}{x+2}=2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med nämnaren</p><div class=\"facit-matte\">\\[x-1=2(x+2)=2x+4\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna i vänsterledet och talen i högerledet</p><div class=\"facit-matte\">\\[-x=5\\Rightarrow x=-5\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att lösningen är tillåten</p><p>\\(x=-5\\) är inte ett av de uteslutna värdena \\(x=-2\\) och \\(x=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\)</p></div></div></div></div>",
     "ledtrad": "<p>Faktorisera täljare och nämnare. Båda har en faktor gemensamt.</p>",
     "rättSvar": [
@@ -128230,7 +128230,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Vilka värden på x är inte tillåtna i uttrycket?",
+        "fraga": "Ange för vilka \\(x\\) uttrycket inte är definierat.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det ursprungliga uttrycket är inte definierat där nämnaren är noll</p><div class=\"facit-matte\">\\[(x-3)(x+2)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är noll när någon faktor är noll</p><p>Nämnaren är noll för \\(x=-2\\) och \\(x=3\\). Båda ska uteslutas, även \\(x=3\\) vars faktor försvinner när man förkortar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\), \\(x=3\\)</p></div>",
         "ledtrad": "<p>Utgå från nämnaren i det ursprungliga uttrycket, inte i det förkortade.</p>",
         "niva": "E",
@@ -128271,7 +128271,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Uttrycket är \\(\\dfrac{x^2+5x+4}{x^2+3x-4}\\).</p><p>a) Förkorta uttrycket så långt som möjligt.</p><p>b) Vilka värden på x är inte tillåtna i uttrycket?</p><p>c) Lös ekvationen \\(\\dfrac{x^2+5x+4}{x^2+3x-4}=3\\).</p>",
+    "t": "<p>Uttrycket är \\(\\dfrac{x^2+5x+4}{x^2+3x-4}\\).</p><p>a) Förkorta uttrycket så långt som möjligt.</p><p>b) Ange för vilka \\(x\\) uttrycket inte är definierat.</p><p>c) Lös ekvationen \\(\\dfrac{x^2+5x+4}{x^2+3x-4}=3\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren med hjälp av dess nollställen</p><div class=\"facit-matte\">\\[x^2+5x+4=(x+4)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera nämnaren på samma sätt</p><div class=\"facit-matte\">\\[x^2+3x-4=(x+4)(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x+4)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+4)(x+1)}{(x+4)(x-1)}\\\\&=\\dfrac{x+1}{x-1}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+1}{x-1}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det ursprungliga uttrycket är inte definierat där nämnaren är noll</p><div class=\"facit-matte\">\\[(x+4)(x-1)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är noll när någon faktor är noll</p><p>Nämnaren är noll för \\(x=-4\\) och \\(x=1\\). Båda ska uteslutas, även \\(x=-4\\) vars faktor försvinner när man förkortar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\), \\(x=1\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det förenklade uttrycket gäller för alla tillåtna x</p><div class=\"facit-matte\">\\[\\dfrac{x+1}{x-1}=3\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med nämnaren</p><div class=\"facit-matte\">\\[x+1=3(x-1)=3x-3\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna i vänsterledet och talen i högerledet</p><div class=\"facit-matte\">\\[-2x=-4\\Rightarrow x=2\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att lösningen är tillåten</p><p>\\(x=2\\) är inte ett av de uteslutna värdena \\(x=-4\\) och \\(x=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div></div></div></div>",
     "ledtrad": "<p>Faktorisera täljare och nämnare. Båda har en faktor gemensamt.</p>",
     "rättSvar": [
@@ -128320,7 +128320,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Vilka värden på x är inte tillåtna i uttrycket?",
+        "fraga": "Ange för vilka \\(x\\) uttrycket inte är definierat.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det ursprungliga uttrycket är inte definierat där nämnaren är noll</p><div class=\"facit-matte\">\\[(x+4)(x-1)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är noll när någon faktor är noll</p><p>Nämnaren är noll för \\(x=-4\\) och \\(x=1\\). Båda ska uteslutas, även \\(x=-4\\) vars faktor försvinner när man förkortar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\), \\(x=1\\)</p></div>",
         "ledtrad": "<p>Utgå från nämnaren i det ursprungliga uttrycket, inte i det förkortade.</p>",
         "niva": "E",
@@ -128361,7 +128361,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Uttrycket är \\(\\dfrac{x^2+x-30}{x^2-8x+15}\\).</p><p>a) Förkorta uttrycket så långt som möjligt.</p><p>b) Vilka värden på x är inte tillåtna i uttrycket?</p><p>c) Lös ekvationen \\(\\dfrac{x^2+x-30}{x^2-8x+15}=4\\).</p>",
+    "t": "<p>Uttrycket är \\(\\dfrac{x^2+x-30}{x^2-8x+15}\\).</p><p>a) Förkorta uttrycket så långt som möjligt.</p><p>b) Ange för vilka \\(x\\) uttrycket inte är definierat.</p><p>c) Lös ekvationen \\(\\dfrac{x^2+x-30}{x^2-8x+15}=4\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren med hjälp av dess nollställen</p><div class=\"facit-matte\">\\[x^2+x-30=(x-5)(x+6)\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera nämnaren på samma sätt</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-8x+15\\\\&=(x-5)(x-3)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x-5)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x-5)(x+6)}{(x-5)(x-3)}\\\\&=\\dfrac{x+6}{x-3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+6}{x-3}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det ursprungliga uttrycket är inte definierat där nämnaren är noll</p><div class=\"facit-matte\">\\[(x-5)(x-3)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är noll när någon faktor är noll</p><p>Nämnaren är noll för \\(x=3\\) och \\(x=5\\). Båda ska uteslutas, även \\(x=5\\) vars faktor försvinner när man förkortar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\), \\(x=5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det förenklade uttrycket gäller för alla tillåtna x</p><div class=\"facit-matte\">\\[\\dfrac{x+6}{x-3}=4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med nämnaren</p><div class=\"facit-matte\">\\[x+6=4(x-3)=4x-12\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna i vänsterledet och talen i högerledet</p><div class=\"facit-matte\">\\[-3x=-18\\Rightarrow x=6\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att lösningen är tillåten</p><p>\\(x=6\\) är inte ett av de uteslutna värdena \\(x=3\\) och \\(x=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\)</p></div></div></div></div>",
     "ledtrad": "<p>Faktorisera täljare och nämnare. Båda har en faktor gemensamt.</p>",
     "rättSvar": [
@@ -128410,7 +128410,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Vilka värden på x är inte tillåtna i uttrycket?",
+        "fraga": "Ange för vilka \\(x\\) uttrycket inte är definierat.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det ursprungliga uttrycket är inte definierat där nämnaren är noll</p><div class=\"facit-matte\">\\[(x-5)(x-3)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är noll när någon faktor är noll</p><p>Nämnaren är noll för \\(x=3\\) och \\(x=5\\). Båda ska uteslutas, även \\(x=5\\) vars faktor försvinner när man förkortar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\), \\(x=5\\)</p></div>",
         "ledtrad": "<p>Utgå från nämnaren i det ursprungliga uttrycket, inte i det förkortade.</p>",
         "niva": "E",
@@ -128451,7 +128451,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Uttrycket är \\(\\dfrac{x^2+4x-5}{x^2+2x-3}\\).</p><p>a) Förkorta uttrycket så långt som möjligt.</p><p>b) Vilka värden på x är inte tillåtna i uttrycket?</p><p>c) Lös ekvationen \\(\\dfrac{x^2+4x-5}{x^2+2x-3}=2\\).</p>",
+    "t": "<p>Uttrycket är \\(\\dfrac{x^2+4x-5}{x^2+2x-3}\\).</p><p>a) Förkorta uttrycket så långt som möjligt.</p><p>b) Ange för vilka \\(x\\) uttrycket inte är definierat.</p><p>c) Lös ekvationen \\(\\dfrac{x^2+4x-5}{x^2+2x-3}=2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren med hjälp av dess nollställen</p><div class=\"facit-matte\">\\[x^2+4x-5=(x-1)(x+5)\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera nämnaren på samma sätt</p><div class=\"facit-matte\">\\[x^2+2x-3=(x-1)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Stryk den gemensamma faktorn \\((x-1)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x-1)(x+5)}{(x-1)(x+3)}\\\\&=\\dfrac{x+5}{x+3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+5}{x+3}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det ursprungliga uttrycket är inte definierat där nämnaren är noll</p><div class=\"facit-matte\">\\[(x-1)(x+3)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är noll när någon faktor är noll</p><p>Nämnaren är noll för \\(x=-3\\) och \\(x=1\\). Båda ska uteslutas, även \\(x=1\\) vars faktor försvinner när man förkortar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\), \\(x=1\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det förenklade uttrycket gäller för alla tillåtna x</p><div class=\"facit-matte\">\\[\\dfrac{x+5}{x+3}=2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med nämnaren</p><div class=\"facit-matte\">\\[x+5=2(x+3)=2x+6\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna i vänsterledet och talen i högerledet</p><div class=\"facit-matte\">\\[-x=1\\Rightarrow x=-1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att lösningen är tillåten</p><p>\\(x=-1\\) är inte ett av de uteslutna värdena \\(x=-3\\) och \\(x=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\)</p></div></div></div></div>",
     "ledtrad": "<p>Faktorisera täljare och nämnare. Båda har en faktor gemensamt.</p>",
     "rättSvar": [
@@ -128500,7 +128500,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Vilka värden på x är inte tillåtna i uttrycket?",
+        "fraga": "Ange för vilka \\(x\\) uttrycket inte är definierat.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det ursprungliga uttrycket är inte definierat där nämnaren är noll</p><div class=\"facit-matte\">\\[(x-1)(x+3)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är noll när någon faktor är noll</p><p>Nämnaren är noll för \\(x=-3\\) och \\(x=1\\). Båda ska uteslutas, även \\(x=1\\) vars faktor försvinner när man förkortar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\), \\(x=1\\)</p></div>",
         "ledtrad": "<p>Utgå från nämnaren i det ursprungliga uttrycket, inte i det förkortade.</p>",
         "niva": "E",
@@ -155510,5 +155510,1145 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Skriv vänsterledet som ett enda bråk och jämför med högerledet.</p>",
     "tillagd": "ma3 rakna_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1368",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förkorta \\(\\dfrac{12x^2}{8x}\\). Här är \\(x\\ne0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn är \\(4x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&12x^2=4x\\cdot3x\\\\&8x=4x\\cdot2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med en gemensam faktor: \\(\\frac{ac}{bc}=\\frac ab\\), där \\(c\\ne0\\)</p><div class=\"facit-matte\">\\[\\frac{4x\\cdot3x}{4x\\cdot2}=\\frac{3x}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3x}{2}\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "3x/2",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket tal och vilken potens av x går jämnt upp i både täljaren och nämnaren?</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1369",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förkorta \\(\\dfrac{5x+10}{5}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[5x+10=5(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Stryk faktorn 5</p><div class=\"facit-matte\">\\[\\frac{5(x+2)}{5}=x+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x+2",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket tal finns som faktor i båda termerna i täljaren?</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1370",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förkorta \\(\\dfrac{x(x-7)}{4(x-7)}\\). Här är \\(x\\ne7\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn \\((x-7)\\) finns i både täljaren och nämnaren</p><p>Den är inte noll eftersom \\(x\\ne7\\).</p></li><li><p class=\"facit-rubrik\">Förkorta med en gemensam faktor: \\(\\frac{ac}{bc}=\\frac ab\\), där \\(c\\ne0\\)</p><div class=\"facit-matte\">\\[\\frac{x(x-7)}{4(x-7)}=\\frac{x}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x}{4}\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x/4",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken parentes finns både över och under bråkstrecket?</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1371",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket av uttrycken kan förkortas?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 3 i täljaren: \\(3x+6=3(x+2)\\)</p><div class=\"facit-matte\">\\[\\frac{3x+6}{x+2}=\\frac{3(x+2)}{x+2}=3\\]</div></li><li><p class=\"facit-rubrik\">I de andra bråken finns ingen gemensam faktor</p><p>Till exempel är \\(x\\) i \\(\\frac{x+4}{x}\\) en term i täljaren, inte en faktor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3x+6}{x+2}\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(\\dfrac{3x+6}{x+2}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(\\dfrac{x+2}{x+5}\\)",
+        "ratt": false,
+        "kommentar": "Täljaren och nämnaren har ingen gemensam faktor. Man får inte stryka x."
+      },
+      {
+        "txt": "\\(\\dfrac{x+4}{x}\\)",
+        "ratt": false,
+        "kommentar": "x är en term i täljaren, inte en faktor. Den kan inte strykas."
+      },
+      {
+        "txt": "\\(\\dfrac{3x+6}{x+2}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(\\dfrac{2x}{2x+1}\\)",
+        "ratt": false,
+        "kommentar": "2x är bara en term i nämnaren, så det finns ingen gemensam faktor."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Faktorisera täljarna. Finns samma faktor i nämnaren?</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1372",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förkorta \\(\\dfrac{x^2+3x}{x}\\). Här är \\(x\\ne0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[x^2+3x=x(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Stryk faktorn \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{x(x+3)}{x}=x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+3\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x+3",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Båda termerna i täljaren innehåller x. Bryt ut det.</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1373",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Uttrycket \\(\\dfrac{(x+3)(x-1)}{x+3}\\) kan förenklas till \\(x-1\\).</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll: \\(\\text{nämnare}\\ne0\\)</p><div class=\"facit-matte\">\\[x+3=0\\quad\\Rightarrow\\quad x=-3\\]</div></li><li><p class=\"facit-rubrik\">Villkoret gäller fast faktorn har strukits</p><p>Det ursprungliga uttrycket har nämnaren \\(x+3\\), så \\(x=-3\\) är inte tillåtet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket är inte definierat för \\(x=-3\\).</p></div>",
+    "familj": "Förenkla och ange definitionsvillkor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -3,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Titta på nämnaren i det ursprungliga uttrycket.</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1374",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Uttrycket \\(\\dfrac{x(x-2)}{x}\\) förenklas till \\(x-2\\).</p><p>Vilket villkor måste gälla för att förenklingen ska stämma?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll: \\(\\text{nämnare}\\ne0\\)</p><div class=\"facit-matte\">\\[x\\ne0\\]</div></li><li><p class=\"facit-rubrik\">Faktorn \\(x\\) kan bara strykas när den inte är noll</p><p>För \\(x=0\\) är det ursprungliga uttrycket \\(\\frac{0}{0}\\), som inte är definierat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ne0\\)</p></div>",
+    "familj": "Förenkla och ange definitionsvillkor",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(x\\ne0\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(x\\ne2\\)",
+        "ratt": false,
+        "kommentar": "För x = 2 är uttrycket 0/2 = 0, vilket går bra."
+      },
+      {
+        "txt": "Inget villkor behövs.",
+        "ratt": false,
+        "kommentar": "För x = 0 är nämnaren noll."
+      },
+      {
+        "txt": "\\(x\\ne0\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x\\ne-2\\)",
+        "ratt": false,
+        "kommentar": "För x = −2 är nämnaren −2, inte noll."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken faktor stryks? När är den noll?</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1375",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Beräkna värdet av \\(\\dfrac{x^2-49}{x-7}\\) när \\(x=13\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[\\frac{x^2-49}{x-7}=\\frac{(x+7)(x-7)}{x-7}=x+7\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=13\\)</p><div class=\"facit-matte\">\\[13+7=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet är 20.</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Förkorta först. Då blir det enkelt att sätta in x = 13.</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1376",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förkorta \\(\\dfrac{4x-8}{6x-12}\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4x-8=4(x-2)\\\\&6x-12=6(x-2)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x-2)\\) och förkorta \\(\\frac46\\)</p><div class=\"facit-matte\">\\[\\frac{4(x-2)}{6(x-2)}=\\frac{4}{6}=\\frac{2}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{3}\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2/3",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut ett tal ur både täljaren och nämnaren. Vilken parentes blir gemensam?</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1377",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Uttrycket \\(\\dfrac{x+5}{(x+5)(x-2)}\\) kan förkortas till \\(\\dfrac{1}{x-2}\\).</p><p>Ange för vilka \\(x\\) uttrycket inte är definierat.</p>",
+    "kgInstruktion": "Skriv ett värde i varje svarsfält. Ordningen spelar ingen roll.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll: \\(\\text{nämnare}\\ne0\\)</p><div class=\"facit-matte\">\\[(x+5)(x-2)=0\\]</div></li><li><p class=\"facit-rubrik\">En produkt är noll när någon faktor är noll</p><div class=\"facit-matte\">\\[x=-5\\quad\\text{eller}\\quad x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket är inte definierat för \\(x=-5\\) och \\(x=2\\).</p></div>",
+    "familj": "Förenkla och ange definitionsvillkor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -5,
+      2
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Använd nämnaren före förkortningen.</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1378",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förkorta \\(\\dfrac{2(x+1)^2}{6(x+1)}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((x+1)^2=(x+1)(x+1)\\)</p><div class=\"facit-matte\">\\[\\frac{2(x+1)(x+1)}{6(x+1)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk en faktor \\((x+1)\\) och förkorta \\(\\frac26=\\frac13\\)</p><div class=\"facit-matte\">\\[\\frac{x+1}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+1}{3}\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(x+1)/3",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv kvadraten som en produkt av två parenteser.</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1379",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Moa förkortar \\(\\dfrac{x+6}{x}\\) och får svaret 6. Hon har strukit \\(x\\) i täljaren och nämnaren.</p><p>Vad är fel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Man får bara stryka faktorer: \\(\\frac{ac}{bc}=\\frac ab\\)</p><p>I täljaren \\(x+6\\) är \\(x\\) en term. Täljaren kan inte skrivas som \\(x\\) gånger något enkelt.</p></li><li><p class=\"facit-rubrik\">Pröva med \\(x=2\\)</p><p>\\(\\frac{2+6}{2}=4\\), inte 6. Moas förenkling stämmer inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> x är en term i täljaren, inte en faktor. Uttrycket kan inte förkortas.</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "x är en term i täljaren, inte en faktor. Uttrycket kan inte förkortas.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Inget, svaret är rätt.",
+        "ratt": false,
+        "kommentar": "Pröva med x = 2: (2 + 6)/2 = 4, inte 6."
+      },
+      {
+        "txt": "Hon skulle ha strukit 6 i stället.",
+        "ratt": false,
+        "kommentar": "Inte heller 6 är en faktor i både täljaren och nämnaren."
+      },
+      {
+        "txt": "x är en term i täljaren, inte en faktor. Uttrycket kan inte förkortas.",
+        "ratt": true
+      },
+      {
+        "txt": "Svaret ska vara 7.",
+        "ratt": false,
+        "kommentar": "Man kan inte stryka x och få ett tal. Uttrycket kan inte förkortas alls."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Är x en faktor eller en term i täljaren?</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1380",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förkorta \\(\\dfrac{x^2-100}{2x-20}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-100=(x+10)(x-10)\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[2x-20=2(x-10)\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x-10)\\)</p><div class=\"facit-matte\">\\[\\frac{(x+10)(x-10)}{2(x-10)}=\\frac{x+10}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x+10}{2}\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(x+10)/2",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Faktorisera både täljaren och nämnaren.</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1381",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förkorta \\(\\dfrac{x^2-x-12}{x-4}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x^2-x-12=0\\quad\\Rightarrow\\quad x=\\frac12\\pm\\sqrt{\\frac14+12}=\\frac12\\pm\\frac72\\]</div></li><li><p class=\"facit-rubrik\">Nollställena \\(4\\) och \\(-3\\) ger \\(x^2-x-12=(x-4)(x+3)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-4)(x+3)}{x-4}=x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+3\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x+3",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Faktorisera täljaren. Ett av nollställena borde vara 4.</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1382",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förkorta \\(\\dfrac{x^2-8x+16}{x^2-16}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\(a^2-2ab+b^2=(a-b)^2\\)</p><div class=\"facit-matte\">\\[x^2-8x+16=(x-4)^2\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-16=(x+4)(x-4)\\]</div></li><li><p class=\"facit-rubrik\">Stryk en faktor \\((x-4)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-4)(x-4)}{(x+4)(x-4)}=\\frac{x-4}{x+4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x-4}{x+4}\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(x-4)/(x+4)",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Täljaren är en jämn kvadrat och nämnaren en skillnad mellan två kvadrater.</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1383",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förkorta \\(\\dfrac{6-2x}{x-3}\\). Här är \\(x\\ne3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(-2\\): \\(6-2x=-2(x-3)\\)</p><p>Kontrollera: \\(-2\\cdot x+(-2)\\cdot(-3)=-2x+6\\).</p></li><li><p class=\"facit-rubrik\">Förkorta med en gemensam faktor: \\(\\frac{ac}{bc}=\\frac ab\\), där \\(c\\ne0\\)</p><div class=\"facit-matte\">\\[\\frac{-2(x-3)}{x-3}=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -2,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut −2 ur täljaren. Vad står då kvar i parentesen?</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1384",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förkorta \\(\\dfrac{x^3+2x^2}{x^2+2x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^3+2x^2=x^2(x+2)\\\\&x^2+2x=x(x+2)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\(x\\) och \\((x+2)\\)</p><div class=\"facit-matte\">\\[\\frac{x\\cdot x(x+2)}{x(x+2)}=x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut den största möjliga faktorn ur både täljaren och nämnaren.</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1385",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Uttrycket är \\[\\frac{x^2-25}{x^2+5x}\\]</p><p>Förenkla uttrycket och ange för vilka \\(x\\) det inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-25=(x+5)(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[x^2+5x=x(x+5)\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x+5)\\). Villkoren kommer från nämnaren \\(x(x+5)\\)</p><div class=\"facit-matte\">\\[\\frac{x-5}{x}\\qquad x\\ne0,\\ x\\ne-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x-5}{x}\\). Uttrycket är inte definierat för \\(x=0\\) och \\(x=-5\\).</p></div>",
+    "familj": "Förenkla och ange definitionsvillkor",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "(x-5)/x",
+      [
+        -5,
+        0
+      ]
+    ],
+    "tolerans": [
+      null,
+      [
+        1e-09,
+        1e-09
+      ]
+    ],
+    "svarFormat": [
+      "förkortat_uttryck",
+      [
+        "numeriskt",
+        "numeriskt"
+      ]
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Faktorisera täljaren och nämnaren. Villkoren läser du av före förkortningen.</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08",
+    "svarEtiketter": [
+      "förenklat uttryck",
+      "uttrycket är inte definierat för x ="
+    ],
+    "svarsstruktur": "ordnad",
+    "kgInstruktion": "Skriv alla x-värden i det andra svarsfältet. Ordningen spelar ingen roll."
+  },
+  {
+    "id": "1.1386",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Uttrycket \\(\\dfrac{x^2-2x}{x^2-4}\\) kan förkortas till \\(\\dfrac{x}{x+2}\\).</p><p>För vilket \\(x\\) har det förkortade uttrycket ett värde men inte det ursprungliga?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll: \\(\\text{nämnare}\\ne0\\) i det ursprungliga uttrycket</p><div class=\"facit-matte\">\\[x^2-4=(x+2)(x-2)=0\\quad\\Rightarrow\\quad x=\\pm2\\]</div></li><li><p class=\"facit-rubrik\">Det förkortade uttrycket saknar bara värde för \\(x=-2\\)</p><p>För \\(x=2\\) ger \\(\\frac{x}{x+2}\\) värdet \\(\\frac{2}{4}=\\frac12\\), men det ursprungliga uttrycket är inte definierat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
+    "familj": "Förenkla och ange definitionsvillkor",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken faktor stryks vid förkortningen? För vilket x är den noll?</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1387",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En rektangel har arean \\(x^2+5x+6\\) cm² och bredden \\(x+3\\) cm, där \\(x\\gt0\\).</p><p>Skriv ett uttryck för höjden.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden är arean delad med bredden: \\(h=\\frac{A}{b}\\)</p><div class=\"facit-matte\">\\[h=\\frac{x^2+5x+6}{x+3}\\]</div></li><li><p class=\"facit-rubrik\">Täljaren faktoriseras: \\(x^2+5x+6=(x+2)(x+3)\\)</p><p>Talen 2 och 3 har summan 5 och produkten 6.</p></li><li><p class=\"facit-rubrik\">Stryk \\((x+3)\\)</p><div class=\"facit-matte\">\\[h=\\frac{(x+2)(x+3)}{x+3}=x+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Höjden är \\(x+2\\) cm.</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x+2",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela arean med bredden och faktorisera täljaren.</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1388",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förkorta \\(\\dfrac{x^2-9}{3-x}\\). Här är \\(x\\ne3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-9=(x+3)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Byt tecken i nämnaren: \\(3-x=-(x-3)\\)</p><div class=\"facit-matte\">\\[\\frac{(x+3)(x-3)}{-(x-3)}=-(x+3)=-x-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x-3\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "-x-3",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Jämför 3 − x med faktorn x − 3 i täljaren.</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1389",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Uttrycket \\(\\dfrac{x-a}{x^2-25}\\), där \\(a\\gt0\\), kan förkortas.</p><p>Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-25=(x+5)(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Täljaren \\(x-a\\) måste vara en av faktorerna. Med \\(a\\gt0\\) gäller \\(x-a=x-5\\)</p><div class=\"facit-matte\">\\[a=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\)</p></div>",
+    "familj": "Förenkla och ange definitionsvillkor",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Faktorisera nämnaren. Vilken av faktorerna kan täljaren vara?</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1390",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vilket uttryck är lika med \\(\\dfrac{x^2-x}{x^2-1}\\) för \\(x\\ne\\pm1\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\) och konjugatregeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-x=x(x-1)\\\\&x^2-1=(x+1)(x-1)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x-1)\\)</p><div class=\"facit-matte\">\\[\\frac{x(x-1)}{(x+1)(x-1)}=\\frac{x}{x+1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x}{x+1}\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(\\dfrac{x}{x+1}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(-x\\)",
+        "ratt": false,
+        "kommentar": "Man får inte stryka x² mot x² och sedan −x mot −1. Det är termer, inte faktorer."
+      },
+      {
+        "txt": "\\(\\dfrac{x}{x-1}\\)",
+        "ratt": false,
+        "kommentar": "Det är faktorn x − 1 som är gemensam och ska strykas, inte x + 1."
+      },
+      {
+        "txt": "\\(\\dfrac{x}{x+1}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(\\dfrac{1}{x+1}\\)",
+        "ratt": false,
+        "kommentar": "Täljaren är x(x − 1). Faktorn x blir kvar när x − 1 stryks."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Faktorisera täljaren och nämnaren. Vilken faktor är gemensam?</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1391",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Uttrycket är \\[\\frac{2x^2-8}{x^2+x-6}\\]</p><p>Förenkla uttrycket och ange för vilka \\(x\\) det inte är definierat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\) och konjugatregeln</p><div class=\"facit-matte\">\\[2x^2-8=2(x^2-4)=2(x+2)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x^2+x-6=0\\ \\Rightarrow\\ x=-\\frac12\\pm\\frac52,\\ \\text{så}\\ x^2+x-6=(x-2)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x-2)\\). Villkoren kommer från nämnaren \\((x-2)(x+3)\\)</p><div class=\"facit-matte\">\\[\\frac{2(x+2)}{x+3}\\qquad x\\ne2,\\ x\\ne-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2(x+2)}{x+3}\\). Uttrycket är inte definierat för \\(x=2\\) och \\(x=-3\\).</p></div>",
+    "familj": "Förenkla och ange definitionsvillkor",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "2(x+2)/(x+3)",
+      [
+        -3,
+        2
+      ]
+    ],
+    "tolerans": [
+      null,
+      [
+        1e-09,
+        1e-09
+      ]
+    ],
+    "svarFormat": [
+      "förkortat_uttryck",
+      [
+        "numeriskt",
+        "numeriskt"
+      ]
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut 2 i täljaren och faktorisera nämnaren med pq-formeln.</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08",
+    "svarEtiketter": [
+      "förenklat uttryck",
+      "uttrycket är inte definierat för x ="
+    ],
+    "svarsstruktur": "ordnad",
+    "kgInstruktion": "Skriv alla x-värden i det andra svarsfältet. Ordningen spelar ingen roll."
+  },
+  {
+    "id": "1.1392",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Förkorta \\(\\dfrac{x^3-9x}{x^2-6x+9}\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn: \\(ab+ac=a(b+c)\\) och konjugatregeln</p><div class=\"facit-matte\">\\[x^3-9x=x(x^2-9)=x(x+3)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\(a^2-2ab+b^2=(a-b)^2\\)</p><div class=\"facit-matte\">\\[x^2-6x+9=(x-3)^2\\]</div></li><li><p class=\"facit-rubrik\">Stryk en faktor \\((x-3)\\)</p><div class=\"facit-matte\">\\[\\frac{x(x+3)(x-3)}{(x-3)(x-3)}=\\frac{x(x+3)}{x-3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x(x+3)}{x-3}\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x(x+3)/(x-3)",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut x i täljaren först. Nämnaren är en jämn kvadrat.</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1393",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Förkorta \\(\\dfrac{(x-2)^2-1}{x-3}\\). Här är \\(x\\ne3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren är en skillnad mellan två kvadrater: \\(a^2-b^2=(a+b)(a-b)\\) med \\(a=x-2\\), \\(b=1\\)</p><div class=\"facit-matte\">\\[(x-2)^2-1=(x-2+1)(x-2-1)=(x-1)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x-3)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-1)(x-3)}{x-3}=x-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x-1\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x-1",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Se (x − 2)² − 1 som a² − b². Vad är a och b?</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1394",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Förkorta \\(\\dfrac{x^4-1}{x^2+1}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln med \\(a=x^2\\) och \\(b=1\\): \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^4-1=(x^2+1)(x^2-1)\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x^2+1)\\), som aldrig är noll</p><div class=\"facit-matte\">\\[\\frac{(x^2+1)(x^2-1)}{x^2+1}=x^2-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-1\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x^2-1",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv x⁴ som (x²)². Vilken regel passar då täljaren?</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1395",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Uttrycket \\(\\dfrac{x^2+bx+c}{x^2-9}\\) kan förkortas till \\(\\dfrac{x-2}{x-3}\\).</p><p>Bestäm \\(b\\) och \\(c\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-9=(x+3)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Förkortningen har strukit faktorn \\((x+3)\\), så täljaren är \\((x-2)(x+3)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-2)(x+3)}{(x-3)(x+3)}=\\frac{x-2}{x-3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ihop täljaren: \\((x-2)(x+3)=x^2+x-6\\)</p><div class=\"facit-matte\">\\[b=1,\\quad c=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=1\\) och \\(c=-6\\)</p></div>",
+    "familj": "Förenkla och ange definitionsvillkor",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1,
+      -6
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": [
+      true,
+      true
+    ],
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken faktor i nämnaren har strukits? Den måste ha funnits i täljaren.</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "b",
+      "c"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1396",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Förkorta \\(\\dfrac{x^3-8}{x^2-4}\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x=2\\) är ett nollställe till \\(x^3-8\\), så \\((x-2)\\) är en faktor</p><div class=\"facit-matte\">\\[\\frac{x^3-8}{x-2}=x^2+2x+4\\quad\\text{(polynomdivision)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-4=(x+2)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x-2)\\). Faktorn \\(x^2+2x+4\\) har inga reella nollställen</p><div class=\"facit-matte\">\\[\\frac{(x-2)(x^2+2x+4)}{(x+2)(x-2)}=\\frac{x^2+2x+4}{x+2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x^2+2x+4}{x+2}\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(x^2+2x+4)/(x+2)",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Vad är x³ − 8 för x = 2? Dividera täljaren med x − 2.</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1397",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Bestäm talet \\(a\\) så att \\(\\dfrac{x^2+ax-10}{x^2-4}\\) kan förkortas. Det finns två möjliga värden.</p>",
+    "kgInstruktion": "Skriv ett värde i varje svarsfält. Ordningen spelar ingen roll.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-4=(x+2)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Täljaren måste ha faktorn \\((x-2)\\) eller \\((x+2)\\) och därför vara noll för \\(x=2\\) eller \\(x=-2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=2:\\ 4+2a-10=0\\ \\Rightarrow\\ a=3\\\\&x=-2:\\ 4-2a-10=0\\ \\Rightarrow\\ a=-3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pröva: \\(x^2+3x-10=(x+5)(x-2)\\) och \\(x^2-3x-10=(x-5)(x+2)\\)</p><p>Båda täljarna har en faktor gemensam med nämnaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\) eller \\(a=-3\\)</p></div>",
+    "familj": "Förenkla och ange definitionsvillkor",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -3,
+      3
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "a",
+      "a"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Täljaren och nämnaren ska ha en gemensam faktor. Vilka faktorer har nämnaren?</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1398",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Förkorta \\(\\dfrac{(x+1)^2-4}{x^2+4x+3}\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren: \\(a^2-b^2=(a+b)(a-b)\\) med \\(a=x+1\\), \\(b=2\\)</p><div class=\"facit-matte\">\\[(x+1)^2-4=(x+3)(x-1)\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x^2+4x+3=0\\ \\Rightarrow\\ x=-2\\pm1,\\ \\text{så}\\ x^2+4x+3=(x+1)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x+3)\\)</p><div class=\"facit-matte\">\\[\\frac{(x+3)(x-1)}{(x+1)(x+3)}=\\frac{x-1}{x+1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{x-1}{x+1}\\)</p></div>",
+    "familj": "Förkorta rationella uttryck",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "(x-1)/(x+1)",
+    "tolerans": null,
+    "svarFormat": "förkortat_uttryck",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera inte ut täljaren. Se den som a² − b².</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08"
+  },
+  {
+    "id": "1.1399",
+    "kap": 1,
+    "omr": "forkorta_rationella",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För funktionen \\(R\\) gäller att \\(R(x)=\\dfrac{x^2-x-6}{x^2-9}\\).</p><p>För ett värde på \\(x\\) saknar \\(R(x)\\) värde, fast det förkortade uttrycket har ett värde där. Bestäm detta \\(x\\) och värdet som det förkortade uttrycket har.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x^2-x-6=0\\ \\Rightarrow\\ x=\\frac12\\pm\\frac52,\\ \\text{så}\\ x^2-x-6=(x-3)(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\). Stryk \\((x-3)\\)</p><div class=\"facit-matte\">\\[R(x)=\\frac{(x-3)(x+2)}{(x-3)(x+3)}=\\frac{x+2}{x+3},\\quad x\\ne\\pm3\\]</div></li><li><p class=\"facit-rubrik\">För \\(x=3\\) saknar \\(R\\) värde, men \\(\\frac{x+2}{x+3}\\) har värdet \\(\\frac56\\)</p><p>För \\(x=-3\\) saknar båda uttrycken värde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\). Det förkortade uttrycket har värdet \\(\\dfrac56\\) där.</p></div>",
+    "familj": "Förenkla och ange definitionsvillkor",
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      0.8333333333333334
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": [
+      true,
+      true
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Förkorta R(x). Vilken faktor försvinner?</p>",
+    "tillagd": "ma3 forkorta_rationella 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x",
+      "värde"
+    ],
+    "antalSvar": 2
   }
 ];

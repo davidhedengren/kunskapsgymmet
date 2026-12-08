@@ -85672,7 +85672,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Ett batteri är märkt 4 000 mAh och 3,7 V. Vilken energi motsvarar dessa märkvärden?",
+        "fraga": "Vilken energi motsvarar batteriets märkvärden?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>4 000 mAh = 4,0 Ah.</p></li><li><p class=\"facit-rubrik\">Elektrisk energi: \\(E=UQ\\)</p><p>Volt gånger amperetimmar ger wattimmar.</p><div class=\"facit-matte\">\\[E=3{,}7\\cdot4{,}0=14{,}8\\ \\mathrm{Wh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14{,}8\\ \\mathrm{Wh}\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 14.8,
@@ -85685,12 +85685,12 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Skriv kapaciteten i Ah och använd \\(E=UQ\\).</p>",
-        "t": "<p>En laddare ger 5,0 V och 2,2 A under 80 minuter. Batteriet är märkt 4 000 mAh och 3,7 V.</p><p>Ett batteri är märkt 4 000 mAh och 3,7 V. Vilken energi motsvarar dessa märkvärden?</p>",
+        "t": "<p>En laddare ger 5,0 V och 2,2 A under 80 minuter. Batteriet är märkt 4 000 mAh och 3,7 V.</p><p>Vilken energi motsvarar batteriets märkvärden?</p>",
         "arbetsinsats": 1
       },
       {
         "etikett": "c",
-        "fraga": "Laddarens beräknade energi är 14,7 Wh och batteriets avrundade märkvärden ger 14,8 Wh. Vilken slutsats är rimlig?",
+        "fraga": "Laddaren ger 14,7 Wh, och batteriets märkvärden motsvarar 14,8 Wh. Märkvärdena är avrundade. Vilken slutsats är rimlig?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkvärden är avrundade</p><p>14,7 Wh och 14,8 Wh är nästan lika. Den lilla skillnaden visar inte att batteriet skapar energi: märkdata är avrundade och beskriver inte en exakt laddning.</p></li><li><p class=\"facit-rubrik\">Energibevarande vid verklig laddning</p><p>I en verklig laddning blir en del av den tillförda elenergin värme. Den energi som lagras kan inte överstiga den energi laddaren tillför.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skillnaden är för liten för en säker slutsats med dessa avrundade uppgifter.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Skillnaden är för liten för en säker slutsats med dessa avrundade uppgifter.",
@@ -85720,7 +85720,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Märkvärden är avrundade. Energi kan inte skapas.</p>",
-        "t": "<p>En laddare ger 5,0 V och 2,2 A under 80 minuter. Batteriet är märkt 4 000 mAh och 3,7 V.</p><p>Laddarens beräknade energi är 14,7 Wh och batteriets avrundade märkvärden ger 14,8 Wh. Vilken slutsats är rimlig?</p>",
+        "t": "<p>En laddare ger 5,0 V och 2,2 A under 80 minuter. Batteriet är märkt 4 000 mAh och 3,7 V.</p><p>Laddaren ger 14,7 Wh, och batteriets märkvärden motsvarar 14,8 Wh. Märkvärdena är avrundade. Vilken slutsats är rimlig?</p>",
         "arbetsinsats": 1
       }
     ],

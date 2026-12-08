@@ -264105,5 +264105,349 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Räkna först ut hur långt ljuset går på ett år.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.889",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "accelerationen ur en mätserie",
+    "t": "<p>Ida mäter farten hos en leksaksbil som startar. Tabellen visar mätvärdena.</p><table class=\"data\"><tr><th>t (s)</th><td>0</td><td>1,0</td><td>2,0</td><td>3,0</td><td>4,0</td></tr><tr><th>v (m/s)</th><td>0</td><td>2,5</td><td>5,0</td><td>7,5</td><td>10,0</td></tr></table><p>Hur stor är bilens acceleration?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Farten ökar från 0 till 10,0 m/s på 4,0 s, lika mycket varje sekund. Sökt: accelerationen \\(a\\).</p></li><li><p class=\"facit-rubrik\">Farten ökar 2,5 m/s varje sekund</p><p>Mellan varje kolumn ökar farten med 2,5 m/s. Accelerationen är alltså konstant.</p></li><li><p class=\"facit-rubrik\">Medelacceleration: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[a=\\dfrac{10{,}0-0}{4{,}0}\\ \\text{m/s}^2=2{,}5\\ \\text{m/s}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är 2,5 m/s².</p></div>",
+    "familj": "Medelacceleration",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.5,
+    "tolerans": 0.025,
+    "svarEnhet": "m/s²",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket ökar farten varje sekund?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.890",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "skateboardåkaren som ökar farten",
+    "t": "<p>En skateboardåkare åker rakt fram och ökar farten.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" role=\"img\" aria-label=\"En skateboardåkare åker rakt fram. Vid t = 0 s är farten 1,0 m/s och vid t = 4,0 s är farten 5,0 m/s.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"182.0\" x2=\"400.0\" y2=\"182.0\" stroke=\"#4a5b6a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"90\" r=\"10\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><line x1=\"90.0\" y1=\"100.0\" x2=\"88.0\" y2=\"138.0\" stroke=\"#172b3a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"88.0\" y1=\"110.0\" x2=\"70.0\" y2=\"126.0\" stroke=\"#172b3a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"88.0\" y1=\"110.0\" x2=\"108.0\" y2=\"122.0\" stroke=\"#172b3a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"88.0\" y1=\"138.0\" x2=\"76.0\" y2=\"168.0\" stroke=\"#172b3a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"88.0\" y1=\"138.0\" x2=\"104.0\" y2=\"168.0\" stroke=\"#172b3a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><rect x=\"64\" y=\"168\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#8a5a2b\"/><circle cx=\"74\" cy=\"178\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"106\" cy=\"178\" r=\"4\" fill=\"#172b3a\"/><line x1=\"120.0\" y1=\"70.0\" x2=\"123.0\" y2=\"70.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M134.0 70.0 L123.0 75.5 L123.0 64.5 Z\" fill=\"#2f6fca\"/><text x=\"90.0\" y=\"208.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">t = 0 s</text><text x=\"120.0\" y=\"58.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">v = 1,0 m/s</text><circle cx=\"290\" cy=\"90\" r=\"10\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><line x1=\"290.0\" y1=\"100.0\" x2=\"288.0\" y2=\"138.0\" stroke=\"#172b3a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"288.0\" y1=\"110.0\" x2=\"270.0\" y2=\"126.0\" stroke=\"#172b3a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"288.0\" y1=\"110.0\" x2=\"308.0\" y2=\"122.0\" stroke=\"#172b3a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"288.0\" y1=\"138.0\" x2=\"276.0\" y2=\"168.0\" stroke=\"#172b3a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"288.0\" y1=\"138.0\" x2=\"304.0\" y2=\"168.0\" stroke=\"#172b3a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><rect x=\"264\" y=\"168\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#8a5a2b\"/><circle cx=\"274\" cy=\"178\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"306\" cy=\"178\" r=\"4\" fill=\"#172b3a\"/><line x1=\"320.0\" y1=\"70.0\" x2=\"379.0\" y2=\"70.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M390.0 70.0 L379.0 75.5 L379.0 64.5 Z\" fill=\"#2f6fca\"/><text x=\"290.0\" y=\"208.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">t = 4,0 s</text><text x=\"320.0\" y=\"58.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">v = 5,0 m/s</text></svg></span><p>Hur stor är medelaccelerationen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(v_0=1{,}0\\) m/s, \\(v=5{,}0\\) m/s, \\(\\Delta t=4{,}0\\) s. Sökt: medelaccelerationen \\(a\\).</p></li><li><p class=\"facit-rubrik\">Medelacceleration: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[a=\\dfrac{5{,}0-1{,}0}{4{,}0}\\ \\text{m/s}^2=\\dfrac{4{,}0}{4{,}0}\\ \\text{m/s}^2=1{,}0\\ \\text{m/s}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelaccelerationen är 1,0 m/s².</p></div>",
+    "familj": "Medelacceleration",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.0,
+    "tolerans": 0.01,
+    "svarEnhet": "m/s²",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket ändras farten? På hur lång tid?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.891",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilket fordon som har störst acceleration",
+    "t": "<p>Tabellen visar hur snabbt fyra fordon kommer upp i fart från stillastående.</p><table class=\"data\"><tr><th>Fordon</th><th>Från stillastående till</th><th>Tid</th></tr><tr><td>moped</td><td>10 m/s</td><td>4,0 s</td></tr><tr><td>bil</td><td>27 m/s</td><td>9,0 s</td></tr><tr><td>buss</td><td>12 m/s</td><td>6,0 s</td></tr><tr><td>elsparkcykel</td><td>6,0 m/s</td><td>2,5 s</td></tr></table><p>Vilket fordon har störst medelacceleration?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelacceleration: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\) för varje fordon</p><div class=\"facit-matte\">\\[a_{\\text{moped}}=\\dfrac{10}{4{,}0}=2{,}5\\ \\text{m/s}^2\\]</div><div class=\"facit-matte\">\\[a_{\\text{bil}}=\\dfrac{27}{9{,}0}=3{,}0\\ \\text{m/s}^2\\]</div><div class=\"facit-matte\">\\[a_{\\text{buss}}=\\dfrac{12}{6{,}0}=2{,}0\\ \\text{m/s}^2\\]</div><div class=\"facit-matte\">\\[a_{\\text{elspark}}=\\dfrac{6{,}0}{2{,}5}=2{,}4\\ \\text{m/s}^2\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>Bilen tar längst tid, men den ökar farten mest varje sekund.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bilen har störst medelacceleration, 3,0 m/s².</p></div>",
+    "familj": "Medelacceleration",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Bilen",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Mopeden",
+        "ratt": false,
+        "kommentar": "Mopeden har \\(10/4{,}0=2{,}5\\) m/s²."
+      },
+      {
+        "txt": "Bilen",
+        "ratt": true,
+        "kommentar": "Bilen har \\(27/9{,}0=3{,}0\\) m/s², störst av de fyra."
+      },
+      {
+        "txt": "Bussen",
+        "ratt": false,
+        "kommentar": "Bussen har \\(12/6{,}0=2{,}0\\) m/s²."
+      },
+      {
+        "txt": "Elsparkcykeln",
+        "ratt": false,
+        "kommentar": "Elsparkcykeln har \\(6{,}0/2{,}5=2{,}4\\) m/s². Den kortaste tiden betyder inte störst acceleration."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna ut hur mycket varje fordon ökar farten per sekund.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.892",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "äpplet som faller från trädet",
+    "t": "<p>Ett äpple lossnar från en gren och faller rakt ned. Bortse från luftmotståndet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 252\" role=\"img\" aria-label=\"Ett äpple lossnar från en gren vid t = 0 och faller rakt ned. Farten efter 0,60 s är okänd.\" style=\"width:100%;max-width:310px\"><rect x=\"1\" y=\"1\" width=\"308\" height=\"250\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"54\" y=\"120\" width=\"22\" height=\"120\" fill=\"#8a5a2b\"/><ellipse cx=\"66\" cy=\"82\" rx=\"58\" ry=\"52\" fill=\"#7cb342\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><circle cx=\"120\" cy=\"96\" r=\"9\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"120.0\" y1=\"108.0\" x2=\"120.0\" y2=\"194.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><circle cx=\"120\" cy=\"204\" r=\"9\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"194.0\" x2=\"140.0\" y2=\"223.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M140.0 232.0 L135.5 223.0 L144.5 223.0 Z\" fill=\"#2f6fca\"/><text x=\"150.0\" y=\"226.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">v = ?</text><text x=\"130.0\" y=\"94.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">t = 0</text><text x=\"150.0\" y=\"202.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">t = 0,60 s</text><line x1=\"10.0\" y1=\"240.0\" x2=\"300.0\" y2=\"240.0\" stroke=\"#4a5b6a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg></span><p>Vilken fart har äpplet efter 0,60 s?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(v_0=0\\), \\(t=0{,}60\\) s, \\(a=g=9{,}82\\) m/s² nedåt. Sökt: farten \\(v\\).</p></li><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\)</p><p>Äpplet faller fritt, så accelerationen är \\(g\\).</p><div class=\"facit-matte\">\\[v=0+9{,}82\\cdot0{,}60\\ \\text{m/s}\\approx5{,}9\\ \\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Äpplet har farten 5,9 m/s.</p></div>",
+    "familj": "Hastighet och tid vid konstant acceleration",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 5.892,
+    "tolerans": 0.06,
+    "svarEnhet": "m/s",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken acceleration har ett föremål som faller fritt?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.893",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "berg-och-dalbanans start i antal g",
+    "t": "<p>En berg-och-dalbana skjuts iväg vid starten. Under de första sekunderna ökar farten med 29 m/s varje sekund.</p><p>Hur många gånger tyngdaccelerationen \\(g\\) är accelerationen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(a=29\\) m/s², \\(g=9{,}82\\) m/s². Sökt: \\(a\\) uttryckt i antal \\(g\\).</p></li><li><p class=\"facit-rubrik\">Accelerationen ur texten</p><p>Farten ökar 29 m/s varje sekund, så \\(a=29\\) m/s².</p></li><li><p class=\"facit-rubrik\">Dela med \\(g\\)</p><div class=\"facit-matte\">\\[\\dfrac{a}{g}=\\dfrac{29\\ \\text{m/s}^2}{9{,}82\\ \\text{m/s}^2}\\approx3{,}0\\]</div><p>Accelerationen är ungefär 3 g. Sätet skjuter åkarna framåt med en kraft som är ungefär tre gånger deras tyngd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är ungefär 3,0 g.</p></div>",
+    "familj": "Medelacceleration",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.9531568228105907,
+    "tolerans": 0.03,
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor är accelerationen i m/s²? Jämför med 9,82 m/s².</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.894",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "hunden som springer ikapp",
+    "t": "<p>Charlie, en hund, springer med farten 2,0 m/s. När hen ser en ekorre ökar hen farten med accelerationen 3,0 m/s² tills farten är 8,0 m/s.</p><p>Hur lång tid tar fartökningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(v_0=2{,}0\\) m/s, \\(v=8{,}0\\) m/s, \\(a=3{,}0\\) m/s². Sökt: tiden \\(t\\).</p></li><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\dfrac{v-v_0}{a}=\\dfrac{8{,}0-2{,}0}{3{,}0}\\ \\text{s}=2{,}0\\ \\text{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fartökningen tar 2,0 s.</p></div>",
+    "familj": "Hastighet och tid vid konstant acceleration",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.0,
+    "tolerans": 0.02,
+    "svarEnhet": "s",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket ska farten öka? Hur mycket ökar den varje sekund?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.895",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "hastighetspil och accelerationspil",
+    "t": "<p>Figuren visar en bil. Pilarna visar bilens hastighet och acceleration.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 182\" role=\"img\" aria-label=\"En bil som kör åt höger. Hastighetspilen pekar åt höger och accelerationspilen pekar åt vänster.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"180\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"168.0\" x2=\"400.0\" y2=\"168.0\" stroke=\"#4a5b6a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M150 154 L150 134 L180 132 L196 112 L238 112 L254 132 L272 136 L272 154 Z\" fill=\"#dfe8f3\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><circle cx=\"176\" cy=\"156\" r=\"12\" fill=\"#172b3a\"/><circle cx=\"246\" cy=\"156\" r=\"12\" fill=\"#172b3a\"/><circle cx=\"176\" cy=\"156\" r=\"4\" fill=\"#fff\"/><circle cx=\"246\" cy=\"156\" r=\"4\" fill=\"#fff\"/><line x1=\"150.0\" y1=\"42.0\" x2=\"279.0\" y2=\"42.0\" stroke=\"#2f6fca\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M290.0 42.0 L279.0 47.5 L279.0 36.5 Z\" fill=\"#2f6fca\"/><text x=\"220.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">hastighet</text><line x1=\"260.0\" y1=\"72.0\" x2=\"181.0\" y2=\"72.0\" stroke=\"#c8372d\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M170.0 72.0 L181.0 66.5 L181.0 77.5 Z\" fill=\"#c8372d\"/><text x=\"215.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">acceleration</text></svg></span><p>Vad händer med bilens fart?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför pilarnas riktningar</p><p>Hastigheten pekar åt höger och accelerationen åt vänster. De är motsatt riktade.</p></li><li><p class=\"facit-rubrik\">Motsatta riktningar ger minskande fart</p><p>Hastigheten ändras åt det håll som accelerationen pekar. Varje sekund blir hastigheten åt höger lite mindre, alltså bromsar bilen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten minskar.</p></div>",
+    "familj": "Medelacceleration",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Farten minskar",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Farten ökar",
+        "ratt": false,
+        "kommentar": "Farten ökar bara när accelerationen pekar åt samma håll som hastigheten."
+      },
+      {
+        "txt": "Farten minskar",
+        "ratt": true,
+        "kommentar": "Accelerationen pekar mot rörelsen, så bilen bromsar."
+      },
+      {
+        "txt": "Farten är konstant",
+        "ratt": false,
+        "kommentar": "Bilen har en acceleration, så hastigheten ändras."
+      },
+      {
+        "txt": "Bilen backar",
+        "ratt": false,
+        "kommentar": "Hastighetspilen visar att bilen kör åt höger, alltså framåt."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Pekar pilarna åt samma håll eller åt olika håll?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.896",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tecknet på accelerationen när bilen bromsar åt vänster",
+    "t": "<p>En bil kör åt vänster och bromsar. Hastigheter åt höger räknas positiva.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"En bil kör åt vänster och bromsar. Positiv riktning är åt höger.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"150.0\" x2=\"400.0\" y2=\"150.0\" stroke=\"#4a5b6a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M290 136 L290 116 L260 114 L244 94 L202 94 L186 114 L168 118 L168 136 Z\" fill=\"#dfe8f3\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><circle cx=\"264\" cy=\"138\" r=\"12\" fill=\"#172b3a\"/><circle cx=\"194\" cy=\"138\" r=\"12\" fill=\"#172b3a\"/><circle cx=\"264\" cy=\"138\" r=\"4\" fill=\"#fff\"/><circle cx=\"194\" cy=\"138\" r=\"4\" fill=\"#fff\"/><line x1=\"170.0\" y1=\"60.0\" x2=\"101.0\" y2=\"60.0\" stroke=\"#2f6fca\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M90.0 60.0 L101.0 54.5 L101.0 65.5 Z\" fill=\"#2f6fca\"/><text x=\"130.0\" y=\"48.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">rörelseriktning</text><text x=\"300.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">bromsar</text><line x1=\"300.0\" y1=\"186.0\" x2=\"381.0\" y2=\"186.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M390.0 186.0 L381.0 190.5 L381.0 181.5 Z\" fill=\"#172b3a\"/><text x=\"304.0\" y=\"178.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">positiv riktning</text></svg></span><p>Vilket tecken har bilens acceleration?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetens tecken</p><p>Bilen kör åt vänster, och hastigheter åt höger räknas positiva. Hastigheten är alltså negativ, till exempel \\(-12\\) m/s.</p></li><li><p class=\"facit-rubrik\">Accelerationen pekar mot rörelsen</p><p>När bilen bromsar pekar accelerationen åt motsatt håll mot rörelsen, alltså åt höger.</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><p>Om hastigheten går från \\(-12\\) m/s till \\(-4\\) m/s på 2,0 s blir</p><div class=\"facit-matte\">\\[a=\\dfrac{-4-(-12)}{2{,}0}\\ \\text{m/s}^2=+4\\ \\text{m/s}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är positiv.</p></div>",
+    "familj": "Medelacceleration",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Positivt",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Negativt, eftersom bilen bromsar",
+        "ratt": false,
+        "kommentar": "Att bilen bromsar betyder att accelerationen är motsatt hastigheten, inte att den är negativ."
+      },
+      {
+        "txt": "Positivt",
+        "ratt": true,
+        "kommentar": "Hastigheten är negativ, och accelerationen pekar åt motsatt håll, alltså åt höger."
+      },
+      {
+        "txt": "Noll, eftersom bilen fortfarande rör sig åt vänster",
+        "ratt": false,
+        "kommentar": "Hastigheten ändras, så accelerationen är inte noll."
+      },
+      {
+        "txt": "Det beror på hur snabbt bilen kör",
+        "ratt": false,
+        "kommentar": "Tecknet beror bara på riktningen, inte på farten."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket tecken har hastigheten? Åt vilket håll pekar accelerationen när bilen bromsar?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.897",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tunnelbanetåget i km/h",
+    "t": "<p>Ett tunnelbanetåg lämnar en station med accelerationen 1,2 m/s². Accelerationen är konstant i 15 s.</p><p>Hur många km/h kör tåget efter 15 s?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(v_0=0\\), \\(a=1{,}2\\) m/s², \\(t=15\\) s. Sökt: farten \\(v\\) i km/h.</p></li><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[v=0+1{,}2\\cdot15\\ \\text{m/s}=18\\ \\text{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Från m/s till km/h: multiplicera med 3,6</p><div class=\"facit-matte\">\\[18\\ \\text{m/s}\\cdot3{,}6=64{,}8\\ \\text{km/h}\\approx65\\ \\text{km/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tåget kör ungefär 65 km/h.</p></div>",
+    "familj": "Hastighet och tid vid konstant acceleration",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 64.8,
+    "tolerans": 0.65,
+    "svarEnhet": "km/h",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först ut farten i m/s.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.898",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fotbollssparken",
+    "t": "<p>En fotboll ligger stilla. Efter en spark har den farten 25 m/s. Foten är i kontakt med bollen i 8,0 ms.</p><p>Hur stor är bollens medelacceleration under sparken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(v_0=0\\), \\(v=25\\) m/s, \\(\\Delta t=8{,}0\\ \\text{ms}=8{,}0\\cdot10^{-3}\\) s. Sökt: medelaccelerationen \\(a\\).</p></li><li><p class=\"facit-rubrik\">Medelacceleration: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[a=\\dfrac{25-0}{8{,}0\\cdot10^{-3}}\\ \\text{m/s}^2\\approx3{,}1\\cdot10^{3}\\ \\text{m/s}^2\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(g\\)</p><p>Det är ungefär 300 gånger tyngdaccelerationen, men bara under några tusendels sekunder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelaccelerationen är ungefär \\(3{,}1\\cdot10^{3}\\) m/s².</p></div>",
+    "familj": "Medelacceleration",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3125.0,
+    "tolerans": 31,
+    "svarEnhet": "m/s²",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Gör om millisekunder till sekunder först.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

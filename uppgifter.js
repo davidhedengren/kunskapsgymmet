@@ -271252,5 +271252,373 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Hur stor är spänningen över R₁, och vilken ström ger det?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1397",
+    "kap": 4,
+    "omr": "newton1",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "heliumballongen i ett snöre",
+    "t": "<p>En heliumballong är fastknuten i ett snöre och svävar stilla.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 245\" role=\"img\" aria-label=\"En heliumballong hålls fast med ett snöre i marken och svävar stilla. Lyftkraften är 0,30 newton uppåt och tyngdkraften 0,12 newton nedåt.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"243\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><ellipse cx=\"180\" cy=\"80\" rx=\"42\" ry=\"50\" fill=\"#f6c3cf\" stroke=\"#c8372d\" stroke-width=\"2\"/><path d=\"M180 130 l-6 10 h12 z\" fill=\"#c8372d\"/><line x1=\"180.0\" y1=\"140.0\" x2=\"180.0\" y2=\"230.0\" stroke=\"#4a5b6a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"230.0\" x2=\"210.0\" y2=\"230.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"90.0\" x2=\"250.0\" y2=\"30.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M253.9 39.2 L250.0 30.0 L246.1 39.2\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"262.0\" y=\"60.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">lyftkraft 0,30 N</text><line x1=\"250.0\" y1=\"110.0\" x2=\"250.0\" y2=\"150.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M246.1 140.8 L250.0 150.0 L253.9 140.8\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><text x=\"262.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">tyngd 0,12 N</text><text x=\"166.0\" y=\"190.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">snöre</text></svg></span><p>Hur stor kraft drar snöret i ballongen med?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Lyftkraft 0,30 N uppåt, tyngdkraft 0,12 N nedåt, ballongen är i vila. Sökt: kraften \\(F_s\\) från snöret.</p></li><li><p class=\"facit-rubrik\">Newtons första lag: jämvikt när \\(F_{\\text{res}}=0\\)</p><p>Snöret kan bara dra, så dess kraft är riktad nedåt mot marken. Krafterna uppåt och nedåt är lika stora.</p><div class=\"facit-matte\">\\[0{,}30\\ \\text{N}=0{,}12\\ \\text{N}+F_s\\]</div></li><li><p class=\"facit-rubrik\">Lös ut snörkraften</p><div class=\"facit-matte\">\\[F_s=0{,}30\\ \\text{N}-0{,}12\\ \\text{N}=0{,}18\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Snöret drar i ballongen med kraften 0,18 N.</p></div>",
+    "familj": "Snörkrafter och jämvikt",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.18,
+    "tolerans": 0.0018,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Åt vilket håll drar snöret i ballongen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1398",
+    "kap": 4,
+    "omr": "newton1",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kälken med fyra krafter",
+    "t": "<p>Figuren visar alla krafter som verkar på en kälke.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 230\" role=\"img\" aria-label=\"En kälke på plan snö. Fyra krafter verkar: 50 newton åt höger, 30 newton åt vänster, 400 newton uppåt och 400 newton nedåt.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"400.0\" y2=\"160.0\" stroke=\"#4a5b6a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"160\" y=\"98\" width=\"100\" height=\"30\" rx=\"6\" fill=\"#d9a441\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><path d=\"M154 152 H260 Q276 152 280 138\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"3\"/><line x1=\"180.0\" y1=\"128.0\" x2=\"180.0\" y2=\"152.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"240.0\" y1=\"128.0\" x2=\"240.0\" y2=\"152.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"113.0\" x2=\"360.0\" y2=\"113.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M350.8 116.9 L360.0 113.0 L350.8 109.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"310.0\" y=\"102.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">50 N</text><line x1=\"160.0\" y1=\"113.0\" x2=\"100.0\" y2=\"113.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M109.2 109.1 L100.0 113.0 L109.2 116.9\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><text x=\"130.0\" y=\"102.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">30 N</text><line x1=\"210.0\" y1=\"98.0\" x2=\"210.0\" y2=\"28.0\" stroke=\"#2f7d4a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M213.9 37.2 L210.0 28.0 L206.1 37.2\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"2.2\"/><text x=\"220.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f7d4a\" font-weight=\"bold\">400 N</text><line x1=\"222.0\" y1=\"160.0\" x2=\"222.0\" y2=\"214.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M218.1 204.8 L222.0 214.0 L225.9 204.8\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><text x=\"232.0\" y=\"206.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">400 N</text></svg></span><p>Hur stor är den resulterande kraften på kälken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lodrätt</p><p>Krafterna uppåt och nedåt är lika stora, 400 N, och tar ut varandra.</p></li><li><p class=\"facit-rubrik\">Vågrätt, resultant längs en linje: \\(F_{\\text{res}}=F_1-F_2\\)</p><div class=\"facit-matte\">\\[F_{\\text{res}}=50\\ \\text{N}-30\\ \\text{N}=20\\ \\text{N}\\]</div><p>Resultanten är riktad åt höger, åt samma håll som den största kraften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den resulterande kraften är 20 N, riktad åt höger.</p></div>",
+    "familj": "Kraftresultant och kraftjämvikt",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 0.2,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka av krafterna tar ut varandra?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1399",
+    "kap": 4,
+    "omr": "newton1",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "rymdsonden med avstängda motorer",
+    "t": "<p>En rymdsond är så långt ute i rymden att inga krafter verkar på den. Motorerna stängs av när sonden har farten 15 km/s.</p><p>Vad händer med sondens fart efter att motorerna har stängts av?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons första lag: jämvikt när \\(F_{\\text{res}}=0\\)</p><p>Ett föremål som inte påverkas av någon resulterande kraft står still eller rör sig rakt fram med konstant fart.</p></li><li><p class=\"facit-rubrik\">Sonden behåller sin fart</p><p>När motorerna stängs av finns ingen kraft alls på sonden. Den fortsätter rakt fram med farten 15 km/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sonden fortsätter rakt fram med farten 15 km/s.</p></div>",
+    "familj": "Kraftresultant och kraftjämvikt",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Farten är 15 km/s hela tiden",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Farten är 15 km/s hela tiden",
+        "ratt": true,
+        "kommentar": "Utan resulterande kraft ändras inte hastigheten."
+      },
+      {
+        "txt": "Farten minskar långsamt tills sonden stannar",
+        "ratt": false,
+        "kommentar": "Det finns ingen kraft som bromsar sonden."
+      },
+      {
+        "txt": "Sonden stannar direkt",
+        "ratt": false,
+        "kommentar": "Motorn behövs bara för att ändra farten, inte för att behålla den."
+      },
+      {
+        "txt": "Farten ökar, eftersom inget bromsar",
+        "ratt": false,
+        "kommentar": "För att farten ska öka behövs en kraft framåt."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Behövs det en kraft för att något ska fortsätta röra sig?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1400",
+    "kap": 4,
+    "omr": "newton1",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "passageraren när bussen bromsar",
+    "t": "<p>Elias står i en buss och håller inte i sig. Bussen bromsar plötsligt, och Elias faller framåt.</p><p>Vilken förklaring stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons första lag: jämvikt när \\(F_{\\text{res}}=0\\)</p><p>Ett föremål behåller sin fart och riktning så länge den resulterande kraften på det är noll.</p></li><li><p class=\"facit-rubrik\">Bussen bromsas, men inte Elias</p><p>Bromskraften verkar på bussen. Friktionen från golvet på fötterna är för liten för att bromsa Elias lika snabbt, så Elias fortsätter framåt i förhållande till bussen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elias fortsätter framåt med sin fart medan bussen saktar in.</p></div>",
+    "familj": "Kraftresultant och kraftjämvikt",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Elias fortsätter framåt med samma fart medan bussen saktar in",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Elias fortsätter framåt med samma fart medan bussen saktar in",
+        "ratt": true,
+        "kommentar": "Ingen kraft bromsar Elias lika mycket som bussen, så Elias fortsätter framåt."
+      },
+      {
+        "txt": "En kraft framåt trycker Elias mot bussens främre del",
+        "ratt": false,
+        "kommentar": "Ingen kraft drar Elias framåt. Det är bussen som bromsas."
+      },
+      {
+        "txt": "Elias tyngdkraft vrids framåt när bussen bromsar",
+        "ratt": false,
+        "kommentar": "Tyngdkraften är alltid riktad nedåt."
+      },
+      {
+        "txt": "Luften i bussen skjuter Elias framåt",
+        "ratt": false,
+        "kommentar": "Luften rör sig med bussen och ger ingen sådan kraft."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken kraft bromsar Elias?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1401",
+    "kap": 4,
+    "omr": "newton1",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "cyklisten med två motståndskrafter",
+    "t": "<p>Saga cyklar med konstant fart på en rak och plan väg. Luftmotståndet är 25 N och rullmotståndet är 8 N.</p><p>Hur stor är den framåtriktade kraften på cykeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Konstant fart på rak väg. Luftmotstånd 25 N och rullmotstånd 8 N, båda bakåt. Sökt: kraften framåt.</p></li><li><p class=\"facit-rubrik\">Newtons första lag: jämvikt när \\(F_{\\text{res}}=0\\)</p><p>Konstant fart betyder att krafterna framåt och bakåt är lika stora.</p><div class=\"facit-matte\">\\[F_{\\text{framåt}}=25\\ \\text{N}+8\\ \\text{N}=33\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den framåtriktade kraften är 33 N.</p></div>",
+    "familj": "Kraftresultant och kraftjämvikt",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 33,
+    "tolerans": 0.33,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad betyder konstant fart för krafterna framåt och bakåt?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1402",
+    "kap": 4,
+    "omr": "newton1",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilka föremål är i jämvikt",
+    "t": "<p>Tabellen visar alla krafter som verkar på fyra föremål.</p><table class=\"data\"><thead><tr><th>Föremål</th><th>Krafter</th></tr></thead><tbody><tr><td>bil</td><td>2,0 kN framåt, 2,0 kN bakåt, 12 kN uppåt, 12 kN nedåt</td></tr><tr><td>raket</td><td>40 kN uppåt, 30 kN nedåt</td></tr><tr><td>segelbåt</td><td>600 N framåt, 600 N bakåt</td></tr><tr><td>fotboll</td><td>4,4 N nedåt</td></tr></tbody></table><p>Vilka av föremålen kan röra sig med konstant hastighet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons första lag: jämvikt när \\(F_{\\text{res}}=0\\)</p><p>Konstant hastighet kräver att krafterna tar ut varandra i alla riktningar.</p></li><li><p class=\"facit-rubrik\">Gå igenom tabellen</p><p>Bil: 2,0 − 2,0 = 0 framåt och 12 − 12 = 0 uppåt. Raket: 40 − 30 = 10 kN uppåt. Segelbåt: 600 − 600 = 0. Fotboll: 4,4 N nedåt.</p><p>Bara bilen och segelbåten har den resulterande kraften noll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bilen och segelbåten kan röra sig med konstant hastighet.</p></div>",
+    "familj": "Kraftresultant och kraftjämvikt",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Bilen och segelbåten",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Bilen och segelbåten",
+        "ratt": true,
+        "kommentar": "Bara för dem tar krafterna ut varandra, så att den resulterande kraften är noll."
+      },
+      {
+        "txt": "Bara raketen",
+        "ratt": false,
+        "kommentar": "Raketen har en resulterande kraft på 10 kN uppåt, så dess fart ändras."
+      },
+      {
+        "txt": "Raketen och fotbollen",
+        "ratt": false,
+        "kommentar": "Båda har en resulterande kraft som inte är noll."
+      },
+      {
+        "txt": "Alla fyra",
+        "ratt": false,
+        "kommentar": "Raketen och fotbollen påverkas av en resulterande kraft och ändrar sin hastighet."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna ut den resulterande kraften för varje föremål.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1403",
+    "kap": 4,
+    "omr": "newton1",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "gatlyktan i två vajrar",
+    "t": "<p>En gatlykta hänger stilla mitt över en gata i två vajrar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 210\" role=\"img\" aria-label=\"En gatlykta med massan 4,0 kilogram hänger mitt över en gata i två vajrar fästa i husväggar på var sida. Vinkeln mellan vajrarna är 120 grader.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"30.0\" x2=\"40.0\" y2=\"200.0\" stroke=\"#4a5b6a\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"400.0\" y1=\"30.0\" x2=\"400.0\" y2=\"200.0\" stroke=\"#4a5b6a\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"43.0\" y1=\"40.0\" x2=\"220.0\" y2=\"142.2\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"397.0\" y1=\"40.0\" x2=\"220.0\" y2=\"142.2\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M181.9 120.2 A 44 44 0 0 1 258.1 120.2\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"90.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">120°</text><line x1=\"220.0\" y1=\"142.2\" x2=\"220.0\" y2=\"152.2\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M206 152.2 h28 l-6 30 h-16 z\" fill=\"#f6d77a\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><text x=\"246.0\" y=\"174.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">4,0 kg</text></svg></span><p>Hur stor kraft drar varje vajer med?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=4{,}0\\) kg, vinkeln mellan vajrarna är \\(120^\\circ\\), \\(g=9{,}82\\ \\text{m/s}^2\\). Sökt: kraften \\(F\\) i en vajer.</p></li><li><p class=\"facit-rubrik\">Vinkeln mot lodlinjen</p><p>Lyktan hänger mitt emellan, så lodlinjen delar vinkeln mellan vajrarna mitt itu. Varje vajer bildar \\(60^\\circ\\) med lodlinjen.</p><div class=\"facit-matte\">\\[\\dfrac{120^\\circ}{2}=60^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\)</p><div class=\"facit-matte\">\\[F_g=4{,}0\\cdot9{,}82\\ \\text{N}\\approx39{,}3\\ \\text{N}\\]</div></li><li><p class=\"facit-rubrik\">Lodrät jämvikt: \\(2F\\cos60^\\circ=mg\\)</p><p>Vajrarna drar lika mycket. Bara den lodräta delen av varje vajerkraft bär lyktan, och de vågräta delarna tar ut varandra.</p><div class=\"facit-matte\">\\[F=\\dfrac{mg}{2\\cos60^\\circ}=\\dfrac{39{,}3\\ \\text{N}}{2\\cdot0{,}50}\\approx39\\ \\text{N}\\]</div></li><li><p class=\"facit-rubrik\">Rimligt?</p><p>Vajrarna lutar mycket, så varje vajer måste dra lika hårt som hela lyktans tyngd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje vajer drar med ungefär 39 N.</p></div>",
+    "familj": "Snörkrafter och jämvikt",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 39.279999999999994,
+    "tolerans": 0.3927999999999999,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor del av vajerkraften är riktad uppåt?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1404",
+    "kap": 4,
+    "omr": "newton1",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "lådan som dras med ett snett rep",
+    "t": "<p>Noah drar en låda med konstant fart längs ett plant golv. Repet lutar uppåt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 180\" role=\"img\" aria-label=\"En låda dras åt höger längs ett plant golv med ett rep. Repet bildar vinkeln 30 grader med golvet och dragkraften är 80 newton.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"178\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"160.0\" x2=\"420.0\" y2=\"160.0\" stroke=\"#4a5b6a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"110\" width=\"100\" height=\"50\" fill=\"#e3d1b0\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><line x1=\"200.0\" y1=\"120.0\" x2=\"329.9\" y2=\"45.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M323.9 53.0 L329.9 45.0 L320.0 46.2\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"335.9\" y=\"63.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">80 N</text><line x1=\"200.0\" y1=\"120.0\" x2=\"320.0\" y2=\"120.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><path d=\"M260 120 A 60 60 0 0 0 252.0 90.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"274.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">30°</text><line x1=\"60.0\" y1=\"70.0\" x2=\"110.0\" y2=\"70.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M100.8 73.9 L110.0 70.0 L100.8 66.1\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><text x=\"85.0\" y=\"60.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">konstant fart</text></svg></span><p>Hur stor är friktionskraften på lådan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Dragkraft \\(F=80\\) N, vinkeln mot golvet är \\(30^\\circ\\), konstant fart. Sökt: friktionskraften \\(F_f\\).</p></li><li><p class=\"facit-rubrik\">Dela upp dragkraften: \\(F_x=F\\cos30^\\circ\\)</p><p>Bara den vågräta delen av dragkraften drar lådan framåt.</p><div class=\"facit-matte\">\\[F_x=80\\cdot\\cos30^\\circ\\ \\text{N}\\approx69\\ \\text{N}\\]</div></li><li><p class=\"facit-rubrik\">Newtons första lag: jämvikt när \\(F_{\\text{res}}=0\\)</p><p>Konstant fart betyder att friktionen är lika stor som den vågräta delen av dragkraften.</p><div class=\"facit-matte\">\\[F_f=F_x\\approx69\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Friktionskraften är ungefär 69 N.</p></div>",
+    "familj": "Kraftresultant och kraftjämvikt",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 69.2820323027551,
+    "tolerans": 0.692820323027551,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor del av dragkraften är riktad längs golvet?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1405",
+    "kap": 4,
+    "omr": "newton1",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "varmluftsballongen som sjunker",
+    "t": "<p>En varmluftsballong med korg och passagerare har massan 950 kg. Lyftkraften från luften är 9,0 kN. Ballongen sjunker med konstant fart.</p><p>Hur stort är luftmotståndet på ballongen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=950\\) kg, lyftkraft 9 000 N uppåt, konstant fart nedåt, \\(g=9{,}82\\ \\text{m/s}^2\\). Sökt: luftmotståndet \\(F_L\\).</p></li><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\)</p><div class=\"facit-matte\">\\[F_g=950\\cdot9{,}82\\ \\text{N}\\approx9\\,330\\ \\text{N}\\]</div></li><li><p class=\"facit-rubrik\">Newtons första lag: jämvikt när \\(F_{\\text{res}}=0\\)</p><p>Ballongen rör sig nedåt, så luftmotståndet är riktat uppåt. Krafterna uppåt är lika stora som tyngdkraften.</p><div class=\"facit-matte\">\\[9\\,000\\ \\text{N}+F_L=9\\,330\\ \\text{N}\\]</div><div class=\"facit-matte\">\\[F_L\\approx330\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Luftmotståndet är ungefär 330 N.</p></div>",
+    "familj": "Kraftresultant och kraftjämvikt",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 329.0,
+    "tolerans": 3.29,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Åt vilket håll är luftmotståndet riktat när ballongen sjunker?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1406",
+    "kap": 4,
+    "omr": "newton1",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bilen som drar två släp",
+    "t": "<p>En bil drar två släpvagnar med konstant fart på en rak och plan väg.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 160\" role=\"img\" aria-label=\"En bil drar två släpvagnar åt höger med konstant fart. Kopplingen A sitter mellan bilen och släp 1 och kopplingen B mellan släp 1 och släp 2. Motståndet är 400 newton på släp 1 och 300 newton på släp 2.\" style=\"width:100%;max-width:470px\"><rect x=\"1\" y=\"1\" width=\"468\" height=\"158\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"121.0\" x2=\"450.0\" y2=\"121.0\" stroke=\"#4a5b6a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"70\" width=\"90\" height=\"40\" rx=\"5\" fill=\"#f3f6fa\" stroke=\"#4a5b6a\" stroke-width=\"2.2\"/><circle cx=\"48\" cy=\"114\" r=\"7\" fill=\"#172b3a\"/><circle cx=\"102\" cy=\"114\" r=\"7\" fill=\"#172b3a\"/><text x=\"75.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">släp 2</text><line x1=\"120.0\" y1=\"95.0\" x2=\"150.0\" y2=\"95.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"70\" width=\"90\" height=\"40\" rx=\"5\" fill=\"#f3f6fa\" stroke=\"#4a5b6a\" stroke-width=\"2.2\"/><circle cx=\"168\" cy=\"114\" r=\"7\" fill=\"#172b3a\"/><circle cx=\"222\" cy=\"114\" r=\"7\" fill=\"#172b3a\"/><text x=\"195.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">släp 1</text><line x1=\"240.0\" y1=\"95.0\" x2=\"270.0\" y2=\"95.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"270\" y=\"70\" width=\"130\" height=\"40\" rx=\"5\" fill=\"#f3f6fa\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><circle cx=\"288\" cy=\"114\" r=\"7\" fill=\"#172b3a\"/><circle cx=\"382\" cy=\"114\" r=\"7\" fill=\"#172b3a\"/><text x=\"335.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">bil</text><text x=\"135.0\" y=\"84.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">B</text><text x=\"255.0\" y=\"84.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">A</text><line x1=\"300.0\" y1=\"40.0\" x2=\"380.0\" y2=\"40.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M370.8 43.9 L380.0 40.0 L370.8 36.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"340.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">konstant fart</text><text x=\"75.0\" y=\"146.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">motstånd 300 N</text><text x=\"195.0\" y=\"146.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">motstånd 400 N</text></svg></span><p>Hur stor kraft verkar i kopplingen A och i kopplingen B?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Motståndet är 400 N på släp 1 och 300 N på släp 2. Konstant fart. Sökt: krafterna i A och B.</p></li><li><p class=\"facit-rubrik\">Newtons första lag: jämvikt när \\(F_{\\text{res}}=0\\) för släp 2</p><p>Bara kopplingen B drar i släp 2, och den måste vara lika stor som motståndet.</p><div class=\"facit-matte\">\\[F_B=300\\ \\text{N}\\]</div></li><li><p class=\"facit-rubrik\">Släp 1 och släp 2 tillsammans</p><p>Kopplingen A drar båda släpen. Den måste vara lika stor som summan av motstånden.</p><div class=\"facit-matte\">\\[F_A=400\\ \\text{N}+300\\ \\text{N}=700\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften är 700 N i kopplingen A och 300 N i kopplingen B.</p></div>",
+    "familj": "Snörkrafter och jämvikt",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      700,
+      300
+    ],
+    "tolerans": [
+      7,
+      3
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "kraften i kopplingen A",
+      "kraften i kopplingen B"
+    ],
+    "svarEnhet": [
+      "N",
+      "N"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken koppling drar bara det sista släpet?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

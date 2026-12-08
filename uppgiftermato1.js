@@ -967,7 +967,7 @@ window.BANKMATO1 = [
       }
     ],
     "familjTidigare": "Förstå kontinuitet och hål i grafer",
-    "ledtrad": "<p>Begrepp: För kontinuitet i \\(x=a\\) krävs att gränsvärdet finns och att \\(\\lim_{x\\to a}f(x)=f(a)\\).</p>",
+    "ledtrad": "<p>Gränsvärdet avgörs av var grafen pekar när \\(x\\) närmar sig 2. Jämför det med den fyllda punkten.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
@@ -1202,7 +1202,7 @@ window.BANKMATO1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Jämför vänstergränsvärde, högergränsvärde och funktionsvärde i den aktuella punkten. För kontinuitet måste alla tre finnas och vara lika.</p>",
+    "ledtrad": "<p>Gränsvärdet när \\(x\\to\\infty\\) bestäms av \\(x^2\\)-termerna. För att hålet vid \\(x=1\\) ska gå att fylla måste täljaren vara 0 där.</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
@@ -2696,7 +2696,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Funktionen definieras av</p><p>\\[f(x)=\\begin{cases}2x+3,&x&lt;1\\\\x^2+c,&x\\ge 1.\\end{cases}\\]</p><p>Bestäm \\(c\\) så att funktionen är kontinuerlig vid \\(x=1\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=\\begin{cases}2x+3,&x&lt;1\\\\x^2+c,&x\\ge 1.\\end{cases}\\]</p><p>Bestäm \\(c\\) så att funktionen är kontinuerlig vid \\(x=1\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänstra delen i skarvpunkten \\(x=1\\)</p><div class=\"facit-matte\">\\[2\\cdot1+3=5\\]</div></li><li><p class=\"facit-rubrik\">Högra delen i skarvpunkten</p><div class=\"facit-matte\">\\[1^2+c=1+c\\]</div></li><li><p class=\"facit-rubrik\">Delarna ska mötas</p><div class=\"facit-matte\">\\[1+c=5\\quad\\Rightarrow\\quad c=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=4\\)</p></div>",
     "familj": "Kontinuitet och hål i grafer",
     "geogebra": false,
@@ -2712,7 +2712,7 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "numeriskt",
     "familjTidigare": "Förstå kontinuitet och hål i grafer",
-    "ledtrad": "<p>Jämför vänstergränsvärde, högergränsvärde och funktionsvärde i den aktuella punkten. För kontinuitet måste alla tre finnas och vara lika.</p>",
+    "ledtrad": "<p>Den vänstra delen ger \\(2\\cdot1+3\\) när \\(x\\) närmar sig 1. Vilket \\(c\\) gör att den högra delen ger samma värde?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -2839,7 +2839,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Funktionen definieras av</p><p>\\[f(x)=\\begin{cases}x-2,&x&lt;1\\\\x^2+c,&x\\ge 1.\\end{cases}\\]</p><p>Bestäm \\(c\\) så att funktionen är kontinuerlig vid \\(x=1\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=\\begin{cases}x-2,&x&lt;1\\\\x^2+c,&x\\ge 1.\\end{cases}\\]</p><p>Bestäm \\(c\\) så att funktionen är kontinuerlig vid \\(x=1\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänstra delen närmar sig</p><div class=\"facit-matte\">\\[1-2=-1\\]</div></li><li><p class=\"facit-rubrik\">Högra delen vid \\(x=1\\)</p><div class=\"facit-matte\">\\[f(1)=1^2+c=1+c\\]</div></li><li><p class=\"facit-rubrik\">Inget hopp: värdena ska vara lika</p><div class=\"facit-matte\">\\[1+c=-1\\quad\\Rightarrow\\quad c=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=-2\\)</p></div>",
     "familj": "Kontinuitet och hål i grafer",
     "geogebra": false,
@@ -2855,7 +2855,7 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "numeriskt",
     "familjTidigare": "Förstå kontinuitet och hål i grafer",
-    "ledtrad": "<p>Jämför vänstergränsvärde, högergränsvärde och funktionsvärde i den aktuella punkten. För kontinuitet måste alla tre finnas och vara lika.</p>",
+    "ledtrad": "<p>Vilket värde närmar sig \\(x-2\\) när \\(x\\) går mot 1? Det ska vara lika med \\(1^2+c\\).</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -3040,7 +3040,7 @@ window.BANKMATO1 = [
       "begrepp"
     ],
     "familjTidigare": "Förstå kontinuitet och hål i grafer",
-    "ledtrad": "<p>Jämför vänstergränsvärde, högergränsvärde och funktionsvärde i den aktuella punkten. För kontinuitet måste alla tre finnas och vara lika.</p>",
+    "ledtrad": "<p>Gränsvärdet ser du på var grafen pekar mot hålet. Funktionsvärdet är den fyllda punkten.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": false,
@@ -3272,7 +3272,7 @@ window.BANKMATO1 = [
       "begrepp"
     ],
     "familjTidigare": "Förstå kontinuitet och hål i grafer",
-    "ledtrad": "<p>Jämför vänstergränsvärde, högergränsvärde och funktionsvärde i den aktuella punkten. För kontinuitet måste alla tre finnas och vara lika.</p>",
+    "ledtrad": "<p>Följ grafen mot hålet vid \\(x=-1\\) från båda håll. Ligger den fyllda punkten på samma höjd som hålet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": false,
@@ -3505,7 +3505,7 @@ window.BANKMATO1 = [
       "resonemang"
     ],
     "familjTidigare": "Förstå kontinuitet och hål i grafer",
-    "ledtrad": "<p>Jämför vänstergränsvärde, högergränsvärde och funktionsvärde i den aktuella punkten. För kontinuitet måste alla tre finnas och vara lika.</p>",
+    "ledtrad": "<p>Faktorisera täljaren med konjugatregeln och förkorta. Vad blir kvar när \\(x\\) går mot \\(a\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 3,
     "spel": false,
@@ -3915,7 +3915,7 @@ window.BANKMATO1 = [
     ],
     "niva": "A",
     "poang": "0/0/3",
-    "t": "<p>Bestäm konstanterna \\(a\\) och \\(b\\) så att funktionen</p><p>\\[f(x)=\\begin{cases}ax+b,&x&lt;2\\\\x^2-1,&x\\ge2\\end{cases}\\]</p><p>är kontinuerlig vid \\(x=2\\) och dessutom har vänsterdelens lutning samma som högerdelens tangentlutning där.</p>",
+    "t": "<p>Bestäm konstanterna \\(a\\) och \\(b\\) så att funktionen</p><p>\\[f(x)=\\begin{cases}ax+b,&x&lt;2\\\\x^2-1,&x\\ge2\\end{cases}\\]</p><p>är kontinuerlig vid \\(x=2\\) och så att de två delarna har samma lutning där.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontinuitet: delarna möts vid \\(x=2\\)</p><div class=\"facit-matte\">\\[2a+b=2^2-1=3\\]</div></li><li><p class=\"facit-rubrik\">Högerdelens tangentlutning i \\(x=2\\) som gränsvärde</p><div class=\"facit-matte\">\\[\\frac{(2+h)^2-1-3}{h}=\\frac{4h+h^2}{h}=4+h\\ \\to\\ 4\\]</div></li><li><p class=\"facit-rubrik\">Vänsterdelen är en rät linje med lutningen a</p><div class=\"facit-matte\">\\[a=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i kontinuitetsvillkoret</p><div class=\"facit-matte\">\\[2\\cdot4+b=3\\quad\\Rightarrow\\quad b=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\), \\(b=-5\\)</p></div>",
     "familj": "Bestämma parametrar för kontinuitet",
     "geogebra": false,
@@ -4354,7 +4354,7 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "numeriskt",
     "familjTidigare": "Förstå kontinuitet och hål i grafer",
-    "ledtrad": "<p>Jämför vänstergränsvärde, högergränsvärde och funktionsvärde i den aktuella punkten. För kontinuitet måste alla tre finnas och vara lika.</p>",
+    "ledtrad": "<p>Faktorisera \\(x^2-4\\) med konjugatregeln och förkorta bort \\(x-2\\).</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -5091,7 +5091,7 @@ window.BANKMATO1 = [
       "begrepp"
     ],
     "familjTidigare": "Förstå kontinuitet och hål i grafer",
-    "ledtrad": "<p>Tänk så här: Kontinuitet i en punkt betyder att vänstergränsvärde, högergränsvärde och funktionsvärde ska mötas i samma värde. För en styckvis funktion räcker det därför inte att bara sätta in punkten i ena uttrycket.</p>",
+    "ledtrad": "<p>Faktorisera \\(x^2-9\\) och förkorta. Vilket värde närmar sig uttrycket när \\(x\\) går mot 3?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": false,
@@ -5293,7 +5293,7 @@ window.BANKMATO1 = [
     ],
     "svarFormat": null,
     "familjTidigare": "Förstå kontinuitet och hål i grafer",
-    "ledtrad": "<p>Viktigt steg: Kontinuitet i en punkt betyder att vänstergränsvärde, högergränsvärde och funktionsvärde ska mötas i samma värde. För en styckvis funktion räcker det därför inte att bara sätta in punkten i ena uttrycket.</p>",
+    "ledtrad": "<p>Jämför funktionsvärdet \\(f(a)\\) med det värde som \\(f(x)\\) närmar sig när \\(x\\) går mot \\(a\\).</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": false,
@@ -5388,7 +5388,7 @@ window.BANKMATO1 = [
       "begrepp"
     ],
     "familjTidigare": "Förstå kontinuitet och hål i grafer",
-    "ledtrad": "<p>Tänk så här: Kontinuitet i en punkt betyder att vänstergränsvärde, högergränsvärde och funktionsvärde ska mötas i samma värde. För en styckvis funktion räcker det därför inte att bara sätta in punkten i ena uttrycket.</p>",
+    "ledtrad": "<p>Gränsvärdet beror på var grafen pekar, inte på den fyllda punkten. Vilken punkt visar \\(f(1)\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": false,
@@ -5606,7 +5606,7 @@ window.BANKMATO1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Viktigt steg: Kontinuitet i en punkt betyder att vänstergränsvärde, högergränsvärde och funktionsvärde ska mötas i samma värde. För en styckvis funktion räcker det därför inte att bara sätta in punkten i ena uttrycket.</p>",
+    "ledtrad": "<p>Vilket värde närmar sig \\(x^2+1\\) när \\(x\\) går mot 2? Vilket \\(a\\) gör att \\(ax-1\\) får samma värde?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": false,
@@ -5920,7 +5920,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Bestäm \\(a\\) och \\(b\\) så att \\[f(x)=\\begin{cases}ax+b,&x&lt;1\\\\x^2+2,&x\\ge1\\end{cases}\\] är kontinuerlig vid \\(x=1\\) och dessutom uppfyller \\(f(0)=1\\).</p>",
+    "t": "<p>Bestäm \\(a\\) och \\(b\\) så att \\[f(x)=\\begin{cases}ax+b,&x&lt;1\\\\x^2+2,&x\\ge1\\end{cases}\\] är kontinuerlig vid \\(x=1\\) och så att \\(f(0)=1\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Villkoret \\(f(0)=1\\) ger \\(b=1\\).</p></li><li><div class=\"facit-berakning\"><p>Kontinuitet vid 1 kräver</p><div class=\"facit-matte\">\\[a+b=1^2+2=3\\].</div></div></li><li><div class=\"facit-berakning\"><p>Därför</p><div class=\"facit-matte\">\\[a=2\\].</div></div></li></ol></div></div>",
     "familj": "Bestämma parametrar för kontinuitet",
     "geogebra": false,
@@ -5933,7 +5933,7 @@ window.BANKMATO1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Viktigt steg: Kontinuitet i en punkt betyder att vänstergränsvärde, högergränsvärde och funktionsvärde ska mötas i samma värde. För en styckvis funktion räcker det därför inte att bara sätta in punkten i ena uttrycket.</p>",
+    "ledtrad": "<p>Villkoret \\(f(0)=1\\) ger \\(b\\) direkt. Använd sedan att delarna ska mötas vid \\(x=1\\).</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": false,
@@ -6573,7 +6573,7 @@ window.BANKMATO1 = [
       "resonemang"
     ],
     "familjTidigare": "Förstå kontinuitet och hål i grafer",
-    "ledtrad": "<p>Nej. För kontinuitet måste de båda värdena dessutom vara lika:</p>",
+    "ledtrad": "<p>Räcker det att båda värdena finns? Föreställ dig en graf med ett hål och en fylld punkt på olika höjd.</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
@@ -8951,37 +8951,37 @@ window.BANKMATO1 = [
     ]
   },
   {
-  "id": "1.228",
-  "kap": 1,
-  "omr": "kontinuitet",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "niva": "C",
-  "poang": "0/2/0",
-  "t": "<p>Bestäm \\(a\\) och \\(b\\) så att funktionen</p><p>\\[f(x)=\\begin{cases}x^2+ax,&x\\le2,\\\\ bx+4,&x\\gt 2\\end{cases}\\]</p><p>är kontinuerlig i \\(x=2\\) och dessutom uppfyller \\(f(0)=0\\). Finns en unik lösning? Motivera.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kontinuitet kräver att vänster värde och höger gränsvärde vid 2 är lika:</p><p>\\[4+2a=2b+4\\Rightarrow a=b.\\]</p></li><li><p>Villkoret \\(f(0)=0\\) ger ingen ny information, eftersom vänster formel ger \\(0^2+a\\cdot0=0\\) för alla \\(a\\).</p></li><li><p>Alltså finns inte en unik lösning: alla par med \\(a=b\\) fungerar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{a=b}\\), oändligt många lösningar.</p></div>",
-  "familj": "Bestämma parametrar för kontinuitet",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "resonemang",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": false,
-  "formaga": [
-    "procedur",
-    "begrepp",
-    "resonemang"
-  ],
-  "ledtrad": "<p>Kontinuitet kräver att vänster värde och höger gränsvärde vid 2 är lika:</p>",
-  "traningsniva": 4,
-  "arbetsinsats": 2,
-  "spel": false,
-  "omrTidigare": [
-    "gransvarde_kontinuitet"
-  ]
-},
+    "id": "1.228",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Bestäm \\(a\\) och \\(b\\) så att funktionen</p><p>\\[f(x)=\\begin{cases}x^2+ax,&x\\le2,\\\\ bx+4,&x\\gt 2\\end{cases}\\]</p><p>är kontinuerlig i \\(x=2\\) och så att \\(f(0)=0\\). Finns en unik lösning? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kontinuitet kräver att vänster värde och höger gränsvärde vid 2 är lika:</p><p>\\[4+2a=2b+4\\Rightarrow a=b.\\]</p></li><li><p>Villkoret \\(f(0)=0\\) ger ingen ny information, eftersom vänster formel ger \\(0^2+a\\cdot0=0\\) för alla \\(a\\).</p></li><li><p>Alltså finns inte en unik lösning: alla par med \\(a=b\\) fungerar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{a=b}\\), oändligt många lösningar.</p></div>",
+    "familj": "Bestämma parametrar för kontinuitet",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "resonemang",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": false,
+    "formaga": [
+      "procedur",
+      "begrepp",
+      "resonemang"
+    ],
+    "ledtrad": "<p>Kontinuitet kräver att vänster värde och höger gränsvärde vid 2 är lika:</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "spel": false,
+    "omrTidigare": [
+      "gransvarde_kontinuitet"
+    ]
+  },
   {
     "id": "1.229",
     "kap": 1,
@@ -10053,7 +10053,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Rita \\(f(x)=\\frac{x^2-9}{x-3}\\). Funktionen är inte definierad för \\(x=3\\).</p><p>Zooma in kring \\(x=3\\) och uppskatta \\(\\lim_{x\\to3}f(x)\\). Förklara resultatet.</p>",
+    "t": "<p>Rita \\(f(x)=\\frac{x^2-9}{x-3}\\). Funktionen är inte definierad för \\(x=3\\).</p><p>Undersök grafen nära \\(x=3\\) och uppskatta \\(\\lim_{x\\to3}f(x)\\). Förklara resultatet.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Grafen närmar sig \\(y=6\\) från båda håll.</p></li><li><p>Algebraiskt gäller \\(f(x)=x+3\\) för \\(x\\ne3\\), så \\(\\boxed{\\lim_{x\\to3}f(x)=6}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(\\lim_{x\\to3}f(x)=6\\)</strong></p></div>",
     "familj": "Kontinuitet och hål i grafer",
     "geogebra": true,
@@ -10069,7 +10069,7 @@ window.BANKMATO1 = [
     ],
     "spel": false,
     "familjTidigare": "Förstå kontinuitet och hål i grafer",
-    "ledtrad": "<p>Jämför vänstergränsvärde, högergränsvärde och funktionsvärde i den aktuella punkten. För kontinuitet måste alla tre finnas och vara lika.</p>",
+    "ledtrad": "<p>Vilket \\(y\\)-värde närmar sig grafen när \\(x\\) kommer nära 3? Jämför med det förkortade uttrycket.</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -10086,7 +10086,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Den styckvis definierade funktionen</p><p>\\[f(x)=\\begin{cases}x^2+1,&x\\le2,\\\\ ax-1,&x&gt;2.\\end{cases}\\]</p><p>Bestäm det värde på \\(a\\) som gör funktionen kontinuerlig vid \\(x=2\\). Kontrollera sedan algebraiskt.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=\\begin{cases}x^2+1,&x\\le2,\\\\ ax-1,&x&gt;2.\\end{cases}\\]</p><p>Bestäm \\(a\\) så att funktionen blir kontinuerlig vid \\(x=2\\). Kontrollera sedan svaret algebraiskt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänsterdelen ger funktionsvärdet i \\(x=2\\)</p><div class=\"facit-matte\">\\[f(2)=2^2+1=5\\]</div></li><li><p class=\"facit-rubrik\">Högerdelen närmar sig \\(2a-1\\)</p><div class=\"facit-matte\">\\[2a-1=5\\quad\\Rightarrow\\quad a=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda delarna ger 5 i \\(x=2\\)</p><div class=\"facit-matte\">\\[3\\cdot2-1=5=2^2+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\)</p></div>",
     "familj": "Kontinuitet och hål i grafer",
     "geogebra": false,
@@ -10101,7 +10101,7 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "numeriskt",
     "familjTidigare": "Förstå kontinuitet och hål i grafer",
-    "ledtrad": "<p>Undersök vad funktionen närmar sig från båda sidor om punkten. För kontinuitet måste dessa gränsvärden vara lika, och dessutom lika med funktionens värde i punkten om det är definierat.</p>",
+    "ledtrad": "<p>Sätt in \\(x=2\\) i \\(x^2+1\\). Vilket \\(a\\) gör att \\(ax-1\\) ger samma värde?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -10524,7 +10524,7 @@ window.BANKMATO1 = [
     ],
     "spel": false,
     "familjTidigare": "Förstå kontinuitet och hål i grafer",
-    "ledtrad": "<p>Jämför vänstergränsvärde, högergränsvärde och funktionsvärde i den aktuella punkten. För kontinuitet måste alla tre finnas och vara lika.</p>",
+    "ledtrad": "<p>Nämnaren \\(x^2-4\\) är 0 för två värden på \\(x\\). Kan någon av dess faktorer förkortas bort mot täljaren?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -10532,37 +10532,37 @@ window.BANKMATO1 = [
     ]
   },
   {
-  "id": "1.263",
-  "kap": 1,
-  "omr": "kontinuitet",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "niva": "A",
-  "poang": "0/0/2",
-  "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=\\begin{cases}x+1,&x&lt;1,\\\\ ax+b,&x\\ge1.\\end{cases}\\]</p><p>Här är \\(a\\) och \\(b\\) konstanter. Hitta flera par \\((a,b)\\) som ger en kontinuerlig funktion. Beskriv sambandet mellan \\(a\\) och \\(b\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kontinuitet vid \\(x=1\\) kräver att grenarna har samma värde där.</p></li><li><p>Vänstergrenen närmar sig \\(2\\), medan högergrenen ger \\(a+b\\).</p></li><li><p>Alltså måste \\(\\boxed{a+b=2}\\), eller \\(\\boxed{b=2-a}\\).</p></li></ol></div><p class=\"facit-svar\"><strong>Svar: \\(b=2-a\\)</strong></p></div>",
-  "familj": "Kontinuitet och hål i grafer",
-  "geogebra": true,
-  "miniräknare": true,
-  "svarstyp": "resonemang",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": false,
-  "formaga": [
-    "procedur",
-    "begrepp"
-  ],
-  "spel": false,
-  "familjTidigare": "Förstå kontinuitet och hål i grafer",
-  "ledtrad": "<p>Jämför vänstergränsvärde, högergränsvärde och funktionsvärde i den aktuella punkten. För kontinuitet måste alla tre finnas och vara lika.</p>",
-  "traningsniva": 5,
-  "arbetsinsats": 2,
-  "omrTidigare": [
-    "gransvarde_kontinuitet"
-  ]
-},
+    "id": "1.263",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "A",
+    "poang": "0/0/2",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=\\begin{cases}x+1,&x&lt;1,\\\\ ax+b,&x\\ge1.\\end{cases}\\]</p><p>Här är \\(a\\) och \\(b\\) konstanter. Ge några exempel på par \\((a,\\,b)\\) som gör funktionen kontinuerlig. Beskriv sambandet mellan \\(a\\) och \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kontinuitet vid \\(x=1\\) kräver att grenarna har samma värde där.</p></li><li><p>Vänstergrenen närmar sig \\(2\\), medan högergrenen ger \\(a+b\\).</p></li><li><p>Alltså måste \\(\\boxed{a+b=2}\\), eller \\(\\boxed{b=2-a}\\).</p></li></ol></div><p class=\"facit-svar\"><strong>Svar: \\(b=2-a\\)</strong></p></div>",
+    "familj": "Kontinuitet och hål i grafer",
+    "geogebra": true,
+    "miniräknare": true,
+    "svarstyp": "resonemang",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": false,
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "spel": false,
+    "familjTidigare": "Förstå kontinuitet och hål i grafer",
+    "ledtrad": "<p>Sätt in \\(x=1\\) i båda uttrycken. Vilket samband mellan \\(a\\) och \\(b\\) gör att de ger samma värde?</p>",
+    "traningsniva": 5,
+    "arbetsinsats": 2,
+    "omrTidigare": [
+      "gransvarde_kontinuitet"
+    ]
+  },
   {
     "id": "1.264",
     "kap": 1,
@@ -11008,36 +11008,36 @@ window.BANKMATO1 = [
     ]
   },
   {
-  "id": "1.278",
-  "kap": 1,
-  "omr": "kontinuitet",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "niva": "C",
-  "poang": "0/2/0",
-  "t": "<p>Funktionen är definierad av</p><p>\\[f(x)=\\begin{cases}x^2+1,&x\\le2\\\\ ax-1,&x&gt;2.\\end{cases}\\]</p><p>Bestäm \\(a\\) så att funktionen är kontinuerlig vid \\(x=2\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vänstervärdet är</p><div class=\"facit-matte\">\\[f(2)=5\\].</div></div></li><li><p>För kontinuitet måste högergränsvärdet också vara 5:</p><p>\\[2a-1=5\\Rightarrow a=3.\\]</p></li></ol></div>",
-  "familj": "Bestämma parametrar för kontinuitet",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "text",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": false,
-  "formaga": [
-    "procedur",
-    "begrepp"
-  ],
-  "ledtrad": "<p>Undersök vad funktionen närmar sig från båda sidor om punkten. För kontinuitet måste dessa gränsvärden vara lika, och dessutom lika med funktionens värde i punkten om det är definierat.</p>",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "spel": false,
-  "omrTidigare": [
-    "gransvarde_kontinuitet"
-  ]
-},
+    "id": "1.278",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=\\begin{cases}x^2+1,&x\\le2\\\\ ax-1,&x&gt;2.\\end{cases}\\]</p><p>Bestäm \\(a\\) så att funktionen är kontinuerlig vid \\(x=2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vänstervärdet är</p><div class=\"facit-matte\">\\[f(2)=5\\].</div></div></li><li><p>För kontinuitet måste högergränsvärdet också vara 5:</p><p>\\[2a-1=5\\Rightarrow a=3.\\]</p></li></ol></div>",
+    "familj": "Bestämma parametrar för kontinuitet",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "text",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": false,
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "ledtrad": "<p>Den högra delen ska närma sig \\(f(2)=2^2+1\\) när \\(x\\) går mot 2. Lös ut \\(a\\).</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": false,
+    "omrTidigare": [
+      "gransvarde_kontinuitet"
+    ]
+  },
   {
   "id": "1.279",
   "kap": 1,
@@ -11061,7 +11061,7 @@ window.BANKMATO1 = [
     "procedur",
     "begrepp"
   ],
-  "ledtrad": "<p>Tänk så här: I en skarvpunkt är huvudfrågan om de två funktionsdelarna möts utan hopp. Sätt därför de två sidornas värden lika i skarven och lös det villkor som uppstår.</p>",
+  "ledtrad": "<p>Använd en skarv i taget. Vid \\(x=3\\) finns bara \\(a\\) som okänd, så börja där.</p>",
   "traningsniva": 4,
   "arbetsinsats": 2,
   "spel": false,
@@ -12214,7 +12214,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Funktionen definieras av</p><p>\\[f(x)=\\begin{cases}ax+1,&x&lt;2\\\\7,&x\\ge2.\\end{cases}\\]</p><p>Bestäm \\(a\\) så att funktionen är kontinuerlig vid \\(x=2\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=\\begin{cases}ax+1,&x&lt;2\\\\7,&x\\ge2.\\end{cases}\\]</p><p>Bestäm \\(a\\) så att funktionen är kontinuerlig vid \\(x=2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerdelen är 7 i \\(x=2\\)</p><div class=\"facit-matte\">\\[f(2)=7\\]</div></li><li><p class=\"facit-rubrik\">Vänsterdelen ska närma sig 7</p><div class=\"facit-matte\">\\[2a+1=7\\quad\\Rightarrow\\quad a=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
     "familj": "Bestämma parametrar för kontinuitet",
     "geogebra": false,
@@ -12228,7 +12228,7 @@ window.BANKMATO1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Jämför vänstergränsvärde, högergränsvärde och funktionsvärde i den aktuella punkten. För kontinuitet måste alla tre finnas och vara lika.</p>",
+    "ledtrad": "<p>Vilket värde närmar sig \\(ax+1\\) när \\(x\\) går mot 2? Det ska vara lika med 7.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
@@ -31617,7 +31617,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Funktionen</p><p>\\[f(x)=\\begin{cases}ax+b,&x&lt;1\\\\x^2+2x+1,&x\\ge1\\end{cases}\\]</p><p>är kontinuerlig vid \\(x=1\\) och dessutom gäller \\(f(0)=1\\). Bestäm \\(a\\) och \\(b\\).</p>",
+    "t": "<p>Funktionen</p><p>\\[f(x)=\\begin{cases}ax+b,&x&lt;1\\\\x^2+2x+1,&x\\ge1\\end{cases}\\]</p><p>är kontinuerlig vid \\(x=1\\), och \\(f(0)=1\\). Bestäm \\(a\\) och \\(b\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(0)=1\\) gäller vänsterdelen, eftersom \\(0\\lt1\\)</p><div class=\"facit-matte\">\\[a\\cdot0+b=1\\quad\\Rightarrow\\quad b=1\\]</div></li><li><p class=\"facit-rubrik\">Högerdelen vid \\(x=1\\)</p><div class=\"facit-matte\">\\[1^2+2\\cdot1+1=4\\]</div></li><li><p class=\"facit-rubrik\">Vänsterdelen ska mötas där</p><div class=\"facit-matte\">\\[a\\cdot1+1=4\\quad\\Rightarrow\\quad a=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\), \\(b=1\\)</p></div>",
     "familj": "Bestämma parametrar för kontinuitet",
     "geogebra": false,
@@ -71431,7 +71431,7 @@ window.BANKMATO1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "Jämför vänstergränsvärde, högergränsvärde och funktionsvärdet i skarvpunkten.",
+    "ledtrad": "<p>Vilket värde närmar sig \\(x+2\\) när \\(x\\) går mot 1 från vänster? Jämför med \\(f(1)=3\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -79479,7 +79479,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=ax+b\\) för \\(x&lt;1\\) och \\(f(x)=x^2+1\\) för \\(x\\ge1\\). Dessutom är \\(f(0)=3\\). Bestäm \\(a\\) så att funktionen är kontinuerlig vid \\(x=1\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=ax+b\\) för \\(x&lt;1\\) och \\(f(x)=x^2+1\\) för \\(x\\ge1\\). Det gäller också att \\(f(0)=3\\). Bestäm \\(a\\) så att funktionen är kontinuerlig vid \\(x=1\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(0)=3\\) gäller vänsterdelen</p><div class=\"facit-matte\">\\[a\\cdot0+b=3\\quad\\Rightarrow\\quad b=3\\]</div></li><li><p class=\"facit-rubrik\">Högerdelen vid \\(x=1\\)</p><div class=\"facit-matte\">\\[1^2+1=2\\]</div></li><li><p class=\"facit-rubrik\">Delarna ska mötas</p><div class=\"facit-matte\">\\[a+3=2\\quad\\Rightarrow\\quad a=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div>",
     "familj": "Bestämma parametrar för kontinuitet",
     "geogebra": false,
@@ -80216,7 +80216,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För \\(x\\ne2\\) är \\(f(x)=\\frac{x^2-4}{x-2}\\), och dessutom är \\(f(2)=7\\). Är funktionen kontinuerlig vid \\(x=2\\)?</p>",
+    "t": "<p>För \\(x\\ne2\\) är \\(f(x)=\\frac{x^2-4}{x-2}\\), och \\(f(2)=7\\). Är funktionen kontinuerlig vid \\(x=2\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet: förenkla för \\(x\\ne2\\)</p><div class=\"facit-matte\">\\[\\frac{x^2-4}{x-2}=x+2\\ \\to\\ 4\\]</div></li><li><p class=\"facit-rubrik\">Kontinuitet: \\(\\lim_{x\\to a}f(x)=f(a)\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to2}f(x)=4\\ne7=f(2)\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Grafen har ett hål i \\((2,\\,4)\\) och en ensam punkt i \\((2,\\,7)\\). Funktionen är inte kontinuerlig där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, eftersom gränsvärdet är 4 men \\(f(2)=7\\).</p></div>",
     "familj": "Kontinuitet och hål i grafer",
     "geogebra": false,
@@ -164989,5 +164989,1167 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Uttryck bredden och höjden med hörnets \\(x\\)-koordinat. Var är \\(A^{\\prime}(x)=0\\)?</p>",
     "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "1.1432",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till funktionen \\(f\\).</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Grafen till f. Från vänster slutar den i en ring i punkten (1, 2). Från höger börjar den i en fylld punkt i (1, 4)\" style=\"max-width:100%;height:auto\"><title>Grafen till f. Från vänster slutar den i en ring i punkten (1, 2). Från höger börjar den i en fylld punkt i (1, 4)</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"120.0\" y1=\"260.0\" x2=\"120.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"260.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.0\" y1=\"260.0\" x2=\"268.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"219.7\" x2=\"342.0\" y2=\"219.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"342.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"342.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.7\" x2=\"342.0\" y2=\"98.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"58.3\" x2=\"342.0\" y2=\"58.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"343.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,260.0 343.0,264.1 343.0,255.9\" fill=\"#203746\"/><line x1=\"120.0\" y1=\"260.0\" x2=\"120.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"120.0,8.0 124.0,17.0 116.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"256.0\" x2=\"46.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"120.0\" y1=\"256.0\" x2=\"120.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"256.0\" x2=\"194.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"268.0\" y1=\"256.0\" x2=\"268.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"256.0\" x2=\"342.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"260.0\" x2=\"124.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"219.7\" x2=\"124.0\" y2=\"219.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"179.3\" x2=\"124.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"139.0\" x2=\"124.0\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"98.7\" x2=\"124.0\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"58.3\" x2=\"124.0\" y2=\"58.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"18.0\" x2=\"124.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"129.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,260.0 46.6,259.7 47.2,259.3 47.9,259.0 48.5,258.7 49.1,258.3 49.7,258.0 50.3,257.6 50.9,257.3 51.5,257.0 52.2,256.6 52.8,256.3 53.4,256.0 54.0,255.6 54.6,255.3 55.2,255.0 55.9,254.6 56.5,254.3 57.1,253.9 57.7,253.6 58.3,253.3 59.0,252.9 59.6,252.6 60.2,252.3 60.8,251.9 61.4,251.6 62.0,251.3 62.6,250.9 63.3,250.6 63.9,250.3 64.5,249.9 65.1,249.6 65.7,249.2 66.3,248.9 67.0,248.6 67.6,248.2 68.2,247.9 68.8,247.6 69.4,247.2 70.0,246.9 70.7,246.6 71.3,246.2 71.9,245.9 72.5,245.5 73.1,245.2 73.8,244.9 74.4,244.5 75.0,244.2 75.6,243.9 76.2,243.5 76.8,243.2 77.5,242.9 78.1,242.5 78.7,242.2 79.3,241.8 79.9,241.5 80.5,241.2 81.2,240.8 81.8,240.5 82.4,240.2 83.0,239.8 83.6,239.5 84.2,239.2 84.8,238.8 85.5,238.5 86.1,238.2 86.7,237.8 87.3,237.5 87.9,237.1 88.5,236.8 89.2,236.5 89.8,236.1 90.4,235.8 91.0,235.5 91.6,235.1 92.2,234.8 92.9,234.5 93.5,234.1 94.1,233.8 94.7,233.4 95.3,233.1 96.0,232.8 96.6,232.4 97.2,232.1 97.8,231.8 98.4,231.4 99.0,231.1 99.7,230.8 100.3,230.4 100.9,230.1 101.5,229.8 102.1,229.4 102.7,229.1 103.3,228.7 104.0,228.4 104.6,228.1 105.2,227.7 105.8,227.4 106.4,227.1 107.0,226.7 107.7,226.4 108.3,226.1 108.9,225.7 109.5,225.4 110.1,225.0 110.8,224.7 111.4,224.4 112.0,224.0 112.6,223.7 113.2,223.4 113.8,223.0 114.5,222.7 115.1,222.4 115.7,222.0 116.3,221.7 116.9,221.3 117.5,221.0 118.1,220.7 118.8,220.3 119.4,220.0 120.0,219.7 120.6,219.3 121.2,219.0 121.8,218.7 122.5,218.3 123.1,218.0 123.7,217.7 124.3,217.3 124.9,217.0 125.5,216.6 126.2,216.3 126.8,216.0 127.4,215.6 128.0,215.3 128.6,215.0 129.2,214.6 129.9,214.3 130.5,214.0 131.1,213.6 131.7,213.3 132.3,212.9 132.9,212.6 133.6,212.3 134.2,211.9 134.8,211.6 135.4,211.3 136.0,210.9 136.7,210.6 137.3,210.3 137.9,209.9 138.5,209.6 139.1,209.2 139.7,208.9 140.3,208.6 141.0,208.2 141.6,207.9 142.2,207.6 142.8,207.2 143.4,206.9 144.1,206.6 144.7,206.2 145.3,205.9 145.9,205.6 146.5,205.2 147.1,204.9 147.8,204.5 148.4,204.2 149.0,203.9 149.6,203.5 150.2,203.2 150.8,202.9 151.4,202.5 152.1,202.2 152.7,201.9 153.3,201.5 153.9,201.2 154.5,200.8 155.2,200.5 155.8,200.2 156.4,199.8 157.0,199.5 157.6,199.2 158.2,198.8 158.8,198.5 159.5,198.2 160.1,197.8 160.7,197.5 161.3,197.1 161.9,196.8 162.6,196.5 163.2,196.1 163.8,195.8 164.4,195.5 165.0,195.1 165.6,194.8 166.2,194.5 166.9,194.1 167.5,193.8 168.1,193.4 168.7,193.1 169.3,192.8 169.9,192.4 170.6,192.1 171.2,191.8 171.8,191.4 172.4,191.1 173.0,190.8 173.7,190.4 174.3,190.1 174.9,189.8 175.5,189.4 176.1,189.1 176.7,188.7 177.3,188.4 178.0,188.1 178.6,187.7 179.2,187.4 179.8,187.1 180.4,186.7 181.0,186.4 181.7,186.1 182.3,185.7 182.9,185.4 183.5,185.0 184.1,184.7 184.8,184.4 185.4,184.0 186.0,183.7 186.6,183.4 187.2,183.0 187.8,182.7 188.5,182.4 189.1,182.0 189.7,181.7 190.3,181.3 190.9,181.0 191.5,180.7 192.2,180.3 192.8,180.0 193.4,179.7 194.0,179.3\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"194.0,98.7 194.6,98.3 195.2,98.0 195.8,97.7 196.5,97.3 197.1,97.0 197.7,96.7 198.3,96.3 198.9,96.0 199.6,95.6 200.2,95.3 200.8,95.0 201.4,94.6 202.0,94.3 202.6,94.0 203.2,93.6 203.9,93.3 204.5,93.0 205.1,92.6 205.7,92.3 206.3,91.9 206.9,91.6 207.6,91.3 208.2,90.9 208.8,90.6 209.4,90.3 210.0,89.9 210.7,89.6 211.3,89.3 211.9,88.9 212.5,88.6 213.1,88.2 213.7,87.9 214.3,87.6 215.0,87.2 215.6,86.9 216.2,86.6 216.8,86.2 217.4,85.9 218.1,85.6 218.7,85.2 219.3,84.9 219.9,84.6 220.5,84.2 221.1,83.9 221.8,83.5 222.4,83.2 223.0,82.9 223.6,82.5 224.2,82.2 224.8,81.9 225.4,81.5 226.1,81.2 226.7,80.9 227.3,80.5 227.9,80.2 228.5,79.8 229.2,79.5 229.8,79.2 230.4,78.8 231.0,78.5 231.6,78.2 232.2,77.8 232.8,77.5 233.5,77.2 234.1,76.8 234.7,76.5 235.3,76.1 235.9,75.8 236.6,75.5 237.2,75.1 237.8,74.8 238.4,74.5 239.0,74.1 239.6,73.8 240.2,73.5 240.9,73.1 241.5,72.8 242.1,72.4 242.7,72.1 243.3,71.8 243.9,71.4 244.6,71.1 245.2,70.8 245.8,70.4 246.4,70.1 247.0,69.8 247.7,69.4 248.3,69.1 248.9,68.8 249.5,68.4 250.1,68.1 250.7,67.7 251.3,67.4 252.0,67.1 252.6,66.7 253.2,66.4 253.8,66.1 254.4,65.7 255.1,65.4 255.7,65.1 256.3,64.7 256.9,64.4 257.5,64.0 258.1,63.7 258.8,63.4 259.4,63.0 260.0,62.7 260.6,62.4 261.2,62.0 261.8,61.7 262.4,61.4 263.1,61.0 263.7,60.7 264.3,60.3 264.9,60.0 265.5,59.7 266.1,59.3 266.8,59.0 267.4,58.7 268.0,58.3 268.6,58.0 269.2,57.7 269.9,57.3 270.5,57.0 271.1,56.7 271.7,56.3 272.3,56.0 272.9,55.6 273.6,55.3 274.2,55.0 274.8,54.6 275.4,54.3 276.0,54.0 276.6,53.6 277.2,53.3 277.9,53.0 278.5,52.6 279.1,52.3 279.7,51.9 280.3,51.6 280.9,51.3 281.6,50.9 282.2,50.6 282.8,50.3 283.4,49.9 284.0,49.6 284.6,49.3 285.3,48.9 285.9,48.6 286.5,48.2 287.1,47.9 287.7,47.6 288.4,47.2 289.0,46.9 289.6,46.6 290.2,46.2 290.8,45.9 291.4,45.6 292.1,45.2 292.7,44.9 293.3,44.6 293.9,44.2 294.5,43.9 295.1,43.5 295.8,43.2 296.4,42.9 297.0,42.5 297.6,42.2 298.2,41.9 298.8,41.5 299.4,41.2 300.1,40.9 300.7,40.5 301.3,40.2 301.9,39.8 302.5,39.5 303.2,39.2 303.8,38.8 304.4,38.5 305.0,38.2 305.6,37.8 306.2,37.5 306.8,37.2 307.5,36.8 308.1,36.5 308.7,36.2 309.3,35.8 309.9,35.5 310.6,35.1 311.2,34.8 311.8,34.5 312.4,34.1 313.0,33.8 313.6,33.5 314.2,33.1 314.9,32.8 315.5,32.5 316.1,32.1 316.7,31.8 317.3,31.4 317.9,31.1 318.6,30.8 319.2,30.4 319.8,30.1 320.4,29.8 321.0,29.4 321.7,29.1 322.3,28.8 322.9,28.4 323.5,28.1 324.1,27.7 324.7,27.4 325.3,27.1 326.0,26.7 326.6,26.4 327.2,26.1 327.8,25.7 328.4,25.4 329.1,25.1 329.7,24.7 330.3,24.4 330.9,24.1 331.5,23.7 332.1,23.4 332.8,23.0 333.4,22.7 334.0,22.4 334.6,22.0 335.2,21.7 335.8,21.4 336.4,21.0 337.1,20.7 337.7,20.4 338.3,20.0 338.9,19.7 339.5,19.3 340.2,19.0 340.8,18.7 341.4,18.3 342.0,18.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"194.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"268.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"342.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"112.0\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"112.0\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"112.0\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"112.0\" y=\"103.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"112.0\" y=\"62.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"112.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><circle cx=\"194.0\" cy=\"179.3\" r=\"5.5\" fill=\"#fff\" stroke=\"#0b6fa4\" stroke-width=\"2.2\"/><circle cx=\"194.0\" cy=\"98.7\" r=\"5.5\" fill=\"#0b6fa4\" stroke=\"#0b6fa4\" stroke-width=\"1\"/></svg></span></span><p>Bestäm \\(f(1)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ring är ett hål och en fylld punkt är ett funktionsvärde</p><p>Vid \\(x=1\\) är ringen i \\((1,\\,2)\\) och den fyllda punkten i \\((1,\\,4)\\).</p></li><li><p class=\"facit-rubrik\">Funktionsvärdet \\(f(1)\\) är den fyllda punktens \\(y\\)-värde</p><div class=\"facit-matte\">\\[f(1)=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(1)=4\\)</p></div>",
+    "familj": "Kontinuitet och hål i grafer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vid \\(x=1\\) finns en ring och en fylld punkt. Vilken av dem visar \\(f(1)\\)?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1433",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till funktionen \\(f\\).</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Grafen till f, en rät linje med ett hål i punkten (3, 2) och en fylld punkt i (3, 5)\" style=\"max-width:100%;height:auto\"><title>Grafen till f, en rät linje med ett hål i punkten (3, 2) och en fylld punkt i (3, 5)</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"105.2\" y1=\"260.0\" x2=\"105.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"164.4\" y1=\"260.0\" x2=\"164.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"223.6\" y1=\"260.0\" x2=\"223.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"282.8\" y1=\"260.0\" x2=\"282.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"219.7\" x2=\"342.0\" y2=\"219.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"342.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"342.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.7\" x2=\"342.0\" y2=\"98.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"58.3\" x2=\"342.0\" y2=\"58.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"343.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,260.0 343.0,264.1 343.0,255.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"256.0\" x2=\"46.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"105.2\" y1=\"256.0\" x2=\"105.2\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"164.4\" y1=\"256.0\" x2=\"164.4\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"223.6\" y1=\"256.0\" x2=\"223.6\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"282.8\" y1=\"256.0\" x2=\"282.8\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"256.0\" x2=\"342.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"260.0\" x2=\"50.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"219.7\" x2=\"50.0\" y2=\"219.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"179.3\" x2=\"50.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"139.0\" x2=\"50.0\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"98.7\" x2=\"50.0\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"58.3\" x2=\"50.0\" y2=\"58.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,239.8 47.2,239.4 48.5,239.0 49.7,238.6 50.9,238.2 52.2,237.7 53.4,237.3 54.6,236.9 55.9,236.5 57.1,236.1 58.3,235.6 59.6,235.2 60.8,234.8 62.0,234.4 63.3,234.0 64.5,233.5 65.7,233.1 67.0,232.7 68.2,232.3 69.4,231.9 70.7,231.4 71.9,231.0 73.1,230.6 74.4,230.2 75.6,229.8 76.8,229.3 78.1,228.9 79.3,228.5 80.5,228.1 81.8,227.6 83.0,227.2 84.2,226.8 85.5,226.4 86.7,226.0 87.9,225.5 89.2,225.1 90.4,224.7 91.6,224.3 92.9,223.9 94.1,223.4 95.3,223.0 96.6,222.6 97.8,222.2 99.0,221.8 100.3,221.3 101.5,220.9 102.7,220.5 104.0,220.1 105.2,219.7 106.4,219.2 107.7,218.8 108.9,218.4 110.1,218.0 111.4,217.6 112.6,217.1 113.8,216.7 115.1,216.3 116.3,215.9 117.5,215.5 118.8,215.0 120.0,214.6 121.2,214.2 122.5,213.8 123.7,213.4 124.9,212.9 126.2,212.5 127.4,212.1 128.6,211.7 129.9,211.3 131.1,210.8 132.3,210.4 133.6,210.0 134.8,209.6 136.0,209.2 137.3,208.7 138.5,208.3 139.7,207.9 141.0,207.5 142.2,207.1 143.4,206.6 144.7,206.2 145.9,205.8 147.1,205.4 148.4,205.0 149.6,204.5 150.8,204.1 152.1,203.7 153.3,203.3 154.5,202.9 155.8,202.4 157.0,202.0 158.2,201.6 159.5,201.2 160.7,200.8 161.9,200.3 163.2,199.9 164.4,199.5 165.6,199.1 166.9,198.7 168.1,198.2 169.3,197.8 170.6,197.4 171.8,197.0 173.0,196.6 174.3,196.1 175.5,195.7 176.7,195.3 178.0,194.9 179.2,194.5 180.4,194.0 181.7,193.6 182.9,193.2 184.1,192.8 185.4,192.4 186.6,191.9 187.8,191.5 189.1,191.1 190.3,190.7 191.5,190.3 192.8,189.8 194.0,189.4 195.2,189.0 196.5,188.6 197.7,188.2 198.9,187.7 200.2,187.3 201.4,186.9 202.6,186.5 203.9,186.1 205.1,185.6 206.3,185.2 207.6,184.8 208.8,184.4 210.0,184.0 211.3,183.5 212.5,183.1 213.7,182.7 215.0,182.3 216.2,181.9 217.4,181.4 218.7,181.0 219.9,180.6 221.1,180.2 222.4,179.8 223.6,179.3 224.8,178.9 226.1,178.5 227.3,178.1 228.5,177.7 229.8,177.2 231.0,176.8 232.2,176.4 233.5,176.0 234.7,175.6 235.9,175.1 237.2,174.7 238.4,174.3 239.6,173.9 240.9,173.5 242.1,173.0 243.3,172.6 244.6,172.2 245.8,171.8 247.0,171.4 248.3,170.9 249.5,170.5 250.7,170.1 252.0,169.7 253.2,169.2 254.4,168.8 255.7,168.4 256.9,168.0 258.1,167.6 259.4,167.1 260.6,166.7 261.8,166.3 263.1,165.9 264.3,165.5 265.5,165.0 266.8,164.6 268.0,164.2 269.2,163.8 270.5,163.4 271.7,162.9 272.9,162.5 274.2,162.1 275.4,161.7 276.6,161.3 277.9,160.8 279.1,160.4 280.3,160.0 281.6,159.6 282.8,159.2 284.0,158.7 285.3,158.3 286.5,157.9 287.7,157.5 289.0,157.1 290.2,156.6 291.4,156.2 292.7,155.8 293.9,155.4 295.1,155.0 296.4,154.5 297.6,154.1 298.8,153.7 300.1,153.3 301.3,152.9 302.5,152.4 303.8,152.0 305.0,151.6 306.2,151.2 307.5,150.8 308.7,150.3 309.9,149.9 311.2,149.5 312.4,149.1 313.6,148.7 314.9,148.2 316.1,147.8 317.3,147.4 318.6,147.0 319.8,146.6 321.0,146.1 322.3,145.7 323.5,145.3 324.7,144.9 326.0,144.5 327.2,144.0 328.4,143.6 329.7,143.2 330.9,142.8 332.1,142.4 333.4,141.9 334.6,141.5 335.8,141.1 337.1,140.7 338.3,140.3 339.5,139.8 340.8,139.4 342.0,139.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"105.2\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"164.4\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"223.6\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"282.8\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"342.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"38.0\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"38.0\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"38.0\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"38.0\" y=\"103.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"38.0\" y=\"62.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><circle cx=\"223.6\" cy=\"179.3\" r=\"5.5\" fill=\"#fff\" stroke=\"#0b6fa4\" stroke-width=\"2.2\"/><circle cx=\"223.6\" cy=\"58.3\" r=\"5.5\" fill=\"#0b6fa4\" stroke=\"#0b6fa4\" stroke-width=\"1\"/></svg></span></span><p>Bestäm \\(\\lim_{x\\to3}f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet \\(\\lim_{x\\to3}f(x)\\) är det värde grafen närmar sig</p><p>Från båda håll går linjen mot hålet i \\((3,\\,2)\\).</p></li><li><p class=\"facit-rubrik\">Den fyllda punkten påverkar inte gränsvärdet</p><div class=\"facit-matte\">\\[\\lim_{x\\to3}f(x)=2\\qquad\\text{men}\\qquad f(3)=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lim_{x\\to3}f(x)=2\\)</p></div>",
+    "familj": "Kontinuitet och hål i grafer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Följ linjen mot x = 3 från båda håll. Mot vilken höjd går den?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1434",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett brev som väger högst 50 g kostar 22 kr att skicka. Ett brev som väger mer än 50 g men högst 100 g kostar 44 kr. Portot är en funktion av brevets vikt.</p><p>Är funktionen kontinuerlig vid 50 g?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontinuitet vid 50 g: portot precis före och precis efter ska närma sig \\(f(50)\\)</p><p>Grafen ska kunna ritas utan att pennan lyfts.</p></li><li><p class=\"facit-rubrik\">Jämför portot på båda sidor om 50 g</p><p>Precis under och vid 50 g är portot 22 kr, precis över 50 g är det 44 kr. Grafen hoppar, så funktionen är inte kontinuerlig där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, portot hoppar från 22 kr till 44 kr vid 50 g.</p></div>",
+    "familj": "Kontinuitet och hål i grafer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Nej, portot hoppar från 22 kr till 44 kr vid 50 g.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Ja, eftersom portot finns för alla vikter.",
+        "ratt": false,
+        "kommentar": "Att funktionen har ett värde för varje vikt räcker inte. Grafen får inte hoppa."
+      },
+      {
+        "txt": "Ja, eftersom 44 kr är dubbelt så mycket som 22 kr.",
+        "ratt": false,
+        "kommentar": "Kvoten mellan priserna spelar ingen roll. Det avgörande är att priset ändras i ett språng."
+      },
+      {
+        "txt": "Nej, portot hoppar från 22 kr till 44 kr vid 50 g.",
+        "ratt": true
+      },
+      {
+        "txt": "Nej, eftersom portot inte finns för 50 g.",
+        "ratt": false,
+        "kommentar": "Ett brev på exakt 50 g kostar 22 kr, så portot finns där."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad kostar ett brev på 50 g och ett brev som väger lite mer?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1435",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Funktionen \\(f\\) är definierad för alla \\(x\\) utom \\(x=2\\). Tabellen visar några funktionsvärden.</p><table class=\"data\" style=\"width:100%;max-width:420px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\">1,9</th><th scope=\"col\" style=\"text-align:center\">1,99</th><th scope=\"col\" style=\"text-align:center\">2,01</th><th scope=\"col\" style=\"text-align:center\">2,1</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">4,8</td><td style=\"text-align:center;white-space:nowrap\">4,98</td><td style=\"text-align:center;white-space:nowrap\">5,02</td><td style=\"text-align:center;white-space:nowrap\">5,2</td></tr></tbody></table><p>Vilket värde verkar \\(f(x)\\) närma sig när \\(x\\) går mot 2?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet \\(\\lim_{x\\to2}f(x)\\) är det värde som \\(f(x)\\) närmar sig</p><p>Titta på värdena när x kommer närmare 2 från båda håll.</p></li><li><p class=\"facit-rubrik\">Från vänster och från höger</p><p>Från vänster: 4,8 och 4,98. Från höger: 5,2 och 5,02. Båda närmar sig 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)\\) närmar sig 5.</p></div>",
+    "familj": "Kontinuitet och hål i grafer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur ändras \\(f(x)\\) när \\(x\\) går från 1,9 till 1,99, och från 2,1 till 2,01?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1436",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><div class=\"facit-matte\">\\[f(x)=\\begin{cases}3x,&x\\lt2\\\\x+4,&x\\ge2.\\end{cases}\\]</div><p>Är funktionen kontinuerlig vid \\(x=2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I skarven ska delarna ge samma värde: \\(\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)=f(a)\\)</p><p>Sätt in \\(x=2\\) i båda uttrycken.</p></li><li><p class=\"facit-rubrik\">Jämför</p><div class=\"facit-matte\">\\[3\\cdot2=6\\qquad\\text{och}\\qquad2+4=6\\]</div></li><li><p class=\"facit-rubrik\">Delarna möts</p><p>Både gränsvärdet och \\(f(2)\\) är 6, så funktionen är kontinuerlig vid \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, båda uttrycken ger 6 när \\(x=2\\).</p></div>",
+    "familj": "Kontinuitet och hål i grafer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Ja, båda uttrycken ger 6 när \\(x=2\\).",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Nej, eftersom uttrycken är olika.",
+        "ratt": false,
+        "kommentar": "Uttrycken får vara olika. Det som avgör är om de ger samma värde vid \\(x=2\\)."
+      },
+      {
+        "txt": "Ja, båda uttrycken ger 6 när \\(x=2\\).",
+        "ratt": true
+      },
+      {
+        "txt": "Nej, eftersom \\(f(2)\\) inte finns.",
+        "ratt": false,
+        "kommentar": "\\(f(2)=2+4=6\\) finns, eftersom \\(x\\ge2\\) hör till den högra delen."
+      },
+      {
+        "txt": "Det går inte att avgöra utan en graf.",
+        "ratt": false,
+        "kommentar": "Det räcker att jämföra uttryckens värden vid \\(x=2\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket värde ger \\(3x\\) och \\(x+4\\) när \\(x=2\\)?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1437",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><div class=\"facit-matte\">\\[f(x)=\\begin{cases}k,&x\\lt0\\\\x^2+4,&x\\ge0.\\end{cases}\\]</div><p>Bestäm \\(k\\) så att funktionen blir kontinuerlig vid \\(x=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den högra delen vid \\(x=0\\)</p><div class=\"facit-matte\">\\[f(0)=0^2+4=4\\]</div></li><li><p class=\"facit-rubrik\">Den vänstra delen är konstant: \\(f(x)=k\\)</p><p>För att grafen inte ska hoppa måste \\(k=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\)</p></div>",
+    "familj": "Bestämma parametrar för kontinuitet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket värde har \\(x^2+4\\) när \\(x=0\\)? Den vänstra delen är hela tiden lika med \\(k\\).</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1438",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till \\(f\\). Funktionen är inte definierad för \\(x=2\\).</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Grafen till f, en parabelbåge med ett hål i punkten (2, 3)\" style=\"max-width:100%;height:auto\"><title>Grafen till f, en parabelbåge med ett hål i punkten (2, 3)</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"120.0\" y1=\"260.0\" x2=\"120.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"260.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.0\" y1=\"260.0\" x2=\"268.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"225.4\" x2=\"342.0\" y2=\"225.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"190.9\" x2=\"342.0\" y2=\"190.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"156.3\" x2=\"342.0\" y2=\"156.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"121.7\" x2=\"342.0\" y2=\"121.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"87.1\" x2=\"342.0\" y2=\"87.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"52.6\" x2=\"342.0\" y2=\"52.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"343.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,260.0 343.0,264.1 343.0,255.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"256.0\" x2=\"46.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"120.0\" y1=\"256.0\" x2=\"120.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"256.0\" x2=\"194.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"268.0\" y1=\"256.0\" x2=\"268.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"256.0\" x2=\"342.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"260.0\" x2=\"50.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"225.4\" x2=\"50.0\" y2=\"225.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"190.9\" x2=\"50.0\" y2=\"190.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"156.3\" x2=\"50.0\" y2=\"156.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"121.7\" x2=\"50.0\" y2=\"121.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"87.1\" x2=\"50.0\" y2=\"87.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"52.6\" x2=\"50.0\" y2=\"52.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,156.3 47.2,156.9 48.5,157.4 49.7,158.0 50.9,158.5 52.2,159.0 53.4,159.6 54.6,160.1 55.9,160.6 57.1,161.1 58.3,161.6 59.6,162.0 60.8,162.5 62.0,163.0 63.3,163.4 64.5,163.8 65.7,164.3 67.0,164.7 68.2,165.1 69.4,165.5 70.7,165.9 71.9,166.3 73.1,166.6 74.4,167.0 75.6,167.3 76.8,167.7 78.1,168.0 79.3,168.3 80.5,168.7 81.8,169.0 83.0,169.2 84.2,169.5 85.5,169.8 86.7,170.1 87.9,170.3 89.2,170.6 90.4,170.8 91.6,171.0 92.9,171.2 94.1,171.5 95.3,171.7 96.6,171.8 97.8,172.0 99.0,172.2 100.3,172.3 101.5,172.5 102.7,172.6 104.0,172.8 105.2,172.9 106.4,173.0 107.7,173.1 108.9,173.2 110.1,173.3 111.4,173.3 112.6,173.4 113.8,173.5 115.1,173.5 116.3,173.5 117.5,173.6 118.8,173.6 120.0,173.6 121.2,173.6 122.5,173.6 123.7,173.5 124.9,173.5 126.2,173.5 127.4,173.4 128.6,173.3 129.9,173.3 131.1,173.2 132.3,173.1 133.6,173.0 134.8,172.9 136.0,172.8 137.3,172.6 138.5,172.5 139.7,172.3 141.0,172.2 142.2,172.0 143.4,171.8 144.7,171.7 145.9,171.5 147.1,171.2 148.4,171.0 149.6,170.8 150.8,170.6 152.1,170.3 153.3,170.1 154.5,169.8 155.8,169.5 157.0,169.2 158.2,169.0 159.5,168.7 160.7,168.3 161.9,168.0 163.2,167.7 164.4,167.3 165.6,167.0 166.9,166.6 168.1,166.3 169.3,165.9 170.6,165.5 171.8,165.1 173.0,164.7 174.3,164.3 175.5,163.8 176.7,163.4 178.0,163.0 179.2,162.5 180.4,162.0 181.7,161.6 182.9,161.1 184.1,160.6 185.4,160.1 186.6,159.6 187.8,159.0 189.1,158.5 190.3,158.0 191.5,157.4 192.8,156.9 194.0,156.3 195.2,155.7 196.5,155.1 197.7,154.5 198.9,153.9 200.2,153.3 201.4,152.7 202.6,152.0 203.9,151.4 205.1,150.7 206.3,150.0 207.6,149.4 208.8,148.7 210.0,148.0 211.3,147.3 212.5,146.6 213.7,145.8 215.0,145.1 216.2,144.4 217.4,143.6 218.7,142.8 219.9,142.1 221.1,141.3 222.4,140.5 223.6,139.7 224.8,138.9 226.1,138.1 227.3,137.2 228.5,136.4 229.8,135.5 231.0,134.7 232.2,133.8 233.5,132.9 234.7,132.0 235.9,131.1 237.2,130.2 238.4,129.3 239.6,128.4 240.9,127.5 242.1,126.5 243.3,125.6 244.6,124.6 245.8,123.6 247.0,122.6 248.3,121.6 249.5,120.6 250.7,119.6 252.0,118.6 253.2,117.6 254.4,116.5 255.7,115.5 256.9,114.4 258.1,113.3 259.4,112.3 260.6,111.2 261.8,110.1 263.1,109.0 264.3,107.8 265.5,106.7 266.8,105.6 268.0,104.4 269.2,103.3 270.5,102.1 271.7,100.9 272.9,99.7 274.2,98.5 275.4,97.3 276.6,96.1 277.9,94.9 279.1,93.7 280.3,92.4 281.6,91.2 282.8,89.9 284.0,88.6 285.3,87.4 286.5,86.1 287.7,84.8 289.0,83.5 290.2,82.1 291.4,80.8 292.7,79.5 293.9,78.1 295.1,76.8 296.4,75.4 297.6,74.0 298.8,72.6 300.1,71.2 301.3,69.8 302.5,68.4 303.8,67.0 305.0,65.5 306.2,64.1 307.5,62.6 308.7,61.2 309.9,59.7 311.2,58.2 312.4,56.7 313.6,55.2 314.9,53.7 316.1,52.2 317.3,50.7 318.6,49.1 319.8,47.6 321.0,46.0 322.3,44.4 323.5,42.8 324.7,41.3 326.0,39.7 327.2,38.1 328.4,36.4 329.7,34.8 330.9,33.2 332.1,31.5 333.4,29.9 334.6,28.2 335.8,26.5 337.1,24.8 338.3,23.1 339.5,21.4 340.8,19.7 342.0,18.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"120.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"194.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"268.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"342.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"38.0\" y=\"229.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"38.0\" y=\"195.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"38.0\" y=\"160.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"38.0\" y=\"126.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"38.0\" y=\"91.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"38.0\" y=\"57.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><circle cx=\"194.0\" cy=\"156.3\" r=\"5.5\" fill=\"#fff\" stroke=\"#0b6fa4\" stroke-width=\"2.2\"/></svg></span></span><p>Vilket värde ska \\(f(2)\\) få för att \\(f\\) ska bli kontinuerlig?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontinuitet vid \\(x=a\\): \\(\\lim_{x\\to a}f(x)=f(a)\\)</p><p>Hålet visar det värde grafen närmar sig när \\(x\\) går mot 2.</p></li><li><p class=\"facit-rubrik\">Läs av hålets höjd</p><div class=\"facit-matte\">\\[\\lim_{x\\to2}f(x)=3\\quad\\Rightarrow\\quad f(2)=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(2)=3\\)</p></div>",
+    "familj": "Bestämma parametrar för kontinuitet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>På vilken höjd ligger hålet? Där ska den saknade punkten fyllas i.</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1439",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till \\(f\\) för \\(x\\lt2\\). Grafen slutar i en ring i punkten \\((2,\\,3)\\). För \\(x\\ge2\\) är \\(f(x)=x+c\\).</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Den vänstra delen av grafen till f, en rät linje som slutar i en ring i punkten (2, 3)\" style=\"max-width:100%;height:auto\"><title>Den vänstra delen av grafen till f, en rät linje som slutar i en ring i punkten (2, 3)</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"105.2\" y1=\"260.0\" x2=\"105.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"164.4\" y1=\"260.0\" x2=\"164.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"223.6\" y1=\"260.0\" x2=\"223.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"282.8\" y1=\"260.0\" x2=\"282.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"211.6\" x2=\"342.0\" y2=\"211.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"163.2\" x2=\"342.0\" y2=\"163.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"114.8\" x2=\"342.0\" y2=\"114.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"66.4\" x2=\"342.0\" y2=\"66.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"343.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,260.0 343.0,264.1 343.0,255.9\" fill=\"#203746\"/><line x1=\"105.2\" y1=\"260.0\" x2=\"105.2\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"105.2,8.0 109.2,17.0 101.2,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"256.0\" x2=\"46.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"105.2\" y1=\"256.0\" x2=\"105.2\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"164.4\" y1=\"256.0\" x2=\"164.4\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"223.6\" y1=\"256.0\" x2=\"223.6\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"282.8\" y1=\"256.0\" x2=\"282.8\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"256.0\" x2=\"342.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"101.2\" y1=\"260.0\" x2=\"109.2\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"101.2\" y1=\"211.6\" x2=\"109.2\" y2=\"211.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"101.2\" y1=\"163.2\" x2=\"109.2\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"101.2\" y1=\"114.8\" x2=\"109.2\" y2=\"114.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"101.2\" y1=\"66.4\" x2=\"109.2\" y2=\"66.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"101.2\" y1=\"18.0\" x2=\"109.2\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"114.2\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,187.4 46.7,187.1 47.5,186.8 48.2,186.5 49.0,186.2 49.7,185.9 50.4,185.6 51.2,185.3 51.9,185.0 52.7,184.7 53.4,184.4 54.1,184.1 54.9,183.8 55.6,183.5 56.4,183.2 57.1,182.9 57.8,182.6 58.6,182.3 59.3,182.0 60.1,181.7 60.8,181.4 61.5,181.0 62.3,180.7 63.0,180.4 63.8,180.1 64.5,179.8 65.2,179.5 66.0,179.2 66.7,178.9 67.5,178.6 68.2,178.3 68.9,178.0 69.7,177.7 70.4,177.4 71.2,177.1 71.9,176.8 72.6,176.5 73.4,176.2 74.1,175.9 74.9,175.6 75.6,175.3 76.3,175.0 77.1,174.7 77.8,174.4 78.6,174.1 79.3,173.8 80.0,173.5 80.8,173.2 81.5,172.9 82.3,172.6 83.0,172.3 83.7,172.0 84.5,171.7 85.2,171.4 86.0,171.1 86.7,170.8 87.4,170.5 88.2,170.2 88.9,169.9 89.7,169.6 90.4,169.2 91.1,168.9 91.9,168.6 92.6,168.3 93.4,168.0 94.1,167.7 94.8,167.4 95.6,167.1 96.3,166.8 97.1,166.5 97.8,166.2 98.5,165.9 99.3,165.6 100.0,165.3 100.8,165.0 101.5,164.7 102.2,164.4 103.0,164.1 103.7,163.8 104.5,163.5 105.2,163.2 105.9,162.9 106.7,162.6 107.4,162.3 108.2,162.0 108.9,161.7 109.6,161.4 110.4,161.1 111.1,160.8 111.9,160.5 112.6,160.2 113.3,159.9 114.1,159.6 114.8,159.3 115.6,159.0 116.3,158.7 117.0,158.4 117.8,158.1 118.5,157.8 119.3,157.5 120.0,157.1 120.7,156.8 121.5,156.5 122.2,156.2 123.0,155.9 123.7,155.6 124.4,155.3 125.2,155.0 125.9,154.7 126.7,154.4 127.4,154.1 128.1,153.8 128.9,153.5 129.6,153.2 130.4,152.9 131.1,152.6 131.8,152.3 132.6,152.0 133.3,151.7 134.1,151.4 134.8,151.1 135.5,150.8 136.3,150.5 137.0,150.2 137.8,149.9 138.5,149.6 139.2,149.3 140.0,149.0 140.7,148.7 141.5,148.4 142.2,148.1 142.9,147.8 143.7,147.5 144.4,147.2 145.2,146.9 145.9,146.6 146.6,146.3 147.4,146.0 148.1,145.7 148.9,145.4 149.6,145.1 150.3,144.7 151.1,144.4 151.8,144.1 152.6,143.8 153.3,143.5 154.0,143.2 154.8,142.9 155.5,142.6 156.3,142.3 157.0,142.0 157.7,141.7 158.5,141.4 159.2,141.1 160.0,140.8 160.7,140.5 161.4,140.2 162.2,139.9 162.9,139.6 163.7,139.3 164.4,139.0 165.1,138.7 165.9,138.4 166.6,138.1 167.4,137.8 168.1,137.5 168.8,137.2 169.6,136.9 170.3,136.6 171.1,136.3 171.8,136.0 172.5,135.7 173.3,135.4 174.0,135.1 174.8,134.8 175.5,134.5 176.2,134.2 177.0,133.9 177.7,133.6 178.5,133.3 179.2,132.9 179.9,132.6 180.7,132.3 181.4,132.0 182.2,131.7 182.9,131.4 183.6,131.1 184.4,130.8 185.1,130.5 185.9,130.2 186.6,129.9 187.3,129.6 188.1,129.3 188.8,129.0 189.6,128.7 190.3,128.4 191.0,128.1 191.8,127.8 192.5,127.5 193.3,127.2 194.0,126.9 194.7,126.6 195.5,126.3 196.2,126.0 197.0,125.7 197.7,125.4 198.4,125.1 199.2,124.8 199.9,124.5 200.7,124.2 201.4,123.9 202.1,123.6 202.9,123.3 203.6,123.0 204.4,122.7 205.1,122.4 205.8,122.1 206.6,121.8 207.3,121.5 208.1,121.2 208.8,120.8 209.5,120.5 210.3,120.2 211.0,119.9 211.8,119.6 212.5,119.3 213.2,119.0 214.0,118.7 214.7,118.4 215.5,118.1 216.2,117.8 216.9,117.5 217.7,117.2 218.4,116.9 219.2,116.6 219.9,116.3 220.6,116.0 221.4,115.7 222.1,115.4 222.9,115.1 223.6,114.8\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"164.4\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"223.6\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"282.8\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"342.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"97.2\" y=\"216.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"97.2\" y=\"167.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"97.2\" y=\"119.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"97.2\" y=\"70.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"97.2\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><circle cx=\"223.6\" cy=\"114.8\" r=\"5.5\" fill=\"#fff\" stroke=\"#0b6fa4\" stroke-width=\"2.2\"/></svg></span></span><p>Bestäm \\(c\\) så att \\(f\\) blir kontinuerlig vid \\(x=2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den vänstra delen närmar sig 3 när \\(x\\) går mot 2</p><p>Ringen ligger i (2, 3).</p></li><li><p class=\"facit-rubrik\">Den högra delen ska börja i samma punkt: \\(2+c=3\\)</p><div class=\"facit-matte\">\\[c=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=1\\)</p></div>",
+    "familj": "Bestämma parametrar för kontinuitet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Den högra delen ska börja där ringen är. Vad blir \\(x+c\\) när \\(x=2\\)?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1440",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><div class=\"facit-matte\">\\[f(x)=\\begin{cases}x^2,&x\\lt3\\\\b,&x\\ge3.\\end{cases}\\]</div><p>Bestäm \\(b\\) så att funktionen blir kontinuerlig vid \\(x=3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den vänstra delen närmar sig \\(3^2\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to3^-}x^2=9\\]</div></li><li><p class=\"facit-rubrik\">Den högra delen är konstant lika med \\(b\\)</p><div class=\"facit-matte\">\\[b=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=9\\)</p></div>",
+    "familj": "Bestämma parametrar för kontinuitet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket värde närmar sig \\(x^2\\) när \\(x\\) går mot 3?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1441",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Funktionen \\(f\\) är kontinuerlig vid \\(x=4\\), och \\(\\lim_{x\\to4}f(x)=7\\).</p><p>Bestäm \\(f(4)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontinuitet vid \\(x=a\\): \\(\\lim_{x\\to a}f(x)=f(a)\\)</p><p>Gränsvärdet och funktionsvärdet är lika när funktionen är kontinuerlig.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(a=4\\)</p><div class=\"facit-matte\">\\[f(4)=\\lim_{x\\to4}f(x)=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(4)=7\\)</p></div>",
+    "familj": "Kontinuitet och hål i grafer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad gäller för gränsvärdet och funktionsvärdet i en punkt där funktionen är kontinuerlig?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1442",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Grafen till \\(f\\) hoppar vid \\(x=3\\). Från vänster närmar sig grafen höjden 1, och från höger närmar den sig höjden 4.</p><p>Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett gränsvärde kräver \\(\\lim_{x\\to3^-}f(x)=\\lim_{x\\to3^+}f(x)\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to3^-}f(x)=1\\neq4=\\lim_{x\\to3^+}f(x)\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Gränsvärdet finns inte, och inget värde på \\(f(3)\\) kan ta bort hoppet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvärdet \\(\\lim_{x\\to3}f(x)\\) finns inte.</p></div>",
+    "familj": "Kontinuitet och hål i grafer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Gränsvärdet \\(\\lim_{x\\to3}f(x)\\) finns inte.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(f(3)\\) kan inte finnas.",
+        "ratt": false,
+        "kommentar": "Funktionen kan ha ett värde vid \\(x=3\\), till exempel en fylld punkt, men grafen hoppar ändå."
+      },
+      {
+        "txt": "Gränsvärdet är 2,5, mitt emellan.",
+        "ratt": false,
+        "kommentar": "Ett gränsvärde är inget medelvärde. När sidorna ger olika tal finns det inget gränsvärde."
+      },
+      {
+        "txt": "Gränsvärdet \\(\\lim_{x\\to3}f(x)\\) finns inte.",
+        "ratt": true
+      },
+      {
+        "txt": "\\(f\\) blir kontinuerlig om \\(f(3)=4\\).",
+        "ratt": false,
+        "kommentar": "Inget värde på \\(f(3)\\) kan laga ett hopp, eftersom vänster och höger närmar sig olika tal."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kan ett gränsvärde finnas när grafen närmar sig olika höjder från vänster och från höger?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1443",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar tre grafer. Den fyllda punkten visar funktionsvärdet vid \\(x=1\\) och en ring visar ett hål.</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 495 182\" width=\"495\" height=\"182\" role=\"img\" aria-label=\"Tre grafer kring x = 1. I graf A hoppar grafen från höjden 1 till höjden 2. I graf B har grafen ett hål på höjden 2 och en fylld punkt på höjden 0. I graf C är grafen hel\" style=\"max-width:100%;height:auto\"><title>Tre grafer kring x = 1. I graf A hoppar grafen från höjden 1 till höjden 2. I graf B har grafen ett hål på höjden 2 och en fylld punkt på höjden 0. I graf C är grafen hel</title><rect width=\"495\" height=\"182\" fill=\"#fff\"/><g transform=\"translate(0,0)\"><line x1=\"26.0\" y1=\"124.0\" x2=\"26.0\" y2=\"14.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"56.5\" y1=\"124.0\" x2=\"56.5\" y2=\"14.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"87.0\" y1=\"124.0\" x2=\"87.0\" y2=\"14.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"117.5\" y1=\"124.0\" x2=\"117.5\" y2=\"14.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"148.0\" y1=\"124.0\" x2=\"148.0\" y2=\"14.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"124.0\" x2=\"148.0\" y2=\"124.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"102.0\" x2=\"148.0\" y2=\"102.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"80.0\" x2=\"148.0\" y2=\"80.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"58.0\" x2=\"148.0\" y2=\"58.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"36.0\" x2=\"148.0\" y2=\"36.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"14.0\" x2=\"148.0\" y2=\"14.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"102.0\" x2=\"149.0\" y2=\"102.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"158.0,102.0 149.0,106.0 149.0,98.0\" fill=\"#203746\"/><line x1=\"56.5\" y1=\"124.0\" x2=\"56.5\" y2=\"13.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"56.5,4.0 60.5,13.0 52.5,13.0\" fill=\"#203746\"/><line x1=\"26.0\" y1=\"98.0\" x2=\"26.0\" y2=\"106.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"56.5\" y1=\"98.0\" x2=\"56.5\" y2=\"106.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"87.0\" y1=\"98.0\" x2=\"87.0\" y2=\"106.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"117.5\" y1=\"98.0\" x2=\"117.5\" y2=\"106.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"148.0\" y1=\"98.0\" x2=\"148.0\" y2=\"106.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"52.5\" y1=\"124.0\" x2=\"60.5\" y2=\"124.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"52.5\" y1=\"102.0\" x2=\"60.5\" y2=\"102.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"52.5\" y1=\"80.0\" x2=\"60.5\" y2=\"80.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"52.5\" y1=\"58.0\" x2=\"60.5\" y2=\"58.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"52.5\" y1=\"36.0\" x2=\"60.5\" y2=\"36.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"52.5\" y1=\"14.0\" x2=\"60.5\" y2=\"14.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"156.0\" y=\"93.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"65.5\" y=\"12.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"26.0,124.0 26.3,123.8 26.5,123.6 26.8,123.4 27.0,123.3 27.3,123.1 27.5,122.9 27.8,122.7 28.0,122.5 28.3,122.3 28.5,122.2 28.8,122.0 29.1,121.8 29.3,121.6 29.6,121.4 29.8,121.2 30.1,121.1 30.3,120.9 30.6,120.7 30.8,120.5 31.1,120.3 31.3,120.2 31.6,120.0 31.8,119.8 32.1,119.6 32.4,119.4 32.6,119.2 32.9,119.1 33.1,118.9 33.4,118.7 33.6,118.5 33.9,118.3 34.1,118.1 34.4,117.9 34.6,117.8 34.9,117.6 35.2,117.4 35.4,117.2 35.7,117.0 35.9,116.8 36.2,116.7 36.4,116.5 36.7,116.3 36.9,116.1 37.2,115.9 37.4,115.8 37.7,115.6 37.9,115.4 38.2,115.2 38.5,115.0 38.7,114.8 39.0,114.7 39.2,114.5 39.5,114.3 39.7,114.1 40.0,113.9 40.2,113.7 40.5,113.5 40.7,113.4 41.0,113.2 41.2,113.0 41.5,112.8 41.8,112.6 42.0,112.4 42.3,112.3 42.5,112.1 42.8,111.9 43.0,111.7 43.3,111.5 43.5,111.3 43.8,111.2 44.0,111.0 44.3,110.8 44.6,110.6 44.8,110.4 45.1,110.2 45.3,110.1 45.6,109.9 45.8,109.7 46.1,109.5 46.3,109.3 46.6,109.2 46.8,109.0 47.1,108.8 47.3,108.6 47.6,108.4 47.9,108.2 48.1,108.1 48.4,107.9 48.6,107.7 48.9,107.5 49.1,107.3 49.4,107.1 49.6,107.0 49.9,106.8 50.1,106.6 50.4,106.4 50.7,106.2 50.9,106.0 51.2,105.8 51.4,105.7 51.7,105.5 51.9,105.3 52.2,105.1 52.4,104.9 52.7,104.8 52.9,104.6 53.2,104.4 53.5,104.2 53.7,104.0 54.0,103.8 54.2,103.7 54.5,103.5 54.7,103.3 55.0,103.1 55.2,102.9 55.5,102.7 55.7,102.6 56.0,102.4 56.2,102.2 56.5,102.0 56.8,101.8 57.0,101.6 57.3,101.5 57.5,101.3 57.8,101.1 58.0,100.9 58.3,100.7 58.5,100.5 58.8,100.3 59.0,100.2 59.3,100.0 59.6,99.8 59.8,99.6 60.1,99.4 60.3,99.2 60.6,99.1 60.8,98.9 61.1,98.7 61.3,98.5 61.6,98.3 61.8,98.2 62.1,98.0 62.3,97.8 62.6,97.6 62.9,97.4 63.1,97.2 63.4,97.0 63.6,96.9 63.9,96.7 64.1,96.5 64.4,96.3 64.6,96.1 64.9,96.0 65.1,95.8 65.4,95.6 65.7,95.4 65.9,95.2 66.2,95.0 66.4,94.8 66.7,94.7 66.9,94.5 67.2,94.3 67.4,94.1 67.7,93.9 67.9,93.8 68.2,93.6 68.4,93.4 68.7,93.2 69.0,93.0 69.2,92.8 69.5,92.7 69.7,92.5 70.0,92.3 70.2,92.1 70.5,91.9 70.7,91.7 71.0,91.5 71.2,91.4 71.5,91.2 71.8,91.0 72.0,90.8 72.3,90.6 72.5,90.5 72.8,90.3 73.0,90.1 73.3,89.9 73.5,89.7 73.8,89.5 74.0,89.3 74.3,89.2 74.5,89.0 74.8,88.8 75.1,88.6 75.3,88.4 75.6,88.2 75.8,88.1 76.1,87.9 76.3,87.7 76.6,87.5 76.8,87.3 77.1,87.2 77.3,87.0 77.6,86.8 77.8,86.6 78.1,86.4 78.4,86.2 78.6,86.0 78.9,85.9 79.1,85.7 79.4,85.5 79.6,85.3 79.9,85.1 80.1,85.0 80.4,84.8 80.6,84.6 80.9,84.4 81.2,84.2 81.4,84.0 81.7,83.8 81.9,83.7 82.2,83.5 82.4,83.3 82.7,83.1 82.9,82.9 83.2,82.8 83.4,82.6 83.7,82.4 83.9,82.2 84.2,82.0 84.5,81.8 84.7,81.7 85.0,81.5 85.2,81.3 85.5,81.1 85.7,80.9 86.0,80.7 86.2,80.5 86.5,80.4 86.7,80.2 87.0,80.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"87.0,58.0 87.3,57.8 87.5,57.6 87.8,57.5 88.0,57.3 88.3,57.1 88.5,56.9 88.8,56.7 89.0,56.5 89.3,56.3 89.5,56.2 89.8,56.0 90.0,55.8 90.3,55.6 90.6,55.4 90.8,55.2 91.1,55.1 91.3,54.9 91.6,54.7 91.8,54.5 92.1,54.3 92.3,54.2 92.6,54.0 92.8,53.8 93.1,53.6 93.4,53.4 93.6,53.2 93.9,53.0 94.1,52.9 94.4,52.7 94.6,52.5 94.9,52.3 95.1,52.1 95.4,52.0 95.6,51.8 95.9,51.6 96.1,51.4 96.4,51.2 96.7,51.0 96.9,50.8 97.2,50.7 97.4,50.5 97.7,50.3 97.9,50.1 98.2,49.9 98.4,49.8 98.7,49.6 98.9,49.4 99.2,49.2 99.5,49.0 99.7,48.8 100.0,48.7 100.2,48.5 100.5,48.3 100.7,48.1 101.0,47.9 101.2,47.7 101.5,47.5 101.7,47.4 102.0,47.2 102.2,47.0 102.5,46.8 102.8,46.6 103.0,46.5 103.3,46.3 103.5,46.1 103.8,45.9 104.0,45.7 104.3,45.5 104.5,45.3 104.8,45.2 105.0,45.0 105.3,44.8 105.6,44.6 105.8,44.4 106.1,44.2 106.3,44.1 106.6,43.9 106.8,43.7 107.1,43.5 107.3,43.3 107.6,43.2 107.8,43.0 108.1,42.8 108.4,42.6 108.6,42.4 108.9,42.2 109.1,42.0 109.4,41.9 109.6,41.7 109.9,41.5 110.1,41.3 110.4,41.1 110.6,41.0 110.9,40.8 111.1,40.6 111.4,40.4 111.7,40.2 111.9,40.0 112.2,39.8 112.4,39.7 112.7,39.5 112.9,39.3 113.2,39.1 113.4,38.9 113.7,38.8 113.9,38.6 114.2,38.4 114.5,38.2 114.7,38.0 115.0,37.8 115.2,37.7 115.5,37.5 115.7,37.3 116.0,37.1 116.2,36.9 116.5,36.7 116.7,36.5 117.0,36.4 117.2,36.2 117.5,36.0 117.8,35.8 118.0,35.6 118.3,35.5 118.5,35.3 118.8,35.1 119.0,34.9 119.3,34.7 119.5,34.5 119.8,34.3 120.0,34.2 120.3,34.0 120.5,33.8 120.8,33.6 121.1,33.4 121.3,33.2 121.6,33.1 121.8,32.9 122.1,32.7 122.3,32.5 122.6,32.3 122.8,32.2 123.1,32.0 123.3,31.8 123.6,31.6 123.9,31.4 124.1,31.2 124.4,31.0 124.6,30.9 124.9,30.7 125.1,30.5 125.4,30.3 125.6,30.1 125.9,30.0 126.1,29.8 126.4,29.6 126.6,29.4 126.9,29.2 127.2,29.0 127.4,28.8 127.7,28.7 127.9,28.5 128.2,28.3 128.4,28.1 128.7,27.9 128.9,27.8 129.2,27.6 129.4,27.4 129.7,27.2 130.0,27.0 130.2,26.8 130.5,26.7 130.7,26.5 131.0,26.3 131.2,26.1 131.5,25.9 131.7,25.7 132.0,25.5 132.2,25.4 132.5,25.2 132.8,25.0 133.0,24.8 133.3,24.6 133.5,24.5 133.8,24.3 134.0,24.1 134.3,23.9 134.5,23.7 134.8,23.5 135.0,23.3 135.3,23.2 135.5,23.0 135.8,22.8 136.1,22.6 136.3,22.4 136.6,22.2 136.8,22.1 137.1,21.9 137.3,21.7 137.6,21.5 137.8,21.3 138.1,21.2 138.3,21.0 138.6,20.8 138.9,20.6 139.1,20.4 139.4,20.2 139.6,20.0 139.9,19.9 140.1,19.7 140.4,19.5 140.6,19.3 140.9,19.1 141.1,19.0 141.4,18.8 141.6,18.6 141.9,18.4 142.2,18.2 142.4,18.0 142.7,17.8 142.9,17.7 143.2,17.5 143.4,17.3 143.7,17.1 143.9,16.9 144.2,16.8 144.4,16.6 144.7,16.4 144.9,16.2 145.2,16.0 145.5,15.8 145.7,15.7 146.0,15.5 146.2,15.3 146.5,15.1 146.7,14.9 147.0,14.7 147.2,14.5 147.5,14.4 147.7,14.2 148.0,14.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"87.0\" y=\"120.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"117.5\" y=\"120.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><circle cx=\"87.0\" cy=\"80.0\" r=\"5.5\" fill=\"#fff\" stroke=\"#0b6fa4\" stroke-width=\"2.2\"/><circle cx=\"87.0\" cy=\"58.0\" r=\"5.5\" fill=\"#0b6fa4\" stroke=\"#0b6fa4\" stroke-width=\"1\"/><text x=\"80.0\" y=\"172.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">Graf A</text></g><g transform=\"translate(165,0)\"><line x1=\"26.0\" y1=\"124.0\" x2=\"26.0\" y2=\"14.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"56.5\" y1=\"124.0\" x2=\"56.5\" y2=\"14.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"87.0\" y1=\"124.0\" x2=\"87.0\" y2=\"14.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"117.5\" y1=\"124.0\" x2=\"117.5\" y2=\"14.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"148.0\" y1=\"124.0\" x2=\"148.0\" y2=\"14.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"124.0\" x2=\"148.0\" y2=\"124.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"102.0\" x2=\"148.0\" y2=\"102.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"80.0\" x2=\"148.0\" y2=\"80.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"58.0\" x2=\"148.0\" y2=\"58.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"36.0\" x2=\"148.0\" y2=\"36.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"14.0\" x2=\"148.0\" y2=\"14.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"102.0\" x2=\"149.0\" y2=\"102.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"158.0,102.0 149.0,106.0 149.0,98.0\" fill=\"#203746\"/><line x1=\"56.5\" y1=\"124.0\" x2=\"56.5\" y2=\"13.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"56.5,4.0 60.5,13.0 52.5,13.0\" fill=\"#203746\"/><line x1=\"26.0\" y1=\"98.0\" x2=\"26.0\" y2=\"106.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"56.5\" y1=\"98.0\" x2=\"56.5\" y2=\"106.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"87.0\" y1=\"98.0\" x2=\"87.0\" y2=\"106.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"117.5\" y1=\"98.0\" x2=\"117.5\" y2=\"106.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"148.0\" y1=\"98.0\" x2=\"148.0\" y2=\"106.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"52.5\" y1=\"124.0\" x2=\"60.5\" y2=\"124.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"52.5\" y1=\"102.0\" x2=\"60.5\" y2=\"102.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"52.5\" y1=\"80.0\" x2=\"60.5\" y2=\"80.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"52.5\" y1=\"58.0\" x2=\"60.5\" y2=\"58.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"52.5\" y1=\"36.0\" x2=\"60.5\" y2=\"36.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"52.5\" y1=\"14.0\" x2=\"60.5\" y2=\"14.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"156.0\" y=\"93.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"65.5\" y=\"12.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"26.0,102.0 26.5,101.6 27.0,101.3 27.5,100.9 28.0,100.5 28.5,100.2 29.1,99.8 29.6,99.4 30.1,99.1 30.6,98.7 31.1,98.3 31.6,98.0 32.1,97.6 32.6,97.2 33.1,96.9 33.6,96.5 34.1,96.1 34.6,95.8 35.2,95.4 35.7,95.0 36.2,94.7 36.7,94.3 37.2,93.9 37.7,93.6 38.2,93.2 38.7,92.8 39.2,92.5 39.7,92.1 40.2,91.7 40.7,91.4 41.2,91.0 41.8,90.6 42.3,90.3 42.8,89.9 43.3,89.5 43.8,89.2 44.3,88.8 44.8,88.4 45.3,88.1 45.8,87.7 46.3,87.3 46.8,87.0 47.3,86.6 47.9,86.2 48.4,85.9 48.9,85.5 49.4,85.1 49.9,84.8 50.4,84.4 50.9,84.0 51.4,83.7 51.9,83.3 52.4,82.9 52.9,82.6 53.5,82.2 54.0,81.8 54.5,81.5 55.0,81.1 55.5,80.7 56.0,80.4 56.5,80.0 57.0,79.6 57.5,79.3 58.0,78.9 58.5,78.5 59.0,78.2 59.6,77.8 60.1,77.4 60.6,77.1 61.1,76.7 61.6,76.3 62.1,76.0 62.6,75.6 63.1,75.2 63.6,74.9 64.1,74.5 64.6,74.1 65.1,73.8 65.7,73.4 66.2,73.0 66.7,72.7 67.2,72.3 67.7,71.9 68.2,71.6 68.7,71.2 69.2,70.8 69.7,70.5 70.2,70.1 70.7,69.7 71.2,69.4 71.8,69.0 72.3,68.6 72.8,68.3 73.3,67.9 73.8,67.5 74.3,67.2 74.8,66.8 75.3,66.4 75.8,66.1 76.3,65.7 76.8,65.3 77.3,65.0 77.8,64.6 78.4,64.2 78.9,63.9 79.4,63.5 79.9,63.1 80.4,62.8 80.9,62.4 81.4,62.0 81.9,61.7 82.4,61.3 82.9,60.9 83.4,60.6 83.9,60.2 84.5,59.8 85.0,59.5 85.5,59.1 86.0,58.7 86.5,58.4 87.0,58.0 87.5,57.6 88.0,57.3 88.5,56.9 89.0,56.5 89.5,56.2 90.0,55.8 90.6,55.4 91.1,55.1 91.6,54.7 92.1,54.3 92.6,54.0 93.1,53.6 93.6,53.2 94.1,52.9 94.6,52.5 95.1,52.1 95.6,51.8 96.1,51.4 96.7,51.0 97.2,50.7 97.7,50.3 98.2,49.9 98.7,49.6 99.2,49.2 99.7,48.8 100.2,48.5 100.7,48.1 101.2,47.7 101.7,47.4 102.2,47.0 102.8,46.6 103.3,46.3 103.8,45.9 104.3,45.5 104.8,45.2 105.3,44.8 105.8,44.4 106.3,44.1 106.8,43.7 107.3,43.3 107.8,43.0 108.4,42.6 108.9,42.2 109.4,41.9 109.9,41.5 110.4,41.1 110.9,40.8 111.4,40.4 111.9,40.0 112.4,39.7 112.9,39.3 113.4,38.9 113.9,38.6 114.5,38.2 115.0,37.8 115.5,37.5 116.0,37.1 116.5,36.7 117.0,36.4 117.5,36.0 118.0,35.6 118.5,35.3 119.0,34.9 119.5,34.5 120.0,34.2 120.5,33.8 121.1,33.4 121.6,33.1 122.1,32.7 122.6,32.3 123.1,32.0 123.6,31.6 124.1,31.2 124.6,30.9 125.1,30.5 125.6,30.1 126.1,29.8 126.6,29.4 127.2,29.0 127.7,28.7 128.2,28.3 128.7,27.9 129.2,27.6 129.7,27.2 130.2,26.8 130.7,26.5 131.2,26.1 131.7,25.7 132.2,25.4 132.8,25.0 133.3,24.6 133.8,24.3 134.3,23.9 134.8,23.5 135.3,23.2 135.8,22.8 136.3,22.4 136.8,22.1 137.3,21.7 137.8,21.3 138.3,21.0 138.9,20.6 139.4,20.2 139.9,19.9 140.4,19.5 140.9,19.1 141.4,18.8 141.9,18.4 142.4,18.0 142.9,17.7 143.4,17.3 143.9,16.9 144.4,16.6 144.9,16.2 145.5,15.8 146.0,15.5 146.5,15.1 147.0,14.7 147.5,14.4 148.0,14.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"87.0\" y=\"120.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"117.5\" y=\"120.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><circle cx=\"87.0\" cy=\"58.0\" r=\"5.5\" fill=\"#fff\" stroke=\"#0b6fa4\" stroke-width=\"2.2\"/><circle cx=\"87.0\" cy=\"102.0\" r=\"5.5\" fill=\"#0b6fa4\" stroke=\"#0b6fa4\" stroke-width=\"1\"/><text x=\"80.0\" y=\"172.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">Graf B</text></g><g transform=\"translate(330,0)\"><line x1=\"26.0\" y1=\"124.0\" x2=\"26.0\" y2=\"14.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"56.5\" y1=\"124.0\" x2=\"56.5\" y2=\"14.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"87.0\" y1=\"124.0\" x2=\"87.0\" y2=\"14.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"117.5\" y1=\"124.0\" x2=\"117.5\" y2=\"14.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"148.0\" y1=\"124.0\" x2=\"148.0\" y2=\"14.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"124.0\" x2=\"148.0\" y2=\"124.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"102.0\" x2=\"148.0\" y2=\"102.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"80.0\" x2=\"148.0\" y2=\"80.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"58.0\" x2=\"148.0\" y2=\"58.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"36.0\" x2=\"148.0\" y2=\"36.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"14.0\" x2=\"148.0\" y2=\"14.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"26.0\" y1=\"102.0\" x2=\"149.0\" y2=\"102.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"158.0,102.0 149.0,106.0 149.0,98.0\" fill=\"#203746\"/><line x1=\"56.5\" y1=\"124.0\" x2=\"56.5\" y2=\"13.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"56.5,4.0 60.5,13.0 52.5,13.0\" fill=\"#203746\"/><line x1=\"26.0\" y1=\"98.0\" x2=\"26.0\" y2=\"106.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"56.5\" y1=\"98.0\" x2=\"56.5\" y2=\"106.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"87.0\" y1=\"98.0\" x2=\"87.0\" y2=\"106.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"117.5\" y1=\"98.0\" x2=\"117.5\" y2=\"106.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"148.0\" y1=\"98.0\" x2=\"148.0\" y2=\"106.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"52.5\" y1=\"124.0\" x2=\"60.5\" y2=\"124.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"52.5\" y1=\"102.0\" x2=\"60.5\" y2=\"102.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"52.5\" y1=\"80.0\" x2=\"60.5\" y2=\"80.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"52.5\" y1=\"58.0\" x2=\"60.5\" y2=\"58.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"52.5\" y1=\"36.0\" x2=\"60.5\" y2=\"36.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"52.5\" y1=\"14.0\" x2=\"60.5\" y2=\"14.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"156.0\" y=\"93.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"65.5\" y=\"12.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"26.0,69.0 26.5,69.4 27.0,69.7 27.5,70.1 28.0,70.4 28.5,70.8 29.1,71.1 29.6,71.4 30.1,71.7 30.6,72.1 31.1,72.4 31.6,72.7 32.1,73.0 32.6,73.3 33.1,73.5 33.6,73.8 34.1,74.1 34.6,74.4 35.2,74.6 35.7,74.9 36.2,75.1 36.7,75.4 37.2,75.6 37.7,75.8 38.2,76.0 38.7,76.3 39.2,76.5 39.7,76.7 40.2,76.9 40.7,77.1 41.2,77.2 41.8,77.4 42.3,77.6 42.8,77.8 43.3,77.9 43.8,78.1 44.3,78.2 44.8,78.4 45.3,78.5 45.8,78.7 46.3,78.8 46.8,78.9 47.3,79.0 47.9,79.1 48.4,79.2 48.9,79.3 49.4,79.4 49.9,79.5 50.4,79.6 50.9,79.6 51.4,79.7 51.9,79.8 52.4,79.8 52.9,79.9 53.5,79.9 54.0,79.9 54.5,80.0 55.0,80.0 55.5,80.0 56.0,80.0 56.5,80.0 57.0,80.0 57.5,80.0 58.0,80.0 58.5,80.0 59.0,79.9 59.6,79.9 60.1,79.9 60.6,79.8 61.1,79.8 61.6,79.7 62.1,79.6 62.6,79.6 63.1,79.5 63.6,79.4 64.1,79.3 64.6,79.2 65.1,79.1 65.7,79.0 66.2,78.9 66.7,78.8 67.2,78.7 67.7,78.5 68.2,78.4 68.7,78.2 69.2,78.1 69.7,77.9 70.2,77.8 70.7,77.6 71.2,77.4 71.8,77.2 72.3,77.1 72.8,76.9 73.3,76.7 73.8,76.5 74.3,76.3 74.8,76.0 75.3,75.8 75.8,75.6 76.3,75.4 76.8,75.1 77.3,74.9 77.8,74.6 78.4,74.4 78.9,74.1 79.4,73.8 79.9,73.5 80.4,73.3 80.9,73.0 81.4,72.7 81.9,72.4 82.4,72.1 82.9,71.7 83.4,71.4 83.9,71.1 84.5,70.8 85.0,70.4 85.5,70.1 86.0,69.7 86.5,69.4 87.0,69.0 87.5,68.6 88.0,68.3 88.5,67.9 89.0,67.5 89.5,67.1 90.0,66.7 90.6,66.3 91.1,65.9 91.6,65.5 92.1,65.0 92.6,64.6 93.1,64.2 93.6,63.7 94.1,63.3 94.6,62.8 95.1,62.4 95.6,61.9 96.1,61.4 96.7,60.9 97.2,60.4 97.7,60.0 98.2,59.5 98.7,59.0 99.2,58.4 99.7,57.9 100.2,57.4 100.7,56.9 101.2,56.3 101.7,55.8 102.2,55.2 102.8,54.7 103.3,54.1 103.8,53.6 104.3,53.0 104.8,52.4 105.3,51.8 105.8,51.3 106.3,50.7 106.8,50.1 107.3,49.4 107.8,48.8 108.4,48.2 108.9,47.6 109.4,47.0 109.9,46.3 110.4,45.7 110.9,45.0 111.4,44.4 111.9,43.7 112.4,43.0 112.9,42.4 113.4,41.7 113.9,41.0 114.5,40.3 115.0,39.6 115.5,38.9 116.0,38.2 116.5,37.5 117.0,36.7 117.5,36.0 118.0,35.3 118.5,34.5 119.0,33.8 119.5,33.0 120.0,32.3 120.5,31.5 121.1,30.7 121.6,29.9 122.1,29.2 122.6,28.4 123.1,27.6 123.6,26.8 124.1,26.0 124.6,25.1 125.1,24.3 125.6,23.5 126.1,22.7 126.6,21.8 127.2,21.0 127.7,20.1 128.2,19.3 128.7,18.4 129.2,17.5 129.7,16.6 130.2,15.8 130.7,14.9\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"87.0\" y=\"120.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"117.5\" y=\"120.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><circle cx=\"87.0\" cy=\"69.0\" r=\"5.5\" fill=\"#0b6fa4\" stroke=\"#0b6fa4\" stroke-width=\"1\"/><text x=\"80.0\" y=\"172.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">Graf C</text></g></svg></span></span><p>I vilken av graferna är funktionen kontinuerlig vid \\(x=1\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontinuitet vid \\(x=a\\): \\(\\lim_{x\\to a}f(x)=f(a)\\)</p><p>Grafen ska varken hoppa eller ha ett hål vid x = 1.</p></li><li><p class=\"facit-rubrik\">Jämför graferna</p><p>A hoppar från höjden 1 till höjden 2. I B finns ett hål på höjden 2 men funktionsvärdet är 0. Bara C går igenom punkten utan avbrott.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graf C.</p></div>",
+    "familj": "Kontinuitet och hål i grafer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Graf C",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Graf A",
+        "ratt": false,
+        "kommentar": "Grafen hoppar vid x = 1. Från vänster närmar den sig 1 och från höger 2."
+      },
+      {
+        "txt": "Graf B",
+        "ratt": false,
+        "kommentar": "Grafen närmar sig 2 från båda håll, men funktionsvärdet är 0. Gränsvärde och funktionsvärde skiljer sig."
+      },
+      {
+        "txt": "Graf C",
+        "ratt": true
+      },
+      {
+        "txt": "Ingen av dem",
+        "ratt": false,
+        "kommentar": "Graf C har varken hopp eller hål vid x = 1."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken graf kan ritas genom x = 1 utan att pennan lyfts?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1444",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett elbolag tar betalt efter hur mycket el en kund använder under en månad. För \\(x\\) kWh är kostnaden \\(2x\\) kr när \\(x\\le500\\) och \\(1{,}5x+a\\) kr när \\(x\\gt500\\).</p><p>Bestäm \\(a\\) så att kostnaden inte hoppar vid 500 kWh.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden vid 500 kWh</p><div class=\"facit-matte\">\\[2\\cdot500=1000\\]</div></li><li><p class=\"facit-rubrik\">Den andra formeln ska ge samma kostnad: \\(1{,}5\\cdot500+a=1000\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&750+a&=1000\\\\&a&=250\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=250\\)</p></div>",
+    "familj": "Bestämma parametrar för kontinuitet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 250,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vad kostar 500 kWh med den första formeln? Den andra formeln ska ge samma kostnad där.</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1445",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För \\(x\\neq-2\\) är \\(f(x)=\\dfrac{2x^2-8}{x+2}\\).</p><p>Vilket värde ska \\(f(-2)\\) få för att funktionen ska bli kontinuerlig?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 2 och använd Konjugatregeln: \\(x^2-a^2=(x+a)(x-a)\\)</p><div class=\"facit-matte\">\\[2x^2-8=2(x^2-4)=2(x+2)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta bort \\(x+2\\)</p><div class=\"facit-matte\">\\[f(x)=2(x-2)\\qquad x\\neq-2\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet när \\(x\\) går mot \\(-2\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to-2}2(x-2)=2\\cdot(-4)=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(-2)=-8\\)</p></div>",
+    "familj": "Bestämma parametrar för kontinuitet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut 2 ur täljaren och faktorisera med konjugatregeln. Vilken faktor kan förkortas bort?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1446",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><div class=\"facit-matte\">\\[f(x)=\\begin{cases}x^2-3,&x\\lt-1\\\\ax+1,&x\\ge-1.\\end{cases}\\]</div><p>Bestäm \\(a\\) så att funktionen blir kontinuerlig vid \\(x=-1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den vänstra delen vid \\(x=-1\\)</p><div class=\"facit-matte\">\\[(-1)^2-3=-2\\]</div></li><li><p class=\"facit-rubrik\">Den högra delen vid \\(x=-1\\)</p><div class=\"facit-matte\">\\[a\\cdot(-1)+1=-a+1\\]</div></li><li><p class=\"facit-rubrik\">Sätt lika: \\(-a+1=-2\\)</p><div class=\"facit-matte\">\\[a=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\)</p></div>",
+    "familj": "Bestämma parametrar för kontinuitet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in \\(x=-1\\) i båda uttrycken. Tänk på tecknet när du kvadrerar \\(-1\\).</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1447",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till funktionen \\(f\\).</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Grafen till f. Från vänster går en linje ned mot en ring i punkten (2, 2). Från höger börjar en linje i en fylld punkt i (2, 4)\" style=\"max-width:100%;height:auto\"><title>Grafen till f. Från vänster går en linje ned mot en ring i punkten (2, 2). Från höger börjar en linje i en fylld punkt i (2, 4)</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"105.2\" y1=\"260.0\" x2=\"105.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"164.4\" y1=\"260.0\" x2=\"164.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"223.6\" y1=\"260.0\" x2=\"223.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"282.8\" y1=\"260.0\" x2=\"282.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"219.7\" x2=\"342.0\" y2=\"219.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"342.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"342.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.7\" x2=\"342.0\" y2=\"98.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"58.3\" x2=\"342.0\" y2=\"58.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"343.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,260.0 343.0,264.1 343.0,255.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"256.0\" x2=\"46.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"105.2\" y1=\"256.0\" x2=\"105.2\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"164.4\" y1=\"256.0\" x2=\"164.4\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"223.6\" y1=\"256.0\" x2=\"223.6\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"282.8\" y1=\"256.0\" x2=\"282.8\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"256.0\" x2=\"342.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"260.0\" x2=\"50.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"219.7\" x2=\"50.0\" y2=\"219.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"179.3\" x2=\"50.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"139.0\" x2=\"50.0\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"98.7\" x2=\"50.0\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"58.3\" x2=\"50.0\" y2=\"58.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,98.7 46.5,99.0 47.0,99.3 47.5,99.7 48.0,100.0 48.5,100.3 49.0,100.7 49.5,101.0 49.9,101.4 50.4,101.7 50.9,102.0 51.4,102.4 51.9,102.7 52.4,103.0 52.9,103.4 53.4,103.7 53.9,104.0 54.4,104.4 54.9,104.7 55.4,105.1 55.9,105.4 56.4,105.7 56.9,106.1 57.3,106.4 57.8,106.7 58.3,107.1 58.8,107.4 59.3,107.7 59.8,108.1 60.3,108.4 60.8,108.8 61.3,109.1 61.8,109.4 62.3,109.8 62.8,110.1 63.3,110.4 63.8,110.8 64.3,111.1 64.7,111.4 65.2,111.8 65.7,112.1 66.2,112.4 66.7,112.8 67.2,113.1 67.7,113.5 68.2,113.8 68.7,114.1 69.2,114.5 69.7,114.8 70.2,115.1 70.7,115.5 71.2,115.8 71.7,116.1 72.1,116.5 72.6,116.8 73.1,117.2 73.6,117.5 74.1,117.8 74.6,118.2 75.1,118.5 75.6,118.8 76.1,119.2 76.6,119.5 77.1,119.8 77.6,120.2 78.1,120.5 78.6,120.8 79.1,121.2 79.5,121.5 80.0,121.9 80.5,122.2 81.0,122.5 81.5,122.9 82.0,123.2 82.5,123.5 83.0,123.9 83.5,124.2 84.0,124.5 84.5,124.9 85.0,125.2 85.5,125.6 86.0,125.9 86.5,126.2 86.9,126.6 87.4,126.9 87.9,127.2 88.4,127.6 88.9,127.9 89.4,128.2 89.9,128.6 90.4,128.9 90.9,129.3 91.4,129.6 91.9,129.9 92.4,130.3 92.9,130.6 93.4,130.9 93.9,131.3 94.3,131.6 94.8,131.9 95.3,132.3 95.8,132.6 96.3,132.9 96.8,133.3 97.3,133.6 97.8,134.0 98.3,134.3 98.8,134.6 99.3,135.0 99.8,135.3 100.3,135.6 100.8,136.0 101.3,136.3 101.7,136.6 102.2,137.0 102.7,137.3 103.2,137.7 103.7,138.0 104.2,138.3 104.7,138.7 105.2,139.0 105.7,139.3 106.2,139.7 106.7,140.0 107.2,140.3 107.7,140.7 108.2,141.0 108.7,141.4 109.1,141.7 109.6,142.0 110.1,142.4 110.6,142.7 111.1,143.0 111.6,143.4 112.1,143.7 112.6,144.0 113.1,144.4 113.6,144.7 114.1,145.1 114.6,145.4 115.1,145.7 115.6,146.1 116.1,146.4 116.5,146.7 117.0,147.1 117.5,147.4 118.0,147.7 118.5,148.1 119.0,148.4 119.5,148.7 120.0,149.1 120.5,149.4 121.0,149.8 121.5,150.1 122.0,150.4 122.5,150.8 123.0,151.1 123.5,151.4 123.9,151.8 124.4,152.1 124.9,152.4 125.4,152.8 125.9,153.1 126.4,153.5 126.9,153.8 127.4,154.1 127.9,154.5 128.4,154.8 128.9,155.1 129.4,155.5 129.9,155.8 130.4,156.1 130.9,156.5 131.3,156.8 131.8,157.2 132.3,157.5 132.8,157.8 133.3,158.2 133.8,158.5 134.3,158.8 134.8,159.2 135.3,159.5 135.8,159.8 136.3,160.2 136.8,160.5 137.3,160.8 137.8,161.2 138.3,161.5 138.7,161.9 139.2,162.2 139.7,162.5 140.2,162.9 140.7,163.2 141.2,163.5 141.7,163.9 142.2,164.2 142.7,164.5 143.2,164.9 143.7,165.2 144.2,165.6 144.7,165.9 145.2,166.2 145.7,166.6 146.1,166.9 146.6,167.2 147.1,167.6 147.6,167.9 148.1,168.2 148.6,168.6 149.1,168.9 149.6,169.2 150.1,169.6 150.6,169.9 151.1,170.3 151.6,170.6 152.1,170.9 152.6,171.3 153.1,171.6 153.5,171.9 154.0,172.3 154.5,172.6 155.0,172.9 155.5,173.3 156.0,173.6 156.5,174.0 157.0,174.3 157.5,174.6 158.0,175.0 158.5,175.3 159.0,175.6 159.5,176.0 160.0,176.3 160.5,176.6 160.9,177.0 161.4,177.3 161.9,177.7 162.4,178.0 162.9,178.3 163.4,178.7 163.9,179.0 164.4,179.3\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"164.4,98.7 165.1,98.4 165.9,98.2 166.6,97.9 167.4,97.7 168.1,97.4 168.8,97.2 169.6,96.9 170.3,96.7 171.1,96.4 171.8,96.1 172.5,95.9 173.3,95.6 174.0,95.4 174.8,95.1 175.5,94.9 176.2,94.6 177.0,94.4 177.7,94.1 178.5,93.9 179.2,93.6 179.9,93.4 180.7,93.1 181.4,92.9 182.2,92.6 182.9,92.4 183.6,92.1 184.4,91.9 185.1,91.6 185.9,91.4 186.6,91.1 187.3,90.9 188.1,90.6 188.8,90.3 189.6,90.1 190.3,89.8 191.0,89.6 191.8,89.3 192.5,89.1 193.3,88.8 194.0,88.6 194.7,88.3 195.5,88.1 196.2,87.8 197.0,87.6 197.7,87.3 198.4,87.1 199.2,86.8 199.9,86.6 200.7,86.3 201.4,86.1 202.1,85.8 202.9,85.6 203.6,85.3 204.4,85.1 205.1,84.8 205.8,84.6 206.6,84.3 207.3,84.0 208.1,83.8 208.8,83.5 209.5,83.3 210.3,83.0 211.0,82.8 211.8,82.5 212.5,82.3 213.2,82.0 214.0,81.8 214.7,81.5 215.5,81.3 216.2,81.0 216.9,80.8 217.7,80.5 218.4,80.3 219.2,80.0 219.9,79.8 220.6,79.5 221.4,79.3 222.1,79.0 222.9,78.8 223.6,78.5 224.3,78.2 225.1,78.0 225.8,77.7 226.6,77.5 227.3,77.2 228.0,77.0 228.8,76.7 229.5,76.5 230.3,76.2 231.0,76.0 231.7,75.7 232.5,75.5 233.2,75.2 234.0,75.0 234.7,74.7 235.4,74.5 236.2,74.2 236.9,74.0 237.7,73.7 238.4,73.5 239.1,73.2 239.9,73.0 240.6,72.7 241.4,72.4 242.1,72.2 242.8,71.9 243.6,71.7 244.3,71.4 245.1,71.2 245.8,70.9 246.5,70.7 247.3,70.4 248.0,70.2 248.8,69.9 249.5,69.7 250.2,69.4 251.0,69.2 251.7,68.9 252.5,68.7 253.2,68.4 253.9,68.2 254.7,67.9 255.4,67.7 256.2,67.4 256.9,67.2 257.6,66.9 258.4,66.7 259.1,66.4 259.9,66.1 260.6,65.9 261.3,65.6 262.1,65.4 262.8,65.1 263.6,64.9 264.3,64.6 265.0,64.4 265.8,64.1 266.5,63.9 267.3,63.6 268.0,63.4 268.7,63.1 269.5,62.9 270.2,62.6 271.0,62.4 271.7,62.1 272.4,61.9 273.2,61.6 273.9,61.4 274.7,61.1 275.4,60.9 276.1,60.6 276.9,60.3 277.6,60.1 278.4,59.8 279.1,59.6 279.8,59.3 280.6,59.1 281.3,58.8 282.1,58.6 282.8,58.3 283.5,58.1 284.3,57.8 285.0,57.6 285.8,57.3 286.5,57.1 287.2,56.8 288.0,56.6 288.7,56.3 289.5,56.1 290.2,55.8 290.9,55.6 291.7,55.3 292.4,55.1 293.2,54.8 293.9,54.6 294.6,54.3 295.4,54.0 296.1,53.8 296.9,53.5 297.6,53.3 298.3,53.0 299.1,52.8 299.8,52.5 300.6,52.3 301.3,52.0 302.0,51.8 302.8,51.5 303.5,51.3 304.3,51.0 305.0,50.8 305.7,50.5 306.5,50.3 307.2,50.0 308.0,49.8 308.7,49.5 309.4,49.3 310.2,49.0 310.9,48.8 311.7,48.5 312.4,48.2 313.1,48.0 313.9,47.7 314.6,47.5 315.4,47.2 316.1,47.0 316.8,46.7 317.6,46.5 318.3,46.2 319.1,46.0 319.8,45.7 320.5,45.5 321.3,45.2 322.0,45.0 322.8,44.7 323.5,44.5 324.2,44.2 325.0,44.0 325.7,43.7 326.5,43.5 327.2,43.2 327.9,43.0 328.7,42.7 329.4,42.5 330.2,42.2 330.9,41.9 331.6,41.7 332.4,41.4 333.1,41.2 333.9,40.9 334.6,40.7 335.3,40.4 336.1,40.2 336.8,39.9 337.6,39.7 338.3,39.4 339.0,39.2 339.8,38.9 340.5,38.7 341.3,38.4 342.0,38.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"105.2\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"164.4\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"223.6\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"282.8\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"342.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"38.0\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"38.0\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"38.0\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"38.0\" y=\"103.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"38.0\" y=\"62.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><circle cx=\"164.4\" cy=\"179.3\" r=\"5.5\" fill=\"#fff\" stroke=\"#0b6fa4\" stroke-width=\"2.2\"/><circle cx=\"164.4\" cy=\"98.7\" r=\"5.5\" fill=\"#0b6fa4\" stroke=\"#0b6fa4\" stroke-width=\"1\"/></svg></span></span><p>Bestäm gränsvärdet från vänster och gränsvärdet från höger när \\(x\\) går mot 2.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från vänster: följ den vänstra delen mot \\(x=2\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to2^-}f(x)=2\\]</div></li><li><p class=\"facit-rubrik\">Från höger: följ den högra delen mot \\(x=2\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to2^+}f(x)=4\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Värdena är olika, så \\(\\lim_{x\\to2}f(x)\\) finns inte och \\(f\\) är inte kontinuerlig vid \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster 2, från höger 4.</p></div>",
+    "familj": "Kontinuitet och hål i grafer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      4
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Följ var och en av de två delarna mot \\(x=2\\). Vilken höjd närmar sig de?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "från vänster",
+      "från höger"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1448",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar priset för att skicka ett paket som funktion av paketets vikt i kg.</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"Trappstegsgraf för paketpriset. 60 kr upp till 2 kg, 90 kr över 2 kg upp till 5 kg och 140 kr över 5 kg upp till 8 kg. Vid 2 kg och 5 kg finns en fylld punkt på det lägre steget och en ring på det högre\" style=\"max-width:100%;height:auto\"><title>Trappstegsgraf för paketpriset. 60 kr upp till 2 kg, 90 kr över 2 kg upp till 5 kg och 140 kr över 5 kg upp till 8 kg. Vid 2 kg och 5 kg finns en fylld punkt på det lägre steget och en ring på det högre</title><rect width=\"380\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"85.5\" y1=\"260.0\" x2=\"85.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"125.0\" y1=\"260.0\" x2=\"125.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"164.5\" y1=\"260.0\" x2=\"164.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"260.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.5\" y1=\"260.0\" x2=\"243.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"283.0\" y1=\"260.0\" x2=\"283.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.5\" y1=\"260.0\" x2=\"322.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"260.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"362.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"229.8\" x2=\"362.0\" y2=\"229.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"199.5\" x2=\"362.0\" y2=\"199.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"169.2\" x2=\"362.0\" y2=\"169.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"362.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"108.8\" x2=\"362.0\" y2=\"108.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"78.5\" x2=\"362.0\" y2=\"78.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"48.2\" x2=\"362.0\" y2=\"48.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"363.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,260.0 363.0,264.1 363.0,255.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"256.0\" x2=\"46.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"85.5\" y1=\"256.0\" x2=\"85.5\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"125.0\" y1=\"256.0\" x2=\"125.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"164.5\" y1=\"256.0\" x2=\"164.5\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"204.0\" y1=\"256.0\" x2=\"204.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"243.5\" y1=\"256.0\" x2=\"243.5\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"283.0\" y1=\"256.0\" x2=\"283.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"322.5\" y1=\"256.0\" x2=\"322.5\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"362.0\" y1=\"256.0\" x2=\"362.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"260.0\" x2=\"50.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"229.8\" x2=\"50.0\" y2=\"229.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"199.5\" x2=\"50.0\" y2=\"199.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"169.2\" x2=\"50.0\" y2=\"169.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"139.0\" x2=\"50.0\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"108.8\" x2=\"50.0\" y2=\"108.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"78.5\" x2=\"50.0\" y2=\"78.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"48.2\" x2=\"50.0\" y2=\"48.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"370.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\">vikt</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">kr</text><polyline points=\"46.0,169.2 46.3,169.2 46.7,169.2 47.0,169.2 47.3,169.2 47.6,169.2 48.0,169.2 48.3,169.2 48.6,169.2 49.0,169.2 49.3,169.2 49.6,169.2 50.0,169.2 50.3,169.2 50.6,169.2 50.9,169.2 51.3,169.2 51.6,169.2 51.9,169.2 52.3,169.2 52.6,169.2 52.9,169.2 53.2,169.2 53.6,169.2 53.9,169.2 54.2,169.2 54.6,169.2 54.9,169.2 55.2,169.2 55.5,169.2 55.9,169.2 56.2,169.2 56.5,169.2 56.9,169.2 57.2,169.2 57.5,169.2 57.9,169.2 58.2,169.2 58.5,169.2 58.8,169.2 59.2,169.2 59.5,169.2 59.8,169.2 60.2,169.2 60.5,169.2 60.8,169.2 61.1,169.2 61.5,169.2 61.8,169.2 62.1,169.2 62.5,169.2 62.8,169.2 63.1,169.2 63.4,169.2 63.8,169.2 64.1,169.2 64.4,169.2 64.8,169.2 65.1,169.2 65.4,169.2 65.8,169.2 66.1,169.2 66.4,169.2 66.7,169.2 67.1,169.2 67.4,169.2 67.7,169.2 68.1,169.2 68.4,169.2 68.7,169.2 69.0,169.2 69.4,169.2 69.7,169.2 70.0,169.2 70.4,169.2 70.7,169.2 71.0,169.2 71.3,169.2 71.7,169.2 72.0,169.2 72.3,169.2 72.7,169.2 73.0,169.2 73.3,169.2 73.7,169.2 74.0,169.2 74.3,169.2 74.6,169.2 75.0,169.2 75.3,169.2 75.6,169.2 76.0,169.2 76.3,169.2 76.6,169.2 76.9,169.2 77.3,169.2 77.6,169.2 77.9,169.2 78.3,169.2 78.6,169.2 78.9,169.2 79.2,169.2 79.6,169.2 79.9,169.2 80.2,169.2 80.6,169.2 80.9,169.2 81.2,169.2 81.6,169.2 81.9,169.2 82.2,169.2 82.5,169.2 82.9,169.2 83.2,169.2 83.5,169.2 83.9,169.2 84.2,169.2 84.5,169.2 84.8,169.2 85.2,169.2 85.5,169.2 85.8,169.2 86.2,169.2 86.5,169.2 86.8,169.2 87.1,169.2 87.5,169.2 87.8,169.2 88.1,169.2 88.5,169.2 88.8,169.2 89.1,169.2 89.5,169.2 89.8,169.2 90.1,169.2 90.4,169.2 90.8,169.2 91.1,169.2 91.4,169.2 91.8,169.2 92.1,169.2 92.4,169.2 92.7,169.2 93.1,169.2 93.4,169.2 93.7,169.2 94.1,169.2 94.4,169.2 94.7,169.2 95.0,169.2 95.4,169.2 95.7,169.2 96.0,169.2 96.4,169.2 96.7,169.2 97.0,169.2 97.3,169.2 97.7,169.2 98.0,169.2 98.3,169.2 98.7,169.2 99.0,169.2 99.3,169.2 99.7,169.2 100.0,169.2 100.3,169.2 100.6,169.2 101.0,169.2 101.3,169.2 101.6,169.2 102.0,169.2 102.3,169.2 102.6,169.2 102.9,169.2 103.3,169.2 103.6,169.2 103.9,169.2 104.3,169.2 104.6,169.2 104.9,169.2 105.2,169.2 105.6,169.2 105.9,169.2 106.2,169.2 106.6,169.2 106.9,169.2 107.2,169.2 107.6,169.2 107.9,169.2 108.2,169.2 108.5,169.2 108.9,169.2 109.2,169.2 109.5,169.2 109.9,169.2 110.2,169.2 110.5,169.2 110.8,169.2 111.2,169.2 111.5,169.2 111.8,169.2 112.2,169.2 112.5,169.2 112.8,169.2 113.1,169.2 113.5,169.2 113.8,169.2 114.1,169.2 114.5,169.2 114.8,169.2 115.1,169.2 115.5,169.2 115.8,169.2 116.1,169.2 116.4,169.2 116.8,169.2 117.1,169.2 117.4,169.2 117.8,169.2 118.1,169.2 118.4,169.2 118.7,169.2 119.1,169.2 119.4,169.2 119.7,169.2 120.1,169.2 120.4,169.2 120.7,169.2 121.0,169.2 121.4,169.2 121.7,169.2 122.0,169.2 122.4,169.2 122.7,169.2 123.0,169.2 123.4,169.2 123.7,169.2 124.0,169.2 124.3,169.2 124.7,169.2 125.0,169.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"125.0,123.9 125.5,123.9 126.0,123.9 126.5,123.9 127.0,123.9 127.5,123.9 128.0,123.9 128.5,123.9 128.9,123.9 129.4,123.9 129.9,123.9 130.4,123.9 130.9,123.9 131.4,123.9 131.9,123.9 132.4,123.9 132.9,123.9 133.4,123.9 133.9,123.9 134.4,123.9 134.9,123.9 135.4,123.9 135.9,123.9 136.4,123.9 136.8,123.9 137.3,123.9 137.8,123.9 138.3,123.9 138.8,123.9 139.3,123.9 139.8,123.9 140.3,123.9 140.8,123.9 141.3,123.9 141.8,123.9 142.3,123.9 142.8,123.9 143.3,123.9 143.8,123.9 144.3,123.9 144.8,123.9 145.2,123.9 145.7,123.9 146.2,123.9 146.7,123.9 147.2,123.9 147.7,123.9 148.2,123.9 148.7,123.9 149.2,123.9 149.7,123.9 150.2,123.9 150.7,123.9 151.2,123.9 151.7,123.9 152.2,123.9 152.7,123.9 153.1,123.9 153.6,123.9 154.1,123.9 154.6,123.9 155.1,123.9 155.6,123.9 156.1,123.9 156.6,123.9 157.1,123.9 157.6,123.9 158.1,123.9 158.6,123.9 159.1,123.9 159.6,123.9 160.1,123.9 160.6,123.9 161.0,123.9 161.5,123.9 162.0,123.9 162.5,123.9 163.0,123.9 163.5,123.9 164.0,123.9 164.5,123.9 165.0,123.9 165.5,123.9 166.0,123.9 166.5,123.9 167.0,123.9 167.5,123.9 168.0,123.9 168.4,123.9 168.9,123.9 169.4,123.9 169.9,123.9 170.4,123.9 170.9,123.9 171.4,123.9 171.9,123.9 172.4,123.9 172.9,123.9 173.4,123.9 173.9,123.9 174.4,123.9 174.9,123.9 175.4,123.9 175.9,123.9 176.3,123.9 176.8,123.9 177.3,123.9 177.8,123.9 178.3,123.9 178.8,123.9 179.3,123.9 179.8,123.9 180.3,123.9 180.8,123.9 181.3,123.9 181.8,123.9 182.3,123.9 182.8,123.9 183.3,123.9 183.8,123.9 184.2,123.9 184.7,123.9 185.2,123.9 185.7,123.9 186.2,123.9 186.7,123.9 187.2,123.9 187.7,123.9 188.2,123.9 188.7,123.9 189.2,123.9 189.7,123.9 190.2,123.9 190.7,123.9 191.2,123.9 191.7,123.9 192.2,123.9 192.6,123.9 193.1,123.9 193.6,123.9 194.1,123.9 194.6,123.9 195.1,123.9 195.6,123.9 196.1,123.9 196.6,123.9 197.1,123.9 197.6,123.9 198.1,123.9 198.6,123.9 199.1,123.9 199.6,123.9 200.0,123.9 200.5,123.9 201.0,123.9 201.5,123.9 202.0,123.9 202.5,123.9 203.0,123.9 203.5,123.9 204.0,123.9 204.5,123.9 205.0,123.9 205.5,123.9 206.0,123.9 206.5,123.9 207.0,123.9 207.5,123.9 207.9,123.9 208.4,123.9 208.9,123.9 209.4,123.9 209.9,123.9 210.4,123.9 210.9,123.9 211.4,123.9 211.9,123.9 212.4,123.9 212.9,123.9 213.4,123.9 213.9,123.9 214.4,123.9 214.9,123.9 215.4,123.9 215.8,123.9 216.3,123.9 216.8,123.9 217.3,123.9 217.8,123.9 218.3,123.9 218.8,123.9 219.3,123.9 219.8,123.9 220.3,123.9 220.8,123.9 221.3,123.9 221.8,123.9 222.3,123.9 222.8,123.9 223.3,123.9 223.8,123.9 224.2,123.9 224.7,123.9 225.2,123.9 225.7,123.9 226.2,123.9 226.7,123.9 227.2,123.9 227.7,123.9 228.2,123.9 228.7,123.9 229.2,123.9 229.7,123.9 230.2,123.9 230.7,123.9 231.2,123.9 231.7,123.9 232.1,123.9 232.6,123.9 233.1,123.9 233.6,123.9 234.1,123.9 234.6,123.9 235.1,123.9 235.6,123.9 236.1,123.9 236.6,123.9 237.1,123.9 237.6,123.9 238.1,123.9 238.6,123.9 239.1,123.9 239.6,123.9 240.0,123.9 240.5,123.9 241.0,123.9 241.5,123.9 242.0,123.9 242.5,123.9 243.0,123.9 243.5,123.9\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"243.5,48.2 244.0,48.2 244.5,48.2 245.0,48.2 245.5,48.2 246.0,48.2 246.5,48.2 247.0,48.2 247.4,48.2 247.9,48.2 248.4,48.2 248.9,48.2 249.4,48.2 249.9,48.2 250.4,48.2 250.9,48.2 251.4,48.2 251.9,48.2 252.4,48.2 252.9,48.2 253.4,48.2 253.9,48.2 254.4,48.2 254.9,48.2 255.3,48.2 255.8,48.2 256.3,48.2 256.8,48.2 257.3,48.2 257.8,48.2 258.3,48.2 258.8,48.2 259.3,48.2 259.8,48.2 260.3,48.2 260.8,48.2 261.3,48.2 261.8,48.2 262.3,48.2 262.8,48.2 263.2,48.2 263.7,48.2 264.2,48.2 264.7,48.2 265.2,48.2 265.7,48.2 266.2,48.2 266.7,48.2 267.2,48.2 267.7,48.2 268.2,48.2 268.7,48.2 269.2,48.2 269.7,48.2 270.2,48.2 270.7,48.2 271.1,48.2 271.6,48.2 272.1,48.2 272.6,48.2 273.1,48.2 273.6,48.2 274.1,48.2 274.6,48.2 275.1,48.2 275.6,48.2 276.1,48.2 276.6,48.2 277.1,48.2 277.6,48.2 278.1,48.2 278.6,48.2 279.1,48.2 279.5,48.2 280.0,48.2 280.5,48.2 281.0,48.2 281.5,48.2 282.0,48.2 282.5,48.2 283.0,48.2 283.5,48.2 284.0,48.2 284.5,48.2 285.0,48.2 285.5,48.2 286.0,48.2 286.5,48.2 286.9,48.2 287.4,48.2 287.9,48.2 288.4,48.2 288.9,48.2 289.4,48.2 289.9,48.2 290.4,48.2 290.9,48.2 291.4,48.2 291.9,48.2 292.4,48.2 292.9,48.2 293.4,48.2 293.9,48.2 294.4,48.2 294.9,48.2 295.3,48.2 295.8,48.2 296.3,48.2 296.8,48.2 297.3,48.2 297.8,48.2 298.3,48.2 298.8,48.2 299.3,48.2 299.8,48.2 300.3,48.2 300.8,48.2 301.3,48.2 301.8,48.2 302.3,48.2 302.8,48.2 303.2,48.2 303.7,48.2 304.2,48.2 304.7,48.2 305.2,48.2 305.7,48.2 306.2,48.2 306.7,48.2 307.2,48.2 307.7,48.2 308.2,48.2 308.7,48.2 309.2,48.2 309.7,48.2 310.2,48.2 310.7,48.2 311.1,48.2 311.6,48.2 312.1,48.2 312.6,48.2 313.1,48.2 313.6,48.2 314.1,48.2 314.6,48.2 315.1,48.2 315.6,48.2 316.1,48.2 316.6,48.2 317.1,48.2 317.6,48.2 318.1,48.2 318.6,48.2 319.0,48.2 319.5,48.2 320.0,48.2 320.5,48.2 321.0,48.2 321.5,48.2 322.0,48.2 322.5,48.2 323.0,48.2 323.5,48.2 324.0,48.2 324.5,48.2 325.0,48.2 325.5,48.2 326.0,48.2 326.4,48.2 326.9,48.2 327.4,48.2 327.9,48.2 328.4,48.2 328.9,48.2 329.4,48.2 329.9,48.2 330.4,48.2 330.9,48.2 331.4,48.2 331.9,48.2 332.4,48.2 332.9,48.2 333.4,48.2 333.9,48.2 334.3,48.2 334.8,48.2 335.3,48.2 335.8,48.2 336.3,48.2 336.8,48.2 337.3,48.2 337.8,48.2 338.3,48.2 338.8,48.2 339.3,48.2 339.8,48.2 340.3,48.2 340.8,48.2 341.3,48.2 341.8,48.2 342.2,48.2 342.7,48.2 343.2,48.2 343.7,48.2 344.2,48.2 344.7,48.2 345.2,48.2 345.7,48.2 346.2,48.2 346.7,48.2 347.2,48.2 347.7,48.2 348.2,48.2 348.7,48.2 349.2,48.2 349.7,48.2 350.2,48.2 350.6,48.2 351.1,48.2 351.6,48.2 352.1,48.2 352.6,48.2 353.1,48.2 353.6,48.2 354.1,48.2 354.6,48.2 355.1,48.2 355.6,48.2 356.1,48.2 356.6,48.2 357.1,48.2 357.6,48.2 358.1,48.2 358.5,48.2 359.0,48.2 359.5,48.2 360.0,48.2 360.5,48.2 361.0,48.2 361.5,48.2 362.0,48.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"85.5\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"125.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"164.5\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"204.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"243.5\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"283.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"322.5\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"362.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"38.0\" y=\"234.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><text x=\"38.0\" y=\"204.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><text x=\"38.0\" y=\"173.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60</text><text x=\"38.0\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">80</text><text x=\"38.0\" y=\"113.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">100</text><text x=\"38.0\" y=\"83.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">120</text><text x=\"38.0\" y=\"52.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">140</text><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">160</text><circle cx=\"125.0\" cy=\"123.9\" r=\"5.5\" fill=\"#fff\" stroke=\"#0b6fa4\" stroke-width=\"2.2\"/><circle cx=\"243.5\" cy=\"48.2\" r=\"5.5\" fill=\"#fff\" stroke=\"#0b6fa4\" stroke-width=\"2.2\"/><circle cx=\"125.0\" cy=\"169.2\" r=\"5.5\" fill=\"#0b6fa4\" stroke=\"#0b6fa4\" stroke-width=\"1\"/><circle cx=\"243.5\" cy=\"123.9\" r=\"5.5\" fill=\"#0b6fa4\" stroke=\"#0b6fa4\" stroke-width=\"1\"/><circle cx=\"362.0\" cy=\"48.2\" r=\"5.5\" fill=\"#0b6fa4\" stroke=\"#0b6fa4\" stroke-width=\"1\"/></svg></span></span><p>Vid vilka vikter är funktionen inte kontinuerlig?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontinuitet vid \\(x=a\\): \\(\\lim_{x\\to a}f(x)=f(a)\\)</p><p>Leta efter hopp i grafen. Mellan hoppen är priset konstant och grafen hel.</p></li><li><p class=\"facit-rubrik\">Hoppen</p><p>Vid 2 kg hoppar priset från 60 kr till 90 kr, och vid 5 kg från 90 kr till 140 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid 2 kg och vid 5 kg.</p></div>",
+    "familj": "Kontinuitet och hål i grafer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      5
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "vikt (kg)",
+      "vikt (kg)"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var gör grafen ett språng uppåt?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1449",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Funktionen \\(f\\) är kontinuerlig för \\(1\\le x\\le5\\). Det gäller att \\(f(1)=4\\) och \\(f(5)=-2\\).</p><p>Vilket påstående måste stämma?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kontinuerlig graf från \\(f(1)=4\\) till \\(f(5)=-2\\) kan inte hoppa över 0</p><p>För att gå från höjden 4 till höjden −2 utan avbrott måste grafen passera höjden 0.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Det finns minst ett \\(x\\) mellan 1 och 5 där \\(f(x)=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ekvationen \\(f(x)=0\\) har minst en lösning mellan 1 och 5.</p></div>",
+    "familj": "Kontinuitet och hål i grafer",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Ekvationen \\(f(x)=0\\) har minst en lösning mellan 1 och 5.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(f(3)=1\\)",
+        "ratt": false,
+        "kommentar": "Mittpunkten behöver inte ge medelvärdet. Grafen kan ha vilken form som helst mellan punkterna."
+      },
+      {
+        "txt": "\\(f\\) är avtagande.",
+        "ratt": false,
+        "kommentar": "Grafen kan gå upp och ned flera gånger mellan x = 1 och x = 5."
+      },
+      {
+        "txt": "Ekvationen \\(f(x)=0\\) har minst en lösning mellan 1 och 5.",
+        "ratt": true
+      },
+      {
+        "txt": "Ekvationen \\(f(x)=5\\) har en lösning mellan 1 och 5.",
+        "ratt": false,
+        "kommentar": "Värdet 5 ligger inte mellan −2 och 4, så grafen behöver inte nå dit."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Grafen går från höjden 4 till höjden −2 utan hopp. Vilken höjd måste den passera?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1450",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><div class=\"facit-matte\">\\[f(x)=\\begin{cases}kx^2,&x\\lt2\\\\12,&x\\ge2.\\end{cases}\\]</div><p>Bestäm \\(k\\) så att funktionen blir kontinuerlig vid \\(x=2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den vänstra delen vid \\(x=2\\)</p><div class=\"facit-matte\">\\[k\\cdot2^2=4k\\]</div></li><li><p class=\"facit-rubrik\">Sätt lika med 12</p><div class=\"facit-matte\">\\[\\begin{aligned}&4k&=12\\\\&k&=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\)</p></div>",
+    "familj": "Bestämma parametrar för kontinuitet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vad blir \\(kx^2\\) när \\(x=2\\)? Det ska vara lika med 12.</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1451",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För \\(x\\neq0\\) är \\(f(x)=\\dfrac{x^2-4x}{x}\\).</p><p>Vilket värde närmar sig \\(f(x)\\) när \\(x\\) går mot 0?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(x\\) ur täljaren</p><div class=\"facit-matte\">\\[\\frac{x^2-4x}{x}=\\frac{x(x-4)}{x}=x-4\\qquad x\\neq0\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(x\\) gå mot 0</p><div class=\"facit-matte\">\\[\\lim_{x\\to0}(x-4)=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)\\) närmar sig \\(-4\\).</p></div>",
+    "familj": "Kontinuitet och hål i grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt ut \\(x\\) ur täljaren och förkorta.</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1452",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En bil startar från stillastående. Sträckan efter \\(t\\) sekunder är \\(s(t)=t^2\\) meter när \\(0\\le t\\le4\\) och \\(s(t)=8t+b\\) meter när \\(t\\gt4\\).</p><p>Bilen kan inte hoppa från en plats till en annan. Bestäm \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan får inte hoppa, så funktionen är kontinuerlig vid t = 4</p><div class=\"facit-matte\">\\[s(4)=4^2=16\\]</div></li><li><p class=\"facit-rubrik\">Den andra formeln ska ge 16 m när \\(t=4\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&8\\cdot4+b&=16\\\\&b&=-16\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=-16\\)</p></div>",
+    "familj": "Bestämma parametrar för kontinuitet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -16,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur långt har bilen kört efter 4 s enligt den första formeln? Den andra formeln ska ge samma sträcka.</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1453",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Funktionen \\(f(x)=\\dfrac{x+2}{x^2-4}\\) är inte definierad för \\(x=2\\) och \\(x=-2\\). För ett av x-värdena kan man välja ett funktionsvärde så att \\(f\\) blir kontinuerlig där.</p><p>Vilket av x-värdena är det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren med Konjugatregeln: \\(x^2-a^2=(x+a)(x-a)\\)</p><div class=\"facit-matte\">\\[\\frac{x+2}{x^2-4}=\\frac{x+2}{(x+2)(x-2)}=\\frac{1}{x-2}\\qquad x\\neq\\pm2\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(x=-2\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to-2}\\frac{1}{x-2}=-\\frac{1}{4}\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(x=2\\)</p><p>Nämnaren \\(x-2\\) går mot 0 men täljaren är 1, så \\(f(x)\\) växer utan gräns. Där kan inget värde hjälpa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div>",
+    "familj": "Kontinuitet och hål i grafer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Faktorisera nämnaren. Vilken faktor kan förkortas bort mot täljaren?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1454",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><div class=\"facit-matte\">\\[f(x)=\\begin{cases}ax+3,&x\\lt1\\\\2ax^2-1,&x\\ge1.\\end{cases}\\]</div><p>Bestäm \\(a\\) så att funktionen blir kontinuerlig vid \\(x=1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda delarna vid \\(x=1\\)</p><div class=\"facit-matte\">\\[a\\cdot1+3=a+3\\qquad\\text{och}\\qquad2a\\cdot1^2-1=2a-1\\]</div></li><li><p class=\"facit-rubrik\">Sätt lika: \\(a+3=2a-1\\)</p><div class=\"facit-matte\">\\[a=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\)</p></div>",
+    "familj": "Bestämma parametrar för kontinuitet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>\\(a\\) finns i båda delarna. Sätt in \\(x=1\\) i båda och sätt uttrycken lika.</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1455",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><div class=\"facit-matte\">\\[f(x)=\\begin{cases}ax-1,&x\\lt1\\\\x^2+b,&1\\le x\\le2\\\\3x+1,&x\\gt2.\\end{cases}\\]</div><p>Bestäm \\(a\\) och \\(b\\) så att funktionen blir kontinuerlig både vid \\(x=1\\) och vid \\(x=2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid \\(x=2\\) finns bara \\(b\\) som okänd</p><div class=\"facit-matte\">\\[\\begin{aligned}&2^2+b&=3\\cdot2+1\\\\&4+b&=7\\\\&b&=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(x=1\\) med \\(b=3\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&a\\cdot1-1&=1^2+3\\\\&a-1&=4\\\\&a&=5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\) och \\(b=3\\)</p></div>",
+    "familj": "Bestämma parametrar för kontinuitet",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Börja i den skarv där det bara finns en okänd konstant.</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1456",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Funktionen \\(f(x)=\\dfrac{x^2+x-6}{x^2-4}\\) är inte definierad för \\(x=2\\).</p><p>Vilket värde ska \\(f(2)\\) få för att \\(f\\) ska bli kontinuerlig vid \\(x=2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren och nämnaren</p><div class=\"facit-matte\">\\[\\frac{x^2+x-6}{x^2-4}=\\frac{(x+3)(x-2)}{(x+2)(x-2)}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta bort \\(x-2\\)</p><div class=\"facit-matte\">\\[f(x)=\\frac{x+3}{x+2}\\qquad x\\neq2\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet när \\(x\\) går mot 2</p><div class=\"facit-matte\">\\[\\lim_{x\\to2}\\frac{x+3}{x+2}=\\frac{5}{4}=1{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(2)=\\frac{5}{4}\\)</p></div>",
+    "familj": "Kontinuitet och hål i grafer",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.25,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Täljaren är också 0 när \\(x=2\\). Faktorisera båda och förkorta.</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1457",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För \\(x\\neq3\\) är \\(f(x)=\\dfrac{x^2-k}{x-3}\\), där \\(k\\) är en konstant.</p><p>Bestäm \\(k\\) så att man kan välja \\(f(3)\\) och få en kontinuerlig funktion. Bestäm också \\(f(3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren måste vara 0 när x = 3</p><p>Annars går nämnaren mot 0 medan täljaren inte gör det, och då växer \\(f(x)\\) utan gräns.</p><div class=\"facit-matte\">\\[3^2-k=0\\quad\\Rightarrow\\quad k=9\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-a^2=(x+a)(x-a)\\)</p><div class=\"facit-matte\">\\[\\frac{x^2-9}{x-3}=\\frac{(x+3)(x-3)}{x-3}=x+3\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet ger \\(f(3)\\)</p><div class=\"facit-matte\">\\[f(3)=3+3=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=9\\) och \\(f(3)=6\\)</p></div>",
+    "familj": "Bestämma parametrar för kontinuitet",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      9,
+      6
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vad måste täljaren vara när \\(x=3\\) för att hålet ska gå att fylla?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "k",
+      "f(3)"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1458",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><div class=\"facit-matte\">\\[f(x)=\\begin{cases}x^2-4,&x\\lt c\\\\3x,&x\\ge c.\\end{cases}\\]</div><p>Bestäm alla värden på \\(c\\) som gör funktionen kontinuerlig.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delarna ska ge samma värde när \\(x=c\\)</p><div class=\"facit-matte\">\\[c^2-4=3c\\quad\\Leftrightarrow\\quad c^2-3c-4=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(c=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[c=\\frac{3}{2}\\pm\\sqrt{\\frac{9}{4}+4}=\\frac{3}{2}\\pm\\frac{5}{2}\\]</div></li><li><p class=\"facit-rubrik\">Två lösningar</p><div class=\"facit-matte\">\\[c=4\\qquad\\text{eller}\\qquad c=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=4\\) eller \\(c=-1\\)</p></div>",
+    "familj": "Bestämma parametrar för kontinuitet",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      4,
+      -1
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "c",
+      "c"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skarven ligger vid \\(x=c\\). Sätt in \\(c\\) i båda uttrycken och sätt dem lika.</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1459",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Funktionen \\(f(x)=x^3-3x+1\\) är kontinuerlig för alla \\(x\\).</p><table class=\"data\" style=\"width:100%;max-width:420px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\">\\(-2\\)</th><th scope=\"col\" style=\"text-align:center\">\\(-1\\)</th><th scope=\"col\" style=\"text-align:center\">0</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">\\(-1\\)</td><td style=\"text-align:center;white-space:nowrap\">3</td><td style=\"text-align:center;white-space:nowrap\">1</td><td style=\"text-align:center;white-space:nowrap\">\\(-1\\)</td><td style=\"text-align:center;white-space:nowrap\">3</td></tr></tbody></table><p>Hur många lösningar har ekvationen \\(x^3-3x+1=0\\) i intervallet \\(-2\\lt x\\lt2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckenbyte ger en lösning till \\(f(x)=0\\)</p><p>När \\(f\\) är kontinuerlig och byter tecken mellan två \\(x\\) måste grafen skära \\(x\\)-axeln där emellan.</p></li><li><p class=\"facit-rubrik\">Teckenbyten i tabellen</p><p>Mellan \\(-2\\) och \\(-1\\) (från \\(-1\\) till 3), mellan 0 och 1 (från 1 till \\(-1\\)) och mellan 1 och 2 (från \\(-1\\) till 3). Det ger minst tre lösningar.</p></li><li><p class=\"facit-rubrik\">Högst tre lösningar</p><p>En tredjegradsekvation har högst tre lösningar, så det finns exakt tre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tre lösningar.</p></div>",
+    "familj": "Kontinuitet och hål i grafer",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var byter \\(f(x)\\) tecken i tabellen? Hur många lösningar kan en tredjegradsekvation ha?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1460",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För \\(x\\neq-3\\) är \\(f(x)=\\dfrac{x^2+ax+6}{x+3}\\), där \\(a\\) är en konstant.</p><p>Bestäm \\(a\\) så att man kan välja \\(f(-3)\\) och få en kontinuerlig funktion. Bestäm också \\(f(-3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren måste vara 0 när \\(x=-3\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(-3)^2+a\\cdot(-3)+6&=0\\\\&15-3a&=0\\\\&a&=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera \\(x^2+5x+6\\)</p><div class=\"facit-matte\">\\[x^2+5x+6=(x+2)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta och låt \\(x\\) gå mot \\(-3\\)</p><div class=\"facit-matte\">\\[f(x)=x+2\\quad\\Rightarrow\\quad f(-3)=-3+2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\) och \\(f(-3)=-1\\)</p></div>",
+    "familj": "Bestämma parametrar för kontinuitet",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      -1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Vad måste täljaren vara när \\(x=-3\\)? Faktorisera sedan täljaren.</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "f(−3)"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1461",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För funktionen \\(f\\) gäller att</p><div class=\"facit-matte\">\\[f(x)=\\begin{cases}ax+b,&x\\lt1\\\\bx^2+a,&x\\ge1\\end{cases}\\]</div><p>där \\(a\\) och \\(b\\) är konstanter. För vilka \\(a\\) och \\(b\\) är funktionen kontinuerlig vid \\(x=1\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda delarna vid \\(x=1\\)</p><div class=\"facit-matte\">\\[a\\cdot1+b=a+b\\qquad\\text{och}\\qquad b\\cdot1^2+a=a+b\\]</div></li><li><p class=\"facit-rubrik\">Delarna ger alltid samma värde</p><p>Likheten \\(a+b=a+b\\) gäller för alla \\(a\\) och \\(b\\), så funktionen är alltid kontinuerlig vid \\(x=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> För alla värden på \\(a\\) och \\(b\\).</p></div>",
+    "familj": "Bestämma parametrar för kontinuitet",
+    "formaga": [
+      "resonemang",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "För alla värden på \\(a\\) och \\(b\\).",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Bara om \\(a=b\\).",
+        "ratt": false,
+        "kommentar": "Sätt in \\(x=1\\): båda delarna blir \\(a+b\\), vilka \\(a\\) och \\(b\\) det än är."
+      },
+      {
+        "txt": "Bara om \\(a=b=0\\).",
+        "ratt": false,
+        "kommentar": "Med till exempel \\(a=2\\) och \\(b=5\\) blir båda delarna 7 vid \\(x=1\\)."
+      },
+      {
+        "txt": "För alla värden på \\(a\\) och \\(b\\).",
+        "ratt": true
+      },
+      {
+        "txt": "För inga värden på \\(a\\) och \\(b\\).",
+        "ratt": false,
+        "kommentar": "Båda delarna ger \\(a+b\\) vid \\(x=1\\), så de möts alltid."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Sätt in \\(x=1\\) i båda uttrycken och jämför. Vilket villkor får du?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1462",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För \\(x\\neq\\pm1\\) är \\(f(x)=\\dfrac{x^2-3x+2}{x^2-1}\\).</p><p>Vilket värde ska \\(f(1)\\) få för att \\(f\\) ska bli kontinuerlig vid \\(x=1\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren: lös \\(x^2-3x+2=0\\) med pq-formeln</p><div class=\"facit-matte\">\\[x=\\frac{3}{2}\\pm\\sqrt{\\frac{9}{4}-2}=\\frac{3}{2}\\pm\\frac{1}{2}\\]</div><div class=\"facit-matte\">\\[x^2-3x+2=(x-1)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren med Konjugatregeln: \\(x^2-a^2=(x+a)(x-a)\\)</p><div class=\"facit-matte\">\\[x^2-1=(x+1)(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta bort \\(x-1\\) och låt \\(x\\) gå mot 1</p><div class=\"facit-matte\">\\[\\lim_{x\\to1}\\frac{x-2}{x+1}=\\frac{1-2}{1+1}=-\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(1)=-\\frac{1}{2}\\)</p></div>",
+    "familj": "Kontinuitet och hål i grafer",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -0.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Både täljaren och nämnaren är 0 när \\(x=1\\). Faktorisera båda.</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
+  },
+  {
+    "id": "1.1463",
+    "kap": 1,
+    "omr": "kontinuitet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För \\(x\\neq a\\) är \\(f(x)=\\dfrac{x^2-a}{x-a}\\), där \\(a\\) är en konstant.</p><p>För vilka värden på \\(a\\) kan man välja \\(f(a)\\) så att funktionen blir kontinuerlig?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren måste vara 0 när \\(x=a\\)</p><p>Annars går nämnaren mot 0 medan täljaren inte gör det.</p><div class=\"facit-matte\">\\[a^2-a=0\\quad\\Leftrightarrow\\quad a(a-1)=0\\quad\\Leftrightarrow\\quad a=0\\ \\text{eller}\\ a=1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(a=0\\)</p><div class=\"facit-matte\">\\[\\frac{x^2}{x}=x\\quad\\Rightarrow\\quad f(0)=0\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(a=1\\)</p><div class=\"facit-matte\">\\[\\frac{x^2-1}{x-1}=x+1\\quad\\Rightarrow\\quad f(1)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=0\\) eller \\(a=1\\)</p></div>",
+    "familj": "Bestämma parametrar för kontinuitet",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0,
+      1
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "a",
+      "a"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Sätt in \\(x=a\\) i täljaren. Vilka \\(a\\) gör den till 0?</p>",
+    "tillagd": "ma3 kontinuitet 2026-12-08"
   }
 ];

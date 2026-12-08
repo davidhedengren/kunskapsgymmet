@@ -34992,8 +34992,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En rektangulär hage byggs intill en lång rak vägg. Endast de tre övriga sidorna ska stängslas och totalt finns 52 m stängsel.</p><p>Bestäm med derivata de sidlängder som ger största möjliga area.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre sidor stängslas</p><div class=\"facit-matte\">\\[2x+y=52\\quad\\Rightarrow\\quad y=52-2x\\]</div></li><li><p class=\"facit-rubrik\">Arean som funktion av x</p><div class=\"facit-matte\">\\[A(x)=x(52-2x)=52x-2x^2\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(A'(x)=0\\)</p><div class=\"facit-matte\">\\[A'(x)=52-4x=0\\quad\\Rightarrow\\quad x=13,\\qquad y=26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 m × 26 m</p></div>",
+    "t": "<p>En rektangulär hage byggs intill en lång rak vägg. Bara de tre övriga sidorna ska ha stängsel, och det finns 52 m stängsel.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"220\" viewBox=\"0 0 340 220\" role=\"img\" aria-label=\"En rektangulär hage intill en vägg. Väggen är hagens övre sida. De två sidorna som går ut från väggen heter x och sidan som är parallell med väggen heter y. De tre sidorna med stängsel är streckade.\"><rect x=\"1\" y=\"1\" width=\"338\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"30\" width=\"260\" height=\"14\" fill=\"#c9ccd1\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"170\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">vägg</text><rect x=\"80\" y=\"44\" width=\"180\" height=\"120\" fill=\"#eef7ec\"/><path d=\"M80 44 L80 164 L260 164 L260 44\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-dasharray=\"9 5\"/><text x=\"66\" y=\"110\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-style=\"italic\" text-anchor=\"end\" fill=\"#172b3a\">x</text><text x=\"274\" y=\"110\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-style=\"italic\" text-anchor=\"start\" fill=\"#172b3a\">x</text><text x=\"170\" y=\"188\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-style=\"italic\" text-anchor=\"middle\" fill=\"#172b3a\">y</text><text x=\"170\" y=\"110\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4a5b6a\">hage</text></svg></span><p>Bestäm med derivata de sidlängder som ger största möjliga area. Ange längden \\(x\\) av sidorna som går ut från väggen och längden \\(y\\) av sidan som är parallell med väggen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stängselvillkoret: \\(2x+y=52\\)</p><p>Två sidor med längden \\(x\\) går ut från väggen och en sida med längden \\(y\\) är parallell med den.</p><div class=\"facit-matte\">\\[y=52-2x\\]</div></li><li><p class=\"facit-rubrik\">Arean: \\(A=x\\cdot y\\)</p><div class=\"facit-matte\">\\[A(x)=x(52-2x)=52x-2x^2\\]</div><p>Sidlängderna måste vara positiva, så \\(0&lt;x&lt;26\\).</p></li><li><p class=\"facit-rubrik\">Största arean där derivatan är noll: \\(A'(x)=0\\)</p><div class=\"facit-matte\">\\[A'(x)=52-4x=0\\quad\\Rightarrow\\quad x=13\\]</div></li><li><p class=\"facit-rubrik\">Andraderivatan visar att det är ett maximum: \\(A''(x)=-4\\)</p><p>\\(A''(x)\\) är negativ, så \\(x=13\\) ger den största arean.</p></li><li><p class=\"facit-rubrik\">Sidan parallell med väggen: \\(y=52-2x\\)</p><div class=\"facit-matte\">\\[y=52-2\\cdot13=26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=13\\) m (sidorna ut från väggen) och \\(y=26\\) m (sidan parallell med väggen).</p></div>",
     "familj": "Stängsel och inhägnader",
     "geogebra": false,
     "miniräknare": true,
@@ -35019,8 +35019,8 @@ window.BANKMATO1 = [
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "sida 1",
-      "sida 2"
+      "x (sidorna ut från väggen)",
+      "y (sidan parallell med väggen)"
     ],
     "ledtrad": "<p>Skriv först stängselvillkoret för tre sidor, inte fyra. Uttryck sedan arean med en variabel.</p>",
     "traningsniva": 4,
@@ -62538,7 +62538,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Bestäm alla vinklar \\(v\\) i intervallet \\(0^\\circ\\le v&lt;360^\\circ\\) som uppfyller \\(\\sin v=\\cos v\\).</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Enhetscirkel med linjen y lika med x\"><circle cx=\"175\" cy=\"145\" r=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"38\" y1=\"145\" x2=\"320\" y2=\"145\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"175\" y1=\"265\" x2=\"175\" y2=\"25\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"325\" y=\"150\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"currentColor\">x</text><text x=\"182\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"currentColor\">y</text><line x1=\"175\" y1=\"145\" x2=\"242.9\" y2=\"77.1\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"242.9\" cy=\"77.1\" r=\"4.5\" fill=\"currentColor\"/><text x=\"250.9\" y=\"70.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"currentColor\">P</text><path d=\"M 205.0 145.0 A 30 30 0 0 0 196.2 123.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"213\" y=\"133\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"currentColor\">45°</text></svg></span>",
+    "t": "<p>Bestäm alla vinklar \\(v\\) i intervallet \\(0^\\circ\\le v&lt;360^\\circ\\) som uppfyller \\(\\sin v=\\cos v\\).</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Enhetscirkel med linjen y lika med x\"><circle cx=\"175\" cy=\"145\" r=\"96\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.6\"/><line x1=\"38\" y1=\"145\" x2=\"320\" y2=\"145\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"175\" y1=\"265\" x2=\"175\" y2=\"25\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"325\" y=\"150\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172b3a\">x</text><text x=\"182\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172b3a\">y</text><line x1=\"175\" y1=\"145\" x2=\"242.9\" y2=\"77.1\" stroke=\"#172b3a\" stroke-width=\"3.2\"/><circle cx=\"242.9\" cy=\"77.1\" r=\"4.5\" fill=\"#172b3a\"/><text x=\"250.9\" y=\"70.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\">P</text><path d=\"M 205.0 145.0 A 30 30 0 0 0 196.2 123.8\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><text x=\"213\" y=\"133\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\">45°</text></svg></span>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin v=\\cos v\\): y-koordinaten = x-koordinaten</p><p>Punkten ligger på linjen \\(y=x\\).</p></li><li><p class=\"facit-rubrik\">Linjen \\(y=x\\) skär cirkeln i kvadrant 1 och 3</p><div class=\"facit-matte\">\\[v=45^\\circ\\]</div><div class=\"facit-matte\">\\[v=180^\\circ+45^\\circ=225^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=45^\\circ\\) eller \\(v=225^\\circ\\)</p></div>",
     "familj": "Lösa trigonometriska ekvationer",
     "geogebra": false,
@@ -62568,7 +62568,8 @@ window.BANKMATO1 = [
     ],
     "omrTidigare": [
       "enhetscirkeln_trig"
-    ]
+    ],
+    "svarsstruktur": "mängd"
   },
   {
     "id": "4.190",

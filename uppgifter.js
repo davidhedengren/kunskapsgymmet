@@ -263372,5 +263372,392 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Hur långt når gravitationen? Vad händer om både du och golvet faller lika fort?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.805",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "röntgenbilden av en arm med metallplatta",
+    "t": "<p>Bilden är en röntgenbild av en underarm. Ett av benen har brutits och hålls ihop av en metallplatta.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" role=\"img\" aria-label=\"En röntgenbild av en underarm. A är luften bredvid armen och är svart. B är mjukdelar och är grå. C är ett ben och är ljusgrått. D är en metallplatta med skruvar och är vit.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"14\" width=\"250\" height=\"222\" rx=\"4\" fill=\"#15191e\"/><path d=\"M95 14 C 80 90 82 160 96 236 L 236 236 C 250 160 248 90 232 14 Z\" fill=\"#6d747c\"/><path d=\"M122 14 C 116 90 118 160 126 236 L 150 236 C 144 160 142 90 146 14 Z\" fill=\"#c9cdd2\"/><path d=\"M182 14 C 178 90 180 160 186 236 L 210 236 C 206 160 204 90 206 14 Z\" fill=\"#c9cdd2\"/><rect x=\"140\" y=\"92\" width=\"12\" height=\"78\" rx=\"3\" fill=\"#ffffff\"/><rect x=\"128\" y=\"100\" width=\"26\" height=\"4\" fill=\"#ffffff\"/><rect x=\"128\" y=\"129\" width=\"26\" height=\"4\" fill=\"#ffffff\"/><rect x=\"128\" y=\"158\" width=\"26\" height=\"4\" fill=\"#ffffff\"/><line x1=\"272.0\" y1=\"50.0\" x2=\"310.0\" y2=\"50.0\" stroke=\"#f2b33d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"272\" cy=\"50\" r=\"3.5\" fill=\"#f2b33d\"/><circle cx=\"322\" cy=\"50\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"322.0\" y=\"55.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"226.0\" y1=\"200.0\" x2=\"310.0\" y2=\"200.0\" stroke=\"#f2b33d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"226\" cy=\"200\" r=\"3.5\" fill=\"#f2b33d\"/><circle cx=\"322\" cy=\"200\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"322.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><line x1=\"196.0\" y1=\"70.0\" x2=\"310.0\" y2=\"100.0\" stroke=\"#f2b33d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"196\" cy=\"70\" r=\"3.5\" fill=\"#f2b33d\"/><circle cx=\"322\" cy=\"100\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"322.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><line x1=\"146.0\" y1=\"150.0\" x2=\"310.0\" y2=\"150.0\" stroke=\"#f2b33d\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"146\" cy=\"150\" r=\"3.5\" fill=\"#f2b33d\"/><circle cx=\"322\" cy=\"150\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"322.0\" y=\"155.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text></svg></span><p>I vilket område har mest röntgenstrålning gått igenom till detektorn?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mörkt betyder mycket strålning</p><p>Detektorn blir svärtad där röntgenstrålning når fram. Ju mer strålning, desto mörkare.</p></li><li><p class=\"facit-rubrik\">Jämför områdena</p><p>Luften (A) absorberar nästan ingenting och är svart. Mjukdelar (B) absorberar lite, ben (C) mer och metall (D) nästan allt. Ordningen från mest till minst genomsläppt strålning är A, B, C, D.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Område A, luften bredvid armen.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Område A",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Område A",
+        "ratt": true,
+        "kommentar": "A är luft. Nästan all strålning går igenom, och därför är området svart."
+      },
+      {
+        "txt": "Område B",
+        "ratt": false,
+        "kommentar": "Mjukdelarna absorberar en del strålning och blir grå."
+      },
+      {
+        "txt": "Område C",
+        "ratt": false,
+        "kommentar": "Benet absorberar mycket strålning och blir ljust."
+      },
+      {
+        "txt": "Område D",
+        "ratt": false,
+        "kommentar": "Metallen absorberar nästan all strålning. Där kommer minst strålning fram, och området blir vitt."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken färg får detektorn där mycket strålning når fram?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.806",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "blyförklädet hos tandläkaren",
+    "t": "<p>När tandläkaren ska ta en röntgenbild av dina tänder lägger hen ett tungt förkläde över din bröstkorg och mage. Förklädet innehåller bly. Varför?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skydda det som inte ska avbildas</p><p>Bara tänderna behöver strålning. Resten av kroppen ska få så liten dos som möjligt.</p></li><li><p class=\"facit-rubrik\">Bly är ett bra strålskydd</p><p>Röntgenstrålning absorberas bäst av material med tunga atomer och hög densitet. Ett tunt lager bly stoppar största delen av den strålning som sprids mot kroppen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bly absorberar röntgenstrålning, så kroppen under förklädet får mindre strålning.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Bly absorberar röntgenstrålning bra, så kroppen under förklädet får mindre strålning",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Bly absorberar röntgenstrålning bra, så kroppen under förklädet får mindre strålning",
+        "ratt": true,
+        "kommentar": "Bly har hög densitet och stort atomnummer och stoppar röntgenstrålning effektivt."
+      },
+      {
+        "txt": "Förklädet gör bilden skarpare",
+        "ratt": false,
+        "kommentar": "Förklädet ligger inte där bilden tas. Det skyddar resten av kroppen."
+      },
+      {
+        "txt": "Bly gör att röntgenstrålningen studsar tillbaka mot tänderna",
+        "ratt": false,
+        "kommentar": "Bly absorberar strålningen. Den reflekteras inte."
+      },
+      {
+        "txt": "Förklädet håller patienten still",
+        "ratt": false,
+        "kommentar": "Det är inte syftet. Förklädet är ett strålskydd."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med röntgenstrålning som träffar bly?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.807",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "aktiviteten i en tabell för teknetium",
+    "t": "<p>Tabellen visar aktiviteten hos ett spårämne med teknetium-99m.</p><table class=\"data\"><tr><th>tid (h)</th><td>0</td><td>6</td><td>12</td><td>18</td></tr><tr><th>aktivitet (MBq)</th><td>800</td><td>400</td><td>200</td><td>?</td></tr></table><p>Hur stor är aktiviteten efter 18 h?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Aktiviteten är 800, 400 och 200 MBq efter 0, 6 och 12 h. Sökt: aktiviteten efter 18 h.</p></li><li><p class=\"facit-rubrik\">Halveringstiden ur tabellen</p><p>Aktiviteten halveras var sjätte timme, så halveringstiden är 6 h.</p></li><li><p class=\"facit-rubrik\">Halvera en gång till: \\(A=A_0\\cdot\\left(\\tfrac12\\right)^{t/T_{1/2}}\\)</p><div class=\"facit-matte\">\\[A=800\\cdot\\left(\\tfrac12\\right)^{18/6}=\\dfrac{800}{8}=100\\ \\text{MBq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Aktiviteten är 100 MBq efter 18 h.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 100,
+    "tolerans": 1,
+    "svarEnhet": "MBq",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur ändras aktiviteten mellan två kolumner i tabellen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.808",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kontrastmedel vid röntgen av magen",
+    "t": "<p>Inför en röntgenundersökning av magsäcken får patienten dricka en vätska med bariumsulfat. Varför?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mjukdelar syns dåligt</p><p>Magsäcken och omgivande vävnad absorberar ungefär lika mycket röntgenstrålning. Då blir det liten kontrast på bilden.</p></li><li><p class=\"facit-rubrik\">Barium ger kontrast</p><p>Barium har tunga atomer och absorberar röntgenstrålning bra. När magsäcken är fylld med vätskan kommer mindre strålning igenom där, och magsäckens form syns ljus mot omgivningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Barium absorberar röntgenstrålning bra, så magsäcken syns tydligt.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Barium absorberar röntgenstrålning bra, så magsäcken syns tydligt",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Barium absorberar röntgenstrålning bra, så magsäcken syns tydligt",
+        "ratt": true,
+        "kommentar": "Där vätskan finns kommer mindre strålning fram, och magsäcken blir ljus på bilden."
+      },
+      {
+        "txt": "Barium sänder ut röntgenstrålning som detektorn fångar upp",
+        "ratt": false,
+        "kommentar": "Barium är inte radioaktivt. Det absorberar strålningen från röret."
+      },
+      {
+        "txt": "Vätskan bedövar magsäcken",
+        "ratt": false,
+        "kommentar": "Bariumsulfat är ett kontrastmedel, inte ett bedövningsmedel."
+      },
+      {
+        "txt": "Vätskan släpper igenom mer strålning så att bilden blir mörkare",
+        "ratt": false,
+        "kommentar": "Det är tvärtom. Barium absorberar mer än mjukdelarna."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Varför syns skelettet men inte magsäcken på en vanlig röntgenbild?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.809",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en datortomografi jämförd med bakgrundsstrålningen",
+    "t": "<p>Den naturliga bakgrundsstrålningen i Sverige ger en person ungefär 3 mSv per år, bland annat från radon. En datortomografi (CT) av buken ger ungefär 8 mSv.</p><p>Hur många års bakgrundsstrålning motsvarar en sådan undersökning?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Bakgrund: 3 mSv per år. CT av buken: 8 mSv. Sökt: antal år \\(t\\).</p></li><li><p class=\"facit-rubrik\">Tid: \\(t=\\dfrac{\\text{dos}}{\\text{dos per år}}\\)</p><div class=\"facit-matte\">\\[t=\\dfrac{8\\ \\text{mSv}}{3\\ \\text{mSv/år}}\\approx2{,}7\\ \\text{år}\\]</div></li><li><p class=\"facit-rubrik\">Vad betyder det?</p><p>En CT ger ungefär lika stor dos som två till tre års naturlig strålning. Därför görs en CT bara när nyttan är stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det motsvarar ungefär 2,7 års bakgrundsstrålning.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.6666666666666665,
+    "tolerans": 0.03,
+    "svarEnhet": "år",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många gånger får 3 mSv plats i 8 mSv?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.810",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "personaldosimetern mot gränsvärdet",
+    "t": "<p>En röntgensjuksköterska bär en dosimeter på arbetet. Dosimetern visar 0,15 mSv per månad. Gränsvärdet för personal är 20 mSv per år.</p><p>Hur många procent av gränsvärdet får sjuksköterskan på ett år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Dos: 0,15 mSv per månad. Gränsvärde: 20 mSv per år. Sökt: årsdosen som andel av gränsvärdet.</p></li><li><p class=\"facit-rubrik\">Årsdos: 12 månader</p><div class=\"facit-matte\">\\[0{,}15\\ \\text{mSv}\\cdot12=1{,}8\\ \\text{mSv}\\]</div></li><li><p class=\"facit-rubrik\">Andel: \\(\\dfrac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\dfrac{1{,}8\\ \\text{mSv}}{20\\ \\text{mSv}}=0{,}09=9\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sjuksköterskan får 9 % av gränsvärdet.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 9.0,
+    "tolerans": 0.1,
+    "svarEnhet": "%",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först ut dosen för ett helt år.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.811",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ekvivalent dos från gammastrålning",
+    "t": "<p>Vid en undersökning absorberar en patients lever med massan 1,5 kg energin 0,060 J från gammastrålning. Hur stor ekvivalent dos får levern?</p>",
+    "kgInstruktion": "Viktningsfaktorn för gammastrålning är 1.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=1{,}5\\) kg, \\(E=0{,}060\\) J, viktningsfaktor för gamma \\(w=1\\). Sökt: ekvivalent dos \\(H\\).</p></li><li><p class=\"facit-rubrik\">Absorberad dos: \\(D=\\dfrac{E}{m}\\)</p><div class=\"facit-matte\">\\[D=\\dfrac{0{,}060\\ \\text{J}}{1{,}5\\ \\text{kg}}=0{,}040\\ \\text{Gy}\\]</div></li><li><p class=\"facit-rubrik\">Ekvivalent dos: \\(H=w\\cdot D\\)</p><p>För gammastrålning är viktningsfaktorn 1.</p><div class=\"facit-matte\">\\[H=1\\cdot0{,}040\\ \\text{Sv}=40\\ \\text{mSv}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Levern får den ekvivalenta dosen 40 mSv.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 40.0,
+    "tolerans": 0.4,
+    "svarEnhet": "mSv",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först ut den absorberade dosen. Vilken viktningsfaktor har gammastrålning?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.812",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "gammakamerans blyplatta med hål",
+    "t": "<p>En patient har fått ett spårämne som samlas i sköldkörteln. En gammakamera ovanför patienten ska visa var spårämnet finns. Mellan patienten och detektorn sitter en blyplatta med raka hål.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"En gammakamera ovanför en patient. Från spårämnet i sköldkörteln går gammastrålning åt alla håll. Mellan patienten och detektorn sitter en blyplatta med raka hål.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"90\" y=\"18\" width=\"240\" height=\"30\" rx=\"4\" fill=\"#d6e4f5\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"210.0\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">detektor</text><rect x=\"90\" y=\"52\" width=\"240\" height=\"34\" fill=\"#7d858e\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><rect x=\"99\" y=\"52\" width=\"6\" height=\"34\" fill=\"#fff\"/><rect x=\"115\" y=\"52\" width=\"6\" height=\"34\" fill=\"#fff\"/><rect x=\"131\" y=\"52\" width=\"6\" height=\"34\" fill=\"#fff\"/><rect x=\"147\" y=\"52\" width=\"6\" height=\"34\" fill=\"#fff\"/><rect x=\"163\" y=\"52\" width=\"6\" height=\"34\" fill=\"#fff\"/><rect x=\"179\" y=\"52\" width=\"6\" height=\"34\" fill=\"#fff\"/><rect x=\"195\" y=\"52\" width=\"6\" height=\"34\" fill=\"#fff\"/><rect x=\"211\" y=\"52\" width=\"6\" height=\"34\" fill=\"#fff\"/><rect x=\"227\" y=\"52\" width=\"6\" height=\"34\" fill=\"#fff\"/><rect x=\"243\" y=\"52\" width=\"6\" height=\"34\" fill=\"#fff\"/><rect x=\"259\" y=\"52\" width=\"6\" height=\"34\" fill=\"#fff\"/><rect x=\"275\" y=\"52\" width=\"6\" height=\"34\" fill=\"#fff\"/><rect x=\"291\" y=\"52\" width=\"6\" height=\"34\" fill=\"#fff\"/><rect x=\"307\" y=\"52\" width=\"6\" height=\"34\" fill=\"#fff\"/><rect x=\"323\" y=\"52\" width=\"6\" height=\"34\" fill=\"#fff\"/><line x1=\"330.0\" y1=\"69.0\" x2=\"352.0\" y2=\"69.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"356.0\" y=\"63.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">bly med</text><text x=\"356.0\" y=\"81.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">raka hål</text><ellipse cx=\"210\" cy=\"190\" rx=\"150\" ry=\"34\" fill=\"#f3d9c4\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><circle cx=\"214\" cy=\"172\" r=\"9\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><line x1=\"223.0\" y1=\"176.0\" x2=\"300.0\" y2=\"220.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"304.0\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">spårämne i sköldkörteln</text><line x1=\"214.0\" y1=\"162.0\" x2=\"214.0\" y2=\"100.0\" stroke=\"#2f7d4a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M214.0 92.0 L218.0 100.0 L210.0 100.0 Z\" fill=\"#2f7d4a\"/><line x1=\"214.0\" y1=\"162.0\" x2=\"155.4\" y2=\"97.9\" stroke=\"#2f7d4a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M150.0 92.0 L158.4 95.2 L152.4 100.6 Z\" fill=\"#2f7d4a\"/><line x1=\"214.0\" y1=\"162.0\" x2=\"284.1\" y2=\"97.4\" stroke=\"#2f7d4a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M290.0 92.0 L286.8 100.4 L281.4 94.5 Z\" fill=\"#2f7d4a\"/><line x1=\"214.0\" y1=\"162.0\" x2=\"107.5\" y2=\"122.8\" stroke=\"#2f7d4a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M100.0 120.0 L108.9 119.0 L106.1 126.5 Z\" fill=\"#2f7d4a\"/><line x1=\"214.0\" y1=\"162.0\" x2=\"322.3\" y2=\"132.1\" stroke=\"#2f7d4a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M330.0 130.0 L323.4 136.0 L321.2 128.3 Z\" fill=\"#2f7d4a\"/></svg></span><p>Varför behövs blyplattan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan plattan blir bilden suddig</p><p>Spårämnet sänder ut gammastrålning åt alla håll. Utan blyplatta träffas varje punkt på detektorn av strålning från många ställen i kroppen, och man kan inte se var den kom ifrån.</p></li><li><p class=\"facit-rubrik\">Hålen väljer riktning</p><p>Bara strålning som går rakt genom ett hål når detektorn. Den kommer från punkten rakt under hålet. Då motsvarar varje punkt på detektorn en punkt i patienten, och sköldkörtelns form syns.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Blyplattan släpper bara igenom strålning rakt underifrån, så kameran ser varifrån strålningen kommer.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den släpper bara igenom strålning som kommer rakt underifrån, så kameran ser varifrån strålningen kommer",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Den släpper bara igenom strålning som kommer rakt underifrån, så kameran ser varifrån strålningen kommer",
+        "ratt": true,
+        "kommentar": "Snett infallande strålning stoppas av blyet. Varje punkt på detektorn tar emot strålning från punkten rakt under."
+      },
+      {
+        "txt": "Den förstärker gammastrålningen så att den syns bättre",
+        "ratt": false,
+        "kommentar": "Bly kan inte förstärka strålning. Det absorberar den."
+      },
+      {
+        "txt": "Den skyddar patienten mot strålningen",
+        "ratt": false,
+        "kommentar": "Plattan sitter ovanför patienten. Strålningen kommer inifrån patienten."
+      },
+      {
+        "txt": "Den gör om gammastrålningen till ljus",
+        "ratt": false,
+        "kommentar": "Det gör detektorns kristall, inte blyplattan."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Följ de snedställda pilarna i figuren. Vad händer med dem i blyplattan?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.813",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "längre från röntgenröret",
+    "t": "<p>Strålningen från ett röntgenrör sprids ut åt alla håll. Dosraten avtar med kvadraten på avståndet till röret.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 190\" role=\"img\" aria-label=\"Ett röntgenrör och en person som först står 1,0 m från röret och sedan 3,0 m från röret.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"70\" width=\"60\" height=\"44\" rx=\"6\" fill=\"#d6dbe0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"50.0\" y=\"60.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">röntgenrör</text><line x1=\"50.0\" y1=\"150.0\" x2=\"380.0\" y2=\"150.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"144.0\" x2=\"50.0\" y2=\"156.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"174.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">0</text><line x1=\"160.0\" y1=\"144.0\" x2=\"160.0\" y2=\"156.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"174.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">1,0 m</text><line x1=\"270.0\" y1=\"144.0\" x2=\"270.0\" y2=\"156.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"270.0\" y=\"174.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">2,0 m</text><line x1=\"380.0\" y1=\"144.0\" x2=\"380.0\" y2=\"156.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"380.0\" y=\"174.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">3,0 m</text><circle cx=\"160\" cy=\"78\" r=\"10\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><line x1=\"160.0\" y1=\"88.0\" x2=\"160.0\" y2=\"118.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"118.0\" x2=\"151.0\" y2=\"140.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"118.0\" x2=\"169.0\" y2=\"140.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"96.0\" x2=\"148.0\" y2=\"110.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"96.0\" x2=\"172.0\" y2=\"110.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"380\" cy=\"78\" r=\"10\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><line x1=\"380.0\" y1=\"88.0\" x2=\"380.0\" y2=\"118.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"118.0\" x2=\"371.0\" y2=\"140.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"118.0\" x2=\"389.0\" y2=\"140.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"96.0\" x2=\"368.0\" y2=\"110.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"96.0\" x2=\"392.0\" y2=\"110.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg></span><p>En person flyttar sig från 1,0 m till 3,0 m från röret. Hur många gånger mindre blir dosraten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Avståndet ökar från 1,0 m till 3,0 m. Dosraten avtar som \\(1/r^2\\). Sökt: hur många gånger mindre dosraten blir.</p></li><li><p class=\"facit-rubrik\">Avståndslagen: \\(\\dfrac{D_1}{D_2}=\\left(\\dfrac{r_2}{r_1}\\right)^2\\)</p><div class=\"facit-matte\">\\[\\dfrac{D_1}{D_2}=\\left(\\dfrac{3{,}0}{1{,}0}\\right)^2=9\\]</div></li><li><p class=\"facit-rubrik\">Avstånd är ett enkelt strålskydd</p><p>Tre gånger längre bort ger nio gånger lägre dosrat. Därför går personalen ut ur rummet eller ställer sig bakom en skärm när bilden tas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dosraten blir 9 gånger mindre.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 9,
+    "tolerans": 0.05,
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många gånger större blir avståndet? Vad händer när du kvadrerar det?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.814",
+    "kap": 9,
+    "omr": "medicinska_metoder",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "undersökningar med joniserande strålning",
+    "t": "<p>På ett sjukhus görs undersökningar med röntgen, datortomografi (CT), magnetkamera (MR), ultraljud och PET. Vilka av dem ger patienten en dos joniserande strålning?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Joniserande strålning</p><p>Röntgenstrålning och strålning från radioaktiva ämnen har så hög energi att den kan slå loss elektroner från atomer.</p></li><li><p class=\"facit-rubrik\">Gå igenom metoderna</p><p>Röntgen och CT använder röntgenstrålning. Vid PET sönderfaller ett radioaktivt spårämne i kroppen. MR använder ett starkt magnetfält och radiovågor, och ultraljud är ljudvågor. Varken MR eller ultraljud ger någon dos.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Röntgen, CT och PET ger en dos joniserande strålning.</p></div>",
+    "familj": "Strålning i medicin",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Röntgen, CT och PET",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Röntgen, CT och PET",
+        "ratt": true,
+        "kommentar": "Röntgen och CT använder röntgenstrålning, och vid PET får patienten ett radioaktivt spårämne."
+      },
+      {
+        "txt": "Alla fem",
+        "ratt": false,
+        "kommentar": "MR använder magnetfält och radiovågor, och ultraljud är ljudvågor. Ingen av dem joniserar."
+      },
+      {
+        "txt": "Röntgen och CT",
+        "ratt": false,
+        "kommentar": "Vid PET får patienten ett radioaktivt spårämne. Det ger också en dos."
+      },
+      {
+        "txt": "Röntgen, CT, MR och PET",
+        "ratt": false,
+        "kommentar": "MR använder magnetfält och radiovågor, som inte joniserar."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka metoder använder röntgenstrålning eller radioaktiva ämnen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

@@ -267809,5 +267809,493 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Räkna först ut hur mycket energi sköldkörteln tar upp.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.885",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bindningen i en vattenmolekyl",
+    "t": "<p>En vattenmolekyl består av en syreatom och två väteatomer. Elektronerna dras mot syreatomen, och atomerna hålls ihop till en molekyl.</p><p>Vilken av de fyra fundamentala krafterna håller ihop molekylen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningar i atomerna</p><p>Atomerna består av positiva kärnor och negativa elektroner.</p></li><li><p class=\"facit-rubrik\">Kemisk bindning är elektrisk</p><p>I molekylen delar atomerna på elektroner. Kärnorna och elektronerna drar varandra till sig med elektriska krafter, och det håller ihop molekylen. All kemi bygger på den elektromagnetiska kraften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den elektromagnetiska kraften håller ihop molekylen.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den elektromagnetiska kraften",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Den elektromagnetiska kraften",
+        "ratt": true,
+        "kommentar": "Kemiska bindningar beror på elektriska krafter mellan kärnor och elektroner."
+      },
+      {
+        "txt": "Den starka kraften",
+        "ratt": false,
+        "kommentar": "Den starka kraften verkar bara inne i atomkärnorna."
+      },
+      {
+        "txt": "Den svaga kraften",
+        "ratt": false,
+        "kommentar": "Den svaga kraften märks vid vissa sönderfall, inte i kemiska bindningar."
+      },
+      {
+        "txt": "Gravitationen",
+        "ratt": false,
+        "kommentar": "Gravitationen mellan atomerna är alldeles för svag."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka laddade partiklar finns i atomerna?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.886",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kylskåpsmagneten mot hela jorden",
+    "t": "<p>En liten magnet håller fast en lapp på kylskåpsdörren. Hela jorden drar lappen och magneten nedåt med gravitationen, men de faller inte.</p><p>Vad visar det om de två krafterna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför källorna</p><p>Gravitationen kommer från hela jordens massa, \\(6\\cdot10^{24}\\) kg. Den magnetiska kraften kommer från en magnet på några gram.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Den lilla magneten håller ändå emot. Den elektromagnetiska kraften är alltså mycket starkare än gravitationen, ungefär \\(10^{36}\\) gånger mellan två protoner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den elektromagnetiska kraften är mycket starkare än gravitationen.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den elektromagnetiska kraften är mycket starkare än gravitationen",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Den elektromagnetiska kraften är mycket starkare än gravitationen",
+        "ratt": true,
+        "kommentar": "En liten magnet klarar att stå emot dragningen från hela jordens massa."
+      },
+      {
+        "txt": "Gravitationen verkar inte på föremål som sitter fast",
+        "ratt": false,
+        "kommentar": "Gravitationen verkar på alla föremål med massa."
+      },
+      {
+        "txt": "Gravitationen är starkare, men magneten är närmare",
+        "ratt": false,
+        "kommentar": "Det är tvärtom. Gravitationen behöver en hel planet för att bli märkbar."
+      },
+      {
+        "txt": "Krafterna är lika starka och tar ut varandra",
+        "ratt": false,
+        "kommentar": "Krafterna på lappen tar ut varandra, men det betyder inte att krafterna är lika starka i grunden."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Jämför hur stort det är som drar uppåt och det som drar nedåt.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.887",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ett svart hål",
+    "t": "<p>Ett svart hål är så kompakt att ingenting kommer ut från det, inte ens ljus. Det bildas när en mycket tung stjärna faller ihop.</p><p>Vilken av de fyra fundamentala krafterna gör att ljuset inte kommer ut?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara gravitationen räcker så långt</p><p>Stjärnan består av lika mycket positiv och negativ laddning, så de elektriska krafterna tar ut varandra. Den starka och den svaga kraften har mycket kort räckvidd.</p></li><li><p class=\"facit-rubrik\">Gravitationen växer med massan</p><p>Gravitationen kan bara dra till sig. När en stor massa samlas på en liten yta blir den så stark att inte ens ljus kommer ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är gravitationen som håller kvar ljuset.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Gravitationen",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Gravitationen",
+        "ratt": true,
+        "kommentar": "Massan är så stor och så samlad att gravitationen håller kvar till och med ljuset."
+      },
+      {
+        "txt": "Den elektromagnetiska kraften",
+        "ratt": false,
+        "kommentar": "Ljuset har ingen laddning. Det är gravitationen som håller kvar det."
+      },
+      {
+        "txt": "Den starka kraften",
+        "ratt": false,
+        "kommentar": "Den starka kraften når bara över avstånd som en atomkärna."
+      },
+      {
+        "txt": "Den svaga kraften",
+        "ratt": false,
+        "kommentar": "Den svaga kraften har mycket kort räckvidd och styr vissa sönderfall."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken kraft styr stjärnor och planeter?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.888",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vattendroppen under kranen",
+    "t": "<p>En vattendroppe hänger under en kran en stund innan den faller. Figuren visar två krafter på droppen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" role=\"img\" aria-label=\"En vattendroppe hänger under en kran. Kraften F1 drar droppen uppåt mot kranen, och kraften F2 drar den nedåt.\" style=\"width:100%;max-width:260px\"><rect x=\"1\" y=\"1\" width=\"258\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"30\" width=\"130\" height=\"24\" rx=\"6\" fill=\"#b8c2cc\" stroke=\"#4a5b6a\" stroke-width=\"1.6\"/><rect x=\"130\" y=\"54\" width=\"30\" height=\"26\" fill=\"#b8c2cc\" stroke=\"#4a5b6a\" stroke-width=\"1.6\"/><path d=\"M134 80 C134 100 117 112 117 132 C117 148 130 160 145 160 C160 160 173 148 173 132 C173 112 156 100 156 80 Z\" fill=\"#cfe3f7\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><line x1=\"145.0\" y1=\"128.0\" x2=\"145.0\" y2=\"95.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M145.0 84.0 L150.5 95.0 L139.5 95.0 Z\" fill=\"#c8372d\"/><text x=\"182.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">F₁</text><line x1=\"145.0\" y1=\"132.0\" x2=\"145.0\" y2=\"165.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M145.0 176.0 L139.5 165.0 L150.5 165.0 Z\" fill=\"#c8372d\"/><text x=\"158.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">F₂</text></svg></span><p>Vilka fundamentala krafter är \\(F_1\\) och \\(F_2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften nedåt</p><p>Jorden drar droppen nedåt. \\(F_2\\) är tyngdkraften, alltså gravitation.</p></li><li><p class=\"facit-rubrik\">Kraften uppåt</p><p>Vattenmolekylerna dras mot metallen i kranen och mot varandra. Det är elektriska krafter mellan molekylerna, alltså den elektromagnetiska kraften. När droppen blir för tung vinner gravitationen, och droppen faller.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F_1\\) är den elektromagnetiska kraften och \\(F_2\\) är gravitationen.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "\\(F_1\\) är elektromagnetisk och \\(F_2\\) är gravitation",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(F_1\\) är elektromagnetisk och \\(F_2\\) är gravitation",
+        "ratt": true,
+        "kommentar": "Vattenmolekylerna dras mot kranen och mot varandra med elektriska krafter. Jorden drar droppen nedåt."
+      },
+      {
+        "txt": "\\(F_1\\) är gravitation och \\(F_2\\) är elektromagnetisk",
+        "ratt": false,
+        "kommentar": "Gravitationen från jorden drar nedåt, inte uppåt."
+      },
+      {
+        "txt": "Båda är gravitation",
+        "ratt": false,
+        "kommentar": "Gravitationen från kranen är alldeles för svag för att hålla droppen."
+      },
+      {
+        "txt": "\\(F_1\\) är den starka kraften och \\(F_2\\) är gravitation",
+        "ratt": false,
+        "kommentar": "Den starka kraften verkar bara inne i atomkärnorna."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken kraft drar alla föremål mot jorden?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.889",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "elektricitet och magnetism",
+    "t": "<p>Förr trodde man att elektriska och magnetiska krafter var två olika saker. I dag vet man att en elektrisk ström ger ett magnetfält och att en magnet som rör sig kan ge en ström.</p><p>Hur räknas de i dag bland de fyra fundamentala krafterna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ström och magnetfält hänger ihop</p><p>En ström i en ledning får en kompassnål att vrida sig, och en magnet som rör sig i en spole ger en ström.</p></li><li><p class=\"facit-rubrik\">En kraft</p><p>Därför räknas elektriska och magnetiska krafter som en enda fundamental kraft, den elektromagnetiska. Fotonen förmedlar den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De räknas som en enda kraft, den elektromagnetiska.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Som en enda kraft, den elektromagnetiska",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Som en enda kraft, den elektromagnetiska",
+        "ratt": true,
+        "kommentar": "Elektriska och magnetiska krafter är två sidor av samma kraft."
+      },
+      {
+        "txt": "Som två av de fyra krafterna",
+        "ratt": false,
+        "kommentar": "De fyra är gravitationen, den elektromagnetiska, den starka och den svaga kraften."
+      },
+      {
+        "txt": "Magnetism räknas som en del av gravitationen",
+        "ratt": false,
+        "kommentar": "Magneter påverkar inte alla föremål med massa, bara vissa material."
+      },
+      {
+        "txt": "Elektricitet räknas som en del av den svaga kraften",
+        "ratt": false,
+        "kommentar": "Den svaga kraften märks vid vissa sönderfall och har mycket kort räckvidd."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka är de fyra fundamentala krafterna?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.890",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "norrsken",
+    "t": "<p>Från solen strömmar laddade partiklar ut i rymden. Jordens magnetfält styr dem in mot polerna, där de krockar med luften och får den att lysa. Det är norrsken.</p><p>Vilken av de fyra fundamentala krafterna styr partiklarna mot polerna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddade partiklar i ett magnetfält</p><p>Partiklarna från solen är mest protoner och elektroner. Jordens magnetfält påverkar dem eftersom de är laddade och rör sig.</p></li><li><p class=\"facit-rubrik\">Ljuset</p><p>När partiklarna krockar med atomer i luften avges ljus. Även det är elektromagnetiskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den elektromagnetiska kraften styr partiklarna mot polerna.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den elektromagnetiska kraften",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Den elektromagnetiska kraften",
+        "ratt": true,
+        "kommentar": "Magnetfält påverkar laddade partiklar som rör sig."
+      },
+      {
+        "txt": "Gravitationen",
+        "ratt": false,
+        "kommentar": "Jordens gravitation drar mot jordens mitt, inte särskilt mot polerna."
+      },
+      {
+        "txt": "Den starka kraften",
+        "ratt": false,
+        "kommentar": "Den starka kraften verkar bara inne i atomkärnorna."
+      },
+      {
+        "txt": "Den svaga kraften",
+        "ratt": false,
+        "kommentar": "Den svaga kraften har mycket kort räckvidd."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken kraft verkar mellan magnetfält och laddningar?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.891",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "klyvningsprodukterna flyger isär",
+    "t": "<p>När en urankärna klyvs bildas två mindre kärnor, till exempel barium och krypton. De flyger isär med mycket stor fart.</p><p>Vilken av de fyra fundamentala krafterna skjuter isär de två kärnorna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två positiva kärnor</p><p>Barium har 56 protoner och krypton 36. Båda kärnorna är starkt positivt laddade.</p></li><li><p class=\"facit-rubrik\">Kärnorna stöter bort varandra</p><p>Så fort kärnorna är några femtometer från varandra slutar den starka kraften att verka. Den elektriska repulsionen skjuter isär dem, och nästan all energi från klyvningen blir deras rörelseenergi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den elektromagnetiska kraften skjuter isär kärnorna.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den elektromagnetiska kraften",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Den elektromagnetiska kraften",
+        "ratt": true,
+        "kommentar": "Båda kärnorna är positivt laddade och stöter bort varandra."
+      },
+      {
+        "txt": "Den starka kraften",
+        "ratt": false,
+        "kommentar": "Den starka kraften drar ihop nukleoner och verkar bara på mycket korta avstånd."
+      },
+      {
+        "txt": "Den svaga kraften",
+        "ratt": false,
+        "kommentar": "Den svaga kraften får inte kärnorna att röra sig isär."
+      },
+      {
+        "txt": "Gravitationen",
+        "ratt": false,
+        "kommentar": "Gravitationen drar ihop och är dessutom alldeles för svag."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken laddning har de två nya kärnorna?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.892",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "raketmotorn",
+    "t": "<p>En raketmotor trycker ut het gas bakåt i hög fart, och gasen trycker raketen framåt.</p><p>Vilken av de fyra fundamentala krafterna ligger bakom kraften mellan gasen och raketen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontaktkrafter</p><p>Gasen trycker på raketen genom att molekylerna krockar med motorns väggar. Alla sådana kontaktkrafter beror på att elektronerna i atomerna stöter bort varandra.</p></li><li><p class=\"facit-rubrik\">Även förbränningen</p><p>Energin kommer från förbränningen av bränslet, en kemisk reaktion. Också den bygger på den elektromagnetiska kraften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften mellan gasen och raketen är elektromagnetisk.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den elektromagnetiska kraften",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Den elektromagnetiska kraften",
+        "ratt": true,
+        "kommentar": "Gasmolekylerna krockar med motorns väggar, och vid krockarna stöter elektronerna i atomerna bort varandra."
+      },
+      {
+        "txt": "Gravitationen",
+        "ratt": false,
+        "kommentar": "Gravitationen drar raketen mot jorden, alltså åt andra hållet."
+      },
+      {
+        "txt": "Den starka kraften",
+        "ratt": false,
+        "kommentar": "Ingenting händer med atomkärnorna i bränslet."
+      },
+      {
+        "txt": "Den svaga kraften",
+        "ratt": false,
+        "kommentar": "Den svaga kraften har med sönderfall att göra."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer när en gasmolekyl krockar med en vägg?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.893",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "krafter på en proton och en elektron",
+    "t": "<p>Det är inte alla partiklar som påverkas av alla de fyra fundamentala krafterna.</p><p>Hur många av de fyra krafterna påverkar en proton, och hur många påverkar en elektron?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Protonen</p><p>Protonen har massa (gravitation), laddning (elektromagnetisk kraft) och består av kvarkar (stark kraft). Den svaga kraften påverkar alla kvarkar och leptoner. Alla fyra krafterna påverkar protonen.</p></li><li><p class=\"facit-rubrik\">Elektronen</p><p>Elektronen har massa och laddning och påverkas av den svaga kraften. Den består inte av kvarkar, så den starka kraften påverkar den inte. Det blir tre krafter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fyra krafter påverkar en proton, och tre påverkar en elektron.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      4,
+      3
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "antal krafter på en proton",
+      "antal krafter på en elektron"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka partiklar påverkas av den starka kraften?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.894",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kvoten mellan elektrisk kraft och gravitation",
+    "t": "<p>Mellan två protoner är den elektriska kraften ungefär \\(10^{36}\\) gånger större än gravitationskraften.</p><p>Hur många gånger större är den elektriska kraften om avståndet mellan protonerna blir dubbelt så stort?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Coulombs lag och gravitationslagen</p><div class=\"facit-matte\">\\[F_e=\\dfrac{ke^2}{r^2}\\qquad F_g=\\dfrac{Gm^2}{r^2}\\]</div><p>Båda krafterna är omvänt proportionella mot kvadraten på avståndet.</p></li><li><p class=\"facit-rubrik\">Kvoten beror inte på avståndet</p><div class=\"facit-matte\">\\[\\dfrac{F_e}{F_g}=\\dfrac{ke^2}{Gm^2}\\]</div><p>Avståndet förkortas bort. Med dubbelt avstånd blir båda krafterna fyra gånger mindre, och kvoten är fortfarande ungefär \\(10^{36}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den elektriska kraften är fortfarande ungefär \\(10^{36}\\) gånger större.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Fortfarande ungefär \\(10^{36}\\) gånger",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Fortfarande ungefär \\(10^{36}\\) gånger",
+        "ratt": true,
+        "kommentar": "Båda krafterna blir fyra gånger mindre, så kvoten ändras inte."
+      },
+      {
+        "txt": "Ungefär \\(4\\cdot10^{36}\\) gånger",
+        "ratt": false,
+        "kommentar": "Den elektriska kraften minskar också när avståndet ökar."
+      },
+      {
+        "txt": "Ungefär \\(\\tfrac14\\cdot10^{36}\\) gånger",
+        "ratt": false,
+        "kommentar": "Gravitationen minskar lika mycket som den elektriska kraften."
+      },
+      {
+        "txt": "Ungefär \\(2\\cdot10^{36}\\) gånger",
+        "ratt": false,
+        "kommentar": "Båda krafterna beror på avståndet på samma sätt."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur beror de två krafterna på avståndet?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

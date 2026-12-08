@@ -26890,7 +26890,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En bolls höjd över marken ges av</p><p>\\[h(t)=20t-5t^2,\\qquad 0\\le t\\le4.\\]</p><p>Bestäm när bollen stiger respektive sjunker och bestäm dess största höjd.</p>",
+    "t": "<p>En boll kastas rakt uppåt. Efter \\(t\\) sekunder är bollens höjd över marken \\(h(t)\\) meter, där</p><p>\\[h(t)=20t-5t^2,\\qquad 0\\le t\\le4.\\]</p><p>När stiger bollen, och när sjunker den? Bestäm också bollens största höjd.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[h^{\\prime}(t)=20-10t.\\]</p></li><li><p>Derivatan är positiv för \\(t&lt;2\\) och negativ för \\(t&gt;2\\).</p></li><li><p>Bollen stiger alltså under \\(0\\lt t&lt;2\\) och sjunker under \\(2\\lt t&lt;4\\).</p></li><li><p>Vid \\(t=2\\) är höjden \\(h(2)=40-20=20\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> största höjden är \\(20\\) m vid \\(t=2\\) s.</p></div>",
     "familj": "Rörelse och hastighet",
     "geogebra": false,
@@ -26904,7 +26904,7 @@ window.BANKMATO1 = [
     ],
     "spel": false,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Derivera höjdfunktionen och studera derivatans tecken.</p>",
+    "ledtrad": "<p>Bollen stiger när \\(h^{\\prime}(t)\\gt0\\) och sjunker när \\(h^{\\prime}(t)\\lt0\\). Var byter derivatan tecken?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -34823,7 +34823,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>En partikel rör sig längs en rät linje. Dess läge efter \\(t\\) sekunder ges av</p><p>\\[s(t)=t^3-6t^2+9t,\\qquad t\\ge0.\\]</p><p>a) Bestäm hastigheten \\(v(t)\\).<br>b) Vid vilka tidpunkter byter partikeln färdriktning?<br>c) Ange under vilka tidsintervall partikeln rör sig i positiv respektive negativ riktning.</p>",
+    "t": "<p>En partikel rör sig längs en rät linje. Läget efter \\(t\\) sekunder är</p><p>\\[s(t)=t^3-6t^2+9t,\\qquad t\\ge0.\\]</p><p>a) Bestäm hastigheten \\(v(t)\\).<br>b) Vid vilka tidpunkter byter partikeln färdriktning?<br>c) Ange under vilka tidsintervall partikeln rör sig i positiv respektive negativ riktning.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Hastigheten är derivatan av läget:</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[v(t)=s^{\\prime}(t)=3t^2-12t+9=3(t-1)(t-3).\\]</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Hastigheten byter tecken vid \\(t=1\\) och \\(t=3\\), så partikeln byter färdriktning vid båda tidpunkterna.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(v&gt;0\\) för \\(0\\le t&lt;1\\) och \\(t&gt;3\\), medan \\(v&lt;0\\) för \\(1&lt;t&lt;3\\).</p></li></ol></div></div></div>",
     "familj": "Rörelse och hastighet",
     "geogebra": false,
@@ -34837,7 +34837,7 @@ window.BANKMATO1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Derivera lägesfunktionen. Färdriktningen bestäms av tecknet på hastigheten.</p>",
+    "ledtrad": "<p>Hastigheten är \\(s^{\\prime}(t)\\). Partikeln byter riktning där hastigheten byter tecken.</p>",
     "traningsniva": 3,
     "arbetsinsats": 3,
     "spel": false,
@@ -46938,7 +46938,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För en produktionsmodell är vinstens derivata</p><p>\\[V^{\\prime}(x)=120-2x.\\]</p><p>Vid vilken produktionsnivå slutar vinsten att öka och börjar minska?</p>",
+    "t": "<p>Ett företag tillverkar \\(x\\) enheter av en vara. För vinstens derivata gäller att</p><p>\\[V^{\\prime}(x)=120-2x.\\]</p><p>Vid hur många tillverkade enheter slutar vinsten att öka och börjar minska?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinsten slutar öka där \\(V'(x)=0\\)</p><div class=\"facit-matte\">\\[120-2x=0\\quad\\Rightarrow\\quad x=60\\]</div></li><li><p class=\"facit-rubrik\">\\(V'\\) går från + till − vid 60</p><p>För \\(x\\lt60\\) är \\(V'(x)\\gt0\\) och för \\(x\\gt60\\) är \\(V'(x)\\lt0\\). Vinsten ökar och börjar sedan minska.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 enheter</p></div>",
     "familj": "Tolka derivata i modeller",
     "geogebra": false,
@@ -46951,7 +46951,7 @@ window.BANKMATO1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Bestäm var \\(V^{\\prime}(x)=0\\) och kontrollera tecknet på var sida om nollstället.</p>",
+    "ledtrad": "<p>Vinsten ökar så länge \\(V^{\\prime}(x)\\gt0\\). För vilket \\(x\\) blir derivatan noll?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -47512,7 +47512,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För en båtuthyrares intäkt \\(I(p)\\) gäller i det relevanta prisintervallet</p><p>\\[I^{\\prime}(p)=65-0{,}10p.\\]</p><p>Vid vilket pris går intäkten från att öka till att minska?</p>",
+    "t": "<p>En båtuthyrares intäkt \\(I(p)\\) kr beror på priset \\(p\\) kr. För derivatan gäller att</p><p>\\[I^{\\prime}(p)=65-0{,}10p.\\]</p><p>Vid vilket pris går intäkten från att öka till att minska?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intäkten slutar öka där \\(I'(p)=0\\)</p><div class=\"facit-matte\">\\[65-0{,}10p=0\\quad\\Rightarrow\\quad p=650\\]</div></li><li><p class=\"facit-rubrik\">\\(I'\\) går från + till − vid 650</p><p>Lägre pris ger positiv derivata, högre pris negativ. Intäkten har sitt maximum vid 650 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 650 kr</p></div>",
     "familj": "Tolka derivata i modeller",
     "geogebra": false,
@@ -51006,7 +51006,7 @@ window.BANKMATO1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Derivera intäktsfunktionen och sätt in \\(x=20\\). Tänk sedan på enheten: kronor per planta.</p>",
+    "ledtrad": "<p>Derivera intäktsfunktionen och sätt in \\(x=20\\). Enheten för \\(f^{\\prime}(20)\\) är kronor per planta.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": false,
@@ -54140,7 +54140,7 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m/s",
-    "ledtrad": "<p>Derivera höjdfunktionen och sätt in \\(t=1,5\\).</p>",
+    "ledtrad": "<p>Derivera höjdfunktionen och sätt in \\(t=1{,}5\\). Vad betyder tecknet på svaret?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -68727,7 +68727,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett nyfött barns vikt modelleras av \\(V(t)=5t^3-135t+3500\\), där \\(t\\) är antal dygn efter födseln.</p><p>Utvärdera hur väl modellen stämmer med verkligheten när barnet är några veckor gammalt.</p>",
+    "t": "<p>Ett nyfött barns vikt modelleras av \\(V(t)=5t^3-135t+3500\\), där \\(t\\) är antal dygn efter födseln.</p><p>Hur väl stämmer modellen när barnet är några veckor gammalt? Motivera.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Modellen växer kubiskt för större \\(t\\).</p></li><li><p>Exempelvis ger den efter 17 dygn en vikt på över 25 kg, vilket är helt orimligt för ett nyfött barn.</p></li><li><p>Modellen kan därför bara användas under en kort inledande tidsperiod.</p></li></ol></div>",
     "familj": "Tolka derivata i modeller",
     "geogebra": false,
@@ -78366,7 +78366,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Funktionerna \\(f\\) och \\(g\\) ges av \\(f(x)=x^2\\) och \\(g(x)=4x+1\\). Vid vilket x-värde har graferna tangenter med samma lutning?</p>",
+    "t": "<p>För funktionerna \\(f\\) och \\(g\\) gäller att \\(f(x)=x^2\\) och \\(g(x)=4x+1\\).</p><p>För vilket \\(x\\) har graferna tangenter med samma lutning?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rät linje har samma lutning överallt</p><div class=\"facit-matte\">\\[f'(x)=2x,\\qquad g'(x)=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt lutningarna lika</p><div class=\"facit-matte\">\\[2x=4\\quad\\Rightarrow\\quad x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
     "familj": "Tangenter och bevis",
     "geogebra": false,
@@ -78379,7 +78379,7 @@ window.BANKMATO1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Bestäm båda derivatorna och sätt dem lika med varandra.</p>",
+    "ledtrad": "<p>Linjen \\(g\\) har samma lutning överallt. Var har parabeln \\(f\\) den lutningen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -95428,7 +95428,7 @@ window.BANKMATO1 = [
       "modellering",
       "resonemang"
     ],
-    "ledtrad": "<p>Vad händer med det sammanlagda antalet när försäljningen upphör för dagen?</p>",
+    "ledtrad": "<p>Kan antalet koppar som har sålts sedan öppningen bli mindre när försäljningen fortsätter?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": false
@@ -102664,7 +102664,7 @@ window.BANKMATO1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "derivatan av cirkelns area",
-  "t": "<p>En vattendroppe sprider sig som en cirkel på ett papper. Arean är \\(A(r)=\\pi r^2\\) cm², där \\(r\\) är radien i cm. Bestäm \\(A^{\\prime}(5)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 280\" role=\"img\" aria-label=\"En cirkel med radien r. Utanför den ligger en tunn skuggad ring med bredden Δr. Ringens area är ungefär omkretsen gånger Δr.\" style=\"width:100%;max-width:300px\"><rect x=\"1\" y=\"1\" width=\"298\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"150\" cy=\"140\" r=\"96.0\" fill=\"none\" stroke=\"#f3c7ae\" stroke-width=\"12\"/><circle cx=\"150\" cy=\"140\" r=\"90\" fill=\"#eef4fb\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><circle cx=\"150\" cy=\"140\" r=\"102\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"140\" x2=\"240\" y2=\"140\" stroke=\"#172b3a\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"140\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"195.0\" y=\"132\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-style=\"italic\" fill=\"#172b3a\" text-anchor=\"middle\">r</text><text x=\"258\" y=\"98\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#b4471a\">Δr</text><line x1=\"256\" y1=\"92\" x2=\"248.0\" y2=\"106\" stroke=\"#b4471a\" stroke-width=\"1.5\"/></svg></span>",
+  "t": "<p>En vattendroppe sprider sig som en cirkel på ett papper. Arean är \\(A(r)=\\pi r^2\\) cm², där \\(r\\) är radien i cm. Bestäm \\(A^{\\prime}(5)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 280\" role=\"img\" aria-label=\"En cirkel med radien r. Utanför den ligger en tunn skuggad ring med bredden Δr. Ringens area är nästan lika med omkretsen gånger Δr.\" style=\"width:100%;max-width:300px\"><rect x=\"1\" y=\"1\" width=\"298\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"150\" cy=\"140\" r=\"96.0\" fill=\"none\" stroke=\"#f3c7ae\" stroke-width=\"12\"/><circle cx=\"150\" cy=\"140\" r=\"90\" fill=\"#eef4fb\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><circle cx=\"150\" cy=\"140\" r=\"102\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"140\" x2=\"240\" y2=\"140\" stroke=\"#172b3a\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"140\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"195.0\" y=\"132\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-style=\"italic\" fill=\"#172b3a\" text-anchor=\"middle\">r</text><text x=\"258\" y=\"98\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#b4471a\">Δr</text><line x1=\"256\" y1=\"92\" x2=\"248.0\" y2=\"106\" stroke=\"#b4471a\" stroke-width=\"1.5\"/></svg></span>",
   "kgInstruktion": "Avrunda till en decimal.",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">π är en konstant faktor</p><div class=\"facit-matte\">\\[A'(r)=2\\pi r\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(r=5\\)</p><div class=\"facit-matte\">\\[A'(5)=10\\pi\\approx31{,}4\\ \\text{cm}^2\\text{ per cm}\\]</div><p>Det är cirkelns omkrets: den tunna ringen har ungefär arean omkrets · Δr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(31{,}4\\)</p></div>",
   "familj": "Tolka derivata i modeller",
@@ -116924,7 +116924,7 @@ window.BANKMATO1 = [
   "niva": "C",
   "poang": "0/1/0",
   "typ": "uppskatta ett värde med hjälp av derivatan",
-  "t": "<p>Temperaturen \\(T(t)\\) °C ute mäts \\(t\\) timmar efter midnatt. Klockan 06.00 är \\(T(6)=12\\) och \\(T'(6)=-1{,}5\\). Uppskatta temperaturen klockan 08.00, om temperaturen fortsätter att ändras ungefär lika snabbt.</p>",
+  "t": "<p>Temperaturen \\(T(t)\\) °C ute mäts \\(t\\) timmar efter midnatt. Klockan 06.00 är \\(T(6)=12\\) och \\(T'(6)=-1{,}5\\). Uppskatta temperaturen klockan 08.00, om temperaturen fortsätter att ändras lika snabbt.</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka derivatan</p><p>\\(T'(6)=-1{,}5\\) betyder att temperaturen klockan 06.00 sjunker med ungefär 1,5 °C per timme.</p></li><li><p class=\"facit-rubrik\">Från 06.00 till 08.00 går det 2 timmar</p><div class=\"facit-matte\">\\[\\Delta T\\approx-1{,}5\\cdot2=-3\\]</div></li><li><p class=\"facit-rubrik\">Uppskatta temperaturen</p><div class=\"facit-matte\">\\[T(8)\\approx12-3=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 9 °C.</p></div>",
   "familj": "Tolka derivata i modeller",
   "formaga": [
@@ -163947,5 +163947,1047 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Vilket villkor på höjden \\(h=b\\sin A\\) ger två trianglar?</p>",
     "tillagd": "ma3 sinussatsen_tva_fall 2026-12-08"
+  },
+  {
+    "id": "3.1433",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En deg jäser. Efter \\(t\\) minuter är degens volym \\(V(t)\\) cm³. Det gäller att \\(V^{\\prime}(20)=15\\).</p><p>Vad betyder \\(V^{\\prime}(20)=15\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(V^{\\prime}(t)\\) anger hur snabbt volymen ändras</p><p>Enheten är cm³ per minut, eftersom \\(V\\) mäts i cm³ och \\(t\\) i minuter.</p></li><li><p class=\"facit-rubrik\">\\(V^{\\prime}(20)=15\\) gäller vid \\(t=20\\)</p><p>Just när degen har jäst i 20 minuter växer den med 15 cm³ per minut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 20 minuter ökar volymen med 15 cm³ per minut.</p></div>",
+    "familj": "Tolka derivata i modeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Efter 20 minuter ökar volymen med 15 cm³ per minut.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Efter 20 minuter har degen volymen 15 cm³.",
+        "ratt": false,
+        "kommentar": "Det skulle vara \\(V(20)=15\\). Derivatan anger hur snabbt volymen ändras."
+      },
+      {
+        "txt": "Volymen ökar med 20 cm³ på 15 minuter.",
+        "ratt": false,
+        "kommentar": "Talen har bytt plats. 20 är tiden i minuter och 15 är ökningen per minut."
+      },
+      {
+        "txt": "Efter 20 minuter ökar volymen med 15 cm³ per minut.",
+        "ratt": true
+      },
+      {
+        "txt": "Efter 15 minuter har volymen ökat med 20 cm³.",
+        "ratt": false,
+        "kommentar": "Derivatan gäller vid tiden 20 minuter, inte 15 minuter."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>\\(V(20)\\) är volymen. Vad beskriver då derivatan \\(V^{\\prime}(20)\\)?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1434",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En bil börjar bromsa. Efter \\(t\\) sekunder har den kört \\(s(t)=20t-2t^2\\) meter.</p><p>Vilken fart har bilen när den börjar bromsa?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten är derivatan av sträckan: \\(v(t)=s^{\\prime}(t)\\)</p><div class=\"facit-matte\">\\[s^{\\prime}(t)=20-4t\\]</div></li><li><p class=\"facit-rubrik\">Bromsningen börjar vid \\(t=0\\)</p><div class=\"facit-matte\">\\[s^{\\prime}(0)=20-4\\cdot0=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 m/s</p></div>",
+    "familj": "Rörelse och hastighet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Farten är \\(s^{\\prime}(t)\\). Vilket värde har \\(t\\) när bromsningen börjar?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1435",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar vattennivån \\(h(t)\\) cm i en regntunna \\(t\\) timmar efter att regnet började. Tangenten i punkten där \\(t=2\\) är ritad streckad.</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Grafen till vattennivån h som funktion av t med en streckad tangent i punkten (2, 4). Tangenten går genom origo och punkten (4, 8)\" style=\"max-width:100%;height:auto\"><title>Grafen till vattennivån h som funktion av t med en streckad tangent i punkten (2, 4). Tangenten går genom origo och punkten (4, 8)</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"105.2\" y1=\"260.0\" x2=\"105.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"164.4\" y1=\"260.0\" x2=\"164.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"223.6\" y1=\"260.0\" x2=\"223.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"282.8\" y1=\"260.0\" x2=\"282.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"239.8\" x2=\"342.0\" y2=\"239.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"219.7\" x2=\"342.0\" y2=\"219.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"199.5\" x2=\"342.0\" y2=\"199.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"342.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"159.2\" x2=\"342.0\" y2=\"159.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"342.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"118.8\" x2=\"342.0\" y2=\"118.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.7\" x2=\"342.0\" y2=\"98.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"78.5\" x2=\"342.0\" y2=\"78.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"58.3\" x2=\"342.0\" y2=\"58.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"38.2\" x2=\"342.0\" y2=\"38.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"343.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,260.0 343.0,264.1 343.0,255.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"256.0\" x2=\"46.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"105.2\" y1=\"256.0\" x2=\"105.2\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"164.4\" y1=\"256.0\" x2=\"164.4\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"223.6\" y1=\"256.0\" x2=\"223.6\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"282.8\" y1=\"256.0\" x2=\"282.8\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"256.0\" x2=\"342.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"260.0\" x2=\"50.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"239.8\" x2=\"50.0\" y2=\"239.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"219.7\" x2=\"50.0\" y2=\"219.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"199.5\" x2=\"50.0\" y2=\"199.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"179.3\" x2=\"50.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"159.2\" x2=\"50.0\" y2=\"159.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"139.0\" x2=\"50.0\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"118.8\" x2=\"50.0\" y2=\"118.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"98.7\" x2=\"50.0\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"78.5\" x2=\"50.0\" y2=\"78.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"58.3\" x2=\"50.0\" y2=\"58.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"38.2\" x2=\"50.0\" y2=\"38.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">t</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">h</text><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"58.3\" stroke=\"#b25c17\" stroke-width=\"2.2\" stroke-dasharray=\"7 5\"/><polyline points=\"46.0,219.7 47.2,219.7 48.5,219.6 49.7,219.6 50.9,219.6 52.2,219.6 53.4,219.5 54.6,219.5 55.9,219.4 57.1,219.3 58.3,219.2 59.6,219.1 60.8,219.0 62.0,218.9 63.3,218.8 64.5,218.7 65.7,218.5 67.0,218.4 68.2,218.2 69.4,218.1 70.7,217.9 71.9,217.7 73.1,217.5 74.4,217.4 75.6,217.1 76.8,216.9 78.1,216.7 79.3,216.5 80.5,216.2 81.8,216.0 83.0,215.7 84.2,215.5 85.5,215.2 86.7,214.9 87.9,214.6 89.2,214.3 90.4,214.0 91.6,213.7 92.9,213.3 94.1,213.0 95.3,212.7 96.6,212.3 97.8,211.9 99.0,211.6 100.3,211.2 101.5,210.8 102.7,210.4 104.0,210.0 105.2,209.6 106.4,209.2 107.7,208.7 108.9,208.3 110.1,207.8 111.4,207.4 112.6,206.9 113.8,206.4 115.1,205.9 116.3,205.4 117.5,204.9 118.8,204.4 120.0,203.9 121.2,203.4 122.5,202.8 123.7,202.3 124.9,201.7 126.2,201.2 127.4,200.6 128.6,200.0 129.9,199.4 131.1,198.8 132.3,198.2 133.6,197.6 134.8,197.0 136.0,196.3 137.3,195.7 138.5,195.0 139.7,194.4 141.0,193.7 142.2,193.0 143.4,192.4 144.7,191.7 145.9,191.0 147.1,190.2 148.4,189.5 149.6,188.8 150.8,188.0 152.1,187.3 153.3,186.5 154.5,185.8 155.8,185.0 157.0,184.2 158.2,183.4 159.5,182.6 160.7,181.8 161.9,181.0 163.2,180.2 164.4,179.3 165.6,178.5 166.9,177.6 168.1,176.8 169.3,175.9 170.6,175.0 171.8,174.1 173.0,173.2 174.3,172.3 175.5,171.4 176.7,170.5 178.0,169.6 179.2,168.6 180.4,167.7 181.7,166.7 182.9,165.7 184.1,164.8 185.4,163.8 186.6,162.8 187.8,161.8 189.1,160.8 190.3,159.8 191.5,158.7 192.8,157.7 194.0,156.6 195.2,155.6 196.5,154.5 197.7,153.5 198.9,152.4 200.2,151.3 201.4,150.2 202.6,149.1 203.9,148.0 205.1,146.8 206.3,145.7 207.6,144.6 208.8,143.4 210.0,142.3 211.3,141.1 212.5,139.9 213.7,138.7 215.0,137.5 216.2,136.3 217.4,135.1 218.7,133.9 219.9,132.7 221.1,131.4 222.4,130.2 223.6,128.9 224.8,127.7 226.1,126.4 227.3,125.1 228.5,123.8 229.8,122.5 231.0,121.2 232.2,119.9 233.5,118.6 234.7,117.2 235.9,115.9 237.2,114.5 238.4,113.2 239.6,111.8 240.9,110.4 242.1,109.0 243.3,107.6 244.6,106.2 245.8,104.8 247.0,103.4 248.3,102.0 249.5,100.5 250.7,99.1 252.0,97.6 253.2,96.1 254.4,94.7 255.7,93.2 256.9,91.7 258.1,90.2 259.4,88.7 260.6,87.2 261.8,85.6 263.1,84.1 264.3,82.6 265.5,81.0 266.8,79.4 268.0,77.9 269.2,76.3 270.5,74.7 271.7,73.1 272.9,71.5 274.2,69.9 275.4,68.3 276.6,66.6 277.9,65.0 279.1,63.3 280.3,61.7 281.6,60.0 282.8,58.3 284.0,56.6 285.3,55.0 286.5,53.3 287.7,51.5 289.0,49.8 290.2,48.1 291.4,46.4 292.7,44.6 293.9,42.9 295.1,41.1 296.4,39.3 297.6,37.5 298.8,35.7 300.1,33.9 301.3,32.1 302.5,30.3 303.8,28.5 305.0,26.7 306.2,24.8 307.5,23.0 308.7,21.1 309.9,19.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"105.2\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"164.4\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"223.6\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"282.8\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"342.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"38.0\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"38.0\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"38.0\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"38.0\" y=\"103.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"38.0\" y=\"62.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><circle cx=\"164.4\" cy=\"179.3\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg></span></span><p>Hur snabbt stiger vattennivån när \\(t=2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringshastigheten är tangentens lutning: \\(k=\\frac{\\Delta h}{\\Delta t}\\)</p><p>Tangenten går genom rutnätets hörn (0, 0) och (4, 8).</p><div class=\"facit-matte\">\\[k=\\frac{8-0}{4-0}=2\\]</div></li><li><p class=\"facit-rubrik\">Lutningens enhet är cm per timme</p><p>När \\(t=2\\) stiger nivån med 2 cm per timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 cm per timme</p></div>",
+    "familj": "Tolka derivata i modeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm/h",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Välj två punkter där tangenten går genom rutnätets hörn och beräkna dess lutning.</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1436",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Grafen till \\(f(x)=x^2-6x\\) har en tangent som är parallell med \\(x\\)-axeln.</p><p>Bestäm \\(x\\)-koordinaten för punkten där tangenten nuddar grafen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En tangent parallell med \\(x\\)-axeln har lutningen 0: \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x-6\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(2x-6=0\\)</p><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "familj": "Tangenter och bevis",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken lutning har en linje som är parallell med \\(x\\)-axeln?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1437",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En vagn rullar nedför en backe. Efter \\(t\\) sekunder är vagnens hastighet \\(v(t)=4t+1\\) m/s.</p><p>Bestäm vagnens acceleration.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är derivatan av hastigheten: \\(a(t)=v^{\\prime}(t)\\)</p><div class=\"facit-matte\">\\[v^{\\prime}(t)=4\\]</div></li><li><p class=\"facit-rubrik\">Accelerationen är densamma hela tiden</p><p>Derivatan beror inte på \\(t\\), så accelerationen är 4 m/s² under hela färden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 m/s²</p></div>",
+    "familj": "Rörelse och hastighet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s²",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Accelerationen beskriver hur snabbt hastigheten ändras. Vad blir \\(v^{\\prime}(t)\\)?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1438",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En butik ger rabatt vid stora köp. Kostnaden för \\(x\\) kg kaffe är \\(K(x)\\) kr, och \\(K^{\\prime}(10)=180\\).</p><p>Uppskatta hur mycket mer 11 kg kaffe kostar än 10 kg.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(K^{\\prime}(10)\\) är kostnadsökningen per kg när \\(x=10\\)</p><p>Runt 10 kg ökar kostnaden med 180 kr för varje extra kg.</p></li><li><p class=\"facit-rubrik\">Ett kg till: \\(\\Delta K\\approx K^{\\prime}(10)\\cdot\\Delta x\\)</p><div class=\"facit-matte\">\\[\\Delta K\\approx180\\cdot1=180\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Omkring 180 kr mer.</p></div>",
+    "familj": "Tolka derivata i modeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 180,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>\\(K^{\\prime}(10)\\) anger hur många kronor kostnaden ökar per kg runt 10 kg.</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1439",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till funktionen \\(f\\) och tre punkter \\(A\\), \\(B\\) och \\(C\\) på grafen.</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"En bergformad graf. Punkten A ligger där grafen stiger, B i toppen och C där grafen sjunker\" style=\"max-width:100%;height:auto\"><title>En bergformad graf. Punkten A ligger där grafen stiger, B i toppen och C där grafen sjunker</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"105.2\" y1=\"260.0\" x2=\"105.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"164.4\" y1=\"260.0\" x2=\"164.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"223.6\" y1=\"260.0\" x2=\"223.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"282.8\" y1=\"260.0\" x2=\"282.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"219.7\" x2=\"342.0\" y2=\"219.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"342.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"342.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.7\" x2=\"342.0\" y2=\"98.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"58.3\" x2=\"342.0\" y2=\"58.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"219.7\" x2=\"343.0\" y2=\"219.7\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,219.7 343.0,223.7 343.0,215.6\" fill=\"#203746\"/><line x1=\"105.2\" y1=\"260.0\" x2=\"105.2\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"105.2,8.0 109.2,17.0 101.2,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"215.7\" x2=\"46.0\" y2=\"223.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"105.2\" y1=\"215.7\" x2=\"105.2\" y2=\"223.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"164.4\" y1=\"215.7\" x2=\"164.4\" y2=\"223.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"223.6\" y1=\"215.7\" x2=\"223.6\" y2=\"223.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"282.8\" y1=\"215.7\" x2=\"282.8\" y2=\"223.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"215.7\" x2=\"342.0\" y2=\"223.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"101.2\" y1=\"260.0\" x2=\"109.2\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"101.2\" y1=\"219.7\" x2=\"109.2\" y2=\"219.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"101.2\" y1=\"179.3\" x2=\"109.2\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"101.2\" y1=\"139.0\" x2=\"109.2\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"101.2\" y1=\"98.7\" x2=\"109.2\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"101.2\" y1=\"58.3\" x2=\"109.2\" y2=\"58.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"101.2\" y1=\"18.0\" x2=\"109.2\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"210.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"114.2\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,219.7 47.2,216.3 48.5,213.0 49.7,209.7 50.9,206.5 52.2,203.3 53.4,200.1 54.6,197.0 55.9,193.9 57.1,190.8 58.3,187.8 59.6,184.8 60.8,181.9 62.0,178.9 63.3,176.0 64.5,173.2 65.7,170.4 67.0,167.6 68.2,164.8 69.4,162.1 70.7,159.4 71.9,156.8 73.1,154.2 74.4,151.6 75.6,149.1 76.8,146.6 78.1,144.1 79.3,141.7 80.5,139.3 81.8,136.9 83.0,134.6 84.2,132.3 85.5,130.0 86.7,127.8 87.9,125.6 89.2,123.5 90.4,121.4 91.6,119.3 92.9,117.2 94.1,115.2 95.3,113.2 96.6,111.3 97.8,109.4 99.0,107.5 100.3,105.7 101.5,103.9 102.7,102.1 104.0,100.4 105.2,98.7 106.4,97.0 107.7,95.4 108.9,93.8 110.1,92.2 111.4,90.7 112.6,89.2 113.8,87.8 115.1,86.3 116.3,85.0 117.5,83.6 118.8,82.3 120.0,81.0 121.2,79.8 122.5,78.6 123.7,77.4 124.9,76.3 126.2,75.2 127.4,74.1 128.6,73.1 129.9,72.1 131.1,71.1 132.3,70.2 133.6,69.3 134.8,68.4 136.0,67.6 137.3,66.8 138.5,66.1 139.7,65.3 141.0,64.7 142.2,64.0 143.4,63.4 144.7,62.8 145.9,62.3 147.1,61.8 148.4,61.3 149.6,60.9 150.8,60.5 152.1,60.1 153.3,59.8 154.5,59.5 155.8,59.2 157.0,59.0 158.2,58.8 159.5,58.6 160.7,58.5 161.9,58.4 163.2,58.4 164.4,58.3 165.6,58.4 166.9,58.4 168.1,58.5 169.3,58.6 170.6,58.8 171.8,59.0 173.0,59.2 174.3,59.5 175.5,59.8 176.7,60.1 178.0,60.5 179.2,60.9 180.4,61.3 181.7,61.8 182.9,62.3 184.1,62.8 185.4,63.4 186.6,64.0 187.8,64.7 189.1,65.3 190.3,66.1 191.5,66.8 192.8,67.6 194.0,68.4 195.2,69.3 196.5,70.2 197.7,71.1 198.9,72.1 200.2,73.1 201.4,74.1 202.6,75.2 203.9,76.3 205.1,77.4 206.3,78.6 207.6,79.8 208.8,81.0 210.0,82.3 211.3,83.6 212.5,85.0 213.7,86.3 215.0,87.8 216.2,89.2 217.4,90.7 218.7,92.2 219.9,93.8 221.1,95.4 222.4,97.0 223.6,98.7 224.8,100.4 226.1,102.1 227.3,103.9 228.5,105.7 229.8,107.5 231.0,109.4 232.2,111.3 233.5,113.2 234.7,115.2 235.9,117.2 237.2,119.3 238.4,121.4 239.6,123.5 240.9,125.6 242.1,127.8 243.3,130.0 244.6,132.3 245.8,134.6 247.0,136.9 248.3,139.3 249.5,141.7 250.7,144.1 252.0,146.6 253.2,149.1 254.4,151.6 255.7,154.2 256.9,156.8 258.1,159.4 259.4,162.1 260.6,164.8 261.8,167.6 263.1,170.4 264.3,173.2 265.5,176.0 266.8,178.9 268.0,181.9 269.2,184.8 270.5,187.8 271.7,190.8 272.9,193.9 274.2,197.0 275.4,200.1 276.6,203.3 277.9,206.5 279.1,209.7 280.3,213.0 281.6,216.3 282.8,219.7 284.0,223.0 285.3,226.5 286.5,229.9 287.7,233.4 289.0,236.9 290.2,240.5 291.4,244.1 292.7,247.7 293.9,251.3 295.1,255.0 296.4,258.8\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"237.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"164.4\" y=\"237.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"223.6\" y=\"237.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"282.8\" y=\"237.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"342.0\" y=\"237.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"97.2\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"97.2\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"97.2\" y=\"103.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"97.2\" y=\"62.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"97.2\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><circle cx=\"75.6\" cy=\"149.1\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"65.6\" y=\"143.1\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"164.4\" cy=\"58.3\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"164.4\" y=\"46.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"253.2\" cy=\"149.1\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"263.2\" y=\"143.1\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text></svg></span></span><p>I vilken av punkterna är derivatan negativ?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans tecken följer grafen: \\(f^{\\prime}(x)\\lt0\\) där grafen sjunker</p><p>Gå längs grafen åt höger och se om den går uppåt eller nedåt.</p></li><li><p class=\"facit-rubrik\">Jämför punkterna</p><p>I \\(A\\) stiger grafen (\\(f^{\\prime}\\gt0\\)), i \\(B\\) vänder den (\\(f^{\\prime}=0\\)) och i \\(C\\) sjunker den (\\(f^{\\prime}\\lt0\\)).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> I punkten \\(C\\).</p></div>",
+    "familj": "Tangenter och bevis",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "I punkten C",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "I punkten A",
+        "ratt": false,
+        "kommentar": "Grafen stiger i A, så derivatan är positiv där."
+      },
+      {
+        "txt": "I punkten B",
+        "ratt": false,
+        "kommentar": "I toppen B är tangenten parallell med x-axeln, så derivatan är 0."
+      },
+      {
+        "txt": "I punkten C",
+        "ratt": true
+      },
+      {
+        "txt": "I ingen av punkterna",
+        "ratt": false,
+        "kommentar": "Grafen sjunker i C, och där är derivatan negativ."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Följ grafen åt höger. I vilken punkt är den på väg nedåt?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1440",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En sten släpps från en bro. Efter \\(t\\) sekunder har den fallit \\(s(t)=4{,}9t^2\\) meter.</p><p>Hur stor är stenens fart efter 2 sekunder?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten är \\(s^{\\prime}(t)\\)</p><div class=\"facit-matte\">\\[s^{\\prime}(t)=2\\cdot4{,}9t=9{,}8t\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=2\\)</p><div class=\"facit-matte\">\\[s^{\\prime}(2)=9{,}8\\cdot2=19{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19,6 m/s</p></div>",
+    "familj": "Rörelse och hastighet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 19.6,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera \\(s(t)\\). Faktorn \\(4{,}9\\) står kvar när du deriverar \\(t^2\\).</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1441",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett badkar töms. Efter \\(t\\) minuter är vattenvolymen \\(V(t)\\) liter. Under hela tömningen är \\(V^{\\prime}(t)=-12\\).</p><p>Hur många liter rinner ut på 5 minuter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(V^{\\prime}(t)=-12\\): volymen minskar med 12 liter per minut</p><p>Minustecknet visar att volymen minskar.</p></li><li><p class=\"facit-rubrik\">Samma minskning varje minut i fem minuter</p><div class=\"facit-matte\">\\[12\\cdot5=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 liter</p></div>",
+    "familj": "Tolka derivata i modeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 60,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad betyder minustecknet i \\(V^{\\prime}(t)=-12\\)? Hur mycket rinner ut på en minut?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1442",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Tangenten till grafen för \\(f\\) i punkten \\((2,\\,5)\\) har ekvationen \\(y=3x-1\\).</p><p>Bestäm \\(f^{\\prime}(2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f^{\\prime}(2)\\) är tangentens lutning i punkten där \\(x=2\\)</p><p>Tangenten har samma lutning som grafen i tangeringspunkten.</p></li><li><p class=\"facit-rubrik\">Riktningskoefficienten är \\(k\\) i \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[k=3\\quad\\Rightarrow\\quad f^{\\prime}(2)=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(2)=3\\)</p></div>",
+    "familj": "Tangenter och bevis",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket tal i tangentens ekvation anger hur brant linjen lutar?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1443",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En boll släpps från ett fönster. Efter \\(t\\) sekunder är bollens höjd över marken \\(h(t)=30-5t^2\\) meter.</p><p>Bestäm \\(h^{\\prime}(1)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera \\(h(t)\\): konstanten 30 försvinner</p><div class=\"facit-matte\">\\[h^{\\prime}(t)=-10t\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=1\\)</p><div class=\"facit-matte\">\\[h^{\\prime}(1)=-10\\]</div></li><li><p class=\"facit-rubrik\">Tolka</p><p>Efter en sekund minskar höjden med 10 m per sekund. Bollen faller med farten 10 m/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h^{\\prime}(1)=-10\\)</p></div>",
+    "familj": "Rörelse och hastighet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -10,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera \\(h(t)=30-5t^2\\). Vad händer med konstanten 30?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1444",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>\\(f(x)\\) är antalet liter bensin som en bil har förbrukat när den har kört \\(x\\) mil.</p><p>Vad betyder \\(f^{\\prime}(30)=0{,}6\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans enhet är \\(\\frac{\\text{liter}}{\\text{mil}}\\)</p><p>\\(f\\) mäts i liter och \\(x\\) i mil.</p></li><li><p class=\"facit-rubrik\">\\(f^{\\prime}(30)\\) gäller när \\(x=30\\)</p><p>Efter 30 mil förbrukar bilen 0,6 liter per mil.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När bilen har kört 30 mil förbrukar den 0,6 liter per mil.</p></div>",
+    "familj": "Tolka derivata i modeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "När bilen har kört 30 mil förbrukar den 0,6 liter per mil.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Bilen har förbrukat 0,6 liter när den har kört 30 mil.",
+        "ratt": false,
+        "kommentar": "Det skulle vara \\(f(30)=0{,}6\\). Derivatan anger förbrukningen per mil."
+      },
+      {
+        "txt": "Bilen förbrukar 30 liter per 0,6 mil.",
+        "ratt": false,
+        "kommentar": "Talen har bytt roller. 30 är antalet mil och 0,6 är liter per mil."
+      },
+      {
+        "txt": "Bilen kan köra 30 mil på 0,6 liter.",
+        "ratt": false,
+        "kommentar": "Enheten stämmer inte. Med 0,6 liter per mil räcker 0,6 liter bara till en mil, inte till 30 mil."
+      },
+      {
+        "txt": "När bilen har kört 30 mil förbrukar den 0,6 liter per mil.",
+        "ratt": true
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken enhet har derivatan när \\(f\\) mäts i liter och \\(x\\) i mil?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1445",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En partikel rör sig längs en linje. Efter \\(t\\) sekunder är läget \\(s(t)=t^3-3t^2\\) meter, där \\(t\\ge0\\).</p><p>När är hastigheten 9 m/s?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är \\(v(t)=s^{\\prime}(t)\\)</p><div class=\"facit-matte\">\\[s^{\\prime}(t)=3t^2-6t\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(3t^2-6t=9\\) och dela med 3</p><div class=\"facit-matte\">\\[t^2-2t-3=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[t=1\\pm\\sqrt{1+3}=1\\pm2\\]</div></li><li><p class=\"facit-rubrik\">Bara \\(t\\ge0\\) är möjligt</p><p>\\(t=-1\\) förkastas, så \\(t=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 3 s.</p></div>",
+    "familj": "Rörelse och hastighet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "s",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera \\(s(t)\\) och sätt derivatan lika med 9.</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1446",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En boll kastas rakt uppåt. Efter \\(t\\) sekunder är höjden \\(h(t)=1{,}5+12t-5t^2\\) meter.</p><p>När är bollens hastighet uppåt 4 m/s?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten uppåt är \\(h^{\\prime}(t)\\)</p><div class=\"facit-matte\">\\[h^{\\prime}(t)=12-10t\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(12-10t=4\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&10t&=8\\\\&t&=0{,}8\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 0,8 s.</p></div>",
+    "familj": "Rörelse och hastighet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "s",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm \\(h^{\\prime}(t)\\). För vilket \\(t\\) är den lika med 4?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1447",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar en cyklists hastighet \\(v(t)\\) m/s, \\(t\\) sekunder efter starten. Tangenten i punkten där \\(t=4\\) är ritad streckad.</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Grafen till hastigheten v som funktion av t. En streckad tangent i punkten (4, 8) går genom punkterna (0, 4) och (8, 12)\" style=\"max-width:100%;height:auto\"><title>Grafen till hastigheten v som funktion av t. En streckad tangent i punkten (4, 8) går genom punkterna (0, 4) och (8, 12)</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"83.0\" y1=\"260.0\" x2=\"83.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"120.0\" y1=\"260.0\" x2=\"120.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"157.0\" y1=\"260.0\" x2=\"157.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"260.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"231.0\" y1=\"260.0\" x2=\"231.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.0\" y1=\"260.0\" x2=\"268.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"305.0\" y1=\"260.0\" x2=\"305.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"241.4\" x2=\"342.0\" y2=\"241.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"222.8\" x2=\"342.0\" y2=\"222.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"204.2\" x2=\"342.0\" y2=\"204.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"185.5\" x2=\"342.0\" y2=\"185.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"166.9\" x2=\"342.0\" y2=\"166.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"148.3\" x2=\"342.0\" y2=\"148.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"129.7\" x2=\"342.0\" y2=\"129.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"111.1\" x2=\"342.0\" y2=\"111.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"92.5\" x2=\"342.0\" y2=\"92.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"73.8\" x2=\"342.0\" y2=\"73.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"55.2\" x2=\"342.0\" y2=\"55.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"36.6\" x2=\"342.0\" y2=\"36.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"343.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,260.0 343.0,264.1 343.0,255.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"256.0\" x2=\"46.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"83.0\" y1=\"256.0\" x2=\"83.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"120.0\" y1=\"256.0\" x2=\"120.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"157.0\" y1=\"256.0\" x2=\"157.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"256.0\" x2=\"194.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"231.0\" y1=\"256.0\" x2=\"231.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"268.0\" y1=\"256.0\" x2=\"268.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"305.0\" y1=\"256.0\" x2=\"305.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"256.0\" x2=\"342.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"260.0\" x2=\"50.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"241.4\" x2=\"50.0\" y2=\"241.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"222.8\" x2=\"50.0\" y2=\"222.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"204.2\" x2=\"50.0\" y2=\"204.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"185.5\" x2=\"50.0\" y2=\"185.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"166.9\" x2=\"50.0\" y2=\"166.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"148.3\" x2=\"50.0\" y2=\"148.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"129.7\" x2=\"50.0\" y2=\"129.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"111.1\" x2=\"50.0\" y2=\"111.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"92.5\" x2=\"50.0\" y2=\"92.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"73.8\" x2=\"50.0\" y2=\"73.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"55.2\" x2=\"50.0\" y2=\"55.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"36.6\" x2=\"50.0\" y2=\"36.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">t</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">v</text><line x1=\"46.0\" y1=\"185.5\" x2=\"342.0\" y2=\"36.6\" stroke=\"#b25c17\" stroke-width=\"2.2\" stroke-dasharray=\"7 5\"/><polyline points=\"46.0,260.0 47.2,258.1 48.5,256.3 49.7,254.5 50.9,252.6 52.2,250.8 53.4,249.0 54.6,247.2 55.9,245.4 57.1,243.7 58.3,241.9 59.6,240.1 60.8,238.4 62.0,236.7 63.3,235.0 64.5,233.2 65.7,231.5 67.0,229.8 68.2,228.2 69.4,226.5 70.7,224.8 71.9,223.2 73.1,221.5 74.4,219.9 75.6,218.3 76.8,216.7 78.1,215.1 79.3,213.5 80.5,211.9 81.8,210.4 83.0,208.8 84.2,207.3 85.5,205.7 86.7,204.2 87.9,202.7 89.2,201.2 90.4,199.7 91.6,198.2 92.9,196.7 94.1,195.3 95.3,193.8 96.6,192.4 97.8,190.9 99.0,189.5 100.3,188.1 101.5,186.7 102.7,185.3 104.0,183.9 105.2,182.6 106.4,181.2 107.7,179.9 108.9,178.5 110.1,177.2 111.4,175.9 112.6,174.6 113.8,173.3 115.1,172.0 116.3,170.7 117.5,169.4 118.8,168.2 120.0,166.9 121.2,165.7 122.5,164.5 123.7,163.2 124.9,162.0 126.2,160.8 127.4,159.7 128.6,158.5 129.9,157.3 131.1,156.2 132.3,155.0 133.6,153.9 134.8,152.8 136.0,151.7 137.3,150.6 138.5,149.5 139.7,148.4 141.0,147.3 142.2,146.3 143.4,145.2 144.7,144.2 145.9,143.1 147.1,142.1 148.4,141.1 149.6,140.1 150.8,139.1 152.1,138.2 153.3,137.2 154.5,136.2 155.8,135.3 157.0,134.3 158.2,133.4 159.5,132.5 160.7,131.6 161.9,130.7 163.2,129.8 164.4,128.9 165.6,128.1 166.9,127.2 168.1,126.4 169.3,125.6 170.6,124.7 171.8,123.9 173.0,123.1 174.3,122.3 175.5,121.5 176.7,120.8 178.0,120.0 179.2,119.3 180.4,118.5 181.7,117.8 182.9,117.1 184.1,116.4 185.4,115.7 186.6,115.0 187.8,114.3 189.1,113.6 190.3,113.0 191.5,112.3 192.8,111.7 194.0,111.1 195.2,110.5 196.5,109.9 197.7,109.3 198.9,108.7 200.2,108.1 201.4,107.5 202.6,107.0 203.9,106.4 205.1,105.9 206.3,105.4 207.6,104.9 208.8,104.4 210.0,103.9 211.3,103.4 212.5,102.9 213.7,102.5 215.0,102.0 216.2,101.6 217.4,101.2 218.7,100.7 219.9,100.3 221.1,99.9 222.4,99.5 223.6,99.2 224.8,98.8 226.1,98.4 227.3,98.1 228.5,97.8 229.8,97.4 231.0,97.1 232.2,96.8 233.5,96.5 234.7,96.2 235.9,96.0 237.2,95.7 238.4,95.4 239.6,95.2 240.9,95.0 242.1,94.7 243.3,94.5 244.6,94.3 245.8,94.1 247.0,94.0 248.3,93.8 249.5,93.6 250.7,93.5 252.0,93.3 253.2,93.2 254.4,93.1 255.7,93.0 256.9,92.9 258.1,92.8 259.4,92.7 260.6,92.6 261.8,92.6 263.1,92.5 264.3,92.5 265.5,92.5 266.8,92.5 268.0,92.5 269.2,92.5 270.5,92.5 271.7,92.5 272.9,92.5 274.2,92.6 275.4,92.6 276.6,92.7 277.9,92.8 279.1,92.9 280.3,93.0 281.6,93.1 282.8,93.2 284.0,93.3 285.3,93.5 286.5,93.6 287.7,93.8 289.0,94.0 290.2,94.1 291.4,94.3 292.7,94.5 293.9,94.7 295.1,95.0 296.4,95.2 297.6,95.4 298.8,95.7 300.1,96.0 301.3,96.2 302.5,96.5 303.8,96.8 305.0,97.1 306.2,97.4 307.5,97.8 308.7,98.1 309.9,98.4 311.2,98.8 312.4,99.2 313.6,99.5 314.9,99.9 316.1,100.3 317.3,100.7 318.6,101.2 319.8,101.6 321.0,102.0 322.3,102.5 323.5,102.9 324.7,103.4 326.0,103.9 327.2,104.4 328.4,104.9 329.7,105.4 330.9,105.9 332.1,106.4 333.4,107.0 334.6,107.5 335.8,108.1 337.1,108.7 338.3,109.3 339.5,109.9 340.8,110.5 342.0,111.1\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"83.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"120.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"157.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"194.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"231.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"268.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"305.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"342.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"38.0\" y=\"227.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"38.0\" y=\"190.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"38.0\" y=\"152.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"38.0\" y=\"115.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"38.0\" y=\"78.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><text x=\"38.0\" y=\"41.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><circle cx=\"194.0\" cy=\"111.1\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg></span></span><p>Bestäm cyklistens acceleration när \\(t=4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är \\(v^{\\prime}(4)\\), tangentens lutning</p><p>Tangenten går genom (0, 4) och (8, 12).</p></li><li><p class=\"facit-rubrik\">Lutningen: \\(k=\\frac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[k=\\frac{12-4}{8-0}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 m/s²</p></div>",
+    "familj": "Rörelse och hastighet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s²",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Accelerationen är \\(v^{\\prime}(4)\\), som är tangentens lutning i figuren.</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1448",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En raket skjuts upp. Efter \\(t\\) sekunder har den stigit \\(s(t)=2t^3+t^2\\) meter.</p><p>Bestäm raketens acceleration när \\(t=2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är \\(s^{\\prime}(t)\\) och accelerationen är \\(s^{\\prime\\prime}(t)\\)</p><div class=\"facit-matte\">\\[s^{\\prime}(t)=6t^2+2t\\]</div></li><li><p class=\"facit-rubrik\">Derivera en gång till</p><div class=\"facit-matte\">\\[s^{\\prime\\prime}(t)=12t+2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=2\\)</p><div class=\"facit-matte\">\\[s^{\\prime\\prime}(2)=12\\cdot2+2=26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 m/s²</p></div>",
+    "familj": "Rörelse och hastighet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 26,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s²",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Accelerationen är derivatan av hastigheten. Hur många gånger ska \\(s(t)\\) deriveras?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1449",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Tangenten till kurvan \\(y=x^2-3x\\) i punkten där \\(x=4\\) skär \\(y\\)-axeln.</p><p>Bestäm \\(y\\)-koordinaten för skärningspunkten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är \\(y^{\\prime}(4)\\)</p><div class=\"facit-matte\">\\[y^{\\prime}=2x-3,\\qquad y^{\\prime}(4)=5\\]</div></li><li><p class=\"facit-rubrik\">Tangeringspunkten</p><div class=\"facit-matte\">\\[y(4)=16-12=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in punkten \\((4,\\,4)\\) i \\(y=5x+m\\)</p><div class=\"facit-matte\">\\[4=5\\cdot4+m\\quad\\Rightarrow\\quad m=-16\\]</div></li><li><p class=\"facit-rubrik\">Linjen skär \\(y\\)-axeln där \\(x=0\\)</p><p>Skärningspunkten är \\((0,\\,-16)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-16\\)</p></div>",
+    "familj": "Tangenter och bevis",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -16,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm lutningen och punkten där \\(x=4\\). Skriv sedan tangenten som \\(y=kx+m\\).</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1450",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Kurvan \\(y=x^3-12x\\) har en tangent som är parallell med \\(x\\)-axeln i en punkt där \\(x\\gt0\\).</p><p>Bestäm punktens koordinater.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangenten har lutningen 0: \\(y^{\\prime}=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2-12&=0\\\\&x^2&=4\\\\&x&=\\pm2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Välj \\(x\\gt0\\) och beräkna \\(y\\)</p><div class=\"facit-matte\">\\[y=2^3-12\\cdot2=8-24=-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2,\\,-16)\\)</p></div>",
+    "familj": "Tangenter och bevis",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      -16
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera och sätt \\(y^{\\prime}=0\\). Vilken av lösningarna har \\(x\\gt0\\)?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x",
+      "y"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.1451",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=ax^2+2x\\). Grafen har lutningen 14 i punkten där \\(x=3\\).</p><p>Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(a\\) som en konstant</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2ax+2\\]</div></li><li><p class=\"facit-rubrik\">Lutningen 14 när \\(x=3\\): \\(f^{\\prime}(3)=14\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6a+2&=14\\\\&6a&=12\\\\&a&=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\)</p></div>",
+    "familj": "Tangenter och bevis",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera \\(f(x)\\) och låt \\(a\\) stå kvar som ett tal. Vad ska \\(f^{\\prime}(3)\\) vara?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1452",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vilken av linjerna är tangent till kurvan \\(y=x^2\\) i punkten \\((1,\\,1)\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är \\(y^{\\prime}(1)\\)</p><div class=\"facit-matte\">\\[y^{\\prime}=2x,\\qquad y^{\\prime}(1)=2\\]</div></li><li><p class=\"facit-rubrik\">Linjen ska ha lutningen 2 och gå genom \\((1,\\,1)\\)</p><div class=\"facit-matte\">\\[y=2x+m:\\quad 1=2\\cdot1+m\\quad\\Rightarrow\\quad m=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x-1\\)</p></div>",
+    "familj": "Tangenter och bevis",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(y=2x-1\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(y=x\\)",
+        "ratt": false,
+        "kommentar": "Linjen går genom \\((1,\\,1)\\) men har lutningen 1. Kurvans lutning där är \\(y^{\\prime}(1)=2\\)."
+      },
+      {
+        "txt": "\\(y=2x+1\\)",
+        "ratt": false,
+        "kommentar": "Lutningen är rätt, men linjen går inte genom \\((1,\\,1)\\): \\(2\\cdot1+1=3\\)."
+      },
+      {
+        "txt": "\\(y=2x-1\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=2x\\)",
+        "ratt": false,
+        "kommentar": "Lutningen är rätt, men linjen går genom \\((1,\\,2)\\) och inte genom \\((1,\\,1)\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Tangenten ska ha samma lutning som kurvan, \\(y^{\\prime}(1)\\), och gå genom punkten \\((1,\\,1)\\).</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1453",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En vårdag är temperaturen \\(T(t)=4+3t-0{,}25t^2\\) °C, där \\(t\\) är antalet timmar efter kl. 06.</p><p>Hur många timmar efter kl. 06 sjunker temperaturen med 1 °C per timme?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Temperaturen sjunker med 1 °C per timme: \\(T^{\\prime}(t)=-1\\)</p><div class=\"facit-matte\">\\[T^{\\prime}(t)=3-0{,}5t\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(3-0{,}5t=-1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}5t&=4\\\\&t&=8\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Klockslaget</p><p>8 timmar efter kl. 06 är klockan 14.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 8 timmar (kl. 14).</p></div>",
+    "familj": "Tolka derivata i modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilket värde ska \\(T^{\\prime}(t)\\) ha när temperaturen sjunker med 1 °C per timme?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1454",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Antalet bakterier i en odling är \\(N(t)=500+40t+3t^2\\), där \\(t\\) är tiden i timmar.</p><p>Efter hur många timmar ökar antalet bakterier med 100 per timme?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen per timme är \\(N^{\\prime}(t)\\)</p><div class=\"facit-matte\">\\[N^{\\prime}(t)=40+6t\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(40+6t=100\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6t&=60\\\\&t&=10\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 10 timmar.</p></div>",
+    "familj": "Tolka derivata i modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "h",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ökningen per timme är \\(N^{\\prime}(t)\\). När är den 100?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1455",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Antalet besökare i en nöjespark \\(t\\) timmar efter kl. 08 är \\(B(t)=-2t^2+40t+100\\), där \\(0\\le t\\le12\\).</p><p>Vid vilket klockslag är antalet besökare störst?</p>",
+    "kgInstruktion": "Svara med klockslaget i hela timmar, till exempel 13.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Störst antal där \\(B^{\\prime}(t)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&B^{\\prime}(t)&=-4t+40\\\\&-4t+40&=0\\\\&t&=10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att det är ett maximum</p><p>\\(B^{\\prime}(t)\\gt0\\) före \\(t=10\\) och \\(B^{\\prime}(t)\\lt0\\) efter, så antalet ökar och sedan minskar.</p></li><li><p class=\"facit-rubrik\">Klockslaget</p><p>10 timmar efter kl. 08 är klockan 18.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kl. 18.</p></div>",
+    "familj": "Tolka derivata i modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 18,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm var \\(B^{\\prime}(t)=0\\). Hur många timmar efter kl. 08 är det?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1456",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Linjen \\(y=6x+k\\) tangerar kurvan \\(y=x^2+2\\).</p><p>Bestäm \\(k\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I tangeringspunkten har kurvan lutningen 6: \\(y^{\\prime}=6\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x&=6\\\\&x&=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tangeringspunkten ligger på kurvan</p><div class=\"facit-matte\">\\[y=3^2+2=11\\]</div></li><li><p class=\"facit-rubrik\">Punkten \\((3,\\,11)\\) ligger också på linjen</p><div class=\"facit-matte\">\\[11=6\\cdot3+k\\quad\\Rightarrow\\quad k=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-7\\)</p></div>",
+    "familj": "Tangenter och bevis",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -7,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var på kurvan är lutningen 6? Den punkten måste också ligga på linjen.</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1457",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En boll kastas uppåt från ett tak. Efter \\(t\\) sekunder är bollens höjd över marken \\(h(t)=15+10t-5t^2\\) meter.</p><p>Med vilken fart slår bollen i marken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bollen slår i marken när \\(h(t)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&15+10t-5t^2&=0\\\\&t^2-2t-3&=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[t=1\\pm\\sqrt{1+3}=1\\pm2\\]</div></li><li><p class=\"facit-rubrik\">Bara \\(t\\gt0\\) är möjligt</p><p>Bollen slår i marken när \\(t=3\\).</p></li><li><p class=\"facit-rubrik\">Hastigheten är \\(h^{\\prime}(t)\\)</p><div class=\"facit-matte\">\\[h^{\\prime}(t)=10-10t,\\qquad h^{\\prime}(3)=-20\\]</div></li><li><p class=\"facit-rubrik\">Farten är hastighetens belopp</p><p>Minustecknet betyder att bollen rör sig nedåt. Farten är 20 m/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 m/s</p></div>",
+    "familj": "Rörelse och hastighet",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först när bollen slår i marken. Vilken hastighet har den då?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1458",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Lisa ska hägna in en rektangulär hage längs en lång vägg. Väggen bildar en sida, och till de tre andra sidorna har hon 40 m stängsel.</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\" role=\"img\" aria-label=\"En rektangulär hage längs en vägg. De två sidorna vinkelräta mot väggen är x meter och sidan mitt emot väggen är 40 minus 2x meter\" style=\"max-width:100%;height:auto\"><title>En rektangulär hage längs en vägg. De två sidorna vinkelräta mot väggen är x meter och sidan mitt emot väggen är 40 minus 2x meter</title><rect width=\"360\" height=\"190\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"320.0\" y2=\"40.0\" stroke=\"#526777\" stroke-width=\"7\"/><text x=\"180.0\" y=\"28.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">vägg</text><line x1=\"100.0\" y1=\"40.0\" x2=\"100.0\" y2=\"150.0\" stroke=\"#0b6fa4\" stroke-width=\"3\"/><line x1=\"100.0\" y1=\"150.0\" x2=\"260.0\" y2=\"150.0\" stroke=\"#0b6fa4\" stroke-width=\"3\"/><line x1=\"260.0\" y1=\"40.0\" x2=\"260.0\" y2=\"150.0\" stroke=\"#0b6fa4\" stroke-width=\"3\"/><text x=\"88.0\" y=\"100.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"272.0\" y=\"100.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"180.0\" y=\"174.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40 − 2x</text><text x=\"180.0\" y=\"100.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">hage</text></svg></span></span><p>Hur stor kan hagens area bli som störst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean som funktion av \\(x\\)</p><div class=\"facit-matte\">\\[A(x)=x(40-2x)=40x-2x^2\\]</div></li><li><p class=\"facit-rubrik\">Störst area där \\(A^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&A^{\\prime}(x)&=40-4x\\\\&40-4x&=0\\\\&x&=10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att det är ett maximum</p><p>\\(A^{\\prime}(x)\\gt0\\) för \\(x\\lt10\\) och \\(A^{\\prime}(x)\\lt0\\) för \\(x\\gt10\\).</p></li><li><p class=\"facit-rubrik\">Beräkna arean</p><div class=\"facit-matte\">\\[A(10)=10\\cdot(40-20)=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 m²</p></div>",
+    "familj": "Tolka derivata i modeller",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 200,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m²",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv arean som en funktion av \\(x\\). Var är derivatan noll?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1459",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Tangenten till kurvan \\(y=4-x^2\\) i punkten där \\(x=1\\) bildar en triangel tillsammans med koordinataxlarna.</p><p>Bestäm triangelns area.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning och tangeringspunkt</p><div class=\"facit-matte\">\\[y^{\\prime}=-2x,\\quad y^{\\prime}(1)=-2,\\quad y(1)=3\\]</div></li><li><p class=\"facit-rubrik\">Tangenten genom \\((1,\\,3)\\) med lutningen \\(-2\\)</p><div class=\"facit-matte\">\\[y=-2x+m:\\quad3=-2+m\\quad\\Rightarrow\\quad y=-2x+5\\]</div></li><li><p class=\"facit-rubrik\">Skärning med axlarna</p><p>\\(x=0\\) ger \\(y=5\\). \\(y=0\\) ger \\(x=2{,}5\\).</p></li><li><p class=\"facit-rubrik\">Triangelns area: \\(\\frac{bh}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{2{,}5\\cdot5}{2}=6{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 6,25 areaenheter.</p></div>",
+    "familj": "Tangenter och bevis",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.25,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm tangentens ekvation. Var skär den \\(x\\)-axeln och \\(y\\)-axeln?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1460",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En biograf tar \\(p\\) kr per biljett. Intäkten för en föreställning är då \\(I(p)=p(300-2p)\\) kr.</p><p>Vilket biljettpris ger störst intäkt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in</p><div class=\"facit-matte\">\\[I(p)=300p-2p^2\\]</div></li><li><p class=\"facit-rubrik\">Störst intäkt där \\(I^{\\prime}(p)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&I^{\\prime}(p)&=300-4p\\\\&300-4p&=0\\\\&p&=75\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att det är ett maximum</p><p>\\(I^{\\prime}(p)\\) byter tecken från plus till minus vid \\(p=75\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 kr</p></div>",
+    "familj": "Tolka derivata i modeller",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 75,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera in \\(p\\) och derivera. Var är derivatan noll?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1461",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Tangenten till kurvan \\(y=x^3\\) i punkten där \\(x=1\\) skär kurvan i ytterligare en punkt.</p><p>Bestäm \\(x\\)-koordinaten för den punkten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangenten i \\((1,\\,1)\\)</p><div class=\"facit-matte\">\\[y^{\\prime}=3x^2,\\quad y^{\\prime}(1)=3,\\quad y=3x-2\\]</div></li><li><p class=\"facit-rubrik\">Skärning mellan tangenten och kurvan</p><div class=\"facit-matte\">\\[x^3=3x-2\\quad\\Leftrightarrow\\quad x^3-3x+2=0\\]</div></li><li><p class=\"facit-rubrik\">Tangenten nuddar i \\(x=1\\), så \\((x-1)^2\\) är en faktor</p><div class=\"facit-matte\">\\[x^3-3x+2=(x-1)^2(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\((x^2-2x+1)(x+2)\\)</p><div class=\"facit-matte\">\\[x^3+2x^2-2x^2-4x+x+2=x^3-3x+2\\]</div></li><li><p class=\"facit-rubrik\">Den andra skärningspunkten</p><div class=\"facit-matte\">\\[x+2=0\\quad\\Rightarrow\\quad x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div>",
+    "familj": "Tangenter och bevis",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bestäm tangentens ekvation och sätt den lika med \\(x^3\\). Du vet redan en lösning.</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1462",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Linjen \\(y=mx\\), där \\(m\\gt0\\), tangerar kurvan \\(y=x^2+4\\).</p><p>Bestäm \\(m\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla tangeringspunktens \\(x\\)-koordinat \\(a\\)</p><p>Där har kurvan höjden \\(a^2+4\\) och lutningen \\(2a\\).</p></li><li><p class=\"facit-rubrik\">Linjen går genom origo, så lutningen är \\(\\frac{y}{x}\\)</p><div class=\"facit-matte\">\\[2a=\\frac{a^2+4}{a}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(a\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2a^2&=a^2+4\\\\&a^2&=4\\end{aligned}\\]</div><p>\\(m\\gt0\\) ger \\(a\\gt0\\), så \\(a=2\\).</p></li><li><p class=\"facit-rubrik\">Lutningen</p><div class=\"facit-matte\">\\[m=2a=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=4\\)</p></div>",
+    "familj": "Tangenter och bevis",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Kalla tangeringspunkten \\((a,\\,a^2+4)\\). Vilken lutning har kurvan där, och vilken har en linje genom origo?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1463",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En partikel rör sig fram och tillbaka längs en linje. Efter \\(t\\) sekunder är läget \\(s(t)=t^3-9t^2+24t\\) meter.</p><p>Hur lång sträcka har partikeln gått totalt under de fem första sekunderna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Partikeln vänder där \\(s^{\\prime}(t)=0\\)</p><div class=\"facit-matte\">\\[s^{\\prime}(t)=3t^2-18t+24=3(t^2-6t+8)\\]</div><div class=\"facit-matte\">\\[t^2-6t+8=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[t=3\\pm\\sqrt{9-8}=3\\pm1,\\qquad t=2\\ \\text{eller}\\ t=4\\]</div></li><li><p class=\"facit-rubrik\">Läget vid start, vändpunkterna och slutet</p><div class=\"facit-matte\">\\[s(0)=0,\\quad s(2)=20,\\quad s(4)=16,\\quad s(5)=20\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sträckorna i varje riktning</p><div class=\"facit-matte\">\\[20+4+4=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 m</p></div>",
+    "familj": "Rörelse och hastighet",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 28,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Var vänder partikeln? Räkna sträckan fram och tillbaka var för sig.</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+  },
+  {
+    "id": "3.1464",
+    "kap": 3,
+    "omr": "problemlosning_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En rektangel har två hörn på \\(x\\)-axeln och två hörn på parabeln \\(y=12-x^2\\). Rektangeln ligger symmetriskt kring \\(y\\)-axeln.</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Parabeln y = 12 minus x i kvadrat och en rektangel under den med två hörn på x-axeln och två hörn på parabeln\" style=\"max-width:100%;height:auto\"><title>Parabeln y = 12 minus x i kvadrat och en rektangel under den med två hörn på x-axeln och två hörn på parabeln</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"242.7\" x2=\"343.0\" y2=\"242.7\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,242.7 343.0,246.8 343.0,238.7\" fill=\"#203746\"/><line x1=\"194.0\" y1=\"260.0\" x2=\"194.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"194.0,8.0 198.1,17.0 189.9,17.0\" fill=\"#203746\"/><text x=\"350.0\" y=\"233.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"203.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"138.5\" y1=\"242.7\" x2=\"138.5\" y2=\"74.2\" stroke=\"#b25c17\" stroke-width=\"2.2\"/><line x1=\"249.5\" y1=\"242.7\" x2=\"249.5\" y2=\"74.2\" stroke=\"#b25c17\" stroke-width=\"2.2\"/><line x1=\"138.5\" y1=\"74.2\" x2=\"249.5\" y2=\"74.2\" stroke=\"#b25c17\" stroke-width=\"2.2\"/><polyline points=\"60.8,259.3 62.0,255.2 63.3,251.1 64.5,247.0 65.7,243.0 67.0,239.0 68.2,235.1 69.4,231.2 70.7,227.3 71.9,223.5 73.1,219.7 74.4,216.0 75.6,212.3 76.8,208.6 78.1,205.0 79.3,201.4 80.5,197.8 81.8,194.3 83.0,190.9 84.2,187.4 85.5,184.0 86.7,180.7 87.9,177.3 89.2,174.1 90.4,170.8 91.6,167.6 92.9,164.4 94.1,161.3 95.3,158.2 96.6,155.2 97.8,152.1 99.0,149.2 100.3,146.2 101.5,143.3 102.7,140.5 104.0,137.6 105.2,134.9 106.4,132.1 107.7,129.4 108.9,126.7 110.1,124.1 111.4,121.5 112.6,118.9 113.8,116.4 115.1,114.0 116.3,111.5 117.5,109.1 118.8,106.8 120.0,104.4 121.2,102.1 122.5,99.9 123.7,97.7 124.9,95.5 126.2,93.4 127.4,91.3 128.6,89.2 129.9,87.2 131.1,85.2 132.3,83.3 133.6,81.4 134.8,79.5 136.0,77.7 137.3,75.9 138.5,74.2 139.7,72.5 141.0,70.8 142.2,69.2 143.4,67.6 144.7,66.0 145.9,64.5 147.1,63.0 148.4,61.6 149.6,60.2 150.8,58.8 152.1,57.5 153.3,56.2 154.5,55.0 155.8,53.7 157.0,52.6 158.2,51.4 159.5,50.3 160.7,49.3 161.9,48.3 163.2,47.3 164.4,46.3 165.6,45.4 166.9,44.6 168.1,43.8 169.3,43.0 170.6,42.2 171.8,41.5 173.0,40.8 174.3,40.2 175.5,39.6 176.7,39.1 178.0,38.5 179.2,38.1 180.4,37.6 181.7,37.2 182.9,36.8 184.1,36.5 185.4,36.2 186.6,36.0 187.8,35.8 189.1,35.6 190.3,35.5 191.5,35.4 192.8,35.3 194.0,35.3 195.2,35.3 196.5,35.4 197.7,35.5 198.9,35.6 200.2,35.8 201.4,36.0 202.6,36.2 203.9,36.5 205.1,36.8 206.3,37.2 207.6,37.6 208.8,38.1 210.0,38.5 211.3,39.1 212.5,39.6 213.7,40.2 215.0,40.8 216.2,41.5 217.4,42.2 218.7,43.0 219.9,43.8 221.1,44.6 222.4,45.4 223.6,46.3 224.8,47.3 226.1,48.3 227.3,49.3 228.5,50.3 229.8,51.4 231.0,52.6 232.2,53.7 233.5,55.0 234.7,56.2 235.9,57.5 237.2,58.8 238.4,60.2 239.6,61.6 240.9,63.0 242.1,64.5 243.3,66.0 244.6,67.6 245.8,69.2 247.0,70.8 248.3,72.5 249.5,74.2 250.7,75.9 252.0,77.7 253.2,79.5 254.4,81.4 255.7,83.3 256.9,85.2 258.1,87.2 259.4,89.2 260.6,91.3 261.8,93.4 263.1,95.5 264.3,97.7 265.5,99.9 266.8,102.1 268.0,104.4 269.2,106.8 270.5,109.1 271.7,111.5 272.9,114.0 274.2,116.4 275.4,118.9 276.6,121.5 277.9,124.1 279.1,126.7 280.3,129.4 281.6,132.1 282.8,134.9 284.0,137.6 285.3,140.5 286.5,143.3 287.7,146.2 289.0,149.2 290.2,152.1 291.4,155.2 292.7,158.2 293.9,161.3 295.1,164.4 296.4,167.6 297.6,170.8 298.8,174.1 300.1,177.3 301.3,180.7 302.5,184.0 303.8,187.4 305.0,190.9 306.2,194.3 307.5,197.8 308.7,201.4 309.9,205.0 311.2,208.6 312.4,212.3 313.6,216.0 314.9,219.7 316.1,223.5 317.3,227.3 318.6,231.2 319.8,235.1 321.0,239.0 322.3,243.0 323.5,247.0 324.7,251.1 326.0,255.2 327.2,259.3\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"249.5\" cy=\"74.2\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"259.5\" y=\"70.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(x, 12 − x²)</text></svg></span></span><p>Hur stor area kan rektangeln få som störst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangeln har bredden \\(2x\\) och höjden \\(12-x^2\\)</p><div class=\"facit-matte\">\\[A(x)=2x(12-x^2)=24x-2x^3,\\qquad x\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Störst area där \\(A^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&A^{\\prime}(x)&=24-6x^2\\\\&x^2&=4\\\\&x&=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att det är ett maximum</p><p>\\(A^{\\prime}(x)\\gt0\\) för \\(0\\lt x\\lt2\\) och \\(A^{\\prime}(x)\\lt0\\) för \\(x\\gt2\\).</p></li><li><p class=\"facit-rubrik\">Beräkna arean</p><div class=\"facit-matte\">\\[A(2)=4\\cdot(12-4)=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 32 areaenheter.</p></div>",
+    "familj": "Tolka derivata i modeller",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 32,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Uttryck bredden och höjden med hörnets \\(x\\)-koordinat. Var är \\(A^{\\prime}(x)=0\\)?</p>",
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
   }
 ];

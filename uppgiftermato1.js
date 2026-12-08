@@ -14057,7 +14057,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3e^{0{,}5x}\\).</p><p>a) Bestäm \\(f'(x)\\).</p><p>b) Bestäm tangentens ekvation vid x = 0.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3e^{0{,}5x}\\).</p><p>a) Bestäm \\(f'(x)\\).</p><p>b) Bestäm tangentens ekvation i punkten där \\(x=0\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\) med \\(k=0{,}5\\)</p><div class=\"facit-matte\">\\[f'(x)=3\\cdot0{,}5e^{0{,}5x}=1{,}5e^{0{,}5x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=1{,}5e^{0{,}5x}\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten och lutningen i \\(x=0\\)</p><div class=\"facit-matte\">\\[f(0)=3e^0=3,\\qquad f'(0)=1{,}5e^0=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Tangenten genom \\((0,\\,3)\\)</p><div class=\"facit-matte\">\\[y=1{,}5x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=1{,}5x+3\\)</p></div></div>",
     "familj": "Tangenter och lutning för e^kx",
     "geogebra": false,
@@ -14103,7 +14103,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3e^{0{,}5x}\\).</p><p>Bestäm tangentens ekvation vid x = 0.</p>",
+        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3e^{0{,}5x}\\).</p><p>Bestäm tangentens ekvation i punkten där \\(x=0\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten och lutningen i \\(x=0\\)</p><div class=\"facit-matte\">\\[f(0)=3e^0=3,\\qquad f'(0)=1{,}5e^0=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Tangenten genom \\((0,\\,3)\\)</p><div class=\"facit-matte\">\\[y=1{,}5x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=1{,}5x+3\\)</p></div>",
         "traningsniva": 2,
         "arbetsinsats": 2,
@@ -16679,7 +16679,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För \\(f(x)=2 e^{\\frac{x}{10}}\\):</p><p>a) Bestäm \\(f'(x)\\).<br>b) Bestäm \\(f'(0)\\).</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2e^{\\frac{x}{10}}\\).</p><p>a) Bestäm \\(f'(x)\\).<br>b) Bestäm \\(f'(0)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv exponenten som \\(\\tfrac1{10}x\\)</p><div class=\"facit-matte\">\\[f(x)=2e^{x/10}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\) med \\(k=\\tfrac1{10}\\)</p><div class=\"facit-matte\">\\[f'(x)=2\\cdot\\tfrac1{10}e^{x/10}=\\tfrac15e^{x/10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tfrac15e^{x/10}\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\): \\(e^0=1\\)</p><div class=\"facit-matte\">\\[f'(0)=\\tfrac15\\cdot1=\\tfrac15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tfrac15\\)</p></div></div>",
     "familj": "Derivera e^kx",
     "geogebra": false,
@@ -16707,7 +16707,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>För \\(f(x)=2 e^{\\frac{x}{10}}\\):</p><div class=\"spel-en-del\">Bestäm \\(f'(x)\\).</div>",
+        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2e^{\\frac{x}{10}}\\).</p><div class=\"spel-en-del\">Bestäm \\(f'(x)\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv exponenten som \\(\\tfrac1{10}x\\)</p><div class=\"facit-matte\">\\[f(x)=2e^{x/10}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\) med \\(k=\\tfrac1{10}\\)</p><div class=\"facit-matte\">\\[f'(x)=2\\cdot\\tfrac1{10}e^{x/10}=\\tfrac15e^{x/10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tfrac15e^{x/10}\\)</p></div>",
         "ledtrad": "<p>Skriv exponenten som \\(\\tfrac{1}{10}x\\). Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\).</p>",
         "niva": "E",
@@ -16715,7 +16715,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>För \\(f(x)=2 e^{\\frac{x}{10}}\\):</p><div class=\"spel-en-del\">Bestäm \\(f'(0)\\).</div>",
+        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2e^{\\frac{x}{10}}\\).</p><div class=\"spel-en-del\">Bestäm \\(f'(0)\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\): \\(e^0=1\\)</p><div class=\"facit-matte\">\\[f'(0)=\\tfrac15\\cdot1=\\tfrac15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tfrac15\\)</p></div>",
         "ledtrad": "<p>Derivera först och sätt sedan in \\(x=0\\). Vad är \\(e^0\\)?</p>",
         "niva": "E",
@@ -19909,8 +19909,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Förklara varför \\(e\\) är den unika positiva bas \\(a\\) för vilken derivatan av \\(a^x\\) är exakt \\(a^x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Derivatan är \\(a^x\\ln a\\).</p></li><li><p>För att den ska vara lika med \\(a^x\\) för alla x krävs \\(\\ln a=1\\), vilket ger \\(a=e\\).</p></li></ol></div>",
+    "t": "<p>Förklara varför \\(e\\) är den enda positiva basen \\(a\\) där derivatan av \\(a^x\\) är lika med \\(a^x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(a^x)=a^x\\ln a\\)</p><div class=\"facit-matte\">\\[D(a^x)=a^x\\ln a\\]</div></li><li><p class=\"facit-rubrik\">Derivatan är lika med \\(a^x\\) bara om faktorn \\(\\ln a\\) är 1</p><p>Vi får dividera med \\(a^x\\), eftersom \\(a^x\\gt0\\) för alla \\(x\\).</p><div class=\"facit-matte\">\\[a^x\\ln a=a^x\\quad\\Leftrightarrow\\quad\\ln a=1\\]</div></li><li><p class=\"facit-rubrik\">Definitionen av \\(\\ln\\): \\(\\ln a=1\\) betyder \\(a=e^1\\)</p><p>Ekvationen \\(\\ln a=1\\) har bara en lösning. Därför är \\(e\\) den enda basen där \\(a^x\\) är sin egen derivata.</p><div class=\"facit-matte\">\\[a=e\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Derivatan av \\(a^x\\) är \\(a^x\\ln a\\), och den är lika med \\(a^x\\) bara när \\(\\ln a=1\\), det vill säga när \\(a=e\\).</p></div>",
     "familj": "Derivera e^kx",
     "geogebra": false,
     "miniräknare": true,
@@ -19922,7 +19922,7 @@ window.BANKMATO1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>För exponentialfunktioner måste man skilja på \\(e^x\\) och \\(a^x\\). Derivatan av \\(e^{kx}\\) ger en extra faktor \\(k\\), medan \\(a^x\\) ger faktorn \\(\\ln a\\). Den faktorn är det vanligaste steget att missa.</p>",
+    "ledtrad": "<p>Derivatan av \\(a^x\\) är \\(a^x\\ln a\\). För vilket \\(a\\) är \\(\\ln a=1\\)?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": false,
@@ -20239,8 +20239,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Funktionerna \\(f(x)=2^x\\) och \\(g(x)=e^x\\) har samma funktionsvärde vid \\(x=0\\). Jämför deras tangentlutningar där och avgör vilken graf som initialt växer snabbast.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[f^{\\prime}(0)=\\ln2\\approx0{,}693,\\qquad g^{\\prime}(0)=1.\\]</p></li><li><p>Alltså har \\(e^x\\) större tangentlutning vid 0 och växer där initialt snabbare.</p></li></ol></div>",
+    "t": "<p>Funktionerna \\(f(x)=2^x\\) och \\(g(x)=e^x\\) har samma funktionsvärde vid \\(x=0\\). Jämför grafernas lutning i den punkten och avgör vilken graf som växer snabbast där.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(a^x)=a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2^x\\ln2,\\qquad g^{\\prime}(x)=e^x\\]</div></li><li><p class=\"facit-rubrik\">Lutningarna där \\(x=0\\) (\\(a^0=1\\))</p><div class=\"facit-matte\">\\[f^{\\prime}(0)=\\ln2\\approx0{,}69,\\qquad g^{\\prime}(0)=e^0=1\\]</div></li><li><p class=\"facit-rubrik\">Störst lutning betyder snabbast ökning</p><p>Grafen till \\(g(x)=e^x\\) är brantare i \\(x=0\\), så den växer snabbast där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g(x)=e^x\\) växer snabbast där \\(x=0\\), eftersom \\(g^{\\prime}(0)=1\\) är större än \\(f^{\\prime}(0)=\\ln2\\approx0{,}69\\).</p></div>",
     "familj": "Tangenter och lutning för e^kx",
     "geogebra": false,
     "miniräknare": true,
@@ -20253,7 +20253,7 @@ window.BANKMATO1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Identifiera först vilken exponentialregel som passar. Om exponenten själv innehåller x används även derivatan av exponenten som faktor. Behåll exponentialdelen oförändrad och förenkla koefficienterna sist.</p>",
+    "ledtrad": "<p>Beräkna båda grafernas lutning där \\(x=0\\). Jämför \\(\\ln2\\) med 1.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": false,
@@ -20406,8 +20406,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>Bestäm basen \\(a&gt;0\\), \\(a\\neq1\\), så att \\(f(x)=a^x\\) har tangent i \\(x=0\\) med ekvationen \\(y=1+2x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tangentens lutning är 2.</p></li><li><p>För \\(a^x\\) är derivatan i 0 \\(\\ln a\\).</p></li><li><p>Kravet blir \\(\\ln a=2\\), alltså \\(a=e^2\\).</p></li></ol></div>",
+    "t": "<p>Tangenten till kurvan \\(y=a^x\\) i punkten där \\(x=0\\) har ekvationen \\(y=1+2x\\).</p><p>Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är koefficienten framför \\(x\\) i \\(y=1+2x\\)</p><div class=\"facit-matte\">\\[k=2\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(a^x)=a^x\\ln a\\) med \\(x=0\\)</p><div class=\"facit-matte\">\\[y^{\\prime}(0)=a^0\\ln a=\\ln a\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(\\ln a=2\\) och använd definitionen av \\(\\ln\\)</p><div class=\"facit-matte\">\\[a=e^2\\approx7{,}39\\]</div></li><li><p class=\"facit-rubrik\">Tangeringspunkten stämmer: \\(a^0=1\\)</p><p>Linjen \\(y=1+2x\\) går genom \\((0,\\,1)\\), precis som kurvan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=e^2\\approx7{,}39\\)</p></div>",
     "familj": "Tangenter och lutning för e^kx",
     "geogebra": false,
     "miniräknare": true,
@@ -20419,7 +20419,7 @@ window.BANKMATO1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>För exponentialfunktioner måste man skilja på \\(e^x\\) och \\(a^x\\). Derivatan av \\(e^{kx}\\) ger en extra faktor \\(k\\), medan \\(a^x\\) ger faktorn \\(\\ln a\\). Den faktorn är det vanligaste steget att missa.</p>",
+    "ledtrad": "<p>Tangentens lutning är derivatan av \\(a^x\\) där \\(x=0\\). Vilken lutning har linjen \\(y=1+2x\\)?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": false,
@@ -20573,8 +20573,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>En exponentiell funktion \\(f(x)=Ca^x\\) uppfyller \\(f(0)=6\\) och \\(f^{\\prime}(0)=3\\). Bestäm \\(C\\) och \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Första villkoret ger</p><div class=\"facit-matte\">\\[C=6\\].</div></div></li><li><p>Derivatan är \\(Ca^x\\ln a\\), så vid 0: \\(6\\ln a=3\\).</p></li><li><p>Då \\(\\ln a=1/2\\), alltså \\(a=e^{1/2}=\\sqrt e\\).</p></li></ol></div>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=C\\cdot a^x\\), \\(f(0)=6\\) och \\(f^{\\prime}(0)=3\\).</p><p>Bestäm \\(C\\) och \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\) i \\(f(x)=C\\cdot a^x\\) (\\(a^0=1\\))</p><div class=\"facit-matte\">\\[f(0)=C=6\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(f^{\\prime}(x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(0)=6\\ln a=3\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\ln a\\) och använd definitionen av \\(\\ln\\)</p><div class=\"facit-matte\">\\[\\ln a=\\frac12\\quad\\Rightarrow\\quad a=e^{1/2}=\\sqrt e\\approx1{,}65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=6\\) och \\(a=\\sqrt e\\approx1{,}65\\)</p></div>",
     "familj": "Derivera e^kx",
     "geogebra": false,
     "miniräknare": true,
@@ -20585,7 +20585,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Tänk så här: Exponentialdelen ändrar i princip inte form vid derivering; det som tillkommer är en faktor från exponenten eller från ln(a). Markera den faktorn tydligt innan du räknar vidare.</p>",
+    "ledtrad": "<p>Sätt in \\(x=0\\) i både \\(f(x)\\) och \\(f^{\\prime}(x)\\). Vad är \\(a^0\\)?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": false,
@@ -22322,7 +22322,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Exponentialdelen ändrar i princip inte form vid derivering; det som tillkommer är en faktor från exponenten eller från ln(a). Markera den faktorn tydligt innan du räknar vidare.</p>",
+    "ledtrad": "<p>Vad blir derivatan av \\(a^x\\) när \\(x=0\\)?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": false,
@@ -22493,7 +22493,7 @@ window.BANKMATO1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Bestäm först tangentpunkten och lutningen \\(k=f'(a)\\). Sätt sedan in dem i punkt–riktningsformen \\(y-f(a)=f'(a)(x-a)\\).</p>",
+    "ledtrad": "<p>Vilken av graferna är brantast där den skär \\(y\\)-axeln?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": false,
@@ -90407,7 +90407,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3e^x\\). Bestäm \\(f'(1)\\) med två decimaler.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3e^x\\). Bestäm \\(f'(1)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((e^x)'=e^x\\)</p><div class=\"facit-matte\">\\[f'(x)=3e^x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[f'(1)=3e\\approx8{,}15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,15</p></div>",
     "familj": "Derivera e^kx",
     "geogebra": false,
@@ -90429,7 +90429,8 @@ window.BANKMATO1 = [
     "svarstyp": "numeriskt",
     "rättSvar": 8.15,
     "tolerans": 0.01,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "kgInstruktion": "Svara med två decimaler."
   },
   {
     "id": "2.749",
@@ -91086,7 +91087,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2e^x\\). Bestäm \\(f'(1)\\) med två decimaler.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2e^x\\). Bestäm \\(f'(1)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f'(x)=2e^x\\)</p><div class=\"facit-matte\">\\[f'(1)=2e\\approx5{,}44\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,44</p></div>",
     "familj": "Derivera e^kx",
     "geogebra": false,
@@ -91108,7 +91109,8 @@ window.BANKMATO1 = [
     "svarstyp": "numeriskt",
     "rättSvar": 5.44,
     "tolerans": 0.01,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "kgInstruktion": "Svara med två decimaler."
   },
   {
     "id": "3.1063",
@@ -111518,7 +111520,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=e^{kx}+ax\\), där k &gt; 0. Det gäller att \\(f'(0)=0\\) och \\(f''(0)=9\\). Bestäm k och a.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=e^{kx}+ax\\), där \\(k\\gt0\\). Det gäller att \\(f'(0)=0\\) och \\(f''(0)=9\\). Bestäm \\(k\\) och \\(a\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera två gånger</p><div class=\"facit-matte\">\\[f'(x)=ke^{kx}+a,\\qquad f''(x)=k^2e^{kx}\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(f''(0)=9\\)</p><div class=\"facit-matte\">\\[k^2=9\\quad\\Rightarrow\\quad k=3\\quad(k\\gt0)\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(f'(0)=0\\)</p><div class=\"facit-matte\">\\[k+a=0\\quad\\Rightarrow\\quad a=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\) och \\(a=-3\\)</p></div>",
     "ledtrad": "<p>Börja med villkoret på andraderivatan.</p>",
     "rättSvar": [
@@ -158772,5 +158774,1056 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Bryt ut \\(200\\cdot1{,}5^n\\) ur skillnaden \\(N(n+1)-N(n)\\).</p>",
     "tillagd": "ma3 andringskvoter 2026-12-08"
+  },
+  {
+    "id": "2.1474",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Derivera \\(f(x)=e^{4x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=4e^{4x}\\]</div></li><li><p class=\"facit-rubrik\">Här är \\(k=4\\)</p><p>Faktorn 4 från exponenten hamnar framför. Exponenten står kvar som den är.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=4e^{4x}\\)</p></div>",
+    "familj": "Derivera e^kx",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "4e^(4x)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket tal står framför x i exponenten?</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1475",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Derivera \\(g(x)=e^x+x^3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^x\\): \\(D(e^x)=e^x\\)</p><div class=\"facit-matte\">\\[D(e^x)=e^x\\]</div></li><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[D(x^3)=3x^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera term för term</p><div class=\"facit-matte\">\\[g^{\\prime}(x)=e^x+3x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g^{\\prime}(x)=e^x+3x^2\\)</p></div>",
+    "familj": "Derivera e^kx",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "e^x+3x^2",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera de två termerna var för sig.</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1476",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Derivera \\(h(x)=2e^{-3x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\) med \\(k=-3\\)</p><div class=\"facit-matte\">\\[D(e^{-3x})=-3e^{-3x}\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 2 följer med</p><div class=\"facit-matte\">\\[h^{\\prime}(x)=2\\cdot(-3)e^{-3x}=-6e^{-3x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h^{\\prime}(x)=-6e^{-3x}\\)</p></div>",
+    "familj": "Derivera e^kx",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "-6e^(-3x)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Tänk på minustecknet i exponenten.</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1477",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken är derivatan av \\(f(x)=e^{5x}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=5e^{5x}\\]</div></li><li><p class=\"facit-rubrik\">Exponenten ändras inte</p><p>Bara faktorn 5 tillkommer. Potensregeln gäller inte, eftersom \\(x\\) står i exponenten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5e^{5x}\\)</p></div>",
+    "familj": "Derivera e^kx",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(5e^{5x}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(e^{5x}\\)",
+        "ratt": false,
+        "kommentar": "Faktorn 5 från exponenten saknas. Bara \\(e^x\\) är sin egen derivata."
+      },
+      {
+        "txt": "\\(5xe^{5x-1}\\)",
+        "ratt": false,
+        "kommentar": "Potensregeln gäller för \\(x^n\\), inte när \\(x\\) står i exponenten."
+      },
+      {
+        "txt": "\\(5e^{5x}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(5e^x\\)",
+        "ratt": false,
+        "kommentar": "Exponenten ska stå kvar som 5x."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken faktor tillkommer när exponenten är 5x?</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1478",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm lutningen för grafen till \\(y=e^{-2x}\\) i den punkt där grafen skär \\(y\\)-axeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen skär \\(y\\)-axeln där \\(x=0\\)</p><p>Lutningen är derivatans värde för \\(x=0\\).</p></li><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\)</p><div class=\"facit-matte\">\\[y^{\\prime}=-2e^{-2x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\) och använd \\(e^0=1\\)</p><div class=\"facit-matte\">\\[y^{\\prime}(0)=-2\\cdot1=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\)</p></div>",
+    "familj": "Tangenter och lutning för e^kx",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket värde har \\(x\\) där grafen skär \\(y\\)-axeln?</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1479",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Grafen visar \\(y=e^x\\) och den räta linjen \\(y=3\\).</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"Grafen till y = e upphöjt till x för x mellan −1 och 2 och linjen y = 3. Rutnätet har steget 0,25 i x-led.\" style=\"max-width:100%;height:auto\"><title>Grafen till y = e upphöjt till x för x mellan −1 och 2 och linjen y = 3. Rutnätet har steget 0,25 i x-led.</title><rect width=\"380\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"72.3\" y1=\"260.0\" x2=\"72.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"98.7\" y1=\"260.0\" x2=\"98.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"125.0\" y1=\"260.0\" x2=\"125.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"151.3\" y1=\"260.0\" x2=\"151.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"177.7\" y1=\"260.0\" x2=\"177.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"260.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"230.3\" y1=\"260.0\" x2=\"230.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"256.7\" y1=\"260.0\" x2=\"256.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"283.0\" y1=\"260.0\" x2=\"283.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"309.3\" y1=\"260.0\" x2=\"309.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"335.7\" y1=\"260.0\" x2=\"335.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"260.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"362.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"225.4\" x2=\"362.0\" y2=\"225.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"190.9\" x2=\"362.0\" y2=\"190.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"156.3\" x2=\"362.0\" y2=\"156.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"121.7\" x2=\"362.0\" y2=\"121.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"87.1\" x2=\"362.0\" y2=\"87.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"52.6\" x2=\"362.0\" y2=\"52.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"363.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,260.0 363.0,264.1 363.0,255.9\" fill=\"#203746\"/><line x1=\"151.3\" y1=\"260.0\" x2=\"151.3\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"151.3,8.0 155.4,17.0 147.3,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"256.0\" x2=\"46.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"72.3\" y1=\"256.0\" x2=\"72.3\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"98.7\" y1=\"256.0\" x2=\"98.7\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"125.0\" y1=\"256.0\" x2=\"125.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"151.3\" y1=\"256.0\" x2=\"151.3\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"177.7\" y1=\"256.0\" x2=\"177.7\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"204.0\" y1=\"256.0\" x2=\"204.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"230.3\" y1=\"256.0\" x2=\"230.3\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"256.7\" y1=\"256.0\" x2=\"256.7\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"283.0\" y1=\"256.0\" x2=\"283.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"309.3\" y1=\"256.0\" x2=\"309.3\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"335.7\" y1=\"256.0\" x2=\"335.7\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"362.0\" y1=\"256.0\" x2=\"362.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"260.0\" x2=\"155.3\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"225.4\" x2=\"155.3\" y2=\"225.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"190.9\" x2=\"155.3\" y2=\"190.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"156.3\" x2=\"155.3\" y2=\"156.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"121.7\" x2=\"155.3\" y2=\"121.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"87.1\" x2=\"155.3\" y2=\"87.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"52.6\" x2=\"155.3\" y2=\"52.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"18.0\" x2=\"155.3\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"370.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"160.3\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"46.0\" y1=\"156.3\" x2=\"362.0\" y2=\"156.3\" stroke=\"#b25c17\" stroke-width=\"2.2\" stroke-dasharray=\"7 5\"/><polyline points=\"46.0,247.3 47.3,247.1 48.6,247.0 49.9,246.8 51.3,246.6 52.6,246.5 53.9,246.3 55.2,246.1 56.5,245.9 57.9,245.8 59.2,245.6 60.5,245.4 61.8,245.2 63.1,245.0 64.4,244.8 65.8,244.7 67.1,244.5 68.4,244.3 69.7,244.1 71.0,243.9 72.3,243.7 73.6,243.5 75.0,243.3 76.3,243.0 77.6,242.8 78.9,242.6 80.2,242.4 81.6,242.2 82.9,242.0 84.2,241.7 85.5,241.5 86.8,241.3 88.1,241.0 89.4,240.8 90.8,240.5 92.1,240.3 93.4,240.1 94.7,239.8 96.0,239.5 97.3,239.3 98.7,239.0 100.0,238.8 101.3,238.5 102.6,238.2 103.9,238.0 105.2,237.7 106.6,237.4 107.9,237.1 109.2,236.8 110.5,236.5 111.8,236.2 113.1,235.9 114.5,235.6 115.8,235.3 117.1,235.0 118.4,234.7 119.7,234.4 121.1,234.1 122.4,233.7 123.7,233.4 125.0,233.1 126.3,232.7 127.6,232.4 128.9,232.0 130.3,231.7 131.6,231.3 132.9,231.0 134.2,230.6 135.5,230.2 136.9,229.9 138.2,229.5 139.5,229.1 140.8,228.7 142.1,228.3 143.4,227.9 144.8,227.5 146.1,227.1 147.4,226.7 148.7,226.3 150.0,225.9 151.3,225.4 152.6,225.0 154.0,224.6 155.3,224.1 156.6,223.7 157.9,223.2 159.2,222.7 160.6,222.3 161.9,221.8 163.2,221.3 164.5,220.8 165.8,220.3 167.1,219.8 168.4,219.3 169.8,218.8 171.1,218.3 172.4,217.8 173.7,217.2 175.0,216.7 176.4,216.2 177.7,215.6 179.0,215.1 180.3,214.5 181.6,213.9 182.9,213.3 184.2,212.7 185.6,212.2 186.9,211.6 188.2,210.9 189.5,210.3 190.8,209.7 192.1,209.1 193.5,208.4 194.8,207.8 196.1,207.1 197.4,206.5 198.7,205.8 200.0,205.1 201.4,204.4 202.7,203.7 204.0,203.0 205.3,202.3 206.6,201.6 208.0,200.8 209.3,200.1 210.6,199.3 211.9,198.6 213.2,197.8 214.5,197.0 215.8,196.2 217.2,195.4 218.5,194.6 219.8,193.8 221.1,192.9 222.4,192.1 223.8,191.2 225.1,190.4 226.4,189.5 227.7,188.6 229.0,187.7 230.3,186.8 231.7,185.9 233.0,185.0 234.3,184.0 235.6,183.1 236.9,182.1 238.2,181.1 239.5,180.1 240.9,179.1 242.2,178.1 243.5,177.1 244.8,176.0 246.1,175.0 247.5,173.9 248.8,172.8 250.1,171.7 251.4,170.6 252.7,169.5 254.0,168.3 255.3,167.2 256.7,166.0 258.0,164.8 259.3,163.6 260.6,162.4 261.9,161.2 263.2,160.0 264.6,158.7 265.9,157.4 267.2,156.1 268.5,154.8 269.8,153.5 271.1,152.2 272.5,150.8 273.8,149.4 275.1,148.1 276.4,146.6 277.7,145.2 279.0,143.8 280.4,142.3 281.7,140.8 283.0,139.3 284.3,137.8 285.6,136.3 287.0,134.7 288.3,133.1 289.6,131.6 290.9,129.9 292.2,128.3 293.5,126.6 294.9,125.0 296.2,123.3 297.5,121.5 298.8,119.8 300.1,118.0 301.4,116.3 302.8,114.4 304.1,112.6 305.4,110.8 306.7,108.9 308.0,107.0 309.3,105.1 310.7,103.1 312.0,101.1 313.3,99.1 314.6,97.1 315.9,95.1 317.2,93.0 318.5,90.9 319.9,88.8 321.2,86.6 322.5,84.4 323.8,82.2 325.1,80.0 326.5,77.7 327.8,75.4 329.1,73.1 330.4,70.8 331.7,68.4 333.0,66.0 334.3,63.5 335.7,61.1 337.0,58.6 338.3,56.0 339.6,53.5 340.9,50.9 342.2,48.2 343.6,45.6 344.9,42.9 346.2,40.1 347.5,37.4 348.8,34.6 350.2,31.7 351.5,28.9 352.8,26.0 354.1,23.0 355.4,20.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"256.7\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"362.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"143.3\" y=\"229.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"143.3\" y=\"195.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"143.3\" y=\"160.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"143.3\" y=\"126.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"143.3\" y=\"91.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"143.3\" y=\"57.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"143.3\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"356.7\" y=\"144.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 3</text></svg></span></span><p>Använd grafen för att lösa ekvationen \\(e^x=3\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lösningen är \\(x\\)-värdet där \\(y=e^x\\) skär linjen \\(y=3\\)</p><p>Kurvan och linjen skär varandra strax till höger om 1.</p></li><li><p class=\"facit-rubrik\">Avläsning: \\(x\\approx1{,}1\\)</p><p>Kontroll med räknare: \\(e^{1{,}1}\\approx3{,}0\\). Exakt är \\(x=\\ln3\\approx1{,}10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx1{,}1\\)</p></div>",
+    "familj": "Talet e i grafer och modeller",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.1,
+    "tolerans": 0.1,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Var skär kurvan den streckade linjen?</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1480",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Antalet bakterier i en odling är \\(N(t)=400e^{0{,}2t}\\), där \\(t\\) är tiden i timmar.</p><p>Bestäm \\(N^{\\prime}(t)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\) med \\(k=0{,}2\\)</p><div class=\"facit-matte\">\\[N^{\\prime}(t)=400\\cdot0{,}2e^{0{,}2t}=80e^{0{,}2t}\\]</div></li><li><p class=\"facit-rubrik\">Vad \\(N^{\\prime}(t)\\) betyder</p><p>Derivatan anger hur många bakterier per timme som antalet ökar med vid tiden t.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N^{\\prime}(t)=80e^{0{,}2t}\\)</p></div>",
+    "familj": "Talet e i grafer och modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "80e^(0.2t)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera 400 med talet framför t i exponenten.</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1481",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Derivera \\(f(x)=6e^{0{,}5x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\) med \\(k=0{,}5\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=6\\cdot0{,}5e^{0{,}5x}=3e^{0{,}5x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=3e^{0{,}5x}\\)</p></div>",
+    "familj": "Derivera e^kx",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "3e^(0.5x)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Talet framför x i exponenten blir en faktor. Vad blir 6 gånger 0,5?</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1482",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=e^{-x}\\).</p><p>Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\) med \\(k=-1\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-e^{-x}\\]</div></li><li><p class=\"facit-rubrik\">\\(e^{-x}\\gt0\\) för alla \\(x\\)</p><p>Därför är \\(f^{\\prime}(x)\\lt0\\) för alla \\(x\\), och \\(f\\) är avtagande överallt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f\\) är avtagande för alla \\(x\\)</p></div>",
+    "familj": "Talet e i grafer och modeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(f\\) är avtagande för alla \\(x\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(f\\) är växande för alla \\(x\\)",
+        "ratt": false,
+        "kommentar": "Derivatan är \\(-e^{-x}\\), som alltid är negativ."
+      },
+      {
+        "txt": "\\(f^{\\prime}(0)=1\\)",
+        "ratt": false,
+        "kommentar": "\\(f^{\\prime}(0)=-e^{0}=-1\\). Minustecknet från exponenten följer med."
+      },
+      {
+        "txt": "\\(f\\) är avtagande för alla \\(x\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(f\\) har en minimipunkt där \\(x=0\\)",
+        "ratt": false,
+        "kommentar": "Derivatan blir aldrig 0, så grafen har ingen vändpunkt."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket tecken har derivatan?</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1483",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=e^x+5\\).</p><p>Bestäm \\(f(x)-f^{\\prime}(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^x\\): \\(D(e^x)=e^x\\) och konstanten 5 har derivatan 0</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=e^x\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera</p><div class=\"facit-matte\">\\[f(x)-f^{\\prime}(x)=e^x+5-e^x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
+    "familj": "Derivera e^kx",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad händer med konstanten 5 när du deriverar?</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1484",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm lutningen för tangenten till kurvan \\(y=3e^x\\) i punkten \\((0,\\,3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^x\\): \\(D(e^x)=e^x\\), och faktorn 3 följer med</p><div class=\"facit-matte\">\\[y^{\\prime}=3e^x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[y^{\\prime}(0)=3e^0=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
+    "familj": "Tangenter och lutning för e^kx",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera och sätt in \\(x=0\\). Vad är \\(e^0\\)?</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1485",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En nykokt dryck har temperaturen \\(T(t)=20+70e^{-0{,}05t}\\) °C efter \\(t\\) minuter.</p><p>Vilken temperatur har drycken från början?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från början är \\(t=0\\)</p><div class=\"facit-matte\">\\[T(0)=20+70e^{0}\\]</div></li><li><p class=\"facit-rubrik\">\\(e^0=1\\)</p><div class=\"facit-matte\">\\[T(0)=20+70=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 °C</p></div>",
+    "familj": "Talet e i grafer och modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 90,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°C",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in \\(t=0\\). Vad är \\(e^0\\)?</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1486",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm lutningen för grafen till \\(y=e^x\\) i den punkt där \\(x=\\ln5\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^x\\): \\(D(e^x)=e^x\\)</p><div class=\"facit-matte\">\\[y^{\\prime}=e^x\\]</div></li><li><p class=\"facit-rubrik\">Definitionen av \\(\\ln\\): \\(e^{\\ln5}=5\\)</p><div class=\"facit-matte\">\\[y^{\\prime}(\\ln5)=e^{\\ln5}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
+    "familj": "Tangenter och lutning för e^kx",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera och sätt in \\(x=\\ln5\\). Vad betyder \\(\\ln5\\)?</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1487",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Derivera \\(f(x)=e^x-e^{-x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&D(e^x)=e^x\\\\&D(e^{-x})=-e^{-x}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två minustecken blir plus</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=e^x-(-e^{-x})=e^x+e^{-x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=e^x+e^{-x}\\)</p></div>",
+    "familj": "Derivera e^kx",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "e^x+e^(-x)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera \\(e^{-x}\\) först. Vilket tecken får den?</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1488",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm tangentens ekvation till kurvan \\(y=e^{2x}\\) i punkten där \\(x=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangeringspunkten</p><div class=\"facit-matte\">\\[y(0)=e^0=1\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&y^{\\prime}=2e^{2x}\\\\&y^{\\prime}(0)=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Räta linjens ekvation: \\(y=kx+m\\)</p><p>Lutningen är \\(k=2\\), och linjen skär \\(y\\)-axeln i \\((0,\\,1)\\), så \\(m=1\\).</p></li><li><p class=\"facit-rubrik\">Tangentens ekvation</p><div class=\"facit-matte\">\\[y=2x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x+1\\)</p></div>",
+    "familj": "Tangenter och lutning för e^kx",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "y=2x+1",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Du behöver punkten (0, y(0)) och lutningen i den punkten.</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1489",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Antalet bakterier i en odling är \\(N(t)=200e^{0{,}3t}\\), där \\(t\\) är tiden i timmar.</p><p>Hur snabbt ökar antalet bakterier efter 5 timmar?</p>",
+    "kgInstruktion": "Svara med ett heltal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\)</p><div class=\"facit-matte\">\\[N^{\\prime}(t)=200\\cdot0{,}3e^{0{,}3t}=60e^{0{,}3t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=5\\)</p><div class=\"facit-matte\">\\[N^{\\prime}(5)=60e^{1{,}5}\\approx269\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Efter 5 timmar ökar antalet med cirka 269 bakterier per timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 269 bakterier per timme</p></div>",
+    "familj": "Talet e i grafer och modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 269,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "bakterier/h",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ökningstakten är derivatan. Derivera och sätt in t = 5.</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1490",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Derivera \\(f(x)=(e^x+1)^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[f(x)=(e^x)^2+2e^x+1=e^{2x}+2e^x+1\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2e^{2x}+2e^x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=2e^{2x}+2e^x\\)</p></div>",
+    "familj": "Derivera e^kx",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2e^(2x)+2e^x",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Utveckla parentesen först. Vad är (eˣ)²?</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1491",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Derivera \\(f(x)=\\dfrac{e^{3x}}{e^x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen \\(\\dfrac{a^m}{a^n}=a^{m-n}\\)</p><div class=\"facit-matte\">\\[f(x)=e^{3x-x}=e^{2x}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=2e^{2x}\\)</p></div>",
+    "familj": "Derivera e^kx",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2e^(2x)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Förenkla kvoten med en potenslag innan du deriverar.</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1492",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I vilken punkt har grafen till \\(y=e^{2x}\\) lutningen \\(2e\\)? Ange \\(x\\)-koordinaten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\)</p><div class=\"facit-matte\">\\[y^{\\prime}=2e^{2x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(2e^{2x}=2e\\) och dividera med 2</p><div class=\"facit-matte\">\\[e^{2x}=e^1\\]</div></li><li><p class=\"facit-rubrik\">Samma bas, så exponenterna är lika</p><div class=\"facit-matte\">\\[2x=1\\quad\\Rightarrow\\quad x=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}5\\)</p></div>",
+    "familj": "Tangenter och lutning för e^kx",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv 2e som 2e¹. Vilka exponenter ska vara lika?</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1493",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Mängden läkemedel i en patients blod är \\(M(t)=80e^{-0{,}2t}\\) mg efter \\(t\\) timmar.</p><p>Bestäm \\(M^{\\prime}(3)\\).</p>",
+    "kgInstruktion": "Svara med två decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\)</p><div class=\"facit-matte\">\\[M^{\\prime}(t)=80\\cdot(-0{,}2)e^{-0{,}2t}=-16e^{-0{,}2t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=3\\)</p><div class=\"facit-matte\">\\[M^{\\prime}(3)=-16e^{-0{,}6}\\approx-8{,}78\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Efter 3 timmar minskar mängden läkemedel med cirka 8,8 mg per timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(M^{\\prime}(3)\\approx-8{,}78\\) mg/h</p></div>",
+    "familj": "Talet e i grafer och modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -8.78,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "mg/h",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera och sätt in t = 3. Vilket tecken bör svaret få?</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1494",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=e^{kx}\\) och \\(f^{\\prime}(0)=-3\\).</p><p>Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(0)=ke^{0}=k\\]</div></li><li><p class=\"facit-rubrik\">\\(f^{\\prime}(0)=-3\\)</p><p>Därför är \\(k=-3\\), och \\(f\\) är avtagande eftersom \\(-3e^{-3x}\\lt0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-3\\)</p></div>",
+    "familj": "Tangenter och lutning för e^kx",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(k=-3\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(k=3\\)",
+        "ratt": false,
+        "kommentar": "\\(f^{\\prime}(0)=k\\), så tecknet måste vara detsamma som för \\(-3\\)."
+      },
+      {
+        "txt": "\\(f(0)=-3\\)",
+        "ratt": false,
+        "kommentar": "\\(f(0)=e^0=1\\). Det är derivatan som är \\(-3\\)."
+      },
+      {
+        "txt": "\\(k=-3\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(f\\) är växande",
+        "ratt": false,
+        "kommentar": "Derivatan är negativ, så \\(f\\) är avtagande."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera och sätt in \\(x=0\\). Vad blir kvar?</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1495",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Derivera \\(f(x)=e^{x+2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen \\(a^{m+n}=a^m\\cdot a^n\\)</p><div class=\"facit-matte\">\\[f(x)=e^2\\cdot e^x\\]</div></li><li><p class=\"facit-rubrik\">\\(e^2\\) är en konstant faktor</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=e^2\\cdot e^x=e^{x+2}\\]</div></li><li><p class=\"facit-rubrik\">Funktionen är sin egen derivata</p><p>Precis som för \\(e^x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=e^{x+2}\\)</p></div>",
+    "familj": "Derivera e^kx",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "e^(x+2)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv om med en potenslag så att eˣ står för sig.</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1496",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till \\(y=e^x\\) och tre räta linjer A, B och C genom punkten \\((0,\\,1)\\).</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 320\" width=\"380\" height=\"320\" role=\"img\" aria-label=\"Grafen till y = e upphöjt till x och tre linjer genom (0, 1): A med lutningen 0,5, B med lutningen 1 och C med lutningen 2.\" style=\"max-width:100%;height:auto\"><title>Grafen till y = e upphöjt till x och tre linjer genom (0, 1): A med lutningen 0,5, B med lutningen 1 och C med lutningen 2.</title><rect width=\"380\" height=\"320\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"125.0\" y1=\"280.0\" x2=\"125.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"280.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"283.0\" y1=\"280.0\" x2=\"283.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"280.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"362.0\" y2=\"280.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"242.6\" x2=\"362.0\" y2=\"242.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"205.1\" x2=\"362.0\" y2=\"205.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"167.7\" x2=\"362.0\" y2=\"167.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"130.3\" x2=\"362.0\" y2=\"130.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"92.9\" x2=\"362.0\" y2=\"92.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"55.4\" x2=\"362.0\" y2=\"55.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"242.6\" x2=\"363.0\" y2=\"242.6\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,242.6 363.0,246.6 363.0,238.5\" fill=\"#203746\"/><line x1=\"204.0\" y1=\"280.0\" x2=\"204.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"204.0,8.0 208.1,17.0 199.9,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"238.6\" x2=\"46.0\" y2=\"246.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"125.0\" y1=\"238.6\" x2=\"125.0\" y2=\"246.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"204.0\" y1=\"238.6\" x2=\"204.0\" y2=\"246.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"283.0\" y1=\"238.6\" x2=\"283.0\" y2=\"246.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"362.0\" y1=\"238.6\" x2=\"362.0\" y2=\"246.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"200.0\" y1=\"280.0\" x2=\"208.0\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"200.0\" y1=\"242.6\" x2=\"208.0\" y2=\"242.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"200.0\" y1=\"205.1\" x2=\"208.0\" y2=\"205.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"200.0\" y1=\"167.7\" x2=\"208.0\" y2=\"167.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"200.0\" y1=\"130.3\" x2=\"208.0\" y2=\"130.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"200.0\" y1=\"92.9\" x2=\"208.0\" y2=\"92.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"200.0\" y1=\"55.4\" x2=\"208.0\" y2=\"55.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"200.0\" y1=\"18.0\" x2=\"208.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"370.0\" y=\"233.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"213.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"46.0\" y1=\"242.6\" x2=\"362.0\" y2=\"167.7\" stroke=\"#22764a\" stroke-width=\"2.2\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"362.0\" y2=\"130.3\" stroke=\"#b13b19\" stroke-width=\"2.2\"/><line x1=\"125.0\" y1=\"280.0\" x2=\"362.0\" y2=\"55.4\" stroke=\"#b25c17\" stroke-width=\"2.2\"/><polyline points=\"46.0,237.5 47.3,237.4 48.6,237.3 50.0,237.2 51.3,237.2 52.6,237.1 53.9,237.0 55.2,236.9 56.5,236.8 57.8,236.7 59.2,236.6 60.5,236.5 61.8,236.4 63.1,236.3 64.4,236.2 65.8,236.1 67.1,236.0 68.4,235.8 69.7,235.7 71.0,235.6 72.3,235.5 73.7,235.4 75.0,235.3 76.3,235.1 77.6,235.0 78.9,234.9 80.2,234.8 81.5,234.6 82.9,234.5 84.2,234.4 85.5,234.2 86.8,234.1 88.1,233.9 89.5,233.8 90.8,233.6 92.1,233.5 93.4,233.3 94.7,233.2 96.0,233.0 97.3,232.9 98.7,232.7 100.0,232.5 101.3,232.4 102.6,232.2 103.9,232.0 105.2,231.8 106.6,231.7 107.9,231.5 109.2,231.3 110.5,231.1 111.8,230.9 113.2,230.7 114.5,230.5 115.8,230.3 117.1,230.1 118.4,229.9 119.7,229.7 121.0,229.5 122.4,229.3 123.7,229.0 125.0,228.8 126.3,228.6 127.6,228.3 128.9,228.1 130.3,227.9 131.6,227.6 132.9,227.4 134.2,227.1 135.5,226.8 136.8,226.6 138.2,226.3 139.5,226.0 140.8,225.8 142.1,225.5 143.4,225.2 144.8,224.9 146.1,224.6 147.4,224.3 148.7,224.0 150.0,223.7 151.3,223.4 152.7,223.0 154.0,222.7 155.3,222.4 156.6,222.0 157.9,221.7 159.2,221.3 160.6,221.0 161.9,220.6 163.2,220.2 164.5,219.9 165.8,219.5 167.1,219.1 168.4,218.7 169.8,218.3 171.1,217.9 172.4,217.5 173.7,217.1 175.0,216.6 176.3,216.2 177.7,215.8 179.0,215.3 180.3,214.8 181.6,214.4 182.9,213.9 184.2,213.4 185.6,212.9 186.9,212.4 188.2,211.9 189.5,211.4 190.8,210.9 192.2,210.4 193.5,209.8 194.8,209.3 196.1,208.7 197.4,208.1 198.7,207.6 200.0,207.0 201.4,206.4 202.7,205.8 204.0,205.1 205.3,204.5 206.6,203.9 207.9,203.2 209.3,202.6 210.6,201.9 211.9,201.2 213.2,200.5 214.5,199.8 215.8,199.1 217.2,198.4 218.5,197.6 219.8,196.9 221.1,196.1 222.4,195.3 223.8,194.5 225.1,193.7 226.4,192.9 227.7,192.0 229.0,191.2 230.3,190.3 231.7,189.5 233.0,188.6 234.3,187.7 235.6,186.7 236.9,185.8 238.2,184.8 239.6,183.9 240.9,182.9 242.2,181.9 243.5,180.9 244.8,179.8 246.1,178.8 247.4,177.7 248.8,176.6 250.1,175.5 251.4,174.4 252.7,173.2 254.0,172.1 255.3,170.9 256.7,169.7 258.0,168.4 259.3,167.2 260.6,165.9 261.9,164.6 263.2,163.3 264.6,162.0 265.9,160.6 267.2,159.3 268.5,157.9 269.8,156.4 271.1,155.0 272.5,153.5 273.8,152.0 275.1,150.5 276.4,149.0 277.7,147.4 279.1,145.8 280.4,144.2 281.7,142.5 283.0,140.8 284.3,139.1 285.6,137.4 286.9,135.6 288.3,133.8 289.6,132.0 290.9,130.1 292.2,128.2 293.5,126.3 294.9,124.4 296.2,122.4 297.5,120.4 298.8,118.3 300.1,116.2 301.4,114.1 302.8,111.9 304.1,109.7 305.4,107.5 306.7,105.2 308.0,102.9 309.3,100.6 310.7,98.2 312.0,95.8 313.3,93.3 314.6,90.8 315.9,88.2 317.2,85.6 318.6,83.0 319.9,80.3 321.2,77.6 322.5,74.8 323.8,72.0 325.1,69.1 326.4,66.2 327.8,63.3 329.1,60.3 330.4,57.2 331.7,54.1 333.0,50.9 334.3,47.7 335.7,44.4 337.0,41.1 338.3,37.7 339.6,34.2 340.9,30.7 342.2,27.2 343.6,23.6 344.9,19.9\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"260.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"125.0\" y=\"260.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"283.0\" y=\"260.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"362.0\" y=\"260.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"196.0\" y=\"209.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"196.0\" y=\"172.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"196.0\" y=\"134.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"196.0\" y=\"97.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"196.0\" y=\"59.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"196.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"354.1\" y=\"188.3\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"358.1\" y=\"150.9\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><text x=\"330.4\" y=\"68.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><circle cx=\"204.0\" cy=\"205.1\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg></span></span><p>Vilken av linjerna är tangent till \\(y=e^x\\) i punkten \\((0,\\,1)\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^x\\): \\(D(e^x)=e^x\\)</p><div class=\"facit-matte\">\\[y^{\\prime}(0)=e^0=1\\]</div></li><li><p class=\"facit-rubrik\">Läs av linjernas lutning</p><p>A ökar 1 enhet på 2 steg, B ökar 1 enhet per steg och C ökar 2 enheter per steg.</p></li><li><p class=\"facit-rubrik\">Tangenten har lutningen 1</p><p>Linje B har lutningen 1 och går genom (0, 1), så den är tangent.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linje B</p></div>",
+    "familj": "Talet e i grafer och modeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Linje B",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Linje A",
+        "ratt": false,
+        "kommentar": "A har lutningen 0,5. Kurvan är brantare än så i (0, 1)."
+      },
+      {
+        "txt": "Linje C",
+        "ratt": false,
+        "kommentar": "C har lutningen 2, men kurvans lutning i (0, 1) är 1."
+      },
+      {
+        "txt": "Linje B",
+        "ratt": true
+      },
+      {
+        "txt": "Ingen av linjerna",
+        "ratt": false,
+        "kommentar": "En av linjerna har lutningen 1, som är samma som kurvans lutning i (0, 1)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken lutning har \\(y=e^x\\) där \\(x=0\\)?</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1497",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Tangenten till kurvan \\(y=e^x\\) i punkten där \\(x=2\\) skär \\(x\\)-axeln.</p><p>Bestäm \\(x\\)-koordinaten för skärningspunkten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangeringspunkt och lutning: \\(y(2)=y^{\\prime}(2)=e^2\\)</p><p>För \\(e^x\\) är funktionsvärdet och lutningen lika.</p></li><li><p class=\"facit-rubrik\">Tangentens ekvation: \\(y-f(a)=f^{\\prime}(a)(x-a)\\)</p><div class=\"facit-matte\">\\[y-e^2=e^2(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(y=0\\) och dividera med \\(e^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-e^2=e^2(x-2)\\\\&-1=x-2\\\\&x=1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\)</p></div>",
+    "familj": "Tangenter och lutning för e^kx",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv tangentens ekvation och sätt y = 0.</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1498",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Antalet bakterier i en odling är \\(N(t)=500e^{0{,}4t}\\), där \\(t\\) är tiden i timmar.</p><p>Hur många bakterier finns det när antalet ökar med 1 000 bakterier per timme?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\)</p><div class=\"facit-matte\">\\[N^{\\prime}(t)=500\\cdot0{,}4e^{0{,}4t}=0{,}4\\cdot N(t)\\]</div></li><li><p class=\"facit-rubrik\">Ökningstakten är 1 000 per timme</p><div class=\"facit-matte\">\\[0{,}4\\cdot N(t)=1000\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(N(t)\\)</p><div class=\"facit-matte\">\\[N(t)=\\frac{1000}{0{,}4}=2500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 500 bakterier</p></div>",
+    "familj": "Talet e i grafer och modeller",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2500,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Jämför uttrycket för N′(t) med N(t). Du behöver inte bestämma t.</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1499",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Grafen till \\(f(x)=e^{2x}-18x\\) har en horisontell tangent i en punkt.</p><p>Bestäm punktens \\(x\\)-koordinat exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2e^{2x}-18\\]</div></li><li><p class=\"facit-rubrik\">Horisontell tangent: \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2e^{2x}=18\\\\&e^{2x}=9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera: \\(2x=\\ln9\\)</p><div class=\"facit-matte\">\\[x=\\frac{\\ln9}{2}=\\frac{2\\ln3}{2}=\\ln3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\ln3\\)</p></div>",
+    "familj": "Derivera e^kx",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "ln(3)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>En horisontell tangent har lutningen 0.</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1500",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>I punkterna där \\(x=a\\) dras tangenter till graferna \\(y=e^x\\) och \\(y=e^{-x}\\).</p><p>Bestäm produkten av tangenternas lutningar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&D(e^x)=e^x\\\\&D(e^{-x})=-e^{-x}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lutningarna där \\(x=a\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k_1=e^a\\\\&k_2=-e^{-a}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Potenslagen: \\(e^a\\cdot e^{-a}=e^0=1\\)</p><div class=\"facit-matte\">\\[k_1\\cdot k_2=-e^a\\cdot e^{-a}=-1\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Produkten är \\(-1\\) för alla \\(a\\), så tangenterna är alltid vinkelräta mot varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div>",
+    "familj": "Tangenter och lutning för e^kx",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv båda lutningarna med \\(a\\) och multiplicera.</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1501",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Ett kärl fylls med vatten. Efter \\(t\\) minuter innehåller det \\(V(t)=60(1-e^{-0{,}5t})\\) liter.</p><p>Hur snabbt ökar volymen när kärlet innehåller 45 liter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om och derivera</p><div class=\"facit-matte\">\\[\\begin{aligned}&V(t)=60-60e^{-0{,}5t}\\\\&V^{\\prime}(t)=-60\\cdot(-0{,}5)e^{-0{,}5t}=30e^{-0{,}5t}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Volymen är 45 liter</p><div class=\"facit-matte\">\\[\\begin{aligned}&60-60e^{-0{,}5t}=45\\\\&e^{-0{,}5t}=\\frac{15}{60}=0{,}25\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(e^{-0{,}5t}=0{,}25\\) i derivatan</p><div class=\"facit-matte\">\\[V^{\\prime}(t)=30\\cdot0{,}25=7{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}5\\) liter/min</p></div>",
+    "familj": "Talet e i grafer och modeller",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "liter/min",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Du behöver inte bestämma t. Vad är e^(−0,5t) när volymen är 45 liter?</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1502",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Linjen \\(y=kx\\) är tangent till kurvan \\(y=e^x\\).</p><p>Bestäm \\(k\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangeringspunkten \\((a,\\,e^a)\\)</p><p>I punkten har kurvan lutningen \\(e^a\\), som måste vara lika med \\(k\\).</p></li><li><p class=\"facit-rubrik\">Punkten ligger också på linjen \\(y=kx\\)</p><div class=\"facit-matte\">\\[e^a=k\\cdot a=e^a\\cdot a\\]</div></li><li><p class=\"facit-rubrik\">Dividera med \\(e^a\\gt0\\)</p><div class=\"facit-matte\">\\[a=1\\]</div></li><li><p class=\"facit-rubrik\">Lutningen i \\(x=1\\)</p><div class=\"facit-matte\">\\[k=e^1=e\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=e\\)</p></div>",
+    "familj": "Tangenter och lutning för e^kx",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "e",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Kalla tangeringspunkten \\((a,\\,e^a)\\). Vilka två villkor måste gälla där?</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1503",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=ae^{2x}+be^x\\), där \\(a\\) och \\(b\\) är konstanter.</p><p>Det gäller att \\(f(0)=1\\) och \\(f^{\\prime}(0)=5\\). Bestäm \\(a\\) och \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\) i \\(f(x)\\)</p><div class=\"facit-matte\">\\[f(0)=a+b=1\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(x)=2ae^{2x}+be^x\\\\&f^{\\prime}(0)=2a+b=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera den första ekvationen från den andra</p><div class=\"facit-matte\">\\[\\begin{aligned}&a=4\\\\&b=1-4=-3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Prövning: \\(f^{\\prime}(0)=2\\cdot4-3=5\\)</p><p>Det stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\) och \\(b=-3\\)</p></div>",
+    "familj": "Derivera e^kx",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      4,
+      -3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": [
+      true,
+      true
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp en ekvation för f(0) och en för f′(0).</p>",
+    "tillagd": "ma3 talet_e 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1504",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Två bakteriekulturer växer enligt \\(A(t)=100e^{0{,}3t}\\) och \\(B(t)=400e^{0{,}1t}\\), där \\(t\\) är tiden i timmar.</p><p>Efter hur lång tid växer de två kulturerna lika snabbt?</p>",
+    "kgInstruktion": "Svara med två decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&A^{\\prime}(t)=30e^{0{,}3t}\\\\&B^{\\prime}(t)=40e^{0{,}1t}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatorna lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&30e^{0{,}3t}=40e^{0{,}1t}\\\\&e^{0{,}2t}=\\frac43\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera: \\(0{,}2t=\\ln\\frac43\\)</p><div class=\"facit-matte\">\\[t=5\\ln\\frac43\\approx1{,}44\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Efter cirka 1,44 timmar ökar båda kulturerna lika många bakterier per timme, fast B fortfarande är större.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka \\(1{,}44\\) timmar</p></div>",
+    "familj": "Talet e i grafer och modeller",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.44,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "h",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Det är ökningstakterna, det vill säga derivatorna, som ska vara lika.</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
+  },
+  {
+    "id": "2.1505",
+    "kap": 2,
+    "omr": "talet_e",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Tangenten till kurvan \\(y=e^x\\) i punkten där \\(x=a\\) skär \\(y\\)-axeln i \\((0,\\,-e^2)\\).</p><p>Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens ekvation: \\(y-f(a)=f^{\\prime}(a)(x-a)\\)</p><div class=\"facit-matte\">\\[y=e^a+e^a(x-a)\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><div class=\"facit-matte\">\\[y=e^a(1-a)\\]</div></li><li><p class=\"facit-rubrik\">Skärningen är \\(-e^2\\)</p><div class=\"facit-matte\">\\[e^a(1-a)=-e^2\\]</div></li><li><p class=\"facit-rubrik\">Pröva \\(a=2\\)</p><div class=\"facit-matte\">\\[e^2(1-2)=-e^2\\]</div></li><li><p class=\"facit-rubrik\">Bara en lösning</p><p>För \\(a\\gt0\\) minskar \\(e^a(1-a)\\) hela tiden, och för \\(a\\le0\\) är uttrycket positivt. Därför är \\(a=2\\) den enda lösningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\)</p></div>",
+    "familj": "Tangenter och lutning för e^kx",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv tangentens ekvation med a och sätt x = 0. Jämför sedan med −e².</p>",
+    "tillagd": "ma3 talet_e 2026-12-08"
   }
 ];

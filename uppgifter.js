@@ -273036,5 +273036,325 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vad händer med volymen när luft värms upp?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.927",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "spänningen över värmetråden i en brödrost",
+    "t": "<p>Värmetråden i en brödrost har resistansen 28 Ω. När brödrosten är på går strömmen 8,2 A genom tråden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 230\" role=\"img\" aria-label=\"En brödrost med två brödskivor. Inuti finns en värmetråd med resistansen 28 ohm. Strömmen genom tråden är 8,2 ampere.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"150\" y=\"48\" width=\"48\" height=\"50\" rx=\"6\" fill=\"#e7c38a\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><rect x=\"242\" y=\"48\" width=\"48\" height=\"50\" rx=\"6\" fill=\"#e7c38a\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><rect x=\"110\" y=\"88\" width=\"220\" height=\"100\" rx=\"22\" fill=\"#c9d3dc\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"140\" y=\"84\" width=\"68\" height=\"10\" fill=\"#172b3a\"/><rect x=\"232\" y=\"84\" width=\"68\" height=\"10\" fill=\"#172b3a\"/><path d=\"M140 130 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10\" fill=\"none\" stroke=\"#e0662a\" stroke-width=\"2.4\"/><path d=\"M232 130 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10 l10 -10 l10 10\" fill=\"none\" stroke=\"#e0662a\" stroke-width=\"2.4\"/><text x=\"220.0\" y=\"166.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">värmetråd</text><text x=\"150.0\" y=\"215.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">R = 28 Ω</text><text x=\"290.0\" y=\"215.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">I = 8,2 A</text></svg></span><p>Hur stor är spänningen över värmetråden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(R=28\\ \\Omega\\), \\(I=8{,}2\\) A. Sökt: spänningen \\(U\\).</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><div class=\"facit-matte\">\\[U=28\\ \\Omega\\cdot8{,}2\\ \\text{A}\\approx230\\ \\text{V}\\]</div><p>Det stämmer med spänningen i ett vägguttag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningen över värmetråden är ungefär 230 V.</p></div>",
+    "familj": "Ohms lag",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 229.59999999999997,
+    "tolerans": 1e-06,
+    "svarEnhet": "V",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Spänningen är resistansen gånger strömmen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.928",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "glödlampans resistans ur en mättabell",
+    "t": "<p>Ella ökar spänningen över en glödlampa steg för steg och mäter strömmen genom lampan.</p><table class=\"data\"><thead><tr><th>Spänning (V)</th><th>Ström (A)</th></tr></thead><tbody><tr><td>2,0</td><td>0,20</td></tr><tr><td>4,0</td><td>0,30</td></tr><tr><td>6,0</td><td>0,36</td></tr><tr><td>12</td><td>0,50</td></tr></tbody></table><p>Hur stor är lampans resistans när spänningen är 12 V?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Vid \\(U=12\\) V är \\(I=0{,}50\\) A. Sökt: resistansen \\(R\\).</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\) ger \\(R=\\dfrac{U}{I}\\)</p><div class=\"facit-matte\">\\[R=\\dfrac{12\\ \\text{V}}{0{,}50\\ \\text{A}}=24\\ \\Omega\\]</div><p>Använd raden för 12 V. Lampans resistans är inte densamma vid alla spänningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lampans resistans är 24 Ω vid 12 V.</p></div>",
+    "familj": "Ohms lag",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 24,
+    "tolerans": 1e-06,
+    "svarEnhet": "Ω",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Läs av strömmen vid 12 V i tabellen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.929",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "strömmen när spänningen tredubblas",
+    "t": "<p>En resistor är kopplad till en spänningskälla. Spänningen ökas till tre gånger så hög, och resistansen är densamma.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"En krets med en spänningskälla U, en resistor R och en amperemeter A i serie.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"62.0\" y1=\"114.0\" x2=\"98.0\" y2=\"114.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"71.0\" y1=\"126.0\" x2=\"89.0\" y2=\"126.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"102.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"102.0\" y=\"142.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"56.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">U</text><line x1=\"80.0\" y1=\"114.0\" x2=\"80.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"60.0\" x2=\"200.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"200.0\" y=\"53.0\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"240.0\" y1=\"60.0\" x2=\"340.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"60.0\" x2=\"340.0\" y2=\"106.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"340\" cy=\"120\" r=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"340.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"340.0\" y1=\"134.0\" x2=\"340.0\" y2=\"180.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"180.0\" x2=\"80.0\" y2=\"180.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"180.0\" x2=\"80.0\" y2=\"126.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"90.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">R</text></svg></span><p>Vad händer med strömmen genom resistorn?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\) ger \\(I=\\dfrac{U}{R}\\)</p><p>Resistansen \\(R\\) är densamma, så strömmen är proportionell mot spänningen.</p></li><li><p class=\"facit-rubrik\">Tre gånger så hög spänning</p><div class=\"facit-matte\">\\[I_2=\\dfrac{3U}{R}=3\\cdot\\dfrac{U}{R}=3I_1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen blir tre gånger så stor.</p></div>",
+    "familj": "Ohms lag",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Strömmen blir tre gånger så stor",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Strömmen blir en tredjedel så stor",
+        "ratt": false,
+        "kommentar": "Högre spänning driver mer ström genom samma resistans, inte mindre."
+      },
+      {
+        "txt": "Strömmen blir tre gånger så stor",
+        "ratt": true,
+        "kommentar": "Med samma resistans är strömmen proportionell mot spänningen."
+      },
+      {
+        "txt": "Strömmen är densamma",
+        "ratt": false,
+        "kommentar": "Strömmen beror på spänningen. Med samma resistans ändras strömmen när spänningen ändras."
+      },
+      {
+        "txt": "Strömmen blir nio gånger så stor",
+        "ratt": false,
+        "kommentar": "Strömmen är proportionell mot spänningen, inte mot spänningen i kvadrat."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur beror strömmen på spänningen när resistansen är densamma?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.930",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "resistansen i en akvarievärmare",
+    "t": "<p>En akvarievärmare är ansluten till ett vägguttag med spänningen 230 V. Strömmen genom värmaren är 0,22 A.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"En akvarievärmare i ett akvarium. Sladden går till ett vägguttag med spänningen 230 volt. Strömmen är 0,22 ampere.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"80\" width=\"220\" height=\"120\" fill=\"#cfe6f7\"/><line x1=\"40.0\" y1=\"80.0\" x2=\"260.0\" y2=\"80.0\" stroke=\"#2f6fca\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"60\" width=\"220\" height=\"140\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><rect x=\"196\" y=\"50\" width=\"16\" height=\"120\" rx=\"7\" fill=\"#9aa6b2\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><path d=\"M204 50 C 210 15, 300 20, 340 95\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><rect x=\"326\" y=\"95\" width=\"56\" height=\"64\" rx=\"8\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><circle cx=\"345\" cy=\"127\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"363\" cy=\"127\" r=\"4\" fill=\"#172b3a\"/><text x=\"354.0\" y=\"182.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">230 V</text><text x=\"50.0\" y=\"42.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">I = 0,22 A</text><text x=\"150.0\" y=\"225.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">akvarievärmare</text><line x1=\"180.0\" y1=\"212.0\" x2=\"198.0\" y2=\"172.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></svg></span><p>Hur stor är värmarens resistans?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(U=230\\) V, \\(I=0{,}22\\) A. Sökt: resistansen \\(R\\).</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\) ger \\(R=\\dfrac{U}{I}\\)</p><div class=\"facit-matte\">\\[R=\\dfrac{230\\ \\text{V}}{0{,}22\\ \\text{A}}\\approx1{,}0\\cdot10^{3}\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värmarens resistans är ungefär 1,0 kΩ.</p></div>",
+    "familj": "Ohms lag",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1045.4545454545455,
+    "tolerans": 1e-06,
+    "svarEnhet": "Ω",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Lös ut resistansen ur Ohms lag.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.931",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "glödlampans resistans enligt en I–U-graf",
+    "t": "<p>Grafen visar strömmen genom en glödlampa som funktion av spänningen över den.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" role=\"img\" aria-label=\"Strömmen genom en glödlampa som funktion av spänningen. Grafen börjar i origo och böjer av nedåt. Den går genom 3 volt och 0,25 ampere och genom 12 volt och 0,50 ampere.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"126.9\" y1=\"36.0\" x2=\"126.9\" y2=\"228.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"126.9\" y=\"246.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"205.8\" y1=\"36.0\" x2=\"205.8\" y2=\"228.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"205.8\" y=\"246.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"284.8\" y1=\"36.0\" x2=\"284.8\" y2=\"228.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"284.8\" y=\"246.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">9</text><line x1=\"363.7\" y1=\"36.0\" x2=\"363.7\" y2=\"228.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"363.7\" y=\"246.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">12</text><line x1=\"48.0\" y1=\"196.0\" x2=\"390.0\" y2=\"196.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,1</text><line x1=\"48.0\" y1=\"164.0\" x2=\"390.0\" y2=\"164.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,2</text><line x1=\"48.0\" y1=\"132.0\" x2=\"390.0\" y2=\"132.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,3</text><line x1=\"48.0\" y1=\"100.0\" x2=\"390.0\" y2=\"100.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,4</text><line x1=\"48.0\" y1=\"68.0\" x2=\"390.0\" y2=\"68.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"72.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0,5</text><line x1=\"48.0\" y1=\"228.0\" x2=\"398.0\" y2=\"228.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"220.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"48.0\" y1=\"232.0\" x2=\"48.0\" y2=\"28.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"48.0,228.0 49.0,219.2 49.9,215.6 50.9,212.8 51.8,210.4 52.8,208.4 53.7,206.5 54.6,204.8 55.6,203.2 56.5,201.7 57.5,200.2 58.5,198.9 59.4,197.6 60.4,196.4 61.3,195.2 62.2,194.0 63.2,192.9 64.2,191.8 65.1,190.8 66.0,189.7 67.0,188.7 68.0,187.8 68.9,186.8 69.8,185.9 70.8,185.0 71.8,184.1 72.7,183.2 73.7,182.4 74.6,181.6 75.5,180.7 76.5,179.9 77.5,179.1 78.4,178.3 79.3,177.6 80.3,176.8 81.2,176.1 82.2,175.3 83.2,174.6 84.1,173.9 85.1,173.2 86.0,172.5 87.0,171.8 87.9,171.1 88.8,170.4 89.8,169.8 90.8,169.1 91.7,168.5 92.7,167.8 93.6,167.2 94.5,166.6 95.5,165.9 96.4,165.3 97.4,164.7 98.3,164.1 99.3,163.5 100.2,162.9 101.2,162.3 102.2,161.7 103.1,161.2 104.0,160.6 105.0,160.0 106.0,159.4 106.9,158.9 107.8,158.3 108.8,157.8 109.8,157.2 110.7,156.7 111.6,156.2 112.6,155.6 113.6,155.1 114.5,154.6 115.5,154.0 116.4,153.5 117.3,153.0 118.3,152.5 119.2,152.0 120.2,151.5 121.1,151.0 122.1,150.5 123.0,150.0 124.0,149.5 124.9,149.0 125.9,148.5 126.9,148.0 127.8,147.6 128.8,147.1 129.7,146.6 130.7,146.1 131.6,145.7 132.6,145.2 133.5,144.7 134.4,144.3 135.4,143.8 136.4,143.4 137.3,142.9 138.2,142.5 139.2,142.0 140.1,141.6 141.1,141.1 142.1,140.7 143.0,140.2 143.9,139.8 144.9,139.4 145.8,138.9 146.8,138.5 147.8,138.1 148.7,137.6 149.7,137.2 150.6,136.8 151.6,136.4 152.5,135.9 153.4,135.5 154.4,135.1 155.3,134.7 156.3,134.3 157.2,133.9 158.2,133.5 159.1,133.1 160.1,132.7 161.1,132.3 162.0,131.9 162.9,131.5 163.9,131.1 164.9,130.7 165.8,130.3 166.8,129.9 167.7,129.5 168.7,129.1 169.6,128.7 170.6,128.3 171.5,127.9 172.4,127.5 173.4,127.2 174.4,126.8 175.3,126.4 176.2,126.0 177.2,125.6 178.2,125.3 179.1,124.9 180.1,124.5 181.0,124.1 181.9,123.8 182.9,123.4 183.8,123.0 184.8,122.7 185.7,122.3 186.7,121.9 187.7,121.6 188.6,121.2 189.5,120.9 190.5,120.5 191.4,120.1 192.4,119.8 193.4,119.4 194.3,119.1 195.2,118.7 196.2,118.4 197.2,118.0 198.1,117.7 199.0,117.3 200.0,117.0 201.0,116.6 201.9,116.3 202.8,115.9 203.8,115.6 204.8,115.3 205.7,114.9 206.7,114.6 207.6,114.2 208.6,113.9 209.5,113.6 210.4,113.2 211.4,112.9 212.3,112.6 213.3,112.2 214.2,111.9 215.2,111.6 216.1,111.2 217.1,110.9 218.0,110.6 219.0,110.2 219.9,109.9 220.9,109.6 221.8,109.3 222.8,108.9 223.7,108.6 224.7,108.3 225.7,108.0 226.6,107.7 227.6,107.3 228.5,107.0 229.4,106.7 230.4,106.4 231.3,106.1 232.3,105.7 233.3,105.4 234.2,105.1 235.2,104.8 236.1,104.5 237.1,104.2 238.0,103.9 239.0,103.6 239.9,103.3 240.8,102.9 241.8,102.6 242.8,102.3 243.7,102.0 244.6,101.7 245.6,101.4 246.6,101.1 247.5,100.8 248.5,100.5 249.4,100.2 250.3,99.9 251.3,99.6 252.2,99.3 253.2,99.0 254.1,98.7 255.1,98.4 256.0,98.1 257.0,97.8 257.9,97.5 258.9,97.2 259.8,96.9 260.8,96.6 261.8,96.3 262.7,96.1 263.7,95.8 264.6,95.5 265.5,95.2 266.5,94.9 267.5,94.6 268.4,94.3 269.4,94.0 270.3,93.7 271.2,93.4 272.2,93.2 273.1,92.9 274.1,92.6 275.1,92.3 276.0,92.0 276.9,91.7 277.9,91.5 278.9,91.2 279.8,90.9 280.8,90.6 281.7,90.3 282.6,90.1 283.6,89.8 284.5,89.5 285.5,89.2 286.4,88.9 287.4,88.7 288.4,88.4 289.3,88.1 290.2,87.8 291.2,87.6 292.1,87.3 293.1,87.0 294.1,86.7 295.0,86.5 296.0,86.2 296.9,85.9 297.9,85.7 298.8,85.4 299.8,85.1 300.7,84.9 301.6,84.6 302.6,84.3 303.6,84.0 304.5,83.8 305.4,83.5 306.4,83.2 307.3,83.0 308.3,82.7 309.2,82.4 310.2,82.2 311.2,81.9 312.1,81.7 313.0,81.4 314.0,81.1 314.9,80.9 315.9,80.6 316.9,80.3 317.8,80.1 318.8,79.8 319.7,79.6 320.7,79.3 321.6,79.0 322.6,78.8 323.5,78.5 324.4,78.3 325.4,78.0 326.4,77.8 327.3,77.5 328.3,77.2 329.2,77.0 330.1,76.7 331.1,76.5 332.1,76.2 333.0,76.0 333.9,75.7 334.9,75.5 335.9,75.2 336.8,75.0 337.8,74.7 338.7,74.5 339.6,74.2 340.6,74.0 341.5,73.7 342.5,73.5 343.4,73.2 344.4,73.0 345.3,72.7 346.3,72.5 347.2,72.2 348.2,72.0 349.2,71.7 350.1,71.5 351.1,71.2 352.0,71.0 353.0,70.7 353.9,70.5 354.9,70.3 355.8,70.0 356.8,69.8 357.7,69.5 358.6,69.3 359.6,69.0 360.6,68.8 361.5,68.6 362.4,68.3 363.4,68.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"126.9\" cy=\"148.0\" r=\"4.5\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"2\"/><circle cx=\"363.7\" cy=\"68.0\" r=\"4.5\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"390.0\" y=\"270.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">U (V)</text><text x=\"56.0\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">I (A)</text></svg></span><p>Vad händer med lampans resistans när spänningen ökar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\) ger \\(R=\\dfrac{U}{I}\\)</p><p>Räkna ut resistansen i två punkter på grafen.</p><div class=\"facit-matte\">\\[R_1=\\dfrac{3\\ \\text{V}}{0{,}25\\ \\text{A}}=12\\ \\Omega\\]</div><div class=\"facit-matte\">\\[R_2=\\dfrac{12\\ \\text{V}}{0{,}50\\ \\text{A}}=24\\ \\Omega\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>Resistansen är större vid högre spänning. Glödtråden blir varmare när strömmen ökar, och då ökar resistansen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lampans resistans ökar när spänningen ökar.</p></div>",
+    "familj": "Ohms lag",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Resistansen ökar",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Resistansen minskar",
+        "ratt": false,
+        "kommentar": "Strömmen ökar långsammare än spänningen. Då blir kvoten U/I större, inte mindre."
+      },
+      {
+        "txt": "Resistansen är densamma",
+        "ratt": false,
+        "kommentar": "Med konstant resistans skulle grafen vara en rät linje genom origo."
+      },
+      {
+        "txt": "Det går inte att avgöra från grafen",
+        "ratt": false,
+        "kommentar": "Resistansen kan räknas ut som U/I i varje punkt på grafen."
+      },
+      {
+        "txt": "Resistansen ökar",
+        "ratt": true,
+        "kommentar": "Kvoten U/I är 12 Ω vid 3 V och 24 Ω vid 12 V."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna ut U/I i två punkter på grafen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.932",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en tre gånger så lång tråd",
+    "t": "<p>En tråd har resistansen 2,0 Ω. En annan tråd är av samma material och lika tjock, men den är tre gånger så lång.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 160\" role=\"img\" aria-label=\"Två trådar av samma material och med samma tjocklek. Den korta tråden har längden l och resistansen 2,0 ohm. Den långa tråden har längden 3 l och okänd resistans.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"158\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"60.0\" x2=\"160.0\" y2=\"60.0\" stroke=\"#b8733a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"110\" y=\"44\" font-family=\"Times New Roman,serif\" font-style=\"italic\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">l</text><text x=\"190.0\" y=\"65.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">2,0 Ω</text><line x1=\"60.0\" y1=\"130.0\" x2=\"360.0\" y2=\"130.0\" stroke=\"#b8733a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"210\" y=\"114\" font-family=\"Times New Roman,serif\" font-style=\"italic\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">3l</text><text x=\"375.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">?</text></svg></span><p>Hur stor resistans har den långa tråden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(R_1=2{,}0\\ \\Omega\\) för längden \\(l\\). Ny längd \\(3l\\), samma material och area. Sökt: \\(R_2\\).</p></li><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\)</p><p>Med samma resistivitet och area är resistansen proportionell mot längden.</p><div class=\"facit-matte\">\\[R_2=3\\cdot2{,}0\\ \\Omega=6{,}0\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den långa tråden har resistansen 6,0 Ω.</p></div>",
+    "familj": "Resistivitet och ledarresistans",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 6.0,
+    "tolerans": 1e-06,
+    "svarEnhet": "Ω",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur beror resistansen på trådens längd?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.933",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en tråd med dubbla diametern",
+    "t": "<p>En tråd har resistansen 8,0 Ω. En annan tråd är av samma material och lika lång, men den har dubbelt så stor diameter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 170\" role=\"img\" aria-label=\"Tvärsnitt av två trådar av samma material och med samma längd. Den smala tråden har diametern d och resistansen 8,0 ohm. Den tjocka tråden har diametern 2 d och okänd resistans.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"168\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"120\" cy=\"90\" r=\"20\" fill=\"#b8733a\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"100.0\" y1=\"90.0\" x2=\"140.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"120\" y=\"58\" font-family=\"Times New Roman,serif\" font-style=\"italic\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">d</text><text x=\"120.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">8,0 Ω</text><circle cx=\"300\" cy=\"90\" r=\"40\" fill=\"#b8733a\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"260.0\" y1=\"90.0\" x2=\"340.0\" y2=\"90.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"300\" y=\"38\" font-family=\"Times New Roman,serif\" font-style=\"italic\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">2d</text><text x=\"300.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">?</text></svg></span><p>Hur stor resistans har den tjocka tråden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(R_1=8{,}0\\ \\Omega\\) för diametern \\(d\\). Ny diameter \\(2d\\), samma material och längd. Sökt: \\(R_2\\).</p></li><li><p class=\"facit-rubrik\">Tvärsnittsarean: \\(A=\\dfrac{\\pi d^2}{4}\\)</p><p>Dubbla diametern ger \\(2^2=4\\) gånger så stor area.</p></li><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\)</p><p>Resistansen är omvänt proportionell mot arean. Fyra gånger så stor area ger en fjärdedel av resistansen.</p><div class=\"facit-matte\">\\[R_2=\\dfrac{8{,}0\\ \\Omega}{4}=2{,}0\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den tjocka tråden har resistansen 2,0 Ω.</p></div>",
+    "familj": "Resistivitet och ledarresistans",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.0,
+    "tolerans": 1e-06,
+    "svarEnhet": "Ω",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många gånger större blir arean när diametern fördubblas?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.934",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ledningen till ett vägguttag",
+    "t": "<p>En kopparledare går från elcentralen till ett vägguttag. Ledaren är 12 m lång och har tvärsnittsarean 2,5 mm².</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 195\" role=\"img\" aria-label=\"En kopparledare går från elcentralen till ett vägguttag. Ledaren är 12 meter lång och har tvärsnittsarean 2,5 kvadratmillimeter.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"193\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"50\" width=\"80\" height=\"110\" rx=\"4\" fill=\"#e8edf2\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"70.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">elcentral</text><line x1=\"110.0\" y1=\"105.0\" x2=\"330.0\" y2=\"105.0\" stroke=\"#b8733a\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"330\" y=\"78\" width=\"56\" height=\"56\" rx=\"8\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><circle cx=\"349\" cy=\"106\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"367\" cy=\"106\" r=\"4\" fill=\"#172b3a\"/><text x=\"358.0\" y=\"155.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">uttag</text><text x=\"220.0\" y=\"92.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">12 m</text><text x=\"220.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">arean 2,5 mm²</text></svg></span><p>Hur stor resistans har ledaren?</p>",
+    "kgInstruktion": "Kopparns resistivitet är 1,7·10⁻⁸ Ωm.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(l=12\\) m, \\(A=2{,}5\\ \\text{mm}^2=2{,}5\\cdot10^{-6}\\ \\text{m}^2\\), \\(\\rho=1{,}7\\cdot10^{-8}\\ \\Omega\\text{m}\\) för koppar. Sökt: resistansen \\(R\\).</p></li><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\)</p><div class=\"facit-matte\">\\[R=\\dfrac{1{,}7\\cdot10^{-8}\\ \\Omega\\text{m}\\cdot12\\ \\text{m}}{2{,}5\\cdot10^{-6}\\ \\text{m}^2}\\]</div><div class=\"facit-matte\">\\[R\\approx0{,}082\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ledaren har resistansen 0,082 Ω.</p></div>",
+    "familj": "Resistivitet och ledarresistans",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.08159999999999999,
+    "tolerans": 1e-09,
+    "svarEnhet": "Ω",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv arean i kvadratmeter. 1 mm² är \\(10^{-6}\\) m².</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.935",
+    "kap": 8,
+    "omr": "kretsar",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "varför elledningar är av koppar",
+    "t": "<p>Elledningarna i ett hus är nästan alltid av koppar, fast järn är billigare.</p><p>Varför används koppar och inte järn?</p>",
+    "kgInstruktion": "Resistiviteten är 1,7·10⁻⁸ Ωm för koppar och 1,0·10⁻⁷ Ωm för järn.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resistans och resistivitet: \\(R=\\dfrac{\\rho l}{A}\\)</p><p>Med samma längd \\(l\\) och area \\(A\\) är resistansen proportionell mot resistiviteten \\(\\rho\\).</p></li><li><p class=\"facit-rubrik\">Jämför metallerna</p><p>Koppar har ungefär en sjättedel av järnets resistivitet. En kopparledning får därför mycket lägre resistans, och mindre energi blir värme i ledningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koppar har lägre resistivitet än järn, så kopparledningen får lägre resistans.</p></div>",
+    "familj": "Resistivitet och ledarresistans",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Koppar har lägre resistivitet, så ledningen får lägre resistans",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Järn leder inte elektrisk ström",
+        "ratt": false,
+        "kommentar": "Järn är en metall och leder ström, men sämre än koppar."
+      },
+      {
+        "txt": "Koppar har lägre resistivitet, så ledningen får lägre resistans",
+        "ratt": true,
+        "kommentar": "Med samma längd och area ger lägre resistivitet lägre resistans och mindre uppvärmning av ledningen."
+      },
+      {
+        "txt": "Koppar har högre resistivitet, så ledningen tål mer ström",
+        "ratt": false,
+        "kommentar": "Hög resistivitet ger hög resistans, och då blir ledningen varmare."
+      },
+      {
+        "txt": "Koppar är starkare än järn",
+        "ratt": false,
+        "kommentar": "Det är ledningsförmågan som avgör, inte hållfastheten. Järn är dessutom starkare."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken av metallerna har lägst resistivitet?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

@@ -264778,5 +264778,354 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Medelhastigheten bygger på förflyttningen. Hur långt är det rakt från A till B?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1377",
+    "kap": 4,
+    "omr": "gravitation",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "stenen drar i jorden",
+    "t": "<p>Jorden drar i en sten med kraften 15 N.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 252\" role=\"img\" aria-label=\"En sten ovanför jordytan. En röd pil från stenen nedåt är märkt: jorden drar i stenen, 15 N. En blå pil från jorden uppåt är märkt: stenen drar i jorden, frågetecken.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"250\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M20 250 Q210 150 400 250 Z\" fill=\"#cfe3c8\" stroke=\"#2f7d4a\" stroke-width=\"2\"/><text x=\"210.0\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f7d4a\" font-weight=\"bold\">jorden</text><circle cx=\"210\" cy=\"62\" r=\"14\" fill=\"#9aa3ad\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"234.0\" y=\"52.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">sten</text><line x1=\"210.0\" y1=\"80.0\" x2=\"210.0\" y2=\"129.0\" stroke=\"#c8372d\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><path d=\"M210.0 140.0 L204.5 129.0 L215.5 129.0 Z\" fill=\"#c8372d\"/><text x=\"222.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">jorden drar i stenen: 15 N</text><line x1=\"160.0\" y1=\"218.0\" x2=\"160.0\" y2=\"173.0\" stroke=\"#2f6fca\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><path d=\"M160.0 162.0 L165.5 173.0 L154.5 173.0 Z\" fill=\"#2f6fca\"/><text x=\"150.0\" y=\"172.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">stenen drar</text><text x=\"150.0\" y=\"189.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">i jorden: ?</text></svg></span><p>Hur stor kraft drar stenen i jorden med?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons tredje lag: kraft och motkraft är lika stora</p><p>Jorden drar i stenen och stenen drar i jorden. Det är samma växelverkan, så krafterna är lika stora och motsatt riktade.</p></li><li><p class=\"facit-rubrik\">Varför märks bara stenens rörelse?</p><p>Kraften 15 N ger stenen en stor acceleration, men jordens massa är så enorm att jordens acceleration blir omärkligt liten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stenen drar i jorden med kraften 15 N.</p></div>",
+    "familj": "Gravitationslagen",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 15,
+    "tolerans": 0.15,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Tänk på Newtons tredje lag.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1378",
+    "kap": 4,
+    "omr": "gravitation",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tabell där avståndet ändras",
+    "t": "<p>Två klot drar varandra med en gravitationskraft. Tabellen visar kraften för olika avstånd mellan klotens mittpunkter. Massorna är hela tiden desamma.</p><table class=\"data\"><thead><tr><th>Avstånd (m)</th><th>Kraft (nN)</th></tr></thead><tbody><tr><td>1,0</td><td>36</td></tr><tr><td>2,0</td><td>9,0</td></tr><tr><td>3,0</td><td>?</td></tr></tbody></table><p>Vilken kraft ska stå i den tomma rutan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gravitationslagen: \\(F=G\\dfrac{m_1m_2}{r^2}\\)</p><p>Massorna ändras inte, så kraften är omvänt proportionell mot kvadraten på avståndet.</p></li><li><p class=\"facit-rubrik\">Avståndet tredubblas</p><div class=\"facit-matte\">\\[F=\\dfrac{36\\ \\text{nN}}{3^2}=\\dfrac{36\\ \\text{nN}}{9}=4{,}0\\ \\text{nN}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med den andra raden</p><p>Dubbla avståndet ger \\(36/2^2=9{,}0\\) nN, precis som i tabellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften är 4,0 nN.</p></div>",
+    "familj": "Gravitationslagen",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4.0,
+    "tolerans": 0.04,
+    "svarEnhet": "nN",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur ändrades kraften när avståndet fördubblades?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1379",
+    "kap": 4,
+    "omr": "gravitation",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "graf över g på olika höjd",
+    "t": "<p>Grafen visar hur tyngdaccelerationen \\(g\\) beror på höjden \\(h\\) över jordytan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 270\" role=\"img\" aria-label=\"Graf över tyngdaccelerationen g i m/s² som funktion av höjden h över jordytan i tusental km, från 0 till 12. Kurvan börjar vid 9,82 och sjunker allt långsammare.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"44.0\" y1=\"34.0\" x2=\"44.0\" y2=\"218.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">0</text><line x1=\"73.2\" y1=\"34.0\" x2=\"73.2\" y2=\"218.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"73.2\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"102.3\" y1=\"34.0\" x2=\"102.3\" y2=\"218.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.3\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"131.5\" y1=\"34.0\" x2=\"131.5\" y2=\"218.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"131.5\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"160.7\" y1=\"34.0\" x2=\"160.7\" y2=\"218.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"160.7\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"189.8\" y1=\"34.0\" x2=\"189.8\" y2=\"218.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"189.8\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"219.0\" y1=\"34.0\" x2=\"219.0\" y2=\"218.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"219.0\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"248.2\" y1=\"34.0\" x2=\"248.2\" y2=\"218.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"248.2\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"277.3\" y1=\"34.0\" x2=\"277.3\" y2=\"218.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"277.3\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">8</text><line x1=\"306.5\" y1=\"34.0\" x2=\"306.5\" y2=\"218.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"306.5\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"335.7\" y1=\"34.0\" x2=\"335.7\" y2=\"218.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"335.7\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">10</text><line x1=\"364.8\" y1=\"34.0\" x2=\"364.8\" y2=\"218.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"364.8\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"394.0\" y1=\"34.0\" x2=\"394.0\" y2=\"218.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">12</text><line x1=\"44.0\" y1=\"218.0\" x2=\"394.0\" y2=\"218.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"222.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0</text><line x1=\"44.0\" y1=\"201.3\" x2=\"394.0\" y2=\"201.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"205.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"44.0\" y1=\"184.5\" x2=\"394.0\" y2=\"184.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"188.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"44.0\" y1=\"167.8\" x2=\"394.0\" y2=\"167.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"171.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"44.0\" y1=\"151.1\" x2=\"394.0\" y2=\"151.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"155.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"44.0\" y1=\"134.4\" x2=\"394.0\" y2=\"134.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"138.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"44.0\" y1=\"117.6\" x2=\"394.0\" y2=\"117.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"121.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6</text><line x1=\"44.0\" y1=\"100.9\" x2=\"394.0\" y2=\"100.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"104.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"44.0\" y1=\"84.2\" x2=\"394.0\" y2=\"84.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"88.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">8</text><line x1=\"44.0\" y1=\"67.5\" x2=\"394.0\" y2=\"67.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"71.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"44.0\" y1=\"50.7\" x2=\"394.0\" y2=\"50.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"54.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">10</text><line x1=\"44.0\" y1=\"218.0\" x2=\"402.0\" y2=\"218.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"398.0\" y=\"210.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"44.0\" y1=\"222.0\" x2=\"44.0\" y2=\"26.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"44.0,53.7 45.0,55.4 45.9,57.1 46.9,58.8 47.9,60.4 48.9,62.0 49.8,63.6 50.8,65.1 51.8,66.7 52.8,68.2 53.7,69.7 54.7,71.1 55.7,72.6 56.6,74.0 57.6,75.4 58.6,76.8 59.6,78.1 60.5,79.5 61.5,80.8 62.5,82.1 63.4,83.4 64.4,84.7 65.4,85.9 66.4,87.1 67.3,88.3 68.3,89.5 69.3,90.7 70.2,91.9 71.2,93.0 72.2,94.2 73.2,95.3 74.1,96.4 75.1,97.5 76.1,98.5 77.1,99.6 78.0,100.7 79.0,101.7 80.0,102.7 80.9,103.7 81.9,104.7 82.9,105.7 83.9,106.6 84.8,107.6 85.8,108.5 86.8,109.5 87.8,110.4 88.7,111.3 89.7,112.2 90.7,113.1 91.6,113.9 92.6,114.8 93.6,115.6 94.6,116.5 95.5,117.3 96.5,118.1 97.5,118.9 98.4,119.7 99.4,120.5 100.4,121.3 101.4,122.1 102.3,122.9 103.3,123.6 104.3,124.4 105.2,125.1 106.2,125.8 107.2,126.5 108.2,127.2 109.1,127.9 110.1,128.6 111.1,129.3 112.1,130.0 113.0,130.7 114.0,131.3 115.0,132.0 115.9,132.6 116.9,133.3 117.9,133.9 118.9,134.5 119.8,135.2 120.8,135.8 121.8,136.4 122.8,137.0 123.7,137.6 124.7,138.1 125.7,138.7 126.6,139.3 127.6,139.9 128.6,140.4 129.6,141.0 130.5,141.5 131.5,142.1 132.5,142.6 133.4,143.1 134.4,143.7 135.4,144.2 136.4,144.7 137.3,145.2 138.3,145.7 139.3,146.2 140.2,146.7 141.2,147.2 142.2,147.7 143.2,148.2 144.1,148.6 145.1,149.1 146.1,149.6 147.1,150.0 148.0,150.5 149.0,150.9 150.0,151.4 150.9,151.8 151.9,152.3 152.9,152.7 153.9,153.1 154.8,153.5 155.8,154.0 156.8,154.4 157.8,154.8 158.7,155.2 159.7,155.6 160.7,156.0 161.6,156.4 162.6,156.8 163.6,157.2 164.6,157.6 165.5,158.0 166.5,158.3 167.5,158.7 168.4,159.1 169.4,159.4 170.4,159.8 171.4,160.2 172.3,160.5 173.3,160.9 174.3,161.2 175.2,161.6 176.2,161.9 177.2,162.3 178.2,162.6 179.1,162.9 180.1,163.3 181.1,163.6 182.1,163.9 183.0,164.3 184.0,164.6 185.0,164.9 185.9,165.2 186.9,165.5 187.9,165.8 188.9,166.1 189.8,166.4 190.8,166.7 191.8,167.0 192.8,167.3 193.7,167.6 194.7,167.9 195.7,168.2 196.6,168.5 197.6,168.8 198.6,169.1 199.6,169.3 200.5,169.6 201.5,169.9 202.5,170.2 203.4,170.4 204.4,170.7 205.4,171.0 206.4,171.2 207.3,171.5 208.3,171.7 209.3,172.0 210.2,172.2 211.2,172.5 212.2,172.7 213.2,173.0 214.1,173.2 215.1,173.5 216.1,173.7 217.1,174.0 218.0,174.2 219.0,174.4 220.0,174.7 220.9,174.9 221.9,175.1 222.9,175.4 223.9,175.6 224.8,175.8 225.8,176.0 226.8,176.3 227.8,176.5 228.7,176.7 229.7,176.9 230.7,177.1 231.6,177.3 232.6,177.5 233.6,177.8 234.6,178.0 235.5,178.2 236.5,178.4 237.5,178.6 238.4,178.8 239.4,179.0 240.4,179.2 241.4,179.4 242.3,179.6 243.3,179.8 244.3,180.0 245.3,180.1 246.2,180.3 247.2,180.5 248.2,180.7 249.1,180.9 250.1,181.1 251.1,181.3 252.1,181.4 253.0,181.6 254.0,181.8 255.0,182.0 255.9,182.2 256.9,182.3 257.9,182.5 258.9,182.7 259.8,182.8 260.8,183.0 261.8,183.2 262.8,183.3 263.7,183.5 264.7,183.7 265.7,183.8 266.6,184.0 267.6,184.2 268.6,184.3 269.6,184.5 270.5,184.6 271.5,184.8 272.5,185.0 273.4,185.1 274.4,185.3 275.4,185.4 276.4,185.6 277.3,185.7 278.3,185.9 279.3,186.0 280.2,186.2 281.2,186.3 282.2,186.5 283.2,186.6 284.1,186.7 285.1,186.9 286.1,187.0 287.1,187.2 288.0,187.3 289.0,187.4 290.0,187.6 290.9,187.7 291.9,187.9 292.9,188.0 293.9,188.1 294.8,188.3 295.8,188.4 296.8,188.5 297.8,188.6 298.7,188.8 299.7,188.9 300.7,189.0 301.6,189.2 302.6,189.3 303.6,189.4 304.6,189.5 305.5,189.7 306.5,189.8 307.5,189.9 308.4,190.0 309.4,190.1 310.4,190.3 311.4,190.4 312.3,190.5 313.3,190.6 314.3,190.7 315.2,190.9 316.2,191.0 317.2,191.1 318.2,191.2 319.1,191.3 320.1,191.4 321.1,191.5 322.1,191.6 323.0,191.8 324.0,191.9 325.0,192.0 325.9,192.1 326.9,192.2 327.9,192.3 328.9,192.4 329.8,192.5 330.8,192.6 331.8,192.7 332.8,192.8 333.7,192.9 334.7,193.0 335.7,193.1 336.6,193.2 337.6,193.3 338.6,193.4 339.6,193.5 340.5,193.6 341.5,193.7 342.5,193.8 343.4,193.9 344.4,194.0 345.4,194.1 346.4,194.2 347.3,194.3 348.3,194.4 349.3,194.5 350.2,194.6 351.2,194.7 352.2,194.8 353.2,194.9 354.1,194.9 355.1,195.0 356.1,195.1 357.1,195.2 358.0,195.3 359.0,195.4 360.0,195.5 360.9,195.6 361.9,195.6 362.9,195.7 363.9,195.8 364.8,195.9 365.8,196.0 366.8,196.1 367.8,196.2 368.7,196.2 369.7,196.3 370.7,196.4 371.6,196.5 372.6,196.6 373.6,196.6 374.6,196.7 375.5,196.8 376.5,196.9 377.5,197.0 378.4,197.0 379.4,197.1 380.4,197.2 381.4,197.3 382.3,197.4 383.3,197.4 384.3,197.5 385.2,197.6 386.2,197.7 387.2,197.7 388.2,197.8 389.1,197.9 390.1,198.0 391.1,198.0 392.1,198.1 393.0,198.2 394.0,198.2\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"240.0\" y=\"262.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">höjd h över jordytan (1 000 km)</text><text x=\"10.0\" y=\"18.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">g (m/s²)</text></svg></span><p>Ungefär på vilken höjd är tyngdaccelerationen hälften så stor som vid jordytan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(g\\) vid ytan</p><p>Vid \\(h=0\\) är \\(g=9{,}82\\) m/s². Hälften är ungefär 4,9 m/s².</p></li><li><p class=\"facit-rubrik\">Läs av höjden där kurvan har \\(g=4{,}9\\) m/s²</p><p>Kurvan passerar 4,9 m/s² vid ungefär 2,6 tusen km.</p></li><li><p class=\"facit-rubrik\">Kontroll med formeln \\(g=\\dfrac{GM}{r^2}\\)</p><p>\\(g\\) halveras när \\(r^2\\) fördubblas, alltså när \\(r=\\sqrt2\\,R\\).</p><div class=\"facit-matte\">\\[h=(\\sqrt2-1)R\\approx0{,}41\\cdot6\\,371\\ \\text{km}\\]</div><div class=\"facit-matte\">\\[h\\approx2\\,600\\ \\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 2 600 km över jordytan.</p></div>",
+    "familj": "Tyngdacceleration på olika höjd och himlakroppar",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2600,
+    "tolerans": 300,
+    "svarEnhet": "km",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor är \\(g\\) vid \\(h=0\\)? Vad är hälften av det?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1380",
+    "kap": 4,
+    "omr": "gravitation",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "massa och tyngd på månen",
+    "t": "<p>Astronauten Sara har massan 80 kg på jorden. Hon reser till månen, där tyngdaccelerationen är mindre än på jorden.</p><p>Vad gäller för Saras massa och tyngd på månen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan beror inte på platsen</p><p>Massan anger hur mycket materia Sara består av. Den är 80 kg både på jorden och på månen.</p></li><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\)</p><p>Tyngden beror på tyngdaccelerationen. När \\(g\\) är mindre blir tyngden mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan är 80 kg, men tyngden är mindre än på jorden.</p></div>",
+    "familj": "Tyngdacceleration på olika höjd och himlakroppar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Massan är 80 kg, men tyngden är mindre än på jorden",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Massan är 80 kg, men tyngden är mindre än på jorden",
+        "ratt": true,
+        "kommentar": "Massan är mängden materia och ändras inte. Tyngden \\(mg\\) blir mindre när \\(g\\) är mindre."
+      },
+      {
+        "txt": "Både massan och tyngden är mindre än på jorden",
+        "ratt": false,
+        "kommentar": "Massan beror inte på var man är."
+      },
+      {
+        "txt": "Både massan och tyngden är desamma som på jorden",
+        "ratt": false,
+        "kommentar": "Tyngden är \\(mg\\), och \\(g\\) är mindre på månen."
+      },
+      {
+        "txt": "Massan är mindre, men tyngden är densamma",
+        "ratt": false,
+        "kommentar": "Det är tvärtom. Massan är densamma och tyngden mindre."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken av storheterna beror på \\(g\\)?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1381",
+    "kap": 4,
+    "omr": "gravitation",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fyra klotpar att jämföra",
+    "t": "<p>Tabellen visar fyra par av klot och avståndet mellan klotens mittpunkter.</p><table class=\"data\"><thead><tr><th>Par</th><th>Massor</th><th>Avstånd</th></tr></thead><tbody><tr><td>1</td><td>2,0 kg och 3,0 kg</td><td>1,0 m</td></tr><tr><td>2</td><td>5,0 kg och 5,0 kg</td><td>2,0 m</td></tr><tr><td>3</td><td>1,0 kg och 2,0 kg</td><td>0,50 m</td></tr><tr><td>4</td><td>10 kg och 10 kg</td><td>4,0 m</td></tr></tbody></table><p>Vilket par drar varandra med störst gravitationskraft?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gravitationslagen: \\(F=G\\dfrac{m_1m_2}{r^2}\\)</p><p>\\(G\\) är densamma för alla par, så det räcker att jämföra \\(\\dfrac{m_1m_2}{r^2}\\).</p></li><li><p class=\"facit-rubrik\">Räkna ut \\(\\dfrac{m_1m_2}{r^2}\\) för varje par</p><div class=\"facit-matte\">\\[\\text{par 1: }\\dfrac{2{,}0\\cdot3{,}0}{1{,}0^2}=6{,}0\\]</div><div class=\"facit-matte\">\\[\\text{par 2: }\\dfrac{5{,}0\\cdot5{,}0}{2{,}0^2}\\approx6{,}3\\]</div><div class=\"facit-matte\">\\[\\text{par 3: }\\dfrac{1{,}0\\cdot2{,}0}{0{,}50^2}=8{,}0\\]</div><div class=\"facit-matte\">\\[\\text{par 4: }\\dfrac{10\\cdot10}{4{,}0^2}\\approx6{,}3\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>Par 3 har störst kraft. Avståndet i kvadrat väger tungt, så det korta avståndet vinner över de små massorna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Par 3 drar varandra med störst kraft.</p></div>",
+    "familj": "Gravitationslagen",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Par 3",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Par 1",
+        "ratt": false,
+        "kommentar": "Par 1 ger \\(\\dfrac{2{,}0\\cdot3{,}0}{1{,}0^2}=6{,}0\\), mindre än par 3."
+      },
+      {
+        "txt": "Par 2",
+        "ratt": false,
+        "kommentar": "Par 2 ger \\(\\dfrac{5{,}0\\cdot5{,}0}{2{,}0^2}\\approx6{,}3\\), mindre än par 3."
+      },
+      {
+        "txt": "Par 3",
+        "ratt": true,
+        "kommentar": "Par 3 har minst massor men kortast avstånd: \\(\\dfrac{1{,}0\\cdot2{,}0}{0{,}50^2}=8{,}0\\)."
+      },
+      {
+        "txt": "Par 4",
+        "ratt": false,
+        "kommentar": "Par 4 har störst massor men fyra meters avstånd: \\(\\dfrac{10\\cdot10}{4{,}0^2}\\approx6{,}3\\)."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med kraften när avståndet halveras? När det fyrdubblas?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1382",
+    "kap": 4,
+    "omr": "gravitation",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "berget som drar i vandraren",
+    "t": "<p>Du har massan 70 kg och står bredvid ett berg med massan \\(1{,}0\\cdot10^{12}\\) kg. Räkna med att bergets massa är samlad i dess tyngdpunkt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 244\" role=\"img\" aria-label=\"En vandrare står bredvid ett berg. Avståndet från vandraren till bergets tyngdpunkt är 2,0 km.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"242\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"10.0\" y1=\"196.0\" x2=\"410.0\" y2=\"196.0\" stroke=\"#4a5b6a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M180 196 L280 56 L330 110 L360 92 L410 196 Z\" fill=\"#c9c2b6\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><circle cx=\"300\" cy=\"150\" r=\"5\" fill=\"#172b3a\"/><text x=\"300.0\" y=\"172.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">bergets tyngdpunkt</text><circle cx=\"60\" cy=\"140\" r=\"8\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"148.0\" x2=\"60.0\" y2=\"172.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"172.0\" x2=\"52.0\" y2=\"195.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"172.0\" x2=\"68.0\" y2=\"195.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"156.0\" x2=\"48.0\" y2=\"168.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"156.0\" x2=\"72.0\" y2=\"168.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"216.0\" x2=\"300.0\" y2=\"216.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"60.0\" y2=\"222.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"210.0\" x2=\"300.0\" y2=\"222.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">2,0 km</text></svg></span><p>Hur stor är gravitationskraften från berget på dig?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m_1=70\\) kg, \\(m_2=1{,}0\\cdot10^{12}\\) kg, \\(r=2{,}0\\ \\text{km}=2{,}0\\cdot10^3\\) m. Sökt: kraften \\(F\\).</p></li><li><p class=\"facit-rubrik\">Gravitationslagen: \\(F=G\\dfrac{m_1m_2}{r^2}\\)</p><div class=\"facit-matte\">\\[F=6{,}67\\cdot10^{-11}\\cdot\\dfrac{70\\cdot1{,}0\\cdot10^{12}}{(2{,}0\\cdot10^3)^2}\\ \\text{N}\\]</div><div class=\"facit-matte\">\\[F\\approx1{,}2\\cdot10^{-3}\\ \\text{N}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med tyngden</p><p>Din tyngd är ungefär \\(70\\cdot9{,}82\\approx690\\) N. Bergets dragning är ungefär 600 000 gånger mindre, så den märks inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften är ungefär \\(1{,}2\\cdot10^{-3}\\) N.</p></div>",
+    "familj": "Gravitationslagen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.00116725,
+    "tolerans": 1.2e-05,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Gör om avståndet till meter innan du sätter in.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1383",
+    "kap": 4,
+    "omr": "gravitation",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kometen i ellipsbanan",
+    "t": "<p>En komet rör sig i en avlång bana runt solen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 262\" role=\"img\" aria-label=\"En komet går i en avlång ellipsbana runt solen. Solen ligger nära bananas vänstra ände. Punkt A är banans vänstra ände nära solen, B är överst, C är högra änden längst från solen och D är nederst.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"260\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><ellipse cx=\"220\" cy=\"128\" rx=\"170\" ry=\"100\" fill=\"none\" stroke=\"#4a5b6a\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><circle cx=\"82.5\" cy=\"128\" r=\"12\" fill=\"#f6c343\" stroke=\"#c98a00\" stroke-width=\"2\"/><text x=\"82.5\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">solen</text><circle cx=\"50\" cy=\"128\" r=\"6\" fill=\"#2f6fca\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"34.0\" y=\"133.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><circle cx=\"220\" cy=\"28\" r=\"6\" fill=\"#2f6fca\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"220.0\" y=\"16.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><circle cx=\"390\" cy=\"128\" r=\"6\" fill=\"#2f6fca\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"406.0\" y=\"133.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><circle cx=\"220\" cy=\"228\" r=\"6\" fill=\"#2f6fca\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"220.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text></svg></span><p>I vilken punkt är gravitationskraften från solen på kometen störst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gravitationslagen: \\(F=G\\dfrac{m_1m_2}{r^2}\\)</p><p>Kometens och solens massor är desamma i hela banan. Kraften beror bara på avståndet \\(r\\).</p></li><li><p class=\"facit-rubrik\">Kortast avstånd ger störst kraft</p><p>Punkt A ligger närmast solen. Där är \\(r\\) minst och kraften störst. B och D ligger lika långt från solen, och C ligger längst bort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften är störst i punkt A.</p></div>",
+    "familj": "Gravitationslagen",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "I punkt A",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "I punkt A",
+        "ratt": true,
+        "kommentar": "A ligger närmast solen, och kraften är störst där avståndet är minst."
+      },
+      {
+        "txt": "I punkt B",
+        "ratt": false,
+        "kommentar": "B ligger längre från solen än A."
+      },
+      {
+        "txt": "I punkt C",
+        "ratt": false,
+        "kommentar": "C ligger längst från solen, så där är kraften minst."
+      },
+      {
+        "txt": "Kraften är lika stor i alla punkter",
+        "ratt": false,
+        "kommentar": "Kraften beror på avståndet, och avståndet ändras längs banan."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken storhet i gravitationslagen ändras när kometen rör sig?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1384",
+    "kap": 4,
+    "omr": "gravitation",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "två satelliter på olika avstånd",
+    "t": "<p>Två satelliter går i bana runt jorden. Satellit A har massan 500 kg och satellit B massan 1 000 kg.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 226\" role=\"img\" aria-label=\"Jorden med radien R. Satellit A med massan 500 kg är på avståndet 2R från jordens mitt och satellit B med massan 1 000 kg på avståndet 4R.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"224\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"66\" cy=\"100\" r=\"44\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"66.0\" y=\"90.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">jorden</text><circle cx=\"66\" cy=\"100\" r=\"3\" fill=\"#172b3a\"/><rect x=\"211\" y=\"93\" width=\"18\" height=\"14\" rx=\"2\" fill=\"#9aa3ad\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"198.0\" y1=\"100.0\" x2=\"210.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"100.0\" x2=\"242.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"82.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A: 500 kg</text><rect x=\"365\" y=\"93\" width=\"18\" height=\"14\" rx=\"2\" fill=\"#9aa3ad\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"352.0\" y1=\"100.0\" x2=\"364.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"384.0\" y1=\"100.0\" x2=\"396.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"374.0\" y=\"82.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B: 1 000 kg</text><line x1=\"66.0\" y1=\"100.0\" x2=\"66.0\" y2=\"202.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><line x1=\"220.0\" y1=\"112.0\" x2=\"220.0\" y2=\"174.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><line x1=\"374.0\" y1=\"112.0\" x2=\"374.0\" y2=\"202.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><line x1=\"66.0\" y1=\"168.0\" x2=\"220.0\" y2=\"168.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"143.0\" y=\"161.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">2R</text><line x1=\"66.0\" y1=\"196.0\" x2=\"374.0\" y2=\"196.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"189.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">4R</text><text x=\"66.0\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">jordens mitt</text></svg></span><p>Hur många gånger större är gravitationskraften från jorden på A än på B?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gravitationslagen: \\(F=G\\dfrac{m_1m_2}{r^2}\\)</p><p>Jordens massa \\(M\\) och \\(G\\) är desamma för båda satelliterna. Jämför \\(\\dfrac{m}{r^2}\\).</p></li><li><p class=\"facit-rubrik\">Sätt in för båda</p><div class=\"facit-matte\">\\[F_A\\propto\\dfrac{500}{(2R)^2}=\\dfrac{125}{R^2}\\]</div><div class=\"facit-matte\">\\[F_B\\propto\\dfrac{1\\,000}{(4R)^2}=\\dfrac{62{,}5}{R^2}\\]</div></li><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[\\dfrac{F_A}{F_B}=\\dfrac{125}{62{,}5}=2{,}0\\]</div><p>B har dubbelt så stor massa, men det dubbla avståndet gör kraften fyra gånger mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften på A är 2,0 gånger så stor som på B.</p></div>",
+    "familj": "Gravitationslagen",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.0,
+    "tolerans": 0.02,
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med kraften när massan fördubblas? När avståndet fördubblas?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1385",
+    "kap": 4,
+    "omr": "gravitation",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "höjden där g är en fjärdedel",
+    "t": "<p>På vilken höjd över jordytan är tyngdaccelerationen en fjärdedel av den vid jordytan?</p>",
+    "kgInstruktion": "Jordens radie är 6 371 km.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(g=\\tfrac14 g_0\\), jordens radie \\(R=6\\,371\\) km. Sökt: höjden \\(h\\) över ytan.</p></li><li><p class=\"facit-rubrik\">Tyngdacceleration: \\(g=\\dfrac{GM}{r^2}\\)</p><p>\\(g\\) är omvänt proportionell mot \\(r^2\\). En fjärdedel så stor \\(g\\) kräver att \\(r^2\\) blir fyra gånger så stort, alltså att \\(r\\) fördubblas.</p><div class=\"facit-matte\">\\[r=2R\\]</div></li><li><p class=\"facit-rubrik\">Höjden över ytan</p><div class=\"facit-matte\">\\[h=r-R=2R-R=R\\]</div><div class=\"facit-matte\">\\[h=6\\,371\\ \\text{km}\\approx6\\,400\\ \\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 6 400 km över jordytan, alltså en jordradie.</p></div>",
+    "familj": "Tyngdacceleration på olika höjd och himlakroppar",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 6371,
+    "tolerans": 64,
+    "svarEnhet": "km",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket större måste avståndet till jordens mitt vara?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1386",
+    "kap": 4,
+    "omr": "gravitation",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "satellitens avstånd ur kraften",
+    "t": "<p>En satellit med massan 800 kg påverkas av gravitationskraften 2,0 kN från jorden.</p><p>Hur långt från jordens mitt är satelliten?</p>",
+    "kgInstruktion": "Jordens massa är 5,97·10²⁴ kg och jordens radie är 6 371 km.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=800\\) kg, \\(F=2{,}0\\cdot10^3\\) N, \\(M=5{,}97\\cdot10^{24}\\) kg. Sökt: avståndet \\(r\\).</p></li><li><p class=\"facit-rubrik\">Gravitationslagen: \\(F=G\\dfrac{m_1m_2}{r^2}\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r=\\sqrt{\\dfrac{GMm}{F}}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[r=\\sqrt{\\dfrac{6{,}67\\cdot10^{-11}\\cdot5{,}97\\cdot10^{24}\\cdot800}{2{,}0\\cdot10^3}}\\ \\text{m}\\]</div><div class=\"facit-matte\">\\[r\\approx1{,}3\\cdot10^{7}\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Rimligt?</p><p>Det är ungefär två jordradier, alltså drygt 6 000 km över jordytan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Satelliten är ungefär \\(1{,}3\\cdot10^{7}\\) m från jordens mitt.</p></div>",
+    "familj": "Gravitationslagen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 12620602.204332406,
+    "tolerans": 126206.02204332406,
+    "svarEnhet": "m",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Lös ut \\(r^2\\) ur gravitationslagen först.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

@@ -275421,5 +275421,301 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Skriv sträckan som funktion av tiden för båda bilarna.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.867",
+    "kap": 5,
+    "omr": "effekt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "mixern",
+    "t": "<p>Kalle gör en smoothie och kör mixern i 30 s. Mixern har effekten 500 W.</p><p>Hur mycket elektrisk energi använder mixern?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&P=500\\ \\text{W}\\\\&t=30\\ \\text{s}\\end{aligned}\\]</div><p>Sökt: energin \\(E\\).</p></li><li><p class=\"facit-rubrik\">Energi: \\(E=P\\cdot t\\)</p><p>Effekten är energi per sekund. På 30 s blir det 30 gånger så mycket som på 1 s.</p><div class=\"facit-matte\">\\[E=500\\ \\text{W}\\cdot30\\ \\text{s}=15\\,000\\ \\text{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mixern använder 15 000 J, alltså 15 kJ.</p></div>",
+    "familj": "Energi i kWh och vardagen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 15000,
+    "tolerans": 1e-09,
+    "svarEnhet": "J",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket energi använder mixern varje sekund?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.868",
+    "kap": 5,
+    "omr": "effekt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "två kranar som lyfter samma last",
+    "t": "<p>Två byggkranar, A och B, lyfter likadana lådor lika högt. Kran A gör det på 20 s och kran B på 40 s.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 250\" role=\"img\" aria-label=\"Två byggkranar, A och B, lyfter likadana lådor lika högt. Kran A gör det på 20 sekunder och kran B på 40 sekunder.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"210.0\" x2=\"420.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"40\" width=\"12\" height=\"170\" fill=\"#f3c06b\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><rect x=\"40\" y=\"40\" width=\"110\" height=\"10\" fill=\"#f3c06b\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"136.0\" y1=\"50.0\" x2=\"136.0\" y2=\"120.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><rect x=\"120\" y=\"120\" width=\"32\" height=\"26\" fill=\"#c99a63\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"170.0\" y1=\"150.0\" x2=\"170.0\" y2=\"101.0\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M170.0 90.0 L175.5 101.0 L164.5 101.0 Z\" fill=\"#2f7d4a\"/><text x=\"46.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><text x=\"100.0\" y=\"235.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">lyfter på 20 s</text><rect x=\"250\" y=\"40\" width=\"12\" height=\"170\" fill=\"#f3c06b\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><rect x=\"250\" y=\"40\" width=\"110\" height=\"10\" fill=\"#f3c06b\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"346.0\" y1=\"50.0\" x2=\"346.0\" y2=\"120.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><rect x=\"330\" y=\"120\" width=\"32\" height=\"26\" fill=\"#c99a63\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"380.0\" y1=\"150.0\" x2=\"380.0\" y2=\"101.0\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M380.0 90.0 L385.5 101.0 L374.5 101.0 Z\" fill=\"#2f7d4a\"/><text x=\"256.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><text x=\"310.0\" y=\"235.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">lyfter på 40 s</text></svg></span><p>Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetet är lika stort för båda kranarna</p><p>Lådorna är likadana och lyfts lika högt, så \\(W_A=W_B\\).</p></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{W}{t}\\)</p><div class=\"facit-matte\">\\[P_A=\\dfrac{W}{20\\ \\text{s}}\\qquad P_B=\\dfrac{W}{40\\ \\text{s}}\\]</div><p>Kran A gör samma arbete på halva tiden och har därför dubbelt så stor effekt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kran A har dubbelt så stor effekt som kran B.</p></div>",
+    "familj": "Effekt P = W/t",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Kran A har dubbelt så stor effekt som kran B",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Kran A uträttar dubbelt så stort arbete som kran B",
+        "ratt": false,
+        "kommentar": "Båda lyfter lika tung last lika högt. Arbetet är lika stort."
+      },
+      {
+        "txt": "Kran A har dubbelt så stor effekt som kran B",
+        "ratt": true,
+        "kommentar": "Samma arbete på halva tiden ger dubbelt så stor effekt."
+      },
+      {
+        "txt": "Kran B har störst effekt, eftersom den arbetar längre tid",
+        "ratt": false,
+        "kommentar": "Effekten är arbete per tid. Längre tid ger mindre effekt."
+      },
+      {
+        "txt": "Kranarna har lika stor effekt",
+        "ratt": false,
+        "kommentar": "Arbetet är lika stort, men tiden är olika. Då är effekterna olika."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Är arbetet lika stort för båda? Vad skiljer då?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.869",
+    "kap": 5,
+    "omr": "effekt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "cyklistens kraft",
+    "t": "<p>En cyklist håller den konstanta farten 5,0 m/s på en plan väg. Cyklisten trampar med effekten 250 W.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 205\" role=\"img\" aria-label=\"En cyklist som cyklar åt höger med farten 5,0 meter per sekund. Cyklistens effekt är 250 watt.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"203\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"190.0\" x2=\"420.0\" y2=\"190.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"160\" r=\"28\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><circle cx=\"270\" cy=\"160\" r=\"28\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><line x1=\"150.0\" y1=\"160.0\" x2=\"205.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"205.0\" y1=\"160.0\" x2=\"255.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"270.0\" y1=\"160.0\" x2=\"255.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"160.0\" x2=\"180.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"110.0\" x2=\"255.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"110.0\" x2=\"176.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"166.0\" y1=\"100.0\" x2=\"188.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"255.0\" y1=\"110.0\" x2=\"252.0\" y2=\"96.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"252.0\" y1=\"96.0\" x2=\"266.0\" y2=\"92.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"214\" cy=\"42\" r=\"10\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"206.0\" y1=\"52.0\" x2=\"180.0\" y2=\"98.0\" stroke=\"#172b3a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"198.0\" y1=\"64.0\" x2=\"252.0\" y2=\"94.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"98.0\" x2=\"212.0\" y2=\"126.0\" stroke=\"#172b3a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"212.0\" y1=\"126.0\" x2=\"205.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"70.0\" x2=\"369.0\" y2=\"70.0\" stroke=\"#2f7d4a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M380.0 70.0 L369.0 75.5 L369.0 64.5 Z\" fill=\"#2f7d4a\"/><text x=\"340.0\" y=\"58.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f7d4a\" font-weight=\"bold\">5,0 m/s</text><text x=\"340.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">P = 250 W</text></svg></span><p>Hur stor är den drivande kraften på cykeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&P=250\\ \\text{W}\\\\&v=5{,}0\\ \\text{m/s}\\end{aligned}\\]</div><p>Sökt: den drivande kraften \\(F\\).</p></li><li><p class=\"facit-rubrik\">Effekt och fart: \\(P=F\\cdot v\\)</p><p>Lös ut kraften: \\(F=\\dfrac{P}{v}\\).</p><div class=\"facit-matte\">\\[F=\\dfrac{250\\ \\text{W}}{5{,}0\\ \\text{m/s}}=50\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den drivande kraften är 50 N.</p></div>",
+    "familj": "Effekt och fart (P = F·v)",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 50,
+    "tolerans": 1e-09,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken formel kopplar effekt, kraft och fart?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.870",
+    "kap": 5,
+    "omr": "effekt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tåget i full fart",
+    "t": "<p>Ett tåg kör med den konstanta farten 25 m/s. Loket drar tåget med kraften 80 kN.</p><p>Hur många megawatt utvecklar loket?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&F=80\\ \\text{kN}=80\\,000\\ \\text{N}\\\\&v=25\\ \\text{m/s}\\end{aligned}\\]</div><p>Sökt: effekten \\(P\\) i MW.</p></li><li><p class=\"facit-rubrik\">Effekt och fart: \\(P=F\\cdot v\\)</p><div class=\"facit-matte\">\\[P=80\\,000\\ \\text{N}\\cdot25\\ \\text{m/s}=2\\,000\\,000\\ \\text{W}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till megawatt: \\(1\\ \\text{MW}=10^6\\ \\text{W}\\)</p><div class=\"facit-matte\">\\[P=2{,}0\\cdot10^6\\ \\text{W}=2{,}0\\ \\text{MW}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Loket utvecklar 2,0 MW.</p></div>",
+    "familj": "Effekt och fart (P = F·v)",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.0,
+    "tolerans": 1e-09,
+    "svarEnhet": "MW",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Gör om kilonewton till newton först.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.871",
+    "kap": 5,
+    "omr": "effekt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "två lampor i ett stapeldiagram",
+    "t": "<p>Diagrammet visar hur stor effekt två lampor tar emot och hur stor del av den som blir ljus.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 245\" role=\"img\" aria-label=\"Stapeldiagram för två lampor. Lampa A tar emot 60 watt och ger 6 watt ljus. Lampa B tar emot 10 watt och ger 4 watt ljus.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"243\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"80.0\" y1=\"210.0\" x2=\"420.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"210.0\" x2=\"80.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"86.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">effekt (W)</text><rect x=\"100\" y=\"54.0\" width=\"46\" height=\"156.0\" fill=\"#c9d3dc\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"123.0\" y=\"48.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">60 W</text><rect x=\"150\" y=\"194.4\" width=\"46\" height=\"15.6\" fill=\"#f3c06b\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"173.0\" y=\"188.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">6 W</text><rect x=\"270\" y=\"184.0\" width=\"46\" height=\"26.0\" fill=\"#c9d3dc\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"293.0\" y=\"178.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">10 W</text><rect x=\"320\" y=\"199.6\" width=\"46\" height=\"10.4\" fill=\"#f3c06b\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"343.0\" y=\"193.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">4 W</text><text x=\"146.0\" y=\"232.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">lampa A</text><text x=\"316.0\" y=\"232.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">lampa B</text><rect x=\"300\" y=\"40\" width=\"14\" height=\"14\" fill=\"#c9d3dc\" stroke=\"#172b3a\"/><text x=\"320.0\" y=\"52.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">tillförd</text><rect x=\"300\" y=\"62\" width=\"14\" height=\"14\" fill=\"#f3c06b\" stroke=\"#172b3a\"/><text x=\"320.0\" y=\"74.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">ljus</text></svg></span><p>Vilken lampa har högst verkningsgrad?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\dfrac{P_\\text{nyttig}}{P_\\text{tillförd}}\\)</p><div class=\"facit-matte\">\\[\\eta_A=\\dfrac{6\\ \\text{W}}{60\\ \\text{W}}=0{,}10=10\\ \\%\\]</div><div class=\"facit-matte\">\\[\\eta_B=\\dfrac{4\\ \\text{W}}{10\\ \\text{W}}=0{,}40=40\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Jämför andelarna</p><p>Lampa B gör om en större del av den tillförda effekten till ljus.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lampa B har högst verkningsgrad.</p></div>",
+    "familj": "Verkningsgrad",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Lampa B",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Lampa A, eftersom den ger mest ljus",
+        "ratt": false,
+        "kommentar": "A ger 6 W ljus, men den tar emot 60 W. Bara 10 % blir ljus."
+      },
+      {
+        "txt": "Lampa B",
+        "ratt": true,
+        "kommentar": "B gör om 4 W av 10 W till ljus, alltså 40 %."
+      },
+      {
+        "txt": "Lampa A, eftersom den tar emot mest effekt",
+        "ratt": false,
+        "kommentar": "Verkningsgraden beror på hur stor del som blir nyttig, inte på hur mycket som tillförs."
+      },
+      {
+        "txt": "Lamporna har samma verkningsgrad",
+        "ratt": false,
+        "kommentar": "A: 6/60 = 0,10. B: 4/10 = 0,40. De är olika."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor del av den tillförda effekten blir ljus i varje lampa?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.872",
+    "kap": 5,
+    "omr": "effekt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "solcellspanelen",
+    "t": "<p>Solljus med effekten 1000 W träffar en solcellspanel. Panelen ger den elektriska effekten 200 W.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 215\" role=\"img\" aria-label=\"Solljus med effekten 1000 watt träffar en solcellspanel. Panelen ger elektrisk effekt 200 watt.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"60\" cy=\"50\" r=\"24\" fill=\"#f3c06b\" stroke=\"#d99a2b\" stroke-width=\"2\"/><line x1=\"92.0\" y1=\"50.0\" x2=\"102.0\" y2=\"50.0\" stroke=\"#d99a2b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"82.4\" y1=\"72.4\" x2=\"89.4\" y2=\"79.4\" stroke=\"#d99a2b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"82.0\" x2=\"60.0\" y2=\"92.0\" stroke=\"#d99a2b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"37.6\" y1=\"72.4\" x2=\"30.6\" y2=\"79.4\" stroke=\"#d99a2b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"28.0\" y1=\"50.0\" x2=\"18.0\" y2=\"50.0\" stroke=\"#d99a2b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"37.6\" y1=\"27.6\" x2=\"30.6\" y2=\"20.6\" stroke=\"#d99a2b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"18.0\" x2=\"60.0\" y2=\"8.0\" stroke=\"#d99a2b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"82.4\" y1=\"27.6\" x2=\"89.4\" y2=\"20.6\" stroke=\"#d99a2b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"80.0\" x2=\"170.7\" y2=\"124.2\" stroke=\"#d99a2b\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M180.0 130.0 L167.8 128.8 L173.6 119.5 Z\" fill=\"#d99a2b\"/><text x=\"118.0\" y=\"128.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b07a12\" font-weight=\"bold\">1000 W</text><polygon points=\"190,170 330,110 350,140 210,200\" fill=\"#2f4f7a\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"236.0\" y1=\"150.0\" x2=\"256.0\" y2=\"180.0\" stroke=\"#6f8fb8\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"283.0\" y1=\"130.0\" x2=\"303.0\" y2=\"160.0\" stroke=\"#6f8fb8\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"200.0\" x2=\"380.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"180.0\" x2=\"399.0\" y2=\"180.0\" stroke=\"#2f6fca\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M410.0 180.0 L399.0 185.5 L399.0 174.5 Z\" fill=\"#2f6fca\"/><text x=\"400.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">el 200 W</text></svg></span><p>Hur stor är panelens verkningsgrad?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&P_\\text{tillförd}=1000\\ \\text{W}\\\\&P_\\text{nyttig}=200\\ \\text{W}\\end{aligned}\\]</div><p>Sökt: verkningsgraden \\(\\eta\\).</p></li><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\dfrac{P_\\text{nyttig}}{P_\\text{tillförd}}\\)</p><div class=\"facit-matte\">\\[\\eta=\\dfrac{200\\ \\text{W}}{1000\\ \\text{W}}=0{,}20=20\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Panelens verkningsgrad är 20 %.</p></div>",
+    "familj": "Verkningsgrad",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 1e-09,
+    "svarEnhet": "%",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken effekt är nyttig och vilken är tillförd?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.873",
+    "kap": 5,
+    "omr": "effekt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "elbilen som laddas",
+    "t": "<p>En elbil laddas med effekten 11 kW i 4,0 timmar.</p><p>Hur många kWh energi får batteriet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&P=11\\ \\text{kW}\\\\&t=4{,}0\\ \\text{h}\\end{aligned}\\]</div><p>Sökt: energin \\(E\\) i kWh.</p></li><li><p class=\"facit-rubrik\">Energi: \\(E=P\\cdot t\\)</p><p>Med effekten i kW och tiden i timmar blir energin i kWh.</p><div class=\"facit-matte\">\\[E=11\\ \\text{kW}\\cdot4{,}0\\ \\text{h}=44\\ \\text{kWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Batteriet får 44 kWh.</p></div>",
+    "familj": "Energi i kWh och vardagen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 44,
+    "tolerans": 1e-09,
+    "svarEnhet": "kWh",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken enhet får du om du multiplicerar kW med h?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.874",
+    "kap": 5,
+    "omr": "effekt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "eleven som springer uppför trappan",
+    "t": "<p>Noor har tyngden 600 N och springer uppför en trappa som är 4,0 m hög. Det tar 5,0 s.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 215\" role=\"img\" aria-label=\"En trappa som är 4,0 meter hög. Noor, som har tyngden 600 newton, springer upp till toppen.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"200.0\" x2=\"420.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"120\" y=\"180\" width=\"300\" height=\"20\" fill=\"#dfe8f3\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"150\" y=\"160\" width=\"270\" height=\"20\" fill=\"#dfe8f3\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"180\" y=\"140\" width=\"240\" height=\"20\" fill=\"#dfe8f3\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"210\" y=\"120\" width=\"210\" height=\"20\" fill=\"#dfe8f3\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"240\" y=\"100\" width=\"180\" height=\"20\" fill=\"#dfe8f3\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"270\" y=\"80\" width=\"150\" height=\"20\" fill=\"#dfe8f3\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"300\" y=\"60\" width=\"120\" height=\"20\" fill=\"#dfe8f3\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"330\" y=\"40\" width=\"90\" height=\"20\" fill=\"#dfe8f3\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"110.0\" y1=\"200.0\" x2=\"110.0\" y2=\"40.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"104.0\" y1=\"200.0\" x2=\"116.0\" y2=\"200.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"104.0\" y1=\"40.0\" x2=\"116.0\" y2=\"40.0\" stroke=\"#4a5b6a\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"102.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">4,0 m</text><circle cx=\"48\" cy=\"142\" r=\"8\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"50.0\" y1=\"150.0\" x2=\"54.0\" y2=\"174.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"174.0\" x2=\"66.0\" y2=\"186.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"66.0\" y1=\"186.0\" x2=\"62.0\" y2=\"199.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"54.0\" y1=\"174.0\" x2=\"44.0\" y2=\"186.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"186.0\" x2=\"34.0\" y2=\"196.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"51.0\" y1=\"158.0\" x2=\"64.0\" y2=\"166.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"51.0\" y1=\"158.0\" x2=\"40.0\" y2=\"168.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"124.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">600 N</text></svg></span><p>Hur stor effekt utvecklar Noor för att lyfta sig själv?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&F_g=600\\ \\text{N}\\\\&h=4{,}0\\ \\text{m}\\\\&t=5{,}0\\ \\text{s}\\end{aligned}\\]</div><p>Sökt: effekten \\(P\\).</p></li><li><p class=\"facit-rubrik\">Arbete mot tyngdkraften: \\(W=F_g\\cdot h\\)</p><div class=\"facit-matte\">\\[W=600\\ \\text{N}\\cdot4{,}0\\ \\text{m}=2400\\ \\text{J}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{W}{t}\\)</p><div class=\"facit-matte\">\\[P=\\dfrac{2400\\ \\text{J}}{5{,}0\\ \\text{s}}=480\\ \\text{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noor utvecklar effekten 480 W.</p></div>",
+    "familj": "Effekt P = W/t",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 480,
+    "tolerans": 1e-09,
+    "svarEnhet": "W",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först ut arbetet för att lyfta kroppen 4,0 m.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.875",
+    "kap": 5,
+    "omr": "effekt",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vad bastun kostar",
+    "t": "<p>Ett bastuaggregat har effekten 6,0 kW och är på i 1,5 timmar. Elen kostar 2,00 kr per kWh.</p><p>Vad kostar det att bada bastu en gång?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&P=6{,}0\\ \\text{kW}\\\\&t=1{,}5\\ \\text{h}\\\\&\\text{pris}=2{,}00\\ \\text{kr/kWh}\\end{aligned}\\]</div><p>Sökt: kostnaden.</p></li><li><p class=\"facit-rubrik\">Energi: \\(E=P\\cdot t\\)</p><div class=\"facit-matte\">\\[E=6{,}0\\ \\text{kW}\\cdot1{,}5\\ \\text{h}=9{,}0\\ \\text{kWh}\\]</div></li><li><p class=\"facit-rubrik\">Kostnad = energi · pris</p><div class=\"facit-matte\">\\[9{,}0\\ \\text{kWh}\\cdot2{,}00\\ \\text{kr/kWh}=18\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det kostar 18 kr.</p></div>",
+    "familj": "Energi i kWh och vardagen",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 18,
+    "tolerans": 1e-09,
+    "svarEnhet": "kr",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många kWh använder aggregatet?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

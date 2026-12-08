@@ -26,7 +26,7 @@ window.BANKMATO1 = [
       "Polynombegrepp, polynomvärden och förenkling",
       "Polynombegrepp och polynomvärden"
     ],
-    "ledtrad": "<p>I ett polynom får variabeln bara förekomma med icke-negativa heltalsexponenter: \\(x^0,x^1,x^2,\\ldots\\). Variabeln får alltså inte ligga i nämnaren eller under ett rottecken.</p>",
+    "ledtrad": "<p>I ett polynom har \\(x\\) bara exponenterna 0, 1, 2, … Kan \\(\\frac4x\\) och \\(\\sqrt x\\) skrivas så?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": false
@@ -11271,7 +11271,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För polynomet \\(p(x)=2x^3-x^2+4\\), bestäm</p><p>a) \\(p(-1)\\)<br>b) \\(p(2)\\).</p>",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=2x^3-x^2+4\\).</p><p>Bestäm</p><p>a) \\(p(-1)\\)<br>b) \\(p(2)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(-1\\) med parentes i varje term</p><div class=\"facit-matte\">\\[p(-1)=2(-1)^3-(-1)^2+4\\]</div></li><li><p class=\"facit-rubrik\">Potenserna först: \\((-1)^3=-1\\) och \\((-1)^2=1\\)</p><div class=\"facit-matte\">\\[=-2-1+4=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in 2</p><div class=\"facit-matte\">\\[p(2)=2\\cdot2^3-2^2+4\\]</div></li><li><p class=\"facit-rubrik\">\\(2^3=8\\) och \\(2^2=4\\)</p><div class=\"facit-matte\">\\[=16-4+4=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div></div>",
     "familj": "Polynombegrepp, grad och värden",
     "geogebra": false,
@@ -11299,17 +11299,17 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>För polynomet \\(p(x)=2x^3-x^2+4\\), bestäm \\(p(-1)\\).</p>",
+        "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=2x^3-x^2+4\\).</p><p>Bestäm \\(p(-1)\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(-1\\) med parentes i varje term</p><div class=\"facit-matte\">\\[p(-1)=2(-1)^3-(-1)^2+4\\]</div></li><li><p class=\"facit-rubrik\">Potenserna först: \\((-1)^3=-1\\) och \\((-1)^2=1\\)</p><div class=\"facit-matte\">\\[=-2-1+4=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
-        "ledtrad": "<p>Sätt in det givna x-värdet i varje term. Använd parenteser runt ett negativt tal innan det upphöjs.</p>",
+        "ledtrad": "<p>Sätt in \\(-1\\) med parentes: \\((-1)^3=-1\\) och \\((-1)^2=1\\).</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
-        "t": "<p>För polynomet \\(p(x)=2x^3-x^2+4\\), bestäm \\(p(2)\\).</p>",
+        "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=2x^3-x^2+4\\).</p><p>Bestäm \\(p(2)\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in 2</p><div class=\"facit-matte\">\\[p(2)=2\\cdot2^3-2^2+4\\]</div></li><li><p class=\"facit-rubrik\">\\(2^3=8\\) och \\(2^2=4\\)</p><div class=\"facit-matte\">\\[=16-4+4=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div>",
-        "ledtrad": "<p>Sätt in det givna x-värdet i varje term. Använd parenteser runt ett negativt tal innan det upphöjs.</p>",
+        "ledtrad": "<p>Sätt in 2 i varje term. Vad blir \\(2\\cdot2^3\\)?</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
@@ -11318,7 +11318,7 @@ window.BANKMATO1 = [
       "Polynombegrepp, polynomvärden och förenkling",
       "Polynombegrepp och polynomvärden"
     ],
-    "ledtrad": "<p>Tänk så här: Sätt in det aktuella x-värdet i hela funktionsuttrycket och följ räkneordningen. Om x är negativt är parenteser särskilt viktiga när potenser förekommer.</p>",
+    "ledtrad": "<p>Sätt in \\(x=-1\\) och \\(x=2\\) i varje term. Sätt parentes runt \\(-1\\) innan du upphöjer.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true
@@ -11387,7 +11387,7 @@ window.BANKMATO1 = [
       "Polynombegrepp, polynomvärden och förenkling",
       "Polynombegrepp och polynomvärden"
     ],
-    "ledtrad": "<p>Kontrollera först att alla exponenter på variabeln är icke-negativa heltal. För ett funktionsvärde sätter du sedan in x-värdet i varje term och håller reda på tecknen.</p>",
+    "ledtrad": "<p>Ett polynom har bara exponenterna 0, 1, 2, … på \\(x\\). Vilken exponent har \\(x\\) i \\(\\frac1x\\) och i \\(x^{1/2}\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": false
@@ -72865,7 +72865,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Polynomet \\(P\\) ges av \\(P(x)=4x^4-2x+5\\). Vilken är koefficienten framför \\(x^2\\)?</p>",
+    "t": "<p>För polynomet \\(P\\) gäller att \\(P(x)=4x^4-2x+5\\).</p><p>Vilken koefficient har \\(x^2\\)-termen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Leta efter en \\(x^2\\)-term</p><p>\\(4x^4-2x+5\\) har termer med \\(x^4\\), x och en konstant, men ingen med \\(x^2\\).</p></li><li><p class=\"facit-rubrik\">En saknad term har koefficienten 0</p><div class=\"facit-matte\">\\[4x^4+0\\cdot x^2-2x+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
     "familj": "Polynombegrepp, grad och värden",
     "geogebra": false,
@@ -72877,7 +72877,7 @@ window.BANKMATO1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "En term som saknas kan tänkas ha koefficienten 0.",
+    "ledtrad": "<p>Vilka potenser av \\(x\\) finns i polynomet? En term som saknas har koefficienten 0.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -119432,7 +119432,7 @@ window.BANKMATO1 = [
   "niva": "C",
   "poang": "0/1/0",
   "typ": "konstant ur ett polynomvärde",
-  "t": "<p>Polynomet \\(p\\) ges av \\(p(x)=2x^3-x^2+a\\). Det gäller att \\(p(2)=15\\). Bestäm \\(a\\) och \\(p(-1)\\).</p>",
+  "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=2x^3-x^2+a\\) och \\(p(2)=15\\). Bestäm \\(a\\) och \\(p(-1)\\).</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in x = 2</p><div class=\"facit-matte\">\\[\\begin{gathered}2\\cdot8-4+a=15\\quad \\Rightarrow 12+a=15\\\\\\Rightarrow a=3\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna p(−1). Tänk på tecknen</p><div class=\"facit-matte\">\\[\\begin{gathered}p(-1) =2\\cdot(-1)^3-(-1)^2+3\\\\=-2-1+3 =0\\end{gathered}\\]</div><p>Alltså är \\(x=-1\\) ett nollställe till polynomet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\) och \\(p(-1)=0\\)</p></div>",
   "familj": "Polynombegrepp, grad och värden",
   "formaga": [
@@ -121754,9 +121754,9 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Polynomet \\(p\\) ges av \\(p(x)=2x^3-5x^2+x-4\\).</p><p>a) Beräkna \\(p(2)\\).</p><p>b) Beräkna \\(p(-1)\\).</p><p>c) Beräkna \\(p(2)-2p(-1)\\).</p>",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=2x^3-5x^2+x-4\\).</p><p>a) Beräkna \\(p(2)\\).</p><p>b) Beräkna \\(p(-1)\\).</p><p>c) Beräkna \\(p(2)-2p(-1)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt x med \\(2\\) i varje term</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(2)\\\\&=2\\cdot 2^3-5\\cdot 2^2+2-4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potenserna först och addera sedan termerna</p><div class=\"facit-matte\">\\[p(2)=16-20+2-4=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(2)=-6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt x med \\(-1\\) i varje term</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(-1)\\\\&=2\\cdot (-1)^3\\\\&\\quad -5\\cdot (-1)^2+(-1)-4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potenserna först och addera sedan termerna</p><div class=\"facit-matte\">\\[p(-1)=-2-5-1-4=-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(-1)=-12\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(p(2)\\) och \\(p(-1)\\) för sig</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(2)=-6\\\\&p(-1)=-12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena med parenteser</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(2)-2p(-1)\\\\&=-6-2\\cdot(-12)\\\\&=18\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18\\)</p></div></div></div></div>",
-    "ledtrad": "<p>Sätt in \\(2\\) i varje term och beräkna potenserna först.</p>",
+    "ledtrad": "<p>Börja med \\(p(2)\\): \\(2\\cdot2^3=16\\). Räkna sedan term för term.</p>",
     "rättSvar": [
       -6,
       -12,
@@ -121780,7 +121780,7 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Polynomet \\(p\\) ges av \\(p(x)=2x^3-5x^2+x-4\\).</p>",
+    "spelIntro": "<p>För polynomet \\(p\\) gäller att \\(p(x)=2x^3-5x^2+x-4\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -121834,9 +121834,9 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Polynomet \\(p\\) ges av \\(p(x)=-x^3+4x^2-2x+7\\).</p><p>a) Beräkna \\(p(1)\\).</p><p>b) Beräkna \\(p(-2)\\).</p><p>c) Beräkna \\(p(3)-2p(-2)\\).</p>",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=-x^3+4x^2-2x+7\\).</p><p>a) Beräkna \\(p(1)\\).</p><p>b) Beräkna \\(p(-2)\\).</p><p>c) Beräkna \\(p(3)-2p(-2)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt x med \\(1\\) i varje term</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(1)\\\\&=-1^3+4\\cdot 1^2-2\\cdot 1+7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potenserna först och addera sedan termerna</p><div class=\"facit-matte\">\\[p(1)=-1+4-2+7=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(1)=8\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt x med \\(-2\\) i varje term</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(-2)\\\\&=-(-2)^3+4\\cdot (-2)^2\\\\&\\quad -2\\cdot (-2)+7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potenserna först och addera sedan termerna</p><div class=\"facit-matte\">\\[p(-2)=8+16+4+7=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(-2)=35\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(p(3)\\) och \\(p(-2)\\) för sig</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(3)=10\\\\&p(-2)=35\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena med parenteser</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(3)-2p(-2)\\\\&=10-2\\cdot(35)\\\\&=-60\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-60\\)</p></div></div></div></div>",
-    "ledtrad": "<p>Sätt in \\(1\\) i varje term och beräkna potenserna först.</p>",
+    "ledtrad": "<p>Med \\(x=1\\) blir alla potenser 1. Då återstår bara koefficienterna och konstanttermen.</p>",
     "rättSvar": [
       8,
       35,
@@ -121860,7 +121860,7 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Polynomet \\(p\\) ges av \\(p(x)=-x^3+4x^2-2x+7\\).</p>",
+    "spelIntro": "<p>För polynomet \\(p\\) gäller att \\(p(x)=-x^3+4x^2-2x+7\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -121914,9 +121914,9 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Polynomet \\(p\\) ges av \\(p(x)=3x^4-x^2+5x-2\\).</p><p>a) Beräkna \\(p(1)\\).</p><p>b) Beräkna \\(p(-1)\\).</p><p>c) Beräkna \\(p(2)-2p(1)\\).</p>",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=3x^4-x^2+5x-2\\).</p><p>a) Beräkna \\(p(1)\\).</p><p>b) Beräkna \\(p(-1)\\).</p><p>c) Beräkna \\(p(2)-2p(1)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt x med \\(1\\) i varje term</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(1)\\\\&=3\\cdot 1^4-1^2+5\\cdot 1-2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potenserna först och addera sedan termerna</p><div class=\"facit-matte\">\\[p(1)=3-1+5-2=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(1)=5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt x med \\(-1\\) i varje term</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(-1)\\\\&=3\\cdot (-1)^4\\\\&\\quad -(-1)^2+5\\cdot (-1)-2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potenserna först och addera sedan termerna</p><div class=\"facit-matte\">\\[p(-1)=3-1-5-2=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(-1)=-5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(p(2)\\) och \\(p(1)\\) för sig</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(2)=52\\\\&p(1)=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena med parenteser</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(2)-2p(1)\\\\&=52-2\\cdot(5)\\\\&=42\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(42\\)</p></div></div></div></div>",
-    "ledtrad": "<p>Sätt in \\(1\\) i varje term och beräkna potenserna först.</p>",
+    "ledtrad": "<p>Vad blir \\(3x^4\\) när \\(x=1\\) och när \\(x=-1\\)? En jämn exponent tar bort minustecknet.</p>",
     "rättSvar": [
       5,
       -5,
@@ -121940,7 +121940,7 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Polynomet \\(p\\) ges av \\(p(x)=3x^4-x^2+5x-2\\).</p>",
+    "spelIntro": "<p>För polynomet \\(p\\) gäller att \\(p(x)=3x^4-x^2+5x-2\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -121994,9 +121994,9 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Polynomet \\(p\\) ges av \\(p(x)=x^4-3x^3+2x-6\\).</p><p>a) Beräkna \\(p(2)\\).</p><p>b) Beräkna \\(p(-1)\\).</p><p>c) Beräkna \\(p(1)-2p(3)\\).</p>",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=x^4-3x^3+2x-6\\).</p><p>a) Beräkna \\(p(2)\\).</p><p>b) Beräkna \\(p(-1)\\).</p><p>c) Beräkna \\(p(1)-2p(3)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt x med \\(2\\) i varje term</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(2)\\\\&=2^4-3\\cdot 2^3+2\\cdot 2-6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potenserna först och addera sedan termerna</p><div class=\"facit-matte\">\\[p(2)=16-24+4-6=-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(2)=-10\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt x med \\(-1\\) i varje term</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(-1)\\\\&=(-1)^4-3\\cdot (-1)^3\\\\&\\quad +2\\cdot (-1)-6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potenserna först och addera sedan termerna</p><div class=\"facit-matte\">\\[p(-1)=1+3-2-6=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(-1)=-4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(p(1)\\) och \\(p(3)\\) för sig</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(1)=-6\\\\&p(3)=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena med parenteser</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(1)-2p(3)\\\\&=-6-2\\cdot(0)\\\\&=-6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6\\)</p></div></div></div></div>",
-    "ledtrad": "<p>Sätt in \\(2\\) i varje term och beräkna potenserna först.</p>",
+    "ledtrad": "<p>Sätt in 2 i varje term. Börja med potenserna \\(2^4=16\\) och \\(2^3=8\\).</p>",
     "rättSvar": [
       -10,
       -4,
@@ -122020,7 +122020,7 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Polynomet \\(p\\) ges av \\(p(x)=x^4-3x^3+2x-6\\).</p>",
+    "spelIntro": "<p>För polynomet \\(p\\) gäller att \\(p(x)=x^4-3x^3+2x-6\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -122074,9 +122074,9 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Polynomet \\(p\\) ges av \\(p(x)=4x^3+2x^2-7x+1\\).</p><p>a) Beräkna \\(p(-1)\\).</p><p>b) Beräkna \\(p(2)\\).</p><p>c) Beräkna \\(p(2)-2p(-1)\\).</p>",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=4x^3+2x^2-7x+1\\).</p><p>a) Beräkna \\(p(-1)\\).</p><p>b) Beräkna \\(p(2)\\).</p><p>c) Beräkna \\(p(2)-2p(-1)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt x med \\(-1\\) i varje term</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(-1)\\\\&=4\\cdot (-1)^3\\\\&\\quad +2\\cdot (-1)^2-7\\cdot (-1)+1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potenserna först och addera sedan termerna</p><div class=\"facit-matte\">\\[p(-1)=-4+2+7+1=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(-1)=6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt x med \\(2\\) i varje term</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(2)\\\\&=4\\cdot 2^3+2\\cdot 2^2-7\\cdot 2+1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potenserna först och addera sedan termerna</p><div class=\"facit-matte\">\\[p(2)=32+8-14+1=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(2)=27\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(p(2)\\) och \\(p(-1)\\) för sig</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(2)=27\\\\&p(-1)=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena med parenteser</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(2)-2p(-1)\\\\&=27-2\\cdot(6)\\\\&=15\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\)</p></div></div></div></div>",
-    "ledtrad": "<p>Sätt in \\(-1\\) med parentes, så att tecknet följer med i potenserna.</p>",
+    "ledtrad": "<p>Sätt parentes kring \\(-1\\). En udda exponent behåller minustecknet, en jämn tar bort det.</p>",
     "rättSvar": [
       6,
       27,
@@ -122100,7 +122100,7 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Polynomet \\(p\\) ges av \\(p(x)=4x^3+2x^2-7x+1\\).</p>",
+    "spelIntro": "<p>För polynomet \\(p\\) gäller att \\(p(x)=4x^3+2x^2-7x+1\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -122154,9 +122154,9 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Polynomet \\(p\\) ges av \\(p(x)=-2x^4+x^3+6x^2-3\\).</p><p>a) Beräkna \\(p(1)\\).</p><p>b) Beräkna \\(p(-2)\\).</p><p>c) Beräkna \\(p(1)-2p(-1)\\).</p>",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=-2x^4+x^3+6x^2-3\\).</p><p>a) Beräkna \\(p(1)\\).</p><p>b) Beräkna \\(p(-2)\\).</p><p>c) Beräkna \\(p(1)-2p(-1)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt x med \\(1\\) i varje term</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(1)\\\\&=-2\\cdot 1^4+1^3+6\\cdot 1^2-3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potenserna först och addera sedan termerna</p><div class=\"facit-matte\">\\[p(1)=-2+1+6-3=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(1)=2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt x med \\(-2\\) i varje term</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(-2)\\\\&=-2\\cdot (-2)^4+(-2)^3\\\\&\\quad +6\\cdot (-2)^2-3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potenserna först och addera sedan termerna</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(-2)\\\\&=-32-8+24-3\\\\&=-19\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(-2)=-19\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(p(1)\\) och \\(p(-1)\\) för sig</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(1)=2\\\\&p(-1)=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena med parenteser</p><div class=\"facit-matte\">\\[\\begin{aligned}&p(1)-2p(-1)\\\\&=2-2\\cdot(0)\\\\&=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\)</p></div></div></div></div>",
-    "ledtrad": "<p>Sätt in \\(1\\) i varje term och beräkna potenserna först.</p>",
+    "ledtrad": "<p>För \\(p(1)\\) räcker det att addera koefficienterna och konstanttermen. Sätt parentes kring \\(-2\\).</p>",
     "rättSvar": [
       2,
       -19,
@@ -122180,7 +122180,7 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Polynomet \\(p\\) ges av \\(p(x)=-2x^4+x^3+6x^2-3\\).</p>",
+    "spelIntro": "<p>För polynomet \\(p\\) gäller att \\(p(x)=-2x^4+x^3+6x^2-3\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -122235,9 +122235,9 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Polynomet \\(p\\) ges av \\(p(x)=(2x-1)(x^2+3x-4)\\).</p><p>a) Vilken grad har polynomet?</p><p>b) Vilken är konstanttermen?</p><p>c) Vilken koefficient har \\(x^2\\)-termen?</p>",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=(2x-1)(x^2+3x-4)\\).</p><p>a) Vilken grad har polynomet?</p><p>b) Vilken är konstanttermen?</p><p>c) Vilken koefficient har \\(x^2\\)-termen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Graden är den högsta exponenten efter utveckling</p><p>Den högsta termen får man av de två högsta termerna: grad 1 gånger grad 2 ger grad 1+2.</p><div class=\"facit-matte\">\\[1+2=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graden är 3.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstanttermen är produkten av de två konstanttermerna</p><div class=\"facit-matte\">\\[-1\\cdot(-4)=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: konstanttermen är \\(p(0)\\)</p><p>När x = 0 försvinner alla x-termer, så p(0) = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Konstanttermen är \\(4\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla produkten</p><div class=\"facit-matte\">\\[\\begin{aligned}&(2x-1)(x^2+3x-4)\\\\&=2x^3+5x^2-11x+4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Läs av talet framför \\(x^2\\)</p><p>Koefficienten är 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koefficienten är \\(5\\).</p></div></div></div></div>",
-    "ledtrad": "<p>Vilka termer ger den högsta exponenten när parenteserna multipliceras?</p>",
+    "ledtrad": "<p>Vilken term i varje parentes har högst exponent? Och vilka termer saknar \\(x\\)?</p>",
     "rättSvar": [
       3,
       4,
@@ -122261,7 +122261,7 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Polynomet \\(p\\) ges av \\(p(x)=(2x-1)(x^2+3x-4)\\).</p>",
+    "spelIntro": "<p>För polynomet \\(p\\) gäller att \\(p(x)=(2x-1)(x^2+3x-4)\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -122316,9 +122316,9 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Polynomet \\(p\\) ges av \\(p(x)=(x+3)(2x^2-x+5)\\).</p><p>a) Vilken grad har polynomet?</p><p>b) Vilken är konstanttermen?</p><p>c) Vilken koefficient har \\(x^2\\)-termen?</p>",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=(x+3)(2x^2-x+5)\\).</p><p>a) Vilken grad har polynomet?</p><p>b) Vilken är konstanttermen?</p><p>c) Vilken koefficient har \\(x^2\\)-termen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Graden är den högsta exponenten efter utveckling</p><p>Den högsta termen får man av de två högsta termerna: grad 1 gånger grad 2 ger grad 1+2.</p><div class=\"facit-matte\">\\[1+2=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graden är 3.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstanttermen är produkten av de två konstanttermerna</p><div class=\"facit-matte\">\\[3\\cdot(5)=15\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: konstanttermen är \\(p(0)\\)</p><p>När x = 0 försvinner alla x-termer, så p(0) = 15.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Konstanttermen är \\(15\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla produkten</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x+3)(2x^2-x+5)\\\\&=2x^3+5x^2+2x+15\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Läs av talet framför \\(x^2\\)</p><p>Koefficienten är 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koefficienten är \\(5\\).</p></div></div></div></div>",
-    "ledtrad": "<p>Vilka termer ger den högsta exponenten när parenteserna multipliceras?</p>",
+    "ledtrad": "<p>Graden får du av de högsta termerna i parenteserna. Vilka par av termer ger tillsammans \\(x^2\\)?</p>",
     "rättSvar": [
       3,
       15,
@@ -122342,7 +122342,7 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Polynomet \\(p\\) ges av \\(p(x)=(x+3)(2x^2-x+5)\\).</p>",
+    "spelIntro": "<p>För polynomet \\(p\\) gäller att \\(p(x)=(x+3)(2x^2-x+5)\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -122397,9 +122397,9 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Polynomet \\(p\\) ges av \\(p(x)=(3x+2)(x^2-2x-1)\\).</p><p>a) Vilken grad har polynomet?</p><p>b) Vilken är konstanttermen?</p><p>c) Vilken koefficient har \\(x^2\\)-termen?</p>",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=(3x+2)(x^2-2x-1)\\).</p><p>a) Vilken grad har polynomet?</p><p>b) Vilken är konstanttermen?</p><p>c) Vilken koefficient har \\(x^2\\)-termen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Graden är den högsta exponenten efter utveckling</p><p>Den högsta termen får man av de två högsta termerna: grad 1 gånger grad 2 ger grad 1+2.</p><div class=\"facit-matte\">\\[1+2=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graden är 3.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstanttermen är produkten av de två konstanttermerna</p><div class=\"facit-matte\">\\[2\\cdot(-1)=-2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: konstanttermen är \\(p(0)\\)</p><p>När x = 0 försvinner alla x-termer, så p(0) = −2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Konstanttermen är \\(-2\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla produkten</p><div class=\"facit-matte\">\\[\\begin{aligned}&(3x+2)(x^2-2x-1)\\\\&=3x^3-4x^2-7x-2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Läs av talet framför \\(x^2\\)</p><p>Koefficienten är −4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koefficienten är \\(-4\\).</p></div></div></div></div>",
-    "ledtrad": "<p>Vilka termer ger den högsta exponenten när parenteserna multipliceras?</p>",
+    "ledtrad": "<p>Du behöver inte multiplicera ut allt för a) och b). Titta på de högsta termerna och på konstanttermerna.</p>",
     "rättSvar": [
       3,
       -2,
@@ -122423,7 +122423,7 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Polynomet \\(p\\) ges av \\(p(x)=(3x+2)(x^2-2x-1)\\).</p>",
+    "spelIntro": "<p>För polynomet \\(p\\) gäller att \\(p(x)=(3x+2)(x^2-2x-1)\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -122478,9 +122478,9 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Polynomet \\(p\\) ges av \\(p(x)=(x-4)(x^3+2x-3)\\).</p><p>a) Vilken grad har polynomet?</p><p>b) Vilken är konstanttermen?</p><p>c) Vilken koefficient har \\(x^2\\)-termen?</p>",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=(x-4)(x^3+2x-3)\\).</p><p>a) Vilken grad har polynomet?</p><p>b) Vilken är konstanttermen?</p><p>c) Vilken koefficient har \\(x^2\\)-termen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Graden är den högsta exponenten efter utveckling</p><p>Den högsta termen får man av de två högsta termerna: grad 1 gånger grad 3 ger grad 1+3.</p><div class=\"facit-matte\">\\[1+3=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graden är 4.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstanttermen är produkten av de två konstanttermerna</p><div class=\"facit-matte\">\\[-4\\cdot(-3)=12\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: konstanttermen är \\(p(0)\\)</p><p>När x = 0 försvinner alla x-termer, så p(0) = 12.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Konstanttermen är \\(12\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla produkten</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x-4)(x^3+2x-3)\\\\&=x^4-4x^3+2x^2-11x+12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Läs av talet framför \\(x^2\\)</p><p>Koefficienten är 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koefficienten är \\(2\\).</p></div></div></div></div>",
-    "ledtrad": "<p>Vilka termer ger den högsta exponenten när parenteserna multipliceras?</p>",
+    "ledtrad": "<p>Den andra parentesen har en \\(x^3\\)-term men ingen \\(x^2\\)-term. Vilka produkter ger då \\(x^2\\)?</p>",
     "rättSvar": [
       4,
       12,
@@ -122504,7 +122504,7 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Polynomet \\(p\\) ges av \\(p(x)=(x-4)(x^3+2x-3)\\).</p>",
+    "spelIntro": "<p>För polynomet \\(p\\) gäller att \\(p(x)=(x-4)(x^3+2x-3)\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -122559,9 +122559,9 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Polynomet \\(p\\) ges av \\(p(x)=(2x+5)(2x^2+x-2)\\).</p><p>a) Vilken grad har polynomet?</p><p>b) Vilken är konstanttermen?</p><p>c) Vilken koefficient har \\(x^2\\)-termen?</p>",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=(2x+5)(2x^2+x-2)\\).</p><p>a) Vilken grad har polynomet?</p><p>b) Vilken är konstanttermen?</p><p>c) Vilken koefficient har \\(x^2\\)-termen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Graden är den högsta exponenten efter utveckling</p><p>Den högsta termen får man av de två högsta termerna: grad 1 gånger grad 2 ger grad 1+2.</p><div class=\"facit-matte\">\\[1+2=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graden är 3.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstanttermen är produkten av de två konstanttermerna</p><div class=\"facit-matte\">\\[5\\cdot(-2)=-10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: konstanttermen är \\(p(0)\\)</p><p>När x = 0 försvinner alla x-termer, så p(0) = −10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Konstanttermen är \\(-10\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla produkten</p><div class=\"facit-matte\">\\[\\begin{aligned}&(2x+5)(2x^2+x-2)\\\\&=4x^3+12x^2+x-10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Läs av talet framför \\(x^2\\)</p><p>Koefficienten är 12.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koefficienten är \\(12\\).</p></div></div></div></div>",
-    "ledtrad": "<p>Vilka termer ger den högsta exponenten när parenteserna multipliceras?</p>",
+    "ledtrad": "<p>Sätt \\(x=0\\) för att få konstanttermen. Vilka två produkter ger en \\(x^2\\)-term?</p>",
     "rättSvar": [
       3,
       -10,
@@ -122585,7 +122585,7 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Polynomet \\(p\\) ges av \\(p(x)=(2x+5)(2x^2+x-2)\\).</p>",
+    "spelIntro": "<p>För polynomet \\(p\\) gäller att \\(p(x)=(2x+5)(2x^2+x-2)\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -122640,9 +122640,9 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Polynomet \\(p\\) ges av \\(p(x)=(x^2-3)(x^2+4x+1)\\).</p><p>a) Vilken grad har polynomet?</p><p>b) Vilken är konstanttermen?</p><p>c) Vilken koefficient har \\(x^2\\)-termen?</p>",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=(x^2-3)(x^2+4x+1)\\).</p><p>a) Vilken grad har polynomet?</p><p>b) Vilken är konstanttermen?</p><p>c) Vilken koefficient har \\(x^2\\)-termen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Graden är den högsta exponenten efter utveckling</p><p>Den högsta termen får man av de två högsta termerna: grad 2 gånger grad 2 ger grad 2+2.</p><div class=\"facit-matte\">\\[2+2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graden är 4.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstanttermen är produkten av de två konstanttermerna</p><div class=\"facit-matte\">\\[-3\\cdot(1)=-3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: konstanttermen är \\(p(0)\\)</p><p>När x = 0 försvinner alla x-termer, så p(0) = −3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Konstanttermen är \\(-3\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla produkten</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x^2-3)(x^2+4x+1)\\\\&=x^4+4x^3-2x^2-12x-3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Läs av talet framför \\(x^2\\)</p><p>Koefficienten är −2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koefficienten är \\(-2\\).</p></div></div></div></div>",
-    "ledtrad": "<p>Vilka termer ger den högsta exponenten när parenteserna multipliceras?</p>",
+    "ledtrad": "<p>Båda parenteserna har grad 2. Vilken grad får produkten? Två produkter ger en \\(x^2\\)-term.</p>",
     "rättSvar": [
       4,
       -3,
@@ -122666,7 +122666,7 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Polynomet \\(p\\) ges av \\(p(x)=(x^2-3)(x^2+4x+1)\\).</p>",
+    "spelIntro": "<p>För polynomet \\(p\\) gäller att \\(p(x)=(x^2-3)(x^2+4x+1)\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -161903,5 +161903,1000 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Skriv båda leden som en enda logaritm. Kontrollera att rötterna går att sätta in i \\(\\ln x\\).</p>",
     "tillagd": "ma3 naturliga_logaritmer 2026-12-08"
+  },
+  {
+    "id": "1.1400",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken grad har polynomet \\(7-3x+x^2-2x^5\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Graden är den högsta exponenten: \\(a_nx^n+\\ldots+a_1x+a_0\\) har graden \\(n\\) om \\(a_n\\neq0\\)</p><p>Termerna står inte i ordning. Den högsta exponenten finns i termen \\(-2x^5\\).</p></li><li><p class=\"facit-rubrik\">Graden är 5</p><p>Minustecknet framför \\(2x^5\\) påverkar inte graden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graden är 5.</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Leta efter den högsta exponenten, var den än står i uttrycket.</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1401",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=x^4-5x^2+8\\).</p><p>Bestäm \\(p(0)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[p(0)=0^4-5\\cdot0^2+8=8\\]</div></li><li><p class=\"facit-rubrik\">Konstanttermen är \\(p(0)\\)</p><p>Alla termer med \\(x\\) blir 0, så bara konstanttermen 8 blir kvar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(0)=8\\)</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilka termer blir noll när x = 0?</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1402",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Beräkna \\(p(3)\\) då \\(p(x)=x^2-4x+1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i varje term</p><div class=\"facit-matte\">\\[p(3)=3^2-4\\cdot3+1\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potensen först, sedan produkten</p><div class=\"facit-matte\">\\[p(3)=9-12+1=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(3)=-2\\)</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Byt varje \\(x\\) mot 3. Räkna potensen före multiplikationen.</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1403",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken koefficient har \\(x\\)-termen i polynomet \\(p(x)=4x^3-x^2-x+9\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\)-termen är \\(-x\\)</p><div class=\"facit-matte\">\\[-x=-1\\cdot x\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten är talet framför x, med tecken</p><p>När det inte står något tal framför x är koefficienten 1 eller −1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koefficienten är \\(-1\\).</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket tal står framför \\(x\\) om man skriver ut det?</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1404",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till polynomet \\(p(x)=x^2-2x-3\\).</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Grafen till p(x) = x i kvadrat minus 2x minus 3 för x mellan −3 och 5, med heltalsrutnät\" style=\"max-width:100%;height:auto\"><title>Grafen till p(x) = x i kvadrat minus 2x minus 3 för x mellan −3 och 5, med heltalsrutnät</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"83.0\" y1=\"260.0\" x2=\"83.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"120.0\" y1=\"260.0\" x2=\"120.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"157.0\" y1=\"260.0\" x2=\"157.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"260.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"231.0\" y1=\"260.0\" x2=\"231.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.0\" y1=\"260.0\" x2=\"268.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"305.0\" y1=\"260.0\" x2=\"305.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"239.8\" x2=\"342.0\" y2=\"239.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"219.7\" x2=\"342.0\" y2=\"219.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"199.5\" x2=\"342.0\" y2=\"199.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"342.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"159.2\" x2=\"342.0\" y2=\"159.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"342.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"118.8\" x2=\"342.0\" y2=\"118.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.7\" x2=\"342.0\" y2=\"98.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"78.5\" x2=\"342.0\" y2=\"78.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"58.3\" x2=\"342.0\" y2=\"58.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"38.2\" x2=\"342.0\" y2=\"38.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"159.2\" x2=\"343.0\" y2=\"159.2\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,159.2 343.0,163.2 343.0,155.1\" fill=\"#203746\"/><line x1=\"157.0\" y1=\"260.0\" x2=\"157.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"157.0,8.0 161.1,17.0 152.9,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"155.2\" x2=\"46.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"83.0\" y1=\"155.2\" x2=\"83.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"120.0\" y1=\"155.2\" x2=\"120.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"157.0\" y1=\"155.2\" x2=\"157.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"155.2\" x2=\"194.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"231.0\" y1=\"155.2\" x2=\"231.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"268.0\" y1=\"155.2\" x2=\"268.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"305.0\" y1=\"155.2\" x2=\"305.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"155.2\" x2=\"342.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"260.0\" x2=\"161.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"239.8\" x2=\"161.0\" y2=\"239.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"219.7\" x2=\"161.0\" y2=\"219.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"199.5\" x2=\"161.0\" y2=\"199.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"179.3\" x2=\"161.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"159.2\" x2=\"161.0\" y2=\"159.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"139.0\" x2=\"161.0\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"118.8\" x2=\"161.0\" y2=\"118.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"98.7\" x2=\"161.0\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"78.5\" x2=\"161.0\" y2=\"78.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"58.3\" x2=\"161.0\" y2=\"58.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"38.2\" x2=\"161.0\" y2=\"38.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"18.0\" x2=\"161.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"150.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"166.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"71.9,20.2 73.1,24.6 74.4,29.0 75.6,33.3 76.8,37.6 78.1,41.8 79.3,46.0 80.5,50.2 81.8,54.3 83.0,58.3 84.2,62.3 85.5,66.3 86.7,70.2 87.9,74.1 89.2,77.9 90.4,81.7 91.6,85.5 92.9,89.2 94.1,92.8 95.3,96.4 96.6,100.0 97.8,103.5 99.0,107.0 100.3,110.4 101.5,113.8 102.7,117.1 104.0,120.4 105.2,123.7 106.4,126.9 107.7,130.0 108.9,133.2 110.1,136.2 111.4,139.2 112.6,142.2 113.8,145.2 115.1,148.1 116.3,150.9 117.5,153.7 118.8,156.5 120.0,159.2 121.2,161.8 122.5,164.5 123.7,167.0 124.9,169.6 126.2,172.1 127.4,174.5 128.6,176.9 129.9,179.2 131.1,181.6 132.3,183.8 133.6,186.0 134.8,188.2 136.0,190.3 137.3,192.4 138.5,194.5 139.7,196.5 141.0,198.4 142.2,200.3 143.4,202.2 144.7,204.0 145.9,205.8 147.1,207.5 148.4,209.2 149.6,210.8 150.8,212.4 152.1,213.9 153.3,215.4 154.5,216.9 155.8,218.3 157.0,219.7 158.2,221.0 159.5,222.3 160.7,223.5 161.9,224.7 163.2,225.8 164.4,226.9 165.6,228.0 166.9,229.0 168.1,230.0 169.3,230.9 170.6,231.7 171.8,232.6 173.0,233.4 174.3,234.1 175.5,234.8 176.7,235.4 178.0,236.0 179.2,236.6 180.4,237.1 181.7,237.6 182.9,238.0 184.1,238.4 185.4,238.7 186.6,239.0 187.8,239.3 189.1,239.5 190.3,239.6 191.5,239.7 192.8,239.8 194.0,239.8 195.2,239.8 196.5,239.7 197.7,239.6 198.9,239.5 200.2,239.3 201.4,239.0 202.6,238.7 203.9,238.4 205.1,238.0 206.3,237.6 207.6,237.1 208.8,236.6 210.0,236.0 211.3,235.4 212.5,234.8 213.7,234.1 215.0,233.4 216.2,232.6 217.4,231.7 218.7,230.9 219.9,230.0 221.1,229.0 222.4,228.0 223.6,226.9 224.8,225.8 226.1,224.7 227.3,223.5 228.5,222.3 229.8,221.0 231.0,219.7 232.2,218.3 233.5,216.9 234.7,215.4 235.9,213.9 237.2,212.4 238.4,210.8 239.6,209.2 240.9,207.5 242.1,205.8 243.3,204.0 244.6,202.2 245.8,200.3 247.0,198.4 248.3,196.5 249.5,194.5 250.7,192.4 252.0,190.3 253.2,188.2 254.4,186.0 255.7,183.8 256.9,181.6 258.1,179.2 259.4,176.9 260.6,174.5 261.8,172.1 263.1,169.6 264.3,167.0 265.5,164.5 266.8,161.8 268.0,159.2 269.2,156.5 270.5,153.7 271.7,150.9 272.9,148.1 274.2,145.2 275.4,142.2 276.6,139.2 277.9,136.2 279.1,133.2 280.3,130.0 281.6,126.9 282.8,123.7 284.0,120.4 285.3,117.1 286.5,113.8 287.7,110.4 289.0,107.0 290.2,103.5 291.4,100.0 292.7,96.4 293.9,92.8 295.1,89.2 296.4,85.5 297.6,81.7 298.8,77.9 300.1,74.1 301.3,70.2 302.5,66.3 303.8,62.3 305.0,58.3 306.2,54.3 307.5,50.2 308.7,46.0 309.9,41.8 311.2,37.6 312.4,33.3 313.6,29.0 314.9,24.6 316.1,20.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"83.0\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"120.0\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"194.0\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"231.0\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"268.0\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"305.0\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"342.0\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"149.0\" y=\"244.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"149.0\" y=\"204.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"149.0\" y=\"123.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"149.0\" y=\"83.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"149.0\" y=\"42.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text></svg></span></span><p>Använd grafen för att bestämma \\(p(-2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(p(-2)\\) är grafens \\(y\\)-värde där \\(x=-2\\)</p><p>Grafen går genom punkten \\((-2,\\,5)\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med formeln: \\(p(-2)=(-2)^2-2(-2)-3\\)</p><div class=\"facit-matte\">\\[p(-2)=4+4-3=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(-2)=5\\)</p></div>",
+    "familj": "Polynom och deras grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Gå upp från \\(x=-2\\) till grafen och läs av \\(y\\)-värdet.</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1405",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till ett polynom \\(p\\).</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Grafen till polynomet p, en rät linje genom (0, 2) och (2, 3)\" style=\"max-width:100%;height:auto\"><title>Grafen till polynomet p, en rät linje genom (0, 2) och (2, 3)</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"83.0\" y1=\"260.0\" x2=\"83.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"120.0\" y1=\"260.0\" x2=\"120.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"157.0\" y1=\"260.0\" x2=\"157.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"260.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"231.0\" y1=\"260.0\" x2=\"231.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.0\" y1=\"260.0\" x2=\"268.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"305.0\" y1=\"260.0\" x2=\"305.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"225.4\" x2=\"342.0\" y2=\"225.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"190.9\" x2=\"342.0\" y2=\"190.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"156.3\" x2=\"342.0\" y2=\"156.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"121.7\" x2=\"342.0\" y2=\"121.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"87.1\" x2=\"342.0\" y2=\"87.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"52.6\" x2=\"342.0\" y2=\"52.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"190.9\" x2=\"343.0\" y2=\"190.9\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,190.9 343.0,194.9 343.0,186.8\" fill=\"#203746\"/><line x1=\"194.0\" y1=\"260.0\" x2=\"194.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"194.0,8.0 198.1,17.0 189.9,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"186.9\" x2=\"46.0\" y2=\"194.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"83.0\" y1=\"186.9\" x2=\"83.0\" y2=\"194.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"120.0\" y1=\"186.9\" x2=\"120.0\" y2=\"194.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"157.0\" y1=\"186.9\" x2=\"157.0\" y2=\"194.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"186.9\" x2=\"194.0\" y2=\"194.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"231.0\" y1=\"186.9\" x2=\"231.0\" y2=\"194.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"268.0\" y1=\"186.9\" x2=\"268.0\" y2=\"194.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"305.0\" y1=\"186.9\" x2=\"305.0\" y2=\"194.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"186.9\" x2=\"342.0\" y2=\"194.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"260.0\" x2=\"198.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"225.4\" x2=\"198.0\" y2=\"225.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"190.9\" x2=\"198.0\" y2=\"190.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"156.3\" x2=\"198.0\" y2=\"156.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"121.7\" x2=\"198.0\" y2=\"121.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"87.1\" x2=\"198.0\" y2=\"87.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"52.6\" x2=\"198.0\" y2=\"52.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"18.0\" x2=\"198.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"181.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"203.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,190.9 47.2,190.3 48.5,189.7 49.7,189.1 50.9,188.6 52.2,188.0 53.4,187.4 54.6,186.8 55.9,186.2 57.1,185.7 58.3,185.1 59.6,184.5 60.8,183.9 62.0,183.4 63.3,182.8 64.5,182.2 65.7,181.6 67.0,181.1 68.2,180.5 69.4,179.9 70.7,179.3 71.9,178.8 73.1,178.2 74.4,177.6 75.6,177.0 76.8,176.5 78.1,175.9 79.3,175.3 80.5,174.7 81.8,174.1 83.0,173.6 84.2,173.0 85.5,172.4 86.7,171.8 87.9,171.3 89.2,170.7 90.4,170.1 91.6,169.5 92.9,169.0 94.1,168.4 95.3,167.8 96.6,167.2 97.8,166.7 99.0,166.1 100.3,165.5 101.5,164.9 102.7,164.4 104.0,163.8 105.2,163.2 106.4,162.6 107.7,162.0 108.9,161.5 110.1,160.9 111.4,160.3 112.6,159.7 113.8,159.2 115.1,158.6 116.3,158.0 117.5,157.4 118.8,156.9 120.0,156.3 121.2,155.7 122.5,155.1 123.7,154.6 124.9,154.0 126.2,153.4 127.4,152.8 128.6,152.3 129.9,151.7 131.1,151.1 132.3,150.5 133.6,149.9 134.8,149.4 136.0,148.8 137.3,148.2 138.5,147.6 139.7,147.1 141.0,146.5 142.2,145.9 143.4,145.3 144.7,144.8 145.9,144.2 147.1,143.6 148.4,143.0 149.6,142.5 150.8,141.9 152.1,141.3 153.3,140.7 154.5,140.2 155.8,139.6 157.0,139.0 158.2,138.4 159.5,137.8 160.7,137.3 161.9,136.7 163.2,136.1 164.4,135.5 165.6,135.0 166.9,134.4 168.1,133.8 169.3,133.2 170.6,132.7 171.8,132.1 173.0,131.5 174.3,130.9 175.5,130.4 176.7,129.8 178.0,129.2 179.2,128.6 180.4,128.1 181.7,127.5 182.9,126.9 184.1,126.3 185.4,125.7 186.6,125.2 187.8,124.6 189.1,124.0 190.3,123.4 191.5,122.9 192.8,122.3 194.0,121.7 195.2,121.1 196.5,120.6 197.7,120.0 198.9,119.4 200.2,118.8 201.4,118.3 202.6,117.7 203.9,117.1 205.1,116.5 206.3,116.0 207.6,115.4 208.8,114.8 210.0,114.2 211.3,113.6 212.5,113.1 213.7,112.5 215.0,111.9 216.2,111.3 217.4,110.8 218.7,110.2 219.9,109.6 221.1,109.0 222.4,108.5 223.6,107.9 224.8,107.3 226.1,106.7 227.3,106.2 228.5,105.6 229.8,105.0 231.0,104.4 232.2,103.9 233.5,103.3 234.7,102.7 235.9,102.1 237.2,101.5 238.4,101.0 239.6,100.4 240.9,99.8 242.1,99.2 243.3,98.7 244.6,98.1 245.8,97.5 247.0,96.9 248.3,96.4 249.5,95.8 250.7,95.2 252.0,94.6 253.2,94.1 254.4,93.5 255.7,92.9 256.9,92.3 258.1,91.8 259.4,91.2 260.6,90.6 261.8,90.0 263.1,89.4 264.3,88.9 265.5,88.3 266.8,87.7 268.0,87.1 269.2,86.6 270.5,86.0 271.7,85.4 272.9,84.8 274.2,84.3 275.4,83.7 276.6,83.1 277.9,82.5 279.1,82.0 280.3,81.4 281.6,80.8 282.8,80.2 284.0,79.7 285.3,79.1 286.5,78.5 287.7,77.9 289.0,77.3 290.2,76.8 291.4,76.2 292.7,75.6 293.9,75.0 295.1,74.5 296.4,73.9 297.6,73.3 298.8,72.7 300.1,72.2 301.3,71.6 302.5,71.0 303.8,70.4 305.0,69.9 306.2,69.3 307.5,68.7 308.7,68.1 309.9,67.6 311.2,67.0 312.4,66.4 313.6,65.8 314.9,65.2 316.1,64.7 317.3,64.1 318.6,63.5 319.8,62.9 321.0,62.4 322.3,61.8 323.5,61.2 324.7,60.6 326.0,60.1 327.2,59.5 328.4,58.9 329.7,58.3 330.9,57.8 332.1,57.2 333.4,56.6 334.6,56.0 335.8,55.5 337.1,54.9 338.3,54.3 339.5,53.7 340.8,53.1 342.0,52.6\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"208.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"83.0\" y=\"208.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"120.0\" y=\"208.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"157.0\" y=\"208.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"231.0\" y=\"208.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"268.0\" y=\"208.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"305.0\" y=\"208.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"342.0\" y=\"208.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"186.0\" y=\"229.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"186.0\" y=\"160.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"186.0\" y=\"126.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"186.0\" y=\"91.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"186.0\" y=\"57.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text></svg></span></span><p>Vilket gradtal har \\(p\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen är en rät linje</p><p>Räta linjer som lutar har formen \\(p(x)=kx+m\\) med \\(k\\neq0\\).</p></li><li><p class=\"facit-rubrik\">Graden är den högsta exponenten: \\(a_nx^n+\\ldots+a_1x+a_0\\) har graden \\(n\\) om \\(a_n\\neq0\\)</p><div class=\"facit-matte\">\\[p(x)=0{,}5x+2\\quad\\Rightarrow\\quad\\text{grad }1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gradtalet är 1.</p></div>",
+    "familj": "Polynom och deras grafer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken typ av graf har ett polynom av grad 1? Och av grad 2?</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1406",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För polynomen \\(p\\) och \\(q\\) gäller att \\(p(x)=2x^2+3x\\) och \\(q(x)=x^2-5x+4\\).</p><p>Bestäm \\(p(x)+q(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla termer med samma exponent</p><div class=\"facit-matte\">\\[(2x^2+x^2)+(3x-5x)+4\\]</div></li><li><p class=\"facit-rubrik\">Addera koefficienterna: \\(ax^n+bx^n=(a+b)x^n\\)</p><div class=\"facit-matte\">\\[p(x)+q(x)=3x^2-2x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(x)+q(x)=3x^2-2x+4\\)</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "3x^2-2x+4",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Lägg ihop \\(x^2\\)-termerna för sig och \\(x\\)-termerna för sig.</p>",
+    "tillagd": "ma3 polynom 2026-12-08",
+    "kgInstruktion": "Skriv polynomet utan parenteser."
+  },
+  {
+    "id": "1.1407",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett företags vinst i kronor när det säljer \\(x\\) varor är \\(V(x)=-2x^2+120x-500\\).</p><p>Hur stor är vinsten när företaget säljer 10 varor?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(V(10)\\)</p><div class=\"facit-matte\">\\[V(10)=-2\\cdot10^2+120\\cdot10-500\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera först, sedan multiplikationerna</p><div class=\"facit-matte\">\\[V(10)=-200+1200-500=500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinsten är 500 kr.</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 500,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in \\(x=10\\). Tänk på att \\(-2\\cdot10^2=-200\\).</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1408",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till \\(p(x)=x^2-6x+c\\). Grafen skär \\(y\\)-axeln i punkten \\((0,\\,5)\\).</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Grafen till p(x) = x i kvadrat minus 6x plus c med punkten (0, 5) markerad på y-axeln\" style=\"max-width:100%;height:auto\"><title>Grafen till p(x) = x i kvadrat minus 6x plus c med punkten (0, 5) markerad på y-axeln</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"83.0\" y1=\"260.0\" x2=\"83.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"120.0\" y1=\"260.0\" x2=\"120.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"157.0\" y1=\"260.0\" x2=\"157.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"260.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"231.0\" y1=\"260.0\" x2=\"231.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.0\" y1=\"260.0\" x2=\"268.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"305.0\" y1=\"260.0\" x2=\"305.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"239.8\" x2=\"342.0\" y2=\"239.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"219.7\" x2=\"342.0\" y2=\"219.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"199.5\" x2=\"342.0\" y2=\"199.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"342.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"159.2\" x2=\"342.0\" y2=\"159.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"342.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"118.8\" x2=\"342.0\" y2=\"118.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.7\" x2=\"342.0\" y2=\"98.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"78.5\" x2=\"342.0\" y2=\"78.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"58.3\" x2=\"342.0\" y2=\"58.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"38.2\" x2=\"342.0\" y2=\"38.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"159.2\" x2=\"343.0\" y2=\"159.2\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,159.2 343.0,163.2 343.0,155.1\" fill=\"#203746\"/><line x1=\"83.0\" y1=\"260.0\" x2=\"83.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"83.0,8.0 87.0,17.0 79.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"155.2\" x2=\"46.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"83.0\" y1=\"155.2\" x2=\"83.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"120.0\" y1=\"155.2\" x2=\"120.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"157.0\" y1=\"155.2\" x2=\"157.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"155.2\" x2=\"194.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"231.0\" y1=\"155.2\" x2=\"231.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"268.0\" y1=\"155.2\" x2=\"268.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"305.0\" y1=\"155.2\" x2=\"305.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"155.2\" x2=\"342.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.0\" y1=\"260.0\" x2=\"87.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.0\" y1=\"239.8\" x2=\"87.0\" y2=\"239.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.0\" y1=\"219.7\" x2=\"87.0\" y2=\"219.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.0\" y1=\"199.5\" x2=\"87.0\" y2=\"199.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.0\" y1=\"179.3\" x2=\"87.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.0\" y1=\"159.2\" x2=\"87.0\" y2=\"159.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.0\" y1=\"139.0\" x2=\"87.0\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.0\" y1=\"118.8\" x2=\"87.0\" y2=\"118.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.0\" y1=\"98.7\" x2=\"87.0\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.0\" y1=\"78.5\" x2=\"87.0\" y2=\"78.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.0\" y1=\"58.3\" x2=\"87.0\" y2=\"58.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.0\" y1=\"38.2\" x2=\"87.0\" y2=\"38.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.0\" y1=\"18.0\" x2=\"87.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"150.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"92.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"71.9,20.2 73.1,24.6 74.4,29.0 75.6,33.3 76.8,37.6 78.1,41.8 79.3,46.0 80.5,50.2 81.8,54.3 83.0,58.3 84.2,62.3 85.5,66.3 86.7,70.2 87.9,74.1 89.2,77.9 90.4,81.7 91.6,85.5 92.9,89.2 94.1,92.8 95.3,96.4 96.6,100.0 97.8,103.5 99.0,107.0 100.3,110.4 101.5,113.8 102.7,117.1 104.0,120.4 105.2,123.7 106.4,126.9 107.7,130.0 108.9,133.2 110.1,136.2 111.4,139.2 112.6,142.2 113.8,145.2 115.1,148.1 116.3,150.9 117.5,153.7 118.8,156.5 120.0,159.2 121.2,161.8 122.5,164.5 123.7,167.0 124.9,169.6 126.2,172.1 127.4,174.5 128.6,176.9 129.9,179.2 131.1,181.6 132.3,183.8 133.6,186.0 134.8,188.2 136.0,190.3 137.3,192.4 138.5,194.5 139.7,196.5 141.0,198.4 142.2,200.3 143.4,202.2 144.7,204.0 145.9,205.8 147.1,207.5 148.4,209.2 149.6,210.8 150.8,212.4 152.1,213.9 153.3,215.4 154.5,216.9 155.8,218.3 157.0,219.7 158.2,221.0 159.5,222.3 160.7,223.5 161.9,224.7 163.2,225.8 164.4,226.9 165.6,228.0 166.9,229.0 168.1,230.0 169.3,230.9 170.6,231.7 171.8,232.6 173.0,233.4 174.3,234.1 175.5,234.8 176.7,235.4 178.0,236.0 179.2,236.6 180.4,237.1 181.7,237.6 182.9,238.0 184.1,238.4 185.4,238.7 186.6,239.0 187.8,239.3 189.1,239.5 190.3,239.6 191.5,239.7 192.8,239.8 194.0,239.8 195.2,239.8 196.5,239.7 197.7,239.6 198.9,239.5 200.2,239.3 201.4,239.0 202.6,238.7 203.9,238.4 205.1,238.0 206.3,237.6 207.6,237.1 208.8,236.6 210.0,236.0 211.3,235.4 212.5,234.8 213.7,234.1 215.0,233.4 216.2,232.6 217.4,231.7 218.7,230.9 219.9,230.0 221.1,229.0 222.4,228.0 223.6,226.9 224.8,225.8 226.1,224.7 227.3,223.5 228.5,222.3 229.8,221.0 231.0,219.7 232.2,218.3 233.5,216.9 234.7,215.4 235.9,213.9 237.2,212.4 238.4,210.8 239.6,209.2 240.9,207.5 242.1,205.8 243.3,204.0 244.6,202.2 245.8,200.3 247.0,198.4 248.3,196.5 249.5,194.5 250.7,192.4 252.0,190.3 253.2,188.2 254.4,186.0 255.7,183.8 256.9,181.6 258.1,179.2 259.4,176.9 260.6,174.5 261.8,172.1 263.1,169.6 264.3,167.0 265.5,164.5 266.8,161.8 268.0,159.2 269.2,156.5 270.5,153.7 271.7,150.9 272.9,148.1 274.2,145.2 275.4,142.2 276.6,139.2 277.9,136.2 279.1,133.2 280.3,130.0 281.6,126.9 282.8,123.7 284.0,120.4 285.3,117.1 286.5,113.8 287.7,110.4 289.0,107.0 290.2,103.5 291.4,100.0 292.7,96.4 293.9,92.8 295.1,89.2 296.4,85.5 297.6,81.7 298.8,77.9 300.1,74.1 301.3,70.2 302.5,66.3 303.8,62.3 305.0,58.3 306.2,54.3 307.5,50.2 308.7,46.0 309.9,41.8 311.2,37.6 312.4,33.3 313.6,29.0 314.9,24.6 316.1,20.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"120.0\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"157.0\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"194.0\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"231.0\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"268.0\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"305.0\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"342.0\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"75.0\" y=\"244.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"75.0\" y=\"204.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"75.0\" y=\"123.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"75.0\" y=\"83.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"75.0\" y=\"42.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><circle cx=\"83.0\" cy=\"58.3\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"93.0\" y=\"52.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(0, 5)</text></svg></span></span><p>Bestäm \\(c\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen skär \\(y\\)-axeln där \\(x=0\\)</p><div class=\"facit-matte\">\\[p(0)=0-0+c=c\\]</div></li><li><p class=\"facit-rubrik\">Punkten \\((0,\\,5)\\) ger \\(p(0)=5\\)</p><div class=\"facit-matte\">\\[c=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=5\\)</p></div>",
+    "familj": "Polynom och deras grafer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad blir \\(p(0)\\) för det här polynomet?</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1409",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken grad har polynomet \\(p(x)=(x+1)(x-3)\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut: \\(x\\cdot x=x^2\\) ger den högsta potensen</p><div class=\"facit-matte\">\\[p(x)=x^2-3x+x-3=x^2-2x-3\\]</div></li><li><p class=\"facit-rubrik\">Graden är den högsta exponenten: \\(a_nx^n+\\ldots+a_1x+a_0\\) har graden \\(n\\) om \\(a_n\\neq0\\)</p><p>Den högsta exponenten är 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graden är 2.</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken term med högst exponent får du när du multiplicerar parenteserna?</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1410",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till polynomet \\(p\\).</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Grafen till andragradspolynomet p med lägsta punkten (2, −4), heltalsrutnät\" style=\"max-width:100%;height:auto\"><title>Grafen till andragradspolynomet p med lägsta punkten (2, −4), heltalsrutnät</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"95.3\" y1=\"260.0\" x2=\"95.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"144.7\" y1=\"260.0\" x2=\"144.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"260.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.3\" y1=\"260.0\" x2=\"243.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"292.7\" y1=\"260.0\" x2=\"292.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"235.8\" x2=\"342.0\" y2=\"235.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"211.6\" x2=\"342.0\" y2=\"211.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"187.4\" x2=\"342.0\" y2=\"187.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"163.2\" x2=\"342.0\" y2=\"163.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"342.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"114.8\" x2=\"342.0\" y2=\"114.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"90.6\" x2=\"342.0\" y2=\"90.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"66.4\" x2=\"342.0\" y2=\"66.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"42.2\" x2=\"342.0\" y2=\"42.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"343.0\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,139.0 343.0,143.1 343.0,134.9\" fill=\"#203746\"/><line x1=\"95.3\" y1=\"260.0\" x2=\"95.3\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"95.3,8.0 99.4,17.0 91.3,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"135.0\" x2=\"46.0\" y2=\"143.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"95.3\" y1=\"135.0\" x2=\"95.3\" y2=\"143.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"144.7\" y1=\"135.0\" x2=\"144.7\" y2=\"143.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"135.0\" x2=\"194.0\" y2=\"143.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"243.3\" y1=\"135.0\" x2=\"243.3\" y2=\"143.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"292.7\" y1=\"135.0\" x2=\"292.7\" y2=\"143.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"135.0\" x2=\"342.0\" y2=\"143.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"260.0\" x2=\"99.3\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"235.8\" x2=\"99.3\" y2=\"235.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"211.6\" x2=\"99.3\" y2=\"211.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"187.4\" x2=\"99.3\" y2=\"187.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"163.2\" x2=\"99.3\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"139.0\" x2=\"99.3\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"114.8\" x2=\"99.3\" y2=\"114.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"90.6\" x2=\"99.3\" y2=\"90.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"66.4\" x2=\"99.3\" y2=\"66.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"42.2\" x2=\"99.3\" y2=\"42.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"18.0\" x2=\"99.3\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"130.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"104.3\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,18.0 47.2,21.6 48.5,25.2 49.7,28.8 50.9,32.3 52.2,35.8 53.4,39.2 54.6,42.7 55.9,46.1 57.1,49.4 58.3,52.8 59.6,56.1 60.8,59.4 62.0,62.6 63.3,65.9 64.5,69.0 65.7,72.2 67.0,75.3 68.2,78.4 69.4,81.5 70.7,84.6 71.9,87.6 73.1,90.5 74.4,93.5 75.6,96.4 76.8,99.3 78.1,102.2 79.3,105.0 80.5,107.8 81.8,110.5 83.0,113.3 84.2,116.0 85.5,118.7 86.7,121.3 87.9,123.9 89.2,126.5 90.4,129.1 91.6,131.6 92.9,134.1 94.1,136.6 95.3,139.0 96.6,141.4 97.8,143.8 99.0,146.1 100.3,148.4 101.5,150.7 102.7,153.0 104.0,155.2 105.2,157.4 106.4,159.6 107.7,161.7 108.9,163.8 110.1,165.9 111.4,167.9 112.6,169.9 113.8,171.9 115.1,173.8 116.3,175.8 117.5,177.7 118.8,179.5 120.0,181.4 121.2,183.1 122.5,184.9 123.7,186.7 124.9,188.4 126.2,190.0 127.4,191.7 128.6,193.3 129.9,194.9 131.1,196.5 132.3,198.0 133.6,199.5 134.8,201.0 136.0,202.4 137.3,203.8 138.5,205.2 139.7,206.5 141.0,207.8 142.2,209.1 143.4,210.4 144.7,211.6 145.9,212.8 147.1,214.0 148.4,215.1 149.6,216.2 150.8,217.3 152.1,218.3 153.3,219.3 154.5,220.3 155.8,221.3 157.0,222.2 158.2,223.1 159.5,223.9 160.7,224.8 161.9,225.6 163.2,226.3 164.4,227.1 165.6,227.8 166.9,228.5 168.1,229.1 169.3,229.8 170.6,230.3 171.8,230.9 173.0,231.4 174.3,231.9 175.5,232.4 176.7,232.8 178.0,233.2 179.2,233.6 180.4,234.0 181.7,234.3 182.9,234.6 184.1,234.8 185.4,235.1 186.6,235.3 187.8,235.4 189.1,235.6 190.3,235.7 191.5,235.7 192.8,235.8 194.0,235.8 195.2,235.8 196.5,235.7 197.7,235.7 198.9,235.6 200.2,235.4 201.4,235.3 202.6,235.1 203.9,234.8 205.1,234.6 206.3,234.3 207.6,234.0 208.8,233.6 210.0,233.2 211.3,232.8 212.5,232.4 213.7,231.9 215.0,231.4 216.2,230.9 217.4,230.3 218.7,229.8 219.9,229.1 221.1,228.5 222.4,227.8 223.6,227.1 224.8,226.3 226.1,225.6 227.3,224.8 228.5,223.9 229.8,223.1 231.0,222.2 232.2,221.3 233.5,220.3 234.7,219.3 235.9,218.3 237.2,217.3 238.4,216.2 239.6,215.1 240.9,214.0 242.1,212.8 243.3,211.6 244.6,210.4 245.8,209.1 247.0,207.8 248.3,206.5 249.5,205.2 250.7,203.8 252.0,202.4 253.2,201.0 254.4,199.5 255.7,198.0 256.9,196.5 258.1,194.9 259.4,193.3 260.6,191.7 261.8,190.0 263.1,188.4 264.3,186.7 265.5,184.9 266.8,183.1 268.0,181.4 269.2,179.5 270.5,177.7 271.7,175.8 272.9,173.8 274.2,171.9 275.4,169.9 276.6,167.9 277.9,165.9 279.1,163.8 280.3,161.7 281.6,159.6 282.8,157.4 284.0,155.2 285.3,153.0 286.5,150.7 287.7,148.4 289.0,146.1 290.2,143.8 291.4,141.4 292.7,139.0 293.9,136.6 295.1,134.1 296.4,131.6 297.6,129.1 298.8,126.5 300.1,123.9 301.3,121.3 302.5,118.7 303.8,116.0 305.0,113.3 306.2,110.5 307.5,107.8 308.7,105.0 309.9,102.2 311.2,99.3 312.4,96.4 313.6,93.5 314.9,90.5 316.1,87.6 317.3,84.6 318.6,81.5 319.8,78.4 321.0,75.3 322.3,72.2 323.5,69.0 324.7,65.9 326.0,62.6 327.2,59.4 328.4,56.1 329.7,52.8 330.9,49.4 332.1,46.1 333.4,42.7 334.6,39.2 335.8,35.8 337.1,32.3 338.3,28.8 339.5,25.2 340.8,21.6 342.0,18.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"157.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"144.7\" y=\"157.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"194.0\" y=\"157.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"243.3\" y=\"157.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"292.7\" y=\"157.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"342.0\" y=\"157.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"87.3\" y=\"240.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"87.3\" y=\"191.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"87.3\" y=\"95.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"87.3\" y=\"46.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text></svg></span></span><p>För vilket värde på \\(x\\) är \\(p(x)=-4\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Leta upp \\(y=-4\\) på grafen</p><p>Grafen når \\(y=-4\\) bara i sin lägsta punkt \\((2,\\,-4)\\).</p></li><li><p class=\"facit-rubrik\">Läs av x-koordinaten</p><div class=\"facit-matte\">\\[x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
+    "familj": "Polynom och deras grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Var på grafen är \\(y\\)-värdet \\(-4\\)?</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1411",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En kvadrat har sidan \\((x+3)\\) cm. Arean skrivs som ett polynom.</p><p>Vilken koefficient har \\(x\\)-termen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(x+3)^2=x^2+2\\cdot3x+9=x^2+6x+9\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\)-termen är \\(6x\\)</p><p>Koefficienten är 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koefficienten är 6.</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Använd kvadreringsregeln på \\((x+3)^2\\).</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1412",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=x^2-3x\\).</p><p>Bestäm \\(p(x+1)\\) och förenkla.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt varje \\(x\\) mot \\((x+1)\\)</p><div class=\"facit-matte\">\\[p(x+1)=(x+1)^2-3(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((x+1)^2=x^2+2x+1\\)</p><div class=\"facit-matte\">\\[p(x+1)=x^2+2x+1-3x-3\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna</p><div class=\"facit-matte\">\\[p(x+1)=x^2-x-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(x+1)=x^2-x-2\\)</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x^2-x-2",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in hela uttrycket \\((x+1)\\) där det står \\(x\\). Glöm inte parenteserna.</p>",
+    "tillagd": "ma3 polynom 2026-12-08",
+    "kgInstruktion": "Skriv polynomet utan parenteser."
+  },
+  {
+    "id": "1.1413",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=x^2+bx+3\\) och \\(p(2)=1\\).</p><p>Bestäm \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) och använd \\(p(2)=1\\)</p><div class=\"facit-matte\">\\[2^2+2b+3=1\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(b\\)</p><div class=\"facit-matte\">\\[2b=1-7=-6\\quad\\Rightarrow\\quad b=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=-3\\)</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv upp \\(p(2)\\) med \\(b\\) kvar och sätt det lika med 1.</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1414",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till \\(y=p(x)\\) och den streckade linjen \\(y=3\\).</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Grafen till andragradspolynomet p och den streckade linjen y = 3, heltalsrutnät\" style=\"max-width:100%;height:auto\"><title>Grafen till andragradspolynomet p och den streckade linjen y = 3, heltalsrutnät</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"83.0\" y1=\"260.0\" x2=\"83.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"120.0\" y1=\"260.0\" x2=\"120.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"157.0\" y1=\"260.0\" x2=\"157.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"260.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"231.0\" y1=\"260.0\" x2=\"231.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.0\" y1=\"260.0\" x2=\"268.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"305.0\" y1=\"260.0\" x2=\"305.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"235.8\" x2=\"342.0\" y2=\"235.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"211.6\" x2=\"342.0\" y2=\"211.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"187.4\" x2=\"342.0\" y2=\"187.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"163.2\" x2=\"342.0\" y2=\"163.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"342.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"114.8\" x2=\"342.0\" y2=\"114.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"90.6\" x2=\"342.0\" y2=\"90.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"66.4\" x2=\"342.0\" y2=\"66.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"42.2\" x2=\"342.0\" y2=\"42.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"211.6\" x2=\"343.0\" y2=\"211.6\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,211.6 343.0,215.7 343.0,207.6\" fill=\"#203746\"/><line x1=\"120.0\" y1=\"260.0\" x2=\"120.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"120.0,8.0 124.0,17.0 116.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"207.6\" x2=\"46.0\" y2=\"215.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"83.0\" y1=\"207.6\" x2=\"83.0\" y2=\"215.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"120.0\" y1=\"207.6\" x2=\"120.0\" y2=\"215.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"157.0\" y1=\"207.6\" x2=\"157.0\" y2=\"215.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"207.6\" x2=\"194.0\" y2=\"215.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"231.0\" y1=\"207.6\" x2=\"231.0\" y2=\"215.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"268.0\" y1=\"207.6\" x2=\"268.0\" y2=\"215.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"305.0\" y1=\"207.6\" x2=\"305.0\" y2=\"215.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"207.6\" x2=\"342.0\" y2=\"215.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"260.0\" x2=\"124.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"235.8\" x2=\"124.0\" y2=\"235.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"211.6\" x2=\"124.0\" y2=\"211.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"187.4\" x2=\"124.0\" y2=\"187.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"163.2\" x2=\"124.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"139.0\" x2=\"124.0\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"114.8\" x2=\"124.0\" y2=\"114.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"90.6\" x2=\"124.0\" y2=\"90.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"66.4\" x2=\"124.0\" y2=\"66.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"42.2\" x2=\"124.0\" y2=\"42.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.0\" y1=\"18.0\" x2=\"124.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"202.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"129.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"46.0\" y1=\"139.0\" x2=\"342.0\" y2=\"139.0\" stroke=\"#b25c17\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><polyline points=\"83.0,18.0 84.2,22.8 85.5,27.6 86.7,32.3 87.9,36.9 89.2,41.5 90.4,46.1 91.6,50.6 92.9,55.0 94.1,59.4 95.3,63.7 96.6,68.0 97.8,72.2 99.0,76.4 100.3,80.5 101.5,84.6 102.7,88.6 104.0,92.5 105.2,96.4 106.4,100.3 107.7,104.0 108.9,107.8 110.1,111.5 111.4,115.1 112.6,118.7 113.8,122.2 115.1,125.7 116.3,129.1 117.5,132.4 118.8,135.7 120.0,139.0 121.2,142.2 122.5,145.3 123.7,148.4 124.9,151.5 126.2,154.5 127.4,157.4 128.6,160.3 129.9,163.1 131.1,165.9 132.3,168.6 133.6,171.2 134.8,173.8 136.0,176.4 137.3,178.9 138.5,181.4 139.7,183.7 141.0,186.1 142.2,188.4 143.4,190.6 144.7,192.8 145.9,194.9 147.1,197.0 148.4,199.0 149.6,201.0 150.8,202.9 152.1,204.7 153.3,206.5 154.5,208.3 155.8,210.0 157.0,211.6 158.2,213.2 159.5,214.7 160.7,216.2 161.9,217.6 163.2,219.0 164.4,220.3 165.6,221.6 166.9,222.8 168.1,223.9 169.3,225.0 170.6,226.1 171.8,227.1 173.0,228.0 174.3,228.9 175.5,229.8 176.7,230.5 178.0,231.3 179.2,231.9 180.4,232.5 181.7,233.1 182.9,233.6 184.1,234.1 185.4,234.5 186.6,234.8 187.8,235.1 189.1,235.4 190.3,235.6 191.5,235.7 192.8,235.8 194.0,235.8 195.2,235.8 196.5,235.7 197.7,235.6 198.9,235.4 200.2,235.1 201.4,234.8 202.6,234.5 203.9,234.1 205.1,233.6 206.3,233.1 207.6,232.5 208.8,231.9 210.0,231.3 211.3,230.5 212.5,229.8 213.7,228.9 215.0,228.0 216.2,227.1 217.4,226.1 218.7,225.0 219.9,223.9 221.1,222.8 222.4,221.6 223.6,220.3 224.8,219.0 226.1,217.6 227.3,216.2 228.5,214.7 229.8,213.2 231.0,211.6 232.2,210.0 233.5,208.3 234.7,206.5 235.9,204.7 237.2,202.9 238.4,201.0 239.6,199.0 240.9,197.0 242.1,194.9 243.3,192.8 244.6,190.6 245.8,188.4 247.0,186.1 248.3,183.7 249.5,181.4 250.7,178.9 252.0,176.4 253.2,173.8 254.4,171.2 255.7,168.6 256.9,165.9 258.1,163.1 259.4,160.3 260.6,157.4 261.8,154.5 263.1,151.5 264.3,148.4 265.5,145.3 266.8,142.2 268.0,139.0 269.2,135.7 270.5,132.4 271.7,129.1 272.9,125.7 274.2,122.2 275.4,118.7 276.6,115.1 277.9,111.5 279.1,107.8 280.3,104.0 281.6,100.3 282.8,96.4 284.0,92.5 285.3,88.6 286.5,84.6 287.7,80.5 289.0,76.4 290.2,72.2 291.4,68.0 292.7,63.7 293.9,59.4 295.1,55.0 296.4,50.6 297.6,46.1 298.8,41.5 300.1,36.9 301.3,32.3 302.5,27.6 303.8,22.8 305.0,18.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"229.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"83.0\" y=\"229.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"157.0\" y=\"229.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"194.0\" y=\"229.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"231.0\" y=\"229.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"268.0\" y=\"229.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"305.0\" y=\"229.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"342.0\" y=\"229.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"112.0\" y=\"167.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"112.0\" y=\"119.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"112.0\" y=\"70.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"112.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"338.3\" y=\"130.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 3</text></svg></span></span><p>Lös ekvationen \\(p(x)=3\\) med hjälp av grafen.</p>",
+    "kgInstruktion": "Skriv en lösning i varje svarsfält. Ordningen spelar ingen roll.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lösningarna är \\(x\\)-värdena där grafen skär linjen \\(y=3\\)</p><p>Grafen skär linjen i två punkter.</p></li><li><p class=\"facit-rubrik\">Avläsning</p><div class=\"facit-matte\">\\[x=0\\quad\\text{och}\\quad x=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(p(x)=x^2-4x+3\\)</p><div class=\"facit-matte\">\\[p(0)=3\\qquad p(4)=16-16+3=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) eller \\(x=4\\)</p></div>",
+    "familj": "Polynom och deras grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0,
+      4
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var skär grafen den streckade linjen?</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1415",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar graferna till polynomen \\(p\\) och \\(q\\).</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Graferna till andragradspolynomet p och förstagradspolynomet q, heltalsrutnät\" style=\"max-width:100%;height:auto\"><title>Graferna till andragradspolynomet p och förstagradspolynomet q, heltalsrutnät</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"88.3\" y1=\"260.0\" x2=\"88.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"130.6\" y1=\"260.0\" x2=\"130.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"172.9\" y1=\"260.0\" x2=\"172.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"215.1\" y1=\"260.0\" x2=\"215.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"257.4\" y1=\"260.0\" x2=\"257.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"299.7\" y1=\"260.0\" x2=\"299.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"233.1\" x2=\"342.0\" y2=\"233.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"206.2\" x2=\"342.0\" y2=\"206.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"342.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"152.4\" x2=\"342.0\" y2=\"152.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"125.6\" x2=\"342.0\" y2=\"125.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.7\" x2=\"342.0\" y2=\"98.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"71.8\" x2=\"342.0\" y2=\"71.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"44.9\" x2=\"342.0\" y2=\"44.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"206.2\" x2=\"343.0\" y2=\"206.2\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,206.2 343.0,210.3 343.0,202.2\" fill=\"#203746\"/><line x1=\"172.9\" y1=\"260.0\" x2=\"172.9\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"172.9,8.0 176.9,17.0 168.8,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"202.2\" x2=\"46.0\" y2=\"210.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"88.3\" y1=\"202.2\" x2=\"88.3\" y2=\"210.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"130.6\" y1=\"202.2\" x2=\"130.6\" y2=\"210.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"172.9\" y1=\"202.2\" x2=\"172.9\" y2=\"210.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"215.1\" y1=\"202.2\" x2=\"215.1\" y2=\"210.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"257.4\" y1=\"202.2\" x2=\"257.4\" y2=\"210.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"299.7\" y1=\"202.2\" x2=\"299.7\" y2=\"210.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"202.2\" x2=\"342.0\" y2=\"210.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"260.0\" x2=\"176.9\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"233.1\" x2=\"176.9\" y2=\"233.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"206.2\" x2=\"176.9\" y2=\"206.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"179.3\" x2=\"176.9\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"152.4\" x2=\"176.9\" y2=\"152.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"125.6\" x2=\"176.9\" y2=\"125.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"98.7\" x2=\"176.9\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"71.8\" x2=\"176.9\" y2=\"71.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"44.9\" x2=\"176.9\" y2=\"44.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"18.0\" x2=\"176.9\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"197.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"181.9\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"53.4,18.5 54.6,22.9 55.9,27.3 57.1,31.6 58.3,35.9 59.6,40.1 60.8,44.3 62.0,48.4 63.3,52.5 64.5,56.5 65.7,60.5 67.0,64.5 68.2,68.4 69.4,72.3 70.7,76.1 71.9,79.8 73.1,83.6 74.4,87.2 75.6,90.9 76.8,94.5 78.1,98.0 79.3,101.5 80.5,104.9 81.8,108.3 83.0,111.7 84.2,115.0 85.5,118.3 86.7,121.5 87.9,124.7 89.2,127.8 90.4,130.9 91.6,133.9 92.9,136.9 94.1,139.8 95.3,142.7 96.6,145.6 97.8,148.4 99.0,151.2 100.3,153.9 101.5,156.5 102.7,159.2 104.0,161.7 105.2,164.3 106.4,166.8 107.7,169.2 108.9,171.6 110.1,173.9 111.4,176.3 112.6,178.5 113.8,180.7 115.1,182.9 116.3,185.0 117.5,187.1 118.8,189.1 120.0,191.1 121.2,193.0 122.5,194.9 123.7,196.8 124.9,198.6 126.2,200.3 127.4,202.0 128.6,203.7 129.9,205.3 131.1,206.9 132.3,208.4 133.6,209.9 134.8,211.3 136.0,212.7 137.3,214.1 138.5,215.4 139.7,216.6 141.0,217.8 142.2,219.0 143.4,220.1 144.7,221.2 145.9,222.2 147.1,223.2 148.4,224.1 149.6,225.0 150.8,225.8 152.1,226.6 153.3,227.4 154.5,228.1 155.8,228.7 157.0,229.3 158.2,229.9 159.5,230.4 160.7,230.9 161.9,231.3 163.2,231.7 164.4,232.0 165.6,232.3 166.9,232.6 168.1,232.8 169.3,232.9 170.6,233.0 171.8,233.1 173.0,233.1 174.3,233.1 175.5,233.0 176.7,232.9 178.0,232.7 179.2,232.5 180.4,232.2 181.7,231.9 182.9,231.6 184.1,231.2 185.4,230.8 186.6,230.3 187.8,229.7 189.1,229.2 190.3,228.5 191.5,227.9 192.8,227.2 194.0,226.4 195.2,225.6 196.5,224.7 197.7,223.8 198.9,222.9 200.2,221.9 201.4,220.9 202.6,219.8 203.9,218.7 205.1,217.5 206.3,216.3 207.6,215.0 208.8,213.7 210.0,212.3 211.3,210.9 212.5,209.5 213.7,208.0 215.0,206.4 216.2,204.9 217.4,203.2 218.7,201.6 219.9,199.8 221.1,198.1 222.4,196.3 223.6,194.4 224.8,192.5 226.1,190.5 227.3,188.5 228.5,186.5 229.8,184.4 231.0,182.3 232.2,180.1 233.5,177.9 234.7,175.6 235.9,173.3 237.2,170.9 238.4,168.5 239.6,166.1 240.9,163.6 242.1,161.0 243.3,158.4 244.6,155.8 245.8,153.1 247.0,150.4 248.3,147.6 249.5,144.8 250.7,141.9 252.0,139.0 253.2,136.0 254.4,133.0 255.7,130.0 256.9,126.9 258.1,123.8 259.4,120.6 260.6,117.3 261.8,114.1 263.1,110.7 264.3,107.4 265.5,104.0 266.8,100.5 268.0,97.0 269.2,93.4 270.5,89.8 271.7,86.2 272.9,82.5 274.2,78.8 275.4,75.0 276.6,71.2 277.9,67.3 279.1,63.4 280.3,59.4 281.6,55.4 282.8,51.3 284.0,47.2 285.3,43.1 286.5,38.9 287.7,34.7 289.0,30.4 290.2,26.0 291.4,21.7\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"46.0,44.9 47.2,45.7 48.5,46.5 49.7,47.2 50.9,48.0 52.2,48.8 53.4,49.6 54.6,50.4 55.9,51.2 57.1,51.9 58.3,52.7 59.6,53.5 60.8,54.3 62.0,55.1 63.3,55.9 64.5,56.7 65.7,57.4 67.0,58.2 68.2,59.0 69.4,59.8 70.7,60.6 71.9,61.4 73.1,62.1 74.4,62.9 75.6,63.7 76.8,64.5 78.1,65.3 79.3,66.1 80.5,66.8 81.8,67.6 83.0,68.4 84.2,69.2 85.5,70.0 86.7,70.8 87.9,71.6 89.2,72.3 90.4,73.1 91.6,73.9 92.9,74.7 94.1,75.5 95.3,76.3 96.6,77.0 97.8,77.8 99.0,78.6 100.3,79.4 101.5,80.2 102.7,81.0 104.0,81.7 105.2,82.5 106.4,83.3 107.7,84.1 108.9,84.9 110.1,85.7 111.4,86.5 112.6,87.2 113.8,88.0 115.1,88.8 116.3,89.6 117.5,90.4 118.8,91.2 120.0,91.9 121.2,92.7 122.5,93.5 123.7,94.3 124.9,95.1 126.2,95.9 127.4,96.6 128.6,97.4 129.9,98.2 131.1,99.0 132.3,99.8 133.6,100.6 134.8,101.4 136.0,102.1 137.3,102.9 138.5,103.7 139.7,104.5 141.0,105.3 142.2,106.1 143.4,106.8 144.7,107.6 145.9,108.4 147.1,109.2 148.4,110.0 149.6,110.8 150.8,111.6 152.1,112.3 153.3,113.1 154.5,113.9 155.8,114.7 157.0,115.5 158.2,116.3 159.5,117.0 160.7,117.8 161.9,118.6 163.2,119.4 164.4,120.2 165.6,121.0 166.9,121.7 168.1,122.5 169.3,123.3 170.6,124.1 171.8,124.9 173.0,125.7 174.3,126.5 175.5,127.2 176.7,128.0 178.0,128.8 179.2,129.6 180.4,130.4 181.7,131.2 182.9,131.9 184.1,132.7 185.4,133.5 186.6,134.3 187.8,135.1 189.1,135.9 190.3,136.6 191.5,137.4 192.8,138.2 194.0,139.0 195.2,139.8 196.5,140.6 197.7,141.4 198.9,142.1 200.2,142.9 201.4,143.7 202.6,144.5 203.9,145.3 205.1,146.1 206.3,146.8 207.6,147.6 208.8,148.4 210.0,149.2 211.3,150.0 212.5,150.8 213.7,151.5 215.0,152.3 216.2,153.1 217.4,153.9 218.7,154.7 219.9,155.5 221.1,156.3 222.4,157.0 223.6,157.8 224.8,158.6 226.1,159.4 227.3,160.2 228.5,161.0 229.8,161.7 231.0,162.5 232.2,163.3 233.5,164.1 234.7,164.9 235.9,165.7 237.2,166.4 238.4,167.2 239.6,168.0 240.9,168.8 242.1,169.6 243.3,170.4 244.6,171.2 245.8,171.9 247.0,172.7 248.3,173.5 249.5,174.3 250.7,175.1 252.0,175.9 253.2,176.6 254.4,177.4 255.7,178.2 256.9,179.0 258.1,179.8 259.4,180.6 260.6,181.4 261.8,182.1 263.1,182.9 264.3,183.7 265.5,184.5 266.8,185.3 268.0,186.1 269.2,186.8 270.5,187.6 271.7,188.4 272.9,189.2 274.2,190.0 275.4,190.8 276.6,191.5 277.9,192.3 279.1,193.1 280.3,193.9 281.6,194.7 282.8,195.5 284.0,196.3 285.3,197.0 286.5,197.8 287.7,198.6 289.0,199.4 290.2,200.2 291.4,201.0 292.7,201.7 293.9,202.5 295.1,203.3 296.4,204.1 297.6,204.9 298.8,205.7 300.1,206.4 301.3,207.2 302.5,208.0 303.8,208.8 305.0,209.6 306.2,210.4 307.5,211.2 308.7,211.9 309.9,212.7 311.2,213.5 312.4,214.3 313.6,215.1 314.9,215.9 316.1,216.6 317.3,217.4 318.6,218.2 319.8,219.0 321.0,219.8 322.3,220.6 323.5,221.3 324.7,222.1 326.0,222.9 327.2,223.7 328.4,224.5 329.7,225.3 330.9,226.1 332.1,226.8 333.4,227.6 334.6,228.4 335.8,229.2 337.1,230.0 338.3,230.8 339.5,231.5 340.8,232.3 342.0,233.1\" fill=\"none\" stroke=\"#22764a\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"88.3\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"130.6\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"215.1\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"257.4\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"299.7\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"342.0\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"164.9\" y=\"156.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"164.9\" y=\"103.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"164.9\" y=\"49.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"280.7\" y=\"28.8\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = p(x)</text><text x=\"339.9\" y=\"149.8\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = q(x)</text></svg></span></span><p>Bestäm \\(p(2)+q(2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av båda graferna där \\(x=2\\)</p><div class=\"facit-matte\">\\[p(2)=3\\qquad q(2)=1\\]</div></li><li><p class=\"facit-rubrik\">Addera: \\(p(2)+q(2)\\)</p><div class=\"facit-matte\">\\[3+1=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(2)+q(2)=4\\)</p></div>",
+    "familj": "Polynom och deras grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Läs av varje graf för sig där \\(x=2\\).</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1416",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm koefficienten framför \\(x^2\\) när \\((x+2)^3\\) skrivs som ett polynom.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln först: \\((x+2)^2=x^2+4x+4\\)</p><div class=\"facit-matte\">\\[(x+2)^3=(x+2)(x^2+4x+4)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera \\(x\\) och 2 med varje term i \\(x^2+4x+4\\)</p><div class=\"facit-matte\">\\[x^3+4x^2+4x+2x^2+8x+8=x^3+6x^2+12x+8\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\)-termen är \\(6x^2\\)</p><p>Koefficienten är 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koefficienten är 6.</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv \\((x+2)^3\\) som \\((x+2)(x+2)^2\\).</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1417",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=x^3-2x^2+ax\\) och \\(p(-1)=-7\\).</p><p>Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-1\\): \\((-1)^3=-1\\) och \\((-1)^2=1\\)</p><div class=\"facit-matte\">\\[p(-1)=-1-2-a\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(p(-1)=-7\\)</p><div class=\"facit-matte\">\\[-3-a=-7\\quad\\Rightarrow\\quad a=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\)</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var noga med tecknen när du sätter in \\(-1\\) i varje term.</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1418",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En kula kastas snett uppåt. Höjden över marken är \\(h(t)=1{,}8+12t-4{,}9t^2\\) meter, där \\(t\\) är tiden i sekunder.</p><p>Hur högt över marken är kulan efter 2 sekunder?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(h(2)\\)</p><div class=\"facit-matte\">\\[h(2)=1{,}8+12\\cdot2-4{,}9\\cdot2^2\\]</div></li><li><p class=\"facit-rubrik\">Potensen först</p><div class=\"facit-matte\">\\[h(2)=1{,}8+24-19{,}6=6{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kulan är 6,2 m över marken.</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.2,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in \\(t=2\\). Vad blir \\(4{,}9\\cdot2^2\\)?</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1419",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till ett tredjegradspolynom \\(p\\).</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Grafen till ett tredjegradspolynom som skär x-axeln i x = −2, x = 1 och x = 3 och y-axeln i y = 6\" style=\"max-width:100%;height:auto\"><title>Grafen till ett tredjegradspolynom som skär x-axeln i x = −2, x = 1 och x = 3 och y-axeln i y = 6</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"88.3\" y1=\"260.0\" x2=\"88.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"130.6\" y1=\"260.0\" x2=\"130.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"172.9\" y1=\"260.0\" x2=\"172.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"215.1\" y1=\"260.0\" x2=\"215.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"257.4\" y1=\"260.0\" x2=\"257.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"299.7\" y1=\"260.0\" x2=\"299.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"247.3\" x2=\"342.0\" y2=\"247.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"234.5\" x2=\"342.0\" y2=\"234.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"221.8\" x2=\"342.0\" y2=\"221.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"209.1\" x2=\"342.0\" y2=\"209.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"196.3\" x2=\"342.0\" y2=\"196.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"183.6\" x2=\"342.0\" y2=\"183.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"170.8\" x2=\"342.0\" y2=\"170.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"158.1\" x2=\"342.0\" y2=\"158.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"145.4\" x2=\"342.0\" y2=\"145.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"132.6\" x2=\"342.0\" y2=\"132.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"119.9\" x2=\"342.0\" y2=\"119.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"107.2\" x2=\"342.0\" y2=\"107.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"94.4\" x2=\"342.0\" y2=\"94.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"81.7\" x2=\"342.0\" y2=\"81.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"68.9\" x2=\"342.0\" y2=\"68.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"56.2\" x2=\"342.0\" y2=\"56.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"43.5\" x2=\"342.0\" y2=\"43.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"30.7\" x2=\"342.0\" y2=\"30.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"145.4\" x2=\"343.0\" y2=\"145.4\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,145.4 343.0,149.4 343.0,141.3\" fill=\"#203746\"/><line x1=\"172.9\" y1=\"260.0\" x2=\"172.9\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"172.9,8.0 176.9,17.0 168.8,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"141.4\" x2=\"46.0\" y2=\"149.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"88.3\" y1=\"141.4\" x2=\"88.3\" y2=\"149.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"130.6\" y1=\"141.4\" x2=\"130.6\" y2=\"149.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"172.9\" y1=\"141.4\" x2=\"172.9\" y2=\"149.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"215.1\" y1=\"141.4\" x2=\"215.1\" y2=\"149.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"257.4\" y1=\"141.4\" x2=\"257.4\" y2=\"149.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"299.7\" y1=\"141.4\" x2=\"299.7\" y2=\"149.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"141.4\" x2=\"342.0\" y2=\"149.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"260.0\" x2=\"176.9\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"247.3\" x2=\"176.9\" y2=\"247.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"234.5\" x2=\"176.9\" y2=\"234.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"221.8\" x2=\"176.9\" y2=\"221.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"209.1\" x2=\"176.9\" y2=\"209.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"196.3\" x2=\"176.9\" y2=\"196.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"183.6\" x2=\"176.9\" y2=\"183.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"170.8\" x2=\"176.9\" y2=\"170.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"158.1\" x2=\"176.9\" y2=\"158.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"145.4\" x2=\"176.9\" y2=\"145.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"132.6\" x2=\"176.9\" y2=\"132.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"119.9\" x2=\"176.9\" y2=\"119.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"107.2\" x2=\"176.9\" y2=\"107.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"94.4\" x2=\"176.9\" y2=\"94.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"81.7\" x2=\"176.9\" y2=\"81.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"68.9\" x2=\"176.9\" y2=\"68.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"56.2\" x2=\"176.9\" y2=\"56.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"43.5\" x2=\"176.9\" y2=\"43.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"30.7\" x2=\"176.9\" y2=\"30.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"18.0\" x2=\"176.9\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"136.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"181.9\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"69.4,251.9 70.7,243.6 71.9,235.4 73.1,227.5 74.4,219.8 75.6,212.2 76.8,204.8 78.1,197.7 79.3,190.7 80.5,183.9 81.8,177.3 83.0,170.9 84.2,164.6 85.5,158.6 86.7,152.7 87.9,147.0 89.2,141.4 90.4,136.1 91.6,130.9 92.9,125.9 94.1,121.0 95.3,116.3 96.6,111.8 97.8,107.4 99.0,103.2 100.3,99.1 101.5,95.2 102.7,91.5 104.0,87.9 105.2,84.4 106.4,81.1 107.7,78.0 108.9,75.0 110.1,72.1 111.4,69.4 112.6,66.8 113.8,64.3 115.1,62.0 116.3,59.8 117.5,57.8 118.8,55.8 120.0,54.0 121.2,52.3 122.5,50.8 123.7,49.3 124.9,48.0 126.2,46.8 127.4,45.7 128.6,44.8 129.9,43.9 131.1,43.2 132.3,42.5 133.6,42.0 134.8,41.6 136.0,41.2 137.3,41.0 138.5,40.9 139.7,40.8 141.0,40.9 142.2,41.0 143.4,41.3 144.7,41.6 145.9,42.0 147.1,42.5 148.4,43.1 149.6,43.7 150.8,44.5 152.1,45.3 153.3,46.2 154.5,47.2 155.8,48.2 157.0,49.3 158.2,50.5 159.5,51.7 160.7,53.0 161.9,54.4 163.2,55.8 164.4,57.3 165.6,58.9 166.9,60.5 168.1,62.1 169.3,63.8 170.6,65.6 171.8,67.4 173.0,69.2 174.3,71.1 175.5,73.0 176.7,75.0 178.0,77.0 179.2,79.0 180.4,81.1 181.7,83.2 182.9,85.3 184.1,87.5 185.4,89.7 186.6,91.9 187.8,94.1 189.1,96.4 190.3,98.7 191.5,100.9 192.8,103.2 194.0,105.6 195.2,107.9 196.5,110.2 197.7,112.6 198.9,114.9 200.2,117.3 201.4,119.6 202.6,122.0 203.9,124.3 205.1,126.7 206.3,129.0 207.6,131.3 208.8,133.7 210.0,136.0 211.3,138.3 212.5,140.5 213.7,142.8 215.0,145.0 216.2,147.3 217.4,149.5 218.7,151.6 219.9,153.8 221.1,155.9 222.4,158.0 223.6,160.0 224.8,162.1 226.1,164.0 227.3,166.0 228.5,167.9 229.8,169.7 231.0,171.6 232.2,173.3 233.5,175.1 234.7,176.7 235.9,178.3 237.2,179.9 238.4,181.4 239.6,182.9 240.9,184.3 242.1,185.6 243.3,186.9 244.6,188.1 245.8,189.2 247.0,190.3 248.3,191.3 249.5,192.2 250.7,193.1 252.0,193.8 253.2,194.5 254.4,195.2 255.7,195.7 256.9,196.1 258.1,196.5 259.4,196.8 260.6,197.0 261.8,197.1 263.1,197.1 264.3,197.0 265.5,196.8 266.8,196.5 268.0,196.1 269.2,195.6 270.5,195.0 271.7,194.3 272.9,193.5 274.2,192.6 275.4,191.5 276.6,190.4 277.9,189.1 279.1,187.7 280.3,186.2 281.6,184.6 282.8,182.9 284.0,181.0 285.3,179.0 286.5,176.9 287.7,174.6 289.0,172.2 290.2,169.7 291.4,167.0 292.7,164.2 293.9,161.2 295.1,158.1 296.4,154.9 297.6,151.5 298.8,148.0 300.1,144.3 301.3,140.5 302.5,136.5 303.8,132.3 305.0,128.0 306.2,123.6 307.5,118.9 308.7,114.2 309.9,109.2 311.2,104.1 312.4,98.8 313.6,93.3 314.9,87.7 316.1,81.9 317.3,75.9 318.6,69.7 319.8,63.4 321.0,56.9 322.3,50.1 323.5,43.2 324.7,36.2 326.0,28.9 327.2,21.4\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"163.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"88.3\" y=\"163.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"130.6\" y=\"163.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"215.1\" y=\"163.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"257.4\" y=\"163.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"299.7\" y=\"163.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"342.0\" y=\"163.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"164.9\" y=\"251.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−8</text><text x=\"164.9\" y=\"200.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"164.9\" y=\"98.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"164.9\" y=\"48.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text></svg></span></span><p>Vilken formel hör till grafen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen skär \\(x\\)-axeln i \\(x=-2\\), \\(x=1\\) och \\(x=3\\)</p><p>Varje nollställe ger en faktor.</p></li><li><p class=\"facit-rubrik\">Nollställen ger faktorer: \\(p(x)=a(x-x_1)(x-x_2)\\cdots\\)</p><div class=\"facit-matte\">\\[p(x)=a(x+2)(x-1)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(p(0)=6\\)</p><div class=\"facit-matte\">\\[a\\cdot2\\cdot(-1)\\cdot(-3)=6a=6\\quad\\Rightarrow\\quad a=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(x)=(x+2)(x-1)(x-3)\\)</p></div>",
+    "familj": "Polynom och deras grafer",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(p(x)=(x+2)(x-1)(x-3)\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(p(x)=(x-2)(x+1)(x+3)\\)",
+        "ratt": false,
+        "kommentar": "Den här formeln har nollställena 2, −1 och −3. Tecknen är omvända."
+      },
+      {
+        "txt": "\\(p(x)=(x+2)(x+1)(x+3)\\)",
+        "ratt": false,
+        "kommentar": "Grafen skär \\(x\\)-axeln i \\(x=1\\) och \\(x=3\\), inte i \\(-1\\) och \\(-3\\)."
+      },
+      {
+        "txt": "\\(p(x)=(x+2)(x-1)(x-3)\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(p(x)=-(x+2)(x-1)(x-3)\\)",
+        "ratt": false,
+        "kommentar": "Minustecknet ger \\(p(0)=-6\\), men grafen skär \\(y\\)-axeln i 6."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var skär grafen \\(x\\)-axeln? Nollstället \\(x=-2\\) ger faktorn \\((x+2)\\).</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1420",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För polynomen \\(p\\) och \\(q\\) gäller att \\(p(x)=3x^3-x+4\\) och \\(q(x)=x^3+2x^2-x-1\\).</p><p>Bestäm \\(p(x)-q(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecknet byter tecken på alla termer i \\(q(x)\\)</p><div class=\"facit-matte\">\\[3x^3-x+4-x^3-2x^2+x+1\\]</div></li><li><p class=\"facit-rubrik\">Samla termer: \\(ax^n-bx^n=(a-b)x^n\\)</p><div class=\"facit-matte\">\\[p(x)-q(x)=2x^3-2x^2+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(x)-q(x)=2x^3-2x^2+5\\)</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2x^3-2x^2+5",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt \\(q(x)\\) inom parentes. Vad händer med tecknen när parentesen tas bort?</p>",
+    "tillagd": "ma3 polynom 2026-12-08",
+    "kgInstruktion": "Skriv polynomet utan parenteser."
+  },
+  {
+    "id": "1.1421",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till polynomet \\(p\\).</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Grafen till andragradspolynomet p med högsta punkten (1, 3), heltalsrutnät\" style=\"max-width:100%;height:auto\"><title>Grafen till andragradspolynomet p med högsta punkten (1, 3), heltalsrutnät</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"95.3\" y1=\"260.0\" x2=\"95.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"144.7\" y1=\"260.0\" x2=\"144.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"260.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.3\" y1=\"260.0\" x2=\"243.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"292.7\" y1=\"260.0\" x2=\"292.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"225.4\" x2=\"342.0\" y2=\"225.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"190.9\" x2=\"342.0\" y2=\"190.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"156.3\" x2=\"342.0\" y2=\"156.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"121.7\" x2=\"342.0\" y2=\"121.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"87.1\" x2=\"342.0\" y2=\"87.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"52.6\" x2=\"342.0\" y2=\"52.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"156.3\" x2=\"343.0\" y2=\"156.3\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,156.3 343.0,160.3 343.0,152.2\" fill=\"#203746\"/><line x1=\"144.7\" y1=\"260.0\" x2=\"144.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"144.7,8.0 148.7,17.0 140.6,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"152.3\" x2=\"46.0\" y2=\"160.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"95.3\" y1=\"152.3\" x2=\"95.3\" y2=\"160.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"144.7\" y1=\"152.3\" x2=\"144.7\" y2=\"160.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"152.3\" x2=\"194.0\" y2=\"160.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"243.3\" y1=\"152.3\" x2=\"243.3\" y2=\"160.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"292.7\" y1=\"152.3\" x2=\"292.7\" y2=\"160.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"152.3\" x2=\"342.0\" y2=\"160.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"260.0\" x2=\"148.7\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"225.4\" x2=\"148.7\" y2=\"225.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"190.9\" x2=\"148.7\" y2=\"190.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"156.3\" x2=\"148.7\" y2=\"156.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"121.7\" x2=\"148.7\" y2=\"121.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"87.1\" x2=\"148.7\" y2=\"87.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"52.6\" x2=\"148.7\" y2=\"52.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"140.7\" y1=\"18.0\" x2=\"148.7\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"147.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"153.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"74.4,255.9 75.6,251.7 76.8,247.6 78.1,243.5 79.3,239.5 80.5,235.5 81.8,231.5 83.0,227.6 84.2,223.7 85.5,219.9 86.7,216.1 87.9,212.4 89.2,208.7 90.4,205.0 91.6,201.4 92.9,197.9 94.1,194.3 95.3,190.9 96.6,187.4 97.8,184.0 99.0,180.7 100.3,177.4 101.5,174.1 102.7,170.9 104.0,167.7 105.2,164.6 106.4,161.5 107.7,158.4 108.9,155.4 110.1,152.5 111.4,149.6 112.6,146.7 113.8,143.9 115.1,141.1 116.3,138.3 117.5,135.6 118.8,133.0 120.0,130.4 121.2,127.8 122.5,125.3 123.7,122.8 124.9,120.3 126.2,117.9 127.4,115.6 128.6,113.3 129.9,111.0 131.1,108.8 132.3,106.6 133.6,104.5 134.8,102.4 136.0,100.3 137.3,98.3 138.5,96.3 139.7,94.4 141.0,92.5 142.2,90.7 143.4,88.9 144.7,87.1 145.9,85.4 147.1,83.8 148.4,82.2 149.6,80.6 150.8,79.0 152.1,77.5 153.3,76.1 154.5,74.7 155.8,73.3 157.0,72.0 158.2,70.7 159.5,69.5 160.7,68.3 161.9,67.2 163.2,66.1 164.4,65.0 165.6,64.0 166.9,63.0 168.1,62.1 169.3,61.2 170.6,60.4 171.8,59.6 173.0,58.8 174.3,58.1 175.5,57.4 176.7,56.8 178.0,56.2 179.2,55.7 180.4,55.2 181.7,54.7 182.9,54.3 184.1,54.0 185.4,53.6 186.6,53.3 187.8,53.1 189.1,52.9 190.3,52.8 191.5,52.7 192.8,52.6 194.0,52.6 195.2,52.6 196.5,52.7 197.7,52.8 198.9,52.9 200.2,53.1 201.4,53.3 202.6,53.6 203.9,54.0 205.1,54.3 206.3,54.7 207.6,55.2 208.8,55.7 210.0,56.2 211.3,56.8 212.5,57.4 213.7,58.1 215.0,58.8 216.2,59.6 217.4,60.4 218.7,61.2 219.9,62.1 221.1,63.0 222.4,64.0 223.6,65.0 224.8,66.1 226.1,67.2 227.3,68.3 228.5,69.5 229.8,70.7 231.0,72.0 232.2,73.3 233.5,74.7 234.7,76.1 235.9,77.5 237.2,79.0 238.4,80.6 239.6,82.2 240.9,83.8 242.1,85.4 243.3,87.1 244.6,88.9 245.8,90.7 247.0,92.5 248.3,94.4 249.5,96.3 250.7,98.3 252.0,100.3 253.2,102.4 254.4,104.5 255.7,106.6 256.9,108.8 258.1,111.0 259.4,113.3 260.6,115.6 261.8,117.9 263.1,120.3 264.3,122.8 265.5,125.3 266.8,127.8 268.0,130.4 269.2,133.0 270.5,135.6 271.7,138.3 272.9,141.1 274.2,143.9 275.4,146.7 276.6,149.6 277.9,152.5 279.1,155.4 280.3,158.4 281.6,161.5 282.8,164.6 284.0,167.7 285.3,170.9 286.5,174.1 287.7,177.4 289.0,180.7 290.2,184.0 291.4,187.4 292.7,190.9 293.9,194.3 295.1,197.9 296.4,201.4 297.6,205.0 298.8,208.7 300.1,212.4 301.3,216.1 302.5,219.9 303.8,223.7 305.0,227.6 306.2,231.5 307.5,235.5 308.7,239.5 309.9,243.5 311.2,247.6 312.4,251.7 313.6,255.9\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"174.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"95.3\" y=\"174.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"194.0\" y=\"174.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"243.3\" y=\"174.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"292.7\" y=\"174.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"342.0\" y=\"174.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"136.7\" y=\"229.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"136.7\" y=\"195.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"136.7\" y=\"126.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"136.7\" y=\"91.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"136.7\" y=\"57.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text></svg></span></span><p>Bestäm \\(p(p(1))\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja inifrån: läs av \\(p(1)\\)</p><div class=\"facit-matte\">\\[p(1)=3\\]</div></li><li><p class=\"facit-rubrik\">Läs sedan av \\(p(3)\\)</p><div class=\"facit-matte\">\\[p(p(1))=p(3)=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(p(1))=-1\\)</p></div>",
+    "familj": "Polynom och deras grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först \\(p(1)\\). Använd sedan det svaret som nytt \\(x\\)-värde.</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1422",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm \\(a\\) och \\(b\\) så att \\((x+a)(x-2)=x^2+bx-6\\) för alla \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut vänsterledet</p><div class=\"facit-matte\">\\[(x+a)(x-2)=x^2+(a-2)x-2a\\]</div></li><li><p class=\"facit-rubrik\">Jämför konstanttermerna</p><div class=\"facit-matte\">\\[-2a=-6\\quad\\Rightarrow\\quad a=3\\]</div></li><li><p class=\"facit-rubrik\">Jämför \\(x\\)-termerna</p><div class=\"facit-matte\">\\[b=a-2=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\) och \\(b=1\\)</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera ut vänsterledet och jämför termerna med samma exponent.</p>",
+    "tillagd": "ma3 polynom 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1423",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=(k^2-9)x^4+(k+3)x^3+x\\), där \\(k\\) är en konstant.</p><p>För vilket värde på \\(k\\) har \\(p\\) graden 3?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^4\\)-termen måste försvinna</p><div class=\"facit-matte\">\\[k^2-9=0\\quad\\Rightarrow\\quad k=3\\;\\text{eller}\\;k=-3\\]</div></li><li><p class=\"facit-rubrik\">\\(x^3\\)-termen måste finnas kvar</p><div class=\"facit-matte\">\\[k+3\\neq0\\quad\\Rightarrow\\quad k\\neq-3\\]</div></li><li><p class=\"facit-rubrik\">Bara \\(k=3\\) fungerar</p><div class=\"facit-matte\">\\[p(x)=6x^3+x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\)</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken koefficient ska bli 0 och vilken får inte bli 0?</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1424",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Andragradspolynomet \\(p\\) har nollställena \\(x=1\\) och \\(x=5\\). Det gäller också att \\(p(0)=10\\).</p><p>Bestäm \\(p(3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen ger faktorer: \\(p(x)=a(x-x_1)(x-x_2)\\cdots\\)</p><div class=\"facit-matte\">\\[p(x)=a(x-1)(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(a\\) med \\(p(0)=10\\)</p><div class=\"facit-matte\">\\[a\\cdot(-1)\\cdot(-5)=5a=10\\quad\\Rightarrow\\quad a=2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(p(3)\\)</p><div class=\"facit-matte\">\\[p(3)=2\\cdot2\\cdot(-2)=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(3)=-8\\)</p></div>",
+    "familj": "Polynom och deras grafer",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv polynomet med hjälp av nollställena. En konstant är okänd.</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1425",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Figuren visar grafen till ett tredjegradspolynom \\(p\\). Grafen skär \\(x\\)-axeln i \\(x=-1\\), \\(x=2\\) och \\(x=3\\) och \\(y\\)-axeln i \\((0,\\,12)\\).</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Skiss av grafen till ett tredjegradspolynom med nollställena −1, 2 och 3 och skärningen (0, 12) med y-axeln\" style=\"max-width:100%;height:auto\"><title>Skiss av grafen till ett tredjegradspolynom med nollställena −1, 2 och 3 och skärningen (0, 12) med y-axeln</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"147.1\" x2=\"343.0\" y2=\"147.1\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,147.1 343.0,151.1 343.0,143.0\" fill=\"#203746\"/><line x1=\"144.7\" y1=\"260.0\" x2=\"144.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"144.7,8.0 148.7,17.0 140.6,17.0\" fill=\"#203746\"/><text x=\"350.0\" y=\"138.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"153.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"73.1,258.5 74.4,251.0 75.6,243.6 76.8,236.4 78.1,229.4 79.3,222.5 80.5,215.7 81.8,209.2 83.0,202.8 84.2,196.5 85.5,190.4 86.7,184.5 87.9,178.7 89.2,173.1 90.4,167.6 91.6,162.2 92.9,157.0 94.1,152.0 95.3,147.1 96.6,142.3 97.8,137.7 99.0,133.2 100.3,128.8 101.5,124.6 102.7,120.5 104.0,116.6 105.2,112.7 106.4,109.0 107.7,105.5 108.9,102.0 110.1,98.7 111.4,95.5 112.6,92.4 113.8,89.5 115.1,86.7 116.3,83.9 117.5,81.3 118.8,78.9 120.0,76.5 121.2,74.2 122.5,72.1 123.7,70.0 124.9,68.1 126.2,66.2 127.4,64.5 128.6,62.9 129.9,61.4 131.1,59.9 132.3,58.6 133.6,57.3 134.8,56.2 136.0,55.2 137.3,54.2 138.5,53.3 139.7,52.5 141.0,51.8 142.2,51.2 143.4,50.7 144.7,50.3 145.9,49.9 147.1,49.6 148.4,49.4 149.6,49.3 150.8,49.2 152.1,49.2 153.3,49.3 154.5,49.5 155.8,49.7 157.0,50.0 158.2,50.4 159.5,50.8 160.7,51.3 161.9,51.8 163.2,52.4 164.4,53.1 165.6,53.8 166.9,54.6 168.1,55.4 169.3,56.3 170.6,57.2 171.8,58.2 173.0,59.3 174.3,60.3 175.5,61.5 176.7,62.6 178.0,63.8 179.2,65.1 180.4,66.3 181.7,67.7 182.9,69.0 184.1,70.4 185.4,71.8 186.6,73.3 187.8,74.8 189.1,76.3 190.3,77.8 191.5,79.3 192.8,80.9 194.0,82.5 195.2,84.2 196.5,85.8 197.7,87.5 198.9,89.1 200.2,90.8 201.4,92.5 202.6,94.2 203.9,96.0 205.1,97.7 206.3,99.4 207.6,101.2 208.8,102.9 210.0,104.7 211.3,106.4 212.5,108.2 213.7,109.9 215.0,111.6 216.2,113.4 217.4,115.1 218.7,116.8 219.9,118.5 221.1,120.2 222.4,121.9 223.6,123.6 224.8,125.2 226.1,126.9 227.3,128.5 228.5,130.1 229.8,131.7 231.0,133.2 232.2,134.7 233.5,136.2 234.7,137.7 235.9,139.1 237.2,140.5 238.4,141.9 239.6,143.3 240.9,144.6 242.1,145.8 243.3,147.1 244.6,148.3 245.8,149.4 247.0,150.5 248.3,151.6 249.5,152.6 250.7,153.5 252.0,154.5 253.2,155.3 254.4,156.1 255.7,156.9 256.9,157.6 258.1,158.2 259.4,158.8 260.6,159.4 261.8,159.8 263.1,160.2 264.3,160.6 265.5,160.8 266.8,161.0 268.0,161.2 269.2,161.2 270.5,161.2 271.7,161.2 272.9,161.0 274.2,160.8 275.4,160.5 276.6,160.1 277.9,159.6 279.1,159.0 280.3,158.4 281.6,157.7 282.8,156.9 284.0,156.0 285.3,155.0 286.5,153.9 287.7,152.7 289.0,151.5 290.2,150.1 291.4,148.6 292.7,147.1 293.9,145.4 295.1,143.6 296.4,141.8 297.6,139.8 298.8,137.7 300.1,135.5 301.3,133.2 302.5,130.8 303.8,128.3 305.0,125.6 306.2,122.9 307.5,120.0 308.7,117.0 309.9,113.9 311.2,110.7 312.4,107.3 313.6,103.8 314.9,100.2 316.1,96.5 317.3,92.6 318.6,88.6 319.8,84.5 321.0,80.2 322.3,75.8 323.5,71.3 324.7,66.6 326.0,61.8 327.2,56.8 328.4,51.7 329.7,46.5 330.9,41.1 332.1,35.6 333.4,29.9 334.6,24.0 335.8,18.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"95.3\" cy=\"147.1\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"87.3\" y=\"137.1\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><circle cx=\"243.3\" cy=\"147.1\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"237.3\" y=\"165.1\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><circle cx=\"292.7\" cy=\"147.1\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"300.7\" y=\"165.1\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><circle cx=\"144.7\" cy=\"50.3\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"154.7\" y=\"44.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(0, 12)</text></svg></span></span><p>Bestäm \\(p(1)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen ger faktorer: \\(p(x)=a(x-x_1)(x-x_2)\\cdots\\)</p><div class=\"facit-matte\">\\[p(x)=a(x+1)(x-2)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(a\\) med \\(p(0)=12\\)</p><div class=\"facit-matte\">\\[a\\cdot1\\cdot(-2)\\cdot(-3)=6a=12\\quad\\Rightarrow\\quad a=2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(p(1)\\)</p><div class=\"facit-matte\">\\[p(1)=2\\cdot2\\cdot(-1)\\cdot(-2)=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(1)=8\\)</p></div>",
+    "familj": "Polynom och deras grafer",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv polynomet som en konstant gånger tre faktorer. Bestäm konstanten med punkten på y-axeln.</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1426",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Av ett rektangulärt papper som är 20 cm × 30 cm görs en låda utan lock. I varje hörn klipps en kvadrat med sidan \\(x\\) cm bort, och kanterna viks upp.</p><p>Lådans volym \\(V(x)\\) är ett polynom. Bestäm koefficienten framför \\(x^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lådans mått</p><p>Höjden är \\(x\\), bredden \\(20-2x\\) och längden \\(30-2x\\).</p></li><li><p class=\"facit-rubrik\">Volym: \\(V=\\text{längd}\\cdot\\text{bredd}\\cdot\\text{höjd}\\)</p><div class=\"facit-matte\">\\[V(x)=x(20-2x)(30-2x)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera först ut \\((20-2x)(30-2x)\\) och sedan med \\(x\\)</p><div class=\"facit-matte\">\\[(20-2x)(30-2x)=600-100x+4x^2\\quad\\Rightarrow\\quad V(x)=4x^3-100x^2+600x\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\)-termen är \\(-100x^2\\)</p><p>Koefficienten är \\(-100\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koefficienten är \\(-100\\).</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -100,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur långa blir lådans sidor när två hörnbitar tas bort från varje kant?</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1427",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Figuren visar en del av grafen till andragradspolynomet \\(p\\). Grafens symmetrilinje är \\(x=2\\).</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Del av grafen till andragradspolynomet p med den streckade symmetrilinjen x = 2\" style=\"max-width:100%;height:auto\"><title>Del av grafen till andragradspolynomet p med den streckade symmetrilinjen x = 2</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"95.3\" y1=\"260.0\" x2=\"95.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"144.7\" y1=\"260.0\" x2=\"144.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"260.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.3\" y1=\"260.0\" x2=\"243.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"292.7\" y1=\"260.0\" x2=\"292.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"235.8\" x2=\"342.0\" y2=\"235.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"211.6\" x2=\"342.0\" y2=\"211.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"187.4\" x2=\"342.0\" y2=\"187.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"163.2\" x2=\"342.0\" y2=\"163.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"342.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"114.8\" x2=\"342.0\" y2=\"114.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"90.6\" x2=\"342.0\" y2=\"90.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"66.4\" x2=\"342.0\" y2=\"66.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"42.2\" x2=\"342.0\" y2=\"42.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"163.2\" x2=\"343.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,163.2 343.0,167.2 343.0,159.1\" fill=\"#203746\"/><line x1=\"95.3\" y1=\"260.0\" x2=\"95.3\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"95.3,8.0 99.4,17.0 91.3,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"159.2\" x2=\"46.0\" y2=\"167.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"95.3\" y1=\"159.2\" x2=\"95.3\" y2=\"167.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"144.7\" y1=\"159.2\" x2=\"144.7\" y2=\"167.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"159.2\" x2=\"194.0\" y2=\"167.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"243.3\" y1=\"159.2\" x2=\"243.3\" y2=\"167.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"292.7\" y1=\"159.2\" x2=\"292.7\" y2=\"167.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"159.2\" x2=\"342.0\" y2=\"167.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"260.0\" x2=\"99.3\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"235.8\" x2=\"99.3\" y2=\"235.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"211.6\" x2=\"99.3\" y2=\"211.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"187.4\" x2=\"99.3\" y2=\"187.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"163.2\" x2=\"99.3\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"139.0\" x2=\"99.3\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"114.8\" x2=\"99.3\" y2=\"114.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"90.6\" x2=\"99.3\" y2=\"90.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"66.4\" x2=\"99.3\" y2=\"66.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"42.2\" x2=\"99.3\" y2=\"42.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"91.3\" y1=\"18.0\" x2=\"99.3\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"154.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"104.3\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"194.0\" y1=\"260.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#b25c17\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><polyline points=\"46.0,18.0 47.2,21.6 48.5,25.2 49.7,28.8 50.9,32.3 52.2,35.8 53.4,39.2 54.6,42.7 55.9,46.1 57.1,49.4 58.3,52.8 59.6,56.1 60.8,59.4 62.0,62.6 63.3,65.9 64.5,69.0 65.7,72.2 67.0,75.3 68.2,78.4 69.4,81.5 70.7,84.6 71.9,87.6 73.1,90.5 74.4,93.5 75.6,96.4 76.8,99.3 78.1,102.2 79.3,105.0 80.5,107.8 81.8,110.5 83.0,113.3 84.2,116.0 85.5,118.7 86.7,121.3 87.9,123.9 89.2,126.5 90.4,129.1 91.6,131.6 92.9,134.1 94.1,136.6 95.3,139.0 96.6,141.4 97.8,143.8 99.0,146.1 100.3,148.4 101.5,150.7 102.7,153.0 104.0,155.2 105.2,157.4 106.4,159.6 107.7,161.7 108.9,163.8 110.1,165.9 111.4,167.9 112.6,169.9 113.8,171.9 115.1,173.8 116.3,175.8 117.5,177.7 118.8,179.5 120.0,181.4 121.2,183.1 122.5,184.9 123.7,186.7 124.9,188.4 126.2,190.0 127.4,191.7 128.6,193.3 129.9,194.9 131.1,196.5 132.3,198.0 133.6,199.5 134.8,201.0 136.0,202.4 137.3,203.8 138.5,205.2 139.7,206.5 141.0,207.8 142.2,209.1 143.4,210.4 144.7,211.6 145.9,212.8 147.1,214.0 148.4,215.1 149.6,216.2 150.8,217.3 152.1,218.3 153.3,219.3 154.5,220.3 155.8,221.3 157.0,222.2 158.2,223.1 159.5,223.9 160.7,224.8 161.9,225.6 163.2,226.3 164.4,227.1 165.6,227.8 166.9,228.5 168.1,229.1 169.3,229.8 170.6,230.3 171.8,230.9 173.0,231.4 174.3,231.9 175.5,232.4 176.7,232.8 178.0,233.2 179.2,233.6 180.4,234.0 181.7,234.3 182.9,234.6 184.1,234.8 185.4,235.1 186.6,235.3 187.8,235.4 189.1,235.6 190.3,235.7 191.5,235.7 192.8,235.8 194.0,235.8 195.2,235.8 196.5,235.7 197.7,235.7 198.9,235.6 200.2,235.4 201.4,235.3 202.6,235.1 203.9,234.8 205.1,234.6 206.3,234.3 207.6,234.0 208.8,233.6 210.0,233.2 211.3,232.8 212.5,232.4 213.7,231.9 215.0,231.4 216.2,230.9 217.4,230.3 218.7,229.8 219.9,229.1 221.1,228.5 222.4,227.8 223.6,227.1 224.8,226.3 226.1,225.6 227.3,224.8 228.5,223.9 229.8,223.1 231.0,222.2 232.2,221.3 233.5,220.3 234.7,219.3 235.9,218.3 237.2,217.3 238.4,216.2 239.6,215.1 240.9,214.0 242.1,212.8 243.3,211.6 244.6,210.4 245.8,209.1 247.0,207.8 248.3,206.5 249.5,205.2 250.7,203.8 252.0,202.4 253.2,201.0 254.4,199.5 255.7,198.0 256.9,196.5 258.1,194.9 259.4,193.3 260.6,191.7 261.8,190.0 263.1,188.4 264.3,186.7 265.5,184.9 266.8,183.1 268.0,181.4 269.2,179.5 270.5,177.7 271.7,175.8 272.9,173.8 274.2,171.9 275.4,169.9 276.6,167.9 277.9,165.9 279.1,163.8 280.3,161.7 281.6,159.6 282.8,157.4 284.0,155.2 285.3,153.0 286.5,150.7 287.7,148.4 289.0,146.1 290.2,143.8 291.4,141.4 292.7,139.0 293.9,136.6 295.1,134.1 296.4,131.6 297.6,129.1 298.8,126.5 300.1,123.9 301.3,121.3 302.5,118.7 303.8,116.0 305.0,113.3 306.2,110.5 307.5,107.8 308.7,105.0 309.9,102.2 311.2,99.3 312.4,96.4 313.6,93.5 314.9,90.5 316.1,87.6 317.3,84.6 318.6,81.5 319.8,78.4 321.0,75.3 322.3,72.2 323.5,69.0 324.7,65.9 326.0,62.6 327.2,59.4 328.4,56.1 329.7,52.8 330.9,49.4 332.1,46.1 333.4,42.7 334.6,39.2 335.8,35.8 337.1,32.3 338.3,28.8 339.5,25.2 340.8,21.6 342.0,18.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"181.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"144.7\" y=\"181.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"194.0\" y=\"181.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"243.3\" y=\"181.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"292.7\" y=\"181.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"342.0\" y=\"181.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"87.3\" y=\"216.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"87.3\" y=\"119.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"87.3\" y=\"70.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"201.4\" y=\"32.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x = 2</text></svg></span></span><p>Det gäller att \\(p(7)=22\\). Bestäm ett annat värde på \\(x\\) där \\(p(x)=22\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrilinjen \\(x=x_s\\) ligger mitt mellan två \\(x\\) med samma funktionsvärde: \\(x_s=\\frac{x_1+x_2}{2}\\)</p><p>Punkterna med samma \\(y\\)-värde ligger lika långt från \\(x=2\\) på var sin sida.</p></li><li><p class=\"facit-rubrik\">\\(x=7\\) ligger 5 steg till höger om \\(x=2\\)</p><div class=\"facit-matte\">\\[2-5=-3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\frac{-3+7}{2}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\)</p></div>",
+    "familj": "Polynom och deras grafer",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur långt från symmetrilinjen ligger \\(x=7\\)? Gå lika långt åt andra hållet.</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1428",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För polynomet \\(p\\) gäller att \\(p(x)=x^2+bx+c\\), \\(p(1)=2\\) och \\(p(3)=10\\).</p><p>Bestäm \\(p(5)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två villkor ger två ekvationer</p><div class=\"facit-matte\">\\[1+b+c=2\\qquad9+3b+c=10\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera den första från den andra så att \\(c\\) försvinner</p><div class=\"facit-matte\">\\[8+2b=8\\quad\\Rightarrow\\quad b=0\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(c\\)</p><div class=\"facit-matte\">\\[1+0+c=2\\quad\\Rightarrow\\quad c=1\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(p(5)\\) med \\(p(x)=x^2+1\\)</p><div class=\"facit-matte\">\\[p(5)=25+1=26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(5)=26\\)</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 26,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Sätt in \\(x=1\\) och \\(x=3\\). Du får två ekvationer med \\(b\\) och \\(c\\).</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1429",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Andragradspolynomet \\(p\\) har sitt minsta värde \\(-2\\). Det gäller att \\(p(-1)=p(5)=7\\).</p><p>Bestäm \\(p(0)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrilinjen \\(x=x_s\\) ligger mitt mellan två \\(x\\) med samma funktionsvärde: \\(x_s=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x_s=\\frac{-1+5}{2}=2\\]</div></li><li><p class=\"facit-rubrik\">Lägsta punkten är \\((2,\\,-2)\\), så \\(p(x)=a(x-2)^2-2\\)</p><div class=\"facit-matte\">\\[p(5)=a\\cdot3^2-2=7\\quad\\Rightarrow\\quad a=1\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(p(0)\\)</p><div class=\"facit-matte\">\\[p(0)=(0-2)^2-2=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(0)=2\\)</p></div>",
+    "familj": "Polynom och deras grafer",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Var ligger symmetrilinjen när \\(p(-1)=p(5)\\)? Där finns också grafens lägsta punkt.</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1430",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Andragradspolynomet \\(p\\) uppfyller \\(p(x+1)-p(x)=2x+3\\) för alla \\(x\\), och \\(p(0)=1\\).</p><p>Bestäm \\(p(2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\): \\(p(1)-p(0)=2\\cdot0+3\\)</p><div class=\"facit-matte\">\\[p(1)=1+3=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(x=1\\): \\(p(2)-p(1)=2\\cdot1+3\\)</p><div class=\"facit-matte\">\\[p(2)=4+5=9\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(p(x)=(x+1)^2\\)</p><div class=\"facit-matte\">\\[p(x+1)-p(x)=(x+2)^2-(x+1)^2=2x+3\\qquad p(2)=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p(2)=9\\)</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Vad säger sambandet när \\(x=0\\)? Och när \\(x=1\\)?</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
+  },
+  {
+    "id": "1.1431",
+    "kap": 1,
+    "omr": "polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Polynomet \\(p(x)=(x^2-x+2)^3\\) skrivs utan parenteser.</p><p>Bestäm koefficienten framför \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(p(x)=(x^2-x+2)(x^2-x+2)(x^2-x+2)\\)</p><p>En \\(x\\)-term får man bara om man tar \\(-x\\) ur en parentes och 2 ur de två andra.</p></li><li><p class=\"facit-rubrik\">Tre sätt att välja parentesen med \\(-x\\)</p><div class=\"facit-matte\">\\[3\\cdot(-x)\\cdot2\\cdot2=-12x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: konstanttermen är \\(2^3=8\\)</p><p>Termer med \\(x^2\\) kan aldrig ge en ren \\(x\\)-term.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koefficienten är \\(-12\\).</p></div>",
+    "familj": "Polynombegrepp, grad och värden",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -12,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Vilka termer ur de tre parenteserna kan ge just \\(x^1\\) när de multipliceras?</p>",
+    "tillagd": "ma3 polynom 2026-12-08"
   }
 ];

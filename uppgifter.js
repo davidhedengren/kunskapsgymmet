@@ -268663,5 +268663,391 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vilken av sträckorna i figuren avgör lägesenergin?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1387",
+    "kap": 4,
+    "omr": "blandat_kraft",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "hunden drar pulkan",
+    "t": "<p>En hund drar en pulka med ett barn på plan snö. Figuren visar krafterna längs marken.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 190\" role=\"img\" aria-label=\"En pulka på snö. Hunden drar framåt med 45 N, och friktionen verkar bakåt med 15 N. Pulkan och barnet väger tillsammans 30 kg.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"150.0\" x2=\"420.0\" y2=\"150.0\" stroke=\"#4a5b6a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M120 140 L230 140 Q246 140 250 124 L254 112\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"3\"/><rect x=\"126\" y=\"112\" width=\"104\" height=\"26\" rx=\"6\" fill=\"#d9a441\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"254.0\" y1=\"112.0\" x2=\"330.0\" y2=\"112.0\" stroke=\"#4a5b6a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"254.0\" y1=\"100.0\" x2=\"352.0\" y2=\"100.0\" stroke=\"#c8372d\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><path d=\"M364.0 100.0 L352.0 106.0 L352.0 94.0 Z\" fill=\"#c8372d\"/><text x=\"310.0\" y=\"88.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">dragkraft 45 N</text><line x1=\"126.0\" y1=\"128.0\" x2=\"72.0\" y2=\"128.0\" stroke=\"#2f6fca\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><path d=\"M60.0 128.0 L72.0 122.0 L72.0 134.0 Z\" fill=\"#2f6fca\"/><text x=\"78.0\" y=\"112.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">friktion 15 N</text><text x=\"178.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">pulka och barn, 30 kg</text></svg></span><p>Hur stor acceleration får pulkan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Dragkraft 45 N framåt, friktion 15 N bakåt, \\(m=30\\) kg. Sökt: accelerationen \\(a\\).</p></li><li><p class=\"facit-rubrik\">Resulterande kraft</p><div class=\"facit-matte\">\\[F=45\\ \\text{N}-15\\ \\text{N}=30\\ \\text{N}\\ \\text{framåt}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F=ma\\)</p><div class=\"facit-matte\">\\[a=\\dfrac{F}{m}=\\dfrac{30\\ \\text{N}}{30\\ \\text{kg}}=1{,}0\\ \\text{m/s}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pulkan får accelerationen 1,0 m/s² framåt.</p></div>",
+    "familj": "Blandat – rörelse och kraft",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.0,
+    "tolerans": 0.01,
+    "svarEnhet": "m/s²",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor blir den resulterande kraften?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1388",
+    "kap": 4,
+    "omr": "blandat_kraft",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bil med konstant fart",
+    "t": "<p>En bil kör med den konstanta farten 90 km/h på en rak och plan motorväg. Motorn driver bilen framåt, och luftmotståndet och friktionen bromsar.</p><p>Vad gäller för krafterna på bilen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons första lag</p><p>Ett föremål som rör sig rakt fram med konstant fart har den resulterande kraften noll.</p></li><li><p class=\"facit-rubrik\">Krafterna tar ut varandra</p><p>Drivkraften framåt är lika stor som luftmotståndet och friktionen bakåt tillsammans. Motorn måste alltså arbeta hela tiden, fast farten inte ökar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Drivkraften är lika stor som motståndskrafterna tillsammans.</p></div>",
+    "familj": "Blandat – rörelse och kraft",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Drivkraften är lika stor som motståndskrafterna tillsammans",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Drivkraften är lika stor som motståndskrafterna tillsammans",
+        "ratt": true,
+        "kommentar": "Farten ändras inte, så den resulterande kraften är noll."
+      },
+      {
+        "txt": "Drivkraften är större än motståndskrafterna",
+        "ratt": false,
+        "kommentar": "Då skulle bilen accelerera."
+      },
+      {
+        "txt": "Drivkraften är mindre än motståndskrafterna",
+        "ratt": false,
+        "kommentar": "Då skulle bilen bromsa in."
+      },
+      {
+        "txt": "Det verkar inga krafter på bilen",
+        "ratt": false,
+        "kommentar": "Motorn och luften påverkar bilen hela tiden. Krafterna tar ut varandra."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Ändras bilens fart?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1389",
+    "kap": 4,
+    "omr": "blandat_kraft",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fallskärmshopparen i ett v–t-diagram",
+    "t": "<p>Grafen visar farten för en fallskärmshoppare. Efter 20 s vecklas fallskärmen ut.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 290\" role=\"img\" aria-label=\"Fallskärmshopparens fart mot tiden. Del A: farten ökar snabbt från 0. Del B: farten är nästan konstant, 55 m/s. Del C: fallskärmen vecklas ut efter 20 s och farten minskar snabbt. Del D: farten är konstant, ungefär 5 m/s.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"96.4\" y1=\"40.0\" x2=\"96.4\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"96.4\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"148.8\" y1=\"40.0\" x2=\"148.8\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"148.8\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">10</text><line x1=\"201.3\" y1=\"40.0\" x2=\"201.3\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"201.3\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">15</text><line x1=\"253.7\" y1=\"40.0\" x2=\"253.7\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"253.7\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">20</text><line x1=\"306.1\" y1=\"40.0\" x2=\"306.1\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"306.1\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">25</text><line x1=\"358.5\" y1=\"40.0\" x2=\"358.5\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"358.5\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">30</text><line x1=\"44.0\" y1=\"182.9\" x2=\"390.0\" y2=\"182.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"186.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">20</text><line x1=\"44.0\" y1=\"125.7\" x2=\"390.0\" y2=\"125.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"129.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">40</text><line x1=\"44.0\" y1=\"68.6\" x2=\"390.0\" y2=\"68.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"72.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">60</text><line x1=\"44.0\" y1=\"240.0\" x2=\"398.0\" y2=\"240.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"232.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"44.0\" y1=\"244.0\" x2=\"44.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"42.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"44.0,240.0 45.0,234.3 45.9,228.9 46.9,223.6 47.8,218.6 48.8,213.7 49.8,209.0 50.7,204.4 51.7,200.1 52.6,195.8 53.6,191.8 54.6,187.8 55.5,184.1 56.5,180.4 57.5,176.9 58.4,173.5 59.4,170.3 60.3,167.1 61.3,164.1 62.3,161.2 63.2,158.3 64.2,155.6 65.1,153.0 66.1,150.5 67.1,148.0 68.0,145.7 69.0,143.4 70.0,141.2 70.9,139.1 71.9,137.1 72.8,135.2 73.8,133.3 74.8,131.5 75.7,129.7 76.7,128.0 77.6,126.4 78.6,124.8 79.6,123.3 80.5,121.9 81.5,120.5 82.4,119.1 83.4,117.8 84.4,116.5 85.3,115.3 86.3,114.2 87.2,113.0 88.2,111.9 89.2,110.9 90.1,109.9 91.1,108.9 92.1,108.0 93.0,107.1 94.0,106.2 94.9,105.4 95.9,104.6 96.9,103.8 97.8,103.0 98.8,102.3 99.7,101.6 100.7,100.9 101.7,100.3 102.6,99.6 103.6,99.0 104.6,98.5 105.5,97.9 106.5,97.4 107.4,96.8 108.4,96.3 109.4,95.8 110.3,95.4 111.3,94.9 112.2,94.5 113.2,94.1 114.2,93.7 115.1,93.3 116.1,92.9 117.0,92.5 118.0,92.2 119.0,91.9 119.9,91.5 120.9,91.2 121.9,90.9 122.8,90.6 123.8,90.3 124.7,90.1 125.7,89.8 126.7,89.6 127.6,89.3 128.6,89.1 129.5,88.9 130.5,88.7 131.5,88.4 132.4,88.2 133.4,88.0 134.3,87.9 135.3,87.7 136.3,87.5 137.2,87.3 138.2,87.2 139.1,87.0 140.1,86.9 141.1,86.7 142.0,86.6 143.0,86.5 144.0,86.3 144.9,86.2 145.9,86.1 146.8,86.0 147.8,85.9 148.8,85.7 149.7,85.6 150.7,85.5 151.6,85.4 152.6,85.4 153.6,85.3 154.5,85.2 155.5,85.1 156.4,85.0 157.4,84.9 158.4,84.9 159.3,84.8 160.3,84.7 161.3,84.7 162.2,84.6 163.2,84.5 164.1,84.5 165.1,84.4 166.1,84.3 167.0,84.3 168.0,84.2 168.9,84.2 169.9,84.1 170.9,84.1 171.8,84.1 172.8,84.0 173.8,84.0 174.7,83.9 175.7,83.9 176.6,83.9 177.6,83.8 178.6,83.8 179.5,83.8 180.5,83.7 181.4,83.7 182.4,83.7 183.4,83.6 184.3,83.6 185.3,83.6 186.2,83.5 187.2,83.5 188.2,83.5 189.1,83.5 190.1,83.5 191.0,83.4 192.0,83.4 193.0,83.4 193.9,83.4 194.9,83.4 195.9,83.3 196.8,83.3 197.8,83.3 198.7,83.3 199.7,83.3 200.7,83.3 201.6,83.2 202.6,83.2 203.5,83.2 204.5,83.2 205.5,83.2 206.4,83.2 207.4,83.2 208.4,83.2 209.3,83.1 210.3,83.1 211.2,83.1 212.2,83.1 213.2,83.1 214.1,83.1 215.1,83.1 216.0,83.1 217.0,83.1 218.0,83.1 218.9,83.1 219.9,83.0 220.8,83.0 221.8,83.0 222.8,83.0 223.7,83.0 224.7,83.0 225.7,83.0 226.6,83.0 227.6,83.0 228.5,83.0 229.5,83.0 230.5,83.0 231.4,83.0 232.4,83.0 233.3,83.0 234.3,83.0 235.3,83.0 236.2,83.0 237.2,83.0 238.1,83.0 239.1,82.9 240.1,82.9 241.0,82.9 242.0,82.9 243.0,82.9 243.9,82.9 244.9,82.9 245.8,82.9 246.8,82.9 247.8,82.9 248.7,82.9 249.7,82.9 250.6,82.9 251.6,82.9 252.6,82.9 253.5,82.9 254.5,95.7 255.4,109.8 256.4,122.3 257.4,133.5 258.3,143.5 259.3,152.4 260.2,160.3 261.2,167.4 262.2,173.7 263.1,179.4 264.1,184.4 265.1,188.8 266.0,192.8 267.0,196.4 267.9,199.6 268.9,202.4 269.9,204.9 270.8,207.2 271.8,209.2 272.7,211.0 273.7,212.6 274.7,214.0 275.6,215.3 276.6,216.4 277.5,217.4 278.5,218.3 279.5,219.1 280.4,219.8 281.4,220.5 282.4,221.0 283.3,221.5 284.3,222.0 285.2,222.4 286.2,222.8 287.2,223.1 288.1,223.4 289.1,223.6 290.0,223.8 291.0,224.0 292.0,224.2 292.9,224.4 293.9,224.5 294.9,224.7 295.8,224.8 296.8,224.9 297.7,225.0 298.7,225.0 299.7,225.1 300.6,225.2 301.6,225.2 302.5,225.3 303.5,225.3 304.5,225.4 305.4,225.4 306.4,225.4 307.3,225.5 308.3,225.5 309.3,225.5 310.2,225.5 311.2,225.6 312.2,225.6 313.1,225.6 314.1,225.6 315.0,225.6 316.0,225.6 317.0,225.6 317.9,225.6 318.9,225.7 319.8,225.7 320.8,225.7 321.8,225.7 322.7,225.7 323.7,225.7 324.6,225.7 325.6,225.7 326.6,225.7 327.5,225.7 328.5,225.7 329.5,225.7 330.4,225.7 331.4,225.7 332.3,225.7 333.3,225.7 334.3,225.7 335.2,225.7 336.2,225.7 337.1,225.7 338.1,225.7 339.1,225.7 340.0,225.7 341.0,225.7 341.9,225.7 342.9,225.7 343.9,225.7 344.8,225.7 345.8,225.7 346.8,225.7 347.7,225.7 348.7,225.7 349.6,225.7 350.6,225.7 351.6,225.7 352.5,225.7 353.5,225.7 354.4,225.7 355.4,225.7 356.4,225.7 357.3,225.7 358.3,225.7 359.2,225.7 360.2,225.7 361.2,225.7 362.1,225.7 363.1,225.7 364.0,225.7 365.0,225.7 366.0,225.7 366.9,225.7 367.9,225.7 368.9,225.7 369.8,225.7 370.8,225.7 371.7,225.7 372.7,225.7 373.7,225.7 374.6,225.7 375.6,225.7 376.5,225.7 377.5,225.7 378.5,225.7 379.4,225.7\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"51.0\" y=\"149.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">A</text><text x=\"175.1\" y=\"105.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">B</text><text x=\"281.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">C</text><text x=\"332.3\" y=\"211.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">D</text><text x=\"390.0\" y=\"278.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">t (s)</text><text x=\"52.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">v (m/s)</text></svg></span><p>I vilka delar är luftmotståndet lika stort som tyngdkraften?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstant fart betyder att krafterna tar ut varandra</p><p>När farten inte ändras är den resulterande kraften noll, och då är luftmotståndet lika stort som tyngdkraften.</p></li><li><p class=\"facit-rubrik\">Läs av grafen</p><p>Kurvan är vågrät i del B och i del D, så där är farten konstant. I del A ökar farten och i del C minskar den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Luftmotståndet är lika stort som tyngdkraften i del B och del D.</p></div>",
+    "familj": "Blandat – rörelse och kraft",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Del B och del D",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Del B och del D",
+        "ratt": true,
+        "kommentar": "I båda delarna är farten konstant, så den resulterande kraften är noll."
+      },
+      {
+        "txt": "Bara del B",
+        "ratt": false,
+        "kommentar": "Farten är konstant också i del D, med fallskärmen ute."
+      },
+      {
+        "txt": "Del A",
+        "ratt": false,
+        "kommentar": "I del A ökar farten. Tyngdkraften är större än luftmotståndet."
+      },
+      {
+        "txt": "Del C",
+        "ratt": false,
+        "kommentar": "I del C minskar farten. Luftmotståndet är större än tyngdkraften."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>I vilka delar ändras inte farten?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1390",
+    "kap": 4,
+    "omr": "blandat_kraft",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "godståget",
+    "t": "<p>Ett godståg med massan 400 ton startar från en station och får accelerationen 0,25 m/s².</p><p>Hur stor är den resulterande kraften på tåget?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=400\\ \\text{ton}=4{,}00\\cdot10^{5}\\) kg, \\(a=0{,}25\\ \\text{m/s}^2\\). Sökt: resulterande kraft \\(F\\).</p></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F=ma\\)</p><div class=\"facit-matte\">\\[F=4{,}00\\cdot10^{5}\\ \\text{kg}\\cdot0{,}25\\ \\text{m/s}^2\\]</div><div class=\"facit-matte\">\\[F=1{,}0\\cdot10^{5}\\ \\text{N}=100\\ \\text{kN}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den resulterande kraften är 100 kN.</p></div>",
+    "familj": "Blandat – rörelse och kraft",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 100.0,
+    "tolerans": 1.0,
+    "svarEnhet": "kN",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många kilogram är 400 ton?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1391",
+    "kap": 4,
+    "omr": "blandat_kraft",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "hopp från en båt",
+    "t": "<p>Klara hoppar från en liten båt upp på bryggan. Samtidigt glider båten bort från bryggan.</p><p>Varför glider båten iväg?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons tredje lag</p><p>När Klara trycker på båten trycker båten lika mycket tillbaka på Klara, åt motsatt håll.</p></li><li><p class=\"facit-rubrik\">Två rörelser</p><p>Kraften från båten sätter fart på Klara mot bryggan. Kraften från Klara sätter fart på båten åt andra hållet. Båten flyter, så den kan röra sig nästan fritt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klara trycker båten bakåt när hon hoppar, och båten trycker henne framåt.</p></div>",
+    "familj": "Blandat – rörelse och kraft",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Klara trycker båten bakåt med fötterna när hon hoppar",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Klara trycker båten bakåt med fötterna när hon hoppar",
+        "ratt": true,
+        "kommentar": "Båten trycker Klara framåt, och Klara trycker båten bakåt lika mycket."
+      },
+      {
+        "txt": "Vattnet strömmar alltid bort från bryggor",
+        "ratt": false,
+        "kommentar": "Båten glider iväg även i stilla vatten."
+      },
+      {
+        "txt": "Båten blir lättare och flyter därför bort",
+        "ratt": false,
+        "kommentar": "Att båten blir lättare får den inte att röra sig åt sidan."
+      },
+      {
+        "txt": "Luften som Klara tränger undan knuffar båten",
+        "ratt": false,
+        "kommentar": "Luftens kraft är alldeles för liten."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad gör Klaras fötter mot båten i hoppet?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1392",
+    "kap": 4,
+    "omr": "blandat_kraft",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "en tung och en lätt kula",
+    "t": "<p>En stålkula med massan 2,0 kg och en med massan 0,20 kg släpps samtidigt från samma höjd. Bortse från luftmotstånd.</p><p>Vilken kula når marken först?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdkraft och massa</p><p>Tyngdkraften är \\(F=mg\\). Den tunga kulan dras tio gånger så hårt, men har tio gånger så stor massa.</p></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F=ma\\)</p><div class=\"facit-matte\">\\[a=\\dfrac{F}{m}=\\dfrac{mg}{m}=g\\]</div><p>Båda kulorna får accelerationen 9,82 m/s² och landar samtidigt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kulorna når marken samtidigt.</p></div>",
+    "familj": "Blandat – rörelse och kraft",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "De når marken samtidigt",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "De når marken samtidigt",
+        "ratt": true,
+        "kommentar": "Båda får accelerationen g, så de faller lika fort."
+      },
+      {
+        "txt": "Den tunga kulan, eftersom tyngdkraften på den är tio gånger större",
+        "ratt": false,
+        "kommentar": "Tyngdkraften är större, men kulan har också tio gånger så stor massa att sätta fart på."
+      },
+      {
+        "txt": "Den lätta kulan, eftersom den är lättare att sätta fart på",
+        "ratt": false,
+        "kommentar": "Den lätta kulan påverkas också av en tio gånger mindre tyngdkraft."
+      },
+      {
+        "txt": "Det beror på hur högt de släpps",
+        "ratt": false,
+        "kommentar": "De når marken samtidigt från alla höjder."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna ut accelerationen för båda kulorna.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1393",
+    "kap": 4,
+    "omr": "blandat_kraft",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fallskärmshopparens acceleration",
+    "t": "<p>En fallskärmshoppare med utrustning väger 80 kg. En stund efter hoppet är farten 20 m/s, och luftmotståndet är då 250 N.</p><p>Hur stor är hopparens acceleration i det ögonblicket?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=80\\) kg, luftmotstånd 250 N uppåt, \\(g=9{,}82\\ \\text{m/s}^2\\). Sökt: accelerationen \\(a\\).</p></li><li><p class=\"facit-rubrik\">Tyngdkraften: \\(F_g=mg\\)</p><div class=\"facit-matte\">\\[F_g=80\\cdot9{,}82\\ \\text{N}\\approx786\\ \\text{N}\\ \\text{nedåt}\\]</div></li><li><p class=\"facit-rubrik\">Resulterande kraft</p><div class=\"facit-matte\">\\[F=786\\ \\text{N}-250\\ \\text{N}=536\\ \\text{N}\\ \\text{nedåt}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F=ma\\)</p><div class=\"facit-matte\">\\[a=\\dfrac{536\\ \\text{N}}{80\\ \\text{kg}}\\approx6{,}7\\ \\text{m/s}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är ungefär 6,7 m/s² nedåt.</p></div>",
+    "familj": "Blandat – rörelse och kraft",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 6.695,
+    "tolerans": 0.06695000000000001,
+    "svarEnhet": "m/s²",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor är tyngdkraften på hopparen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1394",
+    "kap": 4,
+    "omr": "blandat_kraft",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flygplanet på startbanan",
+    "t": "<p>Ett passagerarflygplan med massan 60 ton startar från stillastående. Efter 900 m på startbanan har det farten 60 m/s och lyfter. Anta att accelerationen är konstant.</p><p>Hur stor är den resulterande kraften på planet under starten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=60\\ \\text{ton}=6{,}0\\cdot10^{4}\\) kg, \\(v_0=0\\), \\(v=60\\) m/s, \\(s=900\\) m. Sökt: resulterande kraft \\(F\\).</p></li><li><p class=\"facit-rubrik\">Tidlösa formeln: \\(v^2=v_0^2+2as\\)</p><p>Tiden är inte given, så formeln utan \\(t\\) passar.</p><div class=\"facit-matte\">\\[a=\\dfrac{v^2}{2s}=\\dfrac{60^2}{2\\cdot900}\\ \\text{m/s}^2=2{,}0\\ \\text{m/s}^2\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F=ma\\)</p><div class=\"facit-matte\">\\[F=6{,}0\\cdot10^{4}\\ \\text{kg}\\cdot2{,}0\\ \\text{m/s}^2\\]</div><div class=\"facit-matte\">\\[F=1{,}2\\cdot10^{5}\\ \\text{N}=120\\ \\text{kN}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den resulterande kraften är 120 kN.</p></div>",
+    "familj": "Blandat – rörelse och kraft",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 120.0,
+    "tolerans": 1.2,
+    "svarEnhet": "kN",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först ut accelerationen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1395",
+    "kap": 4,
+    "omr": "blandat_kraft",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bogsering med ett rep",
+    "t": "<p>En bil bogserar en annan bil med massan 1 000 kg med ett rep. Repet går av om kraften i det blir större än 2,5 kN. Motståndskrafterna på den bogserade bilen är 500 N.</p><p>Hur stor acceleration kan bilarna högst ha utan att repet går av?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Bogserad bil: \\(m=1\\,000\\) kg, största repkraft 2 500 N, motstånd 500 N. Sökt: största acceleration.</p></li><li><p class=\"facit-rubrik\">Resulterande kraft på den bogserade bilen</p><p>Repet drar framåt och motståndskrafterna bromsar.</p><div class=\"facit-matte\">\\[F=2\\,500\\ \\text{N}-500\\ \\text{N}=2\\,000\\ \\text{N}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F=ma\\)</p><div class=\"facit-matte\">\\[a=\\dfrac{2\\,000\\ \\text{N}}{1\\,000\\ \\text{kg}}=2{,}0\\ \\text{m/s}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen får högst vara 2,0 m/s².</p></div>",
+    "familj": "Blandat – rörelse och kraft",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.0,
+    "tolerans": 0.02,
+    "svarEnhet": "m/s²",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka krafter verkar på bilen som bogseras?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "4.1396",
+    "kap": 4,
+    "omr": "blandat_kraft",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "drivkraften ur ett v–t-diagram",
+    "t": "<p>En bil med massan 1 000 kg startar. Grafen visar bilens fart. Motståndskrafterna på bilen är hela tiden 400 N.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 270\" role=\"img\" aria-label=\"Bilens fart mot tiden. Farten ökar jämnt från 0 till 20 m/s under de första 10 s och är sedan konstant 20 m/s fram till 20 s.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"122.6\" y1=\"40.0\" x2=\"122.6\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"122.6\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"201.3\" y1=\"40.0\" x2=\"201.3\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"201.3\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">10</text><line x1=\"279.9\" y1=\"40.0\" x2=\"279.9\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"279.9\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">15</text><line x1=\"358.5\" y1=\"40.0\" x2=\"358.5\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"358.5\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">20</text><line x1=\"44.0\" y1=\"184.0\" x2=\"390.0\" y2=\"184.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"188.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">5</text><line x1=\"44.0\" y1=\"148.0\" x2=\"390.0\" y2=\"148.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"152.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">10</text><line x1=\"44.0\" y1=\"112.0\" x2=\"390.0\" y2=\"112.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"116.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">15</text><line x1=\"44.0\" y1=\"76.0\" x2=\"390.0\" y2=\"76.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"80.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">20</text><line x1=\"44.0\" y1=\"220.0\" x2=\"398.0\" y2=\"220.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"212.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"44.0\" y1=\"224.0\" x2=\"44.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"42.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"44.0,220.0 45.0,219.1 45.9,218.2 46.9,217.4 47.8,216.5 48.8,215.6 49.8,214.7 50.7,213.8 51.7,213.0 52.6,212.1 53.6,211.2 54.6,210.3 55.5,209.4 56.5,208.6 57.5,207.7 58.4,206.8 59.4,205.9 60.3,205.0 61.3,204.2 62.3,203.3 63.2,202.4 64.2,201.5 65.1,200.6 66.1,199.8 67.1,198.9 68.0,198.0 69.0,197.1 70.0,196.2 70.9,195.4 71.9,194.5 72.8,193.6 73.8,192.7 74.8,191.8 75.7,191.0 76.7,190.1 77.6,189.2 78.6,188.3 79.6,187.4 80.5,186.6 81.5,185.7 82.4,184.8 83.4,183.9 84.4,183.0 85.3,182.2 86.3,181.3 87.2,180.4 88.2,179.5 89.2,178.6 90.1,177.8 91.1,176.9 92.1,176.0 93.0,175.1 94.0,174.2 94.9,173.4 95.9,172.5 96.9,171.6 97.8,170.7 98.8,169.8 99.7,169.0 100.7,168.1 101.7,167.2 102.6,166.3 103.6,165.4 104.6,164.6 105.5,163.7 106.5,162.8 107.4,161.9 108.4,161.0 109.4,160.2 110.3,159.3 111.3,158.4 112.2,157.5 113.2,156.6 114.2,155.8 115.1,154.9 116.1,154.0 117.0,153.1 118.0,152.2 119.0,151.4 119.9,150.5 120.9,149.6 121.9,148.7 122.8,147.8 123.8,147.0 124.7,146.1 125.7,145.2 126.7,144.3 127.6,143.4 128.6,142.6 129.5,141.7 130.5,140.8 131.5,139.9 132.4,139.0 133.4,138.2 134.3,137.3 135.3,136.4 136.3,135.5 137.2,134.6 138.2,133.8 139.1,132.9 140.1,132.0 141.1,131.1 142.0,130.2 143.0,129.4 144.0,128.5 144.9,127.6 145.9,126.7 146.8,125.8 147.8,125.0 148.8,124.1 149.7,123.2 150.7,122.3 151.6,121.4 152.6,120.6 153.6,119.7 154.5,118.8 155.5,117.9 156.4,117.0 157.4,116.2 158.4,115.3 159.3,114.4 160.3,113.5 161.3,112.6 162.2,111.8 163.2,110.9 164.1,110.0 165.1,109.1 166.1,108.2 167.0,107.4 168.0,106.5 168.9,105.6 169.9,104.7 170.9,103.8 171.8,103.0 172.8,102.1 173.8,101.2 174.7,100.3 175.7,99.4 176.6,98.6 177.6,97.7 178.6,96.8 179.5,95.9 180.5,95.0 181.4,94.2 182.4,93.3 183.4,92.4 184.3,91.5 185.3,90.6 186.2,89.8 187.2,88.9 188.2,88.0 189.1,87.1 190.1,86.2 191.0,85.4 192.0,84.5 193.0,83.6 193.9,82.7 194.9,81.8 195.9,81.0 196.8,80.1 197.8,79.2 198.7,78.3 199.7,77.4 200.7,76.6 201.6,76.0 202.6,76.0 203.5,76.0 204.5,76.0 205.5,76.0 206.4,76.0 207.4,76.0 208.3,76.0 209.3,76.0 210.3,76.0 211.2,76.0 212.2,76.0 213.2,76.0 214.1,76.0 215.1,76.0 216.0,76.0 217.0,76.0 218.0,76.0 218.9,76.0 219.9,76.0 220.8,76.0 221.8,76.0 222.8,76.0 223.7,76.0 224.7,76.0 225.7,76.0 226.6,76.0 227.6,76.0 228.5,76.0 229.5,76.0 230.5,76.0 231.4,76.0 232.4,76.0 233.3,76.0 234.3,76.0 235.3,76.0 236.2,76.0 237.2,76.0 238.1,76.0 239.1,76.0 240.1,76.0 241.0,76.0 242.0,76.0 243.0,76.0 243.9,76.0 244.9,76.0 245.8,76.0 246.8,76.0 247.8,76.0 248.7,76.0 249.7,76.0 250.6,76.0 251.6,76.0 252.6,76.0 253.5,76.0 254.5,76.0 255.4,76.0 256.4,76.0 257.4,76.0 258.3,76.0 259.3,76.0 260.2,76.0 261.2,76.0 262.2,76.0 263.1,76.0 264.1,76.0 265.1,76.0 266.0,76.0 267.0,76.0 267.9,76.0 268.9,76.0 269.9,76.0 270.8,76.0 271.8,76.0 272.7,76.0 273.7,76.0 274.7,76.0 275.6,76.0 276.6,76.0 277.5,76.0 278.5,76.0 279.5,76.0 280.4,76.0 281.4,76.0 282.4,76.0 283.3,76.0 284.3,76.0 285.2,76.0 286.2,76.0 287.2,76.0 288.1,76.0 289.1,76.0 290.0,76.0 291.0,76.0 292.0,76.0 292.9,76.0 293.9,76.0 294.9,76.0 295.8,76.0 296.8,76.0 297.7,76.0 298.7,76.0 299.7,76.0 300.6,76.0 301.6,76.0 302.5,76.0 303.5,76.0 304.5,76.0 305.4,76.0 306.4,76.0 307.3,76.0 308.3,76.0 309.3,76.0 310.2,76.0 311.2,76.0 312.2,76.0 313.1,76.0 314.1,76.0 315.0,76.0 316.0,76.0 317.0,76.0 317.9,76.0 318.9,76.0 319.8,76.0 320.8,76.0 321.8,76.0 322.7,76.0 323.7,76.0 324.6,76.0 325.6,76.0 326.6,76.0 327.5,76.0 328.5,76.0 329.4,76.0 330.4,76.0 331.4,76.0 332.3,76.0 333.3,76.0 334.3,76.0 335.2,76.0 336.2,76.0 337.1,76.0 338.1,76.0 339.1,76.0 340.0,76.0 341.0,76.0 341.9,76.0 342.9,76.0 343.9,76.0 344.8,76.0 345.8,76.0 346.8,76.0 347.7,76.0 348.7,76.0 349.6,76.0 350.6,76.0 351.6,76.0 352.5,76.0 353.5,76.0 354.4,76.0 355.4,76.0 356.4,76.0 357.3,76.0 358.3,76.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"390.0\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">t (s)</text><text x=\"52.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">v (m/s)</text></svg></span><p>Hur stor är drivkraften under de första 10 s, och hur stor är den efter 10 s?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen ur grafen</p><p>Farten ökar från 0 till 20 m/s på 10 s.</p><div class=\"facit-matte\">\\[a=\\dfrac{20\\ \\text{m/s}}{10\\ \\text{s}}=2{,}0\\ \\text{m/s}^2\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F=ma\\) under de första 10 s</p><p>Den resulterande kraften är drivkraften minus motståndet.</p><div class=\"facit-matte\">\\[F_d-400\\ \\text{N}=1\\,000\\cdot2{,}0\\ \\text{N}\\]</div><div class=\"facit-matte\">\\[F_d=2\\,400\\ \\text{N}\\]</div></li><li><p class=\"facit-rubrik\">Konstant fart efter 10 s</p><p>Farten ändras inte, så den resulterande kraften är noll. Drivkraften är lika stor som motståndet.</p><div class=\"facit-matte\">\\[F_d=400\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Drivkraften är 2 400 N under de första 10 s och 400 N efter 10 s.</p></div>",
+    "familj": "Blandat – rörelse och kraft",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": [
+      true,
+      true
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      2400,
+      400
+    ],
+    "tolerans": [
+      24,
+      4
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "drivkraft under de första 10 s",
+      "drivkraft efter 10 s"
+    ],
+    "svarEnhet": [
+      "N",
+      "N"
+    ],
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor är accelerationen i de två delarna?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

@@ -274015,5 +274015,300 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vad händer med rörelseenergin när farten fördubblas?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.919",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "medelaccelerationen ur en v–t-graf",
+    "t": "<p>Grafen visar farten hos en cyklist som ökar farten längs en rak väg.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" role=\"img\" aria-label=\"Farten v i meter per sekund som funktion av tiden t i sekunder för en cyklist. Grafen är en rät linje som börjar vid 2 meter per sekund och går genom 8 meter per sekund vid 4 sekunder.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"110.2\" y1=\"40.0\" x2=\"110.2\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"110.2\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"172.4\" y1=\"40.0\" x2=\"172.4\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"172.4\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"234.5\" y1=\"40.0\" x2=\"234.5\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"234.5\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"296.7\" y1=\"40.0\" x2=\"296.7\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"296.7\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"358.9\" y1=\"40.0\" x2=\"358.9\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"358.9\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"48.0\" y1=\"192.0\" x2=\"390.0\" y2=\"192.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"196.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"48.0\" y1=\"154.0\" x2=\"390.0\" y2=\"154.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"158.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"48.0\" y1=\"116.0\" x2=\"390.0\" y2=\"116.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6</text><line x1=\"48.0\" y1=\"78.0\" x2=\"390.0\" y2=\"78.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"82.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">8</text><line x1=\"48.0\" y1=\"40.0\" x2=\"390.0\" y2=\"40.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">10</text><line x1=\"48.0\" y1=\"230.0\" x2=\"398.0\" y2=\"230.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"222.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"48.0\" y1=\"234.0\" x2=\"48.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"42.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"48.0,192.0 49.0,191.6 49.9,191.1 50.9,190.7 51.8,190.3 52.8,189.8 53.7,189.4 54.6,189.0 55.6,188.5 56.5,188.1 57.5,187.6 58.5,187.2 59.4,186.8 60.4,186.3 61.3,185.9 62.2,185.5 63.2,185.0 64.2,184.6 65.1,184.2 66.0,183.7 67.0,183.3 68.0,182.9 68.9,182.4 69.8,182.0 70.8,181.6 71.8,181.1 72.7,180.7 73.7,180.2 74.6,179.8 75.5,179.4 76.5,178.9 77.5,178.5 78.4,178.1 79.3,177.6 80.3,177.2 81.2,176.8 82.2,176.3 83.2,175.9 84.1,175.5 85.1,175.0 86.0,174.6 86.9,174.1 87.9,173.7 88.8,173.3 89.8,172.8 90.8,172.4 91.7,172.0 92.7,171.5 93.6,171.1 94.5,170.7 95.5,170.2 96.4,169.8 97.4,169.4 98.3,168.9 99.3,168.5 100.2,168.1 101.2,167.6 102.2,167.2 103.1,166.7 104.0,166.3 105.0,165.9 106.0,165.4 106.9,165.0 107.9,164.6 108.8,164.1 109.8,163.7 110.7,163.3 111.6,162.8 112.6,162.4 113.6,162.0 114.5,161.5 115.5,161.1 116.4,160.7 117.3,160.2 118.3,159.8 119.2,159.3 120.2,158.9 121.2,158.5 122.1,158.0 123.0,157.6 124.0,157.2 125.0,156.7 125.9,156.3 126.8,155.9 127.8,155.4 128.8,155.0 129.7,154.6 130.7,154.1 131.6,153.7 132.6,153.2 133.5,152.8 134.4,152.4 135.4,151.9 136.4,151.5 137.3,151.1 138.2,150.6 139.2,150.2 140.1,149.8 141.1,149.3 142.0,148.9 143.0,148.5 143.9,148.0 144.9,147.6 145.8,147.2 146.8,146.7 147.8,146.3 148.7,145.8 149.7,145.4 150.6,145.0 151.6,144.5 152.5,144.1 153.4,143.7 154.4,143.2 155.3,142.8 156.3,142.4 157.2,141.9 158.2,141.5 159.2,141.1 160.1,140.6 161.1,140.2 162.0,139.8 162.9,139.3 163.9,138.9 164.9,138.4 165.8,138.0 166.8,137.6 167.7,137.1 168.7,136.7 169.6,136.3 170.6,135.8 171.5,135.4 172.5,135.0 173.4,134.5 174.4,134.1 175.3,133.7 176.2,133.2 177.2,132.8 178.2,132.3 179.1,131.9 180.0,131.5 181.0,131.0 181.9,130.6 182.9,130.2 183.8,129.7 184.8,129.3 185.7,128.9 186.7,128.4 187.6,128.0 188.6,127.6 189.6,127.1 190.5,126.7 191.5,126.3 192.4,125.8 193.3,125.4 194.3,124.9 195.2,124.5 196.2,124.1 197.2,123.6 198.1,123.2 199.0,122.8 200.0,122.3 200.9,121.9 201.9,121.5 202.8,121.0 203.8,120.6 204.8,120.2 205.7,119.7 206.7,119.3 207.6,118.8 208.6,118.4 209.5,118.0 210.4,117.5 211.4,117.1 212.3,116.7 213.3,116.2 214.2,115.8 215.2,115.4 216.1,114.9 217.1,114.5 218.0,114.1 219.0,113.6 219.9,113.2 220.9,112.8 221.8,112.3 222.8,111.9 223.7,111.4 224.7,111.0 225.6,110.6 226.6,110.1 227.6,109.7 228.5,109.3 229.4,108.8 230.4,108.4 231.3,108.0 232.3,107.5 233.2,107.1 234.2,106.7 235.2,106.2 236.1,105.8 237.1,105.4 238.0,104.9 239.0,104.5 239.9,104.0 240.8,103.6 241.8,103.2 242.8,102.7 243.7,102.3 244.7,101.9 245.6,101.4 246.6,101.0 247.5,100.6 248.5,100.1 249.4,99.7 250.3,99.3 251.3,98.8 252.2,98.4 253.2,98.0 254.1,97.5 255.1,97.1 256.0,96.6 257.0,96.2 258.0,95.8 258.9,95.3 259.9,94.9 260.8,94.5 261.8,94.0 262.7,93.6 263.6,93.2 264.6,92.7 265.5,92.3 266.5,91.9 267.5,91.4 268.4,91.0 269.4,90.5 270.3,90.1 271.2,89.7 272.2,89.2 273.1,88.8 274.1,88.4 275.0,87.9 276.0,87.5 276.9,87.1 277.9,86.6 278.8,86.2 279.8,85.8 280.8,85.3 281.7,84.9 282.6,84.5 283.6,84.0 284.5,83.6 285.5,83.1 286.4,82.7 287.4,82.3 288.4,81.8 289.3,81.4 290.2,81.0 291.2,80.5 292.1,80.1 293.1,79.7 294.1,79.2 295.0,78.8 295.9,78.4 296.9,77.9 297.9,77.5 298.8,77.0 299.8,76.6 300.7,76.2 301.6,75.7 302.6,75.3 303.6,74.9 304.5,74.4 305.4,74.0 306.4,73.6 307.3,73.1 308.3,72.7 309.2,72.3 310.2,71.8 311.1,71.4 312.1,71.0 313.1,70.5 314.0,70.1 314.9,69.6 315.9,69.2 316.8,68.8 317.8,68.3 318.8,67.9 319.7,67.5 320.6,67.0 321.6,66.6 322.6,66.2 323.5,65.7 324.5,65.3 325.4,64.9 326.4,64.4 327.3,64.0 328.3,63.6 329.2,63.1 330.1,62.7 331.1,62.2 332.1,61.8 333.0,61.4 333.9,60.9 334.9,60.5 335.9,60.1 336.8,59.6 337.8,59.2 338.7,58.8 339.7,58.3 340.6,57.9 341.5,57.5 342.5,57.0 343.4,56.6 344.4,56.1 345.3,55.7 346.3,55.3 347.2,54.8 348.2,54.4 349.2,54.0 350.1,53.5 351.1,53.1 352.0,52.7 353.0,52.2 353.9,51.8 354.8,51.4 355.8,50.9 356.8,50.5 357.7,50.1 358.6,49.6\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"48.0\" cy=\"192.0\" r=\"4.5\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"2\"/><circle cx=\"296.7\" cy=\"78.0\" r=\"4.5\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"390.0\" y=\"270.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">t (s)</text><text x=\"56.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">v (m/s)</text></svg></span><p>Hur stor är cyklistens acceleration?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=2{,}0\\ \\text{m/s}\\ \\text{vid}\\ t=0\\\\&v=8{,}0\\ \\text{m/s}\\ \\text{vid}\\ t=4{,}0\\ \\text{s}\\end{aligned}\\]</div><p>Sökt: accelerationen \\(a\\).</p></li><li><p class=\"facit-rubrik\">Medelacceleration: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><p>Läs av två punkter på linjen. Accelerationen är linjens lutning.</p><div class=\"facit-matte\">\\[a=\\dfrac{8{,}0\\ \\text{m/s}-2{,}0\\ \\text{m/s}}{4{,}0\\ \\text{s}}=1{,}5\\ \\text{m/s}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cyklistens acceleration är 1,5 m/s².</p></div>",
+    "familj": "Medelacceleration",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.5,
+    "tolerans": 1e-09,
+    "svarEnhet": "m/s²",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Läs av farten vid två tider. Hur mycket ökar farten per sekund?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.920",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bob som skjuts iväg",
+    "t": "<p>Fyra personer skjuter iväg en bob i starten av ett bobåk. Boben ökar farten från stillastående till 12 m/s på 4,8 s.</p><p>Hur stor är bobens medelacceleration?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=0\\\\&v=12\\ \\text{m/s}\\\\&\\Delta t=4{,}8\\ \\text{s}\\end{aligned}\\]</div><p>Sökt: medelaccelerationen \\(a\\).</p></li><li><p class=\"facit-rubrik\">Medelacceleration: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[a=\\dfrac{12\\ \\text{m/s}-0}{4{,}8\\ \\text{s}}=2{,}5\\ \\text{m/s}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bobens medelacceleration är 2,5 m/s².</p></div>",
+    "familj": "Medelacceleration",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.5,
+    "tolerans": 1e-09,
+    "svarEnhet": "m/s²",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Dela fartökningen med tiden.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.921",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "motorbåten som ökar farten",
+    "t": "<p>En motorbåt kör med farten 2,0 m/s när föraren ökar gasen. Båten får accelerationen 0,50 m/s² under 8,0 s.</p><p>Vilken fart har båten efter de 8,0 sekunderna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=2{,}0\\ \\text{m/s}\\\\&a=0{,}50\\ \\text{m/s}^2\\\\&t=8{,}0\\ \\text{s}\\end{aligned}\\]</div><p>Sökt: farten \\(v\\).</p></li><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[v=2{,}0\\ \\text{m/s}+0{,}50\\ \\text{m/s}^2\\cdot8{,}0\\ \\text{s}=6{,}0\\ \\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båten har farten 6,0 m/s.</p></div>",
+    "familj": "Hastighet och tid vid konstant acceleration",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 6.0,
+    "tolerans": 1e-09,
+    "svarEnhet": "m/s",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket ökar farten på 8,0 s? Lägg till startfarten.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.922",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tunnelbanetåget som startar",
+    "t": "<p>Ett tunnelbanetåg lämnar en station. Tåget startar från stillastående och har accelerationen 1,2 m/s².</p><p>Hur lång tid tar det innan tåget har farten 18 m/s?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=0\\\\&a=1{,}2\\ \\text{m/s}^2\\\\&v=18\\ \\text{m/s}\\end{aligned}\\]</div><p>Sökt: tiden \\(t\\).</p></li><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\) ger \\(t=\\dfrac{v-v_0}{a}\\)</p><div class=\"facit-matte\">\\[t=\\dfrac{18\\ \\text{m/s}-0}{1{,}2\\ \\text{m/s}^2}=15\\ \\text{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar 15 s.</p></div>",
+    "familj": "Hastighet och tid vid konstant acceleration",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 15,
+    "tolerans": 1e-09,
+    "svarEnhet": "s",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många sekunder behövs om farten ökar med 1,2 m/s varje sekund?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.923",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vad accelerationen noll betyder",
+    "t": "<p>En bil kör längs en rak väg. Under en halv minut är bilens acceleration noll.</p><p>Vad gäller för bilens rörelse under den halva minuten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelacceleration: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><p>Accelerationen är hur mycket hastigheten ändras per sekund.</p></li><li><p class=\"facit-rubrik\">Accelerationen noll</p><div class=\"facit-matte\">\\[\\Delta v=a\\cdot\\Delta t=0\\]</div><p>Hastigheten ändras inte. Bilen kör rakt fram med samma fart hela den halva minuten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bilen kör med samma fart hela tiden.</p></div>",
+    "familj": "Medelacceleration",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Bilen kör med samma fart hela tiden",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Bilen står still",
+        "ratt": false,
+        "kommentar": "Bilen kör, så den står inte still. Accelerationen noll betyder att hastigheten inte ändras."
+      },
+      {
+        "txt": "Bilen saktar in",
+        "ratt": false,
+        "kommentar": "När en bil saktar in ändras hastigheten, och då är accelerationen inte noll."
+      },
+      {
+        "txt": "Bilen kör med samma fart hela tiden",
+        "ratt": true,
+        "kommentar": "Accelerationen är hastighetens ändring per sekund. Noll betyder att farten inte ändras."
+      },
+      {
+        "txt": "Bilen ökar farten jämnt",
+        "ratt": false,
+        "kommentar": "Om farten ökar är accelerationen positiv, inte noll."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad betyder accelerationen? Vad ändras inte om den är noll?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.924",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken graf som visar störst acceleration",
+    "t": "<p>Grafen visar farten som funktion av tiden för tre olika föremål A, B och C.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" role=\"img\" aria-label=\"Tre v–t-grafer. A går från 0 till 6 meter per sekund på 6 sekunder. B går från 0 till 11 meter per sekund på 5,5 sekunder. C börjar vid 4 meter per sekund och når 7 meter per sekund vid 6 sekunder.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"99.2\" y1=\"40.0\" x2=\"99.2\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"99.2\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"150.4\" y1=\"40.0\" x2=\"150.4\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"150.4\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"201.6\" y1=\"40.0\" x2=\"201.6\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"201.6\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"252.8\" y1=\"40.0\" x2=\"252.8\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"252.8\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"304.1\" y1=\"40.0\" x2=\"304.1\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"304.1\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"355.3\" y1=\"40.0\" x2=\"355.3\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"355.3\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"48.0\" y1=\"198.3\" x2=\"386.0\" y2=\"198.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"202.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"48.0\" y1=\"166.7\" x2=\"386.0\" y2=\"166.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"170.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"48.0\" y1=\"135.0\" x2=\"386.0\" y2=\"135.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"139.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6</text><line x1=\"48.0\" y1=\"103.3\" x2=\"386.0\" y2=\"103.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"107.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">8</text><line x1=\"48.0\" y1=\"71.7\" x2=\"386.0\" y2=\"71.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"75.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">10</text><line x1=\"48.0\" y1=\"40.0\" x2=\"386.0\" y2=\"40.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">12</text><line x1=\"48.0\" y1=\"230.0\" x2=\"394.0\" y2=\"230.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"390.0\" y=\"222.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"48.0\" y1=\"234.0\" x2=\"48.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"42.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"48.0,230.0 48.9,229.7 49.9,229.4 50.8,229.1 51.8,228.8 52.7,228.5 53.6,228.3 54.6,228.0 55.5,227.7 56.5,227.4 57.4,227.1 58.3,226.8 59.3,226.5 60.2,226.2 61.1,225.9 62.1,225.6 63.0,225.4 64.0,225.1 64.9,224.8 65.8,224.5 66.8,224.2 67.7,223.9 68.7,223.6 69.6,223.3 70.5,223.0 71.5,222.7 72.4,222.5 73.3,222.2 74.3,221.9 75.2,221.6 76.2,221.3 77.1,221.0 78.0,220.7 79.0,220.4 79.9,220.1 80.9,219.8 81.8,219.5 82.7,219.3 83.7,219.0 84.6,218.7 85.6,218.4 86.5,218.1 87.4,217.8 88.4,217.5 89.3,217.2 90.2,216.9 91.2,216.6 92.1,216.4 93.1,216.1 94.0,215.8 94.9,215.5 95.9,215.2 96.8,214.9 97.8,214.6 98.7,214.3 99.6,214.0 100.6,213.7 101.5,213.5 102.5,213.2 103.4,212.9 104.3,212.6 105.3,212.3 106.2,212.0 107.2,211.7 108.1,211.4 109.0,211.1 110.0,210.8 110.9,210.6 111.8,210.3 112.8,210.0 113.7,209.7 114.7,209.4 115.6,209.1 116.5,208.8 117.5,208.5 118.4,208.2 119.4,207.9 120.3,207.6 121.2,207.4 122.2,207.1 123.1,206.8 124.1,206.5 125.0,206.2 125.9,205.9 126.9,205.6 127.8,205.3 128.7,205.0 129.7,204.7 130.6,204.5 131.6,204.2 132.5,203.9 133.4,203.6 134.4,203.3 135.3,203.0 136.3,202.7 137.2,202.4 138.1,202.1 139.1,201.8 140.0,201.6 140.9,201.3 141.9,201.0 142.8,200.7 143.8,200.4 144.7,200.1 145.6,199.8 146.6,199.5 147.5,199.2 148.5,198.9 149.4,198.7 150.3,198.4 151.3,198.1 152.2,197.8 153.2,197.5 154.1,197.2 155.0,196.9 156.0,196.6 156.9,196.3 157.9,196.0 158.8,195.7 159.7,195.5 160.7,195.2 161.6,194.9 162.5,194.6 163.5,194.3 164.4,194.0 165.4,193.7 166.3,193.4 167.2,193.1 168.2,192.8 169.1,192.6 170.1,192.3 171.0,192.0 171.9,191.7 172.9,191.4 173.8,191.1 174.8,190.8 175.7,190.5 176.6,190.2 177.6,189.9 178.5,189.7 179.4,189.4 180.4,189.1 181.3,188.8 182.3,188.5 183.2,188.2 184.1,187.9 185.1,187.6 186.0,187.3 187.0,187.0 187.9,186.7 188.8,186.5 189.8,186.2 190.7,185.9 191.7,185.6 192.6,185.3 193.5,185.0 194.5,184.7 195.4,184.4 196.3,184.1 197.3,183.8 198.2,183.6 199.2,183.3 200.1,183.0 201.0,182.7 202.0,182.4 202.9,182.1 203.9,181.8 204.8,181.5 205.7,181.2 206.7,180.9 207.6,180.7 208.5,180.4 209.5,180.1 210.4,179.8 211.4,179.5 212.3,179.2 213.2,178.9 214.2,178.6 215.1,178.3 216.1,178.0 217.0,177.8 217.9,177.5 218.9,177.2 219.8,176.9 220.8,176.6 221.7,176.3 222.6,176.0 223.6,175.7 224.5,175.4 225.4,175.1 226.4,174.8 227.3,174.6 228.3,174.3 229.2,174.0 230.1,173.7 231.1,173.4 232.0,173.1 233.0,172.8 233.9,172.5 234.8,172.2 235.8,171.9 236.7,171.7 237.7,171.4 238.6,171.1 239.5,170.8 240.5,170.5 241.4,170.2 242.3,169.9 243.3,169.6 244.2,169.3 245.2,169.0 246.1,168.8 247.0,168.5 248.0,168.2 248.9,167.9 249.9,167.6 250.8,167.3 251.7,167.0 252.7,166.7 253.6,166.4 254.6,166.1 255.5,165.8 256.4,165.6 257.4,165.3 258.3,165.0 259.2,164.7 260.2,164.4 261.1,164.1 262.1,163.8 263.0,163.5 263.9,163.2 264.9,162.9 265.8,162.7 266.8,162.4 267.7,162.1 268.6,161.8 269.6,161.5 270.5,161.2 271.5,160.9 272.4,160.6 273.3,160.3 274.3,160.0 275.2,159.8 276.1,159.5 277.1,159.2 278.0,158.9 279.0,158.6 279.9,158.3 280.8,158.0 281.8,157.7 282.7,157.4 283.7,157.1 284.6,156.9 285.5,156.6 286.5,156.3 287.4,156.0 288.4,155.7 289.3,155.4 290.2,155.1 291.2,154.8 292.1,154.5 293.1,154.2 294.0,153.9 294.9,153.7 295.9,153.4 296.8,153.1 297.7,152.8 298.7,152.5 299.6,152.2 300.6,151.9 301.5,151.6 302.4,151.3 303.4,151.0 304.3,150.8 305.3,150.5 306.2,150.2 307.1,149.9 308.1,149.6 309.0,149.3 309.9,149.0 310.9,148.7 311.8,148.4 312.8,148.1 313.7,147.9 314.6,147.6 315.6,147.3 316.5,147.0 317.5,146.7 318.4,146.4 319.3,146.1 320.3,145.8 321.2,145.5 322.2,145.2 323.1,144.9 324.0,144.7 325.0,144.4 325.9,144.1 326.8,143.8 327.8,143.5 328.7,143.2 329.7,142.9 330.6,142.6 331.5,142.3 332.5,142.0 333.4,141.8 334.4,141.5 335.3,141.2 336.2,140.9 337.2,140.6 338.1,140.3 339.1,140.0 340.0,139.7 340.9,139.4 341.9,139.1 342.8,138.9 343.8,138.6 344.7,138.3 345.6,138.0 346.6,137.7 347.5,137.4 348.4,137.1 349.4,136.8 350.3,136.5 351.3,136.2 352.2,135.9 353.1,135.7 354.1,135.4 355.0,135.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"48.0,230.0 48.9,229.4 49.9,228.8 50.8,228.3 51.8,227.7 52.7,227.1 53.6,226.5 54.6,225.9 55.5,225.4 56.5,224.8 57.4,224.2 58.3,223.6 59.3,223.0 60.2,222.5 61.1,221.9 62.1,221.3 63.0,220.7 64.0,220.1 64.9,219.5 65.8,219.0 66.8,218.4 67.7,217.8 68.7,217.2 69.6,216.6 70.5,216.1 71.5,215.5 72.4,214.9 73.3,214.3 74.3,213.7 75.2,213.2 76.2,212.6 77.1,212.0 78.0,211.4 79.0,210.8 79.9,210.3 80.9,209.7 81.8,209.1 82.7,208.5 83.7,207.9 84.6,207.4 85.6,206.8 86.5,206.2 87.4,205.6 88.4,205.0 89.3,204.5 90.2,203.9 91.2,203.3 92.1,202.7 93.1,202.1 94.0,201.6 94.9,201.0 95.9,200.4 96.8,199.8 97.8,199.2 98.7,198.7 99.6,198.1 100.6,197.5 101.5,196.9 102.5,196.3 103.4,195.7 104.3,195.2 105.3,194.6 106.2,194.0 107.2,193.4 108.1,192.8 109.0,192.3 110.0,191.7 110.9,191.1 111.8,190.5 112.8,189.9 113.7,189.4 114.7,188.8 115.6,188.2 116.5,187.6 117.5,187.0 118.4,186.5 119.4,185.9 120.3,185.3 121.2,184.7 122.2,184.1 123.1,183.6 124.1,183.0 125.0,182.4 125.9,181.8 126.9,181.2 127.8,180.7 128.7,180.1 129.7,179.5 130.6,178.9 131.6,178.3 132.5,177.8 133.4,177.2 134.4,176.6 135.3,176.0 136.3,175.4 137.2,174.8 138.1,174.3 139.1,173.7 140.0,173.1 140.9,172.5 141.9,171.9 142.8,171.4 143.8,170.8 144.7,170.2 145.6,169.6 146.6,169.0 147.5,168.5 148.5,167.9 149.4,167.3 150.3,166.7 151.3,166.1 152.2,165.6 153.2,165.0 154.1,164.4 155.0,163.8 156.0,163.2 156.9,162.7 157.9,162.1 158.8,161.5 159.7,160.9 160.7,160.3 161.6,159.8 162.5,159.2 163.5,158.6 164.4,158.0 165.4,157.4 166.3,156.9 167.2,156.3 168.2,155.7 169.1,155.1 170.1,154.5 171.0,153.9 171.9,153.4 172.9,152.8 173.8,152.2 174.8,151.6 175.7,151.0 176.6,150.5 177.6,149.9 178.5,149.3 179.4,148.7 180.4,148.1 181.3,147.6 182.3,147.0 183.2,146.4 184.1,145.8 185.1,145.2 186.0,144.7 187.0,144.1 187.9,143.5 188.8,142.9 189.8,142.3 190.7,141.8 191.7,141.2 192.6,140.6 193.5,140.0 194.5,139.4 195.4,138.9 196.3,138.3 197.3,137.7 198.2,137.1 199.2,136.5 200.1,135.9 201.0,135.4 202.0,134.8 202.9,134.2 203.9,133.6 204.8,133.0 205.7,132.5 206.7,131.9 207.6,131.3 208.5,130.7 209.5,130.1 210.4,129.6 211.4,129.0 212.3,128.4 213.2,127.8 214.2,127.2 215.1,126.7 216.1,126.1 217.0,125.5 217.9,124.9 218.9,124.3 219.8,123.8 220.8,123.2 221.7,122.6 222.6,122.0 223.6,121.4 224.5,120.9 225.4,120.3 226.4,119.7 227.3,119.1 228.3,118.5 229.2,118.0 230.1,117.4 231.1,116.8 232.0,116.2 233.0,115.6 233.9,115.0 234.8,114.5 235.8,113.9 236.7,113.3 237.7,112.7 238.6,112.1 239.5,111.6 240.5,111.0 241.4,110.4 242.3,109.8 243.3,109.2 244.2,108.7 245.2,108.1 246.1,107.5 247.0,106.9 248.0,106.3 248.9,105.8 249.9,105.2 250.8,104.6 251.7,104.0 252.7,103.4 253.6,102.9 254.6,102.3 255.5,101.7 256.4,101.1 257.4,100.5 258.3,100.0 259.2,99.4 260.2,98.8 261.1,98.2 262.1,97.6 263.0,97.1 263.9,96.5 264.9,95.9 265.8,95.3 266.8,94.7 267.7,94.2 268.6,93.6 269.6,93.0 270.5,92.4 271.5,91.8 272.4,91.2 273.3,90.7 274.3,90.1 275.2,89.5 276.1,88.9 277.1,88.3 278.0,87.8 279.0,87.2 279.9,86.6 280.8,86.0 281.8,85.4 282.7,84.9 283.7,84.3 284.6,83.7 285.5,83.1 286.5,82.5 287.4,82.0 288.4,81.4 289.3,80.8 290.2,80.2 291.2,79.6 292.1,79.1 293.1,78.5 294.0,77.9 294.9,77.3 295.9,76.7 296.8,76.2 297.7,75.6 298.7,75.0 299.6,74.4 300.6,73.8 301.5,73.2 302.4,72.7 303.4,72.1 304.3,71.5 305.3,70.9 306.2,70.3 307.1,69.8 308.1,69.2 309.0,68.6 309.9,68.0 310.9,67.4 311.8,66.9 312.8,66.3 313.7,65.7 314.6,65.1 315.6,64.5 316.5,64.0 317.5,63.4 318.4,62.8 319.3,62.2 320.3,61.6 321.2,61.1 322.2,60.5 323.1,59.9 324.0,59.3 325.0,58.7 325.9,58.2 326.8,57.6 327.8,57.0 328.7,56.4 329.7,55.8\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polyline points=\"48.0,166.7 48.9,166.5 49.9,166.4 50.8,166.2 51.8,166.1 52.7,165.9 53.6,165.8 54.6,165.7 55.5,165.5 56.5,165.4 57.4,165.2 58.3,165.1 59.3,164.9 60.2,164.8 61.1,164.6 62.1,164.5 63.0,164.3 64.0,164.2 64.9,164.1 65.8,163.9 66.8,163.8 67.7,163.6 68.7,163.5 69.6,163.3 70.5,163.2 71.5,163.0 72.4,162.9 73.3,162.7 74.3,162.6 75.2,162.5 76.2,162.3 77.1,162.2 78.0,162.0 79.0,161.9 79.9,161.7 80.9,161.6 81.8,161.4 82.7,161.3 83.7,161.2 84.6,161.0 85.6,160.9 86.5,160.7 87.4,160.6 88.4,160.4 89.3,160.3 90.2,160.1 91.2,160.0 92.1,159.8 93.1,159.7 94.0,159.6 94.9,159.4 95.9,159.3 96.8,159.1 97.8,159.0 98.7,158.8 99.6,158.7 100.6,158.5 101.5,158.4 102.5,158.2 103.4,158.1 104.3,158.0 105.3,157.8 106.2,157.7 107.2,157.5 108.1,157.4 109.0,157.2 110.0,157.1 110.9,156.9 111.8,156.8 112.8,156.7 113.7,156.5 114.7,156.4 115.6,156.2 116.5,156.1 117.5,155.9 118.4,155.8 119.4,155.6 120.3,155.5 121.2,155.3 122.2,155.2 123.1,155.1 124.1,154.9 125.0,154.8 125.9,154.6 126.9,154.5 127.8,154.3 128.7,154.2 129.7,154.0 130.6,153.9 131.6,153.7 132.5,153.6 133.4,153.5 134.4,153.3 135.3,153.2 136.3,153.0 137.2,152.9 138.1,152.7 139.1,152.6 140.0,152.4 140.9,152.3 141.9,152.2 142.8,152.0 143.8,151.9 144.7,151.7 145.6,151.6 146.6,151.4 147.5,151.3 148.5,151.1 149.4,151.0 150.3,150.8 151.3,150.7 152.2,150.6 153.2,150.4 154.1,150.3 155.0,150.1 156.0,150.0 156.9,149.8 157.9,149.7 158.8,149.5 159.7,149.4 160.7,149.2 161.6,149.1 162.5,149.0 163.5,148.8 164.4,148.7 165.4,148.5 166.3,148.4 167.2,148.2 168.2,148.1 169.1,147.9 170.1,147.8 171.0,147.7 171.9,147.5 172.9,147.4 173.8,147.2 174.8,147.1 175.7,146.9 176.6,146.8 177.6,146.6 178.5,146.5 179.4,146.3 180.4,146.2 181.3,146.1 182.3,145.9 183.2,145.8 184.1,145.6 185.1,145.5 186.0,145.3 187.0,145.2 187.9,145.0 188.8,144.9 189.8,144.8 190.7,144.6 191.7,144.5 192.6,144.3 193.5,144.2 194.5,144.0 195.4,143.9 196.3,143.7 197.3,143.6 198.2,143.4 199.2,143.3 200.1,143.2 201.0,143.0 202.0,142.9 202.9,142.7 203.9,142.6 204.8,142.4 205.7,142.3 206.7,142.1 207.6,142.0 208.5,141.8 209.5,141.7 210.4,141.6 211.4,141.4 212.3,141.3 213.2,141.1 214.2,141.0 215.1,140.8 216.1,140.7 217.0,140.5 217.9,140.4 218.9,140.3 219.8,140.1 220.8,140.0 221.7,139.8 222.6,139.7 223.6,139.5 224.5,139.4 225.4,139.2 226.4,139.1 227.3,138.9 228.3,138.8 229.2,138.7 230.1,138.5 231.1,138.4 232.0,138.2 233.0,138.1 233.9,137.9 234.8,137.8 235.8,137.6 236.7,137.5 237.7,137.3 238.6,137.2 239.5,137.1 240.5,136.9 241.4,136.8 242.3,136.6 243.3,136.5 244.2,136.3 245.2,136.2 246.1,136.0 247.0,135.9 248.0,135.8 248.9,135.6 249.9,135.5 250.8,135.3 251.7,135.2 252.7,135.0 253.6,134.9 254.6,134.7 255.5,134.6 256.4,134.4 257.4,134.3 258.3,134.2 259.2,134.0 260.2,133.9 261.1,133.7 262.1,133.6 263.0,133.4 263.9,133.3 264.9,133.1 265.8,133.0 266.8,132.8 267.7,132.7 268.6,132.6 269.6,132.4 270.5,132.3 271.5,132.1 272.4,132.0 273.3,131.8 274.3,131.7 275.2,131.5 276.1,131.4 277.1,131.3 278.0,131.1 279.0,131.0 279.9,130.8 280.8,130.7 281.8,130.5 282.7,130.4 283.7,130.2 284.6,130.1 285.5,129.9 286.5,129.8 287.4,129.7 288.4,129.5 289.3,129.4 290.2,129.2 291.2,129.1 292.1,128.9 293.1,128.8 294.0,128.6 294.9,128.5 295.9,128.4 296.8,128.2 297.7,128.1 298.7,127.9 299.6,127.8 300.6,127.6 301.5,127.5 302.4,127.3 303.4,127.2 304.3,127.0 305.3,126.9 306.2,126.8 307.1,126.6 308.1,126.5 309.0,126.3 309.9,126.2 310.9,126.0 311.8,125.9 312.8,125.7 313.7,125.6 314.6,125.4 315.6,125.3 316.5,125.2 317.5,125.0 318.4,124.9 319.3,124.7 320.3,124.6 321.2,124.4 322.2,124.3 323.1,124.1 324.0,124.0 325.0,123.9 325.9,123.7 326.8,123.6 327.8,123.4 328.7,123.3 329.7,123.1 330.6,123.0 331.5,122.8 332.5,122.7 333.4,122.5 334.4,122.4 335.3,122.3 336.2,122.1 337.2,122.0 338.1,121.8 339.1,121.7 340.0,121.5 340.9,121.4 341.9,121.2 342.8,121.1 343.8,120.9 344.7,120.8 345.6,120.7 346.6,120.5 347.5,120.4 348.4,120.2 349.4,120.1 350.3,119.9 351.3,119.8 352.2,119.6 353.1,119.5 354.1,119.4 355.0,119.2\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"386.0\" y=\"270.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">t (s)</text><text x=\"56.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">v (m/s)</text><text x=\"361.3\" y=\"151.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">A</text><text x=\"337.7\" y=\"60.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">B</text><text x=\"361.3\" y=\"124.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f7d4a\" font-weight=\"bold\">C</text></svg></span><p>Vilket föremål har störst acceleration?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelacceleration: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><p>I en v–t-graf är accelerationen grafens lutning.</p></li><li><p class=\"facit-rubrik\">Jämför lutningarna</p><div class=\"facit-matte\">\\[a_A=\\dfrac{6\\ \\text{m/s}}{6\\ \\text{s}}=1\\ \\text{m/s}^2\\]</div><div class=\"facit-matte\">\\[a_B=\\dfrac{10\\ \\text{m/s}}{5\\ \\text{s}}=2\\ \\text{m/s}^2\\]</div><div class=\"facit-matte\">\\[a_C=\\dfrac{7\\ \\text{m/s}-4\\ \\text{m/s}}{6\\ \\text{s}}=0{,}5\\ \\text{m/s}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Föremålet B har störst acceleration.</p></div>",
+    "familj": "Medelacceleration",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Föremålet B",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Föremålet C",
+        "ratt": false,
+        "kommentar": "C har högst fart i början, men farten ökar långsamt. Grafen är minst brant."
+      },
+      {
+        "txt": "Föremålet A",
+        "ratt": false,
+        "kommentar": "A ökar farten med 1 m/s varje sekund. B ökar snabbare."
+      },
+      {
+        "txt": "Alla tre har samma acceleration",
+        "ratt": false,
+        "kommentar": "Graferna har olika lutning, så accelerationerna är olika."
+      },
+      {
+        "txt": "Föremålet B",
+        "ratt": true,
+        "kommentar": "B har den brantaste grafen. Farten ökar med 2 m/s varje sekund."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken graf är brantast?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.925",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "elbilen från 0 till 100 km/h",
+    "t": "<p>En elbil kan öka farten från stillastående till 100 km/h på 4,0 s.</p><p>Hur stor är elbilens medelacceleration?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=0\\\\&v=100\\ \\text{km/h}=\\dfrac{100}{3{,}6}\\ \\text{m/s}\\approx27{,}8\\ \\text{m/s}\\\\&\\Delta t=4{,}0\\ \\text{s}\\end{aligned}\\]</div><p>Sökt: medelaccelerationen \\(a\\).</p></li><li><p class=\"facit-rubrik\">Medelacceleration: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[a=\\dfrac{27{,}8\\ \\text{m/s}-0}{4{,}0\\ \\text{s}}\\approx6{,}9\\ \\text{m/s}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elbilens medelacceleration är ungefär 6,9 m/s².</p></div>",
+    "familj": "Medelacceleration",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 6.944444444444445,
+    "tolerans": 0.05,
+    "svarEnhet": "m/s²",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Skriv farten i m/s innan du räknar.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.926",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "stenen som faller från en bro",
+    "t": "<p>Lina släpper en sten från en bro. Bortse från luftmotståndet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 255\" role=\"img\" aria-label=\"En sten släpps från en bro och faller nedåt mot vattnet. Stenen släpps och farten ökar under fallet.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"253\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"60\" width=\"200\" height=\"16\" fill=\"#9aa6b2\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><rect x=\"40\" y=\"76\" width=\"16\" height=\"150\" fill=\"#c9d3dc\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><rect x=\"20\" y=\"226\" width=\"400\" height=\"20\" fill=\"#cfe6f7\"/><line x1=\"20.0\" y1=\"226.0\" x2=\"420.0\" y2=\"226.0\" stroke=\"#2f6fca\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"240\" cy=\"96\" r=\"9\" fill=\"#8d8d86\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"240.0\" y1=\"110.0\" x2=\"240.0\" y2=\"200.0\" stroke=\"#c9d3dc\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"270.0\" y1=\"110.0\" x2=\"270.0\" y2=\"169.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M270.0 180.0 L264.5 169.0 L275.5 169.0 Z\" fill=\"#c8372d\"/><text x=\"282.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">v ökar</text><text x=\"240.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">v₀ = 0</text></svg></span><p>Hur lång tid tar det innan stenen har farten 15 m/s?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=0\\\\&v=15\\ \\text{m/s}\\\\&a=g=9{,}82\\ \\text{m/s}^2\\ \\text{(positiv riktning nedåt)}\\end{aligned}\\]</div><p>Sökt: tiden \\(t\\).</p></li><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\) ger \\(t=\\dfrac{v-v_0}{a}\\)</p><div class=\"facit-matte\">\\[t=\\dfrac{15\\ \\text{m/s}}{9{,}82\\ \\text{m/s}^2}\\approx1{,}5\\ \\text{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar ungefär 1,5 s.</p></div>",
+    "familj": "Hastighet och tid vid konstant acceleration",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.53,
+    "tolerans": 0.05,
+    "svarEnhet": "s",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Stenen faller fritt. Vilken acceleration har den?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "3.927",
+    "kap": 3,
+    "omr": "acceleration",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bollen som rullar uppför och stannar",
+    "t": "<p>En boll rullar uppför en backe med farten 4,0 m/s. Efter 2,0 s stannar bollen. Hastigheter uppför backen räknas positiva.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 232\" role=\"img\" aria-label=\"En boll rullar uppför en backe med farten 4,0 meter per sekund. En pil visar att hastigheter uppför backen räknas positiva.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"230\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M20 200 L 400 60\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"3\"/><line x1=\"20.0\" y1=\"200.0\" x2=\"400.0\" y2=\"200.0\" stroke=\"#c9d3dc\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"130\" cy=\"146\" r=\"14\" fill=\"#f3c06b\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"152.0\" y1=\"128.0\" x2=\"211.7\" y2=\"105.8\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M222.0 102.0 L213.6 111.0 L209.8 100.7 Z\" fill=\"#2f6fca\"/><text x=\"176.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">v₀ = 4,0 m/s</text><line x1=\"280.0\" y1=\"170.0\" x2=\"339.7\" y2=\"147.8\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M350.0 144.0 L341.6 153.0 L337.8 142.7 Z\" fill=\"#172b3a\"/><text x=\"340.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">+</text><text x=\"320.0\" y=\"220.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">uppför räknas +</text></svg></span><p>Vilken acceleration har bollen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=+4{,}0\\ \\text{m/s}\\ \\text{(uppför)}\\\\&v=0\\\\&t=2{,}0\\ \\text{s}\\end{aligned}\\]</div><p>Sökt: accelerationen \\(a\\).</p></li><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\) ger \\(a=\\dfrac{v-v_0}{t}\\)</p><div class=\"facit-matte\">\\[a=\\dfrac{0-4{,}0\\ \\text{m/s}}{2{,}0\\ \\text{s}}=-2{,}0\\ \\text{m/s}^2\\]</div><p>Minustecknet betyder att accelerationen är riktad nedför backen, motsatt rörelsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollens acceleration är −2,0 m/s², alltså 2,0 m/s² nedför backen.</p></div>",
+    "familj": "Hastighet och tid vid konstant acceleration",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": -2.0,
+    "tolerans": 1e-09,
+    "svarEnhet": "m/s²",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Farten minskar. Vilket tecken får accelerationen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

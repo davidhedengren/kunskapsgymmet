@@ -273718,5 +273718,302 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vilka storheter finns med i Coulombs lag?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.858",
+    "kap": 5,
+    "omr": "rorelseenergi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "skateboardåkaren i rampen",
+    "t": "<p>En skateboardåkare åker fram och tillbaka i en ramp. I punkten A står åkaren still ett ögonblick. Figuren visar åkarens lägesenergi i tre punkter. Bortse från friktion och luftmotstånd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 250\" role=\"img\" aria-label=\"En ramp formad som ett U. Punkten A ligger högt upp på vänster sida, där lägesenergin är 900 joule. Punkten B ligger halvvägs upp på höger sida, där lägesenergin är 400 joule. Punkten C ligger i botten, där lägesenergin är noll.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M40 40 C 60 200, 120 210, 220 210 C 320 210, 380 200, 400 40\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"3\"/><circle cx=\"44\" cy=\"60\" r=\"5\" fill=\"#c8372d\"/><text x=\"58.0\" y=\"64.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">A</text><circle cx=\"372\" cy=\"150\" r=\"5\" fill=\"#c8372d\"/><text x=\"358.0\" y=\"155.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#c8372d\" font-weight=\"bold\">B</text><circle cx=\"220\" cy=\"210\" r=\"5\" fill=\"#c8372d\"/><text x=\"220.0\" y=\"196.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">C</text><text x=\"58.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">Eₚ = 900 J</text><text x=\"352.0\" y=\"128.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">Eₚ = 400 J</text><text x=\"220.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">Eₚ = 0 J</text></svg></span><p>Hur stor rörelseenergi har åkaren i punkten B?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>I A: \\(E_p=900\\) J och \\(E_k=0\\). I B: \\(E_p=400\\) J. Sökt: rörelseenergin \\(E_k\\) i B.</p></li><li><p class=\"facit-rubrik\">Energiprincipen: \\(E_{p,A}+E_{k,A}=E_{p,B}+E_{k,B}\\)</p><p>Utan friktion är den totala energin densamma i alla punkter.</p><div class=\"facit-matte\">\\[900\\ \\text{J}+0=400\\ \\text{J}+E_{k,B}\\]</div><div class=\"facit-matte\">\\[E_{k,B}=900\\ \\text{J}-400\\ \\text{J}=500\\ \\text{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Åkaren har rörelseenergin 500 J i punkten B.</p></div>",
+    "familj": "Energiprincipen",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 500,
+    "tolerans": 1e-09,
+    "svarEnhet": "J",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor är den totala energin i A? Den är densamma i B.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.859",
+    "kap": 5,
+    "omr": "rorelseenergi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "arbetet för att dra igång en kälke",
+    "t": "<p>Sara drar sin lillebror på en kälke. Kälken och lillebror har tillsammans massan 40 kg. Kälken startar från stillastående och får farten 2,0 m/s. Bortse från friktion.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 195\" role=\"img\" aria-label=\"En kälke med massan 40 kilogram dras i ett rep. Kälken har fått farten 2,0 meter per sekund.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"193\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"150.0\" x2=\"420.0\" y2=\"150.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"200\" y=\"112\" width=\"100\" height=\"22\" rx=\"6\" fill=\"#c99a5b\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><path d=\"M196 140 L304 140 Q316 140 316 128\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><line x1=\"316.0\" y1=\"124.0\" x2=\"400.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"406\" cy=\"98\" r=\"6\" fill=\"#172b3a\"/><line x1=\"200.0\" y1=\"80.0\" x2=\"270.0\" y2=\"80.0\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M280.0 80.0 L270.0 85.0 L270.0 75.0 Z\" fill=\"#c8372d\"/><text x=\"240.0\" y=\"66.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">v = 2,0 m/s</text><text x=\"250.0\" y=\"178.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">m = 40 kg</text></svg></span><p>Hur stort arbete har Sara uträttat på kälken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=40\\) kg, \\(v_0=0\\), \\(v=2{,}0\\) m/s. Sökt: arbetet \\(W\\).</p></li><li><p class=\"facit-rubrik\">Arbete och rörelseenergi: \\(W=\\Delta E_k\\)</p><p>Utan friktion blir allt arbete rörelseenergi hos kälken.</p><div class=\"facit-matte\">\\[W=\\dfrac{mv^2}{2}-0=\\dfrac{40\\ \\text{kg}\\cdot(2{,}0\\ \\text{m/s})^2}{2}=80\\ \\text{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sara har uträttat arbetet 80 J.</p></div>",
+    "familj": "Nettoarbete och energiförluster",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 80,
+    "tolerans": 1e-09,
+    "svarEnhet": "J",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Arbetet blir kälkens rörelseenergi.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.860",
+    "kap": 5,
+    "omr": "rorelseenergi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "rörelseenergin ur en v–t-graf",
+    "t": "<p>En radiostyrd bil med massan 2,0 kg kör rakt fram. Grafen visar bilens fart som funktion av tiden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" role=\"img\" aria-label=\"Farten v i meter per sekund som funktion av tiden t i sekunder. Grafen är en rät linje från origo till 4,5 meter per sekund vid 6 sekunder. Vid 4 sekunder är farten 3 meter per sekund.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"99.8\" y1=\"40.0\" x2=\"99.8\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"99.8\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"151.6\" y1=\"40.0\" x2=\"151.6\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"151.6\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"203.5\" y1=\"40.0\" x2=\"203.5\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"203.5\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"255.3\" y1=\"40.0\" x2=\"255.3\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"255.3\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"307.1\" y1=\"40.0\" x2=\"307.1\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"307.1\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"358.9\" y1=\"40.0\" x2=\"358.9\" y2=\"230.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"358.9\" y=\"248.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"48.0\" y1=\"192.0\" x2=\"390.0\" y2=\"192.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"196.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"48.0\" y1=\"154.0\" x2=\"390.0\" y2=\"154.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"158.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"48.0\" y1=\"116.0\" x2=\"390.0\" y2=\"116.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3</text><line x1=\"48.0\" y1=\"78.0\" x2=\"390.0\" y2=\"78.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"82.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"48.0\" y1=\"40.0\" x2=\"390.0\" y2=\"40.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">5</text><line x1=\"48.0\" y1=\"230.0\" x2=\"398.0\" y2=\"230.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"222.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"48.0\" y1=\"234.0\" x2=\"48.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"42.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"48.0,230.0 49.0,229.5 49.9,229.0 50.9,228.4 51.8,227.9 52.8,227.4 53.7,226.9 54.6,226.3 55.6,225.8 56.5,225.3 57.5,224.8 58.5,224.3 59.4,223.7 60.4,223.2 61.3,222.7 62.2,222.2 63.2,221.6 64.2,221.1 65.1,220.6 66.0,220.1 67.0,219.5 68.0,219.0 68.9,218.5 69.8,218.0 70.8,217.5 71.8,216.9 72.7,216.4 73.7,215.9 74.6,215.4 75.5,214.8 76.5,214.3 77.5,213.8 78.4,213.3 79.3,212.8 80.3,212.2 81.2,211.7 82.2,211.2 83.2,210.7 84.1,210.1 85.1,209.6 86.0,209.1 86.9,208.6 87.9,208.1 88.8,207.5 89.8,207.0 90.8,206.5 91.7,206.0 92.6,205.4 93.6,204.9 94.6,204.4 95.5,203.9 96.4,203.4 97.4,202.8 98.3,202.3 99.3,201.8 100.2,201.3 101.2,200.7 102.2,200.2 103.1,199.7 104.0,199.2 105.0,198.7 105.9,198.1 106.9,197.6 107.8,197.1 108.8,196.6 109.8,196.0 110.7,195.5 111.7,195.0 112.6,194.5 113.5,193.9 114.5,193.4 115.5,192.9 116.4,192.4 117.3,191.9 118.3,191.3 119.2,190.8 120.2,190.3 121.2,189.8 122.1,189.2 123.0,188.7 124.0,188.2 125.0,187.7 125.9,187.2 126.8,186.6 127.8,186.1 128.8,185.6 129.7,185.1 130.6,184.5 131.6,184.0 132.6,183.5 133.5,183.0 134.5,182.5 135.4,181.9 136.3,181.4 137.3,180.9 138.2,180.4 139.2,179.8 140.1,179.3 141.1,178.8 142.1,178.3 143.0,177.8 143.9,177.2 144.9,176.7 145.8,176.2 146.8,175.7 147.8,175.1 148.7,174.6 149.7,174.1 150.6,173.6 151.6,173.0 152.5,172.5 153.4,172.0 154.4,171.5 155.3,171.0 156.3,170.4 157.2,169.9 158.2,169.4 159.2,168.9 160.1,168.3 161.1,167.8 162.0,167.3 162.9,166.8 163.9,166.3 164.9,165.7 165.8,165.2 166.8,164.7 167.7,164.2 168.6,163.6 169.6,163.1 170.6,162.6 171.5,162.1 172.4,161.6 173.4,161.0 174.3,160.5 175.3,160.0 176.3,159.5 177.2,158.9 178.2,158.4 179.1,157.9 180.1,157.4 181.0,156.8 181.9,156.3 182.9,155.8 183.9,155.3 184.8,154.8 185.8,154.2 186.7,153.7 187.7,153.2 188.6,152.7 189.5,152.1 190.5,151.6 191.5,151.1 192.4,150.6 193.3,150.1 194.3,149.5 195.2,149.0 196.2,148.5 197.2,148.0 198.1,147.4 199.0,146.9 200.0,146.4 200.9,145.9 201.9,145.4 202.8,144.8 203.8,144.3 204.8,143.8 205.7,143.3 206.7,142.7 207.6,142.2 208.6,141.7 209.5,141.2 210.4,140.7 211.4,140.1 212.3,139.6 213.3,139.1 214.3,138.6 215.2,138.0 216.2,137.5 217.1,137.0 218.0,136.5 219.0,136.0 219.9,135.4 220.9,134.9 221.8,134.4 222.8,133.9 223.8,133.3 224.7,132.8 225.7,132.3 226.6,131.8 227.5,131.2 228.5,130.7 229.4,130.2 230.4,129.7 231.3,129.2 232.3,128.6 233.3,128.1 234.2,127.6 235.1,127.1 236.1,126.5 237.0,126.0 238.0,125.5 239.0,125.0 239.9,124.5 240.8,123.9 241.8,123.4 242.8,122.9 243.7,122.4 244.6,121.8 245.6,121.3 246.5,120.8 247.5,120.3 248.5,119.8 249.4,119.2 250.3,118.7 251.3,118.2 252.3,117.7 253.2,117.1 254.1,116.6 255.1,116.1 256.0,115.6 257.0,115.0 258.0,114.5 258.9,114.0 259.9,113.5 260.8,113.0 261.8,112.4 262.7,111.9 263.6,111.4 264.6,110.9 265.6,110.3 266.5,109.8 267.4,109.3 268.4,108.8 269.4,108.3 270.3,107.7 271.2,107.2 272.2,106.7 273.1,106.2 274.1,105.6 275.0,105.1 276.0,104.6 276.9,104.1 277.9,103.6 278.9,103.0 279.8,102.5 280.8,102.0 281.7,101.5 282.6,100.9 283.6,100.4 284.5,99.9 285.5,99.4 286.5,98.9 287.4,98.3 288.4,97.8 289.3,97.3 290.2,96.8 291.2,96.2 292.1,95.7 293.1,95.2 294.1,94.7 295.0,94.2 296.0,93.6 296.9,93.1 297.9,92.6 298.8,92.1 299.8,91.5 300.7,91.0 301.6,90.5 302.6,90.0 303.6,89.4 304.5,88.9 305.4,88.4 306.4,87.9 307.3,87.4 308.3,86.8 309.2,86.3 310.2,85.8 311.2,85.3 312.1,84.7 313.0,84.2 314.0,83.7 314.9,83.2 315.9,82.7 316.9,82.1 317.8,81.6 318.8,81.1 319.7,80.6 320.6,80.0 321.6,79.5 322.5,79.0 323.5,78.5 324.4,78.0 325.4,77.4 326.4,76.9 327.3,76.4 328.2,75.9 329.2,75.3 330.1,74.8 331.1,74.3 332.1,73.8 333.0,73.2 333.9,72.7 334.9,72.2 335.9,71.7 336.8,71.2 337.8,70.6 338.7,70.1 339.6,69.6 340.6,69.1 341.6,68.5 342.5,68.0 343.4,67.5 344.4,67.0 345.3,66.5 346.3,65.9 347.3,65.4 348.2,64.9 349.1,64.4 350.1,63.8 351.1,63.3 352.0,62.8 353.0,62.3 353.9,61.8 354.8,61.2 355.8,60.7 356.8,60.2 357.7,59.7 358.6,59.1\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"390.0\" y=\"270.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">t (s)</text><text x=\"56.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">v (m/s)</text></svg></span><p>Hur stor rörelseenergi har bilen vid tiden 4,0 s?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=2{,}0\\) kg. Ur grafen: \\(v=3{,}0\\) m/s vid \\(t=4{,}0\\) s. Sökt: rörelseenergin \\(E_k\\).</p></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\dfrac{2{,}0\\ \\text{kg}\\cdot(3{,}0\\ \\text{m/s})^2}{2}=9{,}0\\ \\text{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bilen har rörelseenergin 9,0 J vid 4,0 s.</p></div>",
+    "familj": "Rörelseenergi Ek = mv²/2",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 9.0,
+    "tolerans": 1e-09,
+    "svarEnhet": "J",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Läs av farten vid 4,0 s i grafen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.861",
+    "kap": 5,
+    "omr": "rorelseenergi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilket föremål som har störst rörelseenergi",
+    "t": "<p>Tabellen visar massan och farten för fyra föremål.</p><table class=\"data\"><thead><tr><th>Föremål</th><th>Massa (kg)</th><th>Fart (m/s)</th></tr></thead><tbody><tr><td>Fotboll</td><td>0,43</td><td>25</td></tr><tr><td>Springande katt</td><td>4,0</td><td>8,0</td></tr><tr><td>Tennisboll</td><td>0,058</td><td>50</td></tr><tr><td>Promenerande person</td><td>70</td><td>1,5</td></tr></tbody></table><p>Vilket av föremålen har störst rörelseenergi?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><p>Räkna ut rörelseenergin för varje föremål.</p></li><li><p class=\"facit-rubrik\">Jämför</p><div class=\"facit-matte\">\\[E_\\text{fotboll}=\\dfrac{0{,}43\\cdot25^2}{2}\\ \\text{J}\\approx134\\ \\text{J}\\]</div><div class=\"facit-matte\">\\[E_\\text{katt}=\\dfrac{4{,}0\\cdot8{,}0^2}{2}\\ \\text{J}=128\\ \\text{J}\\]</div><div class=\"facit-matte\">\\[E_\\text{tennisboll}=\\dfrac{0{,}058\\cdot50^2}{2}\\ \\text{J}\\approx73\\ \\text{J}\\]</div><div class=\"facit-matte\">\\[E_\\text{person}=\\dfrac{70\\cdot1{,}5^2}{2}\\ \\text{J}\\approx79\\ \\text{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotbollen har störst rörelseenergi, ungefär 134 J.</p></div>",
+    "familj": "Rörelseenergi Ek = mv²/2",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "En fotboll",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "En springande katt",
+        "ratt": false,
+        "kommentar": "Katten har 128 J. Det är nästan lika mycket som fotbollen, men lite mindre."
+      },
+      {
+        "txt": "En fotboll",
+        "ratt": true,
+        "kommentar": "Fotbollen har 134 J, mest av de fyra. Den höga farten väger tyngst, eftersom farten är i kvadrat."
+      },
+      {
+        "txt": "En tennisboll",
+        "ratt": false,
+        "kommentar": "Tennisbollen har högst fart men liten massa. Den har 72 J."
+      },
+      {
+        "txt": "En promenerande person",
+        "ratt": false,
+        "kommentar": "Personen har störst massa men låg fart. Det ger bara 79 J."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna ut mv²/2 för varje föremål.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.862",
+    "kap": 5,
+    "omr": "rorelseenergi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bilen som kör dubbelt så fort",
+    "t": "<p>En bil som kör i 50 km/h har rörelseenergin 120 kJ. Sedan kör bilen i 100 km/h.</p><p>Hur stor rörelseenergi har bilen i 100 km/h?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(E_{k,1}=120\\) kJ vid 50 km/h. Ny fart 100 km/h, alltså dubbelt så hög. Sökt: \\(E_{k,2}\\).</p></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><p>Rörelseenergin är proportionell mot farten i kvadrat. Dubbla farten ger \\(2^2=4\\) gånger så stor rörelseenergi.</p><div class=\"facit-matte\">\\[E_{k,2}=4\\cdot120\\ \\text{kJ}=480\\ \\text{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bilen har rörelseenergin 480 kJ i 100 km/h.</p></div>",
+    "familj": "Rörelseenergi Ek = mv²/2",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 480,
+    "tolerans": 1e-09,
+    "svarEnhet": "kJ",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många gånger högre är farten? Farten står i kvadrat i formeln.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.863",
+    "kap": 5,
+    "omr": "rorelseenergi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "berg-och-dalbanan",
+    "t": "<p>En vagn i en berg-och-dalbana har massan 500 kg. Vagnen startar nästan stilla på toppen och rullar ned till botten, som ligger 20 m lägre. Bortse från friktion och luftmotstånd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" role=\"img\" aria-label=\"En berg-och-dalbana. Vagnen startar uppe på toppen och rullar ned till botten, som ligger 20 meter lägre.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M30 60 C 70 55, 90 60, 130 120 C 170 190, 200 205, 260 205 L 420 205\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"3\"/><rect x=\"34\" y=\"36\" width=\"44\" height=\"20\" rx=\"4\" fill=\"#c8372d\"/><circle cx=\"44\" cy=\"58\" r=\"5\" fill=\"#172b3a\"/><circle cx=\"68\" cy=\"58\" r=\"5\" fill=\"#172b3a\"/><line x1=\"30.0\" y1=\"205.0\" x2=\"260.0\" y2=\"205.0\" stroke=\"#c9d3dc\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"20.0\" y1=\"62.0\" x2=\"20.0\" y2=\"205.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"15.0\" y1=\"62.0\" x2=\"25.0\" y2=\"62.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"15.0\" y1=\"205.0\" x2=\"25.0\" y2=\"205.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"12.0\" y=\"138.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\"></text><text x=\"30.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">20 m</text><text x=\"340.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">botten</text><text x=\"56.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">start</text></svg></span><p>Hur stor rörelseenergi har vagnen i botten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=500\\) kg, \\(h=20\\) m, \\(E_k=0\\) på toppen. Sökt: rörelseenergin \\(E_k\\) i botten.</p></li><li><p class=\"facit-rubrik\">Lägesenergi: \\(E_p=mgh\\)</p><p>Hela lägesenergin blir rörelseenergi på vägen ned.</p><div class=\"facit-matte\">\\[E_k=mgh=500\\ \\text{kg}\\cdot9{,}82\\ \\text{N/kg}\\cdot20\\ \\text{m}\\]</div><div class=\"facit-matte\">\\[E_k\\approx98\\ \\text{kJ}=9{,}8\\cdot10^{4}\\ \\text{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vagnen har rörelseenergin ungefär 98 kJ i botten.</p></div>",
+    "familj": "Energiprincipen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 98200.0,
+    "tolerans": 500,
+    "svarEnhet": "J",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken energi omvandlas till rörelseenergi när vagnen rullar ned?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.864",
+    "kap": 5,
+    "omr": "rorelseenergi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kälken som åker nedför en backe",
+    "t": "<p>En kälke åker nedför en backe. Under åkningen minskar kälkens lägesenergi med 1200 J, och rörelseenergin ökar med 900 J.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 220\" role=\"img\" aria-label=\"Ett stapeldiagram. Kälkens lägesenergi minskar med 1200 joule och dess rörelseenergi ökar med 900 joule.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"190.0\" x2=\"400.0\" y2=\"190.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"58.0\" width=\"70\" height=\"132.0\" fill=\"#2f6fca\"/><text x=\"135.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">1200 J</text><text x=\"135.0\" y=\"210.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">minskning av Eₚ</text><rect x=\"270\" y=\"91.0\" width=\"70\" height=\"99.0\" fill=\"#2f7d4a\"/><text x=\"305.0\" y=\"83.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f7d4a\" font-weight=\"bold\">900 J</text><text x=\"305.0\" y=\"210.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">ökning av Eₖ</text></svg></span><p>Hur mycket energi har omvandlats till inre energi genom friktionen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(\\Delta E_p=-1200\\) J, \\(\\Delta E_k=+900\\) J. Sökt: energin \\(E_\\text{inre}\\) som blir inre energi.</p></li><li><p class=\"facit-rubrik\">Energiprincipen: \\(|\\Delta E_p|=\\Delta E_k+E_\\text{inre}\\)</p><p>Den lägesenergi som inte blir rörelseenergi har blivit inre energi.</p><div class=\"facit-matte\">\\[E_\\text{inre}=1200\\ \\text{J}-900\\ \\text{J}=300\\ \\text{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin 300 J har omvandlats till inre energi.</p></div>",
+    "familj": "Nettoarbete och energiförluster",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 300,
+    "tolerans": 1e-09,
+    "svarEnhet": "J",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vart har den lägesenergi tagit vägen som inte blev rörelseenergi?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.865",
+    "kap": 5,
+    "omr": "rorelseenergi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "hur högt vagnen rullar upp i backen",
+    "t": "<p>En vagn med massan 1,5 kg rullar på plan mark med rörelseenergin 18 J. Vagnen rullar upp för en backe tills den stannar. Bortse från friktion.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 230\" role=\"img\" aria-label=\"En vagn med massan 1,5 kilogram rullar på plan mark med rörelseenergin 18 joule mot en backe. Den höjd vagnen når upp till i backen är okänd.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M20 190 L 220 190 L 400 70 L 420 70\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"3\"/><rect x=\"60\" y=\"164\" width=\"50\" height=\"20\" rx=\"4\" fill=\"#2f6fca\"/><circle cx=\"72\" cy=\"186\" r=\"5\" fill=\"#172b3a\"/><circle cx=\"98\" cy=\"186\" r=\"5\" fill=\"#172b3a\"/><line x1=\"118.0\" y1=\"170.0\" x2=\"170.0\" y2=\"170.0\" stroke=\"#c8372d\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M180.0 170.0 L170.0 175.0 L170.0 165.0 Z\" fill=\"#c8372d\"/><text x=\"150.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">Eₖ = 18 J</text><line x1=\"220.0\" y1=\"190.0\" x2=\"400.0\" y2=\"190.0\" stroke=\"#c9d3dc\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"330.0\" y1=\"117.0\" x2=\"420.0\" y2=\"117.0\" stroke=\"#c9d3dc\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"85.0\" y=\"215.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">m = 1,5 kg</text><line x1=\"410.0\" y1=\"117.0\" x2=\"410.0\" y2=\"190.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"405.0\" y1=\"117.0\" x2=\"415.0\" y2=\"117.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"405.0\" y1=\"190.0\" x2=\"415.0\" y2=\"190.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"402.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">h = ?</text></svg></span><p>Hur högt upp kommer vagnen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=1{,}5\\) kg, \\(E_k=18\\) J nedanför backen. Sökt: höjden \\(h\\) där vagnen stannar.</p></li><li><p class=\"facit-rubrik\">Lägesenergi: \\(E_p=mgh\\) och energiprincipen</p><p>När vagnen stannar har all rörelseenergi blivit lägesenergi.</p><div class=\"facit-matte\">\\[mgh=18\\ \\text{J}\\]</div><div class=\"facit-matte\">\\[h=\\dfrac{18\\ \\text{J}}{1{,}5\\ \\text{kg}\\cdot9{,}82\\ \\text{N/kg}}\\approx1{,}2\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vagnen kommer ungefär 1,2 m upp.</p></div>",
+    "familj": "Energiprincipen",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.2219959266802443,
+    "tolerans": 0.05,
+    "svarEnhet": "m",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>När vagnen stannar har all rörelseenergi blivit lägesenergi.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.866",
+    "kap": 5,
+    "omr": "rorelseenergi",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "grafen för rörelseenergi mot fart",
+    "t": "<p>Graferna A–D visar fyra förslag på hur rörelseenergin \\(E_k\\) hos en boll beror på bollens fart \\(v\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Fyra grafer A till D med rörelseenergin mot farten. A: en rät linje genom origo. B: en kurva genom origo som blir allt brantare. C: en rät linje som minskar. D: en vågrät linje.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"150.0\" x2=\"106.0\" y2=\"150.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"150.0\" x2=\"20.0\" y2=\"44.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polyline points=\"20.0,150.0 22.0,147.7 24.0,145.4 26.0,143.1 28.0,140.8 30.0,138.5 32.0,136.2 34.0,133.9 36.0,131.6 38.0,129.3 40.0,127.0 42.0,124.7 44.0,122.4 46.0,120.1 48.0,117.8 50.0,115.5 52.0,113.2 54.0,110.9 56.0,108.6 58.0,106.3 60.0,104.0 62.0,101.7 64.0,99.4 66.0,97.1 68.0,94.8 70.0,92.5 72.0,90.2 74.0,87.9 76.0,85.6 78.0,83.3 80.0,81.0 82.0,78.7 84.0,76.4 86.0,74.1 88.0,71.8 90.0,69.5 92.0,67.2 94.0,64.9 96.0,62.6 98.0,60.3 100.0,58.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><text x=\"24.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">Eₖ</text><text x=\"104.0\" y=\"166.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">v</text><text x=\"60.0\" y=\"188.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"126.0\" y1=\"150.0\" x2=\"212.0\" y2=\"150.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"126.0\" y1=\"150.0\" x2=\"126.0\" y2=\"44.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polyline points=\"126.0,150.0 128.0,149.9 130.0,149.8 132.0,149.5 134.0,149.1 136.0,148.6 138.0,147.9 140.0,147.2 142.0,146.3 144.0,145.3 146.0,144.2 148.0,143.0 150.0,141.7 152.0,140.3 154.0,138.7 156.0,137.1 158.0,135.3 160.0,133.4 162.0,131.4 164.0,129.2 166.0,127.0 168.0,124.6 170.0,122.2 172.0,119.6 174.0,116.9 176.0,114.1 178.0,111.1 180.0,108.1 182.0,104.9 184.0,101.6 186.0,98.2 188.0,94.7 190.0,91.1 192.0,87.4 194.0,83.5 196.0,79.6 198.0,75.5 200.0,71.3 202.0,67.0 204.0,62.5 206.0,58.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><text x=\"130.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">Eₖ</text><text x=\"210.0\" y=\"166.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">v</text><text x=\"166.0\" y=\"188.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><line x1=\"232.0\" y1=\"150.0\" x2=\"318.0\" y2=\"150.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"232.0\" y1=\"150.0\" x2=\"232.0\" y2=\"44.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polyline points=\"232.0,58.0 234.0,60.3 236.0,62.6 238.0,64.9 240.0,67.2 242.0,69.5 244.0,71.8 246.0,74.1 248.0,76.4 250.0,78.7 252.0,81.0 254.0,83.3 256.0,85.6 258.0,87.9 260.0,90.2 262.0,92.5 264.0,94.8 266.0,97.1 268.0,99.4 270.0,101.7 272.0,104.0 274.0,106.3 276.0,108.6 278.0,110.9 280.0,113.2 282.0,115.5 284.0,117.8 286.0,120.1 288.0,122.4 290.0,124.7 292.0,127.0 294.0,129.3 296.0,131.6 298.0,133.9 300.0,136.2 302.0,138.5 304.0,140.8 306.0,143.1 308.0,145.4 310.0,147.7 312.0,150.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><text x=\"236.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">Eₖ</text><text x=\"316.0\" y=\"166.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">v</text><text x=\"272.0\" y=\"188.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><line x1=\"338.0\" y1=\"150.0\" x2=\"424.0\" y2=\"150.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"338.0\" y1=\"150.0\" x2=\"338.0\" y2=\"44.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polyline points=\"338.0,94.8 340.0,94.8 342.0,94.8 344.0,94.8 346.0,94.8 348.0,94.8 350.0,94.8 352.0,94.8 354.0,94.8 356.0,94.8 358.0,94.8 360.0,94.8 362.0,94.8 364.0,94.8 366.0,94.8 368.0,94.8 370.0,94.8 372.0,94.8 374.0,94.8 376.0,94.8 378.0,94.8 380.0,94.8 382.0,94.8 384.0,94.8 386.0,94.8 388.0,94.8 390.0,94.8 392.0,94.8 394.0,94.8 396.0,94.8 398.0,94.8 400.0,94.8 402.0,94.8 404.0,94.8 406.0,94.8 408.0,94.8 410.0,94.8 412.0,94.8 414.0,94.8 416.0,94.8 418.0,94.8\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><text x=\"342.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">Eₖ</text><text x=\"422.0\" y=\"166.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">v</text><text x=\"378.0\" y=\"188.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text></svg></span><p>Vilken graf visar sambandet rätt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><p>Massan är densamma, så \\(E_k\\) är proportionell mot \\(v^2\\).</p></li><li><p class=\"facit-rubrik\">Formen på grafen</p><p>När farten är noll är rörelseenergin noll, så grafen går genom origo. Dubbla farten ger fyra gånger så stor energi, så grafen blir allt brantare. Det stämmer bara för graf B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graf B visar sambandet rätt.</p></div>",
+    "familj": "Rörelseenergi Ek = mv²/2",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Graf B",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Graf A",
+        "ratt": false,
+        "kommentar": "En rät linje skulle betyda att dubbla farten ger dubbla rörelseenergin. Men farten står i kvadrat."
+      },
+      {
+        "txt": "Graf C",
+        "ratt": false,
+        "kommentar": "Rörelseenergin ökar när farten ökar, den minskar inte."
+      },
+      {
+        "txt": "Graf B",
+        "ratt": true,
+        "kommentar": "Rörelseenergin är proportionell mot \\(v^2\\). Grafen går genom origo och blir allt brantare."
+      },
+      {
+        "txt": "Graf D",
+        "ratt": false,
+        "kommentar": "Rörelseenergin beror på farten. En boll som står still har ingen rörelseenergi."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med rörelseenergin när farten fördubblas?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

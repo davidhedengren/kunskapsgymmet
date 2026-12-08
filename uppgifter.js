@@ -266997,5 +266997,389 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Hur många nukleoner finns det i molekylen?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.865",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "alfapartiklarnas räckvidd i luft",
+    "t": "<p>Ida flyttar en detektor allt längre bort från en alfakälla och mäter antalet pulser per minut. Bakgrundsstrålningen är ungefär 20 pulser per minut.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" role=\"img\" aria-label=\"Antal pulser per minut mot avståndet mellan en alfakälla och en detektor. Från 1 cm till 4 cm minskar pulserna från 1 200 till 520 per minut. Vid 4,5 cm och längre bort är det ungefär 20 pulser per minut.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"99.9\" y1=\"40.0\" x2=\"99.9\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"99.9\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"143.9\" y1=\"40.0\" x2=\"143.9\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"143.9\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"187.8\" y1=\"40.0\" x2=\"187.8\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"187.8\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"231.8\" y1=\"40.0\" x2=\"231.8\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"231.8\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"275.7\" y1=\"40.0\" x2=\"275.7\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"275.7\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"319.7\" y1=\"40.0\" x2=\"319.7\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"319.7\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"363.6\" y1=\"40.0\" x2=\"363.6\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"363.6\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">7</text><line x1=\"78.0\" y1=\"40.0\" x2=\"78.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"78.0\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"121.9\" y1=\"40.0\" x2=\"121.9\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"121.9\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"165.9\" y1=\"40.0\" x2=\"165.9\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"165.9\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"209.8\" y1=\"40.0\" x2=\"209.8\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"209.8\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"253.8\" y1=\"40.0\" x2=\"253.8\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"253.8\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"297.7\" y1=\"40.0\" x2=\"297.7\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"297.7\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"341.7\" y1=\"40.0\" x2=\"341.7\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"341.7\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"56.0\" y1=\"220.0\" x2=\"390.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"224.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">200</text><line x1=\"56.0\" y1=\"190.0\" x2=\"390.0\" y2=\"190.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"194.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">400</text><line x1=\"56.0\" y1=\"160.0\" x2=\"390.0\" y2=\"160.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"164.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">600</text><line x1=\"56.0\" y1=\"130.0\" x2=\"390.0\" y2=\"130.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"134.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">800</text><line x1=\"56.0\" y1=\"100.0\" x2=\"390.0\" y2=\"100.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1000</text><line x1=\"56.0\" y1=\"70.0\" x2=\"390.0\" y2=\"70.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"74.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1200</text><line x1=\"56.0\" y1=\"40.0\" x2=\"390.0\" y2=\"40.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1400</text><line x1=\"56.0\" y1=\"250.0\" x2=\"398.0\" y2=\"250.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"394.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"56.0\" y1=\"254.0\" x2=\"56.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"64.0\" y=\"42.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"99.9,70.0 121.9,92.5 143.9,110.5 165.9,124.0 187.8,136.0 209.8,146.5 231.8,172.0 253.8,245.5 275.7,246.7 297.7,247.0 319.7,246.8 341.7,247.2 363.6,247.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"99.9\" cy=\"70.0\" r=\"4\" fill=\"#2f6fca\"/><circle cx=\"121.9\" cy=\"92.5\" r=\"4\" fill=\"#2f6fca\"/><circle cx=\"143.9\" cy=\"110.5\" r=\"4\" fill=\"#2f6fca\"/><circle cx=\"165.9\" cy=\"124.0\" r=\"4\" fill=\"#2f6fca\"/><circle cx=\"187.8\" cy=\"136.0\" r=\"4\" fill=\"#2f6fca\"/><circle cx=\"209.8\" cy=\"146.5\" r=\"4\" fill=\"#2f6fca\"/><circle cx=\"231.8\" cy=\"172.0\" r=\"4\" fill=\"#2f6fca\"/><circle cx=\"253.8\" cy=\"245.5\" r=\"4\" fill=\"#2f6fca\"/><circle cx=\"275.7\" cy=\"246.7\" r=\"4\" fill=\"#2f6fca\"/><circle cx=\"297.7\" cy=\"247.0\" r=\"4\" fill=\"#2f6fca\"/><circle cx=\"319.7\" cy=\"246.8\" r=\"4\" fill=\"#2f6fca\"/><circle cx=\"341.7\" cy=\"247.2\" r=\"4\" fill=\"#2f6fca\"/><circle cx=\"363.6\" cy=\"247.0\" r=\"4\" fill=\"#2f6fca\"/><text x=\"390.0\" y=\"288.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">avstånd (cm)</text><text x=\"64.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">pulser per minut</text></svg></span><p>Ungefär hur långt kommer alfapartiklarna i luft?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad visar grafen?</p><p>Så länge alfapartiklarna når detektorn är det många pulser. När detektorn är för långt bort registreras bara bakgrundsstrålningen, ungefär 20 pulser per minut.</p></li><li><p class=\"facit-rubrik\">Läs av var pulserna faller till bakgrunden</p><p>Vid 4,0 cm är det fortfarande 520 pulser per minut, men vid 4,5 cm är det bara 30. Alfapartiklarna stoppas alltså av luften efter ungefär 4–4,5 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartiklarna kommer ungefär 4,3 cm, alltså mellan 4,0 och 4,5 cm.</p></div>",
+    "familj": "Joniserande strålning och genomträngning",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4.3,
+    "tolerans": 0.3,
+    "svarEnhet": "cm",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Var blir antalet pulser lika lågt som bakgrundsstrålningen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.866",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "röntgen i bagagekontrollen",
+    "t": "<p>På flygplatsen röntgas handbagaget. På skärmen syns metallföremål, som en nyckelknippa, mycket tydligare än kläder och böcker.</p><p>Varför?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hur bilden bildas</p><p>Röntgenstrålningen går genom väskan och träffar en detektor på andra sidan. Där lite strålning kommer fram syns en skugga av föremålet.</p></li><li><p class=\"facit-rubrik\">Täta material med tunga atomer stoppar mest</p><p>Metall har hög densitet och tunga atomer och absorberar därför mycket mer strålning än tyg och papper.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Metall absorberar mycket mer röntgenstrålning än tyg och papper, så metallen syns tydligt på bilden.</p></div>",
+    "familj": "Joniserande strålning och genomträngning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Metall absorberar mycket mer röntgenstrålning än tyg och papper",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Metall absorberar mycket mer röntgenstrålning än tyg och papper",
+        "ratt": true,
+        "kommentar": "Där strålningen stoppas blir det en tydlig skugga av föremålet."
+      },
+      {
+        "txt": "Metall sänder själv ut röntgenstrålning när den belyses",
+        "ratt": false,
+        "kommentar": "Bilden visar hur mycket av strålningen som går igenom bagaget. Metallen lyser inte själv."
+      },
+      {
+        "txt": "Röntgenstrålning går rakt igenom metall men inte genom tyg",
+        "ratt": false,
+        "kommentar": "Det är tvärtom. Tyg och papper släpper igenom mest."
+      },
+      {
+        "txt": "Metall leder ström och laddar upp detektorn",
+        "ratt": false,
+        "kommentar": "Det är strålningen som når detektorn som bildar bilden."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka material stoppar strålning bäst?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.867",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "lång tång när strålkällan flyttas",
+    "t": "<p>När en tekniker flyttar en stark strålkälla håller hon den med en lång tång i stället för med handen. Hon gör också arbetet så snabbt som möjligt.</p><p>Hur skyddar den långa tången teknikern?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre sätt att skydda sig</p><p>Man skyddar sig mot strålning med kort tid, stort avstånd och skärmning.</p></li><li><p class=\"facit-rubrik\">Tången ger avstånd</p><p>Med tången kommer händerna längre från källan. Strålningen sprids ut över en större yta, så mindre strålning träffar händerna. Att arbeta snabbt ger kortare tid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tången ger större avstånd till källan, och då träffas händerna av mindre strålning.</p></div>",
+    "familj": "Skärmning och halveringstjocklek",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Avståndet till källan blir större, så mindre strålning når händerna",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Avståndet till källan blir större, så mindre strålning når händerna",
+        "ratt": true,
+        "kommentar": "Strålningen sprids ut åt alla håll och blir svagare längre bort."
+      },
+      {
+        "txt": "Tången skärmar strålningen som ett blyskikt",
+        "ratt": false,
+        "kommentar": "En tunn tång stoppar nästan ingen gammastrålning."
+      },
+      {
+        "txt": "Tången leder bort strålningen till golvet",
+        "ratt": false,
+        "kommentar": "Strålning leds inte bort som ström."
+      },
+      {
+        "txt": "Tången gör att källan sänder ut mindre strålning",
+        "ratt": false,
+        "kommentar": "Källan sänder ut lika mycket strålning hur man än håller i den."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket av skyddssätten tid, avstånd och skärmning ger tången?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.868",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "jonpar längs en alfapartikels väg",
+    "t": "<p>En alfapartikel med rörelseenergin 5,0 MeV bromsas i luft. Varje gång den joniserar en molekyl i luften förlorar den ungefär 34 eV.</p><p>Hur många molekyler joniserar alfapartikeln innan den stannar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(E=5{,}0\\ \\text{MeV}=5{,}0\\cdot10^{6}\\) eV, 34 eV per jonisation. Sökt: antal jonisationer.</p></li><li><p class=\"facit-rubrik\">Dela hela energin med energin per jonisation</p><div class=\"facit-matte\">\\[N=\\dfrac{5{,}0\\cdot10^{6}\\ \\text{eV}}{34\\ \\text{eV}}\\]</div><div class=\"facit-matte\">\\[N\\approx1{,}5\\cdot10^{5}\\]</div></li><li><p class=\"facit-rubrik\">Därför stannar den så snabbt</p><p>Alfapartikeln joniserar ungefär 150 000 molekyler på bara några centimeter. Den lämnar ifrån sig energin på en kort sträcka.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartikeln joniserar ungefär \\(1{,}5\\cdot10^{5}\\) molekyler.</p></div>",
+    "familj": "Joniserande strålning och genomträngning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 147058.82352941178,
+    "tolerans": 1500.0,
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Gör om MeV till eV först.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.869",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bassängen med använt kärnbränsle",
+    "t": "<p>Använt kärnbränsle förvaras i flera år i en bassäng med vatten. Bränslet ligger på botten, under ungefär 8 m vatten. Personalen kan gå på kanten av bassängen.</p><p>Vad gör vattnet ovanför bränslet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bränslet är starkt radioaktivt</p><p>Det använda bränslet innehåller klyvningsprodukter som sänder ut gammastrålning och utvecklar mycket värme.</p></li><li><p class=\"facit-rubrik\">Vattnet skärmar och kyler</p><p>Gammastrålningen halveras ungefär för varje decimeter vatten. Åtta meter vatten är omkring 80 halveringar, så nästan ingen strålning når ytan. Vattnet för också bort värmen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattnet skärmar strålningen och kyler bränslet.</p></div>",
+    "familj": "Skärmning och halveringstjocklek",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Det skärmar strålningen och kyler bränslet",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Det skärmar strålningen och kyler bränslet",
+        "ratt": true,
+        "kommentar": "Åtta meter vatten är många halveringstjocklekar för gammastrålningen."
+      },
+      {
+        "txt": "Det gör bränslet mindre radioaktivt",
+        "ratt": false,
+        "kommentar": "Vattnet ändrar inte hur många kärnor som sönderfaller."
+      },
+      {
+        "txt": "Det tar upp de radioaktiva ämnena så att bränslet blir rent",
+        "ratt": false,
+        "kommentar": "De radioaktiva ämnena sitter kvar i bränslestavarna."
+      },
+      {
+        "txt": "Det stoppar bara alfastrålningen",
+        "ratt": false,
+        "kommentar": "Alfastrålning stoppas redan av bränslestavarnas hölje. Vattnet behövs för gammastrålningen."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med gammastrålning som går genom ett tjockt lager?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.870",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "geigerröret",
+    "t": "<p>Ett geigerrör är fyllt med en gas. Varje gång strålning kommer in i röret registreras en puls.</p><p>Vad gör strålningen med gasen så att en puls uppstår?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Joniserande strålning</p><p>Strålningen slår loss elektroner från gasens atomer. Då bildas positiva joner och fria elektroner.</p></li><li><p class=\"facit-rubrik\">Strömpulsen</p><p>Mellan röret och en tråd i mitten finns en spänning. De laddade partiklarna gör att en kort ström går, och den strömmen registreras som en puls.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålningen joniserar gasen, och då går en kort ström som registreras som en puls.</p></div>",
+    "familj": "Joniserande strålning och genomträngning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den joniserar gasen, så att en kort ström kan gå genom röret",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Den joniserar gasen, så att en kort ström kan gå genom röret",
+        "ratt": true,
+        "kommentar": "Jonerna och de lösa elektronerna gör gasen ledande en kort stund."
+      },
+      {
+        "txt": "Den värmer gasen så att trycket ökar",
+        "ratt": false,
+        "kommentar": "En enda partikel ger nästan ingen uppvärmning."
+      },
+      {
+        "txt": "Den får gasen att lysa, och ljuset räknas",
+        "ratt": false,
+        "kommentar": "Det är en annan typ av detektor. Ett geigerrör räknar strömpulser."
+      },
+      {
+        "txt": "Den gör gasen radioaktiv",
+        "ratt": false,
+        "kommentar": "Strålningen joniserar gasen men gör den inte radioaktiv."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad betyder det att strålningen är joniserande?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.871",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "varför strålningen avtar med avståndet",
+    "t": "<p>En liten gammakälla sänder ut strålning åt alla håll. En detektor registrerar mycket mindre strålning på 2 m avstånd än på 1 m, fast luften nästan inte stoppar gammastrålning.</p><p>Varför?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålningen går ut åt alla håll</p><p>Den strålning som lämnar källan varje sekund fördelas på en sfär runt källan.</p></li><li><p class=\"facit-rubrik\">Större avstånd, större sfär</p><p>Sfärens area är \\(4\\pi r^2\\). Med dubbelt så stort avstånd blir arean fyra gånger så stor, och detektorn träffas av en fjärdedel så mycket strålning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålningen sprids ut över en större yta, så mindre av den träffar detektorn längre bort.</p></div>",
+    "familj": "Skärmning och halveringstjocklek",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Strålningen sprids ut över en större yta längre bort",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Strålningen sprids ut över en större yta längre bort",
+        "ratt": true,
+        "kommentar": "Samma strålning fördelas på en sfär med större area, så mindre träffar detektorn."
+      },
+      {
+        "txt": "Gammastrålningen tappar energi och stannar efter någon meter",
+        "ratt": false,
+        "kommentar": "Gammastrålning har lång räckvidd i luft. Den stannar inte efter några meter."
+      },
+      {
+        "txt": "Källan sänder ut mindre strålning åt det hållet",
+        "ratt": false,
+        "kommentar": "Källan sänder ut lika mycket åt alla håll."
+      },
+      {
+        "txt": "Luften blir radioaktiv och tar upp strålningen",
+        "ratt": false,
+        "kommentar": "Luften blir inte radioaktiv av gammastrålningen."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Tänk på hur stor yta strålningen fördelas på.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.872",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "avståndet till en gammakälla",
+    "t": "<p>På 0,50 m från en liten gammakälla är dosraten 90 µSv per timme. Dosraten är omvänt proportionell mot kvadraten på avståndet.</p><p>Hur långt från källan ska man stå för att dosraten ska vara 10 µSv per timme?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(r_1=0{,}50\\) m, dosraten 90 µSv/h där. Sökt: avståndet \\(r_2\\) där dosraten är 10 µSv/h.</p></li><li><p class=\"facit-rubrik\">Avståndslagen: dosraten \\(\\sim\\dfrac{1}{r^2}\\)</p><p>Dosraten ska bli 9 gånger mindre.</p><div class=\"facit-matte\">\\[\\dfrac{90}{10}=9=\\left(\\dfrac{r_2}{r_1}\\right)^2\\]</div></li><li><p class=\"facit-rubrik\">Lös ut avståndet</p><div class=\"facit-matte\">\\[\\dfrac{r_2}{r_1}=\\sqrt9=3\\]</div><div class=\"facit-matte\">\\[r_2=3\\cdot0{,}50\\ \\text{m}=1{,}5\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Man ska stå 1,5 m från källan.</p></div>",
+    "familj": "Skärmning och halveringstjocklek",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.5,
+    "tolerans": 0.015,
+    "svarEnhet": "m",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många gånger mindre ska dosraten bli?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.873",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bakgrundsstrålning i en mätning",
+    "t": "<p>Bakgrundsstrålningen i ett klassrum är 30 pulser per minut. När en blyskiva sätts mellan en gammakälla och detektorn registreras 230 pulser per minut. Blyskivan är precis en halveringstjocklek tjock.</p><p>Hur många pulser per minut registreras utan blyskivan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Bakgrund 30 pulser/min, med skivan 230 pulser/min, en halveringstjocklek. Sökt: pulser utan skivan.</p></li><li><p class=\"facit-rubrik\">Dra bort bakgrunden</p><p>Bakgrunden kommer inte från källan, så den påverkas inte av skivan.</p><div class=\"facit-matte\">\\[230-30=200\\ \\text{pulser/min från källan}\\]</div></li><li><p class=\"facit-rubrik\">Utan skivan kommer dubbelt så mycket från källan</p><div class=\"facit-matte\">\\[2\\cdot200=400\\ \\text{pulser/min}\\]</div><div class=\"facit-matte\">\\[400+30=430\\ \\text{pulser/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utan blyskivan registreras ungefär 430 pulser per minut.</p></div>",
+    "familj": "Skärmning och halveringstjocklek",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 430,
+    "tolerans": 4.3,
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka av pulserna kommer inte från källan?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.874",
+    "kap": 9,
+    "omr": "stralning_materia",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "jonisation per centimeter för alfa och beta",
+    "t": "<p>En alfapartikel med energin 5,0 MeV stannar efter ungefär 4 cm i luft. En betapartikel med energin 1,0 MeV stannar efter ungefär 4 m i luft.</p><p>Hur många gånger mer energi lämnar alfapartikeln per centimeter än betapartikeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Alfa: 5,0 MeV på 4 cm. Beta: 1,0 MeV på 4 m = 400 cm. Sökt: kvoten mellan energin per centimeter.</p></li><li><p class=\"facit-rubrik\">Energi per centimeter</p><div class=\"facit-matte\">\\[\\text{alfa: }\\dfrac{5{,}0\\ \\text{MeV}}{4\\ \\text{cm}}=1{,}25\\ \\text{MeV/cm}\\]</div><div class=\"facit-matte\">\\[\\text{beta: }\\dfrac{1{,}0\\ \\text{MeV}}{400\\ \\text{cm}}=0{,}0025\\ \\text{MeV/cm}\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><div class=\"facit-matte\">\\[\\dfrac{1{,}25}{0{,}0025}=500\\]</div><p>Alfapartikeln joniserar därför mycket tätare och gör stor skada i en liten volym.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartikeln lämnar ungefär 500 gånger mer energi per centimeter.</p></div>",
+    "familj": "Joniserande strålning och genomträngning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 500.0,
+    "tolerans": 5.0,
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Gör om 4 m till centimeter.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

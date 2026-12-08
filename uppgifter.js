@@ -270884,5 +270884,373 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Räkna först ut hur högt bollen stiger över handen.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.906",
+    "kap": 8,
+    "omr": "potential",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "potentialen mellan två lika resistorer",
+    "t": "<p>Två lika stora resistorer är seriekopplade till ett batteri på 12 V. Batteriets minuspol är jordad.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Ett batteri på 12 volt med minuspolen jordad. Två lika stora resistorer R sitter i serie. Punkten P ligger mellan resistorerna.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"134.0\" x2=\"88.0\" y2=\"134.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"61.0\" y1=\"146.0\" x2=\"79.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"92.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"92.0\" y=\"162.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"46.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">12 V</text><line x1=\"70.0\" y1=\"134.0\" x2=\"70.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"80.0\" x2=\"130.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"130.0\" y=\"73.0\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"170.0\" y1=\"80.0\" x2=\"230.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"230.0\" y=\"73.0\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"270.0\" y1=\"80.0\" x2=\"340.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"80.0\" x2=\"340.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"200.0\" x2=\"70.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"200.0\" x2=\"70.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">R</text><text x=\"250.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">R</text><circle cx=\"200\" cy=\"80\" r=\"4.5\" fill=\"#c8372d\"/><text x=\"200.0\" y=\"68.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">P</text><line x1=\"70.0\" y1=\"200.0\" x2=\"70.0\" y2=\"214.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"57.0\" y1=\"214.0\" x2=\"83.0\" y2=\"214.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"219.0\" x2=\"78.0\" y2=\"219.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"67.0\" y1=\"224.0\" x2=\"73.0\" y2=\"224.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"88.0\" y=\"222.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">0 V</text></svg></span><p>Vilken potential har punkten P?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Minuspolen har potentialen 0 V och pluspolen 12 V. Resistorerna är lika stora. Sökt: potentialen i P.</p></li><li><p class=\"facit-rubrik\">Lika stora resistorer får lika stor spänning</p><p>Samma ström går genom båda, så enligt \\(U=RI\\) blir spänningen lika stor över dem.</p><div class=\"facit-matte\">\\[U_R=\\dfrac{12\\ \\text{V}}{2}=6{,}0\\ \\text{V}\\]</div></li><li><p class=\"facit-rubrik\">Gå från pluspolen till P</p><p>Potentialen sjunker med 6,0 V i den första resistorn.</p><div class=\"facit-matte\">\\[V_P=12\\ \\text{V}-6{,}0\\ \\text{V}=6{,}0\\ \\text{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten P har potentialen 6,0 V.</p></div>",
+    "familj": "Potentialvandring i kretsar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 6.0,
+    "tolerans": 0.06,
+    "svarEnhet": "V",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur delar sig batteriets 12 V mellan två lika stora resistorer?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.907",
+    "kap": 8,
+    "omr": "potential",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "potentialen längs en ledning",
+    "t": "<p>En lampa är kopplad till ett batteri på 9,0 V. Batteriets minuspol är jordad. Bortse från ledningarnas resistans.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Ett batteri på 9,0 volt med minuspolen jordad är kopplat till en lampa. Punkten A sitter på ledningen nära batteriets pluspol och punkten B på samma ledning nära lampan.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"134.0\" x2=\"88.0\" y2=\"134.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"61.0\" y1=\"146.0\" x2=\"79.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"92.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"92.0\" y=\"162.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"46.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">9,0 V</text><line x1=\"70.0\" y1=\"134.0\" x2=\"70.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"80.0\" x2=\"340.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"80.0\" x2=\"340.0\" y2=\"128.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"340\" cy=\"140\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"331.6\" y1=\"131.6\" x2=\"348.4\" y2=\"148.4\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"331.6\" y1=\"148.4\" x2=\"348.4\" y2=\"131.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"152.0\" x2=\"340.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"200.0\" x2=\"70.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"200.0\" x2=\"70.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"80\" r=\"4.5\" fill=\"#c8372d\"/><text x=\"120.0\" y=\"68.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">A</text><circle cx=\"300\" cy=\"80\" r=\"4.5\" fill=\"#c8372d\"/><text x=\"300.0\" y=\"68.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">B</text><line x1=\"70.0\" y1=\"200.0\" x2=\"70.0\" y2=\"214.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"57.0\" y1=\"214.0\" x2=\"83.0\" y2=\"214.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"219.0\" x2=\"78.0\" y2=\"219.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"67.0\" y1=\"224.0\" x2=\"73.0\" y2=\"224.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"88.0\" y=\"222.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">0 V</text></svg></span><p>Vilken potential har punkten B?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potentialen i A</p><p>A sitter på ledningen direkt från pluspolen. Minuspolen har 0 V, så A har potentialen 9,0 V.</p></li><li><p class=\"facit-rubrik\">Ingen spänning över en ledning utan resistans</p><p>Enligt \\(U=RI\\) blir spänningen 0 V när \\(R=0\\). Potentialen ändras inte längs ledningen från A till B.</p><div class=\"facit-matte\">\\[V_B=V_A=9{,}0\\ \\text{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten B har potentialen 9,0 V.</p></div>",
+    "familj": "Potentialvandring i kretsar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 9.0,
+    "tolerans": 0.09,
+    "svarEnhet": "V",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Finns det någon komponent mellan A och B?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.908",
+    "kap": 8,
+    "omr": "potential",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "punkten med lägst potential",
+    "t": "<p>En lampa och en resistor är seriekopplade till ett batteri.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"Ett batteri är kopplat till en lampa och en resistor i serie. Punkten A ligger mellan pluspolen och lampan, B mellan lampan och resistorn och C mellan resistorn och minuspolen.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"134.0\" x2=\"88.0\" y2=\"134.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"61.0\" y1=\"146.0\" x2=\"79.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"92.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"92.0\" y=\"162.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><line x1=\"70.0\" y1=\"134.0\" x2=\"70.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"80.0\" x2=\"198.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"80\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"201.6\" y1=\"71.6\" x2=\"218.4\" y2=\"88.4\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"201.6\" y1=\"88.4\" x2=\"218.4\" y2=\"71.6\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"222.0\" y1=\"80.0\" x2=\"340.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"80.0\" x2=\"340.0\" y2=\"120.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"333.0\" y=\"120.0\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"340.0\" y1=\"160.0\" x2=\"340.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"200.0\" x2=\"70.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"200.0\" x2=\"70.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"80\" r=\"4.5\" fill=\"#c8372d\"/><text x=\"120.0\" y=\"68.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">A</text><circle cx=\"280\" cy=\"80\" r=\"4.5\" fill=\"#c8372d\"/><text x=\"280.0\" y=\"68.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">B</text><circle cx=\"200\" cy=\"200\" r=\"4.5\" fill=\"#c8372d\"/><text x=\"200.0\" y=\"224.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">C</text></svg></span><p>I vilken av punkterna är potentialen lägst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potentialen sjunker i varje komponent</p><p>Utanför batteriet går strömmen från pluspolen till minuspolen. Potentialen sjunker i lampan och i resistorn.</p></li><li><p class=\"facit-rubrik\">Jämför punkterna</p><p>A har samma potential som pluspolen. Mellan A och B sjunker potentialen i lampan, och mellan B och C sjunker den i resistorn. C har samma potential som minuspolen.</p><div class=\"facit-matte\">\\[V_A>V_B>V_C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Potentialen är lägst i punkten C.</p></div>",
+    "familj": "Potentialvandring i kretsar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Punkten C",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Punkten C",
+        "ratt": true,
+        "kommentar": "C är kopplad direkt till minuspolen, som har lägst potential i kretsen."
+      },
+      {
+        "txt": "Punkten A",
+        "ratt": false,
+        "kommentar": "A är kopplad direkt till pluspolen och har högst potential."
+      },
+      {
+        "txt": "Punkten B",
+        "ratt": false,
+        "kommentar": "Potentialen sjunker i lampan, men den sjunker ännu mer i resistorn efter B."
+      },
+      {
+        "txt": "Potentialen är lika i alla tre punkterna",
+        "ratt": false,
+        "kommentar": "Potentialen sjunker i varje komponent som strömmen går igenom."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken av batteriets poler har lägst potential?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.909",
+    "kap": 8,
+    "omr": "potential",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "spänningen mellan två potentialer",
+    "t": "<p>Skalan visar potentialen i två punkter, A och B.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" role=\"img\" aria-label=\"En lodrät skala för potentialen från −4 till +6 volt. Punkten A ligger vid +5 volt och punkten B vid −3 volt.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"180.0\" y1=\"28.0\" x2=\"180.0\" y2=\"228.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"174.0\" y1=\"220.0\" x2=\"186.0\" y2=\"220.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"225.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−4</text><line x1=\"174.0\" y1=\"202.0\" x2=\"186.0\" y2=\"202.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"207.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−3</text><line x1=\"174.0\" y1=\"184.0\" x2=\"186.0\" y2=\"184.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"189.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2</text><line x1=\"174.0\" y1=\"166.0\" x2=\"186.0\" y2=\"166.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"171.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−1</text><line x1=\"174.0\" y1=\"148.0\" x2=\"186.0\" y2=\"148.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"153.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0</text><line x1=\"174.0\" y1=\"130.0\" x2=\"186.0\" y2=\"130.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"174.0\" y1=\"112.0\" x2=\"186.0\" y2=\"112.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"117.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"174.0\" y1=\"94.0\" x2=\"186.0\" y2=\"94.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"99.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3</text><line x1=\"174.0\" y1=\"76.0\" x2=\"186.0\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"81.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"174.0\" y1=\"58.0\" x2=\"186.0\" y2=\"58.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"63.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">5</text><line x1=\"174.0\" y1=\"40.0\" x2=\"186.0\" y2=\"40.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"45.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6</text><line x1=\"186.0\" y1=\"148.0\" x2=\"290.0\" y2=\"148.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"180.0\" y=\"18.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">potential (V)</text><circle cx=\"180\" cy=\"58\" r=\"4.5\" fill=\"#c8372d\"/><text x=\"198.0\" y=\"63.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">A</text><circle cx=\"180\" cy=\"202\" r=\"4.5\" fill=\"#2f6fca\"/><text x=\"198.0\" y=\"207.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">B</text></svg></span><p>Hur stor är spänningen mellan A och B?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(V_A=+5\\) V och \\(V_B=-3\\) V. Sökt: spänningen \\(U\\) mellan punkterna.</p></li><li><p class=\"facit-rubrik\">Spänningen är potentialskillnaden: \\(U=V_A-V_B\\)</p><div class=\"facit-matte\">\\[U=5\\ \\text{V}-(-3\\ \\text{V})=8\\ \\text{V}\\]</div><p>På skalan är det 8 steg från −3 till +5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningen mellan A och B är 8,0 V.</p></div>",
+    "familj": "Elektrisk potential och spänning",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 8.0,
+    "tolerans": 0.08,
+    "svarEnhet": "V",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna stegen på skalan från B upp till A.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.910",
+    "kap": 8,
+    "omr": "potential",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vad jordning betyder",
+    "t": "<p>På en kopplingsritning är en punkt i kretsen jordad.</p><p>Vad betyder det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potentialen behöver en nollnivå</p><p>Potential mäts alltid i förhållande till en punkt som man väljer. Den jordade punkten är nollnivån.</p></li><li><p class=\"facit-rubrik\">Spänningar ändras inte</p><p>Om man väljer en annan punkt som nollnivå ändras potentialerna, men inte skillnaderna mellan dem. Spänningar och strömmar blir desamma.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den jordade punkten har valts som nollnivå och har potentialen 0 V.</p></div>",
+    "familj": "Elektrisk potential och spänning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Punkten har valts som nollnivå, så att dess potential är 0 V",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Punkten har valts som nollnivå, så att dess potential är 0 V",
+        "ratt": true,
+        "kommentar": "Potentialerna i resten av kretsen räknas från den punkten."
+      },
+      {
+        "txt": "Det går ingen ström i den delen av kretsen",
+        "ratt": false,
+        "kommentar": "Strömmen påverkas inte av vilken punkt man väljer som 0 V."
+      },
+      {
+        "txt": "Spänningen över batteriet blir 0 V",
+        "ratt": false,
+        "kommentar": "Batteriets spänning är densamma oavsett vilken punkt som är jordad."
+      },
+      {
+        "txt": "Punkten har högst potential i kretsen",
+        "ratt": false,
+        "kommentar": "Den jordade punkten har 0 V. Andra punkter kan ha både högre och lägre potential."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Varifrån räknas potentialen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.911",
+    "kap": 8,
+    "omr": "potential",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ingen potentialskillnad, ingen ström",
+    "t": "<p>En resistor sitter mellan punkterna A och B. Båda punkterna har potentialen 3,0 V.</p><p>Går det någon ström genom resistorn?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spänningen är potentialskillnaden: \\(U=V_A-V_B\\)</p><div class=\"facit-matte\">\\[U=3{,}0\\ \\text{V}-3{,}0\\ \\text{V}=0\\ \\text{V}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><p>När spänningen är 0 V blir strömmen 0 A, hur stor resistansen än är.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, ingen ström går genom resistorn, eftersom spänningen över den är 0 V.</p></div>",
+    "familj": "Elektrisk potential och spänning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Nej, spänningen över resistorn är 0 V",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Nej, spänningen över resistorn är 0 V",
+        "ratt": true,
+        "kommentar": "Utan potentialskillnad finns inget som driver strömmen."
+      },
+      {
+        "txt": "Ja, eftersom båda punkterna har positiv potential",
+        "ratt": false,
+        "kommentar": "Det är skillnaden i potential som driver strömmen, inte själva potentialen."
+      },
+      {
+        "txt": "Ja, spänningen över resistorn är 6,0 V",
+        "ratt": false,
+        "kommentar": "Spänningen är skillnaden mellan potentialerna, 3,0 V − 3,0 V = 0 V."
+      },
+      {
+        "txt": "Det beror på hur stor resistansen är",
+        "ratt": false,
+        "kommentar": "Med spänningen 0 V blir strömmen 0 A oavsett resistans."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad är spänningen mellan A och B?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.912",
+    "kap": 8,
+    "omr": "potential",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tabell över potentialer i en krets",
+    "t": "<p>Tre resistorer är seriekopplade till ett batteri. Punkterna A, B, C och D ligger i tur och ordning längs kretsen, med en resistor mellan varje par av punkter. Tabellen visar potentialen i punkterna.</p><table class=\"data\"><thead><tr><th>Punkt</th><th>Potential (V)</th></tr></thead><tbody><tr><td>A</td><td>12</td></tr><tr><td>B</td><td>9,0</td></tr><tr><td>C</td><td>4,0</td></tr><tr><td>D</td><td>0</td></tr></tbody></table><p>Över vilken resistor är spänningen störst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spänningen är potentialskillnaden: \\(U=V_A-V_B\\)</p><p>Räkna ut hur mycket potentialen sjunker i varje resistor.</p><div class=\"facit-matte\">\\[U_{AB}=12-9{,}0=3{,}0\\ \\text{V}\\]</div><div class=\"facit-matte\">\\[U_{BC}=9{,}0-4{,}0=5{,}0\\ \\text{V}\\]</div><div class=\"facit-matte\">\\[U_{CD}=4{,}0-0=4{,}0\\ \\text{V}\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>Störst spänning, 5,0 V, ligger över resistorn mellan B och C. Eftersom strömmen är densamma i en seriekoppling är det också den resistorn som har störst resistans.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningen är störst över resistorn mellan B och C, 5,0 V.</p></div>",
+    "familj": "Potentialvandring i kretsar",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Resistorn mellan B och C",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Resistorn mellan B och C",
+        "ratt": true,
+        "kommentar": "Spänningen är 9,0 V − 4,0 V = 5,0 V, störst av de tre."
+      },
+      {
+        "txt": "Resistorn mellan A och B",
+        "ratt": false,
+        "kommentar": "Spänningen är 12 V − 9,0 V = 3,0 V."
+      },
+      {
+        "txt": "Resistorn mellan C och D",
+        "ratt": false,
+        "kommentar": "Spänningen är 4,0 V − 0 V = 4,0 V."
+      },
+      {
+        "txt": "Spänningen är lika stor över alla tre",
+        "ratt": false,
+        "kommentar": "Potentialen sjunker olika mycket i de tre resistorerna."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket sjunker potentialen mellan varje par av punkter?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.913",
+    "kap": 8,
+    "omr": "potential",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "potentialen efter två av tre resistorer",
+    "t": "<p>Tre resistorer är seriekopplade till ett batteri på 12 V. Batteriets minuspol är jordad.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"Ett batteri på 12 volt med minuspolen jordad. Tre resistorer i serie: 2,0 ohm och 4,0 ohm på den övre ledningen och 6,0 ohm på högra sidan. Punkten P ligger mellan 4,0-ohmsresistorn och 6,0-ohmsresistorn.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"134.0\" x2=\"88.0\" y2=\"134.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"61.0\" y1=\"146.0\" x2=\"79.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"92.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"92.0\" y=\"162.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"46.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">12 V</text><line x1=\"70.0\" y1=\"134.0\" x2=\"70.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"80.0\" x2=\"130.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"130.0\" y=\"73.0\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"170.0\" y1=\"80.0\" x2=\"230.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"230.0\" y=\"73.0\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"270.0\" y1=\"80.0\" x2=\"340.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"80.0\" x2=\"340.0\" y2=\"120.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"333.0\" y=\"120.0\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"340.0\" y1=\"160.0\" x2=\"340.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"200.0\" x2=\"70.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"200.0\" x2=\"70.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">2,0 Ω</text><text x=\"250.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">4,0 Ω</text><text x=\"356.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">6,0 Ω</text><circle cx=\"305\" cy=\"80\" r=\"4.5\" fill=\"#c8372d\"/><text x=\"305.0\" y=\"68.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">P</text><line x1=\"70.0\" y1=\"200.0\" x2=\"70.0\" y2=\"214.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"57.0\" y1=\"214.0\" x2=\"83.0\" y2=\"214.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"219.0\" x2=\"78.0\" y2=\"219.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"67.0\" y1=\"224.0\" x2=\"73.0\" y2=\"224.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"88.0\" y=\"222.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">0 V</text></svg></span><p>Vilken potential har punkten P?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(U=12\\) V, resistorerna 2,0 Ω, 4,0 Ω och 6,0 Ω i serie, minuspolen har 0 V. Sökt: potentialen i P.</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Total resistans och ström i kretsen:</p><div class=\"facit-matte\">\\[R=2{,}0+4{,}0+6{,}0=12\\ \\Omega\\]</div><div class=\"facit-matte\">\\[I=\\dfrac{12\\ \\text{V}}{12\\ \\Omega}=1{,}0\\ \\text{A}\\]</div></li><li><p class=\"facit-rubrik\">Spänningen över 6,0-ohmsresistorn</p><p>Mellan P och minuspolen sitter bara resistorn på 6,0 Ω.</p><div class=\"facit-matte\">\\[U_6=6{,}0\\ \\Omega\\cdot1{,}0\\ \\text{A}=6{,}0\\ \\text{V}\\]</div><div class=\"facit-matte\">\\[V_P=0\\ \\text{V}+6{,}0\\ \\text{V}=6{,}0\\ \\text{V}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll från pluspolen</p><div class=\"facit-matte\">\\[V_P=12\\ \\text{V}-2{,}0\\ \\text{V}-4{,}0\\ \\text{V}=6{,}0\\ \\text{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten P har potentialen 6,0 V.</p></div>",
+    "familj": "Potentialvandring i kretsar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 6.0,
+    "tolerans": 0.06,
+    "svarEnhet": "V",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor ström går i kretsen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.914",
+    "kap": 8,
+    "omr": "potential",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "när pluspolen är jordad",
+    "t": "<p>Två lika stora resistorer är seriekopplade till ett batteri på 9,0 V. Den här gången är batteriets pluspol jordad.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 230\" role=\"img\" aria-label=\"Ett batteri på 9,0 volt där pluspolen är jordad. Två lika stora resistorer R sitter i serie. Punkten Q ligger mellan resistorerna.\" style=\"width:100%;max-width:430px\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"102.0\" y1=\"134.0\" x2=\"138.0\" y2=\"134.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"111.0\" y1=\"146.0\" x2=\"129.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"142.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">+</text><text x=\"142.0\" y=\"162.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">−</text><text x=\"96.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">9,0 V</text><line x1=\"120.0\" y1=\"134.0\" x2=\"120.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"80.0\" x2=\"180.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"180.0\" y=\"73.0\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"220.0\" y1=\"80.0\" x2=\"280.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"280.0\" y=\"73.0\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"320.0\" y1=\"80.0\" x2=\"390.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"390.0\" y1=\"80.0\" x2=\"390.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"390.0\" y1=\"200.0\" x2=\"120.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"200.0\" x2=\"120.0\" y2=\"146.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">R</text><text x=\"300.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">R</text><circle cx=\"250\" cy=\"80\" r=\"4.5\" fill=\"#c8372d\"/><text x=\"250.0\" y=\"68.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">Q</text><line x1=\"120.0\" y1=\"80.0\" x2=\"70.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"80.0\" x2=\"70.0\" y2=\"94.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"57.0\" y1=\"94.0\" x2=\"83.0\" y2=\"94.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"99.0\" x2=\"78.0\" y2=\"99.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"67.0\" y1=\"104.0\" x2=\"73.0\" y2=\"104.0\" stroke=\"#172b3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"70.0\" y=\"122.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">0 V</text></svg></span><p>Vilken potential har punkten Q?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Pluspolen har potentialen 0 V, så minuspolen har \\(-9{,}0\\) V. Resistorerna är lika stora. Sökt: potentialen i Q.</p></li><li><p class=\"facit-rubrik\">Lika stora resistorer får lika stor spänning</p><div class=\"facit-matte\">\\[U_R=\\dfrac{9{,}0\\ \\text{V}}{2}=4{,}5\\ \\text{V}\\]</div></li><li><p class=\"facit-rubrik\">Gå från pluspolen till Q</p><p>Potentialen sjunker med 4,5 V i den första resistorn.</p><div class=\"facit-matte\">\\[V_Q=0\\ \\text{V}-4{,}5\\ \\text{V}=-4{,}5\\ \\text{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten Q har potentialen −4,5 V.</p></div>",
+    "familj": "Potentialvandring i kretsar",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": -4.5,
+    "tolerans": 0.045,
+    "svarEnhet": "V",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken potential har minuspolen när pluspolen har 0 V?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.915",
+    "kap": 8,
+    "omr": "potential",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "resistansen ur ett potentialdiagram",
+    "t": "<p>Diagrammet visar potentialen när man går ett varv runt en krets: från batteriets minuspol, genom batteriet, genom resistorerna R₁ och R₂ och tillbaka till minuspolen. R₁ är 20 Ω.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 275\" role=\"img\" aria-label=\"Potentialen ett varv runt en krets. Från minuspolen, 0 volt, stiger potentialen till 12 volt i batteriet. Över R1 sjunker den från 12 till 8 volt och över R2 från 8 till 0 volt.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"273\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"70.0\" y1=\"220.0\" x2=\"420.2\" y2=\"220.0\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"224.0\" x2=\"70.0\" y2=\"31.0\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"164.0\" x2=\"410.0\" y2=\"164.0\" stroke=\"#A29EA8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"63.0\" y=\"169.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"70.0\" y1=\"108.0\" x2=\"410.0\" y2=\"108.0\" stroke=\"#A29EA8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"63.0\" y=\"113.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">8</text><line x1=\"70.0\" y1=\"52.0\" x2=\"410.0\" y2=\"52.0\" stroke=\"#A29EA8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"63.0\" y=\"57.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">12</text><text x=\"63.0\" y=\"225.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0</text><polyline points=\"70.0,220.0 121.0,220.0 121.0,52.0 206.0,52.0 240.0,108.0 308.0,108.0 342.0,220.0 410.0,220.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\"/><text x=\"121.0\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">batteriet</text><text x=\"223.0\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">R₁</text><text x=\"325.0\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">R₂</text><text x=\"78.0\" y=\"25.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">potential (V)</text><text x=\"420.2\" y=\"260.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">vägen ett varv runt kretsen</text></svg></span><p>Hur stor är resistansen R₂?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Ur diagrammet: spänningen över R₁ är \\(12-8=4\\) V och över R₂ är \\(8-0=8\\) V. \\(R_1=20\\ \\Omega\\). Sökt: \\(R_2\\).</p></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Strömmen genom R₁:</p><div class=\"facit-matte\">\\[I=\\dfrac{U_1}{R_1}=\\dfrac{4\\ \\text{V}}{20\\ \\Omega}=0{,}20\\ \\text{A}\\]</div></li><li><p class=\"facit-rubrik\">Samma ström går genom R₂</p><div class=\"facit-matte\">\\[R_2=\\dfrac{U_2}{I}=\\dfrac{8\\ \\text{V}}{0{,}20\\ \\text{A}}=40\\ \\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resistansen R₂ är 40 Ω.</p></div>",
+    "familj": "Potentialvandring i kretsar",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 40,
+    "tolerans": 0.4,
+    "svarEnhet": "Ω",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor är spänningen över R₁, och vilken ström ger det?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

@@ -13633,7 +13633,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Bestäm derivatan av</p><p>\\[g(x)=5x^3-2\\sqrt{x}.\\]</p><p>Skriv gärna \\(\\sqrt{x}\\) som en potens först.</p>",
+    "t": "<p>Bestäm derivatan av</p><p>\\[g(x)=5x^3-2\\sqrt{x}.\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv roten som en potens</p><div class=\"facit-matte\">\\[\\sqrt x=x^{1/2}\\quad\\Rightarrow\\quad g(x)=5x^3-2x^{1/2}\\]</div></li><li><p class=\"facit-rubrik\">Potensregeln: \\((ax^n)'=anx^{n-1}\\)</p><div class=\"facit-matte\">\\[(5x^3)'=5\\cdot3x^2=15x^2\\]</div><div class=\"facit-matte\">\\[(-2x^{1/2})'=-2\\cdot\\tfrac12x^{-1/2}=-x^{-1/2}\\]</div></li><li><p class=\"facit-rubrik\">Skriv den negativa exponenten som ett bråk</p><div class=\"facit-matte\">\\[x^{-1/2}=\\frac{1}{\\sqrt x}\\quad\\Rightarrow\\quad g'(x)=15x^2-\\frac1{\\sqrt x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=15x^2-\\dfrac{1}{\\sqrt{x}}\\)</p></div>",
     "familj": "Rötter och bråkexponenter",
     "geogebra": false,
@@ -13825,7 +13825,7 @@ window.BANKMATO1 = [
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Tänk så här: Det centrala steget är potensregeln. Behandla termerna oberoende av varandra och förenkla först efter deriveringen. Då minskar risken att en exponent eller koefficient tappas bort.</p>",
+    "ledtrad": "<p>Konstanterna \\(-7\\) och 3 försvinner när du deriverar. Vad blir derivatan av \\(5x\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
@@ -14002,7 +14002,7 @@ window.BANKMATO1 = [
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Tänk så här: Använd potensregeln term för term: exponenten flyttas fram som faktor och minskas sedan med ett. Konstanter får derivatan 0. Skriv gärna om rötter och bråkpotenser som potenser först när det gör regeln tydligare.</p>",
+    "ledtrad": "<p>I b) kan du skriva \\(\\frac{x^4}{2}\\) som \\(\\frac12x^4\\). Koefficienten \\(\\frac12\\) följer med.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
@@ -14209,7 +14209,7 @@ window.BANKMATO1 = [
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Varje term deriveras för sig. För en term \\(ax^n\\) blir derivatan \\(anx^{n-1}\\); det gäller även negativa och bråkiga exponenter. Kontrollera särskilt tecken och den nya exponenten innan termerna sätts ihop igen.</p>",
+    "ledtrad": "<p>Skriv \\(\\sqrt{x}=x^{1/2}\\), \\(\\frac{3}{x}=3x^{-1}\\) och \\(\\frac{5}{x^2}=5x^{-2}\\) innan du deriverar.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
@@ -14420,7 +14420,7 @@ window.BANKMATO1 = [
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Det centrala steget är potensregeln. Behandla termerna oberoende av varandra och förenkla först efter deriveringen. Då minskar risken att en exponent eller koefficient tappas bort.</p>",
+    "ledtrad": "<p>I c) är exponenterna \\(\\frac52\\) och \\(\\frac12\\). Vilka blir de nya exponenterna när du drar bort 1?</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
@@ -15741,7 +15741,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Det centrala steget är potensregeln. Behandla termerna oberoende av varandra och förenkla först efter deriveringen. Då minskar risken att en exponent eller koefficient tappas bort.</p>",
+    "ledtrad": "<p>Termen \\(-x^3\\) har koefficienten \\(-1\\). Vad blir derivatan av konstanten 3?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -15878,7 +15878,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Använd potensregeln term för term: exponenten flyttas fram som faktor och minskas sedan med ett. Konstanter får derivatan 0. Skriv gärna om rötter och bråkpotenser som potenser först när det gör regeln tydligare.</p>",
+    "ledtrad": "<p>Exponenten flyttas ner som faktor, så \\(3x^4\\) ger \\(3\\cdot4x^3\\). Gör likadant med de andra termerna.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -16013,7 +16013,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Varje term deriveras för sig. För en term \\(ax^n\\) blir derivatan \\(anx^{n-1}\\); det gäller även negativa och bråkiga exponenter. Kontrollera särskilt tecken och den nya exponenten innan termerna sätts ihop igen.</p>",
+    "ledtrad": "<p>I \\(4x^4\\) multipliceras exponenten 4 med koefficienten 4. Termen \\(-5x\\) har derivatan \\(-5\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -16624,7 +16624,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Använd potensregeln term för term: exponenten flyttas fram som faktor och minskas sedan med ett. Konstanter får derivatan 0. Skriv gärna om rötter och bråkpotenser som potenser först när det gör regeln tydligare.</p>",
+    "ledtrad": "<p>Derivera term för term. Vad blir derivatan av \\(-2x^3\\) och av \\(2x^2\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -16820,7 +16820,7 @@ window.BANKMATO1 = [
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>I b) går det inte att derivera faktorerna var för sig. Multiplicera först in x i parentesen.</p>",
+    "ledtrad": "<p>I b) går det inte att derivera faktorerna var för sig. Multiplicera först in \\(x\\) i parentesen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -17278,7 +17278,7 @@ window.BANKMATO1 = [
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Skriv b) som en summa genom att multiplicera in x. Derivera sedan term för term.</p>",
+    "ledtrad": "<p>Skriv b) som en summa genom att multiplicera in \\(x\\). Derivera sedan term för term.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -17509,7 +17509,7 @@ window.BANKMATO1 = [
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Multiplicera först in x i a). Derivera sedan varje term för sig.</p>",
+    "ledtrad": "<p>Multiplicera först in \\(x\\) i a). Derivera sedan varje term för sig.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -17737,7 +17737,7 @@ window.BANKMATO1 = [
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>I a) multiplicerar du först in x så att funktionen blir en summa av potenser.</p>",
+    "ledtrad": "<p>I a) multiplicerar du först in \\(x\\) så att funktionen blir en summa av potenser.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -18197,7 +18197,7 @@ window.BANKMATO1 = [
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Varje term deriveras för sig. För en term \\(ax^n\\) blir derivatan \\(anx^{n-1}\\); det gäller även negativa och bråkiga exponenter. Kontrollera särskilt tecken och den nya exponenten innan termerna sätts ihop igen.</p>",
+    "ledtrad": "<p>I b) skriver du \\(\\sqrt{x}\\) som \\(x^{1/2}\\). Den nya exponenten blir negativ.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -18426,7 +18426,7 @@ window.BANKMATO1 = [
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Tänk så här: Använd potensregeln term för term: exponenten flyttas fram som faktor och minskas sedan med ett. Konstanter får derivatan 0. Skriv gärna om rötter och bråkpotenser som potenser först när det gör regeln tydligare.</p>",
+    "ledtrad": "<p>Multiplicera in \\(\\sqrt{x}=x^{1/2}\\) i b) så att du får en summa av potenser.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -18658,7 +18658,7 @@ window.BANKMATO1 = [
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Tänk så här: Det centrala steget är potensregeln. Behandla termerna oberoende av varandra och förenkla först efter deriveringen. Då minskar risken att en exponent eller koefficient tappas bort.</p>",
+    "ledtrad": "<p>I b) delar du varje term i täljaren med \\(x^3\\). Skriv sedan \\(\\frac{4}{x^3}\\) som en potens.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -18859,7 +18859,7 @@ window.BANKMATO1 = [
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Viktigt steg: Varje term deriveras för sig. För en term \\(ax^n\\) blir derivatan \\(anx^{n-1}\\); det gäller även negativa och bråkiga exponenter. Kontrollera särskilt tecken och den nya exponenten innan termerna sätts ihop igen.</p>",
+    "ledtrad": "<p>Dela varje term i täljaren med nämnaren. I a) blir det \\(5x^{1/2}+x^{-1}\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -20949,7 +20949,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Viktigt steg: Varje term deriveras för sig. För en term \\(ax^n\\) blir derivatan \\(anx^{n-1}\\); det gäller även negativa och bråkiga exponenter. Kontrollera särskilt tecken och den nya exponenten innan termerna sätts ihop igen.</p>",
+    "ledtrad": "<p>Exponenten ska minska med 1 när du deriverar. Vad är \\(-3-1\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": false,
@@ -21663,7 +21663,7 @@ window.BANKMATO1 = [
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Tänk så här: Använd potensregeln term för term: exponenten flyttas fram som faktor och minskas sedan med ett. Konstanter får derivatan 0. Skriv gärna om rötter och bråkpotenser som potenser först när det gör regeln tydligare.</p>",
+    "ledtrad": "<p>I c) är exponenterna negativa. Exponenten \\(-2\\) blir \\(-3\\) när du deriverar.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
@@ -21871,7 +21871,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Tänk så här: Det centrala steget är potensregeln. Behandla termerna oberoende av varandra och förenkla först efter deriveringen. Då minskar risken att en exponent eller koefficient tappas bort.</p>",
+    "ledtrad": "<p>Skriv \\(x\\sqrt{x}=x^{3/2}\\) och \\(\\frac{6}{x}=6x^{-1}\\). Skriv svaret med rot och bråk till sist.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -25052,7 +25052,7 @@ window.BANKMATO1 = [
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Varje term deriveras för sig. För en term \\(ax^n\\) blir derivatan \\(anx^{n-1}\\); det gäller även negativa och bråkiga exponenter. Kontrollera särskilt tecken och den nya exponenten innan termerna sätts ihop igen.</p>",
+    "ledtrad": "<p>I c) skriver du \\(\\frac{2}{x}\\) som \\(2x^{-1}\\) innan du deriverar.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
@@ -25127,7 +25127,7 @@ window.BANKMATO1 = [
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Tänk så här: Det centrala steget är potensregeln. Behandla termerna oberoende av varandra och förenkla först efter deriveringen. Då minskar risken att en exponent eller koefficient tappas bort.</p>",
+    "ledtrad": "<p>Skriv \\(3\\sqrt{x}=3x^{1/2}\\) och \\(\\frac{1}{x^2}=x^{-2}\\). Derivera sedan med potensregeln.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
@@ -25202,7 +25202,7 @@ window.BANKMATO1 = [
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Viktigt steg: Använd potensregeln term för term: exponenten flyttas fram som faktor och minskas sedan med ett. Konstanter får derivatan 0. Skriv gärna om rötter och bråkpotenser som potenser först när det gör regeln tydligare.</p>",
+    "ledtrad": "<p>I a) är \\(\\frac{x^4}{2}=\\frac12x^4\\). I b) skriver du \\(\\frac{5}{x}\\) som \\(5x^{-1}\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
@@ -25277,7 +25277,7 @@ window.BANKMATO1 = [
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Varje term deriveras för sig. För en term \\(ax^n\\) blir derivatan \\(anx^{n-1}\\); det gäller även negativa och bråkiga exponenter. Kontrollera särskilt tecken och den nya exponenten innan termerna sätts ihop igen.</p>",
+    "ledtrad": "<p>Skriv \\(4\\sqrt{x}\\) som \\(4x^{1/2}\\) och \\(\\frac{3}{x^3}\\) som \\(3x^{-3}\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
@@ -28062,7 +28062,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Använd potensregeln term för term: exponenten flyttas fram som faktor och minskas sedan med ett. Konstanter får derivatan 0. Skriv gärna om rötter och bråkpotenser som potenser först när det gör regeln tydligare.</p>",
+    "ledtrad": "<p>Konstanten 7 försvinner. Vad blir derivatan av \\(-5x^2\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -28096,7 +28096,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Tänk så här: Varje term deriveras för sig. För en term \\(ax^n\\) blir derivatan \\(anx^{n-1}\\); det gäller även negativa och bråkiga exponenter. Kontrollera särskilt tecken och den nya exponenten innan termerna sätts ihop igen.</p>",
+    "ledtrad": "<p>Derivera varje term för sig. En term \\(kx\\) har derivatan \\(k\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -28129,7 +28129,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Viktigt steg: Det centrala steget är potensregeln. Behandla termerna oberoende av varandra och förenkla först efter deriveringen. Då minskar risken att en exponent eller koefficient tappas bort.</p>",
+    "ledtrad": "<p>Exponenten 5 flyttas ner som faktor. Vad blir derivatan av \\(4x^2\\) och av \\(-9\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": false,
@@ -28150,7 +28150,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Derivera funktionen. Skriv gärna om uttrycket med potenser först.</p><p>\\[f(x)=5 \\sqrt{x}.\\]</p>",
+    "t": "<p>Derivera funktionen.</p><p>\\[f(x)=5 \\sqrt{x}.\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv roten som potens</p><div class=\"facit-matte\">\\[f(x)=5x^{1/2}\\]</div></li><li><p class=\"facit-rubrik\">Potensregeln: \\((ax^n)'=anx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=5\\cdot\\tfrac12x^{-1/2}=\\frac{5}{2\\sqrt x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{2\\sqrt{x}}\\)</p></div>",
     "familj": "Rötter och bråkexponenter",
     "geogebra": false,
@@ -28163,7 +28163,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Använd potensregeln term för term: exponenten flyttas fram som faktor och minskas sedan med ett. Konstanter får derivatan 0. Skriv gärna om rötter och bråkpotenser som potenser först när det gör regeln tydligare.</p>",
+    "ledtrad": "<p>Skriv \\(5\\sqrt{x}\\) som \\(5x^{1/2}\\). Vad blir \\(\\frac12-1\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -28184,7 +28184,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Derivera funktionen. Skriv gärna om uttrycket med potenser först.</p><p>\\[f(x)=2 x^{2} + \\frac{4}{x}.\\]</p>",
+    "t": "<p>Derivera funktionen.</p><p>\\[f(x)=2 x^{2} + \\frac{4}{x}.\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\tfrac4x\\) som \\(4x^{-1}\\)</p><div class=\"facit-matte\">\\[f(x)=2x^2+4x^{-1}\\]</div></li><li><p class=\"facit-rubrik\">Potensregeln: \\((ax^n)'=anx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=4x-4x^{-2}=4x-\\frac{4}{x^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x-\\dfrac{4}{x^2}\\)</p></div>",
     "familj": "Negativa exponenter",
     "geogebra": false,
@@ -28197,7 +28197,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Varje term deriveras för sig. För en term \\(ax^n\\) blir derivatan \\(anx^{n-1}\\); det gäller även negativa och bråkiga exponenter. Kontrollera särskilt tecken och den nya exponenten innan termerna sätts ihop igen.</p>",
+    "ledtrad": "<p>Skriv \\(\\frac{4}{x}\\) som \\(4x^{-1}\\) och derivera med potensregeln.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -28218,7 +28218,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Derivera funktionen. Skriv gärna om uttrycket med potenser först.</p><p>\\[f(x)=- 5 x + \\frac{3}{x^{2}}.\\]</p>",
+    "t": "<p>Derivera funktionen.</p><p>\\[f(x)=- 5 x + \\frac{3}{x^{2}}.\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\tfrac3{x^2}\\) som \\(3x^{-2}\\)</p><div class=\"facit-matte\">\\[f(x)=-5x+3x^{-2}\\]</div></li><li><p class=\"facit-rubrik\">Derivera term för term</p><div class=\"facit-matte\">\\[f'(x)=-5-6x^{-3}=-5-\\frac{6}{x^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5-\\dfrac{6}{x^3}\\)</p></div>",
     "familj": "Negativa exponenter",
     "geogebra": false,
@@ -28231,7 +28231,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Tänk så här: Det centrala steget är potensregeln. Behandla termerna oberoende av varandra och förenkla först efter deriveringen. Då minskar risken att en exponent eller koefficient tappas bort.</p>",
+    "ledtrad": "<p>Skriv \\(\\frac{3}{x^2}\\) som \\(3x^{-2}\\). Exponenten \\(-2\\) blir \\(-3\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -28265,7 +28265,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Viktigt steg: Använd potensregeln term för term: exponenten flyttas fram som faktor och minskas sedan med ett. Konstanter får derivatan 0. Skriv gärna om rötter och bråkpotenser som potenser först när det gör regeln tydligare.</p>",
+    "ledtrad": "<p>Termen \\(x\\) har derivatan 1. Derivera sedan \\(2x^6\\) och \\(-x^3\\) med potensregeln.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -28298,7 +28298,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Varje term deriveras för sig. För en term \\(ax^n\\) blir derivatan \\(anx^{n-1}\\); det gäller även negativa och bråkiga exponenter. Kontrollera särskilt tecken och den nya exponenten innan termerna sätts ihop igen.</p>",
+    "ledtrad": "<p>Tänk på minustecknet framför \\(4x^3\\). Konstanten \\(-2\\) försvinner.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": false,
@@ -28332,7 +28332,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Det centrala steget är potensregeln. Behandla termerna oberoende av varandra och förenkla först efter deriveringen. Då minskar risken att en exponent eller koefficient tappas bort.</p>",
+    "ledtrad": "<p>Skriv \\(\\frac{3x^4}{2}\\) som \\(\\frac32x^4\\). Koefficienten \\(\\frac32\\) multipliceras med exponenten.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -30749,7 +30749,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Skriv om \\(1/x\\) som \\(x^{-1}\\).</p>",
+    "ledtrad": "<p>Skriv \\(\\frac{2}{3x}\\) som \\(\\frac23x^{-1}\\) innan du deriverar.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -79041,7 +79041,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\sqrt{x}\\). Vid vilket x-värde är tangentens lutning \\(\\frac16\\)?</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\sqrt{x}\\). </p><p>Vid vilket \\(x\\) har tangenten lutningen \\(\\frac16\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan ger tangentens lutning</p><p>Derivatan anger tangentens lutning.</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=\\frac1{2\\sqrt x}\\]</div></li><li><p class=\"facit-rubrik\">Lutningen ska vara en sjättedel</p><p>Sätt derivatan lika med den efterfrågade lutningen.</p><div class=\"facit-matte\">\\[\\frac1{2\\sqrt x}=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen för det positiva x-värdet</p><p>Då är 2√x = 6, alltså √x = 3 och x = 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(x=9\\).</strong></p></div>",
     "familj": "Rötter och bråkexponenter",
     "geogebra": false,
@@ -79053,7 +79053,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Här är lutningen känd och x okänt. Ställ upp en ekvation med derivatan.</p>",
+    "ledtrad": "<p>Här är lutningen känd och \\(x\\) okänt. Lös ekvationen \\(f^{\\prime}(x)=\\frac16\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -90153,7 +90153,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=1/x\\). Vilket påstående om tangenternas lutning är rätt när x < 0?</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=1/x\\). </p><p>Vad gäller för tangentens lutning när \\(x\\lt0\\)?</p>",
     "visaAlternativ": true,
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera 1/x som en negativ potens</p><p>Derivera den negativa potensen.</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-x^{-2}=-\\frac1{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Kvadraten i nämnaren gör derivatan negativ även för x &lt; 0</p><p>x² är positivt även när x är negativt. Därför är −1/x² negativt. Derivatan finns för alla x utom 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Lutningen är negativ.</strong></p></div>",
     "familj": "Negativa exponenter",
@@ -90178,7 +90178,28 @@ window.BANKMATO1 = [
     "familjTidigare": [
       "Derivera med parameter och negativ exponent"
     ],
-    "alternativ": [{"txt": "Lutningen är positiv eftersom x är negativt.", "ratt": false, "kommentar": "Det är tecknet på derivatan, inte tecknet på x, som avgör tangentens lutning. Här är −1/x² negativt."}, {"txt": "Lutningen är noll eftersom inga positiva x-värden används.", "ratt": false, "kommentar": "En vågrät tangent kräver att derivatan är noll. −1/x² är aldrig noll."}, {"txt": "Lutningen är negativ eftersom f′(x) = −1/x².", "ratt": true, "kommentar": "Kvadraten x² är positiv när x är negativt. Minustecknet framför bråket gör därför lutningen negativ."}, {"txt": "Derivatan finns inte när x är negativt.", "ratt": false, "kommentar": "Funktionen och dess derivata är definierade för negativa x. Endast x = 0 är uteslutet."}]
+    "alternativ": [
+      {
+        "txt": "Lutningen är positiv eftersom x är negativt.",
+        "ratt": false,
+        "kommentar": "Det är tecknet på derivatan, inte tecknet på x, som avgör tangentens lutning. Här är −1/x² negativt."
+      },
+      {
+        "txt": "Lutningen är noll eftersom inga positiva x-värden används.",
+        "ratt": false,
+        "kommentar": "En vågrät tangent kräver att derivatan är noll. −1/x² är aldrig noll."
+      },
+      {
+        "txt": "Lutningen är negativ eftersom f′(x) = −1/x².",
+        "ratt": true,
+        "kommentar": "Kvadraten x² är positiv när x är negativt. Minustecknet framför bråket gör därför lutningen negativ."
+      },
+      {
+        "txt": "Derivatan finns inte när x är negativt.",
+        "ratt": false,
+        "kommentar": "Funktionen och dess derivata är definierade för negativa x. Endast x = 0 är uteslutet."
+      }
+    ]
   },
   {
     "id": "2.745",
@@ -112106,551 +112127,614 @@ window.BANKMATO1 = [
   "tolerans": null
 },
   {
-  "id": "2.1221",
-  "kap": 2,
-  "omr": "derivata_potens",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "familj": "Potensderivata – samband och parametrar",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "begrepp",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=ax^n\\) för x &gt; 0. Tabellen anger både ett funktionsvärde och en derivata. Bestäm a och n.</p><table class=\"data\" style=\"width:100%;max-width:440px;border-collapse:collapse;text-align:center\"><thead><tr><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">Villkor</th><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">Värde</th></tr></thead><tbody><tr><td style=\"padding:8px;border:1px solid #8796a5\">\\(f(1)\\)</td><td style=\"padding:8px;border:1px solid #8796a5\">6</td></tr><tr><td style=\"padding:8px;border:1px solid #8796a5\">\\(f'(1)\\)</td><td style=\"padding:8px;border:1px solid #8796a5\">9</td></tr></tbody></table>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionsvärdet vid ett bestämmer a</p><p>Vid x = 1 är 1ⁿ = 1, så f(1) = a = 6.</p></li><li><p class=\"facit-rubrik\">Derivatan vid ett bestämmer exponenten n</p><p>Potensregeln ger f′(x) = an xⁿ⁻¹. Använd nu derivatans värde.</p><div class=\"facit-matte\">\\[6n=9\\Rightarrow n=\\frac32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: a = 6 och n = 1,5.</strong></p></div>",
-  "ledtrad": "<p>Funktionsvärdet och derivatan ger två olika villkor.</p>",
-  "rättSvar": [
-    6,
-    1.5
-  ],
-  "svarstyp": "flera_delar",
-  "svarFormat": [
-    "uttryck",
-    "uttryck"
-  ],
-  "tolerans": [
-    null,
-    null
-  ],
-  "svarsstruktur": "ordnad",
-  "svarEtiketter": [
-    "a",
-    "n"
-  ]
-},
+    "id": "2.1221",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Potensderivata – samband och parametrar",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=ax^n\\), \\(x\\gt0\\). Det gäller också att \\(f(1)=6\\) och \\(f^{\\prime}(1)=9\\).</p><p>Bestäm \\(a\\) och \\(n\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionsvärdet vid ett bestämmer a</p><p>Vid x = 1 är 1ⁿ = 1, så f(1) = a = 6.</p></li><li><p class=\"facit-rubrik\">Derivatan vid ett bestämmer exponenten n</p><p>Potensregeln ger f′(x) = an xⁿ⁻¹. Använd nu derivatans värde.</p><div class=\"facit-matte\">\\[6n=9\\Rightarrow n=\\frac32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: a = 6 och n = 1,5.</strong></p></div>",
+    "ledtrad": "<p>Funktionsvärdet och derivatan ger två olika villkor.</p>",
+    "rättSvar": [
+      6,
+      1.5
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "uttryck",
+      "uttryck"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "n"
+    ]
+  },
   {
-  "id": "2.1222",
-  "kap": 2,
-  "omr": "derivata_potens",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "familj": "Potensderivata – samband och parametrar",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "begrepp",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^n\\), där n &gt; 0. Tangentens lutning vid x = 8 är 16 gånger lutningen vid x = 2. Bestäm n.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bilda kvoten mellan tangenternas lutningar</p><p>Derivatan är n xⁿ⁻¹. Jämför de två lutningarna genom att bilda en kvot.</p><div class=\"facit-matte\">\\[\\frac{n\\cdot8^{n-1}}{n\\cdot2^{n-1}}=16\\]</div></li><li><p class=\"facit-rubrik\">Förkorta n och samla potenserna</p><p>n är positivt och kan förkortas bort.</p><div class=\"facit-matte\">\\[4^{n-1}=16=4^2\\]</div></li><li><p class=\"facit-rubrik\">Jämför exponenterna när basen är fyra</p><p>Därför är n−1 = 2 och n = 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar: n = 3.</strong></p></div>",
-  "ledtrad": "<p>Uttryck båda lutningarna med potensregeln och jämför dem.</p>",
-  "rättSvar": 3,
-  "svarstyp": "uttryck",
-  "svarFormat": "uttryck",
-  "tolerans": null
-},
+    "id": "2.1222",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Potensderivata – samband och parametrar",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^n\\), där \\(n\\gt0\\). Tangentens lutning i \\(x=8\\) är 16 gånger så stor som lutningen i \\(x=2\\).</p><p>Bestäm \\(n\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bilda kvoten mellan tangenternas lutningar</p><p>Derivatan är n xⁿ⁻¹. Jämför de två lutningarna genom att bilda en kvot.</p><div class=\"facit-matte\">\\[\\frac{n\\cdot8^{n-1}}{n\\cdot2^{n-1}}=16\\]</div></li><li><p class=\"facit-rubrik\">Förkorta n och samla potenserna</p><p>n är positivt och kan förkortas bort.</p><div class=\"facit-matte\">\\[4^{n-1}=16=4^2\\]</div></li><li><p class=\"facit-rubrik\">Jämför exponenterna när basen är fyra</p><p>Därför är n−1 = 2 och n = 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar: n = 3.</strong></p></div>",
+    "ledtrad": "<p>Uttryck båda lutningarna med potensregeln och jämför dem.</p>",
+    "rättSvar": 3,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "tolerans": null
+  },
   {
-  "id": "2.1223",
-  "kap": 2,
-  "omr": "derivata_potens",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "familj": "Potensderivata – samband och parametrar",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "begrepp",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>Funktionen \\(f(x)=a\\sqrt{x}+\\frac b x\\) går genom (1, 6) och har en horisontell tangent där. Bestäm a och b.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten och den horisontella tangenten ger två villkor</p><p>Punkten ger a+b = 6. En horisontell tangent betyder f′(1) = 0.</p></li><li><p class=\"facit-rubrik\">Derivera rottermen och bråktermen</p><p>Skriv termerna som potenser och derivera.</p><div class=\"facit-matte\">\\[f'(x)=\\frac a{2\\sqrt{x}}-\\frac b{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Lös sambanden mellan a och b</p><p>Vid x = 1 får vi a/2−b = 0. Alltså är b = a/2 och 3a/2 = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar: a = 4 och b = 2.</strong></p></div>",
-  "ledtrad": "<p>Översätt punkt och horisontell tangent till var sitt villkor.</p>",
-  "rättSvar": [
-    4,
-    2
-  ],
-  "svarstyp": "flera_delar",
-  "svarFormat": [
-    "uttryck",
-    "uttryck"
-  ],
-  "tolerans": [
-    null,
-    null
-  ],
-  "svarsstruktur": "ordnad",
-  "svarEtiketter": [
-    "a",
-    "b"
-  ]
-},
+    "id": "2.1223",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Potensderivata – samband och parametrar",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Funktionen \\(f(x)=a\\sqrt{x}+\\frac b x\\) går genom punkten \\((1,\\,6)\\) och har en horisontell tangent där.</p><p>Bestäm \\(a\\) och \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten och den horisontella tangenten ger två villkor</p><p>Punkten ger a+b = 6. En horisontell tangent betyder f′(1) = 0.</p></li><li><p class=\"facit-rubrik\">Derivera rottermen och bråktermen</p><p>Skriv termerna som potenser och derivera.</p><div class=\"facit-matte\">\\[f'(x)=\\frac a{2\\sqrt{x}}-\\frac b{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Lös sambanden mellan a och b</p><p>Vid x = 1 får vi a/2−b = 0. Alltså är b = a/2 och 3a/2 = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar: a = 4 och b = 2.</strong></p></div>",
+    "ledtrad": "<p>Översätt punkt och horisontell tangent till var sitt villkor.</p>",
+    "rättSvar": [
+      4,
+      2
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "uttryck",
+      "uttryck"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
   {
-  "id": "2.1224",
-  "kap": 2,
-  "omr": "derivata_potens",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "familj": "Potensderivata – samband och parametrar",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "begrepp",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+\\frac kx\\) för x &gt; 0. Bestäm k så att grafen har en horisontell tangent vid x = 2.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera funktionen inför villkoret om horisontell tangent</p><p>En horisontell tangent betyder att derivatan är noll. Kvottermen skrivs kx⁻¹.</p><div class=\"facit-matte\">\\[f'(x)=2x-kx^{-2}\\]</div></li><li><p class=\"facit-rubrik\">Kräv att derivatan är noll vid x = 2</p><p>Sätt in x = 2 och lös villkoret.</p><div class=\"facit-matte\">\\[4-\\frac k4=0\\Rightarrow k=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: k = 16.</strong></p></div>",
-  "ledtrad": "<p>Vad måste derivatan vara när tangenten är horisontell?</p>",
-  "rättSvar": 16,
-  "svarstyp": "uttryck",
-  "svarFormat": "uttryck",
-  "tolerans": null
-},
+    "id": "2.1224",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Potensderivata – samband och parametrar",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+\\frac kx\\) där \\(x\\gt0\\).</p><p>Bestäm \\(k\\) så att grafen har en horisontell tangent i \\(x=2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera funktionen inför villkoret om horisontell tangent</p><p>En horisontell tangent betyder att derivatan är noll. Kvottermen skrivs kx⁻¹.</p><div class=\"facit-matte\">\\[f'(x)=2x-kx^{-2}\\]</div></li><li><p class=\"facit-rubrik\">Kräv att derivatan är noll vid x = 2</p><p>Sätt in x = 2 och lös villkoret.</p><div class=\"facit-matte\">\\[4-\\frac k4=0\\Rightarrow k=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: k = 16.</strong></p></div>",
+    "ledtrad": "<p>Vad måste derivatan vara när tangenten är horisontell?</p>",
+    "rättSvar": 16,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "tolerans": null
+  },
   {
-  "id": "2.1225",
-  "kap": 2,
-  "omr": "derivata_potens",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "familj": "Potensderivata – samband och parametrar",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "begrepp",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>För vilket positivt x-värde är grafens tangent horisontell?</p><div class=\"facit-matte\">\\[f(x)=x\\sqrt{x}-12\\sqrt{x}\\]</div>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv rotuttrycken som potenser och derivera</p><p>Skriv x√x som x³ᐟ² och derivera.</p><div class=\"facit-matte\">\\[f'(x)=\\frac32\\sqrt{x}-\\frac6{\\sqrt{x}}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera nollställesekvationen med den positiva roten</p><p>Sätt derivatan till noll. Eftersom x > 0 får vi multiplicera med 2√x.</p><div class=\"facit-matte\">\\[3x-12=0\\Rightarrow x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: x = 4.</strong></p></div>",
-  "ledtrad": "<p>Skriv båda termerna som potenser innan du deriverar.</p>",
-  "rättSvar": 4,
-  "svarstyp": "uttryck",
-  "svarFormat": "uttryck",
-  "tolerans": null
-},
+    "id": "2.1225",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Potensderivata – samband och parametrar",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>För vilket positivt \\(x\\) har grafen till \\(f\\) en horisontell tangent?</p><div class=\"facit-matte\">\\[f(x)=x\\sqrt{x}-12\\sqrt{x}\\]</div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv rotuttrycken som potenser och derivera</p><p>Skriv x√x som x³ᐟ² och derivera.</p><div class=\"facit-matte\">\\[f'(x)=\\frac32\\sqrt{x}-\\frac6{\\sqrt{x}}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera nollställesekvationen med den positiva roten</p><p>Sätt derivatan till noll. Eftersom x > 0 får vi multiplicera med 2√x.</p><div class=\"facit-matte\">\\[3x-12=0\\Rightarrow x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: x = 4.</strong></p></div>",
+    "ledtrad": "<p>Skriv båda termerna som potenser innan du deriverar.</p>",
+    "rättSvar": 4,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "tolerans": null
+  },
   {
-  "id": "2.1226",
-  "kap": 2,
-  "omr": "derivata_potens",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "familj": "Potensderivata – samband och parametrar",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "begrepp",
-    "problemlösning"
-  ],
-  "miniräknare": false,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\dfrac{x^3+4x}{\\sqrt{x}}\\) för x &gt; 0. Vilket påstående med motivering är korrekt?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten kan skrivas som två potenser</p><p>Dela upp kvoten och använd potenslagarna.</p><div class=\"facit-matte\">\\[f(x)=x^{5/2}+4x^{1/2}\\]</div></li><li><p class=\"facit-rubrik\">Derivera potenstermerna var för sig</p><p>Derivera.</p><div class=\"facit-matte\">\\[f'(x)=\\frac52x^{3/2}+2x^{-1/2}\\]</div></li><li><p class=\"facit-rubrik\">Båda positiva derivatatermerna ger en växande funktion</p><p>Båda termerna är positiva när x > 0. Funktionen är därför växande på hela sin definitionsmängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Funktionen växer eftersom båda termerna i derivatan är positiva.</strong></p></div>",
-  "ledtrad": "<p>En kvot kan ibland skrivas som en summa av potenser.</p>",
-  "rättSvar": null,
-  "svarstyp": "alternativ",
-  "svarFormat": "text",
-  "tolerans": 1e-09,
-  "alternativ": [{"txt": "Funktionen avtar eftersom x finns i nämnaren.", "ratt": false, "kommentar": "Att x finns i nämnaren avgör inte monotonin. Täljaren förändras också."}, {"txt": "Funktionen har ett minimum eftersom derivatan byter tecken.", "ratt": false, "kommentar": "Derivatan är positiv överallt för x > 0 och byter inte tecken."}, {"txt": "Funktionen växer eftersom båda termerna i derivatan är positiva.", "ratt": true, "kommentar": "Potensomskrivningen ger två positiva termer i derivatan när x > 0."}, {"txt": "Funktionen är konstant eftersom alla termer innehåller x.", "ratt": false, "kommentar": "Termerna förkortas inte till konstanter; derivatan är strikt positiv."}]
-},
+    "id": "2.1226",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Potensderivata – samband och parametrar",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\dfrac{x^3+4x}{\\sqrt{x}}\\) där \\(x\\gt0\\).</p><p>Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten kan skrivas som två potenser</p><p>Dela upp kvoten och använd potenslagarna.</p><div class=\"facit-matte\">\\[f(x)=x^{5/2}+4x^{1/2}\\]</div></li><li><p class=\"facit-rubrik\">Derivera potenstermerna var för sig</p><p>Derivera.</p><div class=\"facit-matte\">\\[f'(x)=\\frac52x^{3/2}+2x^{-1/2}\\]</div></li><li><p class=\"facit-rubrik\">Båda positiva derivatatermerna ger en växande funktion</p><p>Båda termerna är positiva när x > 0. Funktionen är därför växande på hela sin definitionsmängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Funktionen växer eftersom båda termerna i derivatan är positiva.</strong></p></div>",
+    "ledtrad": "<p>En kvot kan ibland skrivas som en summa av potenser.</p>",
+    "rättSvar": null,
+    "svarstyp": "alternativ",
+    "svarFormat": "text",
+    "tolerans": 1e-09,
+    "alternativ": [
+      {
+        "txt": "Funktionen avtar eftersom x finns i nämnaren.",
+        "ratt": false,
+        "kommentar": "Att x finns i nämnaren avgör inte monotonin. Täljaren förändras också."
+      },
+      {
+        "txt": "Funktionen har ett minimum eftersom derivatan byter tecken.",
+        "ratt": false,
+        "kommentar": "Derivatan är positiv överallt för x > 0 och byter inte tecken."
+      },
+      {
+        "txt": "Funktionen växer eftersom båda termerna i derivatan är positiva.",
+        "ratt": true,
+        "kommentar": "Potensomskrivningen ger två positiva termer i derivatan när x > 0."
+      },
+      {
+        "txt": "Funktionen är konstant eftersom alla termer innehåller x.",
+        "ratt": false,
+        "kommentar": "Termerna förkortas inte till konstanter; derivatan är strikt positiv."
+      }
+    ]
+  },
   {
-  "id": "2.1227",
-  "kap": 2,
-  "omr": "derivata_potens",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "familj": "Potensderivata – samband och parametrar",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "begrepp",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>En tangent till \\(y=\\sqrt{x}\\) skär x-axeln vid −9. Bestäm tangentpunktens x-koordinat exakt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 355\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"Rotkurva och tangent i en okänd punkt. Tangenten skär x-axeln vid −9.\"><title>Rotkurva och tangent i en okänd punkt. Tangenten skär x-axeln vid −9.</title><rect width=\"500\" height=\"355\" fill=\"white\" rx=\"10\"/><path d=\"M104.64285714285714 50V250\" stroke=\"#d6e1ea\"/><text x=\"104.64285714285714\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">−9</text><path d=\"M223.57142857142858 50V250\" stroke=\"#d6e1ea\"/><text x=\"223.57142857142858\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><path d=\"M65 216.66666666666666H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"222.66666666666666\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><path d=\"M223.571 45V250 M65 216.667H445\" fill=\"none\" stroke=\"#344c60\" stroke-width=\"2\"/><text x=\"250\" y=\"302\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x</text><text x=\"65\" y=\"28\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">y</text><polyline points=\"223.571,216.667 224.893,206.126 226.214,201.760 227.536,198.409 228.857,195.585 230.179,193.096 231.500,190.847 232.821,188.778 234.143,186.852 235.464,185.044 236.786,183.333 238.107,181.706 239.429,180.152 240.750,178.661 242.071,177.226 243.393,175.842 244.714,174.503 246.036,173.205 247.357,171.945 248.679,170.720 250.000,169.526 251.321,168.362 252.643,167.225 253.964,166.114 255.286,165.027 256.607,163.962 257.929,162.918 259.250,161.894 260.571,160.889 261.893,159.902 263.214,158.932 264.536,157.977 265.857,157.038 267.179,156.114 268.500,155.203 269.821,154.306 271.143,153.421 272.464,152.549 273.786,151.688 275.107,150.839 276.429,150.000 277.750,149.172 279.071,148.354 280.393,147.545 281.714,146.746 283.036,145.956 284.357,145.175 285.679,144.402 287.000,143.637 288.321,142.880 289.643,142.131 290.964,141.389 292.286,140.655 293.607,139.928 294.929,139.207 296.250,138.493 297.571,137.786 298.893,137.084 300.214,136.389 301.536,135.700 302.857,135.017 304.179,134.339 305.500,133.667 306.821,133.001 308.143,132.339 309.464,131.683 310.786,131.032 312.107,130.385 313.429,129.744 314.750,129.107 316.071,128.475 317.393,127.847 318.714,127.224 320.036,126.605 321.357,125.990 322.679,125.380 324.000,124.773 325.321,124.170 326.643,123.572 327.964,122.977 329.286,122.386 330.607,121.798 331.929,121.215 333.250,120.634 334.571,120.057 335.893,119.484 337.214,118.914 338.536,118.347 339.857,117.784 341.179,117.224 342.500,116.667 343.821,116.113 345.143,115.562 346.464,115.014 347.786,114.469 349.107,113.926 350.429,113.387 351.750,112.851 353.071,112.317 354.393,111.786 355.714,111.257 357.036,110.732 358.357,110.209 359.679,109.688 361.000,109.170 362.321,108.654 363.643,108.141 364.964,107.630 366.286,107.122 367.607,106.616 368.929,106.113 370.250,105.611 371.571,105.112 372.893,104.615 374.214,104.120 375.536,103.628 376.857,103.137 378.179,102.649 379.500,102.163 380.821,101.679 382.143,101.197 383.464,100.716 384.786,100.238 386.107,99.762 387.429,99.288 388.750,98.816 390.071,98.345 391.393,97.876 392.714,97.410 394.036,96.945 395.357,96.482 396.679,96.020 398.000,95.561 399.321,95.103 400.643,94.647 401.964,94.192 403.286,93.739 404.607,93.288 405.929,92.839 407.250,92.391 408.571,91.945 409.893,91.500 411.214,91.057 412.536,90.616 413.857,90.176 415.179,89.737 416.500,89.300 417.821,88.865 419.143,88.431 420.464,87.998 421.786,87.567 423.107,87.138 424.429,86.709 425.750,86.283 427.071,85.857 428.393,85.433 429.714,85.011 431.036,84.589 432.357,84.169 433.679,83.751 435.000,83.333\" fill=\"none\" stroke=\"#096c9a\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><polyline points=\"65.000,233.333 435.000,77.778\" fill=\"none\" stroke=\"#a15320\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><circle cx=\"342.5\" cy=\"116.66666666666666\" r=\"6\" fill=\"#096c9a\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"250\" y=\"340\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172e46\">Blå: funktion. Orange: tangent.</text></svg></span>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan ger lutningen i den okända tangentpunkten</p><p>Kalla tangentpunktens x-koordinat a. Punkten är (a, √a), och derivatan ger lutningen 1/(2√a).</p></li><li><p class=\"facit-rubrik\">Samma lutning fås mellan tangentens två punkter</p><p>Samma lutning fås från tangentens två punkter (−9, 0) och (a, √a).</p><div class=\"facit-matte\">\\[\\frac{\\sqrt a}{a+9}=\\frac1{2\\sqrt a}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera bort nämnarna och bestäm a</p><p>Multiplicera med 2√a(a+9).</p><div class=\"facit-matte\">\\[2a=a+9\\Rightarrow a=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: x = 9.</strong></p></div>",
-  "ledtrad": "<p>Beskriv tangentens lutning både med derivatan och med två punkter.</p>",
-  "rättSvar": 9,
-  "svarstyp": "uttryck",
-  "svarFormat": "uttryck",
-  "tolerans": null
-},
+    "id": "2.1227",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Potensderivata – samband och parametrar",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En tangent till \\(y=\\sqrt{x}\\) skär \\(x\\)-axeln i \\(x=-9\\).</p><p>Bestäm tangeringspunktens \\(x\\)-koordinat.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 355\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"Rotkurva och tangent i en okänd punkt. Tangenten skär x-axeln vid −9.\"><title>Rotkurva och tangent i en okänd punkt. Tangenten skär x-axeln vid −9.</title><rect width=\"500\" height=\"355\" fill=\"white\" rx=\"10\"/><path d=\"M104.64285714285714 50V250\" stroke=\"#d6e1ea\"/><text x=\"104.64285714285714\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">−9</text><path d=\"M223.57142857142858 50V250\" stroke=\"#d6e1ea\"/><text x=\"223.57142857142858\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><path d=\"M65 216.66666666666666H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"222.66666666666666\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><path d=\"M223.571 45V250 M65 216.667H445\" fill=\"none\" stroke=\"#344c60\" stroke-width=\"2\"/><text x=\"250\" y=\"302\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x</text><text x=\"65\" y=\"28\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">y</text><polyline points=\"223.571,216.667 224.893,206.126 226.214,201.760 227.536,198.409 228.857,195.585 230.179,193.096 231.500,190.847 232.821,188.778 234.143,186.852 235.464,185.044 236.786,183.333 238.107,181.706 239.429,180.152 240.750,178.661 242.071,177.226 243.393,175.842 244.714,174.503 246.036,173.205 247.357,171.945 248.679,170.720 250.000,169.526 251.321,168.362 252.643,167.225 253.964,166.114 255.286,165.027 256.607,163.962 257.929,162.918 259.250,161.894 260.571,160.889 261.893,159.902 263.214,158.932 264.536,157.977 265.857,157.038 267.179,156.114 268.500,155.203 269.821,154.306 271.143,153.421 272.464,152.549 273.786,151.688 275.107,150.839 276.429,150.000 277.750,149.172 279.071,148.354 280.393,147.545 281.714,146.746 283.036,145.956 284.357,145.175 285.679,144.402 287.000,143.637 288.321,142.880 289.643,142.131 290.964,141.389 292.286,140.655 293.607,139.928 294.929,139.207 296.250,138.493 297.571,137.786 298.893,137.084 300.214,136.389 301.536,135.700 302.857,135.017 304.179,134.339 305.500,133.667 306.821,133.001 308.143,132.339 309.464,131.683 310.786,131.032 312.107,130.385 313.429,129.744 314.750,129.107 316.071,128.475 317.393,127.847 318.714,127.224 320.036,126.605 321.357,125.990 322.679,125.380 324.000,124.773 325.321,124.170 326.643,123.572 327.964,122.977 329.286,122.386 330.607,121.798 331.929,121.215 333.250,120.634 334.571,120.057 335.893,119.484 337.214,118.914 338.536,118.347 339.857,117.784 341.179,117.224 342.500,116.667 343.821,116.113 345.143,115.562 346.464,115.014 347.786,114.469 349.107,113.926 350.429,113.387 351.750,112.851 353.071,112.317 354.393,111.786 355.714,111.257 357.036,110.732 358.357,110.209 359.679,109.688 361.000,109.170 362.321,108.654 363.643,108.141 364.964,107.630 366.286,107.122 367.607,106.616 368.929,106.113 370.250,105.611 371.571,105.112 372.893,104.615 374.214,104.120 375.536,103.628 376.857,103.137 378.179,102.649 379.500,102.163 380.821,101.679 382.143,101.197 383.464,100.716 384.786,100.238 386.107,99.762 387.429,99.288 388.750,98.816 390.071,98.345 391.393,97.876 392.714,97.410 394.036,96.945 395.357,96.482 396.679,96.020 398.000,95.561 399.321,95.103 400.643,94.647 401.964,94.192 403.286,93.739 404.607,93.288 405.929,92.839 407.250,92.391 408.571,91.945 409.893,91.500 411.214,91.057 412.536,90.616 413.857,90.176 415.179,89.737 416.500,89.300 417.821,88.865 419.143,88.431 420.464,87.998 421.786,87.567 423.107,87.138 424.429,86.709 425.750,86.283 427.071,85.857 428.393,85.433 429.714,85.011 431.036,84.589 432.357,84.169 433.679,83.751 435.000,83.333\" fill=\"none\" stroke=\"#096c9a\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><polyline points=\"65.000,233.333 435.000,77.778\" fill=\"none\" stroke=\"#a15320\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><circle cx=\"342.5\" cy=\"116.66666666666666\" r=\"6\" fill=\"#096c9a\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"250\" y=\"340\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172e46\">Blå: funktion. Orange: tangent.</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan ger lutningen i den okända tangentpunkten</p><p>Kalla tangentpunktens x-koordinat a. Punkten är (a, √a), och derivatan ger lutningen 1/(2√a).</p></li><li><p class=\"facit-rubrik\">Samma lutning fås mellan tangentens två punkter</p><p>Samma lutning fås från tangentens två punkter (−9, 0) och (a, √a).</p><div class=\"facit-matte\">\\[\\frac{\\sqrt a}{a+9}=\\frac1{2\\sqrt a}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera bort nämnarna och bestäm a</p><p>Multiplicera med 2√a(a+9).</p><div class=\"facit-matte\">\\[2a=a+9\\Rightarrow a=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: x = 9.</strong></p></div>",
+    "ledtrad": "<p>Beskriv tangentens lutning både med derivatan och med två punkter.</p>",
+    "rättSvar": 9,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "tolerans": null
+  },
   {
-  "id": "2.1228",
-  "kap": 2,
-  "omr": "derivata_potens",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "familj": "Potensderivata – samband och parametrar",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "begrepp",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>Linjen \\(y=-3x+9\\) tangerar grafen till \\(f(x)=a/x^2\\) i en punkt med positiv x-koordinat. Bestäm a exakt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 355\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"Kurva a/x² och linjen y=−3x+9 som tangerar den. Skalan medger ingen säker exakt tangentpunkt.\"><title>Kurva a/x² och linjen y=−3x+9 som tangerar den. Skalan medger ingen säker exakt tangentpunkt.</title><rect width=\"500\" height=\"355\" fill=\"white\" rx=\"10\"/><path d=\"M65.0 50V250\" stroke=\"#d6e1ea\"/><text x=\"65.0\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><path d=\"M287.0 50V250\" stroke=\"#d6e1ea\"/><text x=\"287.0\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">3</text><path d=\"M65 250.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"256.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><path d=\"M65 70.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"76.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">9</text><path d=\"M65 45V250H445\" fill=\"none\" stroke=\"#344c60\" stroke-width=\"2\"/><text x=\"250\" y=\"302\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x</text><text x=\"65\" y=\"28\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">y</text><polyline points=\"146.400,51.653 147.880,58.673 149.360,65.328 150.840,71.641 152.320,77.636 153.800,83.333 155.280,88.753 156.760,93.913 158.240,98.828 159.720,103.516 161.200,107.988 162.680,112.259 164.160,116.340 165.640,120.242 167.120,123.976 168.600,127.551 170.080,130.976 171.560,134.259 173.040,137.409 174.520,140.431 176.000,143.333 177.480,146.122 178.960,148.802 180.440,151.381 181.920,153.862 183.400,156.250 184.880,158.551 186.360,160.767 187.840,162.905 189.320,164.966 190.800,166.955 192.280,168.875 193.760,170.729 195.240,172.521 196.720,174.252 198.200,175.926 199.680,177.545 201.160,179.112 202.640,180.628 204.120,182.096 205.600,183.518 207.080,184.896 208.560,186.231 210.040,187.526 211.520,188.782 213.000,190.000 214.480,191.182 215.960,192.330 217.440,193.444 218.920,194.527 220.400,195.578 221.880,196.600 223.360,197.594 224.840,198.560 226.320,199.499 227.800,200.413 229.280,201.303 230.760,202.168 232.240,203.011 233.720,203.832 235.200,204.631 236.680,205.410 238.160,206.169 239.640,206.909 241.120,207.630 242.600,208.333 244.080,209.019 245.560,209.688 247.040,210.341 248.520,210.978 250.000,211.600 251.480,212.207 252.960,212.800 254.440,213.379 255.920,213.944 257.400,214.497 258.880,215.037 260.360,215.565 261.840,216.081 263.320,216.585 264.800,217.078 266.280,217.561 267.760,218.032 269.240,218.494 270.720,218.946 272.200,219.388 273.680,219.820 275.160,220.244 276.640,220.659 278.120,221.065 279.600,221.463 281.080,221.852 282.560,222.234 284.040,222.608 285.520,222.974 287.000,223.333 288.480,223.685 289.960,224.030 291.440,224.369 292.920,224.701 294.400,225.026 295.880,225.345 297.360,225.658 298.840,225.965 300.320,226.267 301.800,226.562 303.280,226.853 304.760,227.138 306.240,227.417 307.720,227.692 309.200,227.961 310.680,228.226 312.160,228.486 313.640,228.741 315.120,228.992 316.600,229.239 318.080,229.481 319.560,229.719 321.040,229.953 322.520,230.182 324.000,230.408 325.480,230.630 326.960,230.848 328.440,231.063 329.920,231.274 331.400,231.481 332.880,231.686 334.360,231.886 335.840,232.084 337.320,232.278 338.800,232.469 340.280,232.657 341.760,232.842 343.240,233.024 344.720,233.203 346.200,233.380 347.680,233.553 349.160,233.724 350.640,233.892 352.120,234.058 353.600,234.221 355.080,234.382 356.560,234.540 358.040,234.695 359.520,234.849 361.000,235.000 362.480,235.149 363.960,235.296 365.440,235.440 366.920,235.582 368.400,235.723 369.880,235.861 371.360,235.997 372.840,236.132 374.320,236.264 375.800,236.395 377.280,236.523 378.760,236.650 380.240,236.775 381.720,236.898 383.200,237.020 384.680,237.140 386.160,237.258 387.640,237.375 389.120,237.490 390.600,237.603 392.080,237.715 393.560,237.826 395.040,237.935 396.520,238.042 398.000,238.148 399.480,238.253 400.960,238.356 402.440,238.458 403.920,238.559 405.400,238.658 406.880,238.756 408.360,238.853 409.840,238.948 411.320,239.042 412.800,239.135 414.280,239.227 415.760,239.318 417.240,239.408 418.720,239.496 420.200,239.583 421.680,239.670 423.160,239.755 424.640,239.839 426.120,239.922 427.600,240.004 429.080,240.085 430.560,240.165 432.040,240.245 433.520,240.323 435.000,240.400\" fill=\"none\" stroke=\"#096c9a\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><polyline points=\"65.000,70.000 287.000,250.000\" fill=\"none\" stroke=\"#a15320\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><text x=\"250\" y=\"340\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172e46\">Blå: funktion. Orange: tangent.</text></svg></span>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangenten och kurvan ska ha samma höjd och lutning</p><p>Om tangentpunkten har x-koordinaten u måste både höjden och lutningen stämma.</p><div class=\"facit-matte\">\\[\\frac a{u^2}=-3u+9\\]</div><div class=\"facit-matte\">\\[-\\frac{2a}{u^3}=-3\\]</div></li><li><p class=\"facit-rubrik\">Använd lutningsvillkoret i höjdvillkoret</p><p>Lutningsvillkoret ger a = 3u³/2. Sätt in det i höjdvillkoret.</p><div class=\"facit-matte\">\\[\\frac32u=-3u+9\\Rightarrow u=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt tangentpunktens x-värde i uttrycket för a</p><p>Då är a = 3·2³/2 = 12.</p></li></ol><p class=\"facit-svar\"><strong>Svar: a = 12.</strong></p></div>",
-  "ledtrad": "<p>En tangent har både samma höjd och samma lutning som kurvan i tangentpunkten.</p>",
-  "rättSvar": 12,
-  "svarstyp": "uttryck",
-  "svarFormat": "uttryck",
-  "tolerans": null
-},
+    "id": "2.1228",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Potensderivata – samband och parametrar",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Linjen \\(y=-3x+9\\) tangerar grafen till \\(f(x)=a/x^2\\) i en punkt med positiv \\(x\\)-koordinat.</p><p>Bestäm \\(a\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 355\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"Kurva a/x² och linjen y=−3x+9 som tangerar den. Skalan medger ingen säker exakt tangentpunkt.\"><title>Kurva a/x² och linjen y=−3x+9 som tangerar den. Skalan medger ingen säker exakt tangentpunkt.</title><rect width=\"500\" height=\"355\" fill=\"white\" rx=\"10\"/><path d=\"M65.0 50V250\" stroke=\"#d6e1ea\"/><text x=\"65.0\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><path d=\"M287.0 50V250\" stroke=\"#d6e1ea\"/><text x=\"287.0\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">3</text><path d=\"M65 250.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"256.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><path d=\"M65 70.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"76.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">9</text><path d=\"M65 45V250H445\" fill=\"none\" stroke=\"#344c60\" stroke-width=\"2\"/><text x=\"250\" y=\"302\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x</text><text x=\"65\" y=\"28\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">y</text><polyline points=\"146.400,51.653 147.880,58.673 149.360,65.328 150.840,71.641 152.320,77.636 153.800,83.333 155.280,88.753 156.760,93.913 158.240,98.828 159.720,103.516 161.200,107.988 162.680,112.259 164.160,116.340 165.640,120.242 167.120,123.976 168.600,127.551 170.080,130.976 171.560,134.259 173.040,137.409 174.520,140.431 176.000,143.333 177.480,146.122 178.960,148.802 180.440,151.381 181.920,153.862 183.400,156.250 184.880,158.551 186.360,160.767 187.840,162.905 189.320,164.966 190.800,166.955 192.280,168.875 193.760,170.729 195.240,172.521 196.720,174.252 198.200,175.926 199.680,177.545 201.160,179.112 202.640,180.628 204.120,182.096 205.600,183.518 207.080,184.896 208.560,186.231 210.040,187.526 211.520,188.782 213.000,190.000 214.480,191.182 215.960,192.330 217.440,193.444 218.920,194.527 220.400,195.578 221.880,196.600 223.360,197.594 224.840,198.560 226.320,199.499 227.800,200.413 229.280,201.303 230.760,202.168 232.240,203.011 233.720,203.832 235.200,204.631 236.680,205.410 238.160,206.169 239.640,206.909 241.120,207.630 242.600,208.333 244.080,209.019 245.560,209.688 247.040,210.341 248.520,210.978 250.000,211.600 251.480,212.207 252.960,212.800 254.440,213.379 255.920,213.944 257.400,214.497 258.880,215.037 260.360,215.565 261.840,216.081 263.320,216.585 264.800,217.078 266.280,217.561 267.760,218.032 269.240,218.494 270.720,218.946 272.200,219.388 273.680,219.820 275.160,220.244 276.640,220.659 278.120,221.065 279.600,221.463 281.080,221.852 282.560,222.234 284.040,222.608 285.520,222.974 287.000,223.333 288.480,223.685 289.960,224.030 291.440,224.369 292.920,224.701 294.400,225.026 295.880,225.345 297.360,225.658 298.840,225.965 300.320,226.267 301.800,226.562 303.280,226.853 304.760,227.138 306.240,227.417 307.720,227.692 309.200,227.961 310.680,228.226 312.160,228.486 313.640,228.741 315.120,228.992 316.600,229.239 318.080,229.481 319.560,229.719 321.040,229.953 322.520,230.182 324.000,230.408 325.480,230.630 326.960,230.848 328.440,231.063 329.920,231.274 331.400,231.481 332.880,231.686 334.360,231.886 335.840,232.084 337.320,232.278 338.800,232.469 340.280,232.657 341.760,232.842 343.240,233.024 344.720,233.203 346.200,233.380 347.680,233.553 349.160,233.724 350.640,233.892 352.120,234.058 353.600,234.221 355.080,234.382 356.560,234.540 358.040,234.695 359.520,234.849 361.000,235.000 362.480,235.149 363.960,235.296 365.440,235.440 366.920,235.582 368.400,235.723 369.880,235.861 371.360,235.997 372.840,236.132 374.320,236.264 375.800,236.395 377.280,236.523 378.760,236.650 380.240,236.775 381.720,236.898 383.200,237.020 384.680,237.140 386.160,237.258 387.640,237.375 389.120,237.490 390.600,237.603 392.080,237.715 393.560,237.826 395.040,237.935 396.520,238.042 398.000,238.148 399.480,238.253 400.960,238.356 402.440,238.458 403.920,238.559 405.400,238.658 406.880,238.756 408.360,238.853 409.840,238.948 411.320,239.042 412.800,239.135 414.280,239.227 415.760,239.318 417.240,239.408 418.720,239.496 420.200,239.583 421.680,239.670 423.160,239.755 424.640,239.839 426.120,239.922 427.600,240.004 429.080,240.085 430.560,240.165 432.040,240.245 433.520,240.323 435.000,240.400\" fill=\"none\" stroke=\"#096c9a\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><polyline points=\"65.000,70.000 287.000,250.000\" fill=\"none\" stroke=\"#a15320\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><text x=\"250\" y=\"340\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172e46\">Blå: funktion. Orange: tangent.</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangenten och kurvan ska ha samma höjd och lutning</p><p>Om tangentpunkten har x-koordinaten u måste både höjden och lutningen stämma.</p><div class=\"facit-matte\">\\[\\frac a{u^2}=-3u+9\\]</div><div class=\"facit-matte\">\\[-\\frac{2a}{u^3}=-3\\]</div></li><li><p class=\"facit-rubrik\">Använd lutningsvillkoret i höjdvillkoret</p><p>Lutningsvillkoret ger a = 3u³/2. Sätt in det i höjdvillkoret.</p><div class=\"facit-matte\">\\[\\frac32u=-3u+9\\Rightarrow u=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt tangentpunktens x-värde i uttrycket för a</p><p>Då är a = 3·2³/2 = 12.</p></li></ol><p class=\"facit-svar\"><strong>Svar: a = 12.</strong></p></div>",
+    "ledtrad": "<p>En tangent har både samma höjd och samma lutning som kurvan i tangentpunkten.</p>",
+    "rättSvar": 12,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "tolerans": null
+  },
   {
-  "id": "2.1229",
-  "kap": 2,
-  "omr": "derivata_potens",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "familj": "Potensderivata – samband och parametrar",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "begrepp",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^n\\), där n är ett heltal och n ≥ 2. Det gäller att \\(f''(1)=20\\). Bestäm n.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två deriveringar ger faktorn n(n−1)</p><p>Derivera två gånger.</p><div class=\"facit-matte\">\\[f''(x)=n(n-1)x^{n-2}\\]</div></li><li><p class=\"facit-rubrik\">Använd andraderivatans värde vid ett</p><p>Vid x = 1 blir villkoret n(n−1) = 20.</p><div class=\"facit-matte\">\\[n^2-n-20=0\\]</div><div class=\"facit-matte\">\\[(n-5)(n+4)=0\\]</div></li><li><p class=\"facit-rubrik\">Välj roten som uppfyller n ≥ 2</p><p>Rötterna är 5 och −4. Villkoret n ≥ 2 gör att endast 5 är tillåtet.</p></li></ol><p class=\"facit-svar\"><strong>Svar: n = 5.</strong></p></div>",
-  "ledtrad": "<p>Hur ser koefficienten ut efter två deriveringar?</p>",
-  "rättSvar": 5,
-  "svarstyp": "uttryck",
-  "svarFormat": "uttryck",
-  "tolerans": null
-},
+    "id": "2.1229",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Potensderivata – samband och parametrar",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^n\\), där \\(n\\) är ett heltal och \\(n\\ge2\\). Det gäller att \\(f^{\\prime\\prime}(1)=20\\).</p><p>Bestäm \\(n\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två deriveringar ger faktorn n(n−1)</p><p>Derivera två gånger.</p><div class=\"facit-matte\">\\[f''(x)=n(n-1)x^{n-2}\\]</div></li><li><p class=\"facit-rubrik\">Använd andraderivatans värde vid ett</p><p>Vid x = 1 blir villkoret n(n−1) = 20.</p><div class=\"facit-matte\">\\[n^2-n-20=0\\]</div><div class=\"facit-matte\">\\[(n-5)(n+4)=0\\]</div></li><li><p class=\"facit-rubrik\">Välj roten som uppfyller n ≥ 2</p><p>Rötterna är 5 och −4. Villkoret n ≥ 2 gör att endast 5 är tillåtet.</p></li></ol><p class=\"facit-svar\"><strong>Svar: n = 5.</strong></p></div>",
+    "ledtrad": "<p>Hur ser koefficienten ut efter två deriveringar?</p>",
+    "rättSvar": 5,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "tolerans": null
+  },
   {
-  "id": "2.1230",
-  "kap": 2,
-  "omr": "derivata_potens",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "familj": "Potensderivata – samband och parametrar",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "begrepp",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>Adam deriverar \\(f(x)=1/\\sqrt{x}\\) och får felaktigt \\(-1/(2\\sqrt{x})\\). Vid x = 1 råkar Adams värde bli rätt. Hur många gånger så stort som den riktiga derivatans belopp blir Adams belopp vid x = 4?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivering minskar exponenten med ett</p><p>Skriv f(x) = x⁻¹ᐟ². Exponenten ska minska med 1 vid derivering.</p><div class=\"facit-matte\">\\[f'(x)=-\\frac12x^{-3/2}\\]</div></li><li><p class=\"facit-rubrik\">Jämför båda uttrycken vid x = 4</p><p>Vid x = 4 är den riktiga derivatan −1/16. Elevens uttryck ger −1/4.</p></li><li><p class=\"facit-rubrik\">Bilda kvoten mellan beloppen</p><p>Jämför beloppen.</p><div class=\"facit-matte\">\\[\\frac{1/4}{1/16}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 4 gånger.</strong></p></div>",
-  "ledtrad": "<p>Kontrollera exponenten efter deriveringen; ett enda provvärde räcker inte.</p>",
-  "rättSvar": 4,
-  "svarstyp": "uttryck",
-  "svarFormat": "uttryck",
-  "tolerans": null
-},
+    "id": "2.1230",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Potensderivata – samband och parametrar",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Adam deriverar \\(f(x)=1/\\sqrt{x}\\) och får felaktigt \\(-\\frac{1}{2\\sqrt{x}}\\). I \\(x=1\\) råkar Adams värde bli rätt.</p><p>Hur många gånger så stort som den riktiga derivatans belopp blir Adams belopp i \\(x=4\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivering minskar exponenten med ett</p><p>Skriv f(x) = x⁻¹ᐟ². Exponenten ska minska med 1 vid derivering.</p><div class=\"facit-matte\">\\[f'(x)=-\\frac12x^{-3/2}\\]</div></li><li><p class=\"facit-rubrik\">Jämför båda uttrycken vid x = 4</p><p>Vid x = 4 är den riktiga derivatan −1/16. Elevens uttryck ger −1/4.</p></li><li><p class=\"facit-rubrik\">Bilda kvoten mellan beloppen</p><p>Jämför beloppen.</p><div class=\"facit-matte\">\\[\\frac{1/4}{1/16}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 4 gånger.</strong></p></div>",
+    "ledtrad": "<p>Kontrollera exponenten efter deriveringen; ett enda provvärde räcker inte.</p>",
+    "rättSvar": 4,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "tolerans": null
+  },
   {
-  "id": "2.1231",
-  "kap": 2,
-  "omr": "derivata_potens",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "familj": "Potensderivata – samband och parametrar",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "begrepp",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>En vagns läge ges av \\(s(t)=20-80/t\\) för t ≥ 4, där s mäts i meter och t i sekunder. Vilken hastighet har vagnen när dess läge är 10 m?</p><table class=\"data\" style=\"width:100%;max-width:440px;border-collapse:collapse;text-align:center\"><thead><tr><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">Storhet</th><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">Enhet</th></tr></thead><tbody><tr><td style=\"padding:8px;border:1px solid #8796a5\">s(t): läge</td><td style=\"padding:8px;border:1px solid #8796a5\">m</td></tr><tr><td style=\"padding:8px;border:1px solid #8796a5\">t: tid</td><td style=\"padding:8px;border:1px solid #8796a5\">s</td></tr></tbody></table>",
-  "kgInstruktion": "Avrunda till två decimaler.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm tiden då vagnen är vid tio meter</p><p>Bestäm först när vagnen är vid 10 m.</p><div class=\"facit-matte\">\\[20-\\frac{80}{t}=10\\Rightarrow t=8\\]</div></li><li><p class=\"facit-rubrik\">Derivera läget för att få hastigheten</p><p>Hastigheten är lägets derivata. Skriv −80/t som −80t⁻¹.</p><div class=\"facit-matte\">\\[s'(t)=80t^{-2}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna hastigheten vid den funna tiden</p><p>Beräkna hastigheten vid t = 8.</p><div class=\"facit-matte\">\\[s'(8)=\\frac{80}{64}=1{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 1,25 m/s.</strong></p></div>",
-  "ledtrad": "<p>Den sökta tidpunkten ges av läget, men hastigheten fås från derivatan.</p>",
-  "rättSvar": 1.25,
-  "svarstyp": "numeriskt",
-  "svarFormat": "numeriskt",
-  "tolerans": 0.005,
-  "svarEnhet": "m/s"
-},
+    "id": "2.1231",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Potensderivata – samband och parametrar",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En vagns läge är \\(s(t)=20-\\frac{80}{t}\\) m efter \\(t\\) sekunder, där \\(t\\ge4\\).</p><p>Vilken hastighet har vagnen när \\(s=10\\)?</p>",
+    "kgInstruktion": "Svara i m/s.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm tiden då vagnen är vid tio meter</p><p>Bestäm först när vagnen är vid 10 m.</p><div class=\"facit-matte\">\\[20-\\frac{80}{t}=10\\Rightarrow t=8\\]</div></li><li><p class=\"facit-rubrik\">Derivera läget för att få hastigheten</p><p>Hastigheten är lägets derivata. Skriv −80/t som −80t⁻¹.</p><div class=\"facit-matte\">\\[s'(t)=80t^{-2}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna hastigheten vid den funna tiden</p><p>Beräkna hastigheten vid t = 8.</p><div class=\"facit-matte\">\\[s'(8)=\\frac{80}{64}=1{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 1,25 m/s.</strong></p></div>",
+    "ledtrad": "<p>Den sökta tidpunkten ges av läget, men hastigheten fås från derivatan.</p>",
+    "rättSvar": 1.25,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0.005,
+    "svarEnhet": "m/s"
+  },
   {
-  "id": "2.1232",
-  "kap": 2,
-  "omr": "derivata_potens",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "familj": "Potensderivata – samband och parametrar",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "begrepp",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\sqrt{x}\\). Vid vilket x-värde har tangenten samma lutning som sekanten genom (1, 1) och (9, 3)?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 355\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"Rotkurva med en sekant genom (1,1) och (9,3).\"><title>Rotkurva med en sekant genom (1,1) och (9,3).</title><rect width=\"500\" height=\"355\" fill=\"white\" rx=\"10\"/><path d=\"M65.0 50V250\" stroke=\"#d6e1ea\"/><text x=\"65.0\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><path d=\"M102.0 50V250\" stroke=\"#d6e1ea\"/><text x=\"102.0\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">1</text><path d=\"M213.0 50V250\" stroke=\"#d6e1ea\"/><text x=\"213.0\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">4</text><path d=\"M398.0 50V250\" stroke=\"#d6e1ea\"/><text x=\"398.0\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">9</text><path d=\"M65 250.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"256.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><path d=\"M65 200.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"206.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">1</text><path d=\"M65 150.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"156.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">2</text><path d=\"M65 100.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"106.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">3</text><path d=\"M65 50.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"56.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">4</text><path d=\"M65 45V250H445\" fill=\"none\" stroke=\"#344c60\" stroke-width=\"2\"/><text x=\"250\" y=\"302\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x</text><text x=\"65\" y=\"28\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">y</text><polyline points=\"65.000,250.000 66.850,238.820 68.700,234.189 70.550,230.635 72.400,227.639 74.250,225.000 76.100,222.614 77.950,220.420 79.800,218.377 81.650,216.459 83.500,214.645 85.350,212.919 87.200,211.270 89.050,209.689 90.900,208.167 92.750,206.699 94.600,205.279 96.450,203.902 98.300,202.566 100.150,201.266 102.000,200.000 103.850,198.765 105.700,197.560 107.550,196.381 109.400,195.228 111.250,194.098 113.100,192.991 114.950,191.905 116.800,190.839 118.650,189.792 120.500,188.763 122.350,187.751 124.200,186.754 126.050,185.774 127.900,184.808 129.750,183.856 131.600,182.918 133.450,181.993 135.300,181.080 137.150,180.179 139.000,179.289 140.850,178.411 142.700,177.543 144.550,176.686 146.400,175.838 148.250,175.000 150.100,174.171 151.950,173.351 153.800,172.540 155.650,171.738 157.500,170.943 159.350,170.156 161.200,169.377 163.050,168.606 164.900,167.842 166.750,167.084 168.600,166.334 170.450,165.590 172.300,164.853 174.150,164.122 176.000,163.397 177.850,162.679 179.700,161.966 181.550,161.259 183.400,160.557 185.250,159.861 187.100,159.170 188.950,158.485 190.800,157.805 192.650,157.129 194.500,156.459 196.350,155.793 198.200,155.132 200.050,154.475 201.900,153.823 203.750,153.175 205.600,152.532 207.450,151.893 209.300,151.258 211.150,150.627 213.000,150.000 214.850,149.377 216.700,148.758 218.550,148.142 220.400,147.530 222.250,146.922 224.100,146.318 225.950,145.717 227.800,145.119 229.650,144.525 231.500,143.934 233.350,143.346 235.200,142.762 237.050,142.181 238.900,141.603 240.750,141.028 242.600,140.455 244.450,139.886 246.300,139.320 248.150,138.757 250.000,138.197 251.850,137.639 253.700,137.084 255.550,136.532 257.400,135.982 259.250,135.436 261.100,134.891 262.950,134.350 264.800,133.810 266.650,133.274 268.500,132.740 270.350,132.208 272.200,131.678 274.050,131.151 275.900,130.627 277.750,130.104 279.600,129.584 281.450,129.066 283.300,128.550 285.150,128.037 287.000,127.526 288.850,127.016 290.700,126.509 292.550,126.004 294.400,125.501 296.250,125.000 298.100,124.501 299.950,124.004 301.800,123.509 303.650,123.016 305.500,122.525 307.350,122.035 309.200,121.548 311.050,121.062 312.900,120.578 314.750,120.096 316.600,119.616 318.450,119.137 320.300,118.661 322.150,118.186 324.000,117.712 325.850,117.241 327.700,116.771 329.550,116.303 331.400,115.836 333.250,115.371 335.100,114.907 336.950,114.446 338.800,113.985 340.650,113.527 342.500,113.069 344.350,112.614 346.200,112.160 348.050,111.707 349.900,111.256 351.750,110.806 353.600,110.358 355.450,109.911 357.300,109.465 359.150,109.021 361.000,108.579 362.850,108.137 364.700,107.698 366.550,107.259 368.400,106.822 370.250,106.386 372.100,105.951 373.950,105.518 375.800,105.086 377.650,104.656 379.500,104.226 381.350,103.798 383.200,103.371 385.050,102.946 386.900,102.521 388.750,102.098 390.600,101.676 392.450,101.255 394.300,100.836 396.150,100.417 398.000,100.000 399.850,99.584 401.700,99.169 403.550,98.755 405.400,98.342 407.250,97.931 409.100,97.520 410.950,97.111 412.800,96.703 414.650,96.296 416.500,95.890 418.350,95.485 420.200,95.081 422.050,94.678 423.900,94.276 425.750,93.875 427.600,93.475 429.450,93.076 431.300,92.679 433.150,92.282 435.000,91.886\" fill=\"none\" stroke=\"#096c9a\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><polyline points=\"102.000,200.000 398.000,100.000\" fill=\"none\" stroke=\"#a15320\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><circle cx=\"102.0\" cy=\"200.0\" r=\"6\" fill=\"#096c9a\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><circle cx=\"398.0\" cy=\"100.0\" r=\"6\" fill=\"#096c9a\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"250\" y=\"340\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172e46\">Blå: funktion. Orange: sekant.</text></svg></span>",
-  "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna sekantens lutning mellan de två punkterna</p><p>Sekantens lutning är förändringskvoten.</p><div class=\"facit-matte\">\\[k=\\frac{3-1}{9-1}=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Sätt tangentlutningen lika med sekantlutningen</p><p>Sätt derivatan lika med sekantens lutning.</p><div class=\"facit-matte\">\\[\\frac1{2\\sqrt{x}}=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Bestäm x från rotvillkoret</p><p>Då är √x = 2 och x = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar: x = 4.</strong></p></div>",
-  "ledtrad": "<p>Jämför en medellutning med den lokala lutningen.</p>",
-  "rättSvar": 4,
-  "svarstyp": "uttryck",
-  "svarFormat": "uttryck",
-  "tolerans": null
-},
+    "id": "2.1232",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Potensderivata – samband och parametrar",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\sqrt{x}\\). </p><p>Vid vilket \\(x\\) har tangenten samma lutning som sekanten genom \\((1,\\,1)\\) och \\((9,\\,3)\\)?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 355\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"Rotkurva med en sekant genom (1,1) och (9,3).\"><title>Rotkurva med en sekant genom (1,1) och (9,3).</title><rect width=\"500\" height=\"355\" fill=\"white\" rx=\"10\"/><path d=\"M65.0 50V250\" stroke=\"#d6e1ea\"/><text x=\"65.0\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><path d=\"M102.0 50V250\" stroke=\"#d6e1ea\"/><text x=\"102.0\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">1</text><path d=\"M213.0 50V250\" stroke=\"#d6e1ea\"/><text x=\"213.0\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">4</text><path d=\"M398.0 50V250\" stroke=\"#d6e1ea\"/><text x=\"398.0\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">9</text><path d=\"M65 250.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"256.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><path d=\"M65 200.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"206.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">1</text><path d=\"M65 150.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"156.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">2</text><path d=\"M65 100.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"106.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">3</text><path d=\"M65 50.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"56.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">4</text><path d=\"M65 45V250H445\" fill=\"none\" stroke=\"#344c60\" stroke-width=\"2\"/><text x=\"250\" y=\"302\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x</text><text x=\"65\" y=\"28\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">y</text><polyline points=\"65.000,250.000 66.850,238.820 68.700,234.189 70.550,230.635 72.400,227.639 74.250,225.000 76.100,222.614 77.950,220.420 79.800,218.377 81.650,216.459 83.500,214.645 85.350,212.919 87.200,211.270 89.050,209.689 90.900,208.167 92.750,206.699 94.600,205.279 96.450,203.902 98.300,202.566 100.150,201.266 102.000,200.000 103.850,198.765 105.700,197.560 107.550,196.381 109.400,195.228 111.250,194.098 113.100,192.991 114.950,191.905 116.800,190.839 118.650,189.792 120.500,188.763 122.350,187.751 124.200,186.754 126.050,185.774 127.900,184.808 129.750,183.856 131.600,182.918 133.450,181.993 135.300,181.080 137.150,180.179 139.000,179.289 140.850,178.411 142.700,177.543 144.550,176.686 146.400,175.838 148.250,175.000 150.100,174.171 151.950,173.351 153.800,172.540 155.650,171.738 157.500,170.943 159.350,170.156 161.200,169.377 163.050,168.606 164.900,167.842 166.750,167.084 168.600,166.334 170.450,165.590 172.300,164.853 174.150,164.122 176.000,163.397 177.850,162.679 179.700,161.966 181.550,161.259 183.400,160.557 185.250,159.861 187.100,159.170 188.950,158.485 190.800,157.805 192.650,157.129 194.500,156.459 196.350,155.793 198.200,155.132 200.050,154.475 201.900,153.823 203.750,153.175 205.600,152.532 207.450,151.893 209.300,151.258 211.150,150.627 213.000,150.000 214.850,149.377 216.700,148.758 218.550,148.142 220.400,147.530 222.250,146.922 224.100,146.318 225.950,145.717 227.800,145.119 229.650,144.525 231.500,143.934 233.350,143.346 235.200,142.762 237.050,142.181 238.900,141.603 240.750,141.028 242.600,140.455 244.450,139.886 246.300,139.320 248.150,138.757 250.000,138.197 251.850,137.639 253.700,137.084 255.550,136.532 257.400,135.982 259.250,135.436 261.100,134.891 262.950,134.350 264.800,133.810 266.650,133.274 268.500,132.740 270.350,132.208 272.200,131.678 274.050,131.151 275.900,130.627 277.750,130.104 279.600,129.584 281.450,129.066 283.300,128.550 285.150,128.037 287.000,127.526 288.850,127.016 290.700,126.509 292.550,126.004 294.400,125.501 296.250,125.000 298.100,124.501 299.950,124.004 301.800,123.509 303.650,123.016 305.500,122.525 307.350,122.035 309.200,121.548 311.050,121.062 312.900,120.578 314.750,120.096 316.600,119.616 318.450,119.137 320.300,118.661 322.150,118.186 324.000,117.712 325.850,117.241 327.700,116.771 329.550,116.303 331.400,115.836 333.250,115.371 335.100,114.907 336.950,114.446 338.800,113.985 340.650,113.527 342.500,113.069 344.350,112.614 346.200,112.160 348.050,111.707 349.900,111.256 351.750,110.806 353.600,110.358 355.450,109.911 357.300,109.465 359.150,109.021 361.000,108.579 362.850,108.137 364.700,107.698 366.550,107.259 368.400,106.822 370.250,106.386 372.100,105.951 373.950,105.518 375.800,105.086 377.650,104.656 379.500,104.226 381.350,103.798 383.200,103.371 385.050,102.946 386.900,102.521 388.750,102.098 390.600,101.676 392.450,101.255 394.300,100.836 396.150,100.417 398.000,100.000 399.850,99.584 401.700,99.169 403.550,98.755 405.400,98.342 407.250,97.931 409.100,97.520 410.950,97.111 412.800,96.703 414.650,96.296 416.500,95.890 418.350,95.485 420.200,95.081 422.050,94.678 423.900,94.276 425.750,93.875 427.600,93.475 429.450,93.076 431.300,92.679 433.150,92.282 435.000,91.886\" fill=\"none\" stroke=\"#096c9a\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><polyline points=\"102.000,200.000 398.000,100.000\" fill=\"none\" stroke=\"#a15320\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><circle cx=\"102.0\" cy=\"200.0\" r=\"6\" fill=\"#096c9a\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><circle cx=\"398.0\" cy=\"100.0\" r=\"6\" fill=\"#096c9a\" stroke=\"#096c9a\" stroke-width=\"2.5\"/><text x=\"250\" y=\"340\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172e46\">Blå: funktion. Orange: sekant.</text></svg></span>",
+    "kgInstruktion": "Svara med ett tal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna sekantens lutning mellan de två punkterna</p><p>Sekantens lutning är förändringskvoten.</p><div class=\"facit-matte\">\\[k=\\frac{3-1}{9-1}=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Sätt tangentlutningen lika med sekantlutningen</p><p>Sätt derivatan lika med sekantens lutning.</p><div class=\"facit-matte\">\\[\\frac1{2\\sqrt{x}}=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Bestäm x från rotvillkoret</p><p>Då är √x = 2 och x = 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar: x = 4.</strong></p></div>",
+    "ledtrad": "<p>Jämför en medellutning med den lokala lutningen.</p>",
+    "rättSvar": 4,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "tolerans": null
+  },
   {
-  "id": "2.1233",
-  "kap": 2,
-  "omr": "derivata_potens",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "familj": "Potensderivata – samband och parametrar",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 4,
-  "arbetsinsats": 2,
-  "formaga": [
-    "begrepp",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>Efterfrågan beskrivs av \\(D(p)=120000p^{-1{,}5}\\), där p är priset i kronor. Använd tangenten vid p = 100 för att uppskatta hur många procent efterfrågan minskar när priset höjs från 100 till 105 kr.</p>",
-  "kgInstruktion": "Avrunda till en decimal.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm efterfrågan och lutningen vid det gamla priset</p><p>Beräkna efterfrågan och lutningen vid det gamla priset.</p><div class=\"facit-matte\">\\[D(100)=120\\]</div><div class=\"facit-matte\">\\[D'(p)=-180000p^{-2{,}5}\\]</div><div class=\"facit-matte\">\\[D'(100)=-1{,}8\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera lutningen med prisökningen</p><p>Tangenten uppskattar ändringen vid en höjning med 5 kr till −1,8·5 = −9.</p></li><li><p class=\"facit-rubrik\">Jämför minskningen med den ursprungliga efterfrågan</p><p>Minskningen jämförs med efterfrågan före höjningen.</p><div class=\"facit-matte\">\\[\\frac9{120}\\cdot100=7{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 7,5 %.</strong></p></div>",
-  "ledtrad": "<p>Tangentens lutning uppskattar ändringen i antal per krona, inte procent direkt.</p>",
-  "rättSvar": 7.5,
-  "svarstyp": "numeriskt",
-  "svarFormat": "numeriskt",
-  "tolerans": 0.05,
-  "svarEnhet": "%"
-},
+    "id": "2.1233",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Potensderivata – samband och parametrar",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 4,
+    "arbetsinsats": 2,
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Efterfrågan beskrivs av \\(D(p)=120000p^{-1{,}5}\\), där \\(p\\) är priset i kronor.</p><p>Använd tangenten i \\(p=100\\) för att uppskatta hur många procent efterfrågan minskar när priset höjs från 100 till 105 kr.</p>",
+    "kgInstruktion": "Svara i procent.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm efterfrågan och lutningen vid det gamla priset</p><p>Beräkna efterfrågan och lutningen vid det gamla priset.</p><div class=\"facit-matte\">\\[D(100)=120\\]</div><div class=\"facit-matte\">\\[D'(p)=-180000p^{-2{,}5}\\]</div><div class=\"facit-matte\">\\[D'(100)=-1{,}8\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera lutningen med prisökningen</p><p>Tangenten uppskattar ändringen vid en höjning med 5 kr till −1,8·5 = −9.</p></li><li><p class=\"facit-rubrik\">Jämför minskningen med den ursprungliga efterfrågan</p><p>Minskningen jämförs med efterfrågan före höjningen.</p><div class=\"facit-matte\">\\[\\frac9{120}\\cdot100=7{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 7,5 %.</strong></p></div>",
+    "ledtrad": "<p>Tangentens lutning uppskattar ändringen i antal per krona, inte procent direkt.</p>",
+    "rättSvar": 7.5,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "tolerans": 0.05,
+    "svarEnhet": "%"
+  },
   {
-  "id": "2.1234",
-  "kap": 2,
-  "omr": "derivata_potens",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "familj": "Potensderivata – samband och parametrar",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
+    "id": "2.1234",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Potensderivata – samband och parametrar",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
       "begrepp",
       "problemlösning",
       "resonemang"
     ],
-  "miniräknare": false,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>Två funktioner är \\(f(x)=\\sqrt{x}-2/x\\) och \\(g(x)=\\sqrt{x}+3/x\\) för x &gt; 0. Kan deras tangenter vara parallella vid samma x-värde? Motivera ditt svar.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella tangenter kräver lika derivator</p><p>Parallella tangenter måste ha lika derivator.</p><div class=\"facit-matte\">\\[f'(x)=\\frac1{2\\sqrt{x}}+\\frac2{x^2}\\]</div><div class=\"facit-matte\">\\[g'(x)=\\frac1{2\\sqrt{x}}-\\frac3{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Derivatornas skillnad är alltid positiv</p><p>Skillnaden är 5/x², som är positiv för alla tillåtna x. Derivatorna kan därför aldrig vara lika.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Nej, f′(x)−g′(x) är alltid positiv.</strong></p></div>",
-  "ledtrad": "<p>Jämför derivatornas skillnad i stället för att försöka gissa ett x-värde.</p>",
-  "rättSvar": null,
-  "svarstyp": "alternativ",
-  "svarFormat": "text",
-  "tolerans": 1e-09,
-  "alternativ": [{"txt": "Ja, eftersom båda innehåller √x.", "ratt": false, "kommentar": "De olika bråktermerna ger olika bidrag till lutningen."}, {"txt": "Ja, vid x = 1 eftersom x² = 1.", "ratt": false, "kommentar": "Vid x = 1 är lutningarna 2,5 respektive −2,5."}, {"txt": "Nej, eftersom graferna har olika höjd.", "ratt": false, "kommentar": "Olika höjd hindrar inte parallella tangenter; det är lutningarna som måste jämföras."}, {"txt": "Nej, f′(x)−g′(x) är alltid positiv.", "ratt": true, "kommentar": "Skillnaden 5/x² är positiv, så lutningarna kan aldrig bli lika."}]
-},
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Två funktioner är \\(f(x)=\\sqrt{x}-2/x\\) och \\(g(x)=\\sqrt{x}+3/x\\) där \\(x\\gt0\\).</p><p>Kan graferna ha parallella tangenter för samma \\(x\\)? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella tangenter kräver lika derivator</p><p>Parallella tangenter måste ha lika derivator.</p><div class=\"facit-matte\">\\[f'(x)=\\frac1{2\\sqrt{x}}+\\frac2{x^2}\\]</div><div class=\"facit-matte\">\\[g'(x)=\\frac1{2\\sqrt{x}}-\\frac3{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Derivatornas skillnad är alltid positiv</p><p>Skillnaden är 5/x², som är positiv för alla tillåtna x. Derivatorna kan därför aldrig vara lika.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Nej, f′(x)−g′(x) är alltid positiv.</strong></p></div>",
+    "ledtrad": "<p>Jämför derivatornas skillnad i stället för att försöka gissa ett x-värde.</p>",
+    "rättSvar": null,
+    "svarstyp": "alternativ",
+    "svarFormat": "text",
+    "tolerans": 1e-09,
+    "alternativ": [
+      {
+        "txt": "Ja, eftersom båda innehåller √x.",
+        "ratt": false,
+        "kommentar": "De olika bråktermerna ger olika bidrag till lutningen."
+      },
+      {
+        "txt": "Ja, vid x = 1 eftersom x² = 1.",
+        "ratt": false,
+        "kommentar": "Vid x = 1 är lutningarna 2,5 respektive −2,5."
+      },
+      {
+        "txt": "Nej, eftersom graferna har olika höjd.",
+        "ratt": false,
+        "kommentar": "Olika höjd hindrar inte parallella tangenter; det är lutningarna som måste jämföras."
+      },
+      {
+        "txt": "Nej, f′(x)−g′(x) är alltid positiv.",
+        "ratt": true,
+        "kommentar": "Skillnaden 5/x² är positiv, så lutningarna kan aldrig bli lika."
+      }
+    ]
+  },
   {
-  "id": "2.1235",
-  "kap": 2,
-  "omr": "derivata_potens",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "familj": "Potensderivata – samband och parametrar",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "begrepp",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=a/x^2+b/x\\). Tangentens lutning är −7 vid x = 1 och −1,25 vid x = 2. Bestäm a och b.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera båda negativa potenserna</p><p>Derivera de två negativa potenserna.</p><div class=\"facit-matte\">\\[f'(x)=-2ax^{-3}-bx^{-2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in de två givna tangentlutningarna</p><p>De två lutningarna ger</p><div class=\"facit-matte\">\\[-2a-b=-7\\]</div><div class=\"facit-matte\">\\[-a/4-b/4=-1{,}25\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera ekvationerna för att bestämma konstanterna</p><p>Den andra ekvationen ger a+b = 5. Den första ger 2a+b = 7. Subtraktion ger a = 2 och sedan b = 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar: a = 2 och b = 3.</strong></p></div>",
-  "ledtrad": "<p>Samma derivata ska uppfylla båda lutningsvillkoren.</p>",
-  "rättSvar": [
-    2,
-    3
-  ],
-  "svarstyp": "flera_delar",
-  "svarFormat": [
-    "uttryck",
-    "uttryck"
-  ],
-  "tolerans": [
-    null,
-    null
-  ],
-  "svarsstruktur": "ordnad",
-  "svarEtiketter": [
-    "a",
-    "b"
-  ]
-},
+    "id": "2.1235",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Potensderivata – samband och parametrar",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=a/x^2+b/x\\). Tangentens lutning är \\(-7\\) i \\(x=1\\) och \\(-1{,}25\\) i \\(x=2\\).</p><p>Bestäm \\(a\\) och \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera båda negativa potenserna</p><p>Derivera de två negativa potenserna.</p><div class=\"facit-matte\">\\[f'(x)=-2ax^{-3}-bx^{-2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in de två givna tangentlutningarna</p><p>De två lutningarna ger</p><div class=\"facit-matte\">\\[-2a-b=-7\\]</div><div class=\"facit-matte\">\\[-a/4-b/4=-1{,}25\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera ekvationerna för att bestämma konstanterna</p><p>Den andra ekvationen ger a+b = 5. Den första ger 2a+b = 7. Subtraktion ger a = 2 och sedan b = 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar: a = 2 och b = 3.</strong></p></div>",
+    "ledtrad": "<p>Samma derivata ska uppfylla båda lutningsvillkoren.</p>",
+    "rättSvar": [
+      2,
+      3
+    ],
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "uttryck",
+      "uttryck"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ]
+  },
   {
-  "id": "2.1236",
-  "kap": 2,
-  "omr": "derivata_potens",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "familj": "Potensderivata – samband och parametrar",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "begrepp",
-    "problemlösning"
-  ],
-  "miniräknare": true,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>Bestäm det minsta värdet av \\(f(x)=x^2-4\\sqrt{x}\\) för x &gt; 0.</p>",
-  "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv derivatan med en positiv nämnare</p><p>Derivera och samla uttrycket över en positiv nämnare.</p><div class=\"facit-matte\">\\[f'(x)=2x-\\frac2{\\sqrt{x}}\\]</div><div class=\"facit-matte\">\\[=\\frac{2(x\\sqrt{x}-1)}{\\sqrt{x}}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan byter från minus till plus vid ett</p><p>Derivatan är noll vid x = 1. För 0 < x < 1 är den negativ, och för x > 1 är den positiv. Funktionen avtar alltså fram till 1 och växer därefter.</p></li><li><p class=\"facit-rubrik\">Beräkna det minsta funktionsvärdet</p><p>Beräkna funktionens värde, inte bara x-koordinaten.</p><div class=\"facit-matte\">\\[f(1)=1-4=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: Det minsta värdet är −3.</strong></p></div>",
-  "ledtrad": "<p>Efter att du hittat en stationär punkt behöver du kontrollera tecknet och beräkna funktionsvärdet.</p>",
-  "rättSvar": -3,
-  "svarstyp": "uttryck",
-  "svarFormat": "uttryck",
-  "tolerans": null
-},
+    "id": "2.1236",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Potensderivata – samband och parametrar",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Bestäm det minsta värdet av \\(f(x)=x^2-4\\sqrt{x}\\) där \\(x\\gt0\\).</p>",
+    "kgInstruktion": "Svara med ett tal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv derivatan med en positiv nämnare</p><p>Derivera och samla uttrycket över en positiv nämnare.</p><div class=\"facit-matte\">\\[f'(x)=2x-\\frac2{\\sqrt{x}}\\]</div><div class=\"facit-matte\">\\[=\\frac{2(x\\sqrt{x}-1)}{\\sqrt{x}}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan byter från minus till plus vid ett</p><p>Derivatan är noll vid x = 1. För 0 < x < 1 är den negativ, och för x > 1 är den positiv. Funktionen avtar alltså fram till 1 och växer därefter.</p></li><li><p class=\"facit-rubrik\">Beräkna det minsta funktionsvärdet</p><p>Beräkna funktionens värde, inte bara x-koordinaten.</p><div class=\"facit-matte\">\\[f(1)=1-4=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: Det minsta värdet är −3.</strong></p></div>",
+    "ledtrad": "<p>Efter att du hittat en stationär punkt behöver du kontrollera tecknet och beräkna funktionsvärdet.</p>",
+    "rättSvar": -3,
+    "svarstyp": "uttryck",
+    "svarFormat": "uttryck",
+    "tolerans": null
+  },
   {
-  "id": "2.1237",
-  "kap": 2,
-  "omr": "derivata_potens",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "familj": "Potensderivata – samband och parametrar",
-  "niva": "C",
-  "poang": "0/2/0",
-  "traningsniva": 3,
-  "arbetsinsats": 2,
-  "formaga": [
-    "begrepp",
-    "problemlösning"
-  ],
-  "miniräknare": false,
-  "geogebra": false,
-  "spel": true,
-  "självrättning": true,
-  "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\dfrac{x^2-1}{x^{3/2}}\\) för x &gt; 0. Vilken beskrivning av derivatan f′ är korrekt?</p>",
-  "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv kvoten som en skillnad av potenser</p><p>Skriv om funktionen som två potenser.</p><div class=\"facit-matte\">\\[f(x)=x^{1/2}-x^{-3/2}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan består av två positiva termer</p><p>Derivatan är positiv eftersom båda termerna är positiva.</p><div class=\"facit-matte\">\\[f'(x)=\\frac12x^{-1/2}+\\frac32x^{-5/2}\\]</div></li><li><p class=\"facit-rubrik\">Båda derivatatermerna minskar när x ökar</p><p>När x ökar minskar båda termerna, eftersom exponenterna är negativa. Därför är f′ positiv och avtagande.</p></li></ol><p class=\"facit-svar\"><strong>Svar: f′ är positiv och avtagande.</strong></p></div>",
-  "ledtrad": "<p>Undersök både tecknet på termerna i derivatan och vad som händer när x ökar.</p>",
-  "rättSvar": null,
-  "svarstyp": "alternativ",
-  "svarFormat": "text",
-  "tolerans": 1e-09,
-  "alternativ": [{"txt": "f′ är negativ och avtagande.", "ratt": false, "kommentar": "Båda termerna i derivatan är positiva för x > 0."}, {"txt": "f′ är positiv och växande.", "ratt": false, "kommentar": "De negativa exponenterna gör att derivatatermerna minskar när x ökar."}, {"txt": "f′ är positiv och avtagande.", "ratt": true, "kommentar": "Båda termerna är positiva och minskar när x ökar."}, {"txt": "f′ byter tecken vid x = 1.", "ratt": false, "kommentar": "Vid x = 1 är derivatan 2, och den är positiv på båda sidor."}]
-},
+    "id": "2.1237",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Potensderivata – samband och parametrar",
+    "niva": "C",
+    "poang": "0/2/0",
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\dfrac{x^2-1}{x^{3/2}}\\) där \\(x\\gt0\\).</p><p>Vilken beskrivning av derivatan \\(f^{\\prime}\\) stämmer?</p>",
+    "visaAlternativ": true,
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv kvoten som en skillnad av potenser</p><p>Skriv om funktionen som två potenser.</p><div class=\"facit-matte\">\\[f(x)=x^{1/2}-x^{-3/2}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan består av två positiva termer</p><p>Derivatan är positiv eftersom båda termerna är positiva.</p><div class=\"facit-matte\">\\[f'(x)=\\frac12x^{-1/2}+\\frac32x^{-5/2}\\]</div></li><li><p class=\"facit-rubrik\">Båda derivatatermerna minskar när x ökar</p><p>När x ökar minskar båda termerna, eftersom exponenterna är negativa. Därför är f′ positiv och avtagande.</p></li></ol><p class=\"facit-svar\"><strong>Svar: f′ är positiv och avtagande.</strong></p></div>",
+    "ledtrad": "<p>Undersök både tecknet på termerna i derivatan och vad som händer när x ökar.</p>",
+    "rättSvar": null,
+    "svarstyp": "alternativ",
+    "svarFormat": "text",
+    "tolerans": 1e-09,
+    "alternativ": [
+      {
+        "txt": "f′ är negativ och avtagande.",
+        "ratt": false,
+        "kommentar": "Båda termerna i derivatan är positiva för x > 0."
+      },
+      {
+        "txt": "f′ är positiv och växande.",
+        "ratt": false,
+        "kommentar": "De negativa exponenterna gör att derivatatermerna minskar när x ökar."
+      },
+      {
+        "txt": "f′ är positiv och avtagande.",
+        "ratt": true,
+        "kommentar": "Båda termerna är positiva och minskar när x ökar."
+      },
+      {
+        "txt": "f′ byter tecken vid x = 1.",
+        "ratt": false,
+        "kommentar": "Vid x = 1 är derivatan 2, och den är positiv på båda sidor."
+      }
+    ]
+  },
   {
     "id": "2.1238",
     "kap": 2,
@@ -112672,7 +112756,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\sqrt{x}+c/\\sqrt{x}\\) för x &gt; 0, där c &gt; 0. Funktionens minsta värde är 4. Bestäm c.</p>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\sqrt{x}+c/\\sqrt{x}\\) där \\(x\\gt0\\) och \\(c\\gt0\\). Funktionens minsta värde är 4.</p><p>Bestäm \\(c\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla derivatan till ett bråk</p><p>Derivera och samla termerna.</p><div class=\"facit-matte\">\\[f'(x)=\\frac{x-c}{2x^{3/2}}\\]</div></li><li><p class=\"facit-rubrik\">Teckenbytet visar att minimum finns vid x = c</p><p>Nämnaren är positiv. Derivatan byter tecken från minus till plus vid x = c, så minimivärdet är f(c) = 2√c.</p></li><li><p class=\"facit-rubrik\">Sätt minimivärdet lika med fyra</p><p>Använd det givna minimivärdet.</p><div class=\"facit-matte\">\\[2\\sqrt c=4\\Rightarrow c=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: c = 4.</strong></p></div>",
     "ledtrad": "<p>Minimipunktens x-värde är inte samma sak som funktionens minsta värde.</p>",
     "rättSvar": 4,
@@ -112701,7 +112785,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Funktionerna \\(f\\) och \\(g\\) ges av \\(f(x)=x^3\\) och \\(g(x)=-3/x\\), där x ≠ 0. Vid vilka x-värden är deras tangenter parallella med varandra? Jämför tangenter vid samma x-värde och ange alla svar exakt.</p>",
+    "t": "<p>Funktionerna är \\(f(x)=x^3\\) och \\(g(x)=-\\frac{3}{x}\\), där \\(x\\ne0\\).</p><p>För vilka \\(x\\) har graferna till \\(f\\) och \\(g\\) tangenter med samma lutning?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera båda funktionerna för att jämföra lutningarna</p><p>Parallella tangenter har lika lutning.</p><div class=\"facit-matte\">\\[f'(x)=3x^2,\\qquad g'(x)=3x^{-2}\\]</div></li><li><p class=\"facit-rubrik\">Lika lutningar ger en ekvation i x⁴</p><p>Sätt derivatorna lika och multiplicera med x², som inte är noll.</p><div class=\"facit-matte\">\\[3x^2=3/x^2\\Rightarrow x^4=1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera båda reella rötterna</p><p>Båda reella lösningarna −1 och 1 är tillåtna. I båda fallen är lutningen 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar: x = −1 eller x = 1.</strong></p></div>",
     "ledtrad": "<p>Olika höjd hindrar inte två tangenter från att vara parallella.</p>",
     "rättSvar": [
@@ -112744,7 +112828,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>En tangent till \\(f(x)=1/x\\) dras i en punkt P med positiv x-koordinat. Tangenten och koordinataxlarna bildar en triangel. Bestäm triangelns area exakt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 335\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"En tangent till y=1/x i första kvadranten bildar en triangel med koordinataxlarna.\"><title>En tangent till y=1/x i första kvadranten bildar en triangel med koordinataxlarna.</title><rect width=\"500\" height=\"335\" fill=\"white\" rx=\"10\"/><polygon points=\"80,250 400,250 80,40\" fill=\"#e7f3fa\"/><path d=\"M65 250H455 M80 265V25\" stroke=\"#344c60\" stroke-width=\"2\" fill=\"none\"/><path d=\"M80 40L400 250\" stroke=\"#a15320\" stroke-width=\"3\"/><polyline points=\"160.000,40.000 161.600,44.118 163.200,48.077 164.800,51.887 166.400,55.556 168.000,59.091 169.600,62.500 171.200,65.789 172.800,68.966 174.400,72.034 176.000,75.000 177.600,77.869 179.200,80.645 180.800,83.333 182.400,85.938 184.000,88.462 185.600,90.909 187.200,93.284 188.800,95.588 190.400,97.826 192.000,100.000 193.600,102.113 195.200,104.167 196.800,106.164 198.400,108.108 200.000,110.000 201.600,111.842 203.200,113.636 204.800,115.385 206.400,117.089 208.000,118.750 209.600,120.370 211.200,121.951 212.800,123.494 214.400,125.000 216.000,126.471 217.600,127.907 219.200,129.310 220.800,130.682 222.400,132.022 224.000,133.333 225.600,134.615 227.200,135.870 228.800,137.097 230.400,138.298 232.000,139.474 233.600,140.625 235.200,141.753 236.800,142.857 238.400,143.939 240.000,145.000 241.600,146.040 243.200,147.059 244.800,148.058 246.400,149.038 248.000,150.000 249.600,150.943 251.200,151.869 252.800,152.778 254.400,153.670 256.000,154.545 257.600,155.405 259.200,156.250 260.800,157.080 262.400,157.895 264.000,158.696 265.600,159.483 267.200,160.256 268.800,161.017 270.400,161.765 272.000,162.500 273.600,163.223 275.200,163.934 276.800,164.634 278.400,165.323 280.000,166.000 281.600,166.667 283.200,167.323 284.800,167.969 286.400,168.605 288.000,169.231 289.600,169.847 291.200,170.455 292.800,171.053 294.400,171.642 296.000,172.222 297.600,172.794 299.200,173.358 300.800,173.913 302.400,174.460 304.000,175.000 305.600,175.532 307.200,176.056 308.800,176.573 310.400,177.083 312.000,177.586 313.600,178.082 315.200,178.571 316.800,179.054 318.400,179.530 320.000,180.000 321.600,180.464 323.200,180.921 324.800,181.373 326.400,181.818 328.000,182.258 329.600,182.692 331.200,183.121 332.800,183.544 334.400,183.962 336.000,184.375 337.600,184.783 339.200,185.185 340.800,185.583 342.400,185.976 344.000,186.364 345.600,186.747 347.200,187.126 348.800,187.500 350.400,187.870 352.000,188.235 353.600,188.596 355.200,188.953 356.800,189.306 358.400,189.655 360.000,190.000 361.600,190.341 363.200,190.678 364.800,191.011 366.400,191.341 368.000,191.667 369.600,191.989 371.200,192.308 372.800,192.623 374.400,192.935 376.000,193.243 377.600,193.548 379.200,193.850 380.800,194.149 382.400,194.444 384.000,194.737 385.600,195.026 387.200,195.312 388.800,195.596 390.400,195.876 392.000,196.154 393.600,196.429 395.200,196.701 396.800,196.970 398.400,197.236 400.000,197.500 401.600,197.761 403.200,198.020 404.800,198.276 406.400,198.529 408.000,198.780 409.600,199.029 411.200,199.275 412.800,199.519 414.400,199.761 416.000,200.000 417.600,200.237 419.200,200.472 420.800,200.704 422.400,200.935 424.000,201.163 425.600,201.389 427.200,201.613 428.800,201.835 430.400,202.055 432.000,202.273 433.600,202.489 435.200,202.703 436.800,202.915 438.400,203.125 440.000,203.333 441.600,203.540 443.200,203.744 444.800,203.947 446.400,204.148 448.000,204.348\" fill=\"none\" stroke=\"#096c9a\" stroke-width=\"3.5\"/><circle cx=\"240\" cy=\"145\" r=\"5\" fill=\"#096c9a\"/><text x=\"240\" y=\"184\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">P</text><text x=\"80\" y=\"285\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><text x=\"450\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x</text><text x=\"60\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">y</text><text x=\"250\" y=\"310\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172e46\">Orange: tangent. Skuggat: triangel.</text></svg></span>",
+    "t": "<p>En tangent till \\(f(x)=1/x\\) dras i en punkt \\(P\\) med positiv \\(x\\)-koordinat. Tangenten och koordinataxlarna bildar en triangel. Bestäm triangelns area.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 335\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"En tangent till y=1/x i första kvadranten bildar en triangel med koordinataxlarna.\"><title>En tangent till y=1/x i första kvadranten bildar en triangel med koordinataxlarna.</title><rect width=\"500\" height=\"335\" fill=\"white\" rx=\"10\"/><polygon points=\"80,250 400,250 80,40\" fill=\"#e7f3fa\"/><path d=\"M65 250H455 M80 265V25\" stroke=\"#344c60\" stroke-width=\"2\" fill=\"none\"/><path d=\"M80 40L400 250\" stroke=\"#a15320\" stroke-width=\"3\"/><polyline points=\"160.000,40.000 161.600,44.118 163.200,48.077 164.800,51.887 166.400,55.556 168.000,59.091 169.600,62.500 171.200,65.789 172.800,68.966 174.400,72.034 176.000,75.000 177.600,77.869 179.200,80.645 180.800,83.333 182.400,85.938 184.000,88.462 185.600,90.909 187.200,93.284 188.800,95.588 190.400,97.826 192.000,100.000 193.600,102.113 195.200,104.167 196.800,106.164 198.400,108.108 200.000,110.000 201.600,111.842 203.200,113.636 204.800,115.385 206.400,117.089 208.000,118.750 209.600,120.370 211.200,121.951 212.800,123.494 214.400,125.000 216.000,126.471 217.600,127.907 219.200,129.310 220.800,130.682 222.400,132.022 224.000,133.333 225.600,134.615 227.200,135.870 228.800,137.097 230.400,138.298 232.000,139.474 233.600,140.625 235.200,141.753 236.800,142.857 238.400,143.939 240.000,145.000 241.600,146.040 243.200,147.059 244.800,148.058 246.400,149.038 248.000,150.000 249.600,150.943 251.200,151.869 252.800,152.778 254.400,153.670 256.000,154.545 257.600,155.405 259.200,156.250 260.800,157.080 262.400,157.895 264.000,158.696 265.600,159.483 267.200,160.256 268.800,161.017 270.400,161.765 272.000,162.500 273.600,163.223 275.200,163.934 276.800,164.634 278.400,165.323 280.000,166.000 281.600,166.667 283.200,167.323 284.800,167.969 286.400,168.605 288.000,169.231 289.600,169.847 291.200,170.455 292.800,171.053 294.400,171.642 296.000,172.222 297.600,172.794 299.200,173.358 300.800,173.913 302.400,174.460 304.000,175.000 305.600,175.532 307.200,176.056 308.800,176.573 310.400,177.083 312.000,177.586 313.600,178.082 315.200,178.571 316.800,179.054 318.400,179.530 320.000,180.000 321.600,180.464 323.200,180.921 324.800,181.373 326.400,181.818 328.000,182.258 329.600,182.692 331.200,183.121 332.800,183.544 334.400,183.962 336.000,184.375 337.600,184.783 339.200,185.185 340.800,185.583 342.400,185.976 344.000,186.364 345.600,186.747 347.200,187.126 348.800,187.500 350.400,187.870 352.000,188.235 353.600,188.596 355.200,188.953 356.800,189.306 358.400,189.655 360.000,190.000 361.600,190.341 363.200,190.678 364.800,191.011 366.400,191.341 368.000,191.667 369.600,191.989 371.200,192.308 372.800,192.623 374.400,192.935 376.000,193.243 377.600,193.548 379.200,193.850 380.800,194.149 382.400,194.444 384.000,194.737 385.600,195.026 387.200,195.312 388.800,195.596 390.400,195.876 392.000,196.154 393.600,196.429 395.200,196.701 396.800,196.970 398.400,197.236 400.000,197.500 401.600,197.761 403.200,198.020 404.800,198.276 406.400,198.529 408.000,198.780 409.600,199.029 411.200,199.275 412.800,199.519 414.400,199.761 416.000,200.000 417.600,200.237 419.200,200.472 420.800,200.704 422.400,200.935 424.000,201.163 425.600,201.389 427.200,201.613 428.800,201.835 430.400,202.055 432.000,202.273 433.600,202.489 435.200,202.703 436.800,202.915 438.400,203.125 440.000,203.333 441.600,203.540 443.200,203.744 444.800,203.947 446.400,204.148 448.000,204.348\" fill=\"none\" stroke=\"#096c9a\" stroke-width=\"3.5\"/><circle cx=\"240\" cy=\"145\" r=\"5\" fill=\"#096c9a\"/><text x=\"240\" y=\"184\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">P</text><text x=\"80\" y=\"285\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><text x=\"450\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">x</text><text x=\"60\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">y</text><text x=\"250\" y=\"310\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172e46\">Orange: tangent. Skuggat: triangel.</text></svg></span>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv tangentlinjen med den okända punkten</p><p>Kalla tangentpunktens x-koordinat a. Punkten är (a, 1/a) och tangentens lutning är −1/a².</p><div class=\"facit-matte\">\\[y-1/a=-(x-a)/a^2\\]</div></li><li><p class=\"facit-rubrik\">Utveckla tangentens ekvation</p><p>Tangentens ekvation kan därför skrivas</p><div class=\"facit-matte\">\\[y=-x/a^2+2/a\\]</div></li><li><p class=\"facit-rubrik\">Använd axelskärningarna som bas och höjd</p><p>Skärningarna med axlarna ger basen 2a och höjden 2/a. Arean blir</p><div class=\"facit-matte\">\\[A=\\frac{2a\\cdot(2/a)}2=2\\]</div></li><li><p class=\"facit-rubrik\">Arean beror inte på tangentpunktens läge</p><p>Parametern försvinner: arean är samma för varje positivt a.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 2 areaenheter.</strong></p></div>",
     "ledtrad": "<p>Uttryck tangentens båda axelskärningar med hjälp av samma okända tangentpunkt.</p>",
     "rättSvar": 2,
@@ -170387,5 +170471,1103 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Ligger derivatans nollställe i det tillåtna intervallet?</p>",
     "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "2.1538",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken potens är lika med \\(\\dfrac{1}{x^3}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ exponent: \\(x^{-n}=\\dfrac{1}{x^n}\\)</p><div class=\"facit-matte\">\\[\\frac{1}{x^3}=x^{-3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^{-3}\\)</p></div>",
+    "familj": "Negativa exponenter",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(x^{-3}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(x^{3}\\)",
+        "ratt": false,
+        "kommentar": "\\(x^3\\) är inte en kvot. Den står i täljaren."
+      },
+      {
+        "txt": "\\(x^{1/3}\\)",
+        "ratt": false,
+        "kommentar": "\\(x^{1/3}\\) är kubikroten ur \\(x\\), inte ett bråk."
+      },
+      {
+        "txt": "\\(x^{-3}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(-3x\\)",
+        "ratt": false,
+        "kommentar": "Exponenten är inte en faktor. \\(-3x\\) är tre gånger \\(-x\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Ett tal i nämnaren kan flyttas upp om exponenten byter tecken.</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1539",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken potens är lika med \\(\\sqrt[3]{x}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rot som potens: \\(\\sqrt[n]{x}=x^{1/n}\\)</p><div class=\"facit-matte\">\\[\\sqrt[3]{x}=x^{1/3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^{1/3}\\)</p></div>",
+    "familj": "Rötter och bråkexponenter",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(x^{1/3}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(x^{3}\\)",
+        "ratt": false,
+        "kommentar": "\\(x^3\\) är \\(x\\cdot x\\cdot x\\), inte en rot."
+      },
+      {
+        "txt": "\\(x^{-3}\\)",
+        "ratt": false,
+        "kommentar": "\\(x^{-3}\\) är \\(\\frac{1}{x^3}\\)."
+      },
+      {
+        "txt": "\\(3x\\)",
+        "ratt": false,
+        "kommentar": "Roten är ingen multiplikation med 3."
+      },
+      {
+        "txt": "\\(x^{1/3}\\)",
+        "ratt": true
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Tänk på att \\(\\sqrt{x}=x^{1/2}\\). Vad blir det för en tredjeroten?</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1540",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Derivera \\(f(x)=x^{-2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-2x^{-2-1}=-2x^{-3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=-2x^{-3}\\)</p></div>",
+    "familj": "Negativa exponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "-2x^(-3)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Exponenten \\(-2\\) flyttas ner som faktor och minskar sedan med 1.</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08",
+    "kgInstruktion": "Skriv derivatan, till exempel 3x^2-2/x^2."
+  },
+  {
+    "id": "2.1541",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(f^{\\prime}(4)\\) då \\(f(x)=4\\sqrt{x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv roten som en potens: \\(\\sqrt{x}=x^{1/2}\\)</p><div class=\"facit-matte\">\\[f(x)=4x^{1/2}\\]</div></li><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=4\\cdot\\tfrac12x^{-1/2}=\\frac{2}{\\sqrt{x}}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(4)=\\frac{2}{2}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(4)=1\\)</p></div>",
+    "familj": "Rötter och bråkexponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv \\(4\\sqrt{x}\\) som \\(4x^{1/2}\\) innan du deriverar.</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1542",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(f^{\\prime}(2)\\) då \\(f(x)=\\dfrac{8}{x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv som potens: \\(\\dfrac{8}{x}=8x^{-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-8x^{-2}=-\\frac{8}{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(2)=-\\frac{8}{4}=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(2)=-2\\)</p></div>",
+    "familj": "Negativa exponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -2,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv \\(\\frac{8}{x}\\) som \\(8x^{-1}\\).</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1543",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till \\(f(x)=\\dfrac{4}{x}\\) och tangenten i punkten \\((2,\\,2)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"Grafen till f(x) = 4/x och en rät linje som tangerar grafen i punkten (2, 2). Linjen går genom (0, 4) och (4, 0)\" style=\"max-width:100%;height:auto\"><title>Grafen till f(x) = 4/x och en rät linje som tangerar grafen i punkten (2, 2). Linjen går genom (0, 4) och (4, 0)</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"40.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"87.0\" y1=\"260.0\" x2=\"87.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"134.0\" y1=\"260.0\" x2=\"134.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"181.0\" y1=\"260.0\" x2=\"181.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"228.0\" y1=\"260.0\" x2=\"228.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"275.0\" y1=\"260.0\" x2=\"275.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"260.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"322.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"219.7\" x2=\"322.0\" y2=\"219.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"179.3\" x2=\"322.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"139.0\" x2=\"322.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"98.7\" x2=\"322.0\" y2=\"98.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"58.3\" x2=\"322.0\" y2=\"58.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"323.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,260.0 323.0,264.1 323.0,255.9\" fill=\"#203746\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"40.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"40.0,8.0 44.0,17.0 36.0,17.0\" fill=\"#203746\"/><line x1=\"40.0\" y1=\"256.0\" x2=\"40.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"87.0\" y1=\"256.0\" x2=\"87.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"87.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"134.0\" y1=\"256.0\" x2=\"134.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"134.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"181.0\" y1=\"256.0\" x2=\"181.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"181.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"228.0\" y1=\"256.0\" x2=\"228.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"228.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"275.0\" y1=\"256.0\" x2=\"275.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"275.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"322.0\" y1=\"256.0\" x2=\"322.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"322.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"36.0\" y1=\"260.0\" x2=\"44.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"36.0\" y1=\"219.7\" x2=\"44.0\" y2=\"219.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"36.0\" y1=\"179.3\" x2=\"44.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"36.0\" y1=\"139.0\" x2=\"44.0\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"36.0\" y1=\"98.7\" x2=\"44.0\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"103.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"36.0\" y1=\"58.3\" x2=\"44.0\" y2=\"58.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"62.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"36.0\" y1=\"18.0\" x2=\"44.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"330.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"49.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"72.0,22.7 73.0,30.2 74.0,37.3 75.1,43.9 76.1,50.1 77.2,56.0 78.2,61.6 79.3,66.8 80.3,71.8 81.3,76.6 82.4,81.1 83.4,85.4 84.5,89.5 85.5,93.4 86.5,97.1 87.6,100.7 88.6,104.1 89.7,107.3 90.7,110.5 91.8,113.5 92.8,116.4 93.8,119.2 94.9,121.8 95.9,124.4 97.0,126.9 98.0,129.3 99.0,131.6 100.1,133.8 101.1,136.0 102.2,138.0 103.2,140.0 104.3,142.0 105.3,143.9 106.3,145.7 107.4,147.5 108.4,149.2 109.5,150.8 110.5,152.5 111.5,154.0 112.6,155.5 113.6,157.0 114.7,158.5 115.7,159.9 116.8,161.2 117.8,162.5 118.8,163.8 119.9,165.1 120.9,166.3 122.0,167.5 123.0,168.7 124.1,169.8 125.1,170.9 126.1,172.0 127.2,173.0 128.2,174.0 129.3,175.1 130.3,176.0 131.3,177.0 132.4,177.9 133.4,178.8 134.5,179.7 135.5,180.6 136.6,181.5 137.6,182.3 138.6,183.1 139.7,183.9 140.7,184.7 141.8,185.5 142.8,186.2 143.8,187.0 144.9,187.7 145.9,188.4 147.0,189.1 148.0,189.8 149.1,190.5 150.1,191.1 151.1,191.8 152.2,192.4 153.2,193.0 154.3,193.6 155.3,194.2 156.3,194.8 157.4,195.4 158.4,196.0 159.5,196.5 160.5,197.1 161.6,197.6 162.6,198.2 163.6,198.7 164.7,199.2 165.7,199.7 166.8,200.2 167.8,200.7 168.9,201.2 169.9,201.6 170.9,202.1 172.0,202.5 173.0,203.0 174.1,203.4 175.1,203.9 176.1,204.3 177.2,204.7 178.2,205.1 179.3,205.6 180.3,206.0 181.4,206.4 182.4,206.7 183.4,207.1 184.5,207.5 185.5,207.9 186.6,208.3 187.6,208.6 188.6,209.0 189.7,209.3 190.7,209.7 191.8,210.0 192.8,210.4 193.9,210.7 194.9,211.0 195.9,211.4 197.0,211.7 198.0,212.0 199.1,212.3 200.1,212.6 201.1,212.9 202.2,213.2 203.2,213.5 204.3,213.8 205.3,214.1 206.4,214.4 207.4,214.7 208.4,215.0 209.5,215.3 210.5,215.5 211.6,215.8 212.6,216.1 213.6,216.3 214.7,216.6 215.7,216.9 216.8,217.1 217.8,217.4 218.9,217.6 219.9,217.9 220.9,218.1 222.0,218.3 223.0,218.6 224.1,218.8 225.1,219.0 226.2,219.3 227.2,219.5 228.2,219.7 229.3,219.9 230.3,220.2 231.4,220.4 232.4,220.6 233.4,220.8 234.5,221.0 235.5,221.2 236.6,221.4 237.6,221.6 238.7,221.8 239.7,222.0 240.7,222.2 241.8,222.4 242.8,222.6 243.9,222.8 244.9,223.0 245.9,223.2 247.0,223.4 248.0,223.6 249.1,223.7 250.1,223.9 251.2,224.1 252.2,224.3 253.2,224.4 254.3,224.6 255.3,224.8 256.4,225.0 257.4,225.1 258.4,225.3 259.5,225.5 260.5,225.6 261.6,225.8 262.6,225.9 263.7,226.1 264.7,226.3 265.7,226.4 266.8,226.6 267.8,226.7 268.9,226.9 269.9,227.0 271.0,227.2 272.0,227.3 273.0,227.5 274.1,227.6 275.1,227.7 276.2,227.9 277.2,228.0 278.2,228.2 279.3,228.3 280.3,228.4 281.4,228.6 282.4,228.7 283.5,228.9 284.5,229.0 285.5,229.1 286.6,229.2 287.6,229.4 288.7,229.5 289.7,229.6 290.7,229.8 291.8,229.9 292.8,230.0 293.9,230.1 294.9,230.3 296.0,230.4 297.0,230.5 298.0,230.6 299.1,230.7 300.1,230.8 301.2,231.0 302.2,231.1 303.2,231.2 304.3,231.3 305.3,231.4 306.4,231.5 307.4,231.6 308.5,231.8 309.5,231.9 310.5,232.0 311.6,232.1 312.6,232.2 313.7,232.3 314.7,232.4 315.7,232.5 316.8,232.6 317.8,232.7 318.9,232.8 319.9,232.9 321.0,233.0 322.0,233.1\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"40.0,98.7 40.8,99.3 41.6,100.0 42.4,100.7 43.1,101.4 43.9,102.0 44.7,102.7 45.5,103.4 46.3,104.0 47.0,104.7 47.8,105.4 48.6,106.1 49.4,106.7 50.2,107.4 51.0,108.1 51.8,108.8 52.5,109.4 53.3,110.1 54.1,110.8 54.9,111.4 55.7,112.1 56.5,112.8 57.2,113.5 58.0,114.1 58.8,114.8 59.6,115.5 60.4,116.1 61.1,116.8 61.9,117.5 62.7,118.2 63.5,118.8 64.3,119.5 65.1,120.2 65.8,120.8 66.6,121.5 67.4,122.2 68.2,122.9 69.0,123.5 69.8,124.2 70.5,124.9 71.3,125.6 72.1,126.2 72.9,126.9 73.7,127.6 74.5,128.2 75.2,128.9 76.0,129.6 76.8,130.3 77.6,130.9 78.4,131.6 79.2,132.3 79.9,132.9 80.7,133.6 81.5,134.3 82.3,135.0 83.1,135.6 83.9,136.3 84.7,137.0 85.4,137.7 86.2,138.3 87.0,139.0 87.8,139.7 88.6,140.3 89.3,141.0 90.1,141.7 90.9,142.4 91.7,143.0 92.5,143.7 93.3,144.4 94.0,145.1 94.8,145.7 95.6,146.4 96.4,147.1 97.2,147.7 98.0,148.4 98.8,149.1 99.5,149.8 100.3,150.4 101.1,151.1 101.9,151.8 102.7,152.4 103.5,153.1 104.2,153.8 105.0,154.5 105.8,155.1 106.6,155.8 107.4,156.5 108.2,157.2 108.9,157.8 109.7,158.5 110.5,159.2 111.3,159.8 112.1,160.5 112.9,161.2 113.6,161.9 114.4,162.5 115.2,163.2 116.0,163.9 116.8,164.5 117.5,165.2 118.3,165.9 119.1,166.6 119.9,167.2 120.7,167.9 121.5,168.6 122.2,169.2 123.0,169.9 123.8,170.6 124.6,171.3 125.4,171.9 126.2,172.6 127.0,173.3 127.7,174.0 128.5,174.6 129.3,175.3 130.1,176.0 130.9,176.6 131.7,177.3 132.4,178.0 133.2,178.7 134.0,179.3 134.8,180.0 135.6,180.7 136.3,181.3 137.1,182.0 137.9,182.7 138.7,183.4 139.5,184.0 140.3,184.7 141.1,185.4 141.8,186.1 142.6,186.7 143.4,187.4 144.2,188.1 145.0,188.7 145.8,189.4 146.5,190.1 147.3,190.8 148.1,191.4 148.9,192.1 149.7,192.8 150.4,193.4 151.2,194.1 152.0,194.8 152.8,195.5 153.6,196.1 154.4,196.8 155.2,197.5 155.9,198.2 156.7,198.8 157.5,199.5 158.3,200.2 159.1,200.8 159.8,201.5 160.6,202.2 161.4,202.9 162.2,203.5 163.0,204.2 163.8,204.9 164.6,205.6 165.3,206.2 166.1,206.9 166.9,207.6 167.7,208.2 168.5,208.9 169.2,209.6 170.0,210.3 170.8,210.9 171.6,211.6 172.4,212.3 173.2,212.9 174.0,213.6 174.7,214.3 175.5,215.0 176.3,215.6 177.1,216.3 177.9,217.0 178.7,217.7 179.4,218.3 180.2,219.0 181.0,219.7 181.8,220.3 182.6,221.0 183.3,221.7 184.1,222.4 184.9,223.0 185.7,223.7 186.5,224.4 187.3,225.0 188.1,225.7 188.8,226.4 189.6,227.1 190.4,227.7 191.2,228.4 192.0,229.1 192.8,229.8 193.5,230.4 194.3,231.1 195.1,231.8 195.9,232.4 196.7,233.1 197.5,233.8 198.2,234.5 199.0,235.1 199.8,235.8 200.6,236.5 201.4,237.1 202.2,237.8 202.9,238.5 203.7,239.2 204.5,239.8 205.3,240.5 206.1,241.2 206.8,241.8 207.6,242.5 208.4,243.2 209.2,243.9 210.0,244.5 210.8,245.2 211.5,245.9 212.3,246.6 213.1,247.2 213.9,247.9 214.7,248.6 215.5,249.2 216.2,249.9 217.0,250.6 217.8,251.3 218.6,251.9 219.4,252.6 220.2,253.3 221.0,253.9 221.7,254.6 222.5,255.3 223.3,256.0 224.1,256.6 224.9,257.3 225.7,258.0 226.4,258.7 227.2,259.3 228.0,260.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"134.0\" cy=\"179.3\" r=\"5\" fill=\"#b13b19\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"144.0\" y=\"175.3\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(2, 2)</text><text x=\"82.3\" y=\"30.1\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 4/x</text></svg></span><p>Bestäm tangentens lutning.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen är \\(f^{\\prime}(2)\\). Skriv \\(f(x)=4x^{-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-4x^{-2}=-\\frac{4}{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(2)=-\\frac{4}{4}=-1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i figuren</p><p>Tangenten går från \\((0,\\,4)\\) till \\((4,\\,0)\\). Den sjunker 4 när den går 4 åt höger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är −1.</p></div>",
+    "familj": "Negativa exponenter",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -1,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Tangentens lutning är derivatan i \\(x=2\\). Du kan också läsa av två punkter på linjen.</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1544",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken är derivatan av \\(f(x)=x^{1/3}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=\\tfrac13x^{\\frac13-1}=\\tfrac13x^{-2/3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac13x^{-2/3}\\)</p></div>",
+    "familj": "Rötter och bråkexponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(\\frac13x^{-2/3}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(\\frac13x^{-1/3}\\)",
+        "ratt": false,
+        "kommentar": "Exponenten ska minska med 1: \\(\\frac13-1=-\\frac23\\), inte \\(-\\frac13\\)."
+      },
+      {
+        "txt": "\\(\\frac13x^{-2/3}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x^{-2/3}\\)",
+        "ratt": false,
+        "kommentar": "Den gamla exponenten \\(\\frac13\\) ska också stå som faktor."
+      },
+      {
+        "txt": "\\(\\frac34x^{4/3}\\)",
+        "ratt": false,
+        "kommentar": "Här har exponenten ökat. Det är en primitiv funktion, inte derivatan."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Exponenten minskar med 1 när du deriverar. Vad blir \\(\\frac13-1\\)?</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1545",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett föremål har efter \\(t\\) sekunder rört sig sträckan \\(s(t)=6\\sqrt{t}\\) m.</p><p>Bestäm \\(s^{\\prime}(1)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv roten som en potens</p><div class=\"facit-matte\">\\[s(t)=6t^{1/2}\\]</div></li><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[s^{\\prime}(t)=3t^{-1/2}=\\frac{3}{\\sqrt{t}}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=1\\)</p><div class=\"facit-matte\">\\[s^{\\prime}(1)=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(s^{\\prime}(1)=3\\) m/s</p></div>",
+    "familj": "Rötter och bråkexponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv \\(6\\sqrt{t}\\) som \\(6t^{1/2}\\). Derivatan är farten i m/s.</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1546",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken funktion har derivatan \\(f^{\\prime}(x)=-\\dfrac{1}{x^2}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera \\(\\frac1x=x^{-1}\\)</p><div class=\"facit-matte\">\\[D(x^{-1})=-x^{-2}=-\\frac{1}{x^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=\\frac1x\\)</p></div>",
+    "familj": "Negativa exponenter",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(f(x)=\\frac1x\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(f(x)=-\\frac1x\\)",
+        "ratt": false,
+        "kommentar": "Derivatan av \\(-x^{-1}\\) är \\(x^{-2}\\), som är positiv."
+      },
+      {
+        "txt": "\\(f(x)=\\frac{1}{x^2}\\)",
+        "ratt": false,
+        "kommentar": "Derivatan av \\(x^{-2}\\) är \\(-2x^{-3}\\)."
+      },
+      {
+        "txt": "\\(f(x)=\\frac1x\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(f(x)=-x^{-2}\\)",
+        "ratt": false,
+        "kommentar": "Derivatan av \\(-x^{-2}\\) är \\(2x^{-3}\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera alternativen och jämför.</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1547",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Skriv \\(\\dfrac{5}{x^2}\\) på formen \\(ax^n\\).</p><p>Bestäm \\(a\\) och \\(n\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ exponent: \\(\\dfrac{1}{x^2}=x^{-2}\\)</p><div class=\"facit-matte\">\\[\\frac{5}{x^2}=5\\cdot x^{-2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\) och \\(n=-2\\)</p></div>",
+    "familj": "Negativa exponenter",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      -2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Talet 5 är kvar som faktor. Vad blir exponenten när \\(x^2\\) flyttas upp ur nämnaren?</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "n"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1548",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(f^{\\prime}(1)\\) då \\(f(x)=x^{-3}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-3x^{-4}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(1)=-3\\cdot1=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(1)=-3\\)</p></div>",
+    "familj": "Negativa exponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -3,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Exponenten \\(-3\\) blir faktor. Vad är \\(1^{-4}\\)?</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1549",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Derivatan av \\(x^n\\) är \\(5x^4\\).</p><p>Bestäm \\(n\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[D(x^n)=nx^{n-1}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(5x^4\\)</p><div class=\"facit-matte\">\\[n=5\\quad\\text{och}\\quad n-1=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=5\\)</p></div>",
+    "familj": "Potensderivata – samband och parametrar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Exponenten flyttas ner som faktor. Vilken var exponenten före deriveringen?</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1550",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm \\(f^{\\prime}(2)\\) då \\(f(x)=x^2+\\dfrac{2}{x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\frac2x=2x^{-1}\\). Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x-2x^{-2}=2x-\\frac{2}{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(2)=4-\\frac{2}{4}=3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(2)=3{,}5\\)</p></div>",
+    "familj": "Negativa exponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.5,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera \\(x^2\\) och \\(2x^{-1}\\) var för sig.</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1551",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=6\\sqrt{x}-x\\), där \\(x\\gt0\\).</p><p>För vilket \\(x\\) är \\(f^{\\prime}(x)=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^{-1/2}-1=\\frac{3}{\\sqrt{x}}-1\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[\\frac{3}{\\sqrt{x}}=1\\quad\\Rightarrow\\quad\\sqrt{x}=3\\quad\\Rightarrow\\quad x=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9\\)</p></div>",
+    "familj": "Rötter och bråkexponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv \\(6\\sqrt{x}\\) som \\(6x^{1/2}\\). Lös sedan ekvationen \\(\\frac{3}{\\sqrt{x}}=1\\).</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1552",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Tangenten till \\(y=\\dfrac1x\\) har lutningen \\(-4\\) i en punkt där \\(x\\gt0\\).</p><p>Bestäm \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(x^{-1}\\)</p><div class=\"facit-matte\">\\[y^{\\prime}=-x^{-2}=-\\frac{1}{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt lutningen till −4</p><div class=\"facit-matte\">\\[-\\frac{1}{x^2}=-4\\quad\\Rightarrow\\quad x^2=\\frac14\\quad\\Rightarrow\\quad x=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\frac12\\)</p></div>",
+    "familj": "Negativa exponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.5,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp ekvationen \\(-\\frac{1}{x^2}=-4\\). Kom ihåg att \\(x\\gt0\\).</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1553",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm ekvationen för tangenten till \\(y=\\sqrt{x}\\) i punkten där \\(x=4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten: \\(y(4)=\\sqrt4=2\\)</p><div class=\"facit-matte\">\\[(4,\\,2)\\]</div></li><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[y^{\\prime}=\\tfrac12x^{-1/2}=\\frac{1}{2\\sqrt{x}}\\quad\\Rightarrow\\quad k=\\frac{1}{2\\cdot2}=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Räta linjens ekvation \\(y=kx+m\\) genom \\((4,\\,2)\\)</p><div class=\"facit-matte\">\\[2=\\tfrac14\\cdot4+m\\quad\\Rightarrow\\quad m=1\\]</div></li><li><p class=\"facit-rubrik\">Tangenten</p><div class=\"facit-matte\">\\[y=\\tfrac14x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\frac14x+1\\)</p></div>",
+    "familj": "Rötter och bråkexponenter",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x/4+1",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Du behöver en punkt och en lutning. Lutningen är derivatan i \\(x=4\\).</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08",
+    "kgInstruktion": "Skriv tangentens ekvation, till exempel y=2x-3."
+  },
+  {
+    "id": "2.1554",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Derivera \\(f(x)=\\dfrac{x^2+3}{x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje term med \\(x\\)</p><div class=\"facit-matte\">\\[f(x)=\\frac{x^2}{x}+\\frac{3}{x}=x+3x^{-1}\\]</div></li><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=1-3x^{-2}=1-\\frac{3}{x^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=1-\\frac{3}{x^2}\\)</p></div>",
+    "familj": "Negativa exponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "1-3/x^2",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv bråket som en summa av två termer innan du deriverar.</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08",
+    "kgInstruktion": "Skriv derivatan, till exempel 3x^2-2/x^2."
+  },
+  {
+    "id": "2.1555",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm \\(f^{\\prime}(8)\\) då \\(f(x)=\\sqrt[3]{x}\\).</p>",
+    "kgInstruktion": "Svara i bråkform eller med minst tre decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv roten som en potens</p><div class=\"facit-matte\">\\[f(x)=x^{1/3}\\]</div></li><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=\\tfrac13x^{-2/3}=\\frac{1}{3\\sqrt[3]{x^2}}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=8\\): \\(\\sqrt[3]{64}=4\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(8)=\\frac{1}{3\\cdot4}=\\frac{1}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(8)=\\frac{1}{12}\\)</p></div>",
+    "familj": "Rötter och bråkexponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.08333333333333333,
+    "tolerans": 0.0005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv \\(\\sqrt[3]{x}=x^{1/3}\\). Vad är \\(8^{2/3}\\)?</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1556",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Kostnaden per enhet är \\(K(x)=\\dfrac{2000}{x}+5x\\) kr när ett företag tillverkar \\(x\\) enheter.</p><p>Bestäm \\(K^{\\prime}(10)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\frac{2000}{x}=2000x^{-1}\\). Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[K^{\\prime}(x)=-2000x^{-2}+5=-\\frac{2000}{x^2}+5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=10\\)</p><div class=\"facit-matte\">\\[K^{\\prime}(10)=-\\frac{2000}{100}+5=-15\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>När tillverkningen ökar från 10 enheter minskar kostnaden per enhet med cirka 15 kr per extra enhet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(K^{\\prime}(10)=-15\\)</p></div>",
+    "familj": "Potensderivata – samband och parametrar",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -15,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera \\(2000x^{-1}\\) och \\(5x\\) var för sig.</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1557",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vad händer med lutningen hos tangenten till \\(y=\\sqrt{x}\\) när \\(x\\) växer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan: \\(y^{\\prime}=\\dfrac{1}{2\\sqrt{x}}\\)</p><p>Nämnaren \\(2\\sqrt{x}\\) är positiv och växer när \\(x\\) växer.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Derivatan är alltid positiv men blir allt mindre. Grafen stiger allt långsammare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen blir mindre men är alltid positiv.</p></div>",
+    "familj": "Rötter och bråkexponenter",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Lutningen blir mindre men är alltid positiv.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Lutningen växer hela tiden.",
+        "ratt": false,
+        "kommentar": "Grafen stiger, men derivatan \\(\\frac{1}{2\\sqrt{x}}\\) blir mindre."
+      },
+      {
+        "txt": "Lutningen blir mindre men är alltid positiv.",
+        "ratt": true
+      },
+      {
+        "txt": "Lutningen är hela tiden densamma.",
+        "ratt": false,
+        "kommentar": "Det gäller bara räta linjer. Här beror derivatan på \\(x\\)."
+      },
+      {
+        "txt": "Lutningen blir negativ till slut.",
+        "ratt": false,
+        "kommentar": "\\(\\frac{1}{2\\sqrt{x}}\\) är alltid positiv för \\(x\\gt0\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv derivatan som \\(\\frac{1}{2\\sqrt{x}}\\). Vad händer med ett bråk när nämnaren växer?</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1558",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=ax^{-1}\\), där \\(a\\) är en konstant. Det gäller att \\(f^{\\prime}(2)=3\\).</p><p>Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-ax^{-2}=-\\frac{a}{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(f^{\\prime}(2)=3\\)</p><div class=\"facit-matte\">\\[-\\frac{a}{4}=3\\quad\\Rightarrow\\quad a=-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-12\\)</p></div>",
+    "familj": "Potensderivata – samband och parametrar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -12,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera med \\(a\\) kvar. Sätt sedan in \\(x=2\\) och sätt det lika med 3.</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1559",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm \\(f^{\\prime}(4)\\) då \\(f(x)=x\\sqrt{x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv som en potens: \\(x\\cdot x^{1/2}=x^{3/2}\\)</p><div class=\"facit-matte\">\\[f(x)=x^{3/2}\\]</div></li><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=\\tfrac32x^{1/2}=\\tfrac32\\sqrt{x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(4)=\\tfrac32\\cdot2=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(4)=3\\)</p></div>",
+    "familj": "Rötter och bråkexponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Potenser med samma bas multipliceras genom att exponenterna adderas.</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1560",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm punkten på kurvan \\(y=\\dfrac4x\\), där \\(x\\gt0\\), där tangenten har lutningen \\(-4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(4x^{-1}\\)</p><div class=\"facit-matte\">\\[y^{\\prime}=-\\frac{4}{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Lutningen −4</p><div class=\"facit-matte\">\\[-\\frac{4}{x^2}=-4\\quad\\Rightarrow\\quad x^2=1\\quad\\Rightarrow\\quad x=1\\]</div></li><li><p class=\"facit-rubrik\">\\(y\\)-koordinaten</p><div class=\"facit-matte\">\\[y=\\frac41=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((1,\\,4)\\)</p></div>",
+    "familj": "Negativa exponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1,
+      4
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lös \\(y^{\\prime}=-4\\). Glöm inte att räkna ut \\(y\\)-koordinaten.</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x",
+      "y"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1561",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Tangenten till \\(y=\\sqrt{x}\\) i punkten där \\(x=a\\) skär \\(y\\)-axeln i \\(y=3\\).</p><p>Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i \\(x=a\\): \\(y^{\\prime}=\\dfrac{1}{2\\sqrt{x}}\\)</p><div class=\"facit-matte\">\\[k=\\frac{1}{2\\sqrt a}\\]</div></li><li><p class=\"facit-rubrik\">Tangenten genom \\((a,\\,\\sqrt a)\\)</p><div class=\"facit-matte\">\\[y=\\frac{1}{2\\sqrt a}(x-a)+\\sqrt a\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><div class=\"facit-matte\">\\[y=-\\frac{a}{2\\sqrt a}+\\sqrt a=-\\frac{\\sqrt a}{2}+\\sqrt a=\\frac{\\sqrt a}{2}\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(y=3\\)</p><div class=\"facit-matte\">\\[\\frac{\\sqrt a}{2}=3\\quad\\Rightarrow\\quad\\sqrt a=6\\quad\\Rightarrow\\quad a=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=36\\)</p></div>",
+    "familj": "Rötter och bråkexponenter",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 36,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp tangentens ekvation i punkten \\((a,\\,\\sqrt a)\\) och sätt in \\(x=0\\).</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1562",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Kostnaden per enhet är \\(K(x)=\\dfrac{3200}{x}+2x\\) kr när \\(x\\) enheter tillverkas.</p><p>Vilken är den lägsta kostnaden per enhet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[K^{\\prime}(x)=-3200x^{-2}+2\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(K^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[2=\\frac{3200}{x^2}\\quad\\Rightarrow\\quad x^2=1600\\quad\\Rightarrow\\quad x=40\\]</div></li><li><p class=\"facit-rubrik\">Minimum: \\(K^{\\prime}(x)\\) byter tecken från − till +</p><p>\\(K^{\\prime}(20)=-6\\) och \\(K^{\\prime}(80)=1{,}5\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=40\\)</p><div class=\"facit-matte\">\\[K(40)=80+80=160\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lägsta kostnaden är 160 kr per enhet.</p></div>",
+    "familj": "Potensderivata – samband och parametrar",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 160,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv \\(\\frac{3200}{x}\\) som en potens och lös \\(K^{\\prime}(x)=0\\).</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1563",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f(x)=x^n\\), där \\(n\\) är ett positivt heltal, gäller att \\(f^{\\prime}(4)=f(4)\\).</p><p>Bestäm \\(n\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(4)=n\\cdot4^{n-1}\\]</div></li><li><p class=\"facit-rubrik\">Sätt lika</p><div class=\"facit-matte\">\\[n\\cdot4^{n-1}=4^n=4\\cdot4^{n-1}\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(4^{n-1}\\)</p><div class=\"facit-matte\">\\[n=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=4\\)</p></div>",
+    "familj": "Potensderivata – samband och parametrar",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv \\(4^n\\) som \\(4\\cdot4^{n-1}\\).</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1564",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Funktionerna är \\(f(x)=4\\sqrt{x}\\) och \\(g(x)=-\\dfrac{16}{x}\\), där \\(x\\gt0\\).</p><p>För vilket \\(x\\) har graferna tangenter med samma lutning?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatorna</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(x)&=2x^{-1/2}=\\frac{2}{\\sqrt x}\\\\&g^{\\prime}(x)&=16x^{-2}=\\frac{16}{x^2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(f^{\\prime}(x)=g^{\\prime}(x)\\)</p><div class=\"facit-matte\">\\[\\frac{2}{\\sqrt x}=\\frac{16}{x^2}\\quad\\Rightarrow\\quad 2x^2=16\\sqrt x\\quad\\Rightarrow\\quad x^{3/2}=8\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=8^{2/3}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+    "familj": "Negativa exponenter",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt derivatorna lika. Samla alla potenser av \\(x\\) på ena sidan.</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1565",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Bestäm \\(f^{\\prime}(4)\\) då \\(f(x)=\\dfrac{1}{\\sqrt{x}}\\).</p>",
+    "kgInstruktion": "Svara i bråkform eller med minst fyra decimaler.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv som en potens</p><div class=\"facit-matte\">\\[f(x)=x^{-1/2}\\]</div></li><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-\\tfrac12x^{-3/2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\): \\(4^{3/2}=8\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(4)=-\\frac{1}{2\\cdot8}=-\\frac{1}{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(4)=-\\frac{1}{16}\\)</p></div>",
+    "familj": "Rötter och bråkexponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -0.0625,
+    "tolerans": 5e-05,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv \\(\\frac{1}{\\sqrt x}\\) som \\(x^{-1/2}\\). Vad är \\(4^{3/2}\\)?</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1566",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En låda utan lock har kvadratisk botten och volymen 32 dm³. Plåten ska räcka till botten och fyra sidor.</p><p>Hur liten kan lådans area bli?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Botten \\(x\\) dm i kvadrat, höjden \\(h\\) dm</p><div class=\"facit-matte\">\\[x^2h=32\\quad\\Rightarrow\\quad h=\\frac{32}{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Area: botten och fyra sidor</p><div class=\"facit-matte\">\\[A(x)=x^2+4xh=x^2+\\frac{128}{x}=x^2+128x^{-1}\\]</div></li><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[A^{\\prime}(x)=2x-128x^{-2}=0\\quad\\Rightarrow\\quad x^3=64\\quad\\Rightarrow\\quad x=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[A(4)=16+32=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den minsta arean är 48 dm².</p></div>",
+    "familj": "Potensderivata – samband och parametrar",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 48,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "dm²",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv höjden med hjälp av \\(x\\) och volymen. Då beror arean bara på \\(x\\).</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1567",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Funktionen \\(f(x)=a\\sqrt{x}+bx\\) har sitt största värde 4 där \\(x=4\\).</p><p>Bestäm \\(a\\) och \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=\\frac{a}{2\\sqrt x}+b\\]</div></li><li><p class=\"facit-rubrik\">Extrempunkt i \\(x=4\\): \\(f^{\\prime}(4)=0\\)</p><div class=\"facit-matte\">\\[\\frac a4+b=0\\quad\\Rightarrow\\quad b=-\\frac a4\\]</div></li><li><p class=\"facit-rubrik\">Värdet \\(f(4)=4\\)</p><div class=\"facit-matte\">\\[2a+4b=4\\quad\\Rightarrow\\quad 2a-a=4\\quad\\Rightarrow\\quad a=4\\]</div></li><li><p class=\"facit-rubrik\">Då är \\(b=-1\\)</p><p>\\(f(x)=4\\sqrt x-x\\). Derivatan \\(\\frac{2}{\\sqrt x}-1\\) byter tecken från + till − i \\(x=4\\), så det är ett maximum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\) och \\(b=-1\\)</p></div>",
+    "familj": "Rötter och bråkexponenter",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      4,
+      -1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Två villkor ger två ekvationer: \\(f^{\\prime}(4)=0\\) och \\(f(4)=4\\).</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1568",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Bestäm det kortaste avståndet från origo till en punkt på kurvan \\(y=\\dfrac1x\\), där \\(x\\gt0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndets kvadrat till \\((x,\\,\\frac1x)\\)</p><div class=\"facit-matte\">\\[D(x)=x^2+\\frac{1}{x^2}=x^2+x^{-2}\\]</div></li><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[D^{\\prime}(x)=2x-2x^{-3}=0\\quad\\Rightarrow\\quad x^4=1\\quad\\Rightarrow\\quad x=1\\]</div></li><li><p class=\"facit-rubrik\">Minsta avståndet</p><div class=\"facit-matte\">\\[\\sqrt{D(1)}=\\sqrt{1+1}=\\sqrt2\\approx1{,}41\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det kortaste avståndet är \\(\\sqrt2\\approx1{,}41\\).</p></div>",
+    "familj": "Negativa exponenter",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.4142135623730951,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Minimera avståndets kvadrat, så slipper du derivera en rot.</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "2.1569",
+    "kap": 2,
+    "omr": "derivata_potens",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Funktionen \\(f(x)=x^2+\\dfrac{k}{x}\\), där \\(x\\gt0\\), har en lokal minimipunkt där \\(x=3\\).</p><p>Bestäm minimivärdet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x-kx^{-2}=2x-\\frac{k}{x^2}\\]</div></li><li><p class=\"facit-rubrik\">Extrempunkt: \\(f^{\\prime}(3)=0\\)</p><div class=\"facit-matte\">\\[6-\\frac k9=0\\quad\\Rightarrow\\quad k=54\\]</div></li><li><p class=\"facit-rubrik\">Minimivärdet</p><div class=\"facit-matte\">\\[f(3)=9+\\frac{54}{3}=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimivärdet är 27.</p></div>",
+    "familj": "Potensderivata – samband och parametrar",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 27,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först \\(k\\) med villkoret \\(f^{\\prime}(3)=0\\).</p>",
+    "tillagd": "ma3 derivata_potens 2026-12-08"
   }
 ];

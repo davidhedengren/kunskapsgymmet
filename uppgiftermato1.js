@@ -33270,7 +33270,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Två produktionslinjer har kostnaderna</p><p>\\[K_1(x)=2x^2+20,\\]\\[K_2(x)=x^3-6x^2+18x+12.\\]</p><p>På intervallet \\(0\\le x\\le4\\), för vilket \\(x\\) överstiger \\(K_2(x)\\) värdet på \\(K_1(x)\\) med så mycket som möjligt?</p>",
+    "t": "<p>Två produktionslinjer har kostnaderna</p><p>\\[K_1(x)=2x^2+20,\\]\\[K_2(x)=x^3-6x^2+18x+12.\\]</p><p>För vilket \\(x\\) i intervallet \\(0\\le x\\le4\\) är skillnaden \\(K_2(x)-K_1(x)\\) så stor som möjligt?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden \\(K_2-K_1\\) som funktion</p><div class=\"facit-matte\">\\[D(x)=K_2(x)-K_1(x)=x^3-8x^2+18x-8\\]</div></li><li><p class=\"facit-rubrik\">\\(D'(x)=0\\) med pq-formeln</p><div class=\"facit-matte\">\\[3x^2-16x+18=0\\quad\\Leftrightarrow\\quad x^2-\\frac{16}{3}x+6=0\\]</div><div class=\"facit-matte\">\\[x=\\frac83\\pm\\sqrt{\\frac{64}{9}-6}=\\frac{8\\pm\\sqrt{10}}{3}\\]</div></li><li><p class=\"facit-rubrik\">Slutet intervall: jämför derivatans nollställen med ändpunkterna</p><div class=\"facit-matte\">\\[D(0)=-8,\\quad D(1{,}61)\\approx4{,}42\\]</div><div class=\"facit-matte\">\\[D(3{,}72)\\approx-0{,}27,\\quad D(4)=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\dfrac{8-\\sqrt{10}}{3}\\approx1{,}61\\)</p></div>",
     "familj": "Ekonomisk optimering",
     "geogebra": false,
@@ -34353,7 +34353,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett mindre företags vinst per dag modelleras av</p><p>\\[V(x)=-2x^2+48x-100,\\]</p><p>där \\(x\\) är antalet producerade tiotal enheter och \\(V\\) mäts i hundratal kronor.</p><p>Bestäm med derivata vilket \\(x\\)-värde som ger störst vinst och ange den största vinsten enligt modellen.</p>",
+    "t": "<p>Ett mindre företags vinst per dag modelleras av</p><p>\\[V(x)=-2x^2+48x-100,\\]</p><p>där \\(x\\) är antalet producerade tiotal enheter och \\(V\\) mäts i hundratal kronor.</p><p>Vilket värde på \\(x\\) ger störst vinst? Hur stor är vinsten då?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Derivera vinstfunktionen:</p><p>\\[V^{\\prime}(x)=-4x+48.\\]</p></li><li><p>Sätt derivatan lika med noll:</p><p>\\[-4x+48=0\\Rightarrow x=12.\\]</p></li><li><p>Eftersom \\(V^{\\prime\\prime}(x)=-4&lt;0\\) är detta ett maximum.</p><p>\\[V(12)=-2\\cdot12^2+48\\cdot12-100=188.\\]</p></li><li><p>Eftersom \\(x\\) anger tiotal enheter betyder \\(x=12\\) att företaget producerar 120 enheter.</p></li><li><p>Eftersom \\(V\\) mäts i hundratal kronor motsvarar \\(V(12)=188\\) en vinst på 18 800 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{120\\text{ enheter}}\\) och största vinsten är \\(\\boxed{18\\,800\\text{ kr}}\\).</p></div>",
     "familj": "Ekonomisk optimering",
     "geogebra": false,
@@ -34365,7 +34365,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Här är vinstfunktionen redan given. Bestäm var derivatan är noll och kontrollera att punkten ger ett maximum. Tolka sedan x-enheten i situationen.</p>",
+    "ledtrad": "<p>Lös \\(V^{\\prime}(x)=0\\). Tänk på att \\(x\\) räknas i tiotal enheter och \\(V\\) i hundratal kronor.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": false,
@@ -35445,7 +35445,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Arean av en rektangel med en viss fast omkrets kan beskrivas av</p><p>\\[A(x)=x(26-x),\\qquad 0&lt;x&lt;26.\\]</p><p>Bestäm det värde på \\(x\\) som ger störst area.</p>",
+    "t": "<p>En rektangel har omkretsen 52 cm. Om den ena sidan är \\(x\\) cm är arean</p><p>\\[A(x)=x(26-x),\\qquad 0&lt;x&lt;26.\\]</p><p>Vilket värde på \\(x\\) ger störst area?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut \\(x(26-x)\\) och derivera</p><div class=\"facit-matte\">\\[A(x)=26x-x^2,\\qquad A'(x)=26-2x\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(A'(x)=0\\)</p><div class=\"facit-matte\">\\[26-2x=0\\quad\\Rightarrow\\quad x=13\\]</div><p>\\(A'\\) går från + till −.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=13\\)</p></div>",
     "familj": "Optimering i givna modeller",
     "geogebra": false,
@@ -35458,7 +35458,7 @@ window.BANKMATO1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Derivera den redan givna areafunktionen och undersök var derivatan byter från positiv till negativ.</p>",
+    "ledtrad": "<p>Var byter \\(A^{\\prime}(x)\\) tecken från positivt till negativt?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -36432,7 +36432,7 @@ window.BANKMATO1 = [
       "procedur",
       "problemlösning"
     ],
-    "ledtrad": "<p>Viktigt steg: En optimeringslösning består av tre delar: formulera målfunktionen, hitta möjliga extrempunkter med derivatan och kontrollera vilken kandidat som faktiskt uppfyller frågan. Avsluta med att tolka x-värdet i situationen.</p>",
+    "ledtrad": "<p>Kalla det ena talet \\(x\\). Då är det andra \\(\\frac{64}{x}\\). Skriv summan som en funktion av \\(x\\).</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": false,
@@ -36555,7 +36555,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Ett företag modellerar vinsten med \\(V(x)=-3x^2+180x-1200\\), där \\(x\\) är antal tillverkade enheter. Bestäm produktionen som maximerar vinsten och diskutera om modellen rimligen kan användas för alla x.</p>",
+    "t": "<p>Ett företag modellerar vinsten med \\(V(x)=-3x^2+180x-1200\\), där \\(x\\) är antal tillverkade enheter.</p><p>Hur många enheter ska tillverkas för att vinsten ska bli så stor som möjligt? Kan modellen gälla för alla \\(x\\)? Motivera.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[V^{\\prime}=-6x+180=0\\Rightarrow x=30.\\] Andraderivatan är negativ, så maximum.</p></li><li><p>Modellen bör inte användas för alla reella x: negativa produktionstal saknar mening och en kvadratisk modell är normalt bara rimlig inom ett angivet produktionsintervall.</p></li></ol></div>",
     "familj": "Ekonomisk optimering",
     "geogebra": false,
@@ -36570,7 +36570,7 @@ window.BANKMATO1 = [
       "resonemang",
       "problemlösning"
     ],
-    "ledtrad": "<p>Här är målfunktionen redan given. Derivera den direkt, bestäm de punkter där derivatan är nollna och kontrollera med derivatans tecken eller andraderivatan vilken kandidat som ger det efterfrågade max- eller minvärdet.</p>",
+    "ledtrad": "<p>Lös \\(V^{\\prime}(x)=0\\). Vad händer med vinsten när \\(x\\) blir mycket stort?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": false,
@@ -38633,7 +38633,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Modellen är redan given. Derivera den, lös \\(V'(x)=0\\) och behåll bara lösningar som ligger i det givna intervallet.</p>",
+    "ledtrad": "<p>Multiplicera ut \\(V(x)\\) innan du deriverar. Bara en lösning till \\(V^{\\prime}(x)=0\\) ligger i intervallet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -40561,7 +40561,7 @@ window.BANKMATO1 = [
     ],
     "niva": "A",
     "poang": "0/1/3",
-    "t": "<p>Summan av två positiva tal är 10. Bestäm talen så att produkten av talens produkt och deras differens blir så stor som möjligt. Antag att det större talet skrivs först i differensen.</p>",
+    "t": "<p>Summan av två positiva tal är 10.</p><p>Talens produkt multipliceras med differensen mellan det större och det mindre talet. Bestäm talen så att resultatet blir så stort som möjligt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det större talet x, det mindre \\(10-x\\)</p><div class=\"facit-matte\">\\[D(x)=x(10-x)(2x-10),\\qquad5\\lt x\\lt10\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ut innan du deriverar</p><div class=\"facit-matte\">\\[D(x)=-2x^3+30x^2-100x\\]</div><div class=\"facit-matte\">\\[D'(x)=-6x^2+60x-100\\]</div></li><li><p class=\"facit-rubrik\">\\(D'(x)=0\\) med pq-formeln</p><div class=\"facit-matte\">\\[x^2-10x+\\frac{50}{3}=0\\]</div><div class=\"facit-matte\">\\[\\Rightarrow x=5\\pm\\sqrt{25-\\frac{50}{3}}=5\\pm\\frac{5\\sqrt3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Bara \\(x\\approx7{,}89\\) ligger i intervallet</p><div class=\"facit-matte\">\\[10-7{,}89=2{,}11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,89 och 2,11</p></div>",
     "familj": "Optimering i givna modeller",
     "geogebra": false,
@@ -43219,7 +43219,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Derivera \\(I(x)\\) och lös \\(I'(x)=0\\). Vad betyder x i sammanhanget?</p>",
+    "ledtrad": "<p>Lös \\(I^{\\prime}(x)=0\\). Kom ihåg att \\(x\\) är antalet höjningar, inte priset.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -43298,7 +43298,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Derivera vinstfunktionen och lös \\(V'(x)=0\\). x räknas i hundratal plantor.</p>",
+    "ledtrad": "<p>Lös \\(V^{\\prime}(x)=0\\). Frågan gäller \\(x\\), inte vinsten.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -44408,7 +44408,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Höjdfunktionen är redan given. Bestäm var \\(h^{\\prime}(x)=0\\) och kontrollera att det är ett maximum.</p>",
+    "ledtrad": "<p>Bestäm var \\(h^{\\prime}(x)=0\\). Frågan gäller höjden, så sätt in det \\(x\\)-värdet i \\(h(x)\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -44442,7 +44442,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Derivera vinstfunktionen, lös \\(V'(x)=0\\) och sätt in x-värdet i \\(V(x)\\).</p>",
+    "ledtrad": "<p>Lös \\(V^{\\prime}(x)=0\\) och sätt in \\(x\\)-värdet i \\(V(x)\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -44545,7 +44545,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Derivera \\(h(x)\\), lös \\(h^{\\prime}(x)=0\\) och beräkna höjden vid det x-värdet.</p>",
+    "ledtrad": "<p>Lös \\(h^{\\prime}(x)=0\\) och beräkna höjden för det \\(x\\)-värdet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -44600,7 +44600,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>En behållares fyllnadsgrad modelleras av \\(F(t)=-2t^3+15t^2+12\\) för \\(0\\le t\\le 5\\). Bestäm funktionens största värde på intervallet. Använd en teckentabell eller andraderivatan för att motivera.</p>",
+    "t": "<p>En behållares fyllnadsgrad modelleras av \\(F(t)=-2t^3+15t^2+12\\) för \\(0\\le t\\le 5\\).</p><p>Bestäm funktionens största värde på intervallet. Motivera med en teckentabell.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Derivatan är</p><p>\\[F^{\\prime}(t)=-6t^2+30t=-6t(t-5).\\]</p></li><li><p>På intervallet \\(0&lt;t&lt;5\\) är derivatan positiv, så funktionen växer hela vägen fram till höger ändpunkt.</p><p>\\[F(0)=12,\\qquad F(5)=-2\\cdot125+15\\cdot25+12=137.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> det största värdet är \\(\\boxed{137}\\), och det fås vid \\(t=5\\).</p></div>",
     "familj": "Optimering i givna modeller",
     "geogebra": false,
@@ -45307,7 +45307,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Ett företag modellerar den genomsnittliga kostnaden per producerad enhet med</p><p>\\[M(x)=\\frac{1800}{x}+20+0{,}02x,\\qquad x&gt;0.\\]</p><p>Bestäm den produktionsnivå \\(x\\) som ger lägst genomsnittlig kostnad.</p>",
+    "t": "<p>När ett företag tillverkar \\(x\\) enheter är kostnaden per enhet</p><p>\\[M(x)=\\frac{1800}{x}+20+0{,}02x,\\qquad x&gt;0.\\]</p><p>Hur många enheter ska tillverkas för att kostnaden per enhet ska bli så låg som möjligt?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(M'(x)=0\\)</p><div class=\"facit-matte\">\\[M'(x)=-\\frac{1800}{x^2}+0{,}02=0\\]</div><div class=\"facit-matte\">\\[\\Rightarrow x^2=90\\,000\\quad\\Rightarrow\\quad x=300\\]</div></li><li><p class=\"facit-rubrik\">\\(M'\\) går från − till +</p><p>Derivatan är negativ för \\(x\\lt300\\) och positiv efter, alltså minimum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=300\\) enheter</p></div>",
     "familj": "Ekonomisk optimering",
     "geogebra": false,
@@ -47291,7 +47291,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Derivatan är linjär. Sätt \\(V^{\\prime}(x)=0\\) och sätt sedan in x-värdet i vinstfunktionen.</p>",
+    "ledtrad": "<p>Derivatan är linjär. Lös \\(V^{\\prime}(x)=0\\) och sätt in \\(x\\)-värdet i \\(V(x)\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -47547,7 +47547,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Temperaturen i en ugn modelleras under \\(0\\le t\\le 8\\) av \\(T(t)=-0{,}5t^3+4t^2+20\\). a) Bestäm den minsta temperaturen under intervallet.<br>b) Bestäm den största temperaturen under intervallet med två decimaler.</p>",
+    "t": "<p>Temperaturen i en ugn modelleras under \\(0\\le t\\le 8\\) av \\(T(t)=-0{,}5t^3+4t^2+20\\).</p><p>a) Bestäm den lägsta temperaturen under intervallet.<br>b) Bestäm den högsta temperaturen under intervallet.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen till \\(T'(t)\\)</p><div class=\"facit-matte\">\\[T'(t)=-1{,}5t^2+8t=t(8-1{,}5t)=0\\]</div><div class=\"facit-matte\">\\[\\Rightarrow t=0,\\ t=\\frac{16}{3}\\]</div></li><li><p class=\"facit-rubrik\">Slutet intervall: jämför derivatans nollställen med ändpunkterna</p><div class=\"facit-matte\">\\[T(0)=20,\\quad T\\!\\left(\\tfrac{16}{3}\\right)\\approx57{,}93\\]</div><div class=\"facit-matte\">\\[T(8)=-256+256+20=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 20, b) 57,93</p></div>",
     "familj": "Optimering i givna modeller",
     "geogebra": false,
@@ -47579,7 +47579,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tillämpad optimering med derivata"
-    ]
+    ],
+    "kgInstruktion": "Svara på b) med två decimaler."
   },
   {
     "id": "3.461",
@@ -80371,7 +80372,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Två modeller ges av \\(A(x)=-x^2+8x+10\\) och \\(B(x)=2x+1\\). Vid vilket x-värde är skillnaden \\(A(x)-B(x)\\) som störst?</p>",
+    "t": "<p>Två modeller ges av \\(A(x)=-x^2+8x+10\\) och \\(B(x)=2x+1\\).</p><p>Vid vilket \\(x\\) är skillnaden \\(A(x)-B(x)\\) som störst?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan modellerna</p><div class=\"facit-matte\">\\[D(x)=-x^2+8x+10-(2x+1)=-x^2+6x+9\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(D'(x)=0\\)</p><div class=\"facit-matte\">\\[D'(x)=-2x+6=0\\quad\\Rightarrow\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
     "familj": "Optimering i givna modeller",
     "geogebra": false,
@@ -136087,7 +136088,7 @@ window.BANKMATO1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Sätt derivatan lika med noll och lös ut x.</p>",
+    "ledtrad": "<p>Sätt derivatan lika med noll och lös ut \\(x\\).</p>",
     "tillagd": "max och min 2026-12-07"
   },
   {
@@ -136147,7 +136148,7 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Hitta först tiden då temperaturen slutar stiga. Sätt sedan in den tiden i T(t).</p>",
+    "ledtrad": "<p>Bestäm först när temperaturen slutar stiga. Sätt sedan in den tiden i \\(T(t)\\).</p>",
     "tillagd": "max och min 2026-12-07"
   },
   {
@@ -136209,7 +136210,7 @@ window.BANKMATO1 = [
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Derivatan har två nollställen i intervallet. Jämför C(t) där och i ändpunkterna t = 0 och t = 7.</p>",
+    "ledtrad": "<p>Derivatan har två nollställen i intervallet. Jämför \\(C(t)\\) där och i ändpunkterna \\(t=0\\) och \\(t=7\\).</p>",
     "tillagd": "max och min 2026-12-07"
   },
   {
@@ -169333,5 +169334,1058 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Ta fram volymen som funktion av tiden. När är den 0?</p>",
     "tillagd": "ma3 primitiva_villkor 2026-12-08"
+  },
+  {
+    "id": "3.1497",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett café räknar med att vinsten \\(V(x)\\) kr per dag beror på antalet bakade bullar \\(x\\). Derivatan är \\(V^{\\prime}(x)=60-4x\\).</p><p>Hur många bullar ger störst vinst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största eller minsta värde där \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[60-4x=0\\quad\\Rightarrow\\quad x=15\\]</div></li><li><p class=\"facit-rubrik\">Derivatan byter tecken från + till −</p><p>För \\(x\\lt15\\) är \\(V^{\\prime}(x)\\gt0\\) och för \\(x\\gt15\\) är \\(V^{\\prime}(x)\\lt0\\). Det är ett maximum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinsten blir störst med 15 bullar.</p></div>",
+    "familj": "Ekonomisk optimering",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 15,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivatan är given. När är den 0?</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1498",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Grafen visar vinsten \\(V(x)\\) tusen kronor när ett företag säljer \\(x\\) hundra produkter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\" role=\"img\" aria-label=\"Graf till V(x): en nedåtvänd parabel med högsta punkten där x är 40 och V är 90\" style=\"max-width:100%;height:auto\"><title>Graf till V(x): en nedåtvänd parabel med högsta punkten där x är 40 och V är 90</title><rect width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"83.0\" y1=\"220.0\" x2=\"83.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"120.0\" y1=\"220.0\" x2=\"120.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"157.0\" y1=\"220.0\" x2=\"157.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"220.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"231.0\" y1=\"220.0\" x2=\"231.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.0\" y1=\"220.0\" x2=\"268.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"305.0\" y1=\"220.0\" x2=\"305.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"220.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"342.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"181.5\" x2=\"342.0\" y2=\"181.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"143.0\" x2=\"342.0\" y2=\"143.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"104.6\" x2=\"342.0\" y2=\"104.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"66.1\" x2=\"342.0\" y2=\"66.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"27.6\" x2=\"342.0\" y2=\"27.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"343.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,220.0 343.0,224.1 343.0,215.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"216.0\" x2=\"46.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"83.0\" y1=\"216.0\" x2=\"83.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"83.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"120.0\" y1=\"216.0\" x2=\"120.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"120.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"157.0\" y1=\"216.0\" x2=\"157.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"157.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"194.0\" y1=\"216.0\" x2=\"194.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"194.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><line x1=\"231.0\" y1=\"216.0\" x2=\"231.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"231.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">50</text><line x1=\"268.0\" y1=\"216.0\" x2=\"268.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"268.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60</text><line x1=\"305.0\" y1=\"216.0\" x2=\"305.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"305.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">70</text><line x1=\"342.0\" y1=\"216.0\" x2=\"342.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"342.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">80</text><line x1=\"42.0\" y1=\"220.0\" x2=\"50.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"181.5\" x2=\"50.0\" y2=\"181.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"186.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"42.0\" y1=\"143.0\" x2=\"50.0\" y2=\"143.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"147.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><line x1=\"42.0\" y1=\"104.6\" x2=\"50.0\" y2=\"104.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"109.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60</text><line x1=\"42.0\" y1=\"66.1\" x2=\"50.0\" y2=\"66.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"70.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">80</text><line x1=\"42.0\" y1=\"27.6\" x2=\"50.0\" y2=\"27.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"32.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">100</text><text x=\"350.0\" y=\"211.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">V</text><polyline points=\"46.0,200.8 47.2,198.2 48.5,195.7 49.7,193.2 50.9,190.7 52.2,188.2 53.4,185.8 54.6,183.3 55.9,180.9 57.1,178.5 58.3,176.2 59.6,173.8 60.8,171.5 62.0,169.2 63.3,166.9 64.5,164.7 65.7,162.5 67.0,160.2 68.2,158.1 69.4,155.9 70.7,153.7 71.9,151.6 73.1,149.5 74.4,147.4 75.6,145.4 76.8,143.3 78.1,141.3 79.3,139.3 80.5,137.3 81.8,135.4 83.0,133.4 84.2,131.5 85.5,129.6 86.7,127.8 87.9,125.9 89.2,124.1 90.4,122.3 91.6,120.5 92.9,118.7 94.1,117.0 95.3,115.3 96.6,113.6 97.8,111.9 99.0,110.2 100.3,108.6 101.5,107.0 102.7,105.4 104.0,103.8 105.2,102.3 106.4,100.7 107.7,99.2 108.9,97.7 110.1,96.3 111.4,94.8 112.6,93.4 113.8,92.0 115.1,90.6 116.3,89.3 117.5,87.9 118.8,86.6 120.0,85.3 121.2,84.1 122.5,82.8 123.7,81.6 124.9,80.4 126.2,79.2 127.4,78.0 128.6,76.9 129.9,75.8 131.1,74.7 132.3,73.6 133.6,72.5 134.8,71.5 136.0,70.5 137.3,69.5 138.5,68.5 139.7,67.5 141.0,66.6 142.2,65.7 143.4,64.8 144.7,64.0 145.9,63.1 147.1,62.3 148.4,61.5 149.6,60.7 150.8,59.9 152.1,59.2 153.3,58.5 154.5,57.8 155.8,57.1 157.0,56.5 158.2,55.8 159.5,55.2 160.7,54.6 161.9,54.1 163.2,53.5 164.4,53.0 165.6,52.5 166.9,52.0 168.1,51.6 169.3,51.1 170.6,50.7 171.8,50.3 173.0,49.9 174.3,49.6 175.5,49.3 176.7,49.0 178.0,48.7 179.2,48.4 180.4,48.2 181.7,47.9 182.9,47.7 184.1,47.5 185.4,47.4 186.6,47.2 187.8,47.1 189.1,47.0 190.3,47.0 191.5,46.9 192.8,46.9 194.0,46.9 195.2,46.9 196.5,46.9 197.7,47.0 198.9,47.0 200.2,47.1 201.4,47.2 202.6,47.4 203.9,47.5 205.1,47.7 206.3,47.9 207.6,48.2 208.8,48.4 210.0,48.7 211.3,49.0 212.5,49.3 213.7,49.6 215.0,49.9 216.2,50.3 217.4,50.7 218.7,51.1 219.9,51.6 221.1,52.0 222.4,52.5 223.6,53.0 224.8,53.5 226.1,54.1 227.3,54.6 228.5,55.2 229.8,55.8 231.0,56.5 232.2,57.1 233.5,57.8 234.7,58.5 235.9,59.2 237.2,59.9 238.4,60.7 239.6,61.5 240.9,62.3 242.1,63.1 243.3,64.0 244.6,64.8 245.8,65.7 247.0,66.6 248.3,67.5 249.5,68.5 250.7,69.5 252.0,70.5 253.2,71.5 254.4,72.5 255.7,73.6 256.9,74.7 258.1,75.8 259.4,76.9 260.6,78.0 261.8,79.2 263.1,80.4 264.3,81.6 265.5,82.8 266.8,84.1 268.0,85.3 269.2,86.6 270.5,87.9 271.7,89.3 272.9,90.6 274.2,92.0 275.4,93.4 276.6,94.8 277.9,96.3 279.1,97.7 280.3,99.2 281.6,100.7 282.8,102.3 284.0,103.8 285.3,105.4 286.5,107.0 287.7,108.6 289.0,110.2 290.2,111.9 291.4,113.6 292.7,115.3 293.9,117.0 295.1,118.7 296.4,120.5 297.6,122.3 298.8,124.1 300.1,125.9 301.3,127.8 302.5,129.6 303.8,131.5 305.0,133.4 306.2,135.4 307.5,137.3 308.7,139.3 309.9,141.3 311.2,143.3 312.4,145.4 313.6,147.4 314.9,149.5 316.1,151.6 317.3,153.7 318.6,155.9 319.8,158.1 321.0,160.2 322.3,162.5 323.5,164.7 324.7,166.9 326.0,169.2 327.2,171.5 328.4,173.8 329.7,176.2 330.9,178.5 332.1,180.9 333.4,183.3 334.6,185.8 335.8,188.2 337.1,190.7 338.3,193.2 339.5,195.7 340.8,198.2 342.0,200.8\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg></span><p>Vid vilket värde på \\(x\\) är vinsten störst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största värdet är grafens högsta punkt, där \\(V^{\\prime}(x)=0\\)</p><p>Tangenten i toppen har lutningen 0.</p></li><li><p class=\"facit-rubrik\">Läs av</p><div class=\"facit-matte\">\\[x=40\\quad(V=90)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=40\\)</p></div>",
+    "familj": "Ekonomisk optimering",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 40,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vinsten är störst där grafen har sin högsta punkt.</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1499",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Derivatan \\(f^{\\prime}(x)\\) byter tecken från positiv till negativ när \\(x=3\\).</p><p>Vad har grafen till \\(f\\) där?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f^{\\prime}(x)\\gt0\\) till vänster om 3</p><p>Grafen växer fram till \\(x=3\\).</p></li><li><p class=\"facit-rubrik\">\\(f^{\\prime}(x)\\lt0\\) till höger om 3</p><p>Grafen avtar efter \\(x=3\\), så den har en topp där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En lokal maximipunkt</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "En lokal maximipunkt",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "En lokal minimipunkt",
+        "ratt": false,
+        "kommentar": "Vid en minimipunkt byter derivatan tecken från negativ till positiv."
+      },
+      {
+        "txt": "En terrasspunkt",
+        "ratt": false,
+        "kommentar": "Vid en terrasspunkt har derivatan samma tecken på båda sidor."
+      },
+      {
+        "txt": "En lokal maximipunkt",
+        "ratt": true
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Växer eller avtar grafen före och efter \\(x=3\\)?</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1500",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Teckentabellen gäller funktionen \\(f\\). Det gäller att \\(f(2)=7\\).</p><table class=\"data\" style=\"width:100%;max-width:420px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\"></th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(f^{\\prime}(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">+</td><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−</td></tr><tr><td style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">↗</td><td style=\"text-align:center;white-space:nowrap\">max</td><td style=\"text-align:center;white-space:nowrap\">↘</td></tr></tbody></table><p>Vilket är det största värdet som \\(f\\) har?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs teckentabellen</p><p>\\(f\\) växer fram till \\(x=2\\) och avtar sedan. Det finns inga andra extrempunkter.</p></li><li><p class=\"facit-rubrik\">Största värdet: \\(f(2)\\)</p><div class=\"facit-matte\">\\[f(2)=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 7.</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Var slutar funktionen att växa? Vilket värde har \\(f\\) där?</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1501",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Kostnaden \\(K(x)\\) kr för att tillverka \\(x\\) enheter har derivatan \\(K^{\\prime}(x)=2x-40\\).</p><p>Vid vilket värde på \\(x\\) är kostnaden lägst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största eller minsta värde där \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[2x-40=0\\quad\\Rightarrow\\quad x=20\\]</div></li><li><p class=\"facit-rubrik\">Derivatan byter tecken från − till +</p><p>Kostnaden minskar före \\(x=20\\) och ökar efter. Det är ett minimum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=20\\)</p></div>",
+    "familj": "Ekonomisk optimering",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kostnaden är lägst där derivatan byter tecken från − till +. Lös \\(K^{\\prime}(x)=0\\).</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1502",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Temperaturen i ett rum är \\(T(t)=-(t-4)^2+25\\) °C, där \\(t\\) är tiden i timmar.</p><p>Vilken är den högsta temperaturen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((t-4)^2\\ge0\\)</p><p>Termen \\(-(t-4)^2\\) är som störst, 0, när \\(t=4\\).</p></li><li><p class=\"facit-rubrik\">Högsta temperaturen</p><div class=\"facit-matte\">\\[T(4)=0+25=25\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med derivatan: \\(T^{\\prime}(t)=-2(t-4)\\)</p><p>\\(T^{\\prime}(4)=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den högsta temperaturen är 25 °C.</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 25,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°C",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>När är \\(-(t-4)^2\\) som störst?</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1503",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f^{\\prime}(5)=0\\) och \\(f^{\\prime\\prime}(5)=-2\\).</p><p>Vad har grafen till \\(f\\) i \\(x=5\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f^{\\prime}(5)=0\\)</p><p>Tangenten har lutningen 0 där.</p></li><li><p class=\"facit-rubrik\">\\(f^{\\prime\\prime}(5)\\lt0\\)</p><p>Grafen är böjd nedåt, så punkten är en maximipunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En maximipunkt</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "En maximipunkt",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "En minimipunkt",
+        "ratt": false,
+        "kommentar": "Då skulle \\(f^{\\prime\\prime}(5)\\) vara positiv."
+      },
+      {
+        "txt": "En maximipunkt",
+        "ratt": true
+      },
+      {
+        "txt": "En terrasspunkt",
+        "ratt": false,
+        "kommentar": "En terrasspunkt kräver att derivatan inte byter tecken. Här visar \\(f^{\\prime\\prime}(5)\\lt0\\) att den byter."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad säger tecknet på andraderivatan om hur grafen är böjd?</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1504",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En vinstfunktion \\(V\\) är växande på hela intervallet \\(0\\le x\\le6\\). Det gäller att \\(V(0)=3\\) och \\(V(6)=15\\).</p><p>Vilket är det största värdet på vinsten i intervallet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Växande funktion</p><p>Vinsten ökar hela tiden, så den är störst i högra ändpunkten.</p></li><li><p class=\"facit-rubrik\">Största värdet i högra ändpunkten: \\(V(6)\\)</p><div class=\"facit-matte\">\\[V(6)=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 15.</p></div>",
+    "familj": "Ekonomisk optimering",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 15,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Om funktionen bara växer, var i intervallet är den störst?</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1505",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Intäkten är \\(I(x)=x(100-x)\\) kr när priset är \\(x\\) kr. Derivatan är \\(I^{\\prime}(x)=100-2x\\).</p><p>Vilket pris ger störst intäkt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största eller minsta värde där \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[100-2x=0\\quad\\Rightarrow\\quad x=50\\]</div></li><li><p class=\"facit-rubrik\">Nedåtvänd parabel</p><p>\\(I(x)=100x-x^2\\) har en topp, så \\(x=50\\) ger maximum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset 50 kr ger störst intäkt.</p></div>",
+    "familj": "Ekonomisk optimering",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 50,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivatan är given. Lös \\(I^{\\prime}(x)=0\\).</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1506",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Arean av en rektangel är \\(A(x)=x(20-x)\\) cm², och \\(A^{\\prime}(x)=20-2x\\).</p><p>Hur stor kan arean högst bli?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största eller minsta värde där \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[20-2x=0\\quad\\Rightarrow\\quad x=10\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=10\\)</p><div class=\"facit-matte\">\\[A(10)=10\\cdot10=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean kan högst bli 100 cm².</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 100,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först \\(x\\) där \\(A^{\\prime}(x)=0\\). Sätt sedan in det i \\(A(x)\\).</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1507",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Grafen visar kostnaden \\(M(x)\\) kr per enhet när ett företag tillverkar \\(x\\) enheter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\" role=\"img\" aria-label=\"Graf till M(x): en uppåtvänd kurva med lägsta punkten där x är 300 och M är 45\" style=\"max-width:100%;height:auto\"><title>Graf till M(x): en uppåtvänd kurva med lägsta punkten där x är 300 och M är 45</title><rect width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"95.3\" y1=\"220.0\" x2=\"95.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"144.7\" y1=\"220.0\" x2=\"144.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"220.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.3\" y1=\"220.0\" x2=\"243.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"292.7\" y1=\"220.0\" x2=\"292.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"220.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"342.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.6\" x2=\"342.0\" y2=\"179.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.2\" x2=\"342.0\" y2=\"139.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.8\" x2=\"342.0\" y2=\"98.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"58.4\" x2=\"342.0\" y2=\"58.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"343.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,220.0 343.0,224.1 343.0,215.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"216.0\" x2=\"46.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"95.3\" y1=\"216.0\" x2=\"95.3\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"95.3\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">100</text><line x1=\"144.7\" y1=\"216.0\" x2=\"144.7\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"144.7\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">200</text><line x1=\"194.0\" y1=\"216.0\" x2=\"194.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"194.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">300</text><line x1=\"243.3\" y1=\"216.0\" x2=\"243.3\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"243.3\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">400</text><line x1=\"292.7\" y1=\"216.0\" x2=\"292.7\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"292.7\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">500</text><line x1=\"342.0\" y1=\"216.0\" x2=\"342.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"342.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">600</text><line x1=\"42.0\" y1=\"220.0\" x2=\"50.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"179.6\" x2=\"50.0\" y2=\"179.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"184.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"42.0\" y1=\"139.2\" x2=\"50.0\" y2=\"139.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"143.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><line x1=\"42.0\" y1=\"98.8\" x2=\"50.0\" y2=\"98.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"103.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60</text><line x1=\"42.0\" y1=\"58.4\" x2=\"50.0\" y2=\"58.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"62.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">80</text><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">100</text><text x=\"350.0\" y=\"211.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">M</text><polyline points=\"46.0,38.2 47.2,39.7 48.5,41.2 49.7,42.7 50.9,44.2 52.2,45.6 53.4,47.1 54.6,48.5 55.9,49.9 57.1,51.3 58.3,52.7 59.6,54.1 60.8,55.5 62.0,56.8 63.3,58.2 64.5,59.5 65.7,60.8 67.0,62.1 68.2,63.4 69.4,64.7 70.7,66.0 71.9,67.2 73.1,68.5 74.4,69.7 75.6,70.9 76.8,72.1 78.1,73.3 79.3,74.5 80.5,75.7 81.8,76.8 83.0,78.0 84.2,79.1 85.5,80.2 86.7,81.3 87.9,82.4 89.2,83.5 90.4,84.6 91.6,85.6 92.9,86.7 94.1,87.7 95.3,88.7 96.6,89.7 97.8,90.7 99.0,91.7 100.3,92.6 101.5,93.6 102.7,94.5 104.0,95.5 105.2,96.4 106.4,97.3 107.7,98.2 108.9,99.0 110.1,99.9 111.4,100.8 112.6,101.6 113.8,102.4 115.1,103.2 116.3,104.0 117.5,104.8 118.8,105.6 120.0,106.4 121.2,107.1 122.5,107.9 123.7,108.6 124.9,109.3 126.2,110.0 127.4,110.7 128.6,111.4 129.9,112.0 131.1,112.7 132.3,113.3 133.6,113.9 134.8,114.6 136.0,115.2 137.3,115.7 138.5,116.3 139.7,116.9 141.0,117.4 142.2,118.0 143.4,118.5 144.7,119.0 145.9,119.5 147.1,120.0 148.4,120.5 149.6,120.9 150.8,121.4 152.1,121.8 153.3,122.2 154.5,122.6 155.8,123.0 157.0,123.4 158.2,123.8 159.5,124.2 160.7,124.5 161.9,124.8 163.2,125.2 164.4,125.5 165.6,125.8 166.9,126.0 168.1,126.3 169.3,126.6 170.6,126.8 171.8,127.1 173.0,127.3 174.3,127.5 175.5,127.7 176.7,127.9 178.0,128.0 179.2,128.2 180.4,128.3 181.7,128.5 182.9,128.6 184.1,128.7 185.4,128.8 186.6,128.9 187.8,128.9 189.1,129.0 190.3,129.0 191.5,129.1 192.8,129.1 194.0,129.1 195.2,129.1 196.5,129.1 197.7,129.0 198.9,129.0 200.2,128.9 201.4,128.9 202.6,128.8 203.9,128.7 205.1,128.6 206.3,128.5 207.6,128.3 208.8,128.2 210.0,128.0 211.3,127.9 212.5,127.7 213.7,127.5 215.0,127.3 216.2,127.1 217.4,126.8 218.7,126.6 219.9,126.3 221.1,126.0 222.4,125.8 223.6,125.5 224.8,125.2 226.1,124.8 227.3,124.5 228.5,124.2 229.8,123.8 231.0,123.4 232.2,123.0 233.5,122.6 234.7,122.2 235.9,121.8 237.2,121.4 238.4,120.9 239.6,120.5 240.9,120.0 242.1,119.5 243.3,119.0 244.6,118.5 245.8,118.0 247.0,117.4 248.3,116.9 249.5,116.3 250.7,115.7 252.0,115.2 253.2,114.6 254.4,113.9 255.7,113.3 256.9,112.7 258.1,112.0 259.4,111.4 260.6,110.7 261.8,110.0 263.1,109.3 264.3,108.6 265.5,107.9 266.8,107.1 268.0,106.4 269.2,105.6 270.5,104.8 271.7,104.0 272.9,103.2 274.2,102.4 275.4,101.6 276.6,100.8 277.9,99.9 279.1,99.0 280.3,98.2 281.6,97.3 282.8,96.4 284.0,95.5 285.3,94.5 286.5,93.6 287.7,92.6 289.0,91.7 290.2,90.7 291.4,89.7 292.7,88.7 293.9,87.7 295.1,86.7 296.4,85.6 297.6,84.6 298.8,83.5 300.1,82.4 301.3,81.3 302.5,80.2 303.8,79.1 305.0,78.0 306.2,76.8 307.5,75.7 308.7,74.5 309.9,73.3 311.2,72.1 312.4,70.9 313.6,69.7 314.9,68.5 316.1,67.2 317.3,66.0 318.6,64.7 319.8,63.4 321.0,62.1 322.3,60.8 323.5,59.5 324.7,58.2 326.0,56.8 327.2,55.5 328.4,54.1 329.7,52.7 330.9,51.3 332.1,49.9 333.4,48.5 334.6,47.1 335.8,45.6 337.1,44.2 338.3,42.7 339.5,41.2 340.8,39.7 342.0,38.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg></span><p>Vilken är den lägsta kostnaden per enhet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägsta värdet är grafens lägsta punkt, där \\(M^{\\prime}(x)=0\\)</p><p>Tangenten i botten har lutningen 0.</p></li><li><p class=\"facit-rubrik\">Läs av</p><div class=\"facit-matte\">\\[M(300)=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lägsta kostnaden är 45 kr per enhet.</p></div>",
+    "familj": "Ekonomisk optimering",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 45,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Frågan gäller kostnaden, det värde som står på M-axeln.</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1508",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Man söker det största värdet av en funktion \\(f\\) på intervallet \\(a\\le x\\le b\\).</p><p>Vilka \\(x\\)-värden måste undersökas?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutet intervall: jämför \\(f\\) i derivatans nollställen och i ändpunkterna</p><p>Det största värdet kan ligga i en topp, men också i en ändpunkt om funktionen växer eller avtar där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Derivatans nollställen i intervallet och intervallets ändpunkter</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Derivatans nollställen i intervallet och intervallets ändpunkter",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Bara derivatans nollställen",
+        "ratt": false,
+        "kommentar": "Det största värdet kan ligga i en ändpunkt."
+      },
+      {
+        "txt": "Bara intervallets ändpunkter",
+        "ratt": false,
+        "kommentar": "En topp inne i intervallet kan vara högre än ändpunkterna."
+      },
+      {
+        "txt": "Derivatans nollställen i intervallet och intervallets ändpunkter",
+        "ratt": true
+      },
+      {
+        "txt": "Bara \\(x=0\\)",
+        "ratt": false,
+        "kommentar": "\\(x=0\\) behöver inte ens ligga i intervallet."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kan det största värdet ligga i kanten av intervallet?</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1509",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vinsten är \\(V(x)=-x^2+50x-400\\) tusen kronor när \\(x\\) tusen varor säljs.</p><p>Hur stor kan vinsten högst bli?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[V^{\\prime}(x)=-2x+50\\]</div></li><li><p class=\"facit-rubrik\">Största eller minsta värde där \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[-2x+50=0\\quad\\Rightarrow\\quad x=25\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=25\\)</p><div class=\"facit-matte\">\\[V(25)=-625+1250-400=225\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största vinsten är 225 tusen kronor.</p></div>",
+    "familj": "Ekonomisk optimering",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 225,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm \\(x\\) där \\(V^{\\prime}(x)=0\\) och sätt in det i \\(V(x)\\).</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1510",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En boll kastas uppåt. Höjden är \\(h(t)=-4{,}9t^2+19{,}6t+1{,}5\\) m efter \\(t\\) sekunder.</p><p>Hur högt kommer bollen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[h^{\\prime}(t)=-9{,}8t+19{,}6\\]</div></li><li><p class=\"facit-rubrik\">Största eller minsta värde där \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[-9{,}8t+19{,}6=0\\quad\\Rightarrow\\quad t=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=2\\)</p><div class=\"facit-matte\">\\[h(2)=-19{,}6+39{,}2+1{,}5=21{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen kommer 21,1 m högt.</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 21.1,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>När är bollen högst? Derivatan är 0 i toppen.</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1511",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En biograf räknar med att sälja \\(N(p)=600-2p\\) biljetter när priset är \\(p\\) kr.</p><p>Vilket pris ger störst intäkt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intäkt = pris · antal</p><div class=\"facit-matte\">\\[I(p)=p(600-2p)=600p-2p^2\\]</div></li><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[I^{\\prime}(p)=600-4p\\]</div></li><li><p class=\"facit-rubrik\">Största eller minsta värde där \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[600-4p=0\\quad\\Rightarrow\\quad p=150\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset 150 kr ger störst intäkt.</p></div>",
+    "familj": "Ekonomisk optimering",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 150,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Intäkten är pris gånger antal sålda biljetter.</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1512",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm det största värdet av \\(f(x)=x^2-4x+1\\) på intervallet \\(0\\le x\\le5\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x-4=0\\quad\\Rightarrow\\quad x=2\\]</div></li><li><p class=\"facit-rubrik\">Slutet intervall: jämför \\(f\\) i derivatans nollställen och i ändpunkterna</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(0)&=1\\\\&f(2)&=-3\\\\&f(5)&=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför värdena</p><p>\\(x=2\\) ger ett minimum. Det största värdet, 6, ligger i ändpunkten \\(x=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 6.</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivatans nollställe ger här ett minimum. Var ligger då det största värdet?</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1513",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm det minsta värdet av \\(f(x)=x^3-3x\\) på intervallet \\(-2\\le x\\le3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-3=0\\quad\\Rightarrow\\quad x=\\pm1\\]</div></li><li><p class=\"facit-rubrik\">Slutet intervall: jämför \\(f\\) i derivatans nollställen och i ändpunkterna</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(-2)&=-8+6=-2\\\\&f(-1)&=-1+3=2\\\\&f(1)&=1-3=-2\\\\&f(3)&=27-9=18\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Det minsta av värdena</p><div class=\"facit-matte\">\\[-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är \\(-2\\).</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -2,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Jämför funktionsvärdena i båda nollställena och i båda ändpunkterna.</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1514",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En rektangulär hage ska byggas mot en husvägg. Mot väggen behövs inget staket, och det finns 40 m staket till de tre andra sidorna.</p><p>Om sidorna vinkelräta mot väggen är \\(x\\) m blir arean \\(A(x)=x(40-2x)\\) m².</p><p>Hur stor kan arean högst bli?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[A(x)=40x-2x^2\\quad\\Rightarrow\\quad A^{\\prime}(x)=40-4x\\]</div></li><li><p class=\"facit-rubrik\">Största eller minsta värde där \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[40-4x=0\\quad\\Rightarrow\\quad x=10\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=10\\)</p><div class=\"facit-matte\">\\[A(10)=10\\cdot20=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean kan högst bli 200 m².</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 200,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m²",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera ut \\(A(x)\\) innan du deriverar.</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1515",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Kostnaden för att tillverka \\(x\\) enheter är \\(K(x)=0{,}5x^2-30x+800\\) kr.</p><p>Vilken är den lägsta kostnaden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[K^{\\prime}(x)=x-30=0\\quad\\Rightarrow\\quad x=30\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=30\\)</p><div class=\"facit-matte\">\\[K(30)=450-900+800=350\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lägsta kostnaden är 350 kr.</p></div>",
+    "familj": "Ekonomisk optimering",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 350,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var är \\(K^{\\prime}(x)=0\\)? Frågan gäller kostnaden, inte \\(x\\).</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1516",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En buss åker med 80 resenärer när biljetten kostar 200 kr. För varje höjning med 10 kr väntas 2 resenärer färre. Intäkten blir då \\(I(x)=(200+10x)(80-2x)\\) kr, där \\(x\\) är antalet höjningar.</p><p>Vilket biljettpris ger störst intäkt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut \\((200+10x)(80-2x)\\)</p><div class=\"facit-matte\">\\[I(x)=16\\,000+400x-20x^2\\]</div></li><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[I^{\\prime}(x)=400-40x=0\\quad\\Rightarrow\\quad x=10\\]</div></li><li><p class=\"facit-rubrik\">Tio höjningar med 10 kr</p><div class=\"facit-matte\">\\[200+10\\cdot10=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Biljettpriset 300 kr ger störst intäkt.</p></div>",
+    "familj": "Ekonomisk optimering",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 300,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm antalet höjningar först. Frågan gäller priset \\(200+10x\\).</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1517",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Koncentrationen av ett läkemedel i blodet är \\(C(t)=-0{,}5t^2+4t\\) mg/l, där \\(t\\) är tiden i timmar.</p><p>Vilken är den högsta koncentrationen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[C^{\\prime}(t)=-t+4=0\\quad\\Rightarrow\\quad t=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=4\\)</p><div class=\"facit-matte\">\\[C(4)=-8+16=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den högsta koncentrationen är 8 mg/l.</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "mg/l",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>När är \\(C^{\\prime}(t)=0\\)? Sätt in den tiden i \\(C(t)\\).</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1518",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För \\(f(x)=x^3\\) gäller att \\(f^{\\prime}(0)=0\\).</p><p>Har \\(f\\) en extrempunkt i \\(x=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2\\]</div></li><li><p class=\"facit-rubrik\">Undersök tecknet</p><p>\\(3x^2\\gt0\\) på båda sidor om 0. Derivatan byter inte tecken.</p></li><li><p class=\"facit-rubrik\">Terrasspunkt</p><p>Grafen fortsätter att växa efter \\(x=0\\), så det är ingen extrempunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, \\(x=0\\) är en terrasspunkt.</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Nej, \\(x=0\\) är en terrasspunkt.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Ja, en maximipunkt.",
+        "ratt": false,
+        "kommentar": "\\(f(x)\\gt0\\) för \\(x\\gt0\\), så \\(f(0)=0\\) är inget största värde."
+      },
+      {
+        "txt": "Ja, en minimipunkt.",
+        "ratt": false,
+        "kommentar": "\\(f(x)\\lt0\\) för \\(x\\lt0\\), så \\(f(0)=0\\) är inget minsta värde."
+      },
+      {
+        "txt": "Nej, \\(x=0\\) är en terrasspunkt.",
+        "ratt": true
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Byter \\(f^{\\prime}(x)=3x^2\\) tecken när \\(x\\) passerar 0?</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1519",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Två positiva tal \\(x\\) och \\(y\\) uppfyller \\(x+4y=40\\).</p><p>Hur stor kan produkten \\(xy\\) högst bli?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(x=40-4y\\)</p><div class=\"facit-matte\">\\[P(y)=(40-4y)y=40y-4y^2\\]</div></li><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[P^{\\prime}(y)=40-8y=0\\quad\\Rightarrow\\quad y=5\\]</div></li><li><p class=\"facit-rubrik\">Då är \\(x=20\\)</p><div class=\"facit-matte\">\\[P=20\\cdot5=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkten kan högst bli 100.</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 100,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lös ut \\(x\\) ur villkoret så att produkten bara innehåller \\(y\\).</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1520",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Av en kvadratisk plåt med sidan 24 cm görs en öppen låda. I varje hörn klipps en kvadrat med sidan \\(x\\) cm bort, och kanterna viks upp.</p><p>Hur stor kan lådans volym högst bli?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Botten är \\((24-2x)\\) cm i fyrkant och höjden \\(x\\) cm</p><div class=\"facit-matte\">\\[V(x)=x(24-2x)^2=4x^3-96x^2+576x,\\quad 0\\lt x\\lt12\\]</div></li><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[V^{\\prime}(x)=12x^2-192x+576=12(x^2-16x+48)\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=8\\pm\\sqrt{64-48}=8\\pm4\\]</div></li><li><p class=\"facit-rubrik\">Bara \\(x=4\\) ligger i intervallet</p><div class=\"facit-matte\">\\[V(4)=4\\cdot16^2=1024\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största volymen är 1024 cm³.</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1024,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm³",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv volymen som höjd gånger bottenarea. Vilka värden kan \\(x\\) ha?</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1521",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En rektangulär hage delas i två delar med ett staket parallellt med kortsidorna. Det finns 120 m staket. Kortsidorna är \\(x\\) m.</p><p>Hur stor kan hela hagens area högst bli?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre kortsidor och två långsidor: \\(3x+2y=120\\)</p><div class=\"facit-matte\">\\[y=60-1{,}5x\\]</div></li><li><p class=\"facit-rubrik\">Arean</p><div class=\"facit-matte\">\\[A(x)=x(60-1{,}5x)=60x-1{,}5x^2\\]</div></li><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[A^{\\prime}(x)=60-3x=0\\quad\\Rightarrow\\quad x=20\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=20\\)</p><div class=\"facit-matte\">\\[A(20)=20\\cdot30=600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hagens area kan högst bli 600 m².</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 600,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m²",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur många kortsidor finns det? Skriv långsidan med hjälp av \\(x\\).</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1522",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En teater säljer 300 biljetter när priset är 200 kr. För varje höjning med 10 kr säljs 10 biljetter färre.</p><p>Vilket biljettpris ger störst intäkt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med \\(x\\) höjningar: pris \\(200+10x\\) och antal \\(300-10x\\)</p><div class=\"facit-matte\">\\[I(x)=(200+10x)(300-10x)=60\\,000+1000x-100x^2\\]</div></li><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[I^{\\prime}(x)=1000-200x=0\\quad\\Rightarrow\\quad x=5\\]</div></li><li><p class=\"facit-rubrik\">Fem höjningar</p><div class=\"facit-matte\">\\[200+10\\cdot5=250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Biljettpriset 250 kr ger störst intäkt.</p></div>",
+    "familj": "Ekonomisk optimering",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 250,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Låt \\(x\\) vara antalet höjningar. Skriv pris och antal med \\(x\\).</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1523",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Punkten \\(P\\) ligger på linjen \\(y=2x\\). Bestäm den punkt \\(P\\) som ligger närmast punkten \\((5,\\,0)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(P=(x,\\,2x)\\). Avståndsformeln i kvadrat</p><div class=\"facit-matte\">\\[D(x)=(x-5)^2+(2x)^2=5x^2-10x+25\\]</div></li><li><p class=\"facit-rubrik\">Kortast avstånd ger minsta värdet av kvadraten</p><div class=\"facit-matte\">\\[D^{\\prime}(x)=10x-10=0\\quad\\Rightarrow\\quad x=1\\]</div></li><li><p class=\"facit-rubrik\">Punkten</p><div class=\"facit-matte\">\\[P=(1,\\,2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P=(1,\\,2)\\)</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv avståndets kvadrat som en funktion av \\(x\\). Då slipper du roten.</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x",
+      "y"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.1524",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Bestäm det största värdet av \\(f(x)=2x^3-9x^2+12x\\) på intervallet \\(0\\le x\\le3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=6x^2-18x+12=6(x-1)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Nollställen \\(x=1\\) och \\(x=2\\). Slutet intervall: jämför \\(f\\) i derivatans nollställen och i ändpunkterna</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(0)&=0\\\\&f(1)&=5\\\\&f(2)&=4\\\\&f(3)&=54-81+36=9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>Den lokala maximipunkten ger 5, men ändpunkten \\(x=3\\) ger 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 9.</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Glöm inte ändpunkterna. Den lokala toppen behöver inte vara högst.</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1525",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Kostnaden för att tillverka \\(x\\) enheter är \\(K(x)=0{,}02x^2+10x+800\\) kr.</p><p>Vilken är den lägsta kostnaden per enhet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad per enhet</p><div class=\"facit-matte\">\\[M(x)=\\frac{K(x)}{x}=0{,}02x+10+\\frac{800}{x}=0{,}02x+10+800x^{-1}\\]</div></li><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[M^{\\prime}(x)=0{,}02-800x^{-2}\\]</div></li><li><p class=\"facit-rubrik\">Största eller minsta värde där \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[0{,}02=\\frac{800}{x^2}\\quad\\Rightarrow\\quad x^2=40\\,000\\quad\\Rightarrow\\quad x=200\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=200\\)</p><div class=\"facit-matte\">\\[M(200)=4+10+4=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lägsta kostnaden är 18 kr per enhet.</p></div>",
+    "familj": "Ekonomisk optimering",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 18,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Dela kostnaden med \\(x\\). Skriv \\(\\frac{800}{x}\\) som en potens innan du deriverar.</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1526",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Funktionen \\(f(x)=x^3-ax\\), där \\(a\\) är en konstant, har en lokal minimipunkt där \\(x=2\\).</p><p>Bestäm \\(a\\) och minimivärdet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Extrempunkt: \\(f^{\\prime}(2)=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-a\\quad\\Rightarrow\\quad 12-a=0\\quad\\Rightarrow\\quad a=12\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med andraderivatan</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(2)=6\\cdot2=12\\gt0\\quad\\text{(minimum)}\\]</div></li><li><p class=\"facit-rubrik\">Minimivärdet</p><div class=\"facit-matte\">\\[f(2)=8-24=-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=12\\) och minimivärdet är \\(-16\\).</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      12,
+      -16
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Vad är \\(f^{\\prime}(2)\\) i en extrempunkt?</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "minimivärde"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.1527",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En rektangel har två hörn på \\(x\\)-axeln och två hörn på parabeln \\(y=12-x^2\\). Rektangeln är symmetrisk kring \\(y\\)-axeln.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"Parabeln y = 12 − x² med en rektangel under. Rektangeln har två hörn på x-axeln och två på parabeln\" style=\"max-width:100%;height:auto\"><title>Parabeln y = 12 − x² med en rektangel under. Rektangeln har två hörn på x-axeln och två på parabeln</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"80.5\" y1=\"260.0\" x2=\"80.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"115.0\" y1=\"260.0\" x2=\"115.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"149.5\" y1=\"260.0\" x2=\"149.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"184.0\" y1=\"260.0\" x2=\"184.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"218.5\" y1=\"260.0\" x2=\"218.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"253.0\" y1=\"260.0\" x2=\"253.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"287.5\" y1=\"260.0\" x2=\"287.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"260.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"211.6\" x2=\"322.0\" y2=\"211.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"322.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"147.1\" x2=\"322.0\" y2=\"147.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"114.8\" x2=\"322.0\" y2=\"114.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"82.5\" x2=\"322.0\" y2=\"82.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"243.9\" x2=\"323.0\" y2=\"243.9\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,243.9 323.0,247.9 323.0,239.8\" fill=\"#203746\"/><line x1=\"184.0\" y1=\"260.0\" x2=\"184.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"184.0,8.0 188.1,17.0 179.9,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"239.9\" x2=\"46.0\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"80.5\" y1=\"239.9\" x2=\"80.5\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"80.5\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"115.0\" y1=\"239.9\" x2=\"115.0\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"115.0\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"149.5\" y1=\"239.9\" x2=\"149.5\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"149.5\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"184.0\" y1=\"239.9\" x2=\"184.0\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"218.5\" y1=\"239.9\" x2=\"218.5\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"218.5\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"253.0\" y1=\"239.9\" x2=\"253.0\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"253.0\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"287.5\" y1=\"239.9\" x2=\"287.5\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"287.5\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"322.0\" y1=\"239.9\" x2=\"322.0\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"322.0\" y=\"261.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"180.0\" y1=\"211.6\" x2=\"188.0\" y2=\"211.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"176.0\" y=\"216.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"180.0\" y1=\"179.3\" x2=\"188.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"176.0\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"180.0\" y1=\"147.1\" x2=\"188.0\" y2=\"147.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"176.0\" y=\"151.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"180.0\" y1=\"114.8\" x2=\"188.0\" y2=\"114.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"176.0\" y=\"119.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"180.0\" y1=\"82.5\" x2=\"188.0\" y2=\"82.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"176.0\" y=\"87.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><text x=\"330.0\" y=\"234.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"193.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polygon points=\"115.0,243.9 253.0,243.9 253.0,114.8 115.0,114.8\" fill=\"#b25c17\" fill-opacity=\"0.25\" stroke=\"#b25c17\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polyline points=\"60.6,256.7 61.7,253.1 62.7,249.6 63.8,246.1 64.9,242.7 65.9,239.2 67.0,235.9 68.1,232.5 69.1,229.2 70.2,225.9 71.2,222.6 72.3,219.4 73.4,216.2 74.4,213.0 75.5,209.8 76.6,206.7 77.6,203.6 78.7,200.6 79.8,197.6 80.8,194.6 81.9,191.6 82.9,188.7 84.0,185.8 85.1,182.9 86.1,180.1 87.2,177.3 88.3,174.5 89.3,171.8 90.4,169.0 91.5,166.4 92.5,163.7 93.6,161.1 94.6,158.5 95.7,155.9 96.8,153.4 97.8,150.9 98.9,148.4 100.0,146.0 101.0,143.6 102.1,141.2 103.2,138.9 104.2,136.5 105.3,134.3 106.3,132.0 107.4,129.8 108.5,127.6 109.5,125.4 110.6,123.3 111.7,121.2 112.7,119.1 113.8,117.1 114.9,115.1 115.9,113.1 117.0,111.1 118.0,109.2 119.1,107.3 120.2,105.5 121.2,103.7 122.3,101.9 123.4,100.1 124.4,98.4 125.5,96.7 126.6,95.0 127.6,93.4 128.7,91.7 129.7,90.2 130.8,88.6 131.9,87.1 132.9,85.6 134.0,84.1 135.1,82.7 136.1,81.3 137.2,80.0 138.3,78.6 139.3,77.3 140.4,76.0 141.4,74.8 142.5,73.6 143.6,72.4 144.6,71.3 145.7,70.1 146.8,69.1 147.8,68.0 148.9,67.0 150.0,66.0 151.0,65.0 152.1,64.1 153.2,63.2 154.2,62.3 155.3,61.4 156.3,60.6 157.4,59.9 158.5,59.1 159.5,58.4 160.6,57.7 161.7,57.0 162.7,56.4 163.8,55.8 164.9,55.2 165.9,54.7 167.0,54.2 168.0,53.7 169.1,53.3 170.2,52.9 171.2,52.5 172.3,52.1 173.4,51.8 174.4,51.5 175.5,51.2 176.6,51.0 177.6,50.8 178.7,50.7 179.7,50.5 180.8,50.4 181.9,50.3 182.9,50.3 184.0,50.3 185.1,50.3 186.1,50.3 187.2,50.4 188.3,50.5 189.3,50.7 190.4,50.8 191.4,51.0 192.5,51.2 193.6,51.5 194.6,51.8 195.7,52.1 196.8,52.5 197.8,52.9 198.9,53.3 200.0,53.7 201.0,54.2 202.1,54.7 203.1,55.2 204.2,55.8 205.3,56.4 206.3,57.0 207.4,57.7 208.5,58.4 209.5,59.1 210.6,59.9 211.7,60.6 212.7,61.4 213.8,62.3 214.8,63.2 215.9,64.1 217.0,65.0 218.0,66.0 219.1,67.0 220.2,68.0 221.2,69.1 222.3,70.1 223.4,71.3 224.4,72.4 225.5,73.6 226.6,74.8 227.6,76.0 228.7,77.3 229.7,78.6 230.8,80.0 231.9,81.3 232.9,82.7 234.0,84.1 235.1,85.6 236.1,87.1 237.2,88.6 238.3,90.2 239.3,91.7 240.4,93.4 241.4,95.0 242.5,96.7 243.6,98.4 244.6,100.1 245.7,101.9 246.8,103.7 247.8,105.5 248.9,107.3 250.0,109.2 251.0,111.1 252.1,113.1 253.1,115.1 254.2,117.1 255.3,119.1 256.3,121.2 257.4,123.3 258.5,125.4 259.5,127.6 260.6,129.8 261.7,132.0 262.7,134.3 263.8,136.5 264.8,138.9 265.9,141.2 267.0,143.6 268.0,146.0 269.1,148.4 270.2,150.9 271.2,153.4 272.3,155.9 273.4,158.5 274.4,161.1 275.5,163.7 276.5,166.4 277.6,169.0 278.7,171.8 279.7,174.5 280.8,177.3 281.9,180.1 282.9,182.9 284.0,185.8 285.1,188.7 286.1,191.6 287.2,194.6 288.2,197.6 289.3,200.6 290.4,203.6 291.4,206.7 292.5,209.8 293.6,213.0 294.6,216.2 295.7,219.4 296.8,222.6 297.8,225.9 298.9,229.2 299.9,232.5 301.0,235.9 302.1,239.2 303.1,242.7 304.2,246.1 305.3,249.6 306.3,253.1 307.4,256.7\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"270.2\" y=\"58.3\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 12 − x²</text></svg></span><p>Hur stor kan rektangelns area högst bli?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hörnet \\((x,\\,12-x^2)\\) ger bredden \\(2x\\) och höjden \\(12-x^2\\)</p><div class=\"facit-matte\">\\[A(x)=2x(12-x^2)=24x-2x^3,\\quad 0\\lt x\\lt\\sqrt{12}\\]</div></li><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[A^{\\prime}(x)=24-6x^2=0\\quad\\Rightarrow\\quad x=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[A(2)=4\\cdot8=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största arean är 32.</p></div>",
+    "familj": "Optimering i givna modeller",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 32,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Kalla hörnet till höger på parabeln \\((x,\\,12-x^2)\\). Hur bred och hur hög är rektangeln?</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+  },
+  {
+    "id": "3.1528",
+    "kap": 3,
+    "omr": "fler_extremvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Ett företag säljer \\(x\\) enheter per dag till priset \\(100-0{,}5x\\) kr per enhet. Kostnaden är \\(K(x)=20x+1000\\) kr. Fabriken kan tillverka högst 60 enheter per dag.</p><p>Hur stor kan vinsten per dag högst bli?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinst = intäkt − kostnad</p><div class=\"facit-matte\">\\[V(x)=x(100-0{,}5x)-(20x+1000)=-0{,}5x^2+80x-1000\\]</div></li><li><p class=\"facit-rubrik\">Deriveringsregeln: \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[V^{\\prime}(x)=-x+80=0\\quad\\Rightarrow\\quad x=80\\]</div></li><li><p class=\"facit-rubrik\">\\(x=80\\) ligger utanför \\(0\\le x\\le60\\)</p><p>\\(V^{\\prime}(x)\\gt0\\) på hela intervallet, så vinsten växer. Den är störst i ändpunkten \\(x=60\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=60\\)</p><div class=\"facit-matte\">\\[V(60)=-1800+4800-1000=2000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största vinsten är 2000 kr per dag.</p></div>",
+    "familj": "Ekonomisk optimering",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2000,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Ligger derivatans nollställe i det tillåtna intervallet?</p>",
+    "tillagd": "ma3 fler_extremvarde 2026-12-08"
   }
 ];

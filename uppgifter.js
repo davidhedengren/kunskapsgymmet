@@ -269866,5 +269866,351 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vilka två krafter verkar på den översta kulan?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.838",
+    "kap": 5,
+    "omr": "kollisioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "störst rörelsemängd",
+    "t": "<p>Tabellen visar massa och fart för fyra fordon.</p><table class=\"data\"><thead><tr><th>Fordon</th><th>Massa</th><th>Fart</th></tr></thead><tbody><tr><td>lastbil</td><td>8 000 kg</td><td>2,0 m/s</td></tr><tr><td>personbil</td><td>1 200 kg</td><td>15 m/s</td></tr><tr><td>motorcykel</td><td>250 kg</td><td>30 m/s</td></tr><tr><td>cykel med cyklist</td><td>90 kg</td><td>8,0 m/s</td></tr></tbody></table><p>Vilket fordon har störst rörelsemängd?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängd: \\(p=mv\\)</p><p>Både massan och farten spelar roll, så räkna ut produkten för varje fordon.</p></li><li><p class=\"facit-rubrik\">Räkna</p><div class=\"facit-matte\">\\[p_{\\text{lastbil}}=8\\,000\\cdot2{,}0=16\\,000\\ \\text{kg}\\cdot\\text{m/s}\\]</div><div class=\"facit-matte\">\\[p_{\\text{personbil}}=1\\,200\\cdot15=18\\,000\\ \\text{kg}\\cdot\\text{m/s}\\]</div><div class=\"facit-matte\">\\[p_{\\text{motorcykel}}=250\\cdot30=7\\,500\\ \\text{kg}\\cdot\\text{m/s}\\]</div><div class=\"facit-matte\">\\[p_{\\text{cykel}}=90\\cdot8{,}0=720\\ \\text{kg}\\cdot\\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Personbilen har störst rörelsemängd.</p></div>",
+    "familj": "Stötar där kropparna fastnar",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "personbilen",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "personbilen",
+        "ratt": true,
+        "kommentar": "1 200 kg · 15 m/s = 18 000 kg·m/s, mest av alla."
+      },
+      {
+        "txt": "lastbilen",
+        "ratt": false,
+        "kommentar": "Lastbilen är tyngst men kör långsamt: 8 000 kg · 2,0 m/s = 16 000 kg·m/s."
+      },
+      {
+        "txt": "motorcykeln",
+        "ratt": false,
+        "kommentar": "Motorcykeln är snabbast men lätt: 250 kg · 30 m/s = 7 500 kg·m/s."
+      },
+      {
+        "txt": "cykeln med cyklist",
+        "ratt": false,
+        "kommentar": "90 kg · 8,0 m/s = 720 kg·m/s, minst av alla."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räcker det att jämföra massorna?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.839",
+    "kap": 5,
+    "omr": "kollisioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "stapeln som saknas",
+    "t": "<p>Vagn A krockar med vagn B, som står stilla. Vagnarna studsar isär och rör sig sedan åt samma håll. Stapeldiagrammet visar vagnarnas rörelsemängd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 270\" role=\"img\" aria-label=\"Stapeldiagram över rörelsemängden. Före stöten har vagn A 6 kg·m/s och vagn B 0. Efter stöten har vagn A 2 kg·m/s, och stapeln för vagn B saknas.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"70.0\" y1=\"220.0\" x2=\"420.0\" y2=\"220.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"224.0\" x2=\"70.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"198.0\" x2=\"410.0\" y2=\"198.0\" stroke=\"#A29EA8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"64.0\" y=\"202.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"70.0\" y1=\"176.0\" x2=\"410.0\" y2=\"176.0\" stroke=\"#A29EA8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"64.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"70.0\" y1=\"154.0\" x2=\"410.0\" y2=\"154.0\" stroke=\"#A29EA8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"64.0\" y=\"158.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3</text><line x1=\"70.0\" y1=\"132.0\" x2=\"410.0\" y2=\"132.0\" stroke=\"#A29EA8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"64.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"70.0\" y1=\"110.0\" x2=\"410.0\" y2=\"110.0\" stroke=\"#A29EA8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"64.0\" y=\"114.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">5</text><line x1=\"70.0\" y1=\"88.0\" x2=\"410.0\" y2=\"88.0\" stroke=\"#A29EA8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"64.0\" y=\"92.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6</text><line x1=\"70.0\" y1=\"66.0\" x2=\"410.0\" y2=\"66.0\" stroke=\"#A29EA8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"64.0\" y=\"70.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">7</text><text x=\"76.0\" y=\"22.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">rörelsemängd (kg·m/s)</text><rect x=\"92\" y=\"88\" width=\"36\" height=\"132\" fill=\"#c8372d\" fill-opacity=\"0.75\"/><text x=\"110.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">A</text><text x=\"160.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">B</text><rect x=\"252\" y=\"176\" width=\"36\" height=\"44\" fill=\"#c8372d\" fill-opacity=\"0.75\"/><text x=\"270.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">A</text><text x=\"320.0\" y=\"192.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">?</text><text x=\"320.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">B</text><text x=\"135.0\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">före</text><text x=\"295.0\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">efter</text></svg></span><p>Hur stor är vagn B:s rörelsemängd efter stöten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras</p><p>Den totala rörelsemängden är lika stor före och efter stöten.</p></li><li><p class=\"facit-rubrik\">Före stöten</p><div class=\"facit-matte\">\\[p_{\\text{före}}=6\\ \\text{kg}\\cdot\\text{m/s}+0=6\\ \\text{kg}\\cdot\\text{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Efter stöten</p><div class=\"facit-matte\">\\[2\\ \\text{kg}\\cdot\\text{m/s}+p_B=6\\ \\text{kg}\\cdot\\text{m/s}\\]</div><div class=\"facit-matte\">\\[p_B=4\\ \\text{kg}\\cdot\\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vagn B har rörelsemängden 4 kg·m/s efter stöten.</p></div>",
+    "familj": "Stötar där vagnarna skiljs åt",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4.0,
+    "tolerans": 0.04,
+    "svarEnhet": "kg·m/s",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor är den totala rörelsemängden före stöten?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.840",
+    "kap": 5,
+    "omr": "kollisioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "curlingstenarna",
+    "t": "<p>En curlingsten glider med farten 2,0 m/s rakt mot en likadan sten som ligger stilla. Efter stöten står den första stenen stilla.</p><p>Vilken fart får den andra stenen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Stenarna har samma massa \\(m\\). Före: \\(v_1=2{,}0\\) m/s, \\(v_2=0\\). Efter: \\(v_1'=0\\). Sökt: \\(v_2'\\).</p></li><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1v_1+m_2v_2=m_1v_1'+m_2v_2'\\)</p><div class=\"facit-matte\">\\[m\\cdot2{,}0+m\\cdot0=m\\cdot0+m\\cdot v_2'\\]</div><div class=\"facit-matte\">\\[v_2'=2{,}0\\ \\text{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Hela rörelsemängden går över till den andra stenen, som glider vidare med samma fart.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra stenen får farten 2,0 m/s.</p></div>",
+    "familj": "Elastisk stöt och energikontroll",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.0,
+    "tolerans": 0.02,
+    "svarEnhet": "m/s",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vart tar den första stenens rörelsemängd vägen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.841",
+    "kap": 5,
+    "omr": "kollisioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "örnen fångar en fisk",
+    "t": "<p>En örn med massan 5,0 kg flyger med farten 8,0 m/s strax ovanför en sjö. Den griper en fisk med massan 1,0 kg som ligger stilla vid ytan och flyger vidare med fisken i klorna.</p><p>Vilken fart har örnen direkt efter att den har gripit fisken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Örnen: \\(m_1=5{,}0\\) kg, \\(v_1=8{,}0\\) m/s. Fisken: \\(m_2=1{,}0\\) kg, \\(v_2=0\\). Efteråt rör de sig tillsammans. Sökt: \\(v'\\).</p></li><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1v_1+m_2v_2=(m_1+m_2)v'\\)</p><div class=\"facit-matte\">\\[5{,}0\\cdot8{,}0+1{,}0\\cdot0=6{,}0\\cdot v'\\]</div><div class=\"facit-matte\">\\[v'=\\dfrac{40}{6{,}0}\\ \\text{m/s}\\approx6{,}7\\ \\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Örnen har farten ungefär 6,7 m/s.</p></div>",
+    "familj": "Stötar där kropparna fastnar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 6.666666666666667,
+    "tolerans": 0.06666666666666667,
+    "svarEnhet": "m/s",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor massa rör sig efter att örnen har gripit fisken?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.842",
+    "kap": 5,
+    "omr": "kollisioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bläckfisken sprutar vatten",
+    "t": "<p>En bläckfisk med massan 2,0 kg ligger stilla i vattnet. Den sprutar ut 0,10 kg vatten bakåt med farten 10 m/s.</p><p>Vilken fart får bläckfisken framåt? Bortse från vattnets motstånd.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Bläckfisken: \\(m_1=2{,}0\\) kg. Vattnet: \\(m_2=0{,}10\\) kg, \\(v_2=-10\\) m/s (bakåt). Positiv riktning framåt. Från början står allt stilla. Sökt: \\(v_1\\).</p></li><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(0=m_1v_1+m_2v_2\\)</p><div class=\"facit-matte\">\\[0=2{,}0\\cdot v_1+0{,}10\\cdot(-10)\\]</div><div class=\"facit-matte\">\\[v_1=\\dfrac{1{,}0}{2{,}0}\\ \\text{m/s}=0{,}50\\ \\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bläckfisken får farten 0,50 m/s framåt.</p></div>",
+    "familj": "Rekyl och isärskjutning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.5,
+    "tolerans": 0.005,
+    "svarEnhet": "m/s",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor är rörelsemängden innan bläckfisken sprutar?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.843",
+    "kap": 5,
+    "omr": "kollisioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "stålkulan och lerklumpen",
+    "t": "<p>En stålkula och en lerklump släpps från samma höjd ner på ett stålgolv. Stålkulan studsar upp nästan lika högt igen, men lerklumpen blir liggande platt på golvet.</p><p>Vad skiljer de två stötarna åt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elastisk stöt</p><p>I en elastisk stöt finns rörelseenergin kvar efteråt. Stålkulan tappar nästan ingen energi och kan därför studsa upp nästan till samma höjd.</p></li><li><p class=\"facit-rubrik\">Oelastisk stöt</p><p>Lerklumpen trycks ihop. Rörelseenergin blir värme och formändring, så inget finns kvar till en studs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stålkulans stöt är nästan elastisk, medan lerklumpens rörelseenergi blir värme och formändring.</p></div>",
+    "familj": "Elastisk stöt och energikontroll",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Stålkulans stöt är nästan elastisk, men i lerklumpens stöt blir rörelseenergin värme och formändring",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Stålkulans stöt är nästan elastisk, men i lerklumpens stöt blir rörelseenergin värme och formändring",
+        "ratt": true,
+        "kommentar": "Därför kan stålkulan komma upp igen, men inte lerklumpen."
+      },
+      {
+        "txt": "Rörelsemängden bevaras bara för stålkulan",
+        "ratt": false,
+        "kommentar": "Golvet och jorden tar upp rörelsemängden i båda fallen. Skillnaden ligger i rörelseenergin."
+      },
+      {
+        "txt": "Lerklumpen har mindre massa",
+        "ratt": false,
+        "kommentar": "Även en tung lerklump blir liggande."
+      },
+      {
+        "txt": "Stålgolvet stöter bara bort metall",
+        "ratt": false,
+        "kommentar": "Det är lerans egenskaper som gör att den inte studsar."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vart tar lerklumpens rörelseenergi vägen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.844",
+    "kap": 5,
+    "omr": "kollisioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "medicinbollen från skateboarden",
+    "t": "<p>Moa står på en skateboard och rullar framåt med farten 2,0 m/s. Moa väger 55 kg, skateboarden 5,0 kg och medicinbollen hon håller 4,0 kg. Hon kastar bollen rakt bakåt, och bollen får farten 4,0 m/s bakåt.</p><p>Vilken fart får Moa och skateboarden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Positiv riktning framåt. Före: hela massan \\(64\\) kg har \\(v=2{,}0\\) m/s. Efter: bollen \\(4{,}0\\) kg har \\(-4{,}0\\) m/s, Moa och skateboarden \\(60\\) kg har \\(v'\\). Sökt: \\(v'\\).</p></li><li><p class=\"facit-rubrik\">Rörelsemängden bevaras</p><div class=\"facit-matte\">\\[64\\cdot2{,}0=4{,}0\\cdot(-4{,}0)+60\\cdot v'\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(v'\\)</p><div class=\"facit-matte\">\\[128=-16+60v'\\]</div><div class=\"facit-matte\">\\[v'=\\dfrac{144}{60}\\ \\text{m/s}=2{,}4\\ \\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Moa och skateboarden får farten 2,4 m/s framåt.</p></div>",
+    "familj": "Rekyl och isärskjutning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.4,
+    "tolerans": 0.024,
+    "svarEnhet": "m/s",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilket tecken får bollens fart?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.845",
+    "kap": 5,
+    "omr": "kollisioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "är stöten elastisk",
+    "t": "<p>Figuren visar två vagnar före och efter en stöt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 200\" role=\"img\" aria-label=\"Före stöten rullar vagn A, 3,0 kg, med farten 2,0 m/s åt höger mot vagn B, 1,0 kg, som står stilla. Efter stöten rullar A med 1,0 m/s och B med 3,0 m/s, båda åt höger.\" style=\"width:100%;max-width:470px\"><rect x=\"1\" y=\"1\" width=\"468\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><text x=\"20.0\" y=\"46.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">före</text><text x=\"20.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">efter</text><line x1=\"80.0\" y1=\"69.0\" x2=\"460.0\" y2=\"69.0\" stroke=\"#4a5b6a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"179.0\" x2=\"460.0\" y2=\"179.0\" stroke=\"#4a5b6a\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"116\" y=\"18\" width=\"68\" height=\"40\" rx=\"6\" fill=\"#f3f6fa\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><circle cx=\"132\" cy=\"63\" r=\"6\" fill=\"#172b3a\"/><circle cx=\"168\" cy=\"63\" r=\"6\" fill=\"#172b3a\"/><text x=\"150.0\" y=\"37.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">A</text><text x=\"150.0\" y=\"53.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4a5b6a\">3,0 kg</text><line x1=\"186.0\" y1=\"36.0\" x2=\"225.0\" y2=\"36.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M236.0 36.0 L225.0 41.5 L225.0 30.5 Z\" fill=\"#c8372d\"/><text x=\"242.0\" y=\"41.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">2,0 m/s</text><rect x=\"316\" y=\"18\" width=\"68\" height=\"40\" rx=\"6\" fill=\"#f3f6fa\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><circle cx=\"332\" cy=\"63\" r=\"6\" fill=\"#172b3a\"/><circle cx=\"368\" cy=\"63\" r=\"6\" fill=\"#172b3a\"/><text x=\"350.0\" y=\"37.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">B</text><text x=\"350.0\" y=\"53.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4a5b6a\">1,0 kg</text><text x=\"420.0\" y=\"41.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\">står stilla</text><rect x=\"116\" y=\"128\" width=\"68\" height=\"40\" rx=\"6\" fill=\"#f3f6fa\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><circle cx=\"132\" cy=\"173\" r=\"6\" fill=\"#172b3a\"/><circle cx=\"168\" cy=\"173\" r=\"6\" fill=\"#172b3a\"/><text x=\"150.0\" y=\"147.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">A</text><text x=\"150.0\" y=\"163.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4a5b6a\">3,0 kg</text><line x1=\"186.0\" y1=\"146.0\" x2=\"200.0\" y2=\"146.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M211.0 146.0 L200.0 151.5 L200.0 140.5 Z\" fill=\"#c8372d\"/><text x=\"217.0\" y=\"151.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">1,0 m/s</text><rect x=\"316\" y=\"128\" width=\"68\" height=\"40\" rx=\"6\" fill=\"#f3f6fa\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><circle cx=\"332\" cy=\"173\" r=\"6\" fill=\"#172b3a\"/><circle cx=\"368\" cy=\"173\" r=\"6\" fill=\"#172b3a\"/><text x=\"350.0\" y=\"147.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">B</text><text x=\"350.0\" y=\"163.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4a5b6a\">1,0 kg</text><line x1=\"386.0\" y1=\"146.0\" x2=\"450.0\" y2=\"146.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M461.0 146.0 L450.0 151.5 L450.0 140.5 Z\" fill=\"#2f6fca\"/><text x=\"423.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">3,0 m/s</text></svg></span><p>Är stöten elastisk?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi före: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_{\\text{före}}=\\dfrac{3{,}0\\cdot2{,}0^2}{2}\\ \\text{J}=6{,}0\\ \\text{J}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi efter</p><div class=\"facit-matte\">\\[E_{\\text{efter}}=\\dfrac{3{,}0\\cdot1{,}0^2}{2}\\ \\text{J}+\\dfrac{1{,}0\\cdot3{,}0^2}{2}\\ \\text{J}\\]</div><div class=\"facit-matte\">\\[E_{\\text{efter}}=1{,}5\\ \\text{J}+4{,}5\\ \\text{J}=6{,}0\\ \\text{J}\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Den totala rörelseenergin är lika stor före och efter, så stöten är elastisk. Rörelsemängden är också bevarad: \\(3{,}0\\cdot2{,}0=3{,}0\\cdot1{,}0+1{,}0\\cdot3{,}0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, stöten är elastisk. Rörelseenergin är 6,0 J både före och efter.</p></div>",
+    "familj": "Elastisk stöt och energikontroll",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Ja, rörelseenergin är 6,0 J både före och efter",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Ja, rörelseenergin är 6,0 J både före och efter",
+        "ratt": true,
+        "kommentar": "Rörelseenergin är densamma, alltså elastisk."
+      },
+      {
+        "txt": "Nej, vagn A har tappat fart",
+        "ratt": false,
+        "kommentar": "A tappar fart, men B får fart. Det är den totala rörelseenergin som avgör."
+      },
+      {
+        "txt": "Nej, rörelsemängden är inte bevarad",
+        "ratt": false,
+        "kommentar": "Rörelsemängden är 6,0 kg·m/s både före och efter."
+      },
+      {
+        "txt": "Det går inte att avgöra utan att veta hur länge stöten varade",
+        "ratt": false,
+        "kommentar": "Massorna och farterna räcker för att räkna ut rörelseenergin."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna ut den totala rörelseenergin före och efter.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.846",
+    "kap": 5,
+    "omr": "kollisioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "energin som försvinner när vagnarna fastnar",
+    "t": "<p>En vagn med massan 2,0 kg rullar med farten 3,0 m/s mot en stillastående vagn med massan 1,0 kg. Vagnarna fastnar i varandra.</p><p>Hur mycket rörelseenergi omvandlas till andra energiformer vid stöten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m_1=2{,}0\\) kg, \\(v_1=3{,}0\\) m/s, \\(m_2=1{,}0\\) kg, \\(v_2=0\\). Sökt: minskningen av rörelseenergin.</p></li><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1v_1=(m_1+m_2)v'\\)</p><div class=\"facit-matte\">\\[2{,}0\\cdot3{,}0=3{,}0\\cdot v'\\]</div><div class=\"facit-matte\">\\[v'=2{,}0\\ \\text{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergin: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_{\\text{före}}=\\dfrac{2{,}0\\cdot3{,}0^2}{2}\\ \\text{J}=9{,}0\\ \\text{J}\\]</div><div class=\"facit-matte\">\\[E_{\\text{efter}}=\\dfrac{3{,}0\\cdot2{,}0^2}{2}\\ \\text{J}=6{,}0\\ \\text{J}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[9{,}0\\ \\text{J}-6{,}0\\ \\text{J}=3{,}0\\ \\text{J}\\]</div><p>Energin blir framför allt värme och formändring i kopplingen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0 J rörelseenergi omvandlas till andra energiformer.</p></div>",
+    "familj": "Stötar där kropparna fastnar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3.0,
+    "tolerans": 0.03,
+    "svarEnhet": "J",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först ut farten efter stöten.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "5.847",
+    "kap": 5,
+    "omr": "kollisioner",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "snöbollen och pulkan",
+    "t": "<p>En snöboll träffar en pulka som glider mot den. Snöbollen fastnar i pulkan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 190\" role=\"img\" aria-label=\"En snöboll på 0,50 kg flyger åt höger med farten 10 m/s mot en pulka på 3,0 kg som glider åt vänster med farten 1,0 m/s.\" style=\"width:100%;max-width:450px\"><rect x=\"1\" y=\"1\" width=\"448\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"150.0\" x2=\"430.0\" y2=\"150.0\" stroke=\"#4a5b6a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M250 140 L360 140 Q376 140 380 124\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"3\"/><rect x=\"256\" y=\"114\" width=\"100\" height=\"24\" rx=\"5\" fill=\"#d9a441\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"306.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">pulka 3,0 kg</text><line x1=\"290.0\" y1=\"98.0\" x2=\"245.0\" y2=\"98.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M234.0 98.0 L245.0 92.5 L245.0 103.5 Z\" fill=\"#2f6fca\"/><text x=\"262.0\" y=\"88.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">1,0 m/s</text><circle cx=\"70\" cy=\"110\" r=\"12\" fill=\"#f3f6fa\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"88.0\" y1=\"110.0\" x2=\"149.0\" y2=\"110.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M160.0 110.0 L149.0 115.5 L149.0 104.5 Z\" fill=\"#c8372d\"/><text x=\"124.0\" y=\"98.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">10 m/s</text><text x=\"70.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">snöboll 0,50 kg</text></svg></span><p>Vilken fart har pulkan direkt efter träffen, och åt vilket håll rör den sig?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Positiv riktning åt höger. Snöbollen: \\(0{,}50\\) kg, \\(+10\\) m/s. Pulkan: \\(3{,}0\\) kg, \\(-1{,}0\\) m/s. Efteråt rör de sig tillsammans. Sökt: \\(v'\\).</p></li><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1v_1+m_2v_2=(m_1+m_2)v'\\)</p><div class=\"facit-matte\">\\[0{,}50\\cdot10+3{,}0\\cdot(-1{,}0)=3{,}5\\cdot v'\\]</div><div class=\"facit-matte\">\\[5{,}0-3{,}0=3{,}5v'\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(v'\\)</p><div class=\"facit-matte\">\\[v'=\\dfrac{2{,}0}{3{,}5}\\ \\text{m/s}\\approx0{,}57\\ \\text{m/s}\\]</div><p>Farten är positiv, så pulkan rör sig åt höger, i snöbollens riktning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pulkan får farten ungefär 0,57 m/s åt höger.</p></div>",
+    "familj": "Stötar där kropparna fastnar",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.5714285714285714,
+    "tolerans": 0.005714285714285714,
+    "svarEnhet": "m/s",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Pulkan rör sig åt motsatt håll. Vilket tecken får dess fart?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

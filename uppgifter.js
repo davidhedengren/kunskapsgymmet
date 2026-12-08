@@ -262920,5 +262920,457 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vad är skillnaden mellan en sekant och en tangent?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.795",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "geckon på glasrutan",
+    "t": "<p>En gecko kan springa uppför en blank glasruta. Längst ut på tårna har den miljontals mycket tunna hårstrån som kommer väldigt nära molekylerna i glaset.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"En gecko klättrar uppför en lodrät glasruta. Den håller sig fast med tårna.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"150\" y=\"14\" width=\"200\" height=\"212\" fill=\"#e8f2fb\" stroke=\"#4a5b6a\" stroke-width=\"2\"/><line x1=\"250.0\" y1=\"14.0\" x2=\"250.0\" y2=\"226.0\" stroke=\"#4a5b6a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"350.0\" y2=\"120.0\" stroke=\"#4a5b6a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"360.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">glasruta</text><ellipse cx=\"200\" cy=\"120\" rx=\"16\" ry=\"44\" fill=\"#5f9e4a\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><ellipse cx=\"200\" cy=\"66\" rx=\"12\" ry=\"15\" fill=\"#5f9e4a\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><circle cx=\"194\" cy=\"62\" r=\"2.4\" fill=\"#172b3a\"/><circle cx=\"206\" cy=\"62\" r=\"2.4\" fill=\"#172b3a\"/><path d=\"M200 162 Q 206 200 186 214 Q 176 220 182 208\" fill=\"none\" stroke=\"#5f9e4a\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"187.0\" y1=\"92.0\" x2=\"164.0\" y2=\"78.0\" stroke=\"#5f9e4a\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"159.0\" cy=\"72.0\" r=\"3.2\" fill=\"#5f9e4a\" stroke=\"#172b3a\" stroke-width=\"1\"/><circle cx=\"159.0\" cy=\"78.0\" r=\"3.2\" fill=\"#5f9e4a\" stroke=\"#172b3a\" stroke-width=\"1\"/><circle cx=\"159.0\" cy=\"84.0\" r=\"3.2\" fill=\"#5f9e4a\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"213.0\" y1=\"92.0\" x2=\"236.0\" y2=\"78.0\" stroke=\"#5f9e4a\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"241.0\" cy=\"72.0\" r=\"3.2\" fill=\"#5f9e4a\" stroke=\"#172b3a\" stroke-width=\"1\"/><circle cx=\"241.0\" cy=\"78.0\" r=\"3.2\" fill=\"#5f9e4a\" stroke=\"#172b3a\" stroke-width=\"1\"/><circle cx=\"241.0\" cy=\"84.0\" r=\"3.2\" fill=\"#5f9e4a\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"187.0\" y1=\"146.0\" x2=\"164.0\" y2=\"160.0\" stroke=\"#5f9e4a\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"159.0\" cy=\"154.0\" r=\"3.2\" fill=\"#5f9e4a\" stroke=\"#172b3a\" stroke-width=\"1\"/><circle cx=\"159.0\" cy=\"160.0\" r=\"3.2\" fill=\"#5f9e4a\" stroke=\"#172b3a\" stroke-width=\"1\"/><circle cx=\"159.0\" cy=\"166.0\" r=\"3.2\" fill=\"#5f9e4a\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"213.0\" y1=\"146.0\" x2=\"236.0\" y2=\"160.0\" stroke=\"#5f9e4a\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"241.0\" cy=\"154.0\" r=\"3.2\" fill=\"#5f9e4a\" stroke=\"#172b3a\" stroke-width=\"1\"/><circle cx=\"241.0\" cy=\"160.0\" r=\"3.2\" fill=\"#5f9e4a\" stroke=\"#172b3a\" stroke-width=\"1\"/><circle cx=\"241.0\" cy=\"166.0\" r=\"3.2\" fill=\"#5f9e4a\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"246.0\" y1=\"162.0\" x2=\"300.0\" y2=\"186.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"304.0\" y=\"190.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">tårna</text></svg></span><p>Vilken av de fyra fundamentala krafterna håller kvar geckon på glaset?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften verkar mellan molekyler</p><p>Hårstråna kommer bara några nanometer från glaset. På så korta avstånd drar elektroner och kärnor i de två ytorna i varandra.</p></li><li><p class=\"facit-rubrik\">Krafter mellan atomer och molekyler är elektromagnetiska</p><p>Den starka och den svaga kraften når inte utanför atomkärnan, och gravitationen mellan geckon och glaset är försumbar. Kvar blir den elektromagnetiska kraften. Varje hårstrå ger en liten kraft, men tillsammans räcker de för att bära geckon.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den elektromagnetiska kraften håller kvar geckon.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den elektromagnetiska kraften",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Gravitationen",
+        "ratt": false,
+        "kommentar": "Gravitationen drar geckon nedåt, mot jorden. Det är den kraften som geckon måste hålla emot."
+      },
+      {
+        "txt": "Den elektromagnetiska kraften",
+        "ratt": true,
+        "kommentar": "Hårstråna kommer så nära glaset att elektronerna i hårstrån och glas drar i varandra."
+      },
+      {
+        "txt": "Den starka kraften",
+        "ratt": false,
+        "kommentar": "Den starka kraften når bara inne i atomkärnor, ungefär \\(10^{-15}\\) m."
+      },
+      {
+        "txt": "Den svaga kraften",
+        "ratt": false,
+        "kommentar": "Den svaga kraften märks vid betasönderfall, inte mellan molekyler."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Kraften verkar mellan molekylerna i hårstråna och i glaset. Vilken kraft verkar mellan atomer?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.796",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "pilarna i en heliumatom",
+    "t": "<p>Figuren visar en heliumatom. Pil 1 visar kraften som håller ihop två partiklar i kärnan. Pil 2 visar kraften som håller kvar elektronen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"En heliumatom, inte skalenlig. Till vänster är kärnan förstorad, och pil 1 visar kraften mellan en proton och en neutron i kärnan. Pil 2 visar kraften från kärnan på elektronen.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"292\" cy=\"120\" r=\"88\" fill=\"none\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"286\" cy=\"114\" r=\"6\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1\"/><circle cx=\"298\" cy=\"126\" r=\"6\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1\"/><circle cx=\"298\" cy=\"114\" r=\"6\" fill=\"#9aa5b1\" stroke=\"#172b3a\" stroke-width=\"1\"/><circle cx=\"286\" cy=\"126\" r=\"6\" fill=\"#9aa5b1\" stroke=\"#172b3a\" stroke-width=\"1\"/><circle cx=\"292\" cy=\"120\" r=\"17\" fill=\"none\" stroke=\"#4a5b6a\" stroke-width=\"1\"/><line x1=\"280.0\" y1=\"108.0\" x2=\"110.0\" y2=\"52.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"280.0\" y1=\"132.0\" x2=\"110.0\" y2=\"188.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><circle cx=\"110\" cy=\"120\" r=\"68\" fill=\"#fbfcfe\" stroke=\"#4a5b6a\" stroke-width=\"1.4\"/><text x=\"110.0\" y=\"210.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">kärnan förstorad</text><circle cx=\"70\" cy=\"120\" r=\"17\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><circle cx=\"150\" cy=\"120\" r=\"17\" fill=\"#9aa5b1\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"110.0\" y1=\"120.0\" x2=\"123.0\" y2=\"120.0\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M131.0 120.0 L123.0 124.0 L123.0 116.0 Z\" fill=\"#172b3a\"/><line x1=\"110.0\" y1=\"120.0\" x2=\"97.0\" y2=\"120.0\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M89.0 120.0 L97.0 116.0 L97.0 124.0 Z\" fill=\"#172b3a\"/><circle cx=\"110\" cy=\"94\" r=\"11\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"110.0\" y=\"99.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">1</text><circle cx=\"350\" cy=\"58\" r=\"7\" fill=\"#2f6fca\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"361.0\" y=\"46.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">elektron</text><line x1=\"345.0\" y1=\"63.0\" x2=\"312.2\" y2=\"101.9\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M307.0 108.0 L309.1 99.3 L315.2 104.5 Z\" fill=\"#172b3a\"/><circle cx=\"338\" cy=\"100\" r=\"11\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"338.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">2</text><circle cx=\"34\" cy=\"232\" r=\"6\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1\"/><text x=\"46.0\" y=\"237.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#172b3a\">proton</text><circle cx=\"114\" cy=\"232\" r=\"6\" fill=\"#9aa5b1\" stroke=\"#172b3a\" stroke-width=\"1\"/><text x=\"126.0\" y=\"237.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#172b3a\">neutron</text><text x=\"406.0\" y=\"237.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#4a5b6a\">inte skalenlig</text></svg></span><p>Vilka krafter visar pilarna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pil 1: inne i kärnan</p><p>Pil 1 går mellan en proton och en neutron. Neutronen saknar laddning, och protonerna stöter dessutom bort varandra elektriskt. Det som håller ihop kärnan är den starka kraften.</p></li><li><p class=\"facit-rubrik\">Pil 2: mellan kärnan och elektronen</p><p>Kärnan är positivt laddad och elektronen negativt laddad. Den elektromagnetiska kraften drar elektronen mot kärnan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pil 1 visar den starka kraften och pil 2 den elektromagnetiska kraften.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Pil 1: den starka kraften. Pil 2: den elektromagnetiska kraften",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Pil 1: den elektromagnetiska kraften. Pil 2: den starka kraften",
+        "ratt": false,
+        "kommentar": "Det är tvärtom. Elektronen påverkas inte av den starka kraften."
+      },
+      {
+        "txt": "Pil 1: den starka kraften. Pil 2: den elektromagnetiska kraften",
+        "ratt": true,
+        "kommentar": "Kärnan hålls ihop av den starka kraften, och elektronen dras mot den positiva kärnan."
+      },
+      {
+        "txt": "Båda pilarna: den elektromagnetiska kraften",
+        "ratt": false,
+        "kommentar": "Neutronen har ingen laddning, så den elektriska kraften kan inte hålla ihop proton och neutron."
+      },
+      {
+        "txt": "Båda pilarna: gravitationen",
+        "ratt": false,
+        "kommentar": "Gravitationen mellan så små massor är försumbar jämfört med de andra krafterna."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka partiklar sitter pil 1 mellan? Har de laddning?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.797",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "månens dragningskraft på jorden",
+    "t": "<p>Jorden drar månen mot sig med gravitationskraften \\(2{,}0\\cdot10^{20}\\) N.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 215\" role=\"img\" aria-label=\"Jorden drar i månen med kraften 2,0 gånger 10 upphöjt till 20 newton. Figuren är inte skalenlig.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"90\" cy=\"120\" r=\"56\" fill=\"#6fa8dc\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><path d=\"M62 92 q18 -10 30 4 q6 16 -12 22 q-14 4 -18 -12 Z\" fill=\"#7cb342\"/><text x=\"90.0\" y=\"198.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">jorden</text><circle cx=\"350\" cy=\"120\" r=\"16\" fill=\"#cfd4da\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">månen</text><line x1=\"334.0\" y1=\"120.0\" x2=\"273.0\" y2=\"120.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M262.0 120.0 L273.0 114.5 L273.0 125.5 Z\" fill=\"#c8372d\"/><text x=\"298.0\" y=\"108.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">2,0 · 10²⁰ N</text><line x1=\"146.0\" y1=\"120.0\" x2=\"334.0\" y2=\"120.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 5\"/></svg></span><p>Hur stor kraft drar månen jorden med?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Jordens kraft på månen: \\(2{,}0\\cdot10^{20}\\) N. Sökt: månens kraft på jorden.</p></li><li><p class=\"facit-rubrik\">Newtons tredje lag: \\(F_{\\text{månen på jorden}}=F_{\\text{jorden på månen}}\\)</p><p>Gravitationen verkar alltid parvis. Krafterna är lika stora och motsatt riktade. Det syns också i gravitationslagen, där båda massorna står i täljaren.</p></li><li><p class=\"facit-rubrik\">Varför märks det mest på månen?</p><p>Samma kraft ger månen en mycket större acceleration, eftersom månens massa är ungefär 80 gånger mindre än jordens. Månens drag i jorden syns ändå, till exempel i tidvattnet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Månen drar jorden med kraften \\(2{,}0\\cdot10^{20}\\) N, lika stor som jordens kraft på månen.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2e+20,
+    "tolerans": 2e+18,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Tänk på Newtons tredje lag. Vem drar i vem?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.798",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilket fall som inte är elektromagnetiskt",
+    "t": "<p>Fyra vardagliga krafter:</p><ul><li>friktionen när du bromsar på cykeln</li><li>normalkraften från en stol du sitter på</li><li>kraften som får en sten att falla</li><li>kraften som håller en magnet på kylskåpet</li></ul><p>Tre av dem beror på den elektromagnetiska kraften. Vilken gör det inte?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krafter mellan ytor och föremål som rör vid varandra</p><p>Friktion och normalkraft uppstår där två ytor möts. Atomerna i ytorna påverkar varandra med elektriska krafter, alltså den elektromagnetiska kraften.</p></li><li><p class=\"facit-rubrik\">Magnetism hör också dit</p><p>Elektriska och magnetiska krafter är två sidor av samma kraft, den elektromagnetiska.</p></li><li><p class=\"facit-rubrik\">Den som skiljer sig</p><p>Stenen faller utan att något rör vid den. Det är jordens gravitation som drar den nedåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften som får stenen att falla, gravitationen.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Kraften som får stenen att falla",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Friktionen när du bromsar",
+        "ratt": false,
+        "kommentar": "Friktion uppstår mellan atomerna i två ytor, alltså elektromagnetiskt."
+      },
+      {
+        "txt": "Normalkraften från stolen",
+        "ratt": false,
+        "kommentar": "Stolens atomer stöter bort dina atomer elektromagnetiskt. Därför sjunker du inte igenom."
+      },
+      {
+        "txt": "Kraften som får stenen att falla",
+        "ratt": true,
+        "kommentar": "Stenen faller på grund av gravitationen från jorden."
+      },
+      {
+        "txt": "Kraften från magneten",
+        "ratt": false,
+        "kommentar": "Magnetiska krafter är en del av den elektromagnetiska kraften."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilken av krafterna verkar utan att något rör vid föremålet och utan laddning eller magnet?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.799",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "de två krafter vi märker i vardagen",
+    "t": "<p>Av de fyra fundamentala krafterna är det bara två som du märker direkt i vardagen, till exempel när du går, lyfter något eller tänder en lampa. Vilka två?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räckvidden avgör</p><p>Den starka kraften når ungefär \\(10^{-15}\\) m och den svaga ännu kortare. De verkar bara inne i atomkärnor.</p></li><li><p class=\"facit-rubrik\">Två krafter med obegränsad räckvidd</p><p>Gravitationen märks när du faller eller lyfter något. Den elektromagnetiska kraften ligger bakom bland annat friktion, normalkraft, magneter och el.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gravitationen och den elektromagnetiska kraften.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Gravitationen och den elektromagnetiska kraften",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Gravitationen och den elektromagnetiska kraften",
+        "ratt": true,
+        "kommentar": "Båda har obegränsad räckvidd och märks mellan vanliga föremål."
+      },
+      {
+        "txt": "Den starka och den svaga kraften",
+        "ratt": false,
+        "kommentar": "De når bara inne i atomkärnor och märks inte direkt i vardagen."
+      },
+      {
+        "txt": "Gravitationen och den starka kraften",
+        "ratt": false,
+        "kommentar": "Den starka kraften når bara ungefär \\(10^{-15}\\) m."
+      },
+      {
+        "txt": "Den elektromagnetiska och den svaga kraften",
+        "ratt": false,
+        "kommentar": "Den svaga kraften har ännu kortare räckvidd än den starka."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka krafter når längre än en atomkärna?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.800",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kraften som både drar och stöter bort",
+    "t": "<p>Vilken av de fyra fundamentala krafterna kan både dra föremål mot varandra och stöta bort dem från varandra, beroende på vilka föremål det är?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddning finns med två tecken</p><p>Det finns positiv och negativ laddning. Två lika laddningar stöter bort varandra, till exempel två protoner. En positiv och en negativ laddning drar i varandra, till exempel kärnan och en elektron. Samma sak gäller nordpoler och sydpoler hos magneter.</p></li><li><p class=\"facit-rubrik\">Gravitationen drar alltid</p><p>Massa har bara ett tecken. Därför drar gravitationen alltid föremål mot varandra, och bidragen från alla massor läggs ihop. Det är därför gravitationen styr planeter och galaxer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den elektromagnetiska kraften.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den elektromagnetiska kraften",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Gravitationen",
+        "ratt": false,
+        "kommentar": "Gravitationen drar alltid. Det finns ingen negativ massa som skulle kunna stöta bort."
+      },
+      {
+        "txt": "Den elektromagnetiska kraften",
+        "ratt": true,
+        "kommentar": "Lika laddningar stöter bort varandra och olika laddningar drar i varandra."
+      },
+      {
+        "txt": "Den svaga kraften",
+        "ratt": false,
+        "kommentar": "Den svaga kraften märks som omvandlingar av partiklar, inte som dragning eller frånstötning mellan föremål."
+      },
+      {
+        "txt": "Ingen av dem, alla fyra drar alltid",
+        "ratt": false,
+        "kommentar": "Två protoner stöter bort varandra. Det visar att minst en kraft kan stöta bort."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka krafter har något som finns med två olika tecken?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.801",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kol-14 i ett gammalt träföremål",
+    "t": "<p>Åldern på gamla träföremål kan bestämmas med hjälp av kol-14. Kol-14 sönderfaller så här:</p>\\[{}^{14}_{\\ 6}\\mathrm C\\rightarrow{}^{14}_{\\ 7}\\mathrm N+{}^{\\ \\ 0}_{-1}\\mathrm e+\\bar\\nu\\]<p>Vilken av de fyra fundamentala krafterna orsakar sönderfallet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad händer i kärnan?</p><p>Atomnumret ökar från 6 till 7 medan masstalet är 14 före och efter. En neutron har alltså blivit en proton, och en elektron och en antineutrino skickas ut. Det är betaminussönderfall.</p></li><li><p class=\"facit-rubrik\">Omvandlingar mellan partiklar sköts av den svaga kraften</p><p>Den svaga kraften kan ändra en kvark i neutronen så att neutronen blir en proton. Det klarar ingen av de andra krafterna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den svaga kraften.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den svaga kraften",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Den starka kraften",
+        "ratt": false,
+        "kommentar": "Den starka kraften håller ihop kärnan men kan inte göra om en neutron till en proton."
+      },
+      {
+        "txt": "Den elektromagnetiska kraften",
+        "ratt": false,
+        "kommentar": "Den elektromagnetiska kraften ändrar inte vilken sorts partikel det är."
+      },
+      {
+        "txt": "Den svaga kraften",
+        "ratt": true,
+        "kommentar": "Vid betasönderfall blir en neutron en proton. Det är den svaga kraften som gör sådana omvandlingar."
+      },
+      {
+        "txt": "Gravitationen",
+        "ratt": false,
+        "kommentar": "Gravitationen är alldeles för svag för att påverka en atomkärna märkbart."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Jämför atomnummer och masstal före och efter. Vilken partikel i kärnan har omvandlats?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.802",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "gravitationen mellan två personer",
+    "t": "<p>Två personer står en meter från varandra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 238\" role=\"img\" aria-label=\"Två personer med massorna 70 kg och 60 kg står 1,0 m från varandra.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"236\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"130\" cy=\"58\" r=\"13\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"2.4\"/><line x1=\"130.0\" y1=\"71.0\" x2=\"130.0\" y2=\"132.0\" stroke=\"#2f6fca\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"88.0\" x2=\"108.0\" y2=\"112.0\" stroke=\"#2f6fca\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"88.0\" x2=\"152.0\" y2=\"112.0\" stroke=\"#2f6fca\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"132.0\" x2=\"114.0\" y2=\"176.0\" stroke=\"#2f6fca\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"132.0\" x2=\"146.0\" y2=\"176.0\" stroke=\"#2f6fca\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"290\" cy=\"58\" r=\"13\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"2.4\"/><line x1=\"290.0\" y1=\"71.0\" x2=\"290.0\" y2=\"132.0\" stroke=\"#c8372d\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"88.0\" x2=\"268.0\" y2=\"112.0\" stroke=\"#c8372d\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"88.0\" x2=\"312.0\" y2=\"112.0\" stroke=\"#c8372d\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"132.0\" x2=\"274.0\" y2=\"176.0\" stroke=\"#c8372d\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"132.0\" x2=\"306.0\" y2=\"176.0\" stroke=\"#c8372d\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"178.0\" x2=\"360.0\" y2=\"178.0\" stroke=\"#4a5b6a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">70 kg</text><text x=\"290.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">60 kg</text><line x1=\"130.0\" y1=\"192.0\" x2=\"130.0\" y2=\"212.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"192.0\" x2=\"290.0\" y2=\"212.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"204.0\" x2=\"280.0\" y2=\"204.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M288.0 204.0 L280.0 208.0 L280.0 200.0 Z\" fill=\"#172b3a\"/><line x1=\"210.0\" y1=\"204.0\" x2=\"140.0\" y2=\"204.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M132.0 204.0 L140.0 200.0 L140.0 208.0 Z\" fill=\"#172b3a\"/><text x=\"210.0\" y=\"226.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">1,0 m</text></svg></span><p>Hur stor är gravitationskraften mellan dem?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m_1=70\\) kg, \\(m_2=60\\) kg, \\(r=1{,}0\\) m, \\(G=6{,}67\\cdot10^{-11}\\ \\mathrm{N\\,m^2/kg^2}\\). Sökt: gravitationskraften \\(F\\).</p></li><li><p class=\"facit-rubrik\">Newtons gravitationslag: \\(F=G\\cdot\\dfrac{m_1m_2}{r^2}\\)</p><p>Personerna räknas som punktmassor på avståndet 1,0 m.</p><div class=\"facit-matte\">\\[F=6{,}67\\cdot10^{-11}\\cdot\\dfrac{70\\cdot60}{1{,}0^2}\\ \\mathrm N\\]</div><div class=\"facit-matte\">\\[F\\approx2{,}8\\cdot10^{-7}\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Jämför med tyngdkraften</p><p>Tyngdkraften på personen som väger 70 kg är ungefär 690 N, alltså ungefär två miljarder gånger större. Därför märker du inte att du dras mot andra människor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gravitationskraften är ungefär \\(2{,}8\\cdot10^{-7}\\) N.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.80308e-07,
+    "tolerans": 2.8030800000000002e-09,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Använd Newtons gravitationslag. G slår du upp i formelsamlingen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.803",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilket par som inte känner den starka kraften",
+    "t": "<p>Den starka kraften verkar mellan vissa partiklar. Vilket av paren påverkar inte varandra med den starka kraften?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den starka kraften verkar mellan kvarkar</p><p>Protoner och neutroner består av kvarkar. Den starka kraften håller ihop kvarkarna, och en del av den når ut till närmaste granne i kärnan. Därför verkar den mellan alla par av protoner och neutroner.</p></li><li><p class=\"facit-rubrik\">Elektronen är en lepton</p><p>Elektronen är en elementarpartikel utan kvarkar. Den påverkas av den elektromagnetiska och den svaga kraften och av gravitationen, men inte av den starka kraften. Därför hålls elektronerna kvar elektriskt och kan befinna sig långt utanför kärnan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron och en proton.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "En elektron och en proton",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "En proton och en proton",
+        "ratt": false,
+        "kommentar": "Två protoner i en kärna dras ihop av den starka kraften, trots att de stöter bort varandra elektriskt."
+      },
+      {
+        "txt": "En proton och en neutron",
+        "ratt": false,
+        "kommentar": "Protoner och neutroner hålls ihop av den starka kraften i alla kärnor."
+      },
+      {
+        "txt": "En neutron och en neutron",
+        "ratt": false,
+        "kommentar": "Den starka kraften beror inte på laddning, så även två neutroner påverkas."
+      },
+      {
+        "txt": "En elektron och en proton",
+        "ratt": true,
+        "kommentar": "Elektronen består inte av kvarkar och påverkas inte av den starka kraften."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka partiklar består av kvarkar?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "9.804",
+    "kap": 9,
+    "omr": "fyra_krafterna",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "astronauterna i ISS",
+    "t": "<p>Rymdstationen ISS går i bana runt jorden ungefär 400 km över jordytan. Astronauterna svävar fritt inne i stationen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"Rymdstationen ISS i bana runt jorden ungefär 400 km över jordytan. Figuren är inte skalenlig.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M0 250 Q210 150 420 250 Z\" fill=\"#6fa8dc\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"210.0\" y=\"232.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">jorden</text><path d=\"M10 140 Q210 20 410 140\" fill=\"none\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-dasharray=\"6 5\"/><rect x=\"190\" y=\"72\" width=\"40\" height=\"12\" rx=\"3\" fill=\"#cfd4da\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><rect x=\"168\" y=\"64\" width=\"18\" height=\"28\" fill=\"#2f5d8a\" stroke=\"#172b3a\" stroke-width=\"1\"/><rect x=\"234\" y=\"64\" width=\"18\" height=\"28\" fill=\"#2f5d8a\" stroke=\"#172b3a\" stroke-width=\"1\"/><text x=\"210.0\" y=\"54.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">ISS</text><line x1=\"300.0\" y1=\"93.0\" x2=\"300.0\" y2=\"208.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"93.0\" x2=\"308.0\" y2=\"93.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"208.0\" x2=\"308.0\" y2=\"208.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"306.0\" y=\"155.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">400 km</text></svg></span><p>Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gravitationen är nästan lika stark</p><p>Avståndet till jordens medelpunkt ökar från ungefär 6 370 km till 6 770 km. Kraften avtar som \\(1/r^2\\), så den blir \\((6\\,370/6\\,770)^2\\approx0{,}89\\) av den vid jordytan, ungefär 90 %.</p></li><li><p class=\"facit-rubrik\">Alla faller tillsammans</p><p>Stationen rör sig så snabbt i sidled att den hela tiden faller runt jorden i stället för mot den. Astronauterna faller med samma acceleration som stationen. Därför trycker de inte mot golvet och svävar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gravitationen verkar, men både stationen och astronauterna faller fritt runt jorden.</p></div>",
+    "familj": "De fyra fundamentala krafterna",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Gravitationen verkar, men både stationen och astronauterna faller fritt runt jorden",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Det finns ingen gravitation så långt från jorden",
+        "ratt": false,
+        "kommentar": "Jordens gravitation har obegränsad räckvidd. På 400 km höjd är den bara något svagare."
+      },
+      {
+        "txt": "Gravitationen verkar, men både stationen och astronauterna faller fritt runt jorden",
+        "ratt": true,
+        "kommentar": "Allt i stationen faller med samma acceleration, så ingenting trycker mot golvet."
+      },
+      {
+        "txt": "Luften i stationen bär upp astronauterna",
+        "ratt": false,
+        "kommentar": "Luften är för tunn för att bära en människa. Astronauterna svävar även i en rymddräkt."
+      },
+      {
+        "txt": "Månens gravitation tar ut jordens",
+        "ratt": false,
+        "kommentar": "Månen är mycket längre bort och drar mycket svagare än jorden på den höjden."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur långt når gravitationen? Vad händer om både du och golvet faller lika fort?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

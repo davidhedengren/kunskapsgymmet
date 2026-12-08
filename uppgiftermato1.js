@@ -58243,7 +58243,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Punkten \\(P=(-\\frac12,\\frac{\\sqrt3}{2})\\) ligger på enhetscirkeln.</p><p>Bestäm alla vinklar \\(v\\) i intervallet \\(0^\\circ\\le v&lt;360^\\circ\\) som har denna punkt som ändpunkt.</p>",
+    "t": "<p>Punkten \\(P=(-\\frac12,\\frac{\\sqrt3}{2})\\) ligger på enhetscirkeln.</p><p>Bestäm vinkeln \\(v\\), där \\(0^\\circ\\le v&lt;360^\\circ\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">x negativ, y positiv: andra kvadranten</p><p>Beloppen \\(\\tfrac12\\) och \\(\\tfrac{\\sqrt3}{2}\\) ger referensvinkeln 60°.</p></li><li><p class=\"facit-rubrik\">Vinkeln i andra kvadranten</p><div class=\"facit-matte\">\\[v=180^\\circ-60^\\circ=120^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(120^\\circ\\)</p></div>",
     "familj": "Koordinater och vinklar i enhetscirkeln",
     "geogebra": false,
@@ -58257,7 +58257,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Placera vinkeln i rätt kvadrant. På enhetscirkeln är \\(\\cos v\\) x-koordinaten och \\(\\sin v\\) y-koordinaten; tecknen följer därför direkt av kvadranten.</p>",
+    "ledtrad": "<p>Punkten ligger i andra kvadranten. Vilken vinkel i första kvadranten har \\(\\cos v=\\frac12\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -58935,7 +58935,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Punkten \\(P\\) ligger på enhetscirkeln i andra kvadranten och har y-koordinaten \\(3/5\\). Låt \\(v\\) vara punktens vinkel från positiva x-axeln. Bestäm \\(\\cos v\\) exakt.</p>",
+    "t": "<p>Punkten \\(P\\) ligger på enhetscirkeln i andra kvadranten och har \\(y\\)-koordinaten \\(\\frac35\\). Vinkeln från positiva \\(x\\)-axeln till punkten är \\(v\\).</p><p>Bestäm \\(\\cos v\\) exakt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten ligger på enhetscirkeln: \\(x^2+y^2=1\\)</p><div class=\"facit-matte\">\\[x^2=1-\\frac{9}{25}=\\frac{16}{25}\\quad\\Rightarrow\\quad x=\\pm\\frac45\\]</div></li><li><p class=\"facit-rubrik\">Andra kvadranten: x är negativ</p><div class=\"facit-matte\">\\[\\cos v=x=-\\frac45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\dfrac45\\)</p></div>",
     "familj": "Symmetri och exakta värden i enhetscirkeln",
     "geogebra": false,
@@ -59268,7 +59268,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En punkt \\(P=(x,y)\\) ligger på enhetscirkeln i andra kvadranten. Dessutom gäller</p><p>\\[x+y=\\frac15.\\]</p><p>Bestäm koordinaterna för \\(P\\) exakt.</p>",
+    "t": "<p>En punkt \\(P=(x,y)\\) ligger på enhetscirkeln i andra kvadranten. Det gäller också att</p><p>\\[x+y=\\frac15.\\]</p><p>Bestäm koordinaterna för \\(P\\) exakt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=\\tfrac15-x\\) i \\(x^2+y^2=1\\)</p><div class=\"facit-matte\">\\[x^2+\\left(\\frac15-x\\right)^2=1\\quad\\Rightarrow\\quad 2x^2-\\frac25x-\\frac{24}{25}=0\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2 och använd pq-formeln</p><div class=\"facit-matte\">\\[x^2-\\frac15x-\\frac{12}{25}=0\\]</div><div class=\"facit-matte\">\\[\\Rightarrow x=\\frac1{10}\\pm\\sqrt{\\frac1{100}+\\frac{48}{100}}=\\frac1{10}\\pm\\frac7{10}\\]</div></li><li><p class=\"facit-rubrik\">Andra kvadranten: x negativ</p><div class=\"facit-matte\">\\[x=-\\frac35,\\qquad y=\\frac15+\\frac35=\\frac45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\tfrac35\\), \\(y=\\tfrac45\\)</p></div>",
     "familj": "Symmetri och exakta värden i enhetscirkeln",
     "geogebra": false,
@@ -60767,7 +60767,7 @@ window.BANKMATO1 = [
       "cos 150°",
       "sin 150°"
     ],
-    "ledtrad": "<p>Placera vinkeln i rätt kvadrant. På enhetscirkeln är \\(\\cos v\\) x-koordinaten och \\(\\sin v\\) y-koordinaten; tecknen följer därför direkt av kvadranten.</p>",
+    "ledtrad": "<p>\\(150^\\circ=180^\\circ-30^\\circ\\). Punkten ligger i andra kvadranten, där \\(x\\lt0\\) och \\(y\\gt0\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -60887,7 +60887,7 @@ window.BANKMATO1 = [
       "cos 225°",
       "sin 225°"
     ],
-    "ledtrad": "<p>Placera vinkeln i rätt kvadrant. På enhetscirkeln är \\(\\cos v\\) x-koordinaten och \\(\\sin v\\) y-koordinaten; tecknen följer därför direkt av kvadranten.</p>",
+    "ledtrad": "<p>\\(225^\\circ=180^\\circ+45^\\circ\\). I tredje kvadranten är båda koordinaterna negativa.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -61004,7 +61004,7 @@ window.BANKMATO1 = [
       "cos 315°",
       "sin 315°"
     ],
-    "ledtrad": "<p>Placera vinkeln i rätt kvadrant. På enhetscirkeln är \\(\\cos v\\) x-koordinaten och \\(\\sin v\\) y-koordinaten; tecknen följer därför direkt av kvadranten.</p>",
+    "ledtrad": "<p>\\(315^\\circ=360^\\circ-45^\\circ\\). I fjärde kvadranten är \\(x\\gt0\\) och \\(y\\lt0\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -61112,7 +61112,7 @@ window.BANKMATO1 = [
       "cos 330°",
       "sin 330°"
     ],
-    "ledtrad": "<p>Placera vinkeln i rätt kvadrant. På enhetscirkeln är \\(\\cos v\\) x-koordinaten och \\(\\sin v\\) y-koordinaten; tecknen följer därför direkt av kvadranten.</p>",
+    "ledtrad": "<p>\\(330^\\circ=360^\\circ-30^\\circ\\). Vilket tecken har \\(y\\)-koordinaten i fjärde kvadranten?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -63032,7 +63032,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En punkt \\(P\\) på enhetscirkeln har x-koordinaten \\(-3/5\\) och ligger i tredje kvadranten.</p><p>Bestäm exakt \\(\\sin v\\) och \\(\\tan v\\), där \\(v\\) är punktens vinkel räknad från positiva x-axeln.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Enhetscirkel\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"300\" fill=\"#fff\" /><defs><marker id=\"uc4203arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6.5\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\" /></marker></defs><circle cx=\"165\" cy=\"145\" r=\"92\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" /><line x1=\"38\" y1=\"145\" x2=\"309\" y2=\"145\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4203arr)\" /><line x1=\"165\" y1=\"266\" x2=\"165\" y2=\"24\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4203arr)\" /><text x=\"314\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">x</text><text x=\"151\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">y</text><circle cx=\"165\" cy=\"145\" r=\"3.7\" fill=\"#2B2527\" /><line x1=\"165\" y1=\"145\" x2=\"109.8\" y2=\"218.6\" stroke=\"#5C575E\" stroke-width=\"1.7\" /><circle cx=\"109.8\" cy=\"218.6\" r=\"4.3\" fill=\"#2B2527\" /><text x=\"99.8\" y=\"236.6\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#2B2527\">P</text><line x1=\"109.8\" y1=\"218.6\" x2=\"109.8\" y2=\"145\" stroke=\"#7A747A\" stroke-width=\"1.1\" stroke-dasharray=\"4 4\" /><text x=\"109.8\" y=\"139\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" fill=\"#5C575E\">−3/5</text></svg></span>",
+    "t": "<p>En punkt \\(P\\) på enhetscirkeln har \\(x\\)-koordinaten \\(-\\frac35\\) och ligger i tredje kvadranten.</p><p>Bestäm exakt \\(\\sin v\\) och \\(\\tan v\\), där \\(v\\) är vinkeln från positiva \\(x\\)-axeln till \\(P\\).</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Enhetscirkel\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"300\" fill=\"#fff\" /><defs><marker id=\"uc4203arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6.5\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\" /></marker></defs><circle cx=\"165\" cy=\"145\" r=\"92\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" /><line x1=\"38\" y1=\"145\" x2=\"309\" y2=\"145\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4203arr)\" /><line x1=\"165\" y1=\"266\" x2=\"165\" y2=\"24\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4203arr)\" /><text x=\"314\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">x</text><text x=\"151\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">y</text><circle cx=\"165\" cy=\"145\" r=\"3.7\" fill=\"#2B2527\" /><line x1=\"165\" y1=\"145\" x2=\"109.8\" y2=\"218.6\" stroke=\"#5C575E\" stroke-width=\"1.7\" /><circle cx=\"109.8\" cy=\"218.6\" r=\"4.3\" fill=\"#2B2527\" /><text x=\"99.8\" y=\"236.6\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#2B2527\">P</text><line x1=\"109.8\" y1=\"218.6\" x2=\"109.8\" y2=\"145\" stroke=\"#7A747A\" stroke-width=\"1.1\" stroke-dasharray=\"4 4\" /><text x=\"109.8\" y=\"139\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" fill=\"#5C575E\">−3/5</text></svg></span>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats i enhetscirkeln: \\(\\sin^2v+\\cos^2v=1\\) med \\(\\cos v=-\\tfrac35\\)</p><div class=\"facit-matte\">\\[\\sin^2v=1-\\frac{9}{25}=\\frac{16}{25}\\]</div></li><li><p class=\"facit-rubrik\">Tredje kvadranten: sinus negativ</p><div class=\"facit-matte\">\\[\\sin v=-\\frac45\\]</div></li><li><p class=\"facit-rubrik\">Tangens: \\(\\tan v=\\dfrac{\\sin v}{\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac{-4/5}{-3/5}=\\frac43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin v=-\\tfrac45\\), \\(\\tan v=\\tfrac43\\)</p></div>",
     "familj": "Symmetri och exakta värden i enhetscirkeln",
     "geogebra": false,
@@ -63242,7 +63242,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Figuren visar en enhetscirkel där en punkt och vinkeln \\(40^\\circ\\) är markerade.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Enhetscirkel\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"300\" fill=\"#fff\" /><defs><marker id=\"uc4209arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6.5\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\" /></marker></defs><circle cx=\"165\" cy=\"145\" r=\"92\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" /><line x1=\"38\" y1=\"145\" x2=\"309\" y2=\"145\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4209arr)\" /><line x1=\"165\" y1=\"266\" x2=\"165\" y2=\"24\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4209arr)\" /><text x=\"314\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">x</text><text x=\"151\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">y</text><circle cx=\"165\" cy=\"145\" r=\"3.7\" fill=\"#2B2527\" /><line x1=\"165\" y1=\"145\" x2=\"235.5\" y2=\"85.9\" stroke=\"#5C575E\" stroke-width=\"1.7\" /><circle cx=\"235.5\" cy=\"85.9\" r=\"4.3\" fill=\"#2B2527\" /><text x=\"247.5\" y=\"76.9\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">(0,77; 0,64)</text><path d=\"M 196 145 L 195.9 142.3 L 195.5 139.6 L 194.9 137 L 194.1 134.4 L 193.1 131.9 L 191.8 129.5 L 190.4 127.2 L 188.7 125.1\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.45\" stroke-linecap=\"round\" /><text x=\"209.2\" y=\"132.9\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">40°</text></svg></span><ol type=\"a\"><li>Bestäm \\(\\sin 40^\\circ\\) med hjälp av figuren.</li><li>Bestäm \\(\\cos 220^\\circ\\) med hjälp av figuren.</li></ol>",
+    "t": "<p>Figuren visar en enhetscirkel där en punkt och vinkeln \\(40^\\circ\\) är markerade.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Enhetscirkel\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"300\" fill=\"#fff\" /><defs><marker id=\"uc4209arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6.5\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\" /></marker></defs><circle cx=\"165\" cy=\"145\" r=\"92\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" /><line x1=\"38\" y1=\"145\" x2=\"309\" y2=\"145\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4209arr)\" /><line x1=\"165\" y1=\"266\" x2=\"165\" y2=\"24\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4209arr)\" /><text x=\"314\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">x</text><text x=\"151\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">y</text><circle cx=\"165\" cy=\"145\" r=\"3.7\" fill=\"#2B2527\" /><line x1=\"165\" y1=\"145\" x2=\"235.5\" y2=\"85.9\" stroke=\"#5C575E\" stroke-width=\"1.7\" /><circle cx=\"235.5\" cy=\"85.9\" r=\"4.3\" fill=\"#2B2527\" /><text x=\"247.5\" y=\"76.9\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">(0,77; 0,64)</text><path d=\"M 196 145 L 195.9 142.3 L 195.5 139.6 L 194.9 137 L 194.1 134.4 L 193.1 131.9 L 191.8 129.5 L 190.4 127.2 L 188.7 125.1\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.45\" stroke-linecap=\"round\" /><text x=\"209.2\" y=\"132.9\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">40°</text></svg></span><p>Bestäm med hjälp av figuren</p><ol type=\"a\"><li>\\(\\sin 40^\\circ\\)</li><li>\\(\\cos 220^\\circ\\)</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin v\\) är y-koordinaten</p><div class=\"facit-matte\">\\[\\sin40^\\circ\\approx0{,}64\\]</div><p>Punkten är ungefär \\((0{,}77;\\ 0{,}64)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,64</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(220^\\circ=180^\\circ+40^\\circ\\): punkten mitt emot</p><p>Ett halvt varv byter tecken på båda koordinaterna.</p></li><li><p class=\"facit-rubrik\">x-koordinaten med motsatt tecken</p><div class=\"facit-matte\">\\[\\cos220^\\circ=-\\cos40^\\circ\\approx-0{,}77\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}77\\)</p></div></div>",
     "familj": "Koordinater och vinklar i enhetscirkeln",
     "geogebra": false,
@@ -63308,7 +63308,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Figuren visar en enhetscirkel där en punkt och vinkeln \\(50^\\circ\\) är markerade.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Enhetscirkel\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"300\" fill=\"#fff\" /><defs><marker id=\"uc4210arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6.5\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\" /></marker></defs><circle cx=\"165\" cy=\"145\" r=\"92\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" /><line x1=\"38\" y1=\"145\" x2=\"309\" y2=\"145\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4210arr)\" /><line x1=\"165\" y1=\"266\" x2=\"165\" y2=\"24\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4210arr)\" /><text x=\"314\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">x</text><text x=\"151\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">y</text><circle cx=\"165\" cy=\"145\" r=\"3.7\" fill=\"#2B2527\" /><line x1=\"165\" y1=\"145\" x2=\"224.1\" y2=\"74.5\" stroke=\"#5C575E\" stroke-width=\"1.7\" /><circle cx=\"224.1\" cy=\"74.5\" r=\"4.3\" fill=\"#2B2527\" /><text x=\"236.1\" y=\"65.5\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">(0,64; 0,77)</text><path d=\"M 196 145 L 195.8 141.6 L 195.3 138.3 L 194.4 135 L 193.1 131.9 L 191.5 128.9 L 189.6 126.1 L 187.4 123.6 L 184.9 121.3\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.45\" stroke-linecap=\"round\" /><text x=\"207.6\" y=\"129.1\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">50°</text></svg></span><ol type=\"a\"><li>Bestäm \\(\\cos 50^\\circ\\) med hjälp av figuren.</li><li>Bestäm \\(\\sin 230^\\circ\\) med hjälp av figuren.</li></ol>",
+    "t": "<p>Figuren visar en enhetscirkel där en punkt och vinkeln \\(50^\\circ\\) är markerade.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Enhetscirkel\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"300\" fill=\"#fff\" /><defs><marker id=\"uc4210arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6.5\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\" /></marker></defs><circle cx=\"165\" cy=\"145\" r=\"92\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" /><line x1=\"38\" y1=\"145\" x2=\"309\" y2=\"145\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4210arr)\" /><line x1=\"165\" y1=\"266\" x2=\"165\" y2=\"24\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4210arr)\" /><text x=\"314\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">x</text><text x=\"151\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">y</text><circle cx=\"165\" cy=\"145\" r=\"3.7\" fill=\"#2B2527\" /><line x1=\"165\" y1=\"145\" x2=\"224.1\" y2=\"74.5\" stroke=\"#5C575E\" stroke-width=\"1.7\" /><circle cx=\"224.1\" cy=\"74.5\" r=\"4.3\" fill=\"#2B2527\" /><text x=\"236.1\" y=\"65.5\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">(0,64; 0,77)</text><path d=\"M 196 145 L 195.8 141.6 L 195.3 138.3 L 194.4 135 L 193.1 131.9 L 191.5 128.9 L 189.6 126.1 L 187.4 123.6 L 184.9 121.3\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.45\" stroke-linecap=\"round\" /><text x=\"207.6\" y=\"129.1\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">50°</text></svg></span><p>Bestäm med hjälp av figuren</p><ol type=\"a\"><li>\\(\\cos 50^\\circ\\)</li><li>\\(\\sin 230^\\circ\\)</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\cos v\\) är x-koordinaten</p><div class=\"facit-matte\">\\[\\cos50^\\circ\\approx0{,}64\\]</div><p>Punkten är ungefär \\((0{,}64;\\ 0{,}77)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,64</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(230^\\circ=180^\\circ+50^\\circ\\): punkten mitt emot</p><p>Ett halvt varv byter tecken på båda koordinaterna.</p></li><li><p class=\"facit-rubrik\">y-koordinaten med motsatt tecken</p><div class=\"facit-matte\">\\[\\sin230^\\circ=-\\sin50^\\circ\\approx-0{,}77\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}77\\)</p></div></div>",
     "familj": "Koordinater och vinklar i enhetscirkeln",
     "geogebra": false,
@@ -63374,7 +63374,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Figuren visar en enhetscirkel där en punkt och vinkeln \\(35^\\circ\\) är markerade.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Enhetscirkel\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"300\" fill=\"#fff\" /><defs><marker id=\"uc4211arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6.5\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\" /></marker></defs><circle cx=\"165\" cy=\"145\" r=\"92\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" /><line x1=\"38\" y1=\"145\" x2=\"309\" y2=\"145\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4211arr)\" /><line x1=\"165\" y1=\"266\" x2=\"165\" y2=\"24\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4211arr)\" /><text x=\"314\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">x</text><text x=\"151\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">y</text><circle cx=\"165\" cy=\"145\" r=\"3.7\" fill=\"#2B2527\" /><line x1=\"165\" y1=\"145\" x2=\"240.4\" y2=\"92.2\" stroke=\"#5C575E\" stroke-width=\"1.7\" /><circle cx=\"240.4\" cy=\"92.2\" r=\"4.3\" fill=\"#2B2527\" /><text x=\"252.4\" y=\"83.2\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">(0,82; 0,57)</text><path d=\"M 196 145 L 195.9 142.6 L 195.6 140.3 L 195.2 138 L 194.6 135.7 L 193.8 133.4 L 192.8 131.3 L 191.7 129.2 L 190.4 127.2\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.45\" stroke-linecap=\"round\" /><text x=\"209.8\" y=\"134.9\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">35°</text></svg></span><ol type=\"a\"><li>Bestäm \\(\\sin 35^\\circ\\) med hjälp av figuren.</li><li>Bestäm \\(\\cos 215^\\circ\\) med hjälp av figuren.</li></ol>",
+    "t": "<p>Figuren visar en enhetscirkel där en punkt och vinkeln \\(35^\\circ\\) är markerade.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Enhetscirkel\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"300\" fill=\"#fff\" /><defs><marker id=\"uc4211arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6.5\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\" /></marker></defs><circle cx=\"165\" cy=\"145\" r=\"92\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" /><line x1=\"38\" y1=\"145\" x2=\"309\" y2=\"145\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4211arr)\" /><line x1=\"165\" y1=\"266\" x2=\"165\" y2=\"24\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4211arr)\" /><text x=\"314\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">x</text><text x=\"151\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">y</text><circle cx=\"165\" cy=\"145\" r=\"3.7\" fill=\"#2B2527\" /><line x1=\"165\" y1=\"145\" x2=\"240.4\" y2=\"92.2\" stroke=\"#5C575E\" stroke-width=\"1.7\" /><circle cx=\"240.4\" cy=\"92.2\" r=\"4.3\" fill=\"#2B2527\" /><text x=\"252.4\" y=\"83.2\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">(0,82; 0,57)</text><path d=\"M 196 145 L 195.9 142.6 L 195.6 140.3 L 195.2 138 L 194.6 135.7 L 193.8 133.4 L 192.8 131.3 L 191.7 129.2 L 190.4 127.2\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.45\" stroke-linecap=\"round\" /><text x=\"209.8\" y=\"134.9\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">35°</text></svg></span><p>Bestäm med hjälp av figuren</p><ol type=\"a\"><li>\\(\\sin 35^\\circ\\)</li><li>\\(\\cos 215^\\circ\\)</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin v\\) är y-koordinaten</p><div class=\"facit-matte\">\\[\\sin35^\\circ\\approx0{,}57\\]</div><p>Punkten är ungefär \\((0{,}82;\\ 0{,}57)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,57</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(215^\\circ=180^\\circ+35^\\circ\\): punkten mitt emot</p><p>Ett halvt varv byter tecken på båda koordinaterna.</p></li><li><p class=\"facit-rubrik\">x-koordinaten med motsatt tecken</p><div class=\"facit-matte\">\\[\\cos215^\\circ=-\\cos35^\\circ\\approx-0{,}82\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}82\\)</p></div></div>",
     "familj": "Koordinater och vinklar i enhetscirkeln",
     "geogebra": false,
@@ -63504,7 +63504,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Figuren visar en enhetscirkel där en punkt och vinkeln \\(25^\\circ\\) är markerade.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Enhetscirkel\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"300\" fill=\"#fff\" /><defs><marker id=\"uc4213arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6.5\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\" /></marker></defs><circle cx=\"165\" cy=\"145\" r=\"92\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" /><line x1=\"38\" y1=\"145\" x2=\"309\" y2=\"145\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4213arr)\" /><line x1=\"165\" y1=\"266\" x2=\"165\" y2=\"24\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4213arr)\" /><text x=\"314\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">x</text><text x=\"151\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">y</text><circle cx=\"165\" cy=\"145\" r=\"3.7\" fill=\"#2B2527\" /><line x1=\"165\" y1=\"145\" x2=\"248.4\" y2=\"106.1\" stroke=\"#5C575E\" stroke-width=\"1.7\" /><circle cx=\"248.4\" cy=\"106.1\" r=\"4.3\" fill=\"#2B2527\" /><text x=\"260.4\" y=\"97.1\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">(0,91; 0,42)</text><path d=\"M 196 145 L 196 143.3 L 195.8 141.6 L 195.6 140 L 195.3 138.3 L 194.9 136.7 L 194.4 135 L 193.8 133.4 L 193.1 131.9\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.45\" stroke-linecap=\"round\" /><text x=\"210.9\" y=\"138.8\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">25°</text></svg></span><p>Av figuren kan du läsa att \\(\\cos25^\\circ\\approx0{,}91\\) och \\(\\sin25^\\circ\\approx0{,}42\\). Bestäm ungefär a) \\(\\tan25^\\circ\\), b) \\(\\tan205^\\circ\\).</p>",
+    "t": "<p>Figuren visar en enhetscirkel där en punkt och vinkeln \\(25^\\circ\\) är markerade.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Enhetscirkel\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"300\" fill=\"#fff\" /><defs><marker id=\"uc4213arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6.5\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\" /></marker></defs><circle cx=\"165\" cy=\"145\" r=\"92\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" /><line x1=\"38\" y1=\"145\" x2=\"309\" y2=\"145\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4213arr)\" /><line x1=\"165\" y1=\"266\" x2=\"165\" y2=\"24\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4213arr)\" /><text x=\"314\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">x</text><text x=\"151\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">y</text><circle cx=\"165\" cy=\"145\" r=\"3.7\" fill=\"#2B2527\" /><line x1=\"165\" y1=\"145\" x2=\"248.4\" y2=\"106.1\" stroke=\"#5C575E\" stroke-width=\"1.7\" /><circle cx=\"248.4\" cy=\"106.1\" r=\"4.3\" fill=\"#2B2527\" /><text x=\"260.4\" y=\"97.1\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">(0,91; 0,42)</text><path d=\"M 196 145 L 196 143.3 L 195.8 141.6 L 195.6 140 L 195.3 138.3 L 194.9 136.7 L 194.4 135 L 193.8 133.4 L 193.1 131.9\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.45\" stroke-linecap=\"round\" /><text x=\"210.9\" y=\"138.8\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">25°</text></svg></span><p>Av figuren kan du läsa att \\(\\cos25^\\circ\\approx0{,}91\\) och \\(\\sin25^\\circ\\approx0{,}42\\). Bestäm a) \\(\\tan25^\\circ\\), b) \\(\\tan205^\\circ\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\tan v=\\dfrac{\\sin v}{\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan25^\\circ\\approx\\frac{0{,}42}{0{,}91}\\approx0{,}46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,46</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(205^\\circ=180^\\circ+25^\\circ\\): båda koordinaterna byter tecken</p><div class=\"facit-matte\">\\[\\tan205^\\circ=\\frac{-\\sin25^\\circ}{-\\cos25^\\circ}=\\tan25^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Samma kvot som för \\(25^\\circ\\)</p><div class=\"facit-matte\">\\[\\tan205^\\circ\\approx0{,}46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,46</p></div></div>",
     "familj": "Symmetri och exakta värden i enhetscirkeln",
     "geogebra": false,
@@ -63634,7 +63634,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Figuren visar en enhetscirkel där en punkt och vinkeln \\(140^\\circ\\) är markerade.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Enhetscirkel\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"300\" fill=\"#fff\" /><defs><marker id=\"uc4215arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6.5\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\" /></marker></defs><circle cx=\"165\" cy=\"145\" r=\"92\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" /><line x1=\"38\" y1=\"145\" x2=\"309\" y2=\"145\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4215arr)\" /><line x1=\"165\" y1=\"266\" x2=\"165\" y2=\"24\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4215arr)\" /><text x=\"314\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">x</text><text x=\"151\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">y</text><circle cx=\"165\" cy=\"145\" r=\"3.7\" fill=\"#2B2527\" /><line x1=\"165\" y1=\"145\" x2=\"94.5\" y2=\"85.9\" stroke=\"#5C575E\" stroke-width=\"1.7\" /><circle cx=\"94.5\" cy=\"85.9\" r=\"4.3\" fill=\"#2B2527\" /><text x=\"105\" y=\"73\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">(-0,77; 0,64)</text><path d=\"M 196 145 L 195.7 140.8 L 194.9 136.7 L 193.5 132.7 L 191.5 129 L 189.1 125.5 L 186.3 122.5 L 183 119.8 L 179.4 117.6 L 175.6 115.9 L 171.6 114.7 L 167.4 114.1 L 163.2 114.1 L 159 114.6 L 155 115.7 L 151.1 117.3 L 147.5 119.4 L 144.2 122 L 141.3 125.1\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.45\" stroke-linecap=\"round\" /><text x=\"181.1\" y=\"104.8\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">140°</text></svg></span><ol type=\"a\"><li>Bestäm \\(\\sin 140^\\circ\\) med hjälp av figuren.</li><li>Bestäm \\(\\cos 140^\\circ\\) med hjälp av figuren.</li></ol>",
+    "t": "<p>Figuren visar en enhetscirkel där en punkt och vinkeln \\(140^\\circ\\) är markerade.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Enhetscirkel\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"300\" fill=\"#fff\" /><defs><marker id=\"uc4215arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6.5\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\" /></marker></defs><circle cx=\"165\" cy=\"145\" r=\"92\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" /><line x1=\"38\" y1=\"145\" x2=\"309\" y2=\"145\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4215arr)\" /><line x1=\"165\" y1=\"266\" x2=\"165\" y2=\"24\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4215arr)\" /><text x=\"314\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">x</text><text x=\"151\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">y</text><circle cx=\"165\" cy=\"145\" r=\"3.7\" fill=\"#2B2527\" /><line x1=\"165\" y1=\"145\" x2=\"94.5\" y2=\"85.9\" stroke=\"#5C575E\" stroke-width=\"1.7\" /><circle cx=\"94.5\" cy=\"85.9\" r=\"4.3\" fill=\"#2B2527\" /><text x=\"105\" y=\"73\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">(-0,77; 0,64)</text><path d=\"M 196 145 L 195.7 140.8 L 194.9 136.7 L 193.5 132.7 L 191.5 129 L 189.1 125.5 L 186.3 122.5 L 183 119.8 L 179.4 117.6 L 175.6 115.9 L 171.6 114.7 L 167.4 114.1 L 163.2 114.1 L 159 114.6 L 155 115.7 L 151.1 117.3 L 147.5 119.4 L 144.2 122 L 141.3 125.1\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.45\" stroke-linecap=\"round\" /><text x=\"181.1\" y=\"104.8\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">140°</text></svg></span><p>Bestäm med hjälp av figuren</p><ol type=\"a\"><li>\\(\\sin 140^\\circ\\)</li><li>\\(\\cos 140^\\circ\\)</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin v\\) är y-koordinaten</p><div class=\"facit-matte\">\\[\\sin140^\\circ\\approx0{,}64\\]</div><p>Punkten är ungefär \\((-0{,}77;\\ 0{,}64)\\) i andra kvadranten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,64</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\cos v\\) är x-koordinaten</p><div class=\"facit-matte\">\\[\\cos140^\\circ\\approx-0{,}77\\]</div><p>x är negativ i andra kvadranten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}77\\)</p></div></div>",
     "familj": "Koordinater och vinklar i enhetscirkeln",
     "geogebra": false,
@@ -63698,7 +63698,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>Figuren visar en enhetscirkel där en punkt och vinkeln \\(40^\\circ\\) är markerade.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Enhetscirkel\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"300\" fill=\"#fff\" /><defs><marker id=\"uc4216arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6.5\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\" /></marker></defs><circle cx=\"165\" cy=\"145\" r=\"92\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" /><line x1=\"38\" y1=\"145\" x2=\"309\" y2=\"145\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4216arr)\" /><line x1=\"165\" y1=\"266\" x2=\"165\" y2=\"24\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4216arr)\" /><text x=\"314\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">x</text><text x=\"151\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">y</text><circle cx=\"165\" cy=\"145\" r=\"3.7\" fill=\"#2B2527\" /><line x1=\"165\" y1=\"145\" x2=\"235.5\" y2=\"85.9\" stroke=\"#5C575E\" stroke-width=\"1.7\" /><circle cx=\"235.5\" cy=\"85.9\" r=\"4.3\" fill=\"#2B2527\" /><text x=\"247.5\" y=\"76.9\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">(0,77; 0,64)</text><path d=\"M 196 145 L 195.9 142.3 L 195.5 139.6 L 194.9 137 L 194.1 134.4 L 193.1 131.9 L 191.8 129.5 L 190.4 127.2 L 188.7 125.1\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.45\" stroke-linecap=\"round\" /><text x=\"209.2\" y=\"132.9\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">40°</text></svg></span><p>Figuren visar ungefär \\(\\cos40^\\circ=0{,}77\\) och \\(\\sin40^\\circ=0{,}64\\). Förklara med koordinaterna varför \\(\\tan220^\\circ=\\tan40^\\circ\\), och bestäm det gemensamma värdet ungefär.</p>",
+    "t": "<p>Figuren visar en enhetscirkel där en punkt och vinkeln \\(40^\\circ\\) är markerade.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Enhetscirkel\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"300\" fill=\"#fff\" /><defs><marker id=\"uc4216arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6.5\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\" /></marker></defs><circle cx=\"165\" cy=\"145\" r=\"92\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.9\" /><line x1=\"38\" y1=\"145\" x2=\"309\" y2=\"145\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4216arr)\" /><line x1=\"165\" y1=\"266\" x2=\"165\" y2=\"24\" stroke=\"#2B2527\" stroke-width=\"1.8\" marker-end=\"url(#uc4216arr)\" /><text x=\"314\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">x</text><text x=\"151\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#2B2527\">y</text><circle cx=\"165\" cy=\"145\" r=\"3.7\" fill=\"#2B2527\" /><line x1=\"165\" y1=\"145\" x2=\"235.5\" y2=\"85.9\" stroke=\"#5C575E\" stroke-width=\"1.7\" /><circle cx=\"235.5\" cy=\"85.9\" r=\"4.3\" fill=\"#2B2527\" /><text x=\"247.5\" y=\"76.9\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">(0,77; 0,64)</text><path d=\"M 196 145 L 195.9 142.3 L 195.5 139.6 L 194.9 137 L 194.1 134.4 L 193.1 131.9 L 191.8 129.5 L 190.4 127.2 L 188.7 125.1\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.45\" stroke-linecap=\"round\" /><text x=\"209.2\" y=\"132.9\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2B2527\">40°</text></svg></span><p>I figuren kan du läsa av att \\(\\cos40^\\circ\\approx0{,}77\\) och \\(\\sin40^\\circ\\approx0{,}64\\). Förklara med koordinaterna varför \\(\\tan220^\\circ=\\tan40^\\circ\\). Bestäm också värdet av \\(\\tan40^\\circ\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid \\(40^\\circ\\) är \\(\\tan40^\\circ\\approx0{,}64/0{,}77\\approx0{,}83\\).</p></li><li><p>Vinkeln \\(220^\\circ\\) ligger ett halvt varv längre fram.</p></li><li><p>Då byter både x- och y-koordinaten tecken, så</p><p>\\[\\tan220^\\circ=\\frac{-0{,}64}{-0{,}77}=\\frac{0{,}64}{0{,}77}\\approx0{,}83.\\]</p></li><li><p>Det visar geometriskt varför tangens har perioden \\(180^\\circ\\).</p></li></ol></div>",
     "familj": "Symmetri och exakta värden i enhetscirkeln",
     "geogebra": false,
@@ -64459,7 +64459,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>På enhetscirkeln motsvarar en punkt vinkeln \\(37^\\circ\\). Bestäm punktens koordinater med tre decimaler och ange därmed \\(\\cos37^\\circ\\) och \\(\\sin37^\\circ\\).</p>",
+    "t": "<p>På enhetscirkeln motsvarar en punkt vinkeln \\(37^\\circ\\).</p><p>Bestäm punktens koordinater och därmed \\(\\cos37^\\circ\\) och \\(\\sin37^\\circ\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På enhetscirkeln: \\(P=(\\cos v,\\ \\sin v)\\) med räknare</p><div class=\"facit-matte\">\\[\\cos37^\\circ\\approx0{,}7986\\approx0{,}799\\]</div><div class=\"facit-matte\">\\[\\sin37^\\circ\\approx0{,}6018\\approx0{,}602\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos37^\\circ\\approx0{,}799\\), \\(\\sin37^\\circ\\approx0{,}602\\)</p></div>",
     "familj": "Koordinater och vinklar i enhetscirkeln",
     "geogebra": false,
@@ -64478,7 +64478,7 @@ window.BANKMATO1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Punktens koordinater är \\((\\cos37^\\circ;\\sin37^\\circ)\\). Beräkna båda värdena med tre decimaler.</p>",
+    "ledtrad": "<p>Punktens koordinater är \\((\\cos37^\\circ,\\,\\sin37^\\circ)\\). Räkna med räknaren i gradläge.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -64488,7 +64488,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma koordinater och vinklar i enhetscirkeln"
-    ]
+    ],
+    "kgInstruktion": "Svara med tre decimaler."
   },
   {
     "id": "4.241",
@@ -65625,7 +65626,7 @@ window.BANKMATO1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>På enhetscirkeln är cosinus x-koordinaten och sinus y-koordinaten. Använd referensvinkeln och kvadranten för att bestämma tecknen.</p>",
+    "ledtrad": "<p>Punkten för \\(30^\\circ\\) ligger i första kvadranten. Tänk på triangeln med vinklarna \\(30^\\circ\\), \\(60^\\circ\\) och \\(90^\\circ\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -65665,7 +65666,7 @@ window.BANKMATO1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>På enhetscirkeln är cosinus x-koordinaten och sinus y-koordinaten. Använd referensvinkeln och kvadranten för att bestämma tecknen.</p>",
+    "ledtrad": "<p>\\(120^\\circ=180^\\circ-60^\\circ\\). I andra kvadranten är \\(x\\)-koordinaten negativ.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -65705,7 +65706,7 @@ window.BANKMATO1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>På enhetscirkeln är cosinus x-koordinaten och sinus y-koordinaten. Använd referensvinkeln och kvadranten för att bestämma tecknen.</p>",
+    "ledtrad": "<p>Referensvinkeln är \\(45^\\circ\\). Punkten ligger snett nedanför och till vänster om origo.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -65745,7 +65746,7 @@ window.BANKMATO1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>På enhetscirkeln är cosinus x-koordinaten och sinus y-koordinaten. Använd referensvinkeln och kvadranten för att bestämma tecknen.</p>",
+    "ledtrad": "<p>Referensvinkeln är \\(30^\\circ\\), och punkten ligger strax under positiva \\(x\\)-axeln.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -65779,7 +65780,7 @@ window.BANKMATO1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Bestäm referensvinkeln och använd kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>\\(150^\\circ=180^\\circ-30^\\circ\\). Punkten ligger på samma höjd som punkten för \\(30^\\circ\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -65813,7 +65814,7 @@ window.BANKMATO1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Bestäm referensvinkeln och använd kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>\\(135^\\circ=180^\\circ-45^\\circ\\). Vilket tecken har \\(x\\)-koordinaten i andra kvadranten?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -65847,7 +65848,7 @@ window.BANKMATO1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Bestäm referensvinkeln och använd kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>\\(210^\\circ=180^\\circ+30^\\circ\\). Punkten ligger mittemot punkten för \\(30^\\circ\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -65881,7 +65882,7 @@ window.BANKMATO1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Bestäm referensvinkeln och använd kvadranten för att avgöra tecknet.</p>",
+    "ledtrad": "<p>\\(315^\\circ=360^\\circ-45^\\circ\\). Punkten är spegelbilden av punkten för \\(45^\\circ\\) i \\(x\\)-axeln.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -69484,7 +69485,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Punkten \\(P\\) ligger i andra kvadranten på enhetscirkeln och har y-koordinaten \\(\\sqrt3/2\\).</p><p>Bestäm vinkeln \\(v\\) i grader, mätt från positiva x-axeln till \\(P\\).</p>",
+    "t": "<p>Punkten \\(P\\) ligger i andra kvadranten på enhetscirkeln och har \\(y\\)-koordinaten \\(\\frac{\\sqrt3}{2}\\).</p><p>Bestäm vinkeln \\(v\\) i grader, från positiva \\(x\\)-axeln till \\(P\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin v=\\tfrac{\\sqrt3}{2}\\) ger referensvinkeln \\(60^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin60^\\circ=\\frac{\\sqrt3}{2}\\]</div></li><li><p class=\"facit-rubrik\">Andra kvadranten: \\(v=180^\\circ-60^\\circ\\)</p><div class=\"facit-matte\">\\[v=180^\\circ-60^\\circ=120^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120</p></div>",
     "familj": "Symmetri och exakta värden i enhetscirkeln",
     "geogebra": false,
@@ -88852,7 +88853,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Använd punktens x-koordinat för cosinus och y-koordinat för sinus.</p>",
+    "ledtrad": "<p>\\(120^\\circ=180^\\circ-60^\\circ\\). Cosinus är \\(x\\)-koordinaten. Vilket tecken har den i andra kvadranten?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -89430,7 +89431,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Använd punktens x-koordinat för cosinus och y-koordinat för sinus.</p>",
+    "ledtrad": "<p>Ett halvt varv från \\((1,\\,0)\\) hamnar punkten i \\((-1,\\,0)\\). Sinus är \\(y\\)-koordinaten.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -90098,7 +90099,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Använd punktens x-koordinat för cosinus och y-koordinat för sinus.</p>",
+    "ledtrad": "<p>Vilken vinkel i första kvadranten ger en punkt på samma höjd som \\(150^\\circ\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -93123,7 +93124,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Använd punktens x-koordinat för cosinus och y-koordinat för sinus.</p>",
+    "ledtrad": "<p>Vinkeln \\(180^\\circ\\) ger punkten \\((-1,\\,0)\\). Cosinus är \\(x\\)-koordinaten.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -117656,7 +117657,7 @@ window.BANKMATO1 = [
   "poang": "0/1/0",
   "typ": "cosinusvärden ur symmetri",
   "t": "<p>Det gäller att \\(\\cos40^\\circ\\approx0{,}766\\). Bestäm \\(\\cos140^\\circ\\), \\(\\cos220^\\circ\\) och \\(\\cos320^\\circ\\) med hjälp av enhetscirkeln, utan att räkna ut dem direkt.</p>",
-  "kgInstruktion": "Avrunda till tre decimaler.",
+  "kgInstruktion": "Svara med tre decimaler.",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är punktens x-koordinat</p><p>Vinklarna 140°, 220° och 320° ligger symmetriskt med 40° i de andra tre kvadranterna.</p></li><li><p class=\"facit-rubrik\">Spegling i y-axeln ger motsatt x-koordinat</p><div class=\"facit-matte\">\\[\\begin{gathered}\\cos140^\\circ =\\cos(180^\\circ-40^\\circ)\\\\=-\\cos40^\\circ \\approx-0{,}766\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Spegling i origo och i x-axeln</p><div class=\"facit-matte\">\\[\\cos220^\\circ=\\cos(180^\\circ+40^\\circ)\\approx-0{,}766\\]</div><div class=\"facit-matte\">\\[\\cos320^\\circ=\\cos(360^\\circ-40^\\circ)\\approx0{,}766\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos140^\\circ\\approx-0{,}766\\), \\(\\cos220^\\circ\\approx-0{,}766\\) och \\(\\cos320^\\circ\\approx0{,}766\\)</p></div>",
   "familj": "Symmetri och exakta värden i enhetscirkeln",
   "formaga": [
@@ -117708,7 +117709,7 @@ window.BANKMATO1 = [
   "poang": "0/1/0",
   "typ": "y-koordinat och vinkel ur x-koordinaten",
   "t": "<p>Punkten \\(P\\) ligger på enhetscirkeln i fjärde kvadranten och har x-koordinaten 0,28.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"300\" viewBox=\"0 0 380 300\" role=\"img\" aria-label=\"Enhetscirkeln med punkten P i fjärde kvadranten. En streckad linje går lodrätt från P upp till x-axeln, där x-koordinaten 0,28 är markerad.\"><title>Enhetscirkeln med punkten P i fjärde kvadranten. En streckad linje går lodrätt från P upp till x-axeln, där x-koordinaten 0,28 är markerad.</title><rect x=\"1\" y=\"1\" width=\"378\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"55\" y1=\"150\" x2=\"325\" y2=\"150\" stroke=\"#243447\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"280\" x2=\"190\" y2=\"20\" stroke=\"#243447\" stroke-width=\"1.6\"/><circle cx=\"190\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"2.4\"/><line x1=\"190.0\" y1=\"150.0\" x2=\"220.8\" y2=\"255.6\" stroke=\"#c2410c\" stroke-width=\"2.2\"/><line x1=\"220.8\" y1=\"255.6\" x2=\"220.8\" y2=\"150.0\" stroke=\"#5b6773\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><circle cx=\"220.8\" cy=\"255.6\" r=\"5\" fill=\"#c2410c\"/><text x=\"234.8\" y=\"267.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">P</text><text x=\"224.8\" y=\"142.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#243447\">0,28</text><text x=\"322.0\" y=\"142.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">x</text><text x=\"198.0\" y=\"32.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#5b6773\">y</text><text x=\"305.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">1</text><text x=\"182.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">1</text></svg></span><p>Bestäm punktens y-koordinat och vinkeln \\(v\\), där \\(0^\\circ\\le v\\lt360^\\circ\\).</p>",
-  "kgInstruktion": "Avrunda till två decimaler och vinkeln till en decimal.",
+  "kgInstruktion": "Svara på y-koordinaten med två decimaler och på vinkeln med en decimal.",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten ligger på enhetscirkeln, så \\(x^2+y^2=1\\)</p><div class=\"facit-matte\">\\[y^2=1-0{,}28^2=1-0{,}0784=0{,}9216\\]</div></li><li><p class=\"facit-rubrik\">I fjärde kvadranten är y negativ</p><div class=\"facit-matte\">\\[y=-\\sqrt{0{,}9216}=-0{,}96\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln ur cos v = 0,28 i fjärde kvadranten</p><div class=\"facit-matte\">\\[\\begin{gathered}\\cos^{-1}0{,}28\\approx73{,}7^\\circ\\\\\\Rightarrow v=360^\\circ-73{,}7^\\circ\\approx286{,}3^\\circ\\end{gathered}\\]</div><p>Räknaren ger vinkeln i första kvadranten. Spegla den i x-axeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-0{,}96\\) och \\(v\\approx286{,}3^\\circ\\)</p></div>",
   "familj": "Koordinater och vinklar i enhetscirkeln",
   "formaga": [
@@ -117833,7 +117834,7 @@ window.BANKMATO1 = [
   "poang": "0/1/0",
   "typ": "cosinus ur sinus i tredje kvadranten",
   "t": "<p>Vinkeln \\(v\\) ligger i tredje kvadranten, och \\(\\sin v=-0{,}4\\). Bestäm \\(\\cos v\\).</p>",
-  "kgInstruktion": "Avrunda till tre decimaler.",
+  "kgInstruktion": "Svara med tre decimaler.",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten ligger på enhetscirkeln, så Pythagoras sats gäller</p><div class=\"facit-matte\">\\[\\cos^2v=1-\\sin^2v=1-0{,}16=0{,}84\\]</div></li><li><p class=\"facit-rubrik\">I tredje kvadranten är cosinus negativ</p><div class=\"facit-matte\">\\[\\cos v=-\\sqrt{0{,}84}\\approx-0{,}917\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos v\\approx-0{,}917\\)</p></div>",
   "familj": "Koordinater och vinklar i enhetscirkeln",
   "formaga": [
@@ -171569,5 +171570,1097 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Bestäm först \\(k\\) med villkoret \\(f^{\\prime}(3)=0\\).</p>",
     "tillagd": "ma3 derivata_potens 2026-12-08"
+  },
+  {
+    "id": "4.859",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Punkten \\(P\\) på enhetscirkeln motsvarar vinkeln \\(v\\).</p><p>Vad är punktens \\(x\\)-koordinat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetscirkeln: \\(P=(\\cos v,\\,\\sin v)\\)</p><p>\\(x\\)-koordinaten är \\(\\cos v\\) och \\(y\\)-koordinaten är \\(\\sin v\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos v\\)</p></div>",
+    "familj": "Koordinater och vinklar i enhetscirkeln",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(\\cos v\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(\\sin v\\)",
+        "ratt": false,
+        "kommentar": "\\(\\sin v\\) är \\(y\\)-koordinaten, som är den andra koordinaten."
+      },
+      {
+        "txt": "\\(\\cos v\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(\\tan v\\)",
+        "ratt": false,
+        "kommentar": "\\(\\tan v\\) är kvoten \\(\\frac{\\sin v}{\\cos v}\\), inte en koordinat."
+      },
+      {
+        "txt": "\\(v\\)",
+        "ratt": false,
+        "kommentar": "Vinkeln är inte en koordinat. Punkten ligger på cirkeln med radien 1."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Cosinus hör till den första koordinaten och sinus till den andra.</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.860",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar punkten \\(P\\) på enhetscirkeln. Vinkeln från positiva \\(x\\)-axeln är \\(v\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"Enhetscirkeln med punkten P = (0,6; 0,8) och vinkeln v från positiva x-axeln\" style=\"max-width:100%;height:auto\"><title>Enhetscirkeln med punkten P = (0,6; 0,8) och vinkeln v från positiva x-axeln</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"320.0\" y2=\"150.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"170.0\" y1=\"20.0\" x2=\"170.0\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><circle cx=\"170\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><line x1=\"170.0\" y1=\"150.0\" x2=\"236.0\" y2=\"62.0\" stroke=\"#b25c17\" stroke-width=\"2.2\"/><polyline points=\"196.0,150.0 196.0,149.2 196.0,148.4 195.9,147.6 195.8,146.8 195.7,146.0 195.6,145.2 195.4,144.4 195.2,143.6 195.0,142.9 194.8,142.1 194.5,141.3 194.2,140.6 193.9,139.8 193.6,139.1 193.3,138.4 192.9,137.7 192.5,137.0 192.1,136.3 191.6,135.6 191.2,134.9 190.7,134.3 190.2,133.7 189.7,133.0 189.2,132.4 188.6,131.8 188.0,131.3 187.5,130.7 186.9,130.2 186.2,129.7 185.6,129.2\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.6\"/><text x=\"215.4\" y=\"135.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">v</text><circle cx=\"236.0\" cy=\"62.0\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"246.0\" y=\"54.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P = (0,6; 0,8)</text><text x=\"326.0\" y=\"155.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">x</text><text x=\"178.0\" y=\"22.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><text x=\"286.0\" y=\"168.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">1</text></svg></span><p>Bestäm \\(\\cos v\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetscirkeln: \\(P=(\\cos v,\\,\\sin v)\\)</p><div class=\"facit-matte\">\\[\\cos v=x=0{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos v=0{,}6\\)</p></div>",
+    "familj": "Koordinater och vinklar i enhetscirkeln",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.6,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken av koordinaterna är \\(\\cos v\\)?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.861",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I vilken kvadrant ligger vinkeln \\(200^\\circ\\)?</p>",
+    "kgInstruktion": "Svara med kvadrantens nummer.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadranterna: \\(0^\\circ\\)–\\(90^\\circ\\), \\(90^\\circ\\)–\\(180^\\circ\\), \\(180^\\circ\\)–\\(270^\\circ\\), \\(270^\\circ\\)–\\(360^\\circ\\)</p><p>\\(200^\\circ\\) ligger mellan \\(180^\\circ\\) och \\(270^\\circ\\), så den ligger i tredje kvadranten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tredje kvadranten.</p></div>",
+    "familj": "Koordinater och vinklar i enhetscirkeln",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Mellan vilka multipler av \\(90^\\circ\\) ligger \\(200^\\circ\\)?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.862",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För vinkeln \\(v\\) gäller att \\(\\sin v\\gt0\\) och \\(\\cos v\\lt0\\).</p><p>I vilken kvadrant ligger \\(v\\)?</p>",
+    "kgInstruktion": "Svara med kvadrantens nummer.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetscirkeln: \\(P=(\\cos v,\\,\\sin v)\\)</p><p>\\(y\\gt0\\) betyder ovanför \\(x\\)-axeln och \\(x\\lt0\\) betyder till vänster om \\(y\\)-axeln.</p></li><li><p class=\"facit-rubrik\">Kvadranten</p><p>Uppe till vänster är andra kvadranten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Andra kvadranten.</p></div>",
+    "familj": "Symmetri och exakta värden i enhetscirkeln",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>\\(\\sin v\\) är \\(y\\)-koordinaten och \\(\\cos v\\) är \\(x\\)-koordinaten. Var på cirkeln är \\(y\\) positiv och \\(x\\) negativ?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.863",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(\\cos 0^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln \\(0^\\circ\\) ger punkten \\((1,\\,0)\\)</p><div class=\"facit-matte\">\\[\\cos0^\\circ=x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos0^\\circ=1\\)</p></div>",
+    "familj": "Koordinater och vinklar i enhetscirkeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Var på enhetscirkeln hamnar man när vinkeln är \\(0^\\circ\\)?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.864",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(\\sin 270^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln \\(270^\\circ\\) ger punkten \\((0,\\,-1)\\)</p><div class=\"facit-matte\">\\[\\sin270^\\circ=y=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin270^\\circ=-1\\)</p></div>",
+    "familj": "Koordinater och vinklar i enhetscirkeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -1,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Tre kvarts varv från \\((1,\\,0)\\). Var hamnar punkten?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.865",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Det gäller att \\(\\sin160^\\circ=\\sin v\\) för en vinkel \\(v\\) mellan \\(0^\\circ\\) och \\(90^\\circ\\).</p><p>Bestäm \\(v\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri i \\(y\\)-axeln: \\(\\sin(180^\\circ-v)=\\sin v\\)</p><div class=\"facit-matte\">\\[v=180^\\circ-160^\\circ=20^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=20^\\circ\\)</p></div>",
+    "familj": "Symmetri och exakta värden i enhetscirkeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Punkterna för \\(v\\) och \\(180^\\circ-v\\) ligger på samma höjd.</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.866",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Det gäller att \\(\\cos300^\\circ=\\cos v\\) för en vinkel \\(v\\) mellan \\(0^\\circ\\) och \\(90^\\circ\\).</p><p>Bestäm \\(v\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri i \\(x\\)-axeln: \\(\\cos(360^\\circ-v)=\\cos v\\)</p><div class=\"facit-matte\">\\[v=360^\\circ-300^\\circ=60^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=60^\\circ\\)</p></div>",
+    "familj": "Symmetri och exakta värden i enhetscirkeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 60,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Punkterna för \\(v\\) och \\(360^\\circ-v\\) är speglingar i \\(x\\)-axeln.</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.867",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vad är \\(\\sin(180^\\circ-v)\\) lika med?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri i \\(y\\)-axeln</p><p>Punkterna för \\(v\\) och \\(180^\\circ-v\\) har samma \\(y\\)-koordinat.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><div class=\"facit-matte\">\\[\\sin(180^\\circ-v)=\\sin v\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin v\\)</p></div>",
+    "familj": "Symmetri och exakta värden i enhetscirkeln",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(\\sin v\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(-\\sin v\\)",
+        "ratt": false,
+        "kommentar": "Punkterna ligger på samma höjd, så \\(y\\)-koordinaten byter inte tecken."
+      },
+      {
+        "txt": "\\(\\cos v\\)",
+        "ratt": false,
+        "kommentar": "Det gäller \\(\\sin(90^\\circ-v)\\), inte \\(\\sin(180^\\circ-v)\\)."
+      },
+      {
+        "txt": "\\(\\sin v\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(-\\cos v\\)",
+        "ratt": false,
+        "kommentar": "Det gäller \\(\\cos(180^\\circ-v)\\), inte sinus."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Rita \\(v\\) och \\(180^\\circ-v\\) i enhetscirkeln. Vilken koordinat är lika?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.868",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Var ligger punkterna för vinklarna \\(v\\) och \\(180^\\circ+v\\) på enhetscirkeln i förhållande till varandra?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett halvt varv: \\(v\\to180^\\circ+v\\)</p><p>\\(180^\\circ\\) är ett halvt varv. Punkten hamnar mittemot, och båda koordinaterna byter tecken.</p></li><li><p class=\"facit-rubrik\">Koordinaterna</p><div class=\"facit-matte\">\\[(\\cos(180^\\circ+v),\\,\\sin(180^\\circ+v))=(-\\cos v,\\,-\\sin v)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mittemot varandra, speglade i origo</p></div>",
+    "familj": "Symmetri och exakta värden i enhetscirkeln",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Mittemot varandra, speglade i origo",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Speglade i y-axeln",
+        "ratt": false,
+        "kommentar": "Spegling i \\(y\\)-axeln ger vinkeln \\(180^\\circ-v\\)."
+      },
+      {
+        "txt": "Speglade i x-axeln",
+        "ratt": false,
+        "kommentar": "Spegling i \\(x\\)-axeln ger vinkeln \\(360^\\circ-v\\)."
+      },
+      {
+        "txt": "På samma ställe",
+        "ratt": false,
+        "kommentar": "Samma punkt får man efter ett helt varv, \\(360^\\circ\\)."
+      },
+      {
+        "txt": "Mittemot varandra, speglade i origo",
+        "ratt": true
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur långt är \\(180^\\circ\\) på enhetscirkeln?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.869",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken vinkel \\(v\\), där \\(0^\\circ\\le v\\lt360^\\circ\\), motsvarar punkten \\((-1,\\,0)\\) på enhetscirkeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten \\((-1,\\,0)\\) ligger på negativa \\(x\\)-axeln</p><p>Ett halvt varv från \\((1,\\,0)\\).</p></li><li><p class=\"facit-rubrik\">Vinkeln</p><div class=\"facit-matte\">\\[v=180^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=180^\\circ\\)</p></div>",
+    "familj": "Koordinater och vinklar i enhetscirkeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 180,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur långt runt cirkeln måste man gå från \\((1,\\,0)\\)?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.870",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(\\tan45^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln \\(45^\\circ\\) ger punkten \\(\\left(\\frac{\\sqrt2}{2},\\,\\frac{\\sqrt2}{2}\\right)\\)</p><p>Koordinaterna är lika.</p></li><li><p class=\"facit-rubrik\">Tangens: \\(\\tan v=\\dfrac{\\sin v}{\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan45^\\circ=\\frac{\\sqrt2/2}{\\sqrt2/2}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tan45^\\circ=1\\)</p></div>",
+    "familj": "Symmetri och exakta värden i enhetscirkeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>\\(\\tan v=\\frac{\\sin v}{\\cos v}\\). Vad gäller för koordinaterna när \\(v=45^\\circ\\)?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.871",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm \\(\\sin240^\\circ\\) exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkel: \\(240^\\circ-180^\\circ=60^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin60^\\circ=\\frac{\\sqrt3}{2}\\]</div></li><li><p class=\"facit-rubrik\">Tredje kvadranten: \\(y\\lt0\\)</p><div class=\"facit-matte\">\\[\\sin240^\\circ=-\\frac{\\sqrt3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin240^\\circ=-\\frac{\\sqrt3}{2}\\)</p></div>",
+    "familj": "Koordinater och vinklar i enhetscirkeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "-sqrt(3)/2",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur långt efter \\(180^\\circ\\) ligger \\(240^\\circ\\)? Vilket tecken har \\(y\\) där?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08",
+    "kgInstruktion": "Skriv roten med sqrt, till exempel -sqrt(2)/2."
+  },
+  {
+    "id": "4.872",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(\\sin v=\\dfrac12\\) för \\(0^\\circ\\le v\\lt360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En lösning: \\(\\sin30^\\circ=\\frac12\\)</p><div class=\"facit-matte\">\\[v_1=30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Symmetri i \\(y\\)-axeln: \\(\\sin(180^\\circ-v)=\\sin v\\)</p><div class=\"facit-matte\">\\[v_2=180^\\circ-30^\\circ=150^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=30^\\circ\\) eller \\(v=150^\\circ\\)</p></div>",
+    "familj": "Symmetri och exakta värden i enhetscirkeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      30,
+      150
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Två punkter på enhetscirkeln har \\(y\\)-koordinaten \\(\\frac12\\).</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "minsta vinkeln",
+      "största vinkeln"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "4.873",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(\\cos v=-\\dfrac{\\sqrt2}{2}\\) för \\(0^\\circ\\le v\\lt360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkel: \\(\\cos45^\\circ=\\frac{\\sqrt2}{2}\\)</p><p>\\(x\\lt0\\) i andra och tredje kvadranten.</p></li><li><p class=\"facit-rubrik\">Vinklarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_1&=180^\\circ-45^\\circ=135^\\circ\\\\&v_2&=180^\\circ+45^\\circ=225^\\circ\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=135^\\circ\\) eller \\(v=225^\\circ\\)</p></div>",
+    "familj": "Symmetri och exakta värden i enhetscirkeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      135,
+      225
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>I vilka kvadranter är \\(x\\)-koordinaten negativ?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "minsta vinkeln",
+      "största vinkeln"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "4.874",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Punkten \\(P\\) ligger på enhetscirkeln i fjärde kvadranten och har \\(x\\)-koordinaten 0,6.</p><p>Bestäm \\(P\\):s \\(y\\)-koordinat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetscirkelns ekvation: \\(x^2+y^2=1\\)</p><div class=\"facit-matte\">\\[y^2=1-0{,}36=0{,}64\\]</div></li><li><p class=\"facit-rubrik\">Fjärde kvadranten: \\(y\\lt0\\)</p><div class=\"facit-matte\">\\[y=-0{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-0{,}8\\)</p></div>",
+    "familj": "Koordinater och vinklar i enhetscirkeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -0.8,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Använd \\(x^2+y^2=1\\). Vilket tecken har \\(y\\) i fjärde kvadranten?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.875",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Punkten \\(P=(-0{,}6;\\ 0{,}8)\\) ligger på enhetscirkeln. Bestäm vinkeln \\(v\\), där \\(0^\\circ\\le v\\lt360^\\circ\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadranten: \\(x\\lt0\\), \\(y\\gt0\\)</p><p>Referensvinkeln \\(u\\) uppfyller \\(\\sin u=0{,}8\\).</p></li><li><p class=\"facit-rubrik\">Räknaren</p><div class=\"facit-matte\">\\[u=\\sin^{-1}0{,}8\\approx53{,}13^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln i andra kvadranten</p><div class=\"facit-matte\">\\[v=180^\\circ-53{,}13^\\circ\\approx126{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v\\approx126{,}9^\\circ\\)</p></div>",
+    "familj": "Koordinater och vinklar i enhetscirkeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 126.86989764584402,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räknaren ger en vinkel i första kvadranten. I vilken kvadrant ligger P?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.876",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Det gäller att \\(\\sin25^\\circ\\approx0{,}42\\).</p><p>Bestäm med hjälp av enhetscirkeln a) \\(\\sin155^\\circ\\) b) \\(\\sin205^\\circ\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Symmetri i \\(y\\)-axeln: \\(155^\\circ=180^\\circ-25^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin155^\\circ=\\sin25^\\circ\\approx0{,}42\\]</div></li><li><p class=\"facit-rubrik\">b) Ett halvt varv: \\(205^\\circ=180^\\circ+25^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin205^\\circ=-\\sin25^\\circ\\approx-0{,}42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(0{,}42\\) b) \\(-0{,}42\\)</p></div>",
+    "familj": "Symmetri och exakta värden i enhetscirkeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0.42,
+      -0.42
+    ],
+    "tolerans": [
+      0.005,
+      0.005
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv vinklarna som \\(180^\\circ-25^\\circ\\) och \\(180^\\circ+25^\\circ\\).</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "4.877",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vilken vinkel \\(v\\), där \\(0^\\circ\\lt v\\lt360^\\circ\\) och \\(v\\ne40^\\circ\\), har samma cosinusvärde som \\(40^\\circ\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri i \\(x\\)-axeln: \\(\\cos(360^\\circ-v)=\\cos v\\)</p><div class=\"facit-matte\">\\[360^\\circ-40^\\circ=320^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(320^\\circ\\)</p></div>",
+    "familj": "Symmetri och exakta värden i enhetscirkeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(320^\\circ\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(140^\\circ\\)",
+        "ratt": false,
+        "kommentar": "\\(140^\\circ\\) har samma sinusvärde, men \\(\\cos140^\\circ\\lt0\\)."
+      },
+      {
+        "txt": "\\(220^\\circ\\)",
+        "ratt": false,
+        "kommentar": "\\(220^\\circ\\) ligger mittemot \\(40^\\circ\\), så cosinus byter tecken."
+      },
+      {
+        "txt": "\\(320^\\circ\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(50^\\circ\\)",
+        "ratt": false,
+        "kommentar": "\\(\\cos50^\\circ=\\sin40^\\circ\\), inte \\(\\cos40^\\circ\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken punkt har samma \\(x\\)-koordinat som punkten för \\(40^\\circ\\)?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.878",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm \\(\\tan135^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten för \\(135^\\circ\\)</p><div class=\"facit-matte\">\\[\\left(-\\frac{\\sqrt2}{2},\\,\\frac{\\sqrt2}{2}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Tangens: \\(\\tan v=\\dfrac{\\sin v}{\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan135^\\circ=\\frac{\\sqrt2/2}{-\\sqrt2/2}=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tan135^\\circ=-1\\)</p></div>",
+    "familj": "Symmetri och exakta värden i enhetscirkeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -1,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm koordinaterna för \\(135^\\circ\\) och dela \\(y\\) med \\(x\\).</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.879",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett pariserhjul har radien 10 m. En gondol startar i samma höjd som hjulets mittpunkt och snurrar 120° moturs.</p><p>Hur högt över mittpunkten är gondolen då?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden över mittpunkten är \\(10\\sin v\\)</p><p>Enhetscirkeln förstoras 10 gånger.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(v=120^\\circ\\)</p><div class=\"facit-matte\">\\[10\\sin120^\\circ=10\\cdot\\frac{\\sqrt3}{2}=5\\sqrt3\\approx8{,}66\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gondolen är cirka 8,7 m över mittpunkten.</p></div>",
+    "familj": "Koordinater och vinklar i enhetscirkeln",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8.660254037844386,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>På enhetscirkeln är höjden \\(\\sin v\\). Här är radien 10 m.</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.880",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm \\(\\cos120^\\circ-\\sin330^\\circ\\) exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(120^\\circ=180^\\circ-60^\\circ\\), andra kvadranten: \\(x\\lt0\\)</p><div class=\"facit-matte\">\\[\\cos120^\\circ=-\\frac12\\]</div></li><li><p class=\"facit-rubrik\">\\(330^\\circ=360^\\circ-30^\\circ\\), fjärde kvadranten: \\(y\\lt0\\)</p><div class=\"facit-matte\">\\[\\sin330^\\circ=-\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[-\\frac12-\\left(-\\frac12\\right)=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet är 0.</p></div>",
+    "familj": "Symmetri och exakta värden i enhetscirkeln",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm varje värde för sig med referensvinklarna \\(60^\\circ\\) och \\(30^\\circ\\). Tänk på tecknen.</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.881",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Triangeln har hörn i origo \\(O\\), i \\(A=(1,\\,0)\\) och i punkten \\(P\\) på enhetscirkeln där vinkeln är \\(150^\\circ\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"Enhetscirkeln med triangeln OAP, där A = (1, 0) och P ligger i vinkeln 150°\" style=\"max-width:100%;height:auto\"><title>Enhetscirkeln med triangeln OAP, där A = (1, 0) och P ligger i vinkeln 150°</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"320.0\" y2=\"150.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"170.0\" y1=\"20.0\" x2=\"170.0\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><circle cx=\"170\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><polygon points=\"170,150 280.0,150.0 74.7,95.0\" fill=\"#b25c17\" fill-opacity=\"0.2\" stroke=\"#b25c17\" stroke-width=\"2\"/><text x=\"286.0\" y=\"142.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"164.0\" y=\"168.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">O</text><line x1=\"170.0\" y1=\"150.0\" x2=\"74.7\" y2=\"95.0\" stroke=\"#b25c17\" stroke-width=\"2.2\"/><polyline points=\"196.0,150.0 195.9,147.7 195.6,145.5 195.1,143.3 194.4,141.1 193.6,139.0 192.5,137.0 191.3,135.1 189.9,133.3 188.4,131.6 186.7,130.1 184.9,128.7 183.0,127.5 181.0,126.4 178.9,125.6 176.7,124.9 174.5,124.4 172.3,124.1 170.0,124.0 167.7,124.1 165.5,124.4 163.3,124.9 161.1,125.6 159.0,126.4 157.0,127.5 155.1,128.7 153.3,130.1 151.6,131.6 150.1,133.3 148.7,135.1 147.5,137.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.6\"/><text x=\"181.4\" y=\"112.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">150°</text><circle cx=\"74.7\" cy=\"95.0\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"64.7\" y=\"87.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text><text x=\"326.0\" y=\"155.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">x</text><text x=\"178.0\" y=\"22.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><text x=\"286.0\" y=\"168.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">1</text></svg></span><p>Bestäm triangelns area.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basen \\(OA=1\\). Höjden är \\(P\\):s \\(y\\)-koordinat</p><div class=\"facit-matte\">\\[h=\\sin150^\\circ=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\dfrac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[A=\\frac{1\\cdot\\frac12}{2}=\\frac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 0,25 areaenheter.</p></div>",
+    "familj": "Koordinater och vinklar i enhetscirkeln",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.25,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Välj \\(OA\\) som bas. Hur hög är triangeln?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.882",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Vinkeln \\(v\\) ligger i andra kvadranten och \\(\\sin v=0{,}6\\).</p><p>Bestäm \\(\\tan v\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten ligger på enhetscirkeln: \\(\\cos^2v+\\sin^2v=1\\)</p><div class=\"facit-matte\">\\[\\cos^2v=1-0{,}36=0{,}64\\]</div></li><li><p class=\"facit-rubrik\">Andra kvadranten: \\(\\cos v\\lt0\\)</p><div class=\"facit-matte\">\\[\\cos v=-0{,}8\\]</div></li><li><p class=\"facit-rubrik\">Tangens: \\(\\tan v=\\dfrac{\\sin v}{\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac{0{,}6}{-0{,}8}=-0{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tan v=-0{,}75\\)</p></div>",
+    "familj": "Symmetri och exakta värden i enhetscirkeln",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -0.75,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först \\(\\cos v\\). Vilket tecken har den i andra kvadranten?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.883",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Lös ekvationen \\(2\\cos v+1=0\\) för \\(0^\\circ\\le v\\lt360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(\\cos v\\)</p><div class=\"facit-matte\">\\[\\cos v=-\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel: \\(\\cos60^\\circ=\\frac12\\)</p><p>\\(x\\lt0\\) i andra och tredje kvadranten.</p></li><li><p class=\"facit-rubrik\">Vinklarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_1&=180^\\circ-60^\\circ=120^\\circ\\\\&v_2&=180^\\circ+60^\\circ=240^\\circ\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=120^\\circ\\) eller \\(v=240^\\circ\\)</p></div>",
+    "familj": "Symmetri och exakta värden i enhetscirkeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      120,
+      240
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lös först ut \\(\\cos v\\). Var på enhetscirkeln är \\(x=-\\frac12\\)?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "minsta vinkeln",
+      "största vinkeln"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "4.884",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Det gäller att \\(\\cos v=0{,}8\\) och \\(\\sin v\\lt0\\).</p><p>Bestäm \\(\\sin(180^\\circ+v)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten ligger på enhetscirkeln: \\(\\cos^2v+\\sin^2v=1\\)</p><div class=\"facit-matte\">\\[\\sin^2v=1-0{,}64=0{,}36\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sin v\\lt0\\)</p><div class=\"facit-matte\">\\[\\sin v=-0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Ett halvt varv: \\(\\sin(180^\\circ+v)=-\\sin v\\)</p><div class=\"facit-matte\">\\[\\sin(180^\\circ+v)=0{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin(180^\\circ+v)=0{,}6\\)</p></div>",
+    "familj": "Symmetri och exakta värden i enhetscirkeln",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.6,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm \\(\\sin v\\) först. Vad händer med \\(y\\)-koordinaten efter ett halvt varv?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.885",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Bestäm avståndet mellan punkterna för vinklarna \\(30^\\circ\\) och \\(150^\\circ\\) på enhetscirkeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkterna</p><div class=\"facit-matte\">\\[\\begin{aligned}&P_1&=\\left(\\tfrac{\\sqrt3}{2},\\,\\tfrac12\\right)\\\\&P_2&=\\left(-\\tfrac{\\sqrt3}{2},\\,\\tfrac12\\right)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma höjd, så avståndet är skillnaden i \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{\\sqrt3}{2}-\\left(-\\frac{\\sqrt3}{2}\\right)=\\sqrt3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är \\(\\sqrt3\\).</p></div>",
+    "familj": "Koordinater och vinklar i enhetscirkeln",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "sqrt(3)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv koordinaterna för båda punkterna. Vad har de gemensamt?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08",
+    "kgInstruktion": "Skriv roten med sqrt, till exempel sqrt(2)."
+  },
+  {
+    "id": "4.886",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Lös ekvationen \\(\\sin v=\\cos20^\\circ\\) för \\(0^\\circ\\le v\\le180^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementvinkel: \\(\\cos20^\\circ=\\sin70^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin v=\\sin70^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Symmetri i \\(y\\)-axeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_1&=70^\\circ\\\\&v_2&=180^\\circ-70^\\circ=110^\\circ\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=70^\\circ\\) eller \\(v=110^\\circ\\)</p></div>",
+    "familj": "Symmetri och exakta värden i enhetscirkeln",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      70,
+      110
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>I en rätvinklig triangel är \\(\\cos20^\\circ=\\sin70^\\circ\\). Vilken annan vinkel har samma sinusvärde?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "minsta vinkeln",
+      "största vinkeln"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "4.887",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Vinkeln \\(v\\) ligger i tredje kvadranten och \\(\\tan v=2\\).</p><p>Bestäm \\(\\sin v\\cdot\\cos v\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens: \\(\\tan v=\\dfrac{\\sin v}{\\cos v}=2\\)</p><div class=\"facit-matte\">\\[\\sin v=2\\cos v\\]</div></li><li><p class=\"facit-rubrik\">Enhetscirkeln: \\(\\cos^2v+\\sin^2v=1\\)</p><div class=\"facit-matte\">\\[\\cos^2v+4\\cos^2v=1\\quad\\Rightarrow\\quad\\cos^2v=\\frac15\\]</div></li><li><p class=\"facit-rubrik\">Produkten</p><div class=\"facit-matte\">\\[\\sin v\\cdot\\cos v=2\\cos^2v=\\frac25\\]</div></li><li><p class=\"facit-rubrik\">Tecken</p><p>I tredje kvadranten är både \\(\\sin v\\) och \\(\\cos v\\) negativa, så produkten är positiv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin v\\cdot\\cos v=0{,}4\\)</p></div>",
+    "familj": "Symmetri och exakta värden i enhetscirkeln",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.4,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv \\(\\sin v=2\\cos v\\) och sätt in i \\(\\sin^2v+\\cos^2v=1\\).</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.888",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Triangeln \\(OAP\\) har hörn i origo, i \\(A=(1,\\,0)\\) och i en punkt \\(P\\) på enhetscirkeln med vinkeln \\(v\\).</p><p>För hur många vinklar \\(v\\), där \\(0^\\circ\\le v\\lt360^\\circ\\), är triangelns area \\(\\dfrac14\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basen \\(OA=1\\), höjden \\(|\\sin v|\\)</p><div class=\"facit-matte\">\\[\\text{Arean}=\\frac{|\\sin v|}{2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt arean till 1/4</p><div class=\"facit-matte\">\\[|\\sin v|=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Lösningarna</p><p>\\(\\sin v=\\frac12\\) ger \\(30^\\circ\\) och \\(150^\\circ\\). \\(\\sin v=-\\frac12\\) ger \\(210^\\circ\\) och \\(330^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fyra vinklar.</p></div>",
+    "familj": "Koordinater och vinklar i enhetscirkeln",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Höjden mot basen \\(OA\\) är avståndet från \\(P\\) till \\(x\\)-axeln. Kan \\(P\\) ligga under \\(x\\)-axeln?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08"
+  },
+  {
+    "id": "4.889",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En regelbunden sexhörning har alla hörn på enhetscirkeln. Ett hörn ligger i \\((1,\\,0)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"Enhetscirkeln med en regelbunden sexhörning vars hörn ligger på cirkeln, ett hörn i (1, 0)\" style=\"max-width:100%;height:auto\"><title>Enhetscirkeln med en regelbunden sexhörning vars hörn ligger på cirkeln, ett hörn i (1, 0)</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"320.0\" y2=\"150.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"170.0\" y1=\"20.0\" x2=\"170.0\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><circle cx=\"170\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><polygon points=\"280.0,150.0 225.0,54.7 115.0,54.7 60.0,150.0 115.0,245.3 225.0,245.3\" fill=\"#b25c17\" fill-opacity=\"0.18\" stroke=\"#b25c17\" stroke-width=\"2\"/><circle cx=\"280.0\" cy=\"150.0\" r=\"4\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"225.0\" cy=\"54.7\" r=\"4\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"115.0\" cy=\"54.7\" r=\"4\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"60.0\" cy=\"150.0\" r=\"4\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"115.0\" cy=\"245.3\" r=\"4\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"225.0\" cy=\"245.3\" r=\"4\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"326.0\" y=\"155.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">x</text><text x=\"178.0\" y=\"22.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><text x=\"286.0\" y=\"168.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">1</text></svg></span><p>Bestäm sexhörningens area exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hörnen ligger i vinklarna \\(0^\\circ,\\,60^\\circ,\\,\\dots,\\,300^\\circ\\)</p><p>Sexhörningen består av sex likadana trianglar med spetsen i origo.</p></li><li><p class=\"facit-rubrik\">En triangel: basen 1 längs \\(x\\)-axeln och höjden \\(\\sin60^\\circ\\)</p><div class=\"facit-matte\">\\[\\frac{1\\cdot\\sin60^\\circ}{2}=\\frac{\\sqrt3}{4}\\]</div></li><li><p class=\"facit-rubrik\">Sex trianglar</p><div class=\"facit-matte\">\\[6\\cdot\\frac{\\sqrt3}{4}=\\frac{3\\sqrt3}{2}\\approx2{,}60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är \\(\\frac{3\\sqrt3}{2}\\).</p></div>",
+    "familj": "Koordinater och vinklar i enhetscirkeln",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "3sqrt(3)/2",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Dela sexhörningen i sex trianglar med ett hörn i origo. Hur hög är triangeln med hörnen i \\(0^\\circ\\) och \\(60^\\circ\\)?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08",
+    "kgInstruktion": "Skriv roten med sqrt, till exempel 2sqrt(3)/3."
+  },
+  {
+    "id": "4.890",
+    "kap": 4,
+    "omr": "enhetscirkeln",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Lös ekvationen \\(\\sin v=\\sqrt3\\cos v\\) för \\(0^\\circ\\le v\\lt360^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\cos v=0\\) ger \\(\\sin v=\\pm1\\), som inte uppfyller ekvationen</p><p>Därför kan båda leden delas med \\(\\cos v\\).</p></li><li><p class=\"facit-rubrik\">Tangens: \\(\\tan v=\\dfrac{\\sin v}{\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\sqrt3\\]</div></li><li><p class=\"facit-rubrik\">\\(\\tan60^\\circ=\\sqrt3\\), och tangens har samma värde efter ett halvt varv</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_1&=60^\\circ\\\\&v_2&=60^\\circ+180^\\circ=240^\\circ\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=60^\\circ\\) eller \\(v=240^\\circ\\)</p></div>",
+    "familj": "Symmetri och exakta värden i enhetscirkeln",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      60,
+      240
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Dela med \\(\\cos v\\). Vilken vinkel har tangensvärdet \\(\\sqrt3\\)?</p>",
+    "tillagd": "ma3 enhetscirkeln 2026-12-08",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "minsta vinkeln",
+      "största vinkeln"
+    ],
+    "antalSvar": 2
   }
 ];

@@ -76541,5 +76541,1307 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "kg",
       "liter"
     ]
+  },
+  {
+    "id": "2.1742",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En kvadratisk tomt har arean 625 m². Hur lång är tomtens sida?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla sidan \\(x\\) m: arean är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2=625\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur. En sida är positiv, så \\(x=-25\\) förkastas</p><div class=\"facit-matte\">\\[x=\\sqrt{625}=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tomtens sida är 25 m.</p></div>",
+    "familj": "Andragradsekvationer i geometri",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 25,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kalla sidan \\(x\\) och ställ upp en ekvation för arean. Vilken lösning kan vara en längd?</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1743",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett tal multipliceras med ett tal som är 4 större. Produkten blir 45. Det första talet kallas \\(x\\). Vilken ekvation beskriver situationen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det andra talet är \\(x+4\\)</p><p>Det är 4 större än det första talet.</p></li><li><p class=\"facit-rubrik\">Produkten är \\(x\\cdot(x+4)\\)</p><div class=\"facit-matte\">\\[x(x+4)=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(x+4)=45\\)</p></div>",
+    "familj": "Talproblem och villkor",
+    "formaga": [
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(x(x+4)=45\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(x+(x+4)=45\\)",
+        "ratt": false,
+        "kommentar": "Det är summan av talen. I uppgiften är det produkten som blir 45."
+      },
+      {
+        "txt": "\\(4x^2=45\\)",
+        "ratt": false,
+        "kommentar": "Det betyder att \\(x^2\\) multipliceras med 4. Det andra talet är \\(x+4\\), inte \\(4x\\)."
+      },
+      {
+        "txt": "\\(x(x+4)=45\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x^2+4=45\\)",
+        "ratt": false,
+        "kommentar": "Då adderas 4 efter kvadreringen. Hela talet \\(x+4\\) ska multipliceras med \\(x\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv först det tal som är 4 större med hjälp av \\(x\\). Ska talen adderas eller multipliceras?</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1744",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En rund rabatt har arean \\(121\\pi\\) m². Bestäm rabattens radie.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[\\pi r^2=121\\pi\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(\\pi\\) och dra roten ur. Radien är positiv</p><div class=\"facit-matte\">\\[r^2=121\\quad\\Rightarrow\\quad r=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien är 11 m.</p></div>",
+    "familj": "Andragradsekvationer i geometri",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 11,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Använd \\(A=\\pi r^2\\). Vad händer om du delar båda leden med \\(\\pi\\)?</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1745",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Kvadraten av ett tal är lika med fem gånger talet. Vilka värden kan talet ha?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp och samla allt i ett led</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2=5x\\\\&x^2-5x=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\)</p><div class=\"facit-matte\">\\[x(x-5)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är noll om en faktor är noll</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet kan vara 0 eller 5.</p></div>",
+    "familj": "Talproblem och villkor",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0,
+      5
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Dela inte båda leden med \\(x\\), för då försvinner en lösning. Samla allt i ett led och bryt ut \\(x\\).</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1746",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En rektangel är tre gånger så lång som den är bred. Arean är 108 cm². Hur lång är rektangeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bredden \\(x\\) cm och längden \\(3x\\) cm: \\(A=x\\cdot3x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2=108\\\\&x^2=36\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bredden är positiv</p><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Längden: \\(3x\\)</p><div class=\"facit-matte\">\\[3\\cdot6=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rektangeln är 18 cm lång.</p></div>",
+    "familj": "Andragradsekvationer i geometri",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 18,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kalla bredden \\(x\\). Hur skrivs längden, och vad blir arean?</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1747",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Om man kvadrerar ett tal och adderar 7 får man 32. Vilka värden kan talet ha?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+7=32\\\\&x^2=25\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Både \\(5^2\\) och \\((-5)^2\\) är 25</p><div class=\"facit-matte\">\\[x=\\pm5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet kan vara 5 eller \\(-5\\).</p></div>",
+    "familj": "Talproblem och villkor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -5,
+      5
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp ekvationen och få \\(x^2\\) ensamt. Vilka tal har kvadraten 25?</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1748",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En kvadrat har diagonalen 10 cm. Hur lång är kvadratens sida?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(a^2+b^2=c^2\\)</p><p>Diagonalen delar kvadraten i två rätvinkliga trianglar med kateterna \\(x\\) och \\(x\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+x^2=10^2\\\\&2x^2=100\\\\&x^2=50\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sidan är positiv</p><div class=\"facit-matte\">\\[x=\\sqrt{50}\\approx7{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan är \\(\\sqrt{50}\\approx7{,}07\\) cm.</p></div>",
+    "familj": "Andragradsekvationer i geometri",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7.0710678118654755,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Diagonalen och två sidor bildar en rätvinklig triangel. Vilken sats gäller då?</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1749",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lisa löser ekvationen \\(x^2=36\\) och svarar \\(x=6\\). Vad har hon missat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadraten av ett negativt tal är positiv: \\((-6)^2=(-6)(-6)\\)</p><div class=\"facit-matte\">\\[(-6)^2=36\\]</div></li><li><p class=\"facit-rubrik\">Ekvationen har två lösningar</p><div class=\"facit-matte\">\\[x=6\\quad\\text{eller}\\quad x=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen \\(x=-6\\).</p></div>",
+    "familj": "Talproblem och villkor",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Lösningen \\(x=-6\\).",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Att dela 36 med 2.",
+        "ratt": false,
+        "kommentar": "\\(x^2\\) betyder \\(x\\cdot x\\), inte \\(2x\\). Det är rätt att dra roten ur."
+      },
+      {
+        "txt": "Lösningen \\(x=-6\\).",
+        "ratt": true
+      },
+      {
+        "txt": "Att svaret ska vara \\(x=18\\).",
+        "ratt": false,
+        "kommentar": "\\(18^2=324\\). Halva 36 är inte lösningen till \\(x^2=36\\)."
+      },
+      {
+        "txt": "Ingenting. 6 är den enda lösningen.",
+        "ratt": false,
+        "kommentar": "\\((-6)^2=36\\), så även \\(x=-6\\) löser ekvationen."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Pröva att kvadrera \\(-6\\). Blir det också 36?</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1750",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En triangel har basen \\(2x\\) cm och höjden \\(x\\) cm. Arean är 121 cm². Hur lång är basen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\frac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{2x\\cdot x}{2}=x^2=121\\]</div></li><li><p class=\"facit-rubrik\">Höjden är positiv</p><div class=\"facit-matte\">\\[x=11\\]</div></li><li><p class=\"facit-rubrik\">Basen: \\(2x\\)</p><div class=\"facit-matte\">\\[2\\cdot11=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basen är 22 cm.</p></div>",
+    "familj": "Andragradsekvationer i geometri",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 22,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in basen och höjden i \\(A=\\frac{b\\cdot h}{2}\\). Vad blir kvar när du förenklar?</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1751",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Produkten av \\((x-3)\\) och \\((x+7)\\) är noll. Vilka värden kan \\(x\\) ha?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationen</p><div class=\"facit-matte\">\\[(x-3)(x+7)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(x-3=0\\) eller \\(x+7=0\\)</p><div class=\"facit-matte\">\\[x-3=0\\Rightarrow x=3,\\qquad x+7=0\\Rightarrow x=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) eller \\(x=-7\\)</p></div>",
+    "familj": "Talproblem och villkor",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      -7
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>En produkt är noll när någon av faktorerna är noll. Behöver du multiplicera ihop parenteserna?</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1752",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett kvadratiskt bord har arean 12,25 dm². Hur lång är bordets sida?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla sidan \\(x\\) dm: \\(x^2=12{,}25\\)</p><p>Sidan är positiv, så bara den positiva roten gäller.</p></li><li><p class=\"facit-rubrik\">Dra roten ur: \\(x=\\sqrt{12{,}25}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{12{,}25}=3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan är 3,5 dm.</p></div>",
+    "familj": "Andragradsekvationer i geometri",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "dm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp en ekvation för arean. Vilket positivt tal har kvadraten \\(12{,}25\\)?</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1753",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En kvadrat har sidan \\((x-1)\\) cm och arean 144 cm². Bestäm \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean: \\((x-1)^2=144\\)</p><div class=\"facit-matte\">\\[x-1=12\\quad\\text{eller}\\quad x-1=-12\\]</div></li><li><p class=\"facit-rubrik\">Sidan \\(x-1\\) måste vara positiv</p><div class=\"facit-matte\">\\[x-1=12\\quad\\Rightarrow\\quad x=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=13\\)</p></div>",
+    "familj": "Andragradsekvationer i geometri",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 13,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad måste sidan \\(x-1\\) vara för att arean ska bli 144? Glöm inte att sidan är positiv.</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1754",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Summan av ett tal och talets kvadrat är 12. Vilka värden kan talet ha?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp och skriv i normalform</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+x=12\\\\&x^2+x-12=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-0{,}5\\pm\\sqrt{0{,}25+12}\\\\&x=-0{,}5\\pm3{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lösningarna: \\(x=-0{,}5\\pm3{,}5\\)</p><div class=\"facit-matte\">\\[x_1=3,\\qquad x_2=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet kan vara 3 eller \\(-4\\).</p></div>",
+    "familj": "Talproblem och villkor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      -4
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kalla talet \\(x\\) och ställ upp ekvationen. Skriv den i normalform innan du använder pq-formeln.</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1755",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En rektangulär altan är 5 m längre än den är bred. Arean är 104 m². Bestäm altanens mått.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bredden \\(x\\) m och längden \\((x+5)\\) m</p><div class=\"facit-matte\">\\[\\begin{aligned}&x(x+5)=104\\\\&x^2+5x-104=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-2{,}5\\pm\\sqrt{6{,}25+104}\\\\&x=-2{,}5\\pm10{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bredden är positiv, så \\(x=-13\\) förkastas</p><div class=\"facit-matte\">\\[x=8,\\qquad x+5=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Altanen är 8 m bred och 13 m lång.</p></div>",
+    "familj": "Andragradsekvationer i geometri",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      8,
+      13
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kalla bredden \\(x\\). Hur skrivs längden? Ställ upp en ekvation för arean och skriv den i normalform.</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "bredden",
+      "längden"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "m",
+      "m"
+    ]
+  },
+  {
+    "id": "2.1756",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Två udda positiva heltal som följer direkt efter varandra har produkten 143. Vilka är talen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda tal i följd skiljer sig med 2: \\(x\\) och \\(x+2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x(x+2)=143\\\\&x^2+2x-143=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-1\\pm\\sqrt{1+143}\\\\&x=-1\\pm12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Talen är positiva, så \\(x=-13\\) förkastas</p><div class=\"facit-matte\">\\[x=11,\\qquad x+2=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är 11 och 13.</p></div>",
+    "familj": "Talproblem och villkor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      11,
+      13
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur mycket skiljer två udda tal i följd? Kalla det mindre talet \\(x\\).</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "det mindre talet",
+      "det större talet"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1757",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I en rätvinklig triangel är den ena kateten 14 cm längre än den andra. Hypotenusan är 26 cm. Bestäm kateternas längder.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(a^2+b^2=c^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+(x+14)^2=26^2\\\\&2x^2+28x+196=676\\\\&x^2+14x-240=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-7\\pm\\sqrt{49+240}\\\\&x=-7\\pm17\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">En längd är positiv, så \\(x=-24\\) förkastas</p><div class=\"facit-matte\">\\[x=10,\\qquad x+14=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kateterna är 10 cm och 24 cm.</p></div>",
+    "familj": "Andragradsekvationer i geometri",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      10,
+      24
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kalla den kortare kateten \\(x\\). Använd Pythagoras sats och dela med 2 för att få normalform.</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "den kortare kateten",
+      "den längre kateten"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "cm",
+      "cm"
+    ]
+  },
+  {
+    "id": "2.1758",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En månghörning med \\(n\\) hörn har \\(\\frac{n(n-3)}{2}\\) diagonaler. Hur många hörn har en månghörning med 90 diagonaler?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp och skriv i normalform</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{n(n-3)}{2}=90\\\\&n^2-3n=180\\\\&n^2-3n-180=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln med \\(n\\) som obekant</p><div class=\"facit-matte\">\\[\\begin{aligned}&n=1{,}5\\pm\\sqrt{2{,}25+180}\\\\&n=1{,}5\\pm13{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Antalet hörn är positivt, så \\(n=-12\\) förkastas</p><div class=\"facit-matte\">\\[n=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Månghörningen har 15 hörn.</p></div>",
+    "familj": "Talproblem och villkor",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 15,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera båda leden med 2 och skriv ekvationen i normalform. Vilken lösning kan vara ett antal hörn?</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1759",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En rektangulär gräsmatta är 30 m lång och 20 m bred. Två lika breda gångar korsar gräsmattan, en på längden och en på bredden. Gångarna täcker tillsammans 118,75 m². Hur breda är gångarna?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 256\" width=\"390\" height=\"256\" role=\"img\" aria-label=\"En rektangulär gräsmatta med två lika breda gångar som korsar varandra mitt på\" style=\"max-width:100%;height:auto\"><title>En rektangulär gräsmatta med två lika breda gångar som korsar varandra mitt på</title><rect width=\"390\" height=\"256\" fill=\"#fff\"/><rect x=\"30\" y=\"20\" width=\"300\" height=\"200\" fill=\"#d9eed0\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"168\" y=\"20\" width=\"24\" height=\"200\" fill=\"#efe3c6\" stroke=\"#526777\" stroke-width=\"1\"/><rect x=\"30\" y=\"108\" width=\"300\" height=\"24\" fill=\"#efe3c6\" stroke=\"#526777\" stroke-width=\"1\"/><rect x=\"168\" y=\"108\" width=\"24\" height=\"24\" fill=\"#efe3c6\"/><text x=\"180\" y=\"244\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">30 m</text><text x=\"340\" y=\"124\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">20 m</text><text x=\"180\" y=\"14\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"22\" y=\"125\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gångarnas area: \\(30x+20x-x^2\\)</p><p>Kvadraten där gångarna korsar varandra räknas två gånger och dras bort en gång.</p><div class=\"facit-matte\">\\[\\begin{aligned}&50x-x^2=118{,}75\\\\&x^2-50x+118{,}75=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=25\\pm\\sqrt{625-118{,}75}\\\\&x=25\\pm22{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Gången kan inte vara bredare än gräsmattan, så \\(x=47{,}5\\) förkastas</p><div class=\"facit-matte\">\\[x=2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gångarna är 2,5 m breda.</p></div>",
+    "familj": "Andragradsekvationer i geometri",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Teckna arean av varje gång. Hur stor är rutan där de korsar varandra, och hur många gånger har du räknat den?</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1760",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Summan \\(1+2+3+\\dots+n\\) är lika med \\(\\frac{n(n+1)}{2}\\). Hur många tal ska adderas för att summan ska bli 105?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp och skriv i normalform</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{n(n+1)}{2}=105\\\\&n^2+n-210=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln med \\(n\\) som obekant</p><div class=\"facit-matte\">\\[\\begin{aligned}&n=-0{,}5\\pm\\sqrt{0{,}25+210}\\\\&n=-0{,}5\\pm14{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ett antal är positivt, så \\(n=-15\\) förkastas</p><div class=\"facit-matte\">\\[n=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 tal ska adderas.</p></div>",
+    "familj": "Talproblem och villkor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 14,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt \\(\\frac{n(n+1)}{2}=105\\) och multiplicera bort nämnaren. Vilken lösning kan vara ett antal tal?</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1761",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Av en kartongbit som är 30 cm × 20 cm görs en öppen låda. I varje hörn klipps en kvadrat med sidan \\(x\\) cm bort, och kanterna viks upp. Lådans botten ska ha arean 336 cm². Bestäm bottens längd och bredd.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bottens mått blir \\(30-2x\\) och \\(20-2x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(30-2x)(20-2x)=336\\\\&4x^2-100x+600=336\\\\&x^2-25x+66=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=12{,}5\\pm\\sqrt{156{,}25-66}\\\\&x=12{,}5\\pm9{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(x=22\\) går inte, eftersom \\(20-2\\cdot22\\lt0\\)</p><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Bottens mått med \\(x=3\\)</p><div class=\"facit-matte\">\\[30-6=24,\\qquad20-6=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Botten är 24 cm lång och 14 cm bred.</p></div>",
+    "familj": "Andragradsekvationer i geometri",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      24,
+      14
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Varje sida av kartongen blir \\(2x\\) kortare. Dela ekvationen med 4 för att få normalform.</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "längden",
+      "bredden"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "cm",
+      "cm"
+    ]
+  },
+  {
+    "id": "2.1762",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bredden \\(x\\) cm i en rektangel uppfyller ekvationen \\(x^2+4x-96=0\\). Ekvationen har lösningarna \\(x=8\\) och \\(x=-12\\). Vilken slutsats stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontroll av \\(x=8\\)</p><div class=\"facit-matte\">\\[64+32-96=0\\]</div></li><li><p class=\"facit-rubrik\">En bredd är positiv, så \\(x=-12\\) förkastas</p><p>Bara \\(x=8\\) kan vara en bredd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bredden är 8 cm.</p></div>",
+    "familj": "Talproblem och villkor",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Bredden är 8 cm.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Bredden är 8 cm eller −12 cm.",
+        "ratt": false,
+        "kommentar": "En längd kan inte vara negativ, så \\(x=-12\\) förkastas."
+      },
+      {
+        "txt": "Bredden är 12 cm.",
+        "ratt": false,
+        "kommentar": "\\(x=12\\) löser inte ekvationen: \\(144+48-96\\neq0\\)."
+      },
+      {
+        "txt": "Bredden är 8 cm.",
+        "ratt": true
+      },
+      {
+        "txt": "Rektangeln finns inte, eftersom en lösning är negativ.",
+        "ratt": false,
+        "kommentar": "Det räcker att en lösning är positiv. \\(x=8\\) ger en rektangel."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kan en sida i en rektangel ha en negativ längd?</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1763",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett parallelltrapets har de parallella sidorna \\(x\\) cm och \\((x+4)\\) cm och höjden \\(x\\) cm. Arean är 30 cm². Bestäm \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trapetsets area: \\(A=\\frac{(a+b)\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{(x+x+4)\\cdot x}{2}=30\\\\&(x+2)x=30\\\\&x^2+2x-30=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-1\\pm\\sqrt{1+30}=-1\\pm\\sqrt{31}\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\) är en längd, så den negativa roten förkastas</p><div class=\"facit-matte\">\\[x=-1+\\sqrt{31}\\approx4{,}57\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1+\\sqrt{31}\\approx4{,}57\\)</p></div>",
+    "familj": "Andragradsekvationer i geometri",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.5677643628300215,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Använd \\(A=\\frac{(a+b)\\cdot h}{2}\\) och förenkla \\(\\frac{2x+4}{2}\\) innan du multiplicerar med höjden.</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1764",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Ett tåg kör 240 km. Om medelfarten hade varit 20 km/h högre hade resan tagit en timme kortare tid. Vilken medelfart hade tåget?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden: \\(t=\\frac sv\\)</p><p>Med farten \\(v\\) km/h tar resan \\(\\frac{240}{v}\\) h och med \\(v+20\\) tar den \\(\\frac{240}{v+20}\\) h.</p></li><li><p class=\"facit-rubrik\">Skillnaden i tid är en timme</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{240}{v}-\\frac{240}{v+20}=1\\\\&240(v+20)-240v=v(v+20)\\\\&v^2+20v-4800=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln med \\(v\\) som obekant</p><div class=\"facit-matte\">\\[\\begin{aligned}&v=-10\\pm\\sqrt{100+4800}\\\\&v=-10\\pm70\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Farten är positiv, så \\(v=-80\\) förkastas</p><div class=\"facit-matte\">\\[v=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tåget hade medelfarten 60 km/h.</p></div>",
+    "familj": "Talproblem och villkor",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 60,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "km/h",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Teckna restiden med båda farterna. Skillnaden är en timme. Multiplicera bort nämnarna.</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1765",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En rätvinklig triangel har omkretsen 56 cm och hypotenusan 25 cm. Bestäm kateternas längder.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen ger summan av kateterna</p><div class=\"facit-matte\">\\[x+y=56-25=31\\quad\\Rightarrow\\quad y=31-x\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(x^2+y^2=25^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+(31-x)^2=625\\\\&2x^2-62x+336=0\\\\&x^2-31x+168=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=15{,}5\\pm\\sqrt{240{,}25-168}\\\\&x=15{,}5\\pm8{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Båda rötterna ger samma triangel</p><div class=\"facit-matte\">\\[x=7\\Rightarrow y=24,\\qquad x=24\\Rightarrow y=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kateterna är 7 cm och 24 cm.</p></div>",
+    "familj": "Andragradsekvationer i geometri",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      7,
+      24
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Omkretsen ger summan av kateterna. Uttryck den ena kateten med den andra och använd Pythagoras sats.</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "den kortare kateten",
+      "den längre kateten"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "cm",
+      "cm"
+    ]
+  },
+  {
+    "id": "2.1766",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En teater säljer 400 biljetter när priset är 80 kr. Teatern räknar med att varje krona som priset sänks ger 10 sålda biljetter till. Vilket biljettpris ger intäkten 35 000 kr?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset \\(x\\) kr: antalet biljetter är \\(400+10(80-x)=1200-10x\\)</p><div class=\"facit-matte\">\\[x(1200-10x)=35\\,000\\]</div></li><li><p class=\"facit-rubrik\">Normalform: dela med \\(-10\\)</p><div class=\"facit-matte\">\\[x^2-120x+3500=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=60\\pm\\sqrt{3600-3500}\\\\&x=60\\pm10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Båda priserna går</p><div class=\"facit-matte\">\\[x=50\\colon\\ 50\\cdot700=35\\,000,\\qquad x=70\\colon\\ 70\\cdot500=35\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset 50 kr eller 70 kr ger intäkten 35 000 kr.</p></div>",
+    "familj": "Talproblem och villkor",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      50,
+      70
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "priset",
+      "priset"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kalla priset \\(x\\). Hur många kronor har priset sänkts, och hur många biljetter säljs då?</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "svarEnhet": [
+      "kr",
+      "kr"
+    ]
+  },
+  {
+    "id": "2.1767",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En kvadrat har sidan \\(x\\) cm. Den görs om till en rektangel genom att den ena sidan förlängs med 3 cm och den andra förkortas med 2 cm. Rektangelns area är 104 cm². Bestäm rektangelns sidor.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns sidor är \\(x+3\\) och \\(x-2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x+3)(x-2)=104\\\\&x^2+x-6=104\\\\&x^2+x-110=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-0{,}5\\pm\\sqrt{0{,}25+110}\\\\&x=-0{,}5\\pm10{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sidan är positiv, så \\(x=-11\\) förkastas</p><div class=\"facit-matte\">\\[x=10:\\quad x+3=13,\\qquad x-2=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rektangelns sidor är 13 cm och 8 cm.</p></div>",
+    "familj": "Andragradsekvationer i geometri",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      13,
+      8
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv rektangelns sidor med \\(x\\). Multiplicera ihop parenteserna och skriv ekvationen i normalform.</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "den förlängda sidan",
+      "den förkortade sidan"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "cm",
+      "cm"
+    ]
+  },
+  {
+    "id": "2.1768",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Två positiva tal skiljer sig med 4. Summan av talens kvadrater är 106. Bestäm talen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen \\(x\\) och \\(x+4\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+(x+4)^2=106\\\\&2x^2+8x+16=106\\\\&x^2+4x-45=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-2\\pm\\sqrt{4+45}\\\\&x=-2\\pm7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Talen är positiva, så \\(x=-9\\) förkastas</p><div class=\"facit-matte\">\\[x=5,\\qquad x+4=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är 5 och 9.</p></div>",
+    "familj": "Talproblem och villkor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      9
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kalla det mindre talet \\(x\\). Kvadrera båda talen och utveckla \\((x+4)^2\\) med kvadreringsregeln.</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "det mindre talet",
+      "det större talet"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1769",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En rektangulär hage ska byggas intill en mur. Muren bildar den ena sidan, så bara tre sidor behöver stängsel. Det finns 60 m stängsel, och hagen ska ha arean 400 m². Hagen ska vara längre längs muren än ut från muren. Bestäm hagens mått.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\" role=\"img\" aria-label=\"En rektangulär hage intill en mur med stängsel på tre sidor\" style=\"max-width:100%;height:auto\"><title>En rektangulär hage intill en mur med stängsel på tre sidor</title><rect width=\"360\" height=\"190\" fill=\"#fff\"/><line x1=\"20\" y1=\"34\" x2=\"340\" y2=\"34\" stroke=\"#526777\" stroke-width=\"8\"/><text x=\"180\" y=\"22\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">mur</text><polyline points=\"80,38 80,150 280,150 280,38\" fill=\"#eef6e9\" stroke=\"#0b6fa4\" stroke-width=\"3\"/><text x=\"70\" y=\"99\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"290\" y=\"99\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">x</text><text x=\"180\" y=\"172\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">60 − 2<tspan font-style=\"italic\">x</tspan></text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidan ut från muren \\(x\\) m, sidan längs muren \\((60-2x)\\) m</p><div class=\"facit-matte\">\\[\\begin{aligned}&x(60-2x)=400\\\\&-2x^2+60x-400=0\\\\&x^2-30x+200=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=15\\pm\\sqrt{225-200}\\\\&x=15\\pm5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pröva båda rötterna mot villkoret</p><div class=\"facit-matte\">\\[x=10\\colon\\ 60-20=40,\\qquad x=20\\colon\\ 60-40=20\\]</div></li><li><p class=\"facit-rubrik\">Hagen ska vara längre längs muren</p><p>Bara \\(x=10\\) ger en längre sida längs muren, 40 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hagen ska vara 10 m ut från muren och 40 m längs muren.</p></div>",
+    "familj": "Andragradsekvationer i geometri",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      10,
+      40
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Två av stängselsidorna går ut från muren. Hur lång blir då sidan längs muren? Pröva båda lösningarna mot villkoret.</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "ut från muren",
+      "längs muren"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "m",
+      "m"
+    ]
+  },
+  {
+    "id": "2.1770",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Två pumpar tömmer tillsammans en bassäng på 6 timmar. Ensam behöver den ena pumpen 5 timmar längre tid än den andra. Hur lång tid behöver varje pump ensam?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel av bassängen per timme: \\(\\frac1x\\) och \\(\\frac1{x+5}\\)</p><div class=\"facit-matte\">\\[\\frac1x+\\frac1{x+5}=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(6x(x+5)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6(x+5)+6x=x(x+5)\\\\&12x+30=x^2+5x\\\\&x^2-7x-30=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=3{,}5\\pm\\sqrt{12{,}25+30}\\\\&x=3{,}5\\pm6{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tiden är positiv, så \\(x=-3\\) förkastas</p><div class=\"facit-matte\">\\[x=10,\\qquad x+5=15\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(\\frac1{10}+\\frac1{15}=\\frac16\\)</p><div class=\"facit-matte\">\\[\\frac1{10}+\\frac1{15}=\\frac{3+2}{30}=\\frac16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den ena pumpen behöver 10 timmar och den andra 15 timmar.</p></div>",
+    "familj": "Talproblem och villkor",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      10,
+      15
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Hur stor del av bassängen tömmer varje pump på en timme? Tillsammans tömmer de \\(\\frac16\\) per timme.</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "den snabbare pumpen",
+      "den långsammare pumpen"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "h",
+      "h"
+    ]
+  },
+  {
+    "id": "2.1771",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En stege som är 5,0 m lång står lutad mot en vägg. Om stegens fot flyttas 1,0 m längre ut från väggen glider toppen 1,0 m nedåt. Hur långt från väggen står foten från början?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats före och efter: \\(x^2+y^2=5^2\\)</p><p>Foten står \\(x\\) m från väggen och toppen når \\(y\\) m upp.</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+y^2=25\\\\&(x+1)^2+(y-1)^2=25\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Utveckla den andra ekvationen och jämför</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+y^2+2x-2y+2=25\\\\&25+2x-2y+2=25\\\\&y=x+1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=x+1\\) i \\(x^2+y^2=25\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+(x+1)^2=25\\\\&2x^2+2x-24=0\\\\&x^2+x-12=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-0{,}5\\pm\\sqrt{0{,}25+12}=-0{,}5\\pm3{,}5\\]</div></li><li><p class=\"facit-rubrik\">Avståndet är positivt</p><div class=\"facit-matte\">\\[x=3\\quad(y=4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Foten står 3,0 m från väggen.</p></div>",
+    "familj": "Andragradsekvationer i geometri",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp Pythagoras sats för båda lägena. Vad får du om du utvecklar den andra ekvationen och använder den första?</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1772",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Ekvationen \\(x^2+px+12=0\\) har två lösningar, och den ena är tre gånger så stor som den andra. Bestäm alla möjliga värden på \\(p\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla lösningarna \\(r\\) och \\(3r\\)</p><p>Då kan vänsterledet skrivas som en produkt av faktorer:</p><div class=\"facit-matte\">\\[(x-r)(x-3r)=x^2-4rx+3r^2\\]</div></li><li><p class=\"facit-rubrik\">Jämför med ekvationen</p><div class=\"facit-matte\">\\[3r^2=12\\quad\\text{och}\\quad -4r=p\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(3r^2=12\\)</p><div class=\"facit-matte\">\\[r^2=4\\quad\\Rightarrow\\quad r=\\pm2\\quad\\Rightarrow\\quad p=\\mp8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: lösningarna när \\(p=\\pm8\\)</p><div class=\"facit-matte\">\\[p=-8\\colon\\ x=2,\\ 6\\qquad p=8\\colon\\ x=-2,\\ -6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-8\\) eller \\(p=8\\)</p></div>",
+    "familj": "Talproblem och villkor",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -8,
+      8
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "p",
+      "p"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Kalla lösningarna \\(r\\) och \\(3r\\). Skriv ekvationen som \\((x-r)(x-3r)=0\\) och jämför koefficienterna.</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1773",
+    "kap": 2,
+    "omr": "andragradsekvationer_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>En rektangel har den korta sidan 1 dm och den långa sidan \\(x\\) dm. Om man klipper bort en kvadrat med sidan 1 dm blir det kvar en mindre rektangel med samma form som den stora, det vill säga förhållandet mellan långsida och kortsida är detsamma. Bestäm \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 245\" width=\"350\" height=\"245\" role=\"img\" aria-label=\"En rektangel delad i en kvadrat och en mindre rektangel\" style=\"max-width:100%;height:auto\"><title>En rektangel delad i en kvadrat och en mindre rektangel</title><rect width=\"350\" height=\"245\" fill=\"#fff\"/><rect x=\"30\" y=\"30\" width=\"291\" height=\"180\" fill=\"#fff\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"30\" y=\"30\" width=\"180\" height=\"180\" fill=\"#e3eff7\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><rect x=\"210\" y=\"30\" width=\"111\" height=\"180\" fill=\"#fbeadb\" stroke=\"#b25c17\" stroke-width=\"2\"/><text x=\"120\" y=\"125\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">kvadrat</text><text x=\"18\" y=\"125\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\">1</text><text x=\"175\" y=\"232\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\"><tspan font-style=\"italic\">x</tspan></text><text x=\"265\" y=\"22\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\"><tspan font-style=\"italic\">x</tspan> − 1</text><text x=\"120\" y=\"22\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">1</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den lilla rektangeln har sidorna \\(1\\) och \\(x-1\\)</p><p>Långsidan är 1 och kortsidan \\(x-1\\), eftersom \\(x-1\\lt1\\).</p></li><li><p class=\"facit-rubrik\">Samma förhållande mellan långsida och kortsida</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac x1=\\frac1{x-1}\\\\&x(x-1)=1\\\\&x^2-x-1=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=0{,}5\\pm\\sqrt{0{,}25+1}=0{,}5\\pm\\sqrt{1{,}25}\\]</div></li><li><p class=\"facit-rubrik\">Längden är positiv</p><div class=\"facit-matte\">\\[x=0{,}5+\\sqrt{1{,}25}=\\frac{1+\\sqrt5}{2}\\approx1{,}618\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\frac{1+\\sqrt5}{2}\\approx1{,}618\\)</p></div>",
+    "familj": "Andragradsekvationer i geometri",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.618033988749895,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Vilka sidor har den lilla rektangeln? Ställ upp förhållandet långsida delat med kortsida för båda rektanglarna.</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
   }
 ];

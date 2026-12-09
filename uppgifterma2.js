@@ -83304,5 +83304,1460 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "spel": true,
     "ledtrad": "<p>Kvadrera båda leden. Få den rot som blir kvar ensam och kvadrera igen. Pröva båda svaren.</p>",
     "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1870",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(x^2+3x-10=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalform \\(x^2+px+q=0\\) med \\(p=3\\) och \\(q=-10\\). pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-1{,}5\\pm\\sqrt{2{,}25+10}=-1{,}5\\pm\\sqrt{12{,}25}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sqrt{12{,}25}=3{,}5\\)</p><div class=\"facit-matte\">\\[x=-1{,}5\\pm3{,}5\\quad\\Rightarrow\\quad x=2\\ \\text{ eller }\\ x=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\) eller \\(x=-5\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      -5
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Ekvationen står redan på normalform. Vilka värden har \\(p\\) och \\(q\\)?</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1871",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös \\(x^2-9x+14=0\\) med pq-formeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalform \\(x^2+px+q=0\\) med \\(p=-9\\) och \\(q=14\\). pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=4{,}5\\pm\\sqrt{20{,}25-14}=4{,}5\\pm\\sqrt{6{,}25}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sqrt{6{,}25}=2{,}5\\)</p><div class=\"facit-matte\">\\[x=4{,}5\\pm2{,}5\\quad\\Rightarrow\\quad x=7\\ \\text{ eller }\\ x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\) eller \\(x=2\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      7,
+      2
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Var noga med tecknet: \\(p=-9\\) ger \\(-\\frac p2=4{,}5\\).</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1872",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm alla lösningar till \\(x^2+10x+21=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalform \\(x^2+px+q=0\\) med \\(p=10\\) och \\(q=21\\). pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-5\\pm\\sqrt{25-21}=-5\\pm\\sqrt{4}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sqrt4=2\\)</p><div class=\"facit-matte\">\\[x=-5\\pm2\\quad\\Rightarrow\\quad x=-3\\ \\text{ eller }\\ x=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) eller \\(x=-7\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -3,
+      -7
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Halvera \\(p\\) och byt tecken. Vad står under rottecknet?</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1873",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(x^2-2x-24=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalform \\(x^2+px+q=0\\) med \\(p=-2\\) och \\(q=-24\\). pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=1\\pm\\sqrt{1+24}=1\\pm5\\]</div></li><li><p class=\"facit-rubrik\">Två lösningar</p><div class=\"facit-matte\">\\[x=6\\quad\\text{eller}\\quad x=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\) eller \\(x=-4\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      6,
+      -4
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Eftersom \\(q\\) är negativ blir det plus under rottecknet.</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1874",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ekvationen \\(x^2=5x+6\\) ska skrivas på normalformen \\(x^2+px+q=0\\). Bestäm \\(p\\) och \\(q\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta över alla termer till vänsterledet. Normalform \\(x^2+px+q=0\\)</p><div class=\"facit-matte\">\\[x^2-5x-6=0\\]</div></li><li><p class=\"facit-rubrik\">Läs av koefficienterna, med tecken</p><div class=\"facit-matte\">\\[p=-5,\\qquad q=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-5\\) och \\(q=-6\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -5,
+      -6
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Samla alla termer i vänsterledet så att högerledet blir 0. Glöm inte att tecknen byts.</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "p",
+      "q"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1875",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket uttryck får du när du sätter in i pq-formeln för ekvationen \\(x^2-8x+12=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalform \\(x^2+px+q=0\\) med \\(p=-8\\) och \\(q=12\\). pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-\\frac{-8}{2}\\pm\\sqrt{\\left(\\frac{-8}{2}\\right)^2-12}=4\\pm\\sqrt{16-12}\\]</div></li><li><p class=\"facit-rubrik\">Räkna klart</p><div class=\"facit-matte\">\\[x=4\\pm2\\quad\\Rightarrow\\quad x=6\\ \\text{ eller }\\ x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rätt insättning är \\(x=4\\pm\\sqrt{16-12}\\).</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(x=4\\pm\\sqrt{16-12}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(x=-4\\pm\\sqrt{16-12}\\)",
+        "ratt": false,
+        "kommentar": "\\(-\\frac p2=-\\frac{-8}{2}=4\\). Tecknet ska bytas."
+      },
+      {
+        "txt": "\\(x=4\\pm\\sqrt{16-12}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x=4\\pm\\sqrt{16+12}\\)",
+        "ratt": false,
+        "kommentar": "I formeln står \\(-q\\), och \\(q=12\\). Det blir \\(16-12\\)."
+      },
+      {
+        "txt": "\\(x=8\\pm\\sqrt{64-12}\\)",
+        "ratt": false,
+        "kommentar": "\\(p\\) ska halveras: \\(\\frac p2=-4\\), inte \\(-8\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad blir \\(-\\frac p2\\) när \\(p=-8\\)? Vad blir \\(\\left(\\frac p2\\right)^2\\)?</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1876",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(x^2+x-30=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalform \\(x^2+px+q=0\\) med \\(p=1\\) och \\(q=-30\\). pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-0{,}5\\pm\\sqrt{0{,}25+30}=-0{,}5\\pm\\sqrt{30{,}25}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sqrt{30{,}25}=5{,}5\\)</p><div class=\"facit-matte\">\\[x=-0{,}5\\pm5{,}5\\quad\\Rightarrow\\quad x=5\\ \\text{ eller }\\ x=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) eller \\(x=-6\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      -6
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Termen \\(x\\) betyder \\(1\\cdot x\\). Vilket värde har \\(p\\) då?</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1877",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös \\(x^2-12x+35=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalform \\(x^2+px+q=0\\) med \\(p=-12\\) och \\(q=35\\). pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=6\\pm\\sqrt{36-35}=6\\pm1\\]</div></li><li><p class=\"facit-rubrik\">Två lösningar</p><div class=\"facit-matte\">\\[x=7\\quad\\text{eller}\\quad x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\) eller \\(x=5\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      7,
+      5
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut det som står under rottecknet först.</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1878",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(x^2+14x+49=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalform \\(x^2+px+q=0\\) med \\(p=14\\) och \\(q=49\\). pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-7\\pm\\sqrt{49-49}=-7\\pm0\\]</div></li><li><p class=\"facit-rubrik\">Roten är 0, så det finns bara en lösning (en dubbelrot)</p><div class=\"facit-matte\">\\[x=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-7\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -7,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad blir det under rottecknet? Vad betyder det för antalet lösningar?</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1879",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Produkten av ett tal och talet som är 4 större är 45. Vilka värden kan det första talet ha?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla talet \\(x\\). Det andra talet är \\(x+4\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x(x+4)=45\\\\&x^2+4x-45=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-2\\pm\\sqrt{4+45}=-2\\pm7\\]</div></li><li><p class=\"facit-rubrik\">Två möjliga tal</p><div class=\"facit-matte\">\\[x=5\\quad\\text{eller}\\quad x=-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet är 5 eller \\(-9\\).</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      -9
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kalla talet \\(x\\). Teckna produkten och skriv ekvationen på normalform.</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1880",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(x^2+4x=32\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 32 från båda leden. Normalform \\(x^2+px+q=0\\)</p><div class=\"facit-matte\">\\[x^2+4x-32=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-2\\pm\\sqrt{4+32}=-2\\pm6\\]</div></li><li><p class=\"facit-rubrik\">Två lösningar</p><div class=\"facit-matte\">\\[x=4\\quad\\text{eller}\\quad x=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\) eller \\(x=-8\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      4,
+      -8
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Högerledet måste vara 0 innan du använder pq-formeln.</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1881",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Hur många reella lösningar har ekvationen \\(x^2-6x+10=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalform \\(x^2+px+q=0\\) med \\(p=-6\\) och \\(q=10\\). pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=3\\pm\\sqrt{9-10}=3\\pm\\sqrt{-1}\\]</div></li><li><p class=\"facit-rubrik\">Talet under rottecknet är negativt: \\(\\sqrt{-1}\\) är inte ett reellt tal</p><p>Ekvationen har inga reella lösningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ekvationen har ingen reell lösning.</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Ingen",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Två",
+        "ratt": false,
+        "kommentar": "Två lösningar kräver ett positivt tal under rottecknet. Här blir det \\(9-10=-1\\)."
+      },
+      {
+        "txt": "En",
+        "ratt": false,
+        "kommentar": "En lösning får man när talet under rottecknet är 0. Här är det negativt."
+      },
+      {
+        "txt": "Ingen",
+        "ratt": true
+      },
+      {
+        "txt": "Det går inte att avgöra utan räknare",
+        "ratt": false,
+        "kommentar": "Det räcker att räkna ut \\(\\left(\\frac p2\\right)^2-q=9-10\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Räkna bara ut talet under rottecknet. Är det positivt, noll eller negativt?</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1882",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(2x^2+2x-24=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela alla termer med 2 för att få normalform \\(x^2+px+q=0\\)</p><div class=\"facit-matte\">\\[x^2+x-12=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-0{,}5\\pm\\sqrt{0{,}25+12}=-0{,}5\\pm3{,}5\\]</div></li><li><p class=\"facit-rubrik\">Två lösningar</p><div class=\"facit-matte\">\\[x=3\\quad\\text{eller}\\quad x=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) eller \\(x=-4\\)</p></div>",
+    "familj": "Ekvationer där x²-termen har en koefficient",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      -4
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>pq-formeln kräver att \\(x^2\\) står ensamt. Vad ska du dela med?</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1883",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös \\(3x^2-6x-45=0\\) med pq-formeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 3. Normalform \\(x^2+px+q=0\\)</p><div class=\"facit-matte\">\\[x^2-2x-15=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=1\\pm\\sqrt{1+15}=1\\pm4\\]</div></li><li><p class=\"facit-rubrik\">Två lösningar</p><div class=\"facit-matte\">\\[x=5\\quad\\text{eller}\\quad x=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) eller \\(x=-3\\)</p></div>",
+    "familj": "Ekvationer där x²-termen har en koefficient",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      -3
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela alla termer med koefficienten framför x² först.</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1884",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(2x^2-x-3=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 2. Normalform \\(x^2+px+q=0\\)</p><div class=\"facit-matte\">\\[x^2-0{,}5x-1{,}5=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=0{,}25\\pm\\sqrt{0{,}0625+1{,}5}=0{,}25\\pm\\sqrt{1{,}5625}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sqrt{1{,}5625}=1{,}25\\)</p><div class=\"facit-matte\">\\[x=0{,}25\\pm1{,}25\\quad\\Rightarrow\\quad x=1{,}5\\ \\text{ eller }\\ x=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1{,}5\\) eller \\(x=-1\\)</p></div>",
+    "familj": "Ekvationer där x²-termen har en koefficient",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1.5,
+      -1
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela med 2. Det blir decimaltal i formeln, men rötterna går jämnt upp.</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1885",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(4x^2-8x+3=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 4. Normalform \\(x^2+px+q=0\\)</p><div class=\"facit-matte\">\\[x^2-2x+0{,}75=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=1\\pm\\sqrt{1-0{,}75}=1\\pm\\sqrt{0{,}25}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sqrt{0{,}25}=0{,}5\\)</p><div class=\"facit-matte\">\\[x=1{,}5\\quad\\text{eller}\\quad x=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1{,}5\\) eller \\(x=0{,}5\\)</p></div>",
+    "familj": "Ekvationer där x²-termen har en koefficient",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1.5,
+      0.5
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela med 4 så att \\(x^2\\) står ensamt. Vad blir \\(3/4\\) som decimaltal?</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1886",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(x^2-6x+7=0\\).</p>",
+    "kgInstruktion": "Svara exakt.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalform \\(x^2+px+q=0\\) med \\(p=-6\\) och \\(q=7\\). pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=3\\pm\\sqrt{9-7}=3\\pm\\sqrt{2}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sqrt2\\) går inte att förenkla</p><div class=\"facit-matte\">\\[x=3+\\sqrt2\\quad\\text{eller}\\quad x=3-\\sqrt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3+\\sqrt2\\) eller \\(x=3-\\sqrt2\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "3+sqrt(2)",
+      "3-sqrt(2)"
+    ],
+    "svarFormat": [
+      "uttryck",
+      "uttryck"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Talet under rottecknet är inte en kvadrat. Låt roten stå kvar i svaret.</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1887",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm lösningarna till \\(x^2+2x-4=0\\).</p>",
+    "kgInstruktion": "Svara exakt.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalform \\(x^2+px+q=0\\) med \\(p=2\\) och \\(q=-4\\). pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-1\\pm\\sqrt{1+4}=-1\\pm\\sqrt{5}\\]</div></li><li><p class=\"facit-rubrik\">Två lösningar med \\(\\sqrt5\\)</p><div class=\"facit-matte\">\\[x=-1+\\sqrt5\\quad\\text{eller}\\quad x=-1-\\sqrt5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1+\\sqrt5\\) eller \\(x=-1-\\sqrt5\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "-1+sqrt(5)",
+      "-1-sqrt(5)"
+    ],
+    "svarFormat": [
+      "uttryck",
+      "uttryck"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Använd pq-formeln. Går talet under rottecknet att dra roten ur jämnt?</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1888",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(x(x-3)=28\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(x\\) och subtrahera 28. Normalform \\(x^2+px+q=0\\)</p><div class=\"facit-matte\">\\[x^2-3x-28=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=1{,}5\\pm\\sqrt{2{,}25+28}=1{,}5\\pm\\sqrt{30{,}25}=1{,}5\\pm5{,}5\\]</div></li><li><p class=\"facit-rubrik\">Två lösningar</p><div class=\"facit-matte\">\\[x=7\\quad\\text{eller}\\quad x=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\) eller \\(x=-4\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      7,
+      -4
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera in x och se till att högerledet blir 0.</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1889",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(x^2+9=10x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(10x\\) från båda leden. Normalform \\(x^2+px+q=0\\)</p><div class=\"facit-matte\">\\[x^2-10x+9=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=5\\pm\\sqrt{25-9}=5\\pm4\\]</div></li><li><p class=\"facit-rubrik\">Två lösningar</p><div class=\"facit-matte\">\\[x=9\\quad\\text{eller}\\quad x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9\\) eller \\(x=1\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      9,
+      1
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Samla alla termer i vänsterledet i ordningen \\(x^2\\), \\(x\\), konstant.</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1890",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(x^2+5x+2=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalform \\(x^2+px+q=0\\) med \\(p=5\\) och \\(q=2\\). pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-2{,}5\\pm\\sqrt{6{,}25-2}=-2{,}5\\pm\\sqrt{4{,}25}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna med räknare: \\(\\sqrt{4{,}25}\\approx2{,}062\\)</p><div class=\"facit-matte\">\\[x\\approx-0{,}44\\quad\\text{eller}\\quad x\\approx-4{,}56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx-0{,}44\\) eller \\(x\\approx-4{,}56\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -0.4384471871911697,
+      -4.561552812808831
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in i pq-formeln. Roten går inte jämnt upp, så räkna ut den med räknare.</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1891",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En kvadratisk gräsmatta görs större. Den förlängs 2 m åt ena hållet och 3 m åt det andra. Den nya gräsmattan är rektangulär med arean 56 m². Hur lång var sidan i den kvadratiska gräsmattan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla den gamla sidan \\(x\\). Rektangelns area: \\(A=\\text{längd}\\cdot\\text{bredd}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x+2)(x+3)=56\\\\&x^2+5x-50=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-2{,}5\\pm\\sqrt{6{,}25+50}=-2{,}5\\pm7{,}5\\]</div></li><li><p class=\"facit-rubrik\">\\(x=5\\) eller \\(x=-10\\). En sida kan inte vara negativ</p><p>Den gamla sidan var 5 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan var 5 m.</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kalla den gamla sidan x. Vilka är den nya rektangelns sidor?</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1892",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Lös ekvationen \\((x+2)^2=2x+11\\).</p>",
+    "kgInstruktion": "Svara exakt.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+4x+4=2x+11\\\\&x^2+2x-7=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-1\\pm\\sqrt{1+7}=-1\\pm\\sqrt8\\]</div></li><li><p class=\"facit-rubrik\">Förenkla roten: \\(\\sqrt8=\\sqrt{4\\cdot2}=2\\sqrt2\\)</p><div class=\"facit-matte\">\\[x=-1+2\\sqrt2\\quad\\text{eller}\\quad x=-1-2\\sqrt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1+2\\sqrt2\\) eller \\(x=-1-2\\sqrt2\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "-1+2*sqrt(2)",
+      "-1-2*sqrt(2)"
+    ],
+    "svarFormat": [
+      "uttryck",
+      "uttryck"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Utveckla vänsterledet och samla allt i ett led. Kan roten förenklas?</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1893",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>För vilka värden på \\(k\\) har ekvationen \\(x^2+kx+9=0\\) exakt en lösning?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En lösning när talet under rottecknet i pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\) är 0</p><div class=\"facit-matte\">\\[\\left(\\frac k2\\right)^2-9=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{k^2}{4}=9\\\\&k^2=36\\quad\\Rightarrow\\quad k=-6\\ \\text{ eller }\\ k=6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-6\\) eller \\(k=6\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -6,
+      6
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "k",
+      "k"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>När har pq-formeln bara en lösning? Vad måste då stå under rottecknet?</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1894",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Ekvationen \\(x^2+px+q=0\\) har lösningarna \\(x=4\\) och \\(x=-6\\). Bestäm \\(p\\) och \\(q\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\) ligger \\(-\\frac p2\\) mitt emellan lösningarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&-\\frac p2=\\frac{4+(-6)}{2}=-1\\\\&p=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) och \\(p=2\\) i ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&16+8+q=0\\\\&q=-24\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=-6\\): \\(36-12-24=0\\)</p><p>Det stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=2\\) och \\(q=-24\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      -24
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var ligger \\(-\\frac p2\\) i förhållande till de två lösningarna?</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "p",
+      "q"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1895",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En boll kastas uppåt. Höjden över marken är \\(h(t)=20t-5t^2\\) meter efter \\(t\\) sekunder. När är bollen 18,75 m över marken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(h(t)=18{,}75\\) och dela med \\(-5\\). Normalform \\(x^2+px+q=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&20t-5t^2=18{,}75\\\\&t^2-4t+3{,}75=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[t=2\\pm\\sqrt{4-3{,}75}=2\\pm0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Båda tiderna är positiva</p><p>På väg upp efter 1,5 s och på väg ned efter 2,5 s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 1,5 s och efter 2,5 s.</p></div>",
+    "familj": "Ekvationer där x²-termen har en koefficient",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1.5,
+      2.5
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "t",
+      "t"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt formeln lika med 18,75. Hur får du \\(t^2\\)-termen ensam med koefficienten 1?</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1896",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Lös ekvationen \\((x+1)(x-5)=x-9\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-5x+x-5=x-9\\\\&x^2-4x-5=x-9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samla allt i vänsterledet. Normalform \\(x^2+px+q=0\\)</p><div class=\"facit-matte\">\\[x^2-5x+4=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=2{,}5\\pm\\sqrt{6{,}25-4}=2{,}5\\pm1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Två lösningar</p><div class=\"facit-matte\">\\[x=4\\quad\\text{eller}\\quad x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\) eller \\(x=1\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      4,
+      1
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Utveckla vänsterledet först. Samla sedan alla termer i ett led.</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1897",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Summan av ett tal och talets kvadrat är 3. Bestäm talet exakt.</p>",
+    "kgInstruktion": "Svara exakt.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla talet \\(x\\). Normalform \\(x^2+px+q=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x+x^2=3\\\\&x^2+x-3=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-\\frac12\\pm\\sqrt{\\frac14+3}=-\\frac12\\pm\\sqrt{\\frac{13}{4}}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sqrt{\\frac{13}{4}}=\\frac{\\sqrt{13}}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{-1+\\sqrt{13}}{2}\\quad\\text{eller}\\quad x=\\frac{-1-\\sqrt{13}}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet är \\(\\frac{-1+\\sqrt{13}}{2}\\) eller \\(\\frac{-1-\\sqrt{13}}{2}\\).</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "(-1+sqrt(13))/2",
+      "(-1-sqrt(13))/2"
+    ],
+    "svarFormat": [
+      "uttryck",
+      "uttryck"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Teckna en ekvation. Räkna med bråk i pq-formeln för att få ett exakt svar.</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1898",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En rektangulär hage byggs mot en vägg. Stängslet är 26 m långt och går längs de tre andra sidorna. Hagen ska ha arean 60 m². Hur långa kan sidorna vinkelrätt mot väggen vara?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\" role=\"img\" aria-label=\"En rektangulär hage mot en vägg. Stängslet går längs tre sidor: x, 26 − 2x och x.\" style=\"max-width:100%;height:auto\"><title>En rektangulär hage mot en vägg. Stängslet går längs tre sidor: x, 26 − 2x och x.</title><rect width=\"360\" height=\"180\" fill=\"#fff\"/><rect x=\"30\" y=\"22\" width=\"300\" height=\"10\" fill=\"#c9c9c9\" stroke=\"#203746\" stroke-width=\"1\"/><text x=\"180\" y=\"17\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">Vägg</text><rect x=\"80\" y=\"32\" width=\"200\" height=\"110\" fill=\"#e3f0d8\" stroke=\"none\"/><polyline points=\"80,32 80,142 280,142 280,32\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"3\"/><text x=\"70\" y=\"92\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"290\" y=\"92\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" font-style=\"italic\">x</text><text x=\"180\" y=\"164\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\">26 − 2x</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidorna mot väggen är \\(x\\), och sidan längs väggen är \\(26-2x\\). Rektangelns area: \\(A=\\text{längd}\\cdot\\text{bredd}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x(26-2x)=60\\\\&26x-2x^2=60\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(-2\\) och ordna. Normalform \\(x^2+px+q=0\\)</p><div class=\"facit-matte\">\\[x^2-13x+30=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=6{,}5\\pm\\sqrt{42{,}25-30}=6{,}5\\pm3{,}5\\]</div></li><li><p class=\"facit-rubrik\">\\(x=10\\) ger sidan \\(26-20=6\\) m, och \\(x=3\\) ger sidan \\(26-6=20\\) m</p><p>Båda hagarna har arean 60 m².</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidorna vinkelrätt mot väggen kan vara 10 m eller 3 m.</p></div>",
+    "familj": "Ekvationer där x²-termen har en koefficient",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      10,
+      3
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Uttryck sidan längs väggen med x. Teckna sedan arean.</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1899",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Lös ekvationen \\(x^2-2ax+a^2-9=0\\), där \\(a\\) är en konstant.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalform \\(x^2+px+q=0\\) med \\(p=-2a\\) och \\(q=a^2-9\\). pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=a\\pm\\sqrt{a^2-\\left(a^2-9\\right)}\\]</div></li><li><p class=\"facit-rubrik\">\\(a^2\\) tar ut varandra under rottecknet</p><div class=\"facit-matte\">\\[x=a\\pm\\sqrt9=a\\pm3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=a+3\\) eller \\(x=a-3\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "a+3",
+      "a-3"
+    ],
+    "svarFormat": [
+      "uttryck",
+      "uttryck"
+    ],
+    "tolerans": [
+      null,
+      null
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Behandla \\(a\\) som ett tal. Vad är \\(p\\) och \\(q\\)?</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1900",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>För vilka heltal \\(p\\) har ekvationen \\(x^2+px+6=0\\) två lösningar som båda är heltal?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Om lösningarna är heltalen \\(a\\) och \\(b\\) gäller \\(x^2+px+6=(x-a)(x-b)=x^2-(a+b)x+ab\\)</p><p>Då är \\(ab=6\\) och \\(p=-(a+b)\\).</p></li><li><p class=\"facit-rubrik\">Heltalspar med produkten 6 och \\(p=-(a+b)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1\\cdot6:\\ p=-7,\\qquad 2\\cdot3:\\ p=-5\\\\&(-1)(-6):\\ p=7,\\qquad (-2)(-3):\\ p=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\), till exempel \\(p=-5\\)</p><div class=\"facit-matte\">\\[x=2{,}5\\pm\\sqrt{6{,}25-6}=2{,}5\\pm0{,}5\\quad\\Rightarrow\\quad x=3\\ \\text{ eller }\\ x=2\\]</div></li><li><p class=\"facit-rubrik\">Andra heltal \\(p\\), till exempel \\(p=-6\\), ger \\(x=3\\pm\\sqrt3\\)</p><p>Då blir lösningarna inte heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-7\\), \\(p=-5\\), \\(p=5\\) eller \\(p=7\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -7,
+      -5,
+      5,
+      7
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "p",
+      "p",
+      "p",
+      "p"
+    ],
+    "antalSvar": 4,
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Om lösningarna är heltal kan vänsterledet skrivas som \\((x-a)(x-b)\\). Vad måste \\(a\\cdot b\\) vara?</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
+  },
+  {
+    "id": "2.1901",
+    "kap": 2,
+    "omr": "losningsformel_andragrad",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Lös ekvationen \\(\\left(x^2+x\\right)^2-8\\left(x^2+x\\right)+12=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(u=x^2+x\\). pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&u^2-8u+12=0\\\\&u=4\\pm\\sqrt{16-12}=4\\pm2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Första fallet \\(u=6\\): \\(x^2+x-6=0\\)</p><div class=\"facit-matte\">\\[x=-0{,}5\\pm\\sqrt{0{,}25+6}=-0{,}5\\pm2{,}5\\quad\\Rightarrow\\quad x=2\\ \\text{ eller }\\ x=-3\\]</div></li><li><p class=\"facit-rubrik\">Andra fallet \\(u=2\\): \\(x^2+x-2=0\\)</p><div class=\"facit-matte\">\\[x=-0{,}5\\pm\\sqrt{0{,}25+2}=-0{,}5\\pm1{,}5\\quad\\Rightarrow\\quad x=1\\ \\text{ eller }\\ x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\), \\(x=-2\\), \\(x=1\\) eller \\(x=2\\)</p></div>",
+    "familj": "Lösa med pq-formeln",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -3,
+      -2,
+      1,
+      2
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x",
+      "x"
+    ],
+    "antalSvar": 4,
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Uttrycket \\(x^2+x\\) förekommer två gånger. Vad händer om du kallar det \\(u\\)?</p>",
+    "tillagd": "ma2 losningsformel 2026-12-09"
   }
 ];

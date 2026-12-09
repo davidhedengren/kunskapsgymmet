@@ -82252,5 +82252,1057 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "c"
     ],
     "antalSvar": 3
+  },
+  {
+    "id": "2.1838",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(\\sqrt{x+2}=6\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[x+2=36\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\) och pröva: \\(\\sqrt{34+2}=\\sqrt{36}=6\\)</p><div class=\"facit-matte\">\\[x=34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=34\\)</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 34,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur blir du av med rottecknet? Gör samma sak med båda leden.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1839",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(\\sqrt{3x}=9\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[3x=81\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3 och pröva: \\(\\sqrt{3\\cdot27}=\\sqrt{81}=9\\)</p><div class=\"facit-matte\">\\[x=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=27\\)</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 27,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kvadrera båda leden. Vad blir 9 i kvadrat?</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1840",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös rotekvationen \\(\\sqrt{x-6}=5\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[x-6=25\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\) och pröva: \\(\\sqrt{31-6}=\\sqrt{25}=5\\)</p><div class=\"facit-matte\">\\[x=31\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=31\\)</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 31,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kvadrera båda leden och lös den ekvation du får.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1841",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Kvadratroten ur ett tal är 1,5. Vilket är talet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla talet \\(x\\). Då gäller \\(\\sqrt{x}=1{,}5\\). Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[x=1{,}5^2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna: \\(1{,}5\\cdot1{,}5\\)</p><div class=\"facit-matte\">\\[x=2{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet är 2,25.</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2.25,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv en ekvation med talet x. Hur blir du av med kvadratroten?</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1842",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(\\sqrt{4x-3}=9\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[4x-3=81\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4x=84\\\\&x=21\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pröva: \\(\\sqrt{4\\cdot21-3}=\\sqrt{81}=9\\)</p><p>Lösningen stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=21\\)</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 21,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kvadrera båda leden. Lös sedan en vanlig förstagradsekvation.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1843",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket är det första steget när du ska lösa ekvationen \\(\\sqrt{x-1}=4\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[\\sqrt{x-1}=4\\quad\\Rightarrow\\quad x-1=16\\]</div></li><li><p class=\"facit-rubrik\">Därefter: lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det första steget är att kvadrera båda leden.</p></div>",
+    "familj": "Falska rötter och kontroll",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Kvadrera båda leden",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Subtrahera 1 från båda leden",
+        "ratt": false,
+        "kommentar": "Talet 1 står under rottecknet. Det går inte att flytta förrän roten är borta."
+      },
+      {
+        "txt": "Kvadrera båda leden",
+        "ratt": true
+      },
+      {
+        "txt": "Dela båda leden med 4",
+        "ratt": false,
+        "kommentar": "Då får du fortfarande en rot kvar. Roten försvinner först när du kvadrerar."
+      },
+      {
+        "txt": "Ta kvadratroten ur båda leden",
+        "ratt": false,
+        "kommentar": "Då får du ännu en rot. Det motsatta till att ta roten är att kvadrera."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad tar bort ett rottecken?</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1844",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(\\sqrt{1-x}=3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[1-x=9\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=-8\\]</div></li><li><p class=\"facit-rubrik\">Pröva: \\(\\sqrt{1-(-8)}=\\sqrt{9}=3\\)</p><p>Lösningen stämmer, fast den är negativ.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-8\\)</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kvadrera båda leden. Var noga med tecknet när du löser ut \\(x\\).</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1845",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Tiden \\(t\\) sekunder det tar för en sten att falla \\(h\\) meter är ungefär \\(t=\\sqrt{\\dfrac{h}{5}}\\). Stenen faller i 3 s. Från vilken höjd släpptes den?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=3\\)</p><div class=\"facit-matte\">\\[\\sqrt{\\frac{h}{5}}=3\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[\\frac{h}{5}=9\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 5</p><div class=\"facit-matte\">\\[h=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stenen släpptes från 45 m höjd.</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 45,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in tiden i formeln och kvadrera båda leden.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1846",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket av alternativen är lösningen till \\(\\sqrt{2x+6}=x-1\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva \\(x=5\\): \\(\\sqrt{2\\cdot5+6}=\\sqrt{16}=4\\) och \\(5-1=4\\)</p><p>Båda leden är 4, så \\(x=5\\) är en lösning.</p></li><li><p class=\"facit-rubrik\">Pröva \\(x=-1\\): \\(\\sqrt{2\\cdot(-1)+6}=\\sqrt{4}=2\\) men \\(-1-1=-2\\)</p><p>Leden är olika, så \\(x=-1\\) är ingen lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen är \\(x=5\\).</p></div>",
+    "familj": "Falska rötter och kontroll",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(x=5\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(x=-1\\)",
+        "ratt": false,
+        "kommentar": "Vänsterledet blir \\(\\sqrt4=2\\) men högerledet \\(-2\\). En kvadratrot kan inte vara negativ."
+      },
+      {
+        "txt": "\\(x=5\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x=3\\)",
+        "ratt": false,
+        "kommentar": "Vänsterledet blir \\(\\sqrt{12}\\approx3{,}46\\) men högerledet 2."
+      },
+      {
+        "txt": "Både \\(x=5\\) och \\(x=-1\\)",
+        "ratt": false,
+        "kommentar": "\\(x=-1\\) ger högerledet \\(-2\\), men en kvadratrot är aldrig negativ. Det är en falsk rot."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in varje alternativ i båda leden och se om de blir lika.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1847",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(x\\) så att \\(\\sqrt{2x-7}\\) och \\(\\sqrt{x+5}\\) blir lika stora.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationen och kvadrera: \\(\\sqrt{A}=\\sqrt{B}\\ \\Rightarrow\\ A=B\\)</p><div class=\"facit-matte\">\\[2x-7=x+5\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=12\\]</div></li><li><p class=\"facit-rubrik\">Pröva: \\(\\sqrt{2\\cdot12-7}=\\sqrt{17}\\) och \\(\\sqrt{12+5}=\\sqrt{17}\\)</p><p>Båda rötterna är lika.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=12\\)</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Två kvadratrötter är lika när talen under rottecknen är lika.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1848",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För vilket \\(x\\) är \\(2\\sqrt{x}=14\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 2 så att roten står ensam</p><div class=\"facit-matte\">\\[\\sqrt{x}=7\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[x=49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=49\\)</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 49,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Få roten ensam först. Kvadrera sedan.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1849",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Hur många lösningar har ekvationen \\(\\sqrt{x+2}=-3\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadratrot är aldrig negativ: \\(\\sqrt{A}\\ge0\\)</p><p>Vänsterledet kan inte bli \\(-3\\).</p></li><li><p class=\"facit-rubrik\">Kvadrering ger \\(x+2=9\\) och \\(x=7\\). Pröva: \\(\\sqrt{9}=3\\ne-3\\)</p><p>Det är en falsk rot. Ekvationen saknar lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ekvationen har ingen lösning.</p></div>",
+    "familj": "Falska rötter och kontroll",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Ingen lösning",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "En lösning, \\(x=7\\)",
+        "ratt": false,
+        "kommentar": "Kvadrering ger \\(x=7\\), men \\(\\sqrt{9}=3\\), inte \\(-3\\). Det är en falsk rot."
+      },
+      {
+        "txt": "Ingen lösning",
+        "ratt": true
+      },
+      {
+        "txt": "En lösning, \\(x=-11\\)",
+        "ratt": false,
+        "kommentar": "\\(\\sqrt{-11+2}=\\sqrt{-9}\\) är inte ett reellt tal."
+      },
+      {
+        "txt": "Två lösningar",
+        "ratt": false,
+        "kommentar": "Kvadrering ger högst en kandidat här, och den stämmer inte."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kan en kvadratrot vara negativ?</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1850",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(\\sqrt{4x+9}-2=7\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 2 så att roten står ensam</p><div class=\"facit-matte\">\\[\\sqrt{4x+9}=9\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4x+9=81\\\\&4x=72\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dela med 4</p><div class=\"facit-matte\">\\[x=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=18\\)</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 18,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Få roten ensam innan du kvadrerar.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1851",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(4\\sqrt{x+3}=20\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 4</p><div class=\"facit-matte\">\\[\\sqrt{x+3}=5\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[x+3=25\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=22\\)</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 22,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vad ska du göra med 4 framför roten innan du kvadrerar?</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1852",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm alla \\(x\\) som uppfyller \\(\\sqrt{x^2+7}=4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+7=16\\\\&x^2=9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Båda tecknen ger \\(x^2=9\\)</p><div class=\"facit-matte\">\\[x=-3\\quad\\text{eller}\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Pröva: \\(\\sqrt{9+7}=\\sqrt{16}=4\\) för båda</p><p>Båda lösningarna stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) eller \\(x=3\\)</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -3,
+      3
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Efter kvadreringen får du en ekvation med \\(x^2\\). Hur många tal har kvadraten 9?</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1853",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(10-\\sqrt{x+1}=4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta över så att roten står ensam</p><div class=\"facit-matte\">\\[\\sqrt{x+1}=6\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[x+1=36\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=35\\)</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 35,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Roten har ett minustecken framför sig. Få den ensam och positiv först.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1854",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(\\sqrt{\\dfrac{x}{3}}=4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[\\frac{x}{3}=16\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 3</p><div class=\"facit-matte\">\\[x=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=48\\)</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 48,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kvadrera båda leden. Bråket under rottecknet blir kvar som ett bråk.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1855",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Polisen kan uppskatta en bils fart före en inbromsning med formeln \\(v=\\sqrt{150s}\\), där \\(v\\) är farten i km/h och \\(s\\) är bromsspårets längd i meter. Hur långt bromsspår lämnar en bil som körde i 90 km/h?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(v=90\\)</p><div class=\"facit-matte\">\\[\\sqrt{150s}=90\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[150s=8\\,100\\]</div></li><li><p class=\"facit-rubrik\">Dela med 150</p><div class=\"facit-matte\">\\[s=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bromsspåret är 54 m.</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 54,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in farten i formeln. Vad ska du göra för att få bort roten?</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1856",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(\\sqrt{x+45}=2\\sqrt{x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\). Kom ihåg att \\(\\left(2\\sqrt x\\right)^2=4x\\)</p><div class=\"facit-matte\">\\[x+45=4x\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&45=3x\\\\&x=15\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pröva: \\(\\sqrt{60}\\) och \\(2\\sqrt{15}=\\sqrt{4\\cdot15}=\\sqrt{60}\\)</p><p>Leden är lika.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=15\\)</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 15,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kvadrera båda leden. Vad blir \\(\\left(2\\sqrt x\\right)^2\\)?</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1857",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(\\sqrt{x-3}=0{,}5\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[x-3=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=3{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3{,}25\\)</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.25,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kvadrera båda leden. Vad blir 0,5 i kvadrat?</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1858",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Diagonalen \\(d\\) i en kvadrat med arean \\(A\\) är \\(d=\\sqrt{2A}\\). En kvadrat har diagonalen 10 cm. Bestäm kvadratens area.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(d=10\\)</p><div class=\"facit-matte\">\\[\\sqrt{2A}=10\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[2A=100\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[A=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 50 cm².</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 50,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm²",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in diagonalen i formeln och få bort roten.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1859",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(2\\sqrt{x+4}=\\sqrt{x+4}+6\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla rötterna i vänsterledet: \\(2\\sqrt{x+4}-\\sqrt{x+4}=\\sqrt{x+4}\\)</p><div class=\"facit-matte\">\\[\\sqrt{x+4}=6\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[x+4=36\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=32\\)</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 32,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Se \\(\\sqrt{x+4}\\) som en enda okänd. Samla den i ett led först.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1860",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Lös ekvationen \\(\\sqrt{4x+21}=x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4x+21=x^2\\\\&x^2-4x-21=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=2\\pm\\sqrt{4+21}=2\\pm5\\\\&x_1=7,\\quad x_2=-3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pröva i den ursprungliga ekvationen. Eftersom \\(\\sqrt{A}\\ge0\\) kan en kvadrering ge falska rötter</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=7:\\quad \\sqrt{49}=7\\\\&x=-3:\\quad \\sqrt{9}=3\\ne-3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
+    "familj": "Falska rötter och kontroll",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kvadrera och skriv andragradsekvationen på normalform. Pröva sedan båda rötterna.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1861",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Lös ekvationen \\(\\sqrt{12x+1}+1=x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Få roten ensam</p><div class=\"facit-matte\">\\[\\sqrt{12x+1}=x-1\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\). Kvadreringsregeln i högerledet</p><div class=\"facit-matte\">\\[\\begin{aligned}&12x+1=x^2-2x+1\\\\&x^2-14x=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\): \\(x(x-14)=0\\)</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x=14\\]</div></li><li><p class=\"facit-rubrik\">Pröva i den ursprungliga ekvationen. Eftersom \\(\\sqrt{A}\\ge0\\) kan en kvadrering ge falska rötter</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=14:\\quad \\sqrt{169}+1=14\\\\&x=0:\\quad \\sqrt{1}+1=2\\ne0\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=14\\)</p></div>",
+    "familj": "Falska rötter och kontroll",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 14,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Få roten ensam innan du kvadrerar. Glöm inte att pröva båda svaren.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1862",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Lös ekvationen \\(\\sqrt{x+1}=\\sqrt{x}+1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\). Högerledet med kvadreringsregeln: \\(\\left(\\sqrt x+1\\right)^2=x+2\\sqrt x+1\\)</p><div class=\"facit-matte\">\\[x+1=x+2\\sqrt{x}+1\\]</div></li><li><p class=\"facit-rubrik\">\\(x+1\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\sqrt{x}=0\\\\&x=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pröva: \\(\\sqrt{0+1}=1\\) och \\(\\sqrt0+1=1\\)</p><p>Lösningen stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\)</p></div>",
+    "familj": "Falska rötter och kontroll",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kvadrera båda leden. Kvadrera högerledet med kvadreringsregeln, inte term för term.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1863",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Hur långt man ser till horisonten från höjden \\(h\\) meter är ungefär \\(d=3{,}6\\sqrt{h}\\) km. Från vilken höjd ser man dubbelt så långt som från 25 meters höjd?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från 25 m: \\(d=3{,}6\\sqrt{25}\\)</p><div class=\"facit-matte\">\\[d=3{,}6\\cdot5=18\\]</div></li><li><p class=\"facit-rubrik\">Dubbelt så långt är 36 km</p><div class=\"facit-matte\">\\[\\begin{aligned}&3{,}6\\sqrt{h}=36\\\\&\\sqrt{h}=10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[h=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Man måste stå på 100 m höjd.</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 100,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna först ut hur långt man ser från 25 m. Ställ sedan upp en ekvation för dubbla avståndet.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1864",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Ekvationen \\(\\sqrt{x+a}=x-1\\) har lösningen \\(x=6\\). Bestäm konstanten \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=6\\)</p><div class=\"facit-matte\">\\[\\sqrt{6+a}=5\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6+a=25\\\\&a=19\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Med \\(a=19\\) ger kvadreringen \\(x^2-3x-18=0\\), som också har roten \\(x=-3\\)</p><p>Men \\(\\sqrt{16}=4\\ne-4\\), så \\(x=-3\\) är en falsk rot. Lösningen \\(x=6\\) är den enda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=19\\)</p></div>",
+    "familj": "Falska rötter och kontroll",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 19,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in den kända lösningen i ekvationen och lös ut \\(a\\).</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1865",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Lös ekvationen \\(\\sqrt{2x+3}-\\sqrt{x+1}=1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera den ena roten: \\(\\sqrt{2x+3}=1+\\sqrt{x+1}\\). Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[2x+3=1+2\\sqrt{x+1}+x+1\\]</div></li><li><p class=\"facit-rubrik\">Få den kvarvarande roten ensam</p><div class=\"facit-matte\">\\[x+1=2\\sqrt{x+1}\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(u=\\sqrt{x+1}\\ge0\\). Då är \\(u^2=x+1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&u^2=2u\\quad\\Rightarrow\\quad u(u-2)=0\\\\&u=0\\ \\text{ eller }\\ u=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tillbaka till \\(x\\): \\(\\sqrt{x+1}=0\\) eller \\(\\sqrt{x+1}=2\\)</p><div class=\"facit-matte\">\\[x=-1\\quad\\text{eller}\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Pröva i den ursprungliga ekvationen. Eftersom \\(\\sqrt{A}\\ge0\\) kan en kvadrering ge falska rötter</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-1:\\quad \\sqrt1-\\sqrt0=1\\\\&x=3:\\quad \\sqrt9-\\sqrt4=1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) eller \\(x=3\\)</p></div>",
+    "familj": "Falska rötter och kontroll",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -1,
+      3
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Isolera en av rötterna och kvadrera. Då blir det en rot kvar. Isolera den och kvadrera igen.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1866",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Punkten \\(P=(x,0)\\) ligger på \\(x\\)-axeln och har avståndet 10 till punkten \\((6,8)\\). Bestäm \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{\\left(x_2-x_1\\right)^2+\\left(y_2-y_1\\right)^2}\\)</p><div class=\"facit-matte\">\\[\\sqrt{(x-6)^2+(0-8)^2}=10\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x-6)^2+64=100\\\\&(x-6)^2=36\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(x-6=6\\) eller \\(x-6=-6\\)</p><div class=\"facit-matte\">\\[x=12\\quad\\text{eller}\\quad x=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) eller \\(x=12\\)</p></div>",
+    "familj": "Isolera roten och kvadrera",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0,
+      12
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp avståndet med avståndsformeln. Det blir en rotekvation.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1867",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Lös ekvationen \\(x-5\\sqrt{x}+6=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(t=\\sqrt{x}\\ge0\\). Då är \\(x=t^2\\)</p><div class=\"facit-matte\">\\[t^2-5t+6=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&t=2{,}5\\pm\\sqrt{6{,}25-6}=2{,}5\\pm0{,}5\\\\&t=3\\quad\\text{eller}\\quad t=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tillbaka till \\(x=t^2\\)</p><div class=\"facit-matte\">\\[x=9\\quad\\text{eller}\\quad x=4\\]</div></li><li><p class=\"facit-rubrik\">Pröva: \\(9-5\\cdot3+6=0\\) och \\(4-5\\cdot2+6=0\\)</p><p>Båda lösningarna stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\) eller \\(x=9\\)</p></div>",
+    "familj": "Falska rötter och kontroll",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      4,
+      9
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Ekvationen innehåller både \\(x\\) och \\(\\sqrt x\\). Vad händer om du kallar \\(\\sqrt x\\) för \\(t\\)?</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1868",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Lös ekvationen \\(\\sqrt{x+13}+\\sqrt{x}=13\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera den ena roten: \\(\\sqrt{x+13}=13-\\sqrt{x}\\). Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[x+13=169-26\\sqrt{x}+x\\]</div></li><li><p class=\"facit-rubrik\">Få roten ensam</p><div class=\"facit-matte\">\\[\\begin{aligned}&26\\sqrt{x}=156\\\\&\\sqrt{x}=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\)</p><div class=\"facit-matte\">\\[x=36\\]</div></li><li><p class=\"facit-rubrik\">Pröva: \\(\\sqrt{49}+\\sqrt{36}=7+6=13\\)</p><p>Lösningen stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=36\\)</p></div>",
+    "familj": "Falska rötter och kontroll",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 36,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Låt en rot stå ensam i ett led och kvadrera. Vad händer med \\(x\\) i båda leden?</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1869",
+    "kap": 2,
+    "omr": "rotekvationer",
+    "kurs": [
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Lös ekvationen \\(\\sqrt{x+3}+\\sqrt{2x-1}=\\sqrt{7x+2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\). Vänsterledet med kvadreringsregeln</p><div class=\"facit-matte\">\\[x+3+2\\sqrt{(x+3)(2x-1)}+2x-1=7x+2\\]</div></li><li><p class=\"facit-rubrik\">Få roten ensam</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\sqrt{(x+3)(2x-1)}=4x\\\\&\\sqrt{2x^2+5x-3}=2x\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden: \\(\\sqrt{A}=B\\ \\Rightarrow\\ A=B^2\\) igen och skriv på normalform</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x^2+5x-3=4x^2\\\\&x^2-2{,}5x+1{,}5=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=1{,}25\\pm\\sqrt{1{,}5625-1{,}5}=1{,}25\\pm0{,}25\\\\&x=1{,}5\\quad\\text{eller}\\quad x=1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pröva i den ursprungliga ekvationen. Eftersom \\(\\sqrt{A}\\ge0\\) kan en kvadrering ge falska rötter</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=1:\\quad \\sqrt4+\\sqrt1=3=\\sqrt9\\\\&x=1{,}5:\\quad \\sqrt{4{,}5}+\\sqrt2=\\sqrt{12{,}5}\\ \\text{ eftersom }\\ 4{,}5+2+2\\sqrt{9}=12{,}5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\) eller \\(x=1{,}5\\)</p></div>",
+    "familj": "Falska rötter och kontroll",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1,
+      1.5
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Kvadrera båda leden. Få den rot som blir kvar ensam och kvadrera igen. Pröva båda svaren.</p>",
+    "tillagd": "ma2 rotekvationer 2026-12-09"
   }
 ];

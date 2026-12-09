@@ -279139,5 +279139,378 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Arean mellan grafen och t-axeln ger hastighetsändringen.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.776",
+    "kap": 6,
+    "omr": "arkimedes",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vattnet som rinner ur bräddkärlet",
+    "t": "<p>Ett bräddkärl är fyllt med vatten ända upp till pipen. En sten sänks ned helt under vattnet. Vattnet som rinner ut genom pipen samlas i ett mätglas.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" role=\"img\" aria-label=\"Ett bräddkärl är fullt med vatten upp till pipen. En sten i en tråd sänks ned helt under vattnet, och vattnet som rinner ut genom pipen samlas i ett mätglas. Mätglaset visar 200 ml.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M60 70 L60 230 L210 230 L210 70\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><rect x=\"62\" y=\"96\" width=\"146\" height=\"132\" fill=\"#cfe3f7\"/><line x1=\"62.0\" y1=\"96.0\" x2=\"208.0\" y2=\"96.0\" stroke=\"#7fb0de\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M210 90 L262 118 L262 128 L210 102 Z\" fill=\"#dce4ed\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"256.0\" y1=\"128.0\" x2=\"256.0\" y2=\"160.0\" stroke=\"#7fb0de\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><line x1=\"135.0\" y1=\"24.0\" x2=\"135.0\" y2=\"150.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><ellipse cx=\"135\" cy=\"170\" rx=\"32\" ry=\"22\" fill=\"#9aa3ad\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><text x=\"135.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">sten</text><path d=\"M222 164 L222 250 L292 250 L292 164\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"224\" y=\"222\" width=\"66\" height=\"26\" fill=\"#cfe3f7\"/><line x1=\"224.0\" y1=\"222.0\" x2=\"290.0\" y2=\"222.0\" stroke=\"#7fb0de\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"222.0\" y1=\"176.0\" x2=\"232.0\" y2=\"176.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"222.0\" y1=\"188.0\" x2=\"232.0\" y2=\"188.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"222.0\" y1=\"200.0\" x2=\"232.0\" y2=\"200.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"222.0\" y1=\"212.0\" x2=\"232.0\" y2=\"212.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"222.0\" y1=\"224.0\" x2=\"232.0\" y2=\"224.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"222.0\" y1=\"236.0\" x2=\"232.0\" y2=\"236.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"294.0\" y1=\"222.0\" x2=\"318.0\" y2=\"222.0\" stroke=\"#2f6fca\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"322.0\" y=\"227.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">200 ml</text><text x=\"135.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">bräddkärl</text><text x=\"257.0\" y=\"268.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">mätglas</text></svg></span><p>Hur stor är lyftkraften på stenen?</p>",
+    "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Undanträngd volym \\(V=200\\ \\text{ml}=0{,}20\\ \\text{dm}^3=2{,}0\\cdot10^{-4}\\ \\text{m}^3\\), vattnets densitet \\(\\rho=1000\\ \\text{kg/m}^3\\), \\(g=9{,}82\\ \\text{m/s}^2\\). Sökt: lyftkraften \\(F_L\\).</p></li><li><p class=\"facit-rubrik\">Arkimedes princip: \\(F_L=\\rho_{\\text{vätska}}\\cdot V\\cdot g\\)</p><p>Vattnet i mätglaset är precis det vatten som stenen trängde undan.</p><div class=\"facit-matte\">\\[F_L=1000\\ \\text{kg/m}^3\\cdot2{,}0\\cdot10^{-4}\\ \\text{m}^3\\cdot9{,}82\\ \\text{m/s}^2\\]</div><div class=\"facit-matte\">\\[F_L\\approx1{,}96\\ \\text{N}\\approx2{,}0\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lyftkraften på stenen är ungefär 2,0 N.</p></div>",
+    "familj": "Lyftkraft och undanträngd volym",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.9640000000000002,
+    "tolerans": 0.02,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vattnet i mätglaset är det vatten som stenen har trängt undan. Vad väger det?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.777",
+    "kap": 6,
+    "omr": "arkimedes",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ägget som svävar i saltvatten",
+    "t": "<p>Ett ägg med massan 60 g läggs i ett glas med saltvatten. Ägget svävar stilla mitt i vätskan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"Ett glas med saltvatten. Ett ägg svävar stilla mitt i vätskan, utan att röra botten eller ytan.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"150\" y=\"30\" width=\"120\" height=\"200\" rx=\"4\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><rect x=\"152\" y=\"58\" width=\"116\" height=\"170\" fill=\"#dbe9f6\"/><line x1=\"152.0\" y1=\"58.0\" x2=\"268.0\" y2=\"58.0\" stroke=\"#7fb0de\" stroke-width=\"2\" stroke-linecap=\"round\"/><ellipse cx=\"210\" cy=\"142\" rx=\"24\" ry=\"32\" fill=\"#f3e4c8\" stroke=\"#8a6a12\" stroke-width=\"1.8\"/><line x1=\"268.0\" y1=\"190.0\" x2=\"300.0\" y2=\"190.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"304.0\" y=\"195.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">saltvatten</text><line x1=\"234.0\" y1=\"142.0\" x2=\"300.0\" y2=\"120.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"304.0\" y=\"124.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">ägg</text></svg></span><p>Hur stor är lyftkraften på ägget?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m=60\\ \\text{g}=0{,}060\\ \\text{kg}\\), \\(g=9{,}82\\ \\text{m/s}^2\\). Ägget är i vila. Sökt: lyftkraften \\(F_L\\).</p></li><li><p class=\"facit-rubrik\">Kraftjämvikt: \\(F_L=mg\\)</p><p>Ägget står still, så lyftkraften uppåt är lika stor som tyngdkraften nedåt.</p><div class=\"facit-matte\">\\[F_L=0{,}060\\ \\text{kg}\\cdot9{,}82\\ \\text{m/s}^2\\approx0{,}59\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lyftkraften på ägget är ungefär 0,59 N.</p></div>",
+    "familj": "Flytande kroppar",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 0.5892,
+    "tolerans": 0.006,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Ägget rör sig inte. Vilka krafter tar ut varandra?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.778",
+    "kap": 6,
+    "omr": "arkimedes",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tre lika stora kulor under vattnet",
+    "t": "<p>Tre lika stora kulor av trä, aluminium och bly hålls helt under vattenytan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 244\" role=\"img\" aria-label=\"Tre lika stora kulor av trä, aluminium och bly hålls helt under vattenytan med var sin stång, på olika djup.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"242\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"40\" width=\"360\" height=\"190\" rx=\"0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><rect x=\"32\" y=\"62\" width=\"356\" height=\"166\" fill=\"#cfe3f7\"/><line x1=\"32.0\" y1=\"62.0\" x2=\"388.0\" y2=\"62.0\" stroke=\"#7fb0de\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"18.0\" x2=\"100.0\" y2=\"84.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"110\" r=\"26\" fill=\"#c99a5b\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><text x=\"100.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">trä</text><line x1=\"210.0\" y1=\"18.0\" x2=\"210.0\" y2=\"144.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"170\" r=\"26\" fill=\"#c9ced6\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><text x=\"210.0\" y=\"216.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">aluminium</text><line x1=\"320.0\" y1=\"18.0\" x2=\"320.0\" y2=\"104.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"320\" cy=\"130\" r=\"26\" fill=\"#6e7681\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><text x=\"320.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">bly</text></svg></span><p>På vilken kula är lyftkraften störst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arkimedes princip: \\(F_L=\\rho_{\\text{vätska}}\\cdot V\\cdot g\\)</p><p>Lyftkraften beror på vätskans densitet och den undanträngda volymen, inte på kulans material eller massa.</p></li><li><p class=\"facit-rubrik\">Jämför kulorna</p><p>Kulorna är lika stora och helt under vattnet, så de tränger undan lika mycket vatten. Lyftkraften är därför lika stor på alla tre. Det som skiljer är tyngdkraften: blykulan sjunker om den släpps, och träkulan flyter upp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lyftkraften är lika stor på alla tre kulorna.</p></div>",
+    "familj": "Lyftkraft och undanträngd volym",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Lyftkraften är lika stor på alla tre",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Blykulan",
+        "ratt": false,
+        "kommentar": "Blykulan har störst massa, men lyftkraften beror inte på kulans eget material."
+      },
+      {
+        "txt": "Träkulan",
+        "ratt": false,
+        "kommentar": "Träkulan skulle flyta upp om den släpptes, men det beror på att den är lätt, inte på att lyftkraften är större."
+      },
+      {
+        "txt": "Aluminiumkulan, eftersom den är djupast",
+        "ratt": false,
+        "kommentar": "När en kula är helt under ytan ändras inte lyftkraften med djupet."
+      },
+      {
+        "txt": "Lyftkraften är lika stor på alla tre",
+        "ratt": true,
+        "kommentar": "Kulorna tränger undan lika mycket vatten."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad i formeln för lyftkraften skiljer sig mellan kulorna?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.779",
+    "kap": 6,
+    "omr": "arkimedes",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ubåten som fyller sina tankar",
+    "t": "<p>En ubåt svävar stilla under vattnet. Sedan pumpas mer vatten in i en tank i ubåten.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"En ubåt svävar stilla under vattnet. Vatten pumpas in i en tank i ubåten.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"10\" y=\"30\" width=\"400\" height=\"200\" fill=\"#cfe3f7\"/><line x1=\"10.0\" y1=\"30.0\" x2=\"410.0\" y2=\"30.0\" stroke=\"#7fb0de\" stroke-width=\"2\" stroke-linecap=\"round\"/><ellipse cx=\"210\" cy=\"120\" rx=\"150\" ry=\"38\" fill=\"#8a96a3\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"180\" y=\"66\" width=\"50\" height=\"24\" rx=\"4\" fill=\"#8a96a3\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"150\" y=\"122\" width=\"120\" height=\"26\" rx=\"4\" fill=\"#f4f8fc\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><rect x=\"151\" y=\"137\" width=\"118\" height=\"10\" fill=\"#2f6fca\" opacity=\"0.55\"/><text x=\"210.0\" y=\"116.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#f4f8fc\" font-weight=\"bold\">tank</text><line x1=\"300.0\" y1=\"196.0\" x2=\"253.8\" y2=\"158.3\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M246.0 152.0 L256.9 154.4 L250.6 162.2 Z\" fill=\"#2f6fca\"/><text x=\"402.0\" y=\"222.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">vatten pumpas in</text></svg></span><p>Vad händer med ubåten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Före: kraftjämvikt \\(F_L=mg\\)</p><p>Ubåten svävar stilla, så lyftkraften och tyngdkraften är lika stora.</p></li><li><p class=\"facit-rubrik\">Arkimedes princip: \\(F_L=\\rho_{\\text{vätska}}\\cdot V\\cdot g\\)</p><p>Ubåtens yttre volym ändras inte, så den tränger undan lika mycket vatten och lyftkraften är oförändrad.</p></li><li><p class=\"facit-rubrik\">Efter: \\(mg>F_L\\)</p><p>Vattnet i tanken ökar ubåtens massa. Tyngdkraften blir större än lyftkraften, och ubåten sjunker. För att stiga pumpar ubåten ut vatten igen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ubåten sjunker, eftersom tyngdkraften ökar medan lyftkraften är oförändrad.</p></div>",
+    "familj": "Lyftkraft och kraftjämvikt",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den sjunker, eftersom tyngdkraften ökar medan lyftkraften är lika stor som förut",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Den sjunker, eftersom tyngdkraften ökar medan lyftkraften är lika stor som förut",
+        "ratt": true,
+        "kommentar": "Ubåtens yttre volym är densamma, så lyftkraften ändras inte. Vattnet i tanken gör ubåten tyngre."
+      },
+      {
+        "txt": "Den stiger, eftersom vattnet i tanken ger mer lyftkraft",
+        "ratt": false,
+        "kommentar": "Lyftkraften beror på ubåtens yttre volym, och den ändras inte när tanken fylls."
+      },
+      {
+        "txt": "Den står kvar, eftersom vatten inte väger något under vattnet",
+        "ratt": false,
+        "kommentar": "Vattnet i tanken har massa och följer med ubåten. Det ökar tyngdkraften på ubåten."
+      },
+      {
+        "txt": "Den sjunker, eftersom lyftkraften minskar",
+        "ratt": false,
+        "kommentar": "Ubåten tränger undan lika mycket vatten som förut, så lyftkraften är oförändrad."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Ändras ubåtens yttre volym när tanken fylls? Vad ändras då?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.780",
+    "kap": 6,
+    "omr": "arkimedes",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "stenen i kraftmätaren i luft",
+    "t": "<p>En sten hänger i en kraftmätare och är helt under vattnet. Lyftkraften på stenen är 1,9 N.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 262\" role=\"img\" aria-label=\"En sten hänger i en kraftmätare och är helt under vattnet i en bägare. Kraftmätaren visar 2,6 N.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"260\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"16.0\" x2=\"260.0\" y2=\"16.0\" stroke=\"#172b3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"16.0\" x2=\"160.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"146\" y=\"30\" width=\"28\" height=\"90\" rx=\"5\" fill=\"#f4f8fc\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><line x1=\"152.0\" y1=\"45.0\" x2=\"168.0\" y2=\"45.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"152.0\" y1=\"60.0\" x2=\"168.0\" y2=\"60.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"152.0\" y1=\"75.0\" x2=\"168.0\" y2=\"75.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"152.0\" y1=\"90.0\" x2=\"168.0\" y2=\"90.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"152.0\" y1=\"105.0\" x2=\"168.0\" y2=\"105.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><rect x=\"186\" y=\"46\" width=\"74\" height=\"30\" rx=\"6\" fill=\"#1d2733\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"223.0\" y=\"67.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#7CFC9A\" font-weight=\"bold\">2,6 N</text><line x1=\"160.0\" y1=\"120.0\" x2=\"160.0\" y2=\"186.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"90\" y=\"140\" width=\"140\" height=\"110\" rx=\"0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><rect x=\"92\" y=\"160\" width=\"136\" height=\"88\" fill=\"#cfe3f7\"/><line x1=\"92.0\" y1=\"160.0\" x2=\"228.0\" y2=\"160.0\" stroke=\"#7fb0de\" stroke-width=\"2\" stroke-linecap=\"round\"/><ellipse cx=\"160\" cy=\"206\" rx=\"30\" ry=\"20\" fill=\"#9aa3ad\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><text x=\"160.0\" y=\"212.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">sten</text></svg></span><p>Vad visar kraftmätaren när stenen i stället hänger i luften?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Kraftmätaren under vattnet \\(F_{\\text{mätare}}=2{,}6\\) N, lyftkraften \\(F_L=1{,}9\\) N. Sökt: kraftmätarens utslag i luft, alltså tyngdkraften \\(mg\\).</p></li><li><p class=\"facit-rubrik\">Kraftjämvikt under vattnet: \\(F_{\\text{mätare}}+F_L=mg\\)</p><p>Stenen hänger stilla. Kraftmätaren och vattnet håller tillsammans uppe stenen.</p><div class=\"facit-matte\">\\[mg=2{,}6\\ \\text{N}+1{,}9\\ \\text{N}=4{,}5\\ \\text{N}\\]</div></li><li><p class=\"facit-rubrik\">I luft</p><p>I luften finns ingen lyftkraft att tala om, så kraftmätaren bär hela tyngdkraften och visar 4,5 N.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraftmätaren visar 4,5 N i luften.</p></div>",
+    "familj": "Vägning i vätska",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4.5,
+    "tolerans": 0.045,
+    "svarEnhet": "N",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Under vattnet hjälps kraftmätaren och vattnet åt att bära stenen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.781",
+    "kap": 6,
+    "omr": "arkimedes",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "lastfartyget som går upp i floden",
+    "t": "<p>Ett lastfartyg går från havet upp i en flod. Havet har saltvatten, och floden har sötvatten. Lasten är densamma hela vägen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"En karta sedd uppifrån. Ett lastfartyg ligger i havet med saltvatten och ska gå upp i en flod med sötvatten.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"10\" y=\"10\" width=\"190\" height=\"220\" fill=\"#a9cdee\"/><path d=\"M200 10 L410 10 L410 104 L270 104 C 240 104 230 130 200 136 Z\" fill=\"#eef5e6\"/><path d=\"M200 136 C 230 130 240 104 270 104 L410 104 L410 146 L270 146 C 250 146 236 170 200 176 Z\" fill=\"#d6ebfb\"/><path d=\"M200 176 C 236 170 250 146 270 146 L410 146 L410 230 L200 230 Z\" fill=\"#eef5e6\"/><text x=\"105.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">havet</text><text x=\"105.0\" y=\"56.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">(saltvatten)</text><text x=\"340.0\" y=\"88.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">floden (sötvatten)</text><path d=\"M60 140 L140 140 L160 150 L140 160 L60 160 Z\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"170.0\" y1=\"150.0\" x2=\"290.2\" y2=\"127.8\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M300.0 126.0 L291.1 132.7 L289.3 122.9 Z\" fill=\"#172b3a\"/></svg></span><p>Hur ligger fartyget i floden jämfört med i havet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fartyget flyter: \\(F_L=mg\\)</p><p>Massan är densamma, så lyftkraften är lika stor i havet och i floden.</p></li><li><p class=\"facit-rubrik\">Arkimedes princip: \\(F_L=\\rho_{\\text{vätska}}\\cdot V\\cdot g\\)</p><p>Samma lyftkraft med mindre \\(\\rho_{\\text{vätska}}\\) kräver större undanträngd volym \\(V\\).</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Sötvattnet har lägre densitet än saltvattnet. Fartyget sjunker därför ned lite djupare i floden. Därför har fartyg lastlinjer för både sötvatten och saltvatten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fartyget ligger djupare i floden, eftersom sötvatten har lägre densitet.</p></div>",
+    "familj": "Flytande kroppar",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Djupare, eftersom sötvatten har lägre densitet",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Djupare, eftersom sötvatten har lägre densitet",
+        "ratt": true,
+        "kommentar": "Lyftkraften ska vara lika stor. Med lägre densitet måste fartyget tränga undan större volym."
+      },
+      {
+        "txt": "Grundare, eftersom sötvatten har lägre densitet",
+        "ratt": false,
+        "kommentar": "Lägre densitet ger mindre lyftkraft per liter. Fartyget måste tränga undan mer vatten, inte mindre."
+      },
+      {
+        "txt": "Lika djupt, eftersom fartyget väger lika mycket",
+        "ratt": false,
+        "kommentar": "Lyftkraften är lika stor, men den beror också på vattnets densitet. Då måste volymen ändras."
+      },
+      {
+        "txt": "Djupare, eftersom lyftkraften blir mindre än i havet",
+        "ratt": false,
+        "kommentar": "Fartyget flyter i båda fallen, så lyftkraften är lika stor som tyngdkraften båda gångerna."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Lyftkraften är lika stor i båda fallen. Vad måste då ändras när vattnets densitet blir mindre?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.782",
+    "kap": 6,
+    "omr": "arkimedes",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilket föremål som har störst densitet",
+    "t": "<p>Tre föremål vägs med en kraftmätare, först i luft och sedan helt under vatten.</p><table class=\"data\"><thead><tr><th>Föremål</th><th>Kraftmätaren i luft</th><th>Kraftmätaren helt under vatten</th></tr></thead><tbody><tr><td>A</td><td>5,0 N</td><td>3,0 N</td></tr><tr><td>B</td><td>4,0 N</td><td>3,5 N</td></tr><tr><td>C</td><td>2,4 N</td><td>1,4 N</td></tr></tbody></table><p>Vilket föremål har störst densitet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lyftkraften är skillnaden: \\(F_L=F_{\\text{luft}}-F_{\\text{vatten}}\\)</p><p>A: \\(5{,}0-3{,}0=2{,}0\\) N, B: \\(4{,}0-3{,}5=0{,}5\\) N, C: \\(2{,}4-1{,}4=1{,}0\\) N.</p></li><li><p class=\"facit-rubrik\">Tyngd delat med lyftkraft: \\(\\dfrac{mg}{F_L}=\\dfrac{\\rho_{\\text{föremål}}}{\\rho_{\\text{vatten}}}\\)</p><p>Tyngden är \\(\\rho_{\\text{föremål}}Vg\\) och lyftkraften \\(\\rho_{\\text{vatten}}Vg\\). Volymen och \\(g\\) tar ut varandra, så kvoten säger hur många gånger tätare än vatten föremålet är.</p><div class=\"facit-matte\">\\[A:\\ \\dfrac{5{,}0}{2{,}0}=2{,}5\\]</div><div class=\"facit-matte\">\\[B:\\ \\dfrac{4{,}0}{0{,}5}=8{,}0\\]</div><div class=\"facit-matte\">\\[C:\\ \\dfrac{2{,}4}{1{,}0}=2{,}4\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>B har störst densitet, ungefär 8 gånger vattnets. A är tyngst, men A har också mycket större volym.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Föremål B har störst densitet.</p></div>",
+    "familj": "Vägning i vätska",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Föremål B",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Föremål A",
+        "ratt": false,
+        "kommentar": "A har störst tyngd, men också störst lyftkraft, 2,0 N. Tyngden är 2,5 gånger lyftkraften."
+      },
+      {
+        "txt": "Föremål B",
+        "ratt": true,
+        "kommentar": "B tappar bara 0,5 N i vatten. Tyngden är 8 gånger lyftkraften, så B har störst densitet."
+      },
+      {
+        "txt": "Föremål C",
+        "ratt": false,
+        "kommentar": "C har lyftkraften 1,0 N, och tyngden är 2,4 gånger lyftkraften."
+      },
+      {
+        "txt": "Alla har samma densitet",
+        "ratt": false,
+        "kommentar": "Kvoten mellan tyngd och lyftkraft är olika för föremålen."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna ut lyftkraften på varje föremål och jämför den med föremålets tyngd.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.783",
+    "kap": 6,
+    "omr": "arkimedes",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "cylindern som sänks ned i vatten",
+    "t": "<p>En metallcylinder hänger i en kraftmätare och sänks sakta ned i ett kärl med vatten. Diagrammet visar kraftmätarens utslag mot hur djupt cylinderns underkant är under vattenytan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" role=\"img\" aria-label=\"Diagram över kraftmätarens utslag mot sänkdjupet. Utslaget är 6,0 N vid sänkdjupet 0, minskar jämnt till 4,5 N vid 5 cm och är sedan 4,5 N fram till 8 cm.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"46.0\" y1=\"34.0\" x2=\"46.0\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">0</text><line x1=\"90.0\" y1=\"34.0\" x2=\"90.0\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"90.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"134.0\" y1=\"34.0\" x2=\"134.0\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"134.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"178.0\" y1=\"34.0\" x2=\"178.0\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"178.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"222.0\" y1=\"34.0\" x2=\"222.0\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"266.0\" y1=\"34.0\" x2=\"266.0\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"266.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"310.0\" y1=\"34.0\" x2=\"310.0\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"310.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"354.0\" y1=\"34.0\" x2=\"354.0\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"354.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">7</text><line x1=\"398.0\" y1=\"34.0\" x2=\"398.0\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"398.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">8</text><line x1=\"46.0\" y1=\"254.0\" x2=\"398.0\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0</text><line x1=\"46.0\" y1=\"238.3\" x2=\"398.0\" y2=\"238.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"242.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"46.0\" y1=\"222.6\" x2=\"398.0\" y2=\"222.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"226.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">1</text><line x1=\"46.0\" y1=\"206.9\" x2=\"398.0\" y2=\"206.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"210.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"46.0\" y1=\"191.1\" x2=\"398.0\" y2=\"191.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"195.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">2</text><line x1=\"46.0\" y1=\"175.4\" x2=\"398.0\" y2=\"175.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"179.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"46.0\" y1=\"159.7\" x2=\"398.0\" y2=\"159.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"163.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">3</text><line x1=\"46.0\" y1=\"144.0\" x2=\"398.0\" y2=\"144.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"148.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"46.0\" y1=\"128.3\" x2=\"398.0\" y2=\"128.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"132.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">4</text><line x1=\"46.0\" y1=\"112.6\" x2=\"398.0\" y2=\"112.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"116.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"46.0\" y1=\"96.9\" x2=\"398.0\" y2=\"96.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"100.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">5</text><line x1=\"46.0\" y1=\"81.1\" x2=\"398.0\" y2=\"81.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"85.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"46.0\" y1=\"65.4\" x2=\"398.0\" y2=\"65.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"69.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">6</text><line x1=\"46.0\" y1=\"49.7\" x2=\"398.0\" y2=\"49.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"53.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"46.0\" y1=\"34.0\" x2=\"398.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">7</text><line x1=\"46.0\" y1=\"254.0\" x2=\"406.0\" y2=\"254.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"402.0\" y=\"246.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"46.0\" y1=\"258.0\" x2=\"46.0\" y2=\"26.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"46.0,65.4 47.0,65.6 48.0,65.8 48.9,66.1 49.9,66.3 50.9,66.5 51.9,66.7 52.8,66.9 53.8,67.1 54.8,67.3 55.8,67.5 56.8,67.7 57.7,67.9 58.7,68.2 59.7,68.4 60.7,68.6 61.6,68.8 62.6,69.0 63.6,69.2 64.6,69.4 65.6,69.6 66.5,69.8 67.5,70.0 68.5,70.2 69.5,70.5 70.4,70.7 71.4,70.9 72.4,71.1 73.4,71.3 74.4,71.5 75.3,71.7 76.3,71.9 77.3,72.1 78.3,72.3 79.2,72.6 80.2,72.8 81.2,73.0 82.2,73.2 83.2,73.4 84.1,73.6 85.1,73.8 86.1,74.0 87.1,74.2 88.0,74.4 89.0,74.6 90.0,74.9 91.0,75.1 92.0,75.3 92.9,75.5 93.9,75.7 94.9,75.9 95.9,76.1 96.8,76.3 97.8,76.5 98.8,76.7 99.8,77.0 100.8,77.2 101.7,77.4 102.7,77.6 103.7,77.8 104.7,78.0 105.6,78.2 106.6,78.4 107.6,78.6 108.6,78.8 109.6,79.0 110.5,79.3 111.5,79.5 112.5,79.7 113.5,79.9 114.4,80.1 115.4,80.3 116.4,80.5 117.4,80.7 118.4,80.9 119.3,81.1 120.3,81.4 121.3,81.6 122.3,81.8 123.2,82.0 124.2,82.2 125.2,82.4 126.2,82.6 127.2,82.8 128.1,83.0 129.1,83.2 130.1,83.4 131.1,83.7 132.0,83.9 133.0,84.1 134.0,84.3 135.0,84.5 136.0,84.7 136.9,84.9 137.9,85.1 138.9,85.3 139.9,85.5 140.8,85.8 141.8,86.0 142.8,86.2 143.8,86.4 144.8,86.6 145.7,86.8 146.7,87.0 147.7,87.2 148.7,87.4 149.6,87.6 150.6,87.8 151.6,88.1 152.6,88.3 153.6,88.5 154.5,88.7 155.5,88.9 156.5,89.1 157.5,89.3 158.4,89.5 159.4,89.7 160.4,89.9 161.4,90.2 162.4,90.4 163.3,90.6 164.3,90.8 165.3,91.0 166.3,91.2 167.2,91.4 168.2,91.6 169.2,91.8 170.2,92.0 171.2,92.2 172.1,92.5 173.1,92.7 174.1,92.9 175.1,93.1 176.0,93.3 177.0,93.5 178.0,93.7 179.0,93.9 180.0,94.1 180.9,94.3 181.9,94.6 182.9,94.8 183.9,95.0 184.8,95.2 185.8,95.4 186.8,95.6 187.8,95.8 188.8,96.0 189.7,96.2 190.7,96.4 191.7,96.6 192.7,96.9 193.6,97.1 194.6,97.3 195.6,97.5 196.6,97.7 197.6,97.9 198.5,98.1 199.5,98.3 200.5,98.5 201.5,98.7 202.4,99.0 203.4,99.2 204.4,99.4 205.4,99.6 206.4,99.8 207.3,100.0 208.3,100.2 209.3,100.4 210.3,100.6 211.2,100.8 212.2,101.0 213.2,101.3 214.2,101.5 215.2,101.7 216.1,101.9 217.1,102.1 218.1,102.3 219.1,102.5 220.0,102.7 221.0,102.9 222.0,103.1 223.0,103.4 224.0,103.6 224.9,103.8 225.9,104.0 226.9,104.2 227.9,104.4 228.8,104.6 229.8,104.8 230.8,105.0 231.8,105.2 232.8,105.4 233.7,105.7 234.7,105.9 235.7,106.1 236.7,106.3 237.6,106.5 238.6,106.7 239.6,106.9 240.6,107.1 241.6,107.3 242.5,107.5 243.5,107.8 244.5,108.0 245.5,108.2 246.4,108.4 247.4,108.6 248.4,108.8 249.4,109.0 250.4,109.2 251.3,109.4 252.3,109.6 253.3,109.8 254.3,110.1 255.2,110.3 256.2,110.5 257.2,110.7 258.2,110.9 259.2,111.1 260.1,111.3 261.1,111.5 262.1,111.7 263.1,111.9 264.0,112.2 265.0,112.4 266.0,112.6 267.0,112.6 268.0,112.6 268.9,112.6 269.9,112.6 270.9,112.6 271.9,112.6 272.8,112.6 273.8,112.6 274.8,112.6 275.8,112.6 276.8,112.6 277.7,112.6 278.7,112.6 279.7,112.6 280.7,112.6 281.6,112.6 282.6,112.6 283.6,112.6 284.6,112.6 285.6,112.6 286.5,112.6 287.5,112.6 288.5,112.6 289.5,112.6 290.4,112.6 291.4,112.6 292.4,112.6 293.4,112.6 294.4,112.6 295.3,112.6 296.3,112.6 297.3,112.6 298.3,112.6 299.2,112.6 300.2,112.6 301.2,112.6 302.2,112.6 303.2,112.6 304.1,112.6 305.1,112.6 306.1,112.6 307.1,112.6 308.0,112.6 309.0,112.6 310.0,112.6 311.0,112.6 312.0,112.6 312.9,112.6 313.9,112.6 314.9,112.6 315.9,112.6 316.8,112.6 317.8,112.6 318.8,112.6 319.8,112.6 320.8,112.6 321.7,112.6 322.7,112.6 323.7,112.6 324.7,112.6 325.6,112.6 326.6,112.6 327.6,112.6 328.6,112.6 329.6,112.6 330.5,112.6 331.5,112.6 332.5,112.6 333.5,112.6 334.4,112.6 335.4,112.6 336.4,112.6 337.4,112.6 338.4,112.6 339.3,112.6 340.3,112.6 341.3,112.6 342.3,112.6 343.2,112.6 344.2,112.6 345.2,112.6 346.2,112.6 347.2,112.6 348.1,112.6 349.1,112.6 350.1,112.6 351.1,112.6 352.0,112.6 353.0,112.6 354.0,112.6 355.0,112.6 356.0,112.6 356.9,112.6 357.9,112.6 358.9,112.6 359.9,112.6 360.8,112.6 361.8,112.6 362.8,112.6 363.8,112.6 364.8,112.6 365.7,112.6 366.7,112.6 367.7,112.6 368.7,112.6 369.6,112.6 370.6,112.6 371.6,112.6 372.6,112.6 373.6,112.6 374.5,112.6 375.5,112.6 376.5,112.6 377.5,112.6 378.4,112.6 379.4,112.6 380.4,112.6 381.4,112.6 382.4,112.6 383.3,112.6 384.3,112.6 385.3,112.6 386.3,112.6 387.2,112.6 388.2,112.6 389.2,112.6 390.2,112.6 391.2,112.6 392.1,112.6 393.1,112.6 394.1,112.6 395.1,112.6 396.0,112.6 397.0,112.6 398.0,112.6\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"398.0\" y=\"292.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">sänkdjup (cm)</text><text x=\"54.0\" y=\"22.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">kraftmätaren (N)</text></svg></span><p>Hur stor volym har cylindern?</p>",
+    "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Utslag i luft (sänkdjup 0): 6,0 N. Utslag när cylindern är helt under vattnet: 4,5 N. Vattnets densitet \\(\\rho=1000\\ \\text{kg/m}^3\\), \\(g=9{,}82\\ \\text{m/s}^2\\). Sökt: volymen \\(V\\).</p></li><li><p class=\"facit-rubrik\">Lyftkraften är skillnaden: \\(F_L=F_{\\text{luft}}-F_{\\text{vatten}}\\)</p><p>Kurvan planar ut vid 5 cm. Där är cylindern helt under vattnet, och lyftkraften ökar inte mer.</p><div class=\"facit-matte\">\\[F_L=6{,}0\\ \\text{N}-4{,}5\\ \\text{N}=1{,}5\\ \\text{N}\\]</div></li><li><p class=\"facit-rubrik\">Arkimedes princip: \\(F_L=\\rho_{\\text{vätska}}\\cdot V\\cdot g\\) ger \\(V=\\dfrac{F_L}{\\rho g}\\)</p><div class=\"facit-matte\">\\[V=\\dfrac{1{,}5\\ \\text{N}}{1000\\ \\text{kg/m}^3\\cdot9{,}82\\ \\text{m/s}^2}\\]</div><div class=\"facit-matte\">\\[V\\approx1{,}53\\cdot10^{-4}\\ \\text{m}^3\\approx150\\ \\text{cm}^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cylindern har volymen ungefär 150 cm³.</p></div>",
+    "familj": "Vägning i vätska",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 152.74949083503057,
+    "tolerans": 1.6,
+    "svarEnhet": "cm³",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Var i diagrammet är cylindern helt under vattnet? Hur stor är lyftkraften där?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.784",
+    "kap": 6,
+    "omr": "arkimedes",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "heliumballonger som lyfter en leksak",
+    "t": "<p>En leksak med massan 25 g ska lyftas med heliumballonger. Varje ballong rymmer 12 liter helium, och gummit i varje ballong väger 2,0 g. Luften har densiteten 1,29 kg/m³ och heliumet 0,18 kg/m³.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" role=\"img\" aria-label=\"En heliumballong på 12 liter med en tråd ned till en leksak på 25 g. Ballongens gummi väger 2,0 g.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><ellipse cx=\"210\" cy=\"70\" rx=\"44\" ry=\"54\" fill=\"#f2c94c\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><path d=\"M204 123 L216 123 L210 131 Z\" fill=\"#f2c94c\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"210.0\" y=\"66.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">helium</text><text x=\"210.0\" y=\"86.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">12 liter</text><path d=\"M210 131 C 200 160 222 180 210 206\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><rect x=\"186\" y=\"206\" width=\"48\" height=\"40\" rx=\"8\" fill=\"#e87ba0\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><circle cx=\"200\" cy=\"222\" r=\"3\" fill=\"#172b3a\"/><circle cx=\"220\" cy=\"222\" r=\"3\" fill=\"#172b3a\"/><text x=\"250.0\" y=\"232.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">leksak 25 g</text><text x=\"262.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#4a5b6a\" font-weight=\"bold\">ballongens gummi 2,0 g</text></svg></span><p>Hur många ballonger behövs minst för att leksaken ska lyfta?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(V=12\\ \\text{liter}=0{,}012\\ \\text{m}^3\\) per ballong, \\(\\rho_{\\text{luft}}=1{,}29\\ \\text{kg/m}^3\\), \\(\\rho_{\\text{He}}=0{,}18\\ \\text{kg/m}^3\\), gummi 2,0 g, leksak 25 g. Sökt: minsta antal ballonger.</p></li><li><p class=\"facit-rubrik\">Arkimedes princip: \\(F_L=\\rho_{\\text{luft}}\\cdot V\\cdot g\\) för en ballong</p><div class=\"facit-matte\">\\[F_L=1{,}29\\cdot0{,}012\\cdot9{,}82\\ \\text{N}\\approx0{,}152\\ \\text{N}\\]</div></li><li><p class=\"facit-rubrik\">Ballongens egen tyngd: \\(mg=(\\rho_{\\text{He}}V+m_{\\text{gummi}})\\,g\\)</p><div class=\"facit-matte\">\\[mg=(0{,}18\\cdot0{,}012+0{,}0020)\\cdot9{,}82\\ \\text{N}\\]</div><div class=\"facit-matte\">\\[mg\\approx0{,}041\\ \\text{N}\\]</div><p>Varje ballong kan alltså lyfta \\(0{,}152-0{,}041\\approx0{,}111\\) N extra.</p></li><li><p class=\"facit-rubrik\">Jämför med leksakens tyngd: \\(F=mg\\)</p><div class=\"facit-matte\">\\[F=0{,}025\\cdot9{,}82\\ \\text{N}\\approx0{,}246\\ \\text{N}\\]</div><div class=\"facit-matte\">\\[\\dfrac{0{,}246\\ \\text{N}}{0{,}111\\ \\text{N}}\\approx2{,}2\\]</div><p>Två ballonger räcker inte. Det behövs tre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det behövs minst 3 ballonger.</p></div>",
+    "familj": "Ballonger och lastförmåga",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 0,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket mer än sin egen tyngd kan en ballong lyfta?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.785",
+    "kap": 6,
+    "omr": "arkimedes",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "flotten av cellplast",
+    "t": "<p>En flotte av cellplast har volymen 0,18 m³ och massan 3,0 kg. Lådor lastas på flotten, som flyter i en sjö.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"En flotte av cellplast med lådor ovanpå flyter i vatten. Flottens volym är 0,18 m³ och dess massa är 3,0 kg.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"10\" y=\"130\" width=\"400\" height=\"100\" fill=\"#cfe3f7\"/><line x1=\"10.0\" y1=\"130.0\" x2=\"410.0\" y2=\"130.0\" stroke=\"#7fb0de\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"90\" y=\"104\" width=\"240\" height=\"40\" rx=\"4\" fill=\"#f4f4f0\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"210.0\" y=\"129.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">cellplast</text><rect x=\"130\" y=\"64\" width=\"50\" height=\"40\" rx=\"0\" fill=\"#c99a5b\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><rect x=\"184\" y=\"64\" width=\"50\" height=\"40\" rx=\"0\" fill=\"#c99a5b\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><rect x=\"157\" y=\"26\" width=\"50\" height=\"38\" rx=\"0\" fill=\"#c99a5b\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"286.0\" y=\"60.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">last ?</text><text x=\"210.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">flotten: V = 0,18 m³, m = 3,0 kg</text></svg></span><p>Hur stor massa kan lasten högst ha innan flotten hamnar helt under vattenytan?</p>",
+    "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(V=0{,}18\\ \\text{m}^3\\), flottens massa 3,0 kg, vattnets densitet \\(\\rho=1000\\ \\text{kg/m}^3\\). Sökt: lastens största massa \\(m_{\\text{last}}\\).</p></li><li><p class=\"facit-rubrik\">Arkimedes princip: \\(F_L=\\rho_{\\text{vätska}}\\cdot V\\cdot g\\) när hela flotten är under ytan</p><div class=\"facit-matte\">\\[F_L=1000\\ \\text{kg/m}^3\\cdot0{,}18\\ \\text{m}^3\\cdot g\\]</div><div class=\"facit-matte\">\\[F_L=180\\ \\text{kg}\\cdot g\\]</div></li><li><p class=\"facit-rubrik\">Flyter precis: \\(F_L=(m_{\\text{flotte}}+m_{\\text{last}})\\,g\\)</p><p>\\(g\\) finns i båda leden och tar ut varandra.</p><div class=\"facit-matte\">\\[180\\ \\text{kg}=3{,}0\\ \\text{kg}+m_{\\text{last}}\\]</div><div class=\"facit-matte\">\\[m_{\\text{last}}=177\\ \\text{kg}\\approx180\\ \\text{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lasten kan högst ha massan ungefär 180 kg.</p></div>",
+    "familj": "Ballonger och lastförmåga",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 177.0,
+    "tolerans": 1.8,
+    "svarEnhet": "kg",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor massa vatten tränger hela flotten undan? Vad ska den massan räcka till?</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

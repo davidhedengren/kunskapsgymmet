@@ -181639,5 +181639,1117 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Bestäm farten efter 4 s uttryckt i a. Sätt den sedan lika med 13.</p>",
     "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "4.923",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Talföljden \\(-3,\\;6,\\;-12,\\;24,\\;\\ldots\\) är geometrisk. Vilken är kvoten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten: \\(k=\\dfrac{a_{n+1}}{a_n}\\)</p><div class=\"facit-matte\">\\[k=\\frac{6}{-3}=-2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med nästa par: \\(\\frac{-12}{6}=-2\\)</p><p>Tecknet byter varje gång, så kvoten är negativ.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten är \\(-2\\).</p></div>",
+    "familj": "Geometriska talföljder",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Dela en term med termen före. Tänk på tecknet.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.924",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket tal ska stå på den tomma platsen i den geometriska talföljden \\(3,\\;12,\\;48,\\;\\_\\_,\\;\\ldots\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten: \\(k=\\dfrac{a_{n+1}}{a_n}\\)</p><div class=\"facit-matte\">\\[k=\\frac{12}{3}=4\\]</div></li><li><p class=\"facit-rubrik\">Nästa term: \\(a_4=a_3\\cdot k\\)</p><div class=\"facit-matte\">\\[48\\cdot4=192\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet är 192.</p></div>",
+    "familj": "Geometriska talföljder",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 192,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur många gånger större är varje term än den före?</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.925",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken av talföljderna är geometrisk?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En geometrisk talföljd har samma kvot \\(\\frac{a_{n+1}}{a_n}\\) mellan alla termer</p><p>Pröva kvoterna i varje följd.</p></li><li><p class=\"facit-rubrik\">I \\(2,\\;6,\\;18,\\;54\\) är kvoten hela tiden 3</p><div class=\"facit-matte\">\\[\\frac{6}{2}=\\frac{18}{6}=\\frac{54}{18}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talföljden \\(2,\\;6,\\;18,\\;54\\) är geometrisk.</p></div>",
+    "familj": "Geometriska talföljder",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(2,\\;6,\\;18,\\;54\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(2,\\;5,\\;8,\\;11\\)",
+        "ratt": false,
+        "kommentar": "Här ökar termerna med 3 varje gång. Det är en aritmetisk talföljd, där differensen är konstant."
+      },
+      {
+        "txt": "\\(1,\\;4,\\;9,\\;16\\)",
+        "ratt": false,
+        "kommentar": "Det är kvadrattalen. Kvoterna \\(4\\), \\(2{,}25\\) och \\(1{,}78\\) är inte lika."
+      },
+      {
+        "txt": "\\(2,\\;6,\\;18,\\;54\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(2,\\;4,\\;8,\\;14\\)",
+        "ratt": false,
+        "kommentar": "De tre första termerna fördubblas, men \\(\\frac{14}{8}\\ne2\\). Kvoten är inte densamma hela tiden."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Dela varje term med termen före. Vilken följd har samma kvot hela tiden?</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.926",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I tabellen visas de tre första termerna i en geometrisk talföljd.</p><table class=\"data\" style=\"width:100%;max-width:340px\"><thead><tr><th scope=\"col\">\\(n\\)</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th></tr></thead><tbody><tr><td style=\"white-space:nowrap;text-align:right\">\\(a_n\\)</td><td style=\"white-space:nowrap;text-align:right\">2</td><td style=\"white-space:nowrap;text-align:right\">6</td><td style=\"white-space:nowrap;text-align:right\">18</td><td style=\"white-space:nowrap;text-align:right\"></td><td style=\"white-space:nowrap;text-align:right\"></td></tr></tbody></table><p>Vilken är den femte termen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten: \\(k=\\dfrac{a_{n+1}}{a_n}\\)</p><div class=\"facit-matte\">\\[k=\\frac{6}{2}=3\\]</div></li><li><p class=\"facit-rubrik\">Den \\(n\\):te termen: \\(a_n=a\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[a_5=2\\cdot3^{4}=2\\cdot81=162\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den femte termen är 162.</p></div>",
+    "familj": "Geometriska talföljder",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 162,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Bestäm kvoten. Multiplicera sedan med kvoten tills du kommer till den femte termen.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.927",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Kalle sparar 1 kr första dagen, 3 kr andra dagen, 9 kr tredje dagen och 27 kr fjärde dagen. Hur mycket har han sparat totalt efter fyra dagar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beloppen bildar en geometrisk summa med \\(a=1\\), \\(k=3\\) och \\(n=4\\)</p><div class=\"facit-matte\">\\[S_4=\\frac{1\\cdot(3^4-1)}{3-1}=\\frac{80}{2}=40\\]</div></li><li><p class=\"facit-rubrik\">Kontroll genom att addera: \\(1+3+9+27\\)</p><div class=\"facit-matte\">\\[1+3+9+27=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Han har sparat 40 kr.</p></div>",
+    "familj": "Geometriska summor i tillämpningar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 40,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Lägg ihop beloppen. Du kan också använda summaformeln.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.928",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I tabellen visas hur många nya följare ett konto fick de fyra första veckorna.</p><table class=\"data\" style=\"width:100%;max-width:320px\"><thead><tr><th scope=\"col\">Vecka</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th></tr></thead><tbody><tr><td style=\"white-space:nowrap;text-align:right\">Nya följare</td><td style=\"white-space:nowrap;text-align:right\">5</td><td style=\"white-space:nowrap;text-align:right\">10</td><td style=\"white-space:nowrap;text-align:right\">20</td><td style=\"white-space:nowrap;text-align:right\">40</td></tr></tbody></table><p>Antalet nya följare fortsätter att fördubblas varje vecka. Hur många nya följare får kontot totalt under de sex första veckorna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fortsätt följden med kvoten \\(k=2\\)</p><p>Vecka 5: 80 och vecka 6: 160.</p></li><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_6=\\frac{5(2^6-1)}{2-1}=5\\cdot63=315\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kontot får 315 nya följare.</p></div>",
+    "familj": "Geometriska summor i tillämpningar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 315,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv upp antalet för vecka 5 och 6 och lägg ihop alla sex veckorna.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.929",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I diagrammet visas antalet nya delningar av ett inlägg varje dag under de fyra första dagarna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\" role=\"img\" aria-label=\"Stapeldiagram över antalet nya delningar. Dag 1: 1, dag 2: 4, dag 3: 16, dag 4: 64.\" style=\"max-width:100%;height:auto\"><title>Stapeldiagram över antalet nya delningar. Dag 1: 1, dag 2: 4, dag 3: 16, dag 4: 64.</title><rect width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"89.6\" y1=\"220.0\" x2=\"89.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"151.9\" y1=\"220.0\" x2=\"151.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"214.1\" y1=\"220.0\" x2=\"214.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"276.4\" y1=\"220.0\" x2=\"276.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"320.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"195.4\" x2=\"320.0\" y2=\"195.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"170.7\" x2=\"320.0\" y2=\"170.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"146.1\" x2=\"320.0\" y2=\"146.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"121.5\" x2=\"320.0\" y2=\"121.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"96.8\" x2=\"320.0\" y2=\"96.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"72.2\" x2=\"320.0\" y2=\"72.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"47.6\" x2=\"320.0\" y2=\"47.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"22.9\" x2=\"320.0\" y2=\"22.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"321.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"330.0,220.0 321.0,224.1 321.0,215.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"89.6\" y1=\"216.0\" x2=\"89.6\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"89.6\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"151.9\" y1=\"216.0\" x2=\"151.9\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"151.9\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"214.1\" y1=\"216.0\" x2=\"214.1\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"214.1\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"276.4\" y1=\"216.0\" x2=\"276.4\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"276.4\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"42.0\" y1=\"220.0\" x2=\"50.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"195.4\" x2=\"50.0\" y2=\"195.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"199.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"42.0\" y1=\"170.7\" x2=\"50.0\" y2=\"170.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"175.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"42.0\" y1=\"146.1\" x2=\"50.0\" y2=\"146.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"150.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"42.0\" y1=\"121.5\" x2=\"50.0\" y2=\"121.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"126.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><line x1=\"42.0\" y1=\"96.8\" x2=\"50.0\" y2=\"96.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"101.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">50</text><line x1=\"42.0\" y1=\"72.2\" x2=\"50.0\" y2=\"72.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"76.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60</text><line x1=\"42.0\" y1=\"47.6\" x2=\"50.0\" y2=\"47.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"52.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">70</text><line x1=\"42.0\" y1=\"22.9\" x2=\"50.0\" y2=\"22.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"27.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">80</text><text x=\"328.0\" y=\"211.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\">Dag</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">Antal</text><rect x=\"72.2\" y=\"217.5\" width=\"34.9\" height=\"2.5\" rx=\"1\" fill=\"#9cc3e4\" stroke=\"#0b6fa4\" stroke-width=\"1.5\"/><text x=\"89.6\" y=\"207.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><rect x=\"134.4\" y=\"210.1\" width=\"34.9\" height=\"9.9\" rx=\"1\" fill=\"#9cc3e4\" stroke=\"#0b6fa4\" stroke-width=\"1.5\"/><text x=\"151.9\" y=\"200.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><rect x=\"196.7\" y=\"180.6\" width=\"34.9\" height=\"39.4\" rx=\"1\" fill=\"#9cc3e4\" stroke=\"#0b6fa4\" stroke-width=\"1.5\"/><text x=\"214.1\" y=\"170.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">16</text><rect x=\"259.0\" y=\"62.3\" width=\"34.9\" height=\"157.7\" rx=\"1\" fill=\"#9cc3e4\" stroke=\"#0b6fa4\" stroke-width=\"1.5\"/><text x=\"276.4\" y=\"52.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">64</text></svg></span><p>Antalet bildar en geometrisk talföljd. Hur många delningar blev det totalt under de fyra dagarna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avläs termerna: \\(1,\\;4,\\;16,\\;64\\)</p><p>Kvoten är \\(k=4\\).</p></li><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_4=\\frac{1\\cdot(4^4-1)}{4-1}=\\frac{255}{3}=85\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det blev 85 delningar.</p></div>",
+    "familj": "Geometriska summor i tillämpningar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 85,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Läs av staplarna och lägg ihop dem.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.930",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Summan \\(6+12+24+48+96\\) är geometrisk. Ange första termen \\(a\\), kvoten \\(k\\) och antalet termer \\(n\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen och kvoten: \\(k=\\frac{12}{6}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&a=6\\\\&k=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Räkna termerna</p><p>Summan har fem termer, så \\(n=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\), \\(k=2\\) och \\(n=5\\)</p></div>",
+    "familj": "Beräkna geometriska summor",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      6,
+      2,
+      5
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "k",
+      "n"
+    ],
+    "antalSvar": 3,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Första termen står först. Kvoten får du genom att dela en term med termen före.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.931",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket uttryck ger summan \\(3+6+12+24+48+96\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(a\\), \\(k\\) och \\(n\\)</p><p>Första termen är \\(a=3\\), kvoten \\(k=2\\) och antalet termer \\(n=6\\).</p></li><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_6=\\frac{3(2^6-1)}{2-1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3(2^6-1)}{2-1}\\)</p></div>",
+    "familj": "Beräkna geometriska summor",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(\\dfrac{3(2^6-1)}{2-1}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(\\dfrac{3(2^5-1)}{2-1}\\)",
+        "ratt": false,
+        "kommentar": "Exponenten ska vara antalet termer. Summan har sex termer, inte fem."
+      },
+      {
+        "txt": "\\(\\dfrac{3(2^6-1)}{2-1}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(\\dfrac{6(2^6-1)}{2-1}\\)",
+        "ratt": false,
+        "kommentar": "Första termen är 3. Talet 6 är den andra termen."
+      },
+      {
+        "txt": "\\(\\dfrac{3(6^2-1)}{6-1}\\)",
+        "ratt": false,
+        "kommentar": "Kvoten är 2 och antalet termer är 6. Här har de bytt plats."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Räkna antalet termer noga. Vilken är första termen?</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.932",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En bils värde var 200 000 kr, 180 000 kr och 162 000 kr tre år i rad. Värdena bildar en geometrisk talföljd. Vilken är kvoten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten: \\(k=\\dfrac{a_{n+1}}{a_n}\\)</p><div class=\"facit-matte\">\\[k=\\frac{180\\,000}{200\\,000}=0{,}9\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(\\frac{162\\,000}{180\\,000}=0{,}9\\)</p><p>Värdet minskar med 10 % varje år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten är \\(0{,}9\\).</p></div>",
+    "familj": "Geometriska talföljder",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.9,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Dela ett års värde med värdet året före.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.933",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Beräkna \\(1-3+9-27+81\\) med summaformeln för geometriska summor.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen och kvoten</p><div class=\"facit-matte\">\\[\\begin{aligned}&a=1\\\\&k=\\frac{-3}{1}=-3\\\\&n=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_5=\\frac{1\\cdot\\left((-3)^5-1\\right)}{-3-1}=\\frac{-243-1}{-4}=\\frac{-244}{-4}=61\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Summan är 61.</p></div>",
+    "familj": "Beräkna geometriska summor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 61,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kvoten är negativ. Sätt parentes runt den när du upphöjer.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.934",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "familj": "Geometriska summor i tillämpningar",
+    "niva": "E",
+    "poang": "3/0/0",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Ett företag säljer 1 000 enheter av en vara första månaden. Försäljningen ökar sedan med 10 % varje månad.</p><p>a) Hur många enheter säljs den andra månaden?</p><p>b) Hur många enheter säljs den fjärde månaden?</p><p>c) Hur många enheter säljs totalt under de fyra första månaderna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn: \\(k=1{,}10\\)</p><div class=\"facit-matte\">\\[1\\,000\\cdot1{,}10=1\\,100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Företaget säljer 1 100 enheter.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den \\(n\\):te termen: \\(a_n=a\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[a_4=1\\,000\\cdot1{,}10^{3}=1\\,000\\cdot1{,}331=1\\,331\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Företaget säljer 1 331 enheter.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_4=\\frac{1\\,000(1{,}10^4-1)}{1{,}10-1}=\\frac{1\\,000\\cdot0{,}4641}{0{,}10}=4\\,641\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Företaget säljer 4 641 enheter.</p></div></div></div></div>",
+    "ledtrad": "<p>En ökning med 10 % ger kvoten 1,10. Använd termformeln och summaformeln.</p>",
+    "rättSvar": [
+      1100,
+      1331,
+      4641
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>Ett företag säljer 1 000 enheter av en vara första månaden. Försäljningen ökar sedan med 10 % varje månad.</p>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "fraga": "Hur många enheter säljs den andra månaden?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn: \\(k=1{,}10\\)</p><div class=\"facit-matte\">\\[1\\,000\\cdot1{,}10=1\\,100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Företaget säljer 1 100 enheter.</p></div>",
+        "ledtrad": "<p>En ökning med 10 % betyder att antalet multipliceras med 1,10.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "b",
+        "fraga": "Hur många enheter säljs den fjärde månaden?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den \\(n\\):te termen: \\(a_n=a\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[a_4=1\\,000\\cdot1{,}10^{3}=1\\,000\\cdot1{,}331=1\\,331\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Företaget säljer 1 331 enheter.</p></div>",
+        "ledtrad": "<p>Från månad 1 till månad 4 ökar försäljningen tre gånger.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "c",
+        "fraga": "Hur många enheter säljs totalt under de fyra första månaderna?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_4=\\frac{1\\,000(1{,}10^4-1)}{1{,}10-1}=\\frac{1\\,000\\cdot0{,}4641}{0{,}10}=4\\,641\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Företaget säljer 4 641 enheter.</p></div>",
+        "ledtrad": "<p>Försäljningen bildar en geometrisk summa. Vilka är a, k och n?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "arbetsinsats": 2
+      }
+    ],
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.935",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ali sätter in 500 kr i slutet av varje år på ett konto med 2 % ränta per år. Hur mycket finns på kontot direkt efter den tionde insättningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den sista insättningen har inte vuxit, den första har vuxit i nio år</p><div class=\"facit-matte\">\\[500+500\\cdot1{,}02+500\\cdot1{,}02^2+\\cdots+500\\cdot1{,}02^9\\]</div></li><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_{10}=\\frac{500(1{,}02^{10}-1)}{1{,}02-1}\\approx\\frac{500\\cdot0{,}21899}{0{,}02}\\approx5\\,474{,}86\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns cirka 5 475 kr på kontot.</p></div>",
+    "familj": "Geometriska summor i tillämpningar",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5474.86,
+    "tolerans": 1,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv beloppen som en summa. Den senaste insättningen har inte fått någon ränta.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.936",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En ny låt spelas 2 000 gånger första dagen. Varje dag efter det spelas den 15 % färre gånger än dagen före. Hur många gånger spelas låten totalt under den första veckan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En minskning med 15 % ger kvoten \\(k=0{,}85\\)</p><p>Första termen är \\(a=2\\,000\\) och antalet termer \\(n=7\\).</p></li><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_7=\\frac{2\\,000(0{,}85^{7}-1)}{0{,}85-1}\\approx\\frac{2\\,000\\cdot(-0{,}67942)}{-0{,}15}\\approx9\\,059\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Låten spelas cirka 9 059 gånger.</p></div>",
+    "familj": "Geometriska summor i tillämpningar",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9059,
+    "tolerans": 1,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken förändringsfaktor hör till en minskning med 15 %? En vecka är sju dagar.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.937",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Hur stor är summan \\(64+32+16+\\cdots+2+1\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten är \\(k=\\frac{32}{64}=0{,}5\\)</p><p>Termerna är \\(64,\\,32,\\,16,\\,8,\\,4,\\,2,\\,1\\), så \\(n=7\\).</p></li><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_7=\\frac{64(0{,}5^7-1)}{0{,}5-1}=\\frac{64\\cdot\\left(\\frac{1}{128}-1\\right)}{-0{,}5}=128\\cdot\\frac{127}{128}=127\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Summan är 127.</p></div>",
+    "familj": "Beräkna geometriska summor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 127,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ta reda på kvoten och hur många termer summan har.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.938",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar de fyra första termerna i en geometrisk talföljd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"340\" height=\"260\" role=\"img\" aria-label=\"Punkter (n, aₙ) för de fyra första termerna: (1, 2), (2, 3), (3, 4,5) och (4, 6,75).\" style=\"max-width:100%;height:auto\"><title>Punkter (n, aₙ) för de fyra första termerna: (1, 2), (2, 3), (3, 4,5) och (4, 6,75).</title><rect width=\"340\" height=\"260\" fill=\"#fff\"/><line x1=\"96.0\" y1=\"220.0\" x2=\"96.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"146.0\" y1=\"220.0\" x2=\"146.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"196.0\" y1=\"220.0\" x2=\"196.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"246.0\" y1=\"220.0\" x2=\"246.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"296.0\" y1=\"220.0\" x2=\"296.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"316.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"194.8\" x2=\"316.0\" y2=\"194.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"169.5\" x2=\"316.0\" y2=\"169.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"144.2\" x2=\"316.0\" y2=\"144.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"119.0\" x2=\"316.0\" y2=\"119.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"93.8\" x2=\"316.0\" y2=\"93.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"68.5\" x2=\"316.0\" y2=\"68.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"43.2\" x2=\"316.0\" y2=\"43.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"316.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"317.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"326.0,220.0 317.0,224.1 317.0,215.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"96.0\" y1=\"216.0\" x2=\"96.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"96.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"146.0\" y1=\"216.0\" x2=\"146.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"146.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"196.0\" y1=\"216.0\" x2=\"196.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"196.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"246.0\" y1=\"216.0\" x2=\"246.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"246.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"296.0\" y1=\"216.0\" x2=\"296.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"296.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"42.0\" y1=\"220.0\" x2=\"50.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"194.8\" x2=\"50.0\" y2=\"194.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"199.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"42.0\" y1=\"169.5\" x2=\"50.0\" y2=\"169.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"174.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"42.0\" y1=\"144.2\" x2=\"50.0\" y2=\"144.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"148.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"42.0\" y1=\"119.0\" x2=\"50.0\" y2=\"119.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"123.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"42.0\" y1=\"93.8\" x2=\"50.0\" y2=\"93.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"98.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"42.0\" y1=\"68.5\" x2=\"50.0\" y2=\"68.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"73.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"42.0\" y1=\"43.2\" x2=\"50.0\" y2=\"43.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"47.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"324.0\" y=\"211.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">n</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">aₙ</text><circle cx=\"96.0\" cy=\"169.5\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"86.0\" y=\"159.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><circle cx=\"146.0\" cy=\"144.2\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"136.0\" y=\"134.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><circle cx=\"196.0\" cy=\"106.4\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"186.0\" y=\"96.4\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4,5</text><circle cx=\"246.0\" cy=\"49.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"236.0\" y=\"39.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6,75</text></svg></span><p>Bestäm summan av de sex första termerna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avläs \\(a\\) och bestäm kvoten</p><div class=\"facit-matte\">\\[\\begin{aligned}&a=2\\\\&k=\\frac{3}{2}=1{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_6=\\frac{2(1{,}5^6-1)}{1{,}5-1}=\\frac{2(11{,}390625-1)}{0{,}5}=41{,}5625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Summan är cirka \\(41{,}56\\).</p></div>",
+    "familj": "Beräkna geometriska summor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 41.5625,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Läs av de två första termerna och bestäm kvoten.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.939",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I en geometrisk talföljd är kvoten 3. De fem första termerna har summan 1 331. Vilken är den första termen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[\\frac{a(3^5-1)}{3-1}=1\\,331\\]</div></li><li><p class=\"facit-rubrik\">Förenkla och dela</p><div class=\"facit-matte\">\\[\\begin{aligned}&a\\cdot\\frac{242}{2}=1\\,331\\\\&121a=1\\,331\\\\&a=11\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den första termen är 11.</p></div>",
+    "familj": "Beräkna geometriska summor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 11,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in k = 3 och n = 5 i summaformeln och lös ut a.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.940",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En kvadrat har arean 64 cm². I steg 1 färgas halva kvadraten. I varje nytt steg färgas hälften av den del som ännu inte är färgad. Figuren visar de fyra första stegen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 280\" width=\"280\" height=\"280\" role=\"img\" aria-label=\"En kvadrat där steg 1 färgar vänstra halvan, steg 2 övre halvan av resten, steg 3 och steg 4 hälften av det som är kvar. En liten ruta nere till höger är ofärgad.\" style=\"max-width:100%;height:auto\"><title>En kvadrat där steg 1 färgar vänstra halvan, steg 2 övre halvan av resten, steg 3 och steg 4 hälften av det som är kvar. En liten ruta nere till höger är ofärgad.</title><rect width=\"280\" height=\"280\" fill=\"#fff\"/><rect x=\"20.0\" y=\"20.0\" width=\"240.0\" height=\"240.0\" rx=\"0\" fill=\"#fff\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"20.0\" y=\"20.0\" width=\"120.0\" height=\"240.0\" rx=\"0\" fill=\"#8fbde0\" stroke=\"#203746\" stroke-width=\"1.5\"/><text x=\"80.0\" y=\"146.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"bold\">1</text><rect x=\"140.0\" y=\"20.0\" width=\"120.0\" height=\"120.0\" rx=\"0\" fill=\"#cfe3f3\" stroke=\"#203746\" stroke-width=\"1.5\"/><text x=\"200.0\" y=\"86.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"bold\">2</text><rect x=\"140.0\" y=\"140.0\" width=\"60.0\" height=\"120.0\" rx=\"0\" fill=\"#8fbde0\" stroke=\"#203746\" stroke-width=\"1.5\"/><text x=\"170.0\" y=\"206.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"bold\">3</text><rect x=\"200.0\" y=\"140.0\" width=\"60.0\" height=\"60.0\" rx=\"0\" fill=\"#cfe3f3\" stroke=\"#203746\" stroke-width=\"1.5\"/><text x=\"230.0\" y=\"176.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-weight=\"bold\">4</text><text x=\"230.0\" y=\"235.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ofärgad</text></svg></span><p>Hur stor area i cm² är färgad efter sex steg?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den färgade arean i varje steg halveras: \\(32,\\;16,\\;8,\\;\\ldots\\)</p><p>Det ger en geometrisk summa med \\(a=32\\), \\(k=0{,}5\\) och \\(n=6\\).</p></li><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_6=\\frac{32(0{,}5^6-1)}{0{,}5-1}=64\\cdot\\left(1-\\frac{1}{64}\\right)=63\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(64-63=1\\)</p><p>Efter sex halveringar är 1 cm² kvar ofärgad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean 63 cm² är färgad.</p></div>",
+    "familj": "Beräkna geometriska summor",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 63,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur stor area färgas i steg 1, steg 2 och steg 3?</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.941",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "familj": "Beräkna geometriska summor",
+    "niva": "C",
+    "poang": "2/1/0",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En geometrisk talföljd börjar \\(5,\\;15,\\;45,\\;\\ldots\\)</p><p>a) Bestäm den sjätte termen.</p><p>b) Bestäm summan av de sex första termerna.</p><p>c) Hur många termer ska summeras för att summan ska bli 16 400?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den \\(n\\):te termen: \\(a_n=a\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[a_6=5\\cdot3^{5}=5\\cdot243=1\\,215\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den sjätte termen är 1 215.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_6=\\frac{5(3^6-1)}{3-1}=\\frac{5\\cdot728}{2}=1\\,820\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Summan är 1 820.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[\\frac{5(3^n-1)}{2}=16\\,400\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(3^n\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3^n-1=6\\,560\\\\&3^n=6\\,561=3^8\\\\&n=8\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Åtta termer ska summeras.</p></div></div></div></div>",
+    "ledtrad": "<p>Kvoten är 15/5. Använd termformeln och summaformeln.</p>",
+    "rättSvar": [
+      1215,
+      1820,
+      8
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>En geometrisk talföljd börjar \\(5,\\;15,\\;45,\\;\\ldots\\)</p>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "fraga": "Bestäm den sjätte termen.",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den \\(n\\):te termen: \\(a_n=a\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[a_6=5\\cdot3^{5}=5\\cdot243=1\\,215\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den sjätte termen är 1 215.</p></div>",
+        "ledtrad": "<p>Kvoten är 3. Hur många gånger ska du multiplicera med 3?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "b",
+        "fraga": "Bestäm summan av de sex första termerna.",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_6=\\frac{5(3^6-1)}{3-1}=\\frac{5\\cdot728}{2}=1\\,820\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Summan är 1 820.</p></div>",
+        "ledtrad": "<p>Sätt in a = 5, k = 3 och n = 6 i summaformeln.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "c",
+        "fraga": "Hur många termer ska summeras för att summan ska bli 16 400?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[\\frac{5(3^n-1)}{2}=16\\,400\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(3^n\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3^n-1=6\\,560\\\\&3^n=6\\,561=3^8\\\\&n=8\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Åtta termer ska summeras.</p></div>",
+        "ledtrad": "<p>Ställ upp summaformeln med n okänt och lös ut 3ⁿ.</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3,
+        "arbetsinsats": 2
+      }
+    ],
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.942",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Vad blir summan av alla termer i \\(3+6+12+\\cdots+768\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet termer: \\(3\\cdot2^{n-1}=768\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2^{n-1}=256=2^8\\\\&n=9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_9=\\frac{3(2^9-1)}{2-1}=3\\cdot511=1\\,533\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Summan är 1 533.</p></div>",
+    "familj": "Beräkna geometriska summor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1533,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ta först reda på hur många termer summan har. Vilken potens av 2 är 768/3?</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.943",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En boll studsar. Efter den första studsen når den 3,0 m, och efter varje ny studs når den 75 % av höjden före. Hur stor är summan av maxhöjderna efter de sex första studsarna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Maxhöjderna bildar en geometrisk talföljd</p><p>\\(a=3{,}0\\), \\(k=0{,}75\\) och \\(n=6\\).</p></li><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_6=\\frac{3{,}0(0{,}75^6-1)}{0{,}75-1}\\approx\\frac{3{,}0\\cdot(-0{,}82202)}{-0{,}25}\\approx9{,}86\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Summan är cirka \\(9{,}86\\) m.</p></div>",
+    "familj": "Geometriska summor i tillämpningar",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9.8643,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Första termen är 3,0 m. Vilken kvot hör till 75 %?</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.944",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>I en geometrisk talföljd är den andra termen 12 och den femte termen 324. Bestäm summan av de sex första termerna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från \\(a_2\\) till \\(a_5\\) multipliceras tre gånger med \\(k\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&12\\cdot k^3=324\\\\&k^3=27\\\\&k=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Första termen: \\(a=\\frac{a_2}{k}\\)</p><div class=\"facit-matte\">\\[a=\\frac{12}{3}=4\\]</div></li><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_6=\\frac{4(3^6-1)}{3-1}=\\frac{4\\cdot728}{2}=1\\,456\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Summan är 1 456.</p></div>",
+    "familj": "Beräkna geometriska summor",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1456,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur många gånger multipliceras med kvoten från den andra till den femte termen?</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.945",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Saga springer 2,0 km den första veckan. Varje vecka därefter springer hon 10 % längre än veckan före. Efter hur många veckor har hon sprungit mer än 40 km totalt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[\\frac{2{,}0(1{,}1^n-1)}{1{,}1-1}\\gt40\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(1{,}1^n\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&20(1{,}1^n-1)\\gt40\\\\&1{,}1^n\\gt3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera: \\(n\\gt\\frac{\\lg3}{\\lg1{,}1}\\)</p><div class=\"facit-matte\">\\[n\\gt\\frac{\\lg3}{\\lg1{,}1}\\approx11{,}5\\]</div></li><li><p class=\"facit-rubrik\">Antalet veckor är ett heltal</p><p>Efter 11 veckor är summan cirka 37,1 km och efter 12 veckor cirka 42,8 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 12 veckor.</p></div>",
+    "familj": "Geometriska summor i tillämpningar",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp summaformeln och sätt summan större än 40. Lös ut potensen och använd lg.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.946",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En geometrisk summa har tre termer. Den första termen är 4, kvoten är negativ och summan är 172. Bestäm kvoten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Termerna är \\(4\\), \\(4k\\) och \\(4k^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4+4k+4k^2=172\\\\&k^2+k-42=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Grafisk lösning: nollställena till \\(y=k^2+k-42\\)</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"380\" height=\"260\" role=\"img\" aria-label=\"Grafen till y = k² + k − 42. Den skär k-axeln där k = −7 och k = 6.\" style=\"max-width:100%;height:auto\"><title>Grafen till y = k² + k − 42. Den skär k-axeln där k = −7 och k = 6.</title><rect width=\"380\" height=\"260\" fill=\"#fff\"/><line x1=\"64.2\" y1=\"220.0\" x2=\"64.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"100.7\" y1=\"220.0\" x2=\"100.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"137.2\" y1=\"220.0\" x2=\"137.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"173.6\" y1=\"220.0\" x2=\"173.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"210.1\" y1=\"220.0\" x2=\"210.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"246.6\" y1=\"220.0\" x2=\"246.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"283.1\" y1=\"220.0\" x2=\"283.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"319.5\" y1=\"220.0\" x2=\"319.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"356.0\" y1=\"220.0\" x2=\"356.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"162.3\" x2=\"356.0\" y2=\"162.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"133.4\" x2=\"356.0\" y2=\"133.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"104.6\" x2=\"356.0\" y2=\"104.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"46.9\" x2=\"356.0\" y2=\"46.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"356.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"75.7\" x2=\"357.0\" y2=\"75.7\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"366.0,75.7 357.0,79.8 357.0,71.7\" fill=\"#203746\"/><line x1=\"210.1\" y1=\"220.0\" x2=\"210.1\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"210.1,8.0 214.2,17.0 206.1,17.0\" fill=\"#203746\"/><line x1=\"64.2\" y1=\"71.7\" x2=\"64.2\" y2=\"79.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"64.2\" y=\"93.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−8</text><line x1=\"100.7\" y1=\"71.7\" x2=\"100.7\" y2=\"79.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"100.7\" y=\"93.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−6</text><line x1=\"137.2\" y1=\"71.7\" x2=\"137.2\" y2=\"79.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"137.2\" y=\"93.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"173.6\" y1=\"71.7\" x2=\"173.6\" y2=\"79.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"173.6\" y=\"93.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"210.1\" y1=\"71.7\" x2=\"210.1\" y2=\"79.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"246.6\" y1=\"71.7\" x2=\"246.6\" y2=\"79.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"246.6\" y=\"93.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"283.1\" y1=\"71.7\" x2=\"283.1\" y2=\"79.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"283.1\" y=\"93.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"319.5\" y1=\"71.7\" x2=\"319.5\" y2=\"79.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"319.5\" y=\"93.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"356.0\" y1=\"71.7\" x2=\"356.0\" y2=\"79.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"356.0\" y=\"93.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"206.1\" y1=\"162.3\" x2=\"214.1\" y2=\"162.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"202.1\" y=\"166.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−30</text><line x1=\"206.1\" y1=\"133.4\" x2=\"214.1\" y2=\"133.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"202.1\" y=\"137.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−20</text><line x1=\"206.1\" y1=\"104.6\" x2=\"214.1\" y2=\"104.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"202.1\" y=\"109.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−10</text><line x1=\"206.1\" y1=\"46.9\" x2=\"214.1\" y2=\"46.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"202.1\" y=\"51.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"206.1\" y1=\"18.0\" x2=\"214.1\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"202.1\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><text x=\"364.0\" y=\"66.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">k</text><text x=\"219.1\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"57.6,19.2 58.9,22.4 60.2,25.6 61.5,28.8 62.8,31.9 64.1,35.0 65.4,38.0 66.7,41.0 68.0,44.0 69.2,47.0 70.5,49.9 71.8,52.8 73.1,55.7 74.4,58.6 75.7,61.4 77.0,64.2 78.3,67.0 79.6,69.7 80.9,72.4 82.2,75.1 83.5,77.7 84.8,80.4 86.0,83.0 87.3,85.5 88.6,88.0 89.9,90.6 91.2,93.0 92.5,95.5 93.8,97.9 95.1,100.3 96.4,102.6 97.7,105.0 99.0,107.3 100.2,109.5 101.5,111.8 102.8,114.0 104.1,116.2 105.4,118.4 106.7,120.5 108.0,122.6 109.3,124.6 110.6,126.7 111.9,128.7 113.2,130.7 114.5,132.6 115.8,134.6 117.0,136.5 118.3,138.3 119.6,140.2 120.9,142.0 122.2,143.8 123.5,145.5 124.8,147.2 126.1,148.9 127.4,150.6 128.7,152.2 130.0,153.8 131.2,155.4 132.5,157.0 133.8,158.5 135.1,160.0 136.4,161.4 137.7,162.9 139.0,164.3 140.3,165.7 141.6,167.0 142.9,168.3 144.2,169.6 145.5,170.9 146.8,172.1 148.0,173.3 149.3,174.5 150.6,175.6 151.9,176.7 153.2,177.8 154.5,178.9 155.8,179.9 157.1,180.9 158.4,181.9 159.7,182.8 161.0,183.7 162.2,184.6 163.5,185.5 164.8,186.3 166.1,187.1 167.4,187.8 168.7,188.6 170.0,189.3 171.3,190.0 172.6,190.6 173.9,191.3 175.2,191.8 176.5,192.4 177.8,192.9 179.0,193.5 180.3,193.9 181.6,194.4 182.9,194.8 184.2,195.2 185.5,195.6 186.8,195.9 188.1,196.2 189.4,196.5 190.7,196.7 192.0,196.9 193.2,197.1 194.5,197.3 195.8,197.4 197.1,197.5 198.4,197.6 199.7,197.6 201.0,197.6 202.3,197.6 203.6,197.6 204.9,197.5 206.2,197.4 207.5,197.3 208.8,197.1 210.0,196.9 211.3,196.7 212.6,196.5 213.9,196.2 215.2,195.9 216.5,195.6 217.8,195.2 219.1,194.8 220.4,194.4 221.7,193.9 223.0,193.5 224.3,192.9 225.5,192.4 226.8,191.8 228.1,191.3 229.4,190.6 230.7,190.0 232.0,189.3 233.3,188.6 234.6,187.8 235.9,187.1 237.2,186.3 238.5,185.5 239.8,184.6 241.0,183.7 242.3,182.8 243.6,181.9 244.9,180.9 246.2,179.9 247.5,178.9 248.8,177.8 250.1,176.7 251.4,175.6 252.7,174.5 254.0,173.3 255.2,172.1 256.5,170.9 257.8,169.6 259.1,168.3 260.4,167.0 261.7,165.7 263.0,164.3 264.3,162.9 265.6,161.4 266.9,160.0 268.2,158.5 269.5,157.0 270.8,155.4 272.0,153.8 273.3,152.2 274.6,150.6 275.9,148.9 277.2,147.2 278.5,145.5 279.8,143.8 281.1,142.0 282.4,140.2 283.7,138.3 285.0,136.5 286.2,134.6 287.5,132.6 288.8,130.7 290.1,128.7 291.4,126.7 292.7,124.6 294.0,122.6 295.3,120.5 296.6,118.4 297.9,116.2 299.2,114.0 300.5,111.8 301.8,109.5 303.0,107.3 304.3,105.0 305.6,102.6 306.9,100.3 308.2,97.9 309.5,95.5 310.8,93.0 312.1,90.6 313.4,88.0 314.7,85.5 316.0,83.0 317.2,80.4 318.5,77.7 319.8,75.1 321.1,72.4 322.4,69.7 323.7,67.0 325.0,64.2 326.3,61.4 327.6,58.6 328.9,55.7 330.2,52.8 331.5,49.9 332.8,47.0 334.0,44.0 335.3,41.0 336.6,38.0 337.9,35.0 339.2,31.9 340.5,28.8 341.8,25.6 343.1,22.4 344.4,19.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82.5\" cy=\"75.7\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"76.5\" y=\"65.7\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−7</text><circle cx=\"319.5\" cy=\"75.7\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"325.5\" y=\"65.7\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text></svg></span><p>Grafen skär k-axeln där \\(k=-7\\) och \\(k=6\\).</p></li><li><p class=\"facit-rubrik\">Välj den negativa lösningen: \\(k=-7\\)</p><p>Kontroll: \\(4-28+196=172\\).</p></li><li><p class=\"facit-rubrik\">Alternativ: pq-formeln med \\(p=1\\) och \\(q=-42\\)</p><div class=\"facit-matte\">\\[k=-\\frac{1}{2}\\pm\\sqrt{\\frac{1}{4}+42}=-\\frac{1}{2}\\pm\\frac{13}{2}\\]</div><div class=\"facit-matte\">\\[\\begin{aligned}&k_1=6\\\\&k_2=-7\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten är \\(-7\\).</p></div>",
+    "familj": "Beräkna geometriska summor",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -7,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv summan av de tre termerna uttryckt i k. Du får en andragradsekvation.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.947",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En patient tar 200 mg av ett läkemedel varje morgon. Efter ett dygn finns 30 % av läkemedlet kvar i kroppen. Hur mycket läkemedel finns i kroppen direkt efter den femte dosen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den senaste dosen finns kvar helt, den första har minskat i fyra dygn</p><div class=\"facit-matte\">\\[200+200\\cdot0{,}3+200\\cdot0{,}3^2+200\\cdot0{,}3^3+200\\cdot0{,}3^4\\]</div></li><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_5=\\frac{200(0{,}3^5-1)}{0{,}3-1}=\\frac{200\\cdot(-0{,}99757)}{-0{,}7}\\approx285{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns cirka 285 mg i kroppen.</p></div>",
+    "familj": "Geometriska summor i tillämpningar",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 285.02,
+    "tolerans": 0.5,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "mg",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur mycket finns kvar av varje dos? Skriv mängderna som en summa.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.948",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En förening kan välja mellan två bidrag under tio år. Bidrag A är 30 000 kr första året och ökar sedan med 3 % per år. Bidrag B är 30 000 kr första året och ökar sedan med 1 000 kr per år.</p><p>Vilket bidrag ger mest pengar totalt under de tio åren?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bidrag A är en geometrisk summa med \\(k=1{,}03\\)</p><div class=\"facit-matte\">\\[S_{10}=\\frac{30\\,000(1{,}03^{10}-1)}{1{,}03-1}\\approx343\\,916\\]</div></li><li><p class=\"facit-rubrik\">Bidrag B ökar lika mycket varje år: \\(30\\,000+31\\,000+\\cdots+39\\,000\\)</p><div class=\"facit-matte\">\\[10\\cdot\\frac{30\\,000+39\\,000}{2}=345\\,000\\]</div></li><li><p class=\"facit-rubrik\">Jämför summorna: \\(345\\,000-343\\,916=1\\,084\\)</p><p>B ger cirka 1 100 kr mer. Den procentuella ökningen är bara 900 kr det första året.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bidrag B ger mest.</p></div>",
+    "familj": "Geometriska summor i tillämpningar",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Bidrag B ger mest.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Bidrag A ger mest.",
+        "ratt": false,
+        "kommentar": "En procentuell ökning växer till slut snabbast, men under tio år hinner den inte ikapp. Räkna ut båda summorna."
+      },
+      {
+        "txt": "Bidrag B ger mest.",
+        "ratt": true
+      },
+      {
+        "txt": "Bidragen ger lika mycket.",
+        "ratt": false,
+        "kommentar": "3 % av 30 000 kr är 900 kr, inte 1 000 kr. Summorna blir olika."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut summan för båda bidragen. Bidrag B är inte en geometrisk summa.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.949",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>I en geometrisk talföljd är den tredje termen 18 och den sjätte termen 486. Bestäm summan av termerna från och med den tredje till och med den åttonde.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från \\(a_3\\) till \\(a_6\\) multipliceras tre gånger med \\(k\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&18k^3=486\\\\&k^3=27\\\\&k=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Summan börjar på \\(a_3=18\\) och har sex termer</p><p>Termerna \\(a_3,\\,a_4,\\,\\ldots,\\,a_8\\) är sex stycken.</p></li><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S=\\frac{18(3^6-1)}{3-1}=\\frac{18\\cdot728}{2}=6\\,552\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Summan är 6 552.</p></div>",
+    "familj": "Beräkna geometriska summor",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6552,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bestäm kvoten. Summan kan börja på den tredje termen. Hur många termer är det?</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.950",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För en geometrisk talföljd med positiva termer är summan av de två första termerna 15 och summan av de fyra första 75. Bestäm första termen \\(a\\) och kvoten \\(k\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv summorna med termerna</p><div class=\"facit-matte\">\\[\\begin{aligned}&a+ak=15\\\\&a+ak+ak^2+ak^3=75\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(k^2\\) ur de två sista termerna</p><div class=\"facit-matte\">\\[\\begin{aligned}&(a+ak)+k^2(a+ak)=75\\\\&15+15k^2=75\\\\&k^2=4\\\\&k=2\\quad(k\\gt0)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(k=2\\) i \\(a+ak=15\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3a=15\\\\&a=5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\) och \\(k=2\\)</p></div>",
+    "familj": "Beräkna geometriska summor",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      2
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "k"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>De två sista termerna i den längre summan är k² gånger de två första.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.951",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Elin vill ha 100 000 kr på ett konto direkt efter den tionde insättningen. Hon sätter in lika mycket i slutet av varje år, och räntan är 4 % per år. Hur mycket ska hon sätta in varje år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla insättningen \\(x\\) kr</p><div class=\"facit-matte\">\\[x+x\\cdot1{,}04+\\cdots+x\\cdot1{,}04^9=100\\,000\\]</div></li><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[\\frac{x(1{,}04^{10}-1)}{1{,}04-1}=100\\,000\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=\\frac{100\\,000\\cdot0{,}04}{1{,}04^{10}-1}\\approx\\frac{4\\,000}{0{,}48024}\\approx8\\,329\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hon ska sätta in cirka 8 330 kr per år.</p></div>",
+    "familj": "Geometriska summor i tillämpningar",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8329.09,
+    "tolerans": 1,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Kalla insättningen x och skriv kontots värde som en geometrisk summa.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.952",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Hur många termer behövs minst för att summan \\(2+2\\cdot0{,}8+2\\cdot0{,}8^2+\\cdots\\) ska bli större än \\(9{,}8\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summaformeln: \\(S_n=\\dfrac{a(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[\\frac{2(0{,}8^n-1)}{0{,}8-1}=10(1-0{,}8^n)\\gt9{,}8\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(0{,}8^n\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1-0{,}8^n\\gt0{,}98\\\\&0{,}8^n\\lt0{,}02\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera: \\(\\lg0{,}8\\lt0\\), så olikheten vänder</p><div class=\"facit-matte\">\\[n\\gt\\frac{\\lg0{,}02}{\\lg0{,}8}\\approx17{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(S_{17}\\approx9{,}77\\) och \\(S_{18}\\approx9{,}82\\)</p><p>Summan passerar \\(9{,}8\\) först vid den artonde termen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 termer behövs.</p></div>",
+    "familj": "Beräkna geometriska summor",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 18,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv summan med formeln och lös olikheten. Tänk på att lg 0,8 är negativt.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.953",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En geometrisk summa har fyra termer och positiv kvot. Den första termen är 8 och summan är 65. Bestäm kvoten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Termerna är \\(8\\), \\(8k\\), \\(8k^2\\) och \\(8k^3\\)</p><div class=\"facit-matte\">\\[8+8k+8k^2+8k^3=65\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(8+8k+8k^2+8k^3=65\\) i GeoGebra</p><p>Skriv Lös(8+8k+8k^2+8k^3=65). Den enda reella lösningen är \\(k=1{,}5\\).</p></li><li><p class=\"facit-rubrik\">Kontroll: \\(8+12+18+27\\)</p><div class=\"facit-matte\">\\[8+12+18+27=65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten är \\(1{,}5\\).</p></div>",
+    "familj": "Beräkna geometriska summor",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.5,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv summan av de fyra termerna uttryckt i k. Lös tredjegradsekvationen digitalt.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "4.954",
+    "kap": 4,
+    "omr": "geometriska_summor",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Varje morgon tillsätts 150 g klor i en pool. Under ett dygn försvinner 60 % av det klor som finns i vattnet. På lång sikt närmar sig mängden klor direkt efter en tillsats 250 g.</p><p>Efter vilken tillsats är mängden direkt efter tillsatsen för första gången mindre än 0,1 g från 250 g?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängden direkt efter tillsats nummer \\(n\\)</p><div class=\"facit-matte\">\\[S_n=\\frac{150(0{,}4^n-1)}{0{,}4-1}=250(1-0{,}4^n)\\]</div></li><li><p class=\"facit-rubrik\">Avståndet till 250 g är \\(250\\cdot0{,}4^n\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&250\\cdot0{,}4^n\\lt0{,}1\\\\&0{,}4^n\\lt0{,}0004\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera: \\(\\lg0{,}4\\lt0\\), så olikheten vänder</p><div class=\"facit-matte\">\\[n\\gt\\frac{\\lg0{,}0004}{\\lg0{,}4}\\approx8{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(250\\cdot0{,}4^8\\approx0{,}16\\) och \\(250\\cdot0{,}4^9\\approx0{,}07\\)</p><p>Efter 8 tillsatser är avståndet cirka 0,16 g och efter 9 tillsatser cirka 0,07 g.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter den nionde tillsatsen.</p></div>",
+    "familj": "Geometriska summor i tillämpningar",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Andelen som finns kvar är 40 %. Skriv mängden som en geometrisk summa och jämför med 250.</p>",
+    "tillagd": "ma3 geometriska_summor 2026-12-09"
   }
 ];

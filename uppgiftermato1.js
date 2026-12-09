@@ -176462,5 +176462,1256 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Dela med den term som växer snabbast. Vilka termer går då mot 0?</p>",
     "tillagd": "ma3 gransvarde 2026-12-09"
+  },
+  {
+    "id": "2.1602",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "niva": "E",
+    "poang": "3/0/0",
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Beräkna derivatans värde \\(f^{\\prime}(x)\\) i den punkt som beskrivs.</p><p>a) \\(f^{\\prime}(x)=0{,}4\\cdot f(x)\\) och \\(f(x)=15\\)</p><p>b) \\(f^{\\prime}(x)=-0{,}3\\cdot f(x)\\) och \\(f(x)=40\\)</p><p>c) \\(f^{\\prime}(x)=1{,}5\\cdot f(x)\\) och \\(f(x)=0{,}8\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(f(x)=15\\) i \\(f^{\\prime}(x)=0{,}4\\cdot f(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=0{,}4\\cdot15=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(f(x)=40\\) i \\(f^{\\prime}(x)=-0{,}3\\cdot f(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-0{,}3\\cdot40=-12\\]</div></li><li><p class=\"facit-rubrik\">Derivatan är negativ</p><p>Funktionen avtar i den punkten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=-12\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(f(x)=0{,}8\\) i \\(f^{\\prime}(x)=1{,}5\\cdot f(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=1{,}5\\cdot0{,}8=1{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=1{,}2\\)</p></div></div></div></div>",
+    "ledtrad": "<p>Derivatan är konstanten framför f(x) gånger funktionsvärdet.</p>",
+    "rättSvar": [
+      6,
+      -12,
+      1.2
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>Beräkna derivatans värde \\(f^{\\prime}(x)\\) i den punkt som beskrivs.</p>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "fraga": "\\(f^{\\prime}(x)=0{,}4\\cdot f(x)\\) och \\(f(x)=15\\)",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(f(x)=15\\) i \\(f^{\\prime}(x)=0{,}4\\cdot f(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=0{,}4\\cdot15=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=6\\)</p></div>",
+        "ledtrad": "<p>Derivatan är 0,4 gånger funktionsvärdet.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "b",
+        "fraga": "\\(f^{\\prime}(x)=-0{,}3\\cdot f(x)\\) och \\(f(x)=40\\)",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(f(x)=40\\) i \\(f^{\\prime}(x)=-0{,}3\\cdot f(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-0{,}3\\cdot40=-12\\]</div></li><li><p class=\"facit-rubrik\">Derivatan är negativ</p><p>Funktionen avtar i den punkten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=-12\\)</p></div>",
+        "ledtrad": "<p>Multiplicera funktionsvärdet med −0,3. Tänk på tecknet.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "c",
+        "fraga": "\\(f^{\\prime}(x)=1{,}5\\cdot f(x)\\) och \\(f(x)=0{,}8\\)",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(f(x)=0{,}8\\) i \\(f^{\\prime}(x)=1{,}5\\cdot f(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=1{,}5\\cdot0{,}8=1{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=1{,}2\\)</p></div>",
+        "ledtrad": "<p>Multiplicera 1,5 med 0,8. Svaret blir större än 0,8.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      }
+    ],
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1603",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Värdet av en tavla ökar så att \\(V^{\\prime}(t)=0{,}06\\cdot V(t)\\), där \\(V(t)\\) är värdet i kronor och \\(t\\) är tiden i år. Just nu är tavlan värd 25 000 kr.</p><p>Hur snabbt ökar värdet just nu?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(V=25\\,000\\) i \\(V^{\\prime}(t)=0{,}06\\cdot V(t)\\)</p><div class=\"facit-matte\">\\[V^{\\prime}(t)=0{,}06\\cdot25\\,000=1500\\]</div></li><li><p class=\"facit-rubrik\">Derivatan anger kronor per år</p><p>Värdet ökar just nu med 1500 kr per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1500 kr per år</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1500,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr/år",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivatan är 6 % av värdet just då.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1604",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till en funktion \\(f\\) som uppfyller \\(f^{\\prime}(x)=0{,}9\\cdot f(x)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"En växande exponentialkurva. Punkten P på kurvan ligger där y = 5, och en streckad linje går från P till y-axeln\" style=\"max-width:100%;height:auto\"><title>En växande exponentialkurva. Punkten P på kurvan ligger där y = 5, och en streckad linje går från P till y-axeln</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"40.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"102.7\" y1=\"260.0\" x2=\"102.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"165.3\" y1=\"260.0\" x2=\"165.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"228.0\" y1=\"260.0\" x2=\"228.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"290.7\" y1=\"260.0\" x2=\"290.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"322.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"219.7\" x2=\"322.0\" y2=\"219.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"179.3\" x2=\"322.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"139.0\" x2=\"322.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"98.7\" x2=\"322.0\" y2=\"98.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"58.3\" x2=\"322.0\" y2=\"58.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"323.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,260.0 323.0,264.1 323.0,255.9\" fill=\"#203746\"/><line x1=\"102.7\" y1=\"260.0\" x2=\"102.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"102.7,8.0 106.7,17.0 98.6,17.0\" fill=\"#203746\"/><line x1=\"40.0\" y1=\"256.0\" x2=\"40.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"102.7\" y1=\"256.0\" x2=\"102.7\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"165.3\" y1=\"256.0\" x2=\"165.3\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"165.3\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"228.0\" y1=\"256.0\" x2=\"228.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"228.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"290.7\" y1=\"256.0\" x2=\"290.7\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"290.7\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"98.7\" y1=\"260.0\" x2=\"106.7\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"98.7\" y1=\"219.7\" x2=\"106.7\" y2=\"219.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"94.7\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"98.7\" y1=\"179.3\" x2=\"106.7\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"94.7\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"98.7\" y1=\"139.0\" x2=\"106.7\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"94.7\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"98.7\" y1=\"98.7\" x2=\"106.7\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"94.7\" y=\"103.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"98.7\" y1=\"58.3\" x2=\"106.7\" y2=\"58.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"94.7\" y=\"62.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"98.7\" y1=\"18.0\" x2=\"106.7\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"94.7\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><text x=\"330.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"111.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"40.0,255.9 41.1,255.8 42.3,255.8 43.4,255.7 44.6,255.6 45.7,255.5 46.9,255.5 48.0,255.4 49.1,255.3 50.3,255.2 51.4,255.2 52.6,255.1 53.7,255.0 54.9,254.9 56.0,254.8 57.2,254.8 58.3,254.7 59.4,254.6 60.6,254.5 61.7,254.4 62.9,254.3 64.0,254.2 65.2,254.1 66.3,254.0 67.4,253.9 68.6,253.8 69.7,253.7 70.9,253.6 72.0,253.5 73.2,253.4 74.3,253.3 75.5,253.2 76.6,253.1 77.7,253.0 78.9,252.8 80.0,252.7 81.2,252.6 82.3,252.5 83.5,252.3 84.6,252.2 85.7,252.1 86.9,252.0 88.0,251.8 89.2,251.7 90.3,251.6 91.5,251.4 92.6,251.3 93.8,251.1 94.9,251.0 96.0,250.8 97.2,250.7 98.3,250.5 99.5,250.4 100.6,250.2 101.8,250.0 102.9,249.9 104.0,249.7 105.2,249.5 106.3,249.4 107.5,249.2 108.6,249.0 109.8,248.8 110.9,248.6 112.1,248.5 113.2,248.3 114.3,248.1 115.5,247.9 116.6,247.7 117.8,247.5 118.9,247.3 120.1,247.1 121.2,246.8 122.3,246.6 123.5,246.4 124.6,246.2 125.8,245.9 126.9,245.7 128.1,245.5 129.2,245.2 130.3,245.0 131.5,244.7 132.6,244.5 133.8,244.2 134.9,244.0 136.1,243.7 137.2,243.4 138.4,243.2 139.5,242.9 140.6,242.6 141.8,242.3 142.9,242.0 144.1,241.7 145.2,241.4 146.4,241.1 147.5,240.8 148.6,240.5 149.8,240.2 150.9,239.8 152.1,239.5 153.2,239.2 154.4,238.8 155.5,238.5 156.7,238.1 157.8,237.7 158.9,237.4 160.1,237.0 161.2,236.6 162.4,236.2 163.5,235.8 164.7,235.4 165.8,235.0 166.9,234.6 168.1,234.2 169.2,233.8 170.4,233.3 171.5,232.9 172.7,232.4 173.8,232.0 175.0,231.5 176.1,231.1 177.2,230.6 178.4,230.1 179.5,229.6 180.7,229.1 181.8,228.6 183.0,228.1 184.1,227.5 185.2,227.0 186.4,226.4 187.5,225.9 188.7,225.3 189.8,224.7 191.0,224.2 192.1,223.6 193.3,223.0 194.4,222.4 195.5,221.7 196.7,221.1 197.8,220.5 199.0,219.8 200.1,219.1 201.3,218.5 202.4,217.8 203.5,217.1 204.7,216.4 205.8,215.6 207.0,214.9 208.1,214.2 209.3,213.4 210.4,212.6 211.5,211.8 212.7,211.0 213.8,210.2 215.0,209.4 216.1,208.6 217.3,207.7 218.4,206.8 219.6,206.0 220.7,205.1 221.8,204.2 223.0,203.2 224.1,202.3 225.3,201.3 226.4,200.4 227.6,199.4 228.7,198.4 229.8,197.4 231.0,196.3 232.1,195.3 233.3,194.2 234.4,193.1 235.6,192.0 236.7,190.9 237.9,189.7 239.0,188.6 240.1,187.4 241.3,186.2 242.4,185.0 243.6,183.7 244.7,182.4 245.9,181.2 247.0,179.9 248.1,178.5 249.3,177.2 250.4,175.8 251.6,174.4 252.7,173.0 253.9,171.6 255.0,170.1 256.2,168.6 257.3,167.1 258.4,165.6 259.6,164.0 260.7,162.4 261.9,160.8 263.0,159.1 264.2,157.5 265.3,155.8 266.4,154.0 267.6,152.3 268.7,150.5 269.9,148.7 271.0,146.8 272.2,145.0 273.3,143.1 274.5,141.1 275.6,139.2 276.7,137.2 277.9,135.1 279.0,133.1 280.2,131.0 281.3,128.8 282.5,126.6 283.6,124.4 284.7,122.2 285.9,119.9 287.0,117.6 288.2,115.2 289.3,112.8 290.5,110.4 291.6,107.9 292.8,105.4 293.9,102.8 295.0,100.2 296.2,97.6 297.3,94.9 298.5,92.2 299.6,89.4 300.8,86.6 301.9,83.7 303.0,80.8 304.2,77.8 305.3,74.8 306.5,71.7 307.6,68.6 308.8,65.4 309.9,62.2 311.0,58.9 312.2,55.6 313.3,52.2 314.5,48.8\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"102.7\" y1=\"159.2\" x2=\"263.0\" y2=\"159.2\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><circle cx=\"263.0\" cy=\"159.2\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"245.0\" y=\"151.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text><text x=\"284.4\" y=\"34.1\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text></svg></span><p>Bestäm lutningen för tangenten i punkten \\(P\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avläsning: \\(P\\) har \\(y\\)-koordinaten 5</p><p>Den streckade linjen går från \\(P\\) till 5 på \\(y\\)-axeln, så \\(f(x)=5\\) i \\(P\\).</p></li><li><p class=\"facit-rubrik\">Lutningen är \\(f^{\\prime}(x)=0{,}9\\cdot f(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=0{,}9\\cdot5=4{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5</p></div>",
+    "familj": "Proportionalitet i grafer och tabeller",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Du behöver inte veta x-koordinaten. Läs av y-koordinaten för P.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1605",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För vilken av funktionerna är derivatan proportionell mot funktionsvärdet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[f(x)=4e^{-x}\\ \\Rightarrow\\ f^{\\prime}(x)=-4e^{-x}=-1\\cdot f(x)\\]</div></li><li><p class=\"facit-rubrik\">Kvoten \\(\\frac{f^{\\prime}(x)}{f(x)}\\) är konstant bara för exponentialfunktionen</p><p>För de andra funktionerna ändras kvoten med \\(x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=4e^{-x}\\)</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(f(x)=4e^{-x}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(f(x)=3x^2\\)",
+        "ratt": false,
+        "kommentar": "\\(f^{\\prime}(x)=6x\\). Kvoten \\(\\frac{6x}{3x^2}=\\frac2x\\) är inte konstant."
+      },
+      {
+        "txt": "\\(f(x)=x+4\\)",
+        "ratt": false,
+        "kommentar": "\\(f^{\\prime}(x)=1\\) är konstant, men funktionsvärdet ändras. Kvoten är inte konstant."
+      },
+      {
+        "txt": "\\(f(x)=4e^{-x}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(f(x)=e^x+1\\)",
+        "ratt": false,
+        "kommentar": "\\(f^{\\prime}(x)=e^x\\), men \\(f(x)=e^x+1\\). Kvoten \\(\\frac{e^x}{e^x+1}\\) ändras med \\(x\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera varje funktion. Är derivatan ett tal gånger hela funktionen?</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1606",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I tabellen visas några värden för en funktion \\(f\\) och dess derivata. Funktionen uppfyller \\(f^{\\prime}(x)=k\\cdot f(x)\\).</p><table class=\"data\" style=\"width:100%;max-width:460px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\">0</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">50</td><td style=\"text-align:center;white-space:nowrap\">40,94</td><td style=\"text-align:center;white-space:nowrap\">33,52</td></tr><tr><td style=\"text-align:center;white-space:nowrap\">\\(f^{\\prime}(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">−10</td><td style=\"text-align:center;white-space:nowrap\">−8,19</td><td style=\"text-align:center;white-space:nowrap\">−6,70</td></tr></tbody></table><p>Bestäm \\(k\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten \\(k=\\frac{f^{\\prime}(x)}{f(x)}\\) i första kolumnen</p><div class=\"facit-matte\">\\[k=\\frac{-10}{50}=-0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Samma kvot i de andra kolumnerna</p><div class=\"facit-matte\">\\[\\frac{-8{,}19}{40{,}94}\\approx-0{,}2\\qquad\\frac{-6{,}70}{33{,}52}\\approx-0{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-0{,}2\\)</p></div>",
+    "familj": "Proportionalitet i grafer och tabeller",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -0.2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Dela derivatans värde med funktionsvärdet i samma kolumn.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1607",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till en positiv funktion \\(f\\) som uppfyller \\(f^{\\prime}(x)=k\\cdot f(x)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"340\" height=\"260\" role=\"img\" aria-label=\"En avtagande kurva som börjar i (0, 6) och planar ut mot x-axeln\" style=\"max-width:100%;height:auto\"><title>En avtagande kurva som börjar i (0, 6) och planar ut mot x-axeln</title><rect width=\"340\" height=\"260\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"220.0\" x2=\"40.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"87.0\" y1=\"220.0\" x2=\"87.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"134.0\" y1=\"220.0\" x2=\"134.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"181.0\" y1=\"220.0\" x2=\"181.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"228.0\" y1=\"220.0\" x2=\"228.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"275.0\" y1=\"220.0\" x2=\"275.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"220.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"220.0\" x2=\"322.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"191.1\" x2=\"322.0\" y2=\"191.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"162.3\" x2=\"322.0\" y2=\"162.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"133.4\" x2=\"322.0\" y2=\"133.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"104.6\" x2=\"322.0\" y2=\"104.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"75.7\" x2=\"322.0\" y2=\"75.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"46.9\" x2=\"322.0\" y2=\"46.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"220.0\" x2=\"323.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,220.0 323.0,224.1 323.0,215.9\" fill=\"#203746\"/><line x1=\"40.0\" y1=\"220.0\" x2=\"40.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"40.0,8.0 44.0,17.0 36.0,17.0\" fill=\"#203746\"/><line x1=\"40.0\" y1=\"216.0\" x2=\"40.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"87.0\" y1=\"216.0\" x2=\"87.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"87.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"134.0\" y1=\"216.0\" x2=\"134.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"134.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"181.0\" y1=\"216.0\" x2=\"181.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"181.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"228.0\" y1=\"216.0\" x2=\"228.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"228.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"275.0\" y1=\"216.0\" x2=\"275.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"275.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"322.0\" y1=\"216.0\" x2=\"322.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"322.0\" y=\"238.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"36.0\" y1=\"220.0\" x2=\"44.0\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"36.0\" y1=\"191.1\" x2=\"44.0\" y2=\"191.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"195.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"36.0\" y1=\"162.3\" x2=\"44.0\" y2=\"162.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"166.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"36.0\" y1=\"133.4\" x2=\"44.0\" y2=\"133.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"137.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"36.0\" y1=\"104.6\" x2=\"44.0\" y2=\"104.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"109.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"36.0\" y1=\"75.7\" x2=\"44.0\" y2=\"75.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"80.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"36.0\" y1=\"46.9\" x2=\"44.0\" y2=\"46.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"51.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"36.0\" y1=\"18.0\" x2=\"44.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"330.0\" y=\"211.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"49.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"40.0,46.9 41.2,49.0 42.4,51.1 43.5,53.2 44.7,55.3 45.9,57.3 47.0,59.4 48.2,61.4 49.4,63.3 50.6,65.3 51.8,67.2 52.9,69.1 54.1,71.0 55.3,72.8 56.5,74.7 57.6,76.5 58.8,78.2 60.0,80.0 61.1,81.7 62.3,83.5 63.5,85.2 64.7,86.8 65.8,88.5 67.0,90.1 68.2,91.7 69.4,93.3 70.5,94.9 71.7,96.5 72.9,98.0 74.1,99.5 75.2,101.0 76.4,102.5 77.6,103.9 78.8,105.4 79.9,106.8 81.1,108.2 82.3,109.6 83.5,111.0 84.7,112.3 85.8,113.7 87.0,115.0 88.2,116.3 89.3,117.6 90.5,118.8 91.7,120.1 92.9,121.3 94.0,122.6 95.2,123.8 96.4,125.0 97.6,126.2 98.8,127.3 99.9,128.5 101.1,129.6 102.3,130.7 103.5,131.8 104.6,132.9 105.8,134.0 107.0,135.1 108.2,136.1 109.3,137.2 110.5,138.2 111.7,139.2 112.9,140.2 114.0,141.2 115.2,142.2 116.4,143.2 117.5,144.1 118.7,145.1 119.9,146.0 121.1,146.9 122.2,147.8 123.4,148.7 124.6,149.6 125.8,150.5 127.0,151.3 128.1,152.2 129.3,153.0 130.5,153.9 131.7,154.7 132.8,155.5 134.0,156.3 135.2,157.1 136.3,157.9 137.5,158.6 138.7,159.4 139.9,160.2 141.1,160.9 142.2,161.6 143.4,162.4 144.6,163.1 145.8,163.8 146.9,164.5 148.1,165.2 149.3,165.9 150.4,166.5 151.6,167.2 152.8,167.9 154.0,168.5 155.2,169.1 156.3,169.8 157.5,170.4 158.7,171.0 159.8,171.6 161.0,172.2 162.2,172.8 163.4,173.4 164.6,174.0 165.7,174.5 166.9,175.1 168.1,175.7 169.2,176.2 170.4,176.8 171.6,177.3 172.8,177.8 174.0,178.4 175.1,178.9 176.3,179.4 177.5,179.9 178.7,180.4 179.8,180.9 181.0,181.4 182.2,181.8 183.3,182.3 184.5,182.8 185.7,183.3 186.9,183.7 188.1,184.2 189.2,184.6 190.4,185.0 191.6,185.5 192.8,185.9 193.9,186.3 195.1,186.7 196.3,187.2 197.5,187.6 198.6,188.0 199.8,188.4 201.0,188.8 202.2,189.2 203.3,189.5 204.5,189.9 205.7,190.3 206.8,190.7 208.0,191.0 209.2,191.4 210.4,191.7 211.5,192.1 212.7,192.4 213.9,192.8 215.1,193.1 216.2,193.4 217.4,193.8 218.6,194.1 219.8,194.4 221.0,194.7 222.1,195.1 223.3,195.4 224.5,195.7 225.7,196.0 226.8,196.3 228.0,196.6 229.2,196.9 230.3,197.1 231.5,197.4 232.7,197.7 233.9,198.0 235.1,198.3 236.2,198.5 237.4,198.8 238.6,199.1 239.8,199.3 240.9,199.6 242.1,199.8 243.3,200.1 244.4,200.3 245.6,200.6 246.8,200.8 248.0,201.1 249.2,201.3 250.3,201.5 251.5,201.8 252.7,202.0 253.8,202.2 255.0,202.4 256.2,202.6 257.4,202.9 258.6,203.1 259.7,203.3 260.9,203.5 262.1,203.7 263.2,203.9 264.4,204.1 265.6,204.3 266.8,204.5 267.9,204.7 269.1,204.9 270.3,205.1 271.5,205.2 272.6,205.4 273.8,205.6 275.0,205.8 276.2,206.0 277.4,206.1 278.5,206.3 279.7,206.5 280.9,206.6 282.1,206.8 283.2,207.0 284.4,207.1 285.6,207.3 286.8,207.5 287.9,207.6 289.1,207.8 290.3,207.9 291.4,208.1 292.6,208.2 293.8,208.4 295.0,208.5 296.1,208.7 297.3,208.8 298.5,208.9 299.7,209.1 300.8,209.2 302.0,209.3 303.2,209.5 304.4,209.6 305.6,209.7 306.7,209.9 307.9,210.0 309.1,210.1 310.2,210.2 311.4,210.4 312.6,210.5 313.8,210.6 314.9,210.7 316.1,210.8 317.3,210.9 318.5,211.1 319.7,211.2 320.8,211.3 322.0,211.4\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"101.1\" y=\"58.4\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text></svg></span><p>Vilket värde kan \\(k\\) ha?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(x)\\gt0\\) i \\(f^{\\prime}(x)=k\\cdot f(x)\\): tecknet på \\(k\\) avgör tecknet på derivatan</p><p>Grafen avtar överallt, så derivatan är negativ.</p></li><li><p class=\"facit-rubrik\">\\(f^{\\prime}(x)\\lt0\\) kräver \\(k\\lt0\\)</p><p>Av alternativen är bara \\(k=-0{,}5\\) negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-0{,}5\\)</p></div>",
+    "familj": "Proportionalitet i grafer och tabeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(k=-0{,}5\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(k=0{,}5\\)",
+        "ratt": false,
+        "kommentar": "Med ett positivt k blir derivatan positiv och funktionen växande. Grafen avtar."
+      },
+      {
+        "txt": "\\(k=0\\)",
+        "ratt": false,
+        "kommentar": "Med k = 0 blir derivatan 0 överallt, och grafen blir en horisontell linje."
+      },
+      {
+        "txt": "\\(k=-0{,}5\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(k=2\\)",
+        "ratt": false,
+        "kommentar": "Ett positivt k ger en växande funktion som blir allt brantare."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Är grafen växande eller avtagande? Vilket tecken har då derivatan?</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1608",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=e^x\\). Bestäm lutningen för tangenten i den punkt på grafen där \\(y=3{,}5\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^x\\) är \\(e^x\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=e^x=f(x)\\]</div></li><li><p class=\"facit-rubrik\">Lutningen är lika med \\(y\\)-koordinaten</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=f(x)=3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad är derivatan av e^x? Jämför med funktionen själv.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1609",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "niva": "E",
+    "poang": "3/0/0",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Derivatan kan skrivas \\(f^{\\prime}(x)=k\\cdot f(x)\\). Bestäm \\(k\\).</p><p>a) \\(f(x)=3e^{2x}\\)</p><p>b) \\(f(x)=-5e^{-0{,}4x}\\)</p><p>c) \\(f(x)=e^{x/4}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3\\cdot2e^{2x}=2\\cdot3e^{2x}=2f(x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-5\\cdot(-0{,}4)e^{-0{,}4x}=-0{,}4\\cdot\\left(-5e^{-0{,}4x}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Det är \\(-0{,}4\\) gånger \\(f(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-0{,}4f(x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-0{,}4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv exponenten som \\(\\frac x4=0{,}25x\\)</p><div class=\"facit-matte\">\\[f(x)=e^{0{,}25x}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=0{,}25e^{0{,}25x}=0{,}25f(x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}25\\)</p></div></div></div></div>",
+    "ledtrad": "<p>För f(x) = Ce^(kx) är derivatan k gånger funktionen.</p>",
+    "rättSvar": [
+      2,
+      -0.4,
+      0.25
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>Derivatan kan skrivas \\(f^{\\prime}(x)=k\\cdot f(x)\\). Bestäm \\(k\\).</p>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "fraga": "\\(f(x)=3e^{2x}\\)",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3\\cdot2e^{2x}=2\\cdot3e^{2x}=2f(x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2\\)</p></div>",
+        "ledtrad": "<p>Derivera och se vilket tal som står framför 3e^(2x).</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "b",
+        "fraga": "\\(f(x)=-5e^{-0{,}4x}\\)",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-5\\cdot(-0{,}4)e^{-0{,}4x}=-0{,}4\\cdot\\left(-5e^{-0{,}4x}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Det är \\(-0{,}4\\) gånger \\(f(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-0{,}4f(x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-0{,}4\\)</p></div>",
+        "ledtrad": "<p>Konstanten −5 följer med när du deriverar. Det är talet i exponenten som blir k.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "c",
+        "fraga": "\\(f(x)=e^{x/4}\\)",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv exponenten som \\(\\frac x4=0{,}25x\\)</p><div class=\"facit-matte\">\\[f(x)=e^{0{,}25x}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=0{,}25e^{0{,}25x}=0{,}25f(x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}25\\)</p></div>",
+        "ledtrad": "<p>Skriv x/4 som ett tal gånger x.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "arbetsinsats": 2
+      }
+    ],
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1610",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Proportionalitet i grafer och tabeller",
+    "niva": "E",
+    "poang": "2/0/0",
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Figuren visar grafen till en funktion \\(f\\) som uppfyller \\(f^{\\prime}(x)=0{,}5\\cdot f(x)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 280\" width=\"340\" height=\"280\" role=\"img\" aria-label=\"En växande exponentialkurva. Punkten A ligger på y-axeln där y = 2. Punkten B ligger där y = 8, och en streckad linje går från B till y-axeln\" style=\"max-width:100%;height:auto\"><title>En växande exponentialkurva. Punkten A ligger på y-axeln där y = 2. Punkten B ligger där y = 8, och en streckad linje går från B till y-axeln</title><rect width=\"340\" height=\"280\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"240.0\" x2=\"40.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"102.7\" y1=\"240.0\" x2=\"102.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"165.3\" y1=\"240.0\" x2=\"165.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"228.0\" y1=\"240.0\" x2=\"228.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"290.7\" y1=\"240.0\" x2=\"290.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"240.0\" x2=\"322.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"195.6\" x2=\"322.0\" y2=\"195.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"151.2\" x2=\"322.0\" y2=\"151.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"106.8\" x2=\"322.0\" y2=\"106.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"62.4\" x2=\"322.0\" y2=\"62.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"240.0\" x2=\"323.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,240.0 323.0,244.1 323.0,235.9\" fill=\"#203746\"/><line x1=\"102.7\" y1=\"240.0\" x2=\"102.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"102.7,8.0 106.7,17.0 98.6,17.0\" fill=\"#203746\"/><line x1=\"40.0\" y1=\"236.0\" x2=\"40.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"102.7\" y1=\"236.0\" x2=\"102.7\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"165.3\" y1=\"236.0\" x2=\"165.3\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"165.3\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"228.0\" y1=\"236.0\" x2=\"228.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"228.0\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"290.7\" y1=\"236.0\" x2=\"290.7\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"290.7\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"98.7\" y1=\"240.0\" x2=\"106.7\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"98.7\" y1=\"195.6\" x2=\"106.7\" y2=\"195.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"94.7\" y=\"200.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"98.7\" y1=\"151.2\" x2=\"106.7\" y2=\"151.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"94.7\" y=\"155.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"98.7\" y1=\"106.8\" x2=\"106.7\" y2=\"106.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"94.7\" y=\"111.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"98.7\" y1=\"62.4\" x2=\"106.7\" y2=\"62.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"94.7\" y=\"66.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"98.7\" y1=\"18.0\" x2=\"106.7\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"94.7\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><text x=\"330.0\" y=\"231.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"111.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"40.0,213.1 41.2,212.8 42.4,212.6 43.5,212.3 44.7,212.0 45.9,211.8 47.1,211.5 48.2,211.2 49.4,211.0 50.6,210.7 51.8,210.4 52.9,210.1 54.1,209.9 55.3,209.6 56.4,209.3 57.6,209.0 58.8,208.7 60.0,208.4 61.2,208.1 62.3,207.8 63.5,207.5 64.7,207.2 65.8,206.9 67.0,206.6 68.2,206.3 69.4,206.0 70.5,205.6 71.7,205.3 72.9,205.0 74.1,204.7 75.2,204.3 76.4,204.0 77.6,203.6 78.8,203.3 79.9,203.0 81.1,202.6 82.3,202.3 83.5,201.9 84.7,201.5 85.8,201.2 87.0,200.8 88.2,200.4 89.3,200.1 90.5,199.7 91.7,199.3 92.9,198.9 94.1,198.5 95.2,198.2 96.4,197.8 97.6,197.4 98.8,197.0 99.9,196.6 101.1,196.2 102.3,195.7 103.4,195.3 104.6,194.9 105.8,194.5 107.0,194.0 108.1,193.6 109.3,193.2 110.5,192.7 111.7,192.3 112.9,191.8 114.0,191.4 115.2,190.9 116.4,190.5 117.6,190.0 118.7,189.5 119.9,189.1 121.1,188.6 122.2,188.1 123.4,187.6 124.6,187.1 125.8,186.6 127.0,186.1 128.1,185.6 129.3,185.1 130.5,184.6 131.6,184.0 132.8,183.5 134.0,183.0 135.2,182.5 136.4,181.9 137.5,181.4 138.7,180.8 139.9,180.3 141.1,179.7 142.2,179.1 143.4,178.5 144.6,178.0 145.8,177.4 146.9,176.8 148.1,176.2 149.3,175.6 150.4,175.0 151.6,174.4 152.8,173.8 154.0,173.1 155.1,172.5 156.3,171.9 157.5,171.2 158.7,170.6 159.9,169.9 161.0,169.3 162.2,168.6 163.4,167.9 164.6,167.3 165.7,166.6 166.9,165.9 168.1,165.2 169.2,164.5 170.4,163.8 171.6,163.0 172.8,162.3 174.0,161.6 175.1,160.8 176.3,160.1 177.5,159.4 178.7,158.6 179.8,157.8 181.0,157.0 182.2,156.3 183.3,155.5 184.5,154.7 185.7,153.9 186.9,153.1 188.0,152.3 189.2,151.4 190.4,150.6 191.6,149.7 192.8,148.9 193.9,148.0 195.1,147.2 196.3,146.3 197.5,145.4 198.6,144.5 199.8,143.6 201.0,142.7 202.1,141.8 203.3,140.9 204.5,139.9 205.7,139.0 206.8,138.0 208.0,137.1 209.2,136.1 210.4,135.1 211.5,134.2 212.7,133.2 213.9,132.2 215.1,131.1 216.2,130.1 217.4,129.1 218.6,128.0 219.8,127.0 221.0,125.9 222.1,124.8 223.3,123.8 224.5,122.7 225.7,121.6 226.8,120.4 228.0,119.3 229.2,118.2 230.4,117.0 231.5,115.9 232.7,114.7 233.9,113.5 235.0,112.3 236.2,111.1 237.4,109.9 238.6,108.7 239.8,107.4 240.9,106.2 242.1,104.9 243.3,103.7 244.5,102.4 245.6,101.1 246.8,99.8 248.0,98.5 249.2,97.1 250.3,95.8 251.5,94.4 252.7,93.0 253.8,91.7 255.0,90.3 256.2,88.9 257.4,87.4 258.5,86.0 259.7,84.5 260.9,83.1 262.1,81.6 263.2,80.1 264.4,78.6 265.6,77.1 266.8,75.5 268.0,74.0 269.1,72.4 270.3,70.9 271.5,69.3 272.6,67.7 273.8,66.0 275.0,64.4 276.2,62.7 277.4,61.1 278.5,59.4 279.7,57.7 280.9,56.0 282.0,54.2 283.2,52.5 284.4,50.7 285.6,48.9 286.8,47.1 287.9,45.3 289.1,43.5 290.3,41.6 291.5,39.8 292.6,37.9 293.8,36.0 295.0,34.1 296.2,32.1 297.3,30.2 298.5,28.2 299.7,26.2 300.8,24.2 302.0,22.1 303.2,20.1 304.4,18.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"102.7\" y1=\"62.4\" x2=\"276.4\" y2=\"62.4\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><circle cx=\"102.7\" cy=\"195.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"110.7\" y=\"187.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"276.4\" cy=\"62.4\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"258.4\" y=\"54.4\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><text x=\"121.5\" y=\"35.8\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text></svg></span><p>a) Bestäm lutningen för tangenten i \\(A\\).</p><p>b) Bestäm lutningen för tangenten i \\(B\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avläsning: \\(A\\) har \\(y\\)-koordinaten 2</p><div class=\"facit-matte\">\\[f^{\\prime}=0{,}5\\cdot f=0{,}5\\cdot2=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avläsning: \\(B\\) har \\(y\\)-koordinaten 8</p><div class=\"facit-matte\">\\[f^{\\prime}=0{,}5\\cdot f=0{,}5\\cdot8=4\\]</div></li><li><p class=\"facit-rubrik\">Fyra gånger så högt ger fyra gånger så brant</p><p>Lutningen är proportionell mot funktionsvärdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div></div></div></div>",
+    "ledtrad": "<p>Lutningen är 0,5 gånger punktens y-koordinat.</p>",
+    "rättSvar": [
+      1,
+      4
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>Figuren visar grafen till en funktion \\(f\\) som uppfyller \\(f^{\\prime}(x)=0{,}5\\cdot f(x)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 280\" width=\"340\" height=\"280\" role=\"img\" aria-label=\"En växande exponentialkurva. Punkten A ligger på y-axeln där y = 2. Punkten B ligger där y = 8, och en streckad linje går från B till y-axeln\" style=\"max-width:100%;height:auto\"><title>En växande exponentialkurva. Punkten A ligger på y-axeln där y = 2. Punkten B ligger där y = 8, och en streckad linje går från B till y-axeln</title><rect width=\"340\" height=\"280\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"240.0\" x2=\"40.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"102.7\" y1=\"240.0\" x2=\"102.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"165.3\" y1=\"240.0\" x2=\"165.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"228.0\" y1=\"240.0\" x2=\"228.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"290.7\" y1=\"240.0\" x2=\"290.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"240.0\" x2=\"322.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"195.6\" x2=\"322.0\" y2=\"195.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"151.2\" x2=\"322.0\" y2=\"151.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"106.8\" x2=\"322.0\" y2=\"106.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"62.4\" x2=\"322.0\" y2=\"62.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"240.0\" x2=\"323.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,240.0 323.0,244.1 323.0,235.9\" fill=\"#203746\"/><line x1=\"102.7\" y1=\"240.0\" x2=\"102.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"102.7,8.0 106.7,17.0 98.6,17.0\" fill=\"#203746\"/><line x1=\"40.0\" y1=\"236.0\" x2=\"40.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"102.7\" y1=\"236.0\" x2=\"102.7\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"165.3\" y1=\"236.0\" x2=\"165.3\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"165.3\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"228.0\" y1=\"236.0\" x2=\"228.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"228.0\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"290.7\" y1=\"236.0\" x2=\"290.7\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"290.7\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"98.7\" y1=\"240.0\" x2=\"106.7\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"98.7\" y1=\"195.6\" x2=\"106.7\" y2=\"195.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"94.7\" y=\"200.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"98.7\" y1=\"151.2\" x2=\"106.7\" y2=\"151.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"94.7\" y=\"155.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"98.7\" y1=\"106.8\" x2=\"106.7\" y2=\"106.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"94.7\" y=\"111.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"98.7\" y1=\"62.4\" x2=\"106.7\" y2=\"62.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"94.7\" y=\"66.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"98.7\" y1=\"18.0\" x2=\"106.7\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"94.7\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><text x=\"330.0\" y=\"231.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"111.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"40.0,213.1 41.2,212.8 42.4,212.6 43.5,212.3 44.7,212.0 45.9,211.8 47.1,211.5 48.2,211.2 49.4,211.0 50.6,210.7 51.8,210.4 52.9,210.1 54.1,209.9 55.3,209.6 56.4,209.3 57.6,209.0 58.8,208.7 60.0,208.4 61.2,208.1 62.3,207.8 63.5,207.5 64.7,207.2 65.8,206.9 67.0,206.6 68.2,206.3 69.4,206.0 70.5,205.6 71.7,205.3 72.9,205.0 74.1,204.7 75.2,204.3 76.4,204.0 77.6,203.6 78.8,203.3 79.9,203.0 81.1,202.6 82.3,202.3 83.5,201.9 84.7,201.5 85.8,201.2 87.0,200.8 88.2,200.4 89.3,200.1 90.5,199.7 91.7,199.3 92.9,198.9 94.1,198.5 95.2,198.2 96.4,197.8 97.6,197.4 98.8,197.0 99.9,196.6 101.1,196.2 102.3,195.7 103.4,195.3 104.6,194.9 105.8,194.5 107.0,194.0 108.1,193.6 109.3,193.2 110.5,192.7 111.7,192.3 112.9,191.8 114.0,191.4 115.2,190.9 116.4,190.5 117.6,190.0 118.7,189.5 119.9,189.1 121.1,188.6 122.2,188.1 123.4,187.6 124.6,187.1 125.8,186.6 127.0,186.1 128.1,185.6 129.3,185.1 130.5,184.6 131.6,184.0 132.8,183.5 134.0,183.0 135.2,182.5 136.4,181.9 137.5,181.4 138.7,180.8 139.9,180.3 141.1,179.7 142.2,179.1 143.4,178.5 144.6,178.0 145.8,177.4 146.9,176.8 148.1,176.2 149.3,175.6 150.4,175.0 151.6,174.4 152.8,173.8 154.0,173.1 155.1,172.5 156.3,171.9 157.5,171.2 158.7,170.6 159.9,169.9 161.0,169.3 162.2,168.6 163.4,167.9 164.6,167.3 165.7,166.6 166.9,165.9 168.1,165.2 169.2,164.5 170.4,163.8 171.6,163.0 172.8,162.3 174.0,161.6 175.1,160.8 176.3,160.1 177.5,159.4 178.7,158.6 179.8,157.8 181.0,157.0 182.2,156.3 183.3,155.5 184.5,154.7 185.7,153.9 186.9,153.1 188.0,152.3 189.2,151.4 190.4,150.6 191.6,149.7 192.8,148.9 193.9,148.0 195.1,147.2 196.3,146.3 197.5,145.4 198.6,144.5 199.8,143.6 201.0,142.7 202.1,141.8 203.3,140.9 204.5,139.9 205.7,139.0 206.8,138.0 208.0,137.1 209.2,136.1 210.4,135.1 211.5,134.2 212.7,133.2 213.9,132.2 215.1,131.1 216.2,130.1 217.4,129.1 218.6,128.0 219.8,127.0 221.0,125.9 222.1,124.8 223.3,123.8 224.5,122.7 225.7,121.6 226.8,120.4 228.0,119.3 229.2,118.2 230.4,117.0 231.5,115.9 232.7,114.7 233.9,113.5 235.0,112.3 236.2,111.1 237.4,109.9 238.6,108.7 239.8,107.4 240.9,106.2 242.1,104.9 243.3,103.7 244.5,102.4 245.6,101.1 246.8,99.8 248.0,98.5 249.2,97.1 250.3,95.8 251.5,94.4 252.7,93.0 253.8,91.7 255.0,90.3 256.2,88.9 257.4,87.4 258.5,86.0 259.7,84.5 260.9,83.1 262.1,81.6 263.2,80.1 264.4,78.6 265.6,77.1 266.8,75.5 268.0,74.0 269.1,72.4 270.3,70.9 271.5,69.3 272.6,67.7 273.8,66.0 275.0,64.4 276.2,62.7 277.4,61.1 278.5,59.4 279.7,57.7 280.9,56.0 282.0,54.2 283.2,52.5 284.4,50.7 285.6,48.9 286.8,47.1 287.9,45.3 289.1,43.5 290.3,41.6 291.5,39.8 292.6,37.9 293.8,36.0 295.0,34.1 296.2,32.1 297.3,30.2 298.5,28.2 299.7,26.2 300.8,24.2 302.0,22.1 303.2,20.1 304.4,18.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"102.7\" y1=\"62.4\" x2=\"276.4\" y2=\"62.4\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><circle cx=\"102.7\" cy=\"195.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"110.7\" y=\"187.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"276.4\" cy=\"62.4\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"258.4\" y=\"54.4\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><text x=\"121.5\" y=\"35.8\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text></svg></span>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "fraga": "Bestäm lutningen för tangenten i \\(A\\).",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avläsning: \\(A\\) har \\(y\\)-koordinaten 2</p><div class=\"facit-matte\">\\[f^{\\prime}=0{,}5\\cdot f=0{,}5\\cdot2=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
+        "ledtrad": "<p>Läs av y-koordinaten för A och använd sambandet.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "b",
+        "fraga": "Bestäm lutningen för tangenten i \\(B\\).",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avläsning: \\(B\\) har \\(y\\)-koordinaten 8</p><div class=\"facit-matte\">\\[f^{\\prime}=0{,}5\\cdot f=0{,}5\\cdot8=4\\]</div></li><li><p class=\"facit-rubrik\">Fyra gånger så högt ger fyra gånger så brant</p><p>Lutningen är proportionell mot funktionsvärdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
+        "ledtrad": "<p>Läs av y-koordinaten för B. Du behöver inte x-koordinaten.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      }
+    ],
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1611",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En positiv funktion \\(f\\) uppfyller \\(f^{\\prime}(x)=-0{,}6\\cdot f(x)\\).</p><p>Vilket påstående om grafen stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tecknet: \\(f^{\\prime}(x)=-0{,}6\\cdot f(x)\\lt0\\) när \\(f(x)\\gt0\\)</p><p>Grafen avtar överallt.</p></li><li><p class=\"facit-rubrik\">Lutningens storlek är \\(0{,}6\\cdot f(x)\\)</p><p>När funktionsvärdet minskar blir lutningen allt mindre brant. Grafen planar ut mot x-axeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen avtar och planar ut mot x-axeln.</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Grafen avtar och planar ut mot x-axeln.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Grafen är växande.",
+        "ratt": false,
+        "kommentar": "Derivatan är −0,6 gånger ett positivt tal och därför negativ. Grafen avtar."
+      },
+      {
+        "txt": "Grafen avtar och blir allt brantare.",
+        "ratt": false,
+        "kommentar": "När f(x) minskar blir också lutningen mindre brant. Grafen planar ut."
+      },
+      {
+        "txt": "Grafen avtar och planar ut mot x-axeln.",
+        "ratt": true
+      },
+      {
+        "txt": "Grafen avtar med konstant lutning.",
+        "ratt": false,
+        "kommentar": "Lutningen −0,6·f(x) ändras när f(x) ändras. Grafen är ingen rät linje."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket tecken har derivatan? Vad händer med derivatan när f(x) blir mindre?</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1612",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Virkesmängden i en skog växer så att \\(V^{\\prime}(t)=0{,}03\\cdot V(t)\\), där \\(V(t)\\) är mängden i m³ och \\(t\\) är tiden i år. Just nu växer skogen med 450 m³ per år.</p><p>Hur stor är virkesmängden just nu?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(V^{\\prime}(t)=450\\) i \\(V^{\\prime}(t)=0{,}03\\cdot V(t)\\)</p><div class=\"facit-matte\">\\[450=0{,}03\\cdot V\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(V\\)</p><div class=\"facit-matte\">\\[V=\\frac{450}{0{,}03}=15\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 000 m³</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 15000,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m³",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Tillväxten 450 m³ per år är 3 % av virkesmängden.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1613",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Funktionerna \\(f\\) och \\(g\\) uppfyller \\(f^{\\prime}(x)=0{,}4\\cdot f(x)\\) och \\(g^{\\prime}(x)=0{,}1\\cdot g(x)\\). Där \\(x=a\\) har båda funktionerna värdet 40.</p><p>Hur mycket större är lutningen för grafen till \\(f\\) än för grafen till \\(g\\) där \\(x=a\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen för \\(f\\): \\(f^{\\prime}(a)=0{,}4\\cdot f(a)\\)</p><div class=\"facit-matte\">\\[0{,}4\\cdot40=16\\]</div></li><li><p class=\"facit-rubrik\">Lutningen för \\(g\\): \\(g^{\\prime}(a)=0{,}1\\cdot g(a)\\)</p><div class=\"facit-matte\">\\[0{,}1\\cdot40=4\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mellan lutningarna</p><div class=\"facit-matte\">\\[16-4=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Beräkna de två lutningarna var för sig och subtrahera.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1614",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till en funktion \\(f\\) som uppfyller \\(f^{\\prime}(x)=k\\cdot f(x)\\), och tangenten i punkten \\(P(2,\\,4)\\). Tangenten skär \\(x\\)-axeln där \\(x=-3\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" role=\"img\" aria-label=\"En växande kurva genom P(2, 4) och en rät tangent som rör kurvan i P och skär x-axeln i x = −3\" style=\"max-width:100%;height:auto\"><title>En växande kurva genom P(2, 4) och en rät tangent som rör kurvan i P och skär x-axeln i x = −3</title><rect width=\"380\" height=\"290\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"40.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"75.8\" y1=\"250.0\" x2=\"75.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"111.6\" y1=\"250.0\" x2=\"111.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"147.3\" y1=\"250.0\" x2=\"147.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"183.1\" y1=\"250.0\" x2=\"183.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"218.9\" y1=\"250.0\" x2=\"218.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"254.7\" y1=\"250.0\" x2=\"254.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"290.4\" y1=\"250.0\" x2=\"290.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"326.2\" y1=\"250.0\" x2=\"326.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"250.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"362.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"224.2\" x2=\"362.0\" y2=\"224.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"198.4\" x2=\"362.0\" y2=\"198.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"172.7\" x2=\"362.0\" y2=\"172.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"146.9\" x2=\"362.0\" y2=\"146.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"121.1\" x2=\"362.0\" y2=\"121.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"95.3\" x2=\"362.0\" y2=\"95.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"69.6\" x2=\"362.0\" y2=\"69.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"43.8\" x2=\"362.0\" y2=\"43.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"363.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,250.0 363.0,254.1 363.0,245.9\" fill=\"#203746\"/><line x1=\"183.1\" y1=\"250.0\" x2=\"183.1\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"183.1,8.0 187.2,17.0 179.1,17.0\" fill=\"#203746\"/><line x1=\"40.0\" y1=\"246.0\" x2=\"40.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"75.8\" y1=\"246.0\" x2=\"75.8\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"75.8\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"111.6\" y1=\"246.0\" x2=\"111.6\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"111.6\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"147.3\" y1=\"246.0\" x2=\"147.3\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"147.3\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"183.1\" y1=\"246.0\" x2=\"183.1\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"218.9\" y1=\"246.0\" x2=\"218.9\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"218.9\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"254.7\" y1=\"246.0\" x2=\"254.7\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"254.7\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"290.4\" y1=\"246.0\" x2=\"290.4\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"290.4\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"326.2\" y1=\"246.0\" x2=\"326.2\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"326.2\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"362.0\" y1=\"246.0\" x2=\"362.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"179.1\" y1=\"250.0\" x2=\"187.1\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"179.1\" y1=\"224.2\" x2=\"187.1\" y2=\"224.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"175.1\" y=\"228.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"179.1\" y1=\"198.4\" x2=\"187.1\" y2=\"198.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"175.1\" y=\"202.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"179.1\" y1=\"172.7\" x2=\"187.1\" y2=\"172.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"175.1\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"179.1\" y1=\"146.9\" x2=\"187.1\" y2=\"146.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"175.1\" y=\"151.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"179.1\" y1=\"121.1\" x2=\"187.1\" y2=\"121.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"175.1\" y=\"125.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"179.1\" y1=\"95.3\" x2=\"187.1\" y2=\"95.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"175.1\" y=\"99.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"179.1\" y1=\"69.6\" x2=\"187.1\" y2=\"69.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"175.1\" y=\"74.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><line x1=\"179.1\" y1=\"43.8\" x2=\"187.1\" y2=\"43.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"175.1\" y=\"48.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"179.1\" y1=\"18.0\" x2=\"187.1\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"175.1\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9</text><text x=\"370.0\" y=\"241.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"192.1\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"40.0,218.9 41.3,218.7 42.7,218.5 44.0,218.2 45.4,218.0 46.7,217.8 48.1,217.5 49.4,217.3 50.7,217.0 52.1,216.8 53.4,216.5 54.8,216.3 56.1,216.0 57.4,215.8 58.8,215.5 60.1,215.2 61.5,215.0 62.8,214.7 64.1,214.5 65.5,214.2 66.8,213.9 68.2,213.6 69.5,213.4 70.9,213.1 72.2,212.8 73.5,212.5 74.9,212.3 76.2,212.0 77.6,211.7 78.9,211.4 80.2,211.1 81.6,210.8 82.9,210.5 84.3,210.2 85.6,209.9 87.0,209.6 88.3,209.3 89.6,209.0 91.0,208.7 92.3,208.4 93.7,208.1 95.0,207.8 96.4,207.4 97.7,207.1 99.0,206.8 100.4,206.5 101.7,206.1 103.1,205.8 104.4,205.5 105.7,205.2 107.1,204.8 108.4,204.5 109.8,204.1 111.1,203.8 112.4,203.4 113.8,203.1 115.1,202.7 116.5,202.4 117.8,202.0 119.2,201.7 120.5,201.3 121.8,200.9 123.2,200.6 124.5,200.2 125.9,199.8 127.2,199.4 128.6,199.1 129.9,198.7 131.2,198.3 132.6,197.9 133.9,197.5 135.3,197.1 136.6,196.7 137.9,196.3 139.3,195.9 140.6,195.5 142.0,195.1 143.3,194.7 144.6,194.3 146.0,193.8 147.3,193.4 148.7,193.0 150.0,192.6 151.4,192.1 152.7,191.7 154.0,191.2 155.4,190.8 156.7,190.4 158.1,189.9 159.4,189.5 160.8,189.0 162.1,188.5 163.4,188.1 164.8,187.6 166.1,187.1 167.5,186.7 168.8,186.2 170.1,185.7 171.5,185.2 172.8,184.7 174.2,184.3 175.5,183.8 176.9,183.3 178.2,182.8 179.5,182.3 180.9,181.7 182.2,181.2 183.6,180.7 184.9,180.2 186.2,179.7 187.6,179.1 188.9,178.6 190.3,178.1 191.6,177.5 193.0,177.0 194.3,176.4 195.6,175.9 197.0,175.3 198.3,174.8 199.7,174.2 201.0,173.6 202.3,173.0 203.7,172.5 205.0,171.9 206.4,171.3 207.7,170.7 209.0,170.1 210.4,169.5 211.7,168.9 213.1,168.3 214.4,167.7 215.8,167.0 217.1,166.4 218.4,165.8 219.8,165.2 221.1,164.5 222.5,163.9 223.8,163.2 225.1,162.6 226.5,161.9 227.8,161.3 229.2,160.6 230.5,159.9 231.9,159.2 233.2,158.5 234.5,157.9 235.9,157.2 237.2,156.5 238.6,155.8 239.9,155.1 241.2,154.3 242.6,153.6 243.9,152.9 245.3,152.2 246.6,151.4 248.0,150.7 249.3,149.9 250.6,149.2 252.0,148.4 253.3,147.7 254.7,146.9 256.0,146.1 257.4,145.3 258.7,144.5 260.0,143.7 261.4,142.9 262.7,142.1 264.1,141.3 265.4,140.5 266.7,139.7 268.1,138.9 269.4,138.0 270.8,137.2 272.1,136.3 273.5,135.5 274.8,134.6 276.1,133.7 277.5,132.9 278.8,132.0 280.2,131.1 281.5,130.2 282.8,129.3 284.2,128.4 285.5,127.5 286.9,126.6 288.2,125.6 289.5,124.7 290.9,123.7 292.2,122.8 293.6,121.8 294.9,120.9 296.3,119.9 297.6,118.9 298.9,117.9 300.3,116.9 301.6,115.9 303.0,114.9 304.3,113.9 305.6,112.9 307.0,111.9 308.3,110.8 309.7,109.8 311.0,108.7 312.4,107.6 313.7,106.6 315.0,105.5 316.4,104.4 317.7,103.3 319.1,102.2 320.4,101.1 321.8,100.0 323.1,98.8 324.4,97.7 325.8,96.6 327.1,95.4 328.5,94.2 329.8,93.1 331.1,91.9 332.5,90.7 333.8,89.5 335.2,88.3 336.5,87.1 337.8,85.8 339.2,84.6 340.5,83.4 341.9,82.1 343.2,80.8 344.6,79.6 345.9,78.3 347.2,77.0 348.6,75.7 349.9,74.4 351.3,73.1 352.6,71.7 354.0,70.4 355.3,69.0 356.6,67.7 358.0,66.3 359.3,64.9 360.7,63.5 362.0,62.1\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"75.8,250.0 77.0,249.3 78.2,248.6 79.4,247.9 80.5,247.3 81.7,246.6 82.9,245.9 84.1,245.2 85.3,244.5 86.5,243.8 87.7,243.1 88.9,242.4 90.1,241.8 91.3,241.1 92.5,240.4 93.7,239.7 94.9,239.0 96.1,238.3 97.2,237.6 98.4,236.9 99.6,236.3 100.8,235.6 102.0,234.9 103.2,234.2 104.4,233.5 105.6,232.8 106.8,232.1 108.0,231.4 109.2,230.8 110.4,230.1 111.6,229.4 112.7,228.7 113.9,228.0 115.1,227.3 116.3,226.6 117.5,225.9 118.7,225.3 119.9,224.6 121.1,223.9 122.3,223.2 123.5,222.5 124.7,221.8 125.9,221.1 127.1,220.4 128.3,219.8 129.4,219.1 130.6,218.4 131.8,217.7 133.0,217.0 134.2,216.3 135.4,215.6 136.6,214.9 137.8,214.3 139.0,213.6 140.2,212.9 141.4,212.2 142.6,211.5 143.8,210.8 144.9,210.1 146.1,209.4 147.3,208.8 148.5,208.1 149.7,207.4 150.9,206.7 152.1,206.0 153.3,205.3 154.5,204.6 155.7,203.9 156.9,203.3 158.1,202.6 159.3,201.9 160.5,201.2 161.6,200.5 162.8,199.8 164.0,199.1 165.2,198.4 166.4,197.8 167.6,197.1 168.8,196.4 170.0,195.7 171.2,195.0 172.4,194.3 173.6,193.6 174.8,192.9 176.0,192.3 177.1,191.6 178.3,190.9 179.5,190.2 180.7,189.5 181.9,188.8 183.1,188.1 184.3,187.4 185.5,186.8 186.7,186.1 187.9,185.4 189.1,184.7 190.3,184.0 191.5,183.3 192.7,182.6 193.8,181.9 195.0,181.3 196.2,180.6 197.4,179.9 198.6,179.2 199.8,178.5 201.0,177.8 202.2,177.1 203.4,176.4 204.6,175.8 205.8,175.1 207.0,174.4 208.2,173.7 209.3,173.0 210.5,172.3 211.7,171.6 212.9,170.9 214.1,170.3 215.3,169.6 216.5,168.9 217.7,168.2 218.9,167.5 220.1,166.8 221.3,166.1 222.5,165.4 223.7,164.8 224.9,164.1 226.0,163.4 227.2,162.7 228.4,162.0 229.6,161.3 230.8,160.6 232.0,159.9 233.2,159.3 234.4,158.6 235.6,157.9 236.8,157.2 238.0,156.5 239.2,155.8 240.4,155.1 241.5,154.5 242.7,153.8 243.9,153.1 245.1,152.4 246.3,151.7 247.5,151.0 248.7,150.3 249.9,149.6 251.1,149.0 252.3,148.3 253.5,147.6 254.7,146.9 255.9,146.2 257.1,145.5 258.2,144.8 259.4,144.1 260.6,143.5 261.8,142.8 263.0,142.1 264.2,141.4 265.4,140.7 266.6,140.0 267.8,139.3 269.0,138.6 270.2,138.0 271.4,137.3 272.6,136.6 273.7,135.9 274.9,135.2 276.1,134.5 277.3,133.8 278.5,133.1 279.7,132.5 280.9,131.8 282.1,131.1 283.3,130.4 284.5,129.7 285.7,129.0 286.9,128.3 288.1,127.6 289.3,127.0 290.4,126.3 291.6,125.6 292.8,124.9 294.0,124.2 295.2,123.5 296.4,122.8 297.6,122.1 298.8,121.5 300.0,120.8 301.2,120.1 302.4,119.4 303.6,118.7 304.8,118.0 305.9,117.3 307.1,116.6 308.3,116.0 309.5,115.3 310.7,114.6 311.9,113.9 313.1,113.2 314.3,112.5 315.5,111.8 316.7,111.1 317.9,110.5 319.1,109.8 320.3,109.1 321.5,108.4 322.6,107.7 323.8,107.0 325.0,106.3 326.2,105.6 327.4,105.0 328.6,104.3 329.8,103.6 331.0,102.9 332.2,102.2 333.4,101.5 334.6,100.8 335.8,100.1 337.0,99.5 338.1,98.8 339.3,98.1 340.5,97.4 341.7,96.7 342.9,96.0 344.1,95.3 345.3,94.6 346.5,94.0 347.7,93.3\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"254.7\" cy=\"146.9\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"248.7\" y=\"134.9\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text><circle cx=\"75.8\" cy=\"250.0\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"43.6\" y=\"183.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text></svg></span><p>Bestäm \\(k\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning: \\(\\frac{\\Delta y}{\\Delta x}\\) mellan \\((-3,\\,0)\\) och \\(P(2,\\,4)\\)</p><div class=\"facit-matte\">\\[\\frac{4-0}{2-(-3)}=\\frac45=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">Sambandet \\(f^{\\prime}(2)=k\\cdot f(2)\\)</p><div class=\"facit-matte\">\\[0{,}8=k\\cdot4\\quad\\Rightarrow\\quad k=0{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}2\\)</p></div>",
+    "familj": "Proportionalitet i grafer och tabeller",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Tangentens lutning är derivatans värde i P. Hur stor är lutningen?</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1615",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett radioaktivt ämne sönderfaller så att \\(M^{\\prime}(t)=k\\cdot M(t)\\), där \\(M(t)\\) är massan i gram och \\(t\\) är tiden i år. När det finns 80 g kvar minskar massan med 12 g per år.</p><p>Med hur många gram per år minskar massan när det finns 50 g kvar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(k\\) ur \\(M^{\\prime}(t)=k\\cdot M(t)\\)</p><div class=\"facit-matte\">\\[-12=k\\cdot80\\quad\\Rightarrow\\quad k=-0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(M=50\\)</p><div class=\"facit-matte\">\\[M^{\\prime}(t)=-0{,}15\\cdot50=-7{,}5\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet betyder att massan minskar</p><p>Massan minskar med 7,5 g per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 g per år</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "g/år",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först k. Massan minskar, så derivatan är negativ.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1616",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\dfrac{6}{e^{0{,}8x}}\\).</p><p>Bestäm konstanten \\(k\\) i sambandet \\(f^{\\prime}(x)=k\\cdot f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen \\(\\frac1{e^{a}}=e^{-a}\\)</p><div class=\"facit-matte\">\\[f(x)=6e^{-0{,}8x}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=6\\cdot(-0{,}8)e^{-0{,}8x}=-0{,}8f(x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-0{,}8\\)</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -0.8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv om funktionen så att e står i täljaren.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1617",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I tabellen visas några värden för en exponentialfunktion \\(f\\). Det gäller också att \\(f^{\\prime}(0)\\approx2{,}08\\).</p><table class=\"data\" style=\"width:100%;max-width:460px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\">0</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">3</td><td style=\"text-align:center;white-space:nowrap\">6</td><td style=\"text-align:center;white-space:nowrap\">12</td><td style=\"text-align:center;white-space:nowrap\">24</td></tr></tbody></table><p>Bestäm \\(f^{\\prime}(2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är proportionell mot funktionsvärdet: \\(f^{\\prime}(x)=k\\cdot f(x)\\)</p><div class=\"facit-matte\">\\[k=\\frac{f^{\\prime}(0)}{f(0)}\\approx\\frac{2{,}08}{3}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(f(2)=12\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(2)=k\\cdot12\\approx\\frac{2{,}08}{3}\\cdot12=2{,}08\\cdot4\\approx8{,}32\\]</div></li><li><p class=\"facit-rubrik\">Fyra gånger så stort funktionsvärde ger fyra gånger så stor derivata</p><p>\\(f(2)=4f(0)\\), så \\(f^{\\prime}(2)=4f^{\\prime}(0)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(2)\\approx8{,}32\\)</p></div>",
+    "familj": "Proportionalitet i grafer och tabeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8.32,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur många gånger större är f(2) än f(0)? Samma sak gäller för derivatan.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1618",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "niva": "E",
+    "poang": "3/0/0",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Funktionen \\(f\\) uppfyller \\(f^{\\prime}(x)=k\\cdot f(x)\\). Det gäller att \\(f(2)=50\\) och \\(f^{\\prime}(2)=-15\\).</p><p>a) Bestäm \\(k\\).</p><p>b) Bestäm \\(f^{\\prime}(x)\\) i den punkt där \\(f(x)=12\\).</p><p>c) Bestäm \\(f(x)\\) i den punkt där tangenten har lutningen \\(-6\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i \\(f^{\\prime}(x)=k\\cdot f(x)\\)</p><div class=\"facit-matte\">\\[-15=k\\cdot50\\quad\\Rightarrow\\quad k=-0{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-0{,}3\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(k=-0{,}3\\) och \\(f(x)=12\\) i \\(f^{\\prime}(x)=k\\cdot f(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-0{,}3\\cdot12=-3{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=-3{,}6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(f^{\\prime}(x)=-6\\) i \\(f^{\\prime}(x)=-0{,}3\\cdot f(x)\\)</p><div class=\"facit-matte\">\\[-6=-0{,}3\\cdot f(x)\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(f(x)\\)</p><div class=\"facit-matte\">\\[f(x)=\\frac{-6}{-0{,}3}=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=20\\)</p></div></div></div></div>",
+    "ledtrad": "<p>Sambandet f′(x) = k·f(x) gäller i varje punkt. Bestäm k först.</p>",
+    "rättSvar": [
+      -0.3,
+      -3.6,
+      20
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>Funktionen \\(f\\) uppfyller \\(f^{\\prime}(x)=k\\cdot f(x)\\). Det gäller att \\(f(2)=50\\) och \\(f^{\\prime}(2)=-15\\).</p>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "fraga": "Bestäm \\(k\\).",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i \\(f^{\\prime}(x)=k\\cdot f(x)\\)</p><div class=\"facit-matte\">\\[-15=k\\cdot50\\quad\\Rightarrow\\quad k=-0{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-0{,}3\\)</p></div>",
+        "ledtrad": "<p>Dela derivatans värde med funktionsvärdet.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "b",
+        "fraga": "Det gäller att \\(k=-0{,}3\\). Bestäm \\(f^{\\prime}(x)\\) i den punkt där \\(f(x)=12\\).",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(k=-0{,}3\\) och \\(f(x)=12\\) i \\(f^{\\prime}(x)=k\\cdot f(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-0{,}3\\cdot12=-3{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=-3{,}6\\)</p></div>",
+        "ledtrad": "<p>Derivatan är k gånger funktionsvärdet.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "c",
+        "fraga": "Det gäller att \\(k=-0{,}3\\). Bestäm \\(f(x)\\) i den punkt där tangenten har lutningen \\(-6\\).",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(f^{\\prime}(x)=-6\\) i \\(f^{\\prime}(x)=-0{,}3\\cdot f(x)\\)</p><div class=\"facit-matte\">\\[-6=-0{,}3\\cdot f(x)\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(f(x)\\)</p><div class=\"facit-matte\">\\[f(x)=\\frac{-6}{-0{,}3}=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=20\\)</p></div>",
+        "ledtrad": "<p>Tangentens lutning är derivatans värde. Lös ut f(x).</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "arbetsinsats": 2
+      }
+    ],
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1619",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till \\(f(x)=12e^{-0{,}5x}\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"En avtagande kurva som börjar i (0, 12) och planar ut mot x-axeln\" style=\"max-width:100%;height:auto\"><title>En avtagande kurva som börjar i (0, 12) och planar ut mot x-axeln</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"40.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"87.0\" y1=\"260.0\" x2=\"87.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"134.0\" y1=\"260.0\" x2=\"134.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"181.0\" y1=\"260.0\" x2=\"181.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"228.0\" y1=\"260.0\" x2=\"228.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"275.0\" y1=\"260.0\" x2=\"275.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"260.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"322.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"219.7\" x2=\"322.0\" y2=\"219.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"179.3\" x2=\"322.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"139.0\" x2=\"322.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"98.7\" x2=\"322.0\" y2=\"98.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"58.3\" x2=\"322.0\" y2=\"58.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"323.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,260.0 323.0,264.1 323.0,255.9\" fill=\"#203746\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"40.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"40.0,8.0 44.0,17.0 36.0,17.0\" fill=\"#203746\"/><line x1=\"40.0\" y1=\"256.0\" x2=\"40.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"87.0\" y1=\"256.0\" x2=\"87.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"87.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"134.0\" y1=\"256.0\" x2=\"134.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"134.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"181.0\" y1=\"256.0\" x2=\"181.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"181.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"228.0\" y1=\"256.0\" x2=\"228.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"228.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"275.0\" y1=\"256.0\" x2=\"275.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"275.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"322.0\" y1=\"256.0\" x2=\"322.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"322.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"36.0\" y1=\"260.0\" x2=\"44.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"36.0\" y1=\"219.7\" x2=\"44.0\" y2=\"219.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"36.0\" y1=\"179.3\" x2=\"44.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"36.0\" y1=\"139.0\" x2=\"44.0\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"36.0\" y1=\"98.7\" x2=\"44.0\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"103.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"36.0\" y1=\"58.3\" x2=\"44.0\" y2=\"58.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"62.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"36.0\" y1=\"18.0\" x2=\"44.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><text x=\"330.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"49.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"40.0,18.0 41.2,21.0 42.4,24.0 43.5,26.9 44.7,29.8 45.9,32.7 47.0,35.5 48.2,38.3 49.4,41.0 50.6,43.7 51.8,46.4 52.9,49.1 54.1,51.7 55.3,54.3 56.5,56.9 57.6,59.4 58.8,61.9 60.0,64.3 61.1,66.8 62.3,69.2 63.5,71.5 64.7,73.9 65.8,76.2 67.0,78.5 68.2,80.7 69.4,82.9 70.5,85.1 71.7,87.3 72.9,89.5 74.1,91.6 75.2,93.7 76.4,95.7 77.6,97.8 78.8,99.8 79.9,101.8 81.1,103.8 82.3,105.7 83.5,107.6 84.7,109.5 85.8,111.4 87.0,113.2 88.2,115.0 89.3,116.8 90.5,118.6 91.7,120.4 92.9,122.1 94.0,123.8 95.2,125.5 96.4,127.2 97.6,128.8 98.8,130.5 99.9,132.1 101.1,133.7 102.3,135.2 103.5,136.8 104.6,138.3 105.8,139.8 107.0,141.3 108.2,142.8 109.3,144.2 110.5,145.7 111.7,147.1 112.9,148.5 114.0,149.9 115.2,151.3 116.4,152.6 117.5,153.9 118.7,155.3 119.9,156.6 121.1,157.9 122.2,159.1 123.4,160.4 124.6,161.6 125.8,162.8 127.0,164.0 128.1,165.2 129.3,166.4 130.5,167.6 131.7,168.7 132.8,169.9 134.0,171.0 135.2,172.1 136.3,173.2 137.5,174.2 138.7,175.3 139.9,176.4 141.1,177.4 142.2,178.4 143.4,179.4 144.6,180.4 145.8,181.4 146.9,182.4 148.1,183.4 149.3,184.3 150.4,185.3 151.6,186.2 152.8,187.1 154.0,188.0 155.2,188.9 156.3,189.8 157.5,190.7 158.7,191.5 159.8,192.4 161.0,193.2 162.2,194.0 163.4,194.9 164.6,195.7 165.7,196.5 166.9,197.3 168.1,198.0 169.2,198.8 170.4,199.6 171.6,200.3 172.8,201.1 174.0,201.8 175.1,202.5 176.3,203.2 177.5,203.9 178.7,204.6 179.8,205.3 181.0,206.0 182.2,206.7 183.3,207.3 184.5,208.0 185.7,208.6 186.9,209.3 188.1,209.9 189.2,210.5 190.4,211.1 191.6,211.7 192.8,212.3 193.9,212.9 195.1,213.5 196.3,214.1 197.5,214.7 198.6,215.2 199.8,215.8 201.0,216.3 202.2,216.9 203.3,217.4 204.5,217.9 205.7,218.5 206.8,219.0 208.0,219.5 209.2,220.0 210.4,220.5 211.5,221.0 212.7,221.5 213.9,221.9 215.1,222.4 216.2,222.9 217.4,223.3 218.6,223.8 219.8,224.3 221.0,224.7 222.1,225.1 223.3,225.6 224.5,226.0 225.7,226.4 226.8,226.8 228.0,227.2 229.2,227.7 230.3,228.1 231.5,228.5 232.7,228.8 233.9,229.2 235.1,229.6 236.2,230.0 237.4,230.4 238.6,230.7 239.8,231.1 240.9,231.5 242.1,231.8 243.3,232.2 244.4,232.5 245.6,232.8 246.8,233.2 248.0,233.5 249.2,233.8 250.3,234.2 251.5,234.5 252.7,234.8 253.8,235.1 255.0,235.4 256.2,235.7 257.4,236.0 258.6,236.3 259.7,236.6 260.9,236.9 262.1,237.2 263.2,237.5 264.4,237.8 265.6,238.0 266.8,238.3 267.9,238.6 269.1,238.9 270.3,239.1 271.5,239.4 272.6,239.6 273.8,239.9 275.0,240.1 276.2,240.4 277.4,240.6 278.5,240.9 279.7,241.1 280.9,241.3 282.1,241.6 283.2,241.8 284.4,242.0 285.6,242.2 286.8,242.5 287.9,242.7 289.1,242.9 290.3,243.1 291.4,243.3 292.6,243.5 293.8,243.7 295.0,243.9 296.1,244.1 297.3,244.3 298.5,244.5 299.7,244.7 300.8,244.9 302.0,245.1 303.2,245.3 304.4,245.5 305.6,245.6 306.7,245.8 307.9,246.0 309.1,246.2 310.2,246.3 311.4,246.5 312.6,246.7 313.8,246.8 314.9,247.0 316.1,247.2 317.3,247.3 318.5,247.5 319.7,247.6 320.8,247.8 322.0,248.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"96.4\" y=\"50.3\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text></svg></span><p>I vilken punkt på grafen har tangenten lutningen \\(-2\\)? Ange punktens \\(y\\)-koordinat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-0{,}5\\cdot12e^{-0{,}5x}=-0{,}5\\cdot f(x)\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(f^{\\prime}(x)=-2\\)</p><div class=\"facit-matte\">\\[-2=-0{,}5\\cdot f(x)\\quad\\Rightarrow\\quad f(x)=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i figuren: \\(y=4\\) strax efter \\(x=2\\)</p><p>Tangenten där sjunker två enheter för varje steg åt höger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4\\)</p></div>",
+    "familj": "Proportionalitet i grafer och tabeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv derivatan som ett tal gånger f(x). Då behöver du inte bestämma x.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1620",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=e^{kx}\\). I den punkt på grafen där \\(y=5\\) har tangenten lutningen \\(1{,}5\\).</p><p>Bestäm \\(k\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}=k\\cdot f(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=k\\cdot f(x)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(f(x)=5\\) och \\(f^{\\prime}(x)=1{,}5\\)</p><div class=\"facit-matte\">\\[1{,}5=k\\cdot5\\quad\\Rightarrow\\quad k=0{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}3\\)</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lutningen är k gånger y-koordinaten.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1621",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Antalet djur \\(P(t)\\) i en population uppfyller \\(P^{\\prime}(t)=0{,}02\\cdot P(t)\\), där \\(t\\) är tiden i år.</p><p>Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan \\(P^{\\prime}(t)\\) är ökningstakten i djur per år</p><p>Den är 0,02 = 2 % av antalet djur just då.</p></li><li><p class=\"facit-rubrik\">Ökningstakten växer med populationen eftersom \\(P^{\\prime}(t)\\) är proportionell mot \\(P(t)\\)</p><p>Ju fler djur, desto snabbare ökar antalet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ökningstakten är hela tiden 2 % av antalet djur per år.</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Ökningstakten är hela tiden 2 % av antalet djur per år.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Populationen ökar med 0,02 djur per år.",
+        "ratt": false,
+        "kommentar": "Ökningen per år är 0,02 gånger antalet djur, inte 0,02 djur."
+      },
+      {
+        "txt": "Ökningen är lika stor varje år.",
+        "ratt": false,
+        "kommentar": "Ökningstakten växer när populationen växer, eftersom den är proportionell mot antalet."
+      },
+      {
+        "txt": "Ökningstakten är hela tiden 2 % av antalet djur per år.",
+        "ratt": true
+      },
+      {
+        "txt": "Populationen fördubblas varje år.",
+        "ratt": false,
+        "kommentar": "Här är ökningstakten bara 2 % av antalet per år. En fördubbling tar mycket längre tid."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Läs sambandet i ord: derivatan är 0,02 gånger antalet djur.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1622",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=Ce^{kx}\\). Grafen skär \\(y\\)-axeln där \\(y=10\\), och där har tangenten lutningen \\(-4\\).</p><p>Bestäm \\(f(5)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skärningen med \\(y\\)-axeln: \\(f(0)=C\\)</p><div class=\"facit-matte\">\\[C=10\\]</div></li><li><p class=\"facit-rubrik\">Sambandet \\(f^{\\prime}(0)=k\\cdot f(0)\\)</p><div class=\"facit-matte\">\\[-4=k\\cdot10\\quad\\Rightarrow\\quad k=-0{,}4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\) i \\(f(x)=10e^{-0{,}4x}\\)</p><div class=\"facit-matte\">\\[f(5)=10e^{-2}\\approx1{,}35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(5)\\approx1{,}35\\)</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.353352832366127,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vad är f(0) för Ce^(kx)? Använd sedan lutningen där för att bestämma k.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1623",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En bakteriekultur växer så att \\(N^{\\prime}(t)=k\\cdot N(t)\\), där \\(N(t)\\) är antalet bakterier och \\(t\\) är tiden i timmar. När det finns 4000 bakterier ökar antalet med 600 per timme.</p><p>Hur lång tid tar det för antalet bakterier att fördubblas?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(k\\) ur \\(N^{\\prime}(t)=k\\cdot N(t)\\)</p><div class=\"facit-matte\">\\[600=k\\cdot4000\\quad\\Rightarrow\\quad k=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Sambandet \\(N^{\\prime}=0{,}15N\\) ger \\(N(t)=N_0e^{0{,}15t}\\)</p><p>\\(N_0\\) är antalet från början.</p></li><li><p class=\"facit-rubrik\">Fördubbling: \\(N_0e^{0{,}15t}=2N_0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&e^{0{,}15t}=2\\\\&0{,}15t=\\ln2\\\\&t=\\frac{\\ln2}{0{,}15}\\approx4{,}6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar 4,6 timmar.</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.620981203732969,
+    "tolerans": 0.03,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "h",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm k. Vilken funktion N(t) har derivatan k·N(t)?</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1624",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Figuren visar grafen till \\(f(x)=Ce^{kx}\\). Grafen går genom punkterna \\(A(0,\\,3)\\) och \\(B(4,\\,12)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"En växande exponentialkurva genom A(0, 3) och B(4, 12)\" style=\"max-width:100%;height:auto\"><title>En växande exponentialkurva genom A(0, 3) och B(4, 12)</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"40.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"87.0\" y1=\"260.0\" x2=\"87.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"134.0\" y1=\"260.0\" x2=\"134.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"181.0\" y1=\"260.0\" x2=\"181.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"228.0\" y1=\"260.0\" x2=\"228.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"275.0\" y1=\"260.0\" x2=\"275.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"260.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"322.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"225.4\" x2=\"322.0\" y2=\"225.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"190.9\" x2=\"322.0\" y2=\"190.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"156.3\" x2=\"322.0\" y2=\"156.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"121.7\" x2=\"322.0\" y2=\"121.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"87.1\" x2=\"322.0\" y2=\"87.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"52.6\" x2=\"322.0\" y2=\"52.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"323.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,260.0 323.0,264.1 323.0,255.9\" fill=\"#203746\"/><line x1=\"87.0\" y1=\"260.0\" x2=\"87.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"87.0,8.0 91.0,17.0 83.0,17.0\" fill=\"#203746\"/><line x1=\"40.0\" y1=\"256.0\" x2=\"40.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"87.0\" y1=\"256.0\" x2=\"87.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"134.0\" y1=\"256.0\" x2=\"134.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"134.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"181.0\" y1=\"256.0\" x2=\"181.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"181.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"228.0\" y1=\"256.0\" x2=\"228.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"228.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"275.0\" y1=\"256.0\" x2=\"275.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"275.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"322.0\" y1=\"256.0\" x2=\"322.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"322.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"83.0\" y1=\"260.0\" x2=\"91.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"83.0\" y1=\"225.4\" x2=\"91.0\" y2=\"225.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"79.0\" y=\"229.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"83.0\" y1=\"190.9\" x2=\"91.0\" y2=\"190.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"79.0\" y=\"195.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"83.0\" y1=\"156.3\" x2=\"91.0\" y2=\"156.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"79.0\" y=\"160.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"83.0\" y1=\"121.7\" x2=\"91.0\" y2=\"121.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"79.0\" y=\"126.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"83.0\" y1=\"87.1\" x2=\"91.0\" y2=\"87.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"79.0\" y=\"91.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"83.0\" y1=\"52.6\" x2=\"91.0\" y2=\"52.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"79.0\" y=\"57.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><line x1=\"83.0\" y1=\"18.0\" x2=\"91.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"79.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">14</text><text x=\"330.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"96.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"40.0,223.3 41.1,223.0 42.3,222.7 43.4,222.4 44.5,222.1 45.7,221.8 46.8,221.4 48.0,221.1 49.1,220.8 50.2,220.5 51.4,220.1 52.5,219.8 53.6,219.5 54.8,219.1 55.9,218.8 57.0,218.4 58.2,218.1 59.3,217.7 60.4,217.4 61.6,217.0 62.7,216.6 63.9,216.3 65.0,215.9 66.1,215.5 67.3,215.2 68.4,214.8 69.5,214.4 70.7,214.0 71.8,213.6 72.9,213.3 74.1,212.9 75.2,212.5 76.3,212.1 77.5,211.7 78.6,211.3 79.8,210.8 80.9,210.4 82.0,210.0 83.2,209.6 84.3,209.2 85.4,208.7 86.6,208.3 87.7,207.9 88.8,207.4 90.0,207.0 91.1,206.5 92.2,206.1 93.4,205.6 94.5,205.2 95.7,204.7 96.8,204.3 97.9,203.8 99.1,203.3 100.2,202.8 101.3,202.4 102.5,201.9 103.6,201.4 104.7,200.9 105.9,200.4 107.0,199.9 108.2,199.4 109.3,198.9 110.4,198.4 111.6,197.8 112.7,197.3 113.8,196.8 115.0,196.3 116.1,195.7 117.2,195.2 118.4,194.6 119.5,194.1 120.6,193.5 121.8,193.0 122.9,192.4 124.1,191.9 125.2,191.3 126.3,190.7 127.5,190.1 128.6,189.5 129.7,188.9 130.9,188.3 132.0,187.7 133.1,187.1 134.3,186.5 135.4,185.9 136.5,185.3 137.7,184.6 138.8,184.0 140.0,183.4 141.1,182.7 142.2,182.1 143.4,181.4 144.5,180.8 145.6,180.1 146.8,179.4 147.9,178.7 149.0,178.1 150.2,177.4 151.3,176.7 152.4,176.0 153.6,175.3 154.7,174.6 155.9,173.8 157.0,173.1 158.1,172.4 159.3,171.6 160.4,170.9 161.5,170.2 162.7,169.4 163.8,168.6 164.9,167.9 166.1,167.1 167.2,166.3 168.3,165.5 169.5,164.7 170.6,163.9 171.8,163.1 172.9,162.3 174.0,161.5 175.2,160.7 176.3,159.8 177.4,159.0 178.6,158.1 179.7,157.3 180.8,156.4 182.0,155.5 183.1,154.7 184.3,153.8 185.4,152.9 186.5,152.0 187.7,151.1 188.8,150.2 189.9,149.2 191.1,148.3 192.2,147.4 193.3,146.4 194.5,145.5 195.6,144.5 196.7,143.5 197.9,142.5 199.0,141.5 200.2,140.6 201.3,139.5 202.4,138.5 203.6,137.5 204.7,136.5 205.8,135.4 207.0,134.4 208.1,133.3 209.2,132.3 210.4,131.2 211.5,130.1 212.6,129.0 213.8,127.9 214.9,126.8 216.1,125.7 217.2,124.6 218.3,123.4 219.5,122.3 220.6,121.1 221.7,119.9 222.9,118.8 224.0,117.6 225.1,116.4 226.3,115.2 227.4,114.0 228.5,112.7 229.7,111.5 230.8,110.2 232.0,109.0 233.1,107.7 234.2,106.4 235.4,105.1 236.5,103.8 237.6,102.5 238.8,101.2 239.9,99.9 241.0,98.5 242.2,97.2 243.3,95.8 244.4,94.4 245.6,93.0 246.7,91.6 247.9,90.2 249.0,88.8 250.1,87.3 251.3,85.9 252.4,84.4 253.5,82.9 254.7,81.4 255.8,79.9 256.9,78.4 258.1,76.9 259.2,75.4 260.4,73.8 261.5,72.2 262.6,70.7 263.8,69.1 264.9,67.5 266.0,65.8 267.2,64.2 268.3,62.6 269.4,60.9 270.6,59.2 271.7,57.5 272.8,55.8 274.0,54.1 275.1,52.4 276.3,50.6 277.4,48.9 278.5,47.1 279.7,45.3 280.8,43.5 281.9,41.7 283.1,39.9 284.2,38.0 285.3,36.1 286.5,34.3 287.6,32.4 288.7,30.4 289.9,28.5 291.0,26.6 292.2,24.6 293.3,22.6 294.4,20.6 295.6,18.6\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"87.0\" cy=\"208.1\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"95.0\" y=\"200.1\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"275.0\" cy=\"52.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"257.0\" y=\"44.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><line x1=\"87.0\" y1=\"52.6\" x2=\"275.0\" y2=\"52.6\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"275.0\" y1=\"260.0\" x2=\"275.0\" y2=\"52.6\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"105.8\" y=\"35.3\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text></svg></span><p>Bestäm tangentens lutning i \\(B\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(A\\): \\(f(0)=C\\)</p><div class=\"facit-matte\">\\[C=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(B\\): \\(3e^{4k}=12\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&e^{4k}=4\\\\&4k=\\ln4\\\\&k=\\frac{\\ln4}{4}\\approx0{,}347\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sambandet \\(f^{\\prime}(x)=k\\cdot f(x)\\) i \\(B\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(4)=\\frac{\\ln4}{4}\\cdot12=3\\ln4\\approx4{,}16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\ln4\\approx4{,}16\\)</p></div>",
+    "familj": "Proportionalitet i grafer och tabeller",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.1588830833596715,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm C och k med hjälp av de två punkterna. Lutningen i B är k gånger 12.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1625",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En funktion uppfyller \\(f^{\\prime}(x)=0{,}5\\cdot f(x)\\), och grafen går genom punkten \\(P(4,\\,6)\\).</p><p>I vilken punkt skär tangenten i \\(P\\) \\(y\\)-axeln? Ange \\(y\\)-koordinaten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i \\(P\\): \\(f^{\\prime}(4)=0{,}5\\cdot f(4)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(4)=0{,}5\\cdot6=3\\]</div></li><li><p class=\"facit-rubrik\">Tangenten \\(y=3x+m\\) går genom \\(P(4,\\,6)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6=3\\cdot4+m\\\\&m=-6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-6\\)</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm tangentens lutning i P. Skriv sedan tangentens ekvation y = kx + m.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1626",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För vilken av funktionerna gäller att \\(f^{\\prime}(x)=3\\cdot f(x)\\) för alla \\(x\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen \\(e^{3x+1}=e\\cdot e^{3x}\\)</p><div class=\"facit-matte\">\\[f(x)=e^{3x}+e\\cdot e^{3x}=(1+e)e^{3x}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av \\(Ce^{3x}\\) är \\(3Ce^{3x}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3(1+e)e^{3x}=3f(x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=e^{3x}+e^{3x+1}\\)</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(f(x)=e^{3x}+e^{3x+1}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(f(x)=e^{3x}+3\\)",
+        "ratt": false,
+        "kommentar": "\\(f^{\\prime}(x)=3e^{3x}\\), men \\(3f(x)=3e^{3x}+9\\)."
+      },
+      {
+        "txt": "\\(f(x)=3e^{x}\\)",
+        "ratt": false,
+        "kommentar": "\\(f^{\\prime}(x)=3e^{x}=f(x)\\). Derivatan är lika med funktionen, inte tre gånger den."
+      },
+      {
+        "txt": "\\(f(x)=e^{3x}+e^{3x+1}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(f(x)=x^3\\)",
+        "ratt": false,
+        "kommentar": "\\(f^{\\prime}(x)=3x^2\\), men \\(3f(x)=3x^3\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera varje funktion och jämför med 3 gånger funktionen. Skriv om e^(3x+1) med en potenslag.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1627",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=12\\cdot b^x\\), där \\(b\\gt0\\), och att \\(f^{\\prime}(x)=0{,}25\\cdot f(x)\\).</p><p>Bestäm \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sambandet \\(f^{\\prime}(x)=0{,}25\\cdot f(x)\\) med \\(f(0)=12\\) ger \\(f(x)=12e^{0{,}25x}\\)</p><p>Funktionen \\(Ce^{0{,}25x}\\) har derivatan \\(0{,}25\\cdot Ce^{0{,}25x}\\).</p></li><li><p class=\"facit-rubrik\">Potenslagen \\(e^{0{,}25x}=\\left(e^{0{,}25}\\right)^x\\)</p><div class=\"facit-matte\">\\[12\\cdot b^x=12\\cdot\\left(e^{0{,}25}\\right)^x\\quad\\Rightarrow\\quad b=e^{0{,}25}\\approx1{,}28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=e^{0{,}25}\\approx1{,}28\\)</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.2840254166877414,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv funktionen som 12e^(kx). Vilket tal b ger samma sak som e^(0,25x)?</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1628",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Ett glas varm dryck svalnar i ett rum. I tabellen visas skillnaden \\(D\\) mellan dryckens och rummets temperatur och hur snabbt skillnaden ändras, \\(D^{\\prime}\\), vid tre tidpunkter. Det gäller att \\(D^{\\prime}(t)=k\\cdot D(t)\\).</p><table class=\"data\" style=\"width:100%;max-width:460px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(t\\) (min)</th><th scope=\"col\" style=\"text-align:center\">0</th><th scope=\"col\" style=\"text-align:center\">10</th><th scope=\"col\" style=\"text-align:center\">20</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(D\\) (°C)</td><td style=\"text-align:center;white-space:nowrap\">60</td><td style=\"text-align:center;white-space:nowrap\">40,2</td><td style=\"text-align:center;white-space:nowrap\">27,0</td></tr><tr><td style=\"text-align:center;white-space:nowrap\">\\(D^{\\prime}\\) (°C/min)</td><td style=\"text-align:center;white-space:nowrap\">−2,40</td><td style=\"text-align:center;white-space:nowrap\">−1,61</td><td style=\"text-align:center;white-space:nowrap\">−1,08</td></tr></tbody></table><p>Hur snabbt minskar skillnaden när den är 15 °C?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(k=\\frac{D^{\\prime}}{D}\\) ur tabellen</p><div class=\"facit-matte\">\\[k=\\frac{-2{,}40}{60}=-0{,}04\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(D=15\\) i \\(D^{\\prime}(t)=-0{,}04\\cdot D(t)\\)</p><div class=\"facit-matte\">\\[D^{\\prime}=-0{,}04\\cdot15=-0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet betyder att skillnaden minskar</p><p>Skillnaden minskar med 0,6 °C per minut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,6 °C per minut</p></div>",
+    "familj": "Proportionalitet i grafer och tabeller",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°C/min",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm k ur en kolumn i tabellen. Använd sedan sambandet med D = 15.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1629",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Grafen till \\(f(x)=Ce^{kx}\\) går genom punkten \\((1,\\,6)\\), och där har grafen lutningen 3.</p><p>Bestäm \\(C\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sambandet \\(f^{\\prime}(1)=k\\cdot f(1)\\)</p><div class=\"facit-matte\">\\[3=k\\cdot6\\quad\\Rightarrow\\quad k=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in punkten \\((1,\\,6)\\) i \\(f(x)=Ce^{0{,}5x}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6=Ce^{0{,}5}\\\\&C=\\frac{6}{e^{0{,}5}}\\approx3{,}64\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=6e^{-0{,}5}\\approx3{,}64\\)</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.6391839582758005,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Lutningen är k gånger funktionsvärdet. Bestäm k först.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1630",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För funktionen \\(f(x)=Ce^{kx}\\) är tangentens lutning 2 där \\(x=1\\) och 18 där \\(x=5\\).</p><p>Bestäm \\(f(3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan \\(f^{\\prime}(x)=kCe^{kx}\\): dela de två lutningarna</p><div class=\"facit-matte\">\\[\\frac{f^{\\prime}(5)}{f^{\\prime}(1)}=e^{4k}=\\frac{18}{2}=9\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4k=\\ln9\\\\&k=\\frac{\\ln9}{4}=\\frac{\\ln3}{2}\\approx0{,}549\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lutningen där \\(x=3\\): \\(f^{\\prime}(3)=f^{\\prime}(1)\\cdot e^{2k}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(3)=2\\cdot e^{\\ln3}=2\\cdot3=6\\]</div></li><li><p class=\"facit-rubrik\">Sambandet \\(f(3)=\\frac{f^{\\prime}(3)}{k}\\)</p><div class=\"facit-matte\">\\[f(3)=\\frac{6}{\\frac{\\ln3}{2}}=\\frac{12}{\\ln3}\\approx10{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(3)=\\frac{12}{\\ln3}\\approx10{,}9\\)</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10.922870719522049,
+    "tolerans": 0.02,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Dela den ena lutningen med den andra. Då försvinner C.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1631",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En patient får en dos på 200 mg av ett läkemedel. Mängden läkemedel i kroppen minskar så att \\(L^{\\prime}(t)=-0{,}2\\cdot L(t)\\), där \\(L(t)\\) är mängden i mg och \\(t\\) är tiden i timmar efter dosen. Patienten ska få en ny dos när mängden har sjunkit till 50 mg.</p><p>Efter hur lång tid ska patienten få den nya dosen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sambandet \\(L^{\\prime}=-0{,}2L\\) och \\(L(0)=200\\) ger \\(L(t)=200e^{-0{,}2t}\\)</p><p>Funktionen \\(Ce^{kt}\\) har derivatan \\(k\\cdot Ce^{kt}\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(L(t)=50\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&200e^{-0{,}2t}=50\\\\&e^{-0{,}2t}=0{,}25\\\\&-0{,}2t=\\ln0{,}25\\\\&t=\\frac{\\ln0{,}25}{-0{,}2}\\approx6{,}9\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 6,9 timmar.</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.931471805599452,
+    "tolerans": 0.03,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "h",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Vilken funktion L(t) har derivatan −0,2·L(t) och värdet 200 när t = 0?</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1632",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Figuren visar grafen till en funktion \\(f\\) som uppfyller \\(f^{\\prime}(x)=k\\cdot f(x)\\), och tangenten i punkten \\(P(0,\\,2)\\). Tangenten skär \\(x\\)-axeln där \\(x=-2{,}5\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 290\" width=\"360\" height=\"290\" role=\"img\" aria-label=\"En växande kurva genom P(0, 2) och en rät tangent som rör kurvan i P och skär x-axeln i x = −2,5\" style=\"max-width:100%;height:auto\"><title>En växande kurva genom P(0, 2) och en rät tangent som rör kurvan i P och skär x-axeln i x = −2,5</title><rect width=\"360\" height=\"290\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"40.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"83.1\" y1=\"250.0\" x2=\"83.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"126.3\" y1=\"250.0\" x2=\"126.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"169.4\" y1=\"250.0\" x2=\"169.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"212.6\" y1=\"250.0\" x2=\"212.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"255.7\" y1=\"250.0\" x2=\"255.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"298.9\" y1=\"250.0\" x2=\"298.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"250.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"342.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"203.6\" x2=\"342.0\" y2=\"203.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"157.2\" x2=\"342.0\" y2=\"157.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"110.8\" x2=\"342.0\" y2=\"110.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"64.4\" x2=\"342.0\" y2=\"64.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"250.0\" x2=\"343.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,250.0 343.0,254.1 343.0,245.9\" fill=\"#203746\"/><line x1=\"169.4\" y1=\"250.0\" x2=\"169.4\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"169.4,8.0 173.5,17.0 165.4,17.0\" fill=\"#203746\"/><line x1=\"40.0\" y1=\"246.0\" x2=\"40.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"83.1\" y1=\"246.0\" x2=\"83.1\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"83.1\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"126.3\" y1=\"246.0\" x2=\"126.3\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"126.3\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"169.4\" y1=\"246.0\" x2=\"169.4\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"212.6\" y1=\"246.0\" x2=\"212.6\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"212.6\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"255.7\" y1=\"246.0\" x2=\"255.7\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"255.7\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"298.9\" y1=\"246.0\" x2=\"298.9\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"298.9\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"342.0\" y1=\"246.0\" x2=\"342.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"342.0\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"165.4\" y1=\"250.0\" x2=\"173.4\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"165.4\" y1=\"203.6\" x2=\"173.4\" y2=\"203.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"161.4\" y=\"208.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"165.4\" y1=\"157.2\" x2=\"173.4\" y2=\"157.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"161.4\" y=\"161.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"165.4\" y1=\"110.8\" x2=\"173.4\" y2=\"110.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"161.4\" y=\"115.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"165.4\" y1=\"64.4\" x2=\"173.4\" y2=\"64.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"161.4\" y=\"68.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"165.4\" y1=\"18.0\" x2=\"173.4\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"161.4\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><text x=\"350.0\" y=\"241.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"178.4\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"40.0,236.0 41.3,235.9 42.5,235.7 43.8,235.5 45.0,235.4 46.3,235.2 47.5,235.0 48.8,234.8 50.1,234.7 51.3,234.5 52.6,234.3 53.8,234.1 55.1,233.9 56.4,233.7 57.6,233.5 58.9,233.4 60.1,233.2 61.4,233.0 62.6,232.8 63.9,232.6 65.2,232.4 66.4,232.1 67.7,231.9 68.9,231.7 70.2,231.5 71.5,231.3 72.7,231.1 74.0,230.9 75.2,230.6 76.5,230.4 77.8,230.2 79.0,229.9 80.3,229.7 81.5,229.5 82.8,229.2 84.0,229.0 85.3,228.7 86.6,228.5 87.8,228.2 89.1,228.0 90.3,227.7 91.6,227.5 92.9,227.2 94.1,226.9 95.4,226.6 96.6,226.4 97.9,226.1 99.1,225.8 100.4,225.5 101.7,225.2 102.9,225.0 104.2,224.7 105.4,224.4 106.7,224.1 108.0,223.8 109.2,223.5 110.5,223.1 111.7,222.8 113.0,222.5 114.2,222.2 115.5,221.9 116.8,221.5 118.0,221.2 119.3,220.9 120.5,220.5 121.8,220.2 123.1,219.8 124.3,219.5 125.6,219.1 126.8,218.7 128.1,218.4 129.3,218.0 130.6,217.6 131.9,217.2 133.1,216.9 134.4,216.5 135.6,216.1 136.9,215.7 138.2,215.3 139.4,214.9 140.7,214.5 141.9,214.0 143.2,213.6 144.4,213.2 145.7,212.8 147.0,212.3 148.2,211.9 149.5,211.4 150.7,211.0 152.0,210.5 153.2,210.1 154.5,209.6 155.8,209.1 157.0,208.6 158.3,208.2 159.5,207.7 160.8,207.2 162.1,206.7 163.3,206.2 164.6,205.6 165.8,205.1 167.1,204.6 168.3,204.1 169.6,203.5 170.9,203.0 172.1,202.4 173.4,201.9 174.6,201.3 175.9,200.7 177.2,200.2 178.4,199.6 179.7,199.0 180.9,198.4 182.2,197.8 183.5,197.2 184.7,196.5 186.0,195.9 187.2,195.3 188.5,194.6 189.7,194.0 191.0,193.3 192.3,192.7 193.5,192.0 194.8,191.3 196.0,190.6 197.3,189.9 198.6,189.2 199.8,188.5 201.1,187.8 202.3,187.1 203.6,186.3 204.8,185.6 206.1,184.8 207.4,184.0 208.6,183.3 209.9,182.5 211.1,181.7 212.4,180.9 213.7,180.1 214.9,179.3 216.2,178.4 217.4,177.6 218.7,176.7 219.9,175.9 221.2,175.0 222.5,174.1 223.7,173.2 225.0,172.3 226.2,171.4 227.5,170.5 228.8,169.6 230.0,168.6 231.3,167.7 232.5,166.7 233.8,165.7 235.0,164.7 236.3,163.7 237.6,162.7 238.8,161.7 240.1,160.7 241.3,159.6 242.6,158.6 243.8,157.5 245.1,156.4 246.4,155.3 247.6,154.2 248.9,153.1 250.1,151.9 251.4,150.8 252.7,149.6 253.9,148.4 255.2,147.2 256.4,146.0 257.7,144.8 258.9,143.6 260.2,142.3 261.5,141.1 262.7,139.8 264.0,138.5 265.2,137.2 266.5,135.9 267.8,134.5 269.0,133.2 270.3,131.8 271.5,130.4 272.8,129.0 274.1,127.6 275.3,126.2 276.6,124.7 277.8,123.2 279.1,121.8 280.3,120.2 281.6,118.7 282.9,117.2 284.1,115.6 285.4,114.0 286.6,112.5 287.9,110.8 289.2,109.2 290.4,107.6 291.7,105.9 292.9,104.2 294.2,102.5 295.4,100.7 296.7,99.0 298.0,97.2 299.2,95.4 300.5,93.6 301.7,91.8 303.0,89.9 304.2,88.0 305.5,86.1 306.8,84.2 308.0,82.3 309.3,80.3 310.5,78.3 311.8,76.3 313.1,74.3 314.3,72.2 315.6,70.1 316.8,68.0 318.1,65.9 319.3,63.7 320.6,61.5 321.9,59.3 323.1,57.1 324.4,54.8 325.6,52.5 326.9,50.2 328.2,47.9 329.4,45.5 330.7,43.1 331.9,40.7 333.2,38.2 334.4,35.7 335.7,33.2 337.0,30.7 338.2,28.1 339.5,25.5 340.7,22.8 342.0,20.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"61.6,250.0 62.5,249.6 63.4,249.2 64.3,248.8 65.2,248.5 66.1,248.1 67.0,247.7 67.9,247.3 68.8,246.9 69.7,246.5 70.6,246.1 71.5,245.7 72.4,245.4 73.3,245.0 74.2,244.6 75.1,244.2 76.0,243.8 76.9,243.4 77.8,243.0 78.6,242.7 79.5,242.3 80.4,241.9 81.3,241.5 82.2,241.1 83.1,240.7 84.0,240.3 84.9,239.9 85.8,239.6 86.7,239.2 87.6,238.8 88.5,238.4 89.4,238.0 90.3,237.6 91.2,237.2 92.1,236.9 93.0,236.5 93.9,236.1 94.8,235.7 95.7,235.3 96.6,234.9 97.5,234.5 98.4,234.1 99.3,233.8 100.2,233.4 101.1,233.0 102.0,232.6 102.9,232.2 103.8,231.8 104.7,231.4 105.6,231.1 106.5,230.7 107.4,230.3 108.3,229.9 109.2,229.5 110.1,229.1 111.0,228.7 111.9,228.3 112.8,228.0 113.7,227.6 114.6,227.2 115.5,226.8 116.4,226.4 117.3,226.0 118.2,225.6 119.1,225.3 120.0,224.9 120.9,224.5 121.8,224.1 122.7,223.7 123.6,223.3 124.5,222.9 125.4,222.5 126.3,222.2 127.2,221.8 128.1,221.4 129.0,221.0 129.9,220.6 130.8,220.2 131.7,219.8 132.6,219.5 133.5,219.1 134.4,218.7 135.3,218.3 136.2,217.9 137.1,217.5 138.0,217.1 138.9,216.7 139.8,216.4 140.7,216.0 141.6,215.6 142.5,215.2 143.4,214.8 144.3,214.4 145.2,214.0 146.1,213.7 147.0,213.3 147.9,212.9 148.8,212.5 149.7,212.1 150.6,211.7 151.5,211.3 152.4,210.9 153.2,210.6 154.1,210.2 155.0,209.8 155.9,209.4 156.8,209.0 157.7,208.6 158.6,208.2 159.5,207.9 160.4,207.5 161.3,207.1 162.2,206.7 163.1,206.3 164.0,205.9 164.9,205.5 165.8,205.1 166.7,204.8 167.6,204.4 168.5,204.0 169.4,203.6 170.3,203.2 171.2,202.8 172.1,202.4 173.0,202.1 173.9,201.7 174.8,201.3 175.7,200.9 176.6,200.5 177.5,200.1 178.4,199.7 179.3,199.3 180.2,199.0 181.1,198.6 182.0,198.2 182.9,197.8 183.8,197.4 184.7,197.0 185.6,196.6 186.5,196.3 187.4,195.9 188.3,195.5 189.2,195.1 190.1,194.7 191.0,194.3 191.9,193.9 192.8,193.5 193.7,193.2 194.6,192.8 195.5,192.4 196.4,192.0 197.3,191.6 198.2,191.2 199.1,190.8 200.0,190.5 200.9,190.1 201.8,189.7 202.7,189.3 203.6,188.9 204.5,188.5 205.4,188.1 206.3,187.7 207.2,187.4 208.1,187.0 209.0,186.6 209.9,186.2 210.8,185.8 211.7,185.4 212.6,185.0 213.5,184.7 214.4,184.3 215.3,183.9 216.2,183.5 217.1,183.1 218.0,182.7 218.9,182.3 219.8,181.9 220.7,181.6 221.6,181.2 222.5,180.8 223.4,180.4 224.3,180.0 225.2,179.6 226.1,179.2 227.0,178.9 227.9,178.5 228.8,178.1 229.6,177.7 230.5,177.3 231.4,176.9 232.3,176.5 233.2,176.1 234.1,175.8 235.0,175.4 235.9,175.0 236.8,174.6 237.7,174.2 238.6,173.8 239.5,173.4 240.4,173.1 241.3,172.7 242.2,172.3 243.1,171.9 244.0,171.5 244.9,171.1 245.8,170.7 246.7,170.3 247.6,170.0 248.5,169.6 249.4,169.2 250.3,168.8 251.2,168.4 252.1,168.0 253.0,167.6 253.9,167.3 254.8,166.9 255.7,166.5 256.6,166.1 257.5,165.7 258.4,165.3 259.3,164.9 260.2,164.5 261.1,164.2 262.0,163.8 262.9,163.4 263.8,163.0 264.7,162.6 265.6,162.2 266.5,161.8 267.4,161.5 268.3,161.1 269.2,160.7 270.1,160.3 271.0,159.9 271.9,159.5 272.8,159.1 273.7,158.7 274.6,158.4 275.5,158.0 276.4,157.6 277.3,157.2\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"169.4\" cy=\"203.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"177.4\" y=\"217.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text><circle cx=\"61.6\" cy=\"250.0\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"238.5\" y=\"55.1\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text></svg></span><p>I vilken punkt på grafen har tangenten lutningen 5? Ange punktens \\(y\\)-koordinat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning i \\(P\\): \\(\\frac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[\\frac{2-0}{0-(-2{,}5)}=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">Sambandet \\(f^{\\prime}(0)=k\\cdot f(0)\\)</p><div class=\"facit-matte\">\\[0{,}8=k\\cdot2\\quad\\Rightarrow\\quad k=0{,}4\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(f^{\\prime}(x)=5\\) i \\(f^{\\prime}(x)=0{,}4\\cdot f(x)\\)</p><div class=\"facit-matte\">\\[5=0{,}4\\cdot f(x)\\quad\\Rightarrow\\quad f(x)=12{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=12{,}5\\)</p></div>",
+    "familj": "Proportionalitet i grafer och tabeller",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bestäm k med hjälp av tangenten i P. Lös sedan ut f(x) när lutningen är 5.</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
+  },
+  {
+    "id": "2.1633",
+    "kap": 2,
+    "omr": "derivata_exponential",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Funktionen \\(f\\) uppfyller \\(f^{\\prime}(x)=k\\cdot f(x)\\). Det gäller att \\(f(0)=4\\) och \\(f(3)=32\\).</p><p>Bestäm \\(f^{\\prime}(3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sambandet \\(f^{\\prime}=k\\cdot f\\) och \\(f(0)=4\\) ger \\(f(x)=4e^{kx}\\)</p><p>Funktionen \\(Ce^{kx}\\) har derivatan \\(k\\cdot Ce^{kx}\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(f(3)=32\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4e^{3k}=32\\\\&e^{3k}=8\\\\&k=\\frac{\\ln8}{3}=\\ln2\\approx0{,}693\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sambandet \\(f^{\\prime}(3)=k\\cdot f(3)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(3)=\\ln2\\cdot32\\approx22{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(3)=32\\ln2\\approx22{,}2\\)</p></div>",
+    "familj": "Derivatan är proportionell mot funktionsvärdet",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 22.18070977791825,
+    "tolerans": 0.02,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bestäm k med de två funktionsvärdena. Derivatan i x = 3 är k gånger f(3).</p>",
+    "tillagd": "ma3 derivata_exponential 2026-12-09"
   }
 ];

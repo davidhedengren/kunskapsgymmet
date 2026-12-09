@@ -183843,5 +183843,1048 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Ställ upp K′(10) = 1 500 och lös ut K₀.</p>",
     "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "4.955",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I den rätvinkliga triangeln i figuren är sidorna 7 cm, 24 cm och 25 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 122\" width=\"320\" height=\"122\" role=\"img\" aria-label=\"Rätvinklig triangel med hypotenusan 25 cm, kateten 7 cm mitt emot vinkeln v och kateten 24 cm intill v\" style=\"max-width:100%;height:auto\"><title>Rätvinklig triangel med hypotenusan 25 cm, kateten 7 cm mitt emot vinkeln v och kateten 24 cm intill v</title><rect width=\"320\" height=\"122\" fill=\"#fff\"/><polygon points=\"40.0,87.0 270.0,87.0 270.0,20.3\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"258.0\" y1=\"87.0\" x2=\"258.0\" y2=\"75.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"258.0\" y1=\"75.0\" x2=\"270.0\" y2=\"75.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><polyline points=\"80.0,87.0 80.0,86.6 80.0,86.2 80.0,85.9 80.0,85.5 80.0,85.1 79.9,84.7 79.9,84.4 79.9,84.0 79.9,83.6 79.8,83.2 79.8,82.9 79.7,82.5 79.7,82.1 79.7,81.7 79.6,81.4 79.5,81.0 79.5,80.6 79.4,80.3 79.4,79.9 79.3,79.5 79.2,79.1 79.1,78.8 79.1,78.4 79.0,78.0 78.9,77.7 78.8,77.3 78.7,76.9 78.6,76.6 78.5,76.2 78.4,75.9\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"92.0\" y=\"81.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" font-style=\"italic\">v</text><text x=\"147.0\" y=\"43.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\">25 cm</text><text x=\"280.0\" y=\"58.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\">7 cm</text><text x=\"155.0\" y=\"109.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\">24 cm</text></svg></span><p>Vilket värde har \\(\\sin v\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionerna: \\(\\sin v=\\frac{\\text{motstående katet}}{\\text{hypotenusan}}\\), \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><p>Kateten 7 cm ligger mitt emot vinkeln v. Hypotenusan är 25 cm.</p></li><li><p class=\"facit-rubrik\">\\(\\sin v=\\frac{7}{25}\\)</p><div class=\"facit-matte\">\\[\\sin v=0{,}28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin v=0{,}28\\)</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.28,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken katet ligger mitt emot vinkeln v? Vilken sida är hypotenusan?</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.956",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar en rätvinklig triangel.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 163\" width=\"320\" height=\"163\" role=\"img\" aria-label=\"Rätvinklig triangel med hypotenusan 12 cm, vinkeln 25 grader och kateten x intill vinkeln\" style=\"max-width:100%;height:auto\"><title>Rätvinklig triangel med hypotenusan 12 cm, vinkeln 25 grader och kateten x intill vinkeln</title><rect width=\"320\" height=\"163\" fill=\"#fff\"/><polygon points=\"40.0,128.0 270.0,128.0 270.0,19.9\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"258.0\" y1=\"128.0\" x2=\"258.0\" y2=\"116.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"258.0\" y1=\"116.0\" x2=\"270.0\" y2=\"116.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><polyline points=\"80.0,128.0 80.0,127.4 80.0,126.8 80.0,126.2 79.9,125.7 79.9,125.1 79.8,124.5 79.8,123.9 79.7,123.3 79.7,122.7 79.6,122.2 79.5,121.6 79.4,121.0 79.3,120.4 79.2,119.9 79.0,119.3 78.9,118.7 78.8,118.1 78.6,117.6 78.5,117.0 78.3,116.5 78.1,115.9 77.9,115.3 77.8,114.8 77.6,114.2 77.3,113.7 77.1,113.1 76.9,112.6 76.7,112.1 76.4,111.5 76.2,111.0\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"92.0\" y=\"122.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\">25°</text><text x=\"147.0\" y=\"64.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\">12 cm</text><text x=\"155.0\" y=\"150.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\">x</text></svg></span><p>Bestäm kateten \\(x\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionerna: \\(\\sin v=\\frac{\\text{motstående katet}}{\\text{hypotenusan}}\\), \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><div class=\"facit-matte\">\\[\\cos25^\\circ=\\frac{x}{12}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med hypotenusan 12</p><div class=\"facit-matte\">\\[x=12\\cos25^\\circ\\approx10{,}88\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx10{,}9\\) cm</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10.9,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kateten x ligger intill vinkeln. Vilken funktion kopplar den till hypotenusan?</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.957",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För den spetsiga vinkeln \\(v\\) gäller att \\(\\tan v=1{,}5\\).</p><p>Hur stor är \\(v\\)?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur tangensvärdet: \\(v=\\tan^{-1}1{,}5\\)</p><div class=\"facit-matte\">\\[v\\approx56{,}31^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Rimlighet: \\(\\tan45^\\circ=1\\lt1{,}5\\)</p><p>Tangens växer med vinkeln, så v ska vara större än 45°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v\\approx56{,}3^\\circ\\)</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 56.3,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Använd tan⁻¹ på räknaren.</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.958",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar en rätvinklig triangel med sidorna \\(a\\), \\(b\\) och \\(c\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 193\" width=\"320\" height=\"193\" role=\"img\" aria-label=\"Rätvinklig triangel med hypotenusan c, kateten a mitt emot vinkeln v och kateten b intill v\" style=\"max-width:100%;height:auto\"><title>Rätvinklig triangel med hypotenusan c, kateten a mitt emot vinkeln v och kateten b intill v</title><rect width=\"320\" height=\"193\" fill=\"#fff\"/><polygon points=\"40.0,158.0 270.0,158.0 270.0,20.0\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"258.0\" y1=\"158.0\" x2=\"258.0\" y2=\"146.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"258.0\" y1=\"146.0\" x2=\"270.0\" y2=\"146.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><polyline points=\"80.0,158.0 80.0,157.3 80.0,156.6 79.9,155.8 79.9,155.1 79.8,154.4 79.8,153.7 79.7,153.0 79.6,152.3 79.5,151.5 79.4,150.8 79.2,150.1 79.1,149.4 78.9,148.7 78.7,148.0 78.5,147.3 78.4,146.6 78.1,145.9 77.9,145.3 77.7,144.6 77.4,143.9 77.2,143.2 76.9,142.6 76.6,141.9 76.3,141.2 76.0,140.6 75.7,139.9 75.4,139.3 75.0,138.7 74.7,138.0 74.3,137.4\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"92.0\" y=\"152.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" font-style=\"italic\">v</text><text x=\"147.0\" y=\"79.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" font-style=\"italic\">c</text><text x=\"280.0\" y=\"94.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" font-style=\"italic\">a</text><text x=\"155.0\" y=\"180.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\">b</text></svg></span><p>Vilket uttryck är \\(\\cos v\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionerna: \\(\\sin v=\\frac{\\text{motstående katet}}{\\text{hypotenusan}}\\), \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><p>Kateten intill \\(v\\) är \\(b\\) och hypotenusan är \\(c\\).</p></li><li><p class=\"facit-rubrik\">\\(\\cos v=\\frac{b}{c}\\)</p><p>De andra kvoterna är \\(\\sin v=\\frac{a}{c}\\) och \\(\\tan v=\\frac{a}{b}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos v=\\dfrac{b}{c}\\)</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(\\dfrac{b}{c}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(\\dfrac{a}{c}\\)",
+        "ratt": false,
+        "kommentar": "\\(\\frac{a}{c}\\) är \\(\\sin v\\). Sidan \\(a\\) ligger mitt emot vinkeln."
+      },
+      {
+        "txt": "\\(\\dfrac{b}{c}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(\\dfrac{a}{b}\\)",
+        "ratt": false,
+        "kommentar": "\\(\\frac{a}{b}\\) är \\(\\tan v\\), som använder de två kateterna."
+      },
+      {
+        "txt": "\\(\\dfrac{c}{b}\\)",
+        "ratt": false,
+        "kommentar": "Täljare och nämnare har bytt plats. Hypotenusan ska stå i nämnaren."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Cosinus är närliggande katet delat med hypotenusan. Vilken sida är vilken?</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.959",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket exakt värde har \\(\\tan30^\\circ\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakta värden: \\(\\sin30^\\circ=\\frac12\\) och \\(\\cos30^\\circ=\\frac{\\sqrt3}{2}\\)</p><p>De kommer från en liksidig triangel som delas mitt itu.</p></li><li><p class=\"facit-rubrik\">\\(\\tan v=\\frac{\\sin v}{\\cos v}\\)</p><div class=\"facit-matte\">\\[\\tan30^\\circ=\\frac{1/2}{\\sqrt3/2}=\\frac{1}{\\sqrt3}=\\frac{\\sqrt3}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tan30^\\circ=\\dfrac{1}{\\sqrt3}=\\dfrac{\\sqrt3}{3}\\)</p></div>",
+    "familj": "Exakta trigonometriska värden",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "sqrt(3)/3",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Dela sinusvärdet med cosinusvärdet för 30°.</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.960",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Skriv \\(\\cos45^\\circ\\) som ett exakt värde.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likbent rätvinklig triangel med kateterna 1: hypotenusan \\(\\sqrt{1^2+1^2}=\\sqrt2\\)</p><p>Båda spetsiga vinklarna är 45°.</p></li><li><p class=\"facit-rubrik\">Definitionerna: \\(\\sin v=\\frac{\\text{motstående katet}}{\\text{hypotenusan}}\\), \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><div class=\"facit-matte\">\\[\\cos45^\\circ=\\frac{1}{\\sqrt2}=\\frac{\\sqrt2}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos45^\\circ=\\dfrac{\\sqrt2}{2}\\)</p></div>",
+    "familj": "Exakta trigonometriska värden",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "sqrt(2)/2",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Rita en likbent rätvinklig triangel med kateterna 1. Hur lång är hypotenusan?</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.961",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En flaggstång är 8,0 m hög. Från en punkt på marken syns toppen under höjdvinkeln 40°.</p><p>Hur långt från flaggstången står man?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionen: \\(\\tan v=\\frac{\\text{motstående katet}}{\\text{närliggande katet}}\\)</p><div class=\"facit-matte\">\\[\\tan40^\\circ=\\frac{8{,}0}{x}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=\\frac{8{,}0}{\\tan40^\\circ}\\approx9{,}53\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är cirka \\(9{,}5\\) m.</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9.5,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Höjden ligger mitt emot vinkeln och avståndet intill den.</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.962",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En skidbacke är 450 m lång och lutar 22° mot horisontalplanet.</p><p>Hur stor är höjdskillnaden mellan toppen och botten?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionerna: \\(\\sin v=\\frac{\\text{motstående katet}}{\\text{hypotenusan}}\\), \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><div class=\"facit-matte\">\\[\\sin22^\\circ=\\frac{h}{450}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(h\\)</p><div class=\"facit-matte\">\\[h=450\\sin22^\\circ\\approx168{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Höjdskillnaden är cirka \\(168{,}6\\) m.</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 168.6,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Backen är hypotenusan. Höjdskillnaden ligger mitt emot vinkeln.</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.963",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "niva": "E",
+    "poang": "3/0/0",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Figuren visar en rätvinklig triangel med hypotenusan 15 cm och vinkeln 28°.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 177\" width=\"320\" height=\"177\" role=\"img\" aria-label=\"Rätvinklig triangel med hypotenusan 15 cm, vinkeln 28 grader, kateten a mitt emot och kateten b intill vinkeln\" style=\"max-width:100%;height:auto\"><title>Rätvinklig triangel med hypotenusan 15 cm, vinkeln 28 grader, kateten a mitt emot och kateten b intill vinkeln</title><rect width=\"320\" height=\"177\" fill=\"#fff\"/><polygon points=\"40.0,142.0 270.0,142.0 270.0,20.1\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"258.0\" y1=\"142.0\" x2=\"258.0\" y2=\"130.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"258.0\" y1=\"130.0\" x2=\"270.0\" y2=\"130.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><polyline points=\"80.0,142.0 80.0,141.4 80.0,140.7 80.0,140.1 79.9,139.4 79.9,138.8 79.8,138.1 79.7,137.5 79.7,136.8 79.6,136.2 79.5,135.5 79.4,134.9 79.2,134.3 79.1,133.6 79.0,133.0 78.8,132.3 78.7,131.7 78.5,131.1 78.3,130.5 78.1,129.8 77.9,129.2 77.7,128.6 77.5,128.0 77.2,127.4 77.0,126.8 76.7,126.2 76.5,125.6 76.2,125.0 75.9,124.4 75.6,123.8 75.3,123.3\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"92.0\" y=\"136.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\">28°</text><text x=\"147.0\" y=\"71.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\">15 cm</text><text x=\"280.0\" y=\"86.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" font-style=\"italic\">a</text><text x=\"155.0\" y=\"164.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\">b</text></svg></span><p>a) Bestäm kateten \\(a\\).</p><p>b) Bestäm kateten \\(b\\).</p><p>c) Bestäm triangelns area.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionerna: \\(\\sin v=\\frac{\\text{motstående katet}}{\\text{hypotenusan}}\\), \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><div class=\"facit-matte\">\\[\\sin28^\\circ=\\frac{a}{15}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=15\\sin28^\\circ\\approx7{,}04\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a\\approx7{,}0\\) cm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionerna: \\(\\sin v=\\frac{\\text{motstående katet}}{\\text{hypotenusan}}\\), \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><div class=\"facit-matte\">\\[\\cos28^\\circ=\\frac{b}{15}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(b\\)</p><div class=\"facit-matte\">\\[b=15\\cos28^\\circ\\approx13{,}24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b\\approx13{,}2\\) cm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kateterna: \\(a=15\\sin28^\\circ\\) och \\(b=15\\cos28^\\circ\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&a\\approx7{,}042\\\\&b\\approx13{,}244\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\frac{a\\cdot b}{2}\\)</p><div class=\"facit-matte\">\\[A\\approx\\frac{7{,}042\\cdot13{,}244}{2}\\approx46{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är cirka \\(46{,}6\\) cm².</p></div></div></div></div>",
+    "ledtrad": "<p>Bestäm vilken sida som ligger mitt emot och vilken som ligger intill vinkeln 28°.</p>",
+    "rättSvar": [
+      7.0,
+      13.2,
+      46.6
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      0.05,
+      0.05,
+      0.05
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm",
+      null
+    ],
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>Figuren visar en rätvinklig triangel med hypotenusan 15 cm och vinkeln 28°.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 177\" width=\"320\" height=\"177\" role=\"img\" aria-label=\"Rätvinklig triangel med hypotenusan 15 cm, vinkeln 28 grader, kateten a mitt emot och kateten b intill vinkeln\" style=\"max-width:100%;height:auto\"><title>Rätvinklig triangel med hypotenusan 15 cm, vinkeln 28 grader, kateten a mitt emot och kateten b intill vinkeln</title><rect width=\"320\" height=\"177\" fill=\"#fff\"/><polygon points=\"40.0,142.0 270.0,142.0 270.0,20.1\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"258.0\" y1=\"142.0\" x2=\"258.0\" y2=\"130.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"258.0\" y1=\"130.0\" x2=\"270.0\" y2=\"130.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><polyline points=\"80.0,142.0 80.0,141.4 80.0,140.7 80.0,140.1 79.9,139.4 79.9,138.8 79.8,138.1 79.7,137.5 79.7,136.8 79.6,136.2 79.5,135.5 79.4,134.9 79.2,134.3 79.1,133.6 79.0,133.0 78.8,132.3 78.7,131.7 78.5,131.1 78.3,130.5 78.1,129.8 77.9,129.2 77.7,128.6 77.5,128.0 77.2,127.4 77.0,126.8 76.7,126.2 76.5,125.6 76.2,125.0 75.9,124.4 75.6,123.8 75.3,123.3\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"92.0\" y=\"136.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\">28°</text><text x=\"147.0\" y=\"71.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\">15 cm</text><text x=\"280.0\" y=\"86.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" font-style=\"italic\">a</text><text x=\"155.0\" y=\"164.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\">b</text></svg></span>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "fraga": "Bestäm kateten \\(a\\).",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionerna: \\(\\sin v=\\frac{\\text{motstående katet}}{\\text{hypotenusan}}\\), \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><div class=\"facit-matte\">\\[\\sin28^\\circ=\\frac{a}{15}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=15\\sin28^\\circ\\approx7{,}04\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a\\approx7{,}0\\) cm</p></div>",
+        "ledtrad": "<p>Kateten a ligger mitt emot vinkeln.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "b",
+        "fraga": "Bestäm kateten \\(b\\).",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionerna: \\(\\sin v=\\frac{\\text{motstående katet}}{\\text{hypotenusan}}\\), \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><div class=\"facit-matte\">\\[\\cos28^\\circ=\\frac{b}{15}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(b\\)</p><div class=\"facit-matte\">\\[b=15\\cos28^\\circ\\approx13{,}24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b\\approx13{,}2\\) cm</p></div>",
+        "ledtrad": "<p>Kateten b ligger intill vinkeln.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "c",
+        "fraga": "Bestäm triangelns area.",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kateterna: \\(a=15\\sin28^\\circ\\) och \\(b=15\\cos28^\\circ\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&a\\approx7{,}042\\\\&b\\approx13{,}244\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\frac{a\\cdot b}{2}\\)</p><div class=\"facit-matte\">\\[A\\approx\\frac{7{,}042\\cdot13{,}244}{2}\\approx46{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är cirka \\(46{,}6\\) cm².</p></div>",
+        "ledtrad": "<p>Kateterna är bas och höjd i en rätvinklig triangel.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "arbetsinsats": 2
+      }
+    ],
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.964",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar en rätvinklig triangel.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 184\" width=\"320\" height=\"184\" role=\"img\" aria-label=\"Rätvinklig triangel med kateten 5 cm mitt emot vinkeln v och kateten 9 cm intill v\" style=\"max-width:100%;height:auto\"><title>Rätvinklig triangel med kateten 5 cm mitt emot vinkeln v och kateten 9 cm intill v</title><rect width=\"320\" height=\"184\" fill=\"#fff\"/><polygon points=\"40.0,149.0 270.0,149.0 270.0,20.2\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"258.0\" y1=\"149.0\" x2=\"258.0\" y2=\"137.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"258.0\" y1=\"137.0\" x2=\"270.0\" y2=\"137.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><polyline points=\"80.0,149.0 80.0,148.3 80.0,147.6 79.9,147.0 79.9,146.3 79.9,145.6 79.8,144.9 79.7,144.2 79.6,143.6 79.5,142.9 79.4,142.2 79.3,141.6 79.2,140.9 79.0,140.2 78.9,139.6 78.7,138.9 78.5,138.2 78.3,137.6 78.1,136.9 77.9,136.3 77.7,135.6 77.5,135.0 77.2,134.4 77.0,133.7 76.7,133.1 76.4,132.5 76.1,131.9 75.9,131.3 75.5,130.7 75.2,130.1 74.9,129.5\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"92.0\" y=\"143.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" font-style=\"italic\">v</text><text x=\"280.0\" y=\"89.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\">5 cm</text><text x=\"155.0\" y=\"171.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\">9 cm</text></svg></span><p>Hur stor är vinkeln \\(v\\)?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionen: \\(\\tan v=\\frac{\\text{motstående katet}}{\\text{närliggande katet}}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac{5}{9}\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln ur tangensvärdet: \\(v=\\tan^{-1}\\frac{5}{9}\\)</p><div class=\"facit-matte\">\\[v\\approx29{,}05^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v\\approx29{,}1^\\circ\\)</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 29.1,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Båda kateterna är kända. Vilken funktion använder bara kateterna?</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.965",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En likbent rätvinklig triangel har hypotenusan 8 cm.</p><p>Bestäm kateternas längd exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda spetsiga vinklarna är \\(45^\\circ\\)</p><div class=\"facit-matte\">\\[\\cos45^\\circ=\\frac{x}{8}\\]</div></li><li><p class=\"facit-rubrik\">Exakt värde: \\(\\cos45^\\circ=\\frac{\\sqrt2}{2}\\)</p><div class=\"facit-matte\">\\[x=8\\cdot\\frac{\\sqrt2}{2}=4\\sqrt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kateterna är \\(4\\sqrt2\\) cm.</p></div>",
+    "familj": "Exakta trigonometriska värden",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "4*sqrt(2)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilka vinklar har en likbent rätvinklig triangel? Använd det exakta värdet av cos 45°.</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.966",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En rulltrappa är 24 m lång och övervinner en höjdskillnad på 8,5 m.</p><p>Hur stor vinkel bildar rulltrappan med golvet?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionerna: \\(\\sin v=\\frac{\\text{motstående katet}}{\\text{hypotenusan}}\\), \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><div class=\"facit-matte\">\\[\\sin v=\\frac{8{,}5}{24}\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln ur sinusvärdet: \\(v=\\sin^{-1}\\frac{8{,}5}{24}\\)</p><div class=\"facit-matte\">\\[v\\approx20{,}74^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln är cirka \\(20{,}7^\\circ\\).</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 20.7,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Rulltrappan är hypotenusan och höjdskillnaden ligger mitt emot vinkeln.</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.967",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En backe har lutningen 12 %. Det betyder att den stiger 12 m på 100 m räknat horisontellt.</p><p>Hur stor är lutningsvinkeln?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionen: \\(\\tan v=\\frac{\\text{motstående katet}}{\\text{närliggande katet}}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac{12}{100}=0{,}12\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln ur tangensvärdet: \\(v=\\tan^{-1}0{,}12\\)</p><div class=\"facit-matte\">\\[v\\approx6{,}84^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningsvinkeln är cirka \\(6{,}8^\\circ\\).</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.8,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Höjden och den horisontella sträckan är kateter.</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.968",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Från ett flygplan på 1 200 m höjd syns en sjö under sänkningsvinkeln 14°.</p><p>Hur långt är det horisontellt från flygplanet till sjön, i km?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sänkningsvinkeln är lika stor som vinkeln vid sjön</p><p>Siktlinjen, höjden och marken bildar en rätvinklig triangel.</p></li><li><p class=\"facit-rubrik\">Definitionen: \\(\\tan v=\\frac{\\text{motstående katet}}{\\text{närliggande katet}}\\)</p><div class=\"facit-matte\">\\[\\tan14^\\circ=\\frac{1\\,200}{x}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=\\frac{1\\,200}{\\tan14^\\circ}\\approx4\\,813\\text{ m}\\approx4{,}8\\text{ km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är cirka \\(4{,}8\\) km.</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.8,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "km",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Rita en figur. Var hamnar sänkningsvinkeln i den rätvinkliga triangeln?</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.969",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För den spetsiga vinkeln \\(v\\) gäller att \\(\\sin v=\\dfrac{5}{13}\\).</p><p>Bestäm \\(\\cos v\\) exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita en triangel med motstående katet 5 och hypotenusa 13</p><p>Den närliggande kateten får du med Pythagoras sats.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(b=\\sqrt{13^2-5^2}\\)</p><div class=\"facit-matte\">\\[b=\\sqrt{169-25}=\\sqrt{144}=12\\]</div></li><li><p class=\"facit-rubrik\">Definitionerna: \\(\\sin v=\\frac{\\text{motstående katet}}{\\text{hypotenusan}}\\), \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><div class=\"facit-matte\">\\[\\cos v=\\frac{12}{13}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos v=\\dfrac{12}{13}\\)</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "12/13",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Rita en rätvinklig triangel där sin v = 5/13. Hur lång är den tredje sidan?</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.970",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En rektangel är 12 cm lång och 5 cm bred.</p><p>Hur stor vinkel bildar diagonalen med den korta sidan?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen delar rektangeln i två rätvinkliga trianglar</p><p>Vid den korta sidan är den långa sidan 12 cm motstående katet.</p></li><li><p class=\"facit-rubrik\">Definitionen: \\(\\tan v=\\frac{\\text{motstående katet}}{\\text{närliggande katet}}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac{12}{5}=2{,}4\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln ur tangensvärdet: \\(v=\\tan^{-1}2{,}4\\)</p><div class=\"facit-matte\">\\[v\\approx67{,}38^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln är cirka \\(67{,}4^\\circ\\).</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 67.4,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vinkeln ligger vid den korta sidan. Vilken sida ligger då mitt emot vinkeln?</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.971",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar ett tak i genomskärning. Taksidan är 4,5 m lång och lutar 32°.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 198\" width=\"320\" height=\"198\" role=\"img\" aria-label=\"Rätvinklig triangel med hypotenusan 4,5 m, vinkeln 32 grader och höjden h mitt emot vinkeln\" style=\"max-width:100%;height:auto\"><title>Rätvinklig triangel med hypotenusan 4,5 m, vinkeln 32 grader och höjden h mitt emot vinkeln</title><rect width=\"320\" height=\"198\" fill=\"#fff\"/><polygon points=\"40.0,163.0 270.0,163.0 270.0,20.4\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"258.0\" y1=\"163.0\" x2=\"258.0\" y2=\"151.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"258.0\" y1=\"151.0\" x2=\"270.0\" y2=\"151.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><polyline points=\"80.0,163.0 80.0,162.3 80.0,161.5 79.9,160.8 79.9,160.0 79.8,159.3 79.8,158.6 79.7,157.8 79.6,157.1 79.4,156.4 79.3,155.6 79.2,154.9 79.0,154.2 78.8,153.5 78.7,152.8 78.5,152.0 78.3,151.3 78.0,150.6 77.8,149.9 77.6,149.2 77.3,148.5 77.0,147.8 76.7,147.2 76.4,146.5 76.1,145.8 75.8,145.2 75.5,144.5 75.1,143.8 74.8,143.2 74.4,142.6 74.0,141.9\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"92.0\" y=\"157.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\">32°</text><text x=\"147.0\" y=\"81.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\">4,5 m</text><text x=\"280.0\" y=\"96.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" font-style=\"italic\">h</text></svg></span><p>Bestäm takets höjd \\(h\\).</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionerna: \\(\\sin v=\\frac{\\text{motstående katet}}{\\text{hypotenusan}}\\), \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><div class=\"facit-matte\">\\[\\sin32^\\circ=\\frac{h}{4{,}5}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(h\\)</p><div class=\"facit-matte\">\\[h=4{,}5\\sin32^\\circ\\approx2{,}38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Höjden är cirka \\(2{,}4\\) m.</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2.4,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Taksidan är hypotenusan. Ligger h mitt emot eller intill vinkeln?</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.972",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En antenn står på taket av ett torn. Från en punkt på marken 50 m från tornet syns antennens fot under höjdvinkeln 30° och antennens topp under höjdvinkeln 38°.</p><p>Hur hög är antennen?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionen: \\(\\tan v=\\frac{\\text{motstående katet}}{\\text{närliggande katet}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{Tornet: }50\\tan30^\\circ\\approx28{,}87\\\\&\\text{Toppen: }50\\tan38^\\circ\\approx39{,}06\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Antennen är skillnaden mellan höjderna</p><div class=\"facit-matte\">\\[50\\tan38^\\circ-50\\tan30^\\circ\\approx10{,}20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antennen är cirka \\(10{,}2\\) m hög.</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10.2,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut höjden till antennens fot och till dess topp var för sig.</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.973",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En likbent triangel har två sidor som är 8,0 cm och vinkeln 50° mellan dem.</p><p>Bestäm triangelns area.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden mot basen delar triangeln i två rätvinkliga trianglar</p><p>Varje del har hypotenusan 8,0 cm och vinkeln 25° vid toppen.</p></li><li><p class=\"facit-rubrik\">Definitionerna: \\(\\sin v=\\frac{\\text{motstående katet}}{\\text{hypotenusan}}\\), \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&h=8\\cos25^\\circ\\approx7{,}25\\\\&\\tfrac{b}{2}=8\\sin25^\\circ\\approx3{,}381\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\frac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[A\\approx\\frac{6{,}762\\cdot7{,}250}{2}\\approx24{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är cirka \\(24{,}5\\) cm².</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 24.5,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dra höjden från toppen. Vilken vinkel får du i varje halva?</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.974",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En regelbunden åttahörning är inskriven i en cirkel med radien 5,0 cm.</p><p>Hur lång är en sida i åttahörningen?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelpunktsvinkeln för en sida: \\(\\frac{360^\\circ}{8}=45^\\circ\\)</p><p>Höjden från medelpunkten delar triangeln i två rätvinkliga trianglar med vinkeln 22,5°.</p></li><li><p class=\"facit-rubrik\">Definitionerna: \\(\\sin v=\\frac{\\text{motstående katet}}{\\text{hypotenusan}}\\), \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><div class=\"facit-matte\">\\[\\tfrac{s}{2}=5\\sin22{,}5^\\circ\\approx1{,}913\\]</div></li><li><p class=\"facit-rubrik\">Sidan är dubbelt så lång</p><div class=\"facit-matte\">\\[s\\approx3{,}83\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan är cirka \\(3{,}8\\) cm.</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.8,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dra radierna till två närliggande hörn. Hur stor är vinkeln mellan dem?</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.975",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>I en rätvinklig triangel är en vinkel 30° och den kortaste sidan 5 cm.</p><p>Bestäm triangelns omkrets exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den kortaste sidan ligger mitt emot \\(30^\\circ\\): \\(\\sin30^\\circ=\\frac{5}{c}\\)</p><div class=\"facit-matte\">\\[c=\\frac{5}{1/2}=10\\]</div></li><li><p class=\"facit-rubrik\">Den andra kateten: \\(\\cos30^\\circ=\\frac{b}{10}\\)</p><div class=\"facit-matte\">\\[b=10\\cdot\\frac{\\sqrt3}{2}=5\\sqrt3\\]</div></li><li><p class=\"facit-rubrik\">Omkretsen: \\(5+10+5\\sqrt3\\)</p><div class=\"facit-matte\">\\[5+10+5\\sqrt3=15+5\\sqrt3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Omkretsen är \\(15+5\\sqrt3\\) cm.</p></div>",
+    "familj": "Exakta trigonometriska värden",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "15+5*sqrt(3)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken sida ligger mitt emot 30°? Använd de exakta värdena för sin 30° och cos 30°.</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.976",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För den spetsiga vinkeln \\(v\\) gäller att \\(\\tan v=\\dfrac{2}{3}\\).</p><p>Bestäm \\(\\sin v\\) exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita en triangel med kateterna 2 (mitt emot \\(v\\)) och 3 (intill \\(v\\))</p><p>Hypotenusan får du med Pythagoras sats.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(c=\\sqrt{2^2+3^2}\\)</p><div class=\"facit-matte\">\\[c=\\sqrt{13}\\]</div></li><li><p class=\"facit-rubrik\">Definitionerna: \\(\\sin v=\\frac{\\text{motstående katet}}{\\text{hypotenusan}}\\), \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><div class=\"facit-matte\">\\[\\sin v=\\frac{2}{\\sqrt{13}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin v=\\dfrac{2}{\\sqrt{13}}\\)</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2/sqrt(13)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Rita en rätvinklig triangel där tan v = 2/3. Hur lång är hypotenusan?</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.977",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>I en rätvinklig triangel är den ena kateten dubbelt så lång som den andra.</p><p>Hur stor är triangelns minsta vinkel?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla kateterna \\(x\\) och \\(2x\\)</p><p>Den minsta vinkeln ligger mitt emot den kortaste sidan x.</p></li><li><p class=\"facit-rubrik\">Definitionen: \\(\\tan v=\\frac{\\text{motstående katet}}{\\text{närliggande katet}}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac{x}{2x}=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln ur tangensvärdet: \\(v=\\tan^{-1}0{,}5\\)</p><div class=\"facit-matte\">\\[v\\approx26{,}57^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den minsta vinkeln är cirka \\(26{,}6^\\circ\\).</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 26.6,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kalla kateterna x och 2x. Den minsta vinkeln ligger mitt emot den kortaste sidan.</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.978",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En väg stiger 120 m på en sträcka av 2,0 km längs vägen.</p><p>Hur stor är vägens lutningsvinkel?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägen är hypotenusan, och höjden ligger mitt emot vinkeln</p><p>Båda längderna i meter: 120 m och 2 000 m.</p></li><li><p class=\"facit-rubrik\">Definitionerna: \\(\\sin v=\\frac{\\text{motstående katet}}{\\text{hypotenusan}}\\), \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><div class=\"facit-matte\">\\[\\sin v=\\frac{120}{2\\,000}=0{,}06\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln ur sinusvärdet: \\(v=\\sin^{-1}0{,}06\\)</p><div class=\"facit-matte\">\\[v\\approx3{,}44^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningsvinkeln är cirka \\(3{,}4^\\circ\\).</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.4,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sträckan är mätt längs vägen. Är den en katet eller hypotenusan? Gör om till samma enhet.</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.979",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Ett 10 m högt träd kastar en skugga. På förmiddagen är solens höjdvinkel 30° och vid lunch 50°.</p><p>Hur mycket kortare är skuggan vid lunch?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionen: \\(\\tan v=\\frac{\\text{motstående katet}}{\\text{närliggande katet}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{Förmiddag: }\\frac{10}{\\tan30^\\circ}\\approx17{,}32\\\\&\\text{Lunch: }\\frac{10}{\\tan50^\\circ}\\approx8{,}39\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mellan skuggorna</p><div class=\"facit-matte\">\\[17{,}32-8{,}39\\approx8{,}93\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skuggan är cirka \\(8{,}9\\) m kortare.</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8.9,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut skuggans längd vid båda tidpunkterna. Trädet är motstående katet.</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.980",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Varför är \\(\\sin v\\lt1\\) för varje spetsig vinkel \\(v\\) i en rätvinklig triangel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionerna: \\(\\sin v=\\frac{\\text{motstående katet}}{\\text{hypotenusan}}\\), \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><p>Sinus är en kvot där hypotenusan står i nämnaren.</p></li><li><p class=\"facit-rubrik\">Hypotenusan är den längsta sidan: \\(c^2=a^2+b^2\\gt a^2\\)</p><p>Därför är \\(\\frac{a}{c}\\lt1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hypotenusan är alltid längre än kateterna.</p></div>",
+    "familj": "Exakta trigonometriska värden",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Hypotenusan är alltid längre än kateterna.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Sinus är en kvot mellan de två kateterna.",
+        "ratt": false,
+        "kommentar": "Kvoten mellan kateterna är tangens. Sinus är motstående katet delat med hypotenusan."
+      },
+      {
+        "txt": "Hypotenusan är alltid längre än kateterna.",
+        "ratt": true
+      },
+      {
+        "txt": "Vinkeln är mindre än 90°, och sinus är alltid mindre än vinkeln.",
+        "ratt": false,
+        "kommentar": "Vinkeln mäts i grader och sinus är en kvot. De kan inte jämföras så."
+      },
+      {
+        "txt": "Kateterna är alltid lika långa.",
+        "ratt": false,
+        "kommentar": "Kateterna kan ha olika längd. Det är bara i en likbent rätvinklig triangel som de är lika."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken sida står i nämnaren i sinuskvoten? Hur lång är den jämfört med de andra?</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.981",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En luftballong står still. Från punkten A syns ballongen under höjdvinkeln 28°. Man går 30 m rakt mot ballongen till punkten B, där höjdvinkeln är 46°.</p><p>På vilken höjd över marken är ballongen?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla höjden \\(h\\) och avståndet från B till punkten under ballongen \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\tan46^\\circ=\\frac{h}{x}\\\\&\\tan28^\\circ=\\frac{h}{x+30}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Uttryck avstånden i \\(h\\)</p><div class=\"facit-matte\">\\[x+30=\\frac{h}{\\tan28^\\circ},\\qquad x=\\frac{h}{\\tan46^\\circ}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera och lös ut h</p><div class=\"facit-matte\">\\[h\\left(\\frac{1}{\\tan28^\\circ}-\\frac{1}{\\tan46^\\circ}\\right)=30\\;\\Rightarrow\\;h\\approx32{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ballongen är på cirka \\(32{,}8\\) m höjd.</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 32.8,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp två tangensekvationer med samma höjd h. Skillnaden i avstånd är 30 m.</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.982",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Figuren visar en rätvinklig triangel \\(ABC\\). Punkten \\(D\\) ligger på sidan \\(AC\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 232\" width=\"350\" height=\"232\" role=\"img\" aria-label=\"Rätvinklig triangel ABC med rät vinkel i C. Vinkeln A är 30 grader och BC är 6 cm. Punkten D ligger på AC så att vinkeln BDC är 45 grader. Sträckan AD är x.\" style=\"max-width:100%;height:auto\"><title>Rätvinklig triangel ABC med rät vinkel i C. Vinkeln A är 30 grader och BC är 6 cm. Punkten D ligger på AC så att vinkeln BDC är 45 grader. Sträckan AD är x.</title><rect width=\"350\" height=\"232\" fill=\"#fff\"/><polygon points=\"30.0,200.0 290.0,200.0 290.0,49.9\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"290.0\" y1=\"49.9\" x2=\"139.9\" y2=\"200.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"278.0\" y1=\"200.0\" x2=\"278.0\" y2=\"188.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"278.0\" y1=\"188.0\" x2=\"290.0\" y2=\"188.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><polyline points=\"72.0,200.0 72.0,199.3 72.0,198.5 71.9,197.8 71.9,197.1 71.8,196.3 71.8,195.6 71.7,194.9 71.6,194.2 71.5,193.4 71.4,192.7 71.2,192.0 71.1,191.3 70.9,190.6 70.8,189.8 70.6,189.1 70.4,188.4 70.2,187.7 69.9,187.0 69.7,186.3 69.5,185.6 69.2,184.9 68.9,184.3 68.7,183.6 68.4,182.9 68.1,182.3 67.7,181.6 67.4,180.9 67.1,180.3 66.7,179.6 66.4,179.0\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><polyline points=\"169.9,200.0 169.9,199.2 169.8,198.4 169.8,197.6 169.7,196.9 169.6,196.1 169.5,195.3 169.4,194.5 169.2,193.8 169.1,193.0 168.9,192.2 168.7,191.5 168.4,190.7 168.2,190.0 167.9,189.2 167.6,188.5 167.3,187.8 167.0,187.1 166.6,186.4 166.3,185.7 165.9,185.0 165.5,184.3 165.0,183.7 164.6,183.0 164.2,182.4 163.7,181.7 163.2,181.1 162.7,180.5 162.2,179.9 161.7,179.3 161.1,178.8\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"80.0\" y=\"193.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">30°</text><text x=\"173.9\" y=\"192.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">45°</text><text x=\"26.0\" y=\"220.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"294.0\" y=\"220.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">C</text><text x=\"298.0\" y=\"51.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" font-weight=\"bold\">B</text><text x=\"139.9\" y=\"220.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">D</text><text x=\"300.0\" y=\"129.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">6 cm</text><text x=\"84.9\" y=\"220.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\">x</text></svg></span><p>Bestäm sträckan \\(x=AD\\) exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangeln \\(BCD\\) har vinkeln \\(45^\\circ\\)</p><div class=\"facit-matte\">\\[DC=BC=6\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Triangeln \\(ABC\\): \\(\\tan30^\\circ=\\frac{BC}{AC}\\)</p><div class=\"facit-matte\">\\[AC=\\frac{6}{\\tan30^\\circ}=\\frac{6}{1/\\sqrt3}=6\\sqrt3\\]</div></li><li><p class=\"facit-rubrik\">\\(AD=AC-DC\\)</p><div class=\"facit-matte\">\\[x=6\\sqrt3-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\sqrt3-6\\) cm</p></div>",
+    "familj": "Exakta trigonometriska värden",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "6*sqrt(3)-6",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Använd triangeln BCD för att få DC och triangeln ABC för att få AC.</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.983",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En kub har sidan \\(a\\). Rymddiagonalen går från ett hörn i bottenytan till det motsatta hörnet i toppytan.</p><p>Hur stor vinkel bildar rymddiagonalen med bottenytan?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bottenytans diagonal: \\(\\sqrt{a^2+a^2}=a\\sqrt2\\)</p><p>Rymddiagonalen, bottendiagonalen och en kant bildar en rätvinklig triangel.</p></li><li><p class=\"facit-rubrik\">Definitionen: \\(\\tan v=\\frac{\\text{motstående katet}}{\\text{närliggande katet}}\\)</p><div class=\"facit-matte\">\\[\\tan v=\\frac{a}{a\\sqrt2}=\\frac{1}{\\sqrt2}\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln ur tangensvärdet: \\(v=\\tan^{-1}\\frac{1}{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[v\\approx35{,}26^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln är cirka \\(35{,}3^\\circ\\).</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 35.3,
+    "tolerans": 0.05,
+    "svarFormat": "grader",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Vinkeln ligger i en triangel som består av rymddiagonalen, en kant och bottenytans diagonal.</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.984",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En regelbunden femhörning har sidan 4,0 cm.</p><p>Bestäm femhörningens area.</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela femhörningen i fem likbenta trianglar från medelpunkten</p><p>Toppvinkeln i varje triangel är \\(\\frac{360^\\circ}{5}=72^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Definitionen: \\(\\tan v=\\frac{\\text{motstående katet}}{\\text{närliggande katet}}\\)</p><div class=\"facit-matte\">\\[\\tan36^\\circ=\\frac{2{,}0}{h}\\;\\Rightarrow\\;h=\\frac{2{,}0}{\\tan36^\\circ}\\approx2{,}753\\]</div></li><li><p class=\"facit-rubrik\">Fem trianglar: \\(A=5\\cdot\\frac{4{,}0\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[A\\approx5\\cdot\\frac{4{,}0\\cdot2{,}753}{2}\\approx27{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är cirka \\(27{,}5\\) cm².</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 27.5,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Dela femhörningen i trianglar med ett hörn i medelpunkten. Dra höjden i en av dem.</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.985",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En rätvinklig triangel har en vinkel på 30° och omkretsen 30 cm.</p><p>Bestäm hypotenusan exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidorna uttryckta i hypotenusan \\(c\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{mitt emot }30^\\circ:\\;c\\sin30^\\circ=\\tfrac{c}{2}\\\\&\\text{intill }30^\\circ:\\;c\\cos30^\\circ=\\tfrac{\\sqrt3}{2}c\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Omkretsen: \\(c+\\frac{c}{2}+\\frac{\\sqrt3}{2}c=30\\)</p><div class=\"facit-matte\">\\[c+\\frac{c}{2}+\\frac{\\sqrt3}{2}c=30\\;\\Rightarrow\\;c\\cdot\\frac{3+\\sqrt3}{2}=30\\]</div></li><li><p class=\"facit-rubrik\">Förläng med \\(3-\\sqrt3\\)</p><div class=\"facit-matte\">\\[c=\\frac{60}{3+\\sqrt3}=\\frac{60(3-\\sqrt3)}{9-3}=10(3-\\sqrt3)=30-10\\sqrt3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hypotenusan är \\(30-10\\sqrt3\\) cm.</p></div>",
+    "familj": "Exakta trigonometriska värden",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "30-10*sqrt(3)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv alla tre sidorna med hypotenusan c och de exakta värdena för 30°.</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+  },
+  {
+    "id": "4.986",
+    "kap": 4,
+    "omr": "trig_ratvinkliga",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Från toppen av en 30 m hög fyr syns två båtar på var sin sida om fyren. Sänkningsvinklarna är 10° och 15°.</p><p>Hur långt är det mellan båtarna?</p>",
+    "kgInstruktion": "Svara med en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sänkningsvinkeln är lika stor som vinkeln vid båten</p><p>Fyren delar sträckan mellan båtarna i två delar.</p></li><li><p class=\"facit-rubrik\">Definitionen: \\(\\tan v=\\frac{\\text{motstående katet}}{\\text{närliggande katet}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x_1=\\frac{30}{\\tan10^\\circ}\\approx170{,}14\\\\&x_2=\\frac{30}{\\tan15^\\circ}\\approx111{,}96\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Båtarna är på var sin sida: \\(x_1+x_2\\)</p><div class=\"facit-matte\">\\[170{,}14+111{,}96\\approx282{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är cirka \\(282\\) m.</p></div>",
+    "familj": "Trigonometri i rätvinkliga trianglar",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 282.1,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Rita en figur. Båtarna ligger på var sin sida, så avstånden ska läggas ihop.</p>",
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
   }
 ];

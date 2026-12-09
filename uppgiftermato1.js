@@ -172704,7 +172704,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x^2+12x\\).</p><p>För vilket \\(x\\) har grafen en horisontell tangent?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell tangent: \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=6x+12\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&6x+12=0\\\\&6x=-12\\\\&x=-2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell tangent: \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=6x+12\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(6x+12=0\\) och lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6x+12=0\\\\&6x=-12\\\\&x=-2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
       "procedur"
@@ -172870,7 +172870,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-12x\\).</p><p>Lös ekvationen \\(f^{\\prime}(x)=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-12\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2-12=0\\\\&x^2=4\\\\&x=\\pm2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) och \\(x=2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-12\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(3x^2-12=0\\) och lös ut \\(x^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2-12=0\\\\&x^2=4\\\\&x=\\pm2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) och \\(x=2\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
       "procedur"
@@ -172964,7 +172964,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=5x^2-20x+3\\).</p><p>För vilket \\(x\\) har grafen en horisontell tangent?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell tangent: \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=10x-20\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&10x-20=0\\\\&x=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell tangent: \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=10x-20\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(10x-20=0\\) och lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&10x-20=0\\\\&x=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
       "procedur"
@@ -173411,7 +173411,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x\\).</p><p>I vilka punkter har grafen lutningen 24? Ange \\(x\\)-värdena.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen är \\(f^{\\prime}(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-3\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2-3=24\\\\&3x^2=27\\\\&x^2=9\\\\&x=\\pm3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) och \\(x=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen är \\(f^{\\prime}(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-3\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(3x^2-3=24\\) och lös ut \\(x^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2-3=24\\\\&3x^2=27\\\\&x^2=9\\\\&x=\\pm3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) och \\(x=3\\)</p></div>",
     "familj": "Lösa ekvationer med derivata",
     "formaga": [
       "procedur"
@@ -173895,5 +173895,1341 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>En andragradsekvation har exakt en lösning när uttrycket under roten i pq-formeln är noll.</p>",
     "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "3.1529",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Grafen till \\(f\\) består av två räta delar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 280\" width=\"340\" height=\"280\" role=\"img\" aria-label=\"En bruten linje från (−4, 2) ner till (−1, −1) och sedan upp genom (0, 1) och (1, 3)\" style=\"max-width:100%;height:auto\"><title>En bruten linje från (−4, 2) ner till (−1, −1) och sedan upp genom (0, 1) och (1, 3)</title><rect width=\"340\" height=\"280\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"240.0\" x2=\"40.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"87.0\" y1=\"240.0\" x2=\"87.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"134.0\" y1=\"240.0\" x2=\"134.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"181.0\" y1=\"240.0\" x2=\"181.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"228.0\" y1=\"240.0\" x2=\"228.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"275.0\" y1=\"240.0\" x2=\"275.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"240.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"240.0\" x2=\"322.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"203.0\" x2=\"322.0\" y2=\"203.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"166.0\" x2=\"322.0\" y2=\"166.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"129.0\" x2=\"322.0\" y2=\"129.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"92.0\" x2=\"322.0\" y2=\"92.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"55.0\" x2=\"322.0\" y2=\"55.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"166.0\" x2=\"323.0\" y2=\"166.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,166.0 323.0,170.1 323.0,161.9\" fill=\"#203746\"/><line x1=\"228.0\" y1=\"240.0\" x2=\"228.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"228.0,8.0 232.1,17.0 223.9,17.0\" fill=\"#203746\"/><line x1=\"40.0\" y1=\"162.0\" x2=\"40.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"87.0\" y1=\"162.0\" x2=\"87.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"87.0\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"134.0\" y1=\"162.0\" x2=\"134.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"134.0\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"181.0\" y1=\"162.0\" x2=\"181.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"181.0\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"228.0\" y1=\"162.0\" x2=\"228.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"275.0\" y1=\"162.0\" x2=\"275.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"275.0\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"322.0\" y1=\"162.0\" x2=\"322.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"322.0\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"224.0\" y1=\"240.0\" x2=\"232.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"244.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"224.0\" y1=\"203.0\" x2=\"232.0\" y2=\"203.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"207.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"224.0\" y1=\"166.0\" x2=\"232.0\" y2=\"166.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"224.0\" y1=\"129.0\" x2=\"232.0\" y2=\"129.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"133.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"224.0\" y1=\"92.0\" x2=\"232.0\" y2=\"92.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"96.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"224.0\" y1=\"55.0\" x2=\"232.0\" y2=\"55.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"59.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"224.0\" y1=\"18.0\" x2=\"232.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"330.0\" y=\"157.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"237.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"40.0,92.0 181.0,203.0 298.5,18.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"239.8\" y=\"223.3\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text></svg></span><p>a) Bestäm \\(f^{\\prime}(-2)\\).</p><p>b) Bestäm \\(f^{\\prime}(1)\\).</p><p>c) För vilket \\(x\\) saknar \\(f\\) derivata?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Den vänstra delen går genom \\((-4,\\,2)\\) och \\((-2,\\,0)\\). Lutning: \\(k=\\frac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(-2)=\\frac{0-2}{-2-(-4)}=-1\\]</div></li><li><p class=\"facit-rubrik\">b) Den högra delen går genom \\((0,\\,1)\\) och \\((1,\\,3)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(1)=\\frac{3-1}{1-0}=2\\]</div></li><li><p class=\"facit-rubrik\">c) Hörnet ligger där \\(x=-1\\)</p><p>Lutningen byter tvärt från −1 till 2 där. Grafen har ingen entydig tangent i hörnet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(f^{\\prime}(-2)=-1\\) &nbsp; b) \\(f^{\\prime}(1)=2\\) &nbsp; c) \\(x=-1\\)</p></div>",
+    "familj": "Deriverbarhet i grafer, tabeller och tillämpningar",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -1,
+      2,
+      -1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivatan är lutningen på den del av grafen där punkten ligger. Leta efter ett hörn i c).</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a)",
+      "b)",
+      "c)"
+    ],
+    "antalSvar": 3
+  },
+  {
+    "id": "3.1530",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Grafen visar avgiften \\(K(t)\\) kronor för att stå \\(t\\) timmar i ett parkeringshus. Avgiften räknas per minut.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"Två räta sträckor: från (0, 0) till (2, 40) och från (2, 40) till (6, 160)\" style=\"max-width:100%;height:auto\"><title>Två räta sträckor: från (0, 0) till (2, 40) och från (2, 40) till (6, 160)</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"95.3\" y1=\"260.0\" x2=\"95.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"144.7\" y1=\"260.0\" x2=\"144.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"260.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.3\" y1=\"260.0\" x2=\"243.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"292.7\" y1=\"260.0\" x2=\"292.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"229.8\" x2=\"342.0\" y2=\"229.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"199.5\" x2=\"342.0\" y2=\"199.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"169.2\" x2=\"342.0\" y2=\"169.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"342.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"108.8\" x2=\"342.0\" y2=\"108.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"78.5\" x2=\"342.0\" y2=\"78.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"48.2\" x2=\"342.0\" y2=\"48.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"343.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,260.0 343.0,264.1 343.0,255.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"256.0\" x2=\"46.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"95.3\" y1=\"256.0\" x2=\"95.3\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"95.3\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"144.7\" y1=\"256.0\" x2=\"144.7\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"144.7\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"194.0\" y1=\"256.0\" x2=\"194.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"194.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"243.3\" y1=\"256.0\" x2=\"243.3\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"243.3\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"292.7\" y1=\"256.0\" x2=\"292.7\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"292.7\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"342.0\" y1=\"256.0\" x2=\"342.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"342.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"42.0\" y1=\"260.0\" x2=\"50.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"229.8\" x2=\"50.0\" y2=\"229.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"234.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"42.0\" y1=\"199.5\" x2=\"50.0\" y2=\"199.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"204.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><line x1=\"42.0\" y1=\"169.2\" x2=\"50.0\" y2=\"169.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"173.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60</text><line x1=\"42.0\" y1=\"139.0\" x2=\"50.0\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">80</text><line x1=\"42.0\" y1=\"108.8\" x2=\"50.0\" y2=\"108.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"113.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">100</text><line x1=\"42.0\" y1=\"78.5\" x2=\"50.0\" y2=\"78.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"83.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">120</text><line x1=\"42.0\" y1=\"48.2\" x2=\"50.0\" y2=\"48.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"52.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">140</text><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">160</text><text x=\"350.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">t</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">K</text><polyline points=\"46.0,260.0 144.7,199.5 342.0,18.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg></span><p>Bestäm \\(K^{\\prime}(3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(t=3\\) ligger på den andra sträckan. Lutning: \\(k=\\frac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[K^{\\prime}(3)=\\frac{160-40}{6-2}=\\frac{120}{4}=30\\]</div></li><li><p class=\"facit-rubrik\">\\(K^{\\prime}(3)\\) är avgiften per timme just då</p><p>Efter de två första timmarna kostar varje extra timme 30 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(K^{\\prime}(3)=30\\) kr/h</p></div>",
+    "familj": "Deriverbarhet i grafer, tabeller och tillämpningar",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 30,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr/h",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken av de två sträckorna gäller när t = 3? Bestäm lutningen på den.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1531",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En drönare stiger, står still i luften en stund och sjunker sedan. Grafen visar höjden \\(h(t)\\) meter efter \\(t\\) sekunder.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" width=\"420\" height=\"280\" role=\"img\" aria-label=\"Tre räta sträckor: från (0, 0) till (5, 10), från (5, 10) till (8, 10) och från (8, 10) till (14, 4)\" style=\"max-width:100%;height:auto\"><title>Tre räta sträckor: från (0, 0) till (5, 10), från (5, 10) till (8, 10) och från (8, 10) till (14, 4)</title><rect width=\"420\" height=\"280\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"240.0\" x2=\"40.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65.9\" y1=\"240.0\" x2=\"65.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"91.7\" y1=\"240.0\" x2=\"91.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"117.6\" y1=\"240.0\" x2=\"117.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"143.4\" y1=\"240.0\" x2=\"143.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"169.3\" y1=\"240.0\" x2=\"169.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"195.1\" y1=\"240.0\" x2=\"195.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"221.0\" y1=\"240.0\" x2=\"221.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"246.9\" y1=\"240.0\" x2=\"246.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"272.7\" y1=\"240.0\" x2=\"272.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"298.6\" y1=\"240.0\" x2=\"298.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"324.4\" y1=\"240.0\" x2=\"324.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"350.3\" y1=\"240.0\" x2=\"350.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"376.1\" y1=\"240.0\" x2=\"376.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"402.0\" y1=\"240.0\" x2=\"402.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"240.0\" x2=\"402.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"203.0\" x2=\"402.0\" y2=\"203.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"166.0\" x2=\"402.0\" y2=\"166.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"129.0\" x2=\"402.0\" y2=\"129.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"92.0\" x2=\"402.0\" y2=\"92.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"55.0\" x2=\"402.0\" y2=\"55.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"18.0\" x2=\"402.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"240.0\" x2=\"403.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"412.0,240.0 403.0,244.1 403.0,235.9\" fill=\"#203746\"/><line x1=\"40.0\" y1=\"240.0\" x2=\"40.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"40.0,8.0 44.0,17.0 36.0,17.0\" fill=\"#203746\"/><line x1=\"40.0\" y1=\"236.0\" x2=\"40.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"65.9\" y1=\"236.0\" x2=\"65.9\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"65.9\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"91.7\" y1=\"236.0\" x2=\"91.7\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"91.7\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"117.6\" y1=\"236.0\" x2=\"117.6\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"117.6\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"143.4\" y1=\"236.0\" x2=\"143.4\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.4\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"169.3\" y1=\"236.0\" x2=\"169.3\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"169.3\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"195.1\" y1=\"236.0\" x2=\"195.1\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"195.1\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"221.0\" y1=\"236.0\" x2=\"221.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"221.0\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><line x1=\"246.9\" y1=\"236.0\" x2=\"246.9\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"246.9\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"272.7\" y1=\"236.0\" x2=\"272.7\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"272.7\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9</text><line x1=\"298.6\" y1=\"236.0\" x2=\"298.6\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"298.6\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"324.4\" y1=\"236.0\" x2=\"324.4\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"324.4\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">11</text><line x1=\"350.3\" y1=\"236.0\" x2=\"350.3\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.3\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><line x1=\"376.1\" y1=\"236.0\" x2=\"376.1\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"376.1\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">13</text><line x1=\"402.0\" y1=\"236.0\" x2=\"402.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"402.0\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">14</text><line x1=\"36.0\" y1=\"240.0\" x2=\"44.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"36.0\" y1=\"203.0\" x2=\"44.0\" y2=\"203.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"207.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"36.0\" y1=\"166.0\" x2=\"44.0\" y2=\"166.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"170.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"36.0\" y1=\"129.0\" x2=\"44.0\" y2=\"129.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"133.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"36.0\" y1=\"92.0\" x2=\"44.0\" y2=\"92.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"96.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"36.0\" y1=\"55.0\" x2=\"44.0\" y2=\"55.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"59.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"36.0\" y1=\"18.0\" x2=\"44.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"32.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><text x=\"410.0\" y=\"231.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">t</text><text x=\"49.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">h</text><polyline points=\"40.0,240.0 169.3,55.0 246.9,55.0 402.0,166.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg></span><p>För vilka \\(t\\) i intervallet \\(0\\lt t\\lt14\\) är \\(h\\) inte deriverbar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen \\(h^{\\prime}(t)\\) på varje sträcka</p><div class=\"facit-matte\">\\[\\begin{aligned}&0\\lt t\\lt5:\\quad h^{\\prime}(t)=\\tfrac{10}{5}=2\\\\&5\\lt t\\lt8:\\quad h^{\\prime}(t)=0\\\\&8\\lt t\\lt14:\\quad h^{\\prime}(t)=\\tfrac{4-10}{14-8}=-1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Hörn där lutningen byter tvärt: \\(t=5\\) och \\(t=8\\)</p><p>Där har grafen ingen entydig tangent, så drönarens hastighet saknar ett bestämt värde just då.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=5\\) och \\(t=8\\)</p></div>",
+    "familj": "Deriverbarhet i grafer, tabeller och tillämpningar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      8
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "t",
+      "t"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>En funktion är inte deriverbar där grafen har ett hörn. Hur många hörn har grafen?</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1532",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x+2\\) för \\(x\\lt1\\) och \\(f(x)=x^2+4\\) för \\(x\\ge1\\).</p><p>Bestäm \\(f^{\\prime}(-2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x=-2\\lt1\\), så den första formeln gäller: \\(f(x)=3x+2\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3\\]</div></li><li><p class=\"facit-rubrik\">Derivatan är densamma för alla \\(x\\lt1\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(-2)=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(-2)=3\\)</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Avgör först vilken av de två formlerna som gäller när x = −2.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1533",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\) för \\(x\\lt1\\) och \\(f(x)=4x-3\\) för \\(x\\ge1\\).</p><p>a) Bestäm \\(f^{\\prime}(-3)\\).</p><p>b) Bestäm \\(f^{\\prime}(4)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) \\(x=-3\\) hör till \\(f(x)=x^2\\), så \\(f^{\\prime}(x)=2x\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(-3)=2\\cdot(-3)=-6\\]</div></li><li><p class=\"facit-rubrik\">b) \\(x=4\\) hör till \\(f(x)=4x-3\\), så \\(f^{\\prime}(x)=4\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(4)=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(f^{\\prime}(-3)=-6\\) &nbsp; b) \\(f^{\\prime}(4)=4\\)</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -6,
+      4
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Välj formel efter x-värdet och derivera den formeln.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a)",
+      "b)"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.1534",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+1\\) för \\(x\\le1\\) och \\(f(x)=x+c\\) för \\(x\\gt1\\).</p><p>Bestäm \\(c\\) så att grafen hänger ihop där \\(x=1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den vänstra delen där \\(x=1\\): \\(f(1)=1^2+1\\)</p><div class=\"facit-matte\">\\[f(1)=2\\]</div></li><li><p class=\"facit-rubrik\">Den högra delen ska ge samma värde: \\(1+c=2\\)</p><div class=\"facit-matte\">\\[c=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=1\\)</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Grafen hänger ihop när båda formlerna ger samma värde där x = 1.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1535",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Grafen visar höjden \\(h(x)\\) meter över havet när man har gått \\(x\\) km längs en vandringsled.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" role=\"img\" aria-label=\"Tre räta sträckor: från (0, 200) till (3, 350), från (3, 350) till (5, 350) och från (5, 350) till (8, 200)\" style=\"max-width:100%;height:auto\"><title>Tre räta sträckor: från (0, 200) till (3, 350), från (3, 350) till (5, 350) och från (5, 350) till (8, 200)</title><rect width=\"380\" height=\"290\" fill=\"#fff\"/><line x1=\"50.0\" y1=\"250.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"89.0\" y1=\"250.0\" x2=\"89.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"128.0\" y1=\"250.0\" x2=\"128.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"167.0\" y1=\"250.0\" x2=\"167.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"206.0\" y1=\"250.0\" x2=\"206.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"245.0\" y1=\"250.0\" x2=\"245.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"284.0\" y1=\"250.0\" x2=\"284.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"323.0\" y1=\"250.0\" x2=\"323.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"250.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"50.0\" y1=\"250.0\" x2=\"362.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"50.0\" y1=\"203.6\" x2=\"362.0\" y2=\"203.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"50.0\" y1=\"157.2\" x2=\"362.0\" y2=\"157.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"50.0\" y1=\"110.8\" x2=\"362.0\" y2=\"110.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"50.0\" y1=\"64.4\" x2=\"362.0\" y2=\"64.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"50.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"50.0\" y1=\"250.0\" x2=\"363.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,250.0 363.0,254.1 363.0,245.9\" fill=\"#203746\"/><line x1=\"50.0\" y1=\"250.0\" x2=\"50.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"50.0,8.0 54.0,17.0 46.0,17.0\" fill=\"#203746\"/><line x1=\"50.0\" y1=\"246.0\" x2=\"50.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"89.0\" y1=\"246.0\" x2=\"89.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"89.0\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"128.0\" y1=\"246.0\" x2=\"128.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"128.0\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"167.0\" y1=\"246.0\" x2=\"167.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"167.0\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"206.0\" y1=\"246.0\" x2=\"206.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"206.0\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"245.0\" y1=\"246.0\" x2=\"245.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"245.0\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"284.0\" y1=\"246.0\" x2=\"284.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"284.0\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"323.0\" y1=\"246.0\" x2=\"323.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"323.0\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><line x1=\"362.0\" y1=\"246.0\" x2=\"362.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"46.0\" y1=\"250.0\" x2=\"54.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"254.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">150</text><line x1=\"46.0\" y1=\"203.6\" x2=\"54.0\" y2=\"203.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"208.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">200</text><line x1=\"46.0\" y1=\"157.2\" x2=\"54.0\" y2=\"157.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"161.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">250</text><line x1=\"46.0\" y1=\"110.8\" x2=\"54.0\" y2=\"110.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"115.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">300</text><line x1=\"46.0\" y1=\"64.4\" x2=\"54.0\" y2=\"64.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"68.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">350</text><line x1=\"46.0\" y1=\"18.0\" x2=\"54.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">400</text><text x=\"370.0\" y=\"241.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"59.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">h</text><polyline points=\"50.0,203.6 167.0,64.4 245.0,64.4 362.0,203.6\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg></span><p>Bestäm \\(h^{\\prime}(6)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x=6\\) ligger på den sista sträckan. Lutning: \\(k=\\frac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[h^{\\prime}(6)=\\frac{200-350}{8-5}=\\frac{-150}{3}=-50\\]</div></li><li><p class=\"facit-rubrik\">Negativ derivata: \\(h^{\\prime}(6)\\lt0\\)</p><p>Leden går nedför där. Höjden minskar med 50 m för varje kilometer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h^{\\prime}(6)=-50\\) m/km</p></div>",
+    "familj": "Deriverbarhet i grafer, tabeller och tillämpningar",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -50,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/km",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Läs av två punkter på den sträcka där x = 6. Går leden uppför eller nedför där?</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1536",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Tabellen visar differenskvoten för en funktion \\(f\\) i punkten där \\(x=2\\), för några små värden på \\(h\\).</p><table class=\"data\" style=\"width:100%;max-width:460px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(h\\)</th><th scope=\"col\" style=\"text-align:center\">\\(-0{,}1\\)</th><th scope=\"col\" style=\"text-align:center\">\\(-0{,}01\\)</th><th scope=\"col\" style=\"text-align:center\">\\(-0{,}001\\)</th><th scope=\"col\" style=\"text-align:center\">\\(0{,}001\\)</th><th scope=\"col\" style=\"text-align:center\">\\(0{,}01\\)</th><th scope=\"col\" style=\"text-align:center\">\\(0{,}1\\)</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(\\frac{f(2+h)-f(2)}{h}\\)</td><td style=\"text-align:center;white-space:nowrap\">0,9</td><td style=\"text-align:center;white-space:nowrap\">0,99</td><td style=\"text-align:center;white-space:nowrap\">0,999</td><td style=\"text-align:center;white-space:nowrap\">3,001</td><td style=\"text-align:center;white-space:nowrap\">3,01</td><td style=\"text-align:center;white-space:nowrap\">3,1</td></tr></tbody></table><p>Är \\(f\\) deriverbar där \\(x=2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f^{\\prime}(2)=\\lim\\limits_{h\\to0}\\frac{f(2+h)-f(2)}{h}\\) måste ge samma värde från båda hållen</p><p>Med negativa \\(h\\) (från vänster) närmar sig kvoten 1. Med positiva \\(h\\) (från höger) närmar den sig 3.</p></li><li><p class=\"facit-rubrik\">Olika värden från vänster och höger</p><p>Grafen har ett hörn där \\(x=2\\). Därför är \\(f\\) inte deriverbar där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, \\(f\\) är inte deriverbar där \\(x=2\\).</p></div>",
+    "familj": "Deriverbarhet i grafer, tabeller och tillämpningar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Nej, differenskvoten närmar sig olika värden från vänster och från höger",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Ja, \\(f^{\\prime}(2)=2\\), medelvärdet av 1 och 3",
+        "ratt": false,
+        "kommentar": "Derivatan är inget medelvärde. Värdena från båda hållen måste vara lika."
+      },
+      {
+        "txt": "Nej, differenskvoten närmar sig olika värden från vänster och från höger",
+        "ratt": true
+      },
+      {
+        "txt": "Ja, \\(f^{\\prime}(2)=1\\)",
+        "ratt": false,
+        "kommentar": "Från höger närmar sig differenskvoten 3, inte 1."
+      },
+      {
+        "txt": "Ja, \\(f^{\\prime}(2)=3\\)",
+        "ratt": false,
+        "kommentar": "Från vänster närmar sig differenskvoten 1, inte 3."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Jämför vad kvoten närmar sig för negativa h med vad den närmar sig för positiva h.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1537",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Grafen till en kontinuerlig funktion \\(f\\) har ett hörn där \\(x=4\\).</p><p>Vad gäller för \\(f^{\\prime}(4)\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f^{\\prime}(4)\\) är tangentens lutning där \\(x=4\\)</p><p>I ett hörn är lutningen strax till vänster en annan än strax till höger.</p></li><li><p class=\"facit-rubrik\">Ingen entydig tangent</p><p>Differenskvoten närmar sig olika värden från vänster och höger, så \\(f^{\\prime}(4)\\) finns inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(4)\\) finns inte.</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(f^{\\prime}(4)\\) finns inte",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(f^{\\prime}(4)=0\\)",
+        "ratt": false,
+        "kommentar": "Derivatan är 0 där tangenten är horisontell. I ett hörn finns ingen entydig tangent alls."
+      },
+      {
+        "txt": "\\(f^{\\prime}(4)\\) är lutningen strax till vänster om hörnet",
+        "ratt": false,
+        "kommentar": "Lutningarna till vänster och höger är olika. Ingen av dem är derivatan."
+      },
+      {
+        "txt": "\\(f^{\\prime}(4)\\) finns inte",
+        "ratt": true
+      },
+      {
+        "txt": "\\(f^{\\prime}(4)\\) är medelvärdet av lutningarna på var sida",
+        "ratt": false,
+        "kommentar": "Derivatan är inget medelvärde. Den finns bara om lutningarna är lika."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivatan är tangentens lutning. Finns det en enda tangent i ett hörn?</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1538",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En mobil laddas. Batteriets laddning är \\(B(t)=20+3t\\) procent för \\(0\\le t\\le20\\) och \\(B(t)=60+t\\) procent för \\(20\\lt t\\le40\\), där \\(t\\) är tiden i minuter.</p><p>Bestäm \\(B^{\\prime}(10)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(t=10\\) hör till den första delen: \\(B(t)=20+3t\\)</p><div class=\"facit-matte\">\\[B^{\\prime}(t)=3\\]</div></li><li><p class=\"facit-rubrik\">\\(B^{\\prime}(10)\\) är hur fort laddningen ökar</p><p>Batteriet laddas 3 procentenheter per minut under de första 20 minuterna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B^{\\prime}(10)=3\\)</p></div>",
+    "familj": "Deriverbarhet i grafer, tabeller och tillämpningar",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken formel gäller när t = 10? Derivera den.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1539",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x+1\\) för \\(x\\lt1\\) och \\(f(x)=x+2\\) för \\(x\\ge1\\).</p><p>Vad gäller för grafen där \\(x=1\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värdena där \\(x=1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\cdot1+1=3\\\\&1+2=3\\end{aligned}\\]</div><p>Båda formlerna ger 3, så grafen hänger ihop.</p></li><li><p class=\"facit-rubrik\">Lutningarna: \\(2\\) till vänster och \\(1\\) till höger</p><p>Lutningen byter tvärt, så grafen har ett hörn där \\(x=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen hänger ihop men har ett hörn.</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Grafen hänger ihop men har ett hörn",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Grafen hänger ihop utan hörn",
+        "ratt": false,
+        "kommentar": "Lutningarna är 2 och 1. Då bildas ett hörn."
+      },
+      {
+        "txt": "Grafen hänger ihop men har ett hörn",
+        "ratt": true
+      },
+      {
+        "txt": "Grafen gör ett hopp",
+        "ratt": false,
+        "kommentar": "Båda formlerna ger 3 där \\(x=1\\). Då blir det inget hopp."
+      },
+      {
+        "txt": "Grafen gör ett hopp och har ett hörn",
+        "ratt": false,
+        "kommentar": "Båda formlerna ger 3 där \\(x=1\\), så grafen hänger ihop."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Jämför först värdena från båda formlerna där x = 1. Jämför sedan lutningarna.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1540",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-2x\\) för \\(x\\le3\\) och \\(f(x)=kx-9\\) för \\(x\\gt3\\).</p><p>Bestäm \\(k\\) så att \\(f\\) blir deriverbar där \\(x=3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen från vänster: \\(f^{\\prime}(x)=2x-2\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(3)=6-2=4\\]</div></li><li><p class=\"facit-rubrik\">Den räta linjen har lutningen \\(k\\)</p><div class=\"facit-matte\">\\[k=4\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att grafen hänger ihop</p><div class=\"facit-matte\">\\[\\begin{aligned}&3^2-2\\cdot3=3\\\\&4\\cdot3-9=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\)</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lutningarna från vänster och höger måste vara lika. Kontrollera också att grafen hänger ihop.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1541",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=a-x^2\\) för \\(x\\lt2\\) och \\(f(x)=x+1\\) för \\(x\\ge2\\).</p><p>a) Bestäm \\(a\\) så att grafen hänger ihop där \\(x=2\\).</p><p>b) Bestäm \\(f^{\\prime}(-1)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Samma värde där \\(x=2\\): \\(a-2^2=2+1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&a-4=3\\\\&a=7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">b) \\(x=-1\\) hör till \\(f(x)=a-x^2\\), så \\(f^{\\prime}(x)=-2x\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(-1)=-2\\cdot(-1)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(a=7\\) &nbsp; b) \\(f^{\\prime}(-1)=2\\)</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      7,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>I a) ska båda formlerna ge samma värde. I b) är a en konstant som försvinner.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a)",
+      "b)"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.1542",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En bil startar vid ett trafikljus. Sträckan är \\(s(t)=t^2\\) meter för \\(0\\le t\\le10\\) och \\(s(t)=20t-100\\) meter för \\(t\\gt10\\), där \\(t\\) är tiden i sekunder.</p><p>Bestäm bilens fart när \\(t=5\\) och när \\(t=15\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten är \\(s^{\\prime}(t)\\). För \\(0\\lt t\\lt10\\) är \\(s^{\\prime}(t)=2t\\)</p><div class=\"facit-matte\">\\[s^{\\prime}(5)=10\\]</div></li><li><p class=\"facit-rubrik\">För \\(t\\gt10\\) är \\(s^{\\prime}(t)=20\\)</p><div class=\"facit-matte\">\\[s^{\\prime}(15)=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 m/s när \\(t=5\\) och 20 m/s när \\(t=15\\)</p></div>",
+    "familj": "Deriverbarhet i grafer, tabeller och tillämpningar",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      10,
+      20
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Farten är derivatan av sträckan. Välj formel efter tiden.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "t = 5",
+      "t = 15"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.1543",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\) för \\(x\\lt1\\) och \\(f(x)=2x\\) för \\(x\\ge1\\).</p><p>Är \\(f\\) deriverbar där \\(x=1\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hänger grafen ihop? Jämför \\(f(x)\\) från båda hållen</p><div class=\"facit-matte\">\\[\\begin{aligned}&1^2=1\\\\&2\\cdot1=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Grafen gör ett hopp från 1 till 2</p><p>En funktion som inte är kontinuerlig kan inte vara deriverbar. Att lutningarna \\(2\\cdot1=2\\) och 2 är lika hjälper inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, \\(f\\) är inte deriverbar där \\(x=1\\).</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Nej, grafen gör ett hopp där",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Ja, båda delarna har lutningen 2 där",
+        "ratt": false,
+        "kommentar": "Lutningarna stämmer, men grafen hoppar från 1 till 2. Då är f inte ens kontinuerlig."
+      },
+      {
+        "txt": "Nej, grafen har ett hörn där",
+        "ratt": false,
+        "kommentar": "Lutningarna är lika (2 och 2), så det är inget hörn. Felet är ett hopp."
+      },
+      {
+        "txt": "Nej, grafen gör ett hopp där",
+        "ratt": true
+      },
+      {
+        "txt": "Det går inte att avgöra utan en figur",
+        "ratt": false,
+        "kommentar": "Det räcker att jämföra värdena och lutningarna från de två formlerna."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kontrollera först om grafen hänger ihop. Jämför sedan lutningarna.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1544",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=kx^2\\) för \\(x\\le4\\) och \\(f(x)=4x-8\\) för \\(x\\gt4\\).</p><p>Bestäm \\(k\\) så att \\(f\\) blir deriverbar där \\(x=4\\).</p>",
+    "kgInstruktion": "Svara i bråkform eller decimalform.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma lutning: \\(f^{\\prime}(x)=2kx\\) till vänster och 4 till höger</p><div class=\"facit-matte\">\\[\\begin{aligned}&2k\\cdot4=4\\\\&k=0{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att grafen hänger ihop</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}5\\cdot4^2=8\\\\&4\\cdot4-8=8\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}5\\)</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera kx² med k som en konstant. Lutningarna ska vara lika där x = 4.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1545",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=ax+1\\) för \\(x\\lt2\\) och \\(f(x)=x^2-a\\) för \\(x\\ge2\\).</p><p>Bestäm \\(a\\) så att \\(f\\) blir kontinuerlig.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma värde där \\(x=2\\): \\(2a+1=2^2-a\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2a+1=4-a\\\\&3a=3\\\\&a=1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att båda delarna ger 3 där \\(x=2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1\\cdot2+1=3\\\\&4-1=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1\\)</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in x = 2 i båda formlerna. a finns på båda sidor av ekvationen.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1546",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Skatten på en månadslön är \\(S(x)=0{,}32x\\) kronor om \\(x\\le50\\,000\\) och \\(S(x)=16\\,000+0{,}52(x-50\\,000)\\) kronor om \\(x\\gt50\\,000\\), där \\(x\\) är lönen i kronor.</p><p>Bestäm \\(S^{\\prime}(40\\,000)\\) och \\(S^{\\prime}(60\\,000)\\).</p>",
+    "kgInstruktion": "Svara i decimalform.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x=40\\,000\\) hör till den första delen: \\(S(x)=0{,}32x\\)</p><div class=\"facit-matte\">\\[S^{\\prime}(40\\,000)=0{,}32\\]</div></li><li><p class=\"facit-rubrik\">\\(x=60\\,000\\) hör till den andra delen: \\(S(x)=16\\,000+0{,}52x-26\\,000\\)</p><div class=\"facit-matte\">\\[S^{\\prime}(60\\,000)=0{,}52\\]</div></li><li><p class=\"facit-rubrik\">\\(S^{\\prime}(x)\\) är skatten på en extra krona</p><p>Under 50 000 kr går 32 öre av varje extra krona till skatt, över 50 000 kr går 52 öre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S^{\\prime}(40\\,000)=0{,}32\\) och \\(S^{\\prime}(60\\,000)=0{,}52\\)</p></div>",
+    "familj": "Deriverbarhet i grafer, tabeller och tillämpningar",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0.32,
+      0.52
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Välj formel efter lönen. Talet framför x är lutningen.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "S′(40 000)",
+      "S′(60 000)"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.1547",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-4x\\) för \\(x\\le3\\) och \\(f(x)=2x-9\\) för \\(x\\gt3\\).</p><p>Vad gäller för \\(f\\) där \\(x=3\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värdena där \\(x=3\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3^2-4\\cdot3=-3\\\\&2\\cdot3-9=-3\\end{aligned}\\]</div><p>Grafen hänger ihop.</p></li><li><p class=\"facit-rubrik\">Lutningarna: \\(f^{\\prime}(x)=2x-4\\) till vänster och 2 till höger</p><div class=\"facit-matte\">\\[2\\cdot3-4=2\\]</div><p>Lutningarna är lika, så \\(f\\) är deriverbar där \\(x=3\\) och \\(f^{\\prime}(3)=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kontinuerlig och deriverbar.</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Kontinuerlig och deriverbar",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Kontinuerlig men inte deriverbar",
+        "ratt": false,
+        "kommentar": "Lutningarna är lika: \\(2\\cdot3-4=2\\) och 2. Då blir det inget hörn."
+      },
+      {
+        "txt": "Kontinuerlig och deriverbar",
+        "ratt": true
+      },
+      {
+        "txt": "Inte kontinuerlig",
+        "ratt": false,
+        "kommentar": "Båda formlerna ger \\(-3\\) där \\(x=3\\)."
+      },
+      {
+        "txt": "Deriverbar men inte kontinuerlig",
+        "ratt": false,
+        "kommentar": "En funktion som är deriverbar i en punkt är alltid kontinuerlig där."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Jämför både värdena och lutningarna från de två formlerna där x = 3.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1548",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=|2x-6|\\).</p><p>a) För vilket \\(x\\) är \\(f\\) inte deriverbar?</p><p>b) Bestäm \\(f^{\\prime}(5)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Uttrycket i beloppet är noll där \\(2x-6=0\\)</p><div class=\"facit-matte\">\\[x=3\\]</div><p>Där har grafen en spets.</p></li><li><p class=\"facit-rubrik\">b) För \\(x\\gt3\\) är \\(2x-6\\gt0\\), så \\(f(x)=2x-6\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(5)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(x=3\\) &nbsp; b) \\(f^{\\prime}(5)=2\\)</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var byter uttrycket innanför beloppstecknet tecken? Skriv f utan belopp för x > 3.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a)",
+      "b)"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.1549",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-x^2+8x\\) för \\(x\\le5\\) och \\(f(x)=-2x+25\\) för \\(x\\gt5\\).</p><p>a) Bestäm \\(f^{\\prime}(2)\\).</p><p>b) Bestäm \\(f^{\\prime}(7)\\).</p><p>c) Bestäm \\(f^{\\prime}(5)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) \\(x=2\\) hör till \\(f(x)=-x^2+8x\\), så \\(f^{\\prime}(x)=-2x+8\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(2)=-4+8=4\\]</div></li><li><p class=\"facit-rubrik\">b) \\(x=7\\) hör till \\(f(x)=-2x+25\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(7)=-2\\]</div></li><li><p class=\"facit-rubrik\">c) I skarven: jämför värden och lutningar där \\(x=5\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{vänster: }-5^2+8\\cdot5=15\\\\&\\text{höger: }-2\\cdot5+25=15\\\\&\\text{lutning vänster: }-2\\cdot5+8=-2\\end{aligned}\\]</div><p>Grafen hänger ihop och lutningarna är lika (\\(-2\\) och \\(-2\\)), så \\(f^{\\prime}(5)=-2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(f^{\\prime}(2)=4\\) &nbsp; b) \\(f^{\\prime}(7)=-2\\) &nbsp; c) \\(f^{\\prime}(5)=-2\\)</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      4,
+      -2,
+      -2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>I c) är x = 5 skarven. Derivatan finns där bara om grafen hänger ihop och lutningarna är lika.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a)",
+      "b)",
+      "c)"
+    ],
+    "antalSvar": 3
+  },
+  {
+    "id": "3.1550",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Vilken av funktionerna är deriverbar där \\(x=2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriverbar: samma värde och samma lutning från båda hållen</p><p>Den vänstra delen \\(x^2+1\\) har värdet 5 och lutningen \\(2\\cdot2=4\\).</p></li><li><p class=\"facit-rubrik\">Den högra delen \\(4x-3\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4\\cdot2-3=5\\\\&\\text{lutning }4\\end{aligned}\\]</div><p>Både värdet och lutningen stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=x^2+1\\) för \\(x\\le2\\) och \\(f(x)=4x-3\\) för \\(x\\gt2\\).</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(f(x)=x^2+1\\) för \\(x\\le2\\) och \\(f(x)=4x-3\\) för \\(x\\gt2\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(f(x)=x^2+1\\) för \\(x\\le2\\) och \\(f(x)=2x+1\\) för \\(x\\gt2\\)",
+        "ratt": false,
+        "kommentar": "Värdena är 5 och 5, men lutningarna är 4 och 2. Grafen får ett hörn."
+      },
+      {
+        "txt": "\\(f(x)=x^2+1\\) för \\(x\\le2\\) och \\(f(x)=4x-2\\) för \\(x\\gt2\\)",
+        "ratt": false,
+        "kommentar": "Lutningarna är lika, men värdena är 5 och 6. Grafen gör ett hopp."
+      },
+      {
+        "txt": "\\(f(x)=x^2+1\\) för \\(x\\le2\\) och \\(f(x)=4x-3\\) för \\(x\\gt2\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(f(x)=x^2\\) för \\(x\\le2\\) och \\(f(x)=3x-2\\) för \\(x\\gt2\\)",
+        "ratt": false,
+        "kommentar": "Värdena är 4 och 4, men lutningarna är 4 och 3. Grafen får ett hörn."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Pröva varje alternativ: ger delarna samma värde där x = 2? Har de samma lutning där?</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1551",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3+1\\) för \\(x\\lt1\\) och \\(f(x)=3x-1\\) för \\(x\\ge1\\).</p><p>Bestäm \\(f^{\\prime}(1)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hänger grafen ihop där \\(x=1\\)?</p><div class=\"facit-matte\">\\[\\begin{aligned}&1^3+1=2\\\\&3\\cdot1-1=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lutningen från vänster: \\(D(x^3+1)=3x^2\\)</p><div class=\"facit-matte\">\\[3\\cdot1^2=3\\]</div></li><li><p class=\"facit-rubrik\">Lutningen från höger är 3</p><p>Värdena och lutningarna stämmer, så \\(f\\) är deriverbar där \\(x=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(1)=3\\)</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>x = 1 är skarven. Kontrollera att grafen hänger ihop och att lutningarna är lika.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1552",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=ax^2-1\\) för \\(x\\le2\\) och \\(f(x)=6x+b\\) för \\(x\\gt2\\).</p><p>Bestäm \\(a\\) och \\(b\\) så att \\(f\\) blir deriverbar där \\(x=2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma lutning: \\(f^{\\prime}(x)=2ax\\) till vänster och 6 till höger</p><div class=\"facit-matte\">\\[\\begin{aligned}&4a=6\\\\&a=1{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma värde där \\(x=2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1{,}5\\cdot4-1=12+b\\\\&5=12+b\\\\&b=-7\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1{,}5\\) och \\(b=-7\\)</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1.5,
+      -7
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Börja med lutningarna. Där finns bara en okänd.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.1553",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Ett tåg lämnar en station. Sträckan är \\(s(t)=0{,}5t^2\\) meter för \\(0\\le t\\le20\\) och \\(s(t)=20t-200\\) meter för \\(t\\gt20\\), där \\(t\\) är tiden i sekunder.</p><p>Är \\(s\\) deriverbar där \\(t=20\\)? Vad betyder svaret för tåget?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värdena där \\(t=20\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}5\\cdot20^2=200\\\\&20\\cdot20-200=200\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lutningarna: \\(s^{\\prime}(t)=t\\) före och 20 efter</p><div class=\"facit-matte\">\\[s^{\\prime}(20)=20\\]</div></li><li><p class=\"facit-rubrik\">Samma värde och samma lutning</p><p>\\(s\\) är deriverbar där \\(t=20\\). Tåget slutar accelerera utan något ryck och kör sedan med 20 m/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, farten är 20 m/s både strax före och strax efter.</p></div>",
+    "familj": "Deriverbarhet i grafer, tabeller och tillämpningar",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Ja, farten är 20 m/s både strax före och strax efter",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Nej, formeln byts där",
+        "ratt": false,
+        "kommentar": "Att formeln byts avgör inget. Jämför värden och lutningar."
+      },
+      {
+        "txt": "Nej, farten hoppar från 10 m/s till 20 m/s",
+        "ratt": false,
+        "kommentar": "Farten strax före är \\(s^{\\prime}(20)=20\\) m/s, inte 10."
+      },
+      {
+        "txt": "Ja, eftersom båda formlerna ger 200 m",
+        "ratt": false,
+        "kommentar": "Det visar bara att grafen hänger ihop. Lutningarna måste också vara lika."
+      },
+      {
+        "txt": "Ja, farten är 20 m/s både strax före och strax efter",
+        "ratt": true
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Jämför sträckan och farten från de två formlerna när t = 20.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1554",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x\\) för \\(x\\le2\\) och \\(f(x)=kx+m\\) för \\(x\\gt2\\).</p><p>Bestäm \\(k\\) och \\(m\\) så att \\(f\\) blir deriverbar där \\(x=2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen från vänster: \\(f^{\\prime}(x)=3x^2-3\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(2)=12-3=9\\]</div><p>Linjen ska ha samma lutning: \\(k=9\\).</p></li><li><p class=\"facit-rubrik\">Samma värde där \\(x=2\\): \\(2^3-3\\cdot2=9\\cdot2+m\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2=18+m\\\\&m=-16\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=9\\) och \\(m=-16\\)</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      9,
+      -16
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Linjen ska vara tangent till kurvan där x = 2. Vilken lutning har kurvan där?</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "k",
+      "m"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.1555",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\) för \\(x\\le1\\) och \\(f(x)=2x\\) för \\(x\\gt1\\).</p><p>Vad händer med differenskvoten \\(\\dfrac{f(1+h)-f(1)}{h}\\) när \\(h\\) är positivt och går mot 0?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">För \\(h\\gt0\\) gäller den högra formeln: \\(f(1+h)=2(1+h)\\) och \\(f(1)=1^2=1\\)</p><div class=\"facit-matte\">\\[\\frac{2+2h-1}{h}=\\frac{1+2h}{h}=\\frac1h+2\\]</div></li><li><p class=\"facit-rubrik\">När \\(h\\to0\\) växer \\(\\frac1h\\) obegränsat</p><p>Grafen gör ett hopp från 1 till 2. Därför finns inte \\(f^{\\prime}(1)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den växer obegränsat, så \\(f^{\\prime}(1)\\) finns inte.</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Den växer obegränsat, så \\(f^{\\prime}(1)\\) finns inte",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Den närmar sig 2",
+        "ratt": false,
+        "kommentar": "Lutningen för 2x är 2, men f(1) räknas med den vänstra formeln och är 1. Kvoten blir 1/h + 2."
+      },
+      {
+        "txt": "Den närmar sig 0",
+        "ratt": false,
+        "kommentar": "Täljaren går mot 1, inte mot 0, när h går mot 0."
+      },
+      {
+        "txt": "Den växer obegränsat, så \\(f^{\\prime}(1)\\) finns inte",
+        "ratt": true
+      },
+      {
+        "txt": "Den närmar sig 1",
+        "ratt": false,
+        "kommentar": "Täljaren närmar sig 1, men den delas med ett h som går mot 0."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken formel gäller för f(1 + h) och vilken för f(1)? Förenkla kvoten.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1556",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3+ax\\) för \\(x\\le1\\) och \\(f(x)=bx^2\\) för \\(x\\gt1\\).</p><p>Bestäm \\(a\\) och \\(b\\) så att \\(f\\) blir deriverbar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma värde där \\(x=1\\)</p><div class=\"facit-matte\">\\[1+a=b\\]</div></li><li><p class=\"facit-rubrik\">Samma lutning: \\(3x^2+a\\) och \\(2bx\\) där \\(x=1\\)</p><div class=\"facit-matte\">\\[3+a=2b\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(b=1+a\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3+a=2+2a\\\\&a=1\\\\&b=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1\\) och \\(b=2\\)</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Deriverbar betyder två villkor där x = 1: samma värde och samma lutning.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.1557",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En skateramp har profilen \\(h(x)=0{,}5x\\) för \\(0\\le x\\le2\\) och \\(h(x)=a(x-4)^2+c\\) för \\(2\\lt x\\le4\\), där \\(x\\) och \\(h\\) är i meter. Rampen ska inte ha något knyck där \\(x=2\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" width=\"380\" height=\"240\" role=\"img\" aria-label=\"Rampens profil: en rak del från origo till x = 2 och sedan en böjd del som planar ut vid x = 4\" style=\"max-width:100%;height:auto\"><title>Rampens profil: en rak del från origo till x = 2 och sedan en böjd del som planar ut vid x = 4</title><rect width=\"380\" height=\"240\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"200.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"116.2\" y1=\"200.0\" x2=\"116.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"186.4\" y1=\"200.0\" x2=\"186.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"256.7\" y1=\"200.0\" x2=\"256.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"326.9\" y1=\"200.0\" x2=\"326.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"200.0\" x2=\"362.0\" y2=\"200.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"154.5\" x2=\"362.0\" y2=\"154.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"109.0\" x2=\"362.0\" y2=\"109.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"63.5\" x2=\"362.0\" y2=\"63.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"200.0\" x2=\"363.0\" y2=\"200.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,200.0 363.0,204.1 363.0,195.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"200.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"196.0\" x2=\"46.0\" y2=\"204.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.2\" y1=\"196.0\" x2=\"116.2\" y2=\"204.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"116.2\" y=\"218.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"186.4\" y1=\"196.0\" x2=\"186.4\" y2=\"204.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"186.4\" y=\"218.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"256.7\" y1=\"196.0\" x2=\"256.7\" y2=\"204.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"256.7\" y=\"218.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"326.9\" y1=\"196.0\" x2=\"326.9\" y2=\"204.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"326.9\" y=\"218.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"42.0\" y1=\"200.0\" x2=\"50.0\" y2=\"200.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"154.5\" x2=\"50.0\" y2=\"154.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"159.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,5</text><line x1=\"42.0\" y1=\"109.0\" x2=\"50.0\" y2=\"109.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"113.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"42.0\" y1=\"63.5\" x2=\"50.0\" y2=\"63.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"68.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1,5</text><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"370.0\" y=\"191.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">h</text><polyline points=\"46.0,200.0 47.2,199.2 48.3,198.5 49.5,197.7 50.7,197.0 51.9,196.2 53.0,195.4 54.2,194.7 55.4,193.9 56.5,193.2 57.7,192.4 58.9,191.7 60.0,190.9 61.2,190.1 62.4,189.4 63.6,188.6 64.7,187.9 65.9,187.1 67.1,186.3 68.2,185.6 69.4,184.8 70.6,184.1 71.7,183.3 72.9,182.6 74.1,181.8 75.3,181.0 76.4,180.3 77.6,179.5 78.8,178.8 79.9,178.0 81.1,177.2 82.3,176.5 83.5,175.7 84.6,175.0 85.8,174.2 87.0,173.5 88.1,172.7 89.3,171.9 90.5,171.2 91.6,170.4 92.8,169.7 94.0,168.9 95.2,168.2 96.3,167.4 97.5,166.6 98.7,165.9 99.8,165.1 101.0,164.4 102.2,163.6 103.3,162.8 104.5,162.1 105.7,161.3 106.9,160.6 108.0,159.8 109.2,159.1 110.4,158.3 111.5,157.5 112.7,156.8 113.9,156.0 115.1,155.3 116.2,154.5 117.4,153.7 118.6,153.0 119.7,152.2 120.9,151.5 122.1,150.7 123.2,149.9 124.4,149.2 125.6,148.4 126.8,147.7 127.9,146.9 129.1,146.2 130.3,145.4 131.4,144.6 132.6,143.9 133.8,143.1 134.9,142.4 136.1,141.6 137.3,140.9 138.5,140.1 139.6,139.3 140.8,138.6 142.0,137.8 143.1,137.1 144.3,136.3 145.5,135.5 146.7,134.8 147.8,134.0 149.0,133.3 150.2,132.5 151.3,131.8 152.5,131.0 153.7,130.2 154.8,129.5 156.0,128.7 157.2,128.0 158.4,127.2 159.5,126.4 160.7,125.7 161.9,124.9 163.0,124.2 164.2,123.4 165.4,122.6 166.5,121.9 167.7,121.1 168.9,120.4 170.1,119.6 171.2,118.9 172.4,118.1 173.6,117.3 174.7,116.6 175.9,115.8 177.1,115.1 178.3,114.3 179.4,113.5 180.6,112.8 181.8,112.0 182.9,111.3 184.1,110.5 185.3,109.8 186.4,109.0 187.6,108.2 188.8,107.5 190.0,106.8 191.1,106.0 192.3,105.3 193.5,104.6 194.6,103.8 195.8,103.1 197.0,102.4 198.1,101.7 199.3,101.0 200.5,100.4 201.7,99.7 202.8,99.0 204.0,98.3 205.2,97.7 206.3,97.0 207.5,96.4 208.7,95.7 209.9,95.1 211.0,94.5 212.2,93.8 213.4,93.2 214.5,92.6 215.7,92.0 216.9,91.4 218.0,90.8 219.2,90.2 220.4,89.7 221.6,89.1 222.7,88.5 223.9,88.0 225.1,87.4 226.2,86.9 227.4,86.3 228.6,85.8 229.7,85.3 230.9,84.7 232.1,84.2 233.3,83.7 234.4,83.2 235.6,82.7 236.8,82.2 237.9,81.8 239.1,81.3 240.3,80.8 241.5,80.3 242.6,79.9 243.8,79.4 245.0,79.0 246.1,78.5 247.3,78.1 248.5,77.7 249.6,77.3 250.8,76.8 252.0,76.4 253.2,76.0 254.3,75.6 255.5,75.3 256.7,74.9 257.8,74.5 259.0,74.1 260.2,73.8 261.3,73.4 262.5,73.1 263.7,72.7 264.9,72.4 266.0,72.0 267.2,71.7 268.4,71.4 269.5,71.1 270.7,70.8 271.9,70.5 273.1,70.2 274.2,69.9 275.4,69.6 276.6,69.3 277.7,69.1 278.9,68.8 280.1,68.6 281.2,68.3 282.4,68.1 283.6,67.8 284.8,67.6 285.9,67.4 287.1,67.2 288.3,66.9 289.4,66.7 290.6,66.5 291.8,66.3 292.9,66.2 294.1,66.0 295.3,65.8 296.5,65.6 297.6,65.5 298.8,65.3 300.0,65.2 301.1,65.0 302.3,64.9 303.5,64.8 304.7,64.6 305.8,64.5 307.0,64.4 308.2,64.3 309.3,64.2 310.5,64.1 311.7,64.0 312.8,64.0 314.0,63.9 315.2,63.8 316.4,63.8 317.5,63.7 318.7,63.7 319.9,63.6 321.0,63.6 322.2,63.6 323.4,63.5 324.5,63.5 325.7,63.5 326.9,63.5\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"186.4\" y1=\"200.0\" x2=\"186.4\" y2=\"109.0\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/></svg></span><p>Bestäm \\(a\\) och \\(c\\).</p>",
+    "kgInstruktion": "Svara i decimalform eller bråkform.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla: \\(h(x)=a(x^2-8x+16)+c\\), så \\(h^{\\prime}(x)=2ax-8a\\)</p><div class=\"facit-matte\">\\[h^{\\prime}(2)=4a-8a=-4a\\]</div></li><li><p class=\"facit-rubrik\">Samma lutning som den raka delen: \\(-4a=0{,}5\\)</p><div class=\"facit-matte\">\\[a=-0{,}125\\]</div></li><li><p class=\"facit-rubrik\">Samma höjd där \\(x=2\\): \\(0{,}5\\cdot2=a(2-4)^2+c\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1=-0{,}125\\cdot4+c\\\\&c=1{,}5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-0{,}125\\) och \\(c=1{,}5\\)</p></div>",
+    "familj": "Deriverbarhet i grafer, tabeller och tillämpningar",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -0.125,
+      1.5
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Inget knyck betyder samma lutning där x = 2. Grafen ska också hänga ihop.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "c"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.1558",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\) för \\(x\\le a\\) och \\(f(x)=6x-9\\) för \\(x\\gt a\\).</p><p>Bestäm \\(a\\) så att \\(f\\) blir deriverbar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma lutning där \\(x=a\\): \\(2a=6\\)</p><div class=\"facit-matte\">\\[a=3\\]</div></li><li><p class=\"facit-rubrik\">Samma värde där \\(x=a\\): \\(a^2=6a-9\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&a^2-6a+9=0\\\\&(a-3)^2=0\\\\&a=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Båda villkoren ger samma värde</p><p>Linjen \\(y=6x-9\\) är tangent till \\(y=x^2\\) där \\(x=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\)</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skarven ligger där x = a. Ställ upp villkoren för samma värde och samma lutning där.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09"
+  },
+  {
+    "id": "3.1559",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=ax^2+b\\) för \\(x\\le1\\) och \\(f(x)=\\dfrac4x\\) för \\(x\\gt1\\).</p><p>Bestäm \\(a\\) och \\(b\\) så att \\(f\\) blir deriverbar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen från höger: \\(D\\left(4x^{-1}\\right)=-4x^{-2}\\)</p><div class=\"facit-matte\">\\[-\\frac{4}{1^2}=-4\\]</div></li><li><p class=\"facit-rubrik\">Samma lutning: \\(2a\\cdot1=-4\\)</p><div class=\"facit-matte\">\\[a=-2\\]</div></li><li><p class=\"facit-rubrik\">Samma värde där \\(x=1\\): \\(a+b=\\frac41\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-2+b=4\\\\&b=6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-2\\) och \\(b=6\\)</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -2,
+      6
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv 4/x som en potens av x och derivera. Sedan ger lutning och värde var sin ekvation.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.1560",
+    "kap": 3,
+    "omr": "deriverbarhet",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=e^{2x}\\) för \\(x\\le0\\) och \\(f(x)=x^2+ax+b\\) för \\(x\\gt0\\).</p><p>Bestäm \\(a\\) och \\(b\\) så att \\(f\\) blir deriverbar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma värde där \\(x=0\\): \\(e^0=b\\)</p><div class=\"facit-matte\">\\[b=1\\]</div></li><li><p class=\"facit-rubrik\">Lutningen från vänster: \\(D(e^{2x})=2e^{2x}\\)</p><div class=\"facit-matte\">\\[2e^0=2\\]</div></li><li><p class=\"facit-rubrik\">Lutningen från höger: \\(2x+a\\), som är \\(a\\) där \\(x=0\\)</p><div class=\"facit-matte\">\\[a=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\) och \\(b=1\\)</p></div>",
+    "familj": "Deriverbarhet",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Vad blir e upphöjt till 0? Jämför sedan lutningarna där x = 0.</p>",
+    "tillagd": "ma3 deriverbarhet 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
   }
 ];

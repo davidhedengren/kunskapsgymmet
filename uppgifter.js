@@ -279863,5 +279863,395 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Räkna först ut rummets volym i m³ och temperaturen i kelvin.</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.974",
+    "kap": 8,
+    "omr": "laddning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "jonen med nio protoner",
+    "t": "<p>Figuren visar en jon. Kärnan har 9 protoner, och de blå ringarna är elektroner.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"En jon. Kärnan har 9 protoner. Runt kärnan finns 2 elektroner i det inre skalet och 8 i det yttre, alltså 10 elektroner.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"170\" cy=\"120\" r=\"56\" fill=\"none\" stroke=\"#A29EA8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"170\" cy=\"120\" r=\"98\" fill=\"none\" stroke=\"#A29EA8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"170\" cy=\"120\" r=\"28\" fill=\"#fbe9e7\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><circle cx=\"161\" cy=\"111\" r=\"5\" fill=\"#c8372d\"/><circle cx=\"179\" cy=\"111\" r=\"5\" fill=\"#c8372d\"/><circle cx=\"170\" cy=\"120\" r=\"5\" fill=\"#c8372d\"/><circle cx=\"158\" cy=\"126\" r=\"5\" fill=\"#c8372d\"/><circle cx=\"182\" cy=\"126\" r=\"5\" fill=\"#c8372d\"/><circle cx=\"166\" cy=\"134\" r=\"5\" fill=\"#c8372d\"/><circle cx=\"174\" cy=\"104\" r=\"5\" fill=\"#c8372d\"/><circle cx=\"184\" cy=\"118\" r=\"5\" fill=\"#c8372d\"/><circle cx=\"156\" cy=\"118\" r=\"5\" fill=\"#c8372d\"/><circle cx=\"170.0\" cy=\"64.0\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"165.0\" y1=\"64.0\" x2=\"175.0\" y2=\"64.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"170.0\" cy=\"176.0\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"165.0\" y1=\"176.0\" x2=\"175.0\" y2=\"176.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"260.5401941861061\" cy=\"82.4970236282212\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"255.5\" y1=\"82.5\" x2=\"265.5\" y2=\"82.5\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"207.5029763717788\" cy=\"29.459805813893894\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"202.5\" y1=\"29.5\" x2=\"212.5\" y2=\"29.5\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"132.4970236282212\" cy=\"29.459805813893894\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"127.5\" y1=\"29.5\" x2=\"137.5\" y2=\"29.5\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"79.4598058138939\" cy=\"82.4970236282212\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"74.5\" y1=\"82.5\" x2=\"84.5\" y2=\"82.5\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"79.4598058138939\" cy=\"157.5029763717788\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"74.5\" y1=\"157.5\" x2=\"84.5\" y2=\"157.5\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"132.49702362822123\" cy=\"210.5401941861061\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"127.5\" y1=\"210.5\" x2=\"137.5\" y2=\"210.5\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"207.50297637177883\" cy=\"210.54019418610608\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"202.5\" y1=\"210.5\" x2=\"212.5\" y2=\"210.5\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"260.5401941861061\" cy=\"157.50297637177877\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"255.5\" y1=\"157.5\" x2=\"265.5\" y2=\"157.5\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"300.0\" y=\"70.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">kärnan:</text><text x=\"300.0\" y=\"88.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">9 protoner</text><text x=\"300.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#4a5b6a\">(neutronerna</text><text x=\"300.0\" y=\"122.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#4a5b6a\">är inte ritade)</text><text x=\"300.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">elektroner:</text><text x=\"300.0\" y=\"188.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">blå ringar</text></svg></span><p>Vilken laddning har jonen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>9 protoner med laddningen \\(+e\\) var och 10 elektroner med laddningen \\(-e\\) var. \\(e=1{,}602\\cdot10^{-19}\\) C (formelsamlingen). Sökt: jonens laddning \\(Q\\).</p></li><li><p class=\"facit-rubrik\">Räkna laddningarna: \\(Q=(N_p-N_e)\\cdot e\\)</p><div class=\"facit-matte\">\\[Q=(9-10)\\cdot e=-1\\cdot e\\]</div></li><li><p class=\"facit-rubrik\">Sätt in elementarladdningen</p><div class=\"facit-matte\">\\[Q=-1{,}602\\cdot10^{-19}\\ \\text{C}\\approx-1{,}6\\cdot10^{-19}\\ \\text{C}\\]</div><p>Jonen har en elektron för mycket och är därför negativ.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jonen har laddningen ungefär −1,6·10⁻¹⁹ C.</p></div>",
+    "familj": "Laddning och elementarladdning",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": -1.602e-19,
+    "tolerans": 1.6e-21,
+    "svarEnhet": "C",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna elektronerna. Är de fler eller färre än protonerna?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.975",
+    "kap": 8,
+    "omr": "laddning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "plattan med plus- och minustecken",
+    "t": "<p>Varje tecken i figuren står för en elementarladdning på en metallplatta.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 216\" role=\"img\" aria-label=\"En metallplatta med 14 plustecken och 10 minustecken utspridda. Varje tecken är en elementarladdning.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"214\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"30\" width=\"340\" height=\"150\" rx=\"10\" fill=\"#eef1f4\" stroke=\"#172b3a\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"60\" r=\"9\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><line x1=\"65.0\" y1=\"60.0\" x2=\"75.0\" y2=\"60.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"55.0\" x2=\"70.0\" y2=\"65.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"60\" r=\"9\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><line x1=\"125.0\" y1=\"60.0\" x2=\"135.0\" y2=\"60.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"55.0\" x2=\"130.0\" y2=\"65.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"190\" cy=\"60\" r=\"9\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><line x1=\"185.0\" y1=\"60.0\" x2=\"195.0\" y2=\"60.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"55.0\" x2=\"190.0\" y2=\"65.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"250\" cy=\"60\" r=\"9\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><line x1=\"245.0\" y1=\"60.0\" x2=\"255.0\" y2=\"60.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"55.0\" x2=\"250.0\" y2=\"65.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"310\" cy=\"60\" r=\"9\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><line x1=\"305.0\" y1=\"60.0\" x2=\"315.0\" y2=\"60.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"55.0\" x2=\"310.0\" y2=\"65.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"350\" cy=\"60\" r=\"9\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><line x1=\"345.0\" y1=\"60.0\" x2=\"355.0\" y2=\"60.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"55.0\" x2=\"350.0\" y2=\"65.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"105\" r=\"9\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><line x1=\"95.0\" y1=\"105.0\" x2=\"105.0\" y2=\"105.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"100.0\" x2=\"100.0\" y2=\"110.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"105\" r=\"9\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><line x1=\"155.0\" y1=\"105.0\" x2=\"165.0\" y2=\"105.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"100.0\" x2=\"160.0\" y2=\"110.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"220\" cy=\"105\" r=\"9\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><line x1=\"215.0\" y1=\"105.0\" x2=\"225.0\" y2=\"105.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"100.0\" x2=\"220.0\" y2=\"110.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"280\" cy=\"105\" r=\"9\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><line x1=\"275.0\" y1=\"105.0\" x2=\"285.0\" y2=\"105.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"100.0\" x2=\"280.0\" y2=\"110.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"340\" cy=\"105\" r=\"9\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><line x1=\"335.0\" y1=\"105.0\" x2=\"345.0\" y2=\"105.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"100.0\" x2=\"340.0\" y2=\"110.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><line x1=\"65.0\" y1=\"150.0\" x2=\"75.0\" y2=\"150.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"145.0\" x2=\"70.0\" y2=\"155.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"190\" cy=\"150\" r=\"9\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><line x1=\"185.0\" y1=\"150.0\" x2=\"195.0\" y2=\"150.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"145.0\" x2=\"190.0\" y2=\"155.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"310\" cy=\"150\" r=\"9\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><line x1=\"305.0\" y1=\"150.0\" x2=\"315.0\" y2=\"150.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"145.0\" x2=\"310.0\" y2=\"155.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"60\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"95.0\" y1=\"60.0\" x2=\"105.0\" y2=\"60.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"60\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"155.0\" y1=\"60.0\" x2=\"165.0\" y2=\"60.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"220\" cy=\"60\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"215.0\" y1=\"60.0\" x2=\"225.0\" y2=\"60.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"280\" cy=\"60\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"275.0\" y1=\"60.0\" x2=\"285.0\" y2=\"60.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"105\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"65.0\" y1=\"105.0\" x2=\"75.0\" y2=\"105.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"105\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"125.0\" y1=\"105.0\" x2=\"135.0\" y2=\"105.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"250\" cy=\"105\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"245.0\" y1=\"105.0\" x2=\"255.0\" y2=\"105.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"150\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"125.0\" y1=\"150.0\" x2=\"135.0\" y2=\"150.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"250\" cy=\"150\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"245.0\" y1=\"150.0\" x2=\"255.0\" y2=\"150.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"350\" cy=\"150\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"345.0\" y1=\"150.0\" x2=\"355.0\" y2=\"150.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"206.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">metallplatta</text></svg></span><p>Hur många elektroner måste plattan få för att bli oladdad?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nettoladdning: \\(Q=(N_+-N_-)\\cdot e\\)</p><p>Det finns 14 plustecken och 10 minustecken.</p><div class=\"facit-matte\">\\[Q=(14-10)\\cdot e=+4e\\]</div></li><li><p class=\"facit-rubrik\">Gör plattan oladdad</p><p>Plattan har fyra elementarladdningar för mycket positiv laddning. Varje elektron som kommer till plattan tar bort en av dem. Det behövs 4 elektroner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Plattan måste få 4 elektroner.</p></div>",
+    "familj": "Laddning och elementarladdning",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 0,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna plustecknen och minustecknen var för sig.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.976",
+    "kap": 8,
+    "omr": "laddning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "marken under åskmolnet",
+    "t": "<p>Undersidan av ett åskmoln är negativt laddad.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 244\" role=\"img\" aria-label=\"Ett åskmoln. Molnets undersida är negativt laddad och översidan positivt laddad. Under molnet finns marken, vars laddning är okänd.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"242\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M60 90 C 40 60 80 30 120 44 C 140 14 210 14 230 40 C 260 20 330 30 330 64 C 370 70 370 110 330 112 L90 112 C 50 112 44 94 60 90 Z\" fill=\"#c9ced6\" stroke=\"#6e7681\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"98\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"105.0\" y1=\"98.0\" x2=\"115.0\" y2=\"98.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"98\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"145.0\" y1=\"98.0\" x2=\"155.0\" y2=\"98.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"190\" cy=\"98\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"185.0\" y1=\"98.0\" x2=\"195.0\" y2=\"98.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"230\" cy=\"98\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"225.0\" y1=\"98.0\" x2=\"235.0\" y2=\"98.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"270\" cy=\"98\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"265.0\" y1=\"98.0\" x2=\"275.0\" y2=\"98.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"310\" cy=\"98\" r=\"9\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><line x1=\"305.0\" y1=\"98.0\" x2=\"315.0\" y2=\"98.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"54\" r=\"9\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><line x1=\"145.0\" y1=\"54.0\" x2=\"155.0\" y2=\"54.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"49.0\" x2=\"150.0\" y2=\"59.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"230\" cy=\"54\" r=\"9\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><line x1=\"225.0\" y1=\"54.0\" x2=\"235.0\" y2=\"54.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"49.0\" x2=\"230.0\" y2=\"59.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"290\" cy=\"54\" r=\"9\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"1.6\"/><line x1=\"285.0\" y1=\"54.0\" x2=\"295.0\" y2=\"54.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"49.0\" x2=\"290.0\" y2=\"59.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><rect x=\"10\" y=\"200\" width=\"400\" height=\"34\" fill=\"#dfe6d8\"/><line x1=\"10.0\" y1=\"200.0\" x2=\"410.0\" y2=\"200.0\" stroke=\"#7d8a72\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"224.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">? ? ? ? ?</text><text x=\"390.0\" y=\"190.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">marken</text><text x=\"390.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">åskmoln</text></svg></span><p>Vilken laddning får marken närmast under molnet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika laddningar stöter bort varandra</p><p>Molnets negativa undersida stöter bort elektronerna i marken.</p></li><li><p class=\"facit-rubrik\">Influens</p><p>Elektronerna flyttar sig bort från platsen under molnet. Där blir det färre elektroner än protoner, så marken under molnet blir positivt laddad. Det kallas influens. Mellan molnet och marken kan det sedan slå ned en blixt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Marken närmast under molnet blir positivt laddad.</p></div>",
+    "familj": "Ledare, influens och laddningsutjämning",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Positiv, eftersom elektroner i marken trycks bort från molnet",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Positiv, eftersom elektroner i marken trycks bort från molnet",
+        "ratt": true,
+        "kommentar": "Elektronerna i marken stöts bort av molnets negativa undersida. Kvar närmast molnet blir ett underskott av elektroner."
+      },
+      {
+        "txt": "Negativ, eftersom molnet ger marken sina elektroner",
+        "ratt": false,
+        "kommentar": "Molnet rör inte marken. Laddningen i marken förskjuts innan någon blixt slår ned."
+      },
+      {
+        "txt": "Ingen, eftersom marken är för stor för att påverkas",
+        "ratt": false,
+        "kommentar": "Marken leder ström, och elektronerna i den påverkas av molnets laddning."
+      },
+      {
+        "txt": "Negativ, eftersom lika laddningar dras mot varandra",
+        "ratt": false,
+        "kommentar": "Lika laddningar stöter bort varandra."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med elektronerna i marken när en negativ laddning kommer nära?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.977",
+    "kap": 8,
+    "omr": "laddning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "gnistan vid dörrhandtaget",
+    "t": "<p>Du har gått över en heltäckningsmatta och tar sedan i ett dörrhandtag. En gnista hoppar, och laddningen 0,40 µC går över i gnistan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"En hand närmar sig ett dörrhandtag av metall. En gnista hoppar mellan fingret och handtaget, och laddningen 0,40 mikrocoulomb går över.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"250\" y=\"20\" width=\"150\" height=\"200\" fill=\"#f0e6d6\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><rect x=\"260\" y=\"110\" width=\"60\" height=\"14\" rx=\"7\" fill=\"#b0b6bd\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"325.0\" y=\"70.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">dörr</text><path d=\"M40 140 L150 128 Q170 126 176 134 L208 124 Q216 122 218 130 Q218 136 210 138 L180 146 Q176 160 160 162 L40 170 Z\" fill=\"#f2c9a5\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><path d=\"M220 128 L232 118 L236 128 L248 116 L246 124 L258 118\" fill=\"none\" stroke=\"#f2a20c\" stroke-width=\"3\"/><text x=\"222.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b06e00\" font-weight=\"bold\">gnista</text><text x=\"110.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">0,40 µC går över</text></svg></span><p>Hur många elektroner passerar i gnistan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(Q=0{,}40\\ \\mu\\text{C}=0{,}40\\cdot10^{-6}\\) C, \\(e=1{,}602\\cdot10^{-19}\\) C (formelsamlingen). Sökt: antalet elektroner \\(N\\).</p></li><li><p class=\"facit-rubrik\">Laddning: \\(Q=N\\cdot e\\) ger \\(N=\\dfrac{Q}{e}\\)</p><div class=\"facit-matte\">\\[N=\\dfrac{0{,}40\\cdot10^{-6}\\ \\text{C}}{1{,}602\\cdot10^{-19}\\ \\text{C}}\\approx2{,}5\\cdot10^{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 2,5·10¹² elektroner passerar.</p></div>",
+    "familj": "Laddning och elementarladdning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2496878901373.283,
+    "tolerans": 25000000000.0,
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur stor laddning har en enda elektron?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.978",
+    "kap": 8,
+    "omr": "laddning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "bladen i elektroskopet",
+    "t": "<p>En negativt laddad stav nuddar kulan på ett elektroskop. Bladen går isär.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"Ett elektroskop: en metallkula överst, en metallstång och två tunna metallblad i en glaslåda. En negativt laddad stav nuddar kulan, och bladen har gått isär.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"150\" y=\"110\" width=\"120\" height=\"120\" rx=\"8\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"210.0\" y1=\"64.0\" x2=\"210.0\" y2=\"150.0\" stroke=\"#b0882c\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"58\" r=\"14\" fill=\"#d8b75a\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><path d=\"M210 150 L186 200\" stroke=\"#d8b75a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M210 150 L234 200\" stroke=\"#d8b75a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"232.0\" y1=\"46.0\" x2=\"372.0\" y2=\"18.0\" stroke=\"#6e7681\" stroke-width=\"20\" stroke-linecap=\"round\"/><text x=\"330.0\" y=\"74.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">negativt laddad</text><text x=\"330.0\" y=\"92.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">stav</text><text x=\"120.0\" y=\"190.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\" font-weight=\"bold\">metallblad</text><line x1=\"124.0\" y1=\"186.0\" x2=\"190.0\" y2=\"186.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></svg></span><p>Varför går bladen isär?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektroner flyttas genom metallen</p><p>Metall leder. När staven nuddar kulan sprids en del av stavens extra elektroner ut över kulan, stången och bladen.</p></li><li><p class=\"facit-rubrik\">Lika laddningar stöter bort varandra</p><p>Båda bladen blir negativt laddade och stöter bort varandra. Ju mer laddning, desto längre isär går de.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda bladen blir negativt laddade, och lika laddningar stöter bort varandra.</p></div>",
+    "familj": "Ledare, influens och laddningsutjämning",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Båda bladen har fått negativ laddning och stöter bort varandra",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Båda bladen har fått negativ laddning och stöter bort varandra",
+        "ratt": true,
+        "kommentar": "Elektroner har gått från staven genom kulan och stången ned till bladen."
+      },
+      {
+        "txt": "Bladen har fått olika laddningar och stöter bort varandra",
+        "ratt": false,
+        "kommentar": "Olika laddningar dras mot varandra."
+      },
+      {
+        "txt": "Staven stöter bort bladen direkt genom glaset",
+        "ratt": false,
+        "kommentar": "Bladen går isär från varandra. Det beror på laddningen på bladen själva."
+      },
+      {
+        "txt": "Bladen blir varma av strömmen och böjer sig",
+        "ratt": false,
+        "kommentar": "Strömmen är mycket liten och varar bara ett ögonblick."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vart tar elektronerna från staven vägen när den nuddar metallkulan?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.979",
+    "kap": 8,
+    "omr": "laddning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "tankbilen som jordas",
+    "t": "<p>När en tankbil lastar eller lossar bränsle kopplas den först till marken med en kabel.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"En tankbil med bränsle. En kabel går från tanken ned till marken.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"10\" y=\"200\" width=\"400\" height=\"34\" fill=\"#c9ced6\"/><line x1=\"10.0\" y1=\"200.0\" x2=\"410.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"96\" width=\"220\" height=\"76\" rx=\"30\" fill=\"#e8eef4\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M264 116 L320 116 L344 140 L344 172 L264 172 Z\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"182\" r=\"16\" fill=\"#3a3f45\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><circle cx=\"210\" cy=\"182\" r=\"16\" fill=\"#3a3f45\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><circle cx=\"312\" cy=\"182\" r=\"16\" fill=\"#3a3f45\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"150.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">bränsle</text><path d=\"M60 150 Q 30 170 36 200\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"3\"/><rect x=\"28\" y=\"196\" width=\"16\" height=\"8\" fill=\"#2f7d4a\"/><text x=\"30.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f7d4a\" font-weight=\"bold\">kabel till marken</text></svg></span><p>Varför gör man det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddning skiljs åt vid gnidning</p><p>När bränslet strömmar genom slangar och in i tanken gnids det mot ytorna, och elektroner flyttas. Tanken kan då bli laddad.</p></li><li><p class=\"facit-rubrik\">Laddningsutjämning via marken</p><p>Marken är en stor ledare. Genom kabeln kan laddningen jämnas ut hela tiden, så att det aldrig blir så stor laddning att en gnista hoppar och tänder bränsleångorna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kabeln leder bort laddning, så att ingen gnista uppstår och tänder bränslet.</p></div>",
+    "familj": "Ledare, influens och laddningsutjämning",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Laddning som bildas när bränslet strömmar kan ledas bort, så att ingen gnista uppstår",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Laddning som bildas när bränslet strömmar kan ledas bort, så att ingen gnista uppstår",
+        "ratt": true,
+        "kommentar": "Bränslet gnids mot slangar och tank, och laddning skiljs åt. Kabeln låter laddningen jämnas ut med marken."
+      },
+      {
+        "txt": "Kabeln håller bilen stilla medan bränslet pumpas",
+        "ratt": false,
+        "kommentar": "Kabeln är en elektrisk ledare, inte en förtöjning."
+      },
+      {
+        "txt": "Bränslet behöver elektroner från marken för att kunna brinna",
+        "ratt": false,
+        "kommentar": "Kabeln ska tvärtom hindra att något antänds."
+      },
+      {
+        "txt": "Kabeln mäter hur mycket bränsle som finns kvar",
+        "ratt": false,
+        "kommentar": "Kabeln går till marken och leder laddning."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad kan hända när något gnids? Vad kan en gnista ställa till med här?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.980",
+    "kap": 8,
+    "omr": "laddning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "oljedropparna i tabellen",
+    "t": "<p>Nora mäter laddningen på fyra små oljedroppar.</p><table class=\"data\"><thead><tr><th>Droppe</th><th>Uppmätt laddning</th></tr></thead><tbody><tr><td>A</td><td>3,2·10⁻¹⁹ C</td></tr><tr><td>B</td><td>8,0·10⁻¹⁹ C</td></tr><tr><td>C</td><td>5,6·10⁻¹⁹ C</td></tr><tr><td>D</td><td>9,6·10⁻¹⁹ C</td></tr></tbody></table><p>Ett av mätvärdena måste vara fel. Vilket?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddning: \\(Q=N\\cdot e\\) där \\(N\\) är ett heltal</p><p>All laddning består av hela elementarladdningar. Kvoten \\(Q/e\\) måste därför vara ett heltal.</p></li><li><p class=\"facit-rubrik\">Dela varje mätvärde med \\(e\\)</p><div class=\"facit-matte\">\\[A:\\ 2\\qquad B:\\ 5\\]</div><div class=\"facit-matte\">\\[C:\\ 3{,}5\\qquad D:\\ 6\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Bara droppe C ger inte ett heltal. Det mätvärdet måste vara fel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mätvärdet för droppe C måste vara fel.</p></div>",
+    "familj": "Laddning och elementarladdning",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Droppe C",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Droppe A",
+        "ratt": false,
+        "kommentar": "\\(3{,}2\\cdot10^{-19}/1{,}60\\cdot10^{-19}=2\\). Droppen saknar två elektroner."
+      },
+      {
+        "txt": "Droppe B",
+        "ratt": false,
+        "kommentar": "\\(8{,}0\\cdot10^{-19}/1{,}60\\cdot10^{-19}=5\\). Det är fem elementarladdningar."
+      },
+      {
+        "txt": "Droppe C",
+        "ratt": true,
+        "kommentar": "\\(5{,}6\\cdot10^{-19}/1{,}60\\cdot10^{-19}=3{,}5\\). En halv elektron finns inte."
+      },
+      {
+        "txt": "Droppe D",
+        "ratt": false,
+        "kommentar": "\\(9{,}6\\cdot10^{-19}/1{,}60\\cdot10^{-19}=6\\). Det är sex elementarladdningar."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur många elementarladdningar motsvarar varje mätvärde?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.981",
+    "kap": 8,
+    "omr": "laddning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "fyra hängande kulor",
+    "t": "<p>Fyra små kulor hänger i trådar. Kula A är negativt laddad. Figuren visar vad som händer när kulorna förs nära varandra två och två.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 196\" role=\"img\" aria-label=\"Tre bilder med hängande kulor. A och B stöter bort varandra. B och C dras mot varandra. C och D stöter bort varandra.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"194\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"140.0\" y2=\"20.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"56.0\" y1=\"20.0\" x2=\"34.8\" y2=\"94.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"31.2\" cy=\"106.5\" r=\"13\" fill=\"#f4f4f0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"31.2\" y=\"111.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"104.0\" y1=\"20.0\" x2=\"125.2\" y2=\"94.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"128.8\" cy=\"106.5\" r=\"13\" fill=\"#f4f4f0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"128.8\" y=\"111.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><text x=\"80.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A och B</text><text x=\"80.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">stöter bort</text><text x=\"80.0\" y=\"184.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">varandra</text><line x1=\"156.0\" y1=\"20.0\" x2=\"276.0\" y2=\"20.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"192.0\" y1=\"20.0\" x2=\"200.0\" y2=\"96.6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"201.4\" cy=\"109.5\" r=\"13\" fill=\"#f4f4f0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"201.4\" y=\"114.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><line x1=\"240.0\" y1=\"20.0\" x2=\"232.0\" y2=\"96.6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"230.6\" cy=\"109.5\" r=\"13\" fill=\"#f4f4f0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"230.6\" y=\"114.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><text x=\"216.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B och C</text><text x=\"216.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">dras mot</text><text x=\"216.0\" y=\"184.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">varandra</text><line x1=\"292.0\" y1=\"20.0\" x2=\"412.0\" y2=\"20.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"328.0\" y1=\"20.0\" x2=\"306.8\" y2=\"94.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"303.2\" cy=\"106.5\" r=\"13\" fill=\"#f4f4f0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"303.2\" y=\"111.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><line x1=\"376.0\" y1=\"20.0\" x2=\"397.2\" y2=\"94.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"400.8\" cy=\"106.5\" r=\"13\" fill=\"#f4f4f0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"400.8\" y=\"111.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text><text x=\"352.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C och D</text><text x=\"352.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">stöter bort</text><text x=\"352.0\" y=\"184.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">varandra</text></svg></span><p>Vilken laddning har kula D?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika laddningar stöter bort varandra</p><p>A och B stöter bort varandra, så B är negativ som A.</p></li><li><p class=\"facit-rubrik\">Bortstötning visar att båda är laddade</p><p>C och D stöter bort varandra. Därför är C laddad. En oladdad kula kan dras mot en laddad, men aldrig stöta bort den.</p></li><li><p class=\"facit-rubrik\">Olika laddningar dras mot varandra</p><p>C är laddad och dras mot den negativa kulan B, så C är positiv. D har samma tecken som C och är också positiv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kula D är positivt laddad.</p></div>",
+    "familj": "Laddning och elementarladdning",
+    "formaga": [
+      "resonemang",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Positiv",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Positiv",
+        "ratt": true,
+        "kommentar": "B är negativ som A. C stöter bort D och är alltså laddad, och den dras mot B. Då är C positiv, och D också."
+      },
+      {
+        "txt": "Negativ",
+        "ratt": false,
+        "kommentar": "D har samma tecken som C. C dras mot den negativa kulan B och är laddad, alltså positiv."
+      },
+      {
+        "txt": "Oladdad",
+        "ratt": false,
+        "kommentar": "D stöter bort C. Bara laddade föremål stöter bort varandra."
+      },
+      {
+        "txt": "Det går inte att avgöra",
+        "ratt": false,
+        "kommentar": "Bortstötningarna visar att C och D är laddade, och dragningen mellan B och C avgör tecknet."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vilka par stöter bort varandra? Vad säger det om laddningarnas tecken?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.982",
+    "kap": 8,
+    "omr": "laddning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "kammen som dras genom håret",
+    "t": "<p>Liam drar en kam genom håret flera gånger och mäter kammens laddning efter varannan gång.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 290\" role=\"img\" aria-label=\"Diagram över kammens laddning i nanocoulomb mot antalet drag genom håret. Punkterna ligger på en rät linje från origo ned till −4,0 nC vid 10 drag.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"48.0\" y1=\"30.0\" x2=\"48.0\" y2=\"266.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.0\" y=\"69.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">0</text><line x1=\"82.8\" y1=\"30.0\" x2=\"82.8\" y2=\"266.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"82.8\" y=\"69.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"117.6\" y1=\"30.0\" x2=\"117.6\" y2=\"266.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"117.6\" y=\"69.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"152.4\" y1=\"30.0\" x2=\"152.4\" y2=\"266.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"152.4\" y=\"69.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"187.2\" y1=\"30.0\" x2=\"187.2\" y2=\"266.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"187.2\" y=\"69.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"222.0\" y1=\"30.0\" x2=\"222.0\" y2=\"266.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"69.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"256.8\" y1=\"30.0\" x2=\"256.8\" y2=\"266.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"256.8\" y=\"69.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"291.6\" y1=\"30.0\" x2=\"291.6\" y2=\"266.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"291.6\" y=\"69.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"326.4\" y1=\"30.0\" x2=\"326.4\" y2=\"266.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"326.4\" y=\"69.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">8</text><line x1=\"361.2\" y1=\"30.0\" x2=\"361.2\" y2=\"266.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"361.2\" y=\"69.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"396.0\" y1=\"30.0\" x2=\"396.0\" y2=\"266.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"396.0\" y=\"69.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">10</text><line x1=\"48.0\" y1=\"266.0\" x2=\"396.0\" y2=\"266.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"270.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−5</text><line x1=\"48.0\" y1=\"223.1\" x2=\"396.0\" y2=\"223.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"227.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−4</text><line x1=\"48.0\" y1=\"180.2\" x2=\"396.0\" y2=\"180.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"184.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−3</text><line x1=\"48.0\" y1=\"137.3\" x2=\"396.0\" y2=\"137.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"141.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−2</text><line x1=\"48.0\" y1=\"94.4\" x2=\"396.0\" y2=\"94.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"98.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">−1</text><line x1=\"48.0\" y1=\"51.5\" x2=\"396.0\" y2=\"51.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.0\" y=\"55.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0</text><line x1=\"48.0\" y1=\"51.5\" x2=\"404.0\" y2=\"51.5\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"400.0\" y=\"43.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"48.0\" y1=\"270.0\" x2=\"48.0\" y2=\"22.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"32.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"48.0,51.5 49.0,51.9 49.9,52.4 50.9,52.9 51.9,53.4 52.8,53.8 53.8,54.3 54.8,54.8 55.7,55.3 56.7,55.7 57.7,56.2 58.6,56.7 59.6,57.2 60.6,57.7 61.5,58.1 62.5,58.6 63.5,59.1 64.4,59.6 65.4,60.0 66.4,60.5 67.3,61.0 68.3,61.5 69.3,61.9 70.2,62.4 71.2,62.9 72.2,63.4 73.1,63.9 74.1,64.3 75.1,64.8 76.0,65.3 77.0,65.8 78.0,66.2 78.9,66.7 79.9,67.2 80.9,67.7 81.8,68.1 82.8,68.6 83.8,69.1 84.7,69.6 85.7,70.0 86.7,70.5 87.6,71.0 88.6,71.5 89.6,72.0 90.5,72.4 91.5,72.9 92.5,73.4 93.4,73.9 94.4,74.3 95.4,74.8 96.3,75.3 97.3,75.8 98.3,76.2 99.2,76.7 100.2,77.2 101.2,77.7 102.1,78.2 103.1,78.6 104.1,79.1 105.0,79.6 106.0,80.1 107.0,80.5 107.9,81.0 108.9,81.5 109.9,82.0 110.8,82.4 111.8,82.9 112.8,83.4 113.7,83.9 114.7,84.4 115.7,84.8 116.6,85.3 117.6,85.8 118.6,86.3 119.5,86.7 120.5,87.2 121.5,87.7 122.4,88.2 123.4,88.6 124.4,89.1 125.3,89.6 126.3,90.1 127.3,90.5 128.2,91.0 129.2,91.5 130.2,92.0 131.1,92.5 132.1,92.9 133.1,93.4 134.0,93.9 135.0,94.4 136.0,94.8 136.9,95.3 137.9,95.8 138.9,96.3 139.8,96.7 140.8,97.2 141.8,97.7 142.7,98.2 143.7,98.7 144.7,99.1 145.6,99.6 146.6,100.1 147.6,100.6 148.5,101.0 149.5,101.5 150.5,102.0 151.4,102.5 152.4,102.9 153.4,103.4 154.3,103.9 155.3,104.4 156.3,104.9 157.2,105.3 158.2,105.8 159.2,106.3 160.1,106.8 161.1,107.2 162.1,107.7 163.0,108.2 164.0,108.7 165.0,109.1 165.9,109.6 166.9,110.1 167.9,110.6 168.8,111.1 169.8,111.5 170.8,112.0 171.7,112.5 172.7,113.0 173.7,113.4 174.6,113.9 175.6,114.4 176.6,114.9 177.5,115.3 178.5,115.8 179.5,116.3 180.4,116.8 181.4,117.2 182.4,117.7 183.3,118.2 184.3,118.7 185.3,119.2 186.2,119.6 187.2,120.1 188.2,120.6 189.1,121.1 190.1,121.5 191.1,122.0 192.0,122.5 193.0,123.0 194.0,123.4 194.9,123.9 195.9,124.4 196.9,124.9 197.8,125.4 198.8,125.8 199.8,126.3 200.7,126.8 201.7,127.3 202.7,127.7 203.6,128.2 204.6,128.7 205.6,129.2 206.5,129.6 207.5,130.1 208.5,130.6 209.4,131.1 210.4,131.6 211.4,132.0 212.3,132.5 213.3,133.0 214.3,133.5 215.2,133.9 216.2,134.4 217.2,134.9 218.1,135.4 219.1,135.8 220.1,136.3 221.0,136.8 222.0,137.3 223.0,137.7 223.9,138.2 224.9,138.7 225.9,139.2 226.8,139.7 227.8,140.1 228.8,140.6 229.7,141.1 230.7,141.6 231.7,142.0 232.6,142.5 233.6,143.0 234.6,143.5 235.5,143.9 236.5,144.4 237.5,144.9 238.4,145.4 239.4,145.9 240.4,146.3 241.3,146.8 242.3,147.3 243.3,147.8 244.2,148.2 245.2,148.7 246.2,149.2 247.1,149.7 248.1,150.1 249.1,150.6 250.0,151.1 251.0,151.6 252.0,152.1 252.9,152.5 253.9,153.0 254.9,153.5 255.8,154.0 256.8,154.4 257.8,154.9 258.7,155.4 259.7,155.9 260.7,156.3 261.6,156.8 262.6,157.3 263.6,157.8 264.5,158.3 265.5,158.7 266.5,159.2 267.4,159.7 268.4,160.2 269.4,160.6 270.3,161.1 271.3,161.6 272.3,162.1 273.2,162.5 274.2,163.0 275.2,163.5 276.1,164.0 277.1,164.4 278.1,164.9 279.0,165.4 280.0,165.9 281.0,166.4 281.9,166.8 282.9,167.3 283.9,167.8 284.8,168.3 285.8,168.7 286.8,169.2 287.7,169.7 288.7,170.2 289.7,170.6 290.6,171.1 291.6,171.6 292.6,172.1 293.5,172.6 294.5,173.0 295.5,173.5 296.4,174.0 297.4,174.5 298.4,174.9 299.3,175.4 300.3,175.9 301.3,176.4 302.2,176.8 303.2,177.3 304.2,177.8 305.1,178.3 306.1,178.8 307.1,179.2 308.0,179.7 309.0,180.2 310.0,180.7 310.9,181.1 311.9,181.6 312.9,182.1 313.8,182.6 314.8,183.0 315.8,183.5 316.7,184.0 317.7,184.5 318.7,184.9 319.6,185.4 320.6,185.9 321.6,186.4 322.5,186.9 323.5,187.3 324.5,187.8 325.4,188.3 326.4,188.8 327.4,189.2 328.3,189.7 329.3,190.2 330.3,190.7 331.2,191.1 332.2,191.6 333.2,192.1 334.1,192.6 335.1,193.1 336.1,193.5 337.0,194.0 338.0,194.5 339.0,195.0 339.9,195.4 340.9,195.9 341.9,196.4 342.8,196.9 343.8,197.3 344.8,197.8 345.7,198.3 346.7,198.8 347.7,199.3 348.6,199.7 349.6,200.2 350.6,200.7 351.5,201.2 352.5,201.6 353.5,202.1 354.4,202.6 355.4,203.1 356.4,203.5 357.3,204.0 358.3,204.5 359.3,205.0 360.2,205.5 361.2,205.9 362.2,206.4 363.1,206.9 364.1,207.4 365.1,207.8 366.0,208.3 367.0,208.8 368.0,209.3 368.9,209.7 369.9,210.2 370.9,210.7 371.8,211.2 372.8,211.6 373.8,212.1 374.7,212.6 375.7,213.1 376.7,213.6 377.6,214.0 378.6,214.5 379.6,215.0 380.5,215.5 381.5,215.9 382.5,216.4 383.4,216.9 384.4,217.4 385.4,217.8 386.3,218.3 387.3,218.8 388.3,219.3 389.2,219.8 390.2,220.2 391.2,220.7 392.1,221.2 393.1,221.7 394.1,222.1 395.0,222.6 396.0,223.1\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><circle cx=\"117.6\" cy=\"85.8\" r=\"4.5\" fill=\"#c8372d\" stroke=\"#c8372d\" stroke-width=\"2\"/><circle cx=\"187.2\" cy=\"120.1\" r=\"4.5\" fill=\"#c8372d\" stroke=\"#c8372d\" stroke-width=\"2\"/><circle cx=\"256.8\" cy=\"154.4\" r=\"4.5\" fill=\"#c8372d\" stroke=\"#c8372d\" stroke-width=\"2\"/><circle cx=\"326.4\" cy=\"188.8\" r=\"4.5\" fill=\"#c8372d\" stroke=\"#c8372d\" stroke-width=\"2\"/><circle cx=\"396.0\" cy=\"223.1\" r=\"4.5\" fill=\"#c8372d\" stroke=\"#c8372d\" stroke-width=\"2\"/><rect x=\"314\" y=\"25\" width=\"84\" height=\"20\" fill=\"#fff\"/><text x=\"396.0\" y=\"41.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">antal drag</text><rect x=\"53\" y=\"16\" width=\"52\" height=\"20\" fill=\"#fff\"/><text x=\"56.0\" y=\"32.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Q (nC)</text></svg></span><p>Hur många elektroner får kammen vid varje drag?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Efter 10 drag är laddningen \\(-4{,}0\\) nC. \\(e=1{,}602\\cdot10^{-19}\\) C (formelsamlingen). Sökt: antal elektroner per drag.</p></li><li><p class=\"facit-rubrik\">Laddning per drag ur linjens lutning</p><p>Punkterna ligger på en rät linje genom origo, så kammen får lika mycket laddning vid varje drag.</p><div class=\"facit-matte\">\\[\\dfrac{-4{,}0\\ \\text{nC}}{10}=-0{,}40\\ \\text{nC}=-0{,}40\\cdot10^{-9}\\ \\text{C}\\]</div></li><li><p class=\"facit-rubrik\">Laddning: \\(Q=N\\cdot e\\) ger \\(N=\\dfrac{Q}{e}\\)</p><div class=\"facit-matte\">\\[N=\\dfrac{0{,}40\\cdot10^{-9}\\ \\text{C}}{1{,}602\\cdot10^{-19}\\ \\text{C}}\\approx2{,}5\\cdot10^{9}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kammen får ungefär 2,5·10⁹ elektroner vid varje drag.</p></div>",
+    "familj": "Laddning och elementarladdning",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2496878901.3732834,
+    "tolerans": 25000000.0,
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Hur mycket ändras laddningen vid ett enda drag?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "8.983",
+    "kap": 8,
+    "omr": "laddning",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "andelen extra elektroner i en kula",
+    "t": "<p>En liten kopparkula innehåller ungefär 2,7·10²³ elektroner när den är oladdad. Kulan laddas till −8,0 nC.</p><p>Hur stor andel av elektronerna i den laddade kulan är extra elektroner?</p>",
+    "kgInstruktion": "Svara med ett tal i grundpotensform, till exempel 3,0·10^-12.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(Q=-8{,}0\\) nC, 2,7·10²³ elektroner i den oladdade kulan, \\(e=1{,}602\\cdot10^{-19}\\) C (formelsamlingen). Sökt: andelen extra elektroner.</p></li><li><p class=\"facit-rubrik\">Laddning: \\(Q=N\\cdot e\\) ger antalet extra elektroner</p><div class=\"facit-matte\">\\[N=\\dfrac{8{,}0\\cdot10^{-9}\\ \\text{C}}{1{,}602\\cdot10^{-19}\\ \\text{C}}\\approx5{,}0\\cdot10^{10}\\]</div></li><li><p class=\"facit-rubrik\">Andel: \\(\\dfrac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\dfrac{5{,}0\\cdot10^{10}}{2{,}7\\cdot10^{23}}\\approx1{,}8\\cdot10^{-13}\\]</div><p>De extra elektronerna är ytterst få jämfört med alla elektroner i kulan. Ändå räcker de för att ge en tydlig elektrisk kraft.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Andelen extra elektroner är ungefär 1,8·10⁻¹³.</p></div>",
+    "familj": "Laddning och elementarladdning",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.8495399269431732e-13,
+    "tolerans": 2e-15,
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först ut hur många extra elektroner kulan har fått.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

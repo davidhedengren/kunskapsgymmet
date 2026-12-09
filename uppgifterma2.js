@@ -80002,5 +80002,1213 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "spel": true,
     "ledtrad": "<p>Talet 1 är en kvadrat. Skriv täljaren som en produkt. Kan något förkortas?</p>",
     "tillagd": "ma2 konjugatregeln 2026-12-09"
+  },
+  {
+    "id": "2.1806",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(x^2=121\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{121}\\]</div></li><li><p class=\"facit-rubrik\">\\(11^2=121\\) och \\((-11)^2=121\\)</p><div class=\"facit-matte\">\\[x=-11\\quad\\text{eller}\\quad x=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-11\\) eller \\(x=11\\)</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -11,
+      11
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Exponenten är jämn. Vilka två tal har kvadraten 121?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1807",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(x^3=1\\,000\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{1\\,000}\\]</div></li><li><p class=\"facit-rubrik\">\\(10^3=1\\,000\\)</p><div class=\"facit-matte\">\\[x=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\)</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket tal multiplicerat med sig självt tre gånger blir 1 000?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1808",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(x^3=0{,}001\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{0{,}001}\\]</div></li><li><p class=\"facit-rubrik\">\\(0{,}1^3=0{,}1\\cdot0{,}1\\cdot0{,}1=0{,}001\\)</p><div class=\"facit-matte\">\\[x=0{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}1\\)</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv 0,001 som en tusendel. Vilket tal i kubik blir en tusendel?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1809",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(2x^3=-128\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[x^3=-64\\]</div></li><li><p class=\"facit-rubrik\">Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{-64}=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\)</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Få potensen ensam först. Kan en udda potens vara negativ?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1810",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(x^4=625\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt[4]{625}\\]</div></li><li><p class=\"facit-rubrik\">\\(5^4=625\\)</p><div class=\"facit-matte\">\\[x=-5\\quad\\text{eller}\\quad x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\) eller \\(x=5\\)</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -5,
+      5
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Exponenten är jämn, så det finns två lösningar. Vilket positivt tal upphöjt till 4 blir 625?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1811",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\((x-5)^3=27\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\), med \\(x-5\\) som bas</p><div class=\"facit-matte\">\\[x-5=\\sqrt[3]{27}=3\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
+    "familj": "Skiftade potensekvationer och två rötter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Se parentesen \\(x-5\\) som en enda okänd. Vilket tal i kubik blir 27?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1812",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En kvadratisk matta har arean 2,25 m². Hur lång är mattans sida?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area: \\(A=s^2\\)</p><div class=\"facit-matte\">\\[s^2=2{,}25\\]</div></li><li><p class=\"facit-rubrik\">Sidan är positiv, så bara den positiva roten gäller: \\(1{,}5^2=2{,}25\\)</p><div class=\"facit-matte\">\\[s=\\sqrt{2{,}25}=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan är 1,5 m.</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp en ekvation för arean. Vilket positivt tal har kvadraten 2,25?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1813",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Hur många reella lösningar har ekvationen \\(x^3=-5\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{-5}\\]</div></li><li><p class=\"facit-rubrik\">En udda potens av ett negativt tal är negativ</p><p>Därför finns det precis en lösning, och den är negativ: \\(x\\approx-1{,}71\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ekvationen har en reell lösning.</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "1",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "0",
+        "ratt": false,
+        "kommentar": "Ett negativt tal i kubik är negativt, till exempel \\((-2)^3=-8\\). Därför finns det en lösning."
+      },
+      {
+        "txt": "1",
+        "ratt": true
+      },
+      {
+        "txt": "2",
+        "ratt": false,
+        "kommentar": "Två lösningar får man vid jämn exponent och positivt högerled. Här är exponenten udda."
+      },
+      {
+        "txt": "3",
+        "ratt": false,
+        "kommentar": "Exponenten 3 betyder inte tre lösningar. En udda potensekvation har en lösning."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Är exponenten udda eller jämn? Kan ett tal i kubik bli negativt?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1814",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(x^{1/2}=11\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^{1/2}=\\sqrt{x}\\). Kvadrera båda leden</p><div class=\"facit-matte\">\\[\\left(x^{1/2}\\right)^2=11^2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna</p><div class=\"facit-matte\">\\[x=121\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=121\\)</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 121,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Exponenten \\(\\frac12\\) betyder kvadratrot. Hur blir du av med en kvadratrot?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1815",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En kubformad låda har volymen 27 dm³. Hur lång är lådans kant?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=s^3\\)</p><div class=\"facit-matte\">\\[s^3=27\\]</div></li><li><p class=\"facit-rubrik\">Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[s=\\sqrt[3]{27}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kanten är 3 dm.</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "dm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp en ekvation för volymen. Vilket tal i kubik blir 27?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1816",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\((x+1)^2=36\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\), med \\(x+1\\) som bas</p><div class=\"facit-matte\">\\[x+1=6\\quad\\text{eller}\\quad x+1=-6\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\) i båda fallen</p><div class=\"facit-matte\">\\[x=5\\quad\\text{eller}\\quad x=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) eller \\(x=-7\\)</p></div>",
+    "familj": "Skiftade potensekvationer och två rötter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      -7
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Parentesen \\(x+1\\) kan vara antingen 6 eller \\(-6\\). Glöm inte den negativa roten.</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1817",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationen \\(x^2=0{,}49\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{0{,}49}\\]</div></li><li><p class=\"facit-rubrik\">\\(0{,}7^2=0{,}49\\)</p><div class=\"facit-matte\">\\[x=-0{,}7\\quad\\text{eller}\\quad x=0{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-0{,}7\\) eller \\(x=0{,}7\\)</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -0.7,
+      0.7
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket tal har kvadraten 49? Var hamnar decimalkommat?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1818",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(5x^2=180\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 5</p><div class=\"facit-matte\">\\[x^2=36\\]</div></li><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=-6\\quad\\text{eller}\\quad x=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-6\\) eller \\(x=6\\)</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -6,
+      6
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Få potensen ensam genom att dela med 5. Hur många lösningar har en jämn potensekvation?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1819",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(x^3=50\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{50}=50^{1/3}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna med räknare</p><div class=\"facit-matte\">\\[x\\approx3{,}68\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx3{,}68\\)</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.6840314986403864,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Exponenten är udda. Skriv lösningen som en rot eller som \\(50^{1/3}\\) och räkna ut den.</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1820",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(2x^5=400\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[x^5=200\\]</div></li><li><p class=\"facit-rubrik\">Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=200^{1/5}\\approx2{,}89\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx2{,}89\\)</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2.8853998118144273,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Få potensen ensam först. Vilken exponent ska du upphöja båda leden till?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1821",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(2(x-3)^2=50\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[(x-3)^2=25\\]</div></li><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\), med \\(x-3\\) som bas</p><div class=\"facit-matte\">\\[x-3=5\\quad\\text{eller}\\quad x-3=-5\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=8\\quad\\text{eller}\\quad x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\) eller \\(x=-2\\)</p></div>",
+    "familj": "Skiftade potensekvationer och två rötter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      8,
+      -2
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela med 2 först. Vilka två värden kan parentesen \\(x-3\\) ha?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1822",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(x^{2/3}=25\\), där \\(x\\gt0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Upphöj båda leden till \\(\\frac32\\), eftersom \\(\\frac23\\cdot\\frac32=1\\)</p><div class=\"facit-matte\">\\[x=25^{3/2}\\]</div></li><li><p class=\"facit-rubrik\">\\(25^{3/2}=\\left(\\sqrt{25}\\right)^3\\)</p><div class=\"facit-matte\">\\[x=5^3=125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=125\\)</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 125,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilket tal ska exponenten \\(\\frac23\\) multipliceras med för att bli 1?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1823",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett sparkonto växer från 10 000 kr till 14 641 kr på 4 år. Räntan är lika stor varje år. Bestäm den årliga förändringsfaktorn.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(K=K_0\\cdot a^n\\)</p><div class=\"facit-matte\">\\[10\\,000\\cdot a^4=14\\,641\\]</div></li><li><p class=\"facit-rubrik\">Dela med 10 000</p><div class=\"facit-matte\">\\[a^4=1{,}4641\\]</div></li><li><p class=\"facit-rubrik\">\\(a\\) är positiv: \\(a=1{,}4641^{1/4}\\)</p><div class=\"facit-matte\">\\[a=1{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förändringsfaktorn är 1,1.</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp en ekvation med förändringsfaktorn a upphöjd till antalet år.</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1824",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett klot har volymen \\(288\\pi\\) cm³. Bestäm klotets radie.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\frac{4\\pi r^3}{3}\\)</p><div class=\"facit-matte\">\\[\\frac{4\\pi r^3}{3}=288\\pi\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 3 och dela med \\(4\\pi\\)</p><div class=\"facit-matte\">\\[r^3=\\frac{3\\cdot288}{4}=216\\]</div></li><li><p class=\"facit-rubrik\">Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[r=\\sqrt[3]{216}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien är 6 cm.</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp formeln för klotets volym. Vad händer med \\(\\pi\\) när du löser ut \\(r^3\\)?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1825",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\((2x-1)^2=81\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\), med \\(2x-1\\) som bas</p><div class=\"facit-matte\">\\[2x-1=9\\quad\\text{eller}\\quad 2x-1=-9\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x=10\\quad\\Rightarrow\\quad x=5\\\\&2x=-8\\quad\\Rightarrow\\quad x=-4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) eller \\(x=-4\\)</p></div>",
+    "familj": "Skiftade potensekvationer och två rötter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      -4
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Parentesen kan vara 9 eller \\(-9\\). Lös två enkla ekvationer.</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1826",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationen \\(x^3+10=-115\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 10 från båda leden</p><div class=\"facit-matte\">\\[x^3=-125\\]</div></li><li><p class=\"facit-rubrik\">Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{-125}=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\)</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Få potensen ensam först. Vilket tal i kubik blir −125?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1827",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En kubformad vattentank rymmer 3 liter. Hur lång är tankens kant i cm?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma enhet: \\(3\\text{ liter}=3\\,000\\text{ cm}^3\\). Kubens volym: \\(V=s^3\\)</p><div class=\"facit-matte\">\\[s^3=3\\,000\\]</div></li><li><p class=\"facit-rubrik\">Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[s=3\\,000^{1/3}\\approx14{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kanten är cirka 14,4 cm.</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 14.422495703074082,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>En liter är en kubikdecimeter, och det är 1 000 cm³. Ställ upp en ekvation för volymen.</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1828",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Lös ekvationen \\(\\left(x^2-13\\right)^2=144\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\), med \\(x^2-13\\) som bas</p><div class=\"facit-matte\">\\[x^2-13=12\\quad\\text{eller}\\quad x^2-13=-12\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2=25\\quad\\text{eller}\\quad x^2=1\\]</div></li><li><p class=\"facit-rubrik\">Båda har två lösningar</p><div class=\"facit-matte\">\\[x=\\pm5\\quad\\text{eller}\\quad x=\\pm1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\), \\(x=-1\\), \\(x=1\\) eller \\(x=5\\)</p></div>",
+    "familj": "Skiftade potensekvationer och två rötter",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -5,
+      -1,
+      1,
+      5
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x",
+      "x"
+    ],
+    "antalSvar": 4,
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Parentesen kan vara 12 eller \\(-12\\). Varje fall ger en ny ekvation med \\(x^2\\).</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1829",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Lös ekvationen \\(x^5=9x^3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla allt i ett led och bryt ut \\(x^3\\)</p><div class=\"facit-matte\">\\[x^5-9x^3=x^3\\left(x^2-9\\right)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(x^3=0\\) eller \\(x^2=9\\)</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x=\\pm3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\), \\(x=0\\) eller \\(x=3\\)</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -3,
+      0,
+      3
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x"
+    ],
+    "antalSvar": 3,
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela inte med \\(x^3\\), för då försvinner en lösning. Bryt ut i stället.</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1830",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En klotformad vattenbehållare rymmer 500 m³. Bestäm behållarens radie.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\frac{4\\pi r^3}{3}\\)</p><div class=\"facit-matte\">\\[\\frac{4\\pi r^3}{3}=500\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(r^3\\)</p><div class=\"facit-matte\">\\[r^3=\\frac{3\\cdot500}{4\\pi}\\approx119{,}4\\]</div></li><li><p class=\"facit-rubrik\">Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[r\\approx119{,}4^{1/3}\\approx4{,}92\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien är cirka 4,92 m.</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.923725109213483,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp formeln för klotets volym. Lös ut \\(r^3\\) innan du tar kubikroten.</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1831",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Värdet på en maskin minskar från 200 000 kr till 120 000 kr på 5 år. Värdet minskar med lika många procent varje år. Med hur många procent minskar värdet per år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(K=K_0\\cdot a^n\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&200\\,000\\cdot a^5=120\\,000\\\\&a^5=0{,}6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(a\\) är positiv</p><div class=\"facit-matte\">\\[a=0{,}6^{1/5}\\approx0{,}9029\\]</div></li><li><p class=\"facit-rubrik\">Förändringsfaktorn är mindre än 1. Minskningen i procent</p><div class=\"facit-matte\">\\[1-0{,}9029=0{,}0971\\approx9{,}7\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet minskar med cirka 9,7 % per år.</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9.711954855256577,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först förändringsfaktorn. Hur många procent minskning motsvarar den?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1832",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Ekvationen \\((x-a)^2=k\\) har lösningarna \\(x=-2\\) och \\(x=12\\). Bestäm \\(a\\) och \\(k\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\)</p><p>Lösningarna är \\(x=a\\pm\\sqrt{k}\\). De ligger lika långt från \\(a\\) på var sin sida.</p></li><li><p class=\"facit-rubrik\">\\(a\\) ligger mitt emellan lösningarna</p><div class=\"facit-matte\">\\[a=\\frac{-2+12}{2}=5\\]</div></li><li><p class=\"facit-rubrik\">Avståndet till lösningarna är \\(\\sqrt k\\)</p><div class=\"facit-matte\">\\[\\sqrt k=12-5=7\\quad\\Rightarrow\\quad k=49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\) och \\(k=49\\)</p></div>",
+    "familj": "Skiftade potensekvationer och två rötter",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      49
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lösningarna är \\(a+\\sqrt k\\) och \\(a-\\sqrt k\\). Var ligger \\(a\\) i förhållande till dem?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "k"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1833",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En kub görs större så att volymen ökar med 50 %. Med hur många procent ökar kantens längd?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla den gamla kanten \\(s\\) och den nya \\(ks\\). Kubens volym: \\(V=s^3\\)</p><div class=\"facit-matte\">\\[(ks)^3=1{,}5\\cdot s^3\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(s^3\\)</p><div class=\"facit-matte\">\\[k^3=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[k=1{,}5^{1/3}\\approx1{,}1447\\]</div></li><li><p class=\"facit-rubrik\">Kanten blir 1,1447 gånger så lång</p><p>Det är en ökning med cirka 14,5 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kanten ökar med cirka 14,5 %.</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 14.471424255333186,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Kalla den nya kanten \\(k\\) gånger den gamla. Hur många gånger större blir då volymen?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1834",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Lös ekvationen \\(2(x-1)^4-30=132\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Få potensen ensam</p><div class=\"facit-matte\">\\[\\begin{aligned}&2(x-1)^4=162\\\\&(x-1)^4=81\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\), med \\(x-1\\) som bas</p><div class=\"facit-matte\">\\[x-1=3\\quad\\text{eller}\\quad x-1=-3\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=4\\quad\\text{eller}\\quad x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\) eller \\(x=-2\\)</p></div>",
+    "familj": "Skiftade potensekvationer och två rötter",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      4,
+      -2
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Få \\((x-1)^4\\) ensam steg för steg. Exponenten är jämn, så parentesen kan vara positiv eller negativ.</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1835",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En kub har kanten 20 cm. Ett klot har samma volym som kuben. Bestäm klotets radie.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=s^3\\)</p><div class=\"facit-matte\">\\[V=20^3=8\\,000\\text{ cm}^3\\]</div></li><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\frac{4\\pi r^3}{3}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{4\\pi r^3}{3}=8\\,000\\\\&r^3=\\frac{3\\cdot8\\,000}{4\\pi}\\approx1\\,909{,}9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[r\\approx1\\,909{,}9^{1/3}\\approx12{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien är cirka 12,4 cm.</p></div>",
+    "familj": "Isolera potensen och ta roten",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12.407009817988,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut kubens volym. Sätt den lika med klotets volym och lös ut \\(r^3\\).</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1836",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Lös ekvationen \\(x^6-9x^3+8=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(t=x^3\\). Då är \\(x^6=t^2\\)</p><div class=\"facit-matte\">\\[t^2-9t+8=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(t=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&t=4{,}5\\pm\\sqrt{20{,}25-8}\\\\&t=4{,}5\\pm3{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tillbaka till \\(x\\): Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x^3=1\\Rightarrow x=1,\\qquad x^3=8\\Rightarrow x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\) eller \\(x=2\\)</p></div>",
+    "familj": "Skiftade potensekvationer och två rötter",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1,
+      2
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv \\(x^6\\) som \\(\\left(x^3\\right)^2\\). Vilken ekvation får du om du kallar \\(x^3\\) för \\(t\\)?</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
+  },
+  {
+    "id": "2.1837",
+    "kap": 2,
+    "omr": "potensekvationer",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Lös ekvationen \\(\\left(x^2-2x\\right)^2=9\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\), med \\(x^2-2x\\) som bas</p><div class=\"facit-matte\">\\[x^2-2x=3\\quad\\text{eller}\\quad x^2-2x=-3\\]</div></li><li><p class=\"facit-rubrik\">Första fallet med pq-formeln: \\(x^2-2x-3=0\\)</p><div class=\"facit-matte\">\\[x=1\\pm\\sqrt{1+3}=1\\pm2\\quad\\Rightarrow\\quad x=3\\ \\text{eller}\\ x=-1\\]</div></li><li><p class=\"facit-rubrik\">Andra fallet: \\(x^2-2x+3=0\\)</p><div class=\"facit-matte\">\\[x=1\\pm\\sqrt{1-3}=1\\pm\\sqrt{-2}\\]</div></li><li><p class=\"facit-rubrik\">Roten ur ett negativt tal är inte reell</p><p>Det andra fallet ger inga reella lösningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) eller \\(x=3\\)</p></div>",
+    "familj": "Skiftade potensekvationer och två rötter",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      -1
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Parentesen kan vara 3 eller \\(-3\\). Lös båda andragradsekvationerna och pröva om de har reella lösningar.</p>",
+    "tillagd": "ma2 potensekvationer 2026-12-09"
   }
 ];

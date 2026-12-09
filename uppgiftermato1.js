@@ -180472,5 +180472,1172 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Bryt ut en gemensam faktor ur derivatan. Använd att e^(2x) = (e^x)².</p>",
     "tillagd": "ma3 storsta_minsta 2026-12-09"
+  },
+  {
+    "id": "2.1634",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Tolka differenskvoter och gränsvärden",
+    "niva": "E",
+    "poang": "3/0/0",
+    "traningsniva": 1,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+x\\). Differenskvoten \\(\\dfrac{f(1+h)-f(1)}{h}\\) beräknas för allt mindre \\(h\\).</p><p>a) Beräkna differenskvoten när \\(h=1\\).</p><p>b) Beräkna differenskvoten när \\(h=0{,}1\\).</p><p>c) Vilket värde verkar \\(f'(1)\\) ha?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(h=1\\): \\(\\frac{f(2)-f(1)}{1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(2)=4+2=6\\\\&f(1)=1+1=2\\\\&\\frac{6-2}{1}=4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Differenskvoten är 4.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(h=0{,}1\\): \\(\\frac{f(1{,}1)-f(1)}{0{,}1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1{,}1)=1{,}21+1{,}1=2{,}31\\\\&\\frac{2{,}31-2}{0{,}1}=\\frac{0{,}31}{0{,}1}=3{,}1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Differenskvoten är \\(3{,}1\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva ett ännu mindre \\(h\\): \\(h=0{,}01\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1{,}01)=1{,}0201+1{,}01=2{,}0301\\\\&\\frac{2{,}0301-2}{0{,}01}=3{,}01\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Differenskvoten närmar sig 3 när \\(h\\to0\\)</p><p>Därför verkar f′(1) vara 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(1)=3\\)</p></div></div></div></div>",
+    "ledtrad": "<p>Sätt in värdet på h i kvoten. Ju mindre h är, desto närmare derivatan kommer kvoten.</p>",
+    "rättSvar": [
+      4,
+      3.1,
+      3
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+x\\). Differenskvoten \\(\\dfrac{f(1+h)-f(1)}{h}\\) beräknas för allt mindre \\(h\\).</p>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "fraga": "Beräkna differenskvoten när \\(h=1\\).",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(h=1\\): \\(\\frac{f(2)-f(1)}{1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(2)=4+2=6\\\\&f(1)=1+1=2\\\\&\\frac{6-2}{1}=4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Differenskvoten är 4.</p></div>",
+        "ledtrad": "<p>När h = 1 jämför du f(2) med f(1).</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "b",
+        "fraga": "Beräkna differenskvoten när \\(h=0{,}1\\).",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(h=0{,}1\\): \\(\\frac{f(1{,}1)-f(1)}{0{,}1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1{,}1)=1{,}21+1{,}1=2{,}31\\\\&\\frac{2{,}31-2}{0{,}1}=\\frac{0{,}31}{0{,}1}=3{,}1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Differenskvoten är \\(3{,}1\\).</p></div>",
+        "ledtrad": "<p>Räkna ut f(1,1) och dra bort f(1) = 2. Dela sedan med 0,1.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "c",
+        "fraga": "Vilket värde verkar \\(f'(1)\\) ha?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva ett ännu mindre \\(h\\): \\(h=0{,}01\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1{,}01)=1{,}0201+1{,}01=2{,}0301\\\\&\\frac{2{,}0301-2}{0{,}01}=3{,}01\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Differenskvoten närmar sig 3 när \\(h\\to0\\)</p><p>Därför verkar f′(1) vara 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(1)=3\\)</p></div>",
+        "ledtrad": "<p>Räkna differenskvoten för h = 0,01. Vilket tal närmar sig kvoterna?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      }
+    ],
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1635",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till \\(f(x)=x^2\\) och en sekant genom punkterna \\(P=(-1,\\,1)\\) och \\(Q=(2,\\,4)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\" role=\"img\" aria-label=\"Grafen till y = x² och en sekant genom punkterna P = (−1, 1) och Q = (2, 4)\" style=\"max-width:100%;height:auto\"><title>Grafen till y = x² och en sekant genom punkterna P = (−1, 1) och Q = (2, 4)</title><rect width=\"360\" height=\"280\" fill=\"#fff\"/><line x1=\"57.0\" y1=\"240.0\" x2=\"57.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"111.8\" y1=\"240.0\" x2=\"111.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"166.6\" y1=\"240.0\" x2=\"166.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"221.4\" y1=\"240.0\" x2=\"221.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"276.2\" y1=\"240.0\" x2=\"276.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"331.0\" y1=\"240.0\" x2=\"331.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.7\" x2=\"342.0\" y2=\"179.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"136.5\" x2=\"342.0\" y2=\"136.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"93.4\" x2=\"342.0\" y2=\"93.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"50.3\" x2=\"342.0\" y2=\"50.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"222.8\" x2=\"343.0\" y2=\"222.8\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,222.8 343.0,226.8 343.0,218.7\" fill=\"#203746\"/><line x1=\"166.6\" y1=\"240.0\" x2=\"166.6\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"166.6,8.0 170.6,17.0 162.5,17.0\" fill=\"#203746\"/><line x1=\"57.0\" y1=\"218.8\" x2=\"57.0\" y2=\"226.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"111.8\" y1=\"218.8\" x2=\"111.8\" y2=\"226.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"166.6\" y1=\"218.8\" x2=\"166.6\" y2=\"226.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"221.4\" y1=\"218.8\" x2=\"221.4\" y2=\"226.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"276.2\" y1=\"218.8\" x2=\"276.2\" y2=\"226.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"331.0\" y1=\"218.8\" x2=\"331.0\" y2=\"226.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"162.6\" y1=\"179.7\" x2=\"170.6\" y2=\"179.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"162.6\" y1=\"136.5\" x2=\"170.6\" y2=\"136.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"162.6\" y1=\"93.4\" x2=\"170.6\" y2=\"93.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"162.6\" y1=\"50.3\" x2=\"170.6\" y2=\"50.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"213.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"175.6\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"46.0\" y1=\"227.1\" x2=\"342.0\" y2=\"110.7\" stroke=\"#b25c17\" stroke-width=\"2.2\"/><polyline points=\"46.0,118.4 47.2,120.6 48.5,122.7 49.7,124.7 50.9,126.8 52.2,128.8 53.4,130.8 54.6,132.8 55.9,134.8 57.1,136.8 58.3,138.7 59.6,140.6 60.8,142.5 62.0,144.3 63.3,146.2 64.5,148.0 65.7,149.8 67.0,151.6 68.2,153.3 69.4,155.0 70.7,156.7 71.9,158.4 73.1,160.1 74.4,161.7 75.6,163.4 76.8,165.0 78.1,166.5 79.3,168.1 80.5,169.6 81.8,171.1 83.0,172.6 84.2,174.1 85.5,175.5 86.7,177.0 87.9,178.4 89.2,179.8 90.4,181.1 91.6,182.5 92.9,183.8 94.1,185.1 95.3,186.3 96.6,187.6 97.8,188.8 99.0,190.0 100.3,191.2 101.5,192.4 102.7,193.5 104.0,194.6 105.2,195.7 106.4,196.8 107.7,197.8 108.9,198.9 110.1,199.9 111.4,200.9 112.6,201.8 113.8,202.8 115.1,203.7 116.3,204.6 117.5,205.5 118.8,206.3 120.0,207.2 121.2,208.0 122.5,208.8 123.7,209.6 124.9,210.3 126.2,211.0 127.4,211.7 128.6,212.4 129.9,213.1 131.1,213.7 132.3,214.3 133.6,214.9 134.8,215.5 136.0,216.1 137.3,216.6 138.5,217.1 139.7,217.6 141.0,218.0 142.2,218.5 143.4,218.9 144.7,219.3 145.9,219.7 147.1,220.0 148.4,220.4 149.6,220.7 150.8,221.0 152.1,221.2 153.3,221.5 154.5,221.7 155.8,221.9 157.0,222.1 158.2,222.3 159.5,222.4 160.7,222.5 161.9,222.6 163.2,222.7 164.4,222.7 165.6,222.8 166.9,222.8 168.1,222.7 169.3,222.7 170.6,222.6 171.8,222.6 173.0,222.5 174.3,222.3 175.5,222.2 176.7,222.0 178.0,221.8 179.2,221.6 180.4,221.4 181.7,221.1 182.9,220.8 184.1,220.6 185.4,220.2 186.6,219.9 187.8,219.5 189.1,219.1 190.3,218.7 191.5,218.3 192.8,217.8 194.0,217.4 195.2,216.9 196.5,216.4 197.7,215.8 198.9,215.3 200.2,214.7 201.4,214.1 202.6,213.4 203.9,212.8 205.1,212.1 206.3,211.4 207.6,210.7 208.8,210.0 210.0,209.2 211.3,208.4 212.5,207.6 213.7,206.8 215.0,206.0 216.2,205.1 217.4,204.2 218.7,203.3 219.9,202.4 221.1,201.4 222.4,200.4 223.6,199.4 224.8,198.4 226.1,197.4 227.3,196.3 228.5,195.2 229.8,194.1 231.0,193.0 232.2,191.8 233.5,190.7 234.7,189.5 235.9,188.3 237.2,187.0 238.4,185.8 239.6,184.5 240.9,183.2 242.1,181.9 243.3,180.5 244.6,179.1 245.8,177.8 247.0,176.3 248.3,174.9 249.5,173.5 250.7,172.0 252.0,170.5 253.2,169.0 254.4,167.4 255.7,165.8 256.9,164.3 258.1,162.6 259.4,161.0 260.6,159.4 261.8,157.7 263.1,156.0 264.3,154.3 265.5,152.5 266.8,150.8 268.0,149.0 269.2,147.2 270.5,145.4 271.7,143.5 272.9,141.6 274.2,139.7 275.4,137.8 276.6,135.9 277.9,133.9 279.1,132.0 280.3,130.0 281.6,127.9 282.8,125.9 284.0,123.8 285.3,121.7 286.5,119.6 287.7,117.5 289.0,115.3 290.2,113.2 291.4,111.0 292.7,108.7 293.9,106.5 295.1,104.2 296.4,101.9 297.6,99.6 298.8,97.3 300.1,95.0 301.3,92.6 302.5,90.2 303.8,87.8 305.0,85.3 306.2,82.9 307.5,80.4 308.7,77.9 309.9,75.4 311.2,72.8 312.4,70.3 313.6,67.7 314.9,65.1 316.1,62.4 317.3,59.8 318.6,57.1 319.8,54.4 321.0,51.7 322.3,48.9 323.5,46.2 324.7,43.4 326.0,40.6 327.2,37.7 328.4,34.9 329.7,32.0 330.9,29.1 332.1,26.2 333.4,23.2 334.6,20.3\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"57.0\" y=\"240.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"111.8\" y=\"240.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"221.4\" y=\"240.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"276.2\" y=\"240.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"331.0\" y=\"240.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"158.6\" y=\"184.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"158.6\" y=\"141.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"158.6\" y=\"97.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"158.6\" y=\"54.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><circle cx=\"111.8\" cy=\"201.2\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"103.8\" y=\"193.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text><circle cx=\"276.2\" cy=\"136.5\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"268.2\" y=\"128.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">Q</text></svg></span><p>Vilken lutning har sekanten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differenskvot: \\(\\frac{\\Delta y}{\\Delta x}=\\frac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[\\frac{f(2)-f(-1)}{2-(-1)}=\\frac{4-1}{3}=1\\]</div></li><li><p class=\"facit-rubrik\">Sekanten stiger lika mycket som den går åt höger</p><p>Den stiger 3 enheter på 3 enheter åt höger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är 1.</p></div>",
+    "familj": "Tolka differenskvoter och gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Lutningen är ändringen i y delad med ändringen i x mellan P och Q.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1636",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För en funktion \\(f\\) har differenskvoten \\(\\dfrac{f(a+h)-f(a)}{h}\\) beräknats i en punkt \\(a\\). I tabellen visas resultatet.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\">\\(h\\)</th><th scope=\"col\">\\(0{,}1\\)</th><th scope=\"col\">\\(0{,}01\\)</th><th scope=\"col\">\\(-0{,}01\\)</th><th scope=\"col\">\\(-0{,}1\\)</th></tr></thead><tbody><tr><td style=\"white-space:nowrap;text-align:right\">Differenskvot</td><td style=\"white-space:nowrap;text-align:right\">\\(-3{,}4\\)</td><td style=\"white-space:nowrap;text-align:right\">\\(-3{,}49\\)</td><td style=\"white-space:nowrap;text-align:right\">\\(-3{,}51\\)</td><td style=\"white-space:nowrap;text-align:right\">\\(-3{,}6\\)</td></tr></tbody></table><p>Vilket värde verkar \\(f'(a)\\) ha?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f'(a)\\) är gränsvärdet av differenskvoten när \\(h\\to0\\)</p><p>Både positiva och negativa h ska ge samma gränsvärde.</p></li><li><p class=\"facit-rubrik\">Kvoterna närmar sig \\(-3{,}5\\) från båda hållen</p><p>Från höger: \\(-3{,}4\\), \\(-3{,}49\\). Från vänster: \\(-3{,}6\\), \\(-3{,}51\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(a)\\approx-3{,}5\\)</p></div>",
+    "familj": "Tolka differenskvoter och gränsvärden",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -3.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Titta på kvoterna när h ligger nära 0, både över och under 0.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1637",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För en funktion \\(f\\) gäller att \\(f'(3)=-2\\).</p><p>Vad betyder det för grafen till \\(f\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f'(3)\\) är tangentens lutning i punkten där \\(x=3\\)</p><p>Derivatan är gränsvärdet av sekanternas lutning när Q närmar sig P.</p></li><li><p class=\"facit-rubrik\">Värdet \\(-2\\) betyder att tangenten lutar nedåt</p><p>Grafen avtar i den punkten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangenten till grafen där \\(x=3\\) har lutningen \\(-2\\).</p></div>",
+    "familj": "Tolka differenskvoter och gränsvärden",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Tangenten till grafen där \\(x=3\\) har lutningen \\(-2\\).",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Punkten \\((3,\\,-2)\\) ligger på grafen.",
+        "ratt": false,
+        "kommentar": "Det skulle betyda \\(f(3)=-2\\). Derivatan talar om lutningen, inte funktionsvärdet."
+      },
+      {
+        "txt": "Grafen skär x-axeln där \\(x=-2\\).",
+        "ratt": false,
+        "kommentar": "Det skulle betyda \\(f(-2)=0\\). Det har inget med \\(f^{\\prime}(3)\\) att göra."
+      },
+      {
+        "txt": "Tangenten till grafen där \\(x=3\\) har lutningen \\(-2\\).",
+        "ratt": true
+      },
+      {
+        "txt": "Sekanten mellan \\(x=0\\) och \\(x=3\\) har lutningen \\(-2\\).",
+        "ratt": false,
+        "kommentar": "Det är en medelförändring. Derivatan gäller tangenten i en enda punkt."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivatan i en punkt är lutningen hos en viss linje i den punkten. Vilken linje?</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1638",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En vattentank töms. Volymen efter \\(t\\) minuter är \\(V(t)=500-8t\\) liter.</p><p>Bestäm \\(V'(10)\\) med hjälp av derivatans definition.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans definition: \\(V'(10)=\\lim\\limits_{h\\to0}\\frac{V(10+h)-V(10)}{h}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&V(10+h)=500-80-8h=420-8h\\\\&V(10)=500-80=420\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[V'(10)=\\lim_{h\\to0}\\frac{-8h}{h}=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V'(10)=-8\\). Volymen minskar med 8 liter per minut.</p></div>",
+    "familj": "Derivatans definition",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Ersätt t med 10 + h. Vad blir kvar när du drar bort V(10)?</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1639",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm gränsvärdet \\(\\displaystyle\\lim_{h\\to0}\\frac{h^2-9h}{h}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(h\\) i täljaren: \\(h^2-9h=h(h-9)\\)</p><div class=\"facit-matte\">\\[\\frac{h(h-9)}{h}=h-9\\quad(h\\ne0)\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(h\\to0\\) i \\(h-9\\)</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(h-9)=-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvärdet är \\(-9\\).</p></div>",
+    "familj": "Tolka differenskvoter och gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -9,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Du kan inte sätta in h = 0 direkt. Bryt ut h och förkorta först.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1640",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I tabellen visas folkmängden i en stad.</p><table class=\"data\" style=\"width:100%;max-width:300px\"><thead><tr><th scope=\"col\">År</th><th scope=\"col\">2020</th><th scope=\"col\">2025</th></tr></thead><tbody><tr><td style=\"white-space:nowrap;text-align:right\">Folkmängd (tusental)</td><td style=\"white-space:nowrap;text-align:right\">45</td><td style=\"white-space:nowrap;text-align:right\">52</td></tr></tbody></table><p>Hur mycket har folkmängden i genomsnitt ökat per år, i tusental?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelförändring: \\(\\frac{\\Delta y}{\\Delta x}=\\frac{52-45}{2025-2020}\\)</p><div class=\"facit-matte\">\\[\\frac{7}{5}=1{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Folkmängden har ökat med i genomsnitt \\(1{,}4\\) tusen invånare per år.</p></div>",
+    "familj": "Tolka differenskvoter och gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Dela ökningen av folkmängden med antalet år.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1641",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vattennivån i en sjö är \\(H(t)\\) cm, där \\(t\\) är tiden i timmar.</p><p>Vilken enhet har \\(H'(t)\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(H'(t)=\\lim\\limits_{h\\to0}\\frac{H(t+h)-H(t)}{h}\\)</p><p>Täljaren är en ändring av nivån i cm och nämnaren en tid i timmar.</p></li><li><p class=\"facit-rubrik\">Enheten är nivåns enhet delad med tidens enhet: cm/h</p><p>Derivatan anger hur många cm nivån ändras per timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Enheten är cm/h.</p></div>",
+    "familj": "Tolka differenskvoter och gränsvärden",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "cm/h",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "cm",
+        "ratt": false,
+        "kommentar": "cm är enheten för själva nivån H(t), inte för hur snabbt den ändras."
+      },
+      {
+        "txt": "h/cm",
+        "ratt": false,
+        "kommentar": "Kvoten är ändring i nivå delad med tid, inte tvärtom."
+      },
+      {
+        "txt": "cm/h",
+        "ratt": true
+      },
+      {
+        "txt": "cm·h",
+        "ratt": false,
+        "kommentar": "Derivatan är en kvot, inte en produkt. Nivåändringen delas med tiden."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivatan är en kvot. Vilken enhet har täljaren och vilken har nämnaren?</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1642",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f(x)=x^3\\) har sekanten genom \\((2,\\,f(2))\\) och \\((2+h,\\,f(2+h))\\) lutningen \\(12+6h+h^2\\).</p><p>Vilken lutning har sekanten när \\(h=1\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(h=1\\) i \\(12+6h+h^2\\)</p><div class=\"facit-matte\">\\[12+6\\cdot1+1^2=19\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med differenskvoten: \\(\\frac{f(3)-f(2)}{1}\\)</p><div class=\"facit-matte\">\\[\\frac{27-8}{1}=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är 19.</p></div>",
+    "familj": "Tolka differenskvoter och gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 19,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in h = 1 i uttrycket för lutningen.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1643",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Derivatans definition",
+    "niva": "E",
+    "poang": "3/0/0",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+4x\\).</p><p>a) Bestäm \\(f'(1)\\) med hjälp av derivatans definition.</p><p>b) Bestäm \\(f'(-2)\\) med hjälp av derivatans definition.</p><p>c) För vilket värde på \\(a\\) är \\(f'(a)=10\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(1+h\\) och \\(1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1+h)=1+2h+h^2+4+4h=5+6h+h^2\\\\&f(1)=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(1)=\\lim_{h\\to0}\\frac{6h+h^2}{h}=\\lim_{h\\to0}(6+h)=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(1)=6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(-2+h\\) och \\(-2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(-2+h)=4-4h+h^2-8+4h=-4+h^2\\\\&f(-2)=4-8=-4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(-2)=\\lim_{h\\to0}\\frac{h^2}{h}=\\lim_{h\\to0}h=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(-2)=0\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans definition: \\(f'(a)=\\lim\\limits_{h\\to0}\\frac{f(a+h)-f(a)}{h}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(a+h)-f(a)=2ah+h^2+4h\\\\&f'(a)=\\lim_{h\\to0}(2a+h+4)=2a+4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(f'(a)=10\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2a+4=10\\\\&a=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\)</p></div></div></div></div>",
+    "ledtrad": "<p>Ersätt x med a + h, dra bort f(a), förkorta med h och låt h gå mot 0.</p>",
+    "rättSvar": [
+      6,
+      0,
+      3
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+4x\\).</p>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "fraga": "Bestäm \\(f'(1)\\) med hjälp av derivatans definition.",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(1+h\\) och \\(1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1+h)=1+2h+h^2+4+4h=5+6h+h^2\\\\&f(1)=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(1)=\\lim_{h\\to0}\\frac{6h+h^2}{h}=\\lim_{h\\to0}(6+h)=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(1)=6\\)</p></div>",
+        "ledtrad": "<p>Utveckla (1 + h)² och 4(1 + h). Vad blir kvar när du drar bort f(1)?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "b",
+        "fraga": "Bestäm \\(f'(-2)\\) med hjälp av derivatans definition.",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(-2+h\\) och \\(-2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(-2+h)=4-4h+h^2-8+4h=-4+h^2\\\\&f(-2)=4-8=-4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(-2)=\\lim_{h\\to0}\\frac{h^2}{h}=\\lim_{h\\to0}h=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(-2)=0\\)</p></div>",
+        "ledtrad": "<p>Var noga med tecknen när du utvecklar (−2 + h)².</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "c",
+        "fraga": "För vilket värde på \\(a\\) är \\(f'(a)=10\\)?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans definition: \\(f'(a)=\\lim\\limits_{h\\to0}\\frac{f(a+h)-f(a)}{h}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(a+h)-f(a)=2ah+h^2+4h\\\\&f'(a)=\\lim_{h\\to0}(2a+h+4)=2a+4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(f'(a)=10\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2a+4=10\\\\&a=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\)</p></div>",
+        "ledtrad": "<p>Räkna med a + h i stället för ett tal. Sätt sedan uttrycket för derivatan lika med 10.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "arbetsinsats": 2
+      }
+    ],
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1644",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla differenskvoten \\(\\dfrac{(4+h)^2-16}{h}\\) så långt som möjligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((4+h)^2=16+8h+h^2\\)</p><div class=\"facit-matte\">\\[\\frac{16+8h+h^2-16}{h}=\\frac{8h+h^2}{h}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(h\\) och förkorta</p><div class=\"facit-matte\">\\[\\frac{h(8+h)}{h}=8+h\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8+h\\)</p></div>",
+    "familj": "Tolka differenskvoter och gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "8+h",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Utveckla (4 + h)² med kvadreringsregeln. Vad tar ut varandra?</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09",
+    "kgInstruktion": "Svara med ett uttryck i \\(h\\)."
+  },
+  {
+    "id": "2.1645",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x-x^2\\).</p><p>Bestäm \\(f'(5)\\) med hjälp av derivatans definition.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(5+h\\) och \\(5\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(5+h)=15+3h-(25+10h+h^2)=-10-7h-h^2\\\\&f(5)=15-25=-10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(5)=\\lim_{h\\to0}\\frac{-7h-h^2}{h}=\\lim_{h\\to0}(-7-h)=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(5)=-7\\)</p></div>",
+    "familj": "Derivatans definition",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -7,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hela (5 + h)² ska dras bort. Sätt parentes runt den.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1646",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett föremål rör sig så att sträckan efter \\(t\\) sekunder är \\(s(t)=2t^2+t\\) meter.</p><p>Bestäm föremålets fart efter 2 sekunder med hjälp av derivatans definition.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten är derivatan: \\(s'(2)=\\lim\\limits_{h\\to0}\\frac{s(2+h)-s(2)}{h}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&s(2+h)=2(4+4h+h^2)+2+h=10+9h+2h^2\\\\&s(2)=8+2=10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[s'(2)=\\lim_{h\\to0}(9+2h)=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är 9 m/s.</p></div>",
+    "familj": "Derivatans definition",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Farten är derivatan av sträckan. Ersätt t med 2 + h.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1647",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I tabellen visas två värden av en funktion \\(f\\).</p><table class=\"data\" style=\"width:100%;max-width:260px\"><thead><tr><th scope=\"col\">\\(x\\)</th><th scope=\"col\">\\(2{,}9\\)</th><th scope=\"col\">\\(3{,}1\\)</th></tr></thead><tbody><tr><td style=\"white-space:nowrap;text-align:right\">\\(f(x)\\)</td><td style=\"white-space:nowrap;text-align:right\">\\(40{,}0\\)</td><td style=\"white-space:nowrap;text-align:right\">\\(43{,}0\\)</td></tr></tbody></table><p>Uppskatta \\(f'(3)\\) med en central differenskvot.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Central differenskvot: \\(\\frac{f(a+h)-f(a-h)}{2h}\\)</p><p>Här är \\(a=3\\) och \\(h=0{,}1\\).</p></li><li><p class=\"facit-rubrik\">Sätt in tabellens värden</p><div class=\"facit-matte\">\\[\\frac{f(3{,}1)-f(2{,}9)}{0{,}2}=\\frac{43{,}0-40{,}0}{0{,}2}=\\frac{3}{0{,}2}=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(3)\\approx15\\)</p></div>",
+    "familj": "Tolka differenskvoter och gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 15,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Den centrala kvoten använder ett värde på var sida om x = 3.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1648",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till \\(f\\) och tangenten i punkten \\(P\\), där \\(x=1\\). Tangenten går genom punkterna \\((-2,\\,-2)\\) och \\((2,\\,1)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\" role=\"img\" aria-label=\"Grafen till en tredjegradsfunktion och tangenten i punkten där x = 1. Tangenten går genom punkterna (−2, −2) och (2, 1).\" style=\"max-width:100%;height:auto\"><title>Grafen till en tredjegradsfunktion och tangenten i punkten där x = 1. Tangenten går genom punkterna (−2, −2) och (2, 1).</title><rect width=\"360\" height=\"280\" fill=\"#fff\"/><line x1=\"80.2\" y1=\"240.0\" x2=\"80.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"137.1\" y1=\"240.0\" x2=\"137.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"240.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"250.9\" y1=\"240.0\" x2=\"250.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"307.8\" y1=\"240.0\" x2=\"307.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"233.1\" x2=\"342.0\" y2=\"233.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"198.4\" x2=\"342.0\" y2=\"198.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"163.7\" x2=\"342.0\" y2=\"163.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"129.0\" x2=\"342.0\" y2=\"129.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"94.3\" x2=\"342.0\" y2=\"94.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"59.6\" x2=\"342.0\" y2=\"59.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"24.9\" x2=\"342.0\" y2=\"24.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"129.0\" x2=\"343.0\" y2=\"129.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,129.0 343.0,133.1 343.0,125.0\" fill=\"#203746\"/><line x1=\"194.0\" y1=\"240.0\" x2=\"194.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"194.0,8.0 198.1,17.0 189.9,17.0\" fill=\"#203746\"/><line x1=\"80.2\" y1=\"125.0\" x2=\"80.2\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"137.1\" y1=\"125.0\" x2=\"137.1\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"125.0\" x2=\"194.0\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"250.9\" y1=\"125.0\" x2=\"250.9\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"307.8\" y1=\"125.0\" x2=\"307.8\" y2=\"133.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"233.1\" x2=\"198.0\" y2=\"233.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"198.4\" x2=\"198.0\" y2=\"198.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"163.7\" x2=\"198.0\" y2=\"163.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"129.0\" x2=\"198.0\" y2=\"129.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"94.3\" x2=\"198.0\" y2=\"94.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"59.6\" x2=\"198.0\" y2=\"59.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.0\" y1=\"24.9\" x2=\"198.0\" y2=\"24.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"120.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"203.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"46.0\" y1=\"214.0\" x2=\"342.0\" y2=\"78.7\" stroke=\"#b13b19\" stroke-width=\"2.2\"/><polyline points=\"62.0,237.1 63.3,234.1 64.5,231.1 65.7,228.2 67.0,225.4 68.2,222.6 69.4,219.9 70.7,217.2 71.9,214.6 73.1,212.0 74.4,209.5 75.6,207.0 76.8,204.6 78.1,202.3 79.3,199.9 80.5,197.7 81.8,195.5 83.0,193.3 84.2,191.2 85.5,189.1 86.7,187.1 87.9,185.1 89.2,183.2 90.4,181.3 91.6,179.4 92.9,177.6 94.1,175.9 95.3,174.2 96.6,172.5 97.8,170.9 99.0,169.3 100.3,167.7 101.5,166.2 102.7,164.7 104.0,163.3 105.2,161.9 106.4,160.6 107.7,159.3 108.9,158.0 110.1,156.7 111.4,155.5 112.6,154.4 113.8,153.2 115.1,152.1 116.3,151.1 117.5,150.0 118.8,149.0 120.0,148.1 121.2,147.1 122.5,146.2 123.7,145.3 124.9,144.5 126.2,143.7 127.4,142.9 128.6,142.1 129.9,141.4 131.1,140.7 132.3,140.0 133.6,139.4 134.8,138.8 136.0,138.2 137.3,137.6 138.5,137.0 139.7,136.5 141.0,136.0 142.2,135.5 143.4,135.1 144.7,134.6 145.9,134.2 147.1,133.8 148.4,133.5 149.6,133.1 150.8,132.8 152.1,132.5 153.3,132.2 154.5,131.9 155.8,131.6 157.0,131.4 158.2,131.2 159.5,130.9 160.7,130.7 161.9,130.6 163.2,130.4 164.4,130.2 165.6,130.1 166.9,129.9 168.1,129.8 169.3,129.7 170.6,129.6 171.8,129.5 173.0,129.4 174.3,129.4 175.5,129.3 176.7,129.2 178.0,129.2 179.2,129.2 180.4,129.1 181.7,129.1 182.9,129.1 184.1,129.0 185.4,129.0 186.6,129.0 187.8,129.0 189.1,129.0 190.3,129.0 191.5,129.0 192.8,129.0 194.0,129.0 195.2,129.0 196.5,129.0 197.7,129.0 198.9,129.0 200.2,129.0 201.4,129.0 202.6,129.0 203.9,129.0 205.1,128.9 206.3,128.9 207.6,128.9 208.8,128.8 210.0,128.8 211.3,128.8 212.5,128.7 213.7,128.6 215.0,128.6 216.2,128.5 217.4,128.4 218.7,128.3 219.9,128.2 221.1,128.1 222.4,127.9 223.6,127.8 224.8,127.6 226.1,127.4 227.3,127.3 228.5,127.1 229.8,126.8 231.0,126.6 232.2,126.4 233.5,126.1 234.7,125.8 235.9,125.5 237.2,125.2 238.4,124.9 239.6,124.5 240.9,124.2 242.1,123.8 243.3,123.4 244.6,122.9 245.8,122.5 247.0,122.0 248.3,121.5 249.5,121.0 250.7,120.4 252.0,119.8 253.2,119.2 254.4,118.6 255.7,118.0 256.9,117.3 258.1,116.6 259.4,115.9 260.6,115.1 261.8,114.3 263.1,113.5 264.3,112.7 265.5,111.8 266.8,110.9 268.0,109.9 269.2,109.0 270.5,108.0 271.7,106.9 272.9,105.9 274.2,104.8 275.4,103.6 276.6,102.5 277.9,101.3 279.1,100.0 280.3,98.7 281.6,97.4 282.8,96.1 284.0,94.7 285.3,93.3 286.5,91.8 287.7,90.3 289.0,88.7 290.2,87.1 291.4,85.5 292.7,83.8 293.9,82.1 295.1,80.4 296.4,78.6 297.6,76.7 298.8,74.8 300.1,72.9 301.3,70.9 302.5,68.9 303.8,66.8 305.0,64.7 306.2,62.5 307.5,60.3 308.7,58.1 309.9,55.7 311.2,53.4 312.4,51.0 313.6,48.5 314.9,46.0 316.1,43.4 317.3,40.8 318.6,38.1 319.8,35.4 321.0,32.6 322.3,29.8 323.5,26.9 324.7,23.9 326.0,20.9\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"80.2\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"137.1\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"250.9\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"307.8\" y=\"147.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"186.0\" y=\"237.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"186.0\" y=\"202.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"186.0\" y=\"168.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"186.0\" y=\"98.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"186.0\" y=\"64.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"186.0\" y=\"29.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><circle cx=\"250.9\" cy=\"120.3\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"258.9\" y=\"134.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text><circle cx=\"80.2\" cy=\"198.4\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"307.8\" cy=\"94.3\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/></svg></span><p>Bestäm \\(\\displaystyle\\lim_{h\\to0}\\frac{f(1+h)-f(1)}{h}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet är \\(f'(1)\\), tangentens lutning i \\(P\\)</p><p>Därför räcker det att bestämma tangentens lutning.</p></li><li><p class=\"facit-rubrik\">Lutningen mellan \\((-2,\\,-2)\\) och \\((2,\\,1)\\): \\(\\frac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[\\frac{1-(-2)}{2-(-2)}=\\frac{3}{4}=0{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvärdet är \\(0{,}75\\).</p></div>",
+    "familj": "Tolka differenskvoter och gränsvärden",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.75,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Gränsvärdet är derivatan i x = 1. Vilken linje i figuren har den lutningen?</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1649",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Antalet besökare på en webbplats \\(t\\) timmar efter midnatt är \\(N(t)=40t+3t^2\\).</p><p>Bestäm \\(N'(5)\\) med hjälp av derivatans definition.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(5+h\\) och \\(5\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&N(5+h)=200+40h+3(25+10h+h^2)=275+70h+3h^2\\\\&N(5)=200+75=275\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[N'(5)=\\lim_{h\\to0}(70+3h)=70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N'(5)=70\\). Klockan 05.00 ökar antalet besökare med 70 per timme.</p></div>",
+    "familj": "Derivatans definition",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 70,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ersätt t med 5 + h i båda termerna.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1650",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För en funktion \\(f\\) gäller att \\(\\displaystyle\\lim_{h\\to0}\\frac{f(2+h)-f(2)}{h}=0\\).</p><p>Vad betyder det för grafen till \\(f\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet är \\(f'(2)\\), tangentens lutning där \\(x=2\\)</p><p>Lutningen är 0.</p></li><li><p class=\"facit-rubrik\">En linje med lutningen 0 är horisontell</p><p>Grafen kan till exempel ha en maximipunkt eller en minimipunkt där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangenten till grafen där \\(x=2\\) är horisontell.</p></div>",
+    "familj": "Tolka differenskvoter och gränsvärden",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Tangenten till grafen där \\(x=2\\) är horisontell.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Grafen går genom punkten \\((2,\\,0)\\).",
+        "ratt": false,
+        "kommentar": "Det skulle betyda \\(f(2)=0\\). Gränsvärdet gäller lutningen, inte funktionsvärdet."
+      },
+      {
+        "txt": "Funktionen är inte definierad där \\(x=2\\).",
+        "ratt": false,
+        "kommentar": "Då kunde \\(f(2)\\) inte användas i kvoten. Gränsvärdet är tangentens lutning."
+      },
+      {
+        "txt": "Tangenten till grafen där \\(x=2\\) är horisontell.",
+        "ratt": true
+      },
+      {
+        "txt": "Grafen skär y-axeln i origo.",
+        "ratt": false,
+        "kommentar": "Gränsvärdet säger något om grafen där \\(x=2\\), inte där \\(x=0\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vad är gränsvärdet ett mått på? Hur ser en linje med lutningen 0 ut?</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1651",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En raket stiger så att höjden efter \\(t\\) sekunder är \\(s(t)=t^3\\) meter.</p><p>Bestäm raketens medelfart mellan \\(t=1\\) och \\(t=3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelfart: \\(\\frac{s(3)-s(1)}{3-1}\\)</p><div class=\"facit-matte\">\\[\\frac{27-1}{2}=\\frac{26}{2}=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelfarten är 13 m/s.</p></div>",
+    "familj": "Tolka differenskvoter och gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 13,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Medelfarten är ändringen i höjd delad med tiden mellan de två tidpunkterna.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1652",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-x\\).</p><p>Vilket uttryck är \\(f(x+h)\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt varje \\(x\\) med \\(x+h\\)</p><div class=\"facit-matte\">\\[f(x+h)=(x+h)^2-(x+h)\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((x+h)^2=x^2+2xh+h^2\\)</p><div class=\"facit-matte\">\\[f(x+h)=x^2+2xh+h^2-x-h\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+2xh+h^2-x-h\\)</p></div>",
+    "familj": "Derivatans definition",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(x^2+2xh+h^2-x-h\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(x^2+h^2-x-h\\)",
+        "ratt": false,
+        "kommentar": "\\((x+h)^2\\) är inte \\(x^2+h^2\\). Termen \\(2xh\\) saknas."
+      },
+      {
+        "txt": "\\(x^2+2xh+h^2-x\\)",
+        "ratt": false,
+        "kommentar": "Även det andra \\(x\\) ska bytas ut: \\(-(x+h)=-x-h\\)."
+      },
+      {
+        "txt": "\\(x^2+2xh+h^2-x-h\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x^2-x+h\\)",
+        "ratt": false,
+        "kommentar": "Det är \\(f(x)+h\\). Hela \\(x+h\\) ska sättas in i funktionen."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Byt ut båda x mot (x + h). Utveckla sedan kvadraten.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1653",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3+x\\).</p><p>Bestäm \\(f'(3)\\) med hjälp av derivatans definition.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubregeln: \\((a+h)^3=a^3+3a^2h+3ah^2+h^3\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(3+h)=27+27h+9h^2+h^3+3+h=30+28h+9h^2+h^3\\\\&f(3)=27+3=30\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(3)=\\lim_{h\\to0}(28+9h+h^2)=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(3)=28\\)</p></div>",
+    "familj": "Derivatans definition",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 28,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Utveckla (3 + h)³ med kubregeln. Alla termer utom de med h tar ut varandra.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1654",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+5x\\).</p><p>Bestäm \\(f'(x)\\) med hjälp av derivatans definition.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans definition: \\(f'(x)=\\lim\\limits_{h\\to0}\\frac{f(x+h)-f(x)}{h}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x+h)=x^2+2xh+h^2+5x+5h\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(x)=x^2+5x\\)</p><div class=\"facit-matte\">\\[f(x+h)-f(x)=2xh+h^2+5h\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(x)=\\lim_{h\\to0}(2x+h+5)=2x+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=2x+5\\)</p></div>",
+    "familj": "Derivatans definition",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2x+5",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna med x + h i stället för ett tal. Vilka termer blir kvar efter att du dragit bort f(x)?</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09",
+    "kgInstruktion": "Svara med ett uttryck i \\(x\\)."
+  },
+  {
+    "id": "2.1655",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3\\).</p><p>Bestäm med hjälp av derivatans definition alla \\(a\\) där \\(f'(a)=27\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubregeln: \\((a+h)^3=a^3+3a^2h+3ah^2+h^3\\)</p><div class=\"facit-matte\">\\[f(a+h)-f(a)=3a^2h+3ah^2+h^3\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(a)=\\lim_{h\\to0}(3a^2+3ah+h^2)=3a^2\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(f'(a)=27\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3a^2=27\\\\&a^2=9\\\\&a=\\pm3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-3\\) och \\(a=3\\)</p></div>",
+    "familj": "Derivatans definition",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -3,
+      3
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "a",
+      "a"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först f′(a) uttryckt i a. Ekvationen du får har två lösningar.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1656",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En boll kastas uppåt. Höjden över marken efter \\(t\\) sekunder är \\(y(t)=2+15t-5t^2\\) meter.</p><p>Bestäm bollens hastighet efter 2 sekunder med hjälp av derivatans definition.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är \\(y'(2)=\\lim\\limits_{h\\to0}\\frac{y(2+h)-y(2)}{h}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&y(2+h)=2+30+15h-5(4+4h+h^2)=12-5h-5h^2\\\\&y(2)=2+30-20=12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[y'(2)=\\lim_{h\\to0}(-5-5h)=-5\\]</div></li><li><p class=\"facit-rubrik\">Tecknet: \\(y^{\\prime}(2)\\lt0\\)</p><p>Höjden minskar, så bollen är på väg nedåt med farten 5 m/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är \\(-5\\) m/s. Bollen faller.</p></div>",
+    "familj": "Derivatans definition",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ersätt t med 2 + h. Vad betyder det om svaret blir negativt?</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1657",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f(x)=x^2\\) dras en sekant genom punkterna \\((2,\\,f(2))\\) och \\((2+h,\\,f(2+h))\\).</p><p>För vilket värde på \\(h\\) har sekanten lutningen \\(4{,}6\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differenskvot: \\(\\frac{f(2+h)-f(2)}{h}\\)</p><div class=\"facit-matte\">\\[\\frac{4+4h+h^2-4}{h}=\\frac{4h+h^2}{h}=4+h\\]</div></li><li><p class=\"facit-rubrik\">Sätt lutningen lika med \\(4{,}6\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4+h=4{,}6\\\\&h=0{,}6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=0{,}6\\)</p></div>",
+    "familj": "Tolka differenskvoter och gränsvärden",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Teckna sekantens lutning uttryckt i h och förenkla. Sätt den sedan lika med 4,6.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1658",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En metallkub värms så att sidan växer. Volymen är \\(V(s)=s^3\\) cm³ när sidan är \\(s\\) cm.</p><p>Bestäm \\(V'(4)\\) med hjälp av derivatans definition.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubregeln: \\((4+h)^3=64+48h+12h^2+h^3\\)</p><div class=\"facit-matte\">\\[V(4+h)-V(4)=48h+12h^2+h^3\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[V'(4)=\\lim_{h\\to0}(48+12h+h^2)=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V'(4)=48\\). Volymen växer med 48 cm³ per cm när sidan är 4 cm.</p></div>",
+    "familj": "Derivatans definition",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 48,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Utveckla (4 + h)³. Vilka termer innehåller h?</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1659",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\). Sekanten mellan \\(x=a\\) och \\(x=a+2\\) är parallell med tangenten i punkten där \\(x=1{,}5\\).</p><p>Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sekantens lutning: \\(\\frac{f(a+2)-f(a)}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{a^2+4a+4-a^2}{2}=\\frac{4a+4}{2}=2a+2\\]</div></li><li><p class=\"facit-rubrik\">Tangentens lutning: \\(f'(1{,}5)\\)</p><div class=\"facit-matte\">\\[f'(1{,}5)=\\lim_{h\\to0}\\frac{(1{,}5+h)^2-2{,}25}{h}=\\lim_{h\\to0}(3+h)=3\\]</div></li><li><p class=\"facit-rubrik\">Parallella linjer har samma lutning</p><div class=\"facit-matte\">\\[\\begin{aligned}&2a+2=3\\\\&a=0{,}5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=0{,}5\\)</p></div>",
+    "familj": "Tolka differenskvoter och gränsvärden",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Parallella linjer har samma lutning. Teckna sekantens lutning med a och bestäm tangentens lutning.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1660",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En dryck tas ut ur kylskåpet. Temperaturen efter \\(t\\) minuter är \\(T(t)=4+0{,}5t-0{,}01t^2\\) °C.</p><p>Bestäm \\(T'(10)\\) med hjälp av derivatans definition.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(10+h\\) och \\(10\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&T(10+h)=4+5+0{,}5h-0{,}01(100+20h+h^2)=8+0{,}3h-0{,}01h^2\\\\&T(10)=4+5-1=8\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[T'(10)=\\lim_{h\\to0}(0{,}3-0{,}01h)=0{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'(10)=0{,}3\\). Efter 10 minuter stiger temperaturen med \\(0{,}3\\) °C per minut.</p></div>",
+    "familj": "Derivatans definition",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ersätt t med 10 + h. Var noga med decimalerna.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1661",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\dfrac{3}{x}\\).</p><p>Bestäm \\(f'(-1)\\) med hjälp av derivatans definition.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans definition: \\(f'(a)=\\lim\\limits_{h\\to0}\\frac{f(a+h)-f(a)}{h}\\)</p><div class=\"facit-matte\">\\[f(-1+h)-f(-1)=\\frac{3}{-1+h}+3=\\frac{3+3(-1+h)}{-1+h}=\\frac{3h}{-1+h}\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(h\\)</p><div class=\"facit-matte\">\\[\\frac{f(-1+h)-f(-1)}{h}=\\frac{3}{-1+h}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(-1)=\\frac{3}{-1}=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(-1)=-3\\)</p></div>",
+    "familj": "Derivatans definition",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv f(−1 + h) − f(−1) på gemensamt bråkstreck innan du delar med h.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1662",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x^3\\).</p><p>Bestäm \\(f'(x)\\) med hjälp av derivatans definition.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubregeln: \\((x+h)^3=x^3+3x^2h+3xh^2+h^3\\)</p><div class=\"facit-matte\">\\[f(x+h)=2x^3+6x^2h+6xh^2+2h^3\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(x)=2x^3\\) och förkorta med \\(h\\)</p><div class=\"facit-matte\">\\[\\frac{f(x+h)-f(x)}{h}=6x^2+6xh+2h^2\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[f'(x)=6x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=6x^2\\)</p></div>",
+    "familj": "Derivatans definition",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "6x^2",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Utveckla (x + h)³ och multiplicera med 2. Vilka termer blir kvar efter att du förkortat med h?</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09",
+    "kgInstruktion": "Svara med ett uttryck i \\(x\\)."
+  },
+  {
+    "id": "2.1663",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För funktionen \\(f(x)=x^2+bx+c\\) gäller att \\(\\displaystyle\\lim_{h\\to0}\\frac{f(1+h)-f(1)}{h}=0\\) och att \\(f(1)=4\\).</p><p>Bestäm konstanterna \\(b\\) och \\(c\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differenskvoten i \\(x=1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1+h)-f(1)=2h+h^2+bh\\\\&\\frac{f(1+h)-f(1)}{h}=2+h+b\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet är 0</p><div class=\"facit-matte\">\\[\\begin{aligned}&2+b=0\\\\&b=-2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(f(1)=4\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1-2+c=4\\\\&c=5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=-2\\) och \\(c=5\\)</p></div>",
+    "familj": "Derivatans definition",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -2,
+      5
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "b",
+      "c"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bestäm gränsvärdet uttryckt i b. Använd sedan f(1) = 4 för att få c.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1664",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Bestäm gränsvärdet \\(\\displaystyle\\lim_{h\\to0}\\frac{(2+h)^4-16}{h}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet är \\(f^{\\prime}(2)\\) för \\(f(x)=x^4\\)</p><p>Kvoten har formen \\(\\frac{f(2+h)-f(2)}{h}\\) med \\(f(2)=16\\).</p></li><li><p class=\"facit-rubrik\">Utveckla: \\((2+h)^4=\\left((2+h)^2\\right)^2=(4+4h+h^2)^2\\)</p><div class=\"facit-matte\">\\[(2+h)^4=16+32h+24h^2+8h^3+h^4\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(32+24h+8h^2+h^3)=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvärdet är 32.</p></div>",
+    "familj": "Tolka differenskvoter och gränsvärden",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 32,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv (2 + h)⁴ som ((2 + h)²)² och utveckla.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
+  },
+  {
+    "id": "2.1665",
+    "kap": 2,
+    "omr": "derivatans_definition",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Ett föremål rör sig så att sträckan efter \\(t\\) sekunder är \\(s(t)=at^2+t\\) meter, där \\(a\\) är en konstant. Efter 4 sekunder är farten 13 m/s.</p><p>Bestäm \\(a\\) med hjälp av derivatans definition.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten är \\(s'(4)=\\lim\\limits_{h\\to0}\\frac{s(4+h)-s(4)}{h}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&s(4+h)-s(4)=a(16+8h+h^2)+4+h-16a-4\\\\&s(4+h)-s(4)=8ah+ah^2+h\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\) och låt \\(h\\to0\\)</p><div class=\"facit-matte\">\\[s'(4)=\\lim_{h\\to0}(8a+ah+1)=8a+1\\]</div></li><li><p class=\"facit-rubrik\">Sätt farten lika med 13</p><div class=\"facit-matte\">\\[\\begin{aligned}&8a+1=13\\\\&a=1{,}5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1{,}5\\)</p></div>",
+    "familj": "Derivatans definition",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bestäm farten efter 4 s uttryckt i a. Sätt den sedan lika med 13.</p>",
+    "tillagd": "ma3 derivatans_definition 2026-12-09"
   }
 ];

@@ -77843,5 +77843,1059 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "spel": true,
     "ledtrad": "<p>Vilka sidor har den lilla rektangeln? Ställ upp förhållandet långsida delat med kortsida för båda rektanglarna.</p>",
     "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+  },
+  {
+    "id": "2.1774",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla \\(x^4\\cdot x^6\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen: \\(a^m\\cdot a^n=a^{m+n}\\)</p><p>Baserna är lika, så exponenterna adderas.</p></li><li><p class=\"facit-rubrik\">Addera exponenterna: \\(4+6\\)</p><div class=\"facit-matte\">\\[x^4\\cdot x^6=x^{4+6}=x^{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^{10}\\)</p></div>",
+    "familj": "Förenkla med potensregler",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x^10",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Båda faktorerna har basen \\(x\\). Ska exponenterna adderas eller multipliceras?</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1775",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla \\(\\dfrac{y^{12}}{y^3}\\), där \\(y\\ne0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen: \\(\\frac{a^m}{a^n}=a^{m-n}\\)</p><p>Baserna är lika, så nämnarens exponent dras från täljarens.</p></li><li><p class=\"facit-rubrik\">Subtrahera exponenterna: \\(12-3\\)</p><div class=\"facit-matte\">\\[\\frac{y^{12}}{y^3}=y^{12-3}=y^9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y^9\\)</p></div>",
+    "familj": "Förenkla med potensregler",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "y^9",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vid division med samma bas ska exponenterna subtraheras, inte divideras.</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1776",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla \\(\\left(b^4\\right)^3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen: \\((a^m)^n=a^{m\\cdot n}\\)</p><p>\\(\\left(b^4\\right)^3=b^4\\cdot b^4\\cdot b^4\\)</p></li><li><p class=\"facit-rubrik\">Multiplicera exponenterna: \\(4\\cdot3\\)</p><div class=\"facit-matte\">\\[\\left(b^4\\right)^3=b^{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b^{12}\\)</p></div>",
+    "familj": "Förenkla med potensregler",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "b^12",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>En potens upphöjs till 3. Skriv ut \\(b^4\\cdot b^4\\cdot b^4\\) om du är osäker.</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1777",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket tal är lika med \\(2^{-3}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ exponent: \\(a^{-n}=\\frac1{a^n}\\)</p><div class=\"facit-matte\">\\[2^{-3}=\\frac1{2^3}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(2^3=8\\)</p><div class=\"facit-matte\">\\[2^{-3}=\\frac18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2^{-3}=\\dfrac18\\)</p></div>",
+    "familj": "Negativa och rationella exponenter",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(\\dfrac18\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(-8\\)",
+        "ratt": false,
+        "kommentar": "Minustecknet i exponenten gör inte talet negativt. Det betyder ett genom \\(2^3\\)."
+      },
+      {
+        "txt": "\\(-6\\)",
+        "ratt": false,
+        "kommentar": "Det är \\(2\\cdot(-3)\\). En potens är upprepad multiplikation, inte bas gånger exponent."
+      },
+      {
+        "txt": "\\(\\dfrac18\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(\\dfrac16\\)",
+        "ratt": false,
+        "kommentar": "Nämnaren ska vara \\(2^3=8\\), inte \\(2\\cdot3=6\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>En negativ exponent gör inte talet negativt. Vad betyder minustecknet i exponenten?</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1778",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Beräkna \\(36^{1/2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rot som potens: \\(a^{1/n}=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[36^{1/2}=\\sqrt{36}\\]</div></li><li><p class=\"facit-rubrik\">\\(6^2=36\\)</p><div class=\"facit-matte\">\\[\\sqrt{36}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36^{1/2}=6\\)</p></div>",
+    "familj": "Negativa och rationella exponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Exponenten \\(\\frac12\\) betyder en rot. Vilken rot?</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1779",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla \\(3x^2\\cdot4x^5\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera talen för sig och potenserna för sig</p><div class=\"facit-matte\">\\[3\\cdot4\\cdot x^2\\cdot x^5\\]</div></li><li><p class=\"facit-rubrik\">Potenslagen: \\(a^m\\cdot a^n=a^{m+n}\\)</p><div class=\"facit-matte\">\\[12\\cdot x^{2+5}=12x^7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12x^7\\)</p></div>",
+    "familj": "Förenkla med potensregler",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "12*x^7",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera koefficienterna 3 och 4 för sig. Vad händer med exponenterna när potenserna multipliceras?</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1780",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla \\((2y)^3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potens av en produkt: \\((ab)^n=a^n\\cdot b^n\\)</p><div class=\"facit-matte\">\\[(2y)^3=2^3\\cdot y^3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(2^3=8\\)</p><div class=\"facit-matte\">\\[(2y)^3=8y^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8y^3\\)</p></div>",
+    "familj": "Förenkla med potensregler",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "8*y^3",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Både 2 och \\(y\\) står innanför parentesen. Vilka faktorer ska upphöjas till 3?</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1781",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(n\\) så att \\(2^n=1\\,024\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 1 024 som en potens av 2: \\(2^{10}=1\\,024\\)</p><p>Dubblera från 2: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1 024. Det är tio tvåor.</p></li><li><p class=\"facit-rubrik\">Samma bas ger samma exponent</p><div class=\"facit-matte\">\\[2^n=2^{10}\\quad\\Rightarrow\\quad n=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=10\\)</p></div>",
+    "familj": "Bestämma exponenter och tillämpningar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Dubblera från 2 och räkna hur många gånger du multiplicerar med 2 innan du når 1 024.</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1782",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Antalet bakterier i en odling fördubblas varje timme. Efter \\(t\\) timmar finns \\(500\\cdot2^t\\) bakterier. Hur många gånger fler bakterier finns det efter 15 timmar än efter 10 timmar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför antalen genom att dividera</p><div class=\"facit-matte\">\\[\\frac{500\\cdot2^{15}}{500\\cdot2^{10}}=\\frac{2^{15}}{2^{10}}\\]</div></li><li><p class=\"facit-rubrik\">Potenslagen: \\(\\frac{a^m}{a^n}=a^{m-n}\\)</p><div class=\"facit-matte\">\\[2^{15-10}=2^5=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns 32 gånger fler bakterier.</p></div>",
+    "familj": "Bestämma exponenter och tillämpningar",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 32,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>”Hur många gånger fler” betyder att antalen ska divideras. Vad händer med 500?</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1783",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket uttryck är lika med \\(x^3\\cdot x^4\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen: \\(a^m\\cdot a^n=a^{m+n}\\)</p><div class=\"facit-matte\">\\[x^3\\cdot x^4=x^{3+4}=x^7\\]</div></li><li><p class=\"facit-rubrik\">Skriv ut faktorerna</p><div class=\"facit-matte\">\\[(x\\cdot x\\cdot x)\\cdot(x\\cdot x\\cdot x\\cdot x)=x^7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^3\\cdot x^4=x^7\\)</p></div>",
+    "familj": "Förenkla med potensregler",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(x^7\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(x^{12}\\)",
+        "ratt": false,
+        "kommentar": "Exponenterna har multiplicerats. Vid multiplikation med samma bas ska de adderas."
+      },
+      {
+        "txt": "\\(2x^7\\)",
+        "ratt": false,
+        "kommentar": "Det finns ingen faktor 2. Exponenterna adderas, men inga \\(x\\) läggs ihop till \\(2x\\)."
+      },
+      {
+        "txt": "\\(x^7\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x^{34}\\)",
+        "ratt": false,
+        "kommentar": "Exponenterna har skrivits efter varandra. De ska adderas."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv ut alla \\(x\\) som multipliceras. Hur många blir det?</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1784",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Skriv \\(10^{-2}\\) som ett decimaltal.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ exponent: \\(a^{-n}=\\frac1{a^n}\\)</p><div class=\"facit-matte\">\\[10^{-2}=\\frac1{10^2}=\\frac1{100}\\]</div></li><li><p class=\"facit-rubrik\">Skriv som decimaltal</p><div class=\"facit-matte\">\\[\\frac1{100}=0{,}01\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10^{-2}=0{,}01\\)</p></div>",
+    "familj": "Negativa och rationella exponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.01,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad betyder minustecknet i exponenten? Skriv först som ett bråk.</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1785",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Förenkla \\(\\dfrac{15a^6}{5a^2}\\), där \\(a\\ne0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera talen för sig och potenserna för sig</p><div class=\"facit-matte\">\\[\\frac{15}{5}\\cdot\\frac{a^6}{a^2}\\]</div></li><li><p class=\"facit-rubrik\">Potenslagen: \\(\\frac{a^m}{a^n}=a^{m-n}\\)</p><div class=\"facit-matte\">\\[3\\cdot a^{6-2}=3a^4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a^4\\)</p></div>",
+    "familj": "Förenkla med potensregler",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "3*a^4",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Dela 15 med 5 för sig. Vad händer med exponenterna när potenserna divideras?</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1786",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla \\(\\left(x^2y^3\\right)^4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potens av en produkt: \\((ab)^n=a^n\\cdot b^n\\)</p><div class=\"facit-matte\">\\[\\left(x^2y^3\\right)^4=\\left(x^2\\right)^4\\cdot\\left(y^3\\right)^4\\]</div></li><li><p class=\"facit-rubrik\">Potenslagen: \\((a^m)^n=a^{m\\cdot n}\\)</p><div class=\"facit-matte\">\\[x^{2\\cdot4}\\cdot y^{3\\cdot4}=x^8y^{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^8y^{12}\\)</p></div>",
+    "familj": "Förenkla med potensregler",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x^8*y^12",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Varje faktor i parentesen ska upphöjas till 4. Vad händer med en exponent som upphöjs?</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1787",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla \\(\\dfrac{x^3\\cdot x^7}{\\left(x^2\\right)^3}\\), där \\(x\\ne0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen: \\(a^m\\cdot a^n=a^{m+n}\\) i täljaren</p><div class=\"facit-matte\">\\[x^3\\cdot x^7=x^{10}\\]</div></li><li><p class=\"facit-rubrik\">Potenslagen: \\((a^m)^n=a^{m\\cdot n}\\) i nämnaren</p><div class=\"facit-matte\">\\[\\left(x^2\\right)^3=x^6\\]</div></li><li><p class=\"facit-rubrik\">Potenslagen: \\(\\frac{a^m}{a^n}=a^{m-n}\\)</p><div class=\"facit-matte\">\\[\\frac{x^{10}}{x^6}=x^4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^4\\)</p></div>",
+    "familj": "Förenkla med potensregler",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x^4",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Förenkla täljaren och nämnaren var för sig först. Dividera sedan.</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1788",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla \\(\\dfrac{6x^{-2}}{2x^3}\\), där \\(x\\ne0\\). Skriv svaret utan negativa exponenter.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen: \\(\\frac{a^m}{a^n}=a^{m-n}\\)</p><div class=\"facit-matte\">\\[\\frac62\\cdot x^{-2-3}=3x^{-5}\\]</div></li><li><p class=\"facit-rubrik\">Negativ exponent: \\(a^{-n}=\\frac1{a^n}\\)</p><div class=\"facit-matte\">\\[3x^{-5}=\\frac{3}{x^5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{x^5}\\)</p></div>",
+    "familj": "Negativa och rationella exponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "3/x^5",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Subtrahera exponenterna: \\(-2-3\\). Hur skriver man en negativ exponent som ett bråk?</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1789",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Beräkna \\(27^{2/3}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rationell exponent: \\(a^{m/n}=\\left(\\sqrt[n]{a}\\right)^m\\)</p><div class=\"facit-matte\">\\[27^{2/3}=\\left(\\sqrt[3]{27}\\right)^2\\]</div></li><li><p class=\"facit-rubrik\">\\(3^3=27\\), så \\(\\sqrt[3]{27}=3\\)</p><div class=\"facit-matte\">\\[27^{2/3}=3^2=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(27^{2/3}=9\\)</p></div>",
+    "familj": "Negativa och rationella exponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Nämnaren 3 i exponenten betyder kubikrot. Ta roten först och kvadrera sedan.</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1790",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Beräkna \\(16^{-1/2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ exponent: \\(a^{-n}=\\frac1{a^n}\\)</p><div class=\"facit-matte\">\\[16^{-1/2}=\\frac1{16^{1/2}}\\]</div></li><li><p class=\"facit-rubrik\">Rot som potens: \\(a^{1/n}=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[\\frac1{\\sqrt{16}}=\\frac14=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16^{-1/2}=\\dfrac14\\)</p></div>",
+    "familj": "Negativa och rationella exponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.25,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ta hand om minustecknet och \\(\\frac12\\) var för sig. Vad betyder vart och ett?</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1791",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm \\(n\\) så att \\(9^4=3^n\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 9 som en potens av 3: \\(9=3^2\\)</p><div class=\"facit-matte\">\\[9^4=\\left(3^2\\right)^4\\]</div></li><li><p class=\"facit-rubrik\">Potenslagen: \\((a^m)^n=a^{m\\cdot n}\\)</p><div class=\"facit-matte\">\\[\\left(3^2\\right)^4=3^8\\quad\\Rightarrow\\quad n=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=8\\)</p></div>",
+    "familj": "Bestämma exponenter och tillämpningar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv vänsterledet med basen 3. Vilken potens av 3 är 9?</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1792",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En hårddisk rymmer \\(2^{40}\\) byte. En film tar \\(2^{25}\\) byte. Hur många filmer får plats på hårddisken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet filmer är kvoten</p><div class=\"facit-matte\">\\[\\frac{2^{40}}{2^{25}}\\]</div></li><li><p class=\"facit-rubrik\">Potenslagen: \\(\\frac{a^m}{a^n}=a^{m-n}\\)</p><div class=\"facit-matte\">\\[2^{40-25}=2^{15}=32\\,768\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det får plats 32 768 filmer.</p></div>",
+    "familj": "Bestämma exponenter och tillämpningar",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 32768,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela hårddiskens storlek med filmens storlek. Använd en potenslag innan du räknar ut talet.</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1793",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Förenkla \\(\\left(\\dfrac{2a^3}{b}\\right)^2\\), där \\(b\\ne0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potens av en kvot: \\(\\left(\\frac ab\\right)^n=\\frac{a^n}{b^n}\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{2a^3}{b}\\right)^2=\\frac{\\left(2a^3\\right)^2}{b^2}\\]</div></li><li><p class=\"facit-rubrik\">Potens av en produkt: \\((ab)^n=a^n\\cdot b^n\\)</p><div class=\"facit-matte\">\\[\\left(2a^3\\right)^2=2^2\\cdot a^{3\\cdot2}=4a^6\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop</p><div class=\"facit-matte\">\\[\\frac{4a^6}{b^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{4a^6}{b^2}\\)</p></div>",
+    "familj": "Förenkla med potensregler",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "4*a^6/b^2",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Både täljaren och nämnaren ska kvadreras. Glöm inte att kvadrera talet 2.</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1794",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Avståndet mellan jorden och solen är cirka \\(1{,}5\\cdot10^{11}\\) m. Ljuset färdas \\(3\\cdot10^8\\) m på en sekund. Hur många sekunder tar det för ljuset att nå jorden från solen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden är sträckan delad med sträckan per sekund</p><div class=\"facit-matte\">\\[\\frac{1{,}5\\cdot10^{11}}{3\\cdot10^8}\\]</div></li><li><p class=\"facit-rubrik\">Dela talen för sig och tiopotenserna för sig: \\(\\frac{10^m}{10^n}=10^{m-n}\\)</p><div class=\"facit-matte\">\\[\\frac{1{,}5}{3}\\cdot10^{11-8}=0{,}5\\cdot10^3=500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar cirka 500 s.</p></div>",
+    "familj": "Bestämma exponenter och tillämpningar",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 500,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "s",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela 1,5 med 3 för sig och tiopotenserna för sig.</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1795",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vilket uttryck är lika med \\(\\sqrt[3]{x}\\), där \\(x\\gt0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rot som potens: \\(a^{1/n}=\\sqrt[n]{a}\\)</p><p>Kubikroten är potensen med exponenten \\(\\frac13\\).</p></li><li><p class=\"facit-rubrik\">Kontroll: \\(\\left(x^{1/3}\\right)^3=x^{1/3\\cdot3}=x^1=x\\)</p><p>Precis som \\(\\left(\\sqrt[3]{x}\\right)^3=x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sqrt[3]{x}=x^{1/3}\\)</p></div>",
+    "familj": "Negativa och rationella exponenter",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(x^{1/3}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(x^3\\)",
+        "ratt": false,
+        "kommentar": "\\(x^3\\) är \\(x\\cdot x\\cdot x\\). Roten går åt andra hållet."
+      },
+      {
+        "txt": "\\(x^{-3}\\)",
+        "ratt": false,
+        "kommentar": "\\(x^{-3}=\\frac1{x^3}\\). En negativ exponent är inte en rot."
+      },
+      {
+        "txt": "\\(x^{1/3}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(3x\\)",
+        "ratt": false,
+        "kommentar": "\\(3x\\) är tre gånger \\(x\\). En rot är ingen multiplikation med 3."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vad ska du upphöja till 3 för att få x? Vilken exponent ger då 1 när den multipliceras med 3?</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1796",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Förenkla \\(\\dfrac{\\left(2x^{-1}y^2\\right)^3}{4x^{-5}y}\\), där \\(x\\ne0\\) och \\(y\\ne0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potens av en produkt och potens av en potens: \\((ab)^n=a^nb^n\\), \\((a^m)^n=a^{mn}\\)</p><div class=\"facit-matte\">\\[\\left(2x^{-1}y^2\\right)^3=8x^{-3}y^6\\]</div></li><li><p class=\"facit-rubrik\">Potenslagen: \\(\\frac{a^m}{a^n}=a^{m-n}\\)</p><div class=\"facit-matte\">\\[\\frac{8x^{-3}y^6}{4x^{-5}y}=2x^{-3-(-5)}y^{6-1}\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut exponenterna: \\(-3+5=2\\)</p><div class=\"facit-matte\">\\[2x^2y^5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2y^5\\)</p></div>",
+    "familj": "Negativa och rationella exponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2*x^2*y^5",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Upphöj varje faktor i täljaren till 3 först. Var försiktig när du subtraherar en negativ exponent.</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1797",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Bestäm \\(n\\) så att \\(\\dfrac{2^n\\cdot4^3}{8}=2^{10}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv alla tal som potenser av 2: \\(4=2^2\\) och \\(8=2^3\\)</p><div class=\"facit-matte\">\\[\\frac{2^n\\cdot\\left(2^2\\right)^3}{2^3}=\\frac{2^n\\cdot2^6}{2^3}\\]</div></li><li><p class=\"facit-rubrik\">Potenslagarna: \\(a^m\\cdot a^n=a^{m+n}\\) och \\(\\frac{a^m}{a^n}=a^{m-n}\\)</p><div class=\"facit-matte\">\\[2^{n+6-3}=2^{n+3}\\]</div></li><li><p class=\"facit-rubrik\">Samma bas ger samma exponent</p><div class=\"facit-matte\">\\[\\begin{aligned}&n+3=10\\\\&n=7\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=7\\)</p></div>",
+    "familj": "Bestämma exponenter och tillämpningar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv 4 och 8 som potenser av 2. Förenkla vänsterledet till en enda potens av 2.</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1798",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En kub har volymen \\(125a^9\\) cm³, där \\(a\\gt0\\). Bestäm ett uttryck för kubens sida.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=s^3\\)</p><div class=\"facit-matte\">\\[s^3=125a^9\\]</div></li><li><p class=\"facit-rubrik\">Dra kubikroten. Potenslagen: \\((a^m)^n=a^{m\\cdot n}\\)</p><div class=\"facit-matte\">\\[s=\\sqrt[3]{125}\\cdot\\left(a^9\\right)^{1/3}=5a^3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(\\left(5a^3\\right)^3\\)</p><div class=\"facit-matte\">\\[125a^9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan är \\(5a^3\\) cm.</p></div>",
+    "familj": "Bestämma exponenter och tillämpningar",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "5*a^3",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilket uttryck ska upphöjas till 3 för att ge \\(125a^9\\)? Ta talet och potensen var för sig.</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1799",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Beräkna \\(\\left(\\dfrac{8}{27}\\right)^{-2/3}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ exponent: \\(a^{-n}=\\frac1{a^n}\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{8}{27}\\right)^{-2/3}=\\left(\\frac{27}{8}\\right)^{2/3}\\]</div></li><li><p class=\"facit-rubrik\">Rationell exponent: \\(a^{m/n}=\\left(\\sqrt[n]{a}\\right)^m\\)</p><div class=\"facit-matte\">\\[\\left(\\sqrt[3]{\\frac{27}{8}}\\right)^2=\\left(\\frac32\\right)^2=\\frac94=2{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac94=2{,}25\\)</p></div>",
+    "familj": "Negativa och rationella exponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2.25,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>En negativ exponent på ett bråk vänder på bråket. Ta sedan kubikroten och kvadrera.</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1800",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Vilket av talen \\(2^{30}\\), \\(3^{20}\\) och \\(5^{10}\\) är störst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv alla med exponenten 10. Potenslagen: \\((a^m)^n=a^{m\\cdot n}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2^{30}=\\left(2^3\\right)^{10}=8^{10}\\\\&3^{20}=\\left(3^2\\right)^{10}=9^{10}\\\\&5^{10}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma exponent: störst bas ger störst tal</p><p>\\(9\\gt8\\gt5\\), så \\(3^{20}\\) är störst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3^{20}\\) är störst.</p></div>",
+    "familj": "Bestämma exponenter och tillämpningar",
+    "formaga": [
+      "resonemang",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(3^{20}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(2^{30}\\)",
+        "ratt": false,
+        "kommentar": "Exponenten 30 är störst, men basen är liten. \\(2^{30}=8^{10}\\) och \\(3^{20}=9^{10}\\)."
+      },
+      {
+        "txt": "\\(3^{20}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(5^{10}\\)",
+        "ratt": false,
+        "kommentar": "Basen 5 är störst, men exponenten är liten. \\(5^{10}\\) är minst av de tre."
+      },
+      {
+        "txt": "De är lika stora.",
+        "ratt": false,
+        "kommentar": "\\(2\\cdot30\\), \\(3\\cdot20\\) och \\(5\\cdot10\\) är lika, men potenser beräknas inte som bas gånger exponent."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Talen har olika baser och exponenter. Kan du skriva om dem så att de får samma exponent?</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1801",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Lös ekvationen \\(25^x=125^{x-1}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda leden med basen 5: \\(25=5^2\\) och \\(125=5^3\\)</p><div class=\"facit-matte\">\\[\\left(5^2\\right)^x=\\left(5^3\\right)^{x-1}\\]</div></li><li><p class=\"facit-rubrik\">Potenslagen: \\((a^m)^n=a^{m\\cdot n}\\)</p><div class=\"facit-matte\">\\[5^{2x}=5^{3x-3}\\]</div></li><li><p class=\"facit-rubrik\">Samma bas ger samma exponent</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x=3x-3\\\\&x=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(25^3=5^6\\) och \\(125^2=5^6\\)</p><p>Båda leden är lika.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "familj": "Bestämma exponenter och tillämpningar",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv 25 och 125 som potenser av samma bas. Sätt sedan exponenterna lika.</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1802",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Förenkla \\(\\dfrac{\\sqrt[3]{x^2}\\cdot\\sqrt{x^3}}{x^{1/6}}\\), där \\(x\\gt0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rationell exponent: \\(a^{m/n}=\\left(\\sqrt[n]{a}\\right)^m\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\sqrt[3]{x^2}=x^{2/3}\\\\&\\sqrt{x^3}=x^{3/2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Potenslagarna: \\(a^m\\cdot a^n=a^{m+n}\\) och \\(\\frac{a^m}{a^n}=a^{m-n}\\)</p><div class=\"facit-matte\">\\[x^{2/3}\\cdot x^{3/2}\\cdot x^{-1/6}\\]</div><p>Exponenten blir</p><div class=\"facit-matte\">\\[\\frac23+\\frac32-\\frac16\\]</div></li><li><p class=\"facit-rubrik\">Gemensam nämnare 6: \\(\\frac46+\\frac96-\\frac16=\\frac{12}6\\)</p><div class=\"facit-matte\">\\[x^{12/6}=x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2\\)</p></div>",
+    "familj": "Negativa och rationella exponenter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x^2",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv rötterna som potenser med bråk i exponenten. Använd gemensam nämnare när du adderar exponenterna.</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1803",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Ett papper är 0,1 mm tjockt. Varje gång det viks dubbelt fördubblas tjockleken, så efter \\(n\\) vikningar är det \\(0{,}1\\cdot2^n\\) mm tjockt. Hur många gånger skulle papperet behöva vikas för att bli tjockare än 100 m?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma enhet: \\(100\\text{ m}=100\\,000\\text{ mm}\\)</p><div class=\"facit-matte\">\\[0{,}1\\cdot2^n\\gt100\\,000\\quad\\Rightarrow\\quad2^n\\gt1\\,000\\,000\\]</div></li><li><p class=\"facit-rubrik\">Uppskatta med \\(2^{10}=1\\,024\\approx10^3\\). Potenslagen: \\((a^m)^n=a^{m\\cdot n}\\)</p><div class=\"facit-matte\">\\[2^{20}=\\left(2^{10}\\right)^2\\approx10^6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(2^{19}\\) och \\(2^{20}\\)</p><div class=\"facit-matte\">\\[2^{19}=524\\,288\\lt10^6,\\qquad2^{20}=1\\,048\\,576\\gt10^6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Papperet skulle behöva vikas 20 gånger.</p></div>",
+    "familj": "Bestämma exponenter och tillämpningar",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Gör om 100 m till mm. Hur många gånger ska 2 multipliceras för att passera en miljon? \\(2^{10}\\) är nästan 1 000.</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1804",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Det gäller att \\(2^x=5\\). Bestäm värdet av \\(4^x+2^{x+3}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(4^x\\) med basen 2. Potenslagen: \\((a^m)^n=a^{m\\cdot n}\\)</p><div class=\"facit-matte\">\\[4^x=\\left(2^2\\right)^x=\\left(2^x\\right)^2=5^2=25\\]</div></li><li><p class=\"facit-rubrik\">Potenslagen: \\(a^m\\cdot a^n=a^{m+n}\\)</p><div class=\"facit-matte\">\\[2^{x+3}=2^x\\cdot2^3=5\\cdot8=40\\]</div></li><li><p class=\"facit-rubrik\">Addera</p><div class=\"facit-matte\">\\[25+40=65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet är 65.</p></div>",
+    "familj": "Bestämma exponenter och tillämpningar",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 65,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Du behöver inte bestämma \\(x\\). Skriv båda termerna med hjälp av \\(2^x\\).</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
+  },
+  {
+    "id": "2.1805",
+    "kap": 2,
+    "omr": "potensregler",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Beräkna \\(\\dfrac{2^{50}+2^{48}}{2^{48}-2^{46}}\\) exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(2^{46}\\) i täljare och nämnare. Potenslagen: \\(a^m\\cdot a^n=a^{m+n}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2^{50}+2^{48}=2^{46}\\left(2^4+2^2\\right)=2^{46}\\cdot20\\\\&2^{48}-2^{46}=2^{46}\\left(2^2-1\\right)=2^{46}\\cdot3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(2^{46}\\)</p><div class=\"facit-matte\">\\[\\frac{2^{46}\\cdot20}{2^{46}\\cdot3}=\\frac{20}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{20}{3}\\)</p></div>",
+    "familj": "Bestämma exponenter och tillämpningar",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "20/3",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Talen är för stora att räkna ut. Bryt ut den minsta potensen av 2 ur både täljaren och nämnaren.</p>",
+    "tillagd": "ma2 potensregler 2026-12-09"
   }
 ];

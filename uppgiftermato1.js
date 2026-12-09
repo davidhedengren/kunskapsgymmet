@@ -172663,5 +172663,1237 @@ window.BANKMATO1 = [
       "största vinkeln"
     ],
     "antalSvar": 2
+  },
+  {
+    "id": "2.1570",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-6x\\).</p><p>Lös ekvationen \\(f^{\\prime}(x)=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x-6\\]</div></li><li><p class=\"facit-rubrik\">Sätt derivatan lika med noll</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x-6=0\\\\&x=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "familj": "Lösa ekvationer med derivata",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera först. Derivatan är en förstagradsfunktion, så ekvationen har en lösning.</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1571",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x^2+12x\\).</p><p>För vilket \\(x\\) har grafen en horisontell tangent?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell tangent: \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=6x+12\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&6x+12=0\\\\&6x=-12\\\\&x=-2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div>",
+    "familj": "Lösa ekvationer med derivata",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -2,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>En horisontell tangent har lutningen 0. Sätt \\(f^{\\prime}(x)=0\\).</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1572",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Derivatan till en funktion är \\(f^{\\prime}(x)=4x-8\\).</p><p>Är \\(f\\) växande eller avtagande där \\(x=1\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans tecken avgör: \\(f^{\\prime}(x)\\lt0\\) ger avtagande</p><div class=\"facit-matte\">\\[f^{\\prime}(1)=4\\cdot1-8=-4\\]</div></li><li><p class=\"facit-rubrik\">Tolka tecknet</p><p>Derivatan är negativ, så grafen lutar nedåt där. Funktionen är avtagande.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f\\) är avtagande där \\(x=1\\).</p></div>",
+    "familj": "Derivatans tecken",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Avtagande",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Växande",
+        "ratt": false,
+        "kommentar": "\\(f^{\\prime}(1)=-4\\) är negativ. En växande funktion har positiv derivata."
+      },
+      {
+        "txt": "Avtagande",
+        "ratt": true
+      },
+      {
+        "txt": "Varken växande eller avtagande",
+        "ratt": false,
+        "kommentar": "Det gäller bara om \\(f^{\\prime}(1)=0\\). Här är \\(f^{\\prime}(1)=-4\\)."
+      },
+      {
+        "txt": "Det går inte att avgöra utan \\(f(x)\\)",
+        "ratt": false,
+        "kommentar": "Derivatans tecken räcker. Den visar hur grafen lutar."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in \\(x=1\\) i derivatan. Är värdet positivt eller negativt?</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1573",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-10x\\).</p><p>Bestäm \\(f^{\\prime}(2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x-10\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(2)=4-10=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(2)=-6\\)</p></div>",
+    "familj": "Derivatans tecken",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -6,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera termerna var för sig och sätt sedan in \\(x=2\\).</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1574",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+bx\\). Grafen har en horisontell tangent där \\(x=2\\).</p><p>Bestäm \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x+b\\]</div></li><li><p class=\"facit-rubrik\">Horisontell tangent i \\(x=2\\): \\(f^{\\prime}(2)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4+b=0\\\\&b=-4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=-4\\)</p></div>",
+    "familj": "Parameterproblem med derivata",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -4,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivatan ska vara 0 där \\(x=2\\). Sätt in och lös ut \\(b\\).</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1575",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till andragradsfunktionen \\(f\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"En parabel som öppnar sig uppåt med lägsta punkt i (−1, −4). Den skär x-axeln i x = −3 och x = 1\" style=\"max-width:100%;height:auto\"><title>En parabel som öppnar sig uppåt med lägsta punkt i (−1, −4). Den skär x-axeln i x = −3 och x = 1</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"40.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"87.0\" y1=\"260.0\" x2=\"87.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"134.0\" y1=\"260.0\" x2=\"134.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"181.0\" y1=\"260.0\" x2=\"181.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"228.0\" y1=\"260.0\" x2=\"228.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"275.0\" y1=\"260.0\" x2=\"275.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"260.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"322.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"229.8\" x2=\"322.0\" y2=\"229.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"199.5\" x2=\"322.0\" y2=\"199.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"169.2\" x2=\"322.0\" y2=\"169.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"139.0\" x2=\"322.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"108.8\" x2=\"322.0\" y2=\"108.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"78.5\" x2=\"322.0\" y2=\"78.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"48.2\" x2=\"322.0\" y2=\"48.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"108.8\" x2=\"323.0\" y2=\"108.8\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,108.8 323.0,112.8 323.0,104.7\" fill=\"#203746\"/><line x1=\"228.0\" y1=\"260.0\" x2=\"228.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"228.0,8.0 232.1,17.0 223.9,17.0\" fill=\"#203746\"/><line x1=\"40.0\" y1=\"104.8\" x2=\"40.0\" y2=\"112.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"126.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"87.0\" y1=\"104.8\" x2=\"87.0\" y2=\"112.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"87.0\" y=\"126.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"134.0\" y1=\"104.8\" x2=\"134.0\" y2=\"112.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"134.0\" y=\"126.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"181.0\" y1=\"104.8\" x2=\"181.0\" y2=\"112.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"181.0\" y=\"126.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"228.0\" y1=\"104.8\" x2=\"228.0\" y2=\"112.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"275.0\" y1=\"104.8\" x2=\"275.0\" y2=\"112.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"275.0\" y=\"126.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"322.0\" y1=\"104.8\" x2=\"322.0\" y2=\"112.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"322.0\" y=\"126.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"224.0\" y1=\"260.0\" x2=\"232.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"264.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−5</text><line x1=\"224.0\" y1=\"229.8\" x2=\"232.0\" y2=\"229.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"234.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"224.0\" y1=\"199.5\" x2=\"232.0\" y2=\"199.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"204.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"224.0\" y1=\"169.2\" x2=\"232.0\" y2=\"169.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"173.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"224.0\" y1=\"139.0\" x2=\"232.0\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"224.0\" y1=\"108.8\" x2=\"232.0\" y2=\"108.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"224.0\" y1=\"78.5\" x2=\"232.0\" y2=\"78.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"83.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"224.0\" y1=\"48.2\" x2=\"232.0\" y2=\"48.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"52.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"224.0\" y1=\"18.0\" x2=\"232.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"330.0\" y=\"99.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"237.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"57.1,19.5 58.2,23.2 59.3,26.8 60.4,30.5 61.5,34.1 62.6,37.7 63.7,41.2 64.8,44.7 65.9,48.2 66.9,51.6 68.0,55.0 69.1,58.4 70.2,61.7 71.3,65.1 72.4,68.3 73.5,71.6 74.6,74.8 75.7,78.0 76.8,81.1 77.9,84.2 79.0,87.3 80.1,90.4 81.2,93.4 82.3,96.3 83.4,99.3 84.5,102.2 85.6,105.1 86.7,107.9 87.8,110.8 88.9,113.5 90.0,116.3 91.1,119.0 92.2,121.7 93.3,124.3 94.4,127.0 95.5,129.5 96.6,132.1 97.7,134.6 98.8,137.1 99.8,139.6 100.9,142.0 102.0,144.4 103.1,146.7 104.2,149.0 105.3,151.3 106.4,153.6 107.5,155.8 108.6,158.0 109.7,160.2 110.8,162.3 111.9,164.4 113.0,166.4 114.1,168.5 115.2,170.5 116.3,172.4 117.4,174.3 118.5,176.2 119.6,178.1 120.7,179.9 121.8,181.7 122.9,183.5 124.0,185.2 125.1,186.9 126.2,188.6 127.3,190.2 128.4,191.8 129.5,193.4 130.6,194.9 131.7,196.4 132.7,197.9 133.8,199.3 134.9,200.7 136.0,202.1 137.1,203.4 138.2,204.7 139.3,206.0 140.4,207.2 141.5,208.4 142.6,209.6 143.7,210.7 144.8,211.8 145.9,212.9 147.0,213.9 148.1,214.9 149.2,215.9 150.3,216.8 151.4,217.7 152.5,218.6 153.6,219.5 154.7,220.3 155.8,221.0 156.9,221.8 158.0,222.5 159.1,223.2 160.2,223.8 161.3,224.4 162.4,225.0 163.5,225.5 164.6,226.0 165.6,226.5 166.7,227.0 167.8,227.4 168.9,227.8 170.0,228.1 171.1,228.4 172.2,228.7 173.3,228.9 174.4,229.2 175.5,229.3 176.6,229.5 177.7,229.6 178.8,229.7 179.9,229.7 181.0,229.8 182.1,229.7 183.2,229.7 184.3,229.6 185.4,229.5 186.5,229.3 187.6,229.2 188.7,228.9 189.8,228.7 190.9,228.4 192.0,228.1 193.1,227.8 194.2,227.4 195.3,227.0 196.4,226.5 197.5,226.0 198.5,225.5 199.6,225.0 200.7,224.4 201.8,223.8 202.9,223.2 204.0,222.5 205.1,221.8 206.2,221.0 207.3,220.3 208.4,219.5 209.5,218.6 210.6,217.7 211.7,216.8 212.8,215.9 213.9,214.9 215.0,213.9 216.1,212.9 217.2,211.8 218.3,210.7 219.4,209.6 220.5,208.4 221.6,207.2 222.7,206.0 223.8,204.7 224.9,203.4 226.0,202.1 227.1,200.7 228.2,199.3 229.3,197.9 230.3,196.4 231.4,194.9 232.5,193.4 233.6,191.8 234.7,190.2 235.8,188.6 236.9,186.9 238.0,185.2 239.1,183.5 240.2,181.7 241.3,179.9 242.4,178.1 243.5,176.2 244.6,174.3 245.7,172.4 246.8,170.5 247.9,168.5 249.0,166.4 250.1,164.4 251.2,162.3 252.3,160.2 253.4,158.0 254.5,155.8 255.6,153.6 256.7,151.3 257.8,149.0 258.9,146.7 260.0,144.4 261.1,142.0 262.2,139.6 263.2,137.1 264.3,134.6 265.4,132.1 266.5,129.5 267.6,127.0 268.7,124.3 269.8,121.7 270.9,119.0 272.0,116.3 273.1,113.5 274.2,110.8 275.3,107.9 276.4,105.1 277.5,102.2 278.6,99.3 279.7,96.3 280.8,93.4 281.9,90.4 283.0,87.3 284.1,84.2 285.2,81.1 286.3,78.0 287.4,74.8 288.5,71.6 289.6,68.3 290.7,65.1 291.8,61.7 292.9,58.4 294.0,55.0 295.1,51.6 296.1,48.2 297.2,44.7 298.3,41.2 299.4,37.7 300.5,34.1 301.6,30.5 302.7,26.8 303.8,23.2 304.9,19.5\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"49.4\" y=\"247.9\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text></svg></span><p>För vilket \\(x\\) är \\(f^{\\prime}(x)=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f^{\\prime}(x)=0\\) där tangenten är horisontell</p><p>Det sker i parabelns lägsta punkt. Den ligger i \\((-1,\\,-4)\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(f(x)=x^2+2x-3\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x+2=0\\quad\\Rightarrow\\quad x=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\)</p></div>",
+    "familj": "Lösa ekvationer med derivata",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -1,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Var på grafen är tangenten horisontell? Läs av x-koordinaten där.</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1576",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-12x\\).</p><p>Lös ekvationen \\(f^{\\prime}(x)=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-12\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2-12=0\\\\&x^2=4\\\\&x=\\pm2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) och \\(x=2\\)</p></div>",
+    "familj": "Lösa ekvationer med derivata",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -2,
+      2
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivatan blir \\(3x^2-12\\). Glöm inte den negativa roten.</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1577",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken av funktionerna har derivatan \\(f^{\\prime}(x)=2x-4\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[D(x^2-4x)=2x-4\\]</div></li><li><p class=\"facit-rubrik\">Jämför med de andra</p><p>Konstanttermer försvinner, och en term \\(ax^2\\) ger \\(2ax\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=x^2-4x\\)</p></div>",
+    "familj": "Parameterproblem med derivata",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(f(x)=x^2-4x\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(f(x)=x^2-4\\)",
+        "ratt": false,
+        "kommentar": "Derivatan av \\(x^2-4\\) är \\(2x\\). Konstanten \\(-4\\) försvinner."
+      },
+      {
+        "txt": "\\(f(x)=2x^2-4x\\)",
+        "ratt": false,
+        "kommentar": "Derivatan av \\(2x^2-4x\\) är \\(4x-4\\)."
+      },
+      {
+        "txt": "\\(f(x)=x^2-4x\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(f(x)=x^2+4x\\)",
+        "ratt": false,
+        "kommentar": "Derivatan av \\(x^2+4x\\) är \\(2x+4\\). Tecknet blir fel."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera varje alternativ och jämför med \\(2x-4\\).</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1578",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=5x^2-20x+3\\).</p><p>För vilket \\(x\\) har grafen en horisontell tangent?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell tangent: \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=10x-20\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&10x-20=0\\\\&x=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
+    "familj": "Lösa ekvationer med derivata",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Konstanten 3 påverkar inte derivatan. Sätt derivatan lika med noll.</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1579",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+kx\\).</p><p>Bestäm \\(k\\) om \\(f^{\\prime}(0)=5\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x+k\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(0)=0+k=5\\\\&k=5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=5\\)</p></div>",
+    "familj": "Parameterproblem med derivata",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad blir \\(2x\\) när \\(x=0\\)? Då återstår bara \\(k\\).</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1580",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+3x\\).</p><p>Bestäm lutningen hos tangenten i den punkt där \\(x=-3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är \\(f^{\\prime}(-3)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x+3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=-3\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(-3)=-6+3=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är −3.</p></div>",
+    "familj": "Derivatans tecken",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -3,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Tangentens lutning är derivatans värde. Var noga med tecknet när du sätter in \\(x=-3\\).</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1581",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x\\).</p><p>I vilken av punkterna är grafen varken växande eller avtagande?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-3\\]</div></li><li><p class=\"facit-rubrik\">Pröva punkterna</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(0)=-3\\\\&f^{\\prime}(1)=0\\\\&f^{\\prime}(2)=9\\\\&f^{\\prime}(-2)=9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Där \\(f^{\\prime}(x)=0\\) är tangenten horisontell</p><p>Det gäller där \\(x=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Där \\(x=1\\).</p></div>",
+    "familj": "Derivatans tecken",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Där \\(x=1\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Där \\(x=0\\)",
+        "ratt": false,
+        "kommentar": "\\(f^{\\prime}(0)=-3\\). Grafen är avtagande där."
+      },
+      {
+        "txt": "Där \\(x=2\\)",
+        "ratt": false,
+        "kommentar": "\\(f^{\\prime}(2)=9\\). Grafen är växande där."
+      },
+      {
+        "txt": "Där \\(x=-2\\)",
+        "ratt": false,
+        "kommentar": "\\(f^{\\prime}(-2)=12-3=9\\). Grafen är växande där."
+      },
+      {
+        "txt": "Där \\(x=1\\)",
+        "ratt": true
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera och sätt in x-värdena. Vilket ger derivatan 0?</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1582",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x^2-24x\\).</p><p>Lös ekvationen \\(f^{\\prime}(x)=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-6x-24\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3 och använd pq-formeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-2x-8=0\\\\&x=1\\pm\\sqrt{1+8}=1\\pm3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lösningarna</p><div class=\"facit-matte\">\\[x_1=-2,\\qquad x_2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) och \\(x=4\\)</p></div>",
+    "familj": "Lösa ekvationer med derivata",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -2,
+      4
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Alla termer i derivatan är delbara med 3. Dela först, så blir ekvationen enklare.</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1583",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x^3+3x^2-36x\\).</p><p>Bestäm de \\(x\\)-värden där grafen har en horisontell tangent.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell tangent: \\(f^{\\prime}(x)=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=6x^2+6x-36\\]</div></li><li><p class=\"facit-rubrik\">Dela med 6 och använd pq-formeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+x-6=0\\\\&x=-\\tfrac12\\pm\\sqrt{\\tfrac14+6}=-\\tfrac12\\pm\\tfrac52\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lösningarna</p><div class=\"facit-matte\">\\[x_1=-3,\\qquad x_2=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) och \\(x=2\\)</p></div>",
+    "familj": "Lösa ekvationer med derivata",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -3,
+      2
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt derivatan lika med noll och dela med 6.</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1584",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^4-18x^2\\).</p><p>Lös ekvationen \\(f^{\\prime}(x)=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=4x^3-36x\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(4x\\)</p><div class=\"facit-matte\">\\[4x(x^2-9)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x^2=9\\;\\Rightarrow\\;x=\\pm3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\), \\(x=0\\) och \\(x=3\\)</p></div>",
+    "familj": "Lösa ekvationer med derivata",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -3,
+      0,
+      3
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      0,
+      0,
+      0
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x",
+      "x"
+    ],
+    "antalSvar": 3,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivatan saknar konstantterm. Bryt ut \\(4x\\) och använd nollproduktmetoden.</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1585",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Derivatan till en funktion är \\(f^{\\prime}(x)=x^2-4\\).</p><p>För vilka \\(x\\) är \\(f\\) avtagande?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avtagande där \\(f^{\\prime}(x)\\lt0\\)</p><div class=\"facit-matte\">\\[x^2-4\\lt0\\quad\\Leftrightarrow\\quad x^2\\lt4\\]</div></li><li><p class=\"facit-rubrik\">Tolka med grafen till derivatan</p><p>\\(y=x^2-4\\) är en parabel med nollställena \\(-2\\) och \\(2\\). Den ligger under x-axeln mellan dem.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f\\) är avtagande då \\(-2\\lt x\\lt2\\).</p></div>",
+    "familj": "Derivatans tecken",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(-2\\lt x\\lt 2\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(x\\lt2\\)",
+        "ratt": false,
+        "kommentar": "För \\(x=-3\\) är \\(f^{\\prime}(-3)=9-4=5\\gt0\\). Där är \\(f\\) växande."
+      },
+      {
+        "txt": "\\(x\\lt-2\\) eller \\(x\\gt2\\)",
+        "ratt": false,
+        "kommentar": "Där är derivatan positiv. Där är funktionen växande."
+      },
+      {
+        "txt": "\\(-2\\lt x\\lt 2\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x\\lt-4\\)",
+        "ratt": false,
+        "kommentar": "Gränserna är derivatans nollställen \\(\\pm2\\), inte \\(-4\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var är \\(x^2-4\\) negativt? Tänk på parabeln \\(y=x^2-4\\).</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1586",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Derivatan till en funktion är \\(f^{\\prime}(x)=(x-1)(x-5)\\).</p><p>Är \\(f\\) växande eller avtagande där \\(x=3\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans tecken: \\(f^{\\prime}(3)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(3)=(3-1)(3-5)=2\\cdot(-2)=-4\\]</div></li><li><p class=\"facit-rubrik\">Tolka tecknet</p><p>Derivatan är negativ, så \\(f\\) är avtagande där \\(x=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f\\) är avtagande där \\(x=3\\).</p></div>",
+    "familj": "Derivatans tecken",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Avtagande",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Växande",
+        "ratt": false,
+        "kommentar": "\\(3-5\\) är negativt, så produkten \\(2\\cdot(-2)\\) är negativ."
+      },
+      {
+        "txt": "Varken växande eller avtagande",
+        "ratt": false,
+        "kommentar": "Derivatan är 0 bara där \\(x=1\\) och \\(x=5\\)."
+      },
+      {
+        "txt": "Avtagande",
+        "ratt": true
+      },
+      {
+        "txt": "Växande, eftersom \\(3\\) ligger mellan nollställena",
+        "ratt": false,
+        "kommentar": "Mellan nollställena är en sådan parabel negativ, inte positiv."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in \\(x=3\\) i båda parenteserna. Vilket tecken får produkten?</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1587",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3+ax^2\\). Grafen har en horisontell tangent där \\(x=2\\).</p><p>Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2+2ax\\]</div></li><li><p class=\"facit-rubrik\">Horisontell tangent: \\(f^{\\prime}(2)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&12+4a=0\\\\&a=-3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-3\\)</p></div>",
+    "familj": "Parameterproblem med derivata",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -3,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera med \\(a\\) som en konstant. Sätt sedan \\(f^{\\prime}(2)=0\\).</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1588",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=ax^3+bx\\) och \\(f^{\\prime}(x)=12x^2-5\\).</p><p>Bestäm \\(a\\) och \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3ax^2+b\\]</div></li><li><p class=\"facit-rubrik\">Jämför koefficienterna</p><div class=\"facit-matte\">\\[\\begin{aligned}&3a=12\\\\&a=4\\\\&b=-5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\) och \\(b=-5\\)</p></div>",
+    "familj": "Parameterproblem med derivata",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      4,
+      -5
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera \\(ax^3+bx\\) och jämför med \\(12x^2-5\\) term för term.</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1589",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x\\).</p><p>I vilka punkter har grafen lutningen 24? Ange \\(x\\)-värdena.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen är \\(f^{\\prime}(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-3\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2-3=24\\\\&3x^2=27\\\\&x^2=9\\\\&x=\\pm3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) och \\(x=3\\)</p></div>",
+    "familj": "Lösa ekvationer med derivata",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -3,
+      3
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt derivatan lika med 24, inte lika med 0.</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1590",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Funktionerna \\(f(x)=x^2\\) och \\(g(x)=4x-x^2\\) har samma lutning för ett visst \\(x\\).</p><p>Bestäm detta \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f^{\\prime}(x)=2x\\\\&g^{\\prime}(x)=4-2x\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma lutning: \\(f^{\\prime}(x)=g^{\\prime}(x)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x=4-2x\\\\&4x=4\\\\&x=1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\)</p></div>",
+    "familj": "Lösa ekvationer med derivata",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Samma lutning betyder att derivatorna är lika. Derivera båda funktionerna.</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1591",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till derivatan \\(f^{\\prime}\\), inte till \\(f\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"En rät linje genom (0, −3) och (3, 0). Den visar derivatan f′(x)\" style=\"max-width:100%;height:auto\"><title>En rät linje genom (0, −3) och (3, 0). Den visar derivatan f′(x)</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"40.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"80.3\" y1=\"260.0\" x2=\"80.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"120.6\" y1=\"260.0\" x2=\"120.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"160.9\" y1=\"260.0\" x2=\"160.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"201.1\" y1=\"260.0\" x2=\"201.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"241.4\" y1=\"260.0\" x2=\"241.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"281.7\" y1=\"260.0\" x2=\"281.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"260.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"260.0\" x2=\"322.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"229.8\" x2=\"322.0\" y2=\"229.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"199.5\" x2=\"322.0\" y2=\"199.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"169.2\" x2=\"322.0\" y2=\"169.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"139.0\" x2=\"322.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"108.8\" x2=\"322.0\" y2=\"108.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"78.5\" x2=\"322.0\" y2=\"78.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"48.2\" x2=\"322.0\" y2=\"48.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40.0\" y1=\"139.0\" x2=\"323.0\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,139.0 323.0,143.1 323.0,134.9\" fill=\"#203746\"/><line x1=\"80.3\" y1=\"260.0\" x2=\"80.3\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"80.3,8.0 84.3,17.0 76.2,17.0\" fill=\"#203746\"/><line x1=\"40.0\" y1=\"135.0\" x2=\"40.0\" y2=\"143.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"157.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"80.3\" y1=\"135.0\" x2=\"80.3\" y2=\"143.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"120.6\" y1=\"135.0\" x2=\"120.6\" y2=\"143.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"120.6\" y=\"157.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"160.9\" y1=\"135.0\" x2=\"160.9\" y2=\"143.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"160.9\" y=\"157.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"201.1\" y1=\"135.0\" x2=\"201.1\" y2=\"143.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"201.1\" y=\"157.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"241.4\" y1=\"135.0\" x2=\"241.4\" y2=\"143.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"241.4\" y=\"157.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"281.7\" y1=\"135.0\" x2=\"281.7\" y2=\"143.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"281.7\" y=\"157.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"322.0\" y1=\"135.0\" x2=\"322.0\" y2=\"143.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"322.0\" y=\"157.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"76.3\" y1=\"260.0\" x2=\"84.3\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"72.3\" y=\"264.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"76.3\" y1=\"229.8\" x2=\"84.3\" y2=\"229.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"72.3\" y=\"234.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"76.3\" y1=\"199.5\" x2=\"84.3\" y2=\"199.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"72.3\" y=\"204.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"76.3\" y1=\"169.2\" x2=\"84.3\" y2=\"169.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"72.3\" y=\"173.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"76.3\" y1=\"139.0\" x2=\"84.3\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"76.3\" y1=\"108.8\" x2=\"84.3\" y2=\"108.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"72.3\" y=\"113.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"76.3\" y1=\"78.5\" x2=\"84.3\" y2=\"78.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"72.3\" y=\"83.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"76.3\" y1=\"48.2\" x2=\"84.3\" y2=\"48.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"72.3\" y=\"52.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"76.3\" y1=\"18.0\" x2=\"84.3\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"72.3\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"330.0\" y=\"130.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"89.3\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"40.0,260.0 41.2,259.1 42.4,258.2 43.5,257.4 44.7,256.5 45.9,255.6 47.1,254.7 48.2,253.8 49.4,252.9 50.6,252.1 51.8,251.2 52.9,250.3 54.1,249.4 55.3,248.5 56.5,247.6 57.6,246.8 58.8,245.9 60.0,245.0 61.1,244.1 62.3,243.2 63.5,242.4 64.7,241.5 65.8,240.6 67.0,239.7 68.2,238.8 69.4,237.9 70.5,237.1 71.7,236.2 72.9,235.3 74.1,234.4 75.2,233.5 76.4,232.6 77.6,231.8 78.8,230.9 79.9,230.0 81.1,229.1 82.3,228.2 83.5,227.4 84.7,226.5 85.8,225.6 87.0,224.7 88.2,223.8 89.3,222.9 90.5,222.1 91.7,221.2 92.9,220.3 94.0,219.4 95.2,218.5 96.4,217.6 97.6,216.8 98.8,215.9 99.9,215.0 101.1,214.1 102.3,213.2 103.5,212.4 104.6,211.5 105.8,210.6 107.0,209.7 108.2,208.8 109.3,207.9 110.5,207.1 111.7,206.2 112.9,205.3 114.0,204.4 115.2,203.5 116.4,202.7 117.6,201.8 118.7,200.9 119.9,200.0 121.1,199.1 122.2,198.2 123.4,197.4 124.6,196.5 125.8,195.6 126.9,194.7 128.1,193.8 129.3,192.9 130.5,192.1 131.7,191.2 132.8,190.3 134.0,189.4 135.2,188.5 136.4,187.7 137.5,186.8 138.7,185.9 139.9,185.0 141.1,184.1 142.2,183.2 143.4,182.4 144.6,181.5 145.8,180.6 146.9,179.7 148.1,178.8 149.3,177.9 150.4,177.1 151.6,176.2 152.8,175.3 154.0,174.4 155.1,173.5 156.3,172.7 157.5,171.8 158.7,170.9 159.8,170.0 161.0,169.1 162.2,168.2 163.4,167.4 164.6,166.5 165.7,165.6 166.9,164.7 168.1,163.8 169.2,162.9 170.4,162.1 171.6,161.2 172.8,160.3 174.0,159.4 175.1,158.5 176.3,157.7 177.5,156.8 178.7,155.9 179.8,155.0 181.0,154.1 182.2,153.2 183.3,152.4 184.5,151.5 185.7,150.6 186.9,149.7 188.1,148.8 189.2,147.9 190.4,147.1 191.6,146.2 192.8,145.3 193.9,144.4 195.1,143.5 196.3,142.7 197.5,141.8 198.6,140.9 199.8,140.0 201.0,139.1 202.2,138.2 203.3,137.4 204.5,136.5 205.7,135.6 206.8,134.7 208.0,133.8 209.2,132.9 210.4,132.1 211.6,131.2 212.7,130.3 213.9,129.4 215.1,128.5 216.2,127.7 217.4,126.8 218.6,125.9 219.8,125.0 220.9,124.1 222.1,123.2 223.3,122.4 224.5,121.5 225.7,120.6 226.8,119.7 228.0,118.8 229.2,118.0 230.3,117.1 231.5,116.2 232.7,115.3 233.9,114.4 235.0,113.5 236.2,112.7 237.4,111.8 238.6,110.9 239.7,110.0 240.9,109.1 242.1,108.2 243.3,107.4 244.4,106.5 245.6,105.6 246.8,104.7 248.0,103.8 249.1,103.0 250.3,102.1 251.5,101.2 252.7,100.3 253.9,99.4 255.0,98.5 256.2,97.7 257.4,96.8 258.6,95.9 259.7,95.0 260.9,94.1 262.1,93.2 263.2,92.4 264.4,91.5 265.6,90.6 266.8,89.7 268.0,88.8 269.1,88.0 270.3,87.1 271.5,86.2 272.6,85.3 273.8,84.4 275.0,83.5 276.2,82.7 277.4,81.8 278.5,80.9 279.7,80.0 280.9,79.1 282.1,78.2 283.2,77.4 284.4,76.5 285.6,75.6 286.8,74.7 287.9,73.8 289.1,73.0 290.3,72.1 291.4,71.2 292.6,70.3 293.8,69.4 295.0,68.5 296.1,67.7 297.3,66.8 298.5,65.9 299.7,65.0 300.8,64.1 302.0,63.2 303.2,62.4 304.4,61.5 305.6,60.6 306.7,59.7 307.9,58.8 309.1,58.0 310.2,57.1 311.4,56.2 312.6,55.3 313.8,54.4 314.9,53.5 316.1,52.7 317.3,51.8 318.5,50.9 319.6,50.0 320.8,49.1 322.0,48.2\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"92.4\" y=\"39.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f′(x)</text></svg></span><p>För vilka \\(x\\) är \\(f\\) växande?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f\\) är växande där \\(f^{\\prime}(x)\\gt0\\)</p><p>Det är där grafen till derivatan ligger ovanför x-axeln.</p></li><li><p class=\"facit-rubrik\">Läs av i figuren</p><p>Linjen skär x-axeln i \\(x=3\\) och ligger ovanför den till höger om 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f\\) är växande då \\(x\\gt3\\).</p></div>",
+    "familj": "Derivatans tecken",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(x\\gt3\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(x\\lt3\\)",
+        "ratt": false,
+        "kommentar": "Där ligger derivatans graf under x-axeln. Då är \\(f\\) avtagande."
+      },
+      {
+        "txt": "\\(x\\gt0\\)",
+        "ratt": false,
+        "kommentar": "För \\(0\\lt x\\lt3\\) är derivatan negativ, så \\(f\\) avtar där."
+      },
+      {
+        "txt": "\\(x\\gt3\\)",
+        "ratt": true
+      },
+      {
+        "txt": "För alla \\(x\\)",
+        "ratt": false,
+        "kommentar": "Linjen visar derivatan. Att den stiger betyder inte att derivatan är positiv överallt."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Grafen visar derivatan. Var ligger den ovanför x-axeln?</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1592",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+bx+c\\). Grafen går genom punkten \\((0,\\,2)\\) och har en horisontell tangent där \\(x=3\\).</p><p>Bestäm \\(b\\) och \\(c\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten \\((0,\\,2)\\): \\(f(0)=c\\)</p><div class=\"facit-matte\">\\[c=2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x+b\\]</div></li><li><p class=\"facit-rubrik\">Horisontell tangent: \\(f^{\\prime}(3)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6+b=0\\\\&b=-6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=-6\\) och \\(c=2\\)</p></div>",
+    "familj": "Parameterproblem med derivata",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -6,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Två villkor ger två ekvationer. Vad är \\(f(0)\\)?</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "b",
+      "c"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1593",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3+ax^2+bx\\). Grafen har horisontella tangenter där \\(x=-1\\) och där \\(x=2\\).</p><p>Bestäm \\(a\\) och \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2+2ax+b\\]</div></li><li><p class=\"facit-rubrik\">Derivatan har nollställena \\(-1\\) och \\(2\\) och koefficienten 3 framför \\(x^2\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3(x+1)(x-2)=3x^2-3x-6\\]</div></li><li><p class=\"facit-rubrik\">Jämför koefficienterna</p><div class=\"facit-matte\">\\[\\begin{aligned}&2a=-3\\\\&a=-1{,}5\\\\&b=-6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-1{,}5\\) och \\(b=-6\\)</p></div>",
+    "familj": "Parameterproblem med derivata",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -1.5,
+      -6
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivatan är en andragradsfunktion med kända nollställen. Skriv den på faktorform.</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1594",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x^3-9x^2+12x\\). Funktionen är avtagande då \\(a\\le x\\le b\\).</p><p>Bestäm \\(a\\) och \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=6x^2-18x+12=6(x^2-3x+2)\\]</div></li><li><p class=\"facit-rubrik\">Derivatans nollställen med pq-formeln</p><div class=\"facit-matte\">\\[x=\\tfrac32\\pm\\sqrt{\\tfrac94-2}=\\tfrac32\\pm\\tfrac12\\]</div></li><li><p class=\"facit-rubrik\">Avtagande där \\(f^{\\prime}(x)\\le0\\)</p><p>Derivatan är en parabel som öppnar sig uppåt med nollställena 1 och 2. Den är negativ mellan dem.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1\\) och \\(b=2\\)</p></div>",
+    "familj": "Derivatans tecken",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm derivatans nollställen. Var är en uppåtöppen parabel negativ?</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1595",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-6x^2+9x\\).</p><p>I vilken punkt har grafen lutningen \\(-3\\)? Ange \\(x\\)-värdet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen är \\(f^{\\prime}(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-12x+9\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(f^{\\prime}(x)=-3\\) och dela med 3</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2-12x+12=0\\\\&x^2-4x+4=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((x-2)^2=x^2-4x+4\\)</p><div class=\"facit-matte\">\\[(x-2)^2=0\\quad\\Rightarrow\\quad x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
+    "familj": "Lösa ekvationer med derivata",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt derivatan lika med −3. Ekvationen får bara en lösning.</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1596",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=kx^3-3x\\). Grafen har en horisontell tangent där \\(x=2\\).</p><p>Bestäm \\(k\\).</p>",
+    "kgInstruktion": "Svara i bråkform eller decimalform.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3kx^2-3\\]</div></li><li><p class=\"facit-rubrik\">Horisontell tangent: \\(f^{\\prime}(2)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&12k-3=0\\\\&k=\\tfrac{3}{12}=\\tfrac14\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\tfrac14\\)</p></div>",
+    "familj": "Parameterproblem med derivata",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.25,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in \\(x=2\\) i derivatan och lös ut \\(k\\).</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1597",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Bestäm \\(x\\)-koordinaterna för de punkter på kurvan \\(y=x^3-3x^2\\) där tangenten är parallell med linjen \\(y=9x+1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella linjer har samma lutning: \\(y^{\\prime}=9\\)</p><div class=\"facit-matte\">\\[y^{\\prime}=3x^2-6x=9\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3 och använd pq-formeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-2x-3=0\\\\&x=1\\pm\\sqrt{1+3}=1\\pm2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lösningarna</p><div class=\"facit-matte\">\\[x_1=-1,\\qquad x_2=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) och \\(x=3\\)</p></div>",
+    "familj": "Lösa ekvationer med derivata",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -1,
+      3
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Tangenten ska ha samma lutning som linjen. Vilken lutning har linjen?</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1598",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Grafen till \\(f(x)=ax^3+bx^2\\) har en horisontell tangent i punkten \\((2,\\,-4)\\).</p><p>Bestäm \\(a\\) och \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten ligger på grafen: \\(f(2)=-4\\)</p><div class=\"facit-matte\">\\[8a+4b=-4\\]</div></li><li><p class=\"facit-rubrik\">Horisontell tangent: \\(f^{\\prime}(2)=0\\) med \\(f^{\\prime}(x)=3ax^2+2bx\\)</p><div class=\"facit-matte\">\\[12a+4b=0\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera den första ekvationen från den andra</p><div class=\"facit-matte\">\\[\\begin{aligned}&4a=4\\\\&a=1\\\\&4b=-12\\\\&b=-3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1\\) och \\(b=-3\\)</p></div>",
+    "familj": "Parameterproblem med derivata",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1,
+      -3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Punkten ger ett villkor och den horisontella tangenten ett till.</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1599",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Linjen \\(y=2x+k\\) är en tangent till kurvan \\(y=x^2+4x+3\\).</p><p>Bestäm \\(k\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangenten har lutningen 2: \\(y^{\\prime}=2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x+4=2\\\\&x=-1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tangeringspunkten ligger på kurvan</p><div class=\"facit-matte\">\\[y(-1)=1-4+3=0\\]</div></li><li><p class=\"facit-rubrik\">Punkten \\((-1,\\,0)\\) ligger också på linjen</p><div class=\"facit-matte\">\\[\\begin{aligned}&0=2\\cdot(-1)+k\\\\&k=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2\\)</p></div>",
+    "familj": "Lösa ekvationer med derivata",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Hitta först punkten på kurvan där lutningen är 2. Den punkten ligger också på linjen.</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1600",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3ax\\), där \\(a\\gt0\\). Funktionen är avtagande precis då \\(-3\\le x\\le3\\).</p><p>Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-3a=3(x^2-a)\\]</div></li><li><p class=\"facit-rubrik\">Avtagande där \\(f^{\\prime}(x)\\le0\\)</p><div class=\"facit-matte\">\\[x^2\\le a\\quad\\Leftrightarrow\\quad -\\sqrt a\\le x\\le\\sqrt a\\]</div></li><li><p class=\"facit-rubrik\">Jämför med intervallet</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\sqrt a=3\\\\&a=9\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=9\\)</p></div>",
+    "familj": "Derivatans tecken",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Derivatan är negativ mellan sina nollställen. Var ligger nollställena till \\(3x^2-3a\\)?</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
+  },
+  {
+    "id": "2.1601",
+    "kap": 2,
+    "omr": "derivata_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-6x^2+kx\\).</p><p>Bestäm \\(k\\) så att ekvationen \\(f^{\\prime}(x)=0\\) har exakt en lösning.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(D(x^n)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-12x+k\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3 och använd pq-formeln</p><div class=\"facit-matte\">\\[x^2-4x+\\tfrac k3=0\\quad\\Rightarrow\\quad x=2\\pm\\sqrt{4-\\tfrac k3}\\]</div></li><li><p class=\"facit-rubrik\">Exakt en lösning när uttrycket under roten är noll</p><div class=\"facit-matte\">\\[\\begin{aligned}&4-\\tfrac k3=0\\\\&k=12\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=12\\)</p></div>",
+    "familj": "Parameterproblem med derivata",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": 0,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>En andragradsekvation har exakt en lösning när uttrycket under roten i pq-formeln är noll.</p>",
+    "tillagd": "ma3 derivata_polynom 2026-12-09"
   }
 ];

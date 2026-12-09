@@ -279512,5 +279512,356 @@ window.BANK = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Hur stor massa vatten tränger hela flotten undan? Vad ska den massan räcka till?</p>",
     "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.786",
+    "kap": 6,
+    "omr": "gaslagen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "p–T-diagrammet för en stel behållare",
+    "t": "<p>Diagrammet visar trycket i en gas i en stel behållare vid olika temperaturer. Den streckade delen visar hur linjen skulle fortsätta mot lägre temperaturer.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" role=\"img\" aria-label=\"Diagram över trycket mot temperaturen i kelvin för en gas i en stel behållare. Linjen går rakt och skulle gå genom origo om den förlängdes. Vid 500 K är trycket 200 kPa.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"50.0\" y1=\"34.0\" x2=\"50.0\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">0</text><line x1=\"84.6\" y1=\"34.0\" x2=\"84.6\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"84.6\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"119.2\" y1=\"34.0\" x2=\"119.2\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"119.2\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">100</text><line x1=\"153.8\" y1=\"34.0\" x2=\"153.8\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"153.8\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"188.4\" y1=\"34.0\" x2=\"188.4\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"188.4\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">200</text><line x1=\"223.0\" y1=\"34.0\" x2=\"223.0\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"223.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"257.6\" y1=\"34.0\" x2=\"257.6\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"257.6\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">300</text><line x1=\"292.2\" y1=\"34.0\" x2=\"292.2\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"292.2\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"326.8\" y1=\"34.0\" x2=\"326.8\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"326.8\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">400</text><line x1=\"361.4\" y1=\"34.0\" x2=\"361.4\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"361.4\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\"></text><line x1=\"396.0\" y1=\"34.0\" x2=\"396.0\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"396.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">500</text><line x1=\"50.0\" y1=\"254.0\" x2=\"396.0\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0</text><line x1=\"50.0\" y1=\"234.0\" x2=\"396.0\" y2=\"234.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"50.0\" y1=\"214.0\" x2=\"396.0\" y2=\"214.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">40</text><line x1=\"50.0\" y1=\"194.0\" x2=\"396.0\" y2=\"194.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"198.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"50.0\" y1=\"174.0\" x2=\"396.0\" y2=\"174.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"178.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">80</text><line x1=\"50.0\" y1=\"154.0\" x2=\"396.0\" y2=\"154.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"158.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"50.0\" y1=\"134.0\" x2=\"396.0\" y2=\"134.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"138.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">120</text><line x1=\"50.0\" y1=\"114.0\" x2=\"396.0\" y2=\"114.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"118.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"50.0\" y1=\"94.0\" x2=\"396.0\" y2=\"94.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"98.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">160</text><line x1=\"50.0\" y1=\"74.0\" x2=\"396.0\" y2=\"74.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"50.0\" y1=\"54.0\" x2=\"396.0\" y2=\"54.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"58.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">200</text><line x1=\"50.0\" y1=\"34.0\" x2=\"396.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"50.0\" y1=\"254.0\" x2=\"404.0\" y2=\"254.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"400.0\" y=\"246.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"50.0\" y1=\"258.0\" x2=\"50.0\" y2=\"26.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"58.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"153.8,194.0 154.8,193.4 155.7,192.9 156.7,192.3 157.6,191.8 158.6,191.2 159.6,190.7 160.5,190.1 161.5,189.6 162.4,189.0 163.4,188.4 164.4,187.9 165.3,187.3 166.3,186.8 167.3,186.2 168.2,185.7 169.2,185.1 170.1,184.6 171.1,184.0 172.1,183.4 173.0,182.9 174.0,182.3 174.9,181.8 175.9,181.2 176.9,180.7 177.8,180.1 178.8,179.6 179.8,179.0 180.7,178.4 181.7,177.9 182.6,177.3 183.6,176.8 184.6,176.2 185.5,175.7 186.5,175.1 187.4,174.6 188.4,174.0 189.4,173.4 190.3,172.9 191.3,172.3 192.2,171.8 193.2,171.2 194.2,170.7 195.1,170.1 196.1,169.6 197.0,169.0 198.0,168.4 199.0,167.9 199.9,167.3 200.9,166.8 201.9,166.2 202.8,165.7 203.8,165.1 204.7,164.6 205.7,164.0 206.7,163.4 207.6,162.9 208.6,162.3 209.5,161.8 210.5,161.2 211.5,160.7 212.4,160.1 213.4,159.6 214.3,159.0 215.3,158.4 216.3,157.9 217.2,157.3 218.2,156.8 219.2,156.2 220.1,155.7 221.1,155.1 222.0,154.6 223.0,154.0 224.0,153.4 224.9,152.9 225.9,152.3 226.8,151.8 227.8,151.2 228.8,150.7 229.7,150.1 230.7,149.6 231.7,149.0 232.6,148.4 233.6,147.9 234.5,147.3 235.5,146.8 236.5,146.2 237.4,145.7 238.4,145.1 239.3,144.6 240.3,144.0 241.3,143.4 242.2,142.9 243.2,142.3 244.1,141.8 245.1,141.2 246.1,140.7 247.0,140.1 248.0,139.6 248.9,139.0 249.9,138.4 250.9,137.9 251.8,137.3 252.8,136.8 253.8,136.2 254.7,135.7 255.7,135.1 256.6,134.6 257.6,134.0 258.6,133.4 259.5,132.9 260.5,132.3 261.4,131.8 262.4,131.2 263.4,130.7 264.3,130.1 265.3,129.6 266.2,129.0 267.2,128.4 268.2,127.9 269.1,127.3 270.1,126.8 271.1,126.2 272.0,125.7 273.0,125.1 273.9,124.6 274.9,124.0 275.9,123.4 276.8,122.9 277.8,122.3 278.7,121.8 279.7,121.2 280.7,120.7 281.6,120.1 282.6,119.6 283.6,119.0 284.5,118.4 285.5,117.9 286.4,117.3 287.4,116.8 288.4,116.2 289.3,115.7 290.3,115.1 291.2,114.6 292.2,114.0 293.2,113.4 294.1,112.9 295.1,112.3 296.0,111.8 297.0,111.2 298.0,110.7 298.9,110.1 299.9,109.6 300.9,109.0 301.8,108.4 302.8,107.9 303.7,107.3 304.7,106.8 305.7,106.2 306.6,105.7 307.6,105.1 308.5,104.6 309.5,104.0 310.5,103.4 311.4,102.9 312.4,102.3 313.3,101.8 314.3,101.2 315.3,100.7 316.2,100.1 317.2,99.6 318.2,99.0 319.1,98.4 320.1,97.9 321.0,97.3 322.0,96.8 323.0,96.2 323.9,95.7 324.9,95.1 325.8,94.6 326.8,94.0 327.8,93.4 328.7,92.9 329.7,92.3 330.6,91.8 331.6,91.2 332.6,90.7 333.5,90.1 334.5,89.6 335.4,89.0 336.4,88.4 337.4,87.9 338.3,87.3 339.3,86.8 340.3,86.2 341.2,85.7 342.2,85.1 343.1,84.6 344.1,84.0 345.1,83.4 346.0,82.9 347.0,82.3 347.9,81.8 348.9,81.2 349.9,80.7 350.8,80.1 351.8,79.6 352.8,79.0 353.7,78.4 354.7,77.9 355.6,77.3 356.6,76.8 357.6,76.2 358.5,75.7 359.5,75.1 360.4,74.6 361.4,74.0 362.4,73.4 363.3,72.9 364.3,72.3 365.2,71.8 366.2,71.2 367.2,70.7 368.1,70.1 369.1,69.6 370.1,69.0 371.0,68.4 372.0,67.9 372.9,67.3 373.9,66.8 374.9,66.2 375.8,65.7 376.8,65.1 377.7,64.6 378.7,64.0 379.7,63.4 380.6,62.9 381.6,62.3 382.5,61.8 383.5,61.2 384.5,60.7 385.4,60.1 386.4,59.6 387.3,59.0 388.3,58.4 389.3,57.9 390.2,57.3 391.2,56.8 392.2,56.2 393.1,55.7 394.1,55.1 395.0,54.6 396.0,54.0\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"50.0\" y1=\"254.0\" x2=\"153.8\" y2=\"194.0\" stroke=\"#c8372d\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/><text x=\"396.0\" y=\"292.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">T (K)</text><text x=\"58.0\" y=\"22.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">p (kPa)</text></svg></span><p>Vid vilken temperatur är trycket 80 kPa?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av diagrammet</p><p>Gå vågrätt från 80 kPa till linjen och sedan lodrätt ned till T-axeln. Där står 200 K.</p></li><li><p class=\"facit-rubrik\">Kontroll med konstant volym: \\(\\dfrac{p}{T}\\) är konstant</p><div class=\"facit-matte\">\\[\\dfrac{200\\ \\text{kPa}}{500\\ \\text{K}}=0{,}40\\ \\text{kPa/K}\\]</div><div class=\"facit-matte\">\\[T=\\dfrac{80\\ \\text{kPa}}{0{,}40\\ \\text{kPa/K}}=200\\ \\text{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Trycket är 80 kPa vid 200 K.</p></div>",
+    "familj": "Tryck, volym och temperatur",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 200,
+    "tolerans": 2,
+    "svarEnhet": "K",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Gå vågrätt från 80 på p-axeln till linjen.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.787",
+    "kap": 6,
+    "omr": "gaslagen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilket p–V-diagram som visar Boyles lag",
+    "t": "<p>En instängd gas pressas ihop långsamt, så att temperaturen inte ändras.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 290\" role=\"img\" aria-label=\"Fyra diagram med trycket p mot volymen V. A: en kurva som är brant vid små volymer och planar ut, trycket halveras när volymen fördubblas. B: en rät linje uppåt. C: en rät linje nedåt. D: en vågrät linje.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"116.0\" x2=\"190.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"116.0\" x2=\"40.0\" y2=\"20.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"190.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">V</text><text x=\"46.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">p</text><polyline points=\"46.0,32.0 48.3,32.0 50.6,32.0 52.9,38.5 55.2,47.3 57.5,54.3 59.8,60.0 62.1,64.7 64.4,68.8 66.7,72.2 69.0,75.1 71.3,77.7 73.6,80.0 75.9,82.0 78.2,83.8 80.5,85.5 82.8,86.9 85.1,88.3 87.4,89.5 89.7,90.6 92.0,91.6 94.3,92.6 96.6,93.4 98.9,94.2 101.2,95.0 103.5,95.7 105.8,96.4 108.1,97.0 110.4,97.6 112.7,98.1 115.0,98.6 117.3,99.1 119.6,99.6 121.9,100.0 124.2,100.4 126.5,100.8 128.8,101.2 131.1,101.5 133.4,101.9 135.7,102.2 138.0,102.5 140.3,102.8 142.6,103.1 144.9,103.3 147.2,103.6 149.5,103.9 151.8,104.1 154.1,104.3 156.4,104.5 158.7,104.8 161.0,105.0 163.3,105.2 165.6,105.4 167.9,105.5 170.2,105.7 172.5,105.9 174.8,106.1 177.1,106.2 179.4,106.4 181.7,106.5 184.0,106.7\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"26.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">A</text><line x1=\"260.0\" y1=\"116.0\" x2=\"410.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"116.0\" x2=\"260.0\" y2=\"20.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"410.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">V</text><text x=\"266.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">p</text><polyline points=\"266.0,111.8 268.3,110.6 270.6,109.4 272.9,108.2 275.2,107.0 277.5,105.8 279.8,104.7 282.1,103.5 284.4,102.3 286.7,101.1 289.0,99.9 291.3,98.7 293.6,97.5 295.9,96.3 298.2,95.1 300.5,94.0 302.8,92.8 305.1,91.6 307.4,90.4 309.7,89.2 312.0,88.0 314.3,86.8 316.6,85.6 318.9,84.4 321.2,83.2 323.5,82.0 325.8,80.9 328.1,79.7 330.4,78.5 332.7,77.3 335.0,76.1 337.3,74.9 339.6,73.7 341.9,72.5 344.2,71.3 346.5,70.1 348.8,69.0 351.1,67.8 353.4,66.6 355.7,65.4 358.0,64.2 360.3,63.0 362.6,61.8 364.9,60.6 367.2,59.4 369.5,58.2 371.8,57.1 374.1,55.9 376.4,54.7 378.7,53.5 381.0,52.3 383.3,51.1 385.6,49.9 387.9,48.7 390.2,47.5 392.5,46.4 394.8,45.2 397.1,44.0 399.4,42.8 401.7,41.6 404.0,40.4\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"246.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">B</text><line x1=\"40.0\" y1=\"256.0\" x2=\"190.0\" y2=\"256.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"256.0\" x2=\"40.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"190.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">V</text><text x=\"46.0\" y=\"164.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">p</text><polyline points=\"46.0,180.4 48.3,181.6 50.6,182.8 52.9,184.0 55.2,185.2 57.5,186.3 59.8,187.5 62.1,188.7 64.4,189.9 66.7,191.1 69.0,192.3 71.3,193.5 73.6,194.7 75.9,195.9 78.2,197.1 80.5,198.2 82.8,199.4 85.1,200.6 87.4,201.8 89.7,203.0 92.0,204.2 94.3,205.4 96.6,206.6 98.9,207.8 101.2,209.0 103.5,210.1 105.8,211.3 108.1,212.5 110.4,213.7 112.7,214.9 115.0,216.1 117.3,217.3 119.6,218.5 121.9,219.7 124.2,220.9 126.5,222.1 128.8,223.2 131.1,224.4 133.4,225.6 135.7,226.8 138.0,228.0 140.3,229.2 142.6,230.4 144.9,231.6 147.2,232.8 149.5,233.9 151.8,235.1 154.1,236.3 156.4,237.5 158.7,238.7 161.0,239.9 163.3,241.1 165.6,242.3 167.9,243.5 170.2,244.7 172.5,245.8 174.8,247.0 177.1,248.2 179.4,249.4 181.7,250.6 184.0,251.8\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"26.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">C</text><line x1=\"260.0\" y1=\"256.0\" x2=\"410.0\" y2=\"256.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"256.0\" x2=\"260.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"410.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">V</text><text x=\"266.0\" y=\"164.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">p</text><polyline points=\"266.0,209.8 268.3,209.8 270.6,209.8 272.9,209.8 275.2,209.8 277.5,209.8 279.8,209.8 282.1,209.8 284.4,209.8 286.7,209.8 289.0,209.8 291.3,209.8 293.6,209.8 295.9,209.8 298.2,209.8 300.5,209.8 302.8,209.8 305.1,209.8 307.4,209.8 309.7,209.8 312.0,209.8 314.3,209.8 316.6,209.8 318.9,209.8 321.2,209.8 323.5,209.8 325.8,209.8 328.1,209.8 330.4,209.8 332.7,209.8 335.0,209.8 337.3,209.8 339.6,209.8 341.9,209.8 344.2,209.8 346.5,209.8 348.8,209.8 351.1,209.8 353.4,209.8 355.7,209.8 358.0,209.8 360.3,209.8 362.6,209.8 364.9,209.8 367.2,209.8 369.5,209.8 371.8,209.8 374.1,209.8 376.4,209.8 378.7,209.8 381.0,209.8 383.3,209.8 385.6,209.8 387.9,209.8 390.2,209.8 392.5,209.8 394.8,209.8 397.1,209.8 399.4,209.8 401.7,209.8 404.0,209.8\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"246.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">D</text></svg></span><p>Vilket diagram visar hur trycket beror på volymen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Boyles lag: \\(p_1V_1=p_2V_2\\)</p><p>Produkten \\(pV\\) är konstant. Om volymen blir dubbelt så stor blir trycket hälften så stort.</p></li><li><p class=\"facit-rubrik\">Jämför diagrammen</p><p>Bara kurvan A har den formen: brant vid små volymer och allt flackare vid stora. B, C och D stämmer inte med att \\(pV\\) är konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Diagram A visar Boyles lag.</p></div>",
+    "familj": "Boyles lag",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Diagram A",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Diagram A",
+        "ratt": true,
+        "kommentar": "När volymen fördubblas halveras trycket. Kurvan planar ut men når aldrig noll."
+      },
+      {
+        "txt": "Diagram B",
+        "ratt": false,
+        "kommentar": "B visar att trycket ökar när volymen ökar. Det är tvärtom för en instängd gas."
+      },
+      {
+        "txt": "Diagram C",
+        "ratt": false,
+        "kommentar": "Trycket minskar när volymen ökar, men inte längs en rät linje. Då skulle trycket bli noll vid en ändlig volym."
+      },
+      {
+        "txt": "Diagram D",
+        "ratt": false,
+        "kommentar": "Trycket ändras när volymen ändras, så linjen kan inte vara vågrät."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Vad händer med trycket om volymen fördubblas?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.788",
+    "kap": 6,
+    "omr": "gaslagen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "vilken temperatur som är högst",
+    "t": "<p>Fyra kort visar var sin temperatur.</p><table class=\"data\"><thead><tr><th>Kort</th><th>Temperatur</th></tr></thead><tbody><tr><td>1</td><td>300 K</td></tr><tr><td>2</td><td>20 °C</td></tr><tr><td>3</td><td>30 °C</td></tr><tr><td>4</td><td>290 K</td></tr></tbody></table><p>Vilket kort visar den högsta temperaturen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kelvin: \\(T=t+273\\)</p><p>Gör om alla temperaturer till kelvin, så att de går att jämföra.</p><div class=\"facit-matte\">\\[20\\ ^\\circ\\text{C}=293\\ \\text{K}\\qquad 30\\ ^\\circ\\text{C}=303\\ \\text{K}\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>Temperaturerna är 300 K, 293 K, 303 K och 290 K. Kort 3 med 30 °C har den högsta temperaturen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kort 3 (30 °C) visar den högsta temperaturen.</p></div>",
+    "familj": "Kelvin, tryck- och volymenheter",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Kort 3: 30 °C",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Kort 1: 300 K",
+        "ratt": false,
+        "kommentar": "300 K är 27 °C. Det är lägre än 30 °C."
+      },
+      {
+        "txt": "Kort 2: 20 °C",
+        "ratt": false,
+        "kommentar": "20 °C är 293 K, alltså lägre än både 300 K och 30 °C."
+      },
+      {
+        "txt": "Kort 3: 30 °C",
+        "ratt": true,
+        "kommentar": "30 °C är 303 K, högst av de fyra."
+      },
+      {
+        "txt": "Kort 4: 290 K",
+        "ratt": false,
+        "kommentar": "290 K är bara 17 °C."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Gör om alla fyra till samma enhet först.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.789",
+    "kap": 6,
+    "omr": "gaslagen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "PET-flaskan från fjälltoppen",
+    "t": "<p>Moa dricker ur en PET-flaska på en fjälltopp och skruvar sedan på korken. Lufttrycket där är 72 kPa, och flaskan innehåller 1,5 liter luft. Nere i dalen är lufttrycket 100 kPa, och flaskan har tryckts ihop. Temperaturen är densamma.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"Till vänster en stängd PET-flaska på en fjälltopp där lufttrycket är 72 kPa. Den innehåller 1,5 liter luft. Till höger samma flaska nere i dalen där lufttrycket är 100 kPa. Flaskan är hoptryckt.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M79 50 L79 110 L79 170 Q79 182 91 182 L119 182 Q131 182 131 170 L131 110 L131 50 Q131 34 113 24 L97 24 Q79 34 79 50 Z\" fill=\"#e8f2fb\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><rect x=\"96\" y=\"10\" width=\"18\" height=\"14\" rx=\"2\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"105.0\" y=\"206.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">fjälltoppen: 72 kPa</text><path d=\"M289 50 L299 110 L289 170 Q289 182 301 182 L329 182 Q341 182 341 170 L331 110 L341 50 Q341 34 323 24 L307 24 Q289 34 289 50 Z\" fill=\"#e8f2fb\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><rect x=\"306\" y=\"10\" width=\"18\" height=\"14\" rx=\"2\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"315.0\" y=\"206.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">dalen: 100 kPa</text><text x=\"105.0\" y=\"226.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">1,5 liter luft</text><text x=\"315.0\" y=\"226.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">? liter luft</text></svg></span><p>Hur stor volym har luften i flaskan nere i dalen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(p_1=72\\) kPa, \\(V_1=1{,}5\\) liter, \\(p_2=100\\) kPa. Temperaturen och luftmängden är oförändrade. Sökt: \\(V_2\\).</p></li><li><p class=\"facit-rubrik\">Boyles lag: \\(p_1V_1=p_2V_2\\)</p><p>Flaskan är mjuk, så luften inuti får samma tryck som luften utanför.</p><div class=\"facit-matte\">\\[V_2=\\dfrac{p_1V_1}{p_2}=\\dfrac{72\\ \\text{kPa}\\cdot1{,}5\\ \\text{liter}}{100\\ \\text{kPa}}\\approx1{,}1\\ \\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Luften har volymen ungefär 1,1 liter.</p></div>",
+    "familj": "Boyles lag",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.08,
+    "tolerans": 0.011,
+    "svarEnhet": "liter",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Trycket ökar. Blir volymen större eller mindre?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.790",
+    "kap": 6,
+    "omr": "gaslagen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "ballongen i frysen",
+    "t": "<p>En uppblåst ballong läggs i frysen en stund.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" role=\"img\" aria-label=\"En uppblåst ballong i ett rum med temperaturen 20 °C läggs i en frys med temperaturen −18 °C.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><ellipse cx=\"100\" cy=\"90\" rx=\"44\" ry=\"54\" fill=\"#e87ba0\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><line x1=\"100.0\" y1=\"144.0\" x2=\"100.0\" y2=\"168.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"196.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">rummet: 20 °C</text><rect x=\"230\" y=\"20\" width=\"160\" height=\"160\" rx=\"8\" fill=\"#eef6ff\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"240\" y=\"30\" width=\"140\" height=\"140\" rx=\"4\" fill=\"#f8fbff\" stroke=\"#9ab8d6\" stroke-width=\"1.4\"/><text x=\"310.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"40\" text-anchor=\"middle\" fill=\"#9ab8d6\" font-weight=\"bold\">?</text><text x=\"310.0\" y=\"196.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">frysen: −18 °C</text><line x1=\"156.0\" y1=\"100.0\" x2=\"214.0\" y2=\"100.0\" stroke=\"#4a5b6a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M222 100 L210 94 L210 106 Z\" fill=\"#4a5b6a\"/></svg></span><p>Vad händer med ballongen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstant tryck: \\(\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}\\)</p><p>Ballongens gummi är mjukt, så trycket i ballongen är ungefär detsamma hela tiden. Volymen är då proportionell mot temperaturen i kelvin.</p></li><li><p class=\"facit-rubrik\">Vad händer i frysen</p><p>Temperaturen sjunker från 293 K till 255 K. Volymen blir ungefär \\(255/293\\approx0{,}87\\) av den ursprungliga, så ballongen krymper. När den värms igen växer den tillbaka.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ballongen krymper.</p></div>",
+    "familj": "Tryck, volym och temperatur",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "alternativ",
+    "svarFormat": null,
+    "rättSvar": "Den krymper, eftersom luften i den blir kallare",
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "Den krymper, eftersom luften i den blir kallare",
+        "ratt": true,
+        "kommentar": "Trycket i ballongen är ungefär lika stort som utanför. Vid lägre temperatur tar luften då mindre plats."
+      },
+      {
+        "txt": "Den växer, eftersom kall luft är tyngre",
+        "ratt": false,
+        "kommentar": "Luften blir tätare när den kyls, alltså tar den mindre plats."
+      },
+      {
+        "txt": "Den ändras inte, eftersom ingen luft kommer ut",
+        "ratt": false,
+        "kommentar": "Luftmängden är densamma, men volymen beror också på temperaturen."
+      },
+      {
+        "txt": "Den spricker, eftersom trycket inuti ökar",
+        "ratt": false,
+        "kommentar": "Trycket ökar inte när luften kyls. Molekylerna rör sig långsammare."
+      }
+    ],
+    "visaAlternativ": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Trycket i ballongen är ungefär detsamma. Hur beror volymen då på temperaturen?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.791",
+    "kap": 6,
+    "omr": "gaslagen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "cylindern med kolv i en tabell",
+    "t": "<p>Luft är instängd i en cylinder med en kolv. Tabellen visar volym och tryck vid tre tillfällen. Temperaturen är densamma hela tiden.</p><table class=\"data\"><thead><tr><th>Tillfälle</th><th>Volym</th><th>Tryck</th></tr></thead><tbody><tr><td>A</td><td>2,0 liter</td><td>150 kPa</td></tr><tr><td>B</td><td>3,0 liter</td><td>100 kPa</td></tr><tr><td>C</td><td>5,0 liter</td><td>?</td></tr></tbody></table><p>Hur stort är trycket vid tillfälle C?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>A: \\(V=2{,}0\\) liter och \\(p=150\\) kPa. C: \\(V=5{,}0\\) liter. Sökt: trycket vid C.</p></li><li><p class=\"facit-rubrik\">Boyles lag: \\(pV\\) är konstant</p><div class=\"facit-matte\">\\[pV=2{,}0\\ \\text{liter}\\cdot150\\ \\text{kPa}=300\\ \\text{kPa}\\cdot\\text{liter}\\]</div><p>Kontroll med B: \\(3{,}0\\cdot100=300\\). Produkten är densamma.</p></li><li><p class=\"facit-rubrik\">Lös ut trycket vid C</p><div class=\"facit-matte\">\\[p_C=\\dfrac{300\\ \\text{kPa}\\cdot\\text{liter}}{5{,}0\\ \\text{liter}}=60\\ \\text{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Trycket vid C är 60 kPa.</p></div>",
+    "familj": "Boyles lag",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 60.0,
+    "tolerans": 0.6,
+    "svarEnhet": "kPa",
+    "svarVardesiffror": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Multiplicera volym och tryck vid A och vid B. Vad ser du?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.792",
+    "kap": 6,
+    "omr": "gaslagen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "syltburken som svalnar",
+    "t": "<p>Varm sylt hälls i en burk, och locket skruvas på. Luften ovanför sylten har då temperaturen 90 °C och trycket 100 kPa. Burken svalnar sedan till 20 °C.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"En syltburk med lock. Ovanför sylten finns luft. Locket skruvades på vid 90 °C och 100 kPa, och burken svalnar till 20 °C.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"140\" y=\"40\" width=\"140\" height=\"26\" rx=\"4\" fill=\"#c8372d\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><path d=\"M150 66 L150 210 Q150 226 166 226 L254 226 Q270 226 270 210 L270 66 Z\" fill=\"#f6e3e8\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><path d=\"M152 120 L268 120 L268 210 Q268 224 254 224 L166 224 Q152 224 152 210 Z\" fill=\"#b8324f\"/><text x=\"210.0\" y=\"102.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">luft</text><text x=\"210.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">sylt</text><text x=\"300.0\" y=\"70.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">stängd vid 90 °C</text><text x=\"300.0\" y=\"90.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">och 100 kPa</text><text x=\"300.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">svalnar till 20 °C</text></svg></span><p>Hur stort blir trycket i luften i burken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(p_1=100\\) kPa, \\(T_1=90+273=363\\) K, \\(T_2=20+273=293\\) K. Luftens volym ändras inte. Sökt: \\(p_2\\).</p></li><li><p class=\"facit-rubrik\">Konstant volym: \\(\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}\\)</p><div class=\"facit-matte\">\\[p_2=p_1\\cdot\\dfrac{T_2}{T_1}=100\\ \\text{kPa}\\cdot\\dfrac{293\\ \\text{K}}{363\\ \\text{K}}\\approx81\\ \\text{kPa}\\]</div></li><li><p class=\"facit-rubrik\">Vad det betyder</p><p>Trycket i burken blir lägre än lufttrycket utanför, och locket sugs fast. Därför kan det vara svårt att öppna burken, och locket ger ett plopp när luft kommer in.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Trycket blir ungefär 81 kPa.</p></div>",
+    "familj": "Tryck, volym och temperatur",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 80.71625344352617,
+    "tolerans": 0.8,
+    "svarEnhet": "kPa",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Gör om båda temperaturerna till kelvin.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.793",
+    "kap": 6,
+    "omr": "gaslagen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "väderballongen som stiger",
+    "t": "<p>En väderballong har volymen 4,0 m³ på marken, där trycket är 100 kPa och temperaturen 15 °C. Ballongen stiger till en höjd där trycket är 26 kPa och temperaturen −50 °C. Ingen gas läcker ut.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"En väderballong på marken har volymen 4,0 kubikmeter vid 100 kPa och 15 °C. Högre upp är trycket 26 kPa och temperaturen −50 °C. Där är ballongen större, och volymen är okänd.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"10\" y=\"200\" width=\"400\" height=\"30\" fill=\"#dfe6d8\"/><ellipse cx=\"100\" cy=\"150\" rx=\"26\" ry=\"32\" fill=\"#f4f4f0\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><line x1=\"100.0\" y1=\"182.0\" x2=\"100.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"100.0\" y=\"56.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">marken</text><text x=\"100.0\" y=\"74.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">100 kPa, 15 °C</text><text x=\"100.0\" y=\"92.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">4,0 m³</text><ellipse cx=\"300\" cy=\"80\" rx=\"58\" ry=\"66\" fill=\"#f4f4f0\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><line x1=\"300.0\" y1=\"146.0\" x2=\"300.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><rect x=\"292\" y=\"170\" width=\"16\" height=\"12\" rx=\"0\" fill=\"#4a5b6a\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"300.0\" y=\"76.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">V = ?</text><text x=\"372.0\" y=\"172.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">26 kPa</text><text x=\"372.0\" y=\"190.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\">−50 °C</text><line x1=\"160.0\" y1=\"160.0\" x2=\"230.0\" y2=\"110.0\" stroke=\"#4a5b6a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/></svg></span><p>Hur stor volym har ballongen där?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(p_1=100\\) kPa, \\(V_1=4{,}0\\ \\text{m}^3\\), \\(T_1=15+273=288\\) K, \\(p_2=26\\) kPa, \\(T_2=-50+273=223\\) K. Sökt: \\(V_2\\).</p></li><li><p class=\"facit-rubrik\">Allmänna gaslagen: \\(\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}\\)</p><p>Både trycket och temperaturen ändras, så alla tre storheterna behövs.</p><div class=\"facit-matte\">\\[V_2=V_1\\cdot\\dfrac{p_1}{p_2}\\cdot\\dfrac{T_2}{T_1}\\]</div><div class=\"facit-matte\">\\[V_2=4{,}0\\ \\text{m}^3\\cdot\\dfrac{100}{26}\\cdot\\dfrac{223}{288}\\approx12\\ \\text{m}^3\\]</div></li><li><p class=\"facit-rubrik\">Rimlighet</p><p>Det lägre trycket gör ballongen ungefär fyra gånger större, men kylan krymper den lite. Därför blir den ungefär tre gånger så stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ballongen har volymen ungefär 12 m³.</p></div>",
+    "familj": "Allmänna gaslagen",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 11.914200670056996,
+    "tolerans": 0.12,
+    "svarEnhet": "m³",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Ändras trycket, volymen och temperaturen? Välj en formel med alla tre.</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.794",
+    "kap": 6,
+    "omr": "gaslagen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "p–V-diagrammet med en markerad punkt",
+    "t": "<p>Diagrammet visar trycket i en instängd gas mot volymen. Temperaturen är densamma hela tiden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" role=\"img\" aria-label=\"Diagram över trycket mot volymen för en instängd gas vid konstant temperatur. Kurvan går genom den markerade punkten där volymen är 2,0 liter och trycket 150 kPa.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"50.0\" y1=\"34.0\" x2=\"50.0\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">0</text><line x1=\"107.7\" y1=\"34.0\" x2=\"107.7\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"107.7\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">1</text><line x1=\"165.3\" y1=\"34.0\" x2=\"165.3\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"165.3\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">2</text><line x1=\"223.0\" y1=\"34.0\" x2=\"223.0\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"223.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">3</text><line x1=\"280.7\" y1=\"34.0\" x2=\"280.7\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"280.7\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">4</text><line x1=\"338.3\" y1=\"34.0\" x2=\"338.3\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"338.3\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">5</text><line x1=\"396.0\" y1=\"34.0\" x2=\"396.0\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"396.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#4a5b6a\">6</text><line x1=\"50.0\" y1=\"254.0\" x2=\"396.0\" y2=\"254.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">0</text><line x1=\"50.0\" y1=\"226.5\" x2=\"396.0\" y2=\"226.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"230.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"50.0\" y1=\"199.0\" x2=\"396.0\" y2=\"199.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"203.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">100</text><line x1=\"50.0\" y1=\"171.5\" x2=\"396.0\" y2=\"171.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"175.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"50.0\" y1=\"144.0\" x2=\"396.0\" y2=\"144.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"148.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">200</text><line x1=\"50.0\" y1=\"116.5\" x2=\"396.0\" y2=\"116.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"120.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"50.0\" y1=\"89.0\" x2=\"396.0\" y2=\"89.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"93.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">300</text><line x1=\"50.0\" y1=\"61.5\" x2=\"396.0\" y2=\"61.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"65.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\"></text><line x1=\"50.0\" y1=\"34.0\" x2=\"396.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#4a5b6a\">400</text><line x1=\"50.0\" y1=\"254.0\" x2=\"404.0\" y2=\"254.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"400.0\" y=\"246.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\"></text><line x1=\"50.0\" y1=\"258.0\" x2=\"50.0\" y2=\"26.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"58.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\"></text><polyline points=\"93.2,34.0 94.2,38.8 95.2,43.4 96.1,47.8 97.1,52.0 98.1,56.0 99.0,59.9 100.0,63.6 100.9,67.2 101.9,70.7 102.9,74.0 103.8,77.2 104.8,80.3 105.7,83.3 106.7,86.2 107.7,89.0 108.6,91.7 109.6,94.3 110.6,96.9 111.5,99.3 112.5,101.7 113.4,104.0 114.4,106.2 115.4,108.4 116.3,110.5 117.3,112.6 118.2,114.6 119.2,116.5 120.2,118.4 121.1,120.2 122.1,122.0 123.0,123.7 124.0,125.4 125.0,127.1 125.9,128.7 126.9,130.2 127.9,131.8 128.8,133.3 129.8,134.7 130.7,136.1 131.7,137.5 132.7,138.9 133.6,140.2 134.6,141.5 135.5,142.8 136.5,144.0 137.5,145.2 138.4,146.4 139.4,147.5 140.3,148.7 141.3,149.8 142.3,150.9 143.2,151.9 144.2,153.0 145.1,154.0 146.1,155.0 147.1,156.0 148.0,156.9 149.0,157.9 150.0,158.8 150.9,159.7 151.9,160.6 152.8,161.5 153.8,162.3 154.8,163.2 155.7,164.0 156.7,164.8 157.6,165.6 158.6,166.4 159.6,167.2 160.5,167.9 161.5,168.7 162.4,169.4 163.4,170.1 164.4,170.8 165.3,171.5 166.3,172.2 167.3,172.9 168.2,173.5 169.2,174.2 170.1,174.8 171.1,175.4 172.1,176.0 173.0,176.7 174.0,177.3 174.9,177.8 175.9,178.4 176.9,179.0 177.8,179.6 178.8,180.1 179.8,180.7 180.7,181.2 181.7,181.7 182.6,182.3 183.6,182.8 184.6,183.3 185.5,183.8 186.5,184.3 187.4,184.8 188.4,185.2 189.4,185.7 190.3,186.2 191.3,186.7 192.2,187.1 193.2,187.6 194.2,188.0 195.1,188.4 196.1,188.9 197.0,189.3 198.0,189.7 199.0,190.1 199.9,190.5 200.9,190.9 201.9,191.3 202.8,191.7 203.8,192.1 204.7,192.5 205.7,192.9 206.7,193.3 207.6,193.6 208.6,194.0 209.5,194.4 210.5,194.7 211.5,195.1 212.4,195.4 213.4,195.8 214.4,196.1 215.3,196.4 216.3,196.8 217.2,197.1 218.2,197.4 219.2,197.8 220.1,198.1 221.1,198.4 222.0,198.7 223.0,199.0 224.0,199.3 224.9,199.6 225.9,199.9 226.8,200.2 227.8,200.5 228.8,200.8 229.7,201.1 230.7,201.3 231.7,201.6 232.6,201.9 233.6,202.2 234.5,202.4 235.5,202.7 236.5,203.0 237.4,203.2 238.4,203.5 239.3,203.7 240.3,204.0 241.3,204.3 242.2,204.5 243.2,204.7 244.1,205.0 245.1,205.2 246.1,205.5 247.0,205.7 248.0,205.9 249.0,206.2 249.9,206.4 250.9,206.6 251.8,206.9 252.8,207.1 253.8,207.3 254.7,207.5 255.7,207.7 256.6,208.0 257.6,208.2 258.6,208.4 259.5,208.6 260.5,208.8 261.4,209.0 262.4,209.2 263.4,209.4 264.3,209.6 265.3,209.8 266.2,210.0 267.2,210.2 268.2,210.4 269.1,210.6 270.1,210.8 271.1,211.0 272.0,211.1 273.0,211.3 273.9,211.5 274.9,211.7 275.9,211.9 276.8,212.1 277.8,212.2 278.7,212.4 279.7,212.6 280.7,212.8 281.6,212.9 282.6,213.1 283.5,213.3 284.5,213.4 285.5,213.6 286.4,213.8 287.4,213.9 288.4,214.1 289.3,214.2 290.3,214.4 291.2,214.6 292.2,214.7 293.2,214.9 294.1,215.0 295.1,215.2 296.0,215.3 297.0,215.5 298.0,215.6 298.9,215.8 299.9,215.9 300.9,216.1 301.8,216.2 302.8,216.4 303.7,216.5 304.7,216.6 305.7,216.8 306.6,216.9 307.6,217.1 308.5,217.2 309.5,217.3 310.5,217.5 311.4,217.6 312.4,217.7 313.3,217.9 314.3,218.0 315.3,218.1 316.2,218.3 317.2,218.4 318.2,218.5 319.1,218.6 320.1,218.8 321.0,218.9 322.0,219.0 323.0,219.1 323.9,219.3 324.9,219.4 325.8,219.5 326.8,219.6 327.8,219.7 328.7,219.9 329.7,220.0 330.6,220.1 331.6,220.2 332.6,220.3 333.5,220.4 334.5,220.6 335.5,220.7 336.4,220.8 337.4,220.9 338.3,221.0 339.3,221.1 340.3,221.2 341.2,221.3 342.2,221.4 343.1,221.5 344.1,221.6 345.1,221.8 346.0,221.9 347.0,222.0 347.9,222.1 348.9,222.2 349.9,222.3 350.8,222.4 351.8,222.5 352.8,222.6 353.7,222.7 354.7,222.8 355.6,222.9 356.6,223.0 357.6,223.1 358.5,223.2 359.5,223.3 360.4,223.3 361.4,223.4 362.4,223.5 363.3,223.6 364.3,223.7 365.2,223.8 366.2,223.9 367.2,224.0 368.1,224.1 369.1,224.2 370.0,224.3 371.0,224.4 372.0,224.4 372.9,224.5 373.9,224.6 374.9,224.7 375.8,224.8 376.8,224.9 377.7,225.0 378.7,225.1 379.7,225.1 380.6,225.2 381.6,225.3 382.5,225.4 383.5,225.5 384.5,225.6 385.4,225.6 386.4,225.7 387.3,225.8 388.3,225.9 389.3,226.0 390.2,226.0 391.2,226.1 392.2,226.2 393.1,226.3 394.1,226.3 395.0,226.4 396.0,226.5\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"165.3\" y1=\"254.0\" x2=\"165.3\" y2=\"171.5\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"50.0\" y1=\"171.5\" x2=\"165.3\" y2=\"171.5\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"165.3\" cy=\"171.5\" r=\"5\" fill=\"#c8372d\"/><rect x=\"172\" y=\"146\" width=\"150\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"0\"/><text x=\"175.3\" y=\"161.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">(2,0 liter; 150 kPa)</text><text x=\"396.0\" y=\"292.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\">V (liter)</text><text x=\"58.0\" y=\"22.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">p (kPa)</text></svg></span><p>Hur stor är volymen när trycket är 250 kPa?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Punkten på kurvan: \\(V_1=2{,}0\\) liter och \\(p_1=150\\) kPa. \\(p_2=250\\) kPa. Sökt: \\(V_2\\).</p></li><li><p class=\"facit-rubrik\">Boyles lag: \\(p_1V_1=p_2V_2\\)</p><div class=\"facit-matte\">\\[V_2=\\dfrac{p_1V_1}{p_2}=\\dfrac{150\\ \\text{kPa}\\cdot2{,}0\\ \\text{liter}}{250\\ \\text{kPa}}=1{,}2\\ \\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i diagrammet</p><p>Vid 250 kPa ligger kurvan strax över 1 liter, vilket stämmer med 1,2 liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen är 1,2 liter.</p></div>",
+    "familj": "Boyles lag",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 1.2,
+    "tolerans": 0.012,
+    "svarEnhet": "liter",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Använd den markerade punkten. Vad gäller för produkten \\(pV\\) längs hela kurvan?</p>",
+    "tillagd": "mängdträning 2026-12-04"
+  },
+  {
+    "id": "6.795",
+    "kap": 6,
+    "omr": "gaslagen",
+    "niva": "E",
+    "poang": "1/0/0",
+    "typ": "luften i klassrummet",
+    "t": "<p>Ett klassrum är 8,0 m långt, 6,0 m brett och 3,0 m högt. Luften har temperaturen 20 °C och trycket 100 kPa.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Ett klassrum som ett rätblock. Längden är 8,0 m, bredden 6,0 m och höjden 3,0 m.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"80,70 300,70 300,160 80,160\" fill=\"#eef4fc\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"80,70 157.0,15.0 377.0,15.0 300,70\" fill=\"#dfeaf7\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"300,70 377.0,15.0 377.0,105.0 300,160\" fill=\"#cddff3\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"190.0\" y=\"184.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">8,0 m</text><text x=\"352.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">6,0 m</text><text x=\"70.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">3,0 m</text><text x=\"190.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">klassrummet</text></svg></span><p>Hur många mol luft finns i klassrummet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(V=8{,}0\\cdot6{,}0\\cdot3{,}0\\ \\text{m}^3=144\\ \\text{m}^3\\), \\(p=100\\ \\text{kPa}=1{,}00\\cdot10^5\\) Pa, \\(T=20+273=293\\) K, \\(R=8{,}31\\ \\text{J}/(\\text{mol}\\cdot\\text{K})\\) (formelsamlingen). Sökt: substansmängden \\(n\\).</p></li><li><p class=\"facit-rubrik\">Allmänna gaslagen: \\(pV=nRT\\) ger \\(n=\\dfrac{pV}{RT}\\)</p><div class=\"facit-matte\">\\[n=\\dfrac{1{,}00\\cdot10^5\\ \\text{Pa}\\cdot144\\ \\text{m}^3}{8{,}31\\ \\text{J}/(\\text{mol}\\cdot\\text{K})\\cdot293\\ \\text{K}}\\]</div><div class=\"facit-matte\">\\[n\\approx5{,}9\\cdot10^3\\ \\text{mol}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns ungefär 5 900 mol luft i klassrummet.</p></div>",
+    "familj": "Ideala gaslagen och gasmängd",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 5908.300468753891,
+    "tolerans": 59,
+    "svarEnhet": "mol",
+    "svarVardesiffror": 2,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "ledtrad": "<p>Räkna först ut rummets volym i m³ och temperaturen i kelvin.</p>",
+    "tillagd": "mängdträning 2026-12-04"
   }
 ];

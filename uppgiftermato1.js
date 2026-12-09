@@ -182751,5 +182751,1097 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Andelen som finns kvar är 40 %. Skriv mängden som en geometrisk summa och jämför med 250.</p>",
     "tillagd": "ma3 geometriska_summor 2026-12-09"
+  },
+  {
+    "id": "2.1666",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Derivera \\(f(x)=9^x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(a^x)=a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=9^x\\ln9\\]</div></li><li><p class=\"facit-rubrik\">Basen 9 står kvar, och \\(\\ln9\\) blir en faktor</p><p>\\(\\ln9\\approx2{,}20\\), så grafen blir allt brantare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=9^x\\ln9\\)</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "9^x*ln(9)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Variabeln står i exponenten. Vilken regel gäller då?</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1667",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Derivera \\(f(x)=-2\\cdot3^x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-2\\cdot3^x\\ln3\\]</div></li><li><p class=\"facit-rubrik\">Faktorn \\(-2\\) följer med</p><p>Derivatan är negativ för alla \\(x\\), så funktionen avtar hela tiden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=-2\\cdot3^x\\ln3\\)</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "-2*3^x*ln(3)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera 3ˣ och behåll faktorn −2.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1668",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken av funktionerna har derivatan \\(2^x\\ln2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(a^x)=a^x\\ln a\\)</p><div class=\"facit-matte\">\\[D(2^x)=2^x\\ln2\\]</div></li><li><p class=\"facit-rubrik\">Jämför med de andra funktionerna</p><div class=\"facit-matte\">\\[\\begin{aligned}&D(x^2)=2x\\\\&D(e^{2x})=2e^{2x}\\\\&D(x\\ln2)=\\ln2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Funktionen \\(2^x\\)</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(2^x\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(x^2\\)",
+        "ratt": false,
+        "kommentar": "Potensregeln ger \\(D(x^2)=2x\\). Här är \\(x\\) basen, inte exponenten."
+      },
+      {
+        "txt": "\\(e^{2x}\\)",
+        "ratt": false,
+        "kommentar": "\\(D(e^{2x})=2e^{2x}\\). Faktorn blir 2, inte \\(\\ln2\\)."
+      },
+      {
+        "txt": "\\(2^x\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x\\ln2\\)",
+        "ratt": false,
+        "kommentar": "Det är en rät linje med lutningen \\(\\ln2\\). Derivatan är konstant, inte \\(2^x\\ln2\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera varje alternativ. Vilken regel ger faktorn ln 2?</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1669",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Skriv \\(3^x\\) som en potens med basen \\(e\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basbyte: \\(a=e^{\\ln a}\\), så \\(a^x=e^{x\\ln a}\\)</p><div class=\"facit-matte\">\\[3=e^{\\ln3}\\]</div></li><li><p class=\"facit-rubrik\">Potenslagen \\((e^{b})^x=e^{bx}\\)</p><div class=\"facit-matte\">\\[3^x=\\left(e^{\\ln3}\\right)^x=e^{x\\ln3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3^x=e^{x\\ln3}\\)</p></div>",
+    "familj": "Skriva a^x med basen e",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "e^(x*ln(3))",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv först talet 3 som e upphöjt till något.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1670",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket tal \\(a\\) gör att \\(e^{x\\ln5}=a^x\\) för alla \\(x\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen baklänges: \\(e^{x\\ln5}=\\left(e^{\\ln5}\\right)^x\\)</p><p>Exponenten \\(x\\ln5\\) delas upp i \\(\\ln5\\) och \\(x\\).</p></li><li><p class=\"facit-rubrik\">Definitionen av \\(\\ln\\): \\(e^{\\ln5}=5\\)</p><div class=\"facit-matte\">\\[e^{x\\ln5}=5^x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\)</p></div>",
+    "familj": "Skriva a^x med basen e",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv e^(x ln 5) som (e^(ln 5))^x. Vad är e^(ln 5)?</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1671",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=4\\cdot2^x\\). Bestäm \\(f^{\\prime}(0)\\) exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=4\\cdot2^x\\ln2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\) och använd \\(2^0=1\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(0)=4\\cdot1\\cdot\\ln2=4\\ln2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(0)=4\\ln2\\)</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "4*ln(2)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera först. Vad är 2⁰?</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1672",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En population växer enligt \\(N(t)=300\\cdot1{,}5^t\\), där \\(t\\) är tiden i år.</p><p>Hur snabbt växer populationen när \\(t=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[N^{\\prime}(t)=300\\cdot1{,}5^t\\ln1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[N^{\\prime}(0)=300\\ln1{,}5\\approx121{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Populationen växer med cirka 122 individer per år.</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 121.64,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Tillväxthastigheten är derivatan. Derivera och sätt in t = 0.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1673",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För vilket av värdena på \\(a\\) är derivatan av \\(f(x)=a^x\\) negativ?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(a^x)=a^x\\ln a\\)</p><p>Faktorn \\(a^x\\) är alltid positiv, så tecknet bestäms av \\(\\ln a\\).</p></li><li><p class=\"facit-rubrik\">\\(\\ln a\\lt0\\) när \\(0\\lt a\\lt1\\)</p><div class=\"facit-matte\">\\[\\ln0{,}5\\approx-0{,}69\\lt0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=0{,}5\\)</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(a=0{,}5\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(a=2\\)",
+        "ratt": false,
+        "kommentar": "\\(\\ln2\\gt0\\), så derivatan är positiv. Funktionen \\(2^x\\) växer."
+      },
+      {
+        "txt": "\\(a=e\\)",
+        "ratt": false,
+        "kommentar": "\\(\\ln e=1\\gt0\\). Derivatan är \\(e^x\\), som är positiv."
+      },
+      {
+        "txt": "\\(a=0{,}5\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(a=10\\)",
+        "ratt": false,
+        "kommentar": "\\(\\ln10\\gt0\\), så \\(10^x\\) växer och derivatan är positiv."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>aˣ är alltid positivt. Vilken faktor avgör tecknet på derivatan?</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1674",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Derivera \\(f(x)=5\\cdot2^x-3x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[D(5\\cdot2^x)=5\\cdot2^x\\ln2\\]</div></li><li><p class=\"facit-rubrik\">Derivera termen \\(-3x\\)</p><div class=\"facit-matte\">\\[D(-3x)=-3\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop termernas derivator</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=5\\cdot2^x\\ln2-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=5\\cdot2^x\\ln2-3\\)</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "5*2^x*ln(2)-3",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera term för term. Vilken regel gäller för varje term?</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1675",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Derivera \\(f(x)=2^{3x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen: \\(2^{3x}=\\left(2^3\\right)^x=8^x\\)</p><div class=\"facit-matte\">\\[f(x)=8^x\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(a^x)=a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=8^x\\ln8\\]</div></li><li><p class=\"facit-rubrik\">Skriv tillbaka: \\(8^x=2^{3x}\\) och \\(\\ln8=3\\ln2\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3\\ln2\\cdot2^{3x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=3\\ln2\\cdot2^{3x}\\)</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "3*ln(2)*2^(3x)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv om 2^(3x) som en potens med exponenten x.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1676",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En storhet växer enligt \\(N(t)=800e^{0{,}2t}\\).</p><p>Med hur många procent ökar \\(N\\) per tidsenhet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om till formen \\(C\\cdot a^t\\): \\(e^{0{,}2t}=\\left(e^{0{,}2}\\right)^t\\)</p><div class=\"facit-matte\">\\[e^{0{,}2}\\approx1{,}2214\\]</div></li><li><p class=\"facit-rubrik\">Förändringsfaktorn \\(1{,}2214\\) betyder en ökning</p><div class=\"facit-matte\">\\[1{,}2214-1=0{,}2214\\approx22{,}1\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N\\) ökar med cirka \\(22{,}1\\) % per tidsenhet.</p></div>",
+    "familj": "Skriva a^x med basen e",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 22.14,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv modellen som 800 · aᵗ. Vilken förändringsfaktor är a?</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1677",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=10^x\\). Bestäm \\(f^{\\prime}(2)\\) exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(a^x)=a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=10^x\\ln10\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(2)=10^2\\ln10=100\\ln10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(2)=100\\ln10\\)</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "100*ln(10)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera och sätt in x = 2. Låt ln 10 stå kvar.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1678",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till \\(f(x)=0{,}5^x\\) och tangenten i punkten \\(P\\), där \\(x=-1\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\" role=\"img\" aria-label=\"Grafen till f(x) = 0,5^x och tangenten i punkten P där x = −1. Tangenten lutar nedåt.\" style=\"max-width:100%;height:auto\"><title>Grafen till f(x) = 0,5^x och tangenten i punkten P där x = −1. Tangenten lutar nedåt.</title><rect width=\"360\" height=\"280\" fill=\"#fff\"/><line x1=\"80.8\" y1=\"240.0\" x2=\"80.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"138.8\" y1=\"240.0\" x2=\"138.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"196.8\" y1=\"240.0\" x2=\"196.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"254.8\" y1=\"240.0\" x2=\"254.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"312.8\" y1=\"240.0\" x2=\"312.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"189.3\" x2=\"336.0\" y2=\"189.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"157.5\" x2=\"336.0\" y2=\"157.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"125.8\" x2=\"336.0\" y2=\"125.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"94.1\" x2=\"336.0\" y2=\"94.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"62.4\" x2=\"336.0\" y2=\"62.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"30.7\" x2=\"336.0\" y2=\"30.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"221.0\" x2=\"337.0\" y2=\"221.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"346.0,221.0 337.0,225.0 337.0,216.9\" fill=\"#203746\"/><line x1=\"196.8\" y1=\"240.0\" x2=\"196.8\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"196.8,8.0 200.9,17.0 192.8,17.0\" fill=\"#203746\"/><line x1=\"80.8\" y1=\"217.0\" x2=\"80.8\" y2=\"225.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"80.8\" y=\"239.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"138.8\" y1=\"217.0\" x2=\"138.8\" y2=\"225.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"138.8\" y=\"239.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"196.8\" y1=\"217.0\" x2=\"196.8\" y2=\"225.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"254.8\" y1=\"217.0\" x2=\"254.8\" y2=\"225.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"254.8\" y=\"239.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"312.8\" y1=\"217.0\" x2=\"312.8\" y2=\"225.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"312.8\" y=\"239.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"192.8\" y1=\"189.3\" x2=\"200.8\" y2=\"189.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"188.8\" y=\"193.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"192.8\" y1=\"157.5\" x2=\"200.8\" y2=\"157.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"188.8\" y=\"162.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"192.8\" y1=\"125.8\" x2=\"200.8\" y2=\"125.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"188.8\" y=\"130.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"192.8\" y1=\"94.1\" x2=\"200.8\" y2=\"94.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"188.8\" y=\"98.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"192.8\" y1=\"62.4\" x2=\"200.8\" y2=\"62.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"188.8\" y=\"66.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"192.8\" y1=\"30.7\" x2=\"200.8\" y2=\"30.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"188.8\" y=\"35.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"344.0\" y=\"212.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"205.8\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,28.7 47.2,31.4 48.4,34.2 49.6,36.8 50.8,39.5 52.0,42.1 53.2,44.7 54.5,47.2 55.7,49.7 56.9,52.1 58.1,54.5 59.3,56.9 60.5,59.3 61.7,61.6 62.9,63.9 64.1,66.1 65.3,68.4 66.5,70.5 67.8,72.7 69.0,74.8 70.2,76.9 71.4,79.0 72.6,81.0 73.8,83.0 75.0,85.0 76.2,87.0 77.4,88.9 78.6,90.8 79.8,92.6 81.0,94.5 82.2,96.3 83.5,98.1 84.7,99.8 85.9,101.6 87.1,103.3 88.3,105.0 89.5,106.6 90.7,108.3 91.9,109.9 93.1,111.5 94.3,113.1 95.5,114.6 96.8,116.1 98.0,117.6 99.2,119.1 100.4,120.6 101.6,122.0 102.8,123.4 104.0,124.8 105.2,126.2 106.4,127.6 107.6,128.9 108.8,130.2 110.0,131.5 111.2,132.8 112.5,134.1 113.7,135.3 114.9,136.5 116.1,137.8 117.3,139.0 118.5,140.1 119.7,141.3 120.9,142.4 122.1,143.6 123.3,144.7 124.5,145.8 125.8,146.8 127.0,147.9 128.2,148.9 129.4,150.0 130.6,151.0 131.8,152.0 133.0,153.0 134.2,154.0 135.4,154.9 136.6,155.9 137.8,156.8 139.0,157.7 140.2,158.6 141.5,159.5 142.7,160.4 143.9,161.3 145.1,162.1 146.3,163.0 147.5,163.8 148.7,164.6 149.9,165.4 151.1,166.2 152.3,167.0 153.5,167.8 154.8,168.6 156.0,169.3 157.2,170.0 158.4,170.8 159.6,171.5 160.8,172.2 162.0,172.9 163.2,173.6 164.4,174.3 165.6,174.9 166.8,175.6 168.0,176.3 169.2,176.9 170.5,177.5 171.7,178.1 172.9,178.8 174.1,179.4 175.3,180.0 176.5,180.5 177.7,181.1 178.9,181.7 180.1,182.3 181.3,182.8 182.5,183.4 183.8,183.9 185.0,184.4 186.2,185.0 187.4,185.5 188.6,186.0 189.8,186.5 191.0,187.0 192.2,187.5 193.4,187.9 194.6,188.4 195.8,188.9 197.0,189.3 198.2,189.8 199.5,190.2 200.7,190.7 201.9,191.1 203.1,191.6 204.3,192.0 205.5,192.4 206.7,192.8 207.9,193.2 209.1,193.6 210.3,194.0 211.5,194.4 212.8,194.8 214.0,195.1 215.2,195.5 216.4,195.9 217.6,196.2 218.8,196.6 220.0,196.9 221.2,197.3 222.4,197.6 223.6,198.0 224.8,198.3 226.0,198.6 227.2,198.9 228.5,199.2 229.7,199.6 230.9,199.9 232.1,200.2 233.3,200.5 234.5,200.8 235.7,201.1 236.9,201.3 238.1,201.6 239.3,201.9 240.5,202.2 241.8,202.4 243.0,202.7 244.2,203.0 245.4,203.2 246.6,203.5 247.8,203.7 249.0,204.0 250.2,204.2 251.4,204.5 252.6,204.7 253.8,204.9 255.0,205.2 256.2,205.4 257.5,205.6 258.7,205.8 259.9,206.0 261.1,206.3 262.3,206.5 263.5,206.7 264.7,206.9 265.9,207.1 267.1,207.3 268.3,207.5 269.5,207.7 270.8,207.9 272.0,208.1 273.2,208.2 274.4,208.4 275.6,208.6 276.8,208.8 278.0,209.0 279.2,209.1 280.4,209.3 281.6,209.5 282.8,209.6 284.0,209.8 285.2,210.0 286.5,210.1 287.7,210.3 288.9,210.4 290.1,210.6 291.3,210.7 292.5,210.9 293.7,211.0 294.9,211.2 296.1,211.3 297.3,211.4 298.5,211.6 299.8,211.7 301.0,211.8 302.2,212.0 303.4,212.1 304.6,212.2 305.8,212.4 307.0,212.5 308.2,212.6 309.4,212.7 310.6,212.8 311.8,213.0 313.0,213.1 314.2,213.2 315.5,213.3 316.7,213.4 317.9,213.5 319.1,213.6 320.3,213.7 321.5,213.8 322.7,213.9 323.9,214.0 325.1,214.1 326.3,214.2 327.5,214.3 328.8,214.4 330.0,214.5 331.2,214.6 332.4,214.7 333.6,214.8 334.8,214.9 336.0,215.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"46.0,87.2 46.7,87.8 47.5,88.3 48.2,88.9 48.9,89.4 49.7,90.0 50.4,90.6 51.2,91.1 51.9,91.7 52.6,92.2 53.4,92.8 54.1,93.3 54.8,93.9 55.6,94.5 56.3,95.0 57.1,95.6 57.8,96.1 58.5,96.7 59.3,97.3 60.0,97.8 60.7,98.4 61.5,98.9 62.2,99.5 63.0,100.0 63.7,100.6 64.4,101.2 65.2,101.7 65.9,102.3 66.6,102.8 67.4,103.4 68.1,104.0 68.8,104.5 69.6,105.1 70.3,105.6 71.1,106.2 71.8,106.8 72.5,107.3 73.3,107.9 74.0,108.4 74.7,109.0 75.5,109.5 76.2,110.1 77.0,110.7 77.7,111.2 78.4,111.8 79.2,112.3 79.9,112.9 80.6,113.5 81.4,114.0 82.1,114.6 82.9,115.1 83.6,115.7 84.3,116.3 85.1,116.8 85.8,117.4 86.5,117.9 87.3,118.5 88.0,119.0 88.8,119.6 89.5,120.2 90.2,120.7 91.0,121.3 91.7,121.8 92.4,122.4 93.2,123.0 93.9,123.5 94.6,124.1 95.4,124.6 96.1,125.2 96.9,125.8 97.6,126.3 98.3,126.9 99.1,127.4 99.8,128.0 100.5,128.5 101.3,129.1 102.0,129.7 102.8,130.2 103.5,130.8 104.2,131.3 105.0,131.9 105.7,132.5 106.4,133.0 107.2,133.6 107.9,134.1 108.7,134.7 109.4,135.2 110.1,135.8 110.9,136.4 111.6,136.9 112.3,137.5 113.1,138.0 113.8,138.6 114.5,139.2 115.3,139.7 116.0,140.3 116.8,140.8 117.5,141.4 118.2,142.0 119.0,142.5 119.7,143.1 120.4,143.6 121.2,144.2 121.9,144.7 122.7,145.3 123.4,145.9 124.1,146.4 124.9,147.0 125.6,147.5 126.3,148.1 127.1,148.7 127.8,149.2 128.6,149.8 129.3,150.3 130.0,150.9 130.8,151.5 131.5,152.0 132.2,152.6 133.0,153.1 133.7,153.7 134.5,154.2 135.2,154.8 135.9,155.4 136.7,155.9 137.4,156.5 138.1,157.0 138.9,157.6 139.6,158.2 140.3,158.7 141.1,159.3 141.8,159.8 142.6,160.4 143.3,161.0 144.0,161.5 144.8,162.1 145.5,162.6 146.2,163.2 147.0,163.7 147.7,164.3 148.5,164.9 149.2,165.4 149.9,166.0 150.7,166.5 151.4,167.1 152.1,167.7 152.9,168.2 153.6,168.8 154.4,169.3 155.1,169.9 155.8,170.4 156.6,171.0 157.3,171.6 158.0,172.1 158.8,172.7 159.5,173.2 160.2,173.8 161.0,174.4 161.7,174.9 162.5,175.5 163.2,176.0 163.9,176.6 164.7,177.2 165.4,177.7 166.1,178.3 166.9,178.8 167.6,179.4 168.4,179.9 169.1,180.5 169.8,181.1 170.6,181.6 171.3,182.2 172.0,182.7 172.8,183.3 173.5,183.9 174.3,184.4 175.0,185.0 175.7,185.5 176.5,186.1 177.2,186.7 177.9,187.2 178.7,187.8 179.4,188.3 180.1,188.9 180.9,189.4 181.6,190.0 182.4,190.6 183.1,191.1 183.8,191.7 184.6,192.2 185.3,192.8 186.0,193.4 186.8,193.9 187.5,194.5 188.3,195.0 189.0,195.6 189.7,196.1 190.5,196.7 191.2,197.3 191.9,197.8 192.7,198.4 193.4,198.9 194.2,199.5 194.9,200.1 195.6,200.6 196.4,201.2 197.1,201.7 197.8,202.3 198.6,202.9 199.3,203.4 200.1,204.0 200.8,204.5 201.5,205.1 202.3,205.6 203.0,206.2 203.7,206.8 204.5,207.3 205.2,207.9 205.9,208.4 206.7,209.0 207.4,209.6 208.2,210.1 208.9,210.7 209.6,211.2 210.4,211.8 211.1,212.4 211.8,212.9 212.6,213.5 213.3,214.0 214.1,214.6 214.8,215.1 215.5,215.7 216.3,216.3 217.0,216.8 217.7,217.4 218.5,217.9 219.2,218.5 220.0,219.1 220.7,219.6 221.4,220.2 222.2,220.7 222.9,221.3\" fill=\"none\" stroke=\"#b13b19\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"138.8\" cy=\"157.5\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"148.8\" y=\"151.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text><text x=\"289.6\" y=\"190.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text></svg></span><p>Bestäm tangentens lutning.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(a^x)=a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=0{,}5^x\\ln0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=-1\\): \\(0{,}5^{-1}=2\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(-1)=2\\ln0{,}5\\approx-1{,}39\\]</div></li><li><p class=\"facit-rubrik\">Tecknet stämmer med figuren</p><p>Grafen avtar, så tangenten lutar nedåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är cirka \\(-1{,}39\\).</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -1.3863,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Tangentens lutning är derivatan i x = −1. Vad är 0,5 upphöjt till −1?</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1679",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Derivera \\(f(x)=e^{x\\ln3}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(D(e^{kx})=ke^{kx}\\)</p><p>Här är \\(k=\\ln3\\), som är en konstant.</p></li><li><p class=\"facit-rubrik\">Derivera med \\(k=\\ln3\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=\\ln3\\cdot e^{x\\ln3}\\]</div></li><li><p class=\"facit-rubrik\">Basbyte: \\(a=e^{\\ln a}\\), så \\(a^x=e^{x\\ln a}\\)</p><div class=\"facit-matte\">\\[\\ln3\\cdot e^{x\\ln3}=3^x\\ln3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=\\ln3\\cdot e^{x\\ln3}=3^x\\ln3\\)</p></div>",
+    "familj": "Skriva a^x med basen e",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "ln(3)*e^(x*ln(3))",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Exponenten är k · x där k = ln 3.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1680",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett sparbelopp är \\(K(t)=20\\,000\\cdot1{,}03^t\\) kr efter \\(t\\) år.</p><p>Hur snabbt ökar beloppet efter 10 år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[K^{\\prime}(t)=20\\,000\\cdot1{,}03^t\\ln1{,}03\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=10\\)</p><div class=\"facit-matte\">\\[K^{\\prime}(10)=20\\,000\\cdot1{,}03^{10}\\ln1{,}03\\approx794{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Beloppet ökar med cirka 794 kr per år.</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 794.49,
+    "tolerans": 0.5,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr per år",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivatan anger hur snabbt beloppet ökar. Sätt in t = 10.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1681",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Mängden läkemedel i blodet är \\(M(t)=60\\cdot0{,}75^t\\) mg, där \\(t\\) är tiden i timmar.</p><p>Bestäm \\(M^{\\prime}(2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[M^{\\prime}(t)=60\\cdot0{,}75^t\\ln0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=2\\)</p><div class=\"facit-matte\">\\[M^{\\prime}(2)=60\\cdot0{,}5625\\cdot\\ln0{,}75\\approx-9{,}71\\]</div></li><li><p class=\"facit-rubrik\">Tolka tecknet: \\(\\ln0{,}75\\lt0\\)</p><p>Efter 2 timmar minskar mängden med cirka 9,7 mg per timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(M^{\\prime}(2)\\approx-9{,}71\\). Mängden minskar med cirka 9,7 mg per timme.</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -9.709,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera och sätt in t = 2. Varför blir svaret negativt?</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1682",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Funktionen \\(g(t)=6e^{0{,}5t}\\) beskriver en tillväxt. Den kan också skrivas \\(g(t)=6\\cdot a^t\\).</p><p>Ange \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen: \\(e^{0{,}5t}=\\left(e^{0{,}5}\\right)^t\\)</p><div class=\"facit-matte\">\\[a=e^{0{,}5}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(e^{0{,}5}\\)</p><div class=\"facit-matte\">\\[a\\approx1{,}649\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=e^{0{,}5}\\approx1{,}649\\)</p></div>",
+    "familj": "Skriva a^x med basen e",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.6487,
+    "tolerans": 0.0005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv e^(0,5t) som (e^(0,5))ᵗ.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1683",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I tabellen visas några värden för en funktion \\(f(x)=a^x\\).</p><table class=\"data\" style=\"width:100%;max-width:280px\"><thead><tr><th scope=\"col\">\\(x\\)</th><th scope=\"col\">0</th><th scope=\"col\">1</th><th scope=\"col\">2</th></tr></thead><tbody><tr><td style=\"white-space:nowrap;text-align:right\">\\(f(x)\\)</td><td style=\"white-space:nowrap;text-align:right\">1</td><td style=\"white-space:nowrap;text-align:right\">\\(2{,}5\\)</td><td style=\"white-space:nowrap;text-align:right\">\\(6{,}25\\)</td></tr></tbody></table><p>Bestäm \\(f^{\\prime}(1)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basen ur tabellen: \\(f(1)=a^1\\)</p><div class=\"facit-matte\">\\[a=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(a^x)=a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(1)=2{,}5^1\\ln2{,}5\\approx2{,}29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(1)\\approx2{,}29\\)</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2.2907,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken bas har funktionen? Läs av f(1).</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1684",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Derivera a^x",
+    "niva": "C",
+    "poang": "2/1/0",
+    "traningsniva": 3,
+    "arbetsinsats": 3,
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2\\cdot6^x\\).</p><p>a) Bestäm \\(f^{\\prime}(0)\\).</p><p>b) Bestäm \\(f^{\\prime}(1)\\).</p><p>c) För vilket \\(x\\) är \\(f^{\\prime}(x)=100\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2\\cdot6^x\\ln6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(0)=2\\ln6\\approx3{,}58\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(0)\\approx3{,}58\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2\\cdot6^x\\ln6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(1)=12\\ln6\\approx21{,}50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(1)\\approx21{,}50\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[2\\cdot6^x\\ln6=100\\]</div></li><li><p class=\"facit-rubrik\">Lös ut potensen \\(6^x\\)</p><div class=\"facit-matte\">\\[6^x=\\frac{50}{\\ln6}\\approx27{,}906\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera: \\(x=\\frac{\\ln27{,}906}{\\ln6}\\)</p><div class=\"facit-matte\">\\[x\\approx1{,}86\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx1{,}86\\)</p></div></div></div></div>",
+    "ledtrad": "<p>Använd regeln D(C · aˣ) = C · aˣ ln a i alla delar.</p>",
+    "rättSvar": [
+      3.5835,
+      21.5011,
+      1.8579
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      0.005,
+      0.005,
+      0.005
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2\\cdot6^x\\).</p>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "fraga": "Bestäm \\(f^{\\prime}(0)\\).",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2\\cdot6^x\\ln6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(0)=2\\ln6\\approx3{,}58\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(0)\\approx3{,}58\\)</p></div>",
+        "ledtrad": "<p>Derivera och sätt in x = 0. Vad är 6⁰?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "b",
+        "fraga": "Bestäm \\(f^{\\prime}(1)\\).",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2\\cdot6^x\\ln6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(1)=12\\ln6\\approx21{,}50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(1)\\approx21{,}50\\)</p></div>",
+        "ledtrad": "<p>Derivera och sätt in x = 1.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 2,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "c",
+        "fraga": "För vilket \\(x\\) är \\(f^{\\prime}(x)=100\\)?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[2\\cdot6^x\\ln6=100\\]</div></li><li><p class=\"facit-rubrik\">Lös ut potensen \\(6^x\\)</p><div class=\"facit-matte\">\\[6^x=\\frac{50}{\\ln6}\\approx27{,}906\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera: \\(x=\\frac{\\ln27{,}906}{\\ln6}\\)</p><div class=\"facit-matte\">\\[x\\approx1{,}86\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx1{,}86\\)</p></div>",
+        "ledtrad": "<p>Sätt derivatan lika med 100 och lös ut 6ˣ först.</p>",
+        "niva": "C",
+        "poang": "0/1/0",
+        "traningsniva": 3,
+        "arbetsinsats": 2
+      }
+    ],
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1685",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Antalet följare på ett konto är \\(F(t)=100\\cdot3^t\\), där \\(t\\) är tiden i månader.</p><p>Efter hur lång tid ökar antalet följare med 500 per månad?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[F^{\\prime}(t)=100\\cdot3^t\\ln3\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(F^{\\prime}(t)=500\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&100\\cdot3^t\\ln3=500\\\\&3^t=\\frac{5}{\\ln3}\\approx4{,}551\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera: \\(t=\\frac{\\ln4{,}551}{\\ln3}\\)</p><div class=\"facit-matte\">\\[t\\approx1{,}38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 1,38 månader.</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.3794,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "månader",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Tillväxthastigheten är derivatan. Sätt den lika med 500 och lös ut 3ᵗ.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1686",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Tangenten till kurvan \\(y=4^x\\) dras i punkten där \\(x=0{,}5\\).</p><p>Var skär tangenten y-axeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten: \\(4^{0{,}5}=2\\)</p><p>Tangeringspunkten är \\((0{,}5,\\,2)\\).</p></li><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(a^x)=a^x\\ln a\\)</p><div class=\"facit-matte\">\\[y^{\\prime}(0{,}5)=4^{0{,}5}\\ln4=2\\ln4\\approx2{,}773\\]</div></li><li><p class=\"facit-rubrik\">Räta linjens ekvation: \\(y=kx+m\\) genom \\((0{,}5,\\,2)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2=2{,}773\\cdot0{,}5+m\\\\&m\\approx0{,}61\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangenten skär y-axeln där \\(y\\approx0{,}61\\).</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.6137,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm punkten och lutningen. Sätt sedan in punkten i y = kx + m.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1687",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Ett radioaktivt ämne minskar med 12 % per år. Mängden kan skrivas \\(M(t)=M_0e^{kt}\\).</p><p>Bestäm \\(k\\) och ämnets halveringstid.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn: \\(e^{k}=0{,}88\\)</p><div class=\"facit-matte\">\\[k=\\ln0{,}88\\approx-0{,}1278\\]</div></li><li><p class=\"facit-rubrik\">Halveringstid: \\(e^{kt}=0{,}5\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&kt=\\ln0{,}5\\\\&t=\\frac{\\ln0{,}5}{\\ln0{,}88}\\approx5{,}42\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx-0{,}128\\) och halveringstiden är cirka \\(5{,}42\\) år.</p></div>",
+    "familj": "Skriva a^x med basen e",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -0.1278,
+      5.4223
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      0.005,
+      0.005
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "k",
+      "Halveringstid (år)"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>En minskning med 12 % ger faktorn 0,88 per år. Sätt e^(kt) = 0,5.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1688",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>I vilken punkt är tangenten till kurvan \\(y=5^x\\) parallell med linjen \\(y=2x+1\\)? Ange \\(x\\)-koordinaten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella linjer har samma lutning</p><p>Tangentens lutning ska vara 2.</p></li><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(a^x)=a^x\\ln a\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&5^x\\ln5=2\\\\&5^x=\\frac{2}{\\ln5}\\approx1{,}2427\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera: \\(x=\\frac{\\ln1{,}2427}{\\ln5}\\)</p><div class=\"facit-matte\">\\[x\\approx0{,}135\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx0{,}135\\)</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.13499,
+    "tolerans": 0.002,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken lutning har linjen? Sätt derivatan lika med den.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1689",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>En bils värde är \\(V(t)=250\\,000\\cdot0{,}85^t\\) kr, där \\(t\\) är bilens ålder i år.</p><p>När minskar värdet med 20 000 kr per år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[V^{\\prime}(t)=250\\,000\\cdot0{,}85^t\\ln0{,}85\\]</div></li><li><p class=\"facit-rubrik\">Minskningen 20 000 kr per år: \\(V^{\\prime}(t)=-20\\,000\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&250\\,000\\cdot0{,}85^t\\ln0{,}85=-20\\,000\\\\&0{,}85^t\\approx0{,}4923\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera: \\(t=\\frac{\\ln0{,}4923}{\\ln0{,}85}\\)</p><div class=\"facit-matte\">\\[t\\approx4{,}36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När bilen är cirka 4,36 år.</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.3611,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "år",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>En minskning betyder att derivatan är negativ. Sätt V′(t) = −20 000.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1690",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>Två modeller för en tillväxt är \\(A(t)=50e^{0{,}3t}\\) och \\(B(t)=50\\cdot1{,}3^t\\).</p><p>Vilket påstående är sant?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(A\\) med en förändringsfaktor: \\(e^{0{,}3t}=\\left(e^{0{,}3}\\right)^t\\)</p><div class=\"facit-matte\">\\[e^{0{,}3}\\approx1{,}350\\]</div></li><li><p class=\"facit-rubrik\">Jämför förändringsfaktorerna</p><p>\\(1{,}350\\gt1{,}3\\). Båda startar på 50, men \\(A\\) ökar med cirka 35 % per tidsenhet och \\(B\\) med 30 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modell \\(A\\) växer snabbast.</p></div>",
+    "familj": "Skriva a^x med basen e",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Modell \\(A\\) växer snabbast.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Modell \\(B\\) växer snabbast.",
+        "ratt": false,
+        "kommentar": "\\(e^{0{,}3}\\approx1{,}35\\), som är större än \\(1{,}3\\)."
+      },
+      {
+        "txt": "Modellerna växer lika snabbt.",
+        "ratt": false,
+        "kommentar": "\\(e^{0{,}3}\\) är inte lika med \\(1{,}3\\). Talet \\(0{,}3\\) i exponenten är inte en procentsats."
+      },
+      {
+        "txt": "Modell \\(A\\) växer snabbast.",
+        "ratt": true
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv om A så att du kan jämföra förändringsfaktorerna.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1691",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f(x)=a^x\\), där \\(a\\gt0\\), gäller att \\(f^{\\prime}(x)=-f(x)\\) för alla \\(x\\). Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(a^x)=a^x\\ln a\\)</p><div class=\"facit-matte\">\\[a^x\\ln a=-a^x\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(a^x\\), som aldrig är 0</p><div class=\"facit-matte\">\\[\\ln a=-1\\]</div></li><li><p class=\"facit-rubrik\">Definitionen av \\(\\ln\\)</p><div class=\"facit-matte\">\\[a=e^{-1}=\\frac{1}{e}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=\\dfrac{1}{e}\\)</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "1/e",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp derivatan och jämför med −f(x). Vad måste ln a vara?</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1692",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "1/1/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3\\cdot2^x+2\\cdot3^x\\). Bestäm \\(f^{\\prime}(0)\\) och skriv svaret som en enda logaritm.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3\\cdot2^x\\ln2+2\\cdot3^x\\ln3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(0)=3\\ln2+2\\ln3\\]</div></li><li><p class=\"facit-rubrik\">Logaritmlagarna: \\(p\\ln a=\\ln a^p\\) och \\(\\ln a+\\ln b=\\ln ab\\)</p><div class=\"facit-matte\">\\[\\ln2^3+\\ln3^2=\\ln8+\\ln9=\\ln72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(0)=\\ln72\\)</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "ln(72)",
+    "tolerans": null,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera term för term och sätt in x = 0. Använd sedan logaritmlagarna.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1693",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Två populationer växer enligt \\(A(t)=250\\cdot1{,}2^t\\) och \\(B(t)=800\\cdot1{,}1^t\\), där \\(t\\) är tiden i år.</p><p>När växer populationerna lika snabbt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika snabb tillväxt betyder lika derivator</p><div class=\"facit-matte\">\\[250\\cdot1{,}2^t\\ln1{,}2=800\\cdot1{,}1^t\\ln1{,}1\\]</div></li><li><p class=\"facit-rubrik\">Samla potenserna: \\(\\frac{1{,}2^t}{1{,}1^t}=\\left(\\frac{1{,}2}{1{,}1}\\right)^t\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1{,}2}{1{,}1}\\right)^t=\\frac{800\\ln1{,}1}{250\\ln1{,}2}\\approx1{,}6728\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera: \\(t\\ln\\frac{1{,}2}{1{,}1}=\\ln1{,}6728\\)</p><div class=\"facit-matte\">\\[t=\\frac{\\ln1{,}6728}{\\ln\\frac{1{,}2}{1{,}1}}\\approx5{,}91\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 5,91 år.</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5.9132,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "år",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Sätt derivatorna lika. Samla potenserna på ena sidan med en potenslag.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1694",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Tangenten till kurvan \\(y=3^x\\) i punkten där \\(x=a\\) går genom punkten \\((1,\\,0)\\). Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangenten i \\((a,\\,3^a)\\) med lutningen \\(3^a\\ln3\\)</p><div class=\"facit-matte\">\\[y-3^a=3^a\\ln3\\,(x-a)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in punkten \\((1,\\,0)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-3^a=3^a\\ln3\\,(1-a)\\\\&-1=\\ln3\\,(1-a)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=1+\\frac{1}{\\ln3}\\approx1{,}91\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1+\\dfrac{1}{\\ln3}\\approx1{,}91\\)</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.9102,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv tangentens ekvation i punkten (a, 3ᵃ). Sätt in (1, 0) och dela med 3ᵃ.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1695",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För funktionen \\(f(x)=C\\cdot a^x\\), där \\(a\\gt1\\), gäller att \\(f(0)=2\\) och \\(f^{\\prime}(2)=18\\ln3\\). Bestäm \\(C\\) och \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet: \\(f(0)=C\\cdot a^0=C\\)</p><div class=\"facit-matte\">\\[C=2\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(2)=2a^2\\ln a=18\\ln3\\]</div></li><li><p class=\"facit-rubrik\">Pröva \\(a=3\\)</p><div class=\"facit-matte\">\\[2\\cdot3^2\\ln3=18\\ln3\\]</div></li><li><p class=\"facit-rubrik\">Lösningen är den enda: \\(a^2\\ln a\\) växer när \\(a\\gt1\\)</p><p>Därför finns bara en lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=2\\) och \\(a=3\\)</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      3
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "C",
+      "a"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Använd f(0) för att få C. Jämför sedan 2a² ln a med 18 ln 3.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1696",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Tangenten till kurvan \\(y=a^x\\), där \\(a\\gt1\\), i punkten \\((0,\\,1)\\) skär x-axeln där \\(x=-4\\). Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D(a^x)=a^x\\ln a\\)</p><p>Lutningen i \\((0,\\,1)\\) är \\(a^0\\ln a=\\ln a\\), så tangenten är \\(y=1+x\\ln a\\).</p></li><li><p class=\"facit-rubrik\">Tangenten går genom \\((-4,\\,0)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0=1-4\\ln a\\\\&\\ln a=0{,}25\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Definitionen av \\(\\ln\\): \\(\\ln a=0{,}25\\) ger \\(a=e^{0{,}25}\\)</p><div class=\"facit-matte\">\\[a=e^{0{,}25}\\approx1{,}284\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=e^{0{,}25}\\approx1{,}284\\)</p></div>",
+    "familj": "Skriva a^x med basen e",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.284,
+    "tolerans": 0.0005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv tangentens ekvation i (0, 1). Sätt in punkten där den skär x-axeln.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
+  },
+  {
+    "id": "2.1697",
+    "kap": 2,
+    "omr": "derivata_a_x",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Ett sparbelopp växer enligt \\(K(t)=K_0\\cdot1{,}05^t\\) kr, där \\(t\\) är tiden i år. Efter 10 år ökar beloppet med 1 500 kr per år.</p><p>Bestäm startbeloppet \\(K_0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[K^{\\prime}(10)=K_0\\cdot1{,}05^{10}\\ln1{,}05=1\\,500\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(K_0\\)</p><div class=\"facit-matte\">\\[K_0=\\frac{1\\,500}{1{,}05^{10}\\ln1{,}05}\\approx18\\,874\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Startbeloppet är cirka 18 874 kr.</p></div>",
+    "familj": "Derivera a^x",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 18874.09,
+    "tolerans": 1,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp K′(10) = 1 500 och lös ut K₀.</p>",
+    "tillagd": "ma3 derivata_a_x 2026-12-09"
   }
 ];

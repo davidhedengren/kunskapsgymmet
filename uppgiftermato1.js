@@ -191202,5 +191202,1190 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Utveckla (a + 1)³ och förenkla kvoten. Hur många lösningar kan en andragradsekvation ha?</p>",
     "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1794",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till \\(f\\) och tangenten i punkten \\(P\\), där \\(x=2\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"Blå kurva y = f(x) och orange tangent i punkten P = (2, 3). Tangenten går också genom (4, 2).\" style=\"max-width:100%;height:auto\"><title>Blå kurva y = f(x) och orange tangent i punkten P = (2, 3). Tangenten går också genom (4, 2).</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"92.0\" y1=\"260.0\" x2=\"92.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"138.0\" y1=\"260.0\" x2=\"138.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"184.0\" y1=\"260.0\" x2=\"184.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"230.0\" y1=\"260.0\" x2=\"230.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"276.0\" y1=\"260.0\" x2=\"276.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"260.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"322.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"219.7\" x2=\"322.0\" y2=\"219.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"322.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"322.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.7\" x2=\"322.0\" y2=\"98.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"58.3\" x2=\"322.0\" y2=\"58.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"219.7\" x2=\"323.0\" y2=\"219.7\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,219.7 323.0,223.7 323.0,215.6\" fill=\"#203746\"/><line x1=\"92.0\" y1=\"260.0\" x2=\"92.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"92.0,8.0 96.0,17.0 88.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"215.7\" x2=\"46.0\" y2=\"223.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"92.0\" y1=\"215.7\" x2=\"92.0\" y2=\"223.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"138.0\" y1=\"215.7\" x2=\"138.0\" y2=\"223.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"184.0\" y1=\"215.7\" x2=\"184.0\" y2=\"223.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"230.0\" y1=\"215.7\" x2=\"230.0\" y2=\"223.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"276.0\" y1=\"215.7\" x2=\"276.0\" y2=\"223.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"322.0\" y1=\"215.7\" x2=\"322.0\" y2=\"223.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"88.0\" y1=\"260.0\" x2=\"96.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"88.0\" y1=\"219.7\" x2=\"96.0\" y2=\"219.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"88.0\" y1=\"179.3\" x2=\"96.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"88.0\" y1=\"139.0\" x2=\"96.0\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"88.0\" y1=\"98.7\" x2=\"96.0\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"88.0\" y1=\"58.3\" x2=\"96.0\" y2=\"58.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"88.0\" y1=\"18.0\" x2=\"96.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"67.0\" y=\"252.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"74.5\" y=\"171.3\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"74.5\" y=\"131.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"74.5\" y=\"90.7\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"74.5\" y=\"50.3\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"74.5\" y=\"10.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"105.8,93.5 106.6,93.3 107.4,93.0 108.3,92.8 109.1,92.6 109.9,92.3 110.7,92.1 111.6,91.9 112.4,91.7 113.2,91.5 114.0,91.3 114.9,91.1 115.7,91.0 116.5,90.8 117.3,90.6 118.2,90.5 119.0,90.3 119.8,90.2 120.6,90.0 121.5,89.9 122.3,89.8 123.1,89.6 123.9,89.5 124.8,89.4 125.6,89.3 126.4,89.2 127.2,89.1 128.1,89.1 128.9,89.0 129.7,88.9 130.5,88.8 131.3,88.8 132.2,88.7 133.0,88.7 133.8,88.7 134.6,88.6 135.5,88.6 136.3,88.6 137.1,88.6 137.9,88.6 138.8,88.6 139.6,88.6 140.4,88.6 141.2,88.6 142.1,88.7 142.9,88.7 143.7,88.7 144.5,88.8 145.4,88.8 146.2,88.9 147.0,89.0 147.8,89.0 148.7,89.1 149.5,89.2 150.3,89.3 151.1,89.4 152.0,89.5 152.8,89.6 153.6,89.7 154.4,89.9 155.2,90.0 156.1,90.1 156.9,90.3 157.7,90.4 158.5,90.6 159.4,90.8 160.2,90.9 161.0,91.1 161.8,91.3 162.7,91.5 163.5,91.7 164.3,91.9 165.1,92.1 166.0,92.3 166.8,92.5 167.6,92.8 168.4,93.0 169.3,93.2 170.1,93.5 170.9,93.7 171.7,94.0 172.6,94.3 173.4,94.5 174.2,94.8 175.0,95.1 175.9,95.4 176.7,95.7 177.5,96.0 178.3,96.3 179.2,96.7 180.0,97.0 180.8,97.3 181.6,97.7 182.4,98.0 183.3,98.3 184.1,98.7 184.9,99.1 185.7,99.4 186.6,99.8 187.4,100.2 188.2,100.6 189.0,101.0 189.9,101.4 190.7,101.8 191.5,102.2 192.3,102.7 193.2,103.1 194.0,103.5 194.8,104.0 195.6,104.4 196.5,104.9 197.3,105.3 198.1,105.8 198.9,106.3 199.8,106.8 200.6,107.2 201.4,107.7 202.2,108.2 203.1,108.7 203.9,109.3 204.7,109.8 205.5,110.3 206.3,110.8 207.2,111.4 208.0,111.9 208.8,112.5 209.6,113.0 210.5,113.6 211.3,114.2 212.1,114.8 212.9,115.3 213.8,115.9 214.6,116.5 215.4,117.1 216.2,117.8 217.1,118.4 217.9,119.0 218.7,119.6 219.5,120.3 220.4,120.9 221.2,121.6 222.0,122.2 222.8,122.9 223.7,123.5 224.5,124.2 225.3,124.9 226.1,125.6 227.0,126.3 227.8,127.0 228.6,127.7 229.4,128.4 230.2,129.1 231.1,129.9 231.9,130.6 232.7,131.3 233.5,132.1 234.4,132.8 235.2,133.6 236.0,134.4 236.8,135.1 237.7,135.9 238.5,136.7 239.3,137.5 240.1,138.3 241.0,139.1 241.8,139.9 242.6,140.7 243.4,141.6 244.3,142.4 245.1,143.2 245.9,144.1 246.7,144.9 247.6,145.8 248.4,146.6 249.2,147.5 250.0,148.4 250.9,149.3 251.7,150.2 252.5,151.1 253.3,152.0 254.2,152.9 255.0,153.8 255.8,154.7 256.6,155.6 257.4,156.6 258.3,157.5 259.1,158.5 259.9,159.4 260.7,160.4 261.6,161.3 262.4,162.3 263.2,163.3 264.0,164.3 264.9,165.3 265.7,166.3 266.5,167.3 267.3,168.3 268.2,169.3 269.0,170.3 269.8,171.4 270.6,172.4 271.5,173.5 272.3,174.5 273.1,175.6 273.9,176.6 274.8,177.7 275.6,178.8 276.4,179.9 277.2,181.0 278.1,182.1 278.9,183.2 279.7,184.3 280.5,185.4 281.3,186.5 282.2,187.6 283.0,188.8 283.8,189.9 284.6,191.1 285.5,192.2 286.3,193.4 287.1,194.5 287.9,195.7 288.8,196.9 289.6,198.1 290.4,199.3 291.2,200.5 292.1,201.7 292.9,202.9 293.7,204.1 294.5,205.3 295.4,206.6 296.2,207.8 297.0,209.1 297.8,210.3 298.7,211.6 299.5,212.8 300.3,214.1 301.1,215.4 302.0,216.7 302.8,218.0 303.6,219.3\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"110.4,66.4 111.2,66.8 112.1,67.1 112.9,67.5 113.8,67.9 114.6,68.2 115.5,68.6 116.3,69.0 117.1,69.4 118.0,69.7 118.8,70.1 119.7,70.5 120.5,70.8 121.4,71.2 122.2,71.6 123.0,71.9 123.9,72.3 124.7,72.7 125.6,73.1 126.4,73.4 127.3,73.8 128.1,74.2 129.0,74.5 129.8,74.9 130.6,75.3 131.5,75.6 132.3,76.0 133.2,76.4 134.0,76.8 134.9,77.1 135.7,77.5 136.5,77.9 137.4,78.2 138.2,78.6 139.1,79.0 139.9,79.3 140.8,79.7 141.6,80.1 142.4,80.4 143.3,80.8 144.1,81.2 145.0,81.6 145.8,81.9 146.7,82.3 147.5,82.7 148.3,83.0 149.2,83.4 150.0,83.8 150.9,84.1 151.7,84.5 152.6,84.9 153.4,85.3 154.3,85.6 155.1,86.0 155.9,86.4 156.8,86.7 157.6,87.1 158.5,87.5 159.3,87.8 160.2,88.2 161.0,88.6 161.8,89.0 162.7,89.3 163.5,89.7 164.4,90.1 165.2,90.4 166.1,90.8 166.9,91.2 167.7,91.5 168.6,91.9 169.4,92.3 170.3,92.7 171.1,93.0 172.0,93.4 172.8,93.8 173.6,94.1 174.5,94.5 175.3,94.9 176.2,95.2 177.0,95.6 177.9,96.0 178.7,96.3 179.6,96.7 180.4,97.1 181.2,97.5 182.1,97.8 182.9,98.2 183.8,98.6 184.6,98.9 185.5,99.3 186.3,99.7 187.1,100.0 188.0,100.4 188.8,100.8 189.7,101.2 190.5,101.5 191.4,101.9 192.2,102.3 193.0,102.6 193.9,103.0 194.7,103.4 195.6,103.7 196.4,104.1 197.3,104.5 198.1,104.9 198.9,105.2 199.8,105.6 200.6,106.0 201.5,106.3 202.3,106.7 203.2,107.1 204.0,107.4 204.9,107.8 205.7,108.2 206.5,108.5 207.4,108.9 208.2,109.3 209.1,109.7 209.9,110.0 210.8,110.4 211.6,110.8 212.4,111.1 213.3,111.5 214.1,111.9 215.0,112.2 215.8,112.6 216.7,113.0 217.5,113.4 218.3,113.7 219.2,114.1 220.0,114.5 220.9,114.8 221.7,115.2 222.6,115.6 223.4,115.9 224.2,116.3 225.1,116.7 225.9,117.1 226.8,117.4 227.6,117.8 228.5,118.2 229.3,118.5 230.2,118.9 231.0,119.3 231.8,119.6 232.7,120.0 233.5,120.4 234.4,120.7 235.2,121.1 236.1,121.5 236.9,121.9 237.7,122.2 238.6,122.6 239.4,123.0 240.3,123.3 241.1,123.7 242.0,124.1 242.8,124.4 243.6,124.8 244.5,125.2 245.3,125.6 246.2,125.9 247.0,126.3 247.9,126.7 248.7,127.0 249.5,127.4 250.4,127.8 251.2,128.1 252.1,128.5 252.9,128.9 253.8,129.3 254.6,129.6 255.5,130.0 256.3,130.4 257.1,130.7 258.0,131.1 258.8,131.5 259.7,131.8 260.5,132.2 261.4,132.6 262.2,132.9 263.0,133.3 263.9,133.7 264.7,134.1 265.6,134.4 266.4,134.8 267.3,135.2 268.1,135.5 268.9,135.9 269.8,136.3 270.6,136.6 271.5,137.0 272.3,137.4 273.2,137.8 274.0,138.1 274.9,138.5 275.7,138.9 276.5,139.2 277.4,139.6 278.2,140.0 279.1,140.3 279.9,140.7 280.8,141.1 281.6,141.5 282.4,141.8 283.3,142.2 284.1,142.6 285.0,142.9 285.8,143.3 286.7,143.7 287.5,144.0 288.3,144.4 289.2,144.8 290.0,145.2 290.9,145.5 291.7,145.9 292.6,146.3 293.4,146.6 294.2,147.0 295.1,147.4 295.9,147.7 296.8,148.1 297.6,148.5 298.5,148.8 299.3,149.2 300.1,149.6 301.0,150.0 301.8,150.3 302.7,150.7 303.5,151.1 304.4,151.4 305.2,151.8 306.1,152.2 306.9,152.5 307.7,152.9 308.6,153.3 309.4,153.7 310.3,154.0 311.1,154.4 312.0,154.8 312.8,155.1\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"184.0\" cy=\"98.7\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"192.0\" y=\"88.7\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text><rect x=\"36.0\" y=\"225.7\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"132.0\" y=\"225.7\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"178.0\" y=\"225.7\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"224.0\" y=\"225.7\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"270.0\" y=\"225.7\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"316.0\" y=\"225.7\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"46.0\" y=\"237.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"138.0\" y=\"237.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"184.0\" y=\"237.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"230.0\" y=\"237.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"276.0\" y=\"237.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"322.0\" y=\"237.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"84.0\" y=\"264.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"84.0\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"84.0\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"84.0\" y=\"103.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"84.0\" y=\"62.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"84.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"330.0\" y=\"210.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"101.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Bestäm \\(f^{\\prime}(2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><p>Läs av två punkter på tangenten, till exempel \\(P=(2,\\,3)\\) och \\((4,\\,2)\\).</p></li><li><p class=\"facit-rubrik\">Räkna ut lutningen</p><div class=\"facit-matte\">\\[k=\\frac{2-3}{4-2}=\\frac{-1}{2}=-0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(2)=-0{,}5\\)</p></div>",
+    "familj": "Derivata som tangentens lutning",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -0.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivatan i x = 2 är lutningen för den orange linjen. Läs av två punkter där linjen går genom rutkryss.</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1795",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Tangenten till grafen till \\(f\\) i punkten där \\(x=-1\\) har ekvationen \\(y=-4x+2\\). Bestäm \\(f^{\\prime}(-1)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><p>Tangenten \\(y=kx+m\\) har lutningen \\(k=-4\\).</p></li><li><p class=\"facit-rubrik\">Derivatan är lika med lutningen</p><div class=\"facit-matte\">\\[f^{\\prime}(-1)=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(-1)=-4\\)</p></div>",
+    "familj": "Derivata som tangentens lutning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket tal i tangentens ekvation anger lutningen?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1796",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Antalet följare på ett konto är \\(N(t)\\), där \\(t\\) är tiden i dagar. Det gäller att \\(N^{\\prime}(10)=250\\). Vad betyder det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är den momentana förändringshastigheten: \\(f^{\\prime}(a)\\)</p><p>\\(N^{\\prime}(10)\\) är hur snabbt antalet följare ändras just när \\(t=10\\). Enheten är följare per dag.</p></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Efter 10 dagar ökar antalet följare med 250 följare per dag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 10 dagar ökar antalet följare med 250 per dag.</p></div>",
+    "familj": "Derivata som förändringshastighet",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Efter 10 dagar ökar antalet följare med 250 per dag",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Efter 10 dagar har kontot 250 följare",
+        "ratt": false,
+        "kommentar": "Det är N(10) som är antalet följare. N′(10) är hur snabbt antalet ändras."
+      },
+      {
+        "txt": "Efter 10 dagar ökar antalet följare med 250 per dag",
+        "ratt": true
+      },
+      {
+        "txt": "Under de första 10 dagarna ökade antalet med 250",
+        "ratt": false,
+        "kommentar": "Det skulle vara en total ökning. Derivatan gäller ett ögonblick och har enheten följare per dag."
+      },
+      {
+        "txt": "Det tar 10 dagar att få 250 följare",
+        "ratt": false,
+        "kommentar": "Talet 10 är tidpunkten, inte hur lång tid något tar."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivatan är en förändringshastighet. Vilken enhet har den här?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1797",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För en funktion \\(f\\) gäller att \\(f^{\\prime}(3)=0\\). Vad gäller för tangenten till grafen i punkten där \\(x=3\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><p>Lutningen är 0, så tangenten varken stiger eller sjunker.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Tangenten är parallell med \\(x\\)-axeln och har en ekvation av formen \\(y=c\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangenten är parallell med \\(x\\)-axeln.</p></div>",
+    "familj": "Derivata som tangentens lutning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Tangenten är parallell med \\(x\\)-axeln",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Tangenten går genom origo",
+        "ratt": false,
+        "kommentar": "Lutningen säger inget om var linjen skär axlarna."
+      },
+      {
+        "txt": "Tangenten är parallell med \\(y\\)-axeln",
+        "ratt": false,
+        "kommentar": "En sådan linje har ingen lutning alls. Lutningen 0 betyder att linjen inte stiger."
+      },
+      {
+        "txt": "Tangenten är parallell med \\(x\\)-axeln",
+        "ratt": true
+      },
+      {
+        "txt": "Tangenten skär \\(x\\)-axeln i \\(x=3\\)",
+        "ratt": false,
+        "kommentar": "Det skulle betyda att f(3) = 0. Här är det derivatan som är 0."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken lutning har en linje som varken stiger eller sjunker?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1798",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En bil har kört \\(s(t)\\) meter efter \\(t\\) sekunder. Det gäller att \\(s^{\\prime}(4)=18\\). Hur fort kör bilen när \\(t=4\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är den momentana förändringshastigheten: \\(f^{\\prime}(a)\\)</p><p>Derivatan av sträckan är hastigheten. Enheten är meter per sekund.</p></li><li><p class=\"facit-rubrik\">Tolkning</p><div class=\"facit-matte\">\\[s^{\\prime}(4)=18\\ \\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bilen kör 18 m/s.</p></div>",
+    "familj": "Derivata som förändringshastighet",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 18,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad beskriver derivatan av sträckan?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1799",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Volymen vatten i en pool är \\(V(t)\\) liter, där \\(t\\) är tiden i minuter. Vilken enhet har \\(V^{\\prime}(t)\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan har enheten \\(\\dfrac{\\text{enheten för }V}{\\text{enheten för }t}\\)</p><p>Derivatan säger hur många liter volymen ändras med per minut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Liter per minut.</p></div>",
+    "familj": "Derivata som förändringshastighet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "liter per minut",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "liter",
+        "ratt": false,
+        "kommentar": "Det är enheten för V(t), inte för förändringshastigheten."
+      },
+      {
+        "txt": "minuter per liter",
+        "ratt": false,
+        "kommentar": "Kvoten är upp och ned. Det är volymen som ändras per tidsenhet."
+      },
+      {
+        "txt": "liter per minut",
+        "ratt": true
+      },
+      {
+        "txt": "liter · minut",
+        "ratt": false,
+        "kommentar": "Derivatan är en kvot, inte en produkt."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivatan är en kvot mellan en ändring i V och en ändring i t.</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1800",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till \\(f\\) och tangenten i punkten \\(P\\), där \\(x=1\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"Blå kurva y = f(x) och orange tangent i punkten P = (1, 3). Tangenten går genom (−1, 0) och (3, 6).\" style=\"max-width:100%;height:auto\"><title>Blå kurva y = f(x) och orange tangent i punkten P = (1, 3). Tangenten går genom (−1, 0) och (3, 6).</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"101.2\" y1=\"260.0\" x2=\"101.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"156.4\" y1=\"260.0\" x2=\"156.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"211.6\" y1=\"260.0\" x2=\"211.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"266.8\" y1=\"260.0\" x2=\"266.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"260.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"322.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"233.1\" x2=\"322.0\" y2=\"233.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"206.2\" x2=\"322.0\" y2=\"206.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"322.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"152.4\" x2=\"322.0\" y2=\"152.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"125.6\" x2=\"322.0\" y2=\"125.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.7\" x2=\"322.0\" y2=\"98.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"71.8\" x2=\"322.0\" y2=\"71.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"44.9\" x2=\"322.0\" y2=\"44.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"206.2\" x2=\"323.0\" y2=\"206.2\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,206.2 323.0,210.3 323.0,202.2\" fill=\"#203746\"/><line x1=\"156.4\" y1=\"260.0\" x2=\"156.4\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"156.4,8.0 160.5,17.0 152.3,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"202.2\" x2=\"46.0\" y2=\"210.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"101.2\" y1=\"202.2\" x2=\"101.2\" y2=\"210.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"156.4\" y1=\"202.2\" x2=\"156.4\" y2=\"210.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"211.6\" y1=\"202.2\" x2=\"211.6\" y2=\"210.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"266.8\" y1=\"202.2\" x2=\"266.8\" y2=\"210.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"322.0\" y1=\"202.2\" x2=\"322.0\" y2=\"210.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"152.4\" y1=\"260.0\" x2=\"160.4\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"152.4\" y1=\"233.1\" x2=\"160.4\" y2=\"233.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"152.4\" y1=\"206.2\" x2=\"160.4\" y2=\"206.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"152.4\" y1=\"179.3\" x2=\"160.4\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"152.4\" y1=\"152.4\" x2=\"160.4\" y2=\"152.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"152.4\" y1=\"125.6\" x2=\"160.4\" y2=\"125.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"152.4\" y1=\"98.7\" x2=\"160.4\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"152.4\" y1=\"71.8\" x2=\"160.4\" y2=\"71.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"152.4\" y1=\"44.9\" x2=\"160.4\" y2=\"44.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"152.4\" y1=\"18.0\" x2=\"160.4\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"131.4\" y=\"252.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"131.4\" y=\"225.1\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"162.4\" y=\"171.3\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"138.9\" y=\"117.6\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"138.9\" y=\"90.7\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"138.9\" y=\"63.8\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"138.9\" y=\"36.9\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"138.9\" y=\"10.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"46.0,125.6 47.1,126.4 48.3,127.2 49.5,128.0 50.6,128.8 51.8,129.6 52.9,130.4 54.0,131.2 55.2,131.9 56.4,132.6 57.5,133.4 58.7,134.1 59.8,134.8 60.9,135.5 62.1,136.2 63.2,136.8 64.4,137.5 65.6,138.2 66.7,138.8 67.8,139.4 69.0,140.0 70.2,140.6 71.3,141.2 72.5,141.8 73.6,142.4 74.8,142.9 75.9,143.5 77.0,144.0 78.2,144.5 79.3,145.0 80.5,145.5 81.7,146.0 82.8,146.5 84.0,146.9 85.1,147.4 86.2,147.8 87.4,148.2 88.6,148.7 89.7,149.1 90.8,149.5 92.0,149.8 93.1,150.2 94.3,150.6 95.5,150.9 96.6,151.2 97.8,151.6 98.9,151.9 100.0,152.2 101.2,152.4 102.3,152.7 103.5,153.0 104.7,153.2 105.8,153.5 107.0,153.7 108.1,153.9 109.2,154.1 110.4,154.3 111.5,154.5 112.7,154.7 113.9,154.8 115.0,155.0 116.1,155.1 117.3,155.2 118.5,155.3 119.6,155.4 120.8,155.5 121.9,155.6 123.0,155.7 124.2,155.7 125.3,155.8 126.5,155.8 127.7,155.8 128.8,155.8 129.9,155.8 131.1,155.8 132.2,155.8 133.4,155.7 134.6,155.7 135.7,155.6 136.8,155.5 138.0,155.4 139.2,155.3 140.3,155.2 141.4,155.1 142.6,155.0 143.8,154.8 144.9,154.7 146.1,154.5 147.2,154.3 148.4,154.1 149.5,153.9 150.6,153.7 151.8,153.5 152.9,153.2 154.1,153.0 155.2,152.7 156.4,152.4 157.6,152.2 158.7,151.9 159.8,151.6 161.0,151.2 162.1,150.9 163.3,150.6 164.4,150.2 165.6,149.8 166.8,149.5 167.9,149.1 169.1,148.7 170.2,148.2 171.4,147.8 172.5,147.4 173.7,146.9 174.8,146.5 175.9,146.0 177.1,145.5 178.2,145.0 179.4,144.5 180.5,144.0 181.7,143.5 182.8,142.9 184.0,142.4 185.2,141.8 186.3,141.2 187.4,140.6 188.6,140.0 189.7,139.4 190.9,138.8 192.1,138.2 193.2,137.5 194.3,136.8 195.5,136.2 196.6,135.5 197.8,134.8 199.0,134.1 200.1,133.4 201.2,132.6 202.4,131.9 203.5,131.2 204.7,130.4 205.9,129.6 207.0,128.8 208.2,128.0 209.3,127.2 210.4,126.4 211.6,125.6 212.8,124.7 213.9,123.9 215.1,123.0 216.2,122.1 217.3,121.2 218.5,120.3 219.7,119.4 220.8,118.5 221.9,117.5 223.1,116.6 224.2,115.6 225.4,114.6 226.6,113.6 227.7,112.6 228.8,111.6 230.0,110.6 231.1,109.6 232.3,108.5 233.5,107.5 234.6,106.4 235.8,105.3 236.9,104.2 238.0,103.1 239.2,102.0 240.4,100.9 241.5,99.8 242.7,98.6 243.8,97.5 244.9,96.3 246.1,95.1 247.3,93.9 248.4,92.7 249.6,91.5 250.7,90.2 251.8,89.0 253.0,87.7 254.2,86.5 255.3,85.2 256.4,83.9 257.6,82.6 258.8,81.3 259.9,80.0 261.1,78.6 262.2,77.3 263.4,75.9 264.5,74.6 265.6,73.2 266.8,71.8 267.9,70.4 269.1,69.0 270.2,67.5 271.4,66.1 272.6,64.6 273.7,63.2 274.9,61.7 276.0,60.2 277.1,58.7 278.3,57.2 279.5,55.7 280.6,54.1 281.8,52.6 282.9,51.0 284.1,49.5 285.2,47.9 286.4,46.3 287.5,44.7 288.6,43.1 289.8,41.4 290.9,39.8 292.1,38.1 293.2,36.5 294.4,34.8 295.5,33.1 296.7,31.4 297.9,29.7 299.0,28.0 300.1,26.3 301.3,24.5 302.4,22.8 303.6,21.0 304.8,19.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"46.0,246.6 47.3,245.6 48.6,244.7 49.9,243.7 51.2,242.8 52.4,241.8 53.7,240.9 55.0,240.0 56.3,239.0 57.6,238.1 58.9,237.1 60.2,236.2 61.5,235.3 62.7,234.3 64.0,233.4 65.3,232.4 66.6,231.5 67.9,230.6 69.2,229.6 70.5,228.7 71.8,227.7 73.0,226.8 74.3,225.9 75.6,224.9 76.9,224.0 78.2,223.0 79.5,222.1 80.8,221.1 82.1,220.2 83.4,219.3 84.6,218.3 85.9,217.4 87.2,216.4 88.5,215.5 89.8,214.6 91.1,213.6 92.4,212.7 93.7,211.7 94.9,210.8 96.2,209.9 97.5,208.9 98.8,208.0 100.1,207.0 101.4,206.1 102.7,205.1 104.0,204.2 105.2,203.3 106.5,202.3 107.8,201.4 109.1,200.4 110.4,199.5 111.7,198.6 113.0,197.6 114.3,196.7 115.6,195.7 116.8,194.8 118.1,193.9 119.4,192.9 120.7,192.0 122.0,191.0 123.3,190.1 124.6,189.1 125.9,188.2 127.1,187.3 128.4,186.3 129.7,185.4 131.0,184.4 132.3,183.5 133.6,182.6 134.9,181.6 136.2,180.7 137.4,179.7 138.7,178.8 140.0,177.9 141.3,176.9 142.6,176.0 143.9,175.0 145.2,174.1 146.5,173.1 147.8,172.2 149.0,171.3 150.3,170.3 151.6,169.4 152.9,168.4 154.2,167.5 155.5,166.6 156.8,165.6 158.1,164.7 159.3,163.7 160.6,162.8 161.9,161.9 163.2,160.9 164.5,160.0 165.8,159.0 167.1,158.1 168.4,157.1 169.6,156.2 170.9,155.3 172.2,154.3 173.5,153.4 174.8,152.4 176.1,151.5 177.4,150.6 178.7,149.6 180.0,148.7 181.2,147.7 182.5,146.8 183.8,145.9 185.1,144.9 186.4,144.0 187.7,143.0 189.0,142.1 190.3,141.2 191.5,140.2 192.8,139.3 194.1,138.3 195.4,137.4 196.7,136.4 198.0,135.5 199.3,134.6 200.6,133.6 201.8,132.7 203.1,131.7 204.4,130.8 205.7,129.9 207.0,128.9 208.3,128.0 209.6,127.0 210.9,126.1 212.2,125.2 213.4,124.2 214.7,123.3 216.0,122.3 217.3,121.4 218.6,120.4 219.9,119.5 221.2,118.6 222.5,117.6 223.7,116.7 225.0,115.7 226.3,114.8 227.6,113.9 228.9,112.9 230.2,112.0 231.5,111.0 232.8,110.1 234.0,109.2 235.3,108.2 236.6,107.3 237.9,106.3 239.2,105.4 240.5,104.4 241.8,103.5 243.1,102.6 244.4,101.6 245.6,100.7 246.9,99.7 248.2,98.8 249.5,97.9 250.8,96.9 252.1,96.0 253.4,95.0 254.7,94.1 255.9,93.2 257.2,92.2 258.5,91.3 259.8,90.3 261.1,89.4 262.4,88.4 263.7,87.5 265.0,86.6 266.2,85.6 267.5,84.7 268.8,83.7 270.1,82.8 271.4,81.9 272.7,80.9 274.0,80.0 275.3,79.0 276.6,78.1 277.8,77.2 279.1,76.2 280.4,75.3 281.7,74.3 283.0,73.4 284.3,72.5 285.6,71.5 286.9,70.6 288.1,69.6 289.4,68.7 290.7,67.7 292.0,66.8 293.3,65.9 294.6,64.9 295.9,64.0 297.2,63.0 298.4,62.1 299.7,61.2 301.0,60.2 302.3,59.3 303.6,58.3 304.9,57.4 306.2,56.5 307.5,55.5 308.8,54.6 310.0,53.6 311.3,52.7 312.6,51.7 313.9,50.8 315.2,49.9 316.5,48.9 317.8,48.0 319.1,47.0 320.3,46.1 321.6,45.2 322.9,44.2 324.2,43.3 325.5,42.3 326.8,41.4 328.1,40.5 329.4,39.5 330.6,38.6 331.9,37.6 333.2,36.7 334.5,35.7 335.8,34.8 337.1,33.9 338.4,32.9 339.7,32.0 341.0,31.0 342.2,30.1 343.5,29.2 344.8,28.2 346.1,27.3 347.4,26.3 348.7,25.4 350.0,24.5 351.3,23.5 352.5,22.6 353.8,21.6 355.1,20.7\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"211.6\" cy=\"125.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"221.6\" y=\"141.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text><rect x=\"36.0\" y=\"212.2\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"205.6\" y=\"212.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"260.8\" y=\"212.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"316.0\" y=\"212.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"46.0\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"211.6\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"266.8\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"322.0\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"148.4\" y=\"264.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"148.4\" y=\"237.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"164.4\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"148.4\" y=\"130.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"148.4\" y=\"103.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"148.4\" y=\"76.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"148.4\" y=\"49.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"148.4\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"330.0\" y=\"197.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"165.4\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Bestäm \\(f^{\\prime}(1)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><p>Läs av två punkter på tangenten, till exempel \\((-1,\\,0)\\) och \\((3,\\,6)\\).</p></li><li><p class=\"facit-rubrik\">Räkna ut lutningen</p><div class=\"facit-matte\">\\[k=\\frac{6-0}{3-(-1)}=\\frac64=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(1)=1{,}5\\)</p></div>",
+    "familj": "Derivata som tangentens lutning",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Följ den orange linjen. Var går den genom rutkryss?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1801",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Temperaturen i ett rum är \\(T(t)\\) °C, där \\(t\\) är tiden i minuter. Det gäller att \\(T^{\\prime}(20)=-0{,}4\\). Uppskatta hur mycket temperaturen sjunker under minuten efter \\(t=20\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är den momentana förändringshastigheten: \\(f^{\\prime}(a)\\)</p><p>Temperaturen sjunker med 0,4 °C per minut just när t = 20.</p></li><li><p class=\"facit-rubrik\">Under en minut</p><p>Om hastigheten är nästan densamma under minuten sjunker temperaturen med 0,4 °C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen sjunker med 0,4 °C.</p></div>",
+    "familj": "Derivata som förändringshastighet",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°C",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivatan har enheten °C per minut. Vad blir det på en minut?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1802",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Grafen till \\(f\\) är den räta linjen \\(y=0{,}75x-4\\). Bestäm \\(f^{\\prime}(7)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><p>För en rät linje är tangenten linjen själv, och lutningen är densamma överallt.</p></li><li><p class=\"facit-rubrik\">Lutningen</p><div class=\"facit-matte\">\\[f^{\\prime}(7)=0{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(7)=0{,}75\\)</p></div>",
+    "familj": "Derivata som tangentens lutning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.75,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken lutning har en rät linje i olika punkter?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1803",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett företags vinst är \\(V(x)\\) kronor när det säljer \\(x\\) varor. Det gäller att \\(V^{\\prime}(200)=-15\\). Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är den momentana förändringshastigheten: \\(f^{\\prime}(a)\\)</p><p>Vid 200 varor ändras vinsten med −15 kr per extra vara.</p></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Om företaget säljer en vara till minskar vinsten med cirka 15 kr. Det lönar sig inte att sälja fler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinsten minskar med cirka 15 kr för varje extra vara.</p></div>",
+    "familj": "Derivata som förändringshastighet",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Vinsten minskar med cirka 15 kr för varje extra vara",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Företaget går med 15 kr i förlust",
+        "ratt": false,
+        "kommentar": "Det är V(200) som är vinsten. Derivatan säger hur vinsten ändras."
+      },
+      {
+        "txt": "Vinsten ökar med 15 kr för varje extra vara",
+        "ratt": false,
+        "kommentar": "Minustecknet betyder att vinsten minskar."
+      },
+      {
+        "txt": "Vinsten minskar med cirka 15 kr för varje extra vara",
+        "ratt": true
+      },
+      {
+        "txt": "Varje vara kostar 15 kr att tillverka",
+        "ratt": false,
+        "kommentar": "Derivatan av vinsten säger inget direkt om tillverkningskostnaden."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad betyder minustecknet för vinsten?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1804",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till \\(f\\) med punkterna \\(A\\), \\(B\\) och \\(C\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 280\" width=\"320\" height=\"280\" role=\"img\" aria-label=\"En kurva med högsta punkt B = (2, 4). Punkten A ligger till vänster där kurvan stiger, och C till höger där den sjunker.\" style=\"max-width:100%;height:auto\"><title>En kurva med högsta punkt B = (2, 4). Punkten A ligger till vänster där kurvan stiger, och C till höger där den sjunker.</title><rect width=\"320\" height=\"280\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"88.7\" y1=\"240.0\" x2=\"88.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"131.3\" y1=\"240.0\" x2=\"131.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"174.0\" y1=\"240.0\" x2=\"174.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"216.7\" y1=\"240.0\" x2=\"216.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"259.3\" y1=\"240.0\" x2=\"259.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"302.0\" y1=\"240.0\" x2=\"302.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"302.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"203.0\" x2=\"302.0\" y2=\"203.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"166.0\" x2=\"302.0\" y2=\"166.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"129.0\" x2=\"302.0\" y2=\"129.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"92.0\" x2=\"302.0\" y2=\"92.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"55.0\" x2=\"302.0\" y2=\"55.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"302.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"203.0\" x2=\"303.0\" y2=\"203.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"312.0,203.0 303.0,207.1 303.0,198.9\" fill=\"#203746\"/><line x1=\"88.7\" y1=\"240.0\" x2=\"88.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"88.7,8.0 92.7,17.0 84.6,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"199.0\" x2=\"46.0\" y2=\"207.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"88.7\" y1=\"199.0\" x2=\"88.7\" y2=\"207.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"131.3\" y1=\"199.0\" x2=\"131.3\" y2=\"207.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"174.0\" y1=\"199.0\" x2=\"174.0\" y2=\"207.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"216.7\" y1=\"199.0\" x2=\"216.7\" y2=\"207.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"259.3\" y1=\"199.0\" x2=\"259.3\" y2=\"207.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"302.0\" y1=\"199.0\" x2=\"302.0\" y2=\"207.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"84.7\" y1=\"240.0\" x2=\"92.7\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"84.7\" y1=\"203.0\" x2=\"92.7\" y2=\"203.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"84.7\" y1=\"166.0\" x2=\"92.7\" y2=\"166.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"84.7\" y1=\"129.0\" x2=\"92.7\" y2=\"129.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"84.7\" y1=\"92.0\" x2=\"92.7\" y2=\"92.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"84.7\" y1=\"55.0\" x2=\"92.7\" y2=\"55.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"84.7\" y1=\"18.0\" x2=\"92.7\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"63.7\" y=\"232.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"94.7\" y=\"158.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"71.2\" y=\"121.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"71.2\" y=\"84.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"71.2\" y=\"47.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"71.2\" y=\"10.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"67.3,170.6 68.2,168.7 69.1,166.8 70.0,164.9 70.9,163.0 71.8,161.2 72.7,159.4 73.6,157.5 74.4,155.7 75.3,153.9 76.2,152.2 77.1,150.4 78.0,148.7 78.9,146.9 79.8,145.2 80.7,143.5 81.6,141.8 82.4,140.2 83.3,138.5 84.2,136.9 85.1,135.3 86.0,133.7 86.9,132.1 87.8,130.5 88.7,129.0 89.6,127.5 90.4,125.9 91.3,124.4 92.2,123.0 93.1,121.5 94.0,120.0 94.9,118.6 95.8,117.2 96.7,115.8 97.6,114.4 98.4,113.0 99.3,111.7 100.2,110.3 101.1,109.0 102.0,107.7 102.9,106.4 103.8,105.1 104.7,103.9 105.6,102.6 106.4,101.4 107.3,100.2 108.2,99.0 109.1,97.8 110.0,96.6 110.9,95.5 111.8,94.3 112.7,93.2 113.6,92.1 114.4,91.0 115.3,90.0 116.2,88.9 117.1,87.9 118.0,86.9 118.9,85.9 119.8,84.9 120.7,83.9 121.6,83.0 122.4,82.0 123.3,81.1 124.2,80.2 125.1,79.3 126.0,78.4 126.9,77.6 127.8,76.7 128.7,75.9 129.6,75.1 130.4,74.3 131.3,73.5 132.2,72.7 133.1,72.0 134.0,71.3 134.9,70.5 135.8,69.8 136.7,69.2 137.6,68.5 138.4,67.8 139.3,67.2 140.2,66.6 141.1,66.0 142.0,65.4 142.9,64.8 143.8,64.3 144.7,63.7 145.6,63.2 146.4,62.7 147.3,62.2 148.2,61.8 149.1,61.3 150.0,60.9 150.9,60.4 151.8,60.0 152.7,59.6 153.6,59.2 154.4,58.9 155.3,58.5 156.2,58.2 157.1,57.9 158.0,57.6 158.9,57.3 159.8,57.1 160.7,56.8 161.6,56.6 162.4,56.4 163.3,56.2 164.2,56.0 165.1,55.8 166.0,55.7 166.9,55.5 167.8,55.4 168.7,55.3 169.6,55.2 170.4,55.1 171.3,55.1 172.2,55.0 173.1,55.0 174.0,55.0 174.9,55.0 175.8,55.0 176.7,55.1 177.6,55.1 178.4,55.2 179.3,55.3 180.2,55.4 181.1,55.5 182.0,55.7 182.9,55.8 183.8,56.0 184.7,56.2 185.6,56.4 186.4,56.6 187.3,56.8 188.2,57.1 189.1,57.3 190.0,57.6 190.9,57.9 191.8,58.2 192.7,58.5 193.6,58.9 194.4,59.2 195.3,59.6 196.2,60.0 197.1,60.4 198.0,60.9 198.9,61.3 199.8,61.8 200.7,62.2 201.6,62.7 202.4,63.2 203.3,63.7 204.2,64.3 205.1,64.8 206.0,65.4 206.9,66.0 207.8,66.6 208.7,67.2 209.6,67.8 210.4,68.5 211.3,69.2 212.2,69.8 213.1,70.5 214.0,71.3 214.9,72.0 215.8,72.7 216.7,73.5 217.6,74.3 218.4,75.1 219.3,75.9 220.2,76.7 221.1,77.6 222.0,78.4 222.9,79.3 223.8,80.2 224.7,81.1 225.6,82.0 226.4,83.0 227.3,83.9 228.2,84.9 229.1,85.9 230.0,86.9 230.9,87.9 231.8,88.9 232.7,90.0 233.6,91.0 234.4,92.1 235.3,93.2 236.2,94.3 237.1,95.5 238.0,96.6 238.9,97.8 239.8,99.0 240.7,100.2 241.6,101.4 242.4,102.6 243.3,103.9 244.2,105.1 245.1,106.4 246.0,107.7 246.9,109.0 247.8,110.3 248.7,111.7 249.6,113.0 250.4,114.4 251.3,115.8 252.2,117.2 253.1,118.6 254.0,120.0 254.9,121.5 255.8,123.0 256.7,124.4 257.6,125.9 258.4,127.5 259.3,129.0 260.2,130.5 261.1,132.1 262.0,133.7 262.9,135.3 263.8,136.9 264.7,138.5 265.6,140.2 266.4,141.8 267.3,143.5 268.2,145.2 269.1,146.9 270.0,148.7 270.9,150.4 271.8,152.2 272.7,153.9 273.6,155.7 274.4,157.5 275.3,159.4 276.2,161.2 277.1,163.0 278.0,164.9 278.9,166.8 279.8,168.7 280.7,170.6\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"96.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"102.0\" y=\"88.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"174.0\" cy=\"55.0\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"174.0\" y=\"43.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"238.0\" cy=\"96.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"246.0\" y=\"88.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><rect x=\"36.0\" y=\"209.0\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"125.3\" y=\"209.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"168.0\" y=\"209.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"210.7\" y=\"209.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"253.3\" y=\"209.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"296.0\" y=\"209.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"46.0\" y=\"221.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"131.3\" y=\"221.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"174.0\" y=\"221.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"216.7\" y=\"221.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"259.3\" y=\"221.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"302.0\" y=\"221.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"80.7\" y=\"244.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"96.7\" y=\"170.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"80.7\" y=\"133.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"80.7\" y=\"96.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"80.7\" y=\"59.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"80.7\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"310.0\" y=\"194.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"97.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>I vilken av punkterna är derivatan negativ?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans tecken: \\(f^{\\prime}(x)\\lt0\\) där grafen sjunker</p><p>Tänk dig tangenten i varje punkt. Den lutar nedåt bara i C.</p></li><li><p class=\"facit-rubrik\">I de andra punkterna</p><p>I A stiger grafen, så derivatan är positiv. I B är tangenten parallell med x-axeln, så derivatan är 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Derivatan är negativ i C.</p></div>",
+    "familj": "Derivata som tangentens lutning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Punkten C",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Punkten A",
+        "ratt": false,
+        "kommentar": "I A stiger grafen, så derivatan är positiv."
+      },
+      {
+        "txt": "Punkten B",
+        "ratt": false,
+        "kommentar": "I B är tangenten parallell med x-axeln, så derivatan är 0."
+      },
+      {
+        "txt": "Punkten C",
+        "ratt": true
+      },
+      {
+        "txt": "Ingen av punkterna",
+        "ratt": false,
+        "kommentar": "Grafen sjunker i C, och där är derivatan negativ."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Åt vilket håll lutar tangenten i varje punkt?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1805",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En ballong stiger med samma hastighet hela tiden. Höjden är \\(h(t)\\) meter efter \\(t\\) sekunder, och \\(h^{\\prime}(t)=2{,}5\\) för alla \\(t\\) mellan 0 och 10. Hur många meter stiger ballongen under de 10 sekunderna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är den momentana förändringshastigheten: \\(f^{\\prime}(a)\\)</p><p>Ballongen stiger 2,5 m varje sekund hela tiden.</p></li><li><p class=\"facit-rubrik\">Under 10 sekunder</p><div class=\"facit-matte\">\\[2{,}5\\cdot10=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ballongen stiger 25 m.</p></div>",
+    "familj": "Derivata som förändringshastighet",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 25,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur mycket stiger ballongen på en sekund?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1806",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Tangenten till grafen till \\(f\\) i punkten där \\(x=2\\) går genom punkterna \\((2,\\,7)\\) och \\((6,\\,9)\\). Bestäm \\(f^{\\prime}(2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{9-7}{6-2}=\\frac24=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(2)=0{,}5\\)</p></div>",
+    "familj": "Derivata som tangentens lutning",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivatan är lutningen för tangenten. Räkna ut lutningen mellan de två punkterna.</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1807",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till \\(f\\) och tangenten i punkten \\(P\\), där \\(x=3\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"Blå kurva y = f(x) och orange tangent i punkten P = (3, 3). Tangenten går genom (0, 5) och (6, 1).\" style=\"max-width:100%;height:auto\"><title>Blå kurva y = f(x) och orange tangent i punkten P = (3, 3). Tangenten går genom (0, 5) och (6, 1).</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"92.0\" y1=\"260.0\" x2=\"92.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"138.0\" y1=\"260.0\" x2=\"138.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"184.0\" y1=\"260.0\" x2=\"184.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"230.0\" y1=\"260.0\" x2=\"230.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"276.0\" y1=\"260.0\" x2=\"276.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"260.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"322.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"229.8\" x2=\"322.0\" y2=\"229.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"199.5\" x2=\"322.0\" y2=\"199.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"169.2\" x2=\"322.0\" y2=\"169.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"322.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"108.8\" x2=\"322.0\" y2=\"108.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"78.5\" x2=\"322.0\" y2=\"78.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"48.2\" x2=\"322.0\" y2=\"48.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"323.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,260.0 323.0,264.1 323.0,255.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"256.0\" x2=\"46.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"92.0\" y1=\"256.0\" x2=\"92.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"138.0\" y1=\"256.0\" x2=\"138.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"184.0\" y1=\"256.0\" x2=\"184.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"230.0\" y1=\"256.0\" x2=\"230.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"276.0\" y1=\"256.0\" x2=\"276.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"322.0\" y1=\"256.0\" x2=\"322.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"260.0\" x2=\"50.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"229.8\" x2=\"50.0\" y2=\"229.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"199.5\" x2=\"50.0\" y2=\"199.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"169.2\" x2=\"50.0\" y2=\"169.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"139.0\" x2=\"50.0\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"108.8\" x2=\"50.0\" y2=\"108.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"78.5\" x2=\"50.0\" y2=\"78.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"48.2\" x2=\"50.0\" y2=\"48.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><polyline points=\"46.0,27.1 47.1,28.9 48.3,30.8 49.5,32.6 50.6,34.4 51.8,36.3 52.9,38.1 54.0,39.9 55.2,41.6 56.4,43.4 57.5,45.2 58.6,46.9 59.8,48.6 61.0,50.4 62.1,52.1 63.2,53.8 64.4,55.5 65.5,57.1 66.7,58.8 67.8,60.5 69.0,62.1 70.2,63.7 71.3,65.4 72.5,67.0 73.6,68.6 74.8,70.2 75.9,71.7 77.0,73.3 78.2,74.9 79.3,76.4 80.5,77.9 81.7,79.5 82.8,81.0 83.9,82.5 85.1,83.9 86.2,85.4 87.4,86.9 88.6,88.3 89.7,89.8 90.8,91.2 92.0,92.6 93.1,94.0 94.3,95.4 95.5,96.8 96.6,98.2 97.8,99.5 98.9,100.9 100.0,102.2 101.2,103.5 102.4,104.9 103.5,106.2 104.7,107.5 105.8,108.7 106.9,110.0 108.1,111.3 109.2,112.5 110.4,113.8 111.6,115.0 112.7,116.2 113.9,117.4 115.0,118.6 116.1,119.8 117.3,120.9 118.5,122.1 119.6,123.2 120.8,124.4 121.9,125.5 123.0,126.6 124.2,127.7 125.4,128.8 126.5,129.9 127.7,130.9 128.8,132.0 129.9,133.0 131.1,134.1 132.2,135.1 133.4,136.1 134.6,137.1 135.7,138.1 136.8,139.0 138.0,140.0 139.1,141.0 140.3,141.9 141.5,142.8 142.6,143.7 143.8,144.7 144.9,145.6 146.1,146.4 147.2,147.3 148.4,148.2 149.5,149.0 150.6,149.9 151.8,150.7 152.9,151.5 154.1,152.3 155.2,153.1 156.4,153.9 157.5,154.7 158.7,155.4 159.9,156.2 161.0,156.9 162.2,157.6 163.3,158.3 164.4,159.0 165.6,159.7 166.8,160.4 167.9,161.1 169.1,161.7 170.2,162.4 171.3,163.0 172.5,163.6 173.6,164.3 174.8,164.9 176.0,165.4 177.1,166.0 178.2,166.6 179.4,167.1 180.5,167.7 181.7,168.2 182.8,168.7 184.0,169.2 185.2,169.7 186.3,170.2 187.5,170.7 188.6,171.2 189.8,171.6 190.9,172.1 192.1,172.5 193.2,172.9 194.3,173.3 195.5,173.7 196.6,174.1 197.8,174.5 199.0,174.8 200.1,175.2 201.2,175.5 202.4,175.9 203.5,176.2 204.7,176.5 205.9,176.8 207.0,177.1 208.2,177.3 209.3,177.6 210.4,177.8 211.6,178.1 212.8,178.3 213.9,178.5 215.0,178.7 216.2,178.9 217.3,179.1 218.5,179.3 219.7,179.4 220.8,179.6 222.0,179.7 223.1,179.8 224.2,179.9 225.4,180.0 226.6,180.1 227.7,180.2 228.8,180.3 230.0,180.3 231.2,180.4 232.3,180.4 233.5,180.4 234.6,180.5 235.8,180.5 236.9,180.4 238.0,180.4 239.2,180.4 240.3,180.3 241.5,180.3 242.7,180.2 243.8,180.1 244.9,180.0 246.1,179.9 247.2,179.8 248.4,179.7 249.5,179.6 250.7,179.4 251.8,179.3 253.0,179.1 254.2,178.9 255.3,178.7 256.5,178.5 257.6,178.3 258.8,178.1 259.9,177.8 261.1,177.6 262.2,177.3 263.4,177.0 264.5,176.7 265.6,176.5 266.8,176.1 268.0,175.8 269.1,175.5 270.2,175.2 271.4,174.8 272.5,174.4 273.7,174.1 274.9,173.7 276.0,173.3 277.1,172.9 278.3,172.5 279.4,172.0 280.6,171.6 281.8,171.1 282.9,170.7 284.0,170.2 285.2,169.7 286.3,169.2 287.5,168.7 288.7,168.2 289.8,167.6 291.0,167.1 292.1,166.5 293.2,166.0 294.4,165.4 295.6,164.8 296.7,164.2 297.9,163.6 299.0,162.9 300.1,162.3 301.3,161.7 302.4,161.0 303.6,160.3 304.8,159.7 305.9,159.0 307.1,158.3 308.2,157.5 309.3,156.8 310.5,156.1 311.7,155.3 312.8,154.6 313.9,153.8 315.1,153.0 316.2,152.2 317.4,151.4 318.5,150.6 319.7,149.8 320.8,148.9 322.0,148.1\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"46.0,108.8 47.1,109.3 48.3,109.8 49.5,110.3 50.6,110.8 51.8,111.3 52.9,111.8 54.0,112.3 55.2,112.8 56.4,113.3 57.5,113.8 58.6,114.3 59.8,114.8 61.0,115.3 62.1,115.8 63.2,116.3 64.4,116.8 65.5,117.3 66.7,117.8 67.8,118.3 69.0,118.8 70.2,119.3 71.3,119.8 72.5,120.3 73.6,120.9 74.8,121.4 75.9,121.9 77.0,122.4 78.2,122.9 79.3,123.4 80.5,123.9 81.7,124.4 82.8,124.9 83.9,125.4 85.1,125.9 86.2,126.4 87.4,126.9 88.6,127.4 89.7,127.9 90.8,128.4 92.0,128.9 93.1,129.4 94.3,129.9 95.5,130.4 96.6,130.9 97.8,131.4 98.9,131.9 100.0,132.4 101.2,132.9 102.4,133.5 103.5,134.0 104.7,134.5 105.8,135.0 106.9,135.5 108.1,136.0 109.2,136.5 110.4,137.0 111.6,137.5 112.7,138.0 113.9,138.5 115.0,139.0 116.1,139.5 117.3,140.0 118.5,140.5 119.6,141.0 120.8,141.5 121.9,142.0 123.0,142.5 124.2,143.0 125.4,143.5 126.5,144.0 127.7,144.5 128.8,145.1 129.9,145.6 131.1,146.1 132.2,146.6 133.4,147.1 134.6,147.6 135.7,148.1 136.8,148.6 138.0,149.1 139.1,149.6 140.3,150.1 141.5,150.6 142.6,151.1 143.8,151.6 144.9,152.1 146.1,152.6 147.2,153.1 148.4,153.6 149.5,154.1 150.6,154.6 151.8,155.1 152.9,155.6 154.1,156.1 155.2,156.6 156.4,157.1 157.5,157.7 158.7,158.2 159.9,158.7 161.0,159.2 162.2,159.7 163.3,160.2 164.4,160.7 165.6,161.2 166.8,161.7 167.9,162.2 169.1,162.7 170.2,163.2 171.3,163.7 172.5,164.2 173.6,164.7 174.8,165.2 176.0,165.7 177.1,166.2 178.2,166.7 179.4,167.2 180.5,167.7 181.7,168.2 182.8,168.7 184.0,169.2 185.2,169.8 186.3,170.3 187.5,170.8 188.6,171.3 189.8,171.8 190.9,172.3 192.1,172.8 193.2,173.3 194.3,173.8 195.5,174.3 196.6,174.8 197.8,175.3 199.0,175.8 200.1,176.3 201.2,176.8 202.4,177.3 203.5,177.8 204.7,178.3 205.9,178.8 207.0,179.3 208.2,179.8 209.3,180.3 210.4,180.8 211.6,181.4 212.8,181.9 213.9,182.4 215.0,182.9 216.2,183.4 217.3,183.9 218.5,184.4 219.7,184.9 220.8,185.4 222.0,185.9 223.1,186.4 224.2,186.9 225.4,187.4 226.6,187.9 227.7,188.4 228.8,188.9 230.0,189.4 231.2,189.9 232.3,190.4 233.5,190.9 234.6,191.4 235.8,191.9 236.9,192.4 238.0,192.9 239.2,193.4 240.3,194.0 241.5,194.5 242.7,195.0 243.8,195.5 244.9,196.0 246.1,196.5 247.2,197.0 248.4,197.5 249.5,198.0 250.7,198.5 251.8,199.0 253.0,199.5 254.2,200.0 255.3,200.5 256.5,201.0 257.6,201.5 258.8,202.0 259.9,202.5 261.1,203.0 262.2,203.5 263.4,204.0 264.5,204.5 265.6,205.0 266.8,205.5 268.0,206.1 269.1,206.6 270.2,207.1 271.4,207.6 272.5,208.1 273.7,208.6 274.9,209.1 276.0,209.6 277.1,210.1 278.3,210.6 279.4,211.1 280.6,211.6 281.8,212.1 282.9,212.6 284.0,213.1 285.2,213.6 286.3,214.1 287.5,214.6 288.7,215.1 289.8,215.6 291.0,216.1 292.1,216.6 293.2,217.1 294.4,217.6 295.6,218.2 296.7,218.7 297.9,219.2 299.0,219.7 300.1,220.2 301.3,220.7 302.4,221.2 303.6,221.7 304.8,222.2 305.9,222.7 307.1,223.2 308.2,223.7 309.3,224.2 310.5,224.7 311.7,225.2 312.8,225.7 313.9,226.2 315.1,226.7 316.2,227.2 317.4,227.7 318.5,228.2 319.7,228.7 320.8,229.2 322.0,229.8\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"184.0\" cy=\"169.2\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"192.0\" y=\"159.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text><text x=\"92.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"138.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"184.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"230.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"276.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"322.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"38.0\" y=\"234.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"38.0\" y=\"204.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"38.0\" y=\"173.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"38.0\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"38.0\" y=\"113.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"38.0\" y=\"83.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"38.0\" y=\"52.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"330.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Bestäm \\(f^{\\prime}(3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><p>Läs av två punkter på tangenten, till exempel \\((0,\\,5)\\) och \\((6,\\,1)\\).</p></li><li><p class=\"facit-rubrik\">Räkna ut lutningen</p><div class=\"facit-matte\">\\[k=\\frac{1-5}{6-0}=\\frac{-4}{6}=-\\frac23\\approx-0{,}67\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(3)=-\\frac23\\approx-0{,}67\\)</p></div>",
+    "familj": "Derivata som tangentens lutning",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -0.6666666666666666,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Välj två punkter på den orange linjen som ligger långt ifrån varandra och på rutkryss.</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1808",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Tangenten till grafen till \\(f\\) i punkten där \\(x=2\\) har ekvationen \\(y=3x-1\\). Bestäm \\(f(2)\\) och \\(f^{\\prime}(2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangenten och grafen har punkten där x = 2 gemensam</p><div class=\"facit-matte\">\\[f(2)=3\\cdot2-1=5\\]</div></li><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(2)=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(2)=5\\) och \\(f^{\\prime}(2)=3\\)</p></div>",
+    "familj": "Derivata som tangentens lutning",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Tangenten rör grafen i punkten. Vilket y-värde har tangenten när x = 2?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "f(2)",
+      "f′(2)"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1809",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Kostnaden för att tillverka \\(x\\) lampor är \\(K(x)\\) kronor. Det gäller att \\(K^{\\prime}(100)=37\\). Uppskatta vad det kostar att tillverka lampa nummer 101.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är den momentana förändringshastigheten: \\(f^{\\prime}(a)\\)</p><p>Vid 100 lampor ökar kostnaden med 37 kr per extra lampa.</p></li><li><p class=\"facit-rubrik\">Uppskattning med derivatan: \\(f(a+h)\\approx f(a)+f^{\\prime}(a)\\cdot h\\)</p><div class=\"facit-matte\">\\[K(101)-K(100)\\approx K^{\\prime}(100)\\cdot1=37\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lampa nummer 101 kostar cirka 37 kr.</p></div>",
+    "familj": "Derivata som förändringshastighet",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 37,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivatan säger hur mycket kostnaden ökar per extra lampa.</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1810",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vattennivån i en sjö är \\(h(t)\\) cm över en markering, där \\(t\\) är tiden i timmar. Det gäller att \\(h(6)=140\\) och \\(h^{\\prime}(6)=-8\\). Uppskatta \\(h(6{,}5)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uppskattning med derivatan: \\(f(a+h)\\approx f(a)+f^{\\prime}(a)\\cdot h\\)</p><div class=\"facit-matte\">\\[h(6{,}5)\\approx h(6)+h^{\\prime}(6)\\cdot0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[140+(-8)\\cdot0{,}5=140-4=136\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h(6{,}5)\\approx136\\) cm</p></div>",
+    "familj": "Derivata som förändringshastighet",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 136,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Nivån sjunker 8 cm per timme. Hur mycket sjunker den på en halvtimme?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1811",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till \\(f\\). Punkten \\(A\\) ligger där \\(x=-1\\) och punkten \\(B\\) där \\(x=4\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 320\" width=\"320\" height=\"320\" role=\"img\" aria-label=\"En uppåtböjd kurva med lägsta punkt (1, 1). Punkten A ligger där x = −1 och punkten B där x = 4.\" style=\"max-width:100%;height:auto\"><title>En uppåtböjd kurva med lägsta punkt (1, 1). Punkten A ligger där x = −1 och punkten B där x = 4.</title><rect width=\"320\" height=\"320\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"82.6\" y1=\"280.0\" x2=\"82.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"119.1\" y1=\"280.0\" x2=\"119.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"155.7\" y1=\"280.0\" x2=\"155.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"192.3\" y1=\"280.0\" x2=\"192.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"228.9\" y1=\"280.0\" x2=\"228.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"265.4\" y1=\"280.0\" x2=\"265.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"302.0\" y1=\"280.0\" x2=\"302.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"302.0\" y2=\"280.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"250.9\" x2=\"302.0\" y2=\"250.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"221.8\" x2=\"302.0\" y2=\"221.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"192.7\" x2=\"302.0\" y2=\"192.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"163.6\" x2=\"302.0\" y2=\"163.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"134.4\" x2=\"302.0\" y2=\"134.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"105.3\" x2=\"302.0\" y2=\"105.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"76.2\" x2=\"302.0\" y2=\"76.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"47.1\" x2=\"302.0\" y2=\"47.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"302.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"250.9\" x2=\"303.0\" y2=\"250.9\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"312.0,250.9 303.0,254.9 303.0,246.8\" fill=\"#203746\"/><line x1=\"119.1\" y1=\"280.0\" x2=\"119.1\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"119.1,8.0 123.2,17.0 115.1,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"246.9\" x2=\"46.0\" y2=\"254.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"82.6\" y1=\"246.9\" x2=\"82.6\" y2=\"254.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"119.1\" y1=\"246.9\" x2=\"119.1\" y2=\"254.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"155.7\" y1=\"246.9\" x2=\"155.7\" y2=\"254.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"192.3\" y1=\"246.9\" x2=\"192.3\" y2=\"254.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"228.9\" y1=\"246.9\" x2=\"228.9\" y2=\"254.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"265.4\" y1=\"246.9\" x2=\"265.4\" y2=\"254.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"302.0\" y1=\"246.9\" x2=\"302.0\" y2=\"254.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"115.1\" y1=\"280.0\" x2=\"123.1\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"115.1\" y1=\"250.9\" x2=\"123.1\" y2=\"250.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"115.1\" y1=\"221.8\" x2=\"123.1\" y2=\"221.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"115.1\" y1=\"192.7\" x2=\"123.1\" y2=\"192.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"115.1\" y1=\"163.6\" x2=\"123.1\" y2=\"163.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"115.1\" y1=\"134.4\" x2=\"123.1\" y2=\"134.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"115.1\" y1=\"105.3\" x2=\"123.1\" y2=\"105.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"115.1\" y1=\"76.2\" x2=\"123.1\" y2=\"76.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"115.1\" y1=\"47.1\" x2=\"123.1\" y2=\"47.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"115.1\" y1=\"18.0\" x2=\"123.1\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"94.1\" y=\"272.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"101.6\" y=\"213.8\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"125.1\" y=\"184.7\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"101.6\" y=\"155.6\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"101.6\" y=\"126.4\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"101.6\" y=\"97.3\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"101.6\" y=\"68.2\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"101.6\" y=\"39.1\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"101.6\" y=\"10.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"64.3,130.8 65.2,132.6 66.1,134.4 67.0,136.2 67.9,137.9 68.9,139.7 69.8,141.4 70.7,143.1 71.6,144.8 72.5,146.4 73.4,148.1 74.3,149.7 75.3,151.3 76.2,152.9 77.1,154.5 78.0,156.1 78.9,157.6 79.8,159.1 80.7,160.6 81.7,162.1 82.6,163.6 83.5,165.0 84.4,166.4 85.3,167.8 86.2,169.2 87.1,170.6 88.1,172.0 89.0,173.3 89.9,174.6 90.8,175.9 91.7,177.2 92.6,178.5 93.5,179.7 94.5,180.9 95.4,182.2 96.3,183.3 97.2,184.5 98.1,185.7 99.0,186.8 99.9,187.9 100.9,189.0 101.8,190.1 102.7,191.2 103.6,192.2 104.5,193.2 105.4,194.3 106.3,195.3 107.3,196.2 108.2,197.2 109.1,198.1 110.0,199.0 110.9,199.9 111.8,200.8 112.7,201.7 113.7,202.5 114.6,203.4 115.5,204.2 116.4,205.0 117.3,205.7 118.2,206.5 119.1,207.2 120.1,207.9 121.0,208.6 121.9,209.3 122.8,210.0 123.7,210.6 124.6,211.3 125.5,211.9 126.5,212.5 127.4,213.0 128.3,213.6 129.2,214.1 130.1,214.6 131.0,215.1 131.9,215.6 132.9,216.1 133.8,216.5 134.7,217.0 135.6,217.4 136.5,217.8 137.4,218.1 138.3,218.5 139.3,218.8 140.2,219.1 141.1,219.4 142.0,219.7 142.9,220.0 143.8,220.2 144.7,220.5 145.7,220.7 146.6,220.9 147.5,221.0 148.4,221.2 149.3,221.3 150.2,221.5 151.1,221.6 152.1,221.6 153.0,221.7 153.9,221.7 154.8,221.8 155.7,221.8 156.6,221.8 157.5,221.7 158.5,221.7 159.4,221.6 160.3,221.6 161.2,221.5 162.1,221.3 163.0,221.2 163.9,221.0 164.9,220.9 165.8,220.7 166.7,220.5 167.6,220.2 168.5,220.0 169.4,219.7 170.3,219.4 171.3,219.1 172.2,218.8 173.1,218.5 174.0,218.1 174.9,217.8 175.8,217.4 176.7,217.0 177.7,216.5 178.6,216.1 179.5,215.6 180.4,215.1 181.3,214.6 182.2,214.1 183.1,213.6 184.1,213.0 185.0,212.5 185.9,211.9 186.8,211.3 187.7,210.6 188.6,210.0 189.5,209.3 190.5,208.6 191.4,207.9 192.3,207.2 193.2,206.5 194.1,205.7 195.0,205.0 195.9,204.2 196.9,203.4 197.8,202.5 198.7,201.7 199.6,200.8 200.5,199.9 201.4,199.0 202.3,198.1 203.3,197.2 204.2,196.2 205.1,195.3 206.0,194.3 206.9,193.2 207.8,192.2 208.7,191.2 209.7,190.1 210.6,189.0 211.5,187.9 212.4,186.8 213.3,185.7 214.2,184.5 215.1,183.3 216.1,182.2 217.0,180.9 217.9,179.7 218.8,178.5 219.7,177.2 220.6,175.9 221.5,174.6 222.5,173.3 223.4,172.0 224.3,170.6 225.2,169.2 226.1,167.8 227.0,166.4 227.9,165.0 228.9,163.6 229.8,162.1 230.7,160.6 231.6,159.1 232.5,157.6 233.4,156.1 234.3,154.5 235.3,152.9 236.2,151.3 237.1,149.7 238.0,148.1 238.9,146.4 239.8,144.8 240.7,143.1 241.7,141.4 242.6,139.7 243.5,137.9 244.4,136.2 245.3,134.4 246.2,132.6 247.1,130.8 248.1,129.0 249.0,127.1 249.9,125.3 250.8,123.4 251.7,121.5 252.6,119.6 253.5,117.6 254.5,115.7 255.4,113.7 256.3,111.7 257.2,109.7 258.1,107.7 259.0,105.6 259.9,103.6 260.9,101.5 261.8,99.4 262.7,97.2 263.6,95.1 264.5,93.0 265.4,90.8 266.3,88.6 267.3,86.4 268.2,84.1 269.1,81.9 270.0,79.6 270.9,77.4 271.8,75.0 272.7,72.7 273.7,70.4 274.6,68.0 275.5,65.7 276.4,63.3 277.3,60.9 278.2,58.4 279.1,56.0 280.1,53.5 281.0,51.0 281.9,48.5 282.8,46.0 283.7,43.5\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82.6\" cy=\"163.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"74.6\" y=\"179.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"265.4\" cy=\"90.8\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"255.4\" y=\"84.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><rect x=\"36.0\" y=\"256.9\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"72.6\" y=\"256.9\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"149.7\" y=\"256.9\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"186.3\" y=\"256.9\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"222.9\" y=\"256.9\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"259.4\" y=\"256.9\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"296.0\" y=\"256.9\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"46.0\" y=\"268.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"82.6\" y=\"268.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"155.7\" y=\"268.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"192.3\" y=\"268.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"228.9\" y=\"268.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"265.4\" y=\"268.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"302.0\" y=\"268.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"111.1\" y=\"284.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"111.1\" y=\"226.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"127.1\" y=\"197.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"111.1\" y=\"168.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"111.1\" y=\"138.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"111.1\" y=\"109.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"111.1\" y=\"80.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"111.1\" y=\"51.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"111.1\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"310.0\" y=\"241.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"128.1\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans tecken: \\(f^{\\prime}(x)\\gt0\\) där grafen stiger och \\(f^{\\prime}(x)\\lt0\\) där den sjunker</p><p>I A sjunker grafen och i B stiger den.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>\\(f^{\\prime}(-1)\\) är negativ och \\(f^{\\prime}(4)\\) är positiv, så \\(f^{\\prime}(4)\\gt f^{\\prime}(-1)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(4)\\gt f^{\\prime}(-1)\\)</p></div>",
+    "familj": "Derivata som tangentens lutning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(f^{\\prime}(4)\\gt f^{\\prime}(-1)\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(f^{\\prime}(-1)\\gt f^{\\prime}(4)\\)",
+        "ratt": false,
+        "kommentar": "I A sjunker grafen, så derivatan är negativ där."
+      },
+      {
+        "txt": "\\(f^{\\prime}(-1)=f^{\\prime}(4)\\)",
+        "ratt": false,
+        "kommentar": "Lutningarna har olika tecken, så de kan inte vara lika."
+      },
+      {
+        "txt": "\\(f^{\\prime}(4)\\gt f^{\\prime}(-1)\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(f(-1)\\gt f(4)\\)",
+        "ratt": false,
+        "kommentar": "B ligger högre än A, så f(4) är större."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lutar tangenten uppåt eller nedåt i A? Och i B?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1812",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Temperaturen i en kopp te är \\(T(t)\\) °C, där \\(t\\) är tiden i minuter efter att teet hällts upp. Det gäller att \\(T^{\\prime}(t)\\gt0\\) för \\(0\\lt t\\lt9\\) och \\(T^{\\prime}(t)\\lt0\\) för \\(t\\gt9\\). När är temperaturen högst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans tecken: \\(T^{\\prime}(t)\\gt0\\) när temperaturen ökar</p><p>Temperaturen ökar fram till t = 9 och minskar sedan.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Temperaturen är högst när t = 9 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen är högst när \\(t=9\\) min.</p></div>",
+    "familj": "Derivata som förändringshastighet",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "min",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vad gör temperaturen före och efter t = 9?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1813",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Figuren visar grafen till \\(f\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"360\" height=\"300\" role=\"img\" aria-label=\"En kurva som stiger till en topp där x = −1, sjunker till en botten där x = 3 och sedan stiger igen.\" style=\"max-width:100%;height:auto\"><title>En kurva som stiger till en topp där x = −1, sjunker till en botten där x = 3 och sedan stiger igen.</title><rect width=\"360\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"83.0\" y1=\"260.0\" x2=\"83.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"120.0\" y1=\"260.0\" x2=\"120.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"157.0\" y1=\"260.0\" x2=\"157.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"260.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"231.0\" y1=\"260.0\" x2=\"231.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.0\" y1=\"260.0\" x2=\"268.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"305.0\" y1=\"260.0\" x2=\"305.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.0\" y1=\"260.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"342.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"225.4\" x2=\"342.0\" y2=\"225.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"190.9\" x2=\"342.0\" y2=\"190.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"156.3\" x2=\"342.0\" y2=\"156.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"121.7\" x2=\"342.0\" y2=\"121.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"87.1\" x2=\"342.0\" y2=\"87.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"52.6\" x2=\"342.0\" y2=\"52.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"342.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"156.3\" x2=\"343.0\" y2=\"156.3\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,156.3 343.0,160.3 343.0,152.2\" fill=\"#203746\"/><line x1=\"157.0\" y1=\"260.0\" x2=\"157.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"157.0,8.0 161.1,17.0 152.9,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"152.3\" x2=\"46.0\" y2=\"160.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"83.0\" y1=\"152.3\" x2=\"83.0\" y2=\"160.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"120.0\" y1=\"152.3\" x2=\"120.0\" y2=\"160.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"157.0\" y1=\"152.3\" x2=\"157.0\" y2=\"160.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"152.3\" x2=\"194.0\" y2=\"160.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"231.0\" y1=\"152.3\" x2=\"231.0\" y2=\"160.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"268.0\" y1=\"152.3\" x2=\"268.0\" y2=\"160.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"305.0\" y1=\"152.3\" x2=\"305.0\" y2=\"160.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.0\" y1=\"152.3\" x2=\"342.0\" y2=\"160.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"260.0\" x2=\"161.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"225.4\" x2=\"161.0\" y2=\"225.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"190.9\" x2=\"161.0\" y2=\"190.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"156.3\" x2=\"161.0\" y2=\"156.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"121.7\" x2=\"161.0\" y2=\"121.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"87.1\" x2=\"161.0\" y2=\"87.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"52.6\" x2=\"161.0\" y2=\"52.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"153.0\" y1=\"18.0\" x2=\"161.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"132.0\" y=\"252.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"132.0\" y=\"217.4\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"132.0\" y=\"182.9\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"139.5\" y=\"113.7\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"139.5\" y=\"79.1\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"163.0\" y=\"44.6\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"139.5\" y=\"10.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"46.0,225.4 47.2,218.6 48.5,211.9 49.7,205.4 50.9,199.0 52.2,192.8 53.4,186.7 54.6,180.7 55.9,174.9 57.1,169.3 58.3,163.8 59.6,158.4 60.8,153.2 62.0,148.1 63.3,143.1 64.5,138.3 65.7,133.6 67.0,129.0 68.2,124.6 69.4,120.3 70.7,116.2 71.9,112.1 73.1,108.2 74.4,104.4 75.6,100.8 76.8,97.3 78.1,93.8 79.3,90.5 80.5,87.4 81.8,84.3 83.0,81.4 84.2,78.6 85.5,75.8 86.7,73.3 87.9,70.8 89.2,68.4 90.4,66.1 91.6,64.0 92.9,61.9 94.1,60.0 95.3,58.1 96.6,56.4 97.8,54.7 99.0,53.2 100.3,51.8 101.5,50.4 102.7,49.2 104.0,48.0 105.2,46.9 106.4,46.0 107.7,45.1 108.9,44.3 110.1,43.6 111.4,43.0 112.6,42.5 113.8,42.0 115.1,41.7 116.3,41.4 117.5,41.2 118.8,41.1 120.0,41.0 121.2,41.1 122.5,41.2 123.7,41.4 124.9,41.6 126.2,42.0 127.4,42.4 128.6,42.9 129.9,43.4 131.1,44.0 132.3,44.7 133.6,45.4 134.8,46.2 136.0,47.1 137.3,48.0 138.5,49.0 139.7,50.0 141.0,51.1 142.2,52.2 143.4,53.5 144.7,54.7 145.9,56.0 147.1,57.4 148.4,58.8 149.6,60.2 150.8,61.7 152.1,63.3 153.3,64.9 154.5,66.5 155.8,68.1 157.0,69.9 158.2,71.6 159.5,73.4 160.7,75.2 161.9,77.1 163.2,79.0 164.4,80.9 165.6,82.8 166.9,84.8 168.1,86.8 169.3,88.9 170.6,90.9 171.8,93.0 173.0,95.1 174.3,97.2 175.5,99.4 176.7,101.6 178.0,103.7 179.2,105.9 180.4,108.2 181.7,110.4 182.9,112.7 184.1,114.9 185.4,117.2 186.6,119.5 187.8,121.7 189.1,124.0 190.3,126.3 191.5,128.6 192.8,130.9 194.0,133.2 195.2,135.5 196.5,137.8 197.7,140.1 198.9,142.4 200.2,144.7 201.4,147.0 202.6,149.3 203.9,151.6 205.1,153.8 206.3,156.1 207.6,158.3 208.8,160.5 210.0,162.7 211.3,164.9 212.5,167.1 213.7,169.2 215.0,171.4 216.2,173.5 217.4,175.6 218.7,177.6 219.9,179.7 221.1,181.7 222.4,183.7 223.6,185.6 224.8,187.5 226.1,189.4 227.3,191.3 228.5,193.1 229.8,194.9 231.0,196.6 232.2,198.3 233.5,200.0 234.7,201.6 235.9,203.2 237.2,204.8 238.4,206.3 239.6,207.7 240.9,209.1 242.1,210.5 243.3,211.8 244.6,213.0 245.8,214.2 247.0,215.4 248.3,216.5 249.5,217.5 250.7,218.5 252.0,219.4 253.2,220.3 254.4,221.1 255.7,221.8 256.9,222.5 258.1,223.1 259.4,223.6 260.6,224.1 261.8,224.5 263.1,224.8 264.3,225.1 265.5,225.3 266.8,225.4 268.0,225.4 269.2,225.4 270.5,225.3 271.7,225.1 272.9,224.8 274.2,224.4 275.4,224.0 276.6,223.5 277.9,222.9 279.1,222.2 280.3,221.4 281.6,220.5 282.8,219.5 284.0,218.5 285.3,217.3 286.5,216.1 287.7,214.7 289.0,213.3 290.2,211.7 291.4,210.1 292.7,208.4 293.9,206.5 295.1,204.6 296.4,202.5 297.6,200.4 298.8,198.1 300.1,195.7 301.3,193.2 302.5,190.6 303.8,187.9 305.0,185.1 306.2,182.2 307.5,179.1 308.7,175.9 309.9,172.6 311.2,169.2 312.4,165.7 313.6,162.0 314.9,158.3 316.1,154.3 317.3,150.3 318.6,146.1 319.8,141.9 321.0,137.4 322.3,132.9 323.5,128.2 324.7,123.4 326.0,118.4 327.2,113.3 328.4,108.1 329.7,102.7 330.9,97.2 332.1,91.6 333.4,85.8 334.6,79.8 335.8,73.7 337.1,67.5 338.3,61.1 339.5,54.6 340.8,47.9 342.0,41.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"36.0\" y=\"135.3\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"73.0\" y=\"162.3\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"110.0\" y=\"162.3\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"188.0\" y=\"162.3\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"225.0\" y=\"135.3\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"262.0\" y=\"162.3\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"299.0\" y=\"135.3\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"336.0\" y=\"162.3\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"46.0\" y=\"147.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"83.0\" y=\"174.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"120.0\" y=\"174.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"194.0\" y=\"174.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"231.0\" y=\"147.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"268.0\" y=\"174.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"305.0\" y=\"147.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"342.0\" y=\"174.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"149.0\" y=\"264.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"149.0\" y=\"229.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"149.0\" y=\"195.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"149.0\" y=\"126.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"149.0\" y=\"91.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"165.0\" y=\"57.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"149.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"350.0\" y=\"147.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"166.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>För vilka \\(x\\) är \\(f^{\\prime}(x)\\lt0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatans tecken: \\(f^{\\prime}(x)\\lt0\\) där grafen sjunker</p><p>Grafen sjunker från toppen där x = −1 till botten där x = 3.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>\\(f^{\\prime}(x)\\lt0\\) när \\(-1\\lt x\\lt3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\lt x\\lt3\\)</p></div>",
+    "familj": "Derivata som tangentens lutning",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(-1\\lt x\\lt3\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(x\\lt-1\\) eller \\(x\\gt3\\)",
+        "ratt": false,
+        "kommentar": "Där stiger grafen, så derivatan är positiv."
+      },
+      {
+        "txt": "Där grafen ligger under x-axeln",
+        "ratt": false,
+        "kommentar": "Det gäller när f(x) är negativ. Derivatan beror på om grafen stiger eller sjunker."
+      },
+      {
+        "txt": "\\(-1\\lt x\\lt3\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x\\gt3\\)",
+        "ratt": false,
+        "kommentar": "Efter botten där x = 3 stiger grafen igen."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var lutar tangenterna nedåt? Det handlar om lutningen, inte om grafen ligger över eller under x-axeln.</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1814",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Antalet bakterier i en odling är \\(N(t)\\), där \\(t\\) är tiden i timmar. Det gäller att \\(N(3)=8\\,000\\) och \\(N^{\\prime}(3)=1\\,200\\). Uppskatta \\(N(3{,}25)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uppskattning med derivatan: \\(f(a+h)\\approx f(a)+f^{\\prime}(a)\\cdot h\\)</p><div class=\"facit-matte\">\\[N(3{,}25)\\approx N(3)+N^{\\prime}(3)\\cdot0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[8\\,000+1\\,200\\cdot0{,}25=8\\,000+300=8\\,300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N(3{,}25)\\approx8\\,300\\)</p></div>",
+    "familj": "Derivata som förändringshastighet",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8300,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur mycket ökar antalet på en kvarts timme om ökningstakten är 1 200 per timme?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1815",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vilket av följande är en momentan förändringshastighet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är den momentana förändringshastigheten: \\(f^{\\prime}(a)\\)</p><p>En momentan förändringshastighet gäller ett ögonblick, inte ett tidsintervall.</p></li><li><p class=\"facit-rubrik\">Hastighetsmätaren</p><p>Hastighetsmätaren visar farten just nu. De andra exemplen gäller hela intervall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det hastighetsmätaren visar vid ett visst ögonblick.</p></div>",
+    "familj": "Derivata som förändringshastighet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Det hastighetsmätaren visar vid ett visst ögonblick",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Medelhastigheten under en bilresa",
+        "ratt": false,
+        "kommentar": "Medelhastigheten gäller hela resan, som är ett intervall."
+      },
+      {
+        "txt": "Det hastighetsmätaren visar vid ett visst ögonblick",
+        "ratt": true
+      },
+      {
+        "txt": "Hur mycket priset ökade per år mellan 2020 och 2025",
+        "ratt": false,
+        "kommentar": "Det är en genomsnittlig förändring under fem år."
+      },
+      {
+        "txt": "Hur många meter en löpare sprang på en minut",
+        "ratt": false,
+        "kommentar": "Det är en sträcka under ett intervall, inte en hastighet i ett ögonblick."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilket av exemplen gäller ett enda ögonblick?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1816",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett föremål rör sig längs en rak bana. Läget är \\(s(t)\\) meter efter \\(t\\) sekunder, och \\(s^{\\prime}(2)=6\\) och \\(s^{\\prime}(8)=-2\\). Vad betyder minustecknet i \\(s^{\\prime}(8)=-2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av läget är hastigheten: \\(s^{\\prime}(t)\\)</p><p>Tecknet visar åt vilket håll föremålet rör sig.</p></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Vid t = 8 rör sig föremålet med 2 m/s åt motsatt håll mot vid t = 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Föremålet rör sig åt motsatt håll, med farten 2 m/s.</p></div>",
+    "familj": "Derivata som förändringshastighet",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Föremålet rör sig åt motsatt håll, med farten 2 m/s",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Föremålet bromsar in",
+        "ratt": false,
+        "kommentar": "Inbromsning betyder att farten minskar. Tecknet på hastigheten visar riktningen."
+      },
+      {
+        "txt": "Föremålet befinner sig bakom startpunkten",
+        "ratt": false,
+        "kommentar": "Det skulle betyda att s(8) är negativt. Här är det derivatan som är negativ."
+      },
+      {
+        "txt": "Föremålet står still",
+        "ratt": false,
+        "kommentar": "Då vore derivatan 0."
+      },
+      {
+        "txt": "Föremålet rör sig åt motsatt håll, med farten 2 m/s",
+        "ratt": true
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vad händer med läget s när derivatan är negativ?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1817",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För en funktion \\(f\\) gäller att \\(f(1)=3\\) och \\(f^{\\prime}(1)=2\\). Var skär tangenten i punkten där \\(x=1\\) \\(y\\)-axeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\), här \\(k=2\\)</p><p>Tangenten är \\(y=2x+m\\) och går genom punkten \\((1,\\,3)\\).</p></li><li><p class=\"facit-rubrik\">Bestäm \\(m\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3=2\\cdot1+m\\\\&m=1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangenten \\(y=2x+1\\) skär \\(y\\)-axeln i \\(y=1\\).</p></div>",
+    "familj": "Derivata som tangentens lutning",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Tangenten går genom (1, 3) och har lutningen 2. Skriv den som y = kx + m.</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1818",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett flygplan landar. Höjden är \\(h(t)\\) meter, där \\(t\\) är tiden i sekunder. Från höjden 900 m gäller att \\(h^{\\prime}(t)=-6\\) hela vägen ned. Hur lång tid tar det att nå marken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är den momentana förändringshastigheten: \\(f^{\\prime}(a)\\)</p><p>Planet sjunker 6 m varje sekund.</p></li><li><p class=\"facit-rubrik\">Tiden</p><div class=\"facit-matte\">\\[\\frac{900}{6}=150\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar 150 s.</p></div>",
+    "familj": "Derivata som förändringshastighet",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 150,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "s",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur många meter sjunker planet per sekund?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1819",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>För en funktion \\(f\\) gäller att \\(f(2)=6\\). Tangenten i punkten där \\(x=2\\) skär \\(x\\)-axeln i \\(x=6{,}5\\). Bestäm \\(f^{\\prime}(2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><p>Tangenten går genom \\((2,\\,6)\\) och \\((6{,}5,\\,0)\\).</p></li><li><p class=\"facit-rubrik\">Räkna ut lutningen</p><div class=\"facit-matte\">\\[k=\\frac{0-6}{6{,}5-2}=\\frac{-6}{4{,}5}=-\\frac43\\approx-1{,}33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(2)=-\\frac43\\approx-1{,}33\\)</p></div>",
+    "familj": "Derivata som tangentens lutning",
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -1.3333333333333333,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilka två punkter känner du på tangenten?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1820",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En bil startar från stillastående. Läget är \\(s(t)\\) meter, och hastigheten \\(s^{\\prime}(t)\\) ökar hela tiden. Medelhastigheten mellan \\(t=0\\) och \\(t=10\\) s är 8 m/s. Vilket påstående stämmer säkert?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelhastighet \\(\\dfrac{\\Delta s}{\\Delta t}\\) och momentan hastighet \\(s^{\\prime}(t)\\)</p><p>Hastigheten börjar på 0 och ökar hela tiden. Medelvärdet under intervallet är 8 m/s.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Om hastigheten hela tiden var högst 8 m/s och bara 0 i början, skulle medelhastigheten bli mindre än 8. Därför är \\(s^{\\prime}(10)\\gt8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(s^{\\prime}(10)\\gt8\\)</p></div>",
+    "familj": "Derivata som förändringshastighet",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(s^{\\prime}(10)\\gt8\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(s^{\\prime}(10)=8\\)",
+        "ratt": false,
+        "kommentar": "Då skulle hastigheten vara mindre än 8 m/s under hela resan, och medelhastigheten bli mindre än 8."
+      },
+      {
+        "txt": "\\(s^{\\prime}(5)=8\\)",
+        "ratt": false,
+        "kommentar": "Det gäller bara om hastigheten ökar lika mycket hela tiden. Det vet vi inte."
+      },
+      {
+        "txt": "\\(s^{\\prime}(10)\\gt8\\)",
+        "ratt": true
+      },
+      {
+        "txt": "Bilen har kört 8 m",
+        "ratt": false,
+        "kommentar": "Bilen har kört 8 · 10 = 80 m."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hastigheten ökar från 0. Hur måste den vara i slutet för att medelvärdet ska bli 8?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1821",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En boll kastas uppåt. Höjden är \\(h(t)\\) meter efter \\(t\\) sekunder. Det gäller att \\(h(4)=30\\) och \\(h^{\\prime}(4)=-5\\). Uppskatta när bollen är på höjden 27,5 m.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uppskattning med derivatan: \\(f(a+h)\\approx f(a)+f^{\\prime}(a)\\cdot h\\)</p><div class=\"facit-matte\">\\[h(4+\\Delta t)\\approx30-5\\cdot\\Delta t\\]</div></li><li><p class=\"facit-rubrik\">Sätt lika med 27,5</p><div class=\"facit-matte\">\\[\\begin{aligned}&30-5\\Delta t=27{,}5\\\\&\\Delta t=0{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tidpunkten</p><div class=\"facit-matte\">\\[t\\approx4+0{,}5=4{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När \\(t\\approx4{,}5\\) s.</p></div>",
+    "familj": "Derivata som förändringshastighet",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "s",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bollen sjunker 5 m per sekund. Hur lång tid tar det att sjunka 2,5 m?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1822",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Linjen \\(y=3x+b\\) tangerar kurvan \\(y=x^2+1\\). Det betyder att linjen och kurvan bara har en gemensam punkt. Bestäm \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En tangent och en parabel har exakt en gemensam punkt</p><div class=\"facit-matte\">\\[x^2+1=3x+b\\iff x^2-3x+1-b=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: en lösning när \\(\\left(\\frac p2\\right)^2-q=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\left(\\frac32\\right)^2-(1-b)=0\\\\&2{,}25-1+b=0\\\\&b=-1{,}25\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(x^2-3x+2{,}25=(x-1{,}5)^2=0\\), så den enda gemensamma punkten har \\(x=1{,}5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=-1{,}25\\)</p></div>",
+    "familj": "Derivata som tangentens lutning",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -1.25,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Sätt uttrycken lika. Hur många lösningar ska ekvationen ha, och när har pq-formeln bara en lösning?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1823",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Grafen till \\(f\\) är symmetrisk kring \\(y\\)-axeln, det vill säga \\(f(-x)=f(x)\\) för alla \\(x\\). Det gäller att \\(f^{\\prime}(2)=1{,}6\\). Bestäm \\(f^{\\prime}(-2)\\) och motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spegla grafen i y-axeln</p><p>Delen av grafen till vänster om y-axeln är en spegelbild av delen till höger. När en linje speglas i y-axeln byter lutningen tecken.</p></li><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><p>Tangenten i \\(x=2\\) har lutningen 1,6. Dess spegelbild är tangenten i \\(x=-2\\) och har lutningen \\(-1{,}6\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med en känd funktion</p><p>För \\(f(x)=0{,}4x^2\\) är lutningen 1,6 i \\(x=2\\) och \\(-1{,}6\\) i \\(x=-2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(-2)=-1{,}6\\)</p></div>",
+    "familj": "Derivata som tangentens lutning",
+    "formaga": [
+      "resonemang",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -1.6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Rita en kurva som är symmetrisk kring y-axeln, till exempel en parabel. Hur lutar tangenterna i x = 2 och x = −2?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1824",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Funktionen \\(g\\) definieras av \\(g(x)=f(x-2)\\). Grafen till \\(g\\) är grafen till \\(f\\) förskjuten 2 enheter åt höger. Det gäller att \\(f^{\\prime}(1)=6{,}5\\). Bestäm \\(g^{\\prime}(3)\\) och motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En förskjutning åt höger ändrar inte formen på grafen</p><p>Punkten där \\(x=1\\) på grafen till \\(f\\) flyttas till \\(x=3\\) på grafen till \\(g\\), eftersom \\(g(3)=f(1)\\).</p></li><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><p>Tangenten flyttas med, utan att vridas. Lutningen är därför densamma.</p><div class=\"facit-matte\">\\[g^{\\prime}(3)=f^{\\prime}(1)=6{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g^{\\prime}(3)=6{,}5\\)</p></div>",
+    "familj": "Derivata som tangentens lutning",
+    "formaga": [
+      "resonemang",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Vilken punkt på grafen till f hamnar i x = 3 efter förskjutningen?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1825",
+    "kap": 2,
+    "omr": "begreppet_derivata",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>För en funktion \\(f\\) gäller att \\(f(a)=7\\) och \\(f^{\\prime}(a)=2\\), där \\(a\\) är ett okänt tal. Tangenten i punkten där \\(x=a\\) går genom origo. Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\), här \\(k=2\\)</p><p>Tangenten går genom \\((a,\\,7)\\) och har lutningen 2.</p><div class=\"facit-matte\">\\[y=7+2(x-a)\\]</div></li><li><p class=\"facit-rubrik\">Tangenten går genom origo</p><div class=\"facit-matte\">\\[\\begin{aligned}&0=7+2(0-a)\\\\&2a=7\\\\&a=3{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Lutningen från origo till \\((3{,}5,\\,7)\\) är \\(\\frac{7}{3{,}5}=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3{,}5\\)</p></div>",
+    "familj": "Derivata som tangentens lutning",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Tangenten går genom både origo och punkten (a, 7). Vilken lutning har linjen mellan dem?</p>",
+    "tillagd": "ma3 begreppet derivata 2 2026-12-10"
   }
 ];

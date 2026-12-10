@@ -4248,7 +4248,7 @@ async function synkaProfil(){
   }
 }
 
-const BANK_VERSION="2026-12-10-ma2-grafisk-losning";
+const BANK_VERSION="2026-12-10-ma2-tabeller-diagram";
 
 const PASS_KEY="kunskapsgymmet-pagaende-pass";
 const PASS_LIVSTID=12*3600*1000;
@@ -12592,6 +12592,18 @@ function delSvarRatt(anv,facit,enhet,tol,t,idx,format){
     if(Object.prototype.hasOwnProperty.call(ord,text)) anv=String(ord[text]);
   }
   if(typeof anv==="string" && format!=="kalkylbladsformel" && arLatexSvar(anv)) anv=latexElevsvar(anv);
+  /* En tid i flera enheter, som "2 h 24 min", räknas om till svarets enhet (h, min eller s) (felrapport Fy1 8.636). */
+  if(typeof anv==="string" && (format==="numeriskt" || !format) && /^(h|min|s)$/.test(String(enhet||"").trim())){
+    /* "2 h 24 min", "2h24min", "1 min 30 s", "2 timmar och 24 minuter": minst två delar i ordningen h, min, s. */
+    const e="(?![a-zåäö])",n="(\\d+(?:[.,]\\d+)?) ?",o=",? ?(?:och )?";
+    const m=anv.trim().toLowerCase().replace(/\s+/g," ").replace(/[.]$/,"")
+      .match(new RegExp(`^(?:${n}(?:h|tim|timme|timmar)${e}${o})?(?:${n}(?:min|minut|minuter)${e}${o})?(?:${n}(?:s|sek|sekund|sekunder)${e})?$`));
+    if(m && [m[1],m[2],m[3]].filter((v)=>v!==undefined).length>=2){
+      const tal=(v)=>v===undefined?0:Number(v.replace(",","."));
+      const e2=String(enhet).trim(), sek=tal(m[1])*3600+tal(m[2])*60+tal(m[3]);
+      anv=String(Math.round(sek/{h:3600,min:60,s:1}[e2]*1e9)/1e9).replace(".",",")+" "+e2;
+    }
+  }
   if(format==="diffekv_losning")return diffekvFamiljRatt(anv,facit);
   if(format==="diffekvation")return diffekvationRatt(anv,facit);
   if(format==="antal_satt")return antalSattRatt(anv,facit);

@@ -225373,7 +225373,7 @@ window.BANK = [
   "typ": "laddningstid för mobilbatteri",
   "poang": "(0/1/0)",
   "t": "<p>Ett mobilbatteri har kapaciteten 4 500 mAh. Det laddas med den konstanta strömmen 1,5 A från 20 % till 100 %. Hur lång tid tar det?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Batteriet ska få 80 % av 4 500 mAh, alltså 3 600 mAh = 3,6 Ah.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[t=\\frac{3{,}6\\ \\mathrm{Ah}}{1{,}5\\ \\mathrm A}=2{,}4\\ \\mathrm h\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 2,4 h.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Batteriet ska få 80 % av 4 500 mAh, alltså 3 600 mAh = 3,6 Ah.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[t=\\frac{3{,}6\\ \\mathrm{Ah}}{1{,}5\\ \\mathrm A}=2{,}4\\ \\mathrm h\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 2,4 h, det vill säga 2 h 24 min.</p></div>",
   "familj": "Ström och laddning i kretsar",
   "formaga": [
     "procedur",

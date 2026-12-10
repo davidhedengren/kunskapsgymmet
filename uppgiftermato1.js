@@ -190119,5 +190119,1088 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Täljaren är noll när x = a, så den har faktorn (x − a). Vilken andragradsfaktor ger x³ − a³ när den multipliceras med (x − a)?</p>",
     "tillagd": "ma3 kontinuitet 2 2026-12-10"
+  },
+  {
+    "id": "2.1762",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm förändringskvoten för \\(f(x)=7-0{,}5x\\) mellan \\(x=1\\) och \\(x=4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringskvoten: \\(\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1)=7-0{,}5=6{,}5\\\\&f(4)=7-2=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[\\frac{5-6{,}5}{4-1}=\\frac{-1{,}5}{3}=-0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: för en rät linje är förändringskvoten lika med k-värdet</p><div class=\"facit-matte\">\\[k=-0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förändringskvoten är \\(-0{,}5\\).</p></div>",
+    "familj": "Förändringskvot och sekantens lutning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -0.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut f(1) och f(4). Hur mycket ändras f när x ökar med 3?</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1763",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett flygplan stiger från 1 200 m till 7 800 m höjd på 12 minuter. Hur många meter per minut stiger planet i genomsnitt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringshastighet: \\(\\dfrac{\\Delta h}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[\\frac{7\\,800-1\\,200}{12}=\\frac{6\\,600}{12}=550\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Planet stiger i genomsnitt 550 m per minut.</p></div>",
+    "familj": "Genomsnittlig förändringshastighet i sammanhang",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 550,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/min",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur många meter stiger planet totalt? Dela med tiden.</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1764",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till funktionen \\(f\\). Punkterna \\(P\\) och \\(Q\\) ligger på grafen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 320\" width=\"340\" height=\"320\" role=\"img\" aria-label=\"Grafen till f, en uppåtböjd kurva. Punkten P = (0, −1) och punkten Q = (5, 6) ligger på grafen.\" style=\"max-width:100%;height:auto\"><title>Grafen till f, en uppåtböjd kurva. Punkten P = (0, −1) och punkten Q = (5, 6) ligger på grafen.</title><rect width=\"340\" height=\"320\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"85.4\" y1=\"280.0\" x2=\"85.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"124.9\" y1=\"280.0\" x2=\"124.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"164.3\" y1=\"280.0\" x2=\"164.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"203.7\" y1=\"280.0\" x2=\"203.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.1\" y1=\"280.0\" x2=\"243.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"282.6\" y1=\"280.0\" x2=\"282.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"280.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"322.0\" y2=\"280.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"253.8\" x2=\"322.0\" y2=\"253.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"227.6\" x2=\"322.0\" y2=\"227.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"201.4\" x2=\"322.0\" y2=\"201.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"175.2\" x2=\"322.0\" y2=\"175.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"149.0\" x2=\"322.0\" y2=\"149.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"122.8\" x2=\"322.0\" y2=\"122.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"96.6\" x2=\"322.0\" y2=\"96.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"70.4\" x2=\"322.0\" y2=\"70.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"44.2\" x2=\"322.0\" y2=\"44.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"227.6\" x2=\"323.0\" y2=\"227.6\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,227.6 323.0,231.7 323.0,223.6\" fill=\"#203746\"/><line x1=\"85.4\" y1=\"280.0\" x2=\"85.4\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"85.4,8.0 89.5,17.0 81.4,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"223.6\" x2=\"46.0\" y2=\"231.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"85.4\" y1=\"223.6\" x2=\"85.4\" y2=\"231.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"124.9\" y1=\"223.6\" x2=\"124.9\" y2=\"231.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"164.3\" y1=\"223.6\" x2=\"164.3\" y2=\"231.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"203.7\" y1=\"223.6\" x2=\"203.7\" y2=\"231.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"243.1\" y1=\"223.6\" x2=\"243.1\" y2=\"231.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"282.6\" y1=\"223.6\" x2=\"282.6\" y2=\"231.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"322.0\" y1=\"223.6\" x2=\"322.0\" y2=\"231.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"81.4\" y1=\"280.0\" x2=\"89.4\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"81.4\" y1=\"253.8\" x2=\"89.4\" y2=\"253.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"81.4\" y1=\"227.6\" x2=\"89.4\" y2=\"227.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"81.4\" y1=\"201.4\" x2=\"89.4\" y2=\"201.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"81.4\" y1=\"175.2\" x2=\"89.4\" y2=\"175.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"81.4\" y1=\"149.0\" x2=\"89.4\" y2=\"149.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"81.4\" y1=\"122.8\" x2=\"89.4\" y2=\"122.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"81.4\" y1=\"96.6\" x2=\"89.4\" y2=\"96.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"81.4\" y1=\"70.4\" x2=\"89.4\" y2=\"70.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"81.4\" y1=\"44.2\" x2=\"89.4\" y2=\"44.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"81.4\" y1=\"18.0\" x2=\"89.4\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"60.4\" y=\"272.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"67.9\" y=\"193.4\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"67.9\" y=\"167.2\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"67.9\" y=\"141.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"67.9\" y=\"114.8\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"67.9\" y=\"88.6\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"67.9\" y=\"62.4\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"67.9\" y=\"36.2\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"67.9\" y=\"10.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"46.0,252.8 47.1,252.9 48.2,253.1 49.3,253.3 50.3,253.5 51.4,253.6 52.5,253.8 53.6,253.9 54.7,254.1 55.8,254.2 56.8,254.3 57.9,254.4 59.0,254.5 60.1,254.6 61.2,254.6 62.3,254.7 63.3,254.8 64.4,254.8 65.5,254.8 66.6,254.9 67.7,254.9 68.8,254.9 69.9,254.9 70.9,254.9 72.0,254.9 73.1,254.8 74.2,254.8 75.3,254.7 76.4,254.7 77.4,254.6 78.5,254.5 79.6,254.4 80.7,254.3 81.8,254.2 82.9,254.1 84.0,254.0 85.0,253.9 86.1,253.7 87.2,253.6 88.3,253.4 89.4,253.2 90.5,253.0 91.5,252.8 92.6,252.6 93.7,252.4 94.8,252.2 95.9,252.0 97.0,251.7 98.0,251.5 99.1,251.2 100.2,251.0 101.3,250.7 102.4,250.4 103.5,250.1 104.6,249.8 105.6,249.5 106.7,249.1 107.8,248.8 108.9,248.5 110.0,248.1 111.1,247.7 112.1,247.4 113.2,247.0 114.3,246.6 115.4,246.2 116.5,245.8 117.6,245.4 118.6,244.9 119.7,244.5 120.8,244.0 121.9,243.6 123.0,243.1 124.1,242.6 125.2,242.1 126.2,241.6 127.3,241.1 128.4,240.6 129.5,240.1 130.6,239.6 131.7,239.0 132.7,238.5 133.8,237.9 134.9,237.3 136.0,236.7 137.1,236.1 138.2,235.5 139.2,234.9 140.3,234.3 141.4,233.7 142.5,233.0 143.6,232.4 144.7,231.7 145.8,231.1 146.8,230.4 147.9,229.7 149.0,229.0 150.1,228.3 151.2,227.6 152.3,226.9 153.3,226.1 154.4,225.4 155.5,224.6 156.6,223.9 157.7,223.1 158.8,222.3 159.9,221.5 160.9,220.7 162.0,219.9 163.1,219.1 164.2,218.2 165.3,217.4 166.4,216.6 167.4,215.7 168.5,214.8 169.6,214.0 170.7,213.1 171.8,212.2 172.9,211.3 173.9,210.3 175.0,209.4 176.1,208.5 177.2,207.5 178.3,206.6 179.4,205.6 180.5,204.7 181.5,203.7 182.6,202.7 183.7,201.7 184.8,200.7 185.9,199.6 187.0,198.6 188.0,197.6 189.1,196.5 190.2,195.5 191.3,194.4 192.4,193.3 193.5,192.2 194.5,191.1 195.6,190.0 196.7,188.9 197.8,187.8 198.9,186.7 200.0,185.5 201.1,184.4 202.1,183.2 203.2,182.0 204.3,180.8 205.4,179.7 206.5,178.4 207.6,177.2 208.6,176.0 209.7,174.8 210.8,173.6 211.9,172.3 213.0,171.0 214.1,169.8 215.1,168.5 216.2,167.2 217.3,165.9 218.4,164.6 219.5,163.3 220.6,162.0 221.7,160.6 222.7,159.3 223.8,157.9 224.9,156.6 226.0,155.2 227.1,153.8 228.2,152.4 229.2,151.0 230.3,149.6 231.4,148.2 232.5,146.8 233.6,145.3 234.7,143.9 235.8,142.4 236.8,141.0 237.9,139.5 239.0,138.0 240.1,136.5 241.2,135.0 242.3,133.5 243.3,132.0 244.4,130.4 245.5,128.9 246.6,127.3 247.7,125.8 248.8,124.2 249.8,122.6 250.9,121.0 252.0,119.4 253.1,117.8 254.2,116.2 255.3,114.6 256.4,112.9 257.4,111.3 258.5,109.6 259.6,107.9 260.7,106.3 261.8,104.6 262.9,102.9 263.9,101.2 265.0,99.5 266.1,97.7 267.2,96.0 268.3,94.3 269.4,92.5 270.4,90.8 271.5,89.0 272.6,87.2 273.7,85.4 274.8,83.6 275.9,81.8 277.0,80.0 278.0,78.2 279.1,76.3 280.2,74.5 281.3,72.6 282.4,70.7 283.5,68.9 284.5,67.0 285.6,65.1 286.7,63.2 287.8,61.3 288.9,59.3 290.0,57.4 291.0,55.5 292.1,53.5 293.2,51.5 294.3,49.6 295.4,47.6 296.5,45.6 297.6,43.6 298.6,41.6 299.7,39.6 300.8,37.5 301.9,35.5 303.0,33.5 304.1,31.4 305.1,29.3 306.2,27.3\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"85.4\" cy=\"253.8\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"93.4\" y=\"269.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text><circle cx=\"282.6\" cy=\"70.4\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"272.6\" y=\"62.4\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">Q</text><rect x=\"36.0\" y=\"233.6\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"118.9\" y=\"206.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"158.3\" y=\"233.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"197.7\" y=\"233.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"237.1\" y=\"233.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"276.6\" y=\"233.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"316.0\" y=\"233.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"46.0\" y=\"245.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"124.9\" y=\"218.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"164.3\" y=\"245.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"203.7\" y=\"245.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"243.1\" y=\"245.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"282.6\" y=\"245.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"322.0\" y=\"245.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"77.4\" y=\"284.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"77.4\" y=\"205.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"77.4\" y=\"179.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"77.4\" y=\"153.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"77.4\" y=\"127.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"77.4\" y=\"101.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"77.4\" y=\"74.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"77.4\" y=\"48.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"77.4\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"330.0\" y=\"218.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"94.4\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Bestäm lutningen för sekanten genom \\(P\\) och \\(Q\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sekantens lutning är förändringskvoten: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><p>Läs av: \\(P=(0,\\,-1)\\) och \\(Q=(5,\\,6)\\).</p></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[k=\\frac{6-(-1)}{5-0}=\\frac75=1{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är 1,4.</p></div>",
+    "familj": "Förändring ur grafer, tabeller och sammanhang",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Läs av koordinaterna för P och Q. Hur mycket ökar y när x ökar från 0 till 5?</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1765",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En mobil är fulladdad, 100 %, klockan 08.00. Klockan 14.00 visar den 46 %. Bestäm den genomsnittliga förändringshastigheten för laddningen i procentenheter per timme.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringshastighet: \\(\\dfrac{\\Delta y}{\\Delta t}\\)</p><p>Tiden är 6 timmar och laddningen ändras med 46 − 100 = −54 procentenheter.</p></li><li><p class=\"facit-rubrik\">Dela</p><div class=\"facit-matte\">\\[\\frac{-54}{6}=-9\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Minustecknet visar att laddningen minskar, i genomsnitt 9 procentenheter per timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förändringshastigheten är −9 procentenheter per timme.</p></div>",
+    "familj": "Genomsnittlig förändringshastighet i sammanhang",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -9,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur många timmar har gått? Glöm inte tecknet när laddningen minskar.</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1766",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Tabellen visar några värden för funktionen \\(f\\).</p><table class=\"data\" style=\"width:100%;max-width:300px\"><thead><tr><th scope=\"col\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">3</th><th scope=\"col\" style=\"text-align:center\">6</th></tr></thead><tbody><tr><td>\\(f(x)\\)</td><td style=\"text-align:center\">10</td><td style=\"text-align:center\">4</td><td style=\"text-align:center\">46</td></tr></tbody></table><p>Bestäm förändringskvoten mellan \\(x=3\\) och \\(x=6\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringskvoten: \\(\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{f(b)-f(a)}{b-a}\\)</p><p>Ur tabellen: \\(f(3)=4\\) och \\(f(6)=46\\).</p></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[\\frac{46-4}{6-3}=\\frac{42}{3}=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förändringskvoten är 14.</p></div>",
+    "familj": "Förändring ur grafer, tabeller och sammanhang",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 14,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Använd bara de två kolumnerna där x = 3 och x = 6.</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1767",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Beräkna \\(\\dfrac{f(5)-f(2)}{5-2}\\) för \\(f(x)=0{,}5x^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut funktionsvärdena: \\(f(x)=0{,}5x^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(5)=0{,}5\\cdot25=12{,}5\\\\&f(2)=0{,}5\\cdot4=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[\\frac{12{,}5-2}{5-2}=\\frac{10{,}5}{3}=3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{f(5)-f(2)}{5-2}=3{,}5\\)</p></div>",
+    "familj": "Förändringskvot och sekantens lutning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kvadrera x först och multiplicera sedan med 0,5.</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1768",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Kostnaden för att trycka \\(x\\) tröjor är \\(K(x)\\) kronor. Det gäller att</p><div class=\"facit-matte\">\\[\\frac{K(20)-K(10)}{20-10}=35\\]</div><p>Vad betyder det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringskvoten har enheten \\(\\dfrac{\\text{kronor}}{\\text{tröjor}}\\)</p><p>Täljaren är hur mycket kostnaden ökar, och nämnaren är hur många fler tröjor det blir.</p></li><li><p class=\"facit-rubrik\">Tolkning</p><p>När antalet tröjor ökar från 10 till 20 ökar kostnaden i genomsnitt med 35 kr per extra tröja.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kostnaden ökar i genomsnitt med 35 kr per tröja när antalet ökar från 10 till 20.</p></div>",
+    "familj": "Genomsnittlig förändringshastighet i sammanhang",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Kostnaden ökar i genomsnitt med 35 kr per tröja när antalet ökar från 10 till 20",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "20 tröjor kostar 35 kr",
+        "ratt": false,
+        "kommentar": "K(20) är kostnaden för 20 tröjor. Kvoten säger hur mycket kostnaden ökar per tröja."
+      },
+      {
+        "txt": "Kostnaden ökar i genomsnitt med 35 kr per tröja när antalet ökar från 10 till 20",
+        "ratt": true
+      },
+      {
+        "txt": "Kostnaden ökar med 35 kr när antalet ökar från 10 till 20",
+        "ratt": false,
+        "kommentar": "Ökningen är 35 kr per tröja. Totalt ökar kostnaden med 350 kr."
+      },
+      {
+        "txt": "Varje tröja kostar 35 kr",
+        "ratt": false,
+        "kommentar": "Kvoten gäller bara ökningen från 10 till 20 tröjor. Den säger inget om vad de första 10 tröjorna kostar."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad står i täljaren och vad står i nämnaren?</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1769",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Grafen visar hur långt en cyklist har cyklat under en tävling.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 320\" width=\"340\" height=\"320\" role=\"img\" aria-label=\"Sträckan s i km som funktion av tiden t i timmar. Kurvan börjar i origo och går genom (1, 20) och (3, 70).\" style=\"max-width:100%;height:auto\"><title>Sträckan s i km som funktion av tiden t i timmar. Kurvan börjar i origo och går genom (1, 20) och (3, 70).</title><rect width=\"340\" height=\"320\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"115.0\" y1=\"280.0\" x2=\"115.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"184.0\" y1=\"280.0\" x2=\"184.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"253.0\" y1=\"280.0\" x2=\"253.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"280.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"322.0\" y2=\"280.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"250.9\" x2=\"322.0\" y2=\"250.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"221.8\" x2=\"322.0\" y2=\"221.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"192.7\" x2=\"322.0\" y2=\"192.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"163.6\" x2=\"322.0\" y2=\"163.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"134.4\" x2=\"322.0\" y2=\"134.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"105.3\" x2=\"322.0\" y2=\"105.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"76.2\" x2=\"322.0\" y2=\"76.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"47.1\" x2=\"322.0\" y2=\"47.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"323.0\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,280.0 323.0,284.1 323.0,275.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"276.0\" x2=\"46.0\" y2=\"284.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"115.0\" y1=\"276.0\" x2=\"115.0\" y2=\"284.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"184.0\" y1=\"276.0\" x2=\"184.0\" y2=\"284.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"253.0\" y1=\"276.0\" x2=\"253.0\" y2=\"284.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"322.0\" y1=\"276.0\" x2=\"322.0\" y2=\"284.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"280.0\" x2=\"50.0\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"250.9\" x2=\"50.0\" y2=\"250.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"221.8\" x2=\"50.0\" y2=\"221.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"192.7\" x2=\"50.0\" y2=\"192.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"163.6\" x2=\"50.0\" y2=\"163.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"134.4\" x2=\"50.0\" y2=\"134.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"105.3\" x2=\"50.0\" y2=\"105.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"76.2\" x2=\"50.0\" y2=\"76.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"47.1\" x2=\"50.0\" y2=\"47.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><polyline points=\"46.0,280.0 47.0,279.2 48.0,278.4 49.0,277.7 50.0,276.9 51.0,276.1 52.0,275.3 53.0,274.5 54.0,273.7 55.1,272.9 56.1,272.1 57.1,271.3 58.1,270.5 59.1,269.7 60.1,268.9 61.1,268.1 62.1,267.3 63.1,266.5 64.1,265.7 65.1,264.8 66.1,264.0 67.1,263.2 68.1,262.4 69.1,261.6 70.2,260.7 71.2,259.9 72.2,259.1 73.2,258.2 74.2,257.4 75.2,256.6 76.2,255.7 77.2,254.9 78.2,254.0 79.2,253.2 80.2,252.3 81.2,251.5 82.2,250.6 83.2,249.8 84.2,248.9 85.2,248.1 86.2,247.2 87.3,246.4 88.3,245.5 89.3,244.6 90.3,243.8 91.3,242.9 92.3,242.0 93.3,241.1 94.3,240.3 95.3,239.4 96.3,238.5 97.3,237.6 98.3,236.7 99.3,235.9 100.3,235.0 101.3,234.1 102.3,233.2 103.4,232.3 104.4,231.4 105.4,230.5 106.4,229.6 107.4,228.7 108.4,227.8 109.4,226.9 110.4,226.0 111.4,225.0 112.4,224.1 113.4,223.2 114.4,222.3 115.4,221.4 116.4,220.5 117.4,219.5 118.5,218.6 119.5,217.7 120.5,216.8 121.5,215.8 122.5,214.9 123.5,214.0 124.5,213.0 125.5,212.1 126.5,211.1 127.5,210.2 128.5,209.2 129.5,208.3 130.5,207.3 131.5,206.4 132.5,205.4 133.5,204.5 134.6,203.5 135.6,202.6 136.6,201.6 137.6,200.6 138.6,199.7 139.6,198.7 140.6,197.7 141.6,196.7 142.6,195.8 143.6,194.8 144.6,193.8 145.6,192.8 146.6,191.8 147.6,190.9 148.6,189.9 149.6,188.9 150.6,187.9 151.7,186.9 152.7,185.9 153.7,184.9 154.7,183.9 155.7,182.9 156.7,181.9 157.7,180.9 158.7,179.9 159.7,178.9 160.7,177.9 161.7,176.8 162.7,175.8 163.7,174.8 164.7,173.8 165.7,172.8 166.8,171.7 167.8,170.7 168.8,169.7 169.8,168.7 170.8,167.6 171.8,166.6 172.8,165.6 173.8,164.5 174.8,163.5 175.8,162.4 176.8,161.4 177.8,160.3 178.8,159.3 179.8,158.2 180.8,157.2 181.8,156.1 182.8,155.1 183.9,154.0 184.9,152.9 185.9,151.9 186.9,150.8 187.9,149.7 188.9,148.7 189.9,147.6 190.9,146.5 191.9,145.4 192.9,144.4 193.9,143.3 194.9,142.2 195.9,141.1 196.9,140.0 197.9,138.9 199.0,137.9 200.0,136.8 201.0,135.7 202.0,134.6 203.0,133.5 204.0,132.4 205.0,131.3 206.0,130.2 207.0,129.1 208.0,127.9 209.0,126.8 210.0,125.7 211.0,124.6 212.0,123.5 213.0,122.4 214.0,121.2 215.1,120.1 216.1,119.0 217.1,117.9 218.1,116.7 219.1,115.6 220.1,114.5 221.1,113.3 222.1,112.2 223.1,111.1 224.1,109.9 225.1,108.8 226.1,107.6 227.1,106.5 228.1,105.3 229.1,104.2 230.1,103.0 231.1,101.9 232.2,100.7 233.2,99.5 234.2,98.4 235.2,97.2 236.2,96.0 237.2,94.9 238.2,93.7 239.2,92.5 240.2,91.3 241.2,90.2 242.2,89.0 243.2,87.8 244.2,86.6 245.2,85.4 246.2,84.3 247.2,83.1 248.3,81.9 249.3,80.7 250.3,79.5 251.3,78.3 252.3,77.1 253.3,75.9 254.3,74.7 255.3,73.5 256.3,72.3 257.3,71.0 258.3,69.8 259.3,68.6 260.3,67.4 261.3,66.2 262.3,65.0 263.4,63.7 264.4,62.5 265.4,61.3 266.4,60.1 267.4,58.8 268.4,57.6 269.4,56.4 270.4,55.1 271.4,53.9 272.4,52.6 273.4,51.4 274.4,50.2 275.4,48.9 276.4,47.7 277.4,46.4 278.4,45.1 279.4,43.9 280.5,42.6 281.5,41.4 282.5,40.1 283.5,38.8 284.5,37.6 285.5,36.3 286.5,35.0 287.5,33.8\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"115.0\" y=\"298.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"184.0\" y=\"298.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"253.0\" y=\"298.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"322.0\" y=\"298.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"38.0\" y=\"255.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><text x=\"38.0\" y=\"226.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><text x=\"38.0\" y=\"197.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><text x=\"38.0\" y=\"168.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><text x=\"38.0\" y=\"138.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">50</text><text x=\"38.0\" y=\"109.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60</text><text x=\"38.0\" y=\"80.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">70</text><text x=\"38.0\" y=\"51.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">80</text><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">90</text><text x=\"330.0\" y=\"271.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">t (h)</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">s (km)</text></svg></span><p>Bestäm cyklistens medelhastighet mellan \\(t=1\\) h och \\(t=3\\) h.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelhastighet: \\(\\dfrac{\\Delta s}{\\Delta t}\\)</p><p>Läs av: \\(s(1)=20\\) km och \\(s(3)=70\\) km.</p></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[\\frac{70-20}{3-1}=\\frac{50}{2}=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelhastigheten är 25 km/h.</p></div>",
+    "familj": "Förändring ur grafer, tabeller och sammanhang",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 25,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "km/h",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Läs av sträckan vid t = 1 och t = 3. Hur långt cyklar cyklisten på de två timmarna?</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1770",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I en by bodde 2 450 personer år 2016. År 2024 bodde där 2 210 personer. Bestäm den genomsnittliga förändringshastigheten för antalet invånare.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringshastighet: \\(\\dfrac{\\Delta N}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[\\frac{2\\,210-2\\,450}{2024-2016}=\\frac{-240}{8}=-30\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Antalet invånare minskade i genomsnitt med 30 personer per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förändringshastigheten är −30 invånare per år.</p></div>",
+    "familj": "Genomsnittlig förändringshastighet i sammanhang",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -30,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Räkna ändringen i antal och dela med antalet år. Vilket tecken får svaret?</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1771",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Punkterna \\((1,\\,-6)\\) och \\((5,\\,12)\\) ligger på grafen till funktionen \\(f\\). Bestäm lutningen för sekanten genom punkterna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{12-(-6)}{5-1}=\\frac{18}{4}=4{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är 4,5.</p></div>",
+    "familj": "Förändringskvot och sekantens lutning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Dra y-värdena från varandra och dela med skillnaden i x. Tänk på minustecknet.</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1772",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För en funktion \\(f\\) är förändringskvoten mellan \\(x=a\\) och \\(x=b\\), där \\(a\\lt b\\), positiv. Vilket påstående stämmer säkert?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringskvoten: \\(\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{f(b)-f(a)}{b-a}\\)</p><p>Nämnaren \\(b-a\\) är positiv. För att kvoten ska vara positiv måste täljaren \\(f(b)-f(a)\\) också vara positiv.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>\\(f(b)\\gt f(a)\\). Funktionen kan ändå minska en bit på vägen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(b)\\gt f(a)\\)</p></div>",
+    "familj": "Förändringskvot och sekantens lutning",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(f(b)\\gt f(a)\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(f\\) ökar hela tiden mellan \\(a\\) och \\(b\\)",
+        "ratt": false,
+        "kommentar": "Kvoten jämför bara ändpunkterna. Funktionen kan minska en bit på vägen."
+      },
+      {
+        "txt": "\\(f(b)\\gt f(a)\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(f(a)\\) och \\(f(b)\\) är positiva",
+        "ratt": false,
+        "kommentar": "Funktionsvärdena kan vara negativa. Det är skillnaden som måste vara positiv."
+      },
+      {
+        "txt": "\\(f(b)\\lt f(a)\\)",
+        "ratt": false,
+        "kommentar": "Då blir täljaren negativ, och kvoten blir negativ."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket tecken har nämnaren b − a? Vad måste då gälla för täljaren?</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1773",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En glaciär har dragit sig tillbaka 340 m på 25 år. Hur många meter per år har den i genomsnitt dragit sig tillbaka?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringshastighet: \\(\\dfrac{\\Delta s}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[\\frac{340}{25}=13{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Glaciären har i genomsnitt dragit sig tillbaka 13,6 m per år.</p></div>",
+    "familj": "Genomsnittlig förändringshastighet i sammanhang",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 13.6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/år",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Dela sträckan med antalet år.</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1774",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm förändringskvoten för \\(f(x)=x^3+1\\) mellan \\(x=1\\) och \\(x=3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut funktionsvärdena: \\(f(x)=x^3+1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(3)=27+1=28\\\\&f(1)=1+1=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förändringskvoten: \\(\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[\\frac{28-2}{3-1}=\\frac{26}{2}=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förändringskvoten är 13.</p></div>",
+    "familj": "Förändringskvot och sekantens lutning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 13,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut f(1) och f(3) först.</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1775",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm förändringskvoten för \\(f(x)=\\dfrac{36}{x}\\) mellan \\(x=2\\) och \\(x=3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut funktionsvärdena: \\(f(x)=\\dfrac{36}{x}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(2)=\\frac{36}{2}=18\\\\&f(3)=\\frac{36}{3}=12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förändringskvoten: \\(\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[\\frac{12-18}{3-2}=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förändringskvoten är −6.</p></div>",
+    "familj": "Förändringskvot och sekantens lutning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Funktionen minskar när x ökar. Vilket tecken får kvoten?</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1776",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm den genomsnittliga förändringshastigheten för \\(f(x)=2^x\\) i intervallet \\(1\\le x\\le4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut funktionsvärdena: \\(f(x)=2^x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(4)=2^4=16\\\\&f(1)=2^1=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förändringskvoten: \\(\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[\\frac{16-2}{4-1}=\\frac{14}{3}\\approx4{,}67\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förändringshastigheten är \\(\\frac{14}{3}\\approx4{,}67\\).</p></div>",
+    "familj": "Förändringskvot och sekantens lutning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.666666666666667,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut 2⁴ och 2¹. Hur stor är skillnaden i x?</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1777",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett tåg startar från en station. Efter \\(t\\) sekunder har det kört \\(s(t)=0{,}8t^2\\) meter. Bestäm tågets medelhastighet mellan \\(t=5\\) s och \\(t=10\\) s.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelhastighet: \\(\\dfrac{\\Delta s}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&s(10)=0{,}8\\cdot100=80\\\\&s(5)=0{,}8\\cdot25=20\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[\\frac{80-20}{10-5}=\\frac{60}{5}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelhastigheten är 12 m/s.</p></div>",
+    "familj": "Genomsnittlig förändringshastighet i sammanhang",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur långt har tåget kört vid t = 5 och vid t = 10?</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1778",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Tabellen visar antalet elbilar i en kommun.</p><table class=\"data\" style=\"width:100%;max-width:360px\"><thead><tr><th scope=\"col\">År</th><th scope=\"col\" style=\"text-align:center\">2019</th><th scope=\"col\" style=\"text-align:center\">2022</th><th scope=\"col\" style=\"text-align:center\">2025</th></tr></thead><tbody><tr><td>Antal elbilar</td><td style=\"text-align:center\">420</td><td style=\"text-align:center\">1 380</td><td style=\"text-align:center\">3 060</td></tr></tbody></table><p>Bestäm den genomsnittliga förändringshastigheten för antalet elbilar mellan 2019 och 2022 och mellan 2022 och 2025.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringshastighet: \\(\\dfrac{\\Delta N}{\\Delta t}\\), 2019–2022</p><div class=\"facit-matte\">\\[\\frac{1\\,380-420}{3}=\\frac{960}{3}=320\\]</div></li><li><p class=\"facit-rubrik\">2022–2025</p><div class=\"facit-matte\">\\[\\frac{3\\,060-1\\,380}{3}=\\frac{1\\,680}{3}=560\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Antalet elbilar ökade snabbare under den senare perioden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 320 elbilar per år mellan 2019 och 2022 och 560 elbilar per år mellan 2022 och 2025.</p></div>",
+    "familj": "Förändring ur grafer, tabeller och sammanhang",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      320,
+      560
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Båda perioderna är tre år långa. Räkna ökningen i varje period.</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "2019–2022",
+      "2022–2025"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1779",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En boll kastas rakt upp. Efter \\(t\\) sekunder är bollen \\(h(t)=20t-5t^2\\) meter över marken. Bestäm bollens medelhastighet mellan \\(t=2\\) s och \\(t=3{,}5\\) s.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelhastighet: \\(\\dfrac{\\Delta h}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&h(3{,}5)=70-61{,}25=8{,}75\\\\&h(2)=40-20=20\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[\\frac{8{,}75-20}{3{,}5-2}=\\frac{-11{,}25}{1{,}5}=-7{,}5\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Minustecknet visar att bollen i genomsnitt är på väg nedåt under tidsintervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelhastigheten är −7,5 m/s.</p></div>",
+    "familj": "Genomsnittlig förändringshastighet i sammanhang",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -7.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut höjden vid t = 2 och t = 3,5. Är bollen på väg upp eller ned?</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1780",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Grafen visar hur mycket vatten det finns i en tank som fylls.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"Volymen V i liter som funktion av tiden t i minuter. Kurvan börjar i (0, 10), går genom (4, 40) och blir allt brantare.\" style=\"max-width:100%;height:auto\"><title>Volymen V i liter som funktion av tiden t i minuter. Kurvan börjar i (0, 10), går genom (4, 40) och blir allt brantare.</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"92.0\" y1=\"260.0\" x2=\"92.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"138.0\" y1=\"260.0\" x2=\"138.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"184.0\" y1=\"260.0\" x2=\"184.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"230.0\" y1=\"260.0\" x2=\"230.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"276.0\" y1=\"260.0\" x2=\"276.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"260.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"322.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"219.7\" x2=\"322.0\" y2=\"219.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"322.0\" y2=\"179.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"322.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.7\" x2=\"322.0\" y2=\"98.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"58.3\" x2=\"322.0\" y2=\"58.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"323.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,260.0 323.0,264.1 323.0,255.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"256.0\" x2=\"46.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"92.0\" y1=\"256.0\" x2=\"92.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"138.0\" y1=\"256.0\" x2=\"138.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"184.0\" y1=\"256.0\" x2=\"184.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"230.0\" y1=\"256.0\" x2=\"230.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"276.0\" y1=\"256.0\" x2=\"276.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"322.0\" y1=\"256.0\" x2=\"322.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"260.0\" x2=\"50.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"219.7\" x2=\"50.0\" y2=\"219.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"179.3\" x2=\"50.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"139.0\" x2=\"50.0\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"98.7\" x2=\"50.0\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"58.3\" x2=\"50.0\" y2=\"58.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><polyline points=\"46.0,219.7 47.0,219.7 47.9,219.7 48.9,219.6 49.8,219.6 50.8,219.6 51.8,219.5 52.7,219.5 53.7,219.5 54.6,219.4 55.6,219.3 56.5,219.3 57.5,219.2 58.5,219.1 59.4,219.0 60.4,218.9 61.3,218.8 62.3,218.7 63.2,218.6 64.2,218.5 65.2,218.4 66.1,218.2 67.1,218.1 68.0,217.9 69.0,217.8 70.0,217.6 70.9,217.4 71.9,217.3 72.8,217.1 73.8,216.9 74.8,216.7 75.7,216.5 76.7,216.3 77.6,216.1 78.6,215.9 79.5,215.6 80.5,215.4 81.5,215.2 82.4,214.9 83.4,214.7 84.3,214.4 85.3,214.1 86.2,213.9 87.2,213.6 88.2,213.3 89.1,213.0 90.1,212.7 91.0,212.4 92.0,212.1 93.0,211.8 93.9,211.5 94.9,211.1 95.8,210.8 96.8,210.4 97.8,210.1 98.7,209.7 99.7,209.4 100.6,209.0 101.6,208.6 102.5,208.2 103.5,207.9 104.5,207.5 105.4,207.0 106.4,206.6 107.3,206.2 108.3,205.8 109.2,205.4 110.2,204.9 111.2,204.5 112.1,204.0 113.1,203.6 114.0,203.1 115.0,202.7 116.0,202.2 116.9,201.7 117.9,201.2 118.8,200.7 119.8,200.2 120.8,199.7 121.7,199.2 122.7,198.7 123.6,198.1 124.6,197.6 125.5,197.1 126.5,196.5 127.5,196.0 128.4,195.4 129.4,194.8 130.3,194.2 131.3,193.7 132.2,193.1 133.2,192.5 134.2,191.9 135.1,191.3 136.1,190.7 137.0,190.0 138.0,189.4 139.0,188.8 139.9,188.1 140.9,187.5 141.8,186.8 142.8,186.2 143.8,185.5 144.7,184.8 145.7,184.2 146.6,183.5 147.6,182.8 148.5,182.1 149.5,181.4 150.5,180.7 151.4,180.0 152.4,179.2 153.3,178.5 154.3,177.8 155.2,177.0 156.2,176.3 157.2,175.5 158.1,174.7 159.1,174.0 160.0,173.2 161.0,172.4 162.0,171.6 162.9,170.8 163.9,170.0 164.8,169.2 165.8,168.4 166.8,167.6 167.7,166.7 168.7,165.9 169.6,165.0 170.6,164.2 171.5,163.3 172.5,162.5 173.5,161.6 174.4,160.7 175.4,159.8 176.3,159.0 177.3,158.1 178.2,157.2 179.2,156.2 180.2,155.3 181.1,154.4 182.1,153.5 183.0,152.5 184.0,151.6 185.0,150.7 185.9,149.7 186.9,148.7 187.8,147.8 188.8,146.8 189.8,145.8 190.7,144.8 191.7,143.8 192.6,142.8 193.6,141.8 194.5,140.8 195.5,139.8 196.5,138.8 197.4,137.7 198.4,136.7 199.3,135.6 200.3,134.6 201.2,133.5 202.2,132.5 203.2,131.4 204.1,130.3 205.1,129.2 206.0,128.1 207.0,127.0 208.0,125.9 208.9,124.8 209.9,123.7 210.8,122.6 211.8,121.4 212.8,120.3 213.7,119.1 214.7,118.0 215.6,116.8 216.6,115.7 217.5,114.5 218.5,113.3 219.5,112.1 220.4,110.9 221.4,109.7 222.3,108.5 223.3,107.3 224.2,106.1 225.2,104.9 226.2,103.7 227.1,102.4 228.1,101.2 229.0,99.9 230.0,98.7 231.0,97.4 231.9,96.1 232.9,94.9 233.8,93.6 234.8,92.3 235.8,91.0 236.7,89.7 237.7,88.4 238.6,87.1 239.6,85.7 240.5,84.4 241.5,83.1 242.5,81.7 243.4,80.4 244.4,79.0 245.3,77.7 246.3,76.3 247.2,74.9 248.2,73.5 249.2,72.1 250.1,70.8 251.1,69.3 252.0,67.9 253.0,66.5 254.0,65.1 254.9,63.7 255.9,62.2 256.8,60.8 257.8,59.4 258.8,57.9 259.7,56.4 260.7,55.0 261.6,53.5 262.6,52.0 263.5,50.5 264.5,49.0 265.5,47.5 266.4,46.0 267.4,44.5 268.3,43.0 269.3,41.5 270.2,39.9 271.2,38.4 272.2,36.9 273.1,35.3 274.1,33.7 275.0,32.2 276.0,30.6\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"92.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"138.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"184.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"230.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"276.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"322.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"38.0\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><text x=\"38.0\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><text x=\"38.0\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><text x=\"38.0\" y=\"103.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><text x=\"38.0\" y=\"62.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">50</text><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60</text><text x=\"330.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">t (min)</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">V (l)</text></svg></span><p>Med hur många liter per minut ökar volymen i genomsnitt under de fyra första minuterna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringshastighet: \\(\\dfrac{\\Delta V}{\\Delta t}\\)</p><p>Läs av: \\(V(0)=10\\) liter och \\(V(4)=40\\) liter.</p></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[\\frac{40-10}{4-0}=\\frac{30}{4}=7{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar i genomsnitt med 7,5 liter per minut.</p></div>",
+    "familj": "Förändring ur grafer, tabeller och sammanhang",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "l/min",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>De fyra första minuterna är från t = 0 till t = 4. Läs av V där.</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1781",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm lutningen för sekanten till kurvan \\(y=x^2-4x\\) mellan \\(x=0{,}5\\) och \\(x=2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut y-värdena: \\(y=x^2-4x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=0{,}5:\\ 0{,}25-2=-1{,}75\\\\&x=2:\\ 4-8=-4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{-4-(-1{,}75)}{2-0{,}5}=\\frac{-2{,}25}{1{,}5}=-1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är −1,5.</p></div>",
+    "familj": "Förändringskvot och sekantens lutning",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -1.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut y för x = 0,5 och x = 2. Var noga med minustecknen.</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1782",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Antalet besökare per dag på en webbplats beskrivs av \\(N(t)=500\\cdot1{,}2^t\\), där \\(t\\) är tiden i månader. Bestäm den genomsnittliga förändringshastigheten under de tre första månaderna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringshastighet: \\(\\dfrac{\\Delta N}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&N(3)=500\\cdot1{,}2^3=864\\\\&N(0)=500\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[\\frac{864-500}{3-0}=\\frac{364}{3}\\approx121\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Antalet besökare per dag ökar i genomsnitt med cirka 121 per månad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förändringshastigheten är cirka 121 besökare per dag och månad.</p></div>",
+    "familj": "Genomsnittlig förändringshastighet i sammanhang",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 121.33333333333333,
+    "tolerans": 0.5,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>De tre första månaderna är från t = 0 till t = 3.</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1783",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En bil kör en sträcka på 3 timmar. Medelhastigheten är 80 km/h. Vilket påstående stämmer säkert?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelhastighet: \\(\\dfrac{\\Delta s}{\\Delta t}\\)</p><p>Medelhastigheten säger hur lång sträckan blir på hela tiden, men inte hur farten varierar.</p></li><li><p class=\"facit-rubrik\">Sträckan</p><div class=\"facit-matte\">\\[\\Delta s=80\\cdot3=240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bilen körde 240 km.</p></div>",
+    "familj": "Genomsnittlig förändringshastighet i sammanhang",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Bilen körde 240 km",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Bilen körde 80 km/h hela tiden",
+        "ratt": false,
+        "kommentar": "Farten kan variera. Medelhastigheten säger bara något om hela resan."
+      },
+      {
+        "txt": "Bilen körde någon gång fortare än 80 km/h",
+        "ratt": false,
+        "kommentar": "Om bilen körde exakt 80 km/h hela tiden stämmer det inte. Därför är det inte säkert."
+      },
+      {
+        "txt": "Bilen körde 240 km",
+        "ratt": true
+      },
+      {
+        "txt": "Bilen stod aldrig still",
+        "ratt": false,
+        "kommentar": "Bilen kan ha stått still en stund och kört fortare resten av tiden."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vad säger medelhastigheten om hela resan, och vad säger den inte?</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1784",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>För \\(f(x)=x^3\\) är förändringskvoten mellan \\(x=1\\) och \\(x=1+h\\), där \\(h\\gt0\\), lika med 4,75. Bestäm \\(h\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kuben av en summa: \\((1+h)^3=1+3h+3h^2+h^3\\)</p><div class=\"facit-matte\">\\[\\frac{(1+h)^3-1}{h}=\\frac{3h+3h^2+h^3}{h}=3+3h+h^2\\]</div></li><li><p class=\"facit-rubrik\">Sätt lika med 4,75 och lös med pq-formeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&h^2+3h-1{,}75=0\\\\&h=-1{,}5\\pm\\sqrt{2{,}25+1{,}75}=-1{,}5\\pm2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Välj \\(h\\gt0\\)</p><div class=\"facit-matte\">\\[h=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=0{,}5\\)</p></div>",
+    "familj": "Förändringskvot och sekantens lutning",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv kvoten som ett uttryck i h och förenkla. Då får du en andragradsekvation.</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1785",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Temperaturen i ett växthus är \\(T(t)=4+6t-0{,}5t^2\\) °C, där \\(t\\) är tiden i timmar efter soluppgången. Efter hur många timmar är den genomsnittliga förändringshastigheten sedan soluppgången 0,5 °C/h?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringshastighet: \\(\\dfrac{T(a)-T(0)}{a-0}\\)</p><div class=\"facit-matte\">\\[\\frac{(4+6a-0{,}5a^2)-4}{a}=6-0{,}5a\\]</div></li><li><p class=\"facit-rubrik\">Sätt lika med 0,5</p><div class=\"facit-matte\">\\[\\begin{aligned}&6-0{,}5a=0{,}5\\\\&0{,}5a=5{,}5\\\\&a=11\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 11 timmar.</p></div>",
+    "familj": "Genomsnittlig förändringshastighet i sammanhang",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 11,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "h",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp kvoten mellan t = 0 och t = a och förenkla den.</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1786",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Tabellen visar antalet elever på en skola, men två värden saknas.</p><table class=\"data\" style=\"width:100%;max-width:360px\"><thead><tr><th scope=\"col\">År</th><th scope=\"col\" style=\"text-align:center\">2015</th><th scope=\"col\" style=\"text-align:center\">2018</th><th scope=\"col\" style=\"text-align:center\">2024</th></tr></thead><tbody><tr><td>Antal elever</td><td style=\"text-align:center\">500</td><td style=\"text-align:center\">?</td><td style=\"text-align:center\">?</td></tr></tbody></table><p>Mellan 2015 och 2018 ökade antalet i genomsnitt med 40 elever per år. Mellan 2018 och 2024 var den genomsnittliga förändringshastigheten −15 elever per år. Hur många elever gick på skolan 2024?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringen \\(=\\) förändringshastigheten \\(\\cdot\\) tiden, 2015–2018</p><div class=\"facit-matte\">\\[500+40\\cdot3=620\\]</div></li><li><p class=\"facit-rubrik\">2018–2024</p><div class=\"facit-matte\">\\[620+(-15)\\cdot6=620-90=530\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 530 elever gick på skolan 2024.</p></div>",
+    "familj": "Förändring ur grafer, tabeller och sammanhang",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 530,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna först ut antalet 2018. Hur många år är det mellan 2018 och 2024?</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1787",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>För \\(f(x)=\\dfrac1x\\) är förändringskvoten mellan \\(x=a\\) och \\(x=2a\\), där \\(a\\gt0\\), lika med \\(-0{,}32\\). Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringskvoten: \\(\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[\\frac{\\frac1{2a}-\\frac1a}{2a-a}=\\frac{-\\frac1{2a}}{a}=-\\frac1{2a^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt lika med \\(-0{,}32\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac1{2a^2}=0{,}32\\\\&a^2=\\frac1{0{,}64}=1{,}5625\\\\&a=1{,}25\\quad(a\\gt0)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1{,}25\\)</p></div>",
+    "familj": "Förändringskvot och sekantens lutning",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.25,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv f(2a) − f(a) på gemensamt bråkstreck och dela med 2a − a.</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1788",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En boll kastas uppåt. Efter \\(t\\) sekunder är den \\(h(t)=1+12{,}25t-4{,}9t^2\\) meter över marken. Bollens medelhastighet mellan \\(t=0\\) och \\(t=T\\) är 0. Bestäm \\(T\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelhastigheten är noll när \\(h(T)=h(0)\\)</p><div class=\"facit-matte\">\\[\\frac{h(T)-h(0)}{T}=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&12{,}25T-4{,}9T^2=0\\\\&T(12{,}25-4{,}9T)=0\\\\&T=\\frac{12{,}25}{4{,}9}=2{,}5\\quad(T\\gt0)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Efter 2,5 s är bollen tillbaka på samma höjd som när den kastades.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T=2{,}5\\) s</p></div>",
+    "familj": "Genomsnittlig förändringshastighet i sammanhang",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "s",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>När är medelhastigheten noll? Jämför höjden i början och i slutet.</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1789",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För \\(f(x)=ax^2+b\\) är förändringskvoten mellan \\(x=1\\) och \\(x=3\\) lika med 12, och \\(f(3)=25\\). Bestäm \\(a\\) och \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringskvoten: \\(\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[\\frac{(9a+b)-(a+b)}{3-1}=\\frac{8a}{2}=4a\\]</div></li><li><p class=\"facit-rubrik\">Sätt lika med 12</p><div class=\"facit-matte\">\\[4a=12,\\quad a=3\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(f(3)=25\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&9\\cdot3+b=25\\\\&b=-2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\) och \\(b=-2\\)</p></div>",
+    "familj": "Förändringskvot och sekantens lutning",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      -2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Konstanten b tar ut sig själv i täljaren. Vad blir kvar?</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1790",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En bilresa tar 2 timmar och medelhastigheten är 75 km/h. Under de första 1,2 timmarna är medelhastigheten 60 km/h. Bestäm medelhastigheten under resten av resan.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan \\(=\\) medelhastigheten \\(\\cdot\\) tiden</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{hela resan: } 75\\cdot2=150\\ \\text{km}\\\\&\\text{början: } 60\\cdot1{,}2=72\\ \\text{km}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Resten av resan</p><p>Sträckan är 150 − 72 = 78 km och tiden 2 − 1,2 = 0,8 h.</p></li><li><p class=\"facit-rubrik\">Medelhastighet: \\(\\dfrac{\\Delta s}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[\\frac{78}{0{,}8}=97{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelhastigheten är 97,5 km/h.</p></div>",
+    "familj": "Genomsnittlig förändringshastighet i sammanhang",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 97.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "km/h",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut hela sträckan och sträckan under de första 1,2 timmarna.</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1791",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Antalet fåglar i en koloni beskrivs av \\(N(t)=800\\cdot1{,}25^t\\), där \\(t\\) är tiden i år. Efter hur många hela år är den genomsnittliga förändringshastigheten från \\(t=0\\) för första gången större än 500 fåglar per år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringshastighet: \\(\\dfrac{N(n)-N(0)}{n}\\)</p><p>Pröva olika värden på n med räknaren.</p></li><li><p class=\"facit-rubrik\">\\(n=8\\)</p><div class=\"facit-matte\">\\[\\frac{800\\cdot1{,}25^8-800}{8}\\approx\\frac{4\\,768-800}{8}\\approx496\\]</div></li><li><p class=\"facit-rubrik\">\\(n=9\\)</p><div class=\"facit-matte\">\\[\\frac{800\\cdot1{,}25^9-800}{9}\\approx\\frac{5\\,960-800}{9}\\approx573\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 9 år.</p></div>",
+    "familj": "Genomsnittlig förändringshastighet i sammanhang",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp kvoten från t = 0 till t = n och pröva några värden på n.</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
+  },
+  {
+    "id": "2.1792",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>För \\(f(x)=x^2\\) är förändringskvoten mellan \\(x=a\\) och \\(x=b\\) lika med 7, och intervallet är 3 enheter långt. Bestäm \\(a\\) och \\(b\\), där \\(a\\lt b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(b^2-a^2=(b-a)(b+a)\\)</p><div class=\"facit-matte\">\\[\\frac{b^2-a^2}{b-a}=\\frac{(b-a)(b+a)}{b-a}=a+b\\]</div></li><li><p class=\"facit-rubrik\">Två villkor</p><div class=\"facit-matte\">\\[\\begin{aligned}&a+b=7\\\\&b-a=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationssystemet</p><div class=\"facit-matte\">\\[\\begin{aligned}&2b=10,\\quad b=5\\\\&a=7-5=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\) och \\(b=5\\)</p></div>",
+    "familj": "Förändringskvot och sekantens lutning",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      5
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv b² − a² som en produkt. Vad blir kvoten då?</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1793",
+    "kap": 2,
+    "omr": "andringskvoter",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>För \\(f(x)=x^3\\) är förändringskvoten mellan \\(x=a\\) och \\(x=a+1\\) lika med 19. Bestäm alla möjliga värden på \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kuben av en summa: \\((a+1)^3=a^3+3a^2+3a+1\\)</p><div class=\"facit-matte\">\\[\\frac{(a+1)^3-a^3}{1}=3a^2+3a+1\\]</div></li><li><p class=\"facit-rubrik\">Sätt lika med 19 och lös med pq-formeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&3a^2+3a-18=0\\\\&a^2+a-6=0\\\\&a=-\\frac12\\pm\\sqrt{\\frac14+6}=-\\frac12\\pm\\frac52\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två lösningar</p><p>\\(a=2\\) eller \\(a=-3\\). Kontroll: \\(3^3-2^3=19\\) och \\((-2)^3-(-3)^3=-8+27=19\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\) eller \\(a=-3\\)</p></div>",
+    "familj": "Förändringskvot och sekantens lutning",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -3,
+      2
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "a",
+      "a"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Utveckla (a + 1)³ och förenkla kvoten. Hur många lösningar kan en andragradsekvation ha?</p>",
+    "tillagd": "ma3 andringskvoter 2 2026-12-10"
   }
 ];

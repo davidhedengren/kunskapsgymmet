@@ -94741,5 +94741,1451 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "avstånd från Jönköping (km)"
     ],
     "antalSvar": 2
+  },
+  {
+    "id": "1.1561",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationssystemet med additionsmetoden.</p><p>\\[\\begin{cases}x+y=10\\\\x-y=4\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna så att \\(y\\) och \\(-y\\) tar ut varandra</p><div class=\"facit-matte\">\\[2x=14\\quad\\Rightarrow\\quad x=7\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=7\\) i \\(x+y=10\\)</p><div class=\"facit-matte\">\\[7+y=10\\quad\\Rightarrow\\quad y=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x\\) och \\(y\\) i båda ekvationerna</p><div class=\"facit-matte\">\\[7+3=10,\\qquad 7-3=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\) och \\(y=3\\)</p></div>",
+    "familj": "Lösa och kontrollera ekvationssystem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      7,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad händer med y om du adderar ekvationerna?</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x",
+      "y"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1562",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}y=3x\\\\x+y=12\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: ersätt \\(y\\) med \\(3x\\) i den andra ekvationen</p><div class=\"facit-matte\">\\[x+3x=12\\quad\\Rightarrow\\quad 4x=12\\quad\\Rightarrow\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(y=3x\\)</p><div class=\"facit-matte\">\\[y=3\\cdot3=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) och \\(y=9\\)</p></div>",
+    "familj": "Lösa och kontrollera ekvationssystem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      9
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Den första ekvationen säger vad y är. Sätt in det i den andra.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x",
+      "y"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1563",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm lösningen till ekvationssystemet.</p><p>\\[\\begin{cases}3x-y=5\\\\x+y=7\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(-y+y=0\\)</p><div class=\"facit-matte\">\\[4x=12\\quad\\Rightarrow\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(x+y=7\\)</p><div class=\"facit-matte\">\\[3+y=7\\quad\\Rightarrow\\quad y=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x\\) och \\(y\\) i båda ekvationerna</p><div class=\"facit-matte\">\\[3\\cdot3-4=5,\\qquad 3+4=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) och \\(y=4\\)</p></div>",
+    "familj": "Lösa och kontrollera ekvationssystem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      4
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Termerna −y och +y kan tas bort på en gång.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x",
+      "y"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1564",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket talpar är en lösning till ekvationssystemet?</p><p>\\[\\begin{cases}x+2y=7\\\\3x-y=7\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x\\) och \\(y\\) i båda ekvationerna</p><p>Pröva \\((3,\\ 2)\\):</p><div class=\"facit-matte\">\\[3+2\\cdot2=7,\\qquad 3\\cdot3-2=7\\]</div></li><li><p class=\"facit-rubrik\">En lösning måste stämma i båda ekvationerna</p><p>Bara \\((3,\\ 2)\\) gör båda ekvationerna sanna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,\\ 2)\\)</p></div>",
+    "familj": "Lösa och kontrollera ekvationssystem",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\((3,\\ 2)\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\((1,\\ 3)\\)",
+        "ratt": false,
+        "kommentar": "Den första ekvationen stämmer, men \\(3\\cdot1-3=0\\), inte 7."
+      },
+      {
+        "txt": "\\((5,\\ 1)\\)",
+        "ratt": false,
+        "kommentar": "Den första ekvationen stämmer, men \\(3\\cdot5-1=14\\), inte 7."
+      },
+      {
+        "txt": "\\((3,\\ 2)\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\((2,\\ -1)\\)",
+        "ratt": false,
+        "kommentar": "Den andra ekvationen stämmer, men \\(2+2\\cdot(-1)=0\\), inte 7."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in varje talpar i båda ekvationerna. Det räcker inte att en ekvation stämmer.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10"
+  },
+  {
+    "id": "1.1565",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}y=2x-1\\\\y=x+3\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda uttrycken är lika med \\(y\\), så de är lika: \\(2x-1=x+3\\)</p><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i \\(y=x+3\\)</p><div class=\"facit-matte\">\\[y=4+3=7\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x\\) och \\(y\\) i båda ekvationerna</p><div class=\"facit-matte\">\\[2\\cdot4-1=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\) och \\(y=7\\)</p></div>",
+    "familj": "Lösa och kontrollera ekvationssystem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      4,
+      7
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Båda ekvationerna börjar med y =. Sätt högerleden lika.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x",
+      "y"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1566",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett kaffe och en kanelbulle kostar 55 kr tillsammans. Kaffet kostar 15 kr mer än bullen. Vad kostar kaffet och vad kostar bullen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med \\(k\\) för kaffet och \\(b\\) för bullen</p><div class=\"facit-matte\">\\[\\begin{cases}k+b=55\\\\k=b+15\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(k\\) med \\(b+15\\)</p><div class=\"facit-matte\">\\[b+15+b=55\\quad\\Rightarrow\\quad 2b=40\\quad\\Rightarrow\\quad b=20\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(k=b+15\\)</p><div class=\"facit-matte\">\\[k=20+15=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kaffet kostar 35 kr och bullen 20 kr.</p></div>",
+    "familj": "Ställa upp ekvationssystem i sammanhang",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      35,
+      20
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Kalla priserna k och b. Vad säger var och en av de två meningarna?</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "kaffe (kr)",
+      "bulle (kr)"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1567",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I en klass går 28 elever. Det finns 6 fler tjejer än killar. Hur många tjejer och hur många killar går i klassen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med \\(t\\) tjejer och \\(k\\) killar</p><div class=\"facit-matte\">\\[\\begin{cases}t+k=28\\\\t-k=6\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(k-k=0\\)</p><div class=\"facit-matte\">\\[2t=34\\quad\\Rightarrow\\quad t=17\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(k=28-t\\)</p><div class=\"facit-matte\">\\[k=28-17=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 tjejer och 11 killar.</p></div>",
+    "familj": "Ställa upp ekvationssystem i sammanhang",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      17,
+      11
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad är summan av antalen, och vad är skillnaden?</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "tjejer",
+      "killar"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1568",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>På en gård finns höns och kaniner, totalt 10 djur med 32 ben. Låt \\(h\\) vara antalet höns och \\(k\\) antalet kaniner. Vilket ekvationssystem beskriver situationen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet djur: \\(h+k=10\\)</p><p>Varje höna och varje kanin räknas en gång.</p></li><li><p class=\"facit-rubrik\">Antalet ben: \\(2h+4k=32\\)</p><p>En höna har 2 ben och en kanin 4 ben.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h+k=10\\) och \\(2h+4k=32\\)</p></div>",
+    "familj": "Ställa upp ekvationssystem i sammanhang",
+    "formaga": [
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(h+k=10\\) och \\(2h+4k=32\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(h+k=32\\) och \\(2h+4k=10\\)",
+        "ratt": false,
+        "kommentar": "Här har antalet djur och antalet ben bytt plats."
+      },
+      {
+        "txt": "\\(h+k=10\\) och \\(4h+2k=32\\)",
+        "ratt": false,
+        "kommentar": "Här har hönsen fått 4 ben och kaninerna 2 ben."
+      },
+      {
+        "txt": "\\(h+k=10\\) och \\(2h+2k=32\\)",
+        "ratt": false,
+        "kommentar": "Kaninerna har 4 ben, inte 2."
+      },
+      {
+        "txt": "\\(h+k=10\\) och \\(2h+4k=32\\)",
+        "ratt": true
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>En ekvation handlar om antalet djur och en om antalet ben. Hur många ben har en höna och en kanin?</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10"
+  },
+  {
+    "id": "1.1569",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Hur många lösningar har ekvationssystemet?</p><p>\\[\\begin{cases}y=3x-2\\\\y=-x+2\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal lösningar: olika lutning \\(k_1\\ne k_2\\) ger exakt en lösning</p><p>Linjerna har \\(k=3\\) och \\(k=-1\\). De skär varandra i en punkt.</p></li><li><p class=\"facit-rubrik\">Lösningen</p><div class=\"facit-matte\">\\[3x-2=-x+2\\quad\\Rightarrow\\quad x=1,\\qquad y=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Exakt en lösning</p></div>",
+    "familj": "Ekvationssystem i text och med parametrar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Exakt en lösning",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Ingen lösning",
+        "ratt": false,
+        "kommentar": "Det gäller parallella linjer, men här har linjerna olika lutning."
+      },
+      {
+        "txt": "Exakt en lösning",
+        "ratt": true
+      },
+      {
+        "txt": "Två lösningar",
+        "ratt": false,
+        "kommentar": "Två olika räta linjer kan bara skära varandra i högst en punkt."
+      },
+      {
+        "txt": "Oändligt många lösningar",
+        "ratt": false,
+        "kommentar": "Det gäller när båda ekvationerna beskriver samma linje."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Jämför talen framför x. Vad betyder det för linjerna?</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10"
+  },
+  {
+    "id": "1.1570",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ligger punkten \\((-1,\\ 4)\\) på båda linjerna \\(2x+y=2\\) och \\(x-y=-5\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-1\\) och \\(y=4\\) i \\(2x+y=2\\)</p><div class=\"facit-matte\">\\[2\\cdot(-1)+4=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i \\(x-y=-5\\)</p><div class=\"facit-matte\">\\[-1-4=-5\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Båda ekvationerna stämmer, så \\((-1,\\ 4)\\) är lösningen till systemet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, punkten uppfyller båda ekvationerna.</p></div>",
+    "familj": "Lösa och kontrollera ekvationssystem",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Ja, punkten uppfyller båda ekvationerna.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Nej, den ligger bara på den första linjen.",
+        "ratt": false,
+        "kommentar": "Sätt in i den andra: \\(-1-4=-5\\), så den stämmer också."
+      },
+      {
+        "txt": "Ja, punkten uppfyller båda ekvationerna.",
+        "ratt": true
+      },
+      {
+        "txt": "Nej, den ligger bara på den andra linjen.",
+        "ratt": false,
+        "kommentar": "Sätt in i den första: \\(2\\cdot(-1)+4=2\\), så den stämmer också."
+      },
+      {
+        "txt": "Det går inte att avgöra utan att lösa systemet.",
+        "ratt": false,
+        "kommentar": "Det räcker att sätta in punkten i båda ekvationerna."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in x = −1 och y = 4 i båda ekvationerna.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10"
+  },
+  {
+    "id": "1.1571",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En likbent triangel har omkretsen 26 cm. Basen är 5 cm längre än var och en av de två lika långa sidorna. Hur lång är basen och hur långa är sidorna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med basen \\(b\\) och sidan \\(s\\)</p><div class=\"facit-matte\">\\[\\begin{cases}b+2s=26\\\\b=s+5\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(b\\) med \\(s+5\\)</p><div class=\"facit-matte\">\\[s+5+2s=26\\quad\\Rightarrow\\quad 3s=21\\quad\\Rightarrow\\quad s=7\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(b=s+5\\)</p><div class=\"facit-matte\">\\[b=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basen är 12 cm och sidorna är 7 cm.</p></div>",
+    "familj": "Ställa upp ekvationssystem i sammanhang",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      12,
+      7
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Omkretsen består av basen och två lika långa sidor.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "basen (cm)",
+      "sidan (cm)"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1572",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett tal är tre gånger så stort som ett annat tal. Skillnaden mellan talen är 10. Bestäm talen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med det större talet \\(x\\) och det mindre \\(y\\)</p><div class=\"facit-matte\">\\[\\begin{cases}x=3y\\\\x-y=10\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med \\(3y\\)</p><div class=\"facit-matte\">\\[3y-y=10\\quad\\Rightarrow\\quad y=5,\\qquad x=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är 15 och 5.</p></div>",
+    "familj": "Ekvationssystem i text och med parametrar",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      15,
+      5
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv en ekvation för varje mening. Det större talet är 3y.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "det större talet",
+      "det mindre talet"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1573",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}3x+2y=19\\\\x-2y=1\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(2y-2y=0\\)</p><div class=\"facit-matte\">\\[4x=20\\quad\\Rightarrow\\quad x=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\) i \\(x-2y=1\\)</p><div class=\"facit-matte\">\\[5-2y=1\\quad\\Rightarrow\\quad y=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x\\) och \\(y\\) i båda ekvationerna</p><div class=\"facit-matte\">\\[3\\cdot5+2\\cdot2=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) och \\(y=2\\)</p></div>",
+    "familj": "Lösa och kontrollera ekvationssystem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Titta på y-termerna. Vad händer om du adderar ekvationerna?</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x",
+      "y"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1574",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}3x+2y=20\\\\x+y=8\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera den andra ekvationen med 2: \\(2x+2y=16\\)</p><p>Nu har båda ekvationerna termen \\(2y\\).</p></li><li><p class=\"facit-rubrik\">Subtrahera: \\((3x+2y)-(2x+2y)=20-16\\)</p><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i \\(x+y=8\\)</p><div class=\"facit-matte\">\\[y=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\) och \\(y=4\\)</p></div>",
+    "familj": "Lösa och kontrollera ekvationssystem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      4,
+      4
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ingen variabel försvinner direkt. Multiplicera den andra ekvationen så att y-termerna blir lika.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x",
+      "y"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1575",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}4x+y=5\\\\2x-3y=13\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(y\\) ur den första ekvationen: \\(y=5-4x\\)</p><p>Sätt in i den andra ekvationen.</p><div class=\"facit-matte\">\\[2x-3(5-4x)=13\\quad\\Rightarrow\\quad 2x-15+12x=13\\quad\\Rightarrow\\quad 14x=28\\quad\\Rightarrow\\quad x=2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y=5-4x\\)</p><div class=\"facit-matte\">\\[y=5-8=-3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x\\) och \\(y\\) i båda ekvationerna</p><div class=\"facit-matte\">\\[2\\cdot2-3\\cdot(-3)=4+9=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\) och \\(y=-3\\)</p></div>",
+    "familj": "Lösa och kontrollera ekvationssystem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      -3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Lös ut y ur den första ekvationen. Var noga med minustecknet när du sätter in.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x",
+      "y"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1576",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}0{,}2x+0{,}5y=4\\\\x+y=11\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera den första ekvationen med 10 så att decimalerna försvinner</p><div class=\"facit-matte\">\\[2x+5y=40\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x=11-y\\) och sätt in</p><div class=\"facit-matte\">\\[2(11-y)+5y=40\\quad\\Rightarrow\\quad 22+3y=40\\quad\\Rightarrow\\quad y=6\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(x=11-y\\)</p><div class=\"facit-matte\">\\[x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) och \\(y=6\\)</p></div>",
+    "familj": "Lösa och kontrollera ekvationssystem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      6
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Gör om den första ekvationen så att den får heltal.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x",
+      "y"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1577",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ekvationssystemet har lösningen \\(x=3\\), \\(y=2\\). Bestäm konstanten \\(a\\).</p><p>\\[\\begin{cases}ax+3y=27\\\\x-y=1\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En lösning uppfyller ekvationerna: sätt in \\(x=3\\) och \\(y=2\\) i \\(ax+3y=27\\)</p><div class=\"facit-matte\">\\[3a+6=27\\quad\\Rightarrow\\quad 3a=21\\quad\\Rightarrow\\quad a=7\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med den andra ekvationen</p><div class=\"facit-matte\">\\[3-2=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=7\\)</p></div>",
+    "familj": "Ekvationssystem i text och med parametrar",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in den givna lösningen i ekvationen där a finns.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10"
+  },
+  {
+    "id": "1.1578",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Hur många lösningar har ekvationssystemet? Motivera med hjälp av linjerna.</p><p>\\[\\begin{cases}x+3y=4\\\\2x+6y=5\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om på formen \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[y=-\\frac13x+\\frac43,\\qquad y=-\\frac13x+\\frac56\\]</div></li><li><p class=\"facit-rubrik\">Samma lutning \\(k\\) men olika \\(m\\): linjerna är parallella</p><p>Parallella linjer skär aldrig varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen lösning</p></div>",
+    "familj": "Ekvationssystem i text och med parametrar",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Ingen lösning",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Exakt en lösning",
+        "ratt": false,
+        "kommentar": "Linjerna har samma lutning, så de skär inte varandra i en punkt."
+      },
+      {
+        "txt": "Ingen lösning",
+        "ratt": true
+      },
+      {
+        "txt": "Oändligt många lösningar",
+        "ratt": false,
+        "kommentar": "Då skulle den andra ekvationen vara \\(2x+6y=8\\). Nu står det 5."
+      },
+      {
+        "txt": "Två lösningar",
+        "ratt": false,
+        "kommentar": "Två räta linjer kan inte skära varandra i exakt två punkter."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera den första ekvationen med 2. Jämför sedan med den andra.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10"
+  },
+  {
+    "id": "1.1579",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>På bio betalar 3 vuxna och 2 barn 520 kr. En annan familj med 2 vuxna och 3 barn betalar 480 kr. Vad kostar en vuxenbiljett och en barnbiljett?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med priserna \\(v\\) och \\(b\\)</p><div class=\"facit-matte\">\\[\\begin{cases}3v+2b=520\\\\2v+3b=480\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna och dela med 5</p><div class=\"facit-matte\">\\[5v+5b=1\\,000\\quad\\Rightarrow\\quad v+b=200\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera den andra ekvationen från den första</p><div class=\"facit-matte\">\\[v-b=40\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(v+b=200\\) och \\(v-b=40\\)</p><div class=\"facit-matte\">\\[2v=240\\quad\\Rightarrow\\quad v=120,\\qquad b=80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En vuxenbiljett kostar 120 kr och en barnbiljett 80 kr.</p></div>",
+    "familj": "Ställa upp ekvationssystem i sammanhang",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      120,
+      80
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kalla priserna v och b. Pröva att addera och subtrahera ekvationerna.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "vuxen (kr)",
+      "barn (kr)"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1580",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En skola köper 15 böcker. Pocketböckerna kostar 89 kr styck och de inbundna 149 kr styck. Totalt kostar böckerna 1 755 kr. Hur många av varje sort köper skolan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med \\(p\\) pocketböcker och \\(i\\) inbundna</p><div class=\"facit-matte\">\\[\\begin{cases}p+i=15\\\\89p+149i=1\\,755\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(p\\) med \\(15-i\\)</p><div class=\"facit-matte\">\\[89(15-i)+149i=1\\,755\\quad\\Rightarrow\\quad 1\\,335+60i=1\\,755\\quad\\Rightarrow\\quad i=7\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(p=15-i\\)</p><div class=\"facit-matte\">\\[p=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 pocketböcker och 7 inbundna böcker.</p></div>",
+    "familj": "Ställa upp ekvationssystem i sammanhang",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      8,
+      7
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>En ekvation gäller antalet böcker och en gäller priset.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "pocket",
+      "inbundna"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1581",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lisa har bara femkronor och tiokronor i sin plånbok, 18 mynt som är värda 125 kr. Hur många femkronor och hur många tiokronor har hon?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med \\(f\\) femkronor och \\(t\\) tiokronor</p><div class=\"facit-matte\">\\[\\begin{cases}f+t=18\\\\5f+10t=125\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(t\\) med \\(18-f\\)</p><div class=\"facit-matte\">\\[5f+10(18-f)=125\\quad\\Rightarrow\\quad 180-5f=125\\quad\\Rightarrow\\quad f=11\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(t=18-f\\)</p><div class=\"facit-matte\">\\[t=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 femkronor och 7 tiokronor.</p></div>",
+    "familj": "Ställa upp ekvationssystem i sammanhang",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      11,
+      7
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>En ekvation handlar om antalet mynt och en om värdet i kronor.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "femkronor",
+      "tiokronor"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1582",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Linjen \\(y=kx+m\\) går genom punkterna \\((2,\\ 7)\\) och \\((5,\\ 16)\\). Bestäm \\(k\\) och \\(m\\) med ett ekvationssystem.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punkterna i \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[\\begin{cases}2k+m=7\\\\5k+m=16\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera den första ekvationen från den andra</p><div class=\"facit-matte\">\\[3k=9\\quad\\Rightarrow\\quad k=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(k=3\\) i \\(2k+m=7\\)</p><div class=\"facit-matte\">\\[6+m=7\\quad\\Rightarrow\\quad m=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\) och \\(m=1\\)</p></div>",
+    "familj": "Ekvationssystem i text och med parametrar",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Varje punkt ger en ekvation där k och m är de obekanta.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "k",
+      "m"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1583",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Ekvationssystemet har lösningen \\(x=2\\), \\(y=1\\). Bestäm konstanterna \\(a\\) och \\(b\\).</p><p>\\[\\begin{cases}ax+by=13\\\\bx-ay=1\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) och \\(y=1\\): nu är \\(a\\) och \\(b\\) de obekanta</p><div class=\"facit-matte\">\\[\\begin{cases}2a+b=13\\\\-a+2b=1\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(a=2b-1\\) ur den andra ekvationen och sätt in</p><div class=\"facit-matte\">\\[2(2b-1)+b=13\\quad\\Rightarrow\\quad 5b=15\\quad\\Rightarrow\\quad b=3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(a=2b-1\\)</p><div class=\"facit-matte\">\\[a=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x\\) och \\(y\\) i båda ekvationerna</p><div class=\"facit-matte\">\\[5\\cdot2+3\\cdot1=13,\\qquad 3\\cdot2-5\\cdot1=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\) och \\(b=3\\)</p></div>",
+    "familj": "Ekvationssystem i text och med parametrar",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in den givna lösningen. Då får du ett nytt system där a och b är obekanta.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1584",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Ett saftkoncentrat finns i två styrkor: 30 % och 80 % saft. Hur många liter av varje ska blandas för att få 10 liter med 50 % saft?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med \\(x\\) liter av 30 % och \\(y\\) liter av 80 %</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=10\\\\0{,}3x+0{,}8y=0{,}5\\cdot10\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(y\\) med \\(10-x\\)</p><div class=\"facit-matte\">\\[0{,}3x+0{,}8(10-x)=5\\quad\\Rightarrow\\quad 8-0{,}5x=5\\quad\\Rightarrow\\quad x=6\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y=10-x\\)</p><div class=\"facit-matte\">\\[y=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 liter av 30 % och 4 liter av 80 %.</p></div>",
+    "familj": "Ställa upp ekvationssystem i sammanhang",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      6,
+      4
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>En ekvation gäller volymen. Den andra gäller hur många liter ren saft blandningen innehåller.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "30 % (liter)",
+      "80 % (liter)"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1585",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Ett flygplan flyger 1 800 km med medvind på 2 timmar. Tillbaka, mot vinden, tar samma sträcka 2,5 timmar. Bestäm planets fart utan vind och vindens fart.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten med medvind är \\(v+w\\) och mot vinden \\(v-w\\): \\(\\text{fart}=\\dfrac{\\text{sträcka}}{\\text{tid}}\\)</p><div class=\"facit-matte\">\\[v+w=\\frac{1\\,800}{2}=900,\\qquad v-w=\\frac{1\\,800}{2{,}5}=720\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna</p><div class=\"facit-matte\">\\[2v=1\\,620\\quad\\Rightarrow\\quad v=810\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(w=900-v\\)</p><div class=\"facit-matte\">\\[w=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Planet flyger 810 km/h och vinden blåser 90 km/h.</p></div>",
+    "familj": "Ställa upp ekvationssystem i sammanhang",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      810,
+      90
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vinden hjälper åt ena hållet och bromsar åt andra. Räkna ut farten åt varje håll.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "planet (km/h)",
+      "vinden (km/h)"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1586",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Bestäm \\(a\\) så att ekvationssystemet saknar lösning.</p><p>\\[\\begin{cases}2x+3y=6\\\\4x+ay=7\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen lösning: parallella linjer, \\(k_1=k_2\\) men \\(m_1\\ne m_2\\)</p><p>Multiplicera den första ekvationen med 2: \\(4x+6y=12\\).</p></li><li><p class=\"facit-rubrik\">Jämför med \\(4x+ay=7\\)</p><p>Med \\(a=6\\) blir vänsterleden lika men högerleden olika (12 och 7). Då finns ingen lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\)</p></div>",
+    "familj": "Ekvationssystem i text och med parametrar",
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera den första ekvationen så att x-termerna blir lika.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10"
+  },
+  {
+    "id": "1.1587",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}\\dfrac x4+\\dfrac y2=4\\\\2x-y=2\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera den första ekvationen med 4: \\(x+2y=16\\)</p><p>Nu har ekvationen inga bråk.</p></li><li><p class=\"facit-rubrik\">Lös ut \\(y=2x-2\\) ur den andra ekvationen och sätt in</p><div class=\"facit-matte\">\\[x+2(2x-2)=16\\quad\\Rightarrow\\quad 5x=20\\quad\\Rightarrow\\quad x=4\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y=2x-2\\)</p><div class=\"facit-matte\">\\[y=6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x\\) och \\(y\\) i båda ekvationerna</p><div class=\"facit-matte\">\\[\\frac44+\\frac62=1+3=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\) och \\(y=6\\)</p></div>",
+    "familj": "Lösa och kontrollera ekvationssystem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      4,
+      6
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ta bort bråken genom att multiplicera med minsta gemensamma nämnaren.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x",
+      "y"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1588",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Åsa är tre gånger så gammal som sin son. Om 12 år är hon dubbelt så gammal som han. Hur gamla är de nu?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med Åsas ålder \\(a\\) och sonens ålder \\(s\\)</p><div class=\"facit-matte\">\\[\\begin{cases}a=3s\\\\a+12=2(s+12)\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(a\\) med \\(3s\\)</p><div class=\"facit-matte\">\\[3s+12=2s+24\\quad\\Rightarrow\\quad s=12\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(a=3s\\)</p><div class=\"facit-matte\">\\[a=36\\]</div></li><li><p class=\"facit-rubrik\">Kontroll om 12 år</p><div class=\"facit-matte\">\\[36+12=48,\\qquad 2\\cdot(12+12)=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Åsa är 36 år och sonen 12 år.</p></div>",
+    "familj": "Ställa upp ekvationssystem i sammanhang",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      36,
+      12
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Om 12 år har båda blivit 12 år äldre. Skriv det i den andra ekvationen.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "Åsa (år)",
+      "sonen (år)"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1589",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Ekvationssystemet har en lösning där \\(y=3x\\). Bestäm \\(a\\).</p><p>\\[\\begin{cases}ax+y=5\\\\x+ay=7\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(y\\) med \\(3x\\) i båda ekvationerna</p><div class=\"facit-matte\">\\[(a+3)x=5,\\qquad (1+3a)x=7\\]</div></li><li><p class=\"facit-rubrik\">Dela ekvationerna med varandra: \\(\\dfrac{a+3}{1+3a}=\\dfrac57\\)</p><div class=\"facit-matte\">\\[7(a+3)=5(1+3a)\\quad\\Rightarrow\\quad 7a+21=5+15a\\quad\\Rightarrow\\quad a=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x\\) och \\(y\\) i båda ekvationerna</p><p>Med \\(a=2\\) blir \\(5x=5\\), så \\(x=1\\) och \\(y=3\\).</p><div class=\"facit-matte\">\\[2\\cdot1+3=5,\\qquad 1+2\\cdot3=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\)</p></div>",
+    "familj": "Ekvationssystem i text och med parametrar",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Sätt in y = 3x i båda ekvationerna. Då får du två ekvationer med x och a.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10"
+  },
+  {
+    "id": "1.1590",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En butik säljer cashewnötter för 160 kr/kg och pekannötter för 240 kr/kg. Butiken vill blanda 5 kg nötter som ska kosta 216 kr/kg. Hur många kg av varje sort behövs?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med \\(c\\) kg cashew och \\(p\\) kg pekan</p><div class=\"facit-matte\">\\[\\begin{cases}c+p=5\\\\160c+240p=216\\cdot5\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(c\\) med \\(5-p\\)</p><div class=\"facit-matte\">\\[160(5-p)+240p=1\\,080\\quad\\Rightarrow\\quad 800+80p=1\\,080\\quad\\Rightarrow\\quad p=3{,}5\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(c=5-p\\)</p><div class=\"facit-matte\">\\[c=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 kg cashewnötter och 3,5 kg pekannötter.</p></div>",
+    "familj": "Ställa upp ekvationssystem i sammanhang",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1.5,
+      3.5
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Blandningens pris är 5 kg gånger 216 kr. Skriv en ekvation för priset.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "cashew (kg)",
+      "pekan (kg)"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1591",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Bestäm \\(a\\) och \\(b\\) så att ekvationssystemet har oändligt många lösningar.</p><p>\\[\\begin{cases}ax+3y=b\\\\2x+6y=10\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oändligt många lösningar: båda ekvationerna beskriver samma linje</p><p>Den andra ekvationen ska vara den första multiplicerad med samma tal.</p></li><li><p class=\"facit-rubrik\">Dela den andra ekvationen med 2: \\(\\dfrac{2x+6y}{2}=\\dfrac{10}{2}\\)</p><div class=\"facit-matte\">\\[x+3y=5\\]</div></li><li><p class=\"facit-rubrik\">Jämför med den första ekvationen</p><p>\\(ax+3y=b\\) blir samma ekvation när \\(a=1\\) och \\(b=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1\\) och \\(b=5\\)</p></div>",
+    "familj": "Ekvationssystem i text och med parametrar",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1,
+      5
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Vilket tal ska den andra ekvationen delas med för att y-termen blir 3y?</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1592",
+    "kap": 1,
+    "omr": "linjara_ekvationssystem",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Om Kalle ger Lisa 10 kr har de lika mycket pengar. Om Lisa i stället ger Kalle 10 kr har Kalle dubbelt så mycket som Lisa. Hur mycket pengar har var och en?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med \\(k\\) kr för Kalle och \\(l\\) kr för Lisa</p><div class=\"facit-matte\">\\[\\begin{cases}k-10=l+10\\\\k+10=2(l-10)\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Den första ekvationen ger \\(k=l+20\\). Sätt in i den andra</p><div class=\"facit-matte\">\\[l+30=2l-20\\quad\\Rightarrow\\quad l=50\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(k=l+20\\)</p><div class=\"facit-matte\">\\[k=70\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[70-10=60=50+10,\\qquad 70+10=80=2\\cdot(50-10)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kalle har 70 kr och Lisa 50 kr.</p></div>",
+    "familj": "Ställa upp ekvationssystem i sammanhang",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      70,
+      50
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>När Kalle ger bort 10 kr får Lisa 10 kr mer. Skriv båda situationerna som ekvationer.</p>",
+    "tillagd": "ma2 linjära ekvationssystem 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "Kalle (kr)",
+      "Lisa (kr)"
+    ],
+    "antalSvar": 2
   }
 ];
